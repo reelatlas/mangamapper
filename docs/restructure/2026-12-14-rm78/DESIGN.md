@@ -163,7 +163,8 @@ Estimate for steps 1 to 4: three sittings; about 2 million agent tokens, most of
   spaces); a source not counted in chapters, until I rule how a row says which work its numbers count in; a chapter
   outside its START to END; a chapter listed twice; a chapter another position's sentence names anywhere, read greedily (inside
   parentheses or brackets, after words, `68a` for 68, `56.5` for 56; only a page, an episode, a volume, an ordinal or a
-  fraction set aside), since holding is always safe and only my boundary case's own partners are excused; a neighbor (only filler
+  fraction set aside, and since 2026-12-16 the rest of a page list inside a parenthesis:
+  `docs/restructure/2026-12-16-rm78-step3/RECORD.md`, decision 1), since holding is always safe and only my boundary case's own partners are excused; a neighbor (only filler
   between) that holds any entry whose chapters cannot be read, whatever its own reason, since it could hide a shared
   chapter
 - **The one shared chapter step 2 writes is the boundary case**: it is the last listed and highest chapter of one

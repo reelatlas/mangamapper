@@ -17,14 +17,8 @@ Motion · Supabase (`ysjnqbnbtftjdepovpkt`) · Vercel deploys from `main`.
   `engine-strict` in `.npmrc`. If npm refuses the engine: kit `docs/MACHINES.md` H37.
 - Ingest scripts: `npx tsx --env-file=.env.ingest scripts/ingest/<x>.ts` from
   the repo root.
-- Gates before any commit (`P27`): `npx tsc -b --noEmit` (never `-p .`; the
-  `scripts/` project is in the graph since 2026-08-26), `npm run lint`,
-  `npm test`, `npm run build`, `npx tsx scripts/restructure/ledger-check.ts`,
-  `npm run palette:check` (the episode-type colors told apart under every color vision,
-  RM46), `npm run fields:check` (every field 16 px on a touch screen, so iOS never zooms;
-  reads the build), `npm run e2e` (the suite every interface passes, docs/interfaces.md §6: Playwright
-  in the installed Chrome against the build, Supabase answered from `e2e/fixtures/`), and
-  `node scripts/kit-shape.mjs`, the kit's shape check (red = blocking).
+- Gates before any commit (`P27`): the Profile's `gate:` line below, every
+  step, exit 0. `P27` says why each step is there.
 
 ## Commits
 

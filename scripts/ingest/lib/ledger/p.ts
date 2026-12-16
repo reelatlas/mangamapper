@@ -492,9 +492,9 @@ export const RULES: Rule[] = [
     id: 'P27',
     aliases: ['tsc -b gate', 'frontend gate', 'gates before commit', 'gates before any commit', 'frontend gate is tsc -b'],
     family: 'P',
-    title: 'Gates before commit: tsc -b (never -p .), lint, test, build',
+    title: 'Gates before commit: the Profile\'s gate line, every step',
     statement:
-      'Before any save point: npx tsc -b --noEmit shows 0 errors, npm run lint, npm test and npm run build pass. `tsc -p .` on the solution tsconfig checks nothing. scripts/ingest/ is in the build graph through tsconfig.scripts.json so the gate covers the pipeline, and src/integrations/supabase/types.ts is regenerated after any migration so the gate stays real.',
+      'Before any commit, the gate passes: the `gate:` line of the Profile in CLAUDE.md, every step, exit 0. AMENDED 2026-12-16 (the tidy: the record named four steps where the gate had nine, each added on a ruling of its own). The steps and why each is there: npx tsc -b --noEmit (`tsc -p .` on the solution tsconfig checks nothing; scripts/ingest/ is in the build graph through tsconfig.scripts.json since 2026-08-26, so the gate covers the pipeline); npm run lint; npm test; npm run build; npm run ledger:check (the ledger and every citation of it); npm run palette:check (the episode-type colors told apart under every color vision, RM46); npm run fields:check (every field 16 px on a touch screen, so iOS never zooms; it reads the build); npm run e2e (the suite every interface passes, docs/interfaces.md §6: Playwright in the installed Chrome against the build, Supabase answered from e2e/fixtures/); node scripts/kit-shape.mjs (the kit\'s shape check; red is blocking). src/integrations/supabase/types.ts is regenerated after any migration so the gate stays real.',
     why: 'The 2026-08-23 allBoundaries() regression: the helper vanished in a refactor and every card open threw while a vacuous `tsc -p .` pass, the verifier and the census all stayed green. Until T2.0, scripts/ was type-checked by nothing.',
     ruledBy: 'session',
     ruledOn: '2026-08-23',

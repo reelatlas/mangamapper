@@ -315,7 +315,7 @@
 - `P23` Notes are precedence, not blindfolds — aka `notes are precedence, not blindfolds`, `deep rescan notes rule`
 - `P24` Delete with evidence; every removal is listed — aka `delete with evidence`, `stale cleanup`, `every deletion listed`
 - `P25` Permanence tiers: finished, Sean-signed series are LOCKED — aka `permanence tiers`, `permanence tier`, `LOCKED`, `locked series`, `permanence locks`, `permanence_candidate`, `permanence_violation`, `routine deep skips locked`, `signing queue`
-- `P27` Gates before commit: tsc -b (never -p .), lint, test, build — aka `tsc -b gate`, `frontend gate`, `gates before commit`, `gates before any commit`, `frontend gate is tsc -b`
+- `P27` Gates before commit: the Profile's gate line, every step — aka `tsc -b gate`, `frontend gate`, `gates before commit`, `gates before any commit`, `frontend gate is tsc -b`
 - `P28` Every piece ends at a save point; the next step is offered — aka `save point`, `next-step offer`, `no silent TODO`, `offer it, don't assume it`
 - `P29` Capture: every learning is routed to a durable, named home — aka `capture`, `capture routing`, `close the loop`, `the capture table`
 - `P30` Judgment → gate → audit; an empty audit cell is the backlog — aka `judgment → gate → audit`, `judgment to gate to audit`, `the standing goal`, `direction of travel`, `check the gates are real`
@@ -4228,9 +4228,9 @@ A series that is FINISHED and FULLY PUBLISHED, with its mapping researched, cros
 - aliases: permanence tiers, permanence tier, LOCKED, locked series, permanence locks, permanence_candidate, permanence_violation, routine deep skips locked, signing queue
 - see: P21, P22
 
-### P27 · Gates before commit: tsc -b (never -p .), lint, test, build
+### P27 · Gates before commit: the Profile's gate line, every step
 
-Before any save point: npx tsc -b --noEmit shows 0 errors, npm run lint, npm test and npm run build pass. `tsc -p .` on the solution tsconfig checks nothing. scripts/ingest/ is in the build graph through tsconfig.scripts.json so the gate covers the pipeline, and src/integrations/supabase/types.ts is regenerated after any migration so the gate stays real.
+Before any commit, the gate passes: the `gate:` line of the Profile in CLAUDE.md, every step, exit 0. AMENDED 2026-12-16 (the tidy: the record named four steps where the gate had nine, each added on a ruling of its own). The steps and why each is there: npx tsc -b --noEmit (`tsc -p .` on the solution tsconfig checks nothing; scripts/ingest/ is in the build graph through tsconfig.scripts.json since 2026-08-26, so the gate covers the pipeline); npm run lint; npm test; npm run build; npm run ledger:check (the ledger and every citation of it); npm run palette:check (the episode-type colors told apart under every color vision, RM46); npm run fields:check (every field 16 px on a touch screen, so iOS never zooms; it reads the build); npm run e2e (the suite every interface passes, docs/interfaces.md §6: Playwright in the installed Chrome against the build, Supabase answered from e2e/fixtures/); node scripts/kit-shape.mjs (the kit's shape check; red is blocking). src/integrations/supabase/types.ts is regenerated after any migration so the gate stays real.
 
 *Why:* The 2026-08-23 allBoundaries() regression: the helper vanished in a refactor and every card open threw while a vacuous `tsc -p .` pass, the verifier and the census all stayed green. Until T2.0, scripts/ was type-checked by nothing.
 

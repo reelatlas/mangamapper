@@ -67,8 +67,9 @@ A packet is what an agent is given, one file a series. A reading is what it retu
 - the order of `rows` is the list's order (`seq` is made from it)
 - `extent` is one of the table's five words; `reshown` with `first_episode` where the words name the earlier episode
 - `read_from` is the exact stretch of the sentence a row was read from
-- `left_out` names a chapter the sentence mentions that this episode does not adapt, each with a `why` (`{ "chapter": 79, "why": "held back to ep 32" }`)
+- `left_out` names a chapter the sentence mentions that this episode does not adapt, each with a `why` (`{ "chapter": 79, "why": "held back to ep 32" }`), and a `work` where it is another work's chapter
 - `remark` is free: a disagreement between the sentence and the stored START and END goes there
+- Tightened after the blind read of the check (2026-12-16): a field the contract does not name fails the reading; a row with pages is never `whole`; `read_from` holds the row's own chapter as written; a chapter that is not a whole number passes only where the sentence writes it out; a row counted in volumes has `chapter: null`, its `volume`, and the volume written in the sentence
 
 ## Every builder
 
@@ -259,4 +260,14 @@ one list you were least sure of and why; your tool-call count.
 
 ## As it ran
 
-(written as each piece lands)
+### The builds and their blind reads (2026-12-16, 01:5x to 04:xx UTC)
+
+| piece | calls | tokens | what came back | then |
+|---|---|---|---|---|
+| N, the greedy naming narrowed | 24, then 15 | 0.12 M | `8abc272c`: the page list in both readings; 85 of the 131 lists clear, 46 stay held, each read line by line | a blind read (Opus, 10 calls, 0.06 M): merge; two cases closed in a fix round (`ccfadcfc`: a number a page marker follows is a chapter and ends the list; a marker glued to a letter, a digit or an underscore is no marker); merged `62664a3b` |
+| W, the packets, the check, the rows | 38, then 7 | 0.16 M | `7f72a015`, then `3962fc44` (no packet for a series not counted in chapters, its count shown) | a blind read (Opus, 12 calls, 0.09 M): merge after a fix. Wrong readings that passed: a page number as a chapter, a decimal the sentence never writes, `first_episode` below 1, `read_from` taken from another chapter, unknown fields. Right readings that failed: a row counted in volumes, a left-out chapter of another work. A second fix round of eleven decisions is out |
+| X, the writer and the top-up | 47 | 0.16 M | `b0f4d47e`, `f702bbeb`: the function `replace_episode_chapters`, the lib writer, `--top-up`; proven on a throwaway Postgres, 13 cases | a blind read (Fable, 21 calls, 0.12 M): merge after a fix, the migration not applied. The guard against a stale plan held a count, not the rows: a research write of equal size between a derivation writer's read and its call passed it, and `P8` was bypassed (shown on Postgres). Also: a difference of representation planned as a replacement; a failing list not named; a held position the converter no longer converts not listed; the apply tied to its dry run by two counts only. A fix round of six decisions is out |
+
+**The rule's accepted risk (decision 1), mine to reverse:** `157 (p.18-20, 158)` names 157 alone: a bare number after a page list, inside the same parenthesis, with no page marker of its own, is read as a page. None of the 131 lists or their partners has that shape.
+
+**What the briefs got wrong.** W's brief worded "could name" as every whole number inside any span the sentence writes, which let a page span's numbers through: the check was built to the brief, and the blind read found it. X's brief asked for a guard held to "a dry run's counts" and did not say what a stale plan is: the builder added a count of rows read, which is the same weakness one level down. A brief for a guard names the thing guarded against, with the case that defeats a weaker guard.
