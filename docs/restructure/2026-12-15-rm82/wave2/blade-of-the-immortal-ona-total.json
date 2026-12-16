@@ -1,0 +1,104 @@
+{
+  "call": "correct",
+  "proposed_total": 206,
+  "series": "blade-of-the-immortal-ona",
+  "anilist_manga_id": 30658,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "No batch PROTOCOL.md was named; the shape follows wave1/dorohedoro-total.json and the wave-2 brief. No database touched.",
+  "stored": { "chapters_total": 219, "source": "AniList (live read 2026-12-15: Media 30658 'Mugen no Juunin' chapters 219, volumes 30, FINISHED, start 1993-06-25, end 2012-12-25)" },
+  "answer": {
+    "main_story_last_numbered_chapter": 205,
+    "numbering": "序幕 罪人 (the 1993 Shiki-sho one-shot, printed at the head of vol 1; unnumbered) + 第一幕 ... 第二百五幕 (Acts 1-205, printed numbers) + 最終幕 卍と凜 ('Final Act: Manji and Rin', unnumbered, the last installment of the main story)",
+    "installment_count": "207 including the 序幕; 206 excluding it (Acts 1-205 + the Final Act)",
+    "why_206": "The Final Act is the 206th act in running order. en-WP's English (Dark Horse) list numbers it 206 (its last Numbered list has start=203 and four items ending 'Final Curtain: Manji and Rin') and treats the 序幕 as 0 (its first list starts at 0). Our own mapping already reaches 206 on this series (the ONA adapts to the end), so 206 is the catalog's terminal in its own chapter space. A total of 205 would sit below our own anchor.",
+    "which_stored_figure_is_the_publishers_count": "206 (= MangaUpdates' release figure, coincidentally), not AniList's 219",
+    "confidence": "medium-high (the last printed number 205 and the unnumbered Final Act are certain on two lineages; whether the total should be 206 = the Final Act's place, or 207 = the installment count with the 序幕, is a convention the curator may want to confirm)"
+  },
+  "serialization_end": "2012-12-25 (Monthly Afternoon 2013年2月号); vol 30 on sale 2013-02-22",
+  "volumes": 30,
+  "extras": {
+    "in_the_30_volumes": 1,
+    "detail": [
+      "序幕 罪人 ('Antelude: Criminal'), the 1993 Afternoon Shiki-sho prize one-shot, collected at the head of vol 1 (ja-WP Efn: 「同作は単行本第1巻に「序幕」として収録されている。」; Kodansha vol 1 初出 「『アフタヌーン』１９９３年８月号、１９９４年２月号～４月号」 = the one-shot + Acts 1-3)",
+      "The Final Act (最終幕) is MAIN STORY, not an extra; it is unnumbered in print"
+    ],
+    "outside_the_volumes": [
+      "Sequel/spin-off 無限の住人〜幕末ノ章〜 (Takigawa / Suenobu, Samura 協力), Afternoon 2019-07号 to 2024-07号, 10 volumes, ja-WP 話数 全60話 — its own chapter space (AniList 109375: 61), not numbered on from the main series",
+      "Novel 'Bajuu Ibun' (AniList 48997) — prose, out of scope"
+    ],
+    "counted_by": "Nothing found that brings any catalog to 219"
+  },
+  "why_the_catalogs_differ": {
+    "status": "not found",
+    "reason": "AniList's 219 matches no composition found: 205 numbered acts + 序幕 + 最終幕 = 207; 219 - 207 = 12 with no candidate (no 番外編 run, omake or specials are listed in either Wikipedia's volume list or Kodansha's vol 30 contents). MangaUpdates' 206 matches the English/Dark Horse numbering (0 + 1-205 + Final Act as 206) — inferred; MU's figure is a release record and is counted as a lineage nowhere."
+  },
+  "sources": [
+    {
+      "name": "Kodansha, 無限の住人（３０）＜完＞ (publisher's product page; kc.kodansha.co.jp/product?isbn=9784063878691 redirects here)",
+      "url": "https://www.kodansha.co.jp/comic/products/0000047230",
+      "quoted": "「無限の住人（３０） ＜完＞」; 「連載１９年、国内外で熱狂的・圧倒的支持を集めてきた唯一無二のネオ時代劇、ここに堂々完結！」; 目次: 「焉舞（えんぶ）百景〈其の三〉 寒雷散華〈其の一〉 寒雷散華〈其の二〉 藍を抱く青 無念刀 いと荒ましき風の競（きほ）ひに 未知生、焉知死（いまだせいをしらず、いずくんぞしをしらん） 忘れ雪ほどろに 卍と凜」; 「発売日 2013年02月22日」; 「初出 『アフタヌーン』２０１２年６月号～２０１３年２月号」",
+      "supports": "vol 30 is the final volume; nine installments, the last 卍と凜; no extras in the volume. The page prints titles, not act numbers",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Kodansha, 無限の住人（１） (publisher's product page; kc.kodansha.co.jp/product?isbn=9784063140903 redirects here)",
+      "url": "https://www.kodansha.co.jp/comic/products/0000030008",
+      "quoted": "「初出 『アフタヌーン』１９９３年８月号、１９９４年２月号～４月号」; 「1993年、アフタヌーン四季賞夏のコンテストにて四季大賞を受賞した『無限の住人』でデビュー。年末より連載化した同作」",
+      "supports": "vol 1 = the 1993-08 one-shot (序幕) + three serialized installments",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia List of Blade of the Immortal chapters (parse API; Japanese volume list parsed line-wise)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Blade_of_the_Immortal_chapters&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "vol 1: \"*{{Nihongo|\\\"Antelude: Criminal\\\"|序幕 罪人|Jomaku Togabito}}\"; vol 30: \"*{{Nihongo|\\\"Act 205: In the Forgotten, Fluttering Snow\\\"|第二百五幕 忘れ雪ほどろに|...}}\" then \"*{{Nihongo|\\\"Final Act: Manji and Rin\\\"|最終幕 卍と凜|Saishū Maku Manji to Rin}}\"; English list vol 31: \"{{Numbered list|start=203 |\\\"Where Ferocious Winds Contest\\\" |\\\"May I Ask About Death?\\\" |\\\"In the Forgotten, Fluttering Snow\\\" |\\\"Final Curtain: Manji and Rin\\\"}}\"",
+      "supports": "Line-wise parse: 205 'Act N' entries, 1-205, no gaps or duplicates; exactly two unnumbered entries (序幕 in vol 1, 最終幕 in vol 30). vol 30 = Acts 198-205 + Final Act (9 items = Kodansha's 9-title contents). The English list numbers the prologue 0 and the Final Curtain 206",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia Blade of the Immortal (parse API)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Blade_of_the_Immortal&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "\"Kodansha collected its 207 chapters in 30 tankōbon volumes, released from September 22, 1994, ... to February 22, 2013.\"; \"... and finished on December 25, 2012.\"",
+      "supports": "207 installments (= 序幕 + 205 + 最終幕). Citation placement: the refs after this sentence cite the vol 1 and vol 30 release pages, not the count; the end-date refs are ANN 2012-09-24 and Comic Natalie 2012-12-25 (not read directly). Same editorship family as the list article — one lineage with it",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ja.wikipedia 無限の住人 (infobox and 書誌情報, parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E7%84%A1%E9%99%90%E3%81%AE%E4%BD%8F%E4%BA%BA&prop=wikitext&format=json&formatversion=2",
+      "quoted": "| 開始号 = 1993年8月号 | 終了号 = 2013年2月号 | 開始日 = 1993年6月25日 | 終了日 = 2012年12月25日 | 巻数 = 全30巻 (no 話数 field for the main series); Efn: 「同作は単行本第1巻に「序幕」として収録されている。」; 幕末ノ章: 「| 巻数 = 全10巻 | 話数 = 全60話」",
+      "supports": "end date, 30 volumes, the 序幕 in vol 1; ja-WP gives NO chapter count for the main series",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 30658)",
+      "quoted": "chapters: 219, volumes: 30, status: FINISHED, startDate 1993-06-25, endDate 2012-12-25",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 206 (from the task / sort rows; not re-read; counted as a lineage nowhere)",
+    "MangaDex: the title search ranked other works first; not pursued (cross-check only)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "(first request of the run)",
+      "page_refused": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E7%84%A1%E9%99%90%E3%81%AE%E4%BD%8F%E4%BA%BA&prop=wikitext&format=json&formatversion=2 and the en-WP list",
+      "how": "HTTP 429 'You are making too many requests to the API' (fleet contention); after a 45 s back-off the SAME request with the SAME client name answered 200. Recorded so the verifier knows; no other route was used"
+    }
+  ],
+  "not_found": [
+    "No publisher page prints act NUMBERS: Kodansha's vol 30 contents list titles only. The numbering 第一幕..第二百五幕 / 最終幕 rests on en-WP's Japanese list (which prints the Japanese titles with their 幕 numbers), consistent with Kodansha's titles and 初出 ranges",
+    "No source explains AniList's 219"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Blade of the Immortal)",
+      "old": 219,
+      "new": 206,
+      "evidence": "Kodansha vol 30 <完> contents end 「卍と凜」 (9 titles, 初出 2012年6月号～2013年2月号); en-WP's Japanese list: Acts 1-205 numbered + 最終幕 卍と凜, 序幕 at the head of vol 1; en-WP's English list numbers the Final Curtain 206 and the prologue 0; our own mapping reaches 206. AniList's 219 has no found composition.",
+      "note": "Proposed for the curator's ruling. Convention point: 205 = the last printed number; 206 = the Final Act's place (and our anchor terminal); 207 = installments including the 序幕 one-shot (en-WP's 'its 207 chapters'). 206 is recommended because it is the catalog's own terminal; the 序幕 is a fact (an extra, ch 0 in the English numbering), not a number to add."
+    }
+  ]
+}

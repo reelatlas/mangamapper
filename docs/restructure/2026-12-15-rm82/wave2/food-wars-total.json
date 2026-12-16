@@ -1,0 +1,108 @@
+{
+  "call": "correct",
+  "proposed_total": 315,
+  "series": "food-wars",
+  "anilist_manga_id": 75757,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "RM82 wave 2 brief (docs/restructure/2026-12-15-rm82/wave2/BRIEF.md), agent 05. No batch PROTOCOL.md or context file was named; the shape follows wave1/dorohedoro-total.json. No database touched.",
+  "stored": { "chapters_total": 324, "source": "AniList (live read 2026-12-15: chapters 324, volumes 36, FINISHED, end 2019-06-17)" },
+  "answer": {
+    "main_story_last_numbered_chapter": 315,
+    "installment_count_main_story": 315,
+    "numbering": "第1話 ... 第315話 (Viz 'Ch. 1' ... 'Ch. 315'); the last is ch 315 「食戟のソーマ」 ('Shokugeki no Soma'), which also titles vol 36. No chapter 0 and no split chapter found, so the printed number and the count agree.",
+    "which_stored_figure_is_the_publishers_count": "315 (MangaUpdates' release record happens to match; it is not counted as a source), not AniList's 324",
+    "confidence": "high"
+  },
+  "serialization_end": "2019-06-17 (Weekly Shonen Jump 2019 No. 29), main story; the 3-chapter epilogue 'Le dessert' ran in Shonen Jump GIGA 2019 SUMMER vol.1-3, ending 2019-08-29",
+  "volumes": 36,
+  "extras": {
+    "named": [
+      "食戟のソーマ ～Le dessert～ (ル デセール): the epilogue / after-story, 3 chapters ('Le Dessert - 章1 - Le Présent', '章2 - Le Passé', '章3 - Le Futur'), Shonen Jump GIGA 2019 SUMMER vol.1-3, collected in vol 36 (Comic Natalie 2019-08-29: 「「～Le dessert～」計3話も収録した単行本は10月4日発売」). The publisher does NOT number them on from 315: their own titles count 章1-3, and Viz (the English publisher) files them as decimals after 315 (see below). So this is an extra, not a scope call.",
+      "The 2012 one-shot 食戟のソーマ (Shonen Jump NEXT! 2012 SPRING, 50 pages), collected in vol 1 (ja-WP Efn on vol 1: 「『少年ジャンプNEXT!』2012 SPRING掲載の読切版「食戟のソーマ」も収録。」): 1",
+      "Saeki's earlier one-shot 「キミと私の恋愛相談」 in vol 3 (ja-WP Efn): a different work, 1",
+      "Viz lists four decimal entries after ch 315: Ch. 315.1, 315.2, 315.3, 315.4 (reader ids 18433, 18435, 19058, 19453). Three are presumably the Le dessert chapters; the fourth is not identified here (not read: the reader is behind Viz's subscription).",
+      "Volume bonus stories ('The bonus story ...', 'In the bonus chapters ...') appear in several en-WP volume summaries; not counted here"
+    ],
+    "spin_offs_not_in_scope": "食戟のソーマ L'etoile-エトワール- (Shonen Jump+, 2015-2019, 全8巻, 全47話): a separate spin-off with its own numbering",
+    "counted_by": "AniList counts something beyond 315; ja-WP's 話数 (全315話), the en-WP numbered lists and Viz's integer numbering do not"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred (partly found)",
+    "reason": "Found: 315 numbered chapters + 3 Le dessert epilogue chapters = 318, all in the 36 volumes; + the 2012 one-shot in vol 1 = 319. AniList's 324 is 9 over 315; the remaining 5 are not accounted for here (candidates: Viz's fourth decimal 315.4, volume bonus stories, Saeki's vol-3 one-shot). AniList does not publish its composition, so no sum closes exactly."
+  },
+  "sources": [
+    {
+      "name": "ja.wikipedia 食戟のソーマ (infobox and 書誌情報, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%A3%9F%E6%88%9F%E3%81%AE%E3%82%BD%E3%83%BC%E3%83%9E&prop=wikitext&format=json&formatversion=2",
+      "quoted": "| 開始号 = 2012年52号 | 終了号 = 2019年29号 | 巻数 = 全36巻 | 話数 = 全315話 ; vol 36: 「「食戟のソーマ」2019年10月9日発行（10月4日発売…）、{{ISBN|978-4-08-882073-6}}」",
+      "supports": "315 chapters, 36 volumes, the end issue. The infobox 話数 carries no reference of its own; the end-issue sentence in the lead cites Comic Natalie 2019-06-17",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia List of Food Wars!: Shokugeki no Soma chapters (via the parse API)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Food_Wars!:_Shokugeki_no_Soma_chapters&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "lead: \"published by [[Shueisha]] in ''[[Weekly Shōnen Jump]]'' and ''Jump Giga!'' for its 3-part epilogue\"; vol 33: \"Start of the arc \\\"BLUE\\\". (volumes 33-36/chapters 283-315/episodes )\"; vol 36: \"{{Numbered list|start=309\" ... \"{{nihongo|\\\"Shokugeki no Soma\\\"|食戟のソーマ|...}}\" then \"{{nihongo|\\\"Le Dessert - Chapter 1 - Le Présent\\\"|デザート-章1-Le Présent|...}}\" ... \"Chapter 3 - Le Futur\"",
+      "supports": "36 volumes; vol 36 = chs 309-315 + the 3 Le Dessert chapters. Parsed line-wise: 309 + 6 = 315 'Shokugeki no Soma'. The template would render the epilogue as 316-318: that is the wiki's list counter, not a printed number (the chapters' own titles count 章1-3)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Viz Media, Food Wars! chapter index (the English publisher)",
+      "url": "https://www.viz.com/shonenjump/chapters/food-wars",
+      "quoted": "integer entries \"Ch. 1\" ... \"Ch. 315\" (food-wars-chapter-315/chapter/18327), then \"Ch. 315.1\", \"Ch. 315.2\", \"Ch. 315.3\", \"Ch. 315.4\"; no Ch. 316",
+      "supports": "the publisher's own (English) numbering stops at 315; the extras are filed as decimals, not numbered on",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Comic Natalie, 「食戟のソーマ」約6年半の連載に幕！エピローグの連載やアニメ第4期も決定 (datePublished 2019-06-17T10:00+09:00)",
+      "url": "https://natalie.mu/comic/news/335716",
+      "quoted": "「「食戟のソーマ」が、本日6月17日発売の週刊少年ジャンプ29号（集英社）で最終回を迎えた。」; 「単行本は35巻まで刊行されている。」; 「少年ジャンプGIGA 2019 SUMMER（集英社）に、マンガのエピローグにあたる「食戟のソーマ ～Le dessert～（ル デセール）」が3号連続で掲載される」",
+      "supports": "end date and issue; the epilogue is 3 installments in another magazine. Prints no chapter number",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Comic Natalie, 「食戟のソーマ」後日譚が完結！ラストファンブックの発売も決定 (datePublished 2019-08-29T12:30+09:00)",
+      "url": "https://natalie.mu/comic/news/345446",
+      "quoted": "「6月発売の少年ジャンプGIGA 2019 SUMMER vol.1から3号連続で掲載されてきた「食戟のソーマ ～Le dessert～」。」; 「なお「～Le dessert～」計3話も収録した単行本は10月4日発売。」",
+      "supports": "Le dessert = 3 chapters, collected in vol 36 (released 2019-10-04)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Comic Natalie, 「食戟のソーマ」残り3話で完結！ (datePublished 2019-06-03)",
+      "url": "https://natalie.mu/comic/news/333878",
+      "quoted": "「「食戟のソーマ」が、残り3話で完結することが本日6月3日発売の週刊少年ジャンプ27号（集英社）にて発表された。」",
+      "supports": "the ending issue count (27 + 3 issues → No. 29); no chapter number printed. Same lineage as the two Natalie reports above",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 75757)",
+      "quoted": "chapters: 324, volumes: 36, status: FINISHED, startDate 2012-11-26, endDate 2019-06-17",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 315 (from the brief; not re-read; never a source for the total)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%A3%9F%E6%88%9F%E3%81%AE%E3%82%BD%E3%83%BC%E3%83%9E&prop=wikitext&format=json&formatversion=2 (which cites it for vol 36)",
+      "page_refused": "https://books.shueisha.co.jp/items/contents.html?isbn=978-4-08-882073-6 (Shueisha's vol 36 product page)",
+      "how": "HTTP 403 to a plain client name; not tried another way"
+    }
+  ],
+  "not_found": [
+    "No Shueisha page read here prints the chapter numbers (the product page refused); the 315 rests on ja-WP, en-WP's line-wise numbered lists and Viz's chapter index",
+    "The identity of Viz's Ch. 315.4 (the reader is subscription-gated; not attempted)"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Food Wars!)",
+      "old": 324,
+      "new": 315,
+      "evidence": "ja-WP 話数 = 全315話; en-WP vol 36 ends the numbered main story on 'Shokugeki no Soma' at 315, then three 'Le Dessert - 章1-3'; Viz numbers Ch. 1-315 then 315.1-315.4. AniList's 324 is not explained in full (315 + 3 epilogue + 1 one-shot = 319, inferred).",
+      "note": "Proposed for the curator's ruling. The Le dessert epilogue (3 chapters, vol 36) is a fact to keep, not a number in the chapter space; the publisher does not number it on, so no scope call is needed"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "call": "correct",
+  "proposed_total": 113,
+  "series": "soul-eater",
+  "anilist_manga_id": 30908,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "RM82 wave 2 brief (docs/restructure/2026-12-15-rm82/wave2/BRIEF.md, agent 04). No database touched; no repo file written. Every request went out under a plain client name.",
+  "stored": {
+    "chapters_total": 117,
+    "source": "AniList (live read 2026-12-15: chapters 117, volumes 25, FINISHED, startDate 2003-06-24, endDate 2013-08-12)",
+    "mangaupdates_release_record": "113 (from the brief; a release record, counted as a lineage nowhere)",
+    "our_mapping_reaches": 39
+  },
+  "answer": {
+    "main_story_last_numbered_chapter": 113,
+    "installment_count": "113 serialized chapters. The English publisher prints the last one as 'Final Chapter' (unnumbered label) after 'Chapter 112', so the last PRINTED number in Yen Press's vol 25 contents is 112 and the final chapter is the 113th installment; ja-WP counts 全113話 and the fandom numbers it 113. Number and count agree at 113 (no chapter 0 in the mainline: the three prologues are labeled 'Prologue', not numbered)",
+    "which_stored_figure_is_the_publishers_count": "113, not AniList's 117",
+    "confidence": "high"
+  },
+  "serialization_end": "2013-08-12 (Monthly Shonen Gangan 2013年9月号). ANN 2013-06-06 gave the issue and date prospectively; ANN 2013-08-17 confirms the final chapter ran in the September issue. The fandom's Chapter 113 page gives 'Japan: August 9, 2013' (a conflict noted, not adopted)",
+  "volumes": 25,
+  "extras": {
+    "in_the_25_volumes": 4,
+    "detail": [
+      "Three prototype one-shots (ja-WP infobox その他 = プロトタイプの読切: ガンガンパワード2003年夏季号, 秋季号, 月刊ガンガンWING2004年1月号), reprinted at the head of vol 1 as 'Prologue Chapter #1: \"Soul Eater\"', '#2: \"Black☆Star\"', '#3: \"Death the Kid\"' (fandom Volume 1; the fandom's 'Chapter 0.1-0.3' pages redirect to 'Prologue 1-3'): 3",
+      "One bonus chapter, 'Legend of the Holy Sword' (31 pages), collected in vol 9 between ch 32 and 33 (the fandom's 'Chapter 32.5', 'a bonus chapter of the manga ... reprinted in tankōbon form in Volume 9'): 1"
+    ],
+    "also_in_the_volumes_not_counted_by_anyone_here": "'Soul Eater GAIDEN' shorts printed as volume features (the fandom's Volume 1 lists 'Soul Eater GAIDEN #1' under Features); their count was not read",
+    "not_this_work": "Soul Eater Not! (AniList 53661, 41 chapters, 5 volumes) is a separate entry and is not in either figure",
+    "scope_call": "none: no after-story volume; the extras carry no mainline number",
+    "counted_by": "AniList's run starts 2003-06-24, before the 2004年6月号 serialization launch, so it includes the prototype one-shots (found); ja-WP's 話数 and the fandom's numbering do not count them"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred (the start date is found; the sum is arithmetic)",
+    "found": "AniList's startDate 2003-06-24 falls in the Gangan Powered summer 2003 window of the first prototype one-shot, a year before the serialization's 2004年6月号 start (ja-WP 開始号): AniList's run counts the prototypes",
+    "reason": "113 serialized chapters + 3 prologue one-shots (vol 1) + 1 bonus chapter 'Legend of the Holy Sword' (vol 9) = 117, exactly AniList's figure. AniList does not state its composition, so the match is arithmetic, not a statement."
+  },
+  "sources": [
+    {
+      "name": "Yen Press, Soul Eater, Vol. 25 (English publisher's product page, contents of the preview reader)",
+      "url": "https://yenpress.com/titles/9780316377959-soul-eater-vol-25",
+      "quoted": "\"Contents Chapter 108: The Dark Side of the Moon V Chapter 109 The Dark Side of the Moon VI Chapter 110: The Dark Side of the Moon VII Chapter 111: The Dark Side of the Moon VIII Chapter 112: The Dark Side of the Moon IX Final Chapter: A Sound Soul Dwells in a Sound Mind and a Sound Body\"",
+      "supports": "the publisher's own table of contents of the final volume: chapters 108-112 numbered, then the unnumbered 'Final Chapter' = installment 113",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ja.wikipedia ソウルイーター (infobox, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%82%BD%E3%82%A6%E3%83%AB%E3%82%A4%E3%83%BC%E3%82%BF%E3%83%BC&prop=wikitext&format=json&formatversion=2",
+      "quoted": "|掲載誌= [[月刊少年ガンガン]] |開始号= 2004年6月号 |終了号= 2013年9月号 |巻数= 全25巻 |話数= 全113話 |その他= プロトタイプの読切 *[[ガンガンパワード]]2003年夏季号 *ガンガンパワード秋季号 *[[月刊ガンガンWING]]2004年1月号",
+      "supports": "113 chapters, 25 volumes, start and end issues, the three prototype one-shots. Where the citation sits: the infobox lines carry no references",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Soul Eater Wiki (fandom, MediaWiki API: Volume 25, Chapter 113, Volume 1, Chapter 32.5, Prologue 1, Chapters, allpages)",
+      "url": "https://souleater.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Volume%2025|Chapter%20113|Chapter%200.1|Volume%201&format=json&formatversion=2",
+      "quoted": "Chapter 113: \"is the one hundred thirteenth and final serialized chapter of the Soul Eater manga. It is collected in Volume 25.\" '|release date = Japan: August 9, 2013'; Volume 25: '|chapters = [[Chapter 108]] - [[Chapter 113|113]]' '|date jp=December 12, 2013'; Volume 1 'Chapters': 'Prologue Chapter #1: \"Soul Eater\"', 'Prologue Chapter #2: \"Black☆Star\"', 'Prologue Chapter #3: \"Death the Kid\"', 'Chapter #1: Remedial Lessons (Part 1)', Features: 'Soul Eater GAIDEN #1'; Chapter 32.5: '|volume= [[Volume 9]] |chapter number= 32.5 |page number=31' 'is a bonus chapter of the manga Soul Eater. It was reprinted in tankōbon form in Volume 9.'; Prologue 1: 'first printed in the summer 2003 special edition of Gangan Powered, then reprinted Volume 1'",
+      "supports": "113 as the last serialized chapter; the four in-volume extras and where they sit; a differently edited lineage from ja-WP",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Square Enix, ソウルイーター 25 (publisher's volume page)",
+      "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757541634/",
+      "quoted": "「少年ガンガン ソウルイーター 25 著者：大久保篤 発売日：2013年12月12日 堂々完結!!! ＶＳ鬼神最終決戦。魂の最終楽章。ラストソウルイーター！」",
+      "supports": "vol 25 is the final volume (25 volumes); the page prints no chapter numbers",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Soul Eater Manga to End in 2 More Chapters' (posted 2013-06-06 12:20 EDT, Egan Loo)",
+      "url": "https://www.animenewsnetwork.com/news/2013-06-06/soul-eater-manga-to-end-in-2-more-chapters",
+      "quoted": "\"If the magazine runs the final chapters without a break, the manga will end in the September issue on August 12.\" (read through the fetch tool's summarizer, asked to quote verbatim)",
+      "supports": "end issue and date (prospective); no chapter number",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Soul Eater Not! Manga to Resume Serialization in October' (posted 2013-08-17 06:11 EDT, Sarah Nelkin)",
+      "url": "https://www.animenewsnetwork.com/news/2013-08-17/soul-eater-not-manga-to-resume-serialization-in-october",
+      "quoted": "\"The final chapter of Atsushi Ohkubo's Soul Eater manga published in the September issue\"; \"Announcement made at the end of final Soul Eater chapter\" (read through the fetch tool's summarizer)",
+      "supports": "the final chapter ran in the September 2013 issue (confirms the prospective date); no chapter number",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 30908)",
+      "quoted": "chapters: 117, volumes: 25, status: FINISHED, startDate 2003-06-24, endDate 2013-08-12",
+      "supports": "the stored value; the pre-serialization start date",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaDex (manga 53ef1720-7a5d-40ad-90b0-2f9ca0a1ab01): lastChapter 113, lastVolume 25",
+    "WebSearch summary (2026-12-15): 'ended with chapter 113'; cross-check only",
+    "MangaUpdates' release record 113 (from the brief; not re-read; a lineage nowhere)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%82%BD%E3%82%A6%E3%83%AB%E3%82%A4%E3%83%BC%E3%82%BF%E3%83%BC&prop=wikitext&format=json&formatversion=2",
+      "page_refused": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Soul_Eater_chapters&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "how": "HTTP body 'You are making too many requests to the API.' (Wikimedia rate limit on this run's first en-WP request; the shared IP carries 20 parallel agents); not tried another way"
+    }
+  ],
+  "not_found": [
+    "The Japanese vol 25 table of contents (whether it prints 第113話 or 最終話) was not read; the Square Enix page carries a blurb only",
+    "Yen Press vol 1 and vol 9 product pages (to confirm the prologues and the bonus chapter on the publisher's own contents) were not on the first page of the series listing and were not pursued within the call budget",
+    "The count of 'Soul Eater GAIDEN' shorts across the volumes was not read"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Soul Eater)",
+      "old": 117,
+      "new": 113,
+      "evidence": "Yen Press vol 25 contents end 'Chapter 112 ... Final Chapter'; ja-WP 話数 = 全113話; the fandom 'one hundred thirteenth and final serialized chapter'; ANN dates the final chapter to the September 2013 issue (2013-08-12). AniList's 117 = 113 + 3 prologue one-shots (vol 1) + 1 bonus chapter (vol 9) (inferred; its 2003-06-24 start date shows the prototypes are counted).",
+      "note": "Proposed for the curator's ruling; the four extras are facts to keep, not numbers in the chapter space"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "call": "correct",
+  "proposed_total": 200,
+  "series": "call-of-the-night",
+  "anilist_manga_id": 111233,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "Wave 2 brief (docs/restructure/2026-12-15-rm82/wave2/BRIEF.md, Agent 11). No database touched; no repo file written.",
+  "stored": { "chapters_total": 203, "source": "AniList (live read 2026-12-15: Media 111233, chapters 203, volumes 20, FINISHED, start 2019-08-28, end 2024-01-24)" },
+  "answer": {
+    "main_story_last_numbered_chapter": 200,
+    "installment_count": 200,
+    "numbering": "第1夜 ... 第199夜, then 最終夜「それから」 (en-WP: '200. Final Night: And Then'). The final chapter is titled 最終夜 rather than 第200夜, but every list numbers it 200; no chapter 0, no split chapter in the numbered run, so the printed last number and the count of numbered installments agree.",
+    "which_stored_figure_is_the_publishers_count": "200 (equal to MangaUpdates' release record, which is not counted as a source), not AniList's 203",
+    "confidence": "high"
+  },
+  "serialization_end": "2024-01-24 (Weekly Shonen Sunday 2024年9号)",
+  "volumes": 20,
+  "extras": {
+    "in_the_20_volumes": 3,
+    "detail": [
+      "Vol 4: an unnumbered interlude 「閑話休題」 ('Let's Get Back to the Subject'), listed as '35.5' by en-WP and the fandom (a sort key, not a printed number)",
+      "Vol 7: a Dagashi Kashi omake 「夜更かしについて」 ('On Staying Up Late'), after ch 69",
+      "Vol 19: an unnumbered 'How to Get', listed as '182.5' by en-WP and the fandom (a sort key, not a printed number)"
+    ],
+    "outside_the_volumes": [
+      "よふかしのうた-楽園編- (Weekly Shonen Sunday 2025年31号-39号, 2025-07-02 to 2025-08-27; ja-WP 全8話, 全1巻; volume 2025-09-30, ISBN 978-4-09-854245-1). It has its own AniList entry (194075, 8 chapters) and ja-WP gives it its own infobox and its own 全8話 count; no source read here numbers it on from 200. Not in this entry's 203 and not a scope question for this entry"
+    ],
+    "counted_by": "AniList's 203 matches the 200 numbered chapters plus the 3 in-volume extras; ja-WP's 話数 (全200話) and ANN ('200th and final chapter') do not count them"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "200 numbered chapters + 3 in-volume extras (35.5 閑話休題, the vol-7 Dagashi Kashi omake, 182.5 'How to Get') = 203, exactly AniList's figure. AniList does not state its composition, so the match is arithmetic, not a statement."
+  },
+  "sources": [
+    {
+      "name": "Shogakukan, よふかしのうた 20 (publisher's volume page)",
+      "url": "https://www.shogakukan.co.jp/books/09853196",
+      "quoted": "promo_contents: 「完結巻！ 夜に出会えた全てにありがとう。」; 「…「楽しかった！君に会えて良かった！」 恋と青春は真夜中に生まれた。 ふたり たのし よふかしラブストーリー完結！！」; hatsubai_date_first 2024-03-17T15:00:00Z (= 2024-03-18 JST); ISBN 978-4-09-853196-7",
+      "supports": "vol 20 is the final volume (20 volumes); the page prints no chapter numbers",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ja.wikipedia よふかしのうた (漫画) (infobox, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%82%88%E3%81%B5%E3%81%8B%E3%81%97%E3%81%AE%E3%81%86%E3%81%9F%20(%E6%BC%AB%E7%94%BB)&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "| 開始号 = 2019年39号 | 終了号 = 2024年9号 | 開始日 = 2019年8月28日 | 終了日 = 2024年1月24日 | 巻数 = 全20巻 | 話数 = 全200話; 楽園編 infobox: | 開始号 = 2025年31号 | 終了号 = 39号 ... | 巻数 = 全1巻 | 話数 = 全8話",
+      "supports": "200 chapters, 20 volumes, the start and end; 楽園編 counted separately. Where the citation sits: the main infobox's fields carry no reference; the lead cites ORICON NEWS 2024-01-24 (「漫画『よふかしのうた』完結、連載4年半に幕」) for the ending, not for the count",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Call of the Night Manga Ends with 200th Chapter (Update)' (posted 2023-11-15, updated)",
+      "url": "https://www.animenewsnetwork.com/news/2023-11-15/call-of-the-night-manga-ends-with-200th-chapter/.204474",
+      "quoted": "\"The 51st issue of Shogakukan's Weekly Shonen Sunday magazine confirmed on Wednesday that Kotoyama's Call of the Night (Yofukashi no Uta) manga will end with its 200th chapter.\"; \"Update: The manga published its 200th and final chapter on the ninth 2024 issue of Weekly Shonen Sunday on January 24.\"",
+      "supports": "200 as the last chapter and the end date/issue, sourced to the magazine itself (issue 51) and Mantan Web",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia Call of the Night (volume list in the main article, via the parse API, parsed line-wise)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Call_of_the_Night&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "\"* 200. {{Nihongo|\\\"Final Night: And Then\\\"|最終夜「それから」|Saishū Yoru: Sore kara}}\"; \"* 35.5. {{Nihongo|\\\"Let's Get Back to the Subject\\\"|閑話休題|Kanwa Kyūdai}}\"; \"* 182.5. \\\"How to Get\\\"\"; vol 7: \"* ''[[Dagashi Kashi]]'' [[Omake]]: {{Nihongo|\\\"On Staying Up Late\\\"|夜更かしについて|Yofukashi ni Tsuite}}\"",
+      "supports": "numbered entries 1-200 contiguous across vols 1-20 (202 numbered lines = 200 integers + 35.5 + 182.5), plus one unnumbered omake; a 'VolumeNumber = Extra' entry for the Paradise Arc with an empty chapter list",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "call-of-the-night.fandom.com 'Chapters and Volumes' (MediaWiki API; requested at yofukashi-no-uta.fandom.com, which serves the same wiki: siteinfo base = call-of-the-night.fandom.com)",
+      "url": "https://yofukashi-no-uta.fandom.com/api.php?action=parse&page=Chapters_and_Volumes&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "\"* [[Chapter 200]] - Final Night: And Then (Final Chapter)\"; \"* [[Chapter 182.5]] - How to Get\"; \"* [https://dagashi-kashi.fandom.com Dagashi Kashi] Bonus Chapter: On Staying Up Late\"; vol 20 \"|release jp = March 18, 2024\"",
+      "supports": "200 as the final chapter; the same three extras. Its English titles track the Viz edition as en-WP's do, so for the extras it may not be an independent lineage from en-WP; it is not counted as one for them",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 111233; sibling 194075 'Yofukashi no Uta: Rakuen-hen', chapters 8)",
+      "quoted": "chapters: 203, volumes: 20, status: FINISHED, startDate 2019-08-28, endDate 2024-01-24",
+      "supports": "the stored value; its dates agree with ja-WP and ANN",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 200 (from the brief; not re-read, not a source)",
+    "Web search summary (instant answer) and the Siliconera / Anime Corner / Sportskeeda result titles ('ends with chapter 200'); not cited"
+  ],
+  "could_not_reach": [],
+  "not_found": [
+    "No publisher page prints the chapter numbers (Shogakukan's vol 20 page carries the 完結巻 blurb only); the 200 rests on ja-WP, ANN (sourced to the magazine), en-WP and the fandom",
+    "en.wikipedia 'List of Call of the Night chapters' does not exist (missingtitle); the volume list is in the main article"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Call of the Night)",
+      "old": 203,
+      "new": 200,
+      "evidence": "ja-WP 話数 = 全200話; ANN 'published its 200th and final chapter on the ninth 2024 issue of Weekly Shonen Sunday on January 24'; Shogakukan vol 20 「完結巻！」; en-WP list ends '200. 最終夜「それから」'. AniList's 203 = 200 + 3 in-volume extras (inferred).",
+      "note": "Proposed for the curator's ruling; the 3 extras are facts to keep, not numbers in the chapter space (the .5 labels are sort keys). The Paradise Arc is a separate AniList entry with its own count."
+    }
+  ]
+}

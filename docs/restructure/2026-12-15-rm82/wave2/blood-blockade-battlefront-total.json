@@ -1,0 +1,98 @@
+{
+  "call": "cannot_be_settled",
+  "proposed_total": null,
+  "series": "blood-blockade-battlefront",
+  "anilist_manga_id": 42994,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "Brief: docs/restructure/2026-12-15-rm82/wave2/BRIEF.md (Agent 01). No database touched, no repo file written. Scope is the first series 血界戦線 (10 volumes); Back 2 Back (AniList 86771) and Beat 3 Peat (152930) are separate entries and out of scope.",
+  "stored": {
+    "chapters_total": 33,
+    "source": "AniList (live read 2026-12-15: id 42994 'Kekkai Sensen', chapters 33, volumes 10, FINISHED, start 2009-01-05, end 2015-02-19)"
+  },
+  "answer": {
+    "main_story_last_numbered_chapter": "30 in the wikis' numbering (not read in a publisher's print)",
+    "installments_in_the_10_volumes": 33,
+    "numbering": "Both wikis read number the stories 1-30 and give three stories half-numbers: 5.5 'Tonio Andretti's Final Nineteen Hours' (vol 2), 7.5 'Pandorum Asylum Rhapsody' (vol 3), 10.5 'Cherchez L'idole' (vol 4). The last is 30 = 妖眼幻視行 Chapter-5 ('Spectral Eyes, Phantom Vision Part 5', vol 10).",
+    "printed_number_vs_count": "Last wiki number 30; count of installments 33 (30 + three x.5). Whether Shueisha prints any global number at all is not established: the Japanese volumes title their stories (vol 10's five parts are titled 「妖眼幻視行 Chapter-1」 ... 「Chapter-5」 in en-WP's nihongo fields, a per-story count, not a series count), and no publisher table of contents could be read. The x.5 values look like a sort-key convention for stories the publisher does not number (the MangaDex x.5 trap), which is inferred, not found.",
+    "which_stored_figure_is_the_publishers_count": "Cannot be settled from the publisher. 33 = the number of stories in the 10 volumes; 30 = the last integer in the wikis' numbering (the space our mapping uses: it reaches 30).",
+    "confidence": "high on the facts (33 stories, wiki numbering 1-30 with 5.5/7.5/10.5, 10 volumes); none on a publisher-printed number"
+  },
+  "serialization_end": "2015-02-19 by ja-WP's infobox (終了号 = 2015年Vol.18 of ジャンプSQ.19, 終了日 = 2015年2月19日, its reference natalie20150219 is the report that SQ.19 ceased publication, so it cites the magazine's end, not a chapter count). The fandom adds that the series 'continued in Jump SQ issues 2015-05 & 06, and also received a special chapter in Shonen Jump 2015-20' before Back 2 Back began in July 2015 (single source, unread elsewhere). Vol 10 went on sale 2015-04-04.",
+  "volumes": 10,
+  "extras": {
+    "in_the_10_volumes": "3 half-numbered stories (5.5, 7.5, 10.5) per both wikis. They are full stories of the main line (Tonio's story leads into 'Bloodline Fever'; Pandorum's warden recurs in later arcs per ja-WP's cast notes), not omake: whether they count as chapters is the question the publisher's numbering would settle.",
+    "outside_the_volumes": [
+      "The 2008 one-shot 『血界戦争』 (Jump SQ 2008年6月号; ja-WP 「2008年6月号に読み切り漫画がセンターカラーで掲載」): a separate AniList entry (46628, 'Kekkai Sensou', chapters 1), not in the 33",
+      "A Weekly Shonen Jump 出張番外編 (ja-WP: 「初登場は週刊少年ジャンプ出張番外編」; the fandom: 'a special chapter in Shonen Jump 2015-20'): where it is collected was not established"
+    ],
+    "counted_by": "AniList's 33 counts every story in the 10 volumes; MangaUpdates' release record 30 and the integer numbering of en-WP and the fandom stop at 30"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "30 integer-numbered stories + 3 half-numbered stories (5.5, 7.5, 10.5) = 33, exactly AniList's figure. AniList states no composition, so the match is arithmetic, not a statement. The two catalogs differ on whether the x.5 stories are chapters, which is a question about the publisher's numbering that could not be read."
+  },
+  "sources": [
+    {
+      "name": "en.wikipedia List of Blood Blockade Battlefront chapters (via the parse API)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Blood_Blockade_Battlefront_chapters&prop=wikitext&format=json&formatversion=2",
+      "quoted": "vol 2: \"*5. {{nihongo|\\\"A Game Between Worlds\\\"|二つの世界の間のゲーム|...}} *5.5. \\\"Tonio Andretti's Final Nineteen Hours\\\" *6. \\\"Bloodline Fever\\\"\"; vol 3 \"*7.5. \\\"Pandorum Asylum Rhapsody\\\"\"; vol 4 \"*10.5. \\\"Cherchez L'idole\\\"\"; vol 10 \"*26. ... 妖眼幻視行 Chapter-1 ... *30. {{nihongo|\\\"Spectral Eyes, Phantom Vision Part 5\\\"|妖眼幻視行 Chapter-5|...}}\"",
+      "supports": "numbering 1-30 + 5.5, 7.5, 10.5 = 33 stories in 10 volumes (parsed line-wise per volume)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "kekkai-sensen.fandom.com, Kekkai Sensen (manga) (MediaWiki API)",
+      "url": "https://kekkai-sensen.fandom.com/api.php?action=parse&page=Kekkai_Sensen_(manga)&prop=wikitext&format=json&formatversion=2",
+      "quoted": "\"*[[Chapter 5.5|Chapter 5.5: Tonio Andretti's Final Nineteen Hours]]\", \"*[[Chapter 7.5|Chapter 7.5: Pandorum Asylum Rhapsody]]\", \"*[[Chapter 10.5|Chapter 10.5: Cherchez L'idole]]\", \"*[[Chapter 30|Chapter 30: Spectral Eyes, Phantom Vision, Part 5]]\"; \"In the beginning of 2010, the 4 chapters were combined as [[Volume 1]].\"",
+      "supports": "the same 30 + 3 shape, differently edited from en-WP (its titles differ: 'Run! Lunch!! Run!!!' vs en-WP 'Lunge!! Launch!! Lunch!!', 'Zapp's' vs 'Zap's'); a second wiki, but a fan numbering both may share, so not a publisher witness",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ja.wikipedia 血界戦線 (infobox and 書誌情報, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E8%A1%80%E7%95%8C%E6%88%A6%E7%B7%9A&prop=wikitext&format=json&formatversion=2",
+      "quoted": "| 終了号 = 2015年Vol.18 | 終了日 = 2015年2月19日{{R|natalie20150219}} | 巻数 = 全10巻 | 話数 = (empty); 書誌情報: 「内藤泰弘 『血界戦線』 集英社〈ジャンプ・コミックス〉、全10巻」, vol 10 「妖眼幻視行」 「2015年4月9日（4月4日）」",
+      "supports": "10 volumes and the end date; ja-WP prints NO chapter count (話数 empty) and no per-volume contents",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Jump SQ. official series page",
+      "url": "https://jumpsq.shueisha.co.jp/rensai/kekkaisensen/",
+      "quoted": "「血界戦線 第1〜10巻 内藤泰弘 第１話 試し読み」",
+      "supports": "10 volumes (publisher); no chapter numbering beyond '第１話' for the trial read",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Dark Horse, Blood Blockade Battlefront Volume 2 TPB (English publisher's product page)",
+      "url": "https://www.darkhorse.com/books/18-139/blood-blockade-battlefront-volume-2-tpb/",
+      "quoted": "\"Publication date: May 9, 2012 Format: b&w, 208 pages\" (no contents listed)",
+      "supports": "nothing on the numbering: the English publisher's page lists no chapters",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media ids 42994, 46628, 86771)",
+      "quoted": "42994 'Kekkai Sensen': chapters 33, volumes 10, FINISHED, endDate 2015-02-19; 46628 'Kekkai Sensou': chapters 1; 86771 'Kekkai Sensen: Back 2 Back': chapters 32, volumes 10",
+      "supports": "the stored value; the 2008 one-shot and the sequel are separate entries",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 30 (from the brief; not re-read; never a total source)",
+    "Search-engine AI summaries: not cited"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E8%A1%80%E7%95%8C%E6%88%A6%E7%B7%9A&prop=wikitext&format=json&formatversion=2 (which cites Shueisha's volume pages)",
+      "page_refused": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-880233-6 (vol 10) and ...isbn=978-4-08-870109-7 (vol 2)",
+      "how": "HTTP 503 with a 「メンテナンスのお知らせ」 page (site maintenance, not a refusal of the client); not tried another way. These pages are the likeliest place for a contents list and should be re-read when the site is back."
+    }
+  ],
+  "not_found": [
+    "No publisher-printed table of contents was read; whether the Japanese volumes number the stories at all, and how they treat 5.5 / 7.5 / 10.5, is open",
+    "Where the 2015 Weekly Shonen Jump special chapter is collected"
+  ],
+  "repairs": [],
+  "flags_for_sean": [
+    "A ruling, not a finding: if the catalog's chapter space for this series is the wikis' numbering (the one our mapping uses, reaching 30), the last number is 30 and 33 is an installment count (30 + 5.5, 7.5, 10.5). If it is 'every story in the volumes', 33 stands. The publisher's own numbering, which would decide it, was not readable (Shueisha's site under maintenance)."
+  ]
+}

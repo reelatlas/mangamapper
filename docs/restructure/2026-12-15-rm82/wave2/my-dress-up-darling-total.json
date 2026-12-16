@@ -1,0 +1,119 @@
+{
+  "call": "correct",
+  "proposed_total": 115,
+  "series": "my-dress-up-darling",
+  "anilist_manga_id": 101583,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "RM82 wave 2 brief (docs/restructure/2026-12-15-rm82/wave2/BRIEF.md, agent 04). No database touched; no repo file written. Every request went out under a plain client name.",
+  "stored": {
+    "chapters_total": 119,
+    "source": "AniList (live read 2026-12-15: chapters 119, volumes 15, FINISHED, startDate 2018-01-19, endDate 2025-07-04)",
+    "mangaupdates_release_record": "115 (from the brief; a release record, counted as a lineage nowhere)",
+    "our_mapping_reaches": 81
+  },
+  "answer": {
+    "main_story_last_numbered_chapter": 115,
+    "installment_count": "115 numbered chapters; one more magazine installment, the 8-page 'Chapter 90.5' (Young Gangan 2023 No. 10, collected in vol 12 per the fandom), is a split part of ch 90, so magazine installments of the main story run to 116 if it is counted separately",
+    "printed_number_note": "The printed table of contents of vol 15 was not read (the publisher page carries a blurb only); 115 as the last NUMBER rests on ja-WP's 話数, the fandom's chapter pages and the end-of-run news reports, which agree",
+    "which_stored_figure_is_the_publishers_count": "115, not AniList's 119",
+    "confidence": "high for 115 as the main story's last numbered chapter; the composition of AniList's 119 is not settled"
+  },
+  "serialization_end": "2025-03-21 (Young Gangan 2025 No. 7; MANTANWEB datePublished 2025-03-21)",
+  "volumes": 15,
+  "extras": {
+    "after_the_final_chapter": [
+      "A 番外編 in Young Gangan 2025 No. 14 (2025-07-04), marking the final volume and Season 2 (ja-WP lead, citing the magazine's cover); the fandom's 'Chapter 115.5', 26 pages, released 2025-07-04, listed in its Volume 15 contents",
+      "A 特別読み切り titled 「スターゲイザー」 in Young Gangan 2025 No. 16 (ja-WP lead; its citation is Comic Natalie 634341, not read)",
+      "ANN 2025-02-20: 'The final chapter noted the manga will get a bonus chapter and an epilogue chapter at a later date.' MANTANWEB 2025-03-21: 「今後、番外編やエピローグが掲載されることも発表された。」"
+    ],
+    "inside_the_volumes": [
+      "Chapter 90.5 (8 pages, 2023 No. 10, vol 12; the fandom: 'This is part of the ninetieth chapter overall')",
+      "Vol 15's 描き下ろし: the publisher's blurb 「描き下ろしも大増収録した第⑮巻!!」 (count not stated). MangaDex carries four 1-page English uploads in vol 15 titled 'Extra Chapter.1', 'Extra Chapter.2', 'Special Oneshot.1', 'Special Oneshot.2' under sort keys 115.1-115.4 (cross-check only; sort keys, never printed numbers)"
+    ],
+    "not_this_work": "The spin-off 『着せ替え人形でchu♡』 (原作 福田晋一, 作画 ちょぼらうにょぽみ; YG 2025 No. 1 to No. 14, 全13話, 全1巻) is a separate work and is not in either figure",
+    "scope_call": "none: no source read numbers an after-story on from 115 (the 番外編 is a side story, '115.5' is the fandom's sort label); no after-story volume beyond 15",
+    "counted_by": "ja-WP's 話数 (全115話) and the fandom's numbered pages count 115; AniList counts more"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "found": "AniList's endDate is 2025-07-04, the date of the YG 2025 No. 14 番外編, not the 2025-03-21 final chapter: AniList's run runs through at least that post-finale extra",
+    "reason": "119 - 115 = 4 extras. The candidates are 90.5 (in-volume split part), the 2025-07-04 番外編, the 「スターゲイザー」 one-shot and vol 15's 描き下ろし pieces; no combination is stated anywhere read, so no sum is claimed. Whatever the four are, none carries a mainline number."
+  },
+  "sources": [
+    {
+      "name": "ja.wikipedia その着せ替え人形は恋をする (infobox and lead, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%81%9D%E3%81%AE%E7%9D%80%E3%81%9B%E6%9B%BF%E3%81%88%E4%BA%BA%E5%BD%A2%E3%81%AF%E6%81%8B%E3%82%92%E3%81%99%E3%82%8B&prop=wikitext&format=json&formatversion=2",
+      "quoted": "| 開始号 = 2018年3号 | 終了号 = 2025年7号 | 終了日 = 2025年3月21日<ref name=\"mantan20250321\"> | 巻数 = 全15巻 | 話数 = 全115話; lead: 「同誌2025年14号には単行本の最終巻の発売とテレビアニメのSeason 2の放送直前を記念した番外編が…、同年16号には「スターゲイザー」のタイトルで特別読み切りが掲載された」",
+      "supports": "115 chapters, 15 volumes, end issue and date, the two post-finale extras. Where the citation sits: the MANTAN ref is on 終了日 only; the 話数 line carries no reference",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Sono Bisque Doll wa Koi wo suru Wiki (fandom, MediaWiki API: allpages, Volumes, Volume 15, Chapter 90.5, Chapter 115.5)",
+      "url": "https://sono-bisque-doll-wa-koi-wo-suru.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Volume%2015|Chapters|Chapter%2090.5|Chapter%20115.5|Volumes&format=json&formatversion=2",
+      "quoted": "allpages with prefix 'Chapter': numeric pages 1-115 (115 of them) plus 'Chapter 90.5' and 'Chapter 115.5'; Volume 15: '* [[Chapter 110]] ... * [[Chapter 115]] * [[Chapter 115.5]]', 'the fifteenth and final volume'; Chapter 90.5: '|pages=8 |date_released=May 2, 2023 |issue=2023 Issue 10' 'This is part of the ninetieth chapter overall'; Chapter 115.5: '|pages=26 |date_released=July 4, 2025' 'This is the 115.5th bonus and final chapter overall'; Volumes page: vol 12 = 88-95 with 90.5, vol 15 = 110-115.5",
+      "supports": "115 numbered chapters; the two decimal extras and where they are collected; a differently edited lineage from ja-WP",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Square Enix, その着せ替え人形は恋をする 15(完) (publisher's volume page)",
+      "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757599727/",
+      "quoted": "「その着せ替え人形は恋をする 15(完) 著者：福田晋一 発売日：2025年7月25日 堂々完結!! … コスプレ・スクールライフがついに完結!! 描き下ろしも大増収録した第⑮巻!!」",
+      "supports": "vol 15 is the final volume (15 volumes); new extras in it; the page prints no chapter numbers",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "MANTANWEB, 「着せ恋：7年の連載に幕　テレビアニメ、実写ドラマ化も話題の人気マンガ」 (datePublished 2025-03-21T00:00:00+09:00)",
+      "url": "https://mantan-web.jp/article/20250320dog00m200037000c.html",
+      "quoted": "「3月21日発売の連載誌「ヤングガンガン」（スクウェア・エニックス）7号で最終回を迎え、約7年の連載に幕を下ろした。今後、番外編やエピローグが掲載されることも発表された。」",
+      "supports": "end date and issue; extras announced; no chapter number",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'My Dress-Up Darling Manga Ends in Next Chapter on March 21' (posted 2025-02-20 21:18 EST, updated)",
+      "url": "https://www.animenewsnetwork.com/news/2025-02-20/my-dress-up-darling-manga-ends-in-next-chapter-on-march-21/.221470",
+      "quoted": "\"manga will end with its next chapter, which will appear in the magazine's seventh issue on March 21.\"; \"The final chapter noted the manga will get a bonus chapter and an epilogue chapter at a later date.\" (read through the fetch tool's summarizer, which was asked to quote verbatim)",
+      "supports": "end issue and date; a bonus chapter and an epilogue after the finale; no chapter number given",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Popverse, 'The My Dress-Up Darling manga is ending...' (Trent Cannon, published 2025-02-21)",
+      "url": "https://www.thepopverse.com/comics-my-dress-up-darling-ending-chapter-115-march-2025",
+      "quoted": "\"Young Gangan magazine, which publishes the manga, announced in its fifth issue of the year that My Dress-Up Darling would end on March 21, 2025 with Chapter 115.\"; \"Chapter 114 was only just released in Japan\" (read through the fetch tool's summarizer)",
+      "supports": "115 as the final chapter's number (a prospective news report; ja-WP and the fandom confirm)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 101583)",
+      "quoted": "chapters: 119, volumes: 15, status: FINISHED, startDate 2018-01-19, endDate 2025-07-04",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaDex aggregate (manga aa6c76f7-5f5f-46b6-a800-911145f81b9b): lastChapter 115, lastVolume 15; vol 15 holds 115.1-115.4 (1-page 'Extra Chapter.1/.2', 'Special Oneshot.1/.2', en, 2026-09-08) and 115.5 (es-la 'Epílogo', 27 pages); scanlator sort keys, never printed numbers",
+    "WebSearch summary (2026-12-15) said the series 'ended with Chapter 115'; cross-check only",
+    "MangaUpdates' release record 115 (from the brief; not re-read; a lineage nowhere)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%81%9D%E3%81%AE%E7%9D%80%E3%81%9B%E6%9B%BF%E3%81%88%E4%BA%BA%E5%BD%A2%E3%81%AF%E6%81%8B%E3%82%92%E3%81%99%E3%82%8B&prop=wikitext&format=json&formatversion=2",
+      "page_refused": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_My_Dress-Up_Darling_chapters&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "how": "HTTP body 'You are making too many requests to the API.' (Wikimedia rate limit, on the first en-WP request of this run; the shared IP carries 20 parallel agents); not tried another way"
+    }
+  ],
+  "not_found": [
+    "No printed table of contents read: the Square Enix page carries a blurb only, and the English edition (Square Enix Manga & Books, ISBN 9781646094998, 2026-04-21) was found only on retailer listings with no contents",
+    "Comic Natalie 634341 (the 「スターゲイザー」 citation) not fetched; Natalie refused a plain client in wave 1"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (My Dress-Up Darling)",
+      "old": 119,
+      "new": 115,
+      "evidence": "ja-WP 話数 = 全115話; the fandom's numbered pages run 1-115 with 90.5 and 115.5 as extras; Popverse 'would end on March 21, 2025 with Chapter 115'; ANN and MANTAN date the final chapter 2025-03-21 and announce a bonus chapter and an epilogue after it. AniList's 119 runs to 2025-07-04 (the 番外編's date) and so counts post-finale extras; its four extra units are not identified.",
+      "note": "Proposed for the curator's ruling; the extras (90.5, the 番外編 of 2025-07-04, 「スターゲイザー」, vol 15's 描き下ろし) are facts to keep, not numbers in the chapter space"
+    }
+  ]
+}

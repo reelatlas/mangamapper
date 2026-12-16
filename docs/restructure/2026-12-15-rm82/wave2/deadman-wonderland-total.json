@@ -1,0 +1,110 @@
+{
+  "call": "correct",
+  "proposed_total": 57,
+  "series": "deadman-wonderland",
+  "anilist_manga_id": 33986,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "RM82 wave 2, agent 10 (BRIEF.md). No database touched; no repo file written.",
+  "stored": {
+    "chapters_total": 58,
+    "source": "AniList (live read 2026-12-15: chapters 58, volumes 13, FINISHED, start 2007-04-26, end 2013-07-26)"
+  },
+  "answer": {
+    "main_story_last_numbered_chapter": 57,
+    "main_story_installments": 57,
+    "numbering": "chapters 1-57, contiguous across 13 volumes (vol 13 = 53-57); the last is ch 57 'But the Parade Will Go On' (en-WP) / 'But Paradise Will Go On' (fandom). No chapter 0 or split chapter in either list, so the last printed number and the count agree",
+    "which_stored_figure_is_the_publishers_count": "57 (MangaUpdates' release record happens to match; it is cited as no lineage), not AniList's 58",
+    "confidence": "medium-high: two differently edited wikis and ANN's encyclopedia agree on 57; no publisher table of contents was read (Kadokawa's and Viz's pages print none), and ja-WP leaves 話数 empty"
+  },
+  "serialization_end": "2013-07-26, Monthly Shonen Ace 2013年9月号 (ja-WP 終了号 / 終了日; en-WP infobox last = July 26, 2013; ANN 2013-06-24: 'will end in the next issue on July 26'). Hiatus 2012年4月号 - 2013年2月号 (ja-WP その他)",
+  "volumes": "13 (vol 13 released 2013-08-21, Kadokawa: 「監獄サバイバルアクション、ついに完結！！」 ... 「監獄サバイバルアクション最終巻。」)",
+  "extras": {
+    "in_the_13_volumes": "none listed by en-WP or the fandom; MangaDex (cross-check only) carries an 8-page English upload numbered 8.5 titled 'Omake' in vol 2, and Bulgarian-only uploads 12.5 (6 pages, vol 3) and 52.5 (36 pages, vol 12) whose contents were not identified",
+    "outside_the_volumes": [
+      "『あなざー。デッドマン・ワンダーランド』 4-koma spinoff, art by みずのもと, 4コマnanoエース 2011-03-09 to 2012-04-09 + one guest piece in アルティマエース, 1 volume (2013-05-25) — a separate work (MangaDex lists it separately, lastChapter 13)",
+      "『デッドマン・ワンダーランド完全版』 a 地獄のミサワ parody one-shot, 月刊少年エース issue on sale 2011-05-26 (ja-WP 派生作品)",
+      "「デッドマン・ワンダーランド ギャラクシーデイズ SUMMER ver.」 in the charity anthology 『PARTY! SORA』 (メディアパル, 2011-08-05) (ja-WP アンソロジー)"
+    ],
+    "counted_by": "unknown which one AniList adds"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "AniList's 58 = 57 + 1, but no source read names the extra. Candidates: an in-volume omake (MangaDex's 8-page 'Omake' at 8.5 is the only English-labeled one) or one of the out-of-volume one-shots (完全版 parody, ギャラクシーデイズ). Not settled; the main-story figure 57 does not depend on it."
+  },
+  "sources": [
+    {
+      "name": "en.wikipedia Deadman Wonderland (Volumes table, via the parse API)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Deadman_Wonderland&prop=wikitext&format=json&formatversion=2",
+      "quoted": "infobox: \"| first = April 26, 2007 | last = July 26, 2013 | volumes = 13\"; lead: \"serialized in Kadokawa Shoten's Monthly Shōnen Ace from April 2007 to July 2013, with its chapters collected in 13 tankōbon volumes\"; vol 13: \"{{Numbered list|start=53 |\\\"Love Phobe\\\" |\\\"The Shut-Up Reason\\\" |\\\"A Foolish Wish\\\" |\\\"Last Dance\\\" |\\\"But the Parade Will Go On\\\" }}\"",
+      "supports": "parsed line-wise: 13 Numbered lists, 1-4, 5-8, 9-12, 13-16, 17-21, 22-26, 27-31, 32-36, 37-40, 41-44, 45-48, 49-52, 53-57 = 57, no extras listed. The end date cites Comic Natalie 2013-07-26 (natalie.mu/comic/news/95910); the volume dates cite Kadokawa and Viz product pages; nothing cites the count",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "deadmanwonderland.fandom.com Chapters and Volume 13 (MediaWiki API)",
+      "url": "https://deadmanwonderland.fandom.com/api.php?action=parse&page=Chapters&prop=wikitext&format=json&formatversion=2",
+      "quoted": "vol 13: \"53. [[Love Phobe]] 54. [[The Shut Up Reason]] 55. [[A Foolish Wish]] 56. [[Last Dance]] 57. [[But Paradise Will Go On]]\"; Volume 13 page: \"Volume 13 is the thirteenth and final volume of the Deadman Wonderland series.\"; Category:Chapters holds 57 chapter pages",
+      "supports": "57 chapters, no extras; differently edited from en-WP (different title renderings: 'But Paradise Will Go On', 'Toygun & Toytown Trust' vs en-WP's 'But the Parade Will Go On', 'Toy Gun & Toy Town Trust'). Its vol 13 summary is Viz's blurb verbatim",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network encyclopedia, Deadman Wonderland (manga) id 11040",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/manga.php?id=11040",
+      "quoted": "\"Number of tankoubon: 13 Chapter titles: We have 57 Vintage: 2007-05 (serialized in Monthly Shonen Ace)\"",
+      "supports": "57 chapter titles on record (a user-edited database's count, weaker than a statement of the total)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Deadman Wonderland Manga to End in July' (2013-06-24 per its URL)",
+      "url": "https://www.animenewsnetwork.com/news/2013-06-24/deadman-wonderland-manga-to-end-in-july",
+      "quoted": "\"The August issue of Kadokawa Shoten's Monthly Shōnen Ace magazine is announcing on Wednesday that Jinsei Kataoka and Kazuma Kondou's Deadman Wonderland survival action manga will end in the next issue on July 26. Kadokawa had reported last month that the 13th and final volume of the Deadman Wonderland manga is slated for summer.\"",
+      "supports": "end date and 13 volumes; no chapter number",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "KADOKAWA, デッドマン・ワンダーランド (13) (publisher's product page)",
+      "url": "https://www.kadokawa.co.jp/product/321302000111/",
+      "quoted": "「発売日： 2013年08月21日 判型： Ｂ６変形判 ページ数： 212 ISBN： 9784041207772」; 「監獄サバイバルアクション、ついに完結！！」; 「監獄サバイバルアクション最終巻。」",
+      "supports": "vol 13 is the final volume (13 volumes); the page prints no chapter numbers",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ja.wikipedia デッドマン・ワンダーランド (infobox and 派生作品, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%83%87%E3%83%83%E3%83%89%E3%83%9E%E3%83%B3%E3%83%BB%E3%83%AF%E3%83%B3%E3%83%80%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89&prop=wikitext&format=json&formatversion=2",
+      "quoted": "|開始号=[[2007年]]6月号 |終了号=[[2013年]]9月号 |開始日=2007年[[4月26日]] |終了日=2013年[[7月26日]] |巻数=全13巻 |話数= |その他=2012年4月号 - 2013年2月号は一時休載。",
+      "supports": "end date, 13 volumes, the spinoffs and one-shots; 話数 is EMPTY, so ja-WP gives no chapter count",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 33986)",
+      "quoted": "chapters: 58, volumes: 13, status: FINISHED, startDate 2007-04-26, endDate 2013-07-26",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaDex 'Deadman Wonderland' (b96e5e23-0017-4e89-a582-ddaa261bd21d): lastChapter 57, lastVolume 13; aggregate vol 13 = 53, 54, 55, 56, 56.1, 56.2, 57 (56.1/56.2 are scanlator part splits 'LAST DANCE - Part a/b'); decimals 38.1, 39.1, 45.1, 49.1 are '(B)' part splits; 8.5 'Omake' (8 pp), 12.5 (6 pp), 52.5 (36 pp) unidentified extras",
+    "Viz Media vol 13 product page (https://www.viz.com/read/manga/deadman-wonderland-volume-13/product/3417): 'Length 212 pages', blurb only, no contents",
+    "MangaUpdates' release record 57 (from the brief; not re-read; no lineage)"
+  ],
+  "could_not_reach": [],
+  "not_found": [
+    "No publisher page prints chapter numbers (Kadokawa and Viz carry blurbs only); the 57 rests on en-WP, the fandom and ANN's encyclopedia",
+    "The composition of AniList's 58 (which extra it adds)",
+    "Comic Natalie's ending report (natalie.mu/comic/news/95910, cited by en-WP for the end date) was not fetched"
+  ],
+  "notes": [
+    "ja.wikipedia's API answered 'You are making too many requests' on the first two tries (shared rate limit during the wave); the same client name, spaced; it answered on the third",
+    "Our mapping reaches chapter 21: inside the 57"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Deadman Wonderland)",
+      "old": 58,
+      "new": 57,
+      "evidence": "en-WP volume table 1-57 in 13 volumes; fandom chapter list 1-57 (57 chapter pages); ANN encyclopedia 'Chapter titles: We have 57'; MangaDex lastChapter 57 (cross-check). AniList's 58 = 57 + one unnamed extra (inferred).",
+      "note": "Proposed for the curator's ruling"
+    }
+  ]
+}

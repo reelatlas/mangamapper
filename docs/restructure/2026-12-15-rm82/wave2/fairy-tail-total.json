@@ -1,0 +1,108 @@
+{
+  "call": "correct",
+  "proposed_total": 545,
+  "series": "fairy-tail",
+  "anilist_manga_id": 30598,
+  "question": "chapter total of the finished manga by the publisher's own numbering (RM82 wave 2, agent 14)",
+  "date_read": "2026-12-15",
+  "protocol_note": "The brief names no batch PROTOCOL.md; the shape follows wave1/dorohedoro-total.json and the brief's list. No database touched, no repo file written.",
+  "stored": {
+    "chapters_total": 549,
+    "source": "AniList (live read 2026-12-15, Media 30598 'FAIRY TAIL', format MANGA: chapters 549, volumes 63, FINISHED, endDate 2017-07-26)",
+    "mangaupdates_release_record": "545 (from the brief: status line '63 Volumes (Complete)'; a scanlation release record, counted as a lineage nowhere)",
+    "our_mapping_reaches": 545
+  },
+  "answer": {
+    "main_story_last_numbered_chapter": 545,
+    "installment_count": 545,
+    "numbering": "第1話 ... 第545話; ch 545 「かけがえのない仲間たち」 ('Friends You Can't Do Without'), the final chapter. No chapter 0 and no split chapter found: the fandom's Volumes and Chapters index links Chapter 1 ... Chapter 545 with no gap and none above 545, so the printed last number and the installment count agree",
+    "which_stored_figure_is_the_publishers_count": "545 (ja-WP 話数, en-WP's vol 63 list, the fandom), not AniList's 549",
+    "confidence": "high"
+  },
+  "serialization_end": "2017-07-26 (Weekly Shonen Magazine 2017 No. 34; ja-WP 終了 = 2017年34号; Kodansha's vol 63 初出 『週刊少年マガジン』2017年第26号～34号; fandom ch 545 jreldate July 26, 2017)",
+  "serialization_start": "2006 No. 35 (ja-WP 開始 = 2006年35号; fandom: August 2, 2006)",
+  "volumes": 63,
+  "final_volume": "FAIRY TAIL (63), Kodansha, 2017-11-17, ISBN 9784065103906, 216 pages; en-WP vol 63 = chapters 537-545, no VolumeExtras",
+  "extras": {
+    "in_the_63_volumes": "9 side pieces per the fandom's Volume List (not numbered in the 1-545 space)",
+    "detail": [
+      "Happy's Little Job 1-5 (vols 1, 3, 4, 7, 10): 5",
+      "Special Mission: Beware of Guys Who Show a Keen Interest! / 特別依頼。気になる彼に注意せよ！ (vol 10): 1",
+      "Natsu and the Dragon Egg, 'Side Story X778' (vol 15): 1",
+      "The Day of the Fateful Encounter (vol 19): 1",
+      "Grand Magic Games Guide Book, an 'Extra' (vol 32): 1"
+    ],
+    "outside_the_63_volumes": [
+      "FAIRY TAIL S, two omake/short-story volumes (ja-WP: 短編集, 既刊2巻; the fandom's Omake Volume List names 18 pieces, e.g. Fairy Tail x Rave, Fairies' Christmas, 413 Days)",
+      "Five omake not yet collected (fandom: Mira-Sensei's Transforming Magic Class 2008 ... The Path You Believe In 2024)",
+      "A prototype one-shot, Magazine FRESH 2002-09-03 増刊号 (ja-WP その他)",
+      "Separate titles, each its own work: FAIRY TAIL ZERØ (13), Ice Trail (13), FAIRY TAIL 100 YEARS QUEST (Magapoke, ongoing), Happy's Heroic Adventure (80), and FAIRY TAIL Re:FANTASIA, a short serialization in Weekly Shonen Magazine 2026 No. 35-44 (2026-07-29 to 09-30), 全9話 per ja-WP. Re:FANTASIA is a separate titled series (Comic Natalie headline as cited by ja-WP: 「FAIRY TAIL」新シリーズ連載開始), not a continuation numbered on from 545; not read beyond ja-WP"
+    ],
+    "after_story_numbered_on": "none found; no scope call"
+  },
+  "why_the_catalogs_differ": {
+    "status": "not found",
+    "reason": "AniList's 549 is 4 above the publisher's 545 and AniList does not state its composition. No named set of extras sums cleanly: the in-volume side pieces are 9 (or 4 if the five 'Happy's Little Job' strips are left out: Special Mission + Natsu and the Dragon Egg + The Day of the Fateful Encounter + the GMG Guide Book = 4, which would give 545 + 4 = 549). That match is arithmetic on an arbitrary subset, so it is recorded as a hypothesis only, not as the reason. Re:FANTASIA's 9 does not fit either. MangaUpdates' 545 agrees with the publisher's numbering but is not counted as a source."
+  },
+  "sources": [
+    {
+      "name": "Kodansha, FAIRY TAIL (63) (publisher's volume page)",
+      "url": "https://www.kodansha.co.jp/comic/products/0000052190",
+      "quoted": "「妖精たちの戦いが、ここに堂々完結！」; 「紙版 発売日 2017年11月17日 ISBN 9784065103906 … ページ数 216ページ」; 「初出 『週刊少年マガジン』２０１７年第２６号～３４号」",
+      "supports": "vol 63 is the final volume; the serialization ends in WSM 2017 No. 34. The page prints no chapter numbers",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ja.wikipedia FAIRY TAIL (infobox, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=FAIRY%20TAIL&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "| 掲載誌 = [[週刊少年マガジン]] | レーベル = 講談社コミックス | 開始 = 2006年35号 | 終了 = 2017年34号 | 巻数 = 全63巻 | 話数 = 全545話 | その他 = プロトタイプの読切：『マガジンFRESH』2002年9月3日増刊号",
+      "supports": "545 chapters, 63 volumes, start and end issues. The 話数 field carries no reference of its own",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia List of Fairy Tail chapters (volumes 46–63) (via the parse API)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List%20of%20Fairy%20Tail%20chapters%20(volumes%2046%E2%80%9363)&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "vol 63: \"{{Numbered list|start=537 ...\" and \"{{Numbered list|start=542 ... |\"You're the King\" |{{nihongo|\"Friends You Can't Do Without\"|かけがえのない仲間たち|...}}\" (= 537-545), \"| VolumeExtras    = \" empty; lead: \"The series spans over 545 chapters and 63 volumes.<ref name=\"FairyTailKodanshaVol63\" />\"",
+      "supports": "the last numbered chapter is 545 in vol 63. The lead's reference is the Kodansha vol 63 page, which (read above) prints no chapter count, so the 545 is the list's own numbering, not the reference's",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "fairytail.fandom.com Chapter 545 and Volumes and Chapters (MediaWiki API)",
+      "url": "https://fairytail.fandom.com/api.php?action=parse&page=Chapter_545&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "\"|chapter=545 |jpnname=かけがえのない仲間たち |volume=#63 |jreldate=July 26, 2017\"; \"'''Friends You Can't Do Without''' is the 545th and final chapter of [[Hiro Mashima]]'s [[Fairy Tail (Series)|Fairy Tail]].\"; Volumes and Chapters (https://fairytail.fandom.com/api.php?action=parse&page=Volumes_and_Chapters&prop=wikitext&format=json&formatversion=2): 545 distinct [[Chapter N]] links, 1-545, none missing; side stories listed separately",
+      "supports": "545 final; the extras list above; a differently edited lineage from the two Wikipedias",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 30598)",
+      "quoted": "chapters: 549, volumes: 63, status: FINISHED, endDate 2017-07-26",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 545 (from the brief; not re-read)",
+    "A web-search summary of Kodansha's page (not cited)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "(first request of the run)",
+      "page_refused": "https://ja.wikipedia.org/w/api.php?action=parse&page=FAIRY_TAIL&prop=wikitext&format=json&formatversion=2",
+      "how": "HTTP 429 'You are making too many requests to the API' on the first request, then two connection timeouts; a later request under the same plain client name answered 200 and was the one read. Not tried another way"
+    }
+  ],
+  "not_found": [
+    "No news report of the ending was read for this series (budget); the end date rests on Kodansha's 初出 line, ja-WP and the fandom",
+    "No publisher page prints chapter numbers; 545 rests on ja-WP, en-WP and the fandom"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Fairy Tail)",
+      "old": 549,
+      "new": 545,
+      "evidence": "ja-WP 話数 = 全545話; en-WP vol 63 = 537-545; fandom 'the 545th and final chapter'; Kodansha's vol 63 is the final volume (初出 WSM 2017 No. 26-34). AniList's +4 is unexplained (not found).",
+      "note": "Proposed for the curator's ruling. Our mapping already reaches 545, which would become the last chapter"
+    }
+  ]
+}

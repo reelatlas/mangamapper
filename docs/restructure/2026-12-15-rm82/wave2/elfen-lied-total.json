@@ -1,0 +1,102 @@
+{
+  "call": "correct",
+  "proposed_total": 107,
+  "series": "elfen-lied",
+  "anilist_manga_id": 30933,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "RM82 wave 2 brief (docs/restructure/2026-12-15-rm82/wave2/BRIEF.md), agent 03. No database touched; no repo file written.",
+  "stored": { "chapters_total": 113, "source": "AniList (live read 2026-12-15: chapters 113, volumes 12, FINISHED, start 2002-06-06, end 2005-08-25)" },
+  "answer": {
+    "main_story_last_numbered_chapter": 107,
+    "installment_count_of_main_story": 107,
+    "numbering": "第1話 'Elf' ... 第107話 'Conclusion' (fandom's English titles); no chapter 0 and no split chapter found, so the last number and the count are the same",
+    "which_stored_figure_is_the_publishers_count": "107 (MangaUpdates' release record), not AniList's 113",
+    "confidence": "high",
+    "confidence_note": "Two differently edited lineages (ja-WP, elfen-lied.fandom) plus the MangaDex cross-check agree on 107; no Shueisha page could be read (maintenance / geo-block), so the publisher's own figure is not quoted here"
+  },
+  "serialization_end": "2005-08-25 (Weekly Young Jump / 週刊ヤングジャンプ 2005年39号)",
+  "volumes": 12,
+  "final_volume": "エルフェンリート 12巻, Shueisha (Young Jump Comics), 2005年11月23日発行 per ja-WP (ISBN 4-08-876884-1); the fandom gives a Nov 18 release and Okamoto's afterword dated Nov 23",
+  "extras": {
+    "in_the_12_volumes": 6,
+    "detail": [
+      "The fandom: 'a total of six special chapters saw release in various volumes--of these, only two are related to the world of Elfen Lied'",
+      "Their placement (fandom navbox + MangaDex cross-check, which agree on the volume ends): end of vol 1 (MangaDex 7.5 'MOL'), end of vol 2 (17.5 'Digitopolis'), end of vol 3 (27.5 'Memoria'), end of vol 5 (48.5; fandom 'Elfen Lied (Short Story)'), end of vol 8 (75.5 'Another Happy Future' and 75.6 'To Drink Or To Be Drunk' / 'Does sake make one drink or make one drunk?'): 6. The vol 1-3 titles rest on MangaDex only (cross-check tier); the vol 5 and vol 8 titles are also in the fandom navbox"
+    ],
+    "outside_the_volumes": [
+      "描き下ろし漫画「エルフェンリート特別編」 in the booklet of the anime's HD-remastered BD box (ja-WP; the fandom's 'Special Side Story (Bonus Story)'; MangaDex files it as a separate title 'Elfen Lied Tokubetsu Hen')"
+    ],
+    "unresolved": "ja-WP names a 番外編「NOZOMI」 (Nozomi's father 「原作の番外編「NOZOMI」に登場する」); which of the six it is, or whether it is a seventh, was not settled. It does not change the numbered 107.",
+    "counted_by": "AniList appears to count the six in-volume extras; ja-WP's 話数, the fandom's 107 and MangaUpdates do not"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "107 numbered chapters + 6 in-volume special chapters = 113, exactly AniList's figure. The six are FOUND (the fandom's own count of six; MangaDex's six non-integer extras, cross-check); AniList does not state its composition, so their being its extra six is arithmetic, not a statement. MangaDex's 85.1 / 85.2 are a Turkish group's split of ch 85 'Family', not extras."
+  },
+  "sources": [
+    {
+      "name": "ja.wikipedia エルフェンリート (infobox, lead and volume list, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%82%A8%E3%83%AB%E3%83%95%E3%82%A7%E3%83%B3%E3%83%AA%E3%83%BC%E3%83%88&prop=wikitext&format=json&formatversion=2",
+      "quoted": "「|開始号= 2002年27号 |終了号= 2005年39号 |開始日= [[2002年]][[6月6日]] |終了日= [[2005年]][[8月25日]] |巻数 = 全12巻 |話数 = 全107話」; lead: 「『週刊ヤングジャンプ』（集英社）において、2002年27号から2005年39号まで連載された。単行本は全12巻。」; 「エルフェンリート 12巻 - 2005年11月23日発行 {{ISBN|4-08-876884-1}}」",
+      "supports": "107 chapters (uncited infobox figure), end date, 12 volumes",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "elfen-lied.fandom.com (English Elfen Lied Wiki; MediaWiki API): Elfen Lied (Manga), Template:Chapters, Elfen Lied Tankōbon Volume 12",
+      "url": "https://elfen-lied.fandom.com/api.php?action=parse&page=Elfen_Lied_(Manga)&prop=wikitext&format=json&formatversion=2",
+      "quoted": "'The Elfen Lied manga series ran for 107 chapters (not including two additional non-linear chapters and short stories featured in each bound volume) in Japan from 2002 to 2005.'; 'a total of six special chapters saw release in various volumes--of these, only two are related to the world of Elfen Lied'; the Chapters navbox holds 107 chapter links (per volume 7/10/10/11/10/12/11/4/7/5/10/10) plus 'Elfen Lied (Short Story)' in vol 5 and 'Another Happy Future', 'To Drink Or To Be Drunk' in vol 8; Volume 12 page gallery 'EL098.png|[[The Ocean to the Past]]' ... 'EL0107.png|[[Conclusion]]', 'the twelfth and final collection'",
+      "supports": "107 numbered chapters ending at 107 'Conclusion' in vol 12; six in-volume specials; a differently edited lineage from ja-WP (siteinfo: 'Elfen Lied Wiki', base https://elfen-lied.fandom.com/wiki/Elfen_Lied_Wiki, lang en)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 30933)",
+      "quoted": "chapters: 113, volumes: 12, status: FINISHED, startDate 2002-06-06, endDate 2005-08-25",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Dark Horse, Elfen Lied Omnibus Volume 1 and 2 TPB (English publisher's pages)",
+      "url": "https://www.darkhorse.com/books/3002-488/elfen-lied-omnibus-volume-1-tpb ; https://www.darkhorse.com/books/3003-251/elfen-lied-omnibus-volume-2-tpb",
+      "quoted": "'presented here in a special omnibus collecting three of the four original volumes in one!' (sic); 'Format: b&w, 656 pages' / '672 pages'",
+      "supports": "nothing on the chapter count: the pages print no chapter numbers or contents",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaDex (may copy catalogs; cross-check only): manga 5f7c27d0-7012-460e-83a0-020297244490, 'lastChapter: 107, lastVolume: 12'; aggregate 115 entries = 107 integers (max 107) + 7.5, 17.5, 27.5, 48.5, 75.5, 75.6 (extras) + 85.1/85.2 (a Turkish split of ch 85). Read 2026-12-15",
+    "A web search summary said Dark Horse's omnibus 1 collects 'chapters 1-27, as well as three special bonus chapters found in Elfen Lied Volumes 1-3'; not on the Dark Horse page read, so not cited",
+    "MangaUpdates' release record 107 (from the task; not re-read; never a lineage)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA&prop=wikitext&format=json&formatversion=2",
+      "page_refused": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Elfen_Lied_chapters&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "how": "Wikimedia rate-limit refusal to a plain client name: body 'You are making too many requests to the API.'; not tried another way"
+    },
+    {
+      "page_before": "https://elfenlied.fandom.com/api.php?action=parse&page=Elfen_Lied_Manga&prop=wikitext&format=json&formatversion=2",
+      "page_refused": "https://www.shueisha.co.jp/books/items/contents.html?isbn=4-08-876884-1 (Shueisha's vol 12 page)",
+      "how": "HTTP 503, page title 「メンテナンスのお知らせ」 (maintenance); not tried another way"
+    },
+    {
+      "page_before": "https://www.shueisha.co.jp/books/items/contents.html?isbn=4-08-876884-1",
+      "page_refused": "https://www.s-manga.net/items/contents.html?isbn=4-08-876884-1 (Shueisha's S-Manga page for vol 12)",
+      "how": "HTTP 403, CloudFront 'The Amazon CloudFront distribution is configured to block access from your country.'; not tried another way"
+    }
+  ],
+  "not_found": [
+    "No publisher page read: Shueisha's own pages were unreachable and Dark Horse prints no contents, so the 107 rests on ja-WP and the English fandom (plus MangaDex as a cross-check)",
+    "elfenlied.fandom.com (a separate, German-language wiki) carries only volume pages 1-6 and no chapter count"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Elfen Lied)",
+      "old": 113,
+      "new": 107,
+      "evidence": "ja-WP 話数 = 全107話; elfen-lied.fandom 'ran for 107 chapters (not including ...)' and a 107-link navbox ending at 'Conclusion' (EL0107) in vol 12. AniList's 113 = 107 + the six in-volume specials the fandom counts (inferred).",
+      "note": "Proposed for the curator's ruling; the six specials (four of them Okamoto one-shots unrelated to the Elfen Lied story) are facts to keep, not numbers in the chapter space. Our mapping reaches ch 71, inside the 107."
+    }
+  ]
+}

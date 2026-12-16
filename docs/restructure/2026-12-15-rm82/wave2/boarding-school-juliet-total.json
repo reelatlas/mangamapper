@@ -1,0 +1,109 @@
+{
+  "call": "correct",
+  "proposed_total": 119,
+  "series": "boarding-school-juliet",
+  "anilist_manga_id": 86279,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "Brief: docs/restructure/2026-12-15-rm82/wave2/BRIEF.md (Agent 15). No database touched; no repo file written.",
+  "stored": {
+    "chapters_total": 121,
+    "source": "AniList (live read 2026-12-15: chapters 121, volumes 16, FINISHED, start 2015-07-09, end 2019-09-04)"
+  },
+  "answer": {
+    "main_story_last_numbered_chapter": 119,
+    "numbering": "119 serialized installments. en-WP's Kodansha-USA-based list numbers 1-118 and prints the last serialized chapter as 'Final Act: Romio & Juliet' (unnumbered in that list; the 119th installment). ja-WP: 話数 = 全119話. No chapter 0 and no split numbering: the printed number of the last numbered act (118) and the count (119) differ only because the finale is labeled 'Final Act' rather than 'Act 119'. Kodansha's own JP table of contents prints titles only, no numbers.",
+    "which_stored_figure_is_the_publishers_count": "119 (ja-WP 全119話; equals MangaUpdates' release record, which is not a lineage), not AniList's 121",
+    "confidence": "high"
+  },
+  "serialization_end": "2019-09-04 (Weekly Shonen Magazine 2019 No. 40); serialized in Bessatsu Shonen Magazine 2015-08 to 2017-07 issues, then Weekly Shonen Magazine 2017 No. 43 to 2019 No. 40",
+  "volumes": 16,
+  "extras": {
+    "in_the_16_volumes": 2,
+    "detail": [
+      "Vol 15: 「露壬雄とジュリエットとハロウィン」 (en-WP: 'Bonus Act: Romio & Juliet & Halloween'), first printed in Weekly Shonen Magazine 2016 No. 48 while the series ran in Bessatsu (Kodansha vol 15 初出: 「週刊少年マガジン」2016年第48号、2019年第24号～第31号): 1",
+      "Vol 16: 「露壬雄と７年後のみんな」 (en-WP: 'Act 118.5: Romio & The Gang 7 Years Later'), a volume-only drawing (Kodansha vol 16 初出: 「週刊少年マガジン」2019年第32号～第40号、描き下ろし; MANTANWEB: 「最終巻には、本編の7年後を描いたおまけマンガも収録される」): 1"
+    ],
+    "outside_the_volumes": [
+      "A one-shot of the same title in Bessatsu Shonen Magazine 2015-01 issue, 2014-12-09 (en-WP, citing a Kinokuniya listing; not read directly)",
+      "The vol 16 special edition's 「0巻」 booklet (ja-WP; contents not read)",
+      "An official anthology (2018-10-17) by other artists, and a novelization (2017-02-09): not the source's chapters"
+    ],
+    "counted_by": "AniList appears to count the 2 in-volume extras; ja-WP's 話数 and MangaUpdates do not"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "119 serialized chapters + 2 in-volume extras (vol 15 Halloween bonus, vol 16 '7 years later' act 118.5) = 121, exactly AniList's figure. AniList does not state its composition, so the match is arithmetic, not a statement. The chapter-per-volume check holds on the publisher's own 初出 lines: vol 15 = WSM 2019 Nos. 24-31 (8 chapters, 104-111) + the 2016 No. 48 Halloween piece; vol 16 = WSM 2019 Nos. 32-40 (8 chapters 112-119, one combined issue) + 描き下ろし."
+  },
+  "sources": [
+    {
+      "name": "Kodansha, 寄宿学校のジュリエット（16） (publisher's volume page)",
+      "url": "https://www.kodansha.co.jp/comic/products/0000325377",
+      "quoted": "目次 露壬雄とジュリエットとターキッシュ １ … ４ 露壬雄とシャル姫とデビュタント １ 露壬雄とシャル姫とデビュタント ２ 露壬雄とジュリエットと卒業式 露壬雄と７年後のみんな 露壬雄とジュリエット; 初出 「週刊少年マガジン」2019年第32号～第40号、描き下ろし; 「秘密の恋物語、堂々完結!!!! 単行本限定描き下ろしが盛りだくさんの最終巻！」; 発売日 2019年11月15日",
+      "supports": "vol 16 is the final volume; 9 contents entries = 8 serialized chapters + 1 volume-only piece; no chapter numbers printed",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Kodansha, 寄宿学校のジュリエット（15） (publisher's volume page)",
+      "url": "https://www.kodansha.co.jp/comic/products/0000323471",
+      "quoted": "目次 蓮季とウェスト公国 ２ … ジュリエットとラグドール 露壬雄とジュリエットとハロウィン; 初出 「週刊少年マガジン」2016年第48号、2019年第24号～第31号",
+      "supports": "the Halloween piece is an out-of-run extra from 2016, collected in vol 15",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ja.wikipedia 寄宿学校のジュリエット (infobox and lead, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E5%AF%84%E5%AE%BF%E5%AD%A6%E6%A0%A1%E3%81%AE%E3%82%B8%E3%83%A5%E3%83%AA%E3%82%A8%E3%83%83%E3%83%88&prop=wikitext&format=json&formatversion=2",
+      "quoted": "| 終了号 = 2017年7月号<br />週マガ：2017年43号 - 2019年40号 | 終了日 = 2019年9月4日 | 巻数 = 全16巻 | 話数 = 全119話; lead: 「全119話で、コミックスは講談社コミックスから計16巻刊行されている」",
+      "supports": "119 chapters, 16 volumes, end date. Citation placement: the ref (MANTANWEB 2019-09-04) sits on 終了日, not on 話数; 全119話 is uncited",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia Boarding School Juliet (volume list, via the parse API; chapter titles from Kodansha USA)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Boarding_School_Juliet&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "vol 15: {{Numbered list|start=104 …}} {{Numbered list|start=109 | Romio & Juliet & The Nostalgic Spot | Romio & Turkish | Juliet & Ragdoll }} * Bonus Act: Romio & Juliet & Halloween; vol 16: {{Numbered list|start=112 …}} {{Numbered list|start=117 | Romio & Princess Char & The Ball II | Romio & Juliet & Graduation }} * Act 118.5: Romio & The Gang 7 Years Later * Final Act: Romio & Juliet; 'The series finished on September 4, 2019.'",
+      "supports": "numbered acts 1-118 + Final Act = 119 serialized; two extras (Bonus Act, Act 118.5). A differently edited lineage from ja-WP (English list keyed to Kodansha USA volumes); parsed line-wise from the Numbered list starts",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "MANTANWEB, 「寄宿学校のジュリエット：4年の連載に幕 最終巻に7年後のおまけマンガも」 (2019-09-04 00:00, visible date on the page)",
+      "url": "https://mantan-web.jp/article/20190903dog00m200023000c.html",
+      "quoted": "「9月4日発売の連載誌「週刊少年マガジン」（講談社）第40号で最終回を迎え、約4年の連載に幕を下ろした」; 「最終巻となる第16巻が11月15日に発売。最終巻には、本編の7年後を描いたおまけマンガも収録される」",
+      "supports": "end date and issue; the 7-years-later piece is a bonus manga (おまけマンガ), not a serialized chapter. Prints no chapter count",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 86279)",
+      "quoted": "chapters: 121, volumes: 16, status: FINISHED, endDate 2019-09-04",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 119 (from the task; not re-read; never a lineage)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://en.wikipedia.org/w/api.php?action=parse&page=Boarding_School_Juliet&prop=wikitext&format=json&formatversion=2&redirects=1 (which cites it)",
+      "page_refused": "https://kodansha.us/series/boarding-school-juliet/volume-16/",
+      "how": "HTTP 403 to a plain client name; not tried another way"
+    },
+    {
+      "page_before": "(none: first fetch of the run)",
+      "page_refused": "https://ja.wikipedia.org/w/api.php (parse) and https://en.wikipedia.org/w/api.php (parse)",
+      "how": "HTTP 429 rate limit (the wave's agents share the two Wikipedias); waited and repeated the same request under the same client name, which answered 200. A rate limit, not a refusal of the client"
+    }
+  ],
+  "not_found": [
+    "No publisher page prints chapter NUMBERS: Kodansha JP's tables of contents carry titles only, so 119 rests on ja-WP's 全119話 and en-WP's numbered list (1-118 + Final Act), each matched to Kodansha's per-volume contents and 初出 issue ranges"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Boarding School Juliet)",
+      "old": 121,
+      "new": 119,
+      "evidence": "ja-WP 話数 = 全119話; en-WP numbered acts 1-118 + 'Final Act'; Kodansha's vol 15 / vol 16 contents and 初出 lines show one 2016 out-of-run piece (vol 15) and one 描き下ろし (vol 16) beside the serialized chapters. AniList's 121 = 119 + 2 in-volume extras (inferred).",
+      "note": "Proposed for the curator's ruling; the 2 extras are facts to keep (side_story-style), not numbers in the chapter space. Stored mapping reaches ch 19, unaffected"
+    }
+  ]
+}

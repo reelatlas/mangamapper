@@ -215,6 +215,48 @@ depends on what it names for a page list.
 
 **Ruled out.** Any write to the database; the writer (X's); the agents' brief (the session's).
 
+## The reading agents' brief (the trial first, then the wave)
+
+One agent a series. It is given its packet's path, the folder to write its reading in, and this:
+
+**Goal.** Read each waiting list of one series from its own words into rows, one row a chapter the episode
+touches, in the shape of "The shape of a reading" (`docs/restructure/2026-12-16-rm78-step3/RECORD.md`). You read
+only the packet: no web, no database, no other file of the repo but that section. An honest "needs research"
+beats a plausible guess, always.
+
+**The words.** `extent` says how much of the chapter this episode adapts:
+
+| extent | when |
+|---|---|
+| `whole` | the chapter is adapted in full here: a bare number, or a number inside a plain span |
+| `shortened` | the words say it is cut down, abridged, condensed or compressed, yet covered end to end |
+| `partially_adapted` | the words say only part of it is here (a half, a named scene range, page numbers, "start of", "up to", "from", "cont.", "finished from ep N") and that part is more than a few pages or its size is not said |
+| `few_pages` | the words say five pages or fewer, or name it a tail, an opening, a closing teaser, a cold open, a snippet, a gag only: a scrap at the episode's edge that belongs to the neighboring episode |
+| `moved_scene` | a scene or a bonus chapter from elsewhere in the source placed here: "grafted", "pulled forward", "lifted", "flashback to", "interleaved from", a side story or bonus chapter |
+
+- `reshown: true` when the words say this material was already adapted and is shown again (a recap, a replay, "re-shown", "previously adapted in ep N"); `first_episode` is that episode where the words or the packet's other sentences name it, else `null`. A re-shown row keeps the extent its words give, `whole` when they give none
+- Page numbers the words give go in `pages_from` and `pages_to`; a chapter shown in two stretches of pages is two rows, in the order written
+- A span `12-15` is four rows. A worded span (`24 (2nd half)-28`) is a row a chapter, the words applied to the chapter they sit on
+- A chapter of another work (a side story, a spin-off, a novel, "Kanna ch 12") has `work` set to that work's name as the sentence writes it; a row counted in volumes has `volume` and no `chapter`
+- Words that are not structure (a scene's name, a reason) go in `note`, short, in the sentence's own words
+- A chapter the sentence names only to say it is not here ("ch 79 held back to ep 32", "186-190 relocated to ep 44") is not a row: it goes in `left_out` with the words as its `why`
+- `read_from` is the exact stretch of the sentence a row came from, copied
+
+**When the words do not settle it.** The list is `needs_research` with a `question` that says what one would
+have to look at. That includes: a chapter this list shares with a far-off episode (the packet's `partners`)
+where neither sentence says who has which part; an approximate span (`~178-185`); a sentence that contradicts
+its stored START and END with no words to explain it (say so in `remark`); anything you would be guessing.
+Where a partner's words do settle it ("65 pulled into ep 23", "ch 79 held back to ep 32"), use them, and quote
+them in `remark`.
+
+**Before you reply,** run the check and fix what it names, at most three rounds:
+`npx tsx scripts/ingest/check-episode-chapter-readings.ts --packets <packets folder> --readings <your folder> --series <id>`
+(the exact line comes with the trial; a list you cannot make pass is turned into `needs_research` with the
+check's words in `remark`, never forced).
+
+**Reply,** as text, five lines: lists read; rows written; lists sent to research, with the commonest reason; the
+one list you were least sure of and why; your tool-call count.
+
 ## As it ran
 
 (written as each piece lands)

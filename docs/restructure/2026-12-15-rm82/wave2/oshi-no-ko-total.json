@@ -1,0 +1,99 @@
+{
+  "call": "correct",
+  "proposed_total": 166,
+  "series": "oshi-no-ko",
+  "anilist_manga_id": 117195,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "RM82 wave 2 brief (docs/restructure/2026-12-15-rm82/wave2/BRIEF.md), agent 06. No database touched; no repo file written.",
+  "stored": {
+    "chapters_total": 171,
+    "source": "AniList (live read 2026-12-15: chapters 171, volumes 16, FINISHED, startDate 2020-04-23, endDate 2024-11-14)",
+    "mangaupdates_release_record": "166 (from the brief; a scanlation release record, never a source for the total and counted as a lineage nowhere)"
+  },
+  "answer": {
+    "main_story_last_numbered_chapter": 166,
+    "installment_count": 166,
+    "count_note": "No chapter 0 and no split chapter found: en-WP's volume list numbers 1-166 contiguously (parsed by {{Numbered list|start=N}} blocks: 166 items, none missing, none doubled); the printed last number and the installment count agree.",
+    "last_chapter": "Chapter 166 「星」 ('Star'), vol 16; the final arc 最終章「星に夢に」 = 第16巻第153話 - 第166話 (ja-WP)",
+    "confidence": "high"
+  },
+  "serialization_end": "2024-11-14 (Weekly Young Jump 2024年50号)",
+  "volumes": 16,
+  "final_volume": "vol 16, released 2024-12-18 (Shueisha; per ja-WP, en-WP and ORICON — the Shueisha page itself could not be reached)",
+  "extras": {
+    "named": [
+      "【推しの子】 -interlude-: 4 installments in Weekly Young Jump 2023年37・38合併号 to 41号, drawn by Yokoyari alone (ja-WP); en-WP lists them in vol 13 as 'Interlude Chapter 1' to 'Interlude Chapter 4', unnumbered. AniList also carries them as their own entry (168162, MANGA, 4 chapters, SIDE_STORY of the main entry)",
+      "【推しの子】特別編: a one-shot dated 2022-08-10 (AniList 153520, ONE_SHOT, 1 chapter, SIDE_STORY of the main entry; description null). Not found in ja-WP or en-WP; whether it is collected in a volume was not established"
+    ],
+    "not_in_scope": [
+      "Novels 〜一番星のスピカ〜 (2023-11-17) and 〜二人のエチュード〜 (2024-12-18), the まんがノベライズ and the film novelizations: separate prose works (ja-WP 書誌情報)",
+      "The コンビニコミック (集英社リミックス) reissue: a re-cut of the same chapters"
+    ],
+    "counted_by": "ja-WP 話数 = 全166話 and en-WP's numbered list exclude the interlude; AniList's 171 appears to add them"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "166 numbered chapters + 4 -interlude- installments + 1 特別編 one-shot = 171, exactly AniList's figure; both side works are also AniList entries of their own. AniList does not state its composition, so the match is arithmetic, not a statement. (Cross-check only: MangaDex's aggregate holds 166 integer chapters plus 15 scanlator decimal sort keys — 125.1-125.4 sit in vol 13, where en-WP places the interlude; not verified as the same pieces.)"
+  },
+  "sources": [
+    {
+      "name": "ORICON NEWS, 「【推しの子】完結で連載4年半に幕　記念企画発表！赤坂アカ原作の新連載が来春開始」 (datePublished 2024-11-14T00:00:00+09:00; page served in Shift-JIS)",
+      "url": "https://www.oricon.co.jp/news/2354047/full/",
+      "quoted": "「人気漫画『【推しの子】』（原作：赤坂アカ、作画：横槍メンゴ）が、11月14日発売の連載誌『週刊ヤングジャンプ』50号にて最終回（第166話）を迎えた。」; 「コミックス最終16巻は12月18日に発売される。」",
+      "supports": "the last chapter is 第166話; end date and issue; 16 volumes",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Oshi no Ko Manga Ends in 4 Chapters' (posted 2024-10-09 11:35 EDT, Alex Mateo)",
+      "url": "https://www.animenewsnetwork.com/news/2024-10-09/oshi-no-ko-manga-ends-in-4-chapters/.216535",
+      "quoted": "\"The 166th and final chapter is scheduled for November 14 in this year's 50th issue of Shueisha 's Weekly Young Jump magazine. The 16th and final compiled book volume will ship in Japan on December 18.\"",
+      "supports": "166 as the final chapter, per the series' official X account (prospective; ORICON confirms after the fact)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ja.wikipedia 【推しの子】 (infobox, lead, story and 書誌情報, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%80%90%E6%8E%A8%E3%81%97%E3%81%AE%E5%AD%90%E3%80%91&prop=wikitext&format=json&formatversion=2",
+      "quoted": "| 開始号 = 2020年21号 | 終了号 = 2024年50号 | 終了日 = 2024年11月14日{{R|oricon20241114}} | 巻数 = 全16巻 | 話数 =全166話; 「; 最終章「星に夢に」（第16巻第153話 - 第166話）」; 「『週刊ヤングジャンプ』2023年37・38合併号より同年41号まで、本編の幕間の短編として、横槍視点で本作を描いた『【推しの子】 -interlude-』が全4回で掲載された」",
+      "supports": "166 chapters, 16 volumes, end date, the interlude as 4 separate short installments. Citation placement: {{R|oricon20241114}} sits on 終了日; 話数 carries no reference of its own (the ORICON article it cites on the date does state 第166話)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia List of Oshi no Ko chapters (via the parse API)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Oshi_no_Ko_chapters&prop=wikitext&format=json&formatversion=2",
+      "quoted": "vol 16: \"{{Numbered list|start=153\" ... \"{{Numbered list|start=160\" ... \"|{{nihongo|\\\"Star\\\"|星|Hoshi}}\" (the 7th item = 166); vol 13: \"* Interlude Chapter 1\" ... \"* Interlude Chapter 4\"; lead: serialized 'from April 23, 2020, to November 14, 2024'",
+      "supports": "numbered chapters 1-166 contiguous across 16 volumes; the interlude printed in vol 13 and unnumbered",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute, and its side entries)",
+      "url": "https://graphql.anilist.co (Media ids 117195, 168162, 153520)",
+      "quoted": "117195: chapters 171, volumes 16, FINISHED, endDate 2024-11-14; 168162 '【推しの子】-interlude-': chapters 4; 153520 '【推しの子】特別編': chapters 1, startDate 2022-08-10; both SIDE_STORY relations of 117195",
+      "supports": "the stored value and the arithmetic of the inferred composition",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaDex manga 296cbc31-af1a-4b5b-a34b-fee2b4cad542 (links al=117195): lastChapter '166', lastVolume '16'; aggregate = 166 integer chapters, none missing, plus decimal sort keys 20.5, 30.5, 40.5, 50.5, 89.5, 90.1, 90.5, 100.5, 105.1, 125.1-125.4, 152.5, 166.5 (scanlator placements, never printed numbers)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=【推しの子】&prop=wikitext&format=json&formatversion=2 (書誌情報, which cites it for vol 16)",
+      "page_refused": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-893474-7 (Shueisha's vol 16 product page)",
+      "how": "HTTP 503 with a maintenance page (<title>メンテナンスのお知らせ</title>), twice, minutes apart, same plain client name; no other route tried. Not a refusal of the client, but unread: the vol 16 contents and date rest on ja-WP, en-WP and ORICON"
+    }
+  ],
+  "not_found": [
+    "No publisher page read here prints the chapter numbers (the Shueisha page was down for maintenance)",
+    "What the 2022-08-10 特別編 one-shot is, and whether any volume collects it"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Oshi no Ko)",
+      "old": 171,
+      "new": 166,
+      "evidence": "ORICON 2024-11-14: 「最終回（第166話）を迎えた」; ANN 2024-10-09: 'The 166th and final chapter'; ja-WP 話数 = 全166話 and 最終章 = 第16巻第153話 - 第166話; en-WP numbers 1-166 contiguously. AniList's 171 = 166 + 4 interlude + 1 特別編 (inferred).",
+      "note": "Proposed for the curator's ruling. The 4 -interlude- installments (in vol 13, per en-WP) are extras to keep as facts, not numbers in the chapter space."
+    }
+  ]
+}

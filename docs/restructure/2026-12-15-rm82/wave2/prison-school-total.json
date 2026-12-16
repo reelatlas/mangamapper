@@ -1,0 +1,104 @@
+{
+  "call": "correct",
+  "proposed_total": 277,
+  "series": "prison-school",
+  "anilist_manga_id": 55297,
+  "question": "chapter total of the finished manga by the publisher's own numbering (RM82 wave 2, agent 16)",
+  "date_read": "2026-12-15",
+  "protocol_note": "Brief: docs/restructure/2026-12-15-rm82/wave2/BRIEF.md. Plain client name on every request. No database touched, no repo file written.",
+  "stored": { "chapters_total": 279, "volumes": 28, "source": "AniList (live read 2026-12-15: chapters 279, volumes 28, FINISHED, start 2011-02-07, end 2017-12-25)" },
+  "answer": {
+    "main_story_last_numbered_chapter": 277,
+    "printed_vs_count": "Kodansha's own reader (Yanmaga Web) lists 第1話 ... 第276話 and then 「最終話 俺たちに明日はない」: the last chapter carrying a printed number there is 276, and the final installment, the 277th, is labeled 最終話. ja-WP (全277話) and en-WP / the fandom (277. 「俺たちに明日はない(終わり)」) number that final installment 277. Count of serialized installments = 277; no chapter 0, no split chapter.",
+    "which_stored_figure_is_the_publishers_count": "277: not AniList's 279, and not MangaUpdates' release record 277 (counted as a lineage nowhere, though it happens to match)",
+    "confidence": "high"
+  },
+  "serialization_end": "2017-12-25 (Weekly Young Magazine 2018年4・5合併号)",
+  "volumes": 28,
+  "final_volume": "vol 28, 2018-04-06 (ISBN 978-4-06-511266-3; a limited edition 978-4-06-511500-8 the same day)",
+  "extras": {
+    "in_the_28_volumes": 2,
+    "detail": [
+      "Vol 25: 特別編 SPコラボ漫画「巨悪学園 VS. 監獄学園」 (a crossover with Katsuhiro Nagasawa's Kyoaku Gakuen), unnumbered; en-WP and the fandom list it after ch 247. The fandom says it first ran in Young Magazine the 3rd (release date 2015-03-06) and is also in Kyoaku Gakuen vol 3 (single-source; not read elsewhere): 1",
+      "Vol 28: 「プレイ終了」 ('End of Play'), the epilogue after the final chapter; en-WP and the fandom label it '277.5' (a wiki sort label, not shown as a printed number on any page read); the fandom gives its release as the vol 28 date, 2018-04-06, so a volume-only piece: 1"
+    ],
+    "outside_the_volumes": [
+      "Spin-off 『副会長ガンバル。』 (art by ReDrop, Young Magazine the 3rd 2016 no. 9 to 2017 no. 12, 1 volume, 2017-11-06): a separate work, not in any of the counts here"
+    ],
+    "not_on_the_publishers_reader": "Neither extra appears in Yanmaga Web's 277-entry list (276 numbered + 最終話)",
+    "counted_by": "AniList appears to count both in-volume extras; ja-WP's 話数 and Kodansha's reader do not"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "277 serialized chapters + 2 in-volume extras (the vol-25 Kyoaku Gakuen crossover + the vol-28 epilogue 「プレイ終了」) = 279, exactly AniList's figure. AniList does not state its composition, so the match is arithmetic, not a statement."
+  },
+  "sources": [
+    {
+      "name": "Yanmaga Web (Kodansha's own reader), 『監獄学園』 episode list, full list read through the page's own episodes endpoint (offset 5 and 155, sort=older)",
+      "url": "https://yanmaga.jp/comics/%E7%9B%A3%E7%8D%84%E5%AD%A6%E5%9C%92",
+      "quoted": "\"2020/12/22 第２７３話 エンマ ... 第２７４話 最後の審判 ... 第２７５話 娘よ ... 第２７６話 わが青春に悔いなし ... 最終話 俺たちに明日はない\"; full list = 277 entries: 第1話-第276話 contiguous (no gap, no duplicate) + 最終話; no 特別編 / コラボ / プレイ終了 entry",
+      "supports": "the publisher's serialized count is 277; neither extra is in the serialization list",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ja.wikipedia 監獄学園 (infobox and 書誌情報, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E7%9B%A3%E7%8D%84%E5%AD%A6%E5%9C%92&prop=wikitext&format=json&formatversion=2",
+      "quoted": "|開始号 = [[2011年]]10号 |終了号 = [[2018年]]4・5合併号 |開始日 = 2011年[[2月7日]] |終了日 = [[2017年]][[12月25日]] |巻数 = 全28巻 |話数 = 全277話; 書誌情報: 「講談社〈ヤンマガKC〉、全28巻」, vol 28 「2018年4月6日発行」",
+      "supports": "277 chapters, end date, 28 volumes. Where the citations sit: the 話数 line carries no reference; the 開始日 cites a Kodansha magazine page; the volume dates cite Kodansha's titles page (kc_list), not the chapter count",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia List of Prison School chapters (via the parse API, parsed line-wise)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Prison_School_chapters&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "vol 25: \"* 247. ... \"While the Woman Is Throwing\"\" then \"* Special Chapter: {{Nihongo|\"Special Collaboration Manga \"Big Bad High School VS. Prison School\"\"|特別編 SPコラボ漫画「巨悪学園 VS. 監獄学園」...}}\"; vol 28: \"* 277. {{Nihongo|\"The Trial's End\"|俺たちに明日はない(終わり)...}}\" \"* 277.5. {{Nihongo|\"End of Play\"|プレイ終了|Purei shūryō}}\"",
+      "supports": "28 volume blocks numbering 1-277 contiguous (vol 1 = 1-8, vols 2-24 ten each, vol 25 = 239-247 + the special, vol 28 = 268-277 + 277.5); the two extras",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "prison-school.fandom.com: Chapter 277.5, Prison School Volume 25, Volume 28, Prison School vs. Kyoaku Gakuen (MediaWiki API)",
+      "url": "https://prison-school.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Chapter_277.5|Prison_School_Volume_28|Prison_School_Volume_25|Prison_School_vs._Kyoaku_Gakuen&format=json&formatversion=2",
+      "quoted": "Chapter 277.5: \"'''End of Play''' ... is the epilogue chapter of the Prison School manga ... published in tankōbon format in Volume 28 on April 6, 2018\"; Kyoaku page: \"a single-chapter collaborative work between Akira Hiramoto and Katsuhiro Nagasawa ... published independently of both manga series in Young Magazine the 3rd ... on March 6 ... 2015\"",
+      "supports": "the two extras and where they are printed. NOT an independent lineage from en-WP for the chapter list: its English titles are en-WP's verbatim ('The Secret Life of Pervs', 'Inside Skirt'); counted with en-WP as one",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Kodansha, 『監獄学園』既刊・関連作品一覧 (publisher's title page)",
+      "url": "https://www.kodansha.co.jp/titles/1000005527",
+      "quoted": "\"完結\"; \"監獄学園 超合本版 ６ / 発売日：2018年04月06日 / 【『監獄学園』２６～２８巻を収録した超合本！...】\"",
+      "supports": "the series is complete; 28 volumes (the omnibus 6 holds vols 26-28); the page prints no chapter numbers",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Prison School Manga Ends on December 25' (2017-12-10)",
+      "url": "https://www.animenewsnetwork.com/news/2017-12-10/prison-school-manga-ends-on-december-25/.124949",
+      "quoted": "\"The 2018 combined second and third issue of Kodansha's Young Magazine revealed on Monday that Akira Hiramoto's Prison School manga will end in the next issue on December 25.\"",
+      "supports": "the end date (no chapter number given)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 55297)",
+      "quoted": "chapters: 279, volumes: 28, status: FINISHED, endDate 2017-12-25",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 277 (from the brief; not re-read; never a lineage)",
+    "WebSearch summary of the ending (ANN, en-WP, Yen Press listed): cross-check only"
+  ],
+  "could_not_reach": [],
+  "not_found": [
+    "No Kodansha product page for vol 25 or vol 28 was found to read contents from: the title page links only vol 1 and the omnibus, and https://www.kodansha.co.jp/search?q=9784065112663 answered 404. The extras' placement rests on en-WP + the fandom (one lineage for the lists); their absence from the serialization rests on Yanmaga Web.",
+    "No page read shows '277.5' or a number on 「プレイ終了」 as printed; it is treated as an unnumbered extra"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Prison School)",
+      "old": 279,
+      "new": 277,
+      "evidence": "Yanmaga Web (Kodansha): 第1話-第276話 + 最終話 = 277 installments; ja-WP 話数 = 全277話; en-WP's 28 volume blocks number 1-277. AniList's 279 = 277 + the vol-25 Kyoaku Gakuen crossover + the vol-28 epilogue 「プレイ終了」 (inferred).",
+      "note": "Proposed for the curator's ruling; the two extras are facts to keep (side_story-style notes), not numbers in the chapter space. The final chapter is labeled 最終話 on the publisher's reader, 277 everywhere else."
+    }
+  ]
+}

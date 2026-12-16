@@ -1,0 +1,110 @@
+{
+  "call": "correct",
+  "proposed_total": 155,
+  "series": "claymore",
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "RM82 wave 2 brief (agent 13). No database touched, no repo file written. Every fetch went out under the fetch tool's own client; the sandboxed shell had no network (curl: 'Failed to connect to ja.wikipedia.org port 443 after 75017 ms'), so all reads are WebFetch, whose summarizer caps quotes; quoted strings below are as the fetch returned them.",
+  "stored": {
+    "chapters_total": 159,
+    "source": "AniList (per the brief: 159, 27 volumes; the live AniList read was refused, see could_not_reach)",
+    "mangaupdates_release_record": "155 (per the brief; status line '27 Volumes (Complete)'); a release record, counted as no lineage"
+  },
+  "answer": {
+    "main_story_installments": 155,
+    "main_story_last_numbered_chapter_as_printed": "154 (en-WP's vol 27 list and Viz's English vol 27 both give the closing installment as 'Last Scene', not a number); the 155th installment is that 'Last Scene'",
+    "numbering": "話数 unit 'SCENE' (ja-WP: 「話数の単位として「SCENE」（シーン）が用いられており」); vols 1-9 'Scene 1.'-'Scene 51.', vols 10-27 '052.'-'154.', then 'Last Scene.' Whether the magazine printing numbered the finale 'SCENE 155' was not read on a primary",
+    "which_stored_figure_is_the_publishers_count": "155 (main-story installments, = ja-WP 全155話 and en-WP '155 chapters in all'), not AniList's 159",
+    "confidence": "high on 155 as the main-story count; medium on the printed label of the 155th (two secondary readings of the volumes, no Shueisha table of contents read)"
+  },
+  "serialization_end": "Jump Square 2014年11月号, on sale 2014-10-04 (ja-WP: 「2014年11月号をもって完結した」; ANN 2014-08-31: the grand finale in the next issue, dated October 4)",
+  "volumes": 27,
+  "volume_27": "「銀眼の戦士たち」 2014-12-04 (ja-WP volume list; en-WP: 'with the 27th released on December 4, 2014')",
+  "extras": {
+    "total": 5,
+    "in_the_27_volumes": 4,
+    "detail": [
+      "EXTRA SCENE（番外編） 1-2 in vol 13 (en-WP: 'Extra Scene 1.' and 'Extra Scene 2.' after '070.' to '073.'); ja-WP titles 「戦士の矜持」 and following",
+      "EXTRA SCENE 3-4 in vol 14 (en-WP: 'Extra Scene 3.' and 'Extra Scene 4.' after '074.' to '077.')",
+      "ja-WP's four collected titles: 戦士の矜持, 幻影と凶戦士, 北の邂逅, 錆なき覚悟 (which volume each sits in was not stated by ja-WP; en-WP places four in vols 13-14)"
+    ],
+    "outside_the_volumes": [
+      "「戦士黎明編」, 8 pages, Jump SQ.19 Vol.01 (2012-04-19): ja-WP 「単行本未収録。」 and 「このエピソードは単行本に収録されないことがジャンプスクエア編集部から発表されている。」; en-WP lists 'Extra Scene 5.' under 'Chapter not in tankōbon format.'"
+    ],
+    "counted_by": "AniList appears to count the 4 collected extras; ja-WP's 話数 (全155話+番外編5話), en-WP's lead and MangaUpdates do not"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "155 main-story installments + 4 Extra Scenes collected in vols 13-14 = 159, exactly AniList's figure. AniList does not state its composition (and its live record was refused here), so the match is arithmetic. Counting all five extras would give 160, which no catalog shows."
+  },
+  "sources": [
+    {
+      "name": "ja.wikipedia CLAYMORE (infobox and EXTRA SCENE section, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=CLAYMORE&prop=wikitext&format=json&formatversion=2",
+      "quoted": "巻数 = 全27巻; 話数 = 全155話+番外編5話; 終了号 = 2007年7月号<br />ジャンプスクエア：<br />2007年12月号 - 2014年11月号; 「2007年12月号（創刊号）から2014年11月号まで連載された。」; 「2014年11月号をもって完結した。」; 「#「銀眼の戦士たち」2014年12月4日発売」; on 戦士黎明編: 「単行本未収録。」",
+      "supports": "155 main installments + 5 extras, end issue, 27 volumes, one extra uncollected. The 話数 figure carries no reference of its own",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia List of Claymore chapters (via the parse API)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Claymore_chapters&prop=wikitext&format=json&formatversion=2",
+      "quoted": "\"155 chapters in all were released in Japan.\"; \"The first volume was released on January 5, 2002, with the 27th released on December 4, 2014.\"; vol 13 \"070.\" to \"073.\" plus \"Extra Scene 1.\" \"Extra Scene 2.\"; vol 14 \"074.\" to \"077.\" plus \"Extra Scene 3.\" \"Extra Scene 4.\"; vol 27 \"150.\" to \"154.\" plus \"Last Scene.\"; \"Extra Scene 5.\" under \"Chapter not in tankōbon format.\"",
+      "supports": "per-volume ranges summing to 154 numbered + 'Last Scene' = 155; four collected extras; one uncollected. A different editorship from ja-WP (English labels, its own per-volume table)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Comic Book Bin, review of Viz's Claymore Vol. 27 (Leroy Douresseaux, 2015-10-08)",
+      "url": "https://www.comicbookbin.com/claymore027.html",
+      "quoted": "\"As Claymore, Vol. 27 (entitled Silver-Eyed Warriors – Chapters 150 to 154 to “Last Scene”) opens\"; \"the Claymore manga sees the final volume of its English-language publication arrive.\"",
+      "supports": "the English publisher's final volume runs 150-154 then 'Last Scene' (a reviewer's reading of the Viz print, independent of the wikis)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Claymore Manga to Publish Grand Finale in October' (posted 2014-08-31 14:15 EDT)",
+      "url": "https://www.animenewsnetwork.com/news/2014-08-31/claymore-manga-to-publish-grand-finale-in-october/.78220",
+      "quoted": "the 'grand finale' of Norihiro Yagi's Claymore manga will appear in the following issue, dated October 4 (summarized by the fetch; the full sentence exceeds its quote limit); \"Jump Square had listed the series as ending in 2012, but later confirmed that was a misprint.\"; \"The series' 26th volume went on sale in Japan on June 4.\"",
+      "supports": "end date (prospective report); no chapter number given",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 155 (from the brief; not re-read)",
+    "beneaththetangles.com 2014-10-10 'Claymore Final Chapter 155: The Gospel According to Teresa' (title seen in search results only; a blog)",
+    "WebSearch summary naming en-WP's run as 'June 6, 2001 – October 4, 2014' (not read directly)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://www.animenewsnetwork.com/news/2014-08-31/claymore-manga-to-publish-grand-finale-in-october/.78220",
+      "page_refused": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-880228-2 (Shueisha's product page for CLAYMORE 27)",
+      "how": "HTTP 503 to the fetch tool's own client; not tried another way"
+    },
+    {
+      "page_before": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-880228-2",
+      "page_refused": "https://www.s-manga.net/items/contents.html?isbn=978-4-08-880228-2 (Shueisha's manga site, same volume)",
+      "how": "HTTP 403; not tried another way"
+    },
+    {
+      "page_before": "https://www.s-manga.net/items/contents.html?isbn=978-4-08-880228-2",
+      "page_refused": "https://graphql.anilist.co/?query=... (AniList GET query for the live record)",
+      "how": "HTTP 403; the stored 159 is taken from the brief"
+    },
+    {
+      "page_before": "https://graphql.anilist.co/?query=...",
+      "page_refused": "https://claymore.fandom.com/api.php?action=query&list=search&srsearch=Scene%20155&format=json&srlimit=10",
+      "how": "HTTP 402 Payment Required; not tried another way"
+    }
+  ],
+  "not_found": [
+    "No publisher page was read: the 155 rests on ja-WP, en-WP and a review of the Viz print, not on a Shueisha table of contents",
+    "Whether the magazine printed the finale as 'SCENE 155' or 'LAST SCENE' was not read on a primary; ja-WP and en-WP count it as the 155th"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Claymore)",
+      "old": 159,
+      "new": 155,
+      "evidence": "ja-WP 話数 = 全155話+番外編5話; en-WP '155 chapters in all were released in Japan' with vol 27 = 150-154 + 'Last Scene'; Comic Book Bin on Viz vol 27 'Chapters 150 to 154 to “Last Scene”'. AniList's 159 = 155 + the 4 Extra Scenes collected in vols 13-14 (inferred).",
+      "note": "Proposed for the curator's ruling. The 155th installment's printed label is 'Last Scene' (no number in the volumes per two readings); the count 155 is the main story's installments, the same figure MangaUpdates holds. The five Extra Scenes are facts to keep (side_story), not numbers in the chapter space."
+    }
+  ]
+}

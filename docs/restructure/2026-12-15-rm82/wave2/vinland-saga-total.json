@@ -1,0 +1,123 @@
+{
+  "call": "correct",
+  "proposed_total": 220,
+  "series": "vinland-saga",
+  "anilist_manga_id": 30642,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "RM82 wave 2 brief (docs/restructure/2026-12-15-rm82/wave2/BRIEF.md), agent 06. No database touched; no repo file written.",
+  "stored": {
+    "chapters_total": 224,
+    "source": "AniList (live read 2026-12-15: chapters 224, volumes 29, FINISHED, startDate 2005-04-27, endDate 2025-07-25)",
+    "mangaupdates_release_record": "220 (from the brief; a scanlation release record, never a source for the total and counted as a lineage nowhere)"
+  },
+  "answer": {
+    "main_story_last_numbered_chapter": 220,
+    "installment_count": 220,
+    "count_note": "No chapter 0 and no split chapter found: en-WP's volume list numbers 001-220 contiguously (parsed line-wise: 220 entries, none missing, none doubled); the printed last number and the installment count agree.",
+    "numbering": "The Afternoon KC edition (29 volumes). The first two volumes were first issued as a Shonen Magazine Comics edition and then reissued with a new page size and chapter split as the Afternoon edition from vol 1 (ja-WP: 「単行本は「マガジン版」の1・2巻が出されたあと、判型・収録話数を改めて「アフタヌーン版」として新しく1巻から再版されている。」); the 220 is in the Afternoon edition's space, the one whose 29 volumes are stored.",
+    "last_chapter": "Chapter 220 「ココジャナイドコカ」 ('Somewhere Not Here'), vol 29",
+    "confidence": "high"
+  },
+  "serialization_end": "2025-07-25 (Monthly Afternoon 2025年9月号)",
+  "volumes": 29,
+  "final_volume": "vol 29, released 2025-09-22 (Kodansha)",
+  "extras": {
+    "in_the_29_volumes_per_en_wp": 7,
+    "detail": [
+      "vol 1: Bonus Material 'Heroic Exploits of Viking Girl Ylva'",
+      "vol 2: Special Report 'I Went to the Land of Aurora Borealis'",
+      "vol 3: Bonus Material 'Ylva at Work'",
+      "vol 4: Bonus Material 'Viking Girl Ylva, Hideo Nishimoto Edition'",
+      "vol 6: Bonus Material 'Dimly-Remembered Vinland Saga'",
+      "vol 19: Side Story 'Dogland Saga'",
+      "vol 23: Extra 「さようならが近いので」 ('For Our Farewell is Near'), a one-shot originally published in 2004"
+    ],
+    "outside_the_volumes": [
+      "AniList carries separate entries for the 2004 one-shot 'Sayonara ga Chikai no de' (34307, ONE_SHOT, 1 ch) and 'Assassin's Creed: Valhalla x Vinland Saga' (125307, ONE_SHOT, 1 ch, 2020-10-22); spin-offs 元祖ユルヴァちゃん (Hideo Nishimoto, 3 vols) and Animalland Saga are separate works"
+    ],
+    "counted_by": "en-WP and the fandom list the extras unnumbered beside the 220; ja-WP's 話数 = 全220話; AniList's 224 is 4 over the numbered run"
+  },
+  "why_the_catalogs_differ": {
+    "status": "not found (inferred only that AniList counts four unnumbered items)",
+    "reason": "AniList's 224 = 220 + 4. en-WP lists 7 unnumbered in-volume extras (5 bonus/special pieces in vols 1-6, Dogland Saga, the 2004 one-shot); no subset of them could be tied to AniList's 4, and AniList does not state its composition. The extra 4 is an unexplained surplus over the publisher's numbered run, not a different numbering: no source numbers past 220."
+  },
+  "sources": [
+    {
+      "name": "Kodansha, ヴィンランド・サガ（２９） (publisher's volume page)",
+      "url": "https://kc.kodansha.co.jp/product?item=0000412718 (redirected to https://www.kodansha.co.jp/comic/products/0000412718)",
+      "quoted": "<title>『ヴィンランド・サガ（２９）』（幸村　誠）｜講談社</title>; 「ココジャナイドコカ、約束の地へ。トルフィンの夢の行方はーーー。本当の戦士を問う北欧叙事、ついに完結！」; 発売日 2025年09月22日",
+      "supports": "vol 29 is the final volume (29 volumes); the page prints no chapter numbers (no 第N話 or 収録 text in the served HTML)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Vinland Saga Manga Ends on July 25' (2025-06-20)",
+      "url": "https://www.animenewsnetwork.com/news/2025-06-20/vinland-saga-manga-ends-on-july-25/.225858",
+      "quoted": "\"Manga creator Makoto Yukimura confirmed on X/Twitter on Friday that his Vinland Saga manga will end in the September issue of Kodansha 's Afternoon magazine on July 25 with its 220th chapter.\"",
+      "supports": "220 as the last chapter, per the author (a prospective report; the end date is confirmed by MANTANWEB below)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ja.wikipedia ヴィンランド・サガ (infobox and 書誌情報, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%83%B4%E3%82%A3%E3%83%B3%E3%83%A9%E3%83%B3%E3%83%89%E3%83%BB%E3%82%B5%E3%82%AC&prop=wikitext&format=json&formatversion=2",
+      "quoted": "| 終了号 = 2025年9月号 | 終了 = 2025年7月25日{{R|mantan20250725}} | 巻数 = 全29巻 | 話数 = 全220話; 書誌情報: 「講談社〈アフタヌーンKC〉、全29巻」 with vol 29 「2025年9月22日発売、ISBN 978-4-06-539413-7」",
+      "supports": "220 chapters, 29 volumes, end date. Citation placement: the {{R|mantan20250725}} reference sits on 終了 (the end date) only; 話数 = 全220話 carries no reference of its own, and the cited MANTANWEB article gives no chapter count",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia List of Vinland Saga chapters (via the parse API)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Vinland_Saga_chapters&prop=wikitext&format=json&formatversion=2",
+      "quoted": "vol 29 ChapterList \"*210. {{Nihongo|\\\"Thousand-Year Voyage (19)\\\"|千年航路⑲...\" ... \"*220. {{Nihongo|\\\"Somewhere Not Here\\\"|ココジャナイドコカ|Koko Ja Nai Dokoka}}\"; vol 29 OriginalRelDate = September 22, 2025",
+      "supports": "numbered entries 001-220, contiguous, across 29 volumes (vol 1 = 1-5, vol 8 = 50-56 incl. '054. End of the Prologue', vol 29 = 210-220); 7 unnumbered extras listed separately",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "MANTANWEB, 「ヴィンランド・サガ：20年の連載に幕　テレビアニメ化も話題の人気マンガ」 (datePublished 2025-07-25T00:00:00+09:00)",
+      "url": "https://mantan-web.jp/article/20250724dog00m200072000c.html",
+      "quoted": "「テレビアニメ化もされた幸村誠さんの人気マンガ「 ヴィンランド・サガ 」が、7月25日発売の連載誌「月刊アフタヌーン」（講談社）9月号で完結し、約20年の連載に幕を下ろした。」",
+      "supports": "the end date and issue; no chapter count in the article",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "vinlandsaga.fandom.com Chapters and Volumes (MediaWiki API)",
+      "url": "https://vinlandsaga.fandom.com/api.php?action=parse&page=Chapters_and_Volumes&prop=wikitext&format=json&formatversion=2",
+      "quoted": "\"*[[Chapter 220|Chapter 220: Somewhere Not Here]]\"; 220 distinct 'Chapter N' links (max 220); unnumbered \"* [[Bonus Story: Ylva at Work]]\" and \"* [[Side Story: Dogland Saga]]\"",
+      "supports": "a differently edited index agreeing on 220 numbered chapters with extras unnumbered",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 30642)",
+      "quoted": "chapters: 224, volumes: 29, status: FINISHED, endDate 2025-07-25",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaDex manga 5d1fc77e-706a-4fc5-bea8-486c9be0145d: lastChapter '220', lastVolume '29', status completed (it hosts only 3 chapters; it may copy AniList, links al=30642)",
+    "Web search summary (instant answer): 'ended with Chapter 220, published in Kodansha's Monthly Afternoon on July 25, 2025' — cross-check only, not cited"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=ヴィンランド・サガ&prop=wikitext&format=json&formatversion=2 (which cites it on the opening sentence)",
+      "page_refused": "https://natalie.mu/comic/news/633520 (Comic Natalie's ending report, 2025-07-25)",
+      "how": "not requested: Comic Natalie answered 405 to a plain client name in wave 1, and the end date already rests on MANTANWEB and ANN"
+    }
+  ],
+  "fetch_notes": [
+    "The first en.wikipedia API request returned Wikimedia's 'You are making too many requests to the API' throttle text (no CAPTCHA, no login); the same request from the same client name, sent again after a pause, answered 200. Recorded as a throttle, not a refusal."
+  ],
+  "not_found": [
+    "No publisher page prints the chapter numbers: Kodansha's vol 29 page carries the blurb and date only. The 220 rests on the author's own statement (via ANN), ja-WP, en-WP's list and the fandom, not on a printed table of contents read here",
+    "The composition of AniList's 224 (which four items it adds)"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Vinland Saga)",
+      "old": 224,
+      "new": 220,
+      "evidence": "ANN 2025-06-20: the manga 'will end ... with its 220th chapter' (the author on X); ja-WP 話数 = 全220話; en-WP's list numbers 001-220 contiguously across the 29 Afternoon KC volumes; the fandom indexes 220 chapters. AniList's 224 is 220 + 4 unexplained unnumbered items.",
+      "note": "Proposed for the curator's ruling. The 7 in-volume extras are facts to keep (side_story material), not numbers in the chapter space."
+    }
+  ]
+}

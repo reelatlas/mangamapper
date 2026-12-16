@@ -1,0 +1,88 @@
+{
+  "call": "keep",
+  "proposed_total": 275,
+  "series": "mf-ghost",
+  "anilist_manga_id": 100238,
+  "question": "chapter total of the finished manga by the publisher's own numbering (RM82 wave 2, agent 16)",
+  "date_read": "2026-12-15",
+  "protocol_note": "Brief: docs/restructure/2026-12-15-rm82/wave2/BRIEF.md. Plain client name on every request. No database touched, no repo file written.",
+  "stored": { "chapters_total": 275, "volumes": 23, "source": "AniList (live read 2026-12-15: chapters 275, volumes 23, FINISHED, start 2017-09-04, end 2025-02-17)" },
+  "answer": {
+    "main_story_last_numbered_chapter": 275,
+    "printed_vs_count": "The publisher prints the last chapter as 「最終話 そして未来の話」, not as 第275話: Kodansha's reader (Yanmaga Web) lists 第1話 ... 第274話 contiguous and then 最終話, and en-WP's vol 23 lists 263-274 then 'Final Chapter'. The last chapter carrying a printed number is 274; the count of installments, with the final as the 275th, is 275 (ja-WP 全275話). No chapter 0, no split chapter, no extras found.",
+    "which_stored_figure_is_the_publishers_count": "275 (AniList's, as stored), not MangaUpdates' release record 262",
+    "confidence": "high"
+  },
+  "serialization_end": "2025-02-17 (Weekly Young Magazine 2025年12号)",
+  "volumes": 23,
+  "final_volume": "vol 23, 2025-06-06 (ISBN 978-4-06-540180-4); Kodansha's page: 「『頭文字D』に続く新公道伝説、ここに完結！」",
+  "extras": {
+    "in_the_23_volumes": 0,
+    "detail": [],
+    "outside_the_volumes": [
+      "Two guidebooks (公式ガイドブック 第1〜4戦, 2023-10-05; 公式キャラクターブック, 2025-11-06, KCデラックス): not manga chapters",
+      "Yanmaga Web lists 『昴と彗星』 among the author's works; whether it is a sequel numbered on from MF Ghost was not checked (Yanmaga numbers MF Ghost's own list only to 最終話, so nothing is numbered on inside this title)"
+    ],
+    "counted_by": "no catalog extra found: AniList's 275 equals the serialized count"
+  },
+  "why_the_catalogs_differ": {
+    "status": "found",
+    "reason": "AniList and the publisher agree (274 numbered + 最終話 = 275). MangaUpdates' 262 is a scanlation release record, not a count: 262 is the last chapter of vol 22 in en-WP's table (vol 22 = 251-262), so the release record stops at a volume end (observed, not a statement by MU)."
+  },
+  "sources": [
+    {
+      "name": "Yanmaga Web (Kodansha's own reader), 『MFゴースト』 episode list, full list read through the page's own episodes endpoint (offset 5 and 155, sort=older)",
+      "url": "https://yanmaga.jp/comics/MF%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88",
+      "quoted": "\"2025/01/20 第２７１話 ヤジキタからの最終局面 ... 2025/01/27 第２７２話 チェッカーフラッグ ... 2025/02/03 第２７３話 セレモニー ... 2025/02/10 第２７４話 別離 ... 2025/02/17 最終話 そして未来の話\"; full list = 275 entries: 第1話-第274話 contiguous (no gap, no duplicate) + 最終話; no 番外編 / 特別編 entry",
+      "supports": "the publisher's serialized count is 275, the final dated 2025-02-17",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ja.wikipedia MFゴースト (infobox and 書誌情報, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=MF%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88&prop=wikitext&format=json&formatversion=2",
+      "quoted": "| 開始号 = 2017年40号 | 終了号 = 2025年12号 | 開始日 = 2017年9月4日 | 終了日 = 2025年2月17日 | 巻数 = 全23巻 | 話数 = 全275話; 書誌情報: 「講談社〈ヤンマガKCスペシャル〉、全23巻」, vol 23 「2025年6月6日発売」",
+      "supports": "275 chapters, end date, 23 volumes. Where the citations sit: the 話数 line carries no reference; each volume date cites its Kodansha product page, not the chapter count",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia MF Ghost (volume table, via the parse API, parsed line-wise)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=MF_Ghost&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "infobox \"| first = September 4, 2017 | last = February 17, 2025 | volumes = 23\"; vol 23 ChapterList ends \"Final Chapter {{Nihongo|\"Delving Into the Future\"|最終話 そして未来の話|Saishū-banashi soshite mirai no hanashi}}\"",
+      "supports": "23 volume blocks numbering 1-274 contiguous (vol 1 = 1-10, vols 2-22 twelve each, vol 23 = 263-274 + Final Chapter), no extras listed: 274 + 1 = 275",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Kodansha, 『ＭＦゴースト（２３）』 (publisher's volume page)",
+      "url": "https://www.kodansha.co.jp/comic/products/0000416505",
+      "quoted": "\"最終戦「熱海ゴースト」の決勝！ ... 『頭文字D』に続く新公道伝説、ここに完結！ TVアニメ３rd Season 2026年放送決定！！\"",
+      "supports": "vol 23 is the final volume (23 volumes); the page prints no chapter numbers",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'MF Ghost Manga Ends in 6 Chapters (Updated)' (2025-01-07)",
+      "url": "https://www.animenewsnetwork.com/news/2025-01-07/mf-ghost-manga-ends-in-6-chapters/.219795",
+      "quoted": "\"Amazon's listing for this year's seventh issue of Kodansha's Weekly Young Magazine shows the magazine's cover, which reveals that Shuuichi Shigeno's MF Ghost manga will end in six chapters.\" \"Update: The final chapter will release in this year's 12th issue of Kodansha's Weekly Young Magazine on February 17.\"",
+      "supports": "the end issue and date (no chapter number given)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 100238)",
+      "quoted": "chapters: 275, volumes: 23, status: FINISHED, endDate 2025-02-17",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 262 (from the brief; not re-read; never a lineage)",
+    "WebSearch summary: it reported that Anime Corner 'says Chapter 276 will be the final one' (counting from 269). Not read directly; the publisher's list (final = the 275th entry, after 第274話) contradicts it, and 'ends in six chapters' announced with the issue-7 cover fits 270-275. Not a source."
+  ],
+  "could_not_reach": [],
+  "not_attempted": [
+    "Comic Natalie's report of the ending (https://natalie.mu/comic/news/611940, cited by en-WP): not fetched (Natalie refused a plain client in wave 1; the publisher's list settles the count)"
+  ],
+  "not_found": [
+    "Kodansha's volume page prints no table of contents; the per-volume ranges rest on en-WP, and the count on Yanmaga Web + ja-WP"
+  ],
+  "repairs": []
+}

@@ -1,0 +1,111 @@
+{
+  "call": "correct",
+  "proposed_total": 323,
+  "series": "zatch-bell",
+  "anilist_manga_id": 30869,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "Brief: docs/restructure/2026-12-15-rm82/wave2/BRIEF.md (Agent 18). Shape follows wave1/dorohedoro-total.json. No database touched, no repo file written.",
+  "stored": {
+    "chapters_total": 324,
+    "source": "AniList (live read 2026-12-15: chapters 324, volumes 33, FINISHED, start 2001-05-18, end 2007-12-27)"
+  },
+  "answer": {
+    "main_story_last_numbered_chapter": 323,
+    "installment_count_main_story": 323,
+    "numbering": "LEVEL.1 ... LEVEL.323; the last is printed '323/最終話 ガッシュからの手紙' (LEVEL.323, 'the final chapter, A Letter from Gash'). No chapter 0, no split chapter found: printed number and count agree.",
+    "which_stored_figure_is_the_publishers_count": "323 (MangaUpdates' release record happens to match; it is not a source), not AniList's 324",
+    "confidence": "high"
+  },
+  "serialization_end": "週刊少年サンデー 2008年4/5合併号 (on sale late December 2007; Kodansha's bunko: 「週刊少年サンデー2001年6号から2008年4/5合併号まで」). The exact on-sale day was not read on a primary: AniList says 2007-12-27; ja-WP could not be reached (429).",
+  "volumes": "33 (Shogakukan Shōnen Sunday Comics, the edition AniList's 33 counts; vol 33 2008-06-18 per zatchbell.fandom). Reissues: Kodansha 講談社漫画文庫 全16巻 (vol 16 <完> 2012-06-07). The Shogakukan product page for vol 33 is gone (404).",
+  "extras": {
+    "in_the_volumes": 2,
+    "detail": [
+      "特別編「二人の王女」 ('Two Princesses' / AniList's 'The Two Queens'): Shogakukan vol 8 (fandom 'link=74/20'), Kodansha bunko vol 4 after LEVEL.79, unnumbered: 1",
+      "外伝「ナゾナゾ博士とキッドの光の旅」 ('Dr. Nazonazo and Kid's Journey of Light'): Shogakukan vol 17 (fandom 'ch10 = 162 (Side story)'), Kodansha bunko vol 9 between LEVEL.162 and LEVEL.163, unnumbered: 1"
+    ],
+    "outside_the_volumes": [
+      "金色のガッシュ!! 外伝「友」, Bessatsu Shōnen Magazine, 2011-03-09 (zatchbell.fandom 'Side Stories' only; not read on a primary)",
+      "金色のガッシュ!! 2 (2022-, a sequel with its own numbering 'Chapter.1 ...'; fandom files its vol 1 as '# = 34' in its own gallery index with vol 33's ISBN copied in, a wiki defect; not a publisher numbering-on of the main story, so not a scope call)"
+    ],
+    "counted_by": "AniList counts one in-volume extra (二人の王女) and states so; the Kodansha bunko TOC and the fandom number only LEVEL.1-323"
+  },
+  "why_the_catalogs_differ": {
+    "status": "found",
+    "reason": "AniList's own description: 'Note: The chapter count includes the volume-exclusive bonus chapter “The Two Queens”.' 323 numbered LEVELs + 1 (特別編「二人の王女」) = 324, AniList's figure. AniList does not count the second in-volume extra (外伝「ナゾナゾ博士とキッドの光の旅」) or the 2011 外伝「友」, so its 324 is not even a consistent unit count."
+  },
+  "sources": [
+    {
+      "name": "Kodansha, 金色のガッシュ！！（１６）＜完＞ (講談社漫画文庫, publisher's product page)",
+      "url": "https://www.kodansha.co.jp/comic/products/0000012771",
+      "quoted": "「●第16巻/LEVEL304～LEVEL323 304/出発 ... 322/いざ さらば 323/最終話　ガッシュからの手紙【週刊少年サンデー2007年35号より2008年4/５号。合併号は2007年36/37号､2008年2/3号､4/5号】」; 初出「『週刊少年サンデー』（小学館）２００７年３５号～２００８年４・５合併号」; 発売日 2012年06月07日; 「激動の最終巻!!」",
+      "supports": "the final chapter is printed LEVEL.323 = 最終話; the serialization ended in the 2008 No. 4/5 issue",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Kodansha, 金色のガッシュ！！（１） (講談社漫画文庫)",
+      "url": "https://www.kodansha.co.jp/comic/products/0000012756",
+      "quoted": "「「週刊少年サンデー」2001年6号から2008年4/5合併号まで」; 目次 「LEVEL.1 清麿、正義の味方 ... LEVEL.19 第三の呪文」",
+      "supports": "numbering starts at LEVEL.1 (no chapter 0); serialization span",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Kodansha, 金色のガッシュ！！（４） (講談社漫画文庫)",
+      "url": "https://www.kodansha.co.jp/comic/products/0000012759",
+      "quoted": "「LEVEL.78 幸せな１日 LEVEL.79 真のヒーロー 特別編 二人の王女」",
+      "supports": "the 'Two Queens' extra is an unnumbered 特別編 in the publisher's TOC",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Kodansha, 金色のガッシュ！！（９） (講談社漫画文庫)",
+      "url": "https://www.kodansha.co.jp/comic/products/0000012764",
+      "quoted": "「LEVEL.161 最後の仕返し LEVEL.162 必ず、王に 外伝 ナゾナゾ博士とキッドの光の旅 LEVEL.163 ただいま」",
+      "supports": "the second in-volume extra is an unnumbered 外伝; LEVEL numbering runs through it uninterrupted",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "zatchbell.fandom.com 'List of Volumes and Chapters' (redirects to Category:Chapters; MediaWiki parse API)",
+      "url": "https://zatchbell.fandom.com/api.php?action=parse&page=List_of_Volumes_and_Chapters&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "lead: 'spanned until December 2007 with 33 volumes with some side stories'; Volume 33 '|JP Date = June 18, 2008' ... '|ch10 = 323'; Volume 17 '|ch10 = 162 (Side story)' / '『ナゾナゾ博士とキッドの光の旅』'; Side Stories: '\"[[Two Princesses]]\" (二人の王女 ...) — [[#Volume 8|Volume 8]]', '[[Konjiki no Gash!! Gaiden: Friend]] ... Bessatsu Shōnen Magazine, March 9, 2011'",
+      "supports": "the Shogakukan 33-volume edition ends at 323; two in-volume side stories plus one 2011 外伝 outside the volumes. A differently edited lineage from Kodansha's TOC (Shogakukan volume split, English titles). Its per-volume ch fields omit 188 once (a field defect; vols are otherwise contiguous 1-323)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 30869)",
+      "quoted": "chapters: 324, volumes: 33, status: FINISHED, endDate 2007-12-27; description: 'Note: The chapter count includes the volume-exclusive bonus chapter “The Two Queens”.'",
+      "supports": "the stored value and its stated composition",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 323 and status '33 Tankoubon Volumes (Complete)' (from the brief; not re-read; never a source)",
+    "WebSearch instant summary: '単行本は全33巻、323話+特別編' (an AI summary of search results; cross-check only)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "none in this run (it was the run's first fetch, sent together with the RAVE request)",
+      "page_refused": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%87%91%E8%89%B2%E3%81%AE%E3%82%AC%E3%83%83%E3%82%B7%E3%83%A5!!&prop=wikitext&format=json&formatversion=2",
+      "how": "HTTP 429 'You are making too many requests to the API' (the wave's twenty agents share Wikimedia's limit); not tried another way. What getting in would take: a later, lower-load window or a Wikimedia-approved client identity"
+    },
+    {
+      "page_before": "https://www.kodansha.co.jp/comic/products/0000012756",
+      "page_refused": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Rave_Master_chapters&prop=wikitext&format=json&formatversion=2 (Rave's page; en-WP was not tried for Zatch after this)",
+      "how": "HTTP 429, same limit; not tried another way"
+    }
+  ],
+  "not_found": [
+    "Shogakukan's product page for vol 33 (https://www.shogakukan.co.jp/books/09121399, from ISBN 978-4-09-121399-0) answered 404: the original edition's publisher page is gone; the 33-volume figure rests on the fandom, AniList and MangaUpdates, the 323 on Kodansha's reissue TOC and the fandom",
+    "No news report of the ending was read; the exact on-sale date of 2008 No. 4/5 is not settled here (AniList 2007-12-27)"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Zatch Bell!)",
+      "old": 324,
+      "new": 323,
+      "evidence": "Kodansha bunko vol 16 TOC '323/最終話　ガッシュからの手紙'; zatchbell.fandom Volume 33 '|ch10 = 323'; AniList's own note that its 324 includes the bonus chapter 'The Two Queens' (= Kodansha's unnumbered 特別編 二人の王女). Found: 323 + 1 = 324.",
+      "note": "Proposed for the curator's ruling. The two in-volume extras (特別編「二人の王女」, 外伝「ナゾナゾ博士とキッドの光の旅」) are side-story facts to keep, never numbers in the chapter space"
+    }
+  ]
+}

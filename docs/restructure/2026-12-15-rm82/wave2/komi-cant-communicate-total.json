@@ -1,0 +1,122 @@
+{
+  "call": "scope_call",
+  "proposed_total": null,
+  "series": "komi-cant-communicate",
+  "anilist_manga_id": 97852,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "Brief: docs/restructure/2026-12-15-rm82/wave2/BRIEF.md (Agent 01). No database touched, no repo file written.",
+  "stored": {
+    "chapters_total": 537,
+    "source": "AniList (live read 2026-12-15: chapters 537, volumes 37, FINISHED, start 2016-05-18, end 2025-01-29)"
+  },
+  "answer": {
+    "main_story_last_numbered_chapter": 500,
+    "last_magazine_installment": 499,
+    "numbering": "コミュ1 ... コミュ500 (en: chapters 1-500), numbered contiguously across 37 volumes with no chapter 0 and no split numbers. Chapters 1-499 ran in Weekly Shonen Sunday; コミュ500 「大学生です。」 ('University Student') is a volume-only episode printed in vol 37, numbered on from the serialization.",
+    "printed_number_vs_count": "Printed last number 500 = count of numbered installments 500 (en-WP's lists parsed line-wise: 37 volumes, 1-500, no gap or overlap). The last MAGAZINE installment is 499 (inferred: see why_the_catalogs_differ).",
+    "the_two_figures_for_the_scope_call": {
+      "499": "the serialization's last chapter (Weekly Shonen Sunday 2025 No. 9, 2025-01-29)",
+      "500": "the last printed number in the collected volumes; コミュ500 is described by the official account as 「雑誌で語られなかった“その後”を描く 単行本限定の特別エピソード“コミュ500”」 (an after-story the publisher numbers on, inside the final main volume)"
+    },
+    "which_stored_figure_is_the_publishers_count": "Neither: AniList's 537 is not the publisher's numbering (it is 37 above the last printed number). The publisher's numbering is 499 (magazine) or 500 (volumes); which is in scope is a ruling, not a finding.",
+    "confidence": "high (537 is wrong; the printed numbering ends at 500 in vol 37); the 499/500 choice is a scope call"
+  },
+  "serialization_end": "2025-01-29 (Weekly Shonen Sunday 2025年9号)",
+  "volumes": 37,
+  "final_volume": "vol 37, released 2025-03-18 JST (Shogakukan hatsubai_date_first 2025-03-17T15:00Z), 192 pages, 「【完結巻です。】」",
+  "extras": {
+    "in_the_37_volumes": "one 'Bonus' item per volume in en-WP's list for 35 of 37 volumes (none marked in vols 33 and 37); the publisher's per-volume count of おまけ was not read",
+    "detail": [
+      "コミュ500 「大学生です。」: volume-only, NUMBERED in the main sequence (counted in the 500 above, not an extra)",
+      "Vol 37 also carries a 12-page-expanded special version of the 妄想会 chapter (「“全世界で付き合いたい人”を語り合う男達の妄想会を雑誌から12ページ増量した特別版」 = ch 494 'Fantasies, Part 5'); an expansion, not a new number",
+      "Volume おまけ pages (e.g. ja-WP: 「3巻おまけ」「6巻のおまけページの古見友人帳」「21巻おまけ」): unnumbered"
+    ],
+    "outside_the_volumes": [
+      "The 2015-09-16 one-shot in Weekly Shonen Sunday 2015年42号 (ja-WP; en-WP list lead). AniList carries it as a SEPARATE entry (id 86813, chapters 1), so it is not in the 537.",
+      "A 2026-06-17 anniversary short on サンデーうぇぶり reported as 「第501話」, a continuation of コミュ500 (toy-people.com only, a low-tier source that misnames the author 小田智仁; CROSS-CHECK ONLY, unverified). If real, it is a second numbered-on after-story and belongs in the same scope call."
+    ],
+    "counted_by": "AniList appears to count 500 numbered chapters + per-volume bonus items; MangaUpdates' release record (500) and en-WP's numbered lists do not count the bonuses"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "500 numbered chapters + 37 per-volume bonus items = 537, exactly AniList's figure, IF every one of the 37 volumes carries one bonus; en-WP marks a 'Bonus' in only 35 volumes (500 + 35 = 535), so the composition is arithmetic on an assumption, not a statement. AniList states no composition. The one-shot is a separate AniList entry and is not part of the sum.",
+    "ja_wp_497": "ja-WP's infobox reads 話数 = 全497話 while its own 終了日 is 2025-01-29. Inferred stale: GamesRadar's headline at the end announcement reads 'After 9 years and 497 chapters ... will end in just 2 weeks', and ANN (2025-01-14) says issue 7 announced the manga 'will end in two chapters', so 497 was the count at the announcement and 499 the magazine's last. The infobox carries no reference for the 話数 figure."
+  },
+  "sources": [
+    {
+      "name": "Shogakukan, 古見さんは、コミュ症です。 37 (publisher's volume page)",
+      "url": "https://www.shogakukan.co.jp/books/09854029",
+      "quoted": "og:description 「【完結巻です。】伊旦高校での生活もこれで最後。留美子ちゃんと自動車学校に通ったり河合さんと賃貸さがしをしたり。来たる大学生活に向けての準備が着々と進む中――遂に…」; \"kansu\":37, \"page\":192, \"hatsubai_date_first\":\"2025-03-17T15:00:00.000000Z\"",
+      "supports": "vol 37 is the final volume (37 volumes); its blurb's 自動車学校 / 賃貸さがし match en-WP's vol 37 chapters 489 / 492; the page prints no chapter numbers",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Dengeki Online, 【完結】『古見さんは、コミュ症です。』最終37巻 (published 2025-03-24 06:10, the page's own 公開 line), quoting the series' official X account",
+      "url": "https://dengekionline.com/article/202503/36755",
+      "quoted": "「そして、 雑誌で語られなかった“その後”を描く 単行本限定の特別エピソード“コミュ500”と、 “全世界で付き合いたい人”を語り合う男達の妄想会を 雑誌から12ページ増量した特別版、必見です。」",
+      "supports": "コミュ500 exists, is numbered 500, is volume-only (単行本限定) and is an after-story (その後); hence the magazine ran to 499",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia List of Komi Can't Communicate chapters (via the parse API)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Komi_Can%27t_Communicate_chapters&prop=wikitext&format=json&formatversion=2",
+      "quoted": "\"the series was later serialized in the same magazine from May 18, 2016, to January 29, 2025. Shogakukan collected its chapters in 37 tankōbon volumes\"; vol 37: \"{{Numbered list|start=494 ... | {{nihongo|\\\"My Graduation Ceremony, Part 2\\\"|私の卒業式です。後編|...}} | {{nihongo|\\\"University Student\\\"|大学生です。|Daigakusei desu.}}}}\"",
+      "supports": "numbered lists parsed line-wise: vol 1 = 1-19 ... vol 36 = 474-487, vol 37 = 488-500; every volume starts at the previous end + 1; 500 items; 'Bonus' marked in 35 volumes",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ja.wikipedia 古見さんは、コミュ症です。 (infobox, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E5%8F%A4%E8%A6%8B%E3%81%95%E3%82%93%E3%81%AF%E3%80%81%E3%82%B3%E3%83%9F%E3%83%A5%E7%97%87%E3%81%A7%E3%81%99%E3%80%82&prop=wikitext&format=json&formatversion=2",
+      "quoted": "| 終了号 = 2025年9号 | 終了日 = 2025年1月29日 | 巻数 = 全37巻 | 話数 = 全497話",
+      "supports": "end issue, end date, 37 volumes; its 話数 497 is unreferenced and disagrees with every other source (inferred stale, see why_the_catalogs_differ)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Komi Can't Communicate Manga Ends in 2 Chapters (Updated)' (posted 2025-01-14 17:00 EST)",
+      "url": "https://www.animenewsnetwork.com/news/2025-01-14/komi-cant-communicate-manga-ends-in-2-chapters/.219933",
+      "quoted": "\"This year's seventh issue of Shogakukan's Weekly Shonen Sunday magazine announced on Wednesday Tomohito Oda's Komi Can't Communicate ... manga will end in two chapters.\" \"Update: The manga ended in Weekly Shonen Sunday's ninth issue on January 29. The manga's 37th and final volume will ship on March 18.\"",
+      "supports": "end date and issue, 37 volumes; issue 7 + two chapters = issues 8-9 (no chapter number printed)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 97852; one-shot id 86813)",
+      "quoted": "97852: chapters 537, volumes 37, FINISHED, endDate 2025-01-29; 86813 'Komi-san wa Komyushou desu.': chapters 1, 2015-09-16",
+      "supports": "the stored value; the one-shot is a separate entry",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "Anime Corner, 2025-01-29 (https://animecorner.me/komi-cant-communicate-manga-ends-after-8-years-and-8-months/): \"the last two chapters releasing in the following two weeks\"; prints no chapter number",
+    "GamesRadar headline (search result only, page not read): 'After 9 years and 497 chapters, beloved rom com manga Komi Can't Communicate will end in just 2 weeks'",
+    "toy-people.com (https://www.toy-people.com/jp/?p=111173, datePublished 2026-06-17): 「この短編は、単行本最終37巻に特別収録された第500話「大学生です。」の続き。」「今回の新章は第501話として展開。」 — low tier, single source, misnames the author",
+    "Search-engine AI summaries on 499 / 500 / 501: cross-check only, not cited",
+    "MangaUpdates' release record 500 (from the brief; not re-read; never a total source)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Komi_Can%27t_Communicate_chapters&prop=wikitext&format=json&formatversion=2 (which cites it for the end date)",
+      "page_refused": "https://natalie.mu/comic/news/609522 (Comic Natalie, 「「古見さんは、コミュ症です。」約9年の連載に幕、完結記念のグッズも登場」, 2025-01-29)",
+      "how": "HTTP 405 with a 'Human Verification' (AWS WAF) page to a plain client name; not tried another way"
+    },
+    {
+      "page_before": "(first request of the run to en.wikipedia)",
+      "page_refused": "https://en.wikipedia.org/w/api.php (both list pages)",
+      "how": "'You are making too many requests to the API' (a rate limit, with ~20 agents on the same site); the SAME request under the same client name succeeded after a 20-second wait. Disclosed; no other route used."
+    }
+  ],
+  "not_found": [
+    "No publisher page read here prints chapter numbers; the 1-500 sequence rests on en-WP's lists and the official account's 'コミュ500' (quoted by Dengeki), not on a printed table of contents",
+    "The Sunday Webry episode list (which would number the magazine chapters) was not located within budget"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Komi Can't Communicate)",
+      "old": 537,
+      "new": "499 or 500 (scope call)",
+      "evidence": "Official account via Dengeki: 「単行本限定の特別エピソード“コミュ500”」; en-WP: 37 volumes numbered 1-500 contiguously; ANN: ends in issue 9, 2025-01-29, 37 volumes; Shogakukan: vol 37 【完結巻です。】. AniList's 537 = 500 + 37 per-volume bonuses (inferred).",
+      "note": "For the curator's ruling: 499 (the serialization) vs 500 (the volumes, with the after-story コミュ500 the publisher numbers on). Our mapping reaches 129, far from either. A reported 2026 第501話 (unverified) would fall under the same ruling."
+    }
+  ]
+}

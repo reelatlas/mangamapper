@@ -1,0 +1,106 @@
+{
+  "call": "correct",
+  "proposed_total": 205,
+  "series": "demon-slayer-kimetsu-no-yaiba",
+  "anilist_manga_id": 87216,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "RM82 wave 2, agent 07. No batch PROTOCOL.md or context file was named; the shape follows the wave 1 dorohedoro-total.json and the brief's list. No database touched, no repo file written.",
+  "stored": {
+    "chapters_total": 207,
+    "source": "AniList (live read 2026-12-15: chapters 207, volumes 23, FINISHED, endDate 2020-05-18)"
+  },
+  "answer": {
+    "main_story_last_numbered_chapter": 205,
+    "installment_count": 205,
+    "numbering": "第1話 ... 第205話, contiguous; no chapter 0 and no split chapter found. The last is 第205話「幾星霜を煌めく命」 ('Life Shining Across the Years'), the title of vol 23 and of the final chapter.",
+    "printed_number_vs_count": "the same: 205 numbered installments, last printed number 205 (en-WP's numbered lists parsed line-wise: 205 entries, max 205; Viz's chapter index runs Ch. 1 to Ch. 205 with no gaps before its 205.1)",
+    "which_stored_figure_is_the_publishers_count": "205 (MangaUpdates' release record happens to agree, but it is not counted as a lineage), not AniList's 207",
+    "confidence": "high"
+  },
+  "serialization_end": "2020-05-18 (Weekly Shonen Jump 2020年24号); start 2016-02-15 (2016年11号)",
+  "volumes": 23,
+  "extras": {
+    "in_the_23_volumes": 2,
+    "detail": [
+      "Vol 7: a bonus manga about Kanao's past (en-WP vol 7: '* \"Bonus Manga\"'; ja-WP cites it as {{Sfn|単行本7巻|pp=195-201|loc=番外編}}): 1",
+      "Vol 10: 番外編「伊之助御伽草子」 (en-WP vol 10: 'Bonus Chapter: {{Nihongo|\"Inosuke's Fairy Tale\"|番外編 伊之助御伽草子|...}}'; ja-WP {{Sfn|単行本10巻|loc=番外編 伊之助御伽草子}}): 1",
+      "Also in the volumes and not chapters: 大正コソコソ rough omake, the Jump GIGA 出張4コマ, the 中高一貫!!キメツ学園物語 back-of-volume extras (ja-WP 書誌情報: 「コミックスには本編に加えて、おまけラフ「大正コソコソ」、ジャンプGIGA掲載の出張4コマ漫画、巻末のおまけ「中高一貫!!キメツ学園物語」などが収録されている。」)"
+    ],
+    "outside_the_volumes": [
+      "特別読切 (the Rengoku one-shot), Weekly Shonen Jump, 2020-10-05, 'without ever receiving a formal volume release' (en-WP Special chapters table, citing CBR 2020-10-09; CBR not read). Viz indexes it as 'Chapter 205.1' (a sort key, not a printed number; inferred to be this one-shot from its position and date, not read)",
+      "Two chapters in the second fanbook 鬼殺隊見聞録・弐 (2021-02-04): 「突撃!! 地獄の鬼取材～三途の川を越えて～」 and 「炭治郎の近況報告書」 (en-WP Special chapters table)",
+      "The spin-offs 鬼滅の刃 外伝 (Hirano Ryoji, 2 stories), キメツ学園！, きめつのあいま！ are separate works, not this series' chapters"
+    ],
+    "counted_by": "AniList appears to count two units beyond 205; which two is not stated"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "205 numbered chapters + 2 in-volume 番外編 (vol 7 Kanao bonus, vol 10 伊之助御伽草子) = 207, exactly AniList's figure. Other sums also reach 207 (205 + the two fanbook chapters), so the composition is arithmetic, not a statement; AniList prints no breakdown. Either way the extra two are unnumbered extras, not mainline chapter numbers."
+  },
+  "sources": [
+    {
+      "name": "ja.wikipedia 鬼滅の刃 (infobox and 書誌情報, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83&prop=wikitext&format=json&formatversion=2",
+      "quoted": "| 開始号 = 2016年11号 | 終了号 = 2020年24号 | 開始日 = 2016年2月15日 | 終了日 = 2020年5月18日 | 巻数 = 全23巻 | 話数 = 全205話; volume table caption 「『鬼滅の刃』 [[集英社]]〈[[ジャンプ・コミックス]]〉、全23巻」, vol 23 副題 幾星霜を煌めく命, 2020年12月4日発売",
+      "supports": "205 chapters, 23 volumes, end date. The end-date line in the lead carries the ref natalie.mu/comic/news/379353 (「鬼滅の刃」4年3カ月の連載に幕, 2020-05-18); the infobox's 全205話 carries no ref of its own",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Viz Media, Shonen Jump chapter index for Demon Slayer (the English publisher)",
+      "url": "https://www.viz.com/shonenjump/chapters/demon-slayer-kimetsu-no-yaiba",
+      "quoted": "206 distinct entries 'Ch. 1' ... 'Ch. 205', then 'Ch. 205.1' (link title 'Demon Slayer: Kimetsu no Yaiba, Chapter 205' id 20535; 'Chapter 205.1' id 21378)",
+      "supports": "the publisher's English chapter numbering ends the main story at 205; one later extra sits on a decimal sort key",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia List of Demon Slayer: Kimetsu no Yaiba chapters (via the parse API)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Demon_Slayer:_Kimetsu_no_Yaiba_chapters&prop=wikitext&format=json&formatversion=2",
+      "quoted": "lead: 'launched the manga in 2016's 11th issue ... on February 15, 2016, and ran until May 18, 2020'; vol 23: '{{Numbered list|start=197' ... '{{Numbered list|start=202' ending '{{Nihongo|\"Life Shining Across the Years\"|幾星霜を煌めく命|...}}'; vol 7 '* \"Bonus Manga\"'; vol 10 'Bonus Chapter: ... 番外編 伊之助御伽草子'; '=== Special chapters ===' (特別読切 2020-10-05; two fanbook chapters)",
+      "supports": "numbered lists parsed line-wise: 205 entries, max 205, 23 volumes; the extras named. A differently edited wiki from ja-WP (its own structure and refs), weighed behind Viz",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Viz Media, Demon Slayer: Kimetsu no Yaiba, Vol. 23 (product page)",
+      "url": "https://www.viz.com/manga-books/manga/demon-slayer-kimetsu-no-yaiba-volume-23/product/6761",
+      "quoted": "'Release August 3, 2021 ISBN-13 978-1-9747-2363-8 ... Length 232 pages'",
+      "supports": "vol 23 exists as the last listed volume; the page prints no chapter numbers",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 87216)",
+      "quoted": "chapters: 207, volumes: 23, status: FINISHED, endDate 2020-05-18",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 205 (from the task; not re-read; never a lineage)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83&prop=wikitext&format=json&formatversion=2 (whose vol 23 ref cites it)",
+      "page_refused": "https://books.shueisha.co.jp/items/contents.html?isbn=978-4-08-882495-6 (Shueisha's vol 23 product page)",
+      "how": "HTTP 403 from CloudFront: 'The Amazon CloudFront distribution is configured to block access from your country.' A HEAD to the same path on www.shueisha.co.jp (the publisher's current host) answered 503 from CloudFront. Not tried another way"
+    },
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83&prop=wikitext&format=json&formatversion=2 (which cites it)",
+      "page_refused": "https://natalie.mu/comic/news/379353 (Comic Natalie's report of the ending)",
+      "how": "not requested: Comic Natalie refused a plain client in wave 1 (HTTP 405); the end date rests on ja-WP and en-WP"
+    }
+  ],
+  "not_found": [
+    "No publisher page read here prints the chapter numbers in Japanese; the 205 rests on Viz's chapter index (the English publisher), ja-WP and en-WP, not on a printed table of contents",
+    "An ANN report of the ending was not located (one guessed URL resolved to an unrelated article and was discarded)"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Demon Slayer: Kimetsu no Yaiba)",
+      "old": 207,
+      "new": 205,
+      "evidence": "ja-WP 話数 = 全205話; Viz's chapter index ends the numbered run at Ch. 205 (then a 205.1 extra); en-WP's numbered lists parse to 205. AniList's 207 = 205 + 2 unnumbered extras (inferred; the two in-volume 番外編 fit exactly).",
+      "note": "Proposed for the curator's ruling; the extras are facts to keep, not numbers in the chapter space"
+    }
+  ]
+}

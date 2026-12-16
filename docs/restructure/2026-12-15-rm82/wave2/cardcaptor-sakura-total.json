@@ -1,0 +1,93 @@
+{
+  "call": "keep",
+  "proposed_total": 50,
+  "series": "cardcaptor-sakura",
+  "anilist_manga_id": 30106,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "Brief: docs/restructure/2026-12-15-rm82/wave2/BRIEF.md, Agent 19. No database touched, no repo file written.",
+  "stored": { "chapters_total": 50, "source": "AniList (live read 2026-12-15: Media 30106 chapters 50, volumes 12, FINISHED, 1996-05-02 to 2000-07-03)" },
+  "answer": {
+    "main_story_last_numbered_chapter": 50,
+    "installment_count": "50 (no chapter 0 or split chapter found in the original run)",
+    "numbering": "the chapters are untitled ('The 50 unnamed chapters', en-WP); the wikis number them 1-50; whether the printed volumes carry chapter numbers was not read",
+    "which_stored_figure_is_the_publishers_count": "50 (AniList's, stored); MangaUpdates' 51 is a release record and counts nowhere",
+    "confidence": "medium (one wiki lineage for the per-volume list plus the fandom's per-chapter pages; the publisher's pages and ja-WP could not be read)"
+  },
+  "serialization_end": "Nakayoshi August 2000 issue (on sale 2000-07-03 per AniList's end date); run June 1996 issue to August 2000 issue (en-WP; Mangapedia: 「講談社「なかよし」1996年6月号から2000年8月号まで連載」)",
+  "volumes": 12,
+  "extras": {
+    "in_the_volumes": 0,
+    "detail": [
+      "None found in the 12 original volumes: en-WP's vol 1-12 ChapterLists hold only 'Chapters N-M' lines (1-5 ... 46-50), and the fandom's original-edition list has 50 '[[Chapter N]]' entries with no extra, special or bonus line"
+    ],
+    "outside_the_volumes": [
+      "Cardcaptor Sakura: Clear Card (2016-2023, 16 volumes): a sequel the publisher numbers from chapter 1 again (en-WP: Clear Card vol 1 'Chapters 1-4'), not numbered on from 50; AniList keeps it as its own entry (Media 87296, chapters 88). Not a scope call: it does not continue the original's numbering",
+      "'Kero-chan and Spinel: Before the Beginning', an extra story in Clear Card vol 2 (en-WP 'Extra Story'), which the fandom's Chapter 50 infobox chains after 50 as '|next = [[Kero-chan and Spinel: Before the Beginning|Chapter 0]]'",
+      "A 2015 re-edition in 9 volumes (fandom 'Volume List (2015 edition)') re-cuts the same 50 chapters"
+    ],
+    "counted_by": "AniList 50 = the 50 chapters; nothing extra appears to be in it"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "AniList's 50 matches both wikis' count. MangaUpdates' 51 is a scanlation release record (never a source); its extra unit was not identified. A plausible but unproven candidate is the Clear Card prequel extra the fandom labels 'Chapter 0'; not found."
+  },
+  "sources": [
+    {
+      "name": "en.wikipedia List of Cardcaptor Sakura chapters (via the parse API)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Cardcaptor_Sakura_chapters&prop=wikitext&format=json&formatversion=2",
+      "quoted": "'The 50 unnamed chapters were collected and published in 12 tankōbon volumes by Kodansha starting on November 22, 1996'; 'serialized monthly until its conclusion in the August 2000 issue'; vol 12 '| OriginalRelDate = July 31, 2000' '| ChapterList = *Chapters 46–50'",
+      "supports": "50 chapters, 12 volumes, end issue; per-volume ranges 1-5, 6-10, 11-14, 15-18, 19-22, 23-26, 27-30, 31-34, 35-38, 39-42, 43-45, 46-50 run contiguously to 50",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ccsakura.fandom.com 'Chapter 50' (MediaWiki API)",
+      "url": "https://ccsakura.fandom.com/api.php?action=parse&page=Chapter_50&prop=wikitext&format=json&formatversion=2",
+      "quoted": "'| image =Image:NAKAYOSHI COVER CHAP 50 08.2000.jpg' '| volume = Volume 12' '| pages =40' '| previous = [[Chapter 49]]' '| next = [[Kero-chan and Spinel: Before the Beginning|Chapter 0]]' '|release date = August 2000'; synopsis ends 'After 2 years, Sakura grew up ... from now on, they will always be together.'",
+      "supports": "chapter 50 is the August 2000 issue's chapter, the last of vol 12 and the story's ending (the epilogue two years on); a per-chapter page edited separately from the list",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ccsakura.fandom.com 'List of Cardcaptor Sakura chapters' (MediaWiki API)",
+      "url": "https://ccsakura.fandom.com/api.php?action=parse&page=List_of_Cardcaptor_Sakura_chapters&prop=wikitext&format=json&formatversion=2",
+      "quoted": "'The 50 unnamed chapters were collected and published in 12 tankōbon volumes by Kodansha'; original-edition list: 50 '[[Chapter N]]' entries, 1-50, vol 12 '*[[Chapter 46]]' ... '*[[Chapter 50]]'",
+      "supports": "the same 50; NOT an independent lineage: its lead is an older copy of en-WP's (its wikitext keeps 'wikipedia:' interwiki links and the same sentence)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Mangapedia カードキャプターさくら",
+      "url": "https://mangapedia.com/%E3%82%AB%E3%83%BC%E3%83%89%E3%82%AD%E3%83%A3%E3%83%97%E3%82%BF%E3%83%BC%E3%81%95%E3%81%8F%E3%82%89-re5ri2g49",
+      "quoted": "「講談社「なかよし」1996年6月号から2000年8月号まで連載。」",
+      "supports": "run dates only; no chapter count",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 30106)",
+      "quoted": "chapters: 50, volumes: 12, status: FINISHED, endDate 2000-07-03",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 51 (from the brief; not re-read; never a source for the total)",
+    "WebSearch summary citing booklog: vol 12 <完> 2000年7月26日, ISBN 9784063343267 (en-WP gives July 31, 2000): cross-check only, unresolved"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=HELLSING&prop=wikitext&format=json&formatversion=2 (refused one second earlier the same way)",
+      "page_refused": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%82%AB%E3%83%BC%E3%83%89%E3%82%AD%E3%83%A3%E3%83%97%E3%82%BF%E3%83%BC%E3%81%95%E3%81%8F%E3%82%89&prop=wikitext&format=json&formatversion=2",
+      "how": "Wikimedia rate limit: 'You are making too many requests to the API.'; not tried again or another way. ja-WP's 話数 is unread."
+    },
+    {
+      "page_before": "https://www.kodansha.co.jp/comic/products/0000362577 (Clear Card vol 12, answered 200)",
+      "page_refused": "https://www.kodansha.co.jp/products/search?keywords=9784063343267 (the site's own product search, for the original vol 12)",
+      "how": "HTTP 202 with an empty body (a bot challenge, by its shape); not tried another way. Kodansha's page for the original vol 12 was therefore not read."
+    }
+  ],
+  "not_found": [
+    "No publisher page for the original 12 volumes was read; the 50 rests on en-WP (and its fandom copy) plus the fandom's per-chapter pages",
+    "The unit behind MangaUpdates' 51 was not identified"
+  ],
+  "repairs": []
+}

@@ -1,0 +1,119 @@
+{
+  "call": "correct",
+  "proposed_total": 56,
+  "series": "chrono-crusade",
+  "anilist_manga_id": 30338,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "Brief: docs/restructure/2026-12-15-rm82/wave2/BRIEF.md (Agent 15). No database touched; no repo file written.",
+  "stored": {
+    "chapters_total": 59,
+    "source": "AniList (live read 2026-12-15: chapters 59, volumes 8, FINISHED, start 1998-12-09, end 2004-05-08; romaji 'Chrno Crusade')"
+  },
+  "answer": {
+    "main_story_last_numbered_chapter": 56,
+    "numbering": "Act 1 ... Act 56 (ADV Manga's English edition, which follows the 8 Kadokawa tankobon); the last numbered chapter is Act 56 'A Future With You', at the end of vol 8. No chapter 0 and no split numbering seen: printed number and count are both 56. The Japanese printed chapter labels were NOT read on a Japanese page (no Kadokawa or Shonen Gahosha page found prints a table of contents; ja-WP gives no 話数)",
+    "which_stored_figure_is_the_publishers_count": "56 (MangaUpdates' release record, which is not a lineage, also reads 56), not AniList's 59",
+    "confidence": "medium (two separately edited English-edition lineages agree on 56 and on the extras; no Japanese numbering read directly)"
+  },
+  "serialization_end": "Monthly Dragon Age 2004年6月号 (on sale in May 2004; AniList end 2004-05-08). Serialized in Monthly Comic Dragon 1999年1月号 to 2003年4月号, then Monthly Dragon Age 2003年5月号 to 2004年6月号 (ja-WP). Final volume: Kadokawa vol 8, 2004-08-30",
+  "volumes": 8,
+  "extras": {
+    "in_the_8_volumes": 3,
+    "detail": [
+      "Vol 3: Extra 'Doll in the Skyscraper' (en-WP; ANN numbers it 21.5). ja-WP's character list carries its girl, エリー・ヒューイット: 「番外編のみのキャラクター」 (a New York hospital, a doll exhibition): 1",
+      "Vol 7: Extra 'Elizabeth, 1921' (en-WP; ANN 48.5); ja-WP: 「番外編『エリザベス1921』」: 1",
+      "Vol 8: an unnumbered 'Epilogue' after Act 56 (en-WP; the fandom's [[Epilogue]]); ja-WP refers to a 後日談 (e.g. エリザベス・グランバーグ: 「番外編『エリザベス1921』と後日談のみのキャラクター」). ANN's chapter list does not carry it: 1"
+    ],
+    "not_counted_anywhere": "The per-volume 'Afterword: My Dream Life in the Doghouse' omake (vols 1, 4, 5) and translator's notes (en-WP lists them; no catalog counts them)",
+    "outside_the_volumes": [
+      "A 2004 novel (富永浩史, 『クロノクルセイド 翼よ、あれが魂の灯だ』) and a 2004 guidebook (超解！クロノクルセイド): not chapters",
+      "Shonen Gahosha's 2010 新装版 is a re-edition in 8 volumes (ja-WP: 「こちらも全8巻」), not new chapters"
+    ],
+    "counted_by": "AniList appears to count all 3 (56 + 3 = 59); ANN's chapter-title list counts the 2 extras but not the epilogue (58); the fandom infobox and MangaDex count the epilogue but not the extras (57); MangaUpdates and en-WP's lead count 56"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "56 numbered Acts + 2 volume extras (vol 3 'Doll in the Skyscraper', vol 7 'Elizabeth, 1921') + 1 unnumbered vol-8 Epilogue = 59, exactly AniList's figure. AniList does not state its composition, so the match is arithmetic, not a statement. The intermediate figures fit the same parts: ANN 58 = 56 + 2 extras; the fandom's '57 chapters' = 56 + Epilogue."
+  },
+  "sources": [
+    {
+      "name": "en.wikipedia List of Chrono Crusade chapters (via the parse API)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Chrono_Crusade_chapters&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "\"the manga series ''[[Chrono Crusade]]'' spans 56 chapters, called \\\"Acts\\\"\"; vol 3: \"* Act 21: \\\"Marionette Train 3\\\" * Extra: \\\"Doll in the Skyscraper\\\"\"; vol 7: \"* Act 48: \\\"Gift\\\" * Extra: \\\"Elizabeth, 1921\\\"\"; vol 8: \"* Act 56: \\\"A Future With You\\\" * \\\"Epilogue\\\"\"",
+      "supports": "56 Acts across 8 volumes (vol 1 = 1-6 ... vol 8 = 49-56, read line-wise), 2 extras, 1 unnumbered epilogue. Citation placement: the lead's ref (ANN 2004-05-04) cites the June 2004 ending, not the 56; the page carries a 'more citations needed' tag",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network Encyclopedia, Chrono Crusade (manga), chapter titles",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/manga.php?id=3095&page=34",
+      "quoted": "\"21. Marionette Train 3 | 21.5 Doll in the Skyscraper | End of volume 3\"; \"48. Gift | 48.5 Elizabeth, 1921 | End of volume 7\"; \"55. Beyond the End: A Pale Vision of You | 56. A Future With You | End of volume 8\"; main page: \"Number of tankoubon: 8 ... Chapter titles: We have 58\"",
+      "supports": "56 numbered chapters + 2 extras (as 21.5 and 48.5) = 58 titles; no epilogue entry. A separately edited lineage from en-WP (its spelling 'Angel on the Alter' vs en-WP's 'Altar'), though both rest on ADV's English edition",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "chronocrusade.fandom.com, Chrono Crusade (manga) (MediaWiki API)",
+      "url": "https://chronocrusade.fandom.com/api.php?action=parse&page=Chrono_Crusade_(manga)&prop=wikitext&format=json&formatversion=2",
+      "quoted": "|volumes = 8 <small>(57 chapters)</small>; volume guide Act 1 ... Act 56 \"A Future With You\" then \"'''[[Epilogue]]'''\"",
+      "supports": "56 Acts + Epilogue. Cross-check only as a lineage: its act titles match en-WP verbatim (same 'Exorcize Your Doubts'), so it is likely the same editorship",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ja.wikipedia クロノクルセイド (infobox and text, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%82%AF%E3%83%AD%E3%83%8E%E3%82%AF%E3%83%AB%E3%82%BB%E3%82%A4%E3%83%89&prop=wikitext&format=json&formatversion=2",
+      "quoted": "|開始号=[[1999年]]1月号 |終了号=[[2003年]]4月号<br />（月刊コミックドラゴン）<br />2003年5月号 - [[2004年]]6月号<br />（月刊ドラゴンエイジ） |巻数=全8巻; 「番外編『エリザベス1921』」; エリー・ヒューイット: 「番外編のみのキャラクター」; エリザベス・グランバーグ: 「番外編『エリザベス1921』と後日談のみのキャラクター」",
+      "supports": "end issue, 8 volumes, and the existence of the 番外編 pieces and a 後日談 on the Japanese side; carries no chapter count (no 話数 field for the manga)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "KADOKAWA, クロノクルセイド８ (publisher's volume page)",
+      "url": "https://www.kadokawa.co.jp/product/200404000339/",
+      "quoted": "発売日： 2004年08月30日 判型： Ａ５判 ページ数： 226 ISBN： 9784049262476; 「聖なる銃弾で魔を払え！ロゼット＆クロノの大冒険のここに完結！？」",
+      "supports": "vol 8 is the concluding volume (8 volumes); no table of contents printed. Note: 226 pages against vol 7's 186 (https://www.kadokawa.co.jp/product/200310000075/, read the same day), consistent with 8 Acts + an epilogue, not a proof",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Chrno Crusade manga finishing' (posted 2004-05-04)",
+      "url": "https://www.animenewsnetwork.com/news/2004-05-04/chrno-crusade-manga-finishing",
+      "quoted": "\"the final chapter of chrno crusade will be published in the June 2004 issue of the magazine, which should be on sale in Japan next week\"",
+      "supports": "the ending issue; no chapter count",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 30338)",
+      "quoted": "chapters: 59, volumes: 8, status: FINISHED, endDate 2004-05-08",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaDex (may copy catalogs; scanlation numbering): manga 1a0b6925-9710-48b0-83a5-adf144d10479, lastChapter '57', lastVolume '8' (= 56 + the epilogue numbered on by scanlators)",
+    "MangaUpdates' release record 56 (from the task; not re-read; never a lineage)",
+    "WebSearch summaries (two queries): no chapter facts taken from them"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "(none: first fetch of the run)",
+      "page_refused": "https://ja.wikipedia.org/w/api.php and https://en.wikipedia.org/w/api.php (parse)",
+      "how": "HTTP 429 rate limit (the wave's agents share the two Wikipedias); waited and repeated the same request under the same client name, which answered 200. A rate limit, not a refusal of the client"
+    }
+  ],
+  "not_found": [
+    "No Japanese page read prints the chapter numbers: KADOKAWA's vol 3, 7 and 8 pages carry blurbs only; ja-WP has no 話数 for the manga and no volume list; Shonen Gahosha's 新装版 product pages were not found (a web search returned none). So the 56 and the Act labels rest on two English-edition lineages (en-WP, ANN) plus the fandom; whether the Japanese edition labels the chapters 第1話-第56話 was not read",
+    "Whether the vol-8 Epilogue ran in the final magazine issue or was drawn for the volume was not found",
+    "The Media Arts Database (mediaarts-db.artmuseums.go.jp) answered 200 but serves a script-rendered page with no readable records to a plain client; not pursued"
+  ],
+  "side_notes": [
+    "en-WP's lead says the first chapter premiered in the November 1998 issue of Dragon Age; ja-WP says Monthly Comic Dragon 1999年1月号 (Dragon Age only from 2003年5月号). ja-WP's version fits AniList's start 1998-12-09. Not this question; noted, not proposed"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Chrono Crusade)",
+      "old": 59,
+      "new": 56,
+      "evidence": "en-WP 'spans 56 chapters, called \"Acts\"' with a volume list ending at Act 56; ANN's chapter-title list 1-56 + 21.5 + 48.5, 'End of volume 8' after 56. AniList's 59 = 56 + 2 volume extras + 1 unnumbered epilogue (inferred).",
+      "note": "Proposed for the curator's ruling at medium confidence; the 2 extras and the epilogue are facts to keep (side_story), not numbers in the chapter space. Stored mapping reaches Act 30, unaffected. If the Japanese numbering is wanted on a Japanese page before the change, this would stand as cannot_be_settled until a table of contents is read"
+    }
+  ]
+}

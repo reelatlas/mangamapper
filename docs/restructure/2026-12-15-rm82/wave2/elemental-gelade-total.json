@@ -1,0 +1,98 @@
+{
+  "call": "cannot_be_settled",
+  "proposed_total": null,
+  "series": "elemental-gelade",
+  "anilist_manga_id": 30114,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "RM82 wave 2 brief (no batch PROTOCOL.md named); shape follows wave1/dorohedoro-total.json. No database touched, no repo file written. 24 tool calls.",
+  "stored": { "chapters_total": 96, "source": "AniList (live read 2026-12-15: id 30114 'Erementar Gerad', chapters 96, volumes 18, FINISHED, 2002-02-28 to 2009-12-28)" },
+  "answer": {
+    "main_story_last_numbered_chapter": null,
+    "lean": "96 (every catalog that gives a count says 96; nothing read contradicts it), but no publisher-tier source and no two independent lineages were read, so it is not settled",
+    "installment_count_vs_printed_number": "not established: no printed table of contents was read; whether the Mag Garden volumes print chapter numbers at all was not seen",
+    "which_stored_figure_is_the_publishers_count": "cannot be settled from what was read; AniList's 96 is uncontradicted, MangaUpdates' 90 is a release record (never a source for the total)",
+    "confidence": "low (for 96 as the publisher's numbering); high that the series ended in 18 volumes on 2009-12-28"
+  },
+  "serialization_end": "2009-12-28, Monthly Comic Blade 2010年2月号 (ja-WP infobox 終了号=2010年2月号 / 終了日=2009年12月28日; ANN 2009-12-29 'ended ... in the February issue of Mag Garden's Monthly Comic Blade magazine on Monday')",
+  "volumes": 18,
+  "volumes_detail": "Blade Comics, vol 1 2002-10-10 ... vol 18 2010-03-25 (ISBN 978-4-86127-711-5; ja-WP volume list). The fandom's vol 18 page: 'the eighteenth and last volume'.",
+  "extras": {
+    "uncollected": [
+      "ja-WP (character Lillia's entry) names a side story never collected: 「単行本未収録の外伝のみの登場だったが、後に「紅」本編ラストにも登場する」. Count and date not found. Not in MangaDex's per-volume map; whether AniList's 96 counts it is unknown"
+    ],
+    "sibling_work_not_in_scope": "EREMENTAR GERAD -蒼空の戦旗- (Flag of Bluesky), a separate series (8 volumes, on hiatus since its ch 64 on 2014-11-17; its chs 58-64 uncollected, per ja-WP). AniList holds it as its own entry (30115, SPIN_OFF). Not numbered on from the main series; not part of this total",
+    "storefront_recut": "K-Manga (まんが王国) prints '18巻 完結 / 152話 完結' and '8巻 / 72話': a digital per-installment re-cut, not the serialization numbering (trap: storefront labels are a count at best)"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "MangaUpdates' 90 is its release record: MangaDex's scanlation map puts chapters 85-90 in vol 17 and 91-96 in vol 18, so a release record ending at 90 is a scanlation trail that stopped at vol 17 (inferred; MU's records not read). AniList's 96 = the same 1-96 numbering MangaDex's uploads carry. No figure was found that splits 96 into main + extras.",
+    "tension_noted": "Inferred, not proven: 2002年4月号 to 2010年2月号 is 95 monthly issues, so 96 chapters needs a run with no breaks at all and at least one double-chapter issue; MangaDex also carries chapter 32 in both vol 7 and vol 8 (a chapter split across volumes, unusual for a monthly). Either is consistent with 96 as a scanlation count that differs from the printed numbering, or with a real 96; only a printed table of contents or the magazine's issue contents can tell"
+  },
+  "sources": [
+    {
+      "name": "ja.wikipedia エレメンタル ジェレイド (infobox and volume list, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%82%A8%E3%83%AC%E3%83%A1%E3%83%B3%E3%82%BF%E3%83%AB%E3%82%B8%E3%82%A7%E3%83%AC%E3%82%A4%E3%83%89&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "|開始号=[[2002年]]4月号 |終了号=[[2010年]]2月号 |開始日=2002年[[2月28日]] |終了日=[[2009年]][[12月28日]] |巻数=全18巻 |話数=全96話; body: 「「紅」は『月刊コミックブレイド』2010年2月号をもって連載が終了した。」",
+      "supports": "96, 18 volumes, end date. The 話数 field carries no reference, and the article is tagged {{出典の明記|date=2019年6月6日}}. Its history (rev 31200641, 2010-03-25, and rev 35619534, 2010-12-28) shows '|話数=' EMPTY: the 96 was added after 2010-12-28, by whom and from what was not read, so its independence from AniList is unproven",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Elemental Gelade, Sore Jaa Yoshida-kun! Manga Ending' (posted 2009-12-29, Egan Loo)",
+      "url": "https://www.animenewsnetwork.com/news/2009-12-29/elemental-gelade-sore-jaa-yoshida-kun-manga-ending",
+      "quoted": "\"Manga creator Mayumi Azuma ended her Elemental Gelade (Erementar Gerad) fantasy series in the February issue of Mag Garden's Monthly Comic Blade magazine on Monday. ... the 18th compiled book volume will ship with a drama CD next March.\"",
+      "supports": "the end date and 18 volumes; gives NO chapter number",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "elementalgelade.fandom.com, Elemental Gelade (Manga) and Volume 01 / 17 / 18 (MediaWiki API)",
+      "url": "https://elementalgelade.fandom.com/api.php?action=parse&page=Elemental_Gelade_(Manga)&prop=wikitext&format=json&formatversion=2",
+      "quoted": "|no_of_volumes=18|no_of_chapters=96|...|original_run=February 28, 2002 – December 28, 2009; Volume 01 'Chapters': Chapter 1.1 ... Chapter 3.2, 'Chapter 4 : Huge Windmill ~Started Signal~'; Volumes 17 and 18 have EMPTY chapter sections",
+      "supports": "96 (an infobox figure with AniList's exact dates; likely the same lineage, not counted as independent); vol 1 ends on chapter 4, as MangaDex's map does",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 30114; spin-off 30115)",
+      "quoted": "chapters: 96, volumes: 18, status: FINISHED, startDate 2002-02-28, endDate 2009-12-28; SPIN_OFF 30115 'EREMENTAR GERAD: Aozora no Senki' chapters null, RELEASING",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaDex (may copy AniList): manga 60491490-017a-4571-bd03-778bb81d92d8, lastChapter 96, lastVolume 18, completed; aggregate of uploads: vol 1 = 1-4, 2 = 5-8, 3 = 9-12, 4 = 13-16, 5 = 17-21, 6 = 22-26, 7 = 27-32, 8 = 32-36, 9 = 37-42, 10 = 43-48, 11 = 49-54, 12 = 55-60, 13 = 61-67, 14 = 68-73, 15 = 74-79, 16 = 80-84, 17 = 85-90, 18 = 91-96 (96 unique numbers; 32 in two volumes). Scanlation numbering, read 2026-12-15",
+    "MangaUpdates' release record 90 (from the task; not re-read; never a source for the total)",
+    "K-Manga https://comic.k-manga.jp/title/2415/pv: '18巻 完結 /152話 完結' (storefront re-cut)",
+    "BookWalker vols 10 and 13 (https://bookwalker.jp/de989e63ff-083e-4176-b971-abd0b34aaf06/, https://bookwalker.jp/de7dff3307-e95f-4bd4-a038-c873cd8ed41b/): blurbs and 完結 only, no chapter numbers",
+    "Search-engine summary (instant answer): repeats K-Manga's 152話 and mangapedia's 2002年4月号-2010年2月号; cross-check only"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "none (the run's first request)",
+      "page_refused": "https://ja.wikipedia.org/w/api.php?action=parse&page=エレメンタルジェレイド&prop=wikitext&format=json&formatversion=2",
+      "how": "HTTP 429 'You are making too many requests to the API' to a plain client name. A rate-limit reply, not an access refusal: the same request with the same client name, after a pause, answered 200 and is the ja-WP source above. Noted for the curator to rule on"
+    },
+    {
+      "page_before": "https://elementalgelade.fandom.com/api.php?action=parse&page=Elemental_Gelade_(Manga)&prop=wikitext&format=json&formatversion=2",
+      "page_refused": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Erementar%20Gerad%20chapters&format=json&formatversion=2",
+      "how": "HTTP 429; not retried. (A later, separate parse of en-WP 'Erementar Gerad' answered 200 and carries no chapter count: '| last = December 28, 2009 | volumes = 18')"
+    },
+    {
+      "page_before": "https://www.mag-garden.co.jp/?s=ジェレイド",
+      "page_refused": "https://www.cmoa.jp/title/378/vol/18 (Comic Cmoa, vol 18)",
+      "how": "HTTP 503 to a plain client name; not tried another way"
+    },
+    {
+      "page_before": "ja-WP revisions API, rev 35619534 (2010-12-28)",
+      "page_refused": "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&titles=エレメンタル ジェレイド&rvstart=2013-01-01T00:00:00Z ... (the 2013 snapshot)",
+      "how": "a non-JSON reply (rate limit, by its shape); not retried. So when the 全96話 entered ja-WP is still open"
+    }
+  ],
+  "not_found": [
+    "Mag Garden's own site: its search (https://www.mag-garden.co.jp/?s=ジェレイド) answered 200 with no Elemental Gelade product page; no publisher page for the 18 volumes or their contents was found",
+    "The Media Arts Database search (https://mediaarts-db.artmuseums.go.jp/search?query=EREMENTAR+GERAD&type[]=magazine_contents) answered 200 with a script-only shell (1,390 bytes); its issue-contents records were not read",
+    "No printed table of contents, no publisher figure and no report naming the final chapter's number were read"
+  ],
+  "what_would_settle_it": "Vol 18's printed table of contents (does it print a chapter number, and is the last 96?), or Monthly Comic Blade 2010年2月号's contents record (Media Arts Database magazine_contents carries per-issue installment records), or the ja-WP edit that added 全96話 with its summary",
+  "repairs": []
+}

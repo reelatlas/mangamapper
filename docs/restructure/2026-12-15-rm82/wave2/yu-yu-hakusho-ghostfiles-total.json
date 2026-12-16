@@ -1,0 +1,92 @@
+{
+  "call": "correct",
+  "proposed_total": 175,
+  "series": "yu-yu-hakusho-ghostfiles",
+  "anilist_manga_id": 30053,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "No batch PROTOCOL.md was named; the shape follows wave1/dorohedoro-total.json and the wave-2 brief. No database touched.",
+  "stored": { "chapters_total": 176, "source": "AniList (live read 2026-12-15: Media 30053 'Yuu☆Yuu☆Hakusho' chapters 176, volumes 19, FINISHED, start 1990-11-20, end 1994-07-05)" },
+  "answer": {
+    "main_story_last_numbered_chapter": 175,
+    "numbering": "Japanese numbering 1-175 (ja-WP: 'act.' outside the Jump Comics edition); the last is 175 「それから…」 ('And So...'), vol 19",
+    "installment_count": "176 = 175 numbered chapters + the unnumbered 外伝 「TWO SHOTS」",
+    "which_stored_figure_is_the_publishers_count": "175 (MangaUpdates' release record), not AniList's 176",
+    "confidence": "high"
+  },
+  "serialization_end": "1994-07-12 (Weekly Shonen Jump 1994 No. 32), per ja-WP's infobox (uncited) and the yuyuhakusho fandom's Chapter 175 page; AniList's endDate reads 1994-07-05 (not this question; noted only)",
+  "volumes": 19,
+  "extras": {
+    "in_the_19_volumes": 1,
+    "detail": [
+      "外伝 「TWO SHOTS」 (Kurama and Hiei's first meeting), collected in Jump Comics vol 7 (ja-WP: 「ジャンプ・コミックス7巻、完全版6巻、文庫版5巻、ジャンプリミックス3巻に収録されている外伝「TWO SHOTS」」). Viz numbers it chapter 64 and every later chapter +1, so Viz's last chapter is 176"
+    ],
+    "outside_the_volumes": [
+      "None in scope; the AniList side entry 132212 'Yuu☆Yuu☆Hakusho Gaiden: TWO SHOTS' (chapters 1) is the same extra listed on its own"
+    ],
+    "counted_by": "AniList (176) matches the Viz/English numbering that counts TWO SHOTS; ja-WP, the fandom and MU's 175 do not"
+  },
+  "why_the_catalogs_differ": {
+    "status": "found (the Viz renumbering) / inferred (that AniList took it)",
+    "reason": "175 numbered chapters + 1 外伝 (TWO SHOTS) = 176, exactly AniList's figure. en-WP states the mechanism: Viz counts TWO SHOTS as chapter 64, so Viz's final chapter 'And So...' is 176. AniList does not state its composition, so that it follows Viz is arithmetic, not a statement."
+  },
+  "chapter_space_note": "Our mapping reaches 175, consistent with the Japanese space (175 = the final chapter); in Viz space the final chapter would be 176. Inferred from the stored terminal; not re-checked row by row.",
+  "sources": [
+    {
+      "name": "ja.wikipedia 幽☆遊☆白書 (infobox, lead and 書誌情報, parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E5%B9%BD%E2%98%86%E9%81%8A%E2%98%86%E7%99%BD%E6%9B%B8&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "| 開始号 = 1990年51号 | 終了号 = 1994年32号{{Efn2|1994年25号のみ休載。}} | 開始日 = 1990年11月20日 | 終了日 = 1994年7月12日 | 巻数 = 全19巻 ... | 話数 = 全175話 + 外伝; lead: 「1990年51号から1994年32号にかけて連載された（全175話+外伝1話）」; arcs: 「それぞれの未来（act.171〜175）」 then 「TWO SHOTS」; volume table row 19: 「それから…」 1994年12月7日（12月2日）",
+      "supports": "175 numbered chapters + one 外伝, 19 volumes, end issue/date. Citation placement: the 話数 and end-date fields carry no reference; the volume-table refs cite Shueisha's per-volume pages (dates), not the chapter count",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia List of YuYu Hakusho chapters (parse API, parsed line-wise)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Yu_Yu_Hakusho_chapters&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "vol 7: \"* Extra: {{Nihongo|\\\"YuYu Hakusho Tales: Two Shot\\\"|外伝. TWO SHOTS}}{{refn|group=lower-alpha|Viz Media counts this as chapter 64, so all subsequent chapter numbers are ahead by one when compared to the Japanese release. English Wikipedia follows Viz's numbering hereafter for consistency's sake.}}\"; vol 19 ends \"* 176. {{Nihongo|\\\"And So...\\\"|それから…|Sore kara...}}\"",
+      "supports": "175 numbered entries (1-63, 65-176 in Viz space; 64 = TWO SHOTS) = Japanese 1-175 + the extra; the source of the 176",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "yuyuhakusho.fandom.com 'Chapter 175' and 'Two Shots / All or Nothing' (MediaWiki API, revisions)",
+      "url": "https://yuyuhakusho.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Chapter%20175%7CTwo%20Shots%20%2F%20All%20or%20Nothing&format=json&formatversion=2",
+      "quoted": "Chapter 175 infobox: \"|title = And So... |kanji = それから... |volume = 19 |pages = 19 |date = July 12, 1994 |issue = 32, 1994 |next = \"; prose: \"'''And So...''' (それから..., ''Sore kara...'') is the 175th and final chapter of the [[YuYu Hakusho]] manga\"; OVA page: \"'''Two Shots''' adapts the [[YuYu Hakusho Tales: Two Shot|extra chapter]] of the same name\"",
+      "supports": "175 as the last chapter's number in the Japanese space, TWO SHOTS as an unnumbered extra, end date 1994-07-12 / WSJ 1994 No. 32; a differently edited wiki from either Wikipedia (it does not follow en-WP's Viz numbering)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 30053; side entry 132212)",
+      "quoted": "30053: chapters 176, volumes 19, FINISHED, endDate 1994-07-05; 132212 'Yuu☆Yuu☆Hakusho Gaiden: TWO SHOTS': chapters 1, startDate 1992-02-17",
+      "supports": "the stored value; TWO SHOTS also exists as its own AniList entry",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 175 (from the task / sort rows; not re-read; counted as a lineage nowhere)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E5%B9%BD%E2%98%86%E9%81%8A%E2%98%86%E7%99%BD%E6%9B%B8&prop=wikitext&format=json&formatversion=2&redirects=1 (whose volume table cites it)",
+      "page_refused": "https://www.shueisha.co.jp/books/items/contents.html?isbn=4-08-871525-X (and the vol 7 page ?isbn=4-08-871279-X)",
+      "how": "HTTP 503, Shueisha's maintenance notice 「このページは、メンテナンス中のため、現在ご利用いただけません。…再開は、12月中旬を予定しております。」; not tried another way"
+    },
+    {
+      "page_before": "https://www.shueisha.co.jp/books/items/contents.html?isbn=4-08-871525-X",
+      "page_refused": "https://www.s-manga.net/items/contents.html?isbn=4-08-871525-X (Shueisha's manga product site, a separate publisher page, tried once)",
+      "how": "HTTP 403 CloudFront 'The request could not be satisfied' to a plain client name; not tried another way"
+    }
+  ],
+  "not_found": [
+    "No publisher page read: Shueisha's book pages are in maintenance and s-manga.net refused. A Viz vol 19 fetch hit the wrong product id (my error; Viz's pages print blurbs, not chapter numbers) and was not repeated",
+    "The 175 rests on ja-WP, en-WP (as Japanese 175 = Viz 176) and the fandom, not on a printed table of contents read here"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Yu Yu Hakusho)",
+      "old": 176,
+      "new": 175,
+      "evidence": "ja-WP 話数 = 全175話 + 外伝 and lead 「全175話+外伝1話」; fandom Chapter 175 'the 175th and final chapter'; en-WP's note that Viz counts the 外伝 TWO SHOTS as ch 64 so its final chapter is 176. AniList's 176 = 175 + TWO SHOTS (inferred).",
+      "note": "Proposed for the curator's ruling. TWO SHOTS is a fact to keep (an unnumbered extra in vol 7), not a number in the chapter space. Side observation outside the ask: AniList's endDate 1994-07-05 vs ja-WP / fandom 1994-07-12 (WSJ 1994 No. 32)."
+    }
+  ]
+}

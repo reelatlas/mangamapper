@@ -1,0 +1,106 @@
+{
+  "call": "correct",
+  "proposed_total": 222,
+  "series": "relife",
+  "anilist_manga_id": 85849,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "Brief: docs/restructure/2026-12-15-rm82/wave2/BRIEF.md (Agent 02). No batch PROTOCOL.md or context file was named; the shape follows wave1/dorohedoro-total.json. No database touched, no repo file written.",
+  "stored": { "chapters_total": 238, "source": "AniList (live read 2026-12-15: chapters 238, volumes 15, FINISHED, 2013-10-12 to 2018-03-16)" },
+  "answer": {
+    "main_story_last_numbered_chapter": 222,
+    "installment_count": "222 numbered reports (report1 ... report222); no report 0 and no split report found. The count and the last printed number agree.",
+    "numbering": "'reportN.' on comico (the 分冊版 labels them 第N話); the last is 'report222. Restart LIFE', in vol 15",
+    "which_stored_figure_is_the_publishers_count": "222 (the MangaUpdates release record happens to equal it; MU is not cited for it), not AniList's 238",
+    "confidence": "high"
+  },
+  "serialization_end": "2018-03-16 (comico app, report 222)",
+  "volumes": "15 (Earth Star Entertainment, アース・スターコミックス; vol 1 2014-08-12, vol 15 2020-02-13)",
+  "extras": {
+    "in_the_15_volumes": 16,
+    "detail": [
+      "One 'Bonus report（番外編）' per volume in vols 1-14 (14): e.g. vol 1 'Bonus report' 「単行本1巻に収録の描き下ろし番外編」, vol 2 「一粒の甘いご褒美」, vol 3 「先輩、後輩、同級生」 ... vol 13 「From A」, vol 14 「かなしいうそつき」. en-WP numbers the vol 1-7 ones as 19.5, 52.5, 68.5, 83.5, 97.5, 111.5 (and vol 1's 'Bonus Report') — sort keys, not printed numbers",
+      "Two in vol 15 (2): 'Bonus report１. Re' and 'Bonus report２. 初めましてじゃないんです' — ANN 2020-02-13 reports vol 15 'included an exclusive new epilogue chapter set after the manga's final chapter'",
+      "Label oddity, reported not resolved: the vol 9 bonus is titled 'Bonus report141.もしかして：親友…？' on BookLive; it is a bonus report, not mainline report 141 (the mainline 第141話 exists separately in the 分冊版's own sequence)"
+    ],
+    "after_story": "The vol 15 epilogue is an after-the-ending bonus inside the final volume, labelled Bonus report, NOT numbered on from 222 (no report 223) — so no scope call arises",
+    "counted_by": "AniList's 238 and the 分冊版's 238 units count the 16 bonus reports; ja-WP's 話数 and ANN do not"
+  },
+  "why_the_catalogs_differ": {
+    "status": "found",
+    "reason": "222 numbered reports + 16 Bonus reports (14 in vols 1-14, 2 in vol 15) = 238. The sum is read directly off the publisher's digital split edition (ReLIFE【分冊版】, comico's edition, on BookLive: 「全238巻配信中」, units ordered vol by vol, ending 第222話 → Bonus report１ → Bonus report２（完結・最終巻）). That it is AniList's source for 238 is inferred (AniList states no composition), but the figure matches exactly."
+  },
+  "sources": [
+    {
+      "name": "ja.wikipedia ReLIFE (infobox and 書誌情報, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=ReLIFE&prop=wikitext&format=json&formatversion=2",
+      "quoted": "|掲載誌= [[comico]] |開始日= 2013年10月12日 |終了日= 2018年3月16日 |巻数= 全15巻 |話数= 全222話; lead: 「漫画アプリ[[comico]]にて2013年10月12日から2018年3月16日まで連載された。…2020年2月まで、全15巻が刊行された。」; vol 15: 「2020年2月13日発売」 (citing comico's 「【告知】最終巻　ReLIFE⑮巻 2/13発売!!」, release date only); also 「Bonus report（1巻）」",
+      "supports": "222 reports, 15 volumes, end 2018-03-16. The infobox 話数 carries no reference of its own",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'ReLIFE Manga Ends on March 16 With 222nd Chapter' (2018-02-08)",
+      "url": "https://www.animenewsnetwork.com/daily-briefs/2018-02-08/relife-manga-ends-on-march-16-with-222nd-chapter/.127459",
+      "quoted": "\"Manga artist Yayoiso announced in the 217th chapter of her ReLIFE manga on Friday that she plans to end the manga with the 222nd chapter on March 16.\"",
+      "supports": "222 as the final chapter, end date (prospective; the 分冊版 list confirms report222 is the last)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'ReLIFE Manga's Final Volume Includes New Epilogue Chapter' (2020-02-13)",
+      "url": "https://www.animenewsnetwork.com/news/2020-02-13/relife-manga-final-volume-includes-new-epilogue-chapter/.156388",
+      "quoted": "\"The 15th and final compiled book volume of Yayoiso's ReLIFE manga, which shipped on Thursday, included an exclusive new epilogue chapter set after the manga's final chapter.\"",
+      "supports": "15 volumes; the vol 15 epilogue is an unnumbered extra",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ReLIFE【分冊版】 (comico's per-report digital edition) on BookLive — unit 228 and unit 238 pages, with the series' unit list",
+      "url": "https://booklive.jp/product/index/title_id/20019824/vol_no/228 ; https://booklive.jp/product/index/title_id/20019824/vol_no/238",
+      "quoted": "「全238巻配信中」; unit 228 = 「ReLIFE15【分冊版】第214話」, description 「report214.　夢の終わりとリスタート」; list: 「ReLIFE15【分冊版】第222話」「report222.　Restart LIFE」「ReLIFE15【分冊版】Bonus report（番外編）1」「Bonus report１.　Re」「ReLIFE15【分冊版】Bonus report（番外編）2」; unit 238 title 「ReLIFE15【分冊版】Bonus report（番外編）2（完結・最終巻）」; vol 1 bonus: 「学校が始まる前の話や夜明の研究所でのできごとなど、単行本1巻に収録の描き下ろし番外編が分冊版になって登場!!」",
+      "supports": "the last numbered report is 222 (in vol 15); 16 Bonus reports (one per vol 1-14, two in vol 15); 222 + 16 = 238 units. A storefront, but the unit labels match the reports' own numbers in the publisher descriptions ('report214.' = 第214話), so it is not a re-cut (the storefront-label trap checked)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia ReLIFE (Manga section, via the parse API)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=ReLIFE&prop=wikitext&format=json&formatversion=2",
+      "quoted": "vol 1: \"{{Numbered list|start=1\" ... \"{{Numbered list|start=11\" ... \"19.5. \\\"Bonus Report\\\"\"; further extras \"52.5.\", \"68.5.\", \"83.5.\", \"97.5.\", \"111.5. \\\"Happy Birthday\\\"\"; vols 8-15 carry no lists except \"{{Numbered list|start=222 | \\\"Restart Life\\\"\" under VolumeNumber 12",
+      "supports": "one bonus per volume (vols 1-7 listed); 'Restart Life' as chapter 222. Its placement of 222 under vol 12 is an editing defect (vol 12 shipped 2019-05; the 分冊版 places 第222話 in vol 15) — weak, cross-check only for the extras pattern",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 85849)",
+      "quoted": "chapters: 238, volumes: 15, status: FINISHED, startDate 2013-10-12, endDate 2018-03-16",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 222 (from the brief; not re-read; never a lineage for the total)",
+    "Search-engine summary text (WebSearch) pointing at the ANN reports — used only to find the URLs, which were then read directly"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://www.comico.jp/comic/2 (comico's ReLIFE title page; a client-rendered shell with no episode data in the HTML)",
+      "page_refused": "https://api.comico.jp/comic/2",
+      "how": "answered {\"result\":{\"code\":400},\"data\":{}} to a plain client name (the API evidently expects signed request headers); not tried another way"
+    },
+    {
+      "page_before": "https://en.wikipedia.org/w/api.php?action=parse&page=ReLIFE&prop=wikitext&format=json&formatversion=2 (which cites it for vol 7-12)",
+      "page_refused": "https://www.earthstar.jp/comic/d_comic/978-4-8030-1384-9.html (Earth Star's vol 15 product page)",
+      "how": "redirected to https://www.earthstar.co.jp/comic/d_comic/978-4-8030-1384-9.html, HTTP 404 (gone, not a refusal); not tried another way"
+    }
+  ],
+  "not_found": [
+    "No printed table of contents for vol 15 was read; the vol 15 contents rest on the 分冊版 list and ANN",
+    "The vol 9 bonus label 'Bonus report141.' is not explained (see extras.detail)"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (ReLIFE)",
+      "old": 238,
+      "new": 222,
+      "evidence": "ja-WP 話数 = 全222話; ANN 2018-02-08 'end the manga with the 222nd chapter on March 16'; the publisher's 分冊版 ends its numbered run at 第222話 'report222. Restart LIFE'. 238 = 222 + 16 Bonus reports (found on the 分冊版 list: 全238巻).",
+      "note": "Proposed for the curator's ruling; the 16 Bonus reports (incl. vol 15's after-the-ending epilogue) are facts to keep, not numbers in the chapter space. Our mapping already reaches report 222, the last."
+    }
+  ]
+}

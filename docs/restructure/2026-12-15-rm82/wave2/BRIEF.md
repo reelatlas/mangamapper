@@ -141,6 +141,56 @@ your tool-call count and the file paths. American spelling.
 ### Agent 20
 - **Elemental Gelade** (slug `elemental-gelade`): stored total 96 (AniList's, 18 volumes); MangaUpdates' release record 90 (its status line: "18 Volumes (Complete)"); our mapping reaches chapter None
 
-## As it ran
+## As it ran (2026-12-16, 01:3x to 03:0x UTC)
 
-(written when the wave lands)
+| piece | agents | calls | tokens | what came back |
+|---|---|---|---|---|
+| the research | 20 `research-agent` (Opus), two series each, all sent at once | 28 to 44 each | 0.10 to 0.17 M each, about 2.6 M in all | 39 verdicts: 30 corrections proposed, 2 keeps, 4 scope calls, 3 that cannot be settled |
+| the verifying | 5 `verdict-verifier` on Sonnet (a second model, to spare Fable's share of the week), 4 to 9 verdicts each | 12 to 33 each | 0.07 to 0.12 M each, 0.45 M in all | every re-fetched quote matched its page; one call raised (Kamisama Kiss settled at 149), one keep's file found wrong (Cardcaptor Sakura), two notes wrong with the figure standing (Jujutsu Kaisen, Vigilantes) |
+
+- **What the width met:** both Wikipedias answered 429 to most agents at least once. A wait and the same request, the same way, went through for most; three verdicts (Shugo Chara!, Kamisama Kiss, Cardcaptor Sakura) lost a source to it and the verifiers read it afterward. The next wave of this kind staggers its starts or halves its width
+- **Never reached by anyone:** Shueisha's product pages (503, a maintenance notice, and 403 by country on its other site), Comic Natalie (405 and a human check), kodansha.us (403). No total rests on them
+- **One convention the wave turned up:** on ten series the publisher prints the final chapter without a number (最終話, "Last Scene", "Final Act"). Every verdict counts it as the next number; put to me as one rule
+- **Nothing written to the database.** Every correction below is a ruling for me
+
+| series | stored | the research | proposed | the verifier | note |
+|---|---|---|---|---|---|
+| Komi Can’t Communicate | 537 | scope call | none | scope call | 499 (the magazine) or 500 (the volumes; the verifier leans 500) |
+| Blood Blockade Battlefront | 33 | cannot be settled | none | agrees: cannot be settled | 30 by the wikis' numbers, 33 with three half-numbered stories; no publisher page read |
+| You and I Are Polar Opposites | 76 | correct | 65 | APPLY |  |
+| ReLIFE | 238 | correct | 222 | APPLY |  |
+| Elfen Lied | 113 | correct | 107 | APPLY |  |
+| Attack on Titan | 141 | correct | 139 | APPLY |  |
+| My Dress-Up Darling | 119 | correct | 115 | APPLY | thin: the Japanese infobox line is uncited |
+| Soul Eater | 117 | correct | 113 | APPLY | last printed number 112, the final chapter unnumbered |
+| Akame ga Kill! | 80 | correct | 78 | APPLY | the final chapter unnumbered |
+| Food Wars! | 324 | correct | 315 | APPLY |  |
+| Vinland Saga | 224 | correct | 220 | APPLY |  |
+| OSHI NO KO | 171 | correct | 166 | APPLY |  |
+| Demon Slayer: Kimetsu no Yaiba | 207 | correct | 205 | APPLY |  |
+| Dr. STONE | 236 | scope call | none | scope call | 232 (the 26-volume main story) or 236 (with volume 27's one-shot and three after-story parts) |
+| A Certain Scientific Railgun | 180 | correct | 170 | APPLY | the Japanese Wikipedia not reached by the verifier; 171 installments if chapter 133 is two |
+| Twin Star Exorcists | 142 | correct | 134 | APPLY |  |
+| Shugo Chara! | 55 | scope call | none | scope call; 48 held | 48 (the main story, one fan wiki only) or 52 (with Encore!, which the publisher prints as volume 12) |
+| Kamisama Kiss | 154 | cannot be settled | none | APPLY 149, where the author said cannot be settled | two weak lineages; our own mapping ends at 149 |
+| Beelzebub | 252 | scope call | none | scope call | 240 (the main run) or 246 (with volume 28's six-part side story) |
+| Deadman Wonderland | 58 | correct | 57 | APPLY | medium: no publisher contents read |
+| To Love Ru | 167 | correct | 162 | APPLY |  |
+| Call of the Night | 203 | correct | 200 | APPLY |  |
+| My Hero Academia: Vigilantes | 133 | correct | 126 | APPLY | AniList's own note: "Includes seven extra chapters" |
+| JUJUTSU KAISEN | 272 | correct | 271 | APPLY | the file's note on Viz's four decimal entries is wrong; the figure stands |
+| Claymore | 159 | correct | 155 | APPLY | last printed number 154, then "Last Scene" |
+| Boruto: Naruto Next Generations | 81 | correct | 80 | APPLY |  |
+| Fairy Tail | 549 | correct | 545 | APPLY |  |
+| Undead Unluck | 244 | correct | 239 | APPLY |  |
+| Boarding School Juliet | 121 | correct | 119 | APPLY | last printed number 118, the Final Act unnumbered |
+| Chrono Crusade | 59 | correct | 56 | APPLY | medium: two English-edition sources |
+| Prison School | 279 | correct | 277 | APPLY | last printed number 276, the final chapter unnumbered |
+| MF GHOST | 275 | keep | 275 | agrees: keep | last printed number 274, the final chapter unnumbered |
+| Blade of the Immortal (ONA) | 219 | correct | 206 | APPLY 206 as a convention | last printed number 205, the Final Act unnumbered; 207 counting the prologue |
+| Yu Yu Hakusho: Ghostfiles | 176 | correct | 175 | APPLY | our mapping is in the Japanese numbering |
+| Rave Master | 298 | correct | 296 | APPLY | last printed number 295, the final chapter unnumbered |
+| Zatch Bell! | 324 | correct | 323 | APPLY |  |
+| Hellsing | 92 | correct | 89 | APPLY | a third lineage read by the verifier |
+| Cardcaptor Sakura | 50 | keep | 50 | agrees: keep, the file to correct | the Japanese infobox says 49 + an extra; its lead says 50 |
+| Elemental Gelade | 96 | cannot be settled | none | agrees: cannot be settled | one uncited lineage |

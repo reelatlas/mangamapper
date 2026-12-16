@@ -1,0 +1,105 @@
+{
+  "call": "correct",
+  "proposed_total": 162,
+  "series": "to-love-ru",
+  "anilist_manga_id": 30671,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "Wave 2 brief (docs/restructure/2026-12-15-rm82/wave2/BRIEF.md, Agent 11). No database touched; no repo file written.",
+  "stored": { "chapters_total": 167, "source": "AniList (live read 2026-12-15: Media 30671, chapters 167, volumes 18, FINISHED, start 2006-04-24, end 2009-08-31)" },
+  "answer": {
+    "main_story_last_numbered_chapter": 162,
+    "installment_count": 162,
+    "numbering": "Trouble 1 ... Trouble 162 (the fandom's 'Trouble N'); the last is ch 162 「大スキ♡」 ('I Love You' / 'Love You!♡'). No chapter 0 and no split chapter in the main run, so the printed last number and the count agree.",
+    "which_stored_figure_is_the_publishers_count": "162 (equal to MangaUpdates' release record, which is not counted as a source), not AniList's 167",
+    "confidence": "high"
+  },
+  "serialization_end": "2009-08-31 (Weekly Shonen Jump 2009年40号)",
+  "volumes": 18,
+  "extras": {
+    "in_the_18_volumes": 5,
+    "detail": [
+      "en-WP's volume list prints one 'Bonus Chapter.' line in each of vols 10-14, outside the numbered lists: vol 10 「爆熱少女マジカルキョーコ炎!!」, vol 11 「バス·ラブ·大トラブル♡」, vol 12 「マロンの1日」, vol 13 「絶校長伝説」, vol 14 「妄·チョコ♡」 = 5"
+    ],
+    "outside_the_volumes": [
+      "'Chapter 162.5' 「それから」 ('Afterwards'), a bonus chapter printed in the artbook 'To LOVE-Ru: Love Color!' (toloveru.fandom, read directly)",
+      "A special story in Weekly Shonen Jump, 2019-04-27 (Yabuki's 20th anniversary; en-WP, citing Crunchyroll; not read directly)",
+      "A one-shot on Shonen Jump+, 2023-01-13 「To LOVEる -とらぶる- -美柑とマルル-」 (ja-WP and en-WP; not read directly)",
+      "An 8-page 特別番外編 in Jump Square 2017年12月号 (en-WP's Darkness section, quoting Jump Square's own post; not read directly)",
+      "A 25-page 20th-anniversary one-shot in Jump GIGA 2026 SUMMER (2026-08-17; ja-WP citing Comic Natalie, en-WP citing ANN; not read directly)",
+      "The prototype one-shot 「TRANS BOY」 (Weekly Shonen Jump 2004年37・38合併号, collected in the data book 『ぱ～ふぇくとらぶる!』; ja-WP)",
+      "The short-story collection 『To LOVEる -とらぶる-短編集 Parade』 (2026-10-02) has its own AniList entry (217364), so it is not in this entry's figure"
+    ],
+    "counted_by": "AniList's 167 matches the 162 numbered chapters plus the 5 in-volume bonus chapters; ja-WP's 話数 and en-WP's '162 chapters' do not count them",
+    "sequel_note": "To LOVEる -とらぶる- ダークネス (Jump SQ, 2010-2017) is a separate series with its own numbering and its own AniList entry (52519); it does not number on from 162 and is not a scope question for this entry"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "162 numbered chapters + 5 in-volume bonus chapters (vols 10-14, en-WP) = 167, exactly AniList's figure. AniList does not state its composition, so the match is arithmetic. A second reading (162 + the artbook's 162.5 + 4 of the 5) would also sum to 167; the in-volume reading is the simpler fit and is the one the dorohedoro shape follows, but it is not stated anywhere."
+  },
+  "sources": [
+    {
+      "name": "ja.wikipedia To LOVEる -とらぶる- (infobox and 概要, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=To%20LOVE%E3%82%8B%20-%E3%81%A8%E3%82%89%E3%81%B6%E3%82%8B-&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "|開始= 2006年21・22号 |終了= 2009年40号 |巻数= 全18巻 |話数= 全162話; 概要: 「『週刊少年ジャンプ』（集英社）において、2006年21・22号から2009年40号まで連載された。全162話で、単行本は全18巻である。」; volume list: 18 Shueisha ISBNs, vol 18 「大スキ♥」 2010年4月2日発売",
+      "supports": "162 chapters, 18 volumes, the start and end issues. Where the citation sits: the 全162話 sentence and the infobox carry no reference; the volume list's refs are Shueisha product pages (dates and ISBNs, not chapter counts)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia List of To Love Ru chapters (via the parse API, parsed line-wise)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_To_Love_Ru_chapters&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "\"The series was published by Shueisha in Weekly Shōnen Jump magazine from April 24, 2006, to August 31, 2009.\" ... \"The 162 chapters were collected into 18 tankōbon volumes, published between November 2, 2006 and April 2, 2010.\"; vol 18: {{Numbered list|start=153 ... {{Numbered list|start=158 ... |{{nihongo|\"Love You!♡\"|大スキ♡|Daisuki♡}}",
+      "supports": "numbered lists run contiguously 1-162 across 18 volumes (vol starts 1, 8, 17, 26, 35, 44, 53, 62, 71, 80, 89, 98, 107, 116, 125, 134, 143, 153); 5 'Bonus Chapter.' lines in vols 10-14. The '162 chapters' sentence is referenced to the vol 1 and vol 18 Shueisha pages (JPv1, JPv18), which cite the dates, not the count",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "toloveru.fandom.com 'I Love You' and 'Afterwards' (MediaWiki API)",
+      "url": "https://toloveru.fandom.com/api.php?action=parse&page=I_Love_You&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "| chapter = Trouble 162 ... | volume = 18 ... | next = Chapter 162.5<br/>[[Afterwards]]; \"'''I Love You''' is the one hundred and sixty-second chapter of To LOVE-Ru. It is also the last chapter of the manga.\"; Afterwards: \"| chapter = Trouble 162.5 ... | volume = [[To LOVE-Ru: Love Color!]]\" \"is the last bonus chapter ... released in the To LOVE-Ru: Love Color! Visual Artbook.\"",
+      "supports": "162 is the last numbered chapter, in vol 18; a differently edited wiki from en-WP (its own 'Trouble N' labels and a 162.5 sort key for the artbook chapter, which is not a printed number)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'To Love-Ru, Freesia, Noramimi Manga End This Month' (2009-08-25)",
+      "url": "https://www.animenewsnetwork.com/news/2009-08-25/to-love-ru-freesia-noramimi-manga-end-this-month",
+      "quoted": "\"This year's 39th issue of Shueisha's Shonen Jump magazine has confirmed on Monday that Saki Hasemi and Kentarō Yabuki's To Love-Ru -Trouble- manga will end its serialization in the next issue on August 31.\"",
+      "supports": "the end date and issue (40, 2009-08-31); it gives no chapter number",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 30671)",
+      "quoted": "chapters: 167, volumes: 18, status: FINISHED, startDate 2006-04-24, endDate 2009-08-31",
+      "supports": "the stored value; its dates agree with ANN and en-WP",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 162 (from the brief; not re-read, not a source)",
+    "Web search summary (instant answer) noting a forum poll for chapter 162 dated 2009-08-27; not cited"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_To_Love_Ru_chapters&prop=wikitext&format=json&formatversion=2 (whose vol 18 ref names Shueisha's page)",
+      "page_refused": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-870022-9 (Shueisha's vol 18 product page)",
+      "how": "HTTP 503 Service Temporarily Unavailable, twice, a few minutes apart, same plain client; not tried another way"
+    },
+    {
+      "page_before": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-870022-9 (503)",
+      "page_refused": "https://www.s-manga.net/items/contents.html?isbn=978-4-08-870022-9 (Shueisha's S-MANGA product page for vol 18)",
+      "how": "HTTP 403 Forbidden to a plain client name; not tried another way"
+    }
+  ],
+  "not_found": [
+    "No publisher page was read, so the 162 rests on ja-WP, en-WP's volume lists and the fandom, with ANN for the end date; Shueisha's product pages usually print blurbs, not tables of contents, so the gap is likely small but it is a gap"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (To Love Ru)",
+      "old": 167,
+      "new": 162,
+      "evidence": "ja-WP 話数 = 全162話 and 「全162話で、単行本は全18巻である」; en-WP 'The 162 chapters were collected into 18 tankōbon volumes' with numbered lists ending at 162 in vol 18; toloveru.fandom 'Trouble 162 ... the last chapter of the manga'. AniList's 167 = 162 + 5 in-volume bonus chapters (inferred).",
+      "note": "Proposed for the curator's ruling; the 5 bonus chapters and the out-of-volume one-shots are facts to keep, not numbers in the chapter space. Our mapping already reaches 162, the last numbered chapter."
+    }
+  ]
+}

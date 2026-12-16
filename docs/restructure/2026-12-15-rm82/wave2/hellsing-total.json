@@ -1,0 +1,96 @@
+{
+  "call": "correct",
+  "proposed_total": 89,
+  "series": "hellsing",
+  "anilist_manga_id": 30267,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "Brief: docs/restructure/2026-12-15-rm82/wave2/BRIEF.md, Agent 19. No database touched, no repo file written.",
+  "stored": { "chapters_total": 92, "source": "AniList (live read 2026-12-15: Media 30267 chapters 92, volumes 10, FINISHED, 1997-05-02 to 2008-09-30)" },
+  "answer": {
+    "main_story_last_numbered_chapter": 89,
+    "installment_count": "89 collected chapters (Orders 1-89); the fandom states the magazine run was 95 installments condensed to 89 for the volumes (single source, not verified on the magazine)",
+    "numbering": "001 'Vampire Hunter' ... 089 'Romancia' (en-WP); the fandom's pages are titled 'Order 01: Vampire Hunter' ... 'Order 89: Romancia'",
+    "which_stored_figure_is_the_publishers_count": "89; neither AniList's 92 nor MangaUpdates' release record 95",
+    "confidence": "medium-high (two wikis agree to the chapter and the arithmetic to AniList is exact; no publisher table of contents was read)"
+  },
+  "serialization_end": "2008-09-30 (Young King OURs November 2008 issue)",
+  "volumes": 10,
+  "extras": {
+    "in_the_volumes": 3,
+    "detail": [
+      "Crossfire 1-3 (クロスファイア / 集中砲火), Hirano's earlier work, one bonus chapter each at the back of vols 1, 2 and 3 (en-WP 'Bonus:' lines; the fandom: 'chapters of Hirano's earlier work, Cross Fire, were included' to pad the first three volumes): 3",
+      "Omake / afterword pages in each volume (vol 10's 'Merry Manga: The End' per the fandom): not counted by anyone as chapters"
+    ],
+    "outside_the_volumes": [
+      "Hellsing: The Dawn, prequel, 6 chapters in Young King OURs Zokan / plus 2001-2006, uncollected; AniList keeps it as a separate entry (Media 30751, chapters 6)",
+      "The 1996 one-shot (AniList Media 39760, ONE_SHOT, chapters 1): a separate entry"
+    ],
+    "counted_by": "AniList appears to count the 89 Orders plus the 3 Crossfire bonus chapters; en-WP numbers only the 89"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "89 numbered chapters + 3 Crossfire bonus chapters (vols 1-3) = 92, exactly AniList's figure; the fandom's infobox prints the same split: 'volumes = 10 <small>(89+3 chapters)</small>'. AniList does not state its composition. MangaUpdates' 95 is a release record and counts nowhere; it matches the fandom's (unverified) figure for magazine installments, '95 chapters, which were condensed to 89', but whether MU's records follow that numbering was not checked (inferred, not found)."
+  },
+  "sources": [
+    {
+      "name": "Shonen Gahosha, HELLSING 第10巻 (publisher's volume page)",
+      "url": "https://www.shonengahosha.co.jp/book_Info.php?id=6512",
+      "quoted": "「[ISBN] 978-4-7859-3131-5 [発売日] 2009-03-27」; 「ついにシリーズ本編完結！！」; 「雑誌連載とシリーズ単行本は完結しても」",
+      "supports": "vol 10 is the last volume (10 volumes; the publisher's search for HELLSING lists 第1巻-第10巻 only, book_Search.php?bookTag=HELLSING); the page prints no chapter numbers",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia List of Hellsing chapters (via the parse API)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Hellsing_chapters&prop=wikitext&format=json&formatversion=2",
+      "quoted": "vol 1 ChapterList '* 001: {{nihongo|\"Vampire Hunter\"|バンパイア・ハンター}}' ... '* Bonus: {{nihongo|\"Crossfire 1\"|クロスファイア 1}}'; vol 10 '* 80: \"Wolffang 1\"' ... '* 89: \"Romancia\"'; lead: 'ran for eleven years until the final chapter was released in the November 2008 issue'",
+      "supports": "parsed line-wise: 89 numbered entries (max 89) and 3 'Bonus:' Crossfire entries (vols 1-3); end issue; the end-date sentence cites ANN 2008-10-01, which does not cite the count",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "hellsing.fandom.com 'Hellsing (manga)' and 'Hellsing: Volume 10' / 'Hellsing: Volume 1' (MediaWiki API)",
+      "url": "https://hellsing.fandom.com/api.php?action=parse&page=Hellsing_(manga)&prop=wikitext&format=json&formatversion=2",
+      "quoted": "infobox '|volumes = 10 <small>(89+3 chapters)</small>'; 'Hellsing serialization spanned 95 chapters, which were condensed to 89 for the ten tankoubon volume release. To address the unexpectedly low page count in the first three tankoubon volumes, chapters of Hirano's earlier work, Cross Fire, were included.'; Volume 10 page: '80: ... \"Wolf Fang 1\"' ... '89: ... \"Romancia\"' and 'is the tenth and final volume'; Volume 1: 'Order 01: Vampire Hunter' ... 'Order 06: Sword Dancer (3)', 'Bonus Story ... Crossfire: Chapter 1'",
+      "supports": "89 + 3, differently edited from en-WP (different labels and page structure; its lead also contradicts itself, '95 chapters were condensed into 85 chapters', a slip the Publication section corrects to 89)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Hellsing Manga Ends as Hirano Plans New Work Next Year' (2008-10-01)",
+      "url": "https://www.animenewsnetwork.com/news/2008-10-01/hellsing-manga-ends-as-hirano-plans-new-work-next-year",
+      "quoted": "\"The November issue (released on September 30) of Shōnengahōsha's Young King Ours magazine has published the end of Kouta Hirano's Hellsing vampire action manga after 11 years.\"",
+      "supports": "end date only; no chapter count",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 30267)",
+      "quoted": "chapters: 92, volumes: 10, status: FINISHED, endDate 2008-09-30",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 95 (from the brief; not re-read; never a source for the total)",
+    "WebSearch summaries (BookWalker: 【最終巻】HELLSING(10)): cross-check only"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "none: it was this run's first request, built from the brief's API template",
+      "page_refused": "https://ja.wikipedia.org/w/api.php?action=parse&page=HELLSING&prop=wikitext&format=json&formatversion=2",
+      "how": "Wikimedia rate limit: 'You are making too many requests to the API.' One plain re-send of the same request a minute later got no answer (HTTP 000); not tried another way. ja-WP's 話数 is therefore unread."
+    }
+  ],
+  "not_found": [
+    "No publisher page prints chapter numbers; the 89 rests on en-WP and the fandom, not on a printed table of contents read here",
+    "Whether the printed volumes label chapters 'ORDER-NN' was not read on a page"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Hellsing)",
+      "old": 92,
+      "new": 89,
+      "evidence": "en-WP lists 001-089 plus three 'Bonus' Crossfire chapters; the fandom: '(89+3 chapters)', 'condensed to 89 for the ten tankoubon volume release'; Shonen Gahosha vol 10 = 本編完結. AniList's 92 = 89 + 3 Crossfire (inferred).",
+      "note": "Proposed for the curator's ruling. The three Crossfire chapters are another work printed as filler pages in vols 1-3: facts to keep, not numbers in Hellsing's chapter space. Our mapping (to chapter 12) sits in the 89 space."
+    }
+  ]
+}

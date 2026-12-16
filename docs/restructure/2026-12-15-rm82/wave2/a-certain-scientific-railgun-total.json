@@ -1,0 +1,118 @@
+{
+  "call": "correct",
+  "proposed_total": 170,
+  "series": "a-certain-scientific-railgun",
+  "anilist_manga_id": 37776,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "RM82 wave 2 brief (docs/restructure/2026-12-15-rm82/wave2/BRIEF.md), agent 08. No database touched; no repo file written.",
+  "stored": {
+    "chapters_total": 180,
+    "source": "AniList (live read 2026-12-15: chapters 180, volumes 21, FINISHED, endDate 2026-03-27)",
+    "mangaupdates_release_record": "170 (status line '21 Volumes (Completed)'); a release record, counted as a lineage nowhere",
+    "our_mapping_reaches": 96
+  },
+  "answer": {
+    "main_story_last_numbered_chapter": 170,
+    "installment_count": "170 numbered installments on ja-WP's 話数 and the fandom's list; en-WP alone prints ch 133 as two entries ('133.1. Family Status' / '133.2. Dispute') where the fandom has one ('133. Dispute'). If en-WP is right that 133 ran in two parts the installment count is 171; single-source, not settled. The printed last number is 170 either way.",
+    "numbering": "第一話 七月十六日 ... 第170話 「常盤台の超電磁砲」 ('Tokiwadai's Railgun')",
+    "which_stored_figure_is_the_publishers_count": "170 (equal to MangaUpdates' release record), not AniList's 180",
+    "confidence": "high"
+  },
+  "serialization_end": "2026-03-27 (月刊コミック電撃大王 2026年5月号)",
+  "volumes": 21,
+  "extras": {
+    "in_the_21_volumes": 10,
+    "detail": [
+      "Vol 3: 'A Certain Student's Epilogue' とある学徒の後日談集; 'A Certain Two People's Job Training [Part 1]' / '[Part 2]' とある二人の新人研修[前篇]/[後篇]: 3",
+      "Vol 5: 'Wacky Judgement' チキチキ風紀委員 (en-WP only; the fandom's vol 5 list does not carry it): 1",
+      "Vol 7: 'The Iron Bridge is a Sign of Love' 鉄橋は恋の合図: 1",
+      "Vol 11: 'A Certain Young Boy's Episode' とある少年の幕間挿話 (fandom: 73.5): 1",
+      "Vol 17: 'Encounter' 遭逢 and 'Destiny' 因縁 (fandom: 132.5, 132.75): 2",
+      "Vol 18: 'Roommate' 寮友 (both: 137.5): 1",
+      "Vol 20: 'Dear Years' いとしき歳月 (both: 162.5): 1"
+    ],
+    "outside_the_volumes": [
+      "Spin-off 『とある科学の超電磁砲外伝 アストラル・バディ』 (乃木康仁, 全30話, 全4巻) is a separate work, not in this count"
+    ],
+    "counted_by": "AniList appears to count the 10 in-volume extras; ja-WP's 話数 (全170話), the fandom's numbered list and MangaUpdates do not"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "170 numbered chapters + 10 in-volume extras (en-WP's 'Special' and decimal entries) = 180, exactly AniList's figure. AniList does not state its composition, so the match is arithmetic, not a statement. The fandom lists only 9 of the 10 extras (no 'Wacky Judgement'), so 170 + 9 = 179 on its reading; the sum holds on en-WP's list."
+  },
+  "sources": [
+    {
+      "name": "ja.wikipedia とある科学の超電磁砲 (infobox, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%81%A8%E3%81%82%E3%82%8B%E7%A7%91%E5%AD%A6%E3%81%AE%E8%B6%85%E9%9B%BB%E7%A3%81%E7%A0%B2&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "| 開始号 = 2007年4月号 | 終了号 = 2026年5月号 | 開始日 = 2007年2月21日 | 終了日 = 2026年3月27日 | 巻数 = 全21巻 | 話数 = 全170話; lead: 「2007年4月号から2026年5月号まで連載された」 with a ref to Comic Natalie 2026-03-27 「「とある科学の超電磁砲」完結、連載19年」",
+      "supports": "170 chapters, end date, 21 volumes. The Natalie ref sits on the lead's serialization sentence (the end date), not on the 話数 field, which carries no citation. Vol 21 row: 2026年10月27日, ISBN 978-4-04-952431-4",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "KADOKAWA product page, とある科学の超電磁砲（２１） (publisher)",
+      "url": "https://www.kadokawa.co.jp/product/322606000102/",
+      "quoted": "「電撃コミックス『とある魔術の禁書目録外伝 とある科学の超電磁砲（レールガン）』最終第21巻、2026年10月27日（火）発売」; 「発売日： 2026年10月27日 判型： Ｂ６判 ページ数： 224 ISBN： 9784049524314」; og:description 「御坂美琴VS沙淡扇!!　常盤台中学を巡る暗き陰謀が、ついに決着！」",
+      "supports": "vol 21 is the final volume (21 volumes); the page prints no chapter numbers",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "KADOKAWA topics 18217 (publisher's press release, PR TIMES)",
+      "url": "https://www.kadokawa.co.jp/topics/18217/",
+      "quoted": "「本作は2007年から「月刊コミック電撃大王」で連載されてきた人気作で、この第21巻をもって物語が完結を迎えます。」",
+      "supports": "21 volumes, the story complete with vol 21; no chapter count",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Kadocomi / ComicWalker work page (publisher's reader)",
+      "url": "https://comic-walker.com/detail/KC_003001_S",
+      "quoted": "embedded data: \"comics\":{\"total\":21, ... first \"とある魔術の禁書目録外伝　とある科学の超電磁砲(1)\" ... last \"とある魔術の禁書目録外伝　とある科学の超電磁砲（２１）\"",
+      "supports": "21 volumes; no per-chapter list was in the served page",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia List of A Certain Scientific Railgun chapters (via the parse API, parsed line-wise)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_A_Certain_Scientific_Railgun_chapters&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "vol 20 ChapterList '* 153. ... * 162. {{Nihongo|\"Choice\"|選択|Sentaku}}' '* 162.5. {{Nihongo|\"Dear Years\"|いとしき歳月|...}}'; section '==Chapters not yet in tankōbon format==' ends '* 170. {{Nihongo|\"Tokiwadai's Railgun\"|常盤台の{{ruby-ja|超電磁砲|レールガン}}|Tokiwadai no Rērugan}}'; vol 17 '* Special. {{Nihongo|\"Encounter\"|遭逢|Sōhō}}' '* Special. {{Nihongo|\"Destiny\"|因縁|In'nen}}' '* 133.1. {{Nihongo|\"Family Status\"|家格|Kakaku}}' '* 133.2. {{Nihongo|\"Dispute\"|抗爭|Hanzen}}'",
+      "supports": "integer chapters 1-170, none missing; 10 extras (8 'Special' + 137.5 + 162.5); vol 21's list is empty and 163-170 still sit under 'not yet in tankōbon' (stale since vol 21's release)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "toarumajutsunoindex.fandom.com: Toaru Kagaku no Railgun Manga Chapter 170, Volume 21, and the manga page (MediaWiki API)",
+      "url": "https://toarumajutsunoindex.fandom.com/api.php?action=parse&page=Toaru_Kagaku_no_Railgun_Manga_Chapter_170&prop=wikitext&format=json&formatversion=2",
+      "quoted": "Chapter 170: \"'''Tokiwadai's Railgun''' ... is the 170th and final chapter of the Toaru Kagaku no Railgun manga series, released on March 27th 2026 in Monthly Comic Dengeki Daioh.\" |x-volnum = 21 |ch-next = (empty); Volume 21: \"the twenty-first and final volume ... released on October 27th 2026\", ==Chapters== Chapter 163 ... Chapter 170; manga page: integer entries 1-170 with none missing, extras 'Special' x4 (016_special, 017_special_1, 017_special_2, 039_special), 73.5, 132.5, 132.75, 137.5, 162.5",
+      "supports": "170 as the last numbered chapter, vol 21 = 163-170, end date; a differently edited wiki from en-WP (its labels differ: 'A Certain Pair's Job Training', decimals 132.5/132.75 where en-WP prints 'Special')",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 37776)",
+      "quoted": "chapters: 180, volumes: 21, status: FINISHED, endDate 2026-03-27",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 170 (from the brief; not re-read; not a lineage)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%81%A8%E3%81%82%E3%82%8B%E7%A7%91%E5%AD%A6%E3%81%AE%E8%B6%85%E9%9B%BB%E7%A3%81%E7%A0%B2&prop=wikitext&format=json&formatversion=2&redirects=1 (which cites it)",
+      "page_refused": "https://natalie.mu/comic/news/665676 (Comic Natalie's report of the ending, 2026-03-27)",
+      "how": "HTTP 405 to a plain client name; not tried another way"
+    }
+  ],
+  "not_found": [
+    "No publisher page read here prints chapter numbers (KADOKAWA's product and topic pages carry blurbs; the Kadocomi page served no chapter list); the 170 rests on ja-WP, en-WP and the fandom",
+    "Whether ch 133 was one or two installments: only en-WP splits it (133.1 / 133.2); unresolved"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (A Certain Scientific Railgun)",
+      "old": 180,
+      "new": 170,
+      "evidence": "ja-WP 話数 = 全170話; fandom 'the 170th and final chapter'; en-WP list ends at '* 170.' with integers 1-170 complete. AniList's 180 = 170 + 10 in-volume extras (inferred).",
+      "note": "Proposed for the curator's ruling; the 10 extras are facts to keep, not numbers in the chapter space"
+    }
+  ]
+}

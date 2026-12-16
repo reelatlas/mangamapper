@@ -1,0 +1,116 @@
+{
+  "call": "scope_call",
+  "proposed_total": null,
+  "series": "dr-stone",
+  "anilist_manga_id": 98416,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "RM82 wave 2, agent 07. No batch PROTOCOL.md or context file was named; the shape follows the wave 1 dorohedoro-total.json and the brief's list. No database touched, no repo file written.",
+  "stored": {
+    "chapters_total": 236,
+    "source": "AniList (live read 2026-12-15: chapters 236, volumes 27, FINISHED, endDate 2024-04-04)"
+  },
+  "answer": {
+    "main_story_last_numbered_chapter": 232,
+    "installment_count_main_story": 232,
+    "numbering": "Z=1 ... Z=232 (ja-WP: 「話数カウントは「Z=○」。」); the last is Z=232 「最終話 Dr.STONE」 ('Final Chapter: Dr. Stone'), in vol 26. No chapter 0 and no split chapter found (ch 223 is TITLED \"0\", it is not a chapter 0)",
+    "printed_number_vs_count": "the same for the main story: 232 numbered installments, last printed number 232",
+    "after_story_volume": "Vol 27 「FUTURE SCIENCE」 (Shueisha 2024-04-04; Viz 'Dr. STONE, Vol. 27', 2025-06-03), numbered on from the 26-volume main story by both publishers. It holds 4 installments that carry no Z= number: the one-shot 「TERRAFORMING」 (1) and the after-story 「4D SCIENCE」 1D-3D (3)",
+    "figures_for_the_scope_call": {
+      "main_story_only": 232,
+      "main_story_plus_vol_27": 236
+    },
+    "which_stored_figure_is_the_publishers_count": "232 is the main story's numbering; 236 is AniList's figure and equals 232 + vol 27's 4 unnumbered installments. Whether vol 27 is in scope is a ruling (the Masamune-kun vol 11 shape), not a finding: not picked here",
+    "confidence": "high (both figures and the composition); the scope is Sean's call"
+  },
+  "serialization_end": "2022-03-07 (Weekly Shonen Jump 2022年14号); start 2017-03-06 (2017年14号). After-story installments: TERRAFORMING in WSJ 2022年31号 (2022-07-04); 4D SCIENCE in WSJ 2023年49号 (2023-11-06), 2024年3号 (2023-12-18), 2024年4・5合併号 (2023-12-25)",
+  "volumes": "27 (26 main-story volumes + vol 27, the 続編スピンオフ volume; ja-WP: 「全27巻(本編26巻＋続編スピンオフ1巻)」)",
+  "extras": {
+    "in_vol_27": 4,
+    "detail": [
+      "「TERRAFORMING」, a 51-page 'comeback' one-shot, WSJ 2022年31号 on 2022-07-04, the day vol 26 went on sale (ja-WP, citing Comic Natalie 2022-07-04, natalie.mu/comic/news/484069; not read): 1",
+      "「4D SCIENCE」, a three-part after-story 'その後を描く特別スピンオフ' (en-WP: '1D. \"Future Message\"', '2D. \"Future Road Map\"', '3D. \"Future Science\"'): 3"
+    ],
+    "outside_the_count": [
+      "『Dr.STONE reboot:百夜』 (Boichi), WSJ 2019年48号 to 2020年4・5合併号, 全9話, its own single volume (2020-03-04): a separate spin-off work, not in either figure"
+    ],
+    "counted_by": "AniList counts vol 27's four installments (its endDate 2024-04-04 is vol 27's Japanese release date, and its volumes 27 include it); MangaUpdates' status line '27 Volumes (Complete)' also includes vol 27 while its release record stops at 232"
+  },
+  "why_the_catalogs_differ": {
+    "status": "found (the sum) / inferred (AniList's own composition)",
+    "reason": "232 Z-numbered chapters + 1 one-shot (TERRAFORMING) + 3 after-story parts (4D SCIENCE 1D-3D) = 236, exactly AniList's figure, and AniList's endDate 2024-04-04 is vol 27's release date (ja-WP: 「FUTURE SCIENCE」2024年4月9日発行（4月4日発売）), so AniList's record runs through vol 27. AniList prints no breakdown, so its own composition is inferred from the exact match."
+  },
+  "sources": [
+    {
+      "name": "ja.wikipedia Dr.STONE (infobox, lead and 書誌情報, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=Dr.STONE&prop=wikitext&format=json&formatversion=2",
+      "quoted": "| 開始号 = 2017年14号 | 終了号 = 2022年14号 | 開始日 = 2017年3月6日 | 終了日 = 2022年3月7日 | 巻数 = 全27巻(本編26巻＋続編スピンオフ1巻) | 話数 = 全232話; 「話数カウントは「Z=○」。」; 「2023年には、全3回にわたって本編最終回のその後を描く特別スピンオフ「4D SCIENCE」が『週間少年ジャンプ』に掲載された。」; 「「TERRAFORMING 」と「4D SCIENCE」を収録したものが27巻にあたる。」; volume list: 「*# 「未来を唆るもの」2022年7月9日発行（7月4日発売）」, 「*# 「FUTURE SCIENCE」2024年4月9日発行（4月4日発売）、{{ISBN|978-4-08-884037-6}}」",
+      "supports": "232 Z-numbered chapters; 27 volumes = 26 main + 1 after-story; vol 27's contents and date. The 連載 sentence in the lead carries two refs (not read); 全232話 in the infobox carries none",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Viz Media, Shonen Jump chapter index for Dr. STONE (the English publisher)",
+      "url": "https://www.viz.com/shonenjump/chapters/dr-stone",
+      "quoted": "233 distinct entries 'Ch. 1' ... 'Ch. 232', then 'Ch. 232.1' (link title 'Dr. STONE, Chapter 232.1'); no integer gaps",
+      "supports": "the main story's English numbering ends at 232, contiguous; one later extra on a decimal sort key (inferred to be TERRAFORMING, the only Jump one-shot before vol 27; not opened)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Viz Media, Dr. STONE, Vol. 27 (product page)",
+      "url": "https://www.viz.com/manga-books/manga/dr-stone-volume-27-0/product/8342",
+      "quoted": "'Dr. STONE , Vol. 27' ... 'Senku and pals are determined to build the ultimate scientific creation—a time machine! But one day, they receive an ominous message from the future.' ... 'Release June 3, 2025 ISBN-13 978-1-9747-5576-9 ... Length 208 pages Series Dr. STONE'",
+      "supports": "the English publisher also numbers the after-story volume on as vol 27 of the series (the scope question is real on both publishers)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia List of Dr. Stone chapters (via the parse API)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Dr._Stone_chapters&prop=wikitext&format=json&formatversion=2",
+      "quoted": "lead: 'serialized in Weekly Shōnen Jump from March 6, 2017, to March 7, 2022 ... in 26 tankōbon volumes as of July 2022. A 27th tankōbon volume was released on April 4, 2024.'; vol 26: '* 232. {{Nihongo|\"Final Chapter: Dr. Stone\"|最終話 Dr.STONE|...}}'; vol 27 (Future Science, April 4, 2024): '* One-shot: \"Terraforming\"', '* Bonus: 4D Science', '** 1D. \"Future Message\"', '** 2D. \"Future Road Map\"', '** 3D. \"Future Science\"'",
+      "supports": "232 '* N.' chapter entries, max 232; vol 27's four installments named. Parsed line-wise it carries a label typo: '202.' is absent and '206.' is printed twice ('Universe of Zeroes and Ones', 'Dawn of the Computer'), so its labels between 202 and 206 are off while its entry count (232) holds; Viz's contiguous index is the numbering witness",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 98416)",
+      "quoted": "chapters: 236, volumes: 27, status: FINISHED, endDate 2024-04-04",
+      "supports": "the stored value; its endDate matches vol 27's release",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 232 and status line '27 Volumes (Complete)' (from the task; not re-read; never a lineage)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83&prop=wikitext&format=json&formatversion=2 (the same publisher, met on this agent's other series)",
+      "page_refused": "https://books.shueisha.co.jp/items/contents.html?isbn=978-4-08-882495-6 (Shueisha's product pages)",
+      "how": "HTTP 403 from CloudFront ('configured to block access from your country'); Shueisha's Dr.STONE vol 26 / vol 27 pages were therefore not requested. Not tried another way"
+    },
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=Dr.STONE&prop=wikitext&format=json&formatversion=2 (which cites it)",
+      "page_refused": "https://natalie.mu/comic/news/484069 (Comic Natalie on vol 26 and TERRAFORMING)",
+      "how": "not requested: Comic Natalie refused a plain client in wave 1 (HTTP 405)"
+    }
+  ],
+  "not_found": [
+    "No Japanese publisher page read here prints the chapter numbers; the 232 rests on ja-WP, Viz's chapter index and en-WP's entry count",
+    "No publisher statement says whether TERRAFORMING or the 4D SCIENCE parts carry Z= numbers; every source read gives them none (en-WP: 'One-shot', '1D'-'3D'; Viz: 232.1)"
+  ],
+  "repairs": [],
+  "scope_call_for_sean": {
+    "question": "Does Dr. STONE's chapter total include vol 27 「FUTURE SCIENCE」, the after-story volume both Shueisha and Viz number on from the 26-volume main story?",
+    "if_main_story_only": {
+      "total": 232,
+      "repair": {
+        "field": "series chapter total (Dr. STONE)",
+        "old": 236,
+        "new": 232
+      }
+    },
+    "if_vol_27_in_scope": {
+      "total": 236,
+      "repair": "none: keep the stored 236, but note that 233-236 are not printed numbers (the four installments are a one-shot and 1D-3D)"
+    },
+    "note": "The anime (our mapping reaches 232) adapts the main story; whether it touches vol 27 is outside this question"
+  }
+}

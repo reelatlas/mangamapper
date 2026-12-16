@@ -1,0 +1,124 @@
+{
+  "call": "cannot_be_settled",
+  "proposed_total": null,
+  "series": "kamisama-kiss",
+  "anilist_manga_id": 38157,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "RM82 wave 2 brief (agent 09). No database touched, no repo file written. Both Wikipedias answered HTTP 429 and were not tried again, which left the figure on one citable lineage; the R3 bar (2+) is not met, so the call is an honest gap, not 149.",
+  "stored": { "chapters_total": 154, "source": "AniList (live read 2026-12-15: chapters 154, volumes 25, FINISHED, start 2008-02-20, end 2016-05-20)" },
+  "answer": {
+    "main_story_last_numbered_chapter": null,
+    "leaning": "149 (one lineage: kamisamahajimemashita.fandom; MangaDex's lastChapter 149 agrees as a cross-check). Not delivered as the figure because no second independent source was read.",
+    "numbering": "The fandom's numbering runs Chapter 001-149 (allpages: every integer 1-149 has a page) with half-numbered extras between them; 'Chapter 149 is one hundred forty-nine and final chapter of Kamisama Hajimemashita', volume 25.",
+    "printed_number_vs_count": "Not settled on pages: no publisher page read prints chapter numbers (Hakusensha's pages carry blurbs only).",
+    "which_figure_is_the_publishers_count": "cannot be settled from what was reachable; 149 is the likely main-story number, not AniList's 154",
+    "confidence": "low-medium for 149 (one lineage + one cross-check); high for 25 volumes and the end date"
+  },
+  "serialization_end": "Hana to Yume 2016 No. 12, 2016-05-20 (ANN 2016-05-20: 'The manga ended its run in the 12th issue of Hakusensha's Hana to Yume magazine on Friday'); ANN 2016-03-05 had announced 'will end in four more chapters'",
+  "volumes": "25 (vol 25 = 「感動のシリーズ最終巻」, Hakusensha, 2016-08-19); plus 13.5 and 25.5 official fanbooks (not numbered volumes of the story)",
+  "extras": {
+    "in_volume_extras_per_fandom": [
+      "Chapter 079.5 (vol 13)",
+      "Chapter 088.5 (no volume given)",
+      "Special Episode 1 and Special Episode 2 (vol 15)",
+      "Special Episode 3 = Chapter 089.5 'Winter Special' (vol 16)",
+      "Chapter 090.5 (no volume given)",
+      "Special Episode 4 (vol 20)",
+      "Special Episode 5 (vol 22)"
+    ],
+    "after_the_end": [
+      "「その後の２人」, a 32-page newly drawn epilogue in 神様はじめました 25.5 公式ファンブック (Hakusensha, 2016-12-20; publisher page: 「◆描きおろしまんが「その後の２人」32p収録」); AniList carries it as its own ONE_SHOT entry 123598",
+      "A special short chapter in The Hana to Yume, 2018-04-25 (ANN 2018-04-05)",
+      "A spinoff chapter in ザ花とゆめ神, 2020-01-27 (ANN 2019-10-25 headline; the fandom's 'Extra Edition', dated March 1, 2020 there); AniList ONE_SHOT entry 115147",
+      "The fandom's 'Bonus Chapter' and 'Chapter 149.6' (8 pages), placement not stated"
+    ],
+    "note": "The fandom's extra pages are stubs with conflicting placements (88.5 and 90.5 carry no volume); the count of in-volume extras cannot be fixed from them. MangaDex holds 78.5, 79.5, 86.5, 88.5, 89.1-89.3, 89.5, 90.5, 95.5, 119.5, 131.5, 149.5, 149.6 and a '150' outside any volume (scanlator sort keys, not printed numbers)."
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "AniList's 154 is 5 more than 149; AniList does not state its composition, and the candidate extras (8 in-volume specials per the fandom, the 25.5 epilogue, the 2018 and 2020 specials) do not single out a set of 5. That 154 adds extras to 149 is inferred, not found. MangaUpdates' 149 is a release record and is not counted as a lineage."
+  },
+  "sources": [
+    {
+      "name": "Hakusensha, 神様はじめました 25 (publisher's volume page)",
+      "url": "https://www.hakusensha.co.jp/comicslist/46707/",
+      "quoted": "「■ISBNコード：9784592215059 ■シリーズ名：花とゆめコミックス」; 「■発売日： 2016.08.19」; 「…未来に向かい足を踏み出していく…!!感動のシリーズ最終巻☆ 2016年8月刊。」",
+      "supports": "vol 25 is the final volume; no chapter numbers printed",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Hakusensha, 神様はじめました 25.5 公式ファンブック (publisher's page)",
+      "url": "https://www.hakusensha.co.jp/comicslist/48745/",
+      "quoted": "「「神様はじめました」全25巻にわたるキャラ＆ストーリー徹底解説！８年に及んだ連載のカラーイラスト大全！…初公開の最終回下絵３２ｐ！…◆描きおろしまんが「その後の２人」32p収録。」; 発売日 2016.12.20; ISBN 9784592215066",
+      "supports": "全25巻; the after-story epilogue sits in a fanbook, not a numbered story volume",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Kamisama Kiss Manga to End in 4 Chapters' (posted 2016-03-05)",
+      "url": "https://www.animenewsnetwork.com/news/2016-03-05/kamisama-kiss-manga-to-end-in-4-chapters/.99434",
+      "quoted": "\"Julietta Suzuki 's Kamisama Kiss ( Kamisama Hajimemashita ) manga will end in four more chapters. The manga's next chapter will be in the ninth issue on April 5, and if it doesn't take a break after that it will end in the 12th issue on May 20.\"",
+      "supports": "end date (prospective); no chapter number given",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Kamisama Kiss Manga Gets New Anime DVD in December With Fanbook' (posted 2016-05-20)",
+      "url": "https://www.animenewsnetwork.com/news/2016-05-20/kamisama-kiss-manga-gets-new-anime-dvd-in-december-with-fanbook/.102299",
+      "quoted": "\"The manga ended its run in the 12th issue of Hakusensha 's Hana to Yume magazine on Friday\"; \"The fanbook will include a 32-page epilogue manga by Suzuki tentatively titled \\\"Sono Ato no Futari\\\"\"",
+      "supports": "end date; the epilogue's home",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Kamisama Kiss Manga Gets Special Chapter on April 25' (posted 2018-04-05)",
+      "url": "https://www.animenewsnetwork.com/news/2018-04-05/kamisama-kiss-manga-gets-special-chapter-on-april-25/.129975",
+      "quoted": "\"Julietta Suzuki will publish a special short chapter of her Kamisama Kiss ( Kamisama Hajimemashita ) manga in the magazine's The Hana to Yume sister magazine on April 25.\"; \"ended the series in May 2016 with 25 volumes\"",
+      "supports": "a post-end extra; 25 volumes",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "kamisamahajimemashita.fandom.com: 'Volumes and Chapters', 'Chapter 149', the extra pages (MediaWiki API)",
+      "url": "https://kamisamahajimemashita.fandom.com/api.php?action=parse&page=Volumes_and_Chapters&prop=wikitext&format=json&formatversion=2",
+      "quoted": "Volume 25 row: \"*[[Chapter 144]] *[[Chapter 145]] *[[Chapter 146]] *[[Chapter 146]] *[[Chapter 147]] *[[Chapter 148]] *[[Chapter 149]] |2016/08/19\"; Chapter 149: \"'''Chapter 149''' is one hundred forty-nine and final chapter of ''[[Kamisama Hajimemashita]]''.\"",
+      "supports": "149 as the last numbered chapter (the only citable lineage for the number). The table has defects: vol 6 lists 036 twice (no 035), vol 21 lists only 123-125 (120-122 missing), vol 25 lists 146 twice; the allpages index nonetheless has a page for every integer 1-149",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 38157)",
+      "quoted": "chapters: 154, volumes: 25, status: FINISHED, startDate 2008-02-20, endDate 2016-05-20",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaDex API manga d8f7ffd5-8ad8-4d17-a40c-12fe7e032674: lastChapter 149, lastVolume 25, completed; aggregate: 166 entries, vol 25 = ...147, 148, 149, 149.5, 149.6, and a '150' outside any volume",
+    "MangaUpdates' release record 149 and its status line '25 Volumes + 25.5 (Complete)' (from the task; not re-read; never a lineage)",
+    "Web search summaries: a retailer (tankobonbon) 'Chapters Included 144-148' for Viz vol 25 and a review blog's 'Chapter 144 to the final chapter' (not fetched; instant-answer tier, and they disagree)",
+    "A storefront (k-manga) '25巻 完結/181話' is a digital re-cut count, not the serialization numbering"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "(first request of the task)",
+      "page_refused": "https://ja.wikipedia.org/w/api.php?action=parse&page=神様はじめました&prop=wikitext&format=json&formatversion=2",
+      "how": "HTTP 429 'You are making too many requests to the API' on the first request; not tried again"
+    },
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php (the 429 above)",
+      "page_refused": "https://en.wikipedia.org/w/api.php (List of Shugo Chara! chapters; the Wikimedia API refused the session, so List of Kamisama Kiss chapters was not requested)",
+      "how": "HTTP 429, retry-after: 1; no second route"
+    }
+  ],
+  "not_found": [
+    "No publisher page prints chapter numbers; Viz's own volume 25 page was not located (budget)",
+    "What settles it: ja-WP's 話数 field or en-WP's 'List of Kamisama Kiss chapters' once the Wikimedia API answers, or a printed table of contents of vol 25"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Kamisama Kiss)",
+      "old": 154,
+      "new": null,
+      "evidence": "Leaning 149 (fandom 'final chapter'; MangaDex cross-check), but only one citable lineage was reachable; held as an honest gap rather than a one-source correction.",
+      "note": "No change proposed until a second lineage is read; flag for a re-run of the Wikipedia reads"
+    }
+  ]
+}

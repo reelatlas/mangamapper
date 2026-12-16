@@ -1,0 +1,124 @@
+{
+  "call": "correct",
+  "proposed_total": 239,
+  "series": "undead-unluck",
+  "anilist_manga_id": 114791,
+  "question": "chapter total of the finished manga by the publisher's own numbering (RM82 wave 2, agent 14)",
+  "date_read": "2026-12-15",
+  "protocol_note": "The brief names no batch PROTOCOL.md; the shape follows wave1/dorohedoro-total.json and the brief's list. No database touched, no repo file written.",
+  "stored": {
+    "chapters_total": 244,
+    "source": "AniList (live read 2026-12-15, Media 114791: chapters 244, volumes 27, FINISHED, startDate 2020-01-20, endDate 2025-01-27)",
+    "mangaupdates_release_record": "239 (from the brief: status line '27 Volumes (Complete)'; a scanlation release record, counted as a lineage nowhere)",
+    "our_mapping_reaches": 53
+  },
+  "answer": {
+    "main_story_last_numbered_chapter": 239,
+    "installment_count": 239,
+    "numbering": "No.1 ... No.239 (Viz 'Ch. 1' ... 'Ch. 239'); ch 239 「死と運」 ('Deadluck'), the final chapter, 26 pages, WSJ 2025 No. 9. No chapter 0 and no split chapter found (Viz's list runs 1-239 with 239 distinct numbers; en-WP's numbered lists run contiguously to 239), so the printed last number and the installment count agree",
+    "which_stored_figure_is_the_publishers_count": "239 (ja-WP 話数, en-WP, Viz's chapter list, the fandom), not AniList's 244",
+    "confidence": "high for 239 as the last numbered chapter; medium for the composition of AniList's +5"
+  },
+  "serialization_end": "2025-01-27 (Weekly Shonen Jump 2025 No. 9; ja-WP 終了号 = 2025年9号, 終了日 = 2025年1月27日 citing Comic Natalie 2025-01-27; Oricon 2025-01-27: 「本日27日発売の連載誌『週刊少年ジャンプ』9号にて最終回を迎えた」)",
+  "serialization_start": "2020-01-20 (WSJ 2020 No. 8)",
+  "volumes": 27,
+  "final_volume": "アンデッドアンラック 27 「死と運」, Shueisha Jump Comics, 2025-04-04, ISBN 978-4-08-884412-1 (ja-WP 書誌情報; fandom Volume 27: 192 pages). Chapters 233-239 + a newly drawn Epilogue",
+  "extras": {
+    "in_the_27_volumes": "1 newly drawn Epilogue (エピローグ) in vol 27, split into 5 parts labeled Ep.1-Ep.5, 32 pages, not numbered in the 1-239 space",
+    "detail": [
+      "Vol 27 Epilogue per the fandom: 'Ep.1. Unsung Hero', 'Ep.2. Shishiqiushi', 'Ep.3. к милому идти семь верст - не околица', 'Ep.4. Longe Dos Olhos, Perto De Coração', 'Ep.5. The Best Death' (fandom Epilogue page: 'split into 5 episodes set after the ending', page = 32, date = April 4, 2025)",
+      "That new material exists in vol 27 is a second lineage: the series' official X post quoted on ANN 2025-02-02, 「26巻&描き下ろしエピソード収録の最終27巻は4月に発売‼️」; the 5-part split and its labels rest on the fandom alone"
+    ],
+    "outside_the_27_volumes": [
+      "The January 2019 one-shot in Weekly Shonen Jump (en-WP lead: 'A one-shot chapter was published in ... Weekly Shōnen Jump in January 2019'); not in the 1-239 numbering",
+      "The mosaic 'おまけ漫画' strip drawn for the official X account (ANN 2025-02-02 quotes 「戸塚先生描き下ろしおまけ漫画到着」); not a chapter",
+      "Three JUMP j BOOKS novels (ja-WP 書誌情報); separate works"
+    ],
+    "after_story_numbered_on": "no. The Epilogue is labeled エピローグ / Ep.1-5, not 240-244, per the fandom, so the publisher does not number on and there is no scope call. Caveat: Shueisha's own vol 27 contents page could not be read (503), so the label rests on the fandom"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "239 numbered chapters + the vol 27 Epilogue's 5 parts (Ep.1-Ep.5) = 244, exactly AniList's figure. AniList does not state its composition, so the match is arithmetic, not a statement. (The 2019 one-shot does not fit the sum alongside the five parts.)"
+  },
+  "sources": [
+    {
+      "name": "ja.wikipedia アンデッドアンラック (infobox and 書誌情報, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%82%A2%E3%83%B3%E3%83%87%E3%83%83%E3%83%89%E3%82%A2%E3%83%B3%E3%83%A9%E3%83%83%E3%82%AF&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "| 出版社 = [[集英社]] | 掲載誌 = [[週刊少年ジャンプ]] | 開始号 = 2020年8号 | 終了号 = 2025年9号 | 開始日 = 2020年1月20日 | 終了日 = 2025年1月27日{{R|natalie20250127}} | 巻数 = 全27巻 | 話数 = 全239話; 書誌情報: 「*# 「死と運」2025年4月4日発売 … {{ISBN|978-4-08-884412-1}}」",
+      "supports": "239 chapters, 27 volumes, end date. The reference sits on the end date (Comic Natalie 2025-01-27), not on 話数",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Viz Media, Shonen Jump 'Undead Unluck' chapter list (the English publisher)",
+      "url": "https://www.viz.com/shonenjump/chapters/undead-unluck",
+      "quoted": "239 chapter entries 'Ch. 1' ... 'Ch. 239'; the last links '/shonenjump/undead-unluck-chapter-239/chapter/45225'",
+      "supports": "the last numbered chapter is 239; no extra entries on the list",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia List of Undead Unluck chapters (via the parse API)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Undead_Unluck_chapters&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "lead: \"The manga was serialized in the same magazine from January 20, 2020, ... to January 27, 2025. Shueisha collected its chapters in 27 individual tankōbon volumes, released from April 3, 2020, to April 4, 2025.\"; vol 27: \"{{Numbered list|start=233 |\\\"Easter Egg\\\" ...\" and \"{{Numbered list|start=237 |\\\"Game Cleared\\\" |\\\"01\\\" |{{Nihongo|\\\"Deadluck\\\"|死と運|Deddorakku}}\" (= 233-239)",
+      "supports": "239 last numbered chapter in vol 27; 27 volumes. The list does not mention the Epilogue",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "undead-unluck.fandom.com Volume 27, Chapter 239 and Epilogue (MediaWiki API)",
+      "url": "https://undead-unluck.fandom.com/api.php?action=parse&page=Volume_27&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "Volume 27: \"is the twenty-seventh and final volume\"; \"*239. ''[[Chapter 239|Deadluck]]'' *''[[Epilogue]]'' **Ep.1. ''Unsung Hero'' ... **Ep.5. ''The Best Death''\"; Chapter 239: \"is the 239th and final chapter\", \"|page = 26 |date = January 27, 2025 |issue = 9, 2025\"; Epilogue (https://undead-unluck.fandom.com/api.php?action=parse&page=Epilogue&prop=wikitext&format=json&formatversion=2): \"'''The Epilogue''' (エピローグ ''Epirōgu'') is split into 5 episodes set after the ending\", \"|page = 32 |date = April 4, 2025\"",
+      "supports": "239 final; the vol 27 Epilogue in 5 parts, which is what makes 244",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Oricon News, 『アンデッドアンラック』完結、連載5年に幕 (2025-01-27 00:00)",
+      "url": "https://www.oricon.co.jp/news/2365895/full/",
+      "quoted": "「本日27日発売の連載誌『週刊少年ジャンプ』9号にて最終回を迎えた。2020年1月の連載スタートから5年の歴史に幕を下ろした。」; 「最終話はセンターカラーの26ページ掲載されており、…続く26巻・最終27巻・小説版第3弾が4月に発売される。」",
+      "supports": "end date and issue; 27 final volumes; 26-page finale (agrees with the fandom's page = 26). No chapter number",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Yoshifumi Tozuka's Undead Unluck Manga Ends' (posted 2025-01-26 10:00 EST) and 'Undead Unluck Manga's Final Volume to Add New Story Content' (posted 2025-02-02 22:35 EST)",
+      "url": "https://www.animenewsnetwork.com/news/2025-02-02/undead-unluck-manga-final-volume-to-add-new-story-content/.220769",
+      "quoted": "2025-01-26 (https://www.animenewsnetwork.com/news/2025-01-26/yoshifumi-tozuka-undead-unluck-manga-ends/.220469): \"This year's ninth issue of Shueisha's Weekly Shonen Jump magazine published the final chapter of Yoshifumi Tozuka's Undead Unluck manga on Monday.\"; 2025-02-02: \"The post added that the final volume will add previously unseen, newly drawn chapter or chapters.\" quoting the official X post 「26巻&描き下ろしエピソード収録の最終27巻は4月に発売‼️」",
+      "supports": "the ending issue; that vol 27 adds newly drawn material (the Epilogue). No chapter number",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 114791)",
+      "quoted": "chapters: 244, volumes: 27, status: FINISHED, endDate 2025-01-27",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 239 (from the brief; not re-read)",
+    "ciatr.jp's title '最終話(239話)' seen in a web-search result (a content farm; not read, not cited)",
+    "A web-search summary naming bookwalker's '全223話' (a storefront unit count; not read, not cited)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%82%A2%E3%83%B3%E3%83%87%E3%83%83%E3%83%89%E3%82%A2%E3%83%B3%E3%83%A9%E3%83%83%E3%82%AF&prop=wikitext&format=json&formatversion=2&redirects=1 (whose 書誌情報 cites it)",
+      "page_refused": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-884412-1 (Shueisha's vol 27 page)",
+      "how": "HTTP 503 on three requests under the same plain client name across the run (a server error, not a login or CAPTCHA); not tried another way. This is the page that would print the Epilogue's own label"
+    },
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%82%A2%E3%83%B3%E3%83%87%E3%83%83%E3%83%89%E3%82%A2%E3%83%B3%E3%83%A9%E3%83%83%E3%82%AF&prop=wikitext&format=json&formatversion=2&redirects=1 (ref natalie20250127 on the end date)",
+      "page_refused": "https://natalie.mu/comic/news/609160 (Comic Natalie, 2025-01-27)",
+      "how": "HTTP 405 to a plain client name; not tried another way"
+    }
+  ],
+  "not_found": [
+    "No publisher page read prints chapter numbers or the vol 27 contents; the Epilogue's Ep.1-5 labels rest on the fandom alone",
+    "Neither Wikipedia mentions the Epilogue"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Undead Unluck)",
+      "old": 244,
+      "new": 239,
+      "evidence": "ja-WP 話数 = 全239話; Viz's chapter list ends at Ch. 239; en-WP vol 27 = 233-239; fandom 'the 239th and final chapter'. AniList's 244 = 239 + the vol 27 Epilogue's 5 parts (inferred).",
+      "note": "Proposed for the curator's ruling; the 5-part Epilogue is a fact to keep (a side_story-shaped extra), not numbers in the chapter space. No anime row reaches it (our mapping ends at 53)"
+    }
+  ]
+}

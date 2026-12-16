@@ -1,0 +1,102 @@
+{
+  "call": "correct",
+  "proposed_total": 139,
+  "series": "attack-on-titan",
+  "anilist_manga_id": 53390,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "RM82 wave 2 brief (docs/restructure/2026-12-15-rm82/wave2/BRIEF.md), agent 03. No database touched; no repo file written.",
+  "stored": { "chapters_total": 141, "source": "AniList (live read 2026-12-15: chapters 141, volumes 34, FINISHED, start 2009-09-09, end 2021-04-09)" },
+  "answer": {
+    "main_story_last_numbered_chapter": 139,
+    "installment_count_of_main_story": 139,
+    "numbering": "第1話 ... 第139話 「あの丘の木に向かって」 ('Toward the Tree on That Hill'); no chapter 0 and no split chapter found, so the last printed number and the count are the same",
+    "which_stored_figure_is_the_publishers_count": "139 (equal to MangaUpdates' release record), not AniList's 141",
+    "confidence": "high"
+  },
+  "serialization_end": "2021-04-09 (Bessatsu Shonen Magazine / 別冊少年マガジン 2021年5月号)",
+  "volumes": 34,
+  "final_volume": "進撃の巨人 (34), Kodansha, 2021-06-09, 初出 『別冊少年マガジン』2021年1月号～5月号 (five installments, chs 135-139)",
+  "extras": {
+    "in_the_34_volumes": 2,
+    "detail": [
+      "Vol 3: 特別編「リヴァイ兵士長」 ('Captain Levi'), unnumbered, listed by Kodansha's own table of contents as '(番外編)特別編 リヴァイ兵士長' ahead of 左腕の行方 (ch 10): 1",
+      "Vol 5: 特別編「イルゼの手帳」 ('Ilse's Notebook'), unnumbered, listed by Kodansha as '特別編 イルゼの手帳' ahead of まだ目を見れない (ch 19): 1"
+    ],
+    "outside_the_34_volumes": [
+      "「悪童」 ('Bad Boy'), a Levi side story first released 2024 (the fandom gives JA 2024-05-01), printed in an 88-page booklet bundled with the art book 'Attack on Titan FLY'; Kodansha USA / Penguin Random House sold it as 'Attack on Titan 35: FLY Collector's Box Set' (2025-06-03). The fandom files it as 'Volume 35', side story s3. ja-WP still reads 全34巻 and does not mention it. It is unnumbered and not mainline; it does not continue the chapter numbering. Whether an English '35' label is a numbered volume in scope is noted, not ruled: it adds no chapter number and is not in AniList's 141 either (139 + 3 would be 142)."
+    ],
+    "counted_by": "AniList appears to count the two in-volume specials (139 + 2 = 141); ja-WP, the fandom's 'Chapters = 139', Kodansha's own 15th-anniversary copy and MangaUpdates do not"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "139 numbered chapters + 2 in-volume specials (Captain Levi, vol 3; Ilse's Notebook, vol 5) = 141, exactly AniList's figure. AniList does not state its composition, so the match is arithmetic, not a statement. The specials are FOUND (Kodansha's tables of contents); their being AniList's extra two is inferred."
+  },
+  "sources": [
+    {
+      "name": "Kodansha, 進撃の巨人マガジン15周年号 (publisher's product page, 2024-11-06)",
+      "url": "https://www.kodansha.co.jp/comic/products/0000404326",
+      "quoted": "「『進撃の巨人』15周年記念！ 関係者が選んだ「原作139話のうち『進撃の巨人』に深くのめり込んだ回」を収録！」",
+      "supports": "the publisher's own statement that the original manga is 139 chapters",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Kodansha, 進撃の巨人 (34) (publisher's volume page)",
+      "url": "https://www.kodansha.co.jp/comic/products/0000352102",
+      "quoted": "「「進撃の巨人」ついに完結。」; 「発売日 2021年06月09日 ISBN 9784065234174 ... ページ数 248ページ」; 「初出 『別冊少年マガジン』２０２１年１月号～５月号」",
+      "supports": "vol 34 is the final volume (34 volumes); serialization ran to the 2021年5月号. The page prints no chapter numbers",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Kodansha, 進撃の巨人 (3) and (5) (publisher's volume pages, 目次)",
+      "url": "https://www.kodansha.co.jp/comic/products/0000017196 ; https://www.kodansha.co.jp/comic/products/0000017298",
+      "quoted": "vol 3 目次: 「(番外編)特別編　リヴァイ兵士長 / 左腕の行方 / 応える / 偶像 / 傷」; vol 5 目次: 「特別編　イルゼの手帳 / まだ目を見れない / 特別作戦班 / 開門 / 長距離索敵陣形」",
+      "supports": "the two in-volume specials exist and are unnumbered, set apart from the numbered chapters (vol 3 = chs 10-13, vol 5 = chs 19-22)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ja.wikipedia 進撃の巨人 (infobox, lead and volume table, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA&prop=wikitext&format=json&formatversion=2",
+      "quoted": "「| 終了号 = 2021年5月号 | 終了日 = 2021年4月9日 | 巻数 = 全34巻 | 話数 = 全139話」; lead: 「2021年（令和3年）4月9日発売の5月号をもって完結した」 (ref: mantan-web 2021-01-04, which cites the END DATE, not the chapter count); 「連載期間中は、『週刊少年マガジン』（講談社）にも出張読み切りとして特別編が2度掲載された」; volume table: vol 3 「特別編「リヴァイ兵士長」を収録」, vol 5 「特別編「イルゼの手帳」を収録」, vol 34 「2話分のネーム（Beginningは第1・2話、Endingは第138・139話）」",
+      "supports": "139 chapters (the infobox figure itself is uncited), end date, 34 volumes, the two specials",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "attackontitan.fandom.com (MediaWiki API): Attack on Titan (Manga); Toward the Tree on That Hill (Chapter); Ilse's Notebook; Bad Boy; List of Attack on Titan chapters",
+      "url": "https://attackontitan.fandom.com/api.php?action=parse&page=Attack_on_Titan_(Manga)&prop=wikitext&format=json&formatversion=2",
+      "quoted": "manga infobox: '| Chapters       = 139<br/>+3 side stories'; ch 139 page: 'the 139th chapter of the [[Attack on Titan (Manga)|Attack on Titan]] manga ... | Volume = 34 | Number (in vol.) = 5 | Number (overall) = 139 | Release date (JA) = April 9th, 2021'; Ilse's Notebook: '| Number (overall)  = s2 ... is the second special chapter ... included at the beginning of the 5th volume before [[Still Can't See|Chapter 19]]'; Bad Boy: '| Volume = 35 | Number (overall) = s3 | Kanji = 悪童 | Release date (JA) = May 1, 2024'; chapter list vol 35: 'Booklet bundled with ''[[Attack on Titan FLY]]''', release_us June 3, 2025 ('Attack on Titan 35: FLY Collector's Box Set', Penguin Random House)",
+      "supports": "139 numbered chapters + 3 unnumbered side stories (s1 Captain Levi, s2 Ilse's Notebook, s3 Bad Boy); a differently edited lineage from ja-WP",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 53390)",
+      "quoted": "chapters: 141, volumes: 34, status: FINISHED, startDate 2009-09-09, endDate 2021-04-09",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 139 (from the task; not re-read; never a lineage)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA&prop=wikitext&format=json&formatversion=2",
+      "page_refused": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Attack_on_Titan_chapters&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "how": "Wikimedia rate-limit refusal to a plain client name: body 'You are making too many requests to the API.' (many parallel agents share the host); not tried another way"
+    }
+  ],
+  "not_found": [
+    "No publisher page read prints chapter NUMBERS (Kodansha's 目次 lists titles only); the number 139 rests on Kodansha's own 「原作139話」 copy, ja-WP and the fandom",
+    "Where 「悪童」 was printed in Japan (the FLY booklet's Japanese edition and date) was not read on a Kodansha page; it rests on the fandom alone"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Attack on Titan)",
+      "old": 141,
+      "new": 139,
+      "evidence": "Kodansha 15周年号: 「原作139話」; ja-WP 話数 = 全139話; fandom 'Chapters = 139<br/>+3 side stories' and ch 139 'Number (overall) = 139'. AniList's 141 = 139 + the 2 unnumbered in-volume specials (inferred).",
+      "note": "Proposed for the curator's ruling; the specials (Captain Levi vol 3, Ilse's Notebook vol 5, and the 2024 'Bad Boy' outside the 34 volumes) are facts to keep, not numbers in the chapter space. Our mapping already reaches ch 139, consistent with the new total."
+    }
+  ]
+}

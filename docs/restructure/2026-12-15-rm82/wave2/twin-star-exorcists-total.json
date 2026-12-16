@@ -1,0 +1,107 @@
+{
+  "call": "correct",
+  "proposed_total": 134,
+  "series": "twin-star-exorcists",
+  "anilist_manga_id": 85247,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "RM82 wave 2 brief (docs/restructure/2026-12-15-rm82/wave2/BRIEF.md), agent 08. No database touched; no repo file written.",
+  "stored": {
+    "chapters_total": 142,
+    "source": "AniList (live read 2026-12-15: chapters 142, volumes 35, FINISHED, endDate 2024-09-04)",
+    "mangaupdates_release_record": "134 (status line '35 Volumes (Complete)'); a release record, counted as a lineage nowhere",
+    "our_mapping_reaches": 15
+  },
+  "answer": {
+    "main_story_last_numbered_chapter": 134,
+    "installment_count": "134; no chapter 0 and no split chapter found (en-WP's numbered lists run start=1 ... start=131 contiguously; Viz's archive is Ch. 1 to Ch. 134)",
+    "numbering": "第一話 ... 第百三十四話 (en: Chapter 134 'The Birthing Cry of the Universe, the Joy of the Stars' 宇宙の産声、星の歓喜)",
+    "which_stored_figure_is_the_publishers_count": "134 (equal to MangaUpdates' release record), not AniList's 142",
+    "confidence": "high"
+  },
+  "serialization_end": "2024-09-04 (ジャンプスクエア 2024年10月号)",
+  "volumes": 35,
+  "extras": {
+    "in_the_35_volumes": 8,
+    "detail": [
+      "Vol 1: Bonus 'Benio in Kyoto' 京都の紅緒",
+      "Vol 4: Bonus 'Benio's Struggle' 紅緒、奮闘",
+      "Vol 6: Bonus 'The Many Faces of Mayura' 繭良、七変化; 'Poached Rokuro' ろくろ、沸騰; 'Suzaku's Ceremony of Accession to the Twelve Guardians' 十二天将 \"朱雀\" 継承式典",
+      "Vol 11: 'Bonus 6: Twin Stars' Excursion' 双星回帰 (en-WP's own label 'Bonus 6' agrees with the five before it)",
+      "Vol 21: Bonus Chapter 'Shooting Star' よばひぼし",
+      "Vol 22: Bonus 'Twin Stars' Homecoming' 双星帰郷"
+    ],
+    "outside_the_volumes": [
+      "en-WP 'Chapters not in tankōbon format': '39.1. Special Chapter: Awaken Mayura's Dormant Fangs!!': 1",
+      "Spin-off 『双星の陰陽師 天縁若虎〜二色滑稽画〜』 (Shōnen Jump+, 序章 2018-08-27 + 第一話-第七話 to 2018-11-26; ja-WP 全7話, 全1巻): a separate volume, 8 installments",
+      "『双星の陰陽師 化野紅緒編』 in ジャンプSQ.CROWN / SQ.RISE (2017年SUMMER to 2018年SPRING): ja-WP gives no 巻数 or 話数; whether its pieces are among the in-volume bonuses was not established",
+      "『双星の陰陽師 SD如律令!!』 (koppy): a separate comedy spin-off"
+    ],
+    "counted_by": "AniList appears to count 8 installments beyond the 134; ja-WP's 話数 (全134話), Viz's archive and MangaUpdates do not"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "134 numbered chapters + 8 in-volume bonus chapters (en-WP) = 142, exactly AniList's figure. A second sum also lands on 142: 134 + the 8 installments of the 天縁若虎 spin-off (序章 + 7). AniList does not state its composition, so which extras it counts is not settled; the most likely reading is the in-volume bonuses, by the pattern seen on Dorohedoro and Railgun."
+  },
+  "sources": [
+    {
+      "name": "ja.wikipedia 双星の陰陽師 (infobox, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E5%8F%8C%E6%98%9F%E3%81%AE%E9%99%B0%E9%99%BD%E5%B8%AB&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "| 開始号 = 2013年12月号 | 終了号 = 2024年10月号 | 開始日 = 2013年11月2日 | 終了日 = 2024年9月4日<ref>{{Cite journal|和書|date=2024-09-04|journal =ジャンプスクエア|volume=2024年10月号|publisher=集英社}}裏表紙より。</ref> | 巻数 = 全35巻 | 話数 = 全134話; 書誌情報: 「全35巻」, vol 35 「2024年11月6日発行（11月1日発売）」 ISBN 978-4-08-884219-6",
+      "supports": "134 chapters, end date, 35 volumes. The SQ back-cover ref sits on 終了日 only; 話数 carries no citation",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Viz Media, Shonen Jump chapter archive (English publisher)",
+      "url": "https://www.viz.com/shonenjump/chapters/twin-star-exorcists",
+      "quoted": "\"... Ch. 130 Join to read Buy the volume Ch. 131 Join to read Ch. 132 Join to read Ch. 133 Join to read Ch. 134 Join to read If you like Twin Star Exorcists ...\"; targetTitle:'Twin Star Exorcists, Chapter 134' (/shonenjump/twin-star-exorcists-chapter-134/chapter/44002)",
+      "supports": "134 distinct chapter numbers 1-134; no Special / Bonus / Extra entry in the archive",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia List of Twin Star Exorcists chapters (via the parse API, parsed line-wise)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Twin_Star_Exorcists_chapters&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "vol 35 (RelDate November 1, 2024, ISBN 978-4-08-884219-6): '{{Numbered list|start=131' ... '| {{Nihongo|\"The Birthing Cry of the Universe, the Joy of the Stars\"|{{ruby-ja|宇宙|そら}}の産声、星の歓喜|...}}'; '==Chapters not in tankōbon format== *39.1. \"Special Chapter: Awaken Mayura's Dormant Fangs!!\"'; bonus lines e.g. ':Bonus: {{Nihongo|\"Benio in Kyoto\"|京都の紅緒|Kyōto no Benio}}', 'Bonus 6: {{Nihongo|\"Twin Stars' Excursion\"|双星回帰|Sōsei Kaiki}}'",
+      "supports": "numbered lists start=1 ... start=131 across 35 volumes, vol 35 = 131-134; 8 in-volume bonus chapters; 1 uncollected special",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Twin Star Exorcists Manga Ends in 3 Chapters' (posted 2024-06-03)",
+      "url": "https://www.animenewsnetwork.com/news/2024-06-03/twin-star-exorcists-manga-ends-in-3-chapters/.211481",
+      "quoted": "\"The July issue of Shueisha's Jump SQ. magazine revealed on Tuesday through a comment by manga creator Yoshiaki Sukeno that his Twin Star Exorcists manga will end in three chapters. If there are no delays, the manga will end in September.\"",
+      "supports": "a September 2024 end (prospective); it does not print the final number",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 85247)",
+      "quoted": "chapters: 142, volumes: 35, status: FINISHED, endDate 2024-09-04",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 134 (from the brief; not re-read; not a lineage)",
+    "Search-result snippets (Anime Corner 'Twin Star Exorcists Manga Officially Ending Next Month With Chapter 134'; Pinkvilla 'Twin Star Exorcists Chapter 134 To Be The Final Chapter'): not fetched, cross-check only"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E5%8F%8C%E6%98%9F%E3%81%AE%E9%99%B0%E9%99%BD%E5%B8%AB&prop=wikitext&format=json&formatversion=2&redirects=1 (which cites it)",
+      "page_refused": "https://books.shueisha.co.jp/items/contents.html?isbn=978-4-08-884219-6 (Shueisha's vol 35 page)",
+      "how": "HTTP 403 to a plain client name; not tried another way"
+    }
+  ],
+  "not_found": [
+    "No Japanese publisher page was read (Shueisha's volume page refused); the 134 rests on ja-WP, Viz's archive and en-WP's list",
+    "Whether the 化野紅緒編 SQ.CROWN / RISE pieces were collected in the main volumes was not established"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Twin Star Exorcists)",
+      "old": 142,
+      "new": 134,
+      "evidence": "ja-WP 話数 = 全134話; Viz's archive ends at 'Ch. 134' with 134 distinct numbers; en-WP's vol 35 = 131-134. AniList's 142 = 134 + 8 in-volume bonus chapters (inferred; 134 + the spin-off's 8 installments also sums to 142).",
+      "note": "Proposed for the curator's ruling; the 8 bonus chapters are facts to keep, not numbers in the chapter space"
+    }
+  ]
+}

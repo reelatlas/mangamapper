@@ -1,0 +1,105 @@
+{
+  "call": "correct",
+  "proposed_total": 65,
+  "series": "you-and-i-are-polar-opposites",
+  "anilist_manga_id": 147997,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "Brief: docs/restructure/2026-12-15-rm82/wave2/BRIEF.md (Agent 02). No batch PROTOCOL.md or context file was named; the shape follows wave1/dorohedoro-total.json. No database touched, no repo file written.",
+  "stored": { "chapters_total": 76, "source": "AniList (live read 2026-12-15: chapters 76, volumes 8, FINISHED, 2022-05-02 to 2024-11-25)" },
+  "answer": {
+    "main_story_last_numbered_chapter": 65,
+    "installment_count": "65 numbered chapters (第1話 ... 第65話); on Jump+ chapters 1 and 2 were released as ONE installment ('第1話・第2話', 2022-05-02), so the numbered chapters fill 64 Jump+ installments. No chapter 0 and no split chapter.",
+    "numbering": "第N話 on Shonen Jump+; the last is 第65話「正反対な君と僕」 (en-WP: 'You and I Are Polar Opposites'), published 2024-11-25 JST",
+    "which_stored_figure_is_the_publishers_count": "65 (the MangaUpdates release record happens to equal it; MU is not cited for it), not AniList's 76",
+    "confidence": "high"
+  },
+  "serialization_end": "2024-11-25 (Shonen Jump+, 第65話; Jump+ display_open_at 2024-11-24T15:00:00Z = 2024-11-25 00:00 JST)",
+  "volumes": 8,
+  "extras": {
+    "on_jump_plus_outside_the_numbering": 7,
+    "detail": [
+      "番外編 (2023-11-13 JST), 番外編2 (2024-02-19 JST), 番外編3 (2024-08-19 JST): 3 unnumbered side chapters, posted between chapters 43/44, 49/50 and 59/60 (Jump+ episode list, read 2026-12-15)",
+      "イラスト, イラスト2, イラスト3, イラスト4: 4 illustration posts (2022-06-06, 2022-09-12, 2023-11-06, 2023-11-20 JST) — not chapters"
+    ],
+    "in_the_final_volume": "Vol 8 carries a 番外編 depicting events after the final chapter, per the TITLE of Comic Natalie 2025-03-04 (「『正反対な君と僕』完結巻に最終回のその後描く番外編、カラーイラストアルバム配布も」, quoted from ja-WP's reference; the article itself refused, see could_not_reach). Its count (one or more) is not established here; it is not an after-story volume and the publisher does not number it on.",
+    "outside_the_series": "The 2021-01-07 one-shot (読切版) is a separate AniList entry (id 128194, ONE_SHOT, chapters 1) and is not in this total.",
+    "counted_by": "AniList's 76 counts more than the 65 numbered chapters; ja-WP, en-WP, ANN and the Jump+ numbering do not"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred (composition not found)",
+    "reason": "76 - 65 = 11 units beyond the numbered chapters. The Jump+ record shows 3 番外編 + 4 illustration posts = 7 (65 + 7 = 72), and vol 8 adds at least one after-the-ending 番外編 (73). No combination read here sums to 76, and AniList does not state its composition; the remaining 3 are unexplained (possibly further volume-only extras). The publisher's main-story numbering is 65 regardless."
+  },
+  "sources": [
+    {
+      "name": "Shonen Jump+ (Shueisha, the serializing platform) — the series' episode list via its own pagination API",
+      "url": "https://shonenjumpplus.com/api/viewer/pagination_readable_products?type=episode&aggregate_id=3269754496899770329&sort_order=desc&offset=0 (and offset=50); series page https://shonenjumpplus.com/episode/3269754496899770338",
+      "quoted": "first item: \"2024-11-24T15:00:00Z | 第65話 正反対な君と僕\"; last item: \"2022-05-01T15:00:00Z | 第1話・第2話 鈴木と谷/第2話　谷から鈴木へ\"; non-numbered items: 番外編3, 番外編2, イラスト4, 番外編, イラスト3, イラスト2, イラスト (71 installments in all)",
+      "supports": "the publisher's own numbering: 第1話-第65話, last 第65話 on 2024-11-25 JST; 3 番外編 + 4 illustration posts outside the numbering",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ja.wikipedia 正反対な君と僕 (infobox and 書誌情報, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E6%AD%A3%E5%8F%8D%E5%AF%BE%E3%81%AA%E5%90%9B%E3%81%A8%E5%83%95&prop=wikitext&format=json&formatversion=2",
+      "quoted": "| 開始日 = 2022年5月2日 | 終了日 = 2024年11月25日 | 巻数 = 全8巻 | 話数 = 全65話; 書誌情報: 「全8巻」, vol 8 「2025年3月4日発売」",
+      "supports": "65 chapters, 8 volumes, end date. The infobox 話数 carries no reference of its own; the vol-8 line cites Comic Natalie 614157 and Shueisha's product page for the release date only",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia You and I Are Polar Opposites (volume list, via the parse API)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=You_and_I_Are_Polar_Opposites&prop=wikitext&format=json&formatversion=2",
+      "quoted": "Volume 8 (OriginalRelDate March 4, 2025): \"{{Numbered list|start=59\" ... \"{{Numbered list|start=63 |... \\\"Processing Error\\\"|処理落ち ... \\\"Starting Line\\\"|スタートライン ... \\\"You and I Are Polar Opposites\\\"|正反対な君と僕\" (= chapters 63-65); lead: \"serialized on Shueisha's Shōnen Jump+ app and website from May 2022 to November 2024, with its chapters collected in eight tankōbon volumes\"",
+      "supports": "the numbered chapters end at 65 in vol 8 (parsed line-wise: vol 1 starts 1, vol 7 starts 50/55, vol 8 = 59-65); no extras are listed as chapters",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'You and I Are Polar Opposites Manga Ends on November 25' (2024-11-10)",
+      "url": "https://www.animenewsnetwork.com/news/2024-11-10/you-and-i-are-polar-opposites-manga-ends-on-november-25/.217715",
+      "quoted": "\"'s manga to end in 65th chapter\"; \"The 64th chapter of Kōcha Agasawa's You and I Are Polar Opposites (Seihantaina Kimi to Boku) manga announced on Shueisha's Shonen Jump Plus platform on Monday that the manga will end in the next chapter on November 25.\"",
+      "supports": "65 as the final chapter (a prospective report; the Jump+ list confirms it ran)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Viz Media, You and I Are Polar Opposites, Vol. 8 (English publisher's product page)",
+      "url": "https://www.viz.com/manga-books/manga/you-and-i-are-polar-opposites-volume-8/product/8717",
+      "quoted": "\"With the end of high school rapidly approaching, Suzuki and all her friends are reaching a major turning point in their lives!\"; \"Length 232 pages\"",
+      "supports": "vol 8 exists in English as the closing volume; the page prints no chapter numbers (no contents list)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 147997)",
+      "quoted": "chapters: 76, volumes: 8, status: FINISHED, startDate 2022-05-02, endDate 2024-11-25",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 65 (from the brief; not re-read; never a lineage for the total)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E6%AD%A3%E5%8F%8D%E5%AF%BE%E3%81%AA%E5%90%9B%E3%81%A8%E5%83%95&prop=wikitext&format=json&formatversion=2 (which cites it)",
+      "page_refused": "https://natalie.mu/comic/news/614157 (Comic Natalie on vol 8's after-the-ending 番外編, 2025-03-04)",
+      "how": "HTTP 405 to a plain client name; not tried another way"
+    },
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E6%AD%A3%E5%8F%8D%E5%AF%BE%E3%81%AA%E5%90%9B%E3%81%A8%E5%83%95&prop=wikitext&format=json&formatversion=2 (which cites it)",
+      "page_refused": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-884294-3 (Shueisha's vol 8 product page)",
+      "how": "HTTP 503, a maintenance notice (「このページは、メンテナンス中のため、現在ご利用いただけません。… 再開は、12月中旬を予定しております。」) — unavailable, not a refusal; read twice, not tried another way"
+    }
+  ],
+  "not_found": [
+    "No printed table of contents for vol 8 was read; the number of extras inside vol 8 is not established",
+    "The composition of AniList's 76 (see why_the_catalogs_differ)"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (You and I Are Polar Opposites)",
+      "old": 76,
+      "new": 65,
+      "evidence": "Jump+'s own list: 第1話 ... 第65話, last 第65話 on 2024-11-25 JST; ja-WP 話数 = 全65話; en-WP vol 8 = chapters 59-65; ANN 'to end in 65th chapter'. AniList's 76 includes at least the 3 Jump+ 番外編 and other unnumbered units (composition inferred, not summed).",
+      "note": "Proposed for the curator's ruling; the 番外編 are facts to keep (side stories), not numbers in the chapter space. Our mapping already reaches chapter 65, the last chapter."
+    }
+  ]
+}

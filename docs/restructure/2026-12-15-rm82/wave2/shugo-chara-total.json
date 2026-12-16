@@ -1,0 +1,121 @@
+{
+  "call": "scope_call",
+  "proposed_total": null,
+  "series": "shugo-chara",
+  "anilist_manga_id": 30101,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "RM82 wave 2 brief (agent 09). No database touched, no repo file written. Both Wikipedias answered HTTP 429 to the first request and were not tried again (see could_not_reach).",
+  "stored": { "chapters_total": 55, "source": "AniList (live read 2026-12-15: chapters 55, volumes 12, FINISHED, start 2006-01-03, end 2010-08-03)" },
+  "answer": {
+    "main_story_last_numbered_chapter": 48,
+    "with_encore_after_story": 52,
+    "numbering": "Main story: chapters 1-48 in vols 1-11 (shugochara.fandom: 'Chapter 48 is the forty-eighth and final chapter of Shugo Chara! manga series', volume 11), plus two half-numbered extras 18.5 (vol 4) and 27.5 (vol 7). Shugo Chara! Encore!: 4 chapters, collected as vol 12 of しゅごキャラ!, which the fandom pages as Chapter 49-52 ('Chapter 04 ... fourth and final chapter of Shugo Chara! Encore!') and MangaDex numbers 49-52 (lastChapter 52, lastVolume 12).",
+    "printed_number_vs_count": "Not settled on pages: no publisher page read prints chapter numbers. The 48 is the fandom's numbering; whether the printed Encore chapters carry 49-52 or their own 1-4 was not read (the fandom's own Encore pages title them 'Chapter 01'-'Chapter 04').",
+    "which_figure_is_the_publishers_count": "48 for the main serialization (Nakayoshi Feb 2006 - Feb 2010 issues, vols 1-11); 52 if the Encore! after-story, which Kodansha numbers on as volume 12, is in scope. SCOPE CALL, not picked.",
+    "confidence": "medium (main 48 rests on one wiki lineage plus arithmetic agreement: MangaDex's 52 minus ANN's 4 Encore chapters = 48; the after-story volume numbering is publisher-sourced, high)"
+  },
+  "serialization_end": "Main story: Nakayoshi February 2010 issue, on sale 2009-12-28 (ANN 2009-11-29 and 2009-12-19). Encore!: Nakayoshi 2010-03-03 to 2010-08-03 (ANN encyclopedia id 11483). AniList's end date 2010-08-03 is the Encore end.",
+  "volumes": "12 (vols 1-11 main story; vol 12 = Encore!, regular edition published 2010-10 per Kodansha's 新装版 page). Kodansha's 2021 新装版 runs 6 volumes, its vol 6 collecting regular vols 11 and 12.",
+  "extras": {
+    "after_story_numbered_on": "Shugo Chara! Encore! (しゅごキャラ！アンコール！), 4 chapters, published as しゅごキャラ!(12). Kodansha: 「第６巻は通常版の１１・１２巻を収録」 on the 新装版 vol 6 page, i.e. the publisher counts Encore inside the main series' volume run. Scope call: the Masamune-kun vol 11 shape.",
+    "in_volume_extras": [
+      "Chapter 18.5 (vol 4; Nagihiko twin story; shugochara.fandom)",
+      "Chapter 27.5 (vol 7; shugochara.fandom)"
+    ],
+    "not_counted_here": [
+      "A short manga newly drawn for the 2021 新装版 (Kodansha: 「著者が新たに描きおろしたショート漫画も収録」, vol 6)",
+      "Shugo Chara-chan! (separate 4-volume spin-off; AniList 45116) and Shugo Chara! Jewel Joker (2024- sequel; AniList 178887) are separate entries"
+    ]
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "AniList's 55 includes the Encore! chapters (its end date 2010-08-03 is Encore's last issue, found). 48 main + 4 Encore + 2 half-numbered extras (18.5, 27.5) = 54, one short of 55; the 55th unit is not identified (perhaps another omake or a split). MangaUpdates' 48 is a release record and is not counted as a lineage. MangaDex's 52 = 48 + 4 Encore with the half-numbered extras unnumbered."
+  },
+  "sources": [
+    {
+      "name": "Kodansha, しゅごキャラ! 新装版(6) (publisher's product page)",
+      "url": "https://www.kodansha.co.jp/comic/products/0000350866",
+      "quoted": "「PEACH-PIT20周年記念として、新装版『しゅごキャラ！』が全6巻で刊行。 2006～2010年「なかよし」にて連載され…」; 「第６巻は通常版の１１・１２巻を収録。」; 「感動の最終巻！　新装版刊行にあたり、著者が新たに描きおろしたショート漫画も収録。」; 発売日 2021年05月13日; ISBN 9784065229521",
+      "supports": "the regular edition runs to vol 12 and the publisher's final volume contains vol 12 (Encore!): the after-story is numbered on. Prints no chapter numbers.",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Kodansha, しゅごキャラ!(11) (publisher's product page)",
+      "url": "https://www.kodansha.co.jp/comic/products/0000040738",
+      "quoted": "発売日 2010年03月05日; ISBN 9784063642513; description 「『なりたい自分』をさがすとイクトと約束をしたあむ。でも、ラン・ミキ・スゥがとつぜん姿を消してしまったの。…」",
+      "supports": "vol 11 (the main story's close) on sale 2010-03-05; no chapter numbers",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "shugochara.fandom.com: 'Shugo Chara!', 'Chapter 48', 'Shugo Chara! Encore!', 'Chapter 52' (MediaWiki API, prop=revisions)",
+      "url": "https://shugochara.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Shugo%20Chara!|Chapter%2048|Shugo%20Chara!%20Encore!|Chapter%2052&format=json&formatversion=2",
+      "quoted": "Chapter 48: \"|volume = 11\" ... \"'''Chapter 48''' is the forty-eighth and final chapter of ''[[Shugo Chara!]]'' manga series.\"; Shugo Chara! article Volume 11: \"*[[Chapter 45]] *[[Chapter 46]] *[[Chapter 47]] *[[Chapter 48]]\"; vol 4 list ends \"*[[Chapter 18]] *[[Chapter 18.5]]\", vol 7 \"*[[Chapter 27]] *[[Chapter 27.5]]\"; Encore! page: \"|volume = 1\" ... \"*[[Chapter 49]] *[[Chapter 50]] *[[Chapter 51]] *[[Chapter 52]]\", cover \"Volume 12.jpg\", release October 20, 2010; Chapter 52: \"'''Chapter 04''' is the fourth and final chapter of ''[[Shugo Chara! Encore!]]''\"",
+      "supports": "main story 1-48 in vols 1-11 with extras 18.5 and 27.5; Encore = 4 chapters (wiki pages 49-52) in vol 12. allpages index read: Chapter 1-52 plus 18.5 and 27.5 (plus Jewel Joker pages)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Peach-Pit's Shugo Chara Manga to End in Japan Next Month (Updated)' (posted 2009-11-29)",
+      "url": "https://www.animenewsnetwork.com/news/2009-11-29/peach-pit-shugo-chara-manga-to-end-in-japan-next-month",
+      "quoted": "\"the Peach-Pit manga duo are ending their Shugo Chara! magical girl manga in the next issue on December 28.\"",
+      "supports": "main serialization end date (prospective)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Shugo Chara! Encore! Manga to Launch in February' (posted 2009-12-19)",
+      "url": "https://www.animenewsnetwork.com/news/2009-12-19/shugo-chara-encore-manga-to-launch-in-february",
+      "quoted": "\"a series called Shugo Chara! Encore! will launch in the April issue next February. The same February issue is also publishing the end of Peach-Pit 's Shugo Chara! magical girl manga.\"",
+      "supports": "Encore! is a separate run after the main story ended",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network encyclopedia, Shugo Chara! Encore! (manga) id 11483 and Shugo Chara! (manga) id 7882",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/manga.php?id=11483",
+      "quoted": "id 11483: \"Number of tankoubon: 1 Number of pages: 169 Chapter titles: We have 4 Vintage: 2010-03-03 to 2010-08-03 (serialization in Nakayoshi)\"; id 7882: \"Number of tankoubon: 12 ... Vintage: 2005-12 to 2009-12-28 (serialized in Nakayoshi, Feb 2006 - Feb 2010)\"",
+      "supports": "Encore = 4 chapters, 1 tankōbon; main serialization ends 2009-12-28. A differently edited database from the fandom; it carries no main-story chapter count on the page read",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 30101)",
+      "quoted": "chapters: 55, volumes: 12, status: FINISHED, startDate 2006-01-03, endDate 2010-08-03",
+      "supports": "the stored value; the end date is Encore's",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaDex API manga 72b27201-7911-48fc-b042-4ca39590114e: lastChapter 52, lastVolume 12, completed (may copy other catalogs; its aggregate feed holds only 20 uploaded chapters)",
+    "MangaUpdates' release record 48 (from the task; not re-read; never a lineage)",
+    "Web search summary of a 2011 review blog (nagareboshi-reviews) that vol 12 'is actually the Encore one-volume sequel to the main story, which ended in the eleventh volume' (not fetched; instant-answer tier)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "(first request of the task)",
+      "page_refused": "https://ja.wikipedia.org/w/api.php?action=parse&page=しゅごキャラ!&prop=wikitext&format=json&formatversion=2",
+      "how": "HTTP 429 'You are making too many requests to the API' on the first request (the wave's agents share the Wikimedia API); not tried again"
+    },
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php (the 429 above)",
+      "page_refused": "https://en.wikipedia.org/w/api.php?action=parse&page=List of Shugo Chara! chapters&prop=wikitext&format=json&formatversion=2",
+      "how": "HTTP 429, retry-after: 1 (the first request reached the site; an earlier attempt never left the machine because of a malformed URL, my own error); not tried again"
+    },
+    {
+      "page_before": "web search results for the Shugo Chara! vol 12 listing",
+      "page_refused": "https://kodansha.us/volume/shugo-chara-12 (Kodansha USA, English publisher)",
+      "how": "HTTP 403 to a plain client name; not tried another way"
+    }
+  ],
+  "not_found": [
+    "No publisher page read prints the chapter numbers; the Kodansha (12) regular-edition product page was not located in the links of the vol 11 page (its 次巻 led to the vol 11 limited edition, 0000041543)",
+    "The ANN encyclopedia's official-website link (p-pit.net/shugo/) now serves an unrelated gambling site; Peach-Pit's own page is gone"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Shugo Chara!)",
+      "old": 55,
+      "new": "48 (main story) or 52 (with the Encore! volume Kodansha numbers as vol 12): Sean's scope call",
+      "evidence": "fandom Chapter 48 'final chapter', vol 11; ANN: Encore 4 chapters, 1 tankōbon, a separate run 2010-03-03 to 08-03; Kodansha 新装版(6) 「第６巻は通常版の１１・１２巻を収録」. AniList's 55 = 48 + 4 + 2 half-numbered extras + 1 unidentified (inferred, does not close).",
+      "note": "Proposed for the curator's ruling; neither figure picked. A ja-WP re-read once the Wikimedia rate limit clears would add a second lineage on the 48"
+    }
+  ]
+}

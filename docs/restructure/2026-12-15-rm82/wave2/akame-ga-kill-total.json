@@ -1,0 +1,105 @@
+{
+  "call": "correct",
+  "proposed_total": 78,
+  "series": "akame-ga-kill",
+  "anilist_manga_id": 55132,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "RM82 wave 2 brief (docs/restructure/2026-12-15-rm82/wave2/BRIEF.md), agent 05. No batch PROTOCOL.md or context file was named; the shape follows wave1/dorohedoro-total.json. No database touched.",
+  "stored": { "chapters_total": 80, "source": "AniList (live read 2026-12-15: chapters 80, volumes 15, FINISHED, start 2010-04-22, end 2016-12-22)" },
+  "answer": {
+    "main_story_last_numbered_chapter": 78,
+    "installment_count_main_story": 78,
+    "numbering": "Chapters 1-77 carry numbers; the 78th and last installment, 「アカメが斬る」 ('Akame ga Kill', 54 pages, vol 15), is labeled 'Final chapter' (最終話) on en-WP's list and the fandom's Volume 15 page rather than '78.', and the fandom's own page calls it 'the 78th and final chapter'. So the count is 78 and the final slot is 78; whether the book prints the numeral 78 on it was not read (no table of contents reached). ja-WP: 「サブタイトルは最終話を除き、他はすべて「○を斬る」。」",
+    "which_stored_figure_is_the_publishers_count": "78 (ja-WP 全78+7話), not AniList's 80 and not MangaUpdates' release record",
+    "confidence": "high (the 78-chapter count); medium on whether '78' itself is printed on the final installment"
+  },
+  "serialization_end": "2016-12-22 (月刊ガンガンJOKER 2017年1月号)",
+  "volumes": "15 main volumes (vol 15, 2017-02-22, the final one: 「大人気ダークファンタジー、堂々完結!!」), plus the short-story volume 1.5 (2017-12-25); ja-WP: 全16巻（本編15巻+短編集1巻）",
+  "extras": {
+    "in_the_15_main_volumes": 2,
+    "detail": [
+      "Chapter 23.5, 'Special Chapter' (the fandom: volume 5, release April 21, 2012, between ch 23 and ch 24): 1",
+      "Chapter 33.5, 「追憶を斬る」 'Kill the Reminiscences' (en-WP vol 8: '*Extra Chapter. (33.5)'; the fandom: volume 8, between ch 33 and ch 34): 1"
+    ],
+    "in_volume_1_5": [
+      "アカメが斬る！ 1.5 ナイトレイド短編集(ストーリーズ)＆エピローグ (Square Enix, 2017-12-25): the TV anime's BD/DVD vol 1 bonus booklet 「アカメが斬る！ １.５巻」 plus 2 newly drawn episodes; 4 extra chapters: Extra Chapter 1 「暗黒を斬る」 (7.5), Extra Chapter 2 「剣鬼を斬る」 (6.5), Extra Chapter 3 「悪を斬る」 (7.8), Extra Chapter 4 「憂いを斬る」 'Kill the Sorrow' (78.5, the epilogue, 17 pages). The decimals are en-WP's placement labels, not printed numbers. The epilogue is NOT numbered on from 78 (it is 'Extra Chapter 4' in a separate 1.5 volume), so no scope call arises."
+    ],
+    "ja_wp_extra_count": "ja-WP's 話数 = 全78+7話 counts 7 extras; 6 are identified here (23.5, 33.5, the four in 1.5); the seventh is not identified",
+    "spin_offs_not_in_scope": "アカメが斬る！零 (Big Gangan, 2013-2019, 全10巻, 全60話): a separate prequel with its own numbering",
+    "counted_by": "AniList appears to count the two in-volume extras (23.5, 33.5); ja-WP's 78 and the en-WP / fandom numbering do not"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "78 numbered chapters + 2 extras printed inside the 15 main volumes (ch 23.5 in vol 5, ch 33.5 in vol 8) = 80, exactly AniList's figure, and AniList's volume count (15) excludes the 1.5 volume, consistent with leaving its four extras out. AniList does not state its composition, so the match is arithmetic, not a statement."
+  },
+  "sources": [
+    {
+      "name": "Square Enix, アカメが斬る！ 15 (publisher's product page)",
+      "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757552494/",
+      "quoted": "「アカメが斬る！ 15 原作：タカヒロ 作画：田代哲也 発売日：2017年2月22日 大人気ダークファンタジー、堂々完結!!」; 「大人気ダークファンタジー、ここに堂々完結!!」",
+      "supports": "vol 15 is the final main volume (15 main volumes); the page prints no chapter numbers",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Square Enix, アカメが斬る！ 1.5 ナイトレイド短編集(ストーリーズ)＆エピローグ (publisher's product page)",
+      "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757555662/",
+      "quoted": "「発売日：2017年12月25日」; 「知られざる彼らの活躍を描く短編集と、本編のその後を描くエピローグを収録!!」; 「※本コミックスは、TVアニメ「アカメが斬る！」BD/DVD １巻特典「アカメが斬る！ １.５巻」の内容に描き下ろしエピソード２話を加えたものです。」",
+      "supports": "the epilogue and short stories sit in a separate 1.5 volume, not numbered on from the main run",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ja.wikipedia アカメが斬る! (infobox and 書誌情報, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%82%A2%E3%82%AB%E3%83%A1%E3%81%8C%E6%96%AC%E3%82%8B!&prop=wikitext&format=json&formatversion=2",
+      "quoted": "|開始号= 2010年4月号 |終了号= 2017年1月号 |開始日= 2010年3月20日 |終了日= 2016年12月22日 |巻数= 全16巻（本編15巻+短編集1巻） |話数= 全78+7話 ; 書誌情報: 「『アカメが斬る!』…全15巻」 + 「『アカメが斬る! 1.5』…2017年12月25日発売」",
+      "supports": "78 main chapters + 7 extras, end date, 15 + 1 volumes. The infobox carries no reference on 話数",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia List of Akame ga Kill! chapters (via the parse API)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Akame_ga_Kill!_chapters&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "vol 15: \"*73. ... *77. {{nihongo|\\\"Kill Esdeath (Part 3)\\\"|エスデスを斬る（後編）|...}}\" \"*Final chapter. {{nihongo|\\\"Akame ga Kill\\\"|アカメが斬る|Akame ga Kiru}}\"; vol 8: \"*Extra Chapter. (33.5) {{nihongo|\\\"Kill the Reminiscences\\\"|追憶を斬る|Tsuioku o Kiru}}\"; vol 1.5 (2017): \"*Extra Chapter 1 (7.5)\" ... \"*Extra Chapter 4 (78.5). {{nihongo|\\\"Kill the Sorrow\\\"|憂いを斬る|Urei o Kiru}}\"",
+      "supports": "77 numbered chapters + a 'Final chapter' = 78 installments in 15 volumes (parsed line-wise); the extras' placement",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "akamegakill.fandom.com Volume 15, Chapter 78, Chapter 23.5, Chapter 33.5, Kill the Sorrow, Volume 1.5 (MediaWiki API)",
+      "url": "https://akamegakill.fandom.com/api.php?action=parse&page=Chapter_78&prop=wikitext&format=json&formatversion=2",
+      "quoted": "Chapter 78: \"'''Akame ga Kill''' (アカメが斬る, ''Akame ga Kiru'') is the 78<sup>th</sup> and final chapter\", \"|pages = 54\"; Volume 15: \"*[[Chapter 78]]: Final chapter. \\\"Akame ga Kill\\\"\"; Chapter 23.5: \"|name = Special Chapter |volume = [[Volume 5|5]] |prev = [[Chapter 23]] |next = [[Chapter 24]] |release = April 21, 2012\"; Chapter 33.5: \"|volume = [[Volume 8|8]]\"; Kill the Sorrow: \"is ''Extra Chapter 4'' ... It acts as an epilogue\", \"|volume = [[Volume 1.5|1.5]]\"",
+      "supports": "78 as the final chapter; the two in-volume extras; the epilogue as an extra. A differently edited wiki from en-WP (its own labels: 'Special Chapter', 'Kill the Lesser Evil' for en-WP's 'Kill the Evil')",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 55132)",
+      "quoted": "chapters: 80, volumes: 15, status: FINISHED, startDate 2010-04-22, endDate 2016-12-22",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 78 (from the brief; not re-read; never a source for the total)",
+    "WebSearch summary (mangapedia / renote / bookwalker snippets): 2010年4月号から2017年1月号まで連載; vol 15 2017-02-22 堂々完結. Cross-check only; nothing cited from it"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%A3%9F%E6%88%9F%E3%81%AE%E3%82%BD%E3%83%BC%E3%83%9E&prop=wikitext&format=json&formatversion=2 (the previous request in this run)",
+      "page_refused": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Akame_ga_Kill!_chapters&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "how": "'You are making too many requests to the API' (Wikimedia rate limit, shared by the wave) on the first two attempts; the same request with the same client name succeeded later. Recorded for the curator; no other route was used"
+    }
+  ],
+  "not_found": [
+    "No table of contents of vol 15 was read, so whether the final installment prints '第78話' or only '最終話' is not settled; the count of 78 is",
+    "No news report of the ending (Comic Natalie) was found by search",
+    "ja-WP's seventh extra (全78+7話) is not identified"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Akame ga Kill!)",
+      "old": 80,
+      "new": 78,
+      "evidence": "ja-WP 話数 = 全78+7話; en-WP vol 15 ends 73-77 + 'Final chapter'; the fandom's Chapter 78 'the 78th and final chapter'; Square Enix vol 15 「堂々完結!!」. AniList's 80 = 78 + ch 23.5 (vol 5) + ch 33.5 (vol 8) (inferred).",
+      "note": "Proposed for the curator's ruling; the two in-volume extras and the four 1.5-volume extras (incl. the epilogue 「憂いを斬る」) are facts to keep, not numbers in the chapter space"
+    }
+  ]
+}

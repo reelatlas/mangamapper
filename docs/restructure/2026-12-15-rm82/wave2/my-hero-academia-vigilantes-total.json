@@ -1,0 +1,117 @@
+{
+  "call": "correct",
+  "proposed_total": 126,
+  "series": "my-hero-academia-vigilantes",
+  "anilist_manga_id": 97842,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "RM82 wave 2 brief, agent 12. No database touched; no repo file written.",
+  "stored": {
+    "chapters_total": 133,
+    "source": "AniList (live read 2026-12-15: chapters 133, volumes 15, FINISHED, endDate 2022-05-27)"
+  },
+  "answer": {
+    "main_story_last_numbered_chapter": 126,
+    "numbering": "EP.1 ... EP.125, then EP.FINAL 「ザ・スカイクロウラー：ライジング」, which Shonen Jump+ titles [126話]",
+    "installment_count": "127 with the prologue 0話 (Jump+ [0話], VIZ Ch. 0.5); 129 with the two half chapters EP.7.5 and EP.9.5. The last printed number and the count differ: 126 is the number, not a count",
+    "which_stored_figure_is_the_publishers_count": "126 (equals MangaUpdates' release record, which is not counted as a lineage), not AniList's 133",
+    "confidence": "high on 126 as the last number; AniList's composition not found"
+  },
+  "serialization_end": "2022-05-28 JST (Shonen Jump+ [126話] header date 2022年05月28日, publishedAt 2022-05-27T15:00:00Z; ANN 2022-05-13: 'will end in its next chapter on May 28'). Launched in Jump GIGA August 2016, relaunched on Jump+ December 2016 (Jump+ [0話] dated 2016-12-10)",
+  "volumes": 15,
+  "extras": {
+    "in_the_main_run": [
+      "0話 (Jump+, 2016-12-10; VIZ 'Ch. 0.5', dated August 7, 2017 in VIZ's list): 1",
+      "EP.7.5 「見た目が大事」 and EP.9.5 「仮面」 (BOOK☆WALKER's Jump Comics DIGITAL chapter list): 2"
+    ],
+    "outside_the_15_volumes": [
+      "特別編読切「15.5」話, Jump+ 2025-04-15, set between original chapters 15 and 16, for the TV anime (Oricon; Jump+ page '…ILLEGALS-特別編 2025年04月15日', a separate Jump+ aggregate): 1"
+    ],
+    "storefront_units": "BOOK☆WALKER prints 全134話: EP.2-EP.7 are each split into (1)/(2), so 134 = 1 + 12 + EP.7.5 + EP.8 + EP.9 + EP.9.5 + EP.10-125 (116) + EP.FINAL; a re-cut count, not a chapter number",
+    "unaccounted": "Jump+ gives [126話] episode index number 131 in the main aggregate (0話 = number 1), so the main aggregate holds 131 entries; 0-126 + 7.5 + 9.5 = 129 explains all but 2, which were not identified (the Jump+ list endpoint answered 404)"
+  },
+  "why_the_catalogs_differ": {
+    "status": "not found",
+    "reason": "126 numbered + 0話 + 7.5 + 9.5 + 15.5 = 130, not 133; the Jump+ main-aggregate index (131 for 126話) plus the 15.5 special = 132. No combination of the identified extras gives AniList's 133, and AniList states no composition. That AniList counts extras on top of 126 is inferred; which ones is not found."
+  },
+  "sources": [
+    {
+      "name": "Shonen Jump+ (Shueisha), episode page 126話",
+      "url": "https://shonenjumpplus.com/episode/3270296674370429037",
+      "quoted": "<title>[126話]ヴィジランテ-僕のヒーローアカデミア ILLEGALS- - 古橋秀之/別天荒人/堀越耕平 | 少年ジャンプ＋; description 「<完結済み>… [JC全15巻発売中]」; episode-header-date 2022年05月28日; embedded JSON publishedAt 2022-05-27T15:00:00Z, \"number\":131",
+      "supports": "the last chapter is numbered 126; complete; 15 volumes; end date",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Shonen Jump+ (Shueisha), episode page 0話",
+      "url": "https://shonenjumpplus.com/episode/10833497643049550348",
+      "quoted": "<title>[0話]ヴィジランテ-僕のヒーローアカデミア ILLEGALS-; header date 2016年12月10日; \"number\":1",
+      "supports": "the run opens on a chapter 0",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "VIZ Media, My Hero Academia: Vigilantes chapter list (English publisher)",
+      "url": "https://www.viz.com/shonenjump/chapters/my-hero-academia-vigilantes",
+      "quoted": "read links 'Ch. 1' ... 'my-hero-academia-vigilantes-chapter-126'; every integer 1-126 present, none above; one extra 'Ch. 0.5' (August 7, 2017)",
+      "supports": "last numbered chapter 126; a differently edited list from Jump+ (no 7.5/9.5 entries)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "BOOK☆WALKER, 【話・連載】【完結】ヴィジランテ (Jump Comics DIGITAL; a storefront, count at best)",
+      "url": "https://bookwalker.jp/series/603663/",
+      "quoted": "全134話; 'EP.7.5　見た目が大事'; 'EP.9.5　仮面'; 'EP.125　それぞれの未来'; 'EP.FINAL　ザ・スカイクロウラー：ライジング'; 全15巻",
+      "supports": "the half chapters 7.5 and 9.5; FINAL follows EP.125 (so FINAL = 126); 15 volumes",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'My Hero Academia: Vigilantes Spinoff Manga Ends in Next Chapter on May 28' (2022-05-13)",
+      "url": "https://www.animenewsnetwork.com/news/2022-05-13/my-hero-academia-vigilantes-spinoff-manga-ends-in-next-chapter-on-may-28/.185661",
+      "quoted": "\"the manga will end in its next chapter on May 28\"; \"Furuhashi and Court launched the manga in Shueisha's Shonen Jump GIGA magazine in August 2016. The manga then relaunched on Shonen Jump+ in December 2016.\"",
+      "supports": "end date; prints no chapter number",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Oricon News, ヒロアカ『ヴィジランテ』読切15.5話が復活掲載 (2025-04-15)",
+      "url": "https://www.oricon.co.jp/news/2379569/full/",
+      "quoted": "「既刊15巻にて完結していたが、テレビアニメ化を記念し、特別編読切となる「15.5」話がジャンプ＋に掲載。…原作第15話と16話の間の時間軸にて描かれている。」",
+      "supports": "15 volumes; the 15.5 special, outside the volumes",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 97842)",
+      "quoted": "chapters: 133, volumes: 15, status: FINISHED, endDate 2022-05-27",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaDex manga 64ac1d0a-3170-4dbb-b24d-645a2f16ba8c: lastChapter 126, lastVolume 15 (may copy AniList/MU; cross-check only)",
+    "MangaUpdates' release record 126 (from the brief; not re-read; never a lineage)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "none (first request of the run)",
+      "page_refused": "https://ja.wikipedia.org/w/api.php?action=parse&page=僕のヒーローアカデミア&prop=wikitext&format=json&formatversion=2",
+      "how": "'You are making too many requests to the API' on the first request; not tried another way"
+    },
+    {
+      "page_before": "the ja.wikipedia API page above (refused)",
+      "page_refused": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_My_Hero_Academia:_Vigilantes_chapters",
+      "how": "connection to en.wikipedia.org:443 timed out after 75 s; not tried another way"
+    }
+  ],
+  "not_found": [
+    "The Jump+ episode-list endpoint (api/viewer/readable_products) answered 404 to two parameter forms, so the two unidentified entries in the main Jump+ aggregate were not read",
+    "No Shueisha volume page with a table of contents was read (Shueisha's book pages were down for maintenance in the JJK lookup; not tried for this series)"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (My Hero Academia: Vigilantes)",
+      "old": 133,
+      "new": 126,
+      "evidence": "Jump+ titles the last chapter [126話] (完結済み, JC全15巻); VIZ's list ends at chapter 126; BOOK☆WALKER's FINAL follows EP.125. AniList's 133 adds unnumbered units (0話, 7.5, 9.5, the 2025 15.5 special and two unidentified Jump+ entries are the candidates; composition not found).",
+      "note": "Proposed for the curator's ruling; 0話, 7.5, 9.5 and 15.5 are facts to keep, not numbers in the chapter space. Whether 0話 is in scope does not change the last number, 126"
+    }
+  ]
+}

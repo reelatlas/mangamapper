@@ -1,0 +1,110 @@
+{
+  "call": "correct",
+  "proposed_total": 271,
+  "series": "jujutsu-kaisen",
+  "anilist_manga_id": 101517,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "RM82 wave 2 brief, agent 12. No database touched; no repo file written.",
+  "stored": {
+    "chapters_total": 272,
+    "source": "AniList (live read 2026-12-15: chapters 272, volumes 30, FINISHED, endDate 2024-09-30)"
+  },
+  "answer": {
+    "main_story_last_numbered_chapter": 271,
+    "installment_count": "271 (chapters 1-271, no chapter 0 and no split chapter in the main serialization; the prequel's four chapters sit in a separate volume 0)",
+    "last_chapter_title": "第271話「これから」 (title per NDL's contents field for vol 30 plus a content-farm cross-check; the title is not load-bearing)",
+    "which_stored_figure_is_the_publishers_count": "271 (equals MangaUpdates' release record, which is not counted as a lineage), not AniList's 272",
+    "confidence": "high"
+  },
+  "serialization_end": "2024-09-30 JST (Weekly Shonen Jump 2024 no. 44; Anime Corner published 2024-09-29T15:00Z = 2024-09-30 JST: 'ended today with chapter 271')",
+  "volumes": 30,
+  "extras": {
+    "in_the_30_volumes": [
+      "Vol 30: a newly drawn 16-page epilogue (描き下ろし漫画（全16ページ）), unnumbered, plus other 描き下ろし pages (Dengeki Online)"
+    ],
+    "outside_the_main_volumes": [
+      "呪術廻戦 0 (東京都立呪術高等専門学校): the 2017 Jump GIGA prequel, 4 chapters, its own volume 0; Viz lists them as Ch. 0.1-0.4 on the same chapter page"
+    ],
+    "counted_by": "AniList's 272 is one more than the 271 numbered chapters; which unit it adds is not stated (see why_the_catalogs_differ)"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "271 numbered chapters + 1 = 272. The likeliest +1 is vol 30's unnumbered 16-page epilogue (found: it exists, Dengeki Online). Volume 0's four chapters would give 275, so AniList does not count them. AniList states no composition; the +1's identity is arithmetic, not a statement."
+  },
+  "sources": [
+    {
+      "name": "VIZ Media, Jujutsu Kaisen chapter list (English publisher, Shonen Jump)",
+      "url": "https://www.viz.com/shonenjump/chapters/jujutsu-kaisen",
+      "quoted": "read links 'Jujutsu Kaisen, Chapter 1' ... 'Ch. 271' (jujutsu-kaisen-chapter-271/chapter/44208); every integer 1-271 present, none above; extra entries 'Jujutsu Kaisen, Chapter 0.1' ... 'Chapter 0.4' (the volume-0 prequel). Slugs '129-1', '132-1', '168-1', '262-2' are URL artifacts displayed as Ch. 130, 133, 169, 263",
+      "supports": "last numbered chapter 271; no numbered chapter after it",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime Corner, 'Jujutsu Kaisen Manga Ends With Chapter 271' (datePublished 2024-09-29T15:00:42+00:00)",
+      "url": "https://animecorner.me/jujutsu-kaisen-manga-ends-with-chapter-271/",
+      "quoted": "\"manga ended today with chapter 271, after six years of serialization. The two final volumes, 29 and 30, will be released together on December 25 in Japan\"",
+      "supports": "271 as the last chapter, end date, 30 volumes",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Dengeki Online, 【完結】『呪術廻戦』最新刊・最終30巻 (URL dated 2024-12; visible publish date not extracted)",
+      "url": "https://dengekionline.com/article/202412/26391",
+      "quoted": "「第29巻および最終巻となる第30巻が12月25日に同時発売されます。」; 「30巻にはエピローグを描く描き下ろし漫画（全16ページ）裏梅をはじめ、多くの描き下ろしも収録されます。」",
+      "supports": "30 volumes; the unnumbered 16-page epilogue in vol 30 (an extra, not a numbered chapter)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "NDL Search, 呪術廻戦 30 (ジャンプコミックス)",
+      "url": "https://ndlsearch.ndl.go.jp/en/books/R100000002-I033854756",
+      "quoted": "Contents：これから; ISBN 9784088843780; 2024.12",
+      "supports": "vol 30 is the final volume and holds the chapter titled これから; prints no chapter number",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 101517)",
+      "quoted": "chapters: 272, volumes: 30, status: FINISHED, endDate 2024-09-30",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 271 (from the brief; not re-read; never a lineage)",
+    "gamepedia.jp search snippet naming 第271話 as the final chapter in vol 30 (content farm, not cited)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "none (first request of the run)",
+      "page_refused": "https://ja.wikipedia.org/w/api.php?action=parse&page=<title>&prop=wikitext&format=json&formatversion=2",
+      "how": "HTTP 429-style body 'You are making too many requests to the API' on the first request; not tried another way"
+    },
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php (refused above)",
+      "page_refused": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_..._chapters",
+      "how": "connection to en.wikipedia.org:443 timed out after 75 s; not tried another way"
+    },
+    {
+      "page_before": "https://ndlsearch.ndl.go.jp/en/books/R100000002-I033854756 (gave the ISBN)",
+      "page_refused": "https://www.s-manga.net/items/contents.html?isbn=978-4-08-884378-0",
+      "how": "HTTP 403, CloudFront 'configured to block access from your country'; not tried another way"
+    },
+    {
+      "page_before": "https://www.s-manga.net/items/contents.html?isbn=978-4-08-884378-0 (refused)",
+      "page_refused": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-884378-0",
+      "how": "HTTP 503, 「メンテナンス中のため、現在ご利用いただけません。再開は、12月中旬を予定」; not a refusal, unavailable; not retried"
+    }
+  ],
+  "not_found": [
+    "No Japanese publisher page with chapter numbers was readable (Shueisha's book pages unreachable; shonenjump.com's series page carries no counts). The 271 rests on VIZ's chapter list and a news report of the ending, with NDL and Dengeki for the volume count."
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (JUJUTSU KAISEN)",
+      "old": 272,
+      "new": 271,
+      "evidence": "VIZ chapter list ends at Ch. 271 with every 1-271 present; Anime Corner 'ended today with chapter 271'. AniList's 272 = 271 + 1 unnumbered unit, likely vol 30's 16-page epilogue (inferred).",
+      "note": "Proposed for the curator's ruling; the epilogue and volume 0 are facts to keep, not numbers in the chapter space"
+    }
+  ]
+}

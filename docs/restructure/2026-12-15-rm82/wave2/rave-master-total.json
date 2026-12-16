@@ -1,0 +1,117 @@
+{
+  "call": "correct",
+  "proposed_total": 296,
+  "series": "rave-master",
+  "anilist_manga_id": 30014,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "Brief: docs/restructure/2026-12-15-rm82/wave2/BRIEF.md (Agent 18). Shape follows wave1/dorohedoro-total.json. No database touched, no repo file written.",
+  "stored": {
+    "chapters_total": 298,
+    "source": "AniList (live read 2026-12-15: chapters 298, volumes 35, FINISHED, start 1999-07-07, end 2005-07-27)"
+  },
+  "answer": {
+    "main_story_last_numbered_chapter": 295,
+    "installment_count_main_story": 296,
+    "numbering": "Kodansha prints RAVE:N per chapter; vol 35's contents run 'RAVE:290 ... RAVE:295' and then '最終話　終わらない旅' with NO printed number. The final chapter is therefore the 296th installment (ravemaster.fandom 'Chapter 296', 'the 296th and final chapter'; Tokyopop/Del Rey 'Epilogue: The Endless Journey'). Last PRINTED number on the publisher's contents page = 295; main-story installment count = 296. The catalog's chapter space (fandom, MangaDex lastChapter) numbers the 最終話 296.",
+    "which_stored_figure_is_the_publishers_count": "296 installments (the 最終話 as ch 296), not AniList's 298; MangaUpdates' 289 is a release record, not a source",
+    "confidence": "high on 296 as the main-story count; medium on what AniList's two extras are"
+  },
+  "serialization_end": "週刊少年マガジン 2005年第35号 (Kodansha vol 35 初出: 『週刊少年マガジン』’０５年第２９号～第３５号); AniList prints 2005-07-27, a Wednesday, consistent with the magazine's day (not read on a primary: ja-WP 429)",
+  "volumes": "35 (講談社コミックス; vol 35 ＜完＞ on sale 2005-09-16, ISBN 9784063635690). Also an e-only 超合本版 in 7 volumes (Kodansha's related list).",
+  "extras": {
+    "in_the_volumes": "at least 29 omake installments plus some history omake (count not settled)",
+    "detail": [
+      "おまけマンガ『RAVE0077 レビンのお留守番』, one installment per volume, unnumbered in the main space: vol 34 prints 'その28', vol 35 'その29' (Kodansha contents) — so at least 29 (fandom 'RAVE 0077': 'a Japanese manga mini-series ... spin-off sequel', Levin Glory 8 years after the final chapter)",
+      "History omake listed by ravemaster.fandom 'Special Chapters': 'Knights of Kingdom', 'Rave 0065 | The Plue Legend', 'Plue's Adventure Diary' (where printed not read; the fandom calls the first two omake)"
+    ],
+    "outside_the_volumes": [
+      "A 2011 Rave Master x Fairy Tail crossover one-shot is mentioned only in a search snippet (Wikiwand); not read on any source, not counted"
+    ],
+    "counted_by": "AniList states it counts two additional chapters beyond the main story; Kodansha, the fandom and MangaDex number 296 mainline installments"
+  },
+  "why_the_catalogs_differ": {
+    "status": "found (the composition statement) / inferred (what the two extras are)",
+    "reason": "AniList's own description: 'Note: Includes two additional chapters: a special chapter entitled RAVE007 and an epilogue.' So AniList's 298 = 296 + 2 by its own words. Which two pieces it means is not settled: 'RAVE007' is probably the RAVE0077 omake run (inferred, the title differs by one digit and the run has 29+ installments, not one); 'an epilogue' may be the 最終話 itself counted a second time (the English editions title ch 296 'Epilogue: The Endless Journey'), which would make the +1 a double count (inferred). Either way the publisher's mainline numbering runs to the 296th installment."
+  },
+  "sources": [
+    {
+      "name": "Kodansha, ＲＡＶＥ（３５）＜完＞ (講談社コミックス, publisher's product page)",
+      "url": "https://www.kodansha.co.jp/comic/products/0000011964",
+      "quoted": "目次 「RAVE:290　人間の力 RAVE:291　星の聖地 RAVE:292　間違った世界!? RAVE:293　最後の一閃 RAVE:294　未来への決断 RAVE:295　ふたりの答え 最終話　終わらない旅 おまけマンガ　RAVE0077　レビンのお留守番　その29・終わらせない花」; 発売日 2005年09月16日; 初出 『週刊少年マガジン』’０５年第２９号～第３５号; 著者紹介 「コミックス：『RAVE』全３５巻」",
+      "supports": "final volume, 35 volumes, last numbered chapter RAVE:295 followed by an unnumbered 最終話, end issue 2005 No. 35, the omake's installment number",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Kodansha, ＲＡＶＥ（３４） (講談社コミックス)",
+      "url": "https://www.kodansha.co.jp/comic/products/0000011944",
+      "quoted": "目次 「RAVE：281 永遠をこえるモノ ... RAVE：289 まだ終わらせない！ おまけマンガ REVE0077 レビンのお留守番 その28・忘れられないもの」; 発売日 2005年07月15日; 初出 『週刊少年マガジン』’０５年第１９号～第２８号",
+      "supports": "numbering contiguous into vol 35 (281-289, then 290-295 + 最終話)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ravemaster.fandom.com 'Volumes and Chapters' and 'Chapter 296' (MediaWiki parse API)",
+      "url": "https://ravemaster.fandom.com/api.php?action=parse&page=Volumes_and_Chapters&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "quoted": "'The 296 individual chapters were collected and published in thirty-five Tankōbon volumes by Kodansha'; Volume 1 '|ch1=001. [[Chapter 1|ひらかれた地図]]' ... '|ch4=004.'; Volume 35 '|ch6=295. [[Chapter 295|ふたりの答え]]' '|ch7=296. [[Chapter 296|終わらない旅]]' '|eng7=[[Chapter 296|'''Epilogue''': The Endless Journey]]'; Chapter 296 page: 'The Endless Journey is the 296th and final chapter of Hiro Mashima's Rave Master.'",
+      "supports": "numbering starts at 001 (no chapter 0); 001-296 contiguous over 35 volumes with the 最終話 as 296. A differently edited lineage from Kodansha (English titles, Tokyopop/Del Rey dates)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ravemaster.fandom.com 'RAVE 0077', 'Knights of Kingdom', 'Rave 0065' (revisions API)",
+      "url": "https://ravemaster.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=RAVE_0077|Knights_of_Kingdom|Rave_0065&format=json&formatversion=2",
+      "quoted": "'Rave 0077 is a Japanese manga mini-series by Hiro Mashima and spin-off sequel to his manga series Rave Master.'; 'Kinghts Of Kingdom is an omake of reve master'; 'The Plue Legend is an omake of Rave Master'",
+      "supports": "the extras are omake outside the main numbering",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 30014)",
+      "quoted": "chapters: 298, volumes: 35, status: FINISHED, endDate 2005-07-27; description: 'Note: Includes two additional chapters: a special chapter entitled RAVE007 and an epilogue.'",
+      "supports": "the stored value and its stated composition (296 + 2)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network encyclopedia, Rave Master (manga)",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/manga.php?id=1592",
+      "quoted": "'Number of tankoubon: 35'",
+      "supports": "35 volumes only (no chapter figure)",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaDex manga 5923081c-ad82-4a8b-a509-89ebe752db01: lastChapter '296' (may copy other catalogs; its aggregate holds only 11 uploads)",
+    "MangaUpdates' release record 289, status '35 Volumes (Complete)' (from the brief; not re-read; never a source)",
+    "WebSearch AI summaries: 'The Japanese Wikipedia entry says the series has 全296話'; 'Wikipedia says the series had 296 chapters ... from July 6, 1999, to July 27, 2005' (summaries, not read: Wikimedia returned 429)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "none in this run (the run's first fetch); one identical retry ~40 s later, same client name, also 429 with retry-after 16, then stopped",
+      "page_refused": "https://ja.wikipedia.org/w/api.php?action=parse&page=RAVE&prop=wikitext&format=json&formatversion=2&redirects=1",
+      "how": "HTTP 429 'You are making too many requests to the API' (the wave's twenty agents share Wikimedia's limit); not tried another way. What getting in would take: a lower-load window"
+    },
+    {
+      "page_before": "https://www.kodansha.co.jp/comic/products/0000012756",
+      "page_refused": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Rave_Master_chapters&prop=wikitext&format=json&formatversion=2",
+      "how": "HTTP 429, same limit; not tried another way"
+    },
+    {
+      "page_before": "https://api.mangadex.org/manga/5923081c-ad82-4a8b-a509-89ebe752db01/aggregate",
+      "page_refused": "https://kodansha.us/series/rave-master/",
+      "how": "HTTP 403 Cloudflare challenge ('Just a moment...'); not tried another way. What getting in would take: a person's browser on Sean's go"
+    }
+  ],
+  "not_found": [
+    "Kodansha's RAVE (1) page (https://www.kodansha.co.jp/comic/products/0000006073) carries no contents list; the start at 001 rests on the fandom",
+    "No publisher page names what AniList's 'RAVE007' and 'epilogue' are",
+    "No news report of the ending was read"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Rave Master)",
+      "old": 298,
+      "new": 296,
+      "evidence": "Kodansha vol 35 contents: RAVE:290-295 then 最終話 (installment 296), vol 34 RAVE:281-289; ravemaster.fandom 001-296 over 35 volumes, 'the 296th and final chapter'; AniList's own note that its 298 includes 'two additional chapters' beyond the main story. Found: 296 + 2 = 298.",
+      "note": "Proposed for the curator's ruling. The publisher prints the last chapter as 最終話 without a number (last printed number 295); 296 is the installment count and the number every chapter list gives it. The RAVE0077 omake run (29+ installments) and the history omake are side-story facts, never numbers in the chapter space"
+    }
+  ]
+}

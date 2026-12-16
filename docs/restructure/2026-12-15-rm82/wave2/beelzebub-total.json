@@ -1,0 +1,121 @@
+{
+  "call": "scope_call",
+  "proposed_total": null,
+  "series": "beelzebub",
+  "anilist_manga_id": 40010,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "RM82 wave 2, agent 10 (BRIEF.md). No database touched; no repo file written.",
+  "stored": {
+    "chapters_total": 252,
+    "source": "AniList (live read 2026-12-15: chapters 252, volumes 28, FINISHED, start 2009-02-01, end 2014-02-24)"
+  },
+  "answer": {
+    "main_story_last_numbered_chapter": 240,
+    "main_story_installments": 240,
+    "numbering": "バブ1 ... (en 'Bub N'); the final installment is labeled 'Last Bub' 「グッドバブ!!石矢魔高校」 in en-WP's list (Bub 1-239 + Last Bub), counted as the 240th by ja-WP (全240話), the fandom (240. Goodbub!! Ishiyama High) and MAL's news item. Printed number vs count: 240 installments either way; whether the printed label of the last one is '240' or 'Last' was not read on a page (single-lineage detail, en-WP).",
+    "scope_figures": {
+      "main_weekly_shonen_jump_serialization": 240,
+      "main_plus_the_jump_next_bangai_hen_collected_as_vol_28": 246
+    },
+    "scope_question": "Vol 28 「親と子」 (2015-05-01) is numbered on from the 27-volume main run but holds only the six-installment 番外編 (Beelzebub: Bangai-hen, Shonen Jump NEXT!! 2014 vol.2 - 2015 vol.1), whose installments restart their own numbering (extra Bub 1-6), not 241-246. Whether the series total is 240 (the main numbering) or 246 (ja-WP's 全240話＋全6話) is a ruling, not a finding. Whether the 番外編 stories are set after the finale was not established.",
+    "stored_252_under_either_scope": "wrong: 252 also counts six one-off specials (see extras); neither scope reaches 252",
+    "confidence": "high (240 main numbering; three differently edited lineages + a news report agree); the scope is Sean's"
+  },
+  "serialization_end": "Weekly Shonen Jump 2014 No. 13, on sale Monday 2014-02-24 (ANN 2014-02-19: 'ending ... in this year's 13th issue ... on Monday'; ja-WP 終了号 2014年13号). The 番外編 ended in Jump NEXT!! 2015 vol.1 on 2015-03-13 (ANN 2015-03-03).",
+  "volumes": "28 (vols 1-27 the main story, vol 27 released 2014-06-04; vol 28 the 番外編 collection, 2015-05-01)",
+  "extras": {
+    "total_in_the_28_volumes": 12,
+    "detail": [
+      "Three one-off specials in the main volumes: vol 7 「真夏に真冬の大決闘!!」 ('The Great Midwinter Duel in the Midsummer!!'), vol 10 「ベルベル☆西遊記〜天竺までぶっとばせ!!〜」, vol 18 「べるぜバブバブバブ」: 3",
+      "Three specials after Last Bub in vol 27: Special 1 「ケンカしちゃいました」, Special 2 「かっぱ」, Special 3 「ごはんくん」: 3",
+      "The Jump NEXT!! 番外編 in vol 28: extra Bub 1 「友達100人出来るかな?」 ... extra Bub 6 「親と子」: 6"
+    ],
+    "outside_the_volumes": [
+      "The 2008 one-shot (WSJ 2008 No. 37-38, 金未来杯 No.1; ja-WP 備考 読切) — not collected as a chapter here"
+    ],
+    "counted_by": "AniList appears to count all 12 (inferred); ja-WP counts the 6 番外編 separately (全240話＋全6話); the fandom lead says '240 chapters plus 6 extra chapters' while listing all 12 in its volume table"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "240 main installments + 3 specials (vols 7, 10, 18) + 3 specials (vol 27) + 6 番外編 (vol 28) = 252, exactly AniList's figure. AniList does not state its composition, so the match is arithmetic, not a statement. MangaUpdates' 240 is a release record and is cited as no lineage."
+  },
+  "sources": [
+    {
+      "name": "ja.wikipedia べるぜバブ (infobox, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%81%B9%E3%82%8B%E3%81%9C%E3%83%90%E3%83%96&prop=wikitext&format=json&formatversion=2",
+      "quoted": "|掲載誌=[[週刊少年ジャンプ]]<br />[[...少年ジャンプNEXT!!]] |開始号=2009年13号 |終了号=2014年13号<br />2014年 vol.2 - 2015年 vol.1 |巻数=全28巻 |話数=全240話＋全6話; body: 「話数単位は「バブ○○」。『少年ジャンプNEXT!!』2014 vol.2から2015 vol.1まで「べるぜバブ 番外編」を連載した。」; vol 28 line: 「「親と子」2015年5月6日第1刷発行（5月1日発売...）、ISBN 978-4-08-880411-8」",
+      "supports": "240 main + 6 番外編, 28 volumes, end issue. The infobox fields carry no reference; the volume lines cite Shueisha BOOK NAVI for release dates only",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia List of Beelzebub chapters (via the parse API)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Beelzebub_chapters&prop=wikitext&format=json&formatversion=2",
+      "quoted": "lead: \"serialized in Shueisha's Weekly Shōnen Jump magazine from February 2009 to February 2014, and then under the title Beelzebub Another in the same publisher's Shōnen Jump Next!! from May 2014 to March 2015 ... the 28th and final one in May 2015\"; vol 27 ChapterList: \"*Bub 239 ... Zebul Finisher\", \"*Last Bub {{nihongo|\\\"Goodbub!! Ishiyama High\\\"|グッドバブ!!石矢魔高校|...}}\", \"*Special 1 ... *Special 2 ... *Special 3\"; vol 28: \"*extra Bub 1\" ... \"*extra Bub 6 {{nihongo|\\\"Parent and Child\\\"|親と子|Oya to Ko}}\"",
+      "supports": "parsed line-wise: 'Bub N' lines 1-239 contiguous (239), plus Last Bub = 240 installments; 3 'Special' lines in vols 7/10/18, 3 in vol 27, 6 'extra Bub' in vol 28 = 12 extras. The lead's dates cite Shueisha's volume pages, not the chapter count",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "beelzebub.fandom.com Manga and 'Parent and Child (Volume)' (MediaWiki API)",
+      "url": "https://beelzebub.fandom.com/api.php?action=parse&page=Manga&prop=wikitext&format=json&formatversion=2",
+      "quoted": "\"published in the Japanese-language magazine Weekly Shōnen Jump from Issue 13 of 2009 to Issue 13 of 2014. A total of 240 chapters plus 6 extra chapters were released in 28 volumes. Chapters are numbered in the format Babu X (バブX, Babu X).\"; vol 27: \"240. [[Goodbub!! Ishiyama High]]\" then \"Special 1. [[We have to fight]] ... Special 3. [[Gohan-kun (chapter)|Gohan-kun]]\"; vol 28 page: \"is volume 28 and the last volume\", \"Extra Bub 1. ... Extra Bub 6. [[Parent and Child]]\"",
+      "supports": "240 numbered (its table lists 1-240 with 117 missing from the vol 14 block, an index omission: 116 is followed by 118); 'Extra:' lines in vols 7 and 18, 'Special Extra:' in vol 10, 3 Specials in vol 27, 6 Extra Bub in vol 28. A differently edited wiki from en-WP (different labels and translations: 'Extra' vs 'Special', 'We have to fight' vs 'They Were Fighting')",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Beelzebub Manga to End Shonen Jump Run on Monday' (2014-02-19 per its URL)",
+      "url": "https://www.animenewsnetwork.com/news/2014-02-19/beelzebub-manga-to-end-shonen-jump-run-on-monday",
+      "quoted": "\"Manga creator Ryūhei Tamura is ending his Beelzebub series is this year's 13th issue of Shueisha's Weekly Shonen Jump magazine on Monday. However, he will start a spinoff series in Jump Next!! magazine in May. Shueisha will publish the manga's 26th compiled book volume in April, followed by the 27th in June.\"",
+      "supports": "the end issue and date; no chapter number in the article",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Beelzebub: Bangai-hen Spinoff Manga Ends in March' (2015-03-03 per its URL)",
+      "url": "https://www.animenewsnetwork.com/news/2015-03-03/beelzebub-bangai-hen-spinoff-manga-ends-in-march/.85540",
+      "quoted": "\"Ryūhei Tamura is ending the spinoff of his Beelzebub manga, Beelzebub: Bangai-hen (Beelzebub: Extra Edition), in this year's first issue of Jump Next magazine on March 13 ... Tamura launched the Beelzebub spinoff last May, after concluding the original manga in Shonen Jump in February 2014.\"",
+      "supports": "the 番外編 is a separate spinoff serialization, after the main end",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 40010)",
+      "quoted": "chapters: 252, volumes: 28, status: FINISHED, startDate 2009-02-01, endDate 2014-02-24",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaDex 'Beelzebub' (8af3ad21-3e7e-4fb5-b344-d0044ec154fc): lastChapter 246, lastVolume 28 — matches 240 + 6 番外編 (a catalog that may copy; scanlator numbering)",
+    "WebSearch summary of MyAnimeList news 'Beelzebub Manga to End in Upcoming Issue' ('concluding 240th chapter') — read through the search tool's summary only, not fetched",
+    "MangaUpdates' release record 240 (from the brief; not re-read; no lineage)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "a web search for the vol 28 ISBN (result https://www.maruzenjunkudo.co.jp/products/9784088804118, read only as a search result)",
+      "page_refused": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-880411-8",
+      "how": "HTTP 503, Shueisha's maintenance notice 「このページは、メンテナンス中のため、現在ご利用いただけません。再開は、12月中旬を予定しております。」; not tried another way"
+    },
+    {
+      "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=べるぜバブ (whose vol 27/28 lines cite these pages)",
+      "page_refused": "https://books.shueisha.co.jp/items/contents.html?isbn=978-4-08-880070-7&mode=1 and ...880411-8&mode=1",
+      "how": "HTTP 403, CloudFront 'configured to block access from your country'; not tried another way"
+    }
+  ],
+  "not_found": [
+    "No publisher page read prints the chapter numbers or the vol 27/28 contents; the 240 rests on ja-WP, en-WP, the fandom and (via search summary) MAL news, not a printed table of contents read here",
+    "The printed label of the final installment ('Last Bub' vs 'バブ240') was not read on a page"
+  ],
+  "notes": [
+    "ja.wikipedia's API answered 'You are making too many requests' three times before the fourth request succeeded (shared rate limit during the wave); the same client name each time, spaced 20-30 s",
+    "Our mapping reaches chapter 121: inside the main numbering under either scope"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Beelzebub)",
+      "old": 252,
+      "new": "240 (the main Weekly Shonen Jump numbering) or 246 (with the vol-28 番外編) — a scope call",
+      "evidence": "ja-WP 話数 = 全240話＋全6話; en-WP Bub 1-239 + Last Bub, 6 extra Bub in vol 28, 6 further Specials; fandom '240 chapters plus 6 extra chapters'. AniList's 252 = 240 + 12 extras (inferred).",
+      "note": "Proposed for the curator's ruling; the 12 extras are facts to keep, not numbers in the chapter space"
+    }
+  ]
+}
