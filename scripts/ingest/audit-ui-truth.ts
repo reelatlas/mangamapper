@@ -134,7 +134,7 @@ async function main() {
     pending_airing_no_anchor: [], pending_finished_no_totals: [], pending_no_canon: [],
     flags_open: [],
   };
-  // G58: an ingest run still 'running' hours after it started was killed mid-invocation (the edge wall clock) — the
+  // G58: an ingest run still 'running' hours after it started was killed mid-invocation: the invocation never closed its run — the
   // outcome the budgeted edge must prevent; heal-stuck-runs marks the backlog, this class reads what is still open
   {
     const cutoff = new Date(Date.now() - STUCK_AFTER_MS).toISOString();

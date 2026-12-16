@@ -25,7 +25,6 @@ const STALE_MS = 7 * 24 * 60 * 60 * 1000;
 const BATCH = 20;
 
 async function run() {
-  const t0 = Date.now();
   const runId = await startRun('mu'); // its own name in ingest_runs (RM58 fix 7, d-7)
   const counters = { fetched: 0, unchanged: 0, changed: 0, flagged: 0 };
   const notes: string[] = [];
@@ -42,7 +41,7 @@ async function run() {
     let refused = false;
     for (const row of batch) {
       // G58: a row the budget defers is never started; it keeps its old fetched_at, so it leads the next daily run
-      if (budgetSpent(t0, Date.now())) { deferred++; continue; }
+      if (budgetSpent(Date.now())) { deferred++; continue; }
       try {
         const mu = await fetchMuSeries(row.mu_series_id);
         counters.fetched++;
@@ -84,16 +83,17 @@ async function run() {
           await applyMuFrontier(runId, s, mu.anime?.end ?? null, epTop?.[0]?.episode, chTop?.[0]?.chapter);
         }
       } catch (e) {
-        notes.push(`mu:${row.mu_series_id}: ${String(e).slice(0, 100)}`);
         // G16 (b-38): MU still refusing after the waits is a refusal, not a missing series; the rows not
         // reached keep their old fetched_at, so they lead the next daily run
         if (isRefusal(e)) { refused = true; break; }
+        // a refusal is named once, by the REFUSED clause, never also as a page error (RM42)
+        notes.push(`mu:${row.mu_series_id}: ${String(e).slice(0, 100)}`);
       }
     }
 
     const notReached = refused ? batch.length - counters.fetched : 0;
     await finishRun(runId, 'ok', counters, `edge mu refresh: batch of ${batch.length}${deferredNote(deferred)}${errorsNote(notes, 'row')}${refused ? `; REFUSED by MangaUpdates, ${notReached} row${notReached === 1 ? '' : 's'} left for the next run (G16)` : ''}`);
-    return { ok: true, batch: batch.length, deferred, refused, ms: Date.now() - t0, ...counters, errors: notes };
+    return { ok: true, batch: batch.length, deferred, refused, ...counters, errors: notes };
   } catch (err) {
     await finishRun(runId, 'error', counters, String(err).slice(0, 300));
     return { ok: false, error: String(err).slice(0, 300), ...counters };

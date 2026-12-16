@@ -161,15 +161,16 @@ Three lanes carry airing shows, all on the crons (`docs/runbook.md`):
   An authorized call is answered `202 { accepted: true }` at once and
   the refresh runs as the platform's background task
   (`EdgeRuntime.waitUntil`, in `cronHandler`), so nothing reads a
-  result from the response: a run's outcome is its `ingest_runs` row,
+  result from the response: a run's outcome is its `ingest_runs` row
+  (a work that throws or answers `ok: false` is also logged by the handler),
   whose note names what the budget deferred and the first page error
   (`G58`, RM42, 2026-12-16). Before that, the handler answered only when
   the work ended; the gateway answered 504 at 150 s and the worker was
   retired at about 200 s, before a long run could close its row (the
   measurements are the ledger record `G58`). refresh-afl, refresh-afg
   and refresh-mu read one time budget before each page,
-  `lib/edge-budget.ts#EDGE_TIME_BUDGET_MS` (330 s, inside the 400 s
-  wall clock); refresh-anilist and refresh-discovery keep their own
+  `lib/edge-budget.ts#EDGE_TIME_BUDGET_MS` (330 s, counted from the
+  worker's boot as the 400 s wall clock is); refresh-anilist and refresh-discovery keep their own
   shorter ones.
   Secrets are set via the service-role-only `set_vault_secret` RPC (the
   Vault side) and `supabase secrets set` (the function side) — never in

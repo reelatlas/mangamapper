@@ -71,16 +71,35 @@ const json = (status: number, body: unknown) =>
   new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } });
 
 /**
+ * How every runner says its work failed: each catches its own error and
+ * answers a JSON body with `ok: false` and the error's text (status 200); a
+ * status of 500 or more is read as a failure too. Read once the work has
+ * answered, in the background, where no caller sees the response (G58).
+ */
+export async function workFailure(res: Response): Promise<string | null> {
+  if (!(res instanceof Response)) return null;
+  let body: unknown = null;
+  try { body = await res.clone().json(); } catch { /* not JSON: only the status speaks */ }
+  const said = body && typeof body === 'object' ? (body as { ok?: unknown; error?: unknown }) : null;
+  if (res.status >= 500 || said?.ok === false) {
+    return `${res.status}${said?.error != null ? `: ${String(said.error).slice(0, 300)}` : ''}`;
+  }
+  return null;
+}
+
+/**
  * Wrap an edge handler in the gate. `getEnv` is the runtime's env reader
  * (`(k) => Deno.env.get(k)`); `work` runs only for an authorized caller.
  *
  * Where the platform has a background task (`waitUntil`, by default the edge
  * runtime's own), an authorized call is answered 202 `{ accepted: true }` at
- * once and `work` is handed over to it, exactly once; a work that throws is
- * caught and logged, never left unhandled. The request's body is read before
- * the answer, so the work can still read it (refresh-anilist's manual
- * `{ "resolveBudget": N }`). Where there is none, the work is awaited and its
- * response returned, as before. A refused call (401, 503) hands over nothing.
+ * once and `work` is handed over to it, exactly once. A work that throws, or
+ * that answers a failure (workFailure), is logged in one line with its error
+ * text, never left unhandled or unseen. The request's body is read before the
+ * answer, so the work can still read it (refresh-anilist's manual
+ * `{ "resolveBudget": N }`). A hand-over that throws is logged and the work is
+ * awaited instead. Where there is none, the work is awaited and its response
+ * returned, as before. A refused call (401, 503) hands over nothing.
  */
 export function cronHandler(
   getEnv: (key: string) => string | undefined,
@@ -98,13 +117,21 @@ export function cronHandler(
 
     const body = req.method === 'GET' || req.method === 'HEAD' ? null : await req.arrayBuffer();
     const held = new Request(req.url, { method: req.method, headers: req.headers, body });
-    const task = Promise.resolve()
-      .then(() => work(held))
-      .then(
-        () => undefined,
-        (err) => { console.error(`[cron-auth] the background work failed: ${String(err).slice(0, 300)}`); },
-      );
-    handOver(task);
+    const answer = Promise.resolve().then(() => work(held));
+    const task = answer.then(
+      async (res) => {
+        const failure = await workFailure(res);
+        if (failure) console.error(`[cron-auth] the background work answered a failure: ${failure}`);
+      },
+      (err) => { console.error(`[cron-auth] the background work failed: ${String(err).slice(0, 300)}`); },
+    );
+    try {
+      handOver(task);
+    } catch (err) {
+      // the platform refused the hand-over: the work already started, so it is awaited here, as with no platform
+      console.error(`[cron-auth] waitUntil refused the work, awaited instead: ${String(err).slice(0, 300)}`);
+      return answer;
+    }
     return json(202, { accepted: true });
   };
 }

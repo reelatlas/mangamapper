@@ -25,7 +25,6 @@ const STALE_MS = 13 * 24 * 60 * 60 * 1000;
 const BATCH = 25;
 
 async function run() {
-  const t0 = Date.now();
   const runId = await startRun('afg');
   const counters = { fetched: 0, unchanged: 0, changed: 0, flagged: 0 };
   const notes: string[] = [];
@@ -53,7 +52,7 @@ async function run() {
     let refused = false;
     for (const s of batch) {
       // G58: a page the budget defers is never started; it keeps its old fetched_at, so it leads the next run
-      if (budgetSpent(t0, Date.now())) { deferred++; continue; }
+      if (budgetSpent(Date.now())) { deferred++; continue; }
       try {
         const res = await politeFetch(`${AFG_BASE}/anime/${s.slug}/`, {
           etag: s.etag,
@@ -120,16 +119,17 @@ async function run() {
           if (c === 'withheld') counters.flagged++;
         }
       } catch (e) {
-        notes.push(`${s.slug}: ${String(e).slice(0, 100)}`);
         // G16 (b-29): a host still refusing after the waits is not asked for the next page; every page
         // not reached keeps its old fetched_at, so it leads the next daily run (deferred, never skipped)
         if (isRefusal(e)) { refused = true; break; }
+        // a refusal is named once, by the REFUSED clause, never also as a page error (RM42)
+        notes.push(`${s.slug}: ${String(e).slice(0, 100)}`);
       }
     }
 
     const notReached = refused ? batch.length - counters.fetched : 0;
     await finishRun(runId, 'ok', counters, `edge afg refresh: batch of ${batch.length}${deferredNote(deferred)}${errorsNote(notes)}${refused ? `; REFUSED by the host, ${notReached} page${notReached === 1 ? '' : 's'} left for the next run (G16)` : ''}`);
-    return { ok: true, batch: batch.length, deferred, refused, ms: Date.now() - t0, ...counters, errors: notes };
+    return { ok: true, batch: batch.length, deferred, refused, ...counters, errors: notes };
   } catch (err) {
     await finishRun(runId, 'error', counters, String(err).slice(0, 300));
     return { ok: false, error: String(err).slice(0, 300), ...counters };

@@ -15,10 +15,11 @@ import { createHash } from 'node:crypto';
 
 export function libHash(root = process.cwd()): string {
   const files: string[] = [];
+  const fixtures = join(root, 'scripts/ingest/lib/fixtures');
   const walk = (d: string) => {
     for (const f of readdirSync(d)) {
       const p = join(d, f);
-      if (statSync(p).isDirectory()) { if (f !== 'ledger' && f !== 'fixtures') walk(p); } // lib/ledger is docs-as-code, lib/fixtures serves the tests (call 32, 2026-12-16): no bundle imports either
+      if (statSync(p).isDirectory()) { if (f !== 'ledger' && p !== fixtures) walk(p); } // lib/ledger is docs-as-code, lib/fixtures (that folder only) serves the tests (call 32, 2026-12-16): no bundle imports either
       else if (f.endsWith('.ts') && !f.endsWith('.test.ts')) files.push(p); // a test file is in no bundle: changing one asks for no rebuild (R30 call 15, 2026-12-16)
     }
   };

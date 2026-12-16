@@ -43,7 +43,7 @@ async function run() {
     let refused = false;
     for (const s of batch) {
       // G58: a page the budget defers is never started; it keeps its old fetched_at, so it leads the next hourly run
-      if (budgetSpent(t0, Date.now())) { deferred++; continue; }
+      if (budgetSpent(Date.now())) { deferred++; continue; }
       try {
         const res = await politeFetch(`${AFL_BASE}/shows/${s.slug}`, {
           etag: s.etag,
@@ -72,10 +72,11 @@ async function run() {
         counters[outcome]++;
         if (outcome === 'changed') await resolveSeries(runId, s.slug);
       } catch (e) {
-        notes.push(`${s.slug}: ${String(e).slice(0, 100)}`);
         // G16 (b-26): a host still refusing after the waits is not asked for the next page; every page
         // not reached keeps its old fetched_at, so it leads the next hourly run (deferred, never skipped)
         if (isRefusal(e)) { refused = true; break; }
+        // a refusal is named once, by the REFUSED clause, never also as a page error (RM42)
+        notes.push(`${s.slug}: ${String(e).slice(0, 100)}`);
       }
     }
 

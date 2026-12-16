@@ -11,7 +11,7 @@ import { checkCronSecret, cronHandler, CRON_SECRET_HEADER } from './cron-auth';
 
 // ── the work every runner would start, mocked: a call that reaches any of
 // these is a call the gate let through ───────────────────────────────────────
-const work = vi.hoisted(() => ({ started: [] as string[] }));
+const work = vi.hoisted(() => ({ started: [] as string[], anilistFails: null as string | null }));
 
 vi.mock('./db', () => {
   // any query chain resolves to an empty, error-free result
@@ -27,7 +27,7 @@ vi.mock('./db', () => {
   };
 });
 vi.mock('./anilist-refresh', () => ({
-  refreshAniList: vi.fn(async () => { work.started.push('refreshAniList'); return {}; }),
+  refreshAniList: vi.fn(async () => { work.started.push('refreshAniList'); if (work.anilistFails) throw new Error(work.anilistFails); return {}; }),
 }));
 vi.mock('./rankings', () => ({
   snapshotRankings: vi.fn(async () => ({ requests: 0, rows: 0, lists: 0, deferred: [] })),
@@ -76,6 +76,7 @@ const call = (headers: Record<string, string> = {}) =>
 
 beforeEach(() => {
   work.started.length = 0;
+  work.anilistFails = null;
   vi.stubGlobal('fetch', async () => { throw new Error('no network in this test'); });
   vi.spyOn(console, 'error').mockImplementation(() => {});
 });
@@ -189,6 +190,31 @@ describe('cronHandler hands the work to the platform\'s background task (G58, RM
     await waitUntil.mock.calls[0][0];
     expect(inner).toHaveBeenCalledTimes(1);
   });
+  it('a work that answers a failure (ok: false, status 200, as every runner does) is logged with its error, and the 202 kept', async () => {
+    const tasks: Promise<unknown>[] = [];
+    const failed = async () => new Response(JSON.stringify({ ok: false, error: 'startRun(anilist): connection refused' }), { status: 200 });
+    const res = await cronHandler(env, failed, (t) => { tasks.push(t); })(authorized());
+    expect(res.status).toBe(202);
+    await tasks[0];
+    expect(console.error).toHaveBeenCalledWith(expect.stringContaining('startRun(anilist): connection refused'));
+  });
+  it('a work that answers 500 or more is logged too; one that answers ok is not', async () => {
+    const tasks: Promise<unknown>[] = [];
+    await cronHandler(env, async () => new Response('down', { status: 503 }), (t) => { tasks.push(t); })(authorized());
+    await tasks[0];
+    expect(console.error).toHaveBeenCalledTimes(1);
+    await cronHandler(env, async () => new Response(JSON.stringify({ ok: true, batch: 3 })), (t) => { tasks.push(t); })(authorized());
+    await tasks[1];
+    expect(console.error).toHaveBeenCalledTimes(1);
+  });
+  it('a waitUntil that throws: logged, the work awaited once and its response returned, never a throw with the work running', async () => {
+    const inner = vi.fn(async () => new Response('ran'));
+    const res = await cronHandler(env, inner, () => { throw new Error('waitUntil refused'); })(authorized());
+    expect(res.status).toBe(200);
+    expect(await res.text()).toBe('ran');
+    expect(inner).toHaveBeenCalledTimes(1);
+    expect(console.error).toHaveBeenCalledWith(expect.stringContaining('waitUntil refused'));
+  });
   it('with no EdgeRuntime (a unit test, a local run) the work is awaited and its response returned', async () => {
     const inner = vi.fn(async () => new Response('ran', { status: 200 }));
     const res = await cronHandler(env, inner)(authorized());
@@ -205,6 +231,16 @@ describe('every edge runner is behind the gate (P41)', () => {
     await loadRunner(RUNNERS[0], {});
     vi.unstubAllGlobals();
   }, 60_000);
+  it('refresh-anilist on the platform: a refresh that fails is logged with its error behind the 202 (it closes no row of its own)', async () => {
+    work.anilistFails = 'startRun(anilist): connection refused';
+    const tasks: Promise<unknown>[] = [];
+    vi.stubGlobal('EdgeRuntime', { waitUntil: (t: Promise<unknown>) => { tasks.push(t); } });
+    const handler = await loadRunner('refresh-anilist', { CRON_SECRET: 's3cret' });
+    const res = await handler(call({ [CRON_SECRET_HEADER]: 's3cret' }));
+    expect(res.status).toBe(202);
+    await Promise.all(tasks);
+    expect(console.error).toHaveBeenCalledWith(expect.stringContaining('startRun(anilist): connection refused'));
+  });
   it('the roster: each runner under _src has a case here', () => {
     expect(RUNNERS.length).toBeGreaterThan(0);
     expect(RUNNERS).toEqual(Object.keys(STARTS).sort());

@@ -8,7 +8,7 @@
 
 import { request } from './request';
 
-const HOST_DELAY_MS = 10_000;
+export const HOST_DELAY_MS = 10_000;
 
 const lastFetchByHost = new Map<string, number>();
 

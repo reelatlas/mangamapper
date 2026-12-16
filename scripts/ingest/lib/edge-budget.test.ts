@@ -1,61 +1,41 @@
 // @vitest-environment node
 // G58 (RM42, 2026-12-16): the one time budget the page-walking edge runners
-// check before each page. The clock is the case's own: no case reads the time.
+// check before each page, counted from the worker's boot. The clock is the
+// case's own: no case reads the time. How the runners walk their pages under it
+// is held in refresh-runners.test.ts, on the runners' own loops.
 import { describe, expect, it } from 'vitest';
-import { budgetSpent, deferredNote, EDGE_TIME_BUDGET_MS, errorsNote, NOTE_ERROR_CLIP } from './edge-budget';
-
-/**
- * A runner's loop as refresh-afg walks it, on the case's clock: before each
- * page the budget is asked; a page let through runs its whole length.
- */
-function walk(pageMs: readonly number[], budgetMs = EDGE_TIME_BUDGET_MS) {
-  const t0 = 1_000_000; // any start: only differences are read
-  let clock = t0;
-  const starts: number[] = [];
-  const ends: number[] = [];
-  let deferred = 0;
-  for (const ms of pageMs) {
-    if (budgetSpent(t0, clock, budgetMs)) { deferred++; continue; }
-    starts.push(clock - t0);
-    clock += ms;
-    ends.push(clock - t0);
-  }
-  return { ran: starts.length, deferred, starts, ends };
-}
+import {
+  budgetSpent, CLOSING_WRITES_ALLOWANCE_MS, deferredNote, EDGE_TIME_BUDGET_MS, EDGE_WALL_CLOCK_MS, errorsNote, NOTE_ERROR_CLIP,
+} from './edge-budget';
+import { HOST_DELAY_MS } from './http';
+import { DEFAULT_TIMEOUT_MS, EDGE_RETRIES } from './request';
 
 describe('the edge time budget (G58)', () => {
-  it('is 330 s: the 400 s wall clock, less a worst-case page of about 35 s, less margin', () => {
-    expect(EDGE_TIME_BUDGET_MS).toBe(330_000);
-    expect(EDGE_TIME_BUDGET_MS + 35_000).toBeLessThan(400_000);
+  it('a page started at the last moment the budget allows, at its worst, and the closing writes still end inside the wall clock', () => {
+    // the worst one page: the host floor waited in full, then one attempt to its timeout (an edge function retries no refusal)
+    expect(EDGE_RETRIES).toBe(0);
+    const worstPage = HOST_DELAY_MS + DEFAULT_TIMEOUT_MS * (EDGE_RETRIES + 1);
+    expect(EDGE_TIME_BUDGET_MS + worstPage + CLOSING_WRITES_ALLOWANCE_MS).toBeLessThanOrEqual(EDGE_WALL_CLOCK_MS);
   });
-  it('25 pages at 10 s each all run', () => {
-    const r = walk(Array(25).fill(10_000));
-    expect(r.ran).toBe(25);
-    expect(r.deferred).toBe(0);
+  it('a 25-page AFG batch at the 10 s host floor fits under the budget: none deferred on an ordinary day', () => {
+    // the 25th page starts 24 floors after the first
+    expect(24 * HOST_DELAY_MS).toBeLessThanOrEqual(EDGE_TIME_BUDGET_MS);
   });
-  it('pages of 35 s each stop with pages deferred, and no page starts past the budget', () => {
-    const r = walk(Array(25).fill(35_000));
-    expect(r.deferred).toBeGreaterThan(0);
-    for (const s of r.starts) expect(s).toBeLessThanOrEqual(EDGE_TIME_BUDGET_MS);
-    expect(Math.max(...r.ends)).toBeLessThan(400_000);
+  it('is spent only once it is passed: a page at exactly the budget still starts, one a millisecond later does not', () => {
+    const boot = 1_000_000;
+    expect(budgetSpent(boot + EDGE_TIME_BUDGET_MS, boot)).toBe(false);
+    expect(budgetSpent(boot + EDGE_TIME_BUDGET_MS + 1, boot)).toBe(true);
   });
-  it('the deferred count is exact: 10 of 25 run (starts 0 to 315 s), 15 deferred', () => {
-    const r = walk(Array(25).fill(35_000));
-    expect(r.ran).toBe(10);
-    expect(r.deferred).toBe(15);
-    expect(r.ran + r.deferred).toBe(25);
-    expect(r.starts.at(-1)).toBe(315_000);
+  it('counts from the worker\'s boot: a run that starts 100 s after boot defers 100 s sooner', () => {
+    const boot = 1_000_000;
+    const runStart = boot + 100_000;
+    // 230 s into the run is 330 s from boot: the last moment a page may start
+    expect(budgetSpent(runStart + EDGE_TIME_BUDGET_MS - 100_000, boot)).toBe(false);
+    expect(budgetSpent(runStart + EDGE_TIME_BUDGET_MS - 100_000 + 1, boot)).toBe(true);
   });
-  it('a page already started is never cut: one that starts inside the budget runs its whole length past it', () => {
-    const r = walk([320_000, 100_000, 10_000, 10_000]);
-    expect(r.ran).toBe(2); // the second starts at 320 s, inside the budget, and ends at 420 s
-    expect(r.ends[1]).toBe(420_000);
-    expect(r.deferred).toBe(2);
-  });
-  it('the budget is spent only once it is passed, read on the clock it is given', () => {
-    expect(budgetSpent(0, EDGE_TIME_BUDGET_MS)).toBe(false);
-    expect(budgetSpent(0, EDGE_TIME_BUDGET_MS + 1)).toBe(true);
-    expect(budgetSpent(5_000, 5_000 + 100, 50)).toBe(true);
+  it('a run that starts past the budget has every page deferred', () => {
+    const boot = 1_000_000;
+    expect(budgetSpent(boot + EDGE_TIME_BUDGET_MS + 1, boot)).toBe(true);
   });
 });
 

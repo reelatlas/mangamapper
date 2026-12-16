@@ -52,4 +52,17 @@ describe('libHash: what asks for a rebuild', () => {
     put('scripts/ingest/lib/fixtures/new-fixture.ts', 'export const added = 1;\n');
     expect(libHash(root)).toBe(before);
   });
+  it('only that folder: a folder named fixtures under _src, or deeper in lib, still moves it', () => {
+    const before = libHash(root);
+    put('supabase/functions/_src/fixtures/helper.ts', 'export const h = 1;\n');
+    const afterSrc = libHash(root);
+    expect(afterSrc).not.toBe(before);
+    put('scripts/ingest/lib/rulings/fixtures/r.ts', 'export const r = 1;\n');
+    expect(libHash(root)).not.toBe(afterSrc);
+  });
+  it('a file named fixtures.ts in lib still moves it', () => {
+    const before = libHash(root);
+    put('scripts/ingest/lib/fixtures.ts', 'export const x = 1;\n');
+    expect(libHash(root)).not.toBe(before);
+  });
 });
