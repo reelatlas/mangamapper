@@ -3,12 +3,28 @@
 // sentences from docs/restructure/2026-12-16-rm78-step3/greedy-held.jsonl where a rule needs one. No case here rests
 // on what chaptersNamedAnywhere names inside a page list with a comma (builder N narrows that while this is built).
 import { describe, expect, it } from 'vitest';
+import type { StoredEpisodeChapterRow } from './episode-chapters';
+import type { HeldRow, PositionClient } from './episode-chapters-write';
 import {
   PACKET_REASONS,
+  applyLines,
+  applyReadings,
+  readingLists,
+  readingsReport,
+  verdictFault,
   buildPackets,
   checkFolders,
   checkReading,
   couldName,
+  extentsByPages,
+  governedNumbers,
+  hasWords,
+  manifestOf,
+  namesOf,
+  packetFiles,
+  readPacketFolder,
+  readReadingFolder,
+  seriesOfFile,
   stretchOf,
   volumesWritten,
   readPacketSource,
@@ -18,6 +34,8 @@ import {
   type PacketSource,
   type Reading,
   type ReadingList,
+  type AnchorRow,
+  type ReadingFile,
   type ReadingRow,
   type TableReader,
 } from './episode-chapter-readings';
@@ -30,23 +48,24 @@ const positions = (series: string, ps: Pos[]): PacketSource['positions'] =>
 const episodes = (series: string, n: number): PacketSource['episodes'] =>
   Array.from({ length: n }, (_, i) => ({ series_id: series, number: i + 1, title: `Episode ${i + 1}`, type: 'canon' }));
 
-/** s1: ep 1 plain (converts), ep 2 worded (waits), ep 3 no sentence, ep 4 shares 5 with ep 5 (waits, partner 5),
- * ep 5 lists 5 below its START (waits), ep 6 plain; s2: ep 1 worded (waits), ep 2 a writer outside the table's words
- * (no packet entry, counted), ep 3 plain; nov: a novel, so every list waits for RM80 and has no packet */
+/** s1: ep 1 plain (converts), ep 2 worded (waits), ep 3 no sentence, ep 4 plain and shares 5 with ep 5 (waits; its
+ * partner's words send it to an agent), ep 5 worded (waits), ep 6 plain, ep 7 plain outside its START with no partner
+ * (waits, but no agent reads it: plain.json); s2: ep 1 worded (waits), ep 2 a writer outside the table's words (no
+ * packet entry, counted), ep 3 plain; nov: a novel, so every list waits for RM80 and has no packet */
 const SOURCE: PacketSource = {
   positions: [
-    ...positions('s1', [[1, '1-2', 1, 2], [2, '3 (most)', 3, 3, 'manual'], [3, null, null, null], [4, '4-5', 4, 5], [5, '5-6', 6, 6], [6, '7', 7, 7]]),
+    ...positions('s1', [[1, '1-2', 1, 2], [2, '3 (most)', 3, 3, 'manual'], [3, null, null, null], [4, '4-5', 4, 5], [5, '5-6 (start of 6)', 6, 6], [6, '7', 7, 7], [7, '9', 8, 8]]),
     ...positions('s2', [[1, '9 (half)', 9, 9, 'manual'], [2, '10', 10, 10, 'scraper'], [3, '11', 11, 11]]),
     ...positions('nov', [[1, '1', 1, 1]]),
   ],
   series: [{ id: 's1', title: 'Series One', source_type: 'manga' }, { id: 's2', title: 'Series Two', source_type: 'manga' }, { id: 'nov', title: 'A Novel', source_type: 'light_novel' }],
-  episodes: [...episodes('s1', 6), ...episodes('s2', 3), ...episodes('nov', 1)],
+  episodes: [...episodes('s1', 7), ...episodes('s2', 3), ...episodes('nov', 1)],
   notes: [{ series_id: 's1', episode: 2, kind: 'partial', chapters: '3', note: 'most of 3' }, { series_id: 's1', episode: 1, kind: 'divergence', chapters: null, note: 'x' }],
 };
 
 const list = (episode: number, sentence: string, o: Partial<PacketList> = {}): PacketList => ({
   episode, episode_title: null, episode_type: 'canon', sentence, wait: 'worded_entry', why: null, writer: 'manual', start: null, end: null,
-  notes: [], before: [], after: [], partners: [], ...o,
+  notes: [], before: [], after: [], partners: [], partners_more: 0, ...o,
 });
 const packet = (lists: PacketList[], series_id = 'wt'): Packet => ({ series_id, title: null, source_type: 'manga', lists });
 const row = (chapter: number | null, read_from: string, o: Partial<ReadingRow> = {}): ReadingRow => ({
@@ -69,6 +88,7 @@ const wtReading = (): Reading => ({
   ])],
 });
 /** the failures of a reading of one list, flattened */
+const upTo = (a: number, b: number) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 const failuresOf = (p: Packet, r: unknown) => { const c = checkReading(p, r); return [...c.failures, ...c.lists.flatMap((l) => l.failures)]; };
 /** a broken copy of the passing reading: `edit` changes its one list */
 const broken = (edit: (l: ReadingList) => void, p = wtPacket(), r = wtReading()) => { edit(r.lists[0]); return failuresOf(p, r); };
@@ -99,7 +119,7 @@ describe('the packet', () => {
     expect(PACKET_REASONS).not.toContain('unknown_writer');
     const { packets } = buildPackets(SOURCE);
     expect(packets.map((p) => p.series_id)).toEqual(['s1', 's2']);
-    expect(packets[0].lists.map((l) => [l.episode, l.wait])).toEqual([[2, 'worded_entry'], [4, 'shared_chapter'], [5, 'outside_start_end']]);
+    expect(packets[0].lists.map((l) => [l.episode, l.wait])).toEqual([[2, 'worded_entry'], [4, 'shared_chapter'], [5, 'worded_entry']]); // ep 7 is plain, with no worded partner
     expect(packets[1].lists.map((l) => [l.episode, l.wait])).toEqual([[1, 'worded_entry']]); // ep 2's writer is outside the table's words
   });
 
@@ -116,9 +136,10 @@ describe('the packet', () => {
       { episode: 3, episode_type: 'canon', sentence: null, start: null, end: null },
     ]);
     expect(ep4.after.map((x) => x.episode)).toEqual([5, 6]);
-    expect(ep4.partners).toEqual([{ episode: 5, episode_type: 'canon', sentence: '5-6', start: 6, end: 6 }]);
+    expect(ep4.partners).toEqual([{ episode: 5, episode_type: 'canon', sentence: '5-6 (start of 6)', start: 6, end: 6, common: [5] }]);
+    expect(ep4.partners_more).toBe(0);
     expect(ep4.why).toBe('5, also ep 5');
-    expect(ep5).toMatchObject({ why: '5 outside 6 to 6', partners: [], notes: [] });
+    expect(ep5).toMatchObject({ why: '5-6 (start of 6)', partners: [{ episode: 4, common: [5] }], notes: [] });
   });
 
   it('writes the index: every series with its lists by reason', () => {
@@ -127,14 +148,16 @@ describe('the packet', () => {
     expect(buildPackets(SOURCE).index).toEqual({
       series: 2,
       lists: 4,
-      by_reason: { ...none, worded_entry: 2, shared_chapter: 1, outside_start_end: 1 },
+      by_reason: { ...none, worded_entry: 3, shared_chapter: 1 },
       every_series: [
-        { series_id: 's1', title: 'Series One', lists: 3, by_reason: { ...none, worded_entry: 1, shared_chapter: 1, outside_start_end: 1 } },
+        { series_id: 's1', title: 'Series One', lists: 3, by_reason: { ...none, worded_entry: 2, shared_chapter: 1 } },
         { series_id: 's2', title: 'Series Two', lists: 1, by_reason: { ...none, worded_entry: 1 } },
       ],
       left_out_work_not_stored: [{ series_id: 'nov', lists: 1 }],
       left_out_unknown_writer: 1,
+      left_out_plain: { ...none, outside_start_end: 1 },
     });
+    expect(buildPackets(SOURCE).plain).toEqual([{ series_id: 's1', episode: 7, sentence: '9', wait: 'outside_start_end', start: 8, end: 8, partners: [], partners_more: 0 }]);
   });
 
   it('gives a series not counted in chapters no packet, whatever its lists wait for, and names it in the index', () => {
@@ -162,6 +185,83 @@ describe('the packet', () => {
   });
 });
 
+describe('builder Y: the packets (decisions 10 to 12)', () => {
+  /** one series: ep 20 worded and waiting; 15 other positions name 50 at distances 1 to 15 (alternating sides), one
+   * names it only as a page (no partner), and one far off names it after words */
+  const big = (): PacketSource => {
+    const ps: Pos[] = [[20, '49, 50 (start)', 49, 50]];
+    for (let d = 1; d <= 15; d++) ps.push([d % 2 ? 20 - (d + 1) / 2 : 20 + d / 2, d === 2 ? '50-51' : `${50 + d}, 50`, null, null]);
+    ps.push([60, '10 (p.50)', 10, 10], [61, '90 (+ a ch 50 flashback)', 90, 90]);
+    return { positions: positions('b', ps), series: [{ id: 'b', title: 'B', source_type: 'manga' }], episodes: episodes('b', 61), notes: [] };
+  };
+  it('10: partners by the places, nearest episode first, at most twelve, each with the chapters in common', () => {
+    const l = buildPackets(big()).packets[0].lists.find((x) => x.episode === 20)!;
+    expect(l.partners.map((x) => x.episode)).toEqual([19, 21, 18, 22, 17, 23, 16, 24, 15, 25, 14, 26]);
+    expect(l.partners_more).toBe(4); // 13, 27, 12 and 61; never 60, whose 50 is a page
+    expect(l.partners[1]).toEqual({ episode: 21, episode_type: 'canon', sentence: '50-51', start: null, end: null, common: [50] });
+    expect(l.partners.every((x) => x.common.includes(50))).toBe(true);
+  });
+  it('10: a neighbor that names the same chapter is a partner, whatever reason the converter gave the list first', () => {
+    const src: PacketSource = { positions: positions('n', [[1, '5 (most)', 5, 5], [2, '5-6', 7, 7]]), series: [{ id: 'n', title: null, source_type: 'manga' }], episodes: episodes('n', 2), notes: [] };
+    const [p] = buildPackets(src).packets;
+    expect(p.lists.map((l) => [l.episode, l.wait, l.partners.map((x) => [x.episode, x.common])])).toEqual([[1, 'worded_entry', [[2, [5]]]], [2, 'outside_start_end', [[1, [5]]]]]);
+  });
+  it('10 (the fix round, decision 4): a partner by the converter\'s own test, a decimal\'s whole part too', () => {
+    for (const [far, near] of [['56.5 (extra)', '56'], ['10.5-12 (end of arc)', '10']]) {
+      const src: PacketSource = { positions: positions('d', [[1, far, null, null], [5, near, null, null]]), series: [{ id: 'd', title: null, source_type: 'manga' }], episodes: episodes('d', 5), notes: [] };
+      const { packets, plain } = buildPackets(src);
+      const l = packets[0]?.lists.find((x) => x.episode === 5);
+      expect(l?.wait, far).toBe('shared_chapter');
+      expect(l?.partners.map((x) => [x.episode, x.common]), far).toEqual([[1, [Number(near)]]]);
+      expect(plain, far).toEqual([]);
+    }
+  });
+  it('11: words are anything but digits, spaces, commas, dots, hyphens and en dashes', () => {
+    expect(['12-13, 14', '12–13', '12.5', ' 7 ,8'].map(hasWords)).toEqual([false, false, false, false]);
+    expect(['12—13', '12 (p.3)', '12a', '12~13', '12/13', null].map(hasWords)).toEqual([true, true, true, true, true, false]);
+  });
+  it('11: a plain list goes to an agent only with a worded partner; the rest wait in plain.json, counted by reason', () => {
+    const src: PacketSource = { positions: positions('q', [[1, '3-5', 3, 5], [2, '4-6', 4, 6], [3, '8 (half)', 8, 8], [4, '8, 9', 8, 9]]), series: [{ id: 'q', title: null, source_type: 'manga' }], episodes: episodes('q', 4), notes: [] };
+    const { packets, plain, index } = buildPackets(src);
+    expect(packets[0].lists.map((l) => l.episode)).toEqual([3, 4]);
+    expect(plain.map((x) => [x.episode, x.wait, x.partners.map((y) => y.episode)])).toEqual([[1, 'shared_chapter', [2]], [2, 'shared_chapter', [1]]]);
+    expect(index.left_out_plain.shared_chapter).toBe(2);
+    expect(index.lists).toBe(2);
+  });
+  it('12: a series with more lists than the most is written as parts, each a packet of its own', () => {
+    const lists = Array.from({ length: 130 }, (_, i) => list(i + 1, String(i + 1)));
+    const files = packetFiles([packet(lists.slice(0, 10), 'a'), packet(lists, 'big'), packet(lists.slice(0, 60), 'c')], 60);
+    expect(files.map((f) => [f.name, f.packet.series_id, f.packet.lists.length])).toEqual([['a', 'a', 10], ['big.part-1', 'big', 44], ['big.part-2', 'big', 44], ['big.part-3', 'big', 42], ['c', 'c', 60]]);
+    expect(files.slice(1, 4).flatMap((f) => f.packet.lists.map((l) => l.episode))).toEqual(lists.map((l) => l.episode));
+    expect(seriesOfFile('big.part-3')).toBe('big');
+    expect(seriesOfFile('a.part')).toBe('a.part');
+    expect(() => packetFiles([], 0)).toThrow(/--max-lists/);
+  });
+  it('12: the manifest packs the files into batches of at most N lists, in series order', () => {
+    const lists = (n: number) => Array.from({ length: n }, (_, i) => list(i + 1, String(i + 1)));
+    const files = packetFiles([packet(lists(10), 'a'), packet(lists(130), 'big'), packet(lists(5), 'c'), packet(lists(60), 'd')], 60);
+    expect(manifestOf(files, 60)).toEqual({
+      max_lists: 60, files: 6, lists: 205,
+      batches: [['a.json', 'big.part-1.json'], ['big.part-2.json'], ['big.part-3.json', 'c.json'], ['d.json']],
+    });
+  });
+  it('12: a reading is named as its packet file is, and --series covers every part', () => {
+    const parts = packetFiles([packet([list(1, '7'), list(2, '8')], 'big')], 1);
+    const r = (ep: number, c: number): Reading => ({ series_id: 'big', lists: [answer(ep, String(c), [row(c, String(c))])] });
+    const ok = checkFolders(parts, [{ name: 'big.part-1', path: 'r/big.part-1.json', json: r(1, 7) }, { name: 'big.part-2', path: 'r/big.part-2.json', json: r(2, 8) }], new Set(['big']));
+    expect(ok).toEqual({ ok: true, lines: ['ok   big.part-1 ep 1', 'ok   big.part-2 ep 2', '2 lists: 2 ok, 0 failed'] });
+    const wrong = checkFolders(parts, [{ name: 'big', path: 'r/big.json', json: r(1, 7) }]);
+    expect(wrong.lines).toEqual(['FAIL big.part-1: no reading (1 lists)', 'FAIL big.part-2: no reading (1 lists)', 'FAIL big: r/big.json has no packet', '2 lists: 0 ok, 2 failed']);
+  });
+  it('the folders are read by name, the index, the manifest and plain.json set aside', () => {
+    const disk: Record<string, string> = { 'p/a.json': JSON.stringify(packet([], 'a')), 'p/index.json': '{}', 'p/manifest.json': '{}', 'p/plain.json': '[]', 'p/notes.txt': 'x', 'r/a.json': '{"series_id":"a"', 'r/b.part-1.json': '{}' };
+    const io = { files: (dir: string) => Object.keys(disk).filter((k) => k.startsWith(`${dir}/`)).map((k) => k.slice(dir.length + 1)), text: (path: string) => disk[path] };
+    expect(readPacketFolder(io, 'p').map((f) => f.name)).toEqual(['a']);
+    const rs = readReadingFolder(io, 'r');
+    expect(rs.map((x) => [x.name, x.error === undefined])).toEqual([['a', false], ['b.part-1', true]]);
+  });
+});
+
 // ————————————————————————————————— what a sentence could name
 
 describe('what a sentence could name', () => {
@@ -173,7 +273,7 @@ describe('what a sentence could name', () => {
   });
   it('a span counts where both its ends are named, a parenthesis between the first and the dash', () => {
     const { named, could } = couldName('24 (2nd half)-28');
-    expect(named).toEqual([24, 28]);
+    expect(named).toEqual([24, 25, 26, 27, 28]); // builder Y, decision 4: every whole number of a worded span is answered
     expect([25, 26, 27].map(could)).toEqual([true, true, true]);
     expect([23, 29, 2].map(could)).toEqual([false, false, false]);
   });
@@ -200,7 +300,7 @@ describe('the check: a passing reading', () => {
     const cases: [string, ReadingRow[], ReadingList['left_out']][] = [
       ['78, 80-81 (ch 79 held back to ep 32)', [row(78, '78'), row(80, '80-81'), row(81, '80-81')], [{ chapter: 79, why: 'held back to ep 32' }]],
       ['58 (last 5 pages), 59-60', [row(58, '58 (last 5 pages)', { extent: 'few_pages' }), row(59, '59-60'), row(60, '59-60')], [{ chapter: 5, why: 'a count of pages' }]],
-      ['34.5, 60, 61 (p.1-12), 67 (p.1-2)', [row(34.5, '34.5'), row(60, '60'), row(61, '61 (p.1-12)', { extent: 'partially_adapted', pages_from: 1, pages_to: 12 }), row(67, '67 (p.1-2)', { extent: 'few_pages', pages_from: 1, pages_to: 2 })], []],
+      ['34.5, 60, 61 (p.1-12), 67 (p.1-2)', [row(34.5, '34.5'), row(60, '60'), row(61, '61 (p.1-12)', { extent: 'partially_adapted', pages_from: 1, pages_to: 12 }), row(67, '67 (p.1-2)', { extent: 'partially_adapted', pages_from: 1, pages_to: 2 })], []],
       ['126 (+ grafted 129)', [row(126, '126'), row(129, 'grafted 129', { extent: 'moved_scene' })], []],
     ];
     for (const [s, rows, left_out] of cases) {
@@ -342,18 +442,18 @@ describe('the check, tightened and loosened on the blind read (the session\'s de
     const rows = [row(78, '78'), row(80, '80-81'), row(81, '80-81')];
     only(failuresOf(packet([list(1, s)]), { series_id: 'wt', lists: [answer(1, s, rows, { left_out: [{ chapter: 79, why: 'held back', episode: 32 } as never] })] }), /left_out chapter 79: the field "episode" is not in the contract/);
   });
-  it('6: one page end alone is allowed; a row with pages is not whole', () => {
+  it('6: one page end alone is allowed; a row with pages may be whole (builder Y, decision 7)', () => {
     expect(failuresOf(sp(), sr([], { extent: 'partially_adapted', pages_from: 16 }))).toEqual([]);
     expect(failuresOf(sp(), sr([], { extent: 'partially_adapted', pages_to: 6 }))).toEqual([]);
-    only(failuresOf(sp(), sr([], { pages_from: 16 })), /row 2 \(chapter 158\): a row with pages is not whole/);
+    expect(failuresOf(sp(), sr([], { pages_from: 106, pages_to: 146 }))).toEqual([]); // `6 (complete — pp.106-146)`
   });
   it('7: every whole-number field below 2,147,483,648', () => {
     const big = 2 ** 31;
-    only(failuresOf(sp(), sr([], { extent: 'few_pages', pages_from: big })), /pages_from must be a whole page number from 1 up, below 2,147,483,648/);
-    only(failuresOf(sp(), sr([], { extent: 'few_pages', pages_to: big })), /pages_to must be a whole page number from 1 up, below 2,147,483,648/);
+    only(failuresOf(sp(), sr([], { extent: 'partially_adapted', pages_from: big })), /pages_from must be a whole page number from 1 up, below 2,147,483,648/);
+    only(failuresOf(sp(), sr([], { extent: 'partially_adapted', pages_to: big })), /pages_to must be a whole page number from 1 up, below 2,147,483,648/);
     only(failuresOf(sp(), sr([], { volume: big })), /volume must be a whole number below 2,147,483,648/);
     only(failuresOf(sp(), sr([], { reshown: true, first_episode: big })), /first_episode must be a whole episode number from 0 up, below 2,147,483,648/);
-    expect(failuresOf(sp(), sr([], { extent: 'few_pages', pages_from: big - 1, pages_to: big - 1, volume: big - 1 }))).toEqual([]);
+    expect(failuresOf(sp(), sr([], { extent: 'partially_adapted', pages_from: big - 1, pages_to: big - 1, volume: big - 1 }))).toEqual([]);
     const r = sr(); r.lists[0].episode = big;
     expect(failuresOf(sp(), r)).toContain('answer 1: episode 2147483648 is not a whole number from 0 up, below 2,147,483,648');
   });
@@ -419,25 +519,205 @@ describe('the check, third round: one reading of spans, the converter\'s', () =>
   });
 });
 
+describe('builder Y: the check on the places (decisions 3 to 9)', () => {
+  const only = (fs: string[], words: RegExp) => { expect(fs.length, fs.join(' | ')).toBe(1); expect(fs[0]).toMatch(words); };
+  const P = (c: number, from: string, o: Partial<ReadingRow> = {}): ReadingRow => row(c, from, o);
+  const read = (s: string, rows: ReadingRow[], left_out: ReadingList['left_out'] = [], episode = 30) =>
+    failuresOf(packet([list(episode, s)]), { series_id: 'wt', lists: [answer(episode, s, rows, { left_out })] });
+
+  it('3: a row\'s chapter is named at a place inside its read_from, where the stretch stands (a page list names nothing)', () => {
+    const s = '14 (p.10-19), 15';
+    const pages = P(14, '14 (p.10-19)', { extent: 'partially_adapted', pages_from: 10, pages_to: 19 });
+    expect(read(s, [pages, P(15, '15')])).toEqual([]);
+    only(read(s, [pages, P(15, '10-19')]), /row 2 \(chapter 15\): read_from "10-19" does not name chapter 15 where it stands in the sentence/);
+    // the same stretch twice: one place is a page, the other the chapter
+    expect(read('20 (p.5), 5', [P(20, '20 (p.5)', { extent: 'partially_adapted', pages_from: 5, pages_to: 5 }), P(5, '5')])).toEqual([]);
+    only(read('20 (p.5), 5', [P(20, '20 (p.5)', { extent: 'partially_adapted', pages_from: 5, pages_to: 5 }), P(5, '(p.5)')]), /read_from "\(p.5\)" does not name chapter 5/);
+    expect(namesOf(s).namings.map((n) => [n.text, n.from, n.to])).toEqual([['14', 0, 2], ['15', 14, 16]]);
+  });
+  it('4: every whole number of a named span is answered, a worded span too', () => {
+    only(read('24 (2nd half)-28', [P(24, '24 (2nd half)', { extent: 'partially_adapted' }), P(28, '28')]), /the sentence names 25, 26, 27, neither a row nor left out/);
+    expect(read('24 (2nd half)-28', [24, 25, 26, 27, 28].map((c) => P(c, '24 (2nd half)-28')))).toEqual([]);
+  });
+  it('4: a decimal removes no whole number a span names', () => {
+    const s = '10-20, 15.5';
+    const span = upTo(10, 20).map((c) => P(c, '10-20'));
+    expect(read(s, [...span, P(15.5, '15.5')])).toEqual([]);
+    only(read(s, [...span.filter((r) => r.chapter !== 15), P(15.5, '15.5')]), /the sentence names 15, neither a row nor left out/);
+    expect(couldName(s).named).toEqual([...upTo(10, 15), 15.5, ...upTo(16, 20)]);
+  });
+  it('4: a span that starts on a decimal names it, and the whole numbers after, never its integer part', () => {
+    const s = '10.5-12';
+    expect(couldName(s).named).toEqual([10.5, 11, 12]);
+    expect(read(s, [10.5, 11, 12].map((c) => P(c, s)))).toEqual([]);
+    expect(read(s, [10, 10.5, 11, 12].map((c) => P(c, s)))).toContain('row 1 (chapter 10): the sentence does not name chapter 10; a row holds only a chapter its words name (a page span names no chapter)');
+    expect(couldName('56.5').named).toEqual([56.5]);
+    expect(couldName('56.5').could(56)).toBe(false);
+  });
+  it('4: a span of more than 10,000 chapters is no list\'s', () => {
+    expect(read('1-20000', [P(1, '1-20000'), P(20000, '1-20000')])).toContain('the sentence writes "1-20000", a span of more than 10,000 chapters; no list is that long: answer needs_research with the question');
+  });
+  it('5: a row counted in volumes answers for its volume only, never for a chapter', () => {
+    const s = '12, vol 12';
+    only(read(s, [row(null, 'vol 12', { volume: 12 })]), /the sentence names 12, neither a row nor left out/);
+    expect(read(s, [P(12, '12'), row(null, 'vol 12', { volume: 12 })])).toEqual([]);
+    expect(couldName('10, novel Volumes 2-3').named).toEqual([10]); // decision 2: the plural is set aside
+  });
+  it('6: the same chapter twice passes where the two are read from different places', () => {
+    const s = '40 (part), 38, 40 (end)';
+    const part = { extent: 'partially_adapted' as const };
+    expect(read(s, [P(40, '40 (part)', part), P(38, '38'), P(40, '40 (end)', part)])).toEqual([]);
+    only(read(s, [P(40, '40 (part)', part), P(38, '38'), P(40, '40 (part)', part)]), /rows 1 and 3 are chapter 40 twice with the same pages, extent, reshown, first_episode and work, read from the same place/);
+    // the same stretch written twice is two places; a third row has none left
+    expect(read('40, 41, 40', [P(40, '40'), P(41, '41'), P(40, '40')])).toEqual([]);
+    only(read('40, 41, 40', [P(40, '40'), P(41, '41'), P(40, '40'), P(40, '40')]), /rows 1 and 4 are chapter 40 twice/);
+  });
+  it('7: a row with pages may be whole', () => {
+    const s = '6 (complete — pp.106-146)';
+    expect(read(s, [P(6, s, { pages_from: 106, pages_to: 146 })])).toEqual([]);
+  });
+  it('8: the check of one list is linear in its rows: 9,999 rows in under two seconds', () => {
+    const many = upTo(1, 9999);
+    const commas = many.join(', ');
+    let t = performance.now();
+    expect(read(commas, many.map((c) => P(c, String(c))), [], 10_000)).toEqual([]);
+    expect(performance.now() - t).toBeLessThan(2000);
+    t = performance.now();
+    expect(read('1-9999', many.map((c) => P(c, '1-9999')), [], 10_000)).toEqual([]);
+    expect(performance.now() - t).toBeLessThan(2000);
+    t = performance.now();
+    expect(read(commas, many.map((c) => P(c, commas)), [], 10_000)).toEqual([]);
+    expect(performance.now() - t).toBeLessThan(2000);
+  });
+  it('9: a reading never writes few_pages on a row with pages: the lib decides', () => {
+    const s = '58 (last 5 pages), 59, 60 (p.1-3)';
+    const rows = [P(58, '58 (last 5 pages)', { extent: 'few_pages' }), P(59, '59'), P(60, '60 (p.1-3)', { extent: 'partially_adapted', pages_from: 1, pages_to: 3 })];
+    expect(read(s, rows, [{ chapter: 5, why: 'a count of pages' }])).toEqual([]);
+    rows[2].extent = 'few_pages';
+    only(read(s, rows, [{ chapter: 5, why: 'a count of pages' }]), /row 3 \(chapter 60\): few_pages is not written on a row with pages; the lib decides it from the page count/);
+    only(read('60 (p.3)', [P(60, '60 (p.3)', { extent: 'few_pages', pages_from: 3 })]), /few_pages is not written on a row with pages/);
+  });
+});
+
+describe('the fix round on 98fd501d: the check (decisions 1 to 3)', () => {
+  const only = (fs: string[], words: RegExp) => { expect(fs.length, fs.join(' | ')).toBe(1); expect(fs[0]).toMatch(words); };
+  const read = (s: string, rows: ReadingRow[], left_out: ReadingList['left_out'] = []) =>
+    failuresOf(packet([list(30, s)]), { series_id: 'wt', lists: [answer(30, s, rows, { left_out })] });
+  it('1: two rows of one chapter stand on different places only where the named place differs', () => {
+    for (const from of [' 12', '10, 12', '12']) only(read('10, 12', [row(10, '10'), row(12, '12'), row(12, from)]), /rows 2 and 3 are chapter 12 twice/);
+    expect(read('12, 10, 12', [row(12, '12, 10'), row(10, '10'), row(12, '10, 12')])).toEqual([]); // two places of 12
+    const v = (from: string) => row(null, from, { volume: 2 });
+    only(read('10, vol 2', [row(10, '10'), v('vol 2'), v(' vol 2')]), /rows 2 and 3 are volume 2 twice/);
+  });
+  it('2: the numbers a marker governs, the list after it too', () => {
+    const texts = (s: string) => governedNumbers(s).map((g) => s.slice(g.from, g.to));
+    expect(texts('10, vols 2 and 3')).toEqual(['2', '3']);
+    // the change on 6e803935: outside a parenthesis a comma or a semicolon ends the list; inside, it joins
+    expect(texts('10, vols 2, 3')).toEqual(['2']);
+    expect(texts('40 pp 1-5, 6')).toEqual(['1', '5']);
+    expect(texts('40 pp 1-5; 6')).toEqual(['1', '5']);
+    expect(texts('169-171 + ch 172 pp 3-6, 173')).toEqual(['3', '6']);
+    expect(texts('12 pages 5 to 9')).toEqual(['5', '9']);
+    expect(texts('7 (p.1, 3; 5), 9')).toEqual(['1', '3', '5']);
+    expect(texts('157 (eps 5, 6)')).toEqual(['5', '6']);
+    expect(texts('30, episodes 12 and 13')).toEqual(['12', '13']);
+    expect(texts('157 (pp. 3 and 5)')).toEqual(['3', '5']);
+    expect(texts('12 (pages 5 to 9)')).toEqual(['5', '9']);
+    expect(texts('17 (p.1-2; 6-23)')).toEqual(['1', '2', '6', '23']);
+    expect(texts('12 (p.3 & 7 ~ 9), 14')).toEqual(['3', '7', '9']); // the closing parenthesis ends it
+    expect(texts('12 (p.3 of 18), 4')).toEqual(['3']); // another word ends it
+    expect(texts('157 (p.18-20, 158 p.1-3)')).toEqual(['18', '20', '1', '3']); // 158 heads its own pages
+    expect(texts('v1 ch 30, vol-34, ép 5, 7p 2')).toEqual(['1', '34']); // a marker glued to a letter or digit is none
+  });
+  it('2: a governed number is never a row\'s chapter; left out, it passes', () => {
+    const governed = /is a number the sentence gives after a page, episode or volume word .*: never a chapter; put it in left_out/;
+    const cases: [string, ReadingRow[], number][] = [
+      ['10, vols 2 and 3', [row(10, '10')], 3],
+      ['12 pages 5 to 9', [row(12, '12')], 9],
+      ['157 (eps 5, 6)', [row(157, '157')], 6],
+      ['30, episodes 12 and 13', [row(30, '30')], 13],
+      ['157 (pp. 3 and 5)', [row(157, '157')], 5],
+      ['12 (pages 5 to 9)', [row(12, '12')], 9],
+      ['17 (p.1-2; 6-23)', [row(17, '17')], 10],
+    ];
+    for (const [s, rows, c] of cases) {
+      const named = couldName(s).named.filter((x) => x !== rows[0].chapter);
+      const left = named.map((x) => ({ chapter: x, why: 'a page, an episode or a volume number, not a chapter' }));
+      expect(read(s, rows, left), s).toEqual([]);
+      const as = row(c, s);
+      const fs = read(s, [...rows, as], left.filter((x) => x.chapter !== c));
+      expect(fs.length, `${s}: ${fs.join(' | ')}`).toBe(1);
+      expect(fs[0], s).toMatch(governed);
+    }
+    // outside a parenthesis a comma ends the list: the number after it may be a row (the change on 6e803935)
+    expect(read('40 pp 1-5, 6', [row(40, '40 pp 1-5', { extent: 'partially_adapted', pages_from: 1, pages_to: 5 }), row(6, '6')])).toEqual([]);
+    expect(read('169-171 + ch 172 pp 3-6, 173', [...[169, 170, 171].map((c) => row(c, '169-171')), row(172, 'ch 172 pp 3-6', { extent: 'partially_adapted', pages_from: 3, pages_to: 6 }), row(173, '173')])).toEqual([]);
+    expect(read('157 (p.18-20, 158 p.1-3)', [row(157, '157', { extent: 'partially_adapted', pages_from: 18, pages_to: 20 }), row(158, '158 p.1-3', { extent: 'partially_adapted', pages_from: 1, pages_to: 3 })])).toEqual([]);
+    // a number governed in one place and written as a chapter in another stands on the chapter
+    expect(read('5 (ep 3), 3', [row(5, '5'), row(3, '3')], [])).toEqual([]);
+  });
+  it('3: the page rule\'s edge is the first and the last chapter row; a volume row at an end is skipped over', () => {
+    const pg = (c: number) => row(c, String(c), { extent: 'partially_adapted', pages_from: 1, pages_to: 3 });
+    const vol = row(null, 'vol 2', { volume: 2 });
+    expect(extentsByPages([vol, pg(14), row(15, '15')])).toEqual(['whole', 'few_pages', 'whole']);
+    expect(extentsByPages([row(15, '15'), pg(16), vol])).toEqual(['whole', 'few_pages', 'whole']);
+    expect(extentsByPages([vol])).toEqual(['whole']);
+  });
+});
+
+describe('builder Y: five pages or fewer is the lib\'s (decision 9)', () => {
+  const pg = (c: number, from: number | null, to: number | null, o: Partial<ReadingRow> = {}) => row(c, String(c), { extent: 'partially_adapted', pages_from: from, pages_to: to, ...o });
+  const whole = (c: number) => row(c, String(c));
+  it('a chapter of five pages or fewer at the list\'s edge is few_pages; inside, or longer, it stays', () => {
+    expect(extentsByPages([pg(67, 1, 2)])).toEqual(['few_pages']);
+    expect(extentsByPages([whole(12), whole(13), pg(14, 1, 3)])).toEqual(['whole', 'whole', 'few_pages']);
+    expect(extentsByPages([pg(14, 18, 22), whole(15), whole(16)])).toEqual(['few_pages', 'whole', 'whole']);
+    expect(extentsByPages([whole(12), pg(13, 1, 3), whole(14)])).toEqual(['whole', 'partially_adapted', 'whole']);
+    expect(extentsByPages([pg(14, 1, 6), whole(15)])).toEqual(['partially_adapted', 'whole']);
+  });
+  it('counts a chapter\'s pages together, over every row of it', () => {
+    expect(extentsByPages([pg(14, 1, 3), pg(14, 9, 10), whole(15)])).toEqual(['few_pages', 'few_pages', 'whole']);
+    expect(extentsByPages([pg(14, 1, 3), pg(14, 9, 11), whole(15)])).toEqual(['partially_adapted', 'partially_adapted', 'whole']);
+    expect(extentsByPages([pg(14, 1, 3), whole(15), pg(14, 9, 10)])).toEqual(['few_pages', 'whole', 'few_pages']); // first and last
+  });
+  it('needs both page ends on every row, and leaves what the words gave', () => {
+    expect(extentsByPages([pg(14, 3, null), whole(15)])).toEqual(['partially_adapted', 'whole']);
+    expect(extentsByPages([pg(14, 1, 3), pg(14, null, null), whole(15)])).toEqual(['partially_adapted', 'partially_adapted', 'whole']);
+    expect(extentsByPages([pg(14, 1, 3, { extent: 'whole' }), whole(15)])).toEqual(['whole', 'whole']);
+    expect(extentsByPages([pg(14, 1, 3, { extent: 'moved_scene' }), whole(15)])).toEqual(['moved_scene', 'whole']);
+    expect(extentsByPages([pg(14, 1, 3, { reshown: true }), whole(15)])).toEqual(['partially_adapted', 'whole']);
+  });
+  it('another work\'s chapter is a chapter of its own', () => {
+    expect(extentsByPages([whole(45), pg(45, 1, 2, { work: 'Kanna' })])).toEqual(['whole', 'few_pages']);
+    expect(extentsByPages([pg(45, 1, 2), whole(46), row(45, '45', { work: 'Kanna' })])).toEqual(['few_pages', 'whole', 'whole']);
+  });
+  it('rowsFromReading stores it', () => {
+    const s = '12, 13 (p.1-4)';
+    const r: Reading = { series_id: 'wt', lists: [answer(9, s, [whole(12), row(13, '13 (p.1-4)', { extent: 'partially_adapted', pages_from: 1, pages_to: 4 })])] };
+    expect(rowsFromReading(packet([list(9, s)]), r, 'v.json').lists[0].rows.map((x) => [x.chapter, x.extent, x.pages_from, x.pages_to])).toEqual([[12, 'whole', null, null], [13, 'few_pages', 1, 4]]);
+  });
+});
+
 describe('the check over two folders', () => {
-  const p2 = packet([list(1, '7')], 'two');
+  const p2 = { name: 'two', packet: packet([list(1, '7')], 'two') };
+  const wtFile = () => ({ name: 'wt', packet: wtPacket() });
   const r2: Reading = { series_id: 'two', lists: [answer(1, '7', [row(7, '7')])] };
   it('prints a line a list, and the count', () => {
-    const { lines, ok } = checkFolders([wtPacket(), p2], [{ series_id: 'wt', path: 'r/wt.json', json: wtReading() }, { series_id: 'two', path: 'r/two.json', json: r2 }]);
+    const { lines, ok } = checkFolders([wtFile(), p2], [{ name: 'wt', path: 'r/wt.json', json: wtReading() }, { name: 'two', path: 'r/two.json', json: r2 }]);
     expect(ok).toBe(true);
     expect(lines).toEqual(['ok   wt ep 85', 'ok   two ep 1', '2 lists: 2 ok, 0 failed']);
   });
   it('fails a list, a packet with no reading, a reading with no packet, and a file that cannot be read', () => {
     const bad = wtReading(); bad.lists[0].sentence = 'x';
-    const { lines, ok } = checkFolders([wtPacket(), p2], [{ series_id: 'wt', path: 'r/wt.json', json: bad }, { series_id: 'ghost', path: 'r/ghost.json', json: {} }]);
+    const { lines, ok } = checkFolders([wtFile(), p2], [{ name: 'wt', path: 'r/wt.json', json: bad }, { name: 'ghost', path: 'r/ghost.json', json: {} }]);
     expect(ok).toBe(false);
     expect(lines[0]).toMatch(/^FAIL wt ep 85: sentence differs/);
     expect(lines.slice(1)).toEqual(['FAIL two: no reading (1 lists)', 'FAIL ghost: r/ghost.json has no packet', '2 lists: 0 ok, 2 failed']);
-    const unreadable = checkFolders([p2], [{ series_id: 'two', path: 'r/two.json', error: 'Unexpected token' }]);
+    const unreadable = checkFolders([p2], [{ name: 'two', path: 'r/two.json', error: 'Unexpected token' }]);
     expect(unreadable).toEqual({ ok: false, lines: ['FAIL two: r/two.json cannot be read: Unexpected token', '1 lists: 0 ok, 1 failed'] });
   });
   it('narrows to the named series', () => {
-    const { lines, ok } = checkFolders([wtPacket(), p2], [{ series_id: 'two', path: 'r/two.json', json: r2 }], new Set(['two']));
+    const { lines, ok } = checkFolders([wtFile(), p2], [{ name: 'two', path: 'r/two.json', json: r2 }], new Set(['two']));
     expect(ok).toBe(true);
     expect(lines).toEqual(['ok   two ep 1', '1 lists: 1 ok, 0 failed']);
   });
@@ -469,5 +749,193 @@ describe('rows from a reading', () => {
     expect(() => rowsFromReading(wtPacket(), bad, 'v.json')).toThrow(/fails its check/);
     expect(() => rowsFromReading(wtPacket(), wtReading(), '')).toThrow(/verdict/);
     expect(() => rowsFromReading(packet([list(85, WT, { writer: 'scraper' })]), wtReading(), 'v.json')).toThrow(/writer "scraper" is not one of the table's words/);
+  });
+});
+
+// ————————————————————————————————— the apply (builder Y, decision 13)
+
+/** a fake episode_chapters behind the writer's client, as the writer's own tests have it: reads paged by range with an
+ * exact count; rpc replaces each list whole when the rows it deletes are exactly its `replaces` */
+function fakeStore(rows: StoredEpisodeChapterRow[] = []) {
+  let id = 100;
+  let table: HeldRow[] = rows.map((r) => ({ ...r, id: ++id }));
+  const reads: string[][] = [], calls: unknown[][] = [];
+  type Sent = { series_id: string; episode: number | null; watch_position: number | null; replaces: number[]; rows: object[] };
+  const client: PositionClient = {
+    from: () => ({
+      select: (columns: string) => {
+        let ids: string[] = [];
+        const q = {
+          in: (_c: 'series_id', v: string[]) => { ids = v; return q; },
+          order: () => q,
+          range: (from: number, to: number) => {
+            if (from === 0) reads.push(ids);
+            const all = table.filter((r) => ids.includes(r.series_id)).sort((a, b) => a.series_id.localeCompare(b.series_id) || (a.episode ?? 0) - (b.episode ?? 0) || a.seq - b.seq);
+            const cols = columns.split(', ');
+            return Promise.resolve({ data: all.slice(from, to + 1).map((r) => Object.fromEntries(cols.map((c) => [c, r[c as keyof HeldRow]])) as HeldRow), count: all.length, error: null });
+          },
+        };
+        return q;
+      },
+    }),
+    rpc: (_fn, args) => {
+      const lists = args.lists as Sent[];
+      calls.push(lists);
+      const answer = lists.map((l) => {
+        const here = (r: HeldRow) => r.series_id === l.series_id && r.episode === l.episode && r.watch_position === l.watch_position;
+        const gone = table.filter(here);
+        table = [...table.filter((r) => !here(r)), ...l.rows.map((r, i) => ({ ...(r as object), series_id: l.series_id, episode: l.episode, watch_position: l.watch_position, seq: i + 1, id: ++id }) as HeldRow)];
+        return { series_id: l.series_id, episode: l.episode, watch_position: l.watch_position, deleted: gone.length, inserted: l.rows.length };
+      });
+      return Promise.resolve({ data: answer, error: null });
+    },
+  };
+  return { client, reads, calls, table: () => table };
+}
+
+describe('builder Y: the readings\' apply (decision 13)', () => {
+  const KEPT = 'docs/restructure/2026-12-16-rm78-step3/readings';
+  const files = () => [
+    { name: 'wt', packet: wtPacket() },
+    { name: 'two', packet: packet([list(1, '7 (most)', { writer: 'manual' }), list(2, '8 (?)', { writer: 'manual' })], 'two') },
+    { name: 'later', packet: packet([list(1, '9')], 'later') },
+  ];
+  const readings = () => [
+    { name: 'wt', path: 'r/wt.json', json: wtReading() },
+    { name: 'two', path: 'r/two.json', json: { series_id: 'two', lists: [answer(1, '7 (most)', [row(7, '7 (most)', { extent: 'shortened' })]), answer(2, '8 (?)', [], { outcome: 'needs_research', question: 'Is 8 shown?', remark: 'the guide is silent' })] } },
+  ];
+  const runs: string[] = [];
+  /** chapter_anchors as the packets were made from it */
+  const anchorsOf = (fs: ReturnType<typeof files>): AnchorRow[] => fs.flatMap((f) => f.packet.lists.map((l) => ({ series_id: f.packet.series_id, episode: l.episode, chapters_adapted: l.sentence, source: l.writer })));
+  let anchorReads = 0;
+  const go = (store: ReturnType<typeof fakeStore>, mode: Parameters<typeof applyReadings>[0]['mode'], o: { readings?: ReadingFile[]; verdict?: string; only?: Set<string>; anchors?: AnchorRow[] } = {}) =>
+    applyReadings({
+      client: store.client, packets: files(), readings: o.readings ?? readings(), verdict: o.verdict ?? KEPT, only: o.only, mode, log: () => {},
+      readAnchors: async () => { anchorReads++; return o.anchors ?? anchorsOf(files()); },
+      run: { start: async () => 1, finish: async (_i, status, _c, note) => { runs.push(`${status}: ${note}`); } },
+    });
+
+  it('the dry run: every reading checked, its rows planned through the writer, research and unread named', async () => {
+    const store = fakeStore();
+    const { got, plan, written } = await go(store, { mode: 'dry' });
+    expect(written).toBeNull();
+    expect(store.calls).toEqual([]);
+    expect(store.reads).toEqual([['two', 'wt']]);
+    expect(got.failures).toEqual([]);
+    expect(got.unread).toEqual(['later']);
+    expect(got.lists.map((l) => [l.series_id, l.episode, l.rows.length, l.rows[0].verdict, l.rows[0].written_by])).toEqual([
+      ['wt', 85, 4, `${KEPT}/wt.json`, 'afg'],
+      ['two', 1, 1, `${KEPT}/two.json`, 'manual'],
+    ]);
+    expect(got.research).toEqual([{ file: 'two', series_id: 'two', episode: 2, sentence: '8 (?)', question: 'Is 8 shown?', remark: 'the guide is silent' }]);
+    expect(plan!.counts).toEqual({ new: 2, same: 0, replacement: 0 });
+    const report = readingsReport(got, plan!);
+    expect(report.lines).toEqual([
+      '  readings: 3 lists checked, every one passes; 2 answered with rows, 1 sent to research',
+      '  packet files with no reading yet: 1 (later)',
+      '  lists: new 2 · replacement 0 · held the same 0 (skipped)',
+      '  to write: 2 lists, 5 rows',
+      '  rows by extent: partially_adapted 2 · whole 2 · shortened 1',
+      '  rows by writer: afg 4 · manual 1',
+      '  rows by series: wt 4 · two 1',
+      '  lists sent to research, by series: two 1',
+    ]);
+    expect(report.out).toBe(`wt, episode 85 [new] (wt.json): ${WT}\n  → #1 157 partially_adapted pp 10-19 · #2 158 whole · #3 159 whole · #4 160 partially_adapted pp 1-11 [afg · derived · anime_filler_guide · ${KEPT}/wt.json]\ntwo, episode 1 [new] (two.json): 7 (most)\n  → #1 7 shortened [manual · researched · ${KEPT}/two.json]\n`);
+    expect(report.researchOut).toBe('two, episode 2 (two.json): 8 (?)\n  question: Is 8 shown?\n  remark: the guide is silent\n');
+  });
+  it('one failing list stops the run before anything is read', async () => {
+    const store = fakeStore();
+    const bad = readings(); (bad[0].json as Reading).lists[0].sentence = 'x';
+    const { got, plan } = await go(store, { mode: 'dry' }, { readings: bad });
+    expect(plan).toBeNull();
+    expect(store.reads).toEqual([]);
+    expect(got.failures).toHaveLength(1);
+    expect(got.failures[0]).toMatch(/^FAIL wt ep 85: sentence differs/);
+    const ghost = [...readings(), { name: 'ghost', path: 'r/ghost.json', json: {} }];
+    expect((await go(fakeStore(), { mode: 'dry' }, { readings: ghost })).got.failures).toEqual(['FAIL ghost: r/ghost.json has no packet']);
+  });
+  it('the verdict is a path inside the repo', async () => {
+    for (const v of ['/private/tmp/r', '../r', 'docs/../r', 'C:/r', 'docs\\r', '']) expect(verdictFault(v), v).not.toBeNull();
+    expect(verdictFault(KEPT)).toBeNull();
+    await expect(go(fakeStore(), { mode: 'dry' }, { verdict: '/private/tmp/r' })).rejects.toThrow(/not a path inside the repo/);
+    expect(readingLists(files(), readings(), `${KEPT}/`).lists[0].rows[0].verdict).toBe(`${KEPT}/wt.json`);
+  });
+  it('--series narrows the readings and the packets alike', async () => {
+    const { got } = await go(fakeStore(), { mode: 'dry' }, { only: new Set(['two']) });
+    expect([got.checked, got.lists.map((l) => l.series_id), got.unread]).toEqual([2, ['two'], []]);
+  });
+  it('the apply writes through the writer, held to the dry run, and a second dry run finds every list the same', async () => {
+    const store = fakeStore();
+    const { plan } = await go(store, { mode: 'dry' });
+    const held = { mode: 'apply' as const, expectRows: plan!.toWrite.rows, expectLists: plan!.toWrite.lists, expectPlan: plan!.hash, replace: false };
+    await expect(go(store, { ...held, expectRows: 4 })).rejects.toThrow(/the dry run read said 2 and 4: refused, nothing written/);
+    expect(store.calls).toEqual([]);
+    const { written } = await go(store, held);
+    expect(written).toEqual({ lists: 2, rows: 5 });
+    expect(store.calls).toHaveLength(1);
+    expect(store.table().map((r) => [r.series_id, r.episode, r.seq, r.chapter, r.extent, r.verdict])).toEqual([
+      ['wt', 85, 1, 157, 'partially_adapted', `${KEPT}/wt.json`], ['wt', 85, 2, 158, 'whole', `${KEPT}/wt.json`], ['wt', 85, 3, 159, 'whole', `${KEPT}/wt.json`], ['wt', 85, 4, 160, 'partially_adapted', `${KEPT}/wt.json`],
+      ['two', 1, 1, 7, 'shortened', `${KEPT}/two.json`],
+    ]);
+    expect(runs.at(-1)).toBe(`ok: apply-episode-chapter-readings: 2 lists (5 rows) read from ${KEPT}; 0 held the same; 1 lists sent to research (RM78 step 3)`);
+    expect((await go(store, { mode: 'dry' })).plan!.counts).toEqual({ new: 0, same: 2, replacement: 0 });
+  });
+  it('5 (the fix round): with no list to write, --apply still holds its three expectations, and the dry run still reports', async () => {
+    const research: ReadingFile[] = [{ name: 'two', path: 'r/two.json', json: { series_id: 'two', lists: [answer(1, '7 (most)', [], { outcome: 'needs_research', question: 'Most of 7?' }), answer(2, '8 (?)', [], { outcome: 'needs_research', question: 'Is 8 shown?' })] } }];
+    const store = fakeStore();
+    const dry = await go(store, { mode: 'dry' }, { readings: research, only: new Set(['two']) });
+    expect(dry.plan!.toWrite).toEqual({ lists: 0, rows: 0, replaced: 0 });
+    expect(store.reads).toEqual([]);
+    const report = readingsReport(dry.got, dry.plan!);
+    expect(report.out).toBe('');
+    expect(report.researchOut).toBe('two, episode 1 (two.json): 7 (most)\n  question: Most of 7?\ntwo, episode 2 (two.json): 8 (?)\n  question: Is 8 shown?\n');
+    const empty = dry.plan!.hash;
+    expect(applyLines(dry.plan!)).toEqual([`--apply --expect-rows 0 --expect-lists 0 --expect-plan ${empty}`]);
+    const held = { mode: 'apply' as const, expectRows: 0, expectLists: 0, expectPlan: empty, replace: false };
+    for (const wrong of [{ expectRows: 1 }, { expectLists: 2 }, { expectPlan: '0123456789ab' }]) await expect(go(store, { ...held, ...wrong }, { readings: research, only: new Set(['two']) }), JSON.stringify(wrong)).rejects.toThrow(/refused, nothing written/);
+    expect((await go(store, held, { readings: research, only: new Set(['two']) })).written).toEqual({ lists: 0, rows: 0 });
+    expect(store.calls).toEqual([]);
+  });
+  it('5 (the fix round): a --series with no packet file is refused by name, before anything else', async () => {
+    const before = anchorReads;
+    await expect(go(fakeStore(), { mode: 'dry' }, { only: new Set(['two', 'ghost', 'nobody']) })).rejects.toThrow('--series ghost, nobody: no packet file of those series in the packets folder; refused, nothing read');
+    await expect(go(fakeStore(), { mode: 'dry' }, { verdict: '/abs', only: new Set(['ghost']) })).rejects.toThrow(/--series ghost: no packet file of that series/);
+    expect(anchorReads).toBe(before);
+  });
+  it('6 (the fix round): every packet list is held to chapter_anchors before any plan, both versions named, dry or not', async () => {
+    const store = fakeStore();
+    const today = anchorsOf(files()).map((a) => (a.series_id === 'two' && a.episode === 1 ? { ...a, chapters_adapted: '7 (all)' } : a.series_id === 'wt' ? { ...a, source: 'manual' } : a)).filter((a) => a.series_id !== 'later');
+    for (const mode of [{ mode: 'dry' as const }, { mode: 'apply' as const, expectRows: 5, expectLists: 2, expectPlan: '0123456789ab', replace: false }]) {
+      const e = await go(store, mode, { anchors: today }).catch((x: Error) => x);
+      expect((e as Error).message).toBe(['3 packet lists are not what chapter_anchors holds today; make the packets again and read them again. Nothing planned or written:',
+        `wt, episode 85 (wt.json): the packet holds ${JSON.stringify(WT)} (writer afg); chapter_anchors holds ${JSON.stringify(WT)} (writer manual) today`,
+        'two, episode 1 (two.json): the packet holds "7 (most)" (writer manual); chapter_anchors holds "7 (all)" (writer manual) today',
+        'later, episode 1 (later.json): the packet holds "9" (writer manual); chapter_anchors holds no such position today'].join('\n'));
+    }
+    expect(store.reads).toEqual([]);
+    expect(store.calls).toEqual([]);
+  });
+  it('7 (the fix round): the printed apply line never carries --replace; a line under it says how many and to add it by hand', async () => {
+    const stored: StoredEpisodeChapterRow = { series_id: 'wt', episode: 85, watch_position: null, seq: 1, work: null, volume: null, chapter: 157, extent: 'whole', pages_from: null, pages_to: null, reshown: false, first_episode: null, note: null, written_by: 'afg', source_kind: null, certainty: 'derived', verdict: 'v' };
+    const { plan } = await go(fakeStore([stored]), { mode: 'dry' });
+    expect(applyLines(plan!)).toEqual([
+      `--apply --expect-rows 5 --expect-lists 2 --expect-plan ${plan!.hash}`,
+      '1 positions would be replaced (their stored rows beside the read ones are in --out): read them, then add --replace to the line by hand',
+    ]);
+    expect(applyLines(plan!).join(' ')).not.toMatch(/--replace(?! to)/);
+  });
+  it('a replacement needs --replace, and P8 holds a derivation writer off a researched position', async () => {
+    const stored = (writer: 'manual' | 'afg'): StoredEpisodeChapterRow => ({ series_id: 'wt', episode: 85, watch_position: null, seq: 1, work: null, volume: null, chapter: 157, extent: 'whole', pages_from: null, pages_to: null, reshown: false, first_episode: null, note: null, written_by: writer, source_kind: null, certainty: 'researched', verdict: 'v' });
+    const mine = fakeStore([stored('afg')]);
+    const { plan } = await go(mine, { mode: 'dry' });
+    expect(plan!.counts).toEqual({ new: 1, same: 0, replacement: 1 });
+    const held = { mode: 'apply' as const, expectRows: plan!.toWrite.rows, expectLists: plan!.toWrite.lists, expectPlan: plan!.hash, replace: false };
+    await expect(go(mine, held)).rejects.toThrow(/would replace stored rows and --replace was not given/);
+    expect((await go(mine, { ...held, replace: true })).written).toEqual({ lists: 2, rows: 5 });
+    const theirs = fakeStore([stored('manual')]);
+    const p8 = (await go(theirs, { mode: 'dry' })).plan!;
+    expect(readingsReport((await go(theirs, { mode: 'dry' })).got, p8).lines.at(-1)).toBe("  P8: 1 lists of a derivation writer would replace a researched position's rows; --apply refuses the run: wt, episode 85");
+    await expect(go(theirs, { mode: 'apply', expectRows: p8.toWrite.rows, expectLists: p8.toWrite.lists, expectPlan: p8.hash, replace: true })).rejects.toThrow(/^P8: 1 lists/);
+    expect(theirs.calls).toEqual([]);
   });
 });

@@ -12,7 +12,9 @@
 //                `written_by` the position's source, `source_kind` and `certainty` as WRITER_PROVENANCE gives them,
 //                `verdict` the reading's file). The model's reading is a way of reading the same words, not a source
 // scripts/ingest/episode-chapter-packets.ts writes the packets; scripts/ingest/check-episode-chapter-readings.ts runs
-// the check over two folders. Nothing here writes the table: lib/episode-chapters-write.ts does.
+// the check over two folders; scripts/ingest/apply-episode-chapter-readings.ts turns checked readings into rows and
+// writes them through lib/episode-chapters-write.ts (planWrite, applyPlan), the one writer: THE APPLY below is handed
+// the client, never opens one.
 import {
   NO_SENTENCE,
   UNKNOWN_WRITER,
@@ -34,6 +36,7 @@ import {
   type EpisodeChapterSourceKind,
   type EpisodeChapterWriter,
 } from './episode-chapters';
+import { applyPlan, listWords, planLists, planWrite, positionText, type PositionClient, type PositionList, type RunLog, type WritePlan } from './episode-chapters-write';
 
 // ————————————————————————————————— the packet
 
@@ -65,9 +68,17 @@ export type PacketList = {
   /** the two positions before it and the two after, nearest last and nearest first */
   before: PacketPosition[];
   after: PacketPosition[];
-  partners: PacketPosition[];
+  /** every other position of the series whose sentence names a chapter this sentence names, by the places (namesOf;
+   * builder Y, decision 10), nearest episode first, at most PARTNERS_SHOWN, each with the chapters in common */
+  partners: PacketPartner[];
+  /** how many more partners there are than are shown */
+  partners_more: number;
 };
+/** a partner: the position, and the chapters its sentence and the list's both name */
+export type PacketPartner = PacketPosition & { common: number[] };
 export type Packet = { series_id: string; title: string | null; source_type: string | null; lists: PacketList[] };
+/** a plain list with no worded partner (decision 11): no agent reads it; plain.json lists each for the session */
+export type PlainList = { series_id: string; episode: number; sentence: string; wait: WaitReason; start: number | null; end: number | null; partners: PacketPartner[]; partners_more: number };
 export type PacketIndexSeries = { series_id: string; title: string | null; lists: number; by_reason: Record<string, number> };
 /** `left_out_work_not_stored`: every series whose source is not counted in chapters (workNotStored), with its count of
  * waiting lists: none gets a packet, whatever reason the converter gave a list first, until my ruling on RM80 (which
@@ -81,7 +92,14 @@ export type PacketIndex = {
   /** lists whose position's writer is outside the table's words (unknown_writer): no packet entry, since no row can be
    * written for them; counted here so none is dropped silently */
   left_out_unknown_writer: number;
+  /** the plain lists with no worded partner, by reason (decision 11): no packet entry; plain.json lists each */
+  left_out_plain: Record<string, number>;
 };
+
+/** the most partners a list shows (decision 10); partners_more counts the rest */
+export const PARTNERS_SHOWN = 12;
+/** a sentence with words of its own: any character but digits, spaces, commas, dots, hyphens and en dashes (decision 11) */
+export const hasWords = (sentence: string | null): boolean => /[^0-9 ,.\-–]/.test(sentence ?? '');
 
 /** what the packets are made from: the four tables, as read */
 export type PacketSource = {
@@ -112,7 +130,8 @@ export async function readPacketSource(read: TableReader): Promise<PacketSource>
  * first reason, and is still left out): it is named in the index's left_out_work_not_stored with its waiting lists.
  * `only` narrows to the named series (the converter still sees every position of each, so a list waits exactly as it
  * does in the full run) */
-export function buildPackets(src: PacketSource, only?: ReadonlySet<string>): { packets: Packet[]; index: PacketIndex } {
+export function buildPackets(src: PacketSource, only?: ReadonlySet<string>): { packets: Packet[]; index: PacketIndex; plain: PlainList[] } {
+  const plain: PlainList[] = [];
   const seriesOf = new Map(src.series.map((s) => [s.id, s]));
   const episodesOf = new Map<string, Map<number, { title: string | null; type: string }>>();
   for (const e of src.episodes) episodesOf.set(e.series_id, (episodesOf.get(e.series_id) ?? new Map()).set(e.number, { title: e.title, type: e.type }));
@@ -142,11 +161,34 @@ export function buildPackets(src: PacketSource, only?: ReadonlySet<string>): { p
     const ordered = [...bySeries.get(id)!].sort((a, b) => a.episode - b.episode);
     const at = new Map(ordered.map((p, i) => [p.episode, i]));
     const position = (p: ConvertPosition): PacketPosition => ({ episode: p.episode, episode_type: eps.get(p.episode)?.type ?? null, sentence: p.chapters_adapted, start: p.start_chapter, end: p.chapter });
+    // decision 10: a partner is a position whose sentence names a chapter this list names, by the same test that holds
+    // a list in the converter (chaptersNamedAnywhere's `has`: `56.5 (extra)` names 56, `10.5-12` names 10; the fix
+    // round on 98fd501d, decision 4); this list's chapters are its places (namesOf)
+    const named = ordered.map((p) => (p.chapters_adapted === null ? [] : namesOf(p.chapters_adapted).named));
+    const greedy = ordered.map((p) => chaptersNamedAnywhere(p.chapters_adapted));
+    const partnersOf = (i: number): { all: { i: number; common: number[] }[]; shown: PacketPartner[]; more: number } => {
+      const common = new Map<number, number[]>();
+      greedy.forEach((g, k) => {
+        if (k === i) return;
+        const cs = named[i].filter((c) => g.has(c));
+        if (cs.length) common.set(k, cs);
+      });
+      const ep = ordered[i].episode;
+      const all = [...common].map(([k, cs]) => ({ i: k, common: cs })).sort((a, b) => Math.abs(ordered[a.i].episode - ep) - Math.abs(ordered[b.i].episode - ep) || ordered[a.i].episode - ordered[b.i].episode);
+      const shown = all.slice(0, PARTNERS_SHOWN).map((x) => ({ ...position(ordered[x.i]), common: x.common }));
+      return { all, shown, more: all.length - shown.length };
+    };
     const lists: PacketList[] = [];
     for (const l of conv.lists) {
       if (l.wait === UNKNOWN_WRITER && l.sentence !== null) unknownWriter++;
       if (!l.wait || !PACKET_REASONS.includes(l.wait) || l.sentence === null) continue;
       const i = at.get(l.episode)!, p = ordered[i];
+      const partners = partnersOf(i);
+      // decision 11: a plain list goes to an agent only where a partner's sentence has words
+      if (!hasWords(l.sentence) && !partners.all.some((x) => hasWords(ordered[x.i].chapters_adapted))) {
+        plain.push({ series_id: id, episode: l.episode, sentence: l.sentence, wait: l.wait, start: p.start_chapter, end: p.chapter, partners: partners.shown, partners_more: partners.more });
+        continue;
+      }
       lists.push({
         episode: l.episode,
         episode_title: eps.get(l.episode)?.title ?? null,
@@ -160,20 +202,51 @@ export function buildPackets(src: PacketSource, only?: ReadonlySet<string>): { p
         notes: notesOf.get(`${id}:${l.episode}`) ?? [],
         before: ordered.slice(Math.max(0, i - 2), i).map(position),
         after: ordered.slice(i + 1, i + 3).map(position),
-        partners: l.partners.map((e) => ordered[at.get(e)!]).filter(Boolean).map(position),
+        partners: partners.shown,
+        partners_more: partners.more,
       });
     }
     if (lists.length) packets.push({ series_id: id, title: seriesOf.get(id)?.title ?? null, source_type: seriesOf.get(id)?.source_type ?? null, lists });
   }
   const zero = () => Object.fromEntries(PACKET_REASONS.map((r) => [r, 0])) as Record<string, number>;
-  const index: PacketIndex = { series: packets.length, lists: 0, by_reason: zero(), every_series: [], left_out_work_not_stored: leftOut, left_out_unknown_writer: unknownWriter };
+  const index: PacketIndex = { series: packets.length, lists: 0, by_reason: zero(), every_series: [], left_out_work_not_stored: leftOut, left_out_unknown_writer: unknownWriter, left_out_plain: zero() };
+  for (const x of plain) index.left_out_plain[x.wait]++;
   for (const pk of packets) {
     const by = zero();
     for (const l of pk.lists) { by[l.wait]++; index.by_reason[l.wait]++; }
     index.lists += pk.lists.length;
     index.every_series.push({ series_id: pk.series_id, title: pk.title, lists: pk.lists.length, by_reason: by });
   }
-  return { packets, index };
+  return { packets, index, plain };
+}
+
+/** a packet as a file: its name (no `.json`) and what it holds */
+export type PacketFile = { name: string; packet: Packet };
+/** the files of the packet folder that are not packets */
+export const FOLDER_FILES = ['index.json', 'manifest.json', 'plain.json'] as const;
+/** the series a packet or a reading file is of, from its name: `<series>` or `<series>.part-<n>` */
+export const seriesOfFile = (name: string): string => name.replace(/\.part-\d+$/, '');
+/** decision 12: each packet as its files. A series with more than `maxLists` lists is written as parts, each a packet
+ * of its own, `<series>.part-1` and on, its lists in order and split as evenly as the count allows */
+export function packetFiles(packets: readonly Packet[], maxLists: number): PacketFile[] {
+  if (!Number.isInteger(maxLists) || maxLists < 1) throw new Error(`--max-lists must be a whole number from 1 up, not ${maxLists}`);
+  return packets.flatMap((p) => {
+    if (p.lists.length <= maxLists) return [{ name: p.series_id, packet: p }];
+    const parts = Math.ceil(p.lists.length / maxLists), size = Math.ceil(p.lists.length / parts);
+    return Array.from({ length: parts }, (_, k) => ({ name: `${p.series_id}.part-${k + 1}`, packet: { ...p, lists: p.lists.slice(k * size, (k + 1) * size) } }));
+  });
+}
+/** manifest.json: the packet files packed into batches of at most `maxLists` lists, in series order, each batch a list
+ * of file names (one agent a batch) */
+export type Manifest = { max_lists: number; files: number; lists: number; batches: string[][] };
+export function manifestOf(files: readonly PacketFile[], maxLists: number): Manifest {
+  const batches: string[][] = [];
+  let held = 0;
+  for (const f of files) {
+    const n = f.packet.lists.length;
+    if (batches.length && held + n <= maxLists) { batches[batches.length - 1].push(`${f.name}.json`); held += n; } else { batches.push([`${f.name}.json`]); held = n; }
+  }
+  return { max_lists: maxLists, files: files.length, lists: files.reduce((n, f) => n + f.packet.lists.length, 0), batches };
 }
 
 // ————————————————————————————————— the reading (the contract: RECORD.md ▸ "The shape of a reading")
@@ -216,77 +289,143 @@ const LEFT_OUT_FIELDS = ['chapter', 'why', 'work'];
 
 // ————————————————————————————————— what a sentence could name
 
-const NUMBER = String.raw`\d+(?:\.\d+)?`;
-/** every number written, whole: `34.5` is one number, `p.10` writes 10 */
-const WRITTEN = new RegExp(NUMBER, 'g');
-/** THE WORDED SPAN, the one span this file reads itself (every plain span is the converter's, read through
- * chaptersNamedAnywhere): a number, one parenthesis, then a hyphen or an en dash touching both the closing parenthesis
- * and the next number (`24 (2nd half)-28`, `20 (cont.)-23`, `12 (recap)–15`); never an em dash, never a space at the
- * dash; both ends must be numbers the greedy reading names (the session's decision of 2026-12-16, third round) */
-const WORDED_SPAN = new RegExp(String.raw`(?<!\d)(?<!\d\.)(${NUMBER})\s*\([^()]*\)[-–](${NUMBER})(?![\d])`, 'g');
 /** a volume number written after a volume word (`vol`, `vol.`, `vols`, `vols.`, `volume`, `volumes`, or a `v` touching
  * it), or a span of them (`vol 1-3` names 1, 2 and 3) */
 const VOLUME = /(?:\b(?:vols?\.?|volumes?)\s*|\bv)(\d+)(?:\s*[-–—]\s*(\d+))?(?!\d)/gi;
-/** the widest stretch between two written numbers whose whole numbers are tried, one by one, for the must-answer side
- * (`named`); wider, nothing between them is asked for (it errs toward passing; `could` is never bounded) */
-const ENUMERATE_LIMIT = 10_000;
+/** the most whole numbers one span may name: a span wider is no list's (the check fails it, and the list goes to
+ * research); a span of volumes that wide names its two ends */
+export const SPAN_LIMIT = 10_000;
 
-const numbersOf = (s: string) => (s.match(WRITTEN) ?? []).map(Number);
 /** the volume numbers a stretch writes after a volume word, every one of a span */
 export function volumesWritten(s: string): Set<number> {
   const out = new Set<number>();
   for (const m of s.matchAll(VOLUME)) {
     const a = Number(m[1]), b = m[2] === undefined ? a : Number(m[2]);
-    if (b < a || b - a > ENUMERATE_LIMIT) { out.add(a); out.add(b); continue; }
+    if (b < a || b - a > SPAN_LIMIT) { out.add(a); out.add(b); continue; }
     for (let n = a; n <= b; n++) out.add(n);
   }
   return out;
 }
 
-/** the chapters a sentence could name, the check's two sides (the session's decisions of 2026-12-16, third round).
- * `could(c)`: a whole number passes where chaptersNamedAnywhere (the converter's greedy reading, imported, never
- * copied) names it, which covers every plain span and leaves out a span of pages, or where it lies inside a worded
- * span (WORDED_SPAN); a number that is not whole only where the sentence writes it out (`34.5`). `named`: the numbers
- * the sentence writes, and the whole numbers between them, that `could` holds and the greedy reading names: each must
- * be a row or be left out with a why. So a number it names that is not a chapter (`last 5 pages`, `S1`) is answered */
-export function couldName(sentence: string): { could: (chapter: number) => boolean; named: number[] } {
-  const greedy = chaptersNamedAnywhere(sentence);
-  const written = numbersOf(sentence);
-  const decimals = new Set(written.filter((n) => !Number.isInteger(n)));
-  const worded: [number, number][] = [];
-  for (const m of sentence.matchAll(WORDED_SPAN)) {
-    const a = Number(m[1]), b = Number(m[2]);
-    if (greedy.has(a) && greedy.has(b) && a <= b) worded.push([a, b]);
+/** a page, an episode or a volume marker, glued to nothing before it (no letter of any script, digit or underscore),
+ * directly before a number: `p.10`, `pp 3`, `eps 5`, `episodes 12`, `vols. 2`, `volume 4`, `vol-34`, `v1` */
+const MARKER = /(?<![\p{L}0-9_])(?:(?:pp?|pages?|eps?|episodes?|vols?|volumes?)\.?\s*|vol-|v)(?=\d)/giu;
+const NUMBER_AT = /^\d+(?:\.\d+)?/;
+/** what joins a marker's list inside a parenthesis: commas, semicolons, spaces, hyphens, en dashes, `~`, `&`, `and`,
+ * `to`; outside one a comma or a semicolon separates entries, so only the rest join there */
+const LIST_JOIN = /^(?:\s*(?:[,;\-–~&]|(?:and|to)(?!\p{L}))\s*)+(?=\d)|^\s+(?=\d)/iu;
+const LIST_JOIN_OUTSIDE = /^(?:\s*(?:[-–~&]|(?:and|to)(?!\p{L}))\s*)+(?=\d)|^\s+(?=\d)/iu;
+/** a page marker after a number and a space: that number heads its own pages, a chapter (the converter's own rule) */
+const PAGES_NEXT = /^\s+(?:pp?|pages?)(?!\p{L})/iu;
+/** the numbers a marker governs (the fix round on 98fd501d, decision 2): the number right after a page, episode or
+ * volume marker, and every number that continues that marker's list, joined to the one before by commas, semicolons,
+ * spaces, hyphens, en dashes, `~`, `&`, `and` or `to`, until any other word or a closing parenthesis; outside a
+ * parenthesis a comma or a semicolon separates entries and ends the list (`40 pp 1-5, 6` keeps 6; the change on
+ * 6e803935). A number of the
+ * list followed by a space and a page marker is a chapter heading its own pages and ends the list, as the converter
+ * reads it (`157 (p.18-20, 158 p.1-3)`). Each is never a row's chapter; where the converter's reading names it, the
+ * reading answers for it in left_out */
+export function governedNumbers(sentence: string): { from: number; to: number }[] {
+  const out: { from: number; to: number }[] = [];
+  // the parentheses open before each character, never below none
+  const open: number[] = [];
+  for (let k = 0, depth = 0; k <= sentence.length; k++) {
+    open.push(depth);
+    const ch = sentence[k];
+    depth = ch === '(' ? depth + 1 : ch === ')' ? Math.max(0, depth - 1) : depth;
   }
-  const could = (c: number) => (Number.isInteger(c) ? greedy.has(c) || worded.some(([a, b]) => a <= c && c <= b) : decimals.has(c));
-  // the candidates for the must-answer side: every number written, and the whole numbers between two numbers written
-  // next to each other; which of them the sentence names is the greedy reading's word alone. A whole number the greedy
-  // reading names only as a decimal's integer part (`34.5` holds 34) is never asked for unless it is written itself
-  // (it errs toward passing: `30-40, 34.5` does not ask for 34)
-  const candidates = new Set(written);
-  for (let k = 0; k + 1 < written.length; k++) {
-    const lo = Math.min(written[k], written[k + 1]), hi = Math.max(written[k], written[k + 1]);
-    if (hi - lo <= ENUMERATE_LIMIT) for (let n = Math.ceil(lo); n <= Math.floor(hi); n++) candidates.add(n);
+  for (const m of sentence.matchAll(MARKER)) {
+    let i = (m.index ?? 0) + m[0].length, first = true;
+    for (;;) {
+      const n = NUMBER_AT.exec(sentence.slice(i));
+      if (!n) break;
+      const to = i + n[0].length;
+      if (!first && PAGES_NEXT.test(sentence.slice(to))) break;
+      out.push({ from: i, to });
+      first = false;
+      const j = (open[to] > 0 ? LIST_JOIN : LIST_JOIN_OUTSIDE).exec(sentence.slice(to));
+      if (!j) break;
+      i = to + j[0].length;
+    }
   }
-  const writtenSet = new Set(written);
-  for (const d of decimals) if (!writtenSet.has(Math.floor(d))) candidates.delete(Math.floor(d));
-  const named = [...candidates].filter((c) => greedy.has(c)).sort((x, y) => x - y);
-  return { could, named };
+  return out;
 }
+/** each volume a volume word writes, where it stands */
+const volumePlaces = (sentence: string) =>
+  [...sentence.matchAll(VOLUME)].map((m) => ({ from: m.index ?? 0, to: (m.index ?? 0) + m[0].length, values: volumesWritten(m[0]) }));
 
-/** a stretch of the sentence that cuts no number: some place it stands where the character before it and the character
- * after it are neither digits nor a dot between digits (`7-160` cuts `157-160`) */
-export function stretchOf(sentence: string, stretch: string): boolean {
-  const digit = (ch: string | undefined) => ch !== undefined && ch >= '0' && ch <= '9';
-  for (let i = sentence.indexOf(stretch); i >= 0; i = sentence.indexOf(stretch, i + 1)) {
-    const j = i + stretch.length;
-    const before = sentence[i - 1], after = sentence[j];
-    const cutBefore = digit(before) || (before === '.' && digit(sentence[i - 2]) && digit(sentence[i]));
-    const cutAfter = digit(after) || (after === '.' && digit(sentence[j - 1]) && digit(sentence[j + 1]));
-    if (!cutBefore && !cutAfter) return true;
-  }
-  return false;
+/** one thing the sentence names, where it stands (`from` its first character, `to` after its last), and every chapter
+ * it names: a number names itself as written (`34.5` names 34.5, never 34); a span names its ends as written and every
+ * whole number between (`10.5-12` names 10.5, 11 and 12, never 10) */
+export type Naming = { from: number; to: number; values: number[]; text: string };
+/** what a sentence names, the check's one reading (RM78 step 3, builder Y, decisions 3 and 4): the places of
+ * chaptersNamedAnywhere (the converter's greedy reading, imported, never copied), and THE WORDED SPAN, the one span this
+ * file reads itself: two places with one parenthesis between, then a hyphen or an en dash touching the closing
+ * parenthesis and the next place (`24 (2nd half)-28`, `20 (cont.)-23`, `12 (recap)–15`; never an em dash, never a space
+ * at the dash), its low end before its high. `could(c)`: some naming names c. `named`: every chapter some naming names,
+ * each a row or left out with a why, so a number it names that is not a chapter (`last 5 pages`, `S1`) is answered.
+ * `at(c)`: the namings that name c. `tooWide`: each span of more than SPAN_LIMIT whole numbers, in words */
+export type SentenceNames = { namings: Naming[]; could: (chapter: number) => boolean; named: number[]; at: (chapter: number) => Naming[]; forRows: (chapter: number) => Naming[]; tooWide: string[] };
+const WORDED_GAP = /^\s*\([^()]*\)[-–]$/;
+export function namesOf(sentence: string): SentenceNames {
+  const { places } = chaptersNamedAnywhere(sentence);
+  const namings: Naming[] = [], tooWide: string[] = [];
+  const span = (lo: number, hi: number, from: number, to: number) => {
+    const text = sentence.slice(from, to);
+    const first = Math.ceil(lo), last = Math.floor(hi);
+    if (last - first + 1 > SPAN_LIMIT) { tooWide.push(text); namings.push({ from, to, values: [lo, hi], text }); return; }
+    const values: number[] = [];
+    if (!Number.isInteger(lo)) values.push(lo);
+    for (let n = first; n <= last; n++) values.push(n);
+    if (!Number.isInteger(hi) && hi !== lo) values.push(hi);
+    namings.push({ from, to, values, text });
+  };
+  places.forEach((p, k) => {
+    if (p.kind === 'number') namings.push({ from: p.from, to: p.to, values: [p.value], text: sentence.slice(p.from, p.to) });
+    else span(p.lo, p.hi, p.from, p.to);
+    const q = places[k + 1];
+    if (!q || !WORDED_GAP.test(sentence.slice(p.to, q.from))) return;
+    const lo = p.kind === 'number' ? p.value : p.hi, hi = q.kind === 'number' ? q.value : q.lo;
+    if (lo <= hi) span(lo, hi, p.from, q.to);
+  });
+  const of = new Map<number, Naming[]>();
+  for (const n of namings) for (const v of new Set(n.values)) of.set(v, [...(of.get(v) ?? []), n]);
+  // `forRows(c)`: the namings of c a row may stand on: none that starts on a number a marker governs
+  const governed = new Set(governedNumbers(sentence).map((g) => g.from));
+  return { namings, could: (c) => of.has(c), named: [...of.keys()].sort((x, y) => x - y), at: (c) => of.get(c) ?? [], forRows: (c) => (of.get(c) ?? []).filter((n) => !governed.has(n.from)), tooWide };
 }
+/** the two sides of namesOf, as the tests and the first builds read them */
+export const couldName = (sentence: string): { could: (chapter: number) => boolean; named: number[] } => {
+  const n = namesOf(sentence);
+  return { could: n.could, named: n.named };
+};
+
+const digit = (ch: string | undefined) => ch !== undefined && ch >= '0' && ch <= '9';
+/** a stretch standing at `i` cuts no number: the character before it and the character after it are neither digits nor
+ * a dot between digits (`7-160` cuts `157-160`) */
+const cutsNone = (sentence: string, i: number, length: number) => {
+  const j = i + length, before = sentence[i - 1], after = sentence[j];
+  const cutBefore = digit(before) || (before === '.' && digit(sentence[i - 2]) && digit(sentence[i]));
+  const cutAfter = digit(after) || (after === '.' && digit(sentence[j - 1]) && digit(sentence[j + 1]));
+  return !cutBefore && !cutAfter;
+};
+/** every place a stretch stands in the sentence: `all` its starts, `whole` the starts where it cuts no number */
+export function placesOf(sentence: string, stretch: string): { all: number[]; whole: number[] } {
+  const all: number[] = [];
+  if (stretch) for (let i = sentence.indexOf(stretch); i >= 0; i = sentence.indexOf(stretch, i + 1)) all.push(i);
+  return { all, whole: all.filter((i) => cutsNone(sentence, i, stretch.length)) };
+}
+/** a stretch of the sentence that cuts no number, at some place it stands */
+export const stretchOf = (sentence: string, stretch: string): boolean => placesOf(sentence, stretch).whole.length > 0;
+/** the starts, among `whole` (sorted), of a stretch `length` long that holds the place whole */
+const holding = (whole: readonly number[], length: number, n: { from: number; to: number }): number[] => {
+  const lo = n.to - length, hi = n.from;
+  let a = 0, b = whole.length;
+  while (a < b) { const m = (a + b) >> 1; if (whole[m] < lo) a = m + 1; else b = m; }
+  const out: number[] = [];
+  for (let k = a; k < whole.length && whole[k] <= hi; k++) out.push(whole[k]);
+  return out;
+};
 
 // ————————————————————————————————— the check
 
@@ -308,10 +447,18 @@ const BELOW = '2,147,483,648';
 const extraFields = (o: Record<string, unknown>, fields: string[], where: string) =>
   Object.keys(o).filter((k) => !fields.includes(k)).map((k) => `${where}: the field ${JSON.stringify(k)} is not in the contract; remove it (anything to say goes in remark)`);
 
-/** one row of a list: every field of the contract, each held to the column it lands in */
-function rowFailures(row: unknown, n: number, list: PacketList): string[] {
+/** the places a list's read_from stretches stand, each found once a list (the check of a list is linear in its rows) */
+type Stretches = (stretch: string) => { all: number[]; whole: number[] };
+const stretchesOf = (sentence: string): Stretches => {
+  const seen = new Map<string, { all: number[]; whole: number[] }>();
+  return (x) => { let got = seen.get(x); if (!got) seen.set(x, (got = placesOf(sentence, x))); return got; };
+};
+
+/** one row of a list: every field of the contract, each held to the column it lands in. `at`: the places in the
+ * sentence where its read_from stands and holds what the row names (its chapter, or its volume) */
+function rowFailures(row: unknown, n: number, list: PacketList, names: SentenceNames, stretches: Stretches): { failures: string[]; at: number[] } {
   const at = `row ${n}`;
-  if (!isObj(row)) return [`${at} is not an object: write each row as { chapter, extent, pages_from, pages_to, reshown, first_episode, work, volume, note, read_from }`];
+  if (!isObj(row)) return { failures: [`${at} is not an object: write each row as { chapter, extent, pages_from, pages_to, reshown, first_episode, work, volume, note, read_from }`], at: [] };
   const c = row.chapter, v = row.volume;
   const me = isNum(c) ? `${at} (chapter ${c})` : c === null && isInt(v) ? `${at} (volume ${v})` : at;
   const out: string[] = extraFields(row, ROW_FIELDS, me);
@@ -324,7 +471,8 @@ function rowFailures(row: unknown, n: number, list: PacketList): string[] {
     if (!nullOr(row[k], (x) => isWhole(x, 1))) out.push(`${me}: ${k} must be a whole page number from 1 up, below ${BELOW}, or null, not ${JSON.stringify(row[k])}`);
   }
   if (isWhole(row.pages_from, 1) && isWhole(row.pages_to, 1) && row.pages_from > row.pages_to) out.push(`${me}: pages_from ${row.pages_from} is after pages_to ${row.pages_to}; write the pages in order`);
-  if (row.extent === 'whole' && (row.pages_from != null || row.pages_to != null)) out.push(`${me}: a row with pages is not whole; give the extent that says how much (partially_adapted, few_pages, shortened, moved_scene)`);
+  // decision 5 of 2026-12-16 (builder Y, decision 9): five pages or fewer is the lib's rule, never a reading's
+  if (row.extent === 'few_pages' && (row.pages_from != null || row.pages_to != null)) out.push(`${me}: few_pages is not written on a row with pages; the lib decides it from the page count (five pages or fewer, at the list's edge). Write the extent the words give (partially_adapted where they give only pages) and the pages as written`);
   if (typeof row.reshown !== 'boolean') out.push(`${me}: reshown must be true or false`);
   if (!nullOr(row.first_episode, (x) => isWhole(x, 0))) out.push(`${me}: first_episode must be a whole episode number from 0 up, below ${BELOW}, or null`);
   else if (row.first_episode !== null && row.reshown !== true) out.push(`${me}: first_episode is set but reshown is not true; a first episode is named only for a chapter shown again`);
@@ -332,17 +480,31 @@ function rowFailures(row: unknown, n: number, list: PacketList): string[] {
   if (!nullOr(row.work, text)) out.push(`${me}: work must be the other work's name, or null for the series' own source (never an empty string)`);
   if (c !== null && !nullOr(v, (x) => isWhole(x, 0))) out.push(`${me}: volume must be a whole number below ${BELOW}, or null`);
   if (!nullOr(row.note, text)) out.push(`${me}: note must be words or null (never an empty string)`);
-  if (!text(row.read_from)) out.push(`${me}: read_from must be the stretch of the sentence the row was read from`);
-  else if (!list.sentence.includes(row.read_from)) out.push(`${me}: read_from ${JSON.stringify(row.read_from)} is not a stretch of the sentence; copy it from the sentence exactly`);
-  else if (!stretchOf(list.sentence, row.read_from)) out.push(`${me}: read_from ${JSON.stringify(row.read_from)} cuts a number of the sentence; start and end it on whole numbers`);
-  else if (isNum(c) && !couldName(row.read_from).could(c)) out.push(`${me}: read_from ${JSON.stringify(row.read_from)} does not name chapter ${c}; it is the stretch that names the chapter, the number itself or a span that holds it (a page span names no chapter)`);
-  else if (c === null && isInt(v) && !volumesWritten(row.read_from).has(v)) out.push(`${me}: read_from ${JSON.stringify(row.read_from)} does not hold volume ${v} after a volume word; it is the stretch that writes the volume`);
-  if (isNum(c) && !couldName(list.sentence).could(c)) {
-    out.push(Number.isInteger(c)
-      ? `${me}: the sentence does not name chapter ${c}; a row holds only a chapter its words name (a page span names no chapter)`
-      : `${me}: the sentence does not write ${c} out; a chapter that is not a whole number is only one the sentence writes`);
+  let found: number[] = [];
+  const r = row.read_from;
+  if (!text(r)) out.push(`${me}: read_from must be the stretch of the sentence the row was read from`);
+  else {
+    const { all, whole } = stretches(r);
+    if (!all.length) out.push(`${me}: read_from ${JSON.stringify(r)} is not a stretch of the sentence; copy it from the sentence exactly`);
+    else if (!whole.length) out.push(`${me}: read_from ${JSON.stringify(r)} cuts a number of the sentence; start and end it on whole numbers`);
+    else if (isNum(c)) {
+      if (!names.could(c)) {
+        out.push(Number.isInteger(c)
+          ? `${me}: the sentence does not name chapter ${c}; a row holds only a chapter its words name (a page span names no chapter)`
+          : `${me}: the sentence does not write ${c} out; a chapter that is not a whole number is only one the sentence writes`);
+      } else if (!names.forRows(c).length) {
+        out.push(`${me}: ${c} is a number the sentence gives after a page, episode or volume word (p., pp., ep, eps, vol, vols, v), or in the list that follows one: never a chapter; put it in left_out with a why that says what it is`);
+      } else {
+        // the place a row stands on is the naming's own start in the sentence (decision 1 of the fix round on 98fd501d)
+        found = [...new Set(names.forRows(c).filter((x) => holding(whole, r.length, x).length).map((x) => x.from))].sort((a, b) => a - b);
+        if (!found.length) out.push(`${me}: read_from ${JSON.stringify(r)} does not name chapter ${c} where it stands in the sentence; it is the stretch that names the chapter, the number itself or a span that holds it (a page span names no chapter)`);
+      }
+    } else if (c === null && isInt(v)) {
+      if (!volumesWritten(r).has(v)) out.push(`${me}: read_from ${JSON.stringify(r)} does not hold volume ${v} after a volume word; it is the stretch that writes the volume`);
+      else found = volumePlaces(list.sentence).filter((p) => p.values.has(v) && holding(whole, r.length, p).length).map((p) => p.from);
+    }
   }
-  return out;
+  return { failures: out, at: found };
 }
 
 /** one list of the reading, against the packet's list */
@@ -364,8 +526,9 @@ function listFailures(answer: Record<string, unknown>, list: PacketList): string
   if (outcome !== 'rows') return out;
   if (!rows.length) { out.push('outcome rows needs at least one row; a list its words do not settle is needs_research with a question'); return out; }
   if (answer.question !== null && answer.question !== undefined) out.push('a list answered with rows has no question (null); if a question remains, answer needs_research instead');
-  rows.forEach((r, k) => out.push(...rowFailures(r, k + 1, list)));
-  const { could, named } = couldName(list.sentence);
+  const names = namesOf(list.sentence), stretches = stretchesOf(list.sentence);
+  for (const w of names.tooWide) out.push(`the sentence writes ${JSON.stringify(w)}, a span of more than ${SPAN_LIMIT.toLocaleString('en-US')} chapters; no list is that long: answer needs_research with the question`);
+  const found = rows.map((r, k) => { const f = rowFailures(r, k + 1, list, names, stretches); out.push(...f.failures); return f.at; });
   const asRows = rows.filter(isObj);
   const rowChapters = new Set(asRows.map((r) => r.chapter).filter(isNum));
   const leftChapters = new Set<number>();
@@ -375,25 +538,28 @@ function listFailures(answer: Record<string, unknown>, list: PacketList): string
     out.push(...extraFields(x, LEFT_OUT_FIELDS, where));
     if (!text(x.why)) out.push(`${where}: say why the episode leaves it out`);
     if (x.work !== undefined && !nullOr(x.work, text)) out.push(`${where}: work must be the other work's name, or left out for the series' own source`);
-    if (!could(x.chapter)) out.push(`${where}: the sentence does not name it; left_out holds only a chapter the sentence mentions`);
+    if (!names.could(x.chapter)) out.push(`${where}: the sentence does not name it; left_out holds only a chapter the sentence mentions`);
     const work = x.work ?? null;
     if (asRows.some((r) => r.chapter === x.chapter && (r.work ?? null) === work)) out.push(`chapter ${x.chapter}${work === null ? '' : ` of ${work}`} is both a row and left out; it is one or the other`);
     leftChapters.add(x.chapter);
   });
-  // a row counted in volumes answers its volume's number: the greedy reading sets aside only `vol` and `volume` (and a
-  // touching `v`), so `Volumes 2-3` is named there as chapters 2 and 3, and the volume rows for 2 and 3 answer them
-  const rowVolumes = new Set(asRows.filter((r) => r.chapter === null).map((r) => r.volume).filter(isInt));
-  const missing = named.filter((c) => !rowChapters.has(c) && !leftChapters.has(c) && !rowVolumes.has(c));
-  if (missing.length) out.push(`the sentence names ${missing.join(', ')}, neither a row nor left out; make each a row, or put it in left_out with a why (a page count, a season, an episode: say so)`);
-  // the same chapter twice: only where the two rows differ in pages, extent, reshown, first_episode or work
-  const seen = new Map<string, number>();
+  // decision 5 of builder Y: a row counted in volumes answers for its volume only, never for a chapter the sentence names
+  const missing = names.named.filter((c) => !rowChapters.has(c) && !leftChapters.has(c));
+  if (missing.length) out.push(`the sentence names ${missing.join(', ')}, neither a row nor left out; make each a row, or put it in left_out with a why (a page count, a season, an episode: say so; a row counted in volumes answers for no chapter)`);
+  // the same chapter twice: only where the two rows differ in pages, extent, reshown, first_episode or work, or stand on
+  // different places of the sentence (decision 6 of builder Y: `40 (part), 38, 40 (end)`): a place is the named
+  // number's own start, never where a read_from string starts (`10, 12` read from "12" and " 12" is one place); each
+  // row of the same kind takes the first place its read_from holds that is not taken already
+  const taken = new Map<string, { row: number; at: Set<number> }>();
   rows.forEach((r, k) => {
     if (!isObj(r) || !(isNum(r.chapter) || r.chapter === null)) return;
     const unit = r.chapter === null ? ['volume', r.volume ?? null] : ['chapter', r.chapter];
     const key = JSON.stringify([r.work ?? null, ...unit, r.pages_from ?? null, r.pages_to ?? null, r.extent, r.reshown, r.first_episode ?? null]);
-    const first = seen.get(key);
-    if (first !== undefined) out.push(`rows ${first} and ${k + 1} are ${unit.join(' ')} twice with the same pages, extent, reshown, first_episode and work; merge them, or write what tells them apart`);
-    else seen.set(key, k + 1);
+    const kin = taken.get(key);
+    if (!kin) { taken.set(key, { row: k + 1, at: new Set(found[k].slice(0, 1)) }); return; }
+    const free = found[k].find((i) => !kin.at.has(i));
+    if (free === undefined) out.push(`rows ${kin.row} and ${k + 1} are ${unit.join(' ')} twice with the same pages, extent, reshown, first_episode and work, read from the same place; merge them, or write what tells them apart (each read_from the stretch where the sentence writes that row)`);
+    else kin.at.add(free);
   });
   return out;
 }
@@ -423,29 +589,47 @@ export function checkReading(packet: Packet, reading: unknown): ReadingCheck {
   return done();
 }
 
-/** a reading's file as the script found it: its JSON, or why it could not be read */
-export type ReadingFile = { series_id: string; path: string; json?: unknown; error?: string };
+/** what the scripts read the two folders with (node:fs in a script, a fixture in a test) */
+export type FolderReader = { files(dir: string): string[]; text(path: string): string };
+const jsonNames = (io: FolderReader, dir: string) =>
+  io.files(dir).filter((f) => f.endsWith('.json') && !(FOLDER_FILES as readonly string[]).includes(f)).sort().map((f) => f.slice(0, -'.json'.length));
+/** the packet files of a folder (every `.json` but index, manifest and plain), each by its name */
+export function readPacketFolder(io: FolderReader, dir: string): PacketFile[] {
+  return jsonNames(io, dir).map((name) => ({ name, packet: JSON.parse(io.text(`${dir}/${name}.json`)) as Packet }));
+}
+/** the reading files of a folder, each by its name: its JSON, or why it could not be read */
+export function readReadingFolder(io: FolderReader, dir: string): ReadingFile[] {
+  return jsonNames(io, dir).map((name) => {
+    const path = `${dir}/${name}.json`;
+    try { return { name, path, json: JSON.parse(io.text(path)) as unknown }; } catch (e) { return { name, path, error: (e as Error).message }; }
+  });
+}
+
+/** a reading's file as the script found it, by its name (the packet file's: decision 12): its JSON, or why it could
+ * not be read */
+export type ReadingFile = { name: string; path: string; json?: unknown; error?: string };
 
 /** the script's lines: one a list (`ok` or `FAIL`), one a reading-wide failure, then the count; ok only when nothing
- * failed. Every packet needs a reading and every reading a packet, within `only` when it is given */
-export function checkFolders(packets: Packet[], readings: ReadingFile[], only?: ReadonlySet<string>): { lines: string[]; ok: boolean } {
+ * failed. A reading is matched to the packet file of its name (`<series>` or `<series>.part-<n>`); every packet needs a
+ * reading and every reading a packet, within `only` (series ids) when it is given */
+export function checkFolders(packets: readonly PacketFile[], readings: readonly ReadingFile[], only?: ReadonlySet<string>): { lines: string[]; ok: boolean } {
   const lines: string[] = [];
   let ok = true, good = 0, bad = 0;
-  const inScope = (id: string) => !only || only.has(id);
-  const byId = new Map(readings.filter((r) => inScope(r.series_id)).map((r) => [r.series_id, r]));
-  const packetIds = new Set(packets.map((p) => p.series_id));
-  for (const p of packets.filter((x) => inScope(x.series_id))) {
-    const r = byId.get(p.series_id);
-    if (!r) { ok = false; bad += p.lists.length; lines.push(`FAIL ${p.series_id}: no reading (${p.lists.length} lists)`); continue; }
-    if (r.error !== undefined) { ok = false; bad += p.lists.length; lines.push(`FAIL ${p.series_id}: ${r.path} cannot be read: ${r.error}`); continue; }
+  const inScope = (name: string) => !only || only.has(seriesOfFile(name));
+  const byName = new Map(readings.filter((r) => inScope(r.name)).map((r) => [r.name, r]));
+  const packetNames = new Set(packets.map((p) => p.name));
+  for (const { name, packet: p } of packets.filter((x) => inScope(x.name))) {
+    const r = byName.get(name);
+    if (!r) { ok = false; bad += p.lists.length; lines.push(`FAIL ${name}: no reading (${p.lists.length} lists)`); continue; }
+    if (r.error !== undefined) { ok = false; bad += p.lists.length; lines.push(`FAIL ${name}: ${r.path} cannot be read: ${r.error}`); continue; }
     const c = checkReading(p, r.json);
-    for (const f of c.failures) { ok = false; lines.push(`FAIL ${p.series_id}: ${f}`); }
+    for (const f of c.failures) { ok = false; lines.push(`FAIL ${name}: ${f}`); }
     for (const l of c.lists) {
-      const where = `${p.series_id} ep ${l.episode ?? '?'}`;
+      const where = `${name} ep ${l.episode ?? '?'}`;
       if (l.failures.length) { ok = false; bad++; lines.push(`FAIL ${where}: ${l.failures.join('; ')}`); } else { good++; lines.push(`ok   ${where}`); }
     }
   }
-  for (const r of byId.values()) if (!packetIds.has(r.series_id)) { ok = false; lines.push(`FAIL ${r.series_id}: ${r.path} has no packet`); }
+  for (const r of byName.values()) if (!packetNames.has(r.name)) { ok = false; lines.push(`FAIL ${r.name}: ${r.path} has no packet`); }
   lines.push(`${good + bad} lists: ${good} ok, ${bad} failed`);
   return { lines, ok };
 }
@@ -480,8 +664,36 @@ export type ReadingRows = {
   needsResearch: { episode: number; question: string }[];
 };
 
+/** five pages or fewer: the most a chapter's pages may come to for the lib to call it a few pages */
+export const FEW_PAGES = 5;
+/** decision 5 of 2026-12-16 (builder Y, decision 9): the extents of a list's rows once the lib has set `few_pages` from
+ * the pages. A chapter (of its work) is a few pages when it is the first or the last chapter row of its list (a volume
+ * row at either end is skipped over) and every row of it carries both page ends, together FEW_PAGES pages or fewer.
+ * DECISION 5'S READING (builder Y, held by the fix round on 98fd501d): the rule applies only to rows the reading wrote
+ * `partially_adapted` and not re-shown. A whole chapter whose pages say where it sits (decision 11), a shortened one, a
+ * moved scene and a re-shown scrap keep what their words give, and so does a chapter with any such row */
+export function extentsByPages(rows: readonly ReadingRow[]): EpisodeChapterExtent[] {
+  const out = rows.map((r) => r.extent);
+  if (!rows.length) return out;
+  const unit = (r: ReadingRow) => (r.chapter === null ? null : JSON.stringify([r.work ?? null, r.chapter]));
+  // the edge is the first and the last chapter row: a volume row at either end is skipped over (the fix round's decision 3)
+  const chapters = rows.filter((r) => r.chapter !== null);
+  if (!chapters.length) return out;
+  for (const edge of new Set([unit(chapters[0]), unit(chapters[chapters.length - 1])])) {
+    if (edge === null) continue;
+    const of = rows.flatMap((r, k) => (unit(r) === edge ? [k] : []));
+    const scrap = of.every((k) => {
+      const r = rows[k];
+      return r.extent === 'partially_adapted' && !r.reshown && r.pages_from !== null && r.pages_to !== null;
+    });
+    if (scrap && of.reduce((n, k) => n + rows[k].pages_to! - rows[k].pages_from! + 1, 0) <= FEW_PAGES) for (const k of of) out[k] = 'few_pages';
+  }
+  return out;
+}
+
 /** a checked reading and its packet → the stored rows. Refused (thrown) on a reading the check fails, and on a list
- * whose position's writer is not one of the table's words. `verdict` is the reading's file, as the caller names it */
+ * whose position's writer is not one of the table's words. `verdict` is the reading's file, as the caller names it.
+ * The extents are the reading's, with few_pages set by the lib from the pages (extentsByPages) */
 export function rowsFromReading(packet: Packet, reading: Reading, verdict: string): ReadingRows {
   const c = checkReading(packet, reading);
   if (!c.ok) throw new Error(`the reading of ${packet.series_id} fails its check; run check-episode-chapter-readings.ts and fix it first`);
@@ -493,16 +705,144 @@ export function rowsFromReading(packet: Packet, reading: Reading, verdict: strin
     if (a.outcome === 'needs_research') { out.needsResearch.push({ episode: list.episode, question: a.question! }); continue; }
     if (!isEpisodeChapterWriter(list.writer)) throw new Error(`${packet.series_id} ep ${list.episode}: its position's writer ${JSON.stringify(list.writer)} is not one of the table's words`);
     const own = WRITER_PROVENANCE[list.writer];
+    const extents = extentsByPages(a.rows);
     out.lists.push({
       series_id: packet.series_id,
       episode: list.episode,
       rows: a.rows.map((r, k) => ({
         series_id: packet.series_id, episode: list.episode, watch_position: null, seq: k + 1,
-        work: r.work, volume: r.volume, chapter: r.chapter, extent: r.extent, pages_from: r.pages_from, pages_to: r.pages_to,
+        work: r.work, volume: r.volume, chapter: r.chapter, extent: extents[k], pages_from: r.pages_from, pages_to: r.pages_to,
         reshown: r.reshown, first_episode: r.first_episode, note: r.note,
         written_by: list.writer as EpisodeChapterWriter, source_kind: own.sourceKind, certainty: own.certainty, verdict,
       })),
     });
   }
   return out;
+}
+
+// ————————————————————————————————— the apply (builder Y, decision 13)
+
+/** a list a reading sent to research, for the session */
+export type ResearchItem = { file: string; series_id: string; episode: number; sentence: string; question: string; remark: string | null };
+/** the checked readings of two folders as the writer's lists. `failures`: the check's FAIL lines (any stops the run);
+ * `unread`: packet files in scope with no reading yet (named, never a failure: a wave may land in parts) */
+export type ReadingLists = { failures: string[]; checked: number; lists: PositionList[]; research: ResearchItem[]; unread: string[]; sentences: Map<string, { file: string; sentence: string }> };
+
+/** the readings' kept folder as the rows' verdict names it: a path inside the repo, never absolute, never `..` */
+export function verdictFault(folder: string | null): string | null {
+  if (!folder) return '--verdict <repo path of the readings\' kept folder> is required (each row\'s verdict is that path and its file\'s name)';
+  if (folder.startsWith('/') || /^[A-Za-z]:/.test(folder) || folder.split('/').includes('..') || folder.includes('\\')) return `--verdict ${folder} is not a path inside the repo (relative, with / between folders, no ..)`;
+  return null;
+}
+
+/** every reading in scope checked against the packet file of its name, then each list answered with rows turned into
+ * its position's list by rowsFromReading (verdict: `<folder>/<file>.json`), each sent to research kept for the session */
+export function readingLists(packets: readonly PacketFile[], readings: readonly ReadingFile[], verdictFolder: string, only?: ReadonlySet<string>): ReadingLists {
+  const fault = verdictFault(verdictFolder);
+  if (fault) throw new Error(fault);
+  const folder = verdictFolder.replace(/\/+$/, '');
+  const inScope = (name: string) => !only || only.has(seriesOfFile(name));
+  const mine = readings.filter((r) => inScope(r.name));
+  const read = new Set(mine.map((r) => r.name));
+  const files = packets.filter((p) => inScope(p.name) && read.has(p.name));
+  const checked = checkFolders(files, mine);
+  const out: ReadingLists = { failures: checked.lines.filter((l) => l.startsWith('FAIL')), checked: files.reduce((n, f) => n + f.packet.lists.length, 0), lists: [], research: [], unread: packets.filter((p) => inScope(p.name) && !read.has(p.name)).map((p) => p.name), sentences: new Map() };
+  if (out.failures.length) return out;
+  for (const f of files) {
+    const reading = mine.find((r) => r.name === f.name)!.json as Reading;
+    const got = rowsFromReading(f.packet, reading, `${folder}/${f.name}.json`);
+    const sentence = new Map(f.packet.lists.map((l) => [l.episode, l.sentence]));
+    for (const l of got.lists) {
+      out.lists.push({ series_id: l.series_id, episode: l.episode, watch_position: null, rows: l.rows });
+      out.sentences.set(positionText({ series_id: l.series_id, episode: l.episode, watch_position: null }), { file: f.name, sentence: sentence.get(l.episode)! });
+    }
+    const remark = new Map(reading.lists.map((l) => [l.episode, l.remark]));
+    for (const q of got.needsResearch) out.research.push({ file: f.name, series_id: f.packet.series_id, episode: q.episode, sentence: sentence.get(q.episode)!, question: q.question, remark: remark.get(q.episode) ?? null });
+  }
+  return out;
+}
+
+const tallyBy = (xs: readonly string[]) => {
+  const m = new Map<string, number>();
+  for (const x of xs) m.set(x, (m.get(x) ?? 0) + 1);
+  return [...m].sort(([a, n], [b, k]) => k - n || a.localeCompare(b)).map(([k, n]) => `${k} ${n}`).join(' · ') || 'none';
+};
+/** the dry run's words: the counts (lists, rows, by extent, by writer, by series, new against replacement), the lists
+ * sent to research by series; `out` every list as its sentence and rows, `researchOut` every list sent to research with
+ * its question */
+export function readingsReport(got: ReadingLists, plan: WritePlan): { lines: string[]; out: string; researchOut: string } {
+  const sent = plan.lists.filter((p) => p.kind !== 'same');
+  const rows = sent.flatMap((p) => p.list.rows);
+  const lines = [
+    `  readings: ${got.checked} lists checked, every one passes; ${got.lists.length} answered with rows, ${got.research.length} sent to research`,
+    `  packet files with no reading yet: ${got.unread.length}${got.unread.length ? ` (${got.unread.slice(0, 20).join(', ')}${got.unread.length > 20 ? `, … and ${got.unread.length - 20} more` : ''})` : ''}`,
+    `  lists: new ${plan.counts.new} · replacement ${plan.counts.replacement} · held the same ${plan.counts.same} (skipped)`,
+    `  to write: ${plan.toWrite.lists} lists, ${plan.toWrite.rows} rows${plan.toWrite.replaced ? `, replacing ${plan.toWrite.replaced} stored rows` : ''}`,
+    `  rows by extent: ${tallyBy(rows.map((r) => r.extent))}`,
+    `  rows by writer: ${tallyBy(rows.map((r) => r.written_by))}`,
+    `  rows by series: ${tallyBy(rows.map((r) => r.series_id))}`,
+    `  lists sent to research, by series: ${tallyBy(got.research.map((r) => r.series_id))}`,
+  ];
+  if (plan.refusedByP8.length) lines.push(`  P8: ${plan.refusedByP8.length} lists of a derivation writer would replace a researched position's rows; --apply refuses the run: ${plan.refusedByP8.map((p) => positionText(p.list)).join('; ')}`);
+  const said = (p: WritePlan['lists'][number]) => got.sentences.get(positionText(p.list));
+  const out = plan.lists.map((p) => {
+    const at = said(p);
+    const head = `${positionText(p.list)} [${p.kind}] (${at?.file ?? '?'}.json): ${at?.sentence ?? '?'}`;
+    return p.kind === 'replacement' ? `${head}\n  stored: ${listWords(p.stored)}\n  read:   ${listWords(p.list.rows)}` : `${head}\n  → ${listWords(p.list.rows)}`;
+  }).join('\n');
+  const researchOut = got.research.map((r) => `${r.series_id}, episode ${r.episode} (${r.file}.json): ${r.sentence}\n  question: ${r.question}${r.remark ? `\n  remark: ${r.remark}` : ''}`).join('\n');
+  return { lines, out: out ? `${out}\n` : '', researchOut: researchOut ? `${researchOut}\n` : '' };
+}
+
+/** a chapter_anchors position as the apply reads it, to hold the packets to the table */
+export type AnchorRow = { series_id: string; episode: number; chapters_adapted: string | null; source: string };
+/** every list of the packet files in scope whose sentence or writer is not the stored one today, in words, both
+ * versions (the fix round on 98fd501d, decision 6): any one stops the run, and the packets are made again */
+export function staleLists(packets: readonly PacketFile[], anchors: readonly AnchorRow[], only?: ReadonlySet<string>): string[] {
+  const at = new Map(anchors.map((a) => [`${a.series_id}\t${a.episode}`, a]));
+  return packets.filter((f) => !only || only.has(seriesOfFile(f.name))).flatMap((f) => f.packet.lists.flatMap((l) => {
+    const a = at.get(`${f.packet.series_id}\t${l.episode}`);
+    const here = `${f.packet.series_id}, episode ${l.episode} (${f.name}.json)`;
+    if (!a) return [`${here}: the packet holds ${JSON.stringify(l.sentence)} (writer ${l.writer}); chapter_anchors holds no such position today`];
+    if (a.chapters_adapted === l.sentence && a.source === l.writer) return [];
+    return [`${here}: the packet holds ${JSON.stringify(l.sentence)} (writer ${l.writer}); chapter_anchors holds ${JSON.stringify(a.chapters_adapted)} (writer ${a.source}) today`];
+  }));
+}
+
+/** the apply line a dry run prints (the fix round's decision 7): never with --replace; where the plan replaces stored
+ * rows, a sentence under it says how many positions, and that --replace is added by hand after reading them */
+export function applyLines(plan: WritePlan): string[] {
+  const line = `--apply --expect-rows ${plan.toWrite.rows} --expect-lists ${plan.toWrite.lists} --expect-plan ${plan.hash}`;
+  return plan.counts.replacement
+    ? [line, `${plan.counts.replacement} positions would be replaced (their stored rows beside the read ones are in --out): read them, then add --replace to the line by hand`]
+    : [line];
+}
+
+/** the apply, over the client it is handed: refused on a --series with no packet file, before anything else; on a
+ * verdict outside the repo; on any failing list (every reading is checked first); on a packet list that is not the
+ * stored one today (one read of chapter_anchors, `readAnchors`); and on a caller's mistake in the lists. Then planWrite
+ * (the stored rows of the readings' series) and, under `apply`, applyPlan held to the dry run's counts and hash, the
+ * empty plan too (no silent success). Nothing else writes */
+export async function applyReadings(o: {
+  client: PositionClient; packets: readonly PacketFile[]; readings: readonly ReadingFile[]; verdict: string; only?: ReadonlySet<string>;
+  mode: { mode: 'dry' } | { mode: 'apply'; expectRows: number; expectLists: number; expectPlan: string; replace: boolean };
+  readAnchors: () => Promise<AnchorRow[]>; run: RunLog; log: (s: string) => void;
+}): Promise<{ got: ReadingLists; plan: WritePlan | null; written: { lists: number; rows: number } | null }> {
+  if (o.only) {
+    const have = new Set(o.packets.map((p) => seriesOfFile(p.name)));
+    const none = [...o.only].filter((id) => !have.has(id));
+    if (none.length) throw new Error(`--series ${none.join(', ')}: no packet file of ${none.length === 1 ? 'that series' : 'those series'} in the packets folder; refused, nothing read`);
+  }
+  const got = readingLists(o.packets, o.readings, o.verdict, o.only);
+  if (got.failures.length) return { got, plan: null, written: null };
+  const stale = staleLists(o.packets, await o.readAnchors(), o.only);
+  if (stale.length) throw new Error(`${stale.length} packet lists are not what chapter_anchors holds today; make the packets again and read them again. Nothing planned or written:\n${stale.join('\n')}`);
+  const plan = got.lists.length ? await planWrite(o.client, got.lists) : planLists([], []);
+  if (o.mode.mode === 'dry') return { got, plan, written: null };
+  const note = `apply-episode-chapter-readings: ${plan.toWrite.lists} lists (${plan.toWrite.rows} rows) read from ${o.verdict}; ${plan.counts.same} held the same; ${got.research.length} lists sent to research (RM78 step 3)`;
+  const written = await applyPlan({
+    client: o.client, plan, expectRows: o.mode.expectRows, expectLists: o.mode.expectLists, expectPlan: o.mode.expectPlan, replace: o.mode.replace,
+    fetched: got.checked, run: o.run, log: o.log, note, name: 'apply-episode-chapter-readings',
+  });
+  return { got, plan, written };
 }

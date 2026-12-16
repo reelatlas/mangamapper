@@ -188,7 +188,8 @@ export type SeriesConversion = { seriesId: string; lists: ListOutcome[]; rows: E
  * 68), in a range with a hyphen, an en or an em dash (a range names every chapter from its lower end's integer part to
  * its upper end; one that runs backward names its two ends). A decimal names its value and its integer part (`56.5`
  * holds 56). Set aside, as surely not a chapter: either side of a fraction (`1/2`); a number directly after `p`, `pp`,
- * `page`, `pages`, `ep`, `eps`, `episode`, `episodes`, `vol`, `volume` (each with or without a dot and a space),
+ * `page`, `pages`, `ep`, `eps`, `episode`, `episodes`, `vol`, `vols`, `volume`, `volumes` (each with or without a dot
+ * and a space; `vols` and `volumes` since RM78 step 3, builder Y, decision 2: `10, Volumes 2-3` names 10 alone),
  * `vol-`, or a `v` touching it (`v1`); a number directly followed by `-koma`, `-page`, `-character`, `st`, `nd`, `rd`
  * or `th`. THE PAGE LIST (RM78 step 3, decision 1): inside a parenthesis, once a page marker (`p`, `pp`, `page`,
  * `pages`) has set a number aside, each number after it is a page too while only digits, hyphens, commas, spaces and
@@ -196,13 +197,21 @@ export type SeriesConversion = { seriesId: string; lists: ListOutcome[]; rows: E
  * `17 (p.1-2, 6-23, 33-37)` names 17 alone, and `212 (pp. 2-10 of 18)` still names 18. A number of the list that a page
  * marker directly follows is a chapter, and ends the list: `157 (p.18-20, 158 p.1-3)` names 157 and 158 (`157 (p.18-20,
  * 158)` names 157 alone: the rule's accepted risk). A marker of any kind is one only when no letter of any script, no
- * digit and no underscore stands directly before it. When unsure, it names: a held list is read by step 3 */
-export function chaptersNamedAnywhere(sentence: string | null): { has(chapter: number): boolean } {
+ * digit and no underscore stands directly before it. When unsure, it names: a held list is read by step 3.
+ * `places` (RM78 step 3, builder Y, decision 1) is the same reading as a list: each thing it names, in the sentence's
+ * order, with where it stands (`from` the index of its first character, `to` the index after its last): a number as
+ * written (`56.5`, whose integer part `has` also holds), or a span with both ends as written (`10.5-12`). A span that
+ * runs backward is its two numbers. `has` is unchanged by it */
+export type NamedPlace =
+  | { kind: 'number'; value: number; from: number; to: number }
+  | { kind: 'span'; lo: number; hi: number; from: number; to: number };
+export function chaptersNamedAnywhere(sentence: string | null): { has(chapter: number): boolean; places: NamedPlace[] } {
   const s = String(sentence ?? '');
   const singles = new Set<number>(), spans: [number, number][] = [];
+  const places: NamedPlace[] = [];
   // a marker is a marker only when no letter of any script, no digit and no underscore stands directly before it (the
   // blind read of 8abc272c: `157 (ép 5)` and `157 (1p 5)` name 5; naming more holds more)
-  const BEFORE = /(?:(?<![\p{L}0-9_])(?:pp?|pages?|eps?|episodes?|vol|volume)\.?\s*|(?<![\p{L}0-9_])vol-|(?<![\p{L}0-9_])v)$/iu;
+  const BEFORE = /(?:(?<![\p{L}0-9_])(?:pp?|pages?|eps?|episodes?|vols?|volumes?)\.?\s*|(?<![\p{L}0-9_])vol-|(?<![\p{L}0-9_])v)$/iu;
   const PAGE = /(?<![\p{L}0-9_])(?:pp?|pages?)\.?\s*$/iu;
   /** a page marker directly after a number: that number is a chapter, and it ends the page list (`158 p.1-3`) */
   const PAGE_NEXT = /^\s+(?:pp?|pages?)(?!\p{L})/iu;
@@ -220,13 +229,14 @@ export function chaptersNamedAnywhere(sentence: string | null): { has(chapter: n
     pageEnd = listed || (PAGE.test(before) && inParenthesis(at)) ? at + m[0].length : null;
     if (pageEnd !== null) continue;
     if (BEFORE.test(before) || /\d\/$/.test(before) || /^\//.test(after) || AFTER.test(after)) continue;
-    const a = Number(m[1]);
-    if (m[2] === undefined) { singles.add(a); singles.add(Math.floor(a)); continue; }
+    const a = Number(m[1]), end = at + m[0].length;
+    if (m[2] === undefined) { singles.add(a); singles.add(Math.floor(a)); places.push({ kind: 'number', value: a, from: at, to: end }); continue; }
     const b = Number(m[2]);
-    if (b >= a) spans.push([Math.floor(a), b]);
-    else for (const x of [a, b]) { singles.add(x); singles.add(Math.floor(x)); }
+    if (b >= a) { spans.push([Math.floor(a), b]); places.push({ kind: 'span', lo: a, hi: b, from: at, to: end }); continue; }
+    for (const x of [a, b]) { singles.add(x); singles.add(Math.floor(x)); }
+    places.push({ kind: 'number', value: a, from: at, to: at + m[1].length }, { kind: 'number', value: b, from: end - m[2].length, to: end });
   }
-  return { has: (c) => singles.has(c) || spans.some(([lo, hi]) => c >= lo && c <= hi) };
+  return { has: (c) => singles.has(c) || spans.some(([lo, hi]) => c >= lo && c <= hi), places };
 }
 
 /** a list's chapters as another list sees them: every plain entry's and every worded entry's readable span, in order,
@@ -503,7 +513,7 @@ export function plainPass(sentence: string | null): { entries: string[]; plain: 
 /** a check, and every list or row that broke it, as the dry run prints them (series, episode: the sentence → the row) */
 /** THE GREEDY READING WRITTEN A SECOND TIME, by hand (a character scan, never a call of chaptersNamedAnywhere), for the
  * proof: a number anywhere names its chapter, a dash between two numbers makes a range, and the same few things are set
- * aside (a fraction's sides; a number after p, pp, page(s), ep(s), episode(s), vol, volume, vol-, a touching v; one
+ * aside (a fraction's sides; a number after p, pp, page(s), ep(s), episode(s), vol(s), volume(s), vol-, a touching v; one
  * followed by -koma, -page, -character, st, nd, rd, th), and the page list: inside a parenthesis, a number after p, pp,
  * page(s), and every number after that one with only digits, hyphens, commas, spaces and ~ between, are pages, unless
  * a space and a page marker follow it: then it is a chapter and the list ends. A marker glued to a letter of any script,
@@ -545,7 +555,7 @@ export function namedAnywhereByHand(sentence: string | null): (chapter: number) 
     if (raw.endsWith('vol-') && !glued(raw[raw.length - 5])) return true;
     if (raw.endsWith('v') && !glued(raw[raw.length - 2])) return true;
     if (digit(raw[raw.length - 2]) && raw.endsWith('/')) return true;
-    return marked(from, [...PAGE_WORDS, 'eps.', 'eps', 'ep.', 'ep', 'episodes.', 'episodes', 'episode.', 'episode', 'vol.', 'vol', 'volume.', 'volume']);
+    return marked(from, [...PAGE_WORDS, 'eps.', 'eps', 'ep.', 'ep', 'episodes.', 'episodes', 'episode.', 'episode', 'vols.', 'vols', 'vol.', 'vol', 'volumes.', 'volumes', 'volume.', 'volume']);
   };
   /** only the page list's own characters between two numbers */
   const listGap = (from: number, to: number) => [...s.slice(from, to)].every((ch) => digit(ch) || ch === '-' || ch === ',' || ch === ' ' || ch === '~');

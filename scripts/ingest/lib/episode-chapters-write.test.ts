@@ -243,6 +243,64 @@ describe('step 3: the lists', () => {
   });
 });
 
+describe("step 3, builder Y (decision 14): a row the table would refuse is refused before any read", () => {
+  const big = 2 ** 31;
+  it.each([
+    [{ written_by: 'scraper' }, 'written_by: "scraper" is not one of afg, manual, wiki, mu, afg-continua'],
+    [{ extent: 'sliver' }, 'extent: "sliver" is not one of whole, shortened, partially_adapted, few_pages, moved_scene'],
+    [{ certainty: 'sure' }, 'certainty: "sure" is not one of derived, worked_out, researched, ruled'],
+    [{ source_kind: 'a_blog' }, 'source_kind: "a_blog" is not one of anime_filler_list, anime_filler_guide, anilist, mangaupdates, wikipedia, a_fan_wiki, another_site, scan_reader'],
+    [{ chapter: null, volume: null }, 'a row holds a chapter or a volume (both are empty)'],
+    [{ first_episode: 3 }, 'first_episode is set on a row that is not reshown'],
+    [{ pages_from: 9, pages_to: 2 }, 'pages_from 9 is after pages_to 2'],
+    [{ pages_to: big }, 'pages_to: 2147483648 is outside the integer column'],
+    [{ volume: -big - 1 }, 'volume: -2147483649 is outside the integer column'],
+    [{ reshown: true, first_episode: big }, 'first_episode: 2147483648 is outside the integer column'],
+    [{ work: '' }, 'work: empty words (null, or words)'],
+    [{ note: ' ' }, 'note: empty words (null, or words)'],
+    [{ verdict: '' }, 'verdict: empty words (null, or words)'],
+  ] as const)('%j: %s', async (over, words) => {
+    const store = fakeStore();
+    const rows = at('s', 1, [1, 2]).map((r, i) => (i === 1 ? { ...r, ...over } : r)) as unknown as StoredEpisodeChapterRow[];
+    expect(listFaults(listsOf(rows))).toEqual([expect.stringContaining(`s, episode 1: row 2, ${words}`)]);
+    await expect(planWrite(store.client, listsOf(rows))).rejects.toThrow(`the lists are refused, nothing read or written: s, episode 1: row 2, ${words}`);
+    expect(store.reads).toEqual([]);
+  });
+  it.each([
+    ['work', 'Gai\u0000den', 'holds a NUL character'],
+    ['note', 'the duel \uD800', 'is not well-formed Unicode (a lone surrogate)'],
+    ['verdict', '\uDC00docs/r.json', 'is not well-formed Unicode (a lone surrogate)'],
+    ['series_id', 's\u0000', 'holds a NUL character'],
+  ] as const)('a text column %s that %j %s is refused by its list, row and column (the fix round, decision 8)', (column, value, words) => {
+    const rows = at('s', 1, [1, 2]).map((r, i) => (i === 1 ? { ...r, [column]: value } : r));
+    const faults = listFaults([{ series_id: 's', episode: 1, watch_position: null, rows }]);
+    expect(faults).toContain(`s, episode 1: row 2, ${column}: ${words}`);
+    expect(listFaults(listsOf(at('s', 1, [1], { note: 'a pair 😀 and accents é' })))).toEqual([]);
+  });
+  it('the list\'s own series id is held to it too', () => {
+    expect(listFaults(listsOf(at('s\uD83D', 1, [1])))).toEqual(['s\uD83D, episode 1: the list\'s series_id: is not well-formed Unicode (a lone surrogate)', 's\uD83D, episode 1: row 1, series_id: is not well-formed Unicode (a lone surrogate)']);
+  });
+  it('a series id and an episode of 0 or more, below the integer bound, on the list and its rows', () => {
+    const empty = at('', 1, [1]);
+    expect(listFaults(listsOf(empty))).toEqual([', episode 1: the list\'s series_id: empty', ', episode 1: row 1, series_id: empty']);
+    const below = at('s', -1, [1]);
+    expect(listFaults(listsOf(below))).toEqual(['s, episode -1: the list\'s episode: -1 is not from 0 up, below 2,147,483,648', 's, episode -1: row 1, episode: -1 is below 0']);
+    const over = at('s', big, [1]);
+    expect(listFaults(listsOf(over))).toContain('s, episode 2147483648: the list\'s episode: 2147483648 is not from 0 up, below 2,147,483,648');
+    expect(listFaults(listsOf([...at('s', 0, [1]), ...at('s', null, [1], {}, 0.5)]))).toEqual([]);
+  });
+  it('what the table allows passes: a volume row, a re-shown first episode, one page end, pages equal, a null source_kind', () => {
+    const ok = [
+      ...at('s', 1, [1], { chapter: null, volume: 3 }),
+      ...at('s', 2, [1], { reshown: true, first_episode: 0 }),
+      ...at('s', 3, [1], { pages_from: 5 }),
+      ...at('s', 4, [1], { pages_from: 5, pages_to: 5, extent: 'few_pages' }),
+      ...at('s', 5, [1], { ...manual, work: 'Gaiden', note: 'the duel', verdict: 'docs/r/s.json' }),
+    ];
+    expect(listFaults(listsOf(ok))).toEqual([]);
+  });
+});
+
 describe('step 3: the plan (the dry run)', () => {
   it('names each list new, the same (column for column), or a replacement, and counts what a write sends', async () => {
     const store = fakeStore([...at('s', 2, [3, 4]).reverse(), ...at('s', 3, [5]), ...at('s', 4, [6]), ...at('s', 9, [1])]);
