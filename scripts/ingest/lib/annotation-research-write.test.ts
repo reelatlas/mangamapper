@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { applyAnnotationCorrections, planAnnotationCorrections, type AnnotationClient, type AnnotationCorrection, type StoredAnnotation } from './annotation-research-write';
 
 const stored = (o: Partial<StoredAnnotation> = {}): StoredAnnotation => ({ series_id: 's', episode: 9, kind: 'rearranged', chapters: '2-4', note: 'batch 10: vol-1 material moved', basis: null, origin: 'research', ...o });
-const fix = (o: Partial<AnnotationCorrection> = {}): AnnotationCorrection => ({ series_id: 's', episode: 9, kind: 'rearranged', untrue: '2-4', chapters: '3-4', words: 'batch 26: ch 2 is ep 8\'s', why: 'w', ...o });
+const fix = (o: Partial<AnnotationCorrection> = {}): AnnotationCorrection => ({ series_id: 's', episode: 9, kind: 'rearranged', untrue: '2-4', chapters: '3-4', words: 'batch 26: ch 2 is ep 8\'s', why: 'w', restsOn: [], ...o });
 
 function fakeClient(rows: Record<string, unknown>[]): AnnotationClient {
   return {

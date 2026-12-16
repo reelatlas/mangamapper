@@ -20,7 +20,7 @@ const input = (o: Partial<CorrectionInput> = {}): CorrectionInput => ({
 const items = (o: Partial<CorrectionItems> = {}): CorrectionItems => ({
   deletions: [{ series_id: 's', episode: 12, rule: 'A1', why: 'w' }],
   appends: [{ series_id: 's', episode: 2, field: 'note', untrue: 'ends at ch 4', words: 'batch 26: it ends inside ch 3', why: 'w', restsOn: ['chapter'] }],
-  corrections: [{ series_id: 's', episode: 2, kind: 'rearranged', untrue: '2-4', chapters: '3-4', words: 'batch 26: ch 2 is ep 1\'s', why: 'w' }],
+  corrections: [{ series_id: 's', episode: 2, kind: 'rearranged', untrue: '2-4', chapters: '3-4', words: 'batch 26: ch 2 is ep 1\'s', why: 'w', restsOn: [] }],
   retirements: [{ series_id: 's', episode: 2, kind: 'graft', why: 'w' }],
   ...o,
 });

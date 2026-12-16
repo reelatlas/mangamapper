@@ -30,12 +30,12 @@ function fake(rows: Row[]) {
 const log = () => {};
 const W = 'batch 26 follow-up (2026-12-16, Sean ruled, call 47): it ends inside ch 3';
 const N = (o: Partial<StoredNotes> = {}): StoredNotes => ({ series_id: 's', episode: 2, note: 'batch 9: ends at ch 4', continue_note: null, source: 'manual', chapter: 3, start_chapter: 3, chapters_adapted: '3', continue_chapter: null, ...o });
-const A = (o: Partial<NoteAppend> = {}): NoteAppend => ({ series_id: 's', episode: 2, field: 'note', untrue: 'ends at ch 4', words: W, why: 'w', ...o });
+const A = (o: Partial<NoteAppend> = {}): NoteAppend => ({ series_id: 's', episode: 2, field: 'note', untrue: 'ends at ch 4', words: W, why: 'w', restsOn: [], ...o });
 const anchor = (o: Partial<DeletableAnchor> = {}): DeletableAnchor => ({ series_id: 's', episode: 12, chapter: 14, start_chapter: 1, chapters_adapted: '1-14', volume: 6, source: 'manual', note: 'n', continue_chapter: 14, continue_kind: null, continue_note: null, continue_source: 'manual', ...o });
 const types = (t: Record<number, string | null>, sid = 's') => Object.entries(t).map(([n, type]) => ({ series_id: sid, number: Number(n), type }));
 const D = [{ series_id: 's', episode: 12, rule: 'A1' as const, why: 'w' }];
 const S = (o: Partial<StoredAnnotation> = {}): StoredAnnotation => ({ series_id: 's', episode: 9, kind: 'rearranged', chapters: '2-4', note: 'batch 10: vol-1 material moved', basis: null, origin: 'research', ...o });
-const C = (o: Partial<AnnotationCorrection> = {}): AnnotationCorrection => ({ series_id: 's', episode: 9, kind: 'rearranged', untrue: '2-4', chapters: '3-4', words: W, why: 'w', ...o });
+const C = (o: Partial<AnnotationCorrection> = {}): AnnotationCorrection => ({ series_id: 's', episode: 9, kind: 'rearranged', untrue: '2-4', chapters: '3-4', words: W, why: 'w', restsOn: [], ...o });
 
 describe('note appends: the plan', () => {
   it('01 a stale row (the corrected words reworded) is refused', () => { expect(planNoteAppends([N({ note: 'batch 9: ends at chapter four' })], [A()]).refused).toHaveLength(1); });
@@ -83,12 +83,8 @@ describe('note appends: the plan', () => {
     expect(h(st, two)).toBe(h(st, [...two].reverse()));
   });
   it('13 P8: an append to a derivation-tier row (afg) is moved to manual or refused, never left for the re-derive', () => {
-    // the header's table promises P8's move for a researched value: the append moves the row, its source held as read
-    for (const source of ['afg', 'mu', 'afg-continua']) {
-      const p = planNoteAppends([N({ source })], [A()]);
-      expect(p.positions[0].set).toEqual({ note: `batch 9: ends at ch 4 | ${W}`, source: 'manual' });
-      expect(p.positions[0].expect).toEqual({ note: 'batch 9: ends at ch 4', source });
-    }
+    // round 3: refused (a note is not a repaired value; the conservative answer); a manual row is planned, no source set
+    for (const source of ['afg', 'mu', 'afg-continua']) expect(planNoteAppends([N({ source })], [A()]).refused).toHaveLength(1);
     expect(planNoteAppends([N({ source: 'manual' })], [A()]).positions[0].set).toEqual({ note: `batch 9: ends at ch 4 | ${W}` });
   });
   it('14 whitespace-only words or untrue are refused', () => { expect(planNoteAppends([N()], [A({ untrue: '  ' })]).refused).toHaveLength(1); expect(planNoteAppends([N()], [A({ words: '\n' })]).refused).toHaveLength(1); });

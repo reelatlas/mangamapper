@@ -151,8 +151,27 @@ export const ENTRIES: RulingEntry<RetiredAnnotation>[] = [
     ruledBy: 'Sean', ruledOn: '2026-09-05',
     cite: ['scripts/ingest/research/batch22/verify/w3-beelzebub.md', 'scripts/ingest/research/batch22/WAVE3-RECOVERY.md'],
   },
+  // ---- batch 26 wave 1's follow-ups (Sean ruled 2026-12-16, calls 47 and 55; research/batch26/rulings-w1-followups.ts):
+  // a kind the applied sentences leave with no premise
+  {
+    seriesId: 'attack-on-titan',
+    ruleId: 'A45',
+    value: { episodes: [89], kind: 'graft' },
+    reason:
+      "The graft {139 + vol-34 extended-ending pages} read the volume's added pages as material from beyond ch 139. Batch 26's verdict finds they are ch 139's own pages, added inside ch 139 in its volume printing (vol 34's contents are 135-139 with no unnumbered extra), and ep 89 adapts 139 complete in that form: nothing is grafted, so no chapters words can stand. Retired so no apply re-inserts it.",
+    ruledBy: 'Sean', ruledOn: '2026-12-16',
+    cite: ['scripts/ingest/research/batch26/out/attack-on-titan.json', 'scripts/ingest/research/batch26/dry/stale-notes-w1.txt', 'docs/FINDINGS.md (tenth pass, call 47)'],
+  },
+  {
+    seriesId: 'kamisama-kiss',
+    ruleId: 'A45',
+    value: { episodes: [13], kind: 'rearranged' },
+    reason:
+      "Ep 13 carried the season-wide rearranged {1-30} of batch 11 ('S1 out of manga order'). Batch 26's verdict finds its chapter material is a part of ch 30 (the festival's guests and Nanami's kagura dance; START 1 → 30), ch 1 being ep 1's and ch 26's planning ep 12's, and nothing read says ep 13 itself is out of order. Retired on ep 13; the season's fact stays on eps 1-12.",
+    ruledBy: 'Sean', ruledOn: '2026-12-16',
+    cite: ['scripts/ingest/research/batch26/out/kamisama-kiss.json', 'scripts/ingest/research/batch26/dry/stale-notes-w1.txt', 'docs/FINDINGS.md (tenth pass, calls 47 and 55)'],
+  },
 ];
-
 const key = (seriesId: string, episode: number, kind: string) => `${seriesId}#${episode}#${kind}`;
 
 /** the derived lookup: every retired (series, episode, kind) key */

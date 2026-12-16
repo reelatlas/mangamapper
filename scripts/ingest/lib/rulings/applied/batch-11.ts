@@ -215,13 +215,6 @@ const ANNOTATIONS: AnnotationRow[] = [
   ['berserk', [22, 23], 'divergence', '57, 59-66, 69 skipped (vol 11 nearly whole)', 'Wyald/Black Dog Knights cut entirely; continuity resumes at 67'],
 ];
 
-// ---- annotation entries a later ruling overtook, keyed sid#kind#episodes → the retire line, marked in place (batch 12's
-// AS_STORED_SWEEP shape): the entry stays as the record of what this batch applied
-const ANNOTATIONS_OVERTAKEN: Record<string, string> = {
-  'ranking-of-kings#graft#1': "OVERTAKEN 2026-12-16 (batch 26 follow-up, Sean ruled call 47; research/batch26/rulings-w1-followups.ts, written by apply-w1-followups.ts) — chapters '8-9 (partial)' → '8, 11 (scenes pulled forward)': the Bebin-Kage exchange is from chs 8 and 11, and no page places ch 9 in ep 1",
-  'ranking-of-kings#rearranged#2,3': "OVERTAKEN in part 2026-12-16 (batch 26 follow-up, Sean ruled call 47; research/batch26/rulings-w1-followups.ts, written by apply-w1-followups.ts) — ep 2's chapters '8-13' → '8, 11-13': of ch 8 ep 2 has only Kage's pledge, its deathbed, will and demon being ep 3's; ep 3's row stands",
-};
-
 // ---- entry builders
 const anchorEntry = ([sid, ep, ch, start, adapted, vol, note]: AnchorRow): RulingEntry => {
   const e: RulingEntry = {
@@ -252,8 +245,6 @@ const annotationEntry = ([sid, eps, kind, chapters, note]: AnnotationRow): Rulin
     ruledBy: 'session', ruledOn: RULED_ON, cite: cite(sid),
   };
   if (sid === 'berserk' && eps.length === 1 && eps[0] === 1) e.supersedes = 'batch-6 berserk ep-1 annotation (read ep 1 as numbered chs 1-3; those are vol-5 Zodd material)';
-  const later = ANNOTATIONS_OVERTAKEN[`${sid}#${kind}#${eps.join(',')}`];
-  if (later) e.retiresWhen = later;
   return e;
 };
 

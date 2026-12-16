@@ -5,7 +5,7 @@ import { describe, expect, it } from 'vitest';
 import { applyAnchorDeletions, applyNoteAppends, planAnchorDeletions, planNoteAppends, type AnchorWriteClient, type DeletableAnchor, type NoteAppend, type StoredNotes } from './anchor-research-write';
 
 const notes = (o: Partial<StoredNotes> & { episode: number }): StoredNotes => ({ series_id: 's', note: 'batch 9: ends at ch 4', continue_note: null, source: 'manual', chapter: 3, start_chapter: 3, chapters_adapted: '3', continue_chapter: null, ...o });
-const append = (o: Partial<NoteAppend>): NoteAppend => ({ series_id: 's', episode: 2, field: 'note', untrue: 'ends at ch 4', words: 'batch 26: it ends inside ch 3', why: 'w', ...o });
+const append = (o: Partial<NoteAppend>): NoteAppend => ({ series_id: 's', episode: 2, field: 'note', untrue: 'ends at ch 4', words: 'batch 26: it ends inside ch 3', why: 'w', restsOn: [], ...o });
 const anchor = (o: Partial<DeletableAnchor> & { episode: number }): DeletableAnchor => ({ series_id: 's', chapter: 14, start_chapter: 1, chapters_adapted: '1-14', volume: 6, source: 'manual', note: 'n', continue_chapter: 14, continue_kind: null, continue_note: null, continue_source: 'manual', ...o });
 const types = (t: Record<number, string>) => Object.entries(t).map(([n, type]) => ({ series_id: 's', number: Number(n), type }));
 
