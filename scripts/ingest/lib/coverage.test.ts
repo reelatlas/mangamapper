@@ -415,3 +415,91 @@ describe('continueNote orders its parts by the first chapter each names', () => 
     expect(continueNote({ skips: [], steppedOver: { chapters: [], episodes: [] }, partial: 3 }, 'vol')).toBe('Vol 3 partially adapted');
   });
 });
+
+describe('batch 26 words a share in a parenthesis the walk must read as a part (C2, 2026-12-16; rows as stored)', () => {
+  it('ranking-of-kings 2 ("13 (part: the man\'s death …)", ep 3 starts 14 with "13 (tail)") leaves 13 open: continue 13', () => {
+    const rows = anchors([
+      [1, 1, 5, "1-2, 3 (part: Domas's past cut), 4 (part: Domas's motivations cut), 5 (start), 8 (Bebin-Kage scene pulled forward), 11 (Bebin's shadow-clan taunt pulled forward)"],
+      [2, 5, 13, "5 (rest), 6 (part: the beating and Apeas's spear), 7 (part: Bojji's attempt at the sword), 8 (part: Kage's pledge of friendship), 11 (from the Shadow clan's fall), 12 (part: the apple and the thief who takes Kage in), 13 (part: the man's death and Kage's wandering)"],
+      [3, 14, 17, '8 (part: the will and the demon), 9-10, 13 (tail), 14-17'],
+    ]);
+    const index = buildCoverage(rows, [{ episode: 1, kind: 'graft', chapters: '8-9 (partial)' }, { episode: 2, kind: 'rearranged', chapters: '8-13' }], typed(range(1, 4, 'canon')));
+    const { w } = at(index, 2);
+    expect(w.value).toBe(13); expect(w.kind).toBe('open');
+  });
+  it('golden-kamuy 24 ("139 (up to the voyage, …)", ep 25 starts 140) leaves 139 open: continue 139', () => {
+    const rows = anchors([
+      [24, 135, 139, '135 (second part: the Hijikata–Inudou duel), 136 (rest), 137-138, 139 (up to the voyage, before the arrival at Karafuto)'],
+      [25, 140, 143, '140-143'], [26, 144, 147, '144-147'],
+    ]);
+    const index = buildCoverage(rows, [], typed(range(24, 26, 'canon')));
+    const { w } = at(index, 24);
+    expect(w.value).toBe(139); expect(w.kind).toBe('open');
+  });
+});
+
+describe('the share words read as a part, each on a stored sentence, and where the same word is not a share (C2, 2026-12-16)', () => {
+  const touch = (sentence: string, chapter: number) => spanContributions(sentence).get(chapter);
+  const ROK1 = "1-2, 3 (part: Domas's past cut), 4 (part: Domas's motivations cut), 5 (start), 8 (Bebin-Kage scene pulled forward), 11 (Bebin's shadow-clan taunt pulled forward)";
+  const ROK2 = "5 (rest), 6 (part: the beating and Apeas's spear), 7 (part: Bojji's attempt at the sword), 8 (part: Kage's pledge of friendship), 11 (from the Shadow clan's fall), 12 (part: the apple and the thief who takes Kage in), 13 (part: the man's death and Kage's wandering)";
+  const GK24 = '135 (second part: the Hijikata–Inudou duel), 136 (rest), 137-138, 139 (up to the voyage, before the arrival at Karafuto)';
+  it('part, second part, partly, pt.N (ranking-of-kings 2, golden-kamuy 24, gintama 352, shugo-chara 43)', () => {
+    expect(touch(ROK2, 12)).toBe('part'); expect(touch(ROK2, 13)).toBe('part');
+    expect(touch(GK24, 135)).toBe('part');
+    expect(touch('627, 628, 629(Partly)', 629)).toBe('part');
+    expect(touch('26 (pt.1)', 26)).toBe('part');
+  });
+  it("…but not 'part' inside quoted words, and WHOLE_WORDS still win (naruto-shippuden 116: 348 'adapted whole … for part of the way')", () => {
+    expect(touch("347 (re-shown close only: Karin sensing their chakra as they approach the Southern Hideout — animated at the end of ep 115), 348 (adapted whole: Suigetsu's objections, the Kubikiribōchō through the door, the prisoners debating the rumour, Karin's refusal, the freshly dug graves and the informer, the prisoners released on the promise to spread word of Orochimaru's death, Karin alone with Sasuke and her change of tone, and her joining 'for part of the way')", 348)).toBe('whole');
+    expect(touch('135-138, 139 (complete, tankōbon version with its added pages)', 139)).toBe('whole'); // attack-on-titan 89
+  });
+  it('up to, most, bulk, cont., a fraction (golden-kamuy 24, black-lagoon 9, to-love-ru-darkness 20, dragon-quest 31, fist-of-the-north-star 150, gintama 199)', () => {
+    expect(touch(GK24, 139)).toBe('part');
+    expect(touch("3 (up to Roberta's knife in the car's trunk), 4 (Balalaika's mobilization scene, pulled forward)", 3)).toBe('part');
+    expect(touch('31-32, 33 (most)', 33)).toBe('part');
+    expect(touch('108 (bulk), 109, 110, 111 (partial)', 108)).toBe('part');
+    expect(touch("205 (cont.: the fall into the depths, the Ryuma-Ouen gas and the Hokuto Gyakushiso — pages the manga plays BEFORE Zebra's death, which ep 149 pulled forward) - 207", 205)).toBe('part');
+    expect(touch('288(1/2), 289', 288)).toBe('part'); expect(touch('288(1/2), 289', 289)).toBe('whole');
+  });
+  it('rest / the rest, from, finished from, start, end, tail, head, a / b as the entry\'s first word (ranking-of-kings 1 and 2, black-lagoon 10, kinnikuman 35, beastars 14 and 23, kingdom 51 and 60)', () => {
+    expect(touch(ROK2, 5)).toBe('part'); expect(touch(ROK2, 11)).toBe('part');
+    expect(touch('3 (rest: Dutch fires, Roberta on the roof, the dead end), 4 (the rest, from the crash into the container)', 4)).toBe('part');
+    expect(touch('100 (finished from ep 34B), 101', 100)).toBe('part');
+    expect(touch(ROK1, 5)).toBe('part');
+    expect(touch('53, 54 (end), 55, 56 (a), 50 (end)', 54)).toBe('part'); expect(touch('53, 54 (end), 55, 56 (a), 50 (end)', 56)).toBe('part');
+    expect(touch('82, 89 (b), 88, 90 (parts), 91 (b), 92 (a)', 91)).toBe('part');
+    expect(touch('191 (tail), 192-193', 191)).toBe('part');
+    expect(touch('213 (tail), 214, 215 (head)', 215)).toBe('part');
+  });
+  it('…but the same words inside a description name something else, and stay whole', () => {
+    // naruto-shippuden 114: "to start the Living Corpse Reincarnation" (and a scene it mentions on its way), read whole
+    expect(touch("345 (the dismembered snake, the paralysing evaporating blood, Orochimaru swallowing Sasuke to start the Living Corpse Reincarnation, the mental plane, Sasuke's Sharingan reversing the technique, Kabuto returning to a finished ritual; the Akatsuki/Itachi arm-severing scene is ch 345's own material, cited as such by Narutopedia)", 345)).toBe('whole');
+    // saint-seiya 110: "the Dead End Symphony"
+    expect(touch("58 (tail - the Galaxian Explosion and the removed helmet), 59 (Kanon of Gemini revealed, Ikki sent off by the Golden Triangle; Shaina finishes Thetis and is beaten by Poseidon; the Kanon/Sorrento exchange; Shun at the South Atlantic pillar, the Dead End Symphony cut off by Athena's song)", 59)).toBe('whole');
+    // naruto-shippuden 167: "six-tails", "eighth tail"; reborn 44: "the tail of 98" is another chapter's
+    const NARUTO167 = '437 (tail: the transformation), 438 (four- to six-tails; the necklace destroyed; Yamato senses it; Pain retreats), 439 (Chibaku Tensei; eighth tail; the Fourth Hokage appears)';
+    expect(touch(NARUTO167, 437)).toBe('part'); expect(touch(NARUTO167, 438)).toBe('whole'); expect(touch(NARUTO167, 439)).toBe('whole');
+    expect(touch('99 (opens on the tail of 98)', 99)).toBe('whole');
+    // sailor-moon 193: "emerges from"
+    expect(touch('54 (Princess Kakyuu emerges from the incense burner)', 54)).toBe('whole');
+    // cells-at-work-code-black 7: an 'a' that is an article
+    expect(touch('15, 12 (a back-reach — rearranged)', 12)).toBe('whole');
+  });
+  it('a named scene is a part (ajin-demi-human 5, golden-kamuy 12); another chapter\'s scene after a + is not (reborn 16)', () => {
+    expect(touch('6 (final scenes), 7, 8 (one scene), 9', 6)).toBe('part'); expect(touch('6 (final scenes), 7, 8 (one scene), 9', 8)).toBe('part');
+    expect(touch("55, 60-62, 59 (scene: Ogata hands Hijikata the Barato skin), 70 (scene: Tsurumi's graveyard ambush)", 59)).toBe('part');
+    expect(touch('30 (+ Enzio scene from 29)', 30)).toBe('whole');
+  });
+  it('a piece pulled forward is read as a relocated one: never (ranking-of-kings 1, black-lagoon 9)', () => {
+    expect(touch(ROK1, 8)).toBe('never'); expect(touch(ROK1, 11)).toBe('never');
+    expect(touch("3 (up to Roberta's knife in the car's trunk), 4 (Balalaika's mobilization scene, pulled forward)", 4)).toBe('never');
+  });
+  it('…but not what another chapter or episode pulled forward (reborn 122, fist-of-the-north-star 150, heavens-lost-property 5), nor a piece "moved" or an "interlude" (naruto-shippuden 117, prince-of-tennis 2)', () => {
+    expect(touch('198 (+ threads pulled forward from 199, 201)', 198)).toBe('whole');
+    expect(touch("205 (cont.: the fall into the depths, the Ryuma-Ouen gas and the Hokuto Gyakushiso — pages the manga plays BEFORE Zebra's death, which ep 149 pulled forward) - 207", 205)).toBe('part');
+    expect(touch("7-8 (island-survival half possibly ch 17 'Camp' pulled forward)", 7)).toBe('whole');
+    // 350 is a part by its own 'half', never a moved scrap
+    expect(touch("350 (the horde of escaped prisoners put down without killing, the descent into the hideout, Jūgo in his cell remembering Kimimaro, Karin sending Suigetsu down the wrong corridor, the cell unlocked and Jūgo attacking as the door opens; plus the chapter's Konoha half, moved to the end of the episode — Naruto and Sakura summoned to Tsunade's office and told by her and Jiraiya that Sasuke has killed Orochimaru)", 350)).toBe('part');
+    expect(touch('253-259; 245 (interlude, first-time)', 245)).toBe('part');
+  });
+});

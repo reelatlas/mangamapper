@@ -12,7 +12,7 @@
 //   npx tsx --env-file=.env.ingest scripts/ingest/audit-ui-truth.ts
 
 import { selectAll } from './lib/db';
-import { anchorNotesRepeated, boundariesBeyondTotal, continueBehindUnmapped, jumpsAcrossUnmapped, lockSourceBlock, openFlagGroups, openFlagLine, positionlessUnexplained, secondShowingsUnexplained, tableVolumeMismatch, type MangaSeries } from './lib/census-checks';
+import { anchorNotesRepeated, boundariesBeyondTotal, continueBehindUnmapped, jumpsAcrossUnmapped, lockSourceBlock, openFlagGroups, openFlagLine, positionlessUnexplained, secondShowingsUnexplained, tableVolumeMismatch, walkTouchOffRows, type MangaSeries, type ReadingRow } from './lib/census-checks';
 import { censusKindLines, censusKindMark, censusKindSummary } from './lib/census-kinds';
 import { anchorsOnNoncanonRows, continueSourceWithoutKind, originalWithSourceStatus, seriesWithoutSourceStatus } from './lib/census-map';
 import { columns as labelColumns } from './lib/labels';
@@ -117,7 +117,7 @@ async function main() {
 
   const classes: Record<string, string[]> = {
     label_outside_list: [],
-    positionless_unexplained: [], continue_behind_unmapped: [], jump_across_unmapped: [], second_showing_unexplained: [],
+    positionless_unexplained: [], continue_behind_unmapped: [], jump_across_unmapped: [], second_showing_unexplained: [], walk_touch_offrows: [],
     boundaries_wrong_page: [], boundaries_beyond_total: [],
     integrity_eps_beyond_total: [], integrity_total_beyond_eps: [], integrity_double_claimed: [],
     integrity_degenerate_span: degenerateSpans,
@@ -757,6 +757,11 @@ async function main() {
       const unitOf = new Map(series.map((s: any) => [s.id, sourceKindOf(s.source_type)?.unit === 'volume' ? 'vol' : 'ch']));
       // RM58 wave 4b (2026-12-13; lib/census-checks.ts): A44's display needs a note on every position-less row
       for (const [sid, eps] of Object.entries(ANCHOR_SUPPRESSED)) classes.positionless_unexplained.push(...positionlessUnexplained(sid, eps, annBy.get(sid) ?? []));
+      // C2 (amended 2026-12-16; lib/census-checks.ts): the walk's reading of each sentence against its readings' rows
+      const readingRows = await selectAll<ReadingRow & { series_id: string }>('episode_chapters', 'series_id, episode, chapter, volume, work, extent');
+      const readingsBy = new Map<string, ReadingRow[]>();
+      for (const r of readingRows) readingsBy.set(r.series_id, [...(readingsBy.get(r.series_id) ?? []), r]);
+      for (const [sid, rs] of [...readingsBy].sort(([x], [y]) => x.localeCompare(y))) classes.walk_touch_offrows.push(...walkTouchOffRows(sid, bySeries.get(sid) ?? [], rs));
       for (const [sid, list] of bySeries) {
         if (looseIds.has(sid)) continue;
         const index = buildCoverage(list as CoverageAnchor[], annBy.get(sid) ?? [], (n) => tOf.get(`${sid}#${n}`), { suppressed: ANCHOR_SUPPRESSED[sid] ?? [] });

@@ -618,3 +618,12 @@ Tidied: 2026-12-16 at c478d348, since the last (fixed 36, for Sean 4, logged 2; 
 
 **Promoted:** `.claude/skills/apply-batch/SKILL.md` ▸ "Traps" (the writer and the note); `docs/architecture.md` ▸ `chapter_anchors` (the writer, `lib/sentence-shift.ts`).
 
+
+### 2026-12-16: Batch 26 worded a share in words the coverage walk read as a whole chapter, and two readers of one sentence disagreed 4,908 times
+
+- The walk (`lib/coverage.ts`) decides part or whole from a closed list of words; batch 26's protocol and the reading brief of RM78 step 3 word a share as "part: …", "the rest", "up to …", "from the …", a named scene, none of which it read. Applied on my ruling, ranking-of-kings 2's "13 (part: the man's death …)" read whole and the healer moved its continue from 13 [open] to 14. The readings' rows (`episode_chapters.extent`) had it right.
+- The census class `walk_touch_offrows` now sets the two readers side by side: 4,908 chapters before the repair, 4,489 after; 3,448 of what is left are bare numbers the readings sized from a neighbor, which one sentence cannot show.
+- A share word inside a description names something else ("to start the Living Corpse Reincarnation", "the Dead End Symphony", "eighth tail", "emerges from"): rest, from, start, end, tail and head are read only as the entry's first word, and every word was held against the stored sentences whose rows say whole before it went in.
+- Open: a share that ends a chapter ("the rest", "remainder", "tail") on an episode's END keeps the END open as a head share does, though `C1` opens an END only while a remainder is pending (the-ancient-magus-bride 44, "84 (rest)", would read 84 [open]); the walk cannot add two shares into a whole. Both are RM78 step 4's.
+
+**Promoted:** ledger `C2` (amended 2026-12-16); `lib/coverage.ts` (`SHARE_WORDS`, `SHARE_LEAD`, `SCENE_NAMED`, `MOVED`); `lib/census-checks.ts#walkTouchOffRows`; `docs/architecture.md` ▸ `episode_chapters`.

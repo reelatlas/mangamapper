@@ -13,8 +13,9 @@
 //
 // FINISHED = substantively adapted (T28): a position (START / END — A10 / A47 already judged it), a bare listing in
 // chapters_adapted, or an `abridged` annotation. A page-ranged or partial listing TOUCHES (the chapter stays open);
-// sliver / teaser / recap / flashback / graft / restaging wording and `recap` / `graft` / `partial` annotations
-// never finish. An unanchored row contributes nothing: unknown is never finished (A14). Watch order is the episode
+// partial is every share word of the reading brief (SHARE_WORDS / SHARE_LEAD / SCENE_NAMED, amended 2026-12-16);
+// sliver / teaser / recap / flashback / graft / restaging / pulled-forward wording and `recap` / `graft` / `partial`
+// annotations never finish. An unanchored row contributes nothing: unknown is never finished (A14). Watch order is the episode
 // number. Volume-space owners (T24) walk in volumes with the same code. Pure; ONE derivation for the healer, the
 // audit and the apply (P2); unit-tested on the rows that ruled it.
 import { allSegments, volumeUnit } from './sliver';
@@ -46,6 +47,42 @@ export const SAYS_WHAT_IT_ADAPTS: ReadonlySet<string> = new Set(['adopted', 'sid
 const SCRAP = /sliver|teaser|cold[- ]open|fragment|panel|scrap|recap|flashback|montage|preview|replay|relocat|graft|restag|re-?staged|re-?shown|retold|clip|condens|motif|echo|allud|callback|homage|mirror|reprise|revisit|nod to|wrap-?up|wrap\b/i;
 const WHOLE_WORDS = /\b(complete|in full|whole|entire|full chapter)\b/i;
 const PARTIAL_WORDS = /\bp\.?\s*\d|\bpp\.?|pages?\b|partial|\bhalf\b|opening|closing|\bfirst\b|\blast\b|remainder|rest of|beats|\bonly\b|through|\bto p|\bfrom p|\bend of\b|\bstart of\b/i;
+// C2 (amended 2026-12-16, batch 26): the share words of the reading brief (docs/restructure/2026-12-16-rm78-step3/checks/
+// READING-BRIEF-second.md, "The extent of a row" 1 and 2) and of batch 26's protocol (a part named as a scene), read on
+// the entry's OWN words (ownWords). Before them the walk read "13 (part: the man's death …)" whole (ranking-of-kings 2
+// moved to 14) and "139 (up to the voyage, …)" whole (golden-kamuy 24). Each was held against every stored sentence
+// whose readings' rows say whole (walk_touch_offrows): a word that misread one is narrowed to where it is a share.
+//   - anywhere: a part / parts / partly / pt.N, up to, most, the bulk, cont., a fraction (1/2, 2/3)
+const SHARE_WORDS = /\bpart(?:s|ly)?\b|\bpt\.?\s*\d|\bup to\b|\bmost\b|\bbulk\b|\bcont\b|(?<![\d/])[1-9]\/[1-9](?![\d/])/i;
+//   - as the entry's first word only, since inside a description they name something else ("to start the Living Corpse
+//     Reincarnation", "the Dead End Symphony", "eighth tail", "emerges from the incense burner"): rest / the rest, from
+//     (the brief's "from" on a first chapter, also after "ch N"), start, end, head, tail (the scrap words of an edge),
+//     "finished from ep N" anywhere, and an `a` or `b` standing alone (a chapter's half)
+const SHARE_LEAD = /^(?:ch\.?\s*\d+\s+)?(?:(?:the\s+)?rest|from|start|end|head|tail)(?![\w-])|\bfinished from\b|^[ab]$/i;
+//   - a NAMED scene: the entry's first phrase is a scene ("one scene", "final scenes", "scene: Ogata hands Hijikata the
+//     Barato skin"); a scene a description mentions on its way ("… the arm-severing scene is ch 345's own material") is not
+const SCENE_NAMED = /^[^,;:—–()]*\bscenes?\s*(?:$|[,;:—–]|-\s)/i;
+// a MOVED piece is read as SCRAP reads a relocated or grafted one (never): "pulled forward" ("8 (Bebin-Kage scene pulled
+// forward)"), unless the same clause names another episode or chapter as what was pulled ("… which ep 149 pulled forward"
+// on fist-of-the-north-star 150, "possibly ch 17 'Camp' pulled forward" on heavens-lost-property 5). Not "moved"
+// (naruto-shippuden 117: "350 (… plus the chapter's Konoha half, moved to the end of the episode …)" is adapted whole
+// there) and not "interlude" (prince-of-tennis-national-tournament 2: "245 (interlude, first-time)", whole)
+const MOVED = /\bpulled forward\b/i;
+const MOVED_OTHER = /\b(?:ep|ch)\.?\s*\d+[^,;:—–]*\bpulled forward\b/i;
+const movedPiece = (qualifier: string): boolean => { const own = ownWords(qualifier); return MOVED.test(own) && !MOVED_OTHER.test(own); };
+/** the words an entry says of its OWN chapter: the parenthesis less its '+ …' clauses, which name another chapter's
+ * material (the reading brief: "30 (+ Enzio scene from 29)" leaves 30 whole), and less quoted words, a title or a line
+ * ("her joining 'for part of the way'") */
+const ownWords = (qualifier: string): string =>
+  qualifier.replace(/^\(\s*/, '').replace(/\)\s*$/, '')
+    .replace(/(?<!\w)['‘"“][^'’"”]*['’"”](?!\w)/g, ' ')
+    .replace(/\+[^;]*/g, ' ')
+    .trim();
+/** the entry's own words say a part of its chapter (C2): the walk's partial words, or the share words above */
+const saysPart = (qualifier: string): boolean => {
+  const own = ownWords(qualifier);
+  return PARTIAL_WORDS.test(qualifier) || SHARE_WORDS.test(own) || SHARE_LEAD.test(own) || SCENE_NAMED.test(own);
+};
 /** the widest range a sentence's entry may name and still be read as chapters (one constant, shared with lib/episode-chapters-convert.ts: P2) */
 export const WIDEST_RANGE = 400;
 const rank = (t: Touch): number => (t === 'whole' ? 2 : t === 'part' ? 1 : 0);
@@ -62,12 +99,18 @@ const ints = (s: string): number[] => {
 
 /** what a chapters_adapted record says about each unit (chapter, or LN volume under T24) it names */
 export function spanContributions(chaptersAdapted: string | null | undefined): Map<number, Touch> {
-  const out = new Map<number, Touch>();
+  return new Map([...spanReadings(chaptersAdapted)].map(([n, r]) => [n, r.touch]));
+}
+
+/** the same reading with the segment that set each unit's touch (the census names the words it read: walk_touch_offrows) */
+export function spanReadings(chaptersAdapted: string | null | undefined): Map<number, { touch: Touch; segment: string }> {
+  const out = new Map<number, { touch: Touch; segment: string }>();
+  let seg = '';
   const put = (n: number, t: Touch) => {
     const prev = out.get(n);
-    if (prev === undefined || rank(t) > rank(prev)) out.set(n, t);
+    if (prev === undefined || rank(t) > rank(prev.touch)) out.set(n, { touch: t, segment: seg });
   };
-  for (const seg of allSegments(chaptersAdapted)) {
+  for (seg of allSegments(chaptersAdapted)) {
     const head = seg.replace(/\(.*$/, '').trim();
     const qualifier = seg.slice(head.length).trim();
     // ANOTHER WORK's unit contributes nothing and is never listed: two or more words before the first number name a
@@ -82,7 +125,7 @@ export function spanContributions(chaptersAdapted: string | null | undefined): M
       put(vol, SCRAP.test(seg) && !WHOLE_WORDS.test(seg) ? 'never' : inside ? 'part' : 'whole');
       continue;
     }
-    if (SCRAP.test(seg) && !WHOLE_WORDS.test(seg)) {
+    if ((SCRAP.test(seg) || movedPiece(qualifier)) && !WHOLE_WORDS.test(seg)) {
       for (const n of ints(head)) put(n, 'never');
       continue;
     }
@@ -96,13 +139,24 @@ export function spanContributions(chaptersAdapted: string | null | undefined): M
     const single = head.match(/^(?:[A-Za-z][\w'’.-]*\s+)?(\d+)(?:\.\d+)?$/);
     if (single) {
       const n = Number(single[1]);
-      put(n, qualifier && !WHOLE_WORDS.test(qualifier) && PARTIAL_WORDS.test(qualifier) ? 'part' : 'whole');
+      put(n, qualifier && !WHOLE_WORDS.test(qualifier) && saysPart(qualifier) ? 'part' : 'whole');
       continue;
     }
     for (const n of ints(head)) put(n, 'part'); // prose, 'Scene 3', 'B5 …': touched at most
   }
   return out;
 }
+
+/** C2 (2026-12-16, walk_touch_offrows): what a reading's row (episode_chapters.extent, RM78) says the walk should read of
+ * its chapter. `whole` and `shortened` say the viewer has seen the chapter: whole. `partially_adapted` and `few_pages`
+ * say a part of it is here: part. `moved_scene` is a piece taken from elsewhere and placed here, which is what the
+ * walk's own SCRAP words (graft, relocated, pulled forward) name: never, as the walk reads a scrap or a graft. */
+export const EXTENT_TOUCH: Readonly<Record<'whole' | 'shortened' | 'partially_adapted' | 'few_pages' | 'moved_scene', Touch>> = {
+  whole: 'whole', shortened: 'whole', partially_adapted: 'part', few_pages: 'part', moved_scene: 'never',
+};
+
+/** the strongest touch among a chapter's rows (a chapter written twice is two rows: the walk keeps the stronger too) */
+export const strongestTouch = (ts: Touch[]): Touch => ts.reduce<Touch>((a, t) => (rank(t) > rank(a) ? t : a), 'never');
 
 /** the integer chapters an annotation's `chapters` names (ranges expand; page facts in parentheses are stripped; bonus units like B5 are ignored) */
 export function annotationChapters(chapters: string | null | undefined): number[] {

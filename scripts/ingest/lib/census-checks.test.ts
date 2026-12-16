@@ -4,6 +4,7 @@
 // case's own, the clock is never read.
 import { describe, expect, it } from 'vitest';
 import { AUDIT } from './fixtures/audit-source';
+import { walkTouchOffRows, type ReadingRow } from './census-checks';
 import { anchorNotesRepeated, asteriskPendingTargets, boundariesBeyondTotal, lockSourceBlock, continueBehindUnmapped, jumpsAcrossUnmapped, openFlagGroups, openFlagLine, positionlessUnexplained, secondShowingsUnexplained, tableVolumeMismatch, unmappedStretches, type BoundaryRow, type MangaSeries } from './census-checks';
 import { buildCoverage, type CoverageAnchor } from './coverage';
 import { CENSUS_CLASS_KINDS } from './census-kinds';
@@ -193,3 +194,28 @@ describe('a discontinued source is closed, as a finished one is (T32, 2026-12-15
   });
 });
 
+describe('walk_touch_offrows: the walk\'s reading of a sentence against its readings\' rows (C2, 2026-12-16)', () => {
+  const r = (episode: number, chapter: number | null, extent: string, extra: Partial<ReadingRow> = {}): ReadingRow => ({ episode, chapter, volume: null, work: null, extent, ...extra });
+  // ranking-of-kings 2 as stored, and its rows: 5 and 11 to 13 are partially_adapted; 6 to 8 as the readings hold them
+  const sentence = { episode: 2, chapters_adapted: "5 (rest), 6 (part: the beating and Apeas's spear), 11 (from the Shadow clan's fall), 13 (part: the man's death and Kage's wandering)" };
+  it('agrees where the walk reads a part and the rows say partially_adapted or few_pages', () => {
+    expect(walkTouchOffRows('ranking-of-kings', [sentence], [r(2, 5, 'partially_adapted'), r(2, 6, 'few_pages'), r(2, 11, 'partially_adapted'), r(2, 13, 'partially_adapted')])).toEqual([]);
+  });
+  it('lists a chapter the walk reads whole while its row says a part, with the words it read', () => {
+    expect(walkTouchOffRows('golden-kamuy', [{ episode: 24, chapters_adapted: '137-138, 139 (to the voyage)' }], [r(24, 137, 'whole'), r(24, 138, 'shortened'), r(24, 139, 'partially_adapted')]))
+      .toEqual(['golden-kamuy: ep 24 ch 139 the walk reads whole, the rows say partially_adapted — "139 (to the voyage)"']);
+  });
+  it('moved_scene is never, as the walk reads a piece pulled forward; a chapter the sentence names that no row holds is listed', () => {
+    const s = { episode: 1, chapters_adapted: '1-2, 8 (Bebin-Kage scene pulled forward), 9 (part)' };
+    expect(walkTouchOffRows('ranking-of-kings', [s], [r(1, 1, 'whole'), r(1, 2, 'whole'), r(1, 8, 'moved_scene')]))
+      .toEqual(['ranking-of-kings: ep 1 ch 9 the walk reads part, the rows say nothing (left out) — "9 (part)"']);
+  });
+  it('a row the sentence does not name is listed; another work\'s rows, a film\'s rows and an episode with no sentence are not read', () => {
+    expect(walkTouchOffRows('x', [{ episode: 3, chapters_adapted: '10' }, { episode: 4, chapters_adapted: null }], [
+      r(3, 10, 'whole'), r(3, 11, 'whole'), r(3, 5, 'whole', { work: 'Side Story' }), r(4, 12, 'partially_adapted'), { ...r(0, 1, 'whole'), episode: null },
+    ])).toEqual(['x: ep 3 ch 11 the walk reads never, the rows say whole — not in the sentence']);
+  });
+  it('two rows of one chapter read as the stronger, as the walk keeps the stronger of a chapter written twice', () => {
+    expect(walkTouchOffRows('x', [{ episode: 5, chapters_adapted: '95 (p.1-3), 94-96' }], [r(5, 95, 'few_pages'), r(5, 94, 'whole'), r(5, 95, 'whole'), r(5, 96, 'whole')])).toEqual([]);
+  });
+});
