@@ -335,7 +335,10 @@ describe('round 6: the greedy reading holds a list another sentence names anywhe
         expect(byHand, `${sentence} @ ${ch}`).toBe(mine.has(ch));
       }
     }
-  });
+    // The runner's clock is set far off: the case builds a proof for every half chapter to 310 under each sentence,
+    // 767 ms alone, and it met the default five seconds three times on 2026-12-16 while other gates loaded the machine
+    // (5,195 ms at a load of 52, 6,350 ms at 74, 6,937 ms at 145). What it claims is agreement, never a time (kit T109).
+  }, 120_000);
 });
 
 describe('RM78 step 3, decision 1: a page list inside a parenthesis names no chapters', () => {
