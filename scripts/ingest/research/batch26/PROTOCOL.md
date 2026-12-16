@@ -106,6 +106,34 @@ Five to ten lines: asks settled and not; then one line an ask, the series as the
 `ep N: stored "<sentence>" -> "<sentence_after>" | same | could not settle (<why, in six words>)`; then repairs
 proposed, pages that refused, your tool-call count. No footer, no recommendation.
 
+## Tightened after wave 1 (2026-12-16; binds waves 2 to 4)
+
+Three verifiers on a second model read wave 1's seven verdicts and sent 29 points back
+(`WAVE1-RECOVERY.md`, `verify/w1-*.md`). What they found, as rules:
+
+- **`whole` needs a quote about the whole chapter.** Where no page sizes a chapter's share, `sentence_after` gives
+  the part the pages show (a scene, named) and the reading follows the size ruling. A wiki's "chapters adapted"
+  field lists chapters touched; it does not say each is adapted whole.
+- **A scene is placed in a chapter only on a quote about the CHAPTER.** An episode summary shows the episode. A
+  part word in `sentence_after`, or in a repair's `new`, that rests only on an episode summary is struck.
+- **A quote shows what is in it, never what is absent.** "No page places chapter N here" is not a finding and no
+  repair rests on it. Say what is shown, and what is not established.
+- **`finding` holds what pages show.** A guess at how our stored sentence came to be goes in `reading.remark`,
+  marked as yours, or nowhere.
+- **`confidence: high` needs two independent lineages that each state the chapters.** A wiki's pages in every
+  language are one lineage; a review or a synopsis that names no chapter shows events only, and its `shows` says so.
+  Anything less is `medium`, or `could_not_settle`.
+- **Every source's `lineage` says whose data it is and how you read it** (the site's API, a plain fetch): a verifier
+  may be refused where you were not, and a row that rests on such a page is then one lineage.
+- **A numbering claim is an edition claim.** A verdict that says which of our two sides is off names the edition
+  each side follows, with the page that numbers it.
+- **A host's robots file is fetched first and alone, before any page of that host,** never in the same command as
+  a page. A page that came down before its refusal was read is recorded in the verdict and nothing from it is used.
+- **A repair's `why` says which ask forces it.** A neighbor's stored value the sources contradict, which no ask
+  forces, is one line in `flags_for_sean` (which may hold that, beside a wrong episode type), not a repair.
+- **A verdict does not contradict itself:** a chapter named in one list's finding and denied in the next, a row
+  called `whole` beside a remark that its last beat is another episode's.
+
 ## Waves (P12: seven a wave; a wave that reads the web is never wider)
 
 1. ranking-of-kings (7 asks), saint-seiya-knights-of-the-zodiac (4), project-arms (3), attack-on-titan (2),

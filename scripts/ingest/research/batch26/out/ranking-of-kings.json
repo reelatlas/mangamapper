@@ -1,62 +1,74 @@
 {
  "series_id": "ranking-of-kings",
- "summary": "Eps 1 and 2 settled from two independent scene-by-scene write-ups (Wrong Every Time, Lost in Anime), the licensor's synopses and the fandom's chapter pages: ep 1 cuts only the Domas strand of chapters 3 and 4 (both are parts here) and grafts its Bebin-Kage scene from 8 and 11; ep 2 adapts 5 (rest), 6, parts of 7 and 8, 11 (from the clan's fall), 12 and part of 13, with ch 8's deathbed in ep 3, which forces a repair of ep 3's sentence and of ep 2's START. Eps 11, 18, 19, 20 and 23 could not be settled: no readable source gives chapter content between ch 14 and ch 156, so the synopses bind only volume zones.",
+ "summary": "Eps 1 and 2 settled at medium: one lineage (the fandom, read through its API) states chapters, and I matched two independent scene-by-scene write-ups to its chapter pages. Ep 1 cuts only Domas's strand of chapters 3 and 4 (both parts here) and grafts a Bebin-Kage exchange from 8 and 11; ep 2 adapts parts of 5, 6, 7, 8, 11, 12 and 13, with ch 8's deathbed in ep 3 (repair to ep 3's sentence and ep 2's START). Eps 11, 18, 19, 20 and 23 could not be settled: no readable source gives chapter content between ch 14 and ch 156.",
  "lists": [
   {
    "episode": 1,
    "sentence": "1-5 (start of 5) + grafted Bebin/Kage from 8-9; Domas 3-4 cut",
    "question": "Does 'Domas 3-4 cut' mean chapters 3 and 4 are left out of ep 1 whole, or only their Domas scenes are cut (3 and 4 then shortened or partially_adapted rows of the span '1-5')?",
    "answer": "settled",
-   "finding": "Only the Domas strand is cut: ep 1 adapts ch 3's founding legend and Bosse's deathbed talk but drops the closing section on young Domas, and adapts ch 4 from Domas venting on the practice dummies through the bout and the courtyard gossip but drops its opening (years of failed lessons, Domas losing his passion), so 3 and 4 are parts here, not left out. The fandom's own trivia says so in words, and Wrong Every Time's scene-by-scene walk of the episode runs founding flashback, blood cough, then straight to Domas's practice, with no tournament or lost-passion narration between. The grafted Bebin-Kage exchange is drawn from ch 8 and ch 11 (Bebin's shadow-clan taunt), not 8-9: nothing of ch 9 (the devil-deal flashback, Kage chained, Daida's mirror) is in ep 1.",
-   "confidence": "high",
+   "finding": "Only Domas's strand of chapters 3 and 4 is cut, not the chapters: the fandom's episode page says ep 1 adapts ch 3 'but removed the section about Domas past' and ch 4 'But removed Domas' motivations', so both are parts here. I matched the episode's events (Wrong Every Time: Bosse's flashback, the blood cough, Domas venting on the practice dummy) to the fandom's chapter pages, which put the blood cough in ch 3 and the venting in ch 4; one lineage states chapters, so medium. The same episode page names the grafted Bebin-Kage exchange as from chapters 8 and 11; no page I read places anything of ch 9 in ep 1, and none shows it absent either, so ch 9 is simply not in the sentence.",
+   "confidence": "medium",
    "sources": [
     {
      "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Episode_1",
      "quote": "This episodes are adapted from [[Chapter 1]], [[Chapter 2]], [[Chapter 3]] (but removed the section about [[Domas]] past), [[Chapter 4]] (But removed Domas' motivations), and the beginning of [[Chapter 5]]. It also took the discussion between [[Bebin]] and [[Kage]] from chapters [[Chapter 8]] and [[Chapter 11]].",
-     "shows": "the episode keeps chapters 3 and 4 minus Domas's strand, ends at the start of 5, and grafts a Bebin-Kage exchange from 8 and 11",
-     "lineage": "ousamaranking.fandom (episode page)"
+     "shows": "the chapters of ep 1: 1, 2, 3 and 4 each minus Domas's strand, the beginning of 5, and a Bebin-Kage exchange from 8 and 11 (the only page that states chapters for ep 1)",
+     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (episode page)"
+    },
+    {
+     "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Chapter_3",
+     "quote": "Bosse coughs blood and asks about his public nudity.",
+     "shows": "the blood cough is ch 3's",
+     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (chapter page; same lineage as the episode page, used as the chapter half of my own match)"
     },
     {
      "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Chapter_3",
      "quote": "When Domas was still a teenager, he wanted nothing but to serve [[Bosse]] and his kingdom.",
-     "shows": "ch 3's closing section is Domas's youth (after the founding legend and the deathbed talk); this is the cut strand",
-     "lineage": "ousamaranking.fandom (chapter page; same lineage as the episode page, used as the chapter-summary half of my own match)"
+     "shows": "the Domas-past section the episode page says was removed is in ch 3",
+     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (chapter page)"
     },
     {
      "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Chapter_4",
-     "quote": "Dormas lost the passion to continue teaching Bojji and he came to realize that he himself must be the one to protect Bojji.",
-     "shows": "ch 4 opens on the lost-passion narration; the rest (Domas venting, the bout with Daida, the gossip) is what the episode shows",
-     "lineage": "ousamaranking.fandom (chapter page)"
+     "quote": "With the frustration of his failure to teach [[Bojji]], Dormas begins taking his anger out on training equipment.",
+     "shows": "Domas venting on the training equipment is ch 4's",
+     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (chapter page)"
     },
     {
-     "url": "https://wrongeverytime.com/2021/12/20/ranking-of-kings-episode-1/",
-     "quote": "Beautiful flashback sequence for Bosse’s history",
-     "shows": "ch 3's founding legend is in ep 1",
-     "lineage": "Wrong Every Time (Nick Creamer's scene-by-scene write-up), independent of the fandom"
+     "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Chapter_8",
+     "quote": "[[Bebin]] notices Kage as he leaves and prevents him from escaping.",
+     "shows": "the Bebin-Kage beat of ch 8",
+     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (chapter page)"
+    },
+    {
+     "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Chapter_11",
+     "quote": "[[Bebin]] quickly sees that he's escaped and taunts him about the [[Shadow clan]].",
+     "shows": "the shadow-clan taunt of ch 11",
+     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (chapter page)"
     },
     {
      "url": "https://wrongeverytime.com/2021/12/20/ranking-of-kings-episode-1/",
      "quote": "King Bosse’s got a bad case of blood cough",
-     "shows": "ch 3's deathbed talk is in ep 1; the next beats the write-up walks are Bebin's snakes and then Domas's practice, with no young-Domas tournament between",
-     "lineage": "Wrong Every Time"
+     "shows": "events only: the write-up names no chapter; the blood cough is in ep 1",
+     "lineage": "Wrong Every Time (Nick Creamer), independent of the fandom"
     },
     {
      "url": "https://wrongeverytime.com/2021/12/20/ranking-of-kings-episode-1/",
      "quote": "This sequence of Domas getting out his aggression through practice continues Ranking’s focus on dynamic action camerawork",
-     "shows": "ch 4 is entered at Domas venting on the practice dummy, after its lost-passion opening",
+     "shows": "events only: the write-up names no chapter; Domas venting is in ep 1",
      "lineage": "Wrong Every Time"
     },
     {
      "url": "https://wrongeverytime.com/2021/12/20/ranking-of-kings-episode-1/",
      "quote": "“Big Four ‘Snake Handler’ Bebin” actually notices Kage, and calls him out as a member of the shadow clan.",
-     "shows": "the Bebin-Kage exchange grafted into ep 1 (fandom ch 8: Bebin stops Kage; ch 11: Bebin taunts him about the Shadow clan)",
+     "shows": "events only: the write-up names no chapter; a Bebin-Kage encounter with a shadow-clan call-out is in ep 1",
      "lineage": "Wrong Every Time"
     }
    ],
-   "sentence_after": "1-2, 3 (part: Bosse's founding legend and deathbed talk; Domas's past cut), 4 (part: from Domas's frustration on; Domas's lost-passion opening cut), 5 (start), 8 (Bebin-Kage scene pulled forward), 11 (Bebin's shadow-clan taunt pulled forward)",
+   "sentence_after": "1-2, 3 (part: Domas's past cut), 4 (part: Domas's motivations cut), 5 (start), 8 (Bebin-Kage scene pulled forward), 11 (Bebin's shadow-clan taunt pulled forward)",
    "reading": {
     "episode": 1,
-    "sentence": "1-2, 3 (part: Bosse's founding legend and deathbed talk; Domas's past cut), 4 (part: from Domas's frustration on; Domas's lost-passion opening cut), 5 (start), 8 (Bebin-Kage scene pulled forward), 11 (Bebin's shadow-clan taunt pulled forward)",
+    "sentence": "1-2, 3 (part: Domas's past cut), 4 (part: Domas's motivations cut), 5 (start), 8 (Bebin-Kage scene pulled forward), 11 (Bebin's shadow-clan taunt pulled forward)",
     "outcome": "rows",
     "rows": [
      {
@@ -93,7 +105,7 @@
       "work": null,
       "volume": null,
       "note": "Domas's past cut",
-      "read_from": "3 (part: Bosse's founding legend and deathbed talk; Domas's past cut)"
+      "read_from": "3 (part: Domas's past cut)"
      },
      {
       "chapter": 4,
@@ -104,8 +116,8 @@
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "Domas's lost-passion opening cut",
-      "read_from": "4 (part: from Domas's frustration on; Domas's lost-passion opening cut)"
+      "note": "Domas's motivations cut",
+      "read_from": "4 (part: Domas's motivations cut)"
      },
      {
       "chapter": 5,
@@ -116,7 +128,7 @@
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "start of 5; the duel continues in ep 2",
+      "note": "the beginning of ch 5; the duel continues in ep 2",
       "read_from": "5 (start)"
      },
      {
@@ -146,7 +158,7 @@
     ],
     "left_out": [],
     "question": null,
-    "remark": "note: the stored graft note reads 'Bebin-catches-Kage pulled forward; Domas 3-4 cut'; the sources name the graft's chapters as 8 and 11, not 8-9. START 1 and END 5 stand."
+    "remark": "note: the stored graft note reads 'Bebin-catches-Kage pulled forward; Domas 3-4 cut' over '8-9 (partial)'; the one page that names chapters says 8 and 11. START 1 and END 5 stand."
    },
    "repairs": [],
    "could_not_reach": [],
@@ -157,80 +169,152 @@
    "sentence": "~6-13 (Kage backstory 11-13; deathbed ch 8 rearranged)",
    "question": "\"~6-13\" is an approximate span: which chapters does ep 2 adapt, and is ch 8 (\"deathbed ch 8 rearranged\") whole?",
    "answer": "settled",
-   "finding": "After a recap of ep 1 from Kage's side, ep 2 tells Kage's past (ch 11 from the clan's fall, ch 12, ch 13 up to the thief's death and Kage's wandering), then the rest of the duel (ch 5's remainder and ch 6), then Bojji in bandages trying to lift the sword (ch 7's closing scene) and Kage's pledge (ch 8's opening). Ch 8 is not whole here: its deathbed, will and demon open ep 3 (the licensor's ep 3 synopsis, Wrong Every Time and Lost in Anime agree), as do ch 7's healing and Hilling flashback and ch 11's opening (Kage's escape), so the stored ep 3 sentence is missing those parts. Chapters 9-10 are not in ep 2; a short magic-mirror scene in Daida's room is shown, but no source ties it to a chapter.",
+   "finding": "Two independent write-ups (Wrong Every Time, Lost in Anime) give ep 2's events; I matched each to the fandom's chapter pages, the only lineage that states chapters, so medium: the duel's remainder (ch 5) and the beating and Apeas's spear (ch 6), Kage's flight and rescue by Poise (ch 11), the apple and the thief (ch 12), the thief's death and Kage's wandering (ch 13), Bojji trying the sword (ch 7) and Kage's pledge (ch 8). Ch 8 is not whole here: its deathbed, will and demon are in ep 3 (licensor synopsis, both write-ups). Ep 2 also has a magic-mirror scene in Daida's room that no chapter quote places; ch 9's mirror scene (Daida asking why his father named Bojji) follows Bosse's death, which ep 3 carries, so whether any of ch 9 is in ep 2 is not established and it is not in the sentence.",
    "confidence": "medium",
    "sources": [
     {
      "url": "https://wrongeverytime.com/2022/02/11/ranking-of-kings-episode-2/",
      "quote": "we open with an expansive recap from Kage’s perspective, detailing basically all the events of the first episode",
-     "shows": "the opening is re-shown ep 1 material (no row)",
+     "shows": "events only: the write-up names no chapter; the opening is re-shown ep 1 material (no row)",
      "lineage": "Wrong Every Time"
+    },
+    {
+     "url": "https://wrongeverytime.com/2022/02/11/ranking-of-kings-episode-2/",
+     "quote": "They are pursued by a member of the “Light Clan,” who can create light.",
+     "shows": "events only: the write-up names no chapter; Kage's flight with his mother is in ep 2",
+     "lineage": "Wrong Every Time"
+    },
+    {
+     "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Chapter_11",
+     "quote": "When Kage was a child, the [[Shadow clan]] was annihilated supposedly after someone tried to murder their lord.",
+     "shows": "the clan's fall, the Light-clan spell and Poise are ch 11's (the page goes on: 'A member of the [[Light clan]] casts a spell'); its opening is Kage waking in his cell",
+     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (chapter page)"
+    },
+    {
+     "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Chapter_11",
+     "quote": "[[Kage]] wakes up in his cell and cuts himself free.",
+     "shows": "ch 11's opening, which ep 2's sources do not show; hence 'from the clan's fall'",
+     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (chapter page)"
+    },
+    {
+     "url": "https://wrongeverytime.com/2022/02/11/ranking-of-kings-episode-2/",
+     "quote": "he trades his horse for it, but is beaten regardless",
+     "shows": "events only: the write-up names no chapter; the apple barter is in ep 2",
+     "lineage": "Wrong Every Time"
+    },
+    {
+     "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Chapter_12",
+     "quote": "He attempts to leave the toy and take an apple, but is caught and beaten. An unnamed man takes him in and begins abusing him.",
+     "shows": "the apple and the thief are ch 12's; no quote covers the whole chapter, so it is a part",
+     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (chapter page)"
     },
     {
      "url": "https://wrongeverytime.com/2022/02/11/ranking-of-kings-episode-2/",
      "quote": "And so this man dies in a senseless bar scuffle",
-     "shows": "ch 13's thief's death (fandom ch 13: 'He is stabbed and he bleeds to death') is in ep 2",
+     "shows": "events only: the write-up names no chapter; the thief's death is in ep 2",
      "lineage": "Wrong Every Time"
     },
     {
      "url": "https://wrongeverytime.com/2022/02/11/ranking-of-kings-episode-2/",
+     "quote": "More gorgeous backgrounds as Kage travels the land",
+     "shows": "events only: the write-up names no chapter; Kage's wandering is in ep 2",
+     "lineage": "Wrong Every Time"
+    },
+    {
+     "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Chapter_13",
+     "quote": "He is stabbed and he bleeds to death, regretting his cruelty to [[Kage]].",
+     "shows": "the thief's death is ch 13's; the page goes on: 'Kage is saddened and sets out again'",
+     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (chapter page)"
+    },
+    {
+     "url": "https://wrongeverytime.com/2022/02/11/ranking-of-kings-episode-2/",
      "quote": "Bojji is too quick for Daida to strike, but his own strikes land with no damage at all",
-     "shows": "ch 5's duel (fandom ch 5: 'When Bojji does manage to hit back, his blows are weak and do not affect Daida') continues in ep 2",
+     "shows": "events only: the write-up names no chapter; the duel continues in ep 2",
+     "lineage": "Wrong Every Time"
+    },
+    {
+     "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Chapter_5",
+     "quote": "When Bojji does manage to hit back, his blows are weak and do not affect Daida.",
+     "shows": "that beat is ch 5's",
+     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (chapter page)"
+    },
+    {
+     "url": "https://wrongeverytime.com/2022/02/11/ranking-of-kings-episode-2/",
+     "quote": "At Domas’ suggestion, Bojji begins fighting without dodging, and gets immediately battered as a result",
+     "shows": "events only: the write-up names no chapter; the beating is in ep 2",
      "lineage": "Wrong Every Time"
     },
     {
      "url": "https://wrongeverytime.com/2022/02/11/ranking-of-kings-episode-2/",
      "quote": "Eventually, the spearman Apeas stops the battle, but only after Bojji has been severely beaten",
-     "shows": "ch 6's beating and Apeas's spear are in ep 2",
+     "shows": "events only: the write-up names no chapter; Apeas's intervention is in ep 2",
      "lineage": "Wrong Every Time"
+    },
+    {
+     "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Chapter_6",
+     "quote": "Bojji stops dodging and is savagely beaten by [[Daida]].",
+     "shows": "the beating (and, on the same page, Apeas's spear) is ch 6's; the page also ends on '[[Hilling]] and [[Drushi]] suddenly enter the room', which no ep 2 source shows, so ch 6 is a part",
+     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (chapter page)"
     },
     {
      "url": "https://wrongeverytime.com/2022/02/11/ranking-of-kings-episode-2/",
      "quote": "Spurred on by the derision of the crowd, Bojji rises in spite of his injuries, and attempts to carry a sword.",
-     "shows": "ch 7's closing scene (the sword on the wall) is in ep 2, before the healing the manga puts first",
+     "shows": "events only: the write-up names no chapter; Bojji trying the sword is in ep 2",
      "lineage": "Wrong Every Time"
+    },
+    {
+     "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Chapter_7",
+     "quote": "He thinks back on his day and attempts to use a sword hung on the wall.",
+     "shows": "the sword scene is ch 7's (its close); the chapter opens on Hilling healing him",
+     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (chapter page)"
     },
     {
      "url": "https://wrongeverytime.com/2022/02/11/ranking-of-kings-episode-2/",
      "quote": "The subtle effect of Bojji’s tears leaking through his bandage as Kage announces his support is heartbreaking.",
-     "shows": "ch 8's opening (Kage: 'he was the real winner'; 'he only wants to be his friend') ends ep 2",
+     "shows": "events only: the write-up names no chapter; Kage's pledge ends ep 2",
      "lineage": "Wrong Every Time"
     },
     {
      "url": "https://lostinanime.com/2021/10/ousama-ranking-02/",
      "quote": "Kage sees the real Bojji – both the one who cries tears of frustration as he tries to lift that sword, and the one who offers to give it to his friend to sell.",
-     "shows": "the same two scenes (ch 7 close, ch 8 open) in the first two episodes; the duel and the bar fight are in the same post",
+     "shows": "events only: the write-up names no chapter; the sword scene and the offer in the first two episodes",
      "lineage": "Lost in Anime (Guardian Enzo), independent of Wrong Every Time"
     },
     {
      "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Chapter_8",
+     "quote": "Bojji quickly wipes his faces and forces a smile, but Kage says that he shouldn't be ashamed and that he was the real winner.",
+     "shows": "Kage's pledge opens ch 8",
+     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (chapter page)"
+    },
+    {
+     "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Chapter_8",
      "quote": "At the same time, King [[Bosse]] was on his deathbed and his closest acquaintances gathered around him. Sandeo reads out the king's will, announcing that [[Bojji]] will be the next king, and Bosse then passes away.",
-     "shows": "the second half of ch 8, which the episode sources below place in ep 3",
-     "lineage": "ousamaranking.fandom (chapter page)"
+     "shows": "the deathbed, will and death are ch 8's",
+     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (chapter page)"
     },
     {
      "url": "https://osama-ranking.com/story/?id=ep3",
      "quote": "ボッス王が亡くなり、遺言で王の跡を継ぐこととなるボッジ。",
-     "shows": "ep 3 opens its story on Bosse's death and will (ch 8)",
+     "shows": "events only: the write-up names no chapter; Bosse's death and will open ep 3's story",
      "lineage": "licensor (osama-ranking.com STORY page)"
     },
     {
      "url": "https://wrongeverytime.com/2022/03/14/ranking-of-kings-episode-3/",
      "quote": "His will decrees that Bojji will become the new king. Daida is not pleased",
-     "shows": "the will and the demon are in ep 3, after 'A figure in a nightgown sneaks in, and heals Bojji with some sort of magic' and 'Near the gates, Kage is cornered by Bebin'",
+     "shows": "events only: the write-up names no chapter; the will is in ep 3",
      "lineage": "Wrong Every Time"
     },
     {
      "url": "https://lostinanime.com/2021/10/ousama-ranking-03/",
      "quote": "King Bosse left the scene sooner than I anticipated, and his death sets what seem to be the main gears of the plot into motion.",
-     "shows": "Bosse's death is in ep 3; the same post: 'Kage has cut through his own body to free himself, only to be caught by Bebin again' (ch 11's opening) and 'In flashback we see the truth – she loves Bojji as if he were her own son' (ch 7's Hilling flashback)",
+     "shows": "events only: the write-up names no chapter; Bosse's death is in ep 3",
      "lineage": "Lost in Anime"
     }
    ],
-   "sentence_after": "5 (rest), 6, 7 (part: Bojji's attempt at the sword), 8 (part: Kage's pledge of friendship), 11 (from the Shadow clan's fall), 12, 13 (part: the man's death and Kage's wandering)",
+   "sentence_after": "5 (rest), 6 (part: the beating and Apeas's spear), 7 (part: Bojji's attempt at the sword), 8 (part: Kage's pledge of friendship), 11 (from the Shadow clan's fall), 12 (part: the apple and the thief who takes Kage in), 13 (part: the man's death and Kage's wandering)",
    "reading": {
     "episode": 2,
-    "sentence": "5 (rest), 6, 7 (part: Bojji's attempt at the sword), 8 (part: Kage's pledge of friendship), 11 (from the Shadow clan's fall), 12, 13 (part: the man's death and Kage's wandering)",
+    "sentence": "5 (rest), 6 (part: the beating and Apeas's spear), 7 (part: Bojji's attempt at the sword), 8 (part: Kage's pledge of friendship), 11 (from the Shadow clan's fall), 12 (part: the apple and the thief who takes Kage in), 13 (part: the man's death and Kage's wandering)",
     "outcome": "rows",
     "rows": [
      {
@@ -242,12 +326,12 @@
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "the duel's remainder; ep 1 has its start",
+      "note": "the duel's remainder; ep 1 has its beginning",
       "read_from": "5 (rest)"
      },
      {
       "chapter": 6,
-      "extent": "whole",
+      "extent": "partially_adapted",
       "pages_from": null,
       "pages_to": null,
       "reshown": false,
@@ -255,7 +339,7 @@
       "work": null,
       "volume": null,
       "note": null,
-      "read_from": "6"
+      "read_from": "6 (part: the beating and Apeas's spear)"
      },
      {
       "chapter": 7,
@@ -266,7 +350,7 @@
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "healing and Hilling flashback are in ep 3",
+      "note": null,
       "read_from": "7 (part: Bojji's attempt at the sword)"
      },
      {
@@ -278,7 +362,7 @@
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "deathbed, will and demon are in ep 3",
+      "note": "the deathbed, will and demon are in ep 3",
       "read_from": "8 (part: Kage's pledge of friendship)"
      },
      {
@@ -290,12 +374,12 @@
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "Kage's escape from the cell is in ep 3",
+      "note": null,
       "read_from": "11 (from the Shadow clan's fall)"
      },
      {
       "chapter": 12,
-      "extent": "whole",
+      "extent": "partially_adapted",
       "pages_from": null,
       "pages_to": null,
       "reshown": false,
@@ -303,7 +387,7 @@
       "work": null,
       "volume": null,
       "note": null,
-      "read_from": "12"
+      "read_from": "12 (part: the apple and the thief who takes Kage in)"
      },
      {
       "chapter": 13,
@@ -314,13 +398,13 @@
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "Bebin's message to Bojji is ep 3's tail of 13",
+      "note": null,
       "read_from": "13 (part: the man's death and Kage's wandering)"
      }
     ],
     "left_out": [],
     "question": null,
-    "remark": "The list jumps from 8 to 11: 9-10 are ep 3's. The sentence opens on 5 while the stored START is 6 (repair proposed). Ch 6's last beat (Hilling entering the sickroom) opens ep 3 as the healing scene; I kept 6 whole as a scrap elsewhere. The episode opens with a recap of ep 1 from Kage's side, not written as rows."
+    "remark": "The list jumps from 8 to 11. The sentence opens on 5 while the stored START is 6 (repair proposed). Ep 2 opens with a recap of ep 1 from Kage's side, not written as rows; a magic-mirror scene in Daida's room has no chapter quote and is not written as a row."
    },
    "repairs": [
     {
@@ -328,24 +412,24 @@
      "field": "start_chapter",
      "old": "6",
      "new": "5",
-     "why": "A10: ep 2 carries the rest of ch 5's duel (Bojji's weightless strikes, Bebin's remark) before ch 6; a leading partial counts unless it is 5 pages or fewer or worded as a sliver, and nothing sizes it that small. Ep 1's END stays 5 with its 'start of 5'.",
+     "why": "A10: ep 2 carries the rest of ch 5's duel (Bojji's blows landing with no effect) before ch 6; a leading partial counts unless it is 5 pages or fewer or worded as a sliver. Its size is not established by any page, so the A10 exception is not shown either. Ep 1's END stays 5 with its 'start of 5'.",
      "sources": [
       {
        "url": "https://wrongeverytime.com/2022/02/11/ranking-of-kings-episode-2/",
        "quote": "Bojji is too quick for Daida to strike, but his own strikes land with no damage at all",
-       "shows": "ch 5 material in ep 2",
+       "shows": "events only: the write-up names no chapter; ch 5 material in ep 2",
        "lineage": "Wrong Every Time"
       },
       {
        "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Chapter_5",
        "quote": "When Bojji does manage to hit back, his blows are weak and do not affect Daida.",
        "shows": "that beat is ch 5's",
-       "lineage": "ousamaranking.fandom (chapter page)"
+       "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (chapter page)"
       },
       {
        "url": "https://www.animenewsnetwork.com/review/ranking-of-kings/episodes-1-2/.178744",
        "quote": "Split between both episodes, the sparring match serves as a central conflict that establishes Bojji, Daida, and the swordmaster Domas.",
-       "shows": "the duel straddles eps 1 and 2",
+       "shows": "events only: the write-up names no chapter; the duel straddles eps 1 and 2",
        "lineage": "Anime News Network (Lynzee Loveridge)"
       }
      ]
@@ -354,38 +438,32 @@
      "episode": 3,
      "field": "chapters_adapted",
      "old": "9-10, 13 (tail), 14-17",
-     "new": "7 (part: Hilling's healing and her flashback), 8 (part: from Bebin cornering Kage; the will and the demon), 9-10, 11 (opening: Kage's escape and recapture), 13 (tail), 14-17",
-     "why": "Ep 3 also opens on ch 7's healing and carries its Hilling flashback, ch 8 from Bebin cornering Kage through the will and the demon, and ch 11's opening (Kage cuts himself free and is caught again); the stored sentence leaves out the parts of 7, 8 and 11 ep 2 does not show. START (stored 14) is left as is and flagged.",
+     "new": "8 (part: the will and the demon), 9-10, 13 (tail), 14-17",
+     "why": "Forced by ep 2's ask ('is ch 8 whole?'): ch 8's deathbed, will and demon are not in ep 2 but in ep 3, so ep 3's sentence gains them. Not forced by any ask and therefore left out of this repair: ch 7's healing and Hilling flashback and ch 11's opening (Kage's escape), which Wrong Every Time ep 3 shows and the fandom's chapter pages place, and ep 3's encounter of Bebin and Kage 'near the gates': whether that is ch 8's Bebin beat (the fandom's ch 8 page: Bebin 'prevents him from escaping. He walks towards him menecingly with his sword and Kage then goes missing') or a second showing of the scene ep 1 grafts is not established. START (stored 14) is not touched.",
      "sources": [
       {
-       "url": "https://wrongeverytime.com/2022/03/14/ranking-of-kings-episode-3/",
-       "quote": "A figure in a nightgown sneaks in, and heals Bojji with some sort of magic.",
-       "shows": "ch 7's opening (fandom ch 7: Hilling heals Bojji) is in ep 3",
-       "lineage": "Wrong Every Time"
-      },
-      {
-       "url": "https://wrongeverytime.com/2022/03/14/ranking-of-kings-episode-3/",
-       "quote": "Near the gates, Kage is cornered by Bebin",
-       "shows": "ch 8's Bebin scene is in ep 3",
-       "lineage": "Wrong Every Time"
-      },
-      {
-       "url": "https://wrongeverytime.com/2022/03/14/ranking-of-kings-episode-3/",
-       "quote": "Down in the dungeons, Kage escapes, but is immediately caught again by Bebin.",
-       "shows": "ch 11's opening (fandom ch 11: 'Kage wakes up in his cell and cuts himself free') is in ep 3",
-       "lineage": "Wrong Every Time"
-      },
-      {
-       "url": "https://lostinanime.com/2021/10/ousama-ranking-03/",
-       "quote": "In flashback we see the truth – she loves Bojji as if he were her own son.",
-       "shows": "ch 7's Hilling flashback is in ep 3",
-       "lineage": "Lost in Anime"
+       "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Chapter_8",
+       "quote": "At the same time, King [[Bosse]] was on his deathbed and his closest acquaintances gathered around him. Sandeo reads out the king's will, announcing that [[Bojji]] will be the next king, and Bosse then passes away. Suddenly, a [[Demon|demon]] appeared on Bosse's chest.",
+       "shows": "the deathbed, will and demon are ch 8's",
+       "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (chapter page)"
       },
       {
        "url": "https://osama-ranking.com/story/?id=ep3",
        "quote": "ボッス王が亡くなり、遺言で王の跡を継ぐこととなるボッジ。",
-       "shows": "ch 8's death and will are in ep 3",
+       "shows": "events only: the write-up names no chapter; Bosse's death and will are in ep 3",
        "lineage": "licensor (osama-ranking.com STORY page)"
+      },
+      {
+       "url": "https://wrongeverytime.com/2022/03/14/ranking-of-kings-episode-3/",
+       "quote": "His will decrees that Bojji will become the new king. Daida is not pleased",
+       "shows": "events only: the write-up names no chapter; the will is in ep 3",
+       "lineage": "Wrong Every Time"
+      },
+      {
+       "url": "https://lostinanime.com/2021/10/ousama-ranking-03/",
+       "quote": "King Bosse left the scene sooner than I anticipated, and his death sets what seem to be the main gears of the plot into motion.",
+       "shows": "events only: the write-up names no chapter; Bosse's death is in ep 3",
+       "lineage": "Lost in Anime"
       }
      ]
     }
@@ -398,32 +476,32 @@
    "sentence": "~63-68",
    "question": "\"~63-68\" is an approximate span: which chapters does ep 11 adapt?",
    "answer": "could_not_settle",
-   "finding": "The licensor's synopsis and ANN's review put Daida, trapped in his own mind, meeting the young Miranjo and her backstory, his childhood lessons from Hilling and Bebin, and the Desha/criminals set-up in ep 11. No readable page gives chapter-level content between ch 14 and ch 156 (the fandom's chapter pages stop at 14 and resume at 156; MangaDex chapters carry no titles), so no chapter can be bound to the episode. The volume blurbs only bound zones: vol 5 (56-68) closes on Bojji leaving Despa and Miranjo moving on Hilling, while vol 6 (69-80) carries 'Daida's life hangs in the balance', so whether ep 11 sits in 63-68 as stored or reaches into vol 6 is open.",
+   "finding": "The licensor's synopsis and ANN's review put Daida, trapped in his own mind, meeting the young Miranjo and her backstory, his childhood lessons from Hilling and Bebin, and the Desha/criminals set-up in ep 11. No readable page gives chapter-level content between ch 14 and ch 156 (the fandom's chapter pages stop at 14 and resume at 156; MangaDex chapters carry no titles), so no chapter can be bound to the episode. The volume blurbs only bound zones: vol 5 (56-68) closes on Bojji leaving Despa and Miranjo moving on Hilling, while vol 6 (69-80) carries 'Daida's life hangs in the balance', so the blurbs are evidence for a stretch of volumes only, and where ep 11 sits inside them is open.",
    "confidence": null,
    "sources": [
     {
      "url": "https://osama-ranking.com/story/?id=ep11",
      "quote": "成長するにつれ、兄・ボッジを弱者だと見下すようになっていったダイダ。どことも知れない暗闇の中で助けを待ちながら、過去の自分を思い返し後悔するダイダの前に一人の少女が現れる。",
-     "shows": "ep 11's content: Daida's past and regret in the dark, a girl appears",
+     "shows": "events only: the write-up names no chapter; ep 11's content: Daida's past and regret in the dark, a girl appears",
      "lineage": "licensor (osama-ranking.com STORY page)"
     },
     {
      "url": "https://www.animenewsnetwork.com/review/ranking-of-kings/episode-11/.181138",
      "quote": "Now that Daida is trapped in the recesses of his own consciousness, he comes to meet another, more innocent Miranjo",
-     "shows": "ep 11's content",
+     "shows": "events only: the write-up names no chapter; ep 11's content",
      "lineage": "Anime News Network (Lynzee Loveridge)"
     },
     {
      "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Volume_6",
      "quote": "Meanwhile, [[Daida|Daida's]] life hangs in the balance...",
      "shows": "vol 6 (chapters 69-80 on the same page) carries Daida's peril; zone only",
-     "lineage": "ousamaranking.fandom (volume page, translated publisher copy)"
+     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (volume page, translated publisher copy)"
     },
     {
      "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Volume_5",
      "quote": "Armed with his new weapon, [[Bojji]] has grown quickly! His training now complete, Bojji decides to leave [[Despa]] and return to the [[Bosse Kingdom]].",
      "shows": "vol 5 (56-68) zone",
-     "lineage": "ousamaranking.fandom (volume page)"
+     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (volume page, translated publisher copy)"
     }
    ],
    "sentence_after": null,
@@ -438,7 +516,7 @@
     {
      "before": "web search results for 'Ranking of Kings anime episode which manga chapters covered'",
      "refused": "https://www.animefillerguide.com/robots.txt (ClaudeBot, anthropic-ai, Claude-Web: Disallow: /)",
-     "would_show": "AFG's per-episode chapter column (a reading-position conversion, cross-check tier at best); the page body was fetched in the same command as its robots file, before the refusal was read, and nothing from it is used"
+     "would_show": "the guide's episode-to-chapter conversion, as a search result describes it; the page body was fetched in the same command as this robots file, before the refusal was read, and nothing from it is used"
     }
    ],
    "for_sean": "Read the tankōbon (or the Russian, Vietnamese or Spanish uploads on MangaDex, whose feed has them) at the chapter boundaries named here, against the licensor's synopsis and the review quoted; a per-chapter summary from any second lineage would do the same. For ep 11: chapters 60-75, the scene where Daida meets the young Miranjo in the dark."
@@ -454,14 +532,14 @@
     {
      "url": "https://osama-ranking.com/story/?id=ep18",
      "quote": "冥府の罪人たちに自ら捕らえられたボッス。牢屋へとやってきたベビンは、ボッスにその真意を問いかける。ボッスが語り始めたのはミランジョとの出会い、そしてホウマ国とギャクザ国という2つの国の悲しい過去だった。",
-     "shows": "ep 18's content",
+     "shows": "events only: the write-up names no chapter; ep 18's content",
      "lineage": "licensor (osama-ranking.com STORY page)"
     },
     {
      "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Volume_9",
      "quote": "The sinful past of [[Bosse]] and [[Miranjo]] is revealed.",
      "shows": "the vol 9 zone (105-117 listed on the same page)",
-     "lineage": "ousamaranking.fandom (volume page)"
+     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (volume page, translated publisher copy)"
     }
    ],
    "sentence_after": null,
@@ -476,7 +554,7 @@
     {
      "before": "web search results for 'Ranking of Kings anime episode which manga chapters covered'",
      "refused": "https://www.animefillerguide.com/robots.txt (ClaudeBot, anthropic-ai, Claude-Web: Disallow: /)",
-     "would_show": "AFG's per-episode chapter column (a reading-position conversion, cross-check tier at best); the page body was fetched in the same command as its robots file, before the refusal was read, and nothing from it is used"
+     "would_show": "the guide's episode-to-chapter conversion, as a search result describes it; the page body was fetched in the same command as this robots file, before the refusal was read, and nothing from it is used"
     }
    ],
    "for_sean": "Read the tankōbon (or the Russian, Vietnamese or Spanish uploads on MangaDex, whose feed has them) at the chapter boundaries named here, against the licensor's synopsis and the review quoted; a per-chapter summary from any second lineage would do the same. For ep 18: chapters 104-118, where Bosse's telling to Bebin begins and where the Houma/Gyakuza flashback ends."
@@ -492,20 +570,20 @@
     {
      "url": "https://osama-ranking.com/story/?id=ep19",
      "quote": "オウケンとの戦いで瀕死の重傷を負ったデスパー、ボッジ、カゲ。三人が目を覚ますと、そこは大きな川の流れる不思議な世界だった。一方、残されたミツマタに斬り掛かるオウケン。その窮地に、ボッス王国四天王が駆け付ける——",
-     "shows": "ep 19's content",
+     "shows": "events only: the write-up names no chapter; ep 19's content",
      "lineage": "licensor (osama-ranking.com STORY page)"
     },
     {
      "url": "https://osama-ranking.com/story/?id=ep20",
      "quote": "大きな川のほとりでミランジョの悲劇的な過去を知るボッジ。",
-     "shows": "the licensor puts Miranjo's tragic past in ep 20",
+     "shows": "events only: the write-up names no chapter; the licensor puts Miranjo's tragic past in ep 20",
      "lineage": "licensor (osama-ranking.com STORY page)"
     },
     {
      "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Volume_11",
      "quote": "A young [[Miranjo]] has lost everything. The adventurer [[Bosse]] decides to raise her.",
      "shows": "the young-Miranjo/Bosse material is vol 11's",
-     "lineage": "ousamaranking.fandom (volume page)"
+     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (volume page, translated publisher copy)"
     }
    ],
    "sentence_after": null,
@@ -525,7 +603,7 @@
     {
      "before": "web search results for 'Ranking of Kings anime episode which manga chapters covered'",
      "refused": "https://www.animefillerguide.com/robots.txt (ClaudeBot, anthropic-ai, Claude-Web: Disallow: /)",
-     "would_show": "AFG's per-episode chapter column (a reading-position conversion, cross-check tier at best); the page body was fetched in the same command as its robots file, before the refusal was read, and nothing from it is used"
+     "would_show": "the guide's episode-to-chapter conversion, as a search result describes it; the page body was fetched in the same command as this robots file, before the refusal was read, and nothing from it is used"
     }
    ],
    "for_sean": "Read the tankōbon (or the Russian, Vietnamese or Spanish uploads on MangaDex, whose feed has them) at the chapter boundaries named here, against the licensor's synopsis and the review quoted; a per-chapter summary from any second lineage would do the same. For ep 19: chapters 125-136, the river scenes and the first young-Miranjo pages, and the KADOKAWA contents of vols 10-11 for the volume boundary."
@@ -541,14 +619,14 @@
     {
      "url": "https://osama-ranking.com/story/?id=ep20",
      "quote": "大きな川のほとりでミランジョの悲劇的な過去を知るボッジ。そして、ミランジョの心が揺れ始める。生の世界へと戻ったボッジ、カゲ、デスパーの前に現れたボッスは、瀕死のボッジに向かい、こん棒を振り上げる・・・",
-     "shows": "ep 20's content",
+     "shows": "events only: the write-up names no chapter; ep 20's content",
      "lineage": "licensor (osama-ranking.com STORY page)"
     },
     {
      "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Volume_12",
      "quote": "Will Bojji's \"Strongest Sword\" defeat the \"Invincible\" father who stands in his way?",
      "shows": "the Bosse fight is vol 12's zone",
-     "lineage": "ousamaranking.fandom (volume page)"
+     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (volume page, translated publisher copy)"
     }
    ],
    "sentence_after": null,
@@ -568,7 +646,7 @@
     {
      "before": "web search results for 'Ranking of Kings anime episode which manga chapters covered'",
      "refused": "https://www.animefillerguide.com/robots.txt (ClaudeBot, anthropic-ai, Claude-Web: Disallow: /)",
-     "would_show": "AFG's per-episode chapter column (a reading-position conversion, cross-check tier at best); the page body was fetched in the same command as its robots file, before the refusal was read, and nothing from it is used"
+     "would_show": "the guide's episode-to-chapter conversion, as a search result describes it; the page body was fetched in the same command as this robots file, before the refusal was read, and nothing from it is used"
     }
    ],
    "for_sean": "Read the tankōbon (or the Russian, Vietnamese or Spanish uploads on MangaDex, whose feed has them) at the chapter boundaries named here, against the licensor's synopsis and the review quoted; a per-chapter summary from any second lineage would do the same. For ep 20: chapters 130-145, where the river telling ends and where Bosse first raises his club."
@@ -584,14 +662,14 @@
     {
      "url": "https://osama-ranking.com/story/?id=ep23",
      "quote": "ミランジョとの結婚を発表し、これまでに犯した過ちを償うことを誓うダイダ。その真摯な姿に四天王たち臣下は驚き、思いに応えようとする。そして、新たな王が誕生する。",
-     "shows": "ep 23's content",
+     "shows": "events only: the write-up names no chapter; ep 23's content",
      "lineage": "licensor (osama-ranking.com STORY page)"
     },
     {
      "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Volume_12",
      "quote": "[[Bojji]] will define the future with his courage and bonds!",
      "shows": "vol 12 (142-155 in MangaDex's tags) is the zone",
-     "lineage": "ousamaranking.fandom (volume page)"
+     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (volume page, translated publisher copy)"
     }
    ],
    "sentence_after": null,
@@ -606,18 +684,18 @@
     {
      "before": "web search results for 'Ranking of Kings anime episode which manga chapters covered'",
      "refused": "https://www.animefillerguide.com/robots.txt (ClaudeBot, anthropic-ai, Claude-Web: Disallow: /)",
-     "would_show": "AFG's per-episode chapter column (a reading-position conversion, cross-check tier at best); the page body was fetched in the same command as its robots file, before the refusal was read, and nothing from it is used"
+     "would_show": "the guide's episode-to-chapter conversion, as a search result describes it; the page body was fetched in the same command as this robots file, before the refusal was read, and nothing from it is used"
     }
    ],
    "for_sean": "Read the tankōbon (or the Russian, Vietnamese or Spanish uploads on MangaDex, whose feed has them) at the chapter boundaries named here, against the licensor's synopsis and the review quoted; a per-chapter summary from any second lineage would do the same. For ep 23: chapters 147-155, the chapter where Daida announces the marriage (ep 23's opening) and ep 22's last beat."
   }
  ],
  "flags_for_sean": [
-  "ep 1: the stored graft note's chapters field reads '8-9 (partial)'; the fandom and Wrong Every Time name the grafted Bebin-Kage exchange as 8 and 11, nothing of ch 9 (not a repair field in this batch).",
-  "ep 3: START is stored 14 ('majority rule', batch 15) while the episode opens on ch 7's healing and carries parts of 7, 8 and 11 (repair of its sentence proposed under ep 2); whether START moves in this reorder zone is a ruling.",
-  "ep 11: the licensor's synopsis and ANN put Daida's darkness and the young Miranjo in ep 11, which the vol 6 blurb (69-80) names; the stored ~63-68 lies wholly in vol 5 and may be early (zone evidence only).",
+  "ep 1: the stored graft note's chapters field reads '8-9 (partial)'; the one page that states chapters for ep 1 (the fandom's episode page) names 8 and 11. Not a repair field in this batch.",
+  "ep 3: its stored sentence lacks parts the episode sources show (ch 7's healing and Hilling flashback, ch 11's opening; no ask forces them, so they are not repaired here), and its START is stored 14 while the episode opens on the healing; whether ep 3's Bebin-Kage scene 'near the gates' is ch 8's or a second showing of ep 1's graft is not established.",
+  "ep 11, evidence for a stretch of volumes only: the vol 6 blurb (chapters 69-80 on the same fandom page) reads 'Daida's life hangs in the balance', and the licensor's ep 11 synopsis is about Daida in the dark; the stored ~63-68 is in vol 5. No chapter is established.",
   "Batch 15's ep 3 and ep 19-20 citations (MyAnimeList threads, sportskeeda) sit on sites whose robots.txt disallow Anthropic agents; those rows rest on pages this batch cannot re-read.",
   "Volume boundary: MangaDex's scanlator tags put vol 10 at 118-129 (+129.5 extra) and vol 11 from 130, while batch 15's notes say vol 10 = 118-130 and vol 11 starts at 131; check KADOKAWA's contents before any anchor leans on it.",
-  "animefillerguide.com: its page body came down in the same command as its robots.txt (which disallows ClaudeBot) before the refusal was read; nothing from it is used here."
+  "process: the animefillerguide.com page body (anime/ousama-ranking/) was fetched in the same command as its robots.txt, before I read that file; the robots file disallows ClaudeBot, anthropic-ai and Claude-Web. Nothing from that page is used: I searched this verdict for what it alone carries (its episode-title list, its ep 23 = 'Chapter 150, 151, 152, 153, 154 and 155' and its 'Volume 13 (collecting chapters 156 to 167)'); the ~150 and 155 in the ep 23 entry are the stored sentence and the stored note's ja-WP handoff, and 142-155 is MangaDex's tags."
  ]
 }

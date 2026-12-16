@@ -11,8 +11,8 @@ Nothing is written to the database. `validate.py` passes every verdict in `out/`
 | attack-on-titan | 2 | 2 | 0 | the same | four points changed, one kept (ep 89's confidence high; the verifier says medium) |
 | golden-kamuy | 2 | 2 | 0 | `verify/w1-saint-seiya-golden-kamuy.md` | ep 24's chapter 139 became a part; both now medium |
 | saint-seiya-knights-of-the-zodiac | 4 | 4 | 0 | the same | the numbering claim restated with its editions named; all four now medium |
-| kamisama-kiss | 2 | 2 | 0 | sent, not yet back at this writing | |
-| ranking-of-kings | 7 | 2 | 5 | sent, not yet back at this writing | |
+| kamisama-kiss | 2 | 2 | 0 | `verify/w1-kamisama-kiss-ranking-of-kings.md` | six points taken: chapter 50 a scene and chapter 30 a part, neither whole; ep 10's START repair withdrawn (it rested on an absence); both medium |
+| ranking-of-kings | 7 | 2 | 5 | the same | seven points taken: ep 1 high to medium; three rows whole to part; ep 3's repair cut to what ep 2's ask forces; the animefillerguide.com fetch recorded as a process flag |
 | project-arms | 3 | 0 | 3 | none: nothing to verify | |
 
 ## Outstanding
@@ -41,4 +41,4 @@ Nothing is written to the database. `validate.py` passes every verdict in `out/`
 
 ## Usage
 
-Research: 1.19 M on the seven, 0.06 M on four revisions. Verifiers: 0.26 M on the first two.
+Research: 1.19 M on the seven (126 k to 204 k each), 0.10 M on six revisions. Verifiers: 0.36 M on three (99 k to 136 k each, under the 200 k floor the skill records, since each read quotes and fetched few pages anew). The three verifiers sent 29 points back; 27 were taken and 2 kept with reasons (Attack on Titan 89's confidence; Golden Kamuy 12's chapter 56).
