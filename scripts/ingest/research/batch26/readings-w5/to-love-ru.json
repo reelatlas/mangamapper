@@ -1,0 +1,87 @@
+{
+  "series_id": "to-love-ru",
+  "lists": [
+    {
+      "episode": 44,
+      "sentence": "119 (conversation scene at school, merged with 122's), 122 (conversation scene at school, merged with 119's), 159-162",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 119,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the conversation scene at school only, merged with 122's; scene-sized, far from the run 159-162",
+          "read_from": "119 (conversation scene at school, merged with 122's)"
+        },
+        {
+          "chapter": 122,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the conversation scene at school only (Lala's answer on the roof), merged with 119's",
+          "read_from": "122 (conversation scene at school, merged with 119's)"
+        },
+        {
+          "chapter": 159,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "159-162"
+        },
+        {
+          "chapter": 160,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "159-162"
+        },
+        {
+          "chapter": 161,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "159-162"
+        },
+        {
+          "chapter": 162,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "159-162"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Mine: the stored '119+122 (merged opening)' is the episode's opening scene built from one scene of each chapter, not the two chapters end to end; the wiki says 'only the conversation scene' of each, so they are moved scenes (the size ruling: a scene, size untold), and the viewer has not seen ch 119 or 122 after this episode. START 159 and END 162 stand; ep 43's '118 (last part)' ends where ch 119 picks up ('Picking up where the last chapter left off'). START 159 and END 162 stand though the sentence names 119 and 122 below START: the series is ruled loose (the context's rulings: A40 'loose', Sean 2026-08-23, 'anchors are borrow-maps (anchor = max touched)'), and A3 pins ep 44 at start_chapter 159, chapter 162 ('VERIFIED pin promoted: Motto finale = ch 162'); the 119 and 122 pieces are a relocated far-earlier opener of one scene each, which never sets a START (A12, A44), unlike ep 43's START 116, where 116-117 are whole chapters. The label 'moved' is open (ch 119's scene may simply continue ep 43's 118 tail), but a scene of untold size is moved_scene under the size ruling either way."
+    }
+  ]
+}

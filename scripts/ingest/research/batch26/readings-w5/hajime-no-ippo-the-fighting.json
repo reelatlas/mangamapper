@@ -1,0 +1,99 @@
+{
+  "series_id": "hajime-no-ippo-the-fighting",
+  "lists": [
+    {
+      "episode": 102,
+      "sentence": "416 (p.1-19), 417 (p.1-15), 418 (p.1-5, 16-17), 419 (p.16-19), 420 (p.1-15, 19)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 416,
+          "extent": "partially_adapted",
+          "pages_from": 1,
+          "pages_to": 19,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "416 (p.1-19)"
+        },
+        {
+          "chapter": 417,
+          "extent": "partially_adapted",
+          "pages_from": 1,
+          "pages_to": 15,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "417 (p.1-15)"
+        },
+        {
+          "chapter": 418,
+          "extent": "partially_adapted",
+          "pages_from": 1,
+          "pages_to": 5,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "418 (p.1-5, 16-17)"
+        },
+        {
+          "chapter": 418,
+          "extent": "partially_adapted",
+          "pages_from": 16,
+          "pages_to": 17,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "418 (p.1-5, 16-17)"
+        },
+        {
+          "chapter": 419,
+          "extent": "partially_adapted",
+          "pages_from": 16,
+          "pages_to": 19,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "419 (p.16-19)"
+        },
+        {
+          "chapter": 420,
+          "extent": "partially_adapted",
+          "pages_from": 1,
+          "pages_to": 15,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "420 (p.1-15, 19)"
+        },
+        {
+          "chapter": 420,
+          "extent": "partially_adapted",
+          "pages_from": 19,
+          "pages_to": 19,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "420 (p.1-15, 19)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Mine: every row carries pages, so all seven are partially_adapted; 419 (p.16-19) is four pages and the script will size it. The wiki's own page counts are 20 for 416, 16 for 417 and 20 for 420, so p.1-19, p.1-15 and p.1-15, 19 leave pages unadapted anywhere the wiki names (416 p.20, 417 p.16, 420 p.16-18 and 20), as do 418 p.6, 9-15 and 419 p.1-10; ep 103's 418 (p.7-8) and 419 (p.11-14) are not the same pages as ep 102's. The pages of 416 and 417 and the whole 419 share rest on the wiki's fields alone (NTV's synopsis backs 416, 417, 418's training and 420 by events, not 419). START 416 and END 420 stand. My guess, nothing more: the stored word '(page-split)' recorded that 418 and 419 are shared with ep 103."
+    }
+  ]
+}

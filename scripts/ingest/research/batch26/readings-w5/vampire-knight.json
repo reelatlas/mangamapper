@@ -1,0 +1,51 @@
+{
+  "series_id": "vampire-knight",
+  "lists": [
+    {
+      "episode": 25,
+      "sentence": "41 (part: the Artemis scythe), 42 (part: Yuki meets Rido; Zero arrives), 43 (part: the Senate's destruction; Takuma confronts Ichio)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 41,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the Artemis scythe, restaged inside the Rido fight",
+          "read_from": "41 (part: the Artemis scythe)"
+        },
+        {
+          "chapter": 42,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "Yuki meets Rido, who takes her for Juri; Zero arrives (a Bloody Rose gunshot)",
+          "read_from": "42 (part: Yuki meets Rido; Zero arrives)"
+        },
+        {
+          "chapter": 43,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the Senate's destruction, intercut with the battle; Takuma confronts Ichio",
+          "read_from": "43 (part: the Senate's destruction; Takuma confronts Ichio)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Mine: three named parts inside START-END 41-43, each partially_adapted; START 41 and END 43 stand. The stored 'grafted in' does not stand: the Senate scene is ch 43's own opening adapted with its Takuma strand, intercut with the battle (a reorder, not a graft); my guess is that the stored wording read the intercutting as a graft. Wording of 43: I kept 'confronts' (not 'challenge') because it is what both pages show: ch 43 'Takuma arrives and interrupting the conversation. Takuma tells his grandfather he disagrees with his methods'; ep 25 'Takuma arrives at the exit of the passage, ready to kill his grandfather'. Ep 25 reaches Takuma's arrival and confrontation; the chapter's scene with Kaname (Kaname grants Takuma's request; 'end the Ichijo line together') is not shown on the ep 25 page. EPISODE-LEVEL MATCHES OF MINE, not chapter quotes about those episodes: ch 41's opening (Shiki's awakening) may be ep 24's ('Senri and Rima finally wake up'), but ch 43's own Rima-awakens-in-Shiki's-arms beat competes for that line; ch 42's vine attack may be ep 26's (ep 26: 'the beams of light are vines that have come out of Bloody Rose'); ch 43's Rido death may be ep 26's, restaged (ep 26: Kaname fights Rido and Zero's shot kills him; ch 43: Yuki stabs him, then Zero finishes him). Ep 25's Hunter president killed by Ichio is anime-only (en-WP characters: 'however, in the anime, he later killed him')."
+    }
+  ]
+}

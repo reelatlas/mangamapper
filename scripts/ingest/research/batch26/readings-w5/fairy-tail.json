@@ -1,0 +1,39 @@
+{
+  "series_id": "fairy-tail",
+  "lists": [
+    {
+      "episode": 155,
+      "sentence": "265, 266 (p.1-10)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 265,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "265"
+        },
+        {
+          "chapter": 266,
+          "extent": "partially_adapted",
+          "pages_from": 1,
+          "pages_to": 10,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "266 (p.1-10)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "265 is whole on a match I made from a chapter page and an episode page, not on the wiki's field: every scene of the ch 265 summary, from the arrival in Crocus to Erza alone at Honeybone Lodge, is in the ep 155 summary in the chapter's order (the two quoted sources). Two lines of dialogue inside the chapter's Makarov scene (his 'aim for number one ... Mavis' line and his whispered wish for Laxus, Gildarts or Mirajane) are not on the episode summary; that is the summary's silence, not a page showing them cut, and the scene they sit in is shown. The chapter tells the choice of the five as Lucy's recollection where the episode summary shows it as a scene at the guild; whole says the viewer has seen ch 265, and does not deny that part of the episode's opening may be the anime's own. 266 p.1-10 is this episode's END share; ep 156's field takes 266 'from page 10', so page 10 is shared at the seam; ten pages is more than five, so it is not a scrap. START 266 becomes 265 (repair); END stays 266. Mine, not a finding: the stored 165 is a one-digit slip for 265. The context's rulings (A6, T6, N35, T26 on eps 69, 246 and 256 and the total) do not touch this row."
+    }
+  ]
+}

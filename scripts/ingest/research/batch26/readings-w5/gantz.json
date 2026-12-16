@@ -1,0 +1,51 @@
+{
+  "series_id": "gantz",
+  "lists": [
+    {
+      "episode": 6,
+      "sentence": "25 (from the handbook's return), 26 (part: the night of the condoms, the shared bed and the refused proposition), 29 (scene: Tetsuo's biker gang beats a father in front of his son)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 25,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "from the handbook's return",
+          "read_from": "25 (from the handbook's return)"
+        },
+        {
+          "chapter": 26,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "part: the night of the condoms, the shared bed and the refused proposition",
+          "read_from": "26 (part: the night of the condoms, the shared bed and the refused proposition)"
+        },
+        {
+          "chapter": 29,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "scene: Tetsuo's biker gang beats a father in front of his son; ch 29 is ep 8's (partner)",
+          "read_from": "29 (scene: Tetsuo's biker gang beats a father in front of his son)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "note: 'character-intro scenes (Kato's brother/aunt, Tetsuo's gang, Ryota+grandmother, Hojo/stalker) redistributed across eps 6-7 ahead of their manga order'. 25 is the chapter just before the stored START 26, split with ep 5 ('ch 25 split with ep 6'): from the handbook's return on, a part, so partially_adapted, and the START repair to 25 goes with it; the earlier 'through the pet request' is struck, since the ch 25 page goes on past the request to the evening shower that ch 26 opens on. 26 is partially_adapted by the protocol's rule 'whole needs a quote about the whole chapter' (Where no page sizes a chapter's share, sentence_after gives the part the pages show): the pages show the night in ep 6; the chapter's closing morning scene (the burn scar gone) is placed in no episode by any page read, which is not established either way; the only-chapter exception (call 45) does not apply, since ep 6 has three chapters, and for batch 26 the protocol wins over the brief's parenthesis default. 29 sits away from the run 25-26 and is adapted in ep 8 ('29-31 (biker gang / Hojo deaths ...)'): a scene here, so moved_scene. Ch 27 is not a row: its story is ep 7's. Mine, a guess only: the stored '27/29' looks like a reading of the wiki's copied 'Chapter 023 - Chapter 029' field."
+    }
+  ]
+}

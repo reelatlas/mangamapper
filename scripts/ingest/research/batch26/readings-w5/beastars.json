@@ -1,0 +1,51 @@
+{
+  "series_id": "beastars",
+  "lists": [
+    {
+      "episode": 40,
+      "sentence": "149 (part: Legoshi's morning-after panic, Haru's return, the marriage promise), 143 (part), 144 (part)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 149,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the morning-after strand; the chapter's remaining beats (white fur, Melon at the Shishigumi base) are not established either way; the stored note says the white fur is skipped",
+          "read_from": "149 (part: Legoshi's morning-after panic, Haru's return, the marriage promise)"
+        },
+        {
+          "chapter": 143,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "143 (part)"
+        },
+        {
+          "chapter": 144,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "144 (part)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "149 is the episode's own START and END, and its named part is partially_adapted: the three beats are placed in ch 149 by its chapter page and shown in ep 40 by en-WP. That extent rests on the named part and on our own stored note that the white fur is skipped, not on a page that sizes the chapter; ep 40's Shishigumi visit may or may not hold the chapter's closing strand, which the pages cannot tell. 143 (part) and 144 (part) are kept as stored: the ask does not cover them, and I did not re-read them against the episode. They sit away from the run and nothing sizes them, so under the size ruling they read as moved_scene. One related reading: the archived ch 143 page has Legoshi asking the Shishigumi 'why don't they try calling Louis', the beat ep 40's summary reworks. My reading, not a finding: the stored note's 'White-fur transformation (149) skipped' names a beat, not the chapter."
+    }
+  ]
+}

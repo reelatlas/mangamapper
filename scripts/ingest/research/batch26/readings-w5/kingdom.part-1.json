@@ -1,0 +1,51 @@
+{
+  "series_id": "kingdom",
+  "lists": [
+    {
+      "episode": 44,
+      "sentence": "74 (Ei Sei spending time with Kou), 184-185",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 74,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "Ei Sei spending time with Kou",
+          "read_from": "74 (Ei Sei spending time with Kou)"
+        },
+        {
+          "chapter": 184,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "184-185"
+        },
+        {
+          "chapter": 185,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "184-185"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "note: 'Sei's Kantan-childhood / Escape-from-Zhao flashback (vol 7-8), skipped by S1, is grafted into the Third Faction arc: 74 in ep44 (intro)'. Ch 74 is a scene taken from vol 7, far from the 184-185 run, with no page giving its size: moved_scene under the size ruling. Its label takes the words the two pages share (the Episode 44 synopsis 'Ei Sei spends time with Kou', the Chapter 74 page 'those nights he spends with Kou'): the match is on Ei Sei and Kou together only; 'at night' and 'attendant' are on the chapter page alone, and the episode's question about his mother is in neither ch 74's summary nor said to be. 184 and 185: the share is unsized, and both neighbors name pieces of the same chapters: ep 43 '182-183, 184 (head)' (the wiki's Episode 43 page: 'covers the 182nd to 184th chapters') and ep 48 '82 (wrap), 185 (tail), 186-187' (the wiki's Episode 48 page names 185, and its synopsis has the scenes ch 185's page puts at its close); so neither is whole here, and by the brief's rule for a chapter another episode names with a share of its own, each is partially_adapted, the sentence keeping the bare span because no page sizes it. Mine: our note's subculview quote ('7巻74話〜8巻81話 -> S2 eps 7-9') would put 74 in eps 45-47; subculview could not be reached to check it."
+    }
+  ]
+}

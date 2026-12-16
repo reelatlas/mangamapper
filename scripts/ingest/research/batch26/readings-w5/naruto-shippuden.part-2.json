@@ -1,0 +1,90 @@
+{
+  "series_id": "naruto-shippuden",
+  "lists": [
+    {
+      "episode": 206,
+      "sentence": "468 (from Killer B's enka lesson with Sabu to Kisame's arrival), 469 (part: the Raikage made Alliance leader, Kisame and B begin to fight, Sakura's confession; its Ao/Fu trap is the next episode's), 470",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 468,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "from Killer B's enka lesson with Sabu to Kisame's arrival",
+          "read_from": "468 (from Killer B's enka lesson with Sabu to Kisame's arrival)"
+        },
+        {
+          "chapter": 469,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "part: the Raikage made Alliance leader, Kisame and B begin to fight, Sakura's confession; its Ao/Fu trap is the next episode's",
+          "read_from": "469 (part: the Raikage made Alliance leader, Kisame and B begin to fight, Sakura's confession; its Ao/Fu trap is the next episode's)"
+        },
+        {
+          "chapter": 470,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "470"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Mine: START moves 470 -> 468 (A10: the ch-468 share is a closing scene of unknown size, no sliver wording). Ch 470 is read whole on its full summary matched beat by beat to ep 206 and its two debut techniques, not on a sizing quote. 'The next episode' in the 469 entry is ep 207 (stored 471-473), placed by my event match against the wiki's own fields. A43 records ep 204's graft label on 470; which beat it is, is flagged, and nothing in it moves ep 206's rows. Ep 205 is not in this context (`before` runs 203, 204)."
+    },
+    {
+      "episode": 455,
+      "sentence": "678 (scene: Team 7 waiting under Susanoo for the Infinite Tsukuyomi's light to subside; the chapter's own beats are in the episodes that open and close this arc) + Itachi Shinden novel v2 (the massacre night: Shisui's eye, the coup, Tobi's help)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 678,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "scene: Team 7 waiting under Susanoo for the Infinite Tsukuyomi's light to subside; the chapter's own beats are in the episodes that open and close this arc",
+          "read_from": "678 (scene: Team 7 waiting under Susanoo for the Infinite Tsukuyomi's light to subside; the chapter's own beats are in the episodes that open and close this arc)"
+        },
+        {
+          "chapter": null,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": "Itachi Shinden novel",
+          "volume": 2,
+          "note": "the massacre night: Shisui's eye, the coup, Tobi's help",
+          "read_from": "Itachi Shinden novel v2 (the massacre night: Shisui's eye, the coup, Tobi's help)"
+        }
+      ],
+      "left_out": [
+        {
+          "chapter": 7,
+          "why": "Team 7: a team's name, not a chapter"
+        }
+      ],
+      "question": null,
+      "remark": "Mine: the 678 row is a moved_scene by the protocol's size ruling (a scene-sized piece, or one whose size nothing tells); no page sizes it. 'The episodes that open and close this arc' are eps 451 and 458: ja-WP's 疾風伝 article heads the arc 「イタチ真伝篇 〜光と闇〜（第451話 - 第458話）」. The novel row is another work's volume, read as written; ja-WP's 疾風伝 article (cited) says the arc follows the novelization only at its opening and ending, so 'whole' is the sentence's reading, not a claim that all of vol 2 is animated. The same article's episode table files eps 455-458 under the DVD 「イタチ真伝篇 〜光と闇〜2」 (451-454 under 〜1): an anime DVD set, not the novel's volume; it agrees with v2 but is not evidence for it, and my guess is the stored v1/v2 on eps 451/458 may come from it. T26 rules the novel a side_source; the frame's weight under T28 is put in flags."
+    }
+  ]
+}

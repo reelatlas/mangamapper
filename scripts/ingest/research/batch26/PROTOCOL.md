@@ -218,6 +218,20 @@ an archived copy. Everything else in their fetch rule stands.
     dropped.
   - *No copy is kept* unless Sean says so for a page that is the only proof of a fact; then it is kept outside the
     repo, and the verdict says where.
+  - *Which sites, from the survey of 2026-12-16 (`SCAN-SURVEY.md`) and Sean's word on it the same night.* An agent
+    reads pages on **Weeb Central** (weebcentral.com, images on scans.lastation.us; its robots file asks a crawl delay
+    of 10 seconds, kept between every two requests to either host) and on **Gangan Online**. MangaDex's chapter
+    listing is read (titles, numbers, groups), never its pages. The publishers' readers on the GigaViewer platform
+    (Shonen Jump+, Comic Days, Sunday Webry, Comic Action, Tonari no Young Jump, Comic Zenon) are NOT read by an
+    agent: their image hosts answer the robots check with "access denied", which Sean ruled a refusal, so their pages
+    are his to open. So are MANGA Plus, Viz, K MANGA, ComicWalker and every site that asked a sign-in or a challenge.
+    A site not in the survey is surveyed the same way (its robots file first and alone) before a page of it is read.
+  - *A cap, so a read stays a read.* No more than 40 page images a list, fetched one at a time, each read and then
+    removed from the scratch folder before the next list. If a list needs more, the agent stops and says which
+    pages would settle it.
+  - *The run sheet.* Every page an agent could not read and that would settle an ask goes into the list's
+    `could_not_reach` as one entry a page: the address, "needs: Sean's browser", which page of the chapter (first,
+    last, or the scene named), and the one thing to look for there. The session gathers those into `BY-HAND.md`.
 - **Still a stop:** a robots file that names an Anthropic agent with `Disallow: /` (no page of that host, live or
   archived); any changed client name, any proxy, any answer to a CAPTCHA or a challenge. None of these is done on any
   instruction.

@@ -1,0 +1,45 @@
+{
+  "series_id": "a-certain-scientific-railgun",
+  "lists": [
+    {
+      "episode": 40,
+      "sentence": "38 (Mikoto's stand before Accelerator to Touma's knockout punch; whether the beats before the stand are here or in ep 39 is not established), 39 (the hospital visit; Mikoto and her sister in the courtyard and on the playground), The Iron Bridge is a Sign of Love (the cookies baked at Saten's; Touma on crutches calls her Misaka; Kuroko's warning)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 38,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "Mikoto's stand before Accelerator to Touma's knockout punch; whether the beats before the stand are here or in ep 39 is not established",
+          "read_from": "38 (Mikoto's stand before Accelerator to Touma's knockout punch; whether the beats before the stand are here or in ep 39 is not established)"
+        },
+        {
+          "chapter": 39,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the hospital visit; Mikoto and her sister in the courtyard and on the playground; share unsized",
+          "read_from": "39 (the hospital visit; Mikoto and her sister in the courtyard and on the playground)"
+        }
+      ],
+      "left_out": [
+        {
+          "chapter": null,
+          "work": "The Iron Bridge is a Sign of Love",
+          "why": "a bonus chapter named by its title: no number to hold a row"
+        }
+      ],
+      "question": null,
+      "remark": "38 is partially_adapted: the pages show the stand-to-knockout stretch in this episode. The Toaru wiki's ch 38 summary opens on the plasma dispersing and Touma regaining consciousness before the stand; the S ep 16 page's own captions show the plasma and wind-turbine beats in this episode, while en-WP's ep 39 summary ends on them, so whether ep 39 first carries them is not established. 39 is partially_adapted under the size ruling: the hospital visit, the courtyard and the playground are placed in ch 39 by its chapter page and shown in the S ep 16 synopsis, but no page sizes ch 39's share, and the chapter page lists S ep 17 as well as S ep 16 (ep 17's own field names only the special and ch 40), so what of ch 39 is in ep 41 is not established. The special goes to left_out as a titled bonus chapter; its piece in ep 41 (Saten's recollection) is A44's. START 18 contradicts this list; the repair sets 38 and the A3 contradiction is flagged. Mine, a guess: '18-39 (Sisters arc complete)' reads as the arc span (the ja wiki's 18-39 map) written on the arc's last episode."
+    }
+  ]
+}
