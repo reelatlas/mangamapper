@@ -94,7 +94,7 @@ export type StoredEpisodeChapterRow = {
 
 /** each column's kind in the migration and whether it may be empty, held to the migration by the test (and its kind to
  * StoredEpisodeChapterRow by tsc there). The scripts compile without strictNullChecks, so this record, not the type,
- * is what a row is checked against before a write (lib/episode-chapters-write.ts#rowFaults) */
+ * is what a row is checked against before a write (lib/episode-chapters-write.ts#listFaults) */
 export const EPISODE_CHAPTER_COLUMN_KINDS = {
   series_id: { kind: 'text', nullable: false },
   episode: { kind: 'integer', nullable: true },

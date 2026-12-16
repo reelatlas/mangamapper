@@ -1,4 +1,4 @@
-// Batch-20 contradiction scan (P13 step 2, R25) for lane A2 gap blocks and lane T typed blocks (batch 24) — runs
+// Batch-25 contradiction scan (P13 step 2, R25) for lane A2 gap blocks and lane T typed blocks (batch 24) — runs
 // AFTER validate.ts. Mechanical, against the DB: (1) every delivered END sits
 // inside the block's FENCE (the stored anchors bracketing the target range)
 // unless the verdict REPAIRS that fence row; (2) ENDs are monotone across the

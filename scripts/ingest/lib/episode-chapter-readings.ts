@@ -459,7 +459,7 @@ const BELOW = '2,147,483,648';
 const extraFields = (o: Record<string, unknown>, fields: string[], where: string) =>
   Object.keys(o).filter((k) => !fields.includes(k)).map((k) => `${where}: the field ${JSON.stringify(k)} is not in the contract; remove it (anything to say goes in remark)`);
 
-/** the places a list's read_from stretches stand, each found once a list (the check of a list is linear in its rows) */
+/** the places a list's read_from stretches stand, each found once a list */
 type Stretches = (stretch: string) => { all: number[]; whole: number[] };
 const stretchesOf = (sentence: string): Stretches => {
   const seen = new Map<string, { all: number[]; whole: number[] }>();

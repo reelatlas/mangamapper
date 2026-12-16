@@ -1,4 +1,4 @@
-// Batch-20 landing gate (P13 steps 1-2, R25) for the ANCHORING shape: every
+// Batch-25 landing gate (P13 steps 1-2, R25) for the ANCHORING shape: every
 // verdict in out/ parses, names a TARGETS series, accounts for each target
 // row (an anchor, an anchor_hostile entry, or a filler row under A1 — stored
 // type or a type_correction), cites ≥2 sources per anchor (R3), keeps END ≥

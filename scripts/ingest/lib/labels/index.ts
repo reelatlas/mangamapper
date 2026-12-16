@@ -5,8 +5,9 @@
 // column: `recap` in episodes.format is Format: Recap, in episode_annotations.kind
 // it is From: Recap of earlier episodes.
 //
-// Nothing in the pipeline or the app imports this yet (stage 2 switches the
-// readers). Pure: no database import (P2).
+// Imported today by the census (audit-ui-truth.ts: `columns`, and `wordsOutsideList`
+// through ./outside-list) and the labels doc's generator (scripts/restructure/gen-labels.ts);
+// the app imports none of it. Pure: no database import (P2).
 import { EPISODE_AND_WORK } from './episode-and-work';
 import { EPISODE_PARTS } from './episode-parts';
 import { NOT_IN_SOURCE } from './not-in-source';
@@ -60,7 +61,7 @@ for (const q of LABEL_QUESTIONS) {
 const OUTSIDE_AT = new Map(OUTSIDE.filter((o) => !o.joinedBy).map((o) => [at(o.table, o.column, o.key ?? null), o]));
 const JOINED = OUTSIDE.filter((o) => o.joinedBy);
 
-/** what the map of the baseline (2026-12-16-best-estimate) says for a stored word, read by its table and column */
+/** what the map of the baseline LABELS_BASELINE names says for a stored word, read by its table and column */
 export function resolveStored(table: StoredTable | string, column: string, value: StoredValue): Resolved {
   const v = value ?? null;
   const hits = HITS.get(at(table, column, v));

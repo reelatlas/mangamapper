@@ -3,8 +3,8 @@
 // reads this file: it stays only because history/heal-parity-continues.ts imports it and must still compile.
 //
 // C3 skip-note predicate (Sean's C3 ruling, 2026-08-25) — THE single
-// definition, consumed by the parity healer (which stamps the notes) and by
-// audit-ui-truth's continue_skip_unnoted class (which verifies the outcome).
+// definition; its one importer is history/heal-parity-continues.ts (the retired
+// parity healer, which stamped the notes).
 // A continue point sitting below chapters the same episode already covered
 // must tell the reader which chapters to skip on arrival. STRICTLY greater:
 // continue == an adapted chapter is C1 (mid-chapter straddle — re-reading is

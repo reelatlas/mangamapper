@@ -1,7 +1,9 @@
 // The census's checks as pure functions (P2: a rule lives in lib, never at its call site; RM58 wave 4a, 2026-12-12).
 // audit-ui-truth.ts reads the database and hands the rows here; each function returns the lines a class prints, so a
-// case can hold what the class counts without a database. The healer heal-asterisk-review.ts reads the same derivation
-// the census's asterisk_unreviewed class reads, so the census's one write could move out of it (RM58 call 12).
+// case can hold what the class counts without a database. The census writes nothing: its one write moved to the healer
+// heal-asterisk-review.ts (RM58 call 12). The two read the same annotated series by different tests: the healer stamps
+// 'pending' where asterisk_review is empty (asteriskPendingTargets, !s.asterisk_review), and the census's
+// asterisk_unreviewed class lists every one whose asterisk_review !== 'approved'.
 
 import { isSourceClosed } from './rulings/source-kinds';
 import { repeatedSegment } from './note-text';
