@@ -498,3 +498,38 @@ Tidied: 2026-12-15 at 61cac2b3, since the last (fixed 89, for Sean 2, logged 3; 
 
 **Promoted:** `docs/restructure/2026-12-16-rm78-step3/checks/READING-BRIEF-as-sent.md` (rule 3 as corrected) and `RECORD.md` ▸ "The wave, as it ran"; nothing for the kit: its D46 already says a claim work leans on is read at its source.
 
+
+### 2026-12-16: A note's kind looked like data a script could fold, and its words said otherwise
+
+- The design note said the note kinds that say how much "are folded into the rows", and the plan was a script: the kind onto every chapter the note's `chapters` field names. Before writing it, the wave's own rows were counted against the notes (1,255 bare rows inside some note's chapters) and nine notes of each kind were read beside their lists. A `partial` note on "656, 657" said 657 is adapted whole; an `abridged` note on "121-164" said whole chapters were cut, not that each was shortened; a `graft` note on chapter 64 said a skipped chapter is adapted here. The kind and the field are how a note was filed, often over a stretch of episodes. The fold became a reading of the note's words, and a second reading under that rule brought the checkers' wrong rows from 3.0% to 0.2%.
+- What I do now: before one stored field is folded into another by script, a sample of it is read against the words beside it, by kind, and the fold is a script only where the sample holds for every kind.
+
+**Promoted:** `docs/restructure/2026-12-16-rm78-step3/RECORD.md` ▸ "How a stored note folds into rows" (decisions 12 to 15) and `checks/READING-BRIEF-second.md` ▸ "The notes on the episode"; carried to the kit's review: its backend practice has no rule for folding one stored field into another.
+
+### 2026-12-16: A presumption about a source was measured on rows we already hold before it became a rule
+
+- 603 plain lists share chapters with no word to say how. The first rule drafted was a presumption (every shared chapter partially adapted in each list). Two read-only workers changed it: one read the code and found that a derived row's START is computed from its neighbor's END (`A21`), so "outside its range" was no evidence at all; the other counted, on 90 series where the chart matches the stored rows, what the researched record says of the same episodes (414 instances). Adjacent lists that share a chapter split it 59% of the time; a stray chapter an earlier list holds is a moved scene 56% of the time; a stray no earlier list holds could not be read from eight instances, and stays for research.
+- What I do now: before a rule presumes what a source's shape means, the shape is counted against the researched record of the same rows, the rule cites the share and its limits, and a shape too thin to count is left waiting, not ruled.
+
+**Promoted:** `docs/restructure/2026-12-16-rm78-step3/plain/CALIBRATION.md` and `RECORD.md` ▸ "The 603 plain lists: measured, then ruled" (rules 27 to 34); `docs/PLAN.md` RM73 (the scorecard of a source against verified rows is this method); carried to the kit's review as a candidate for its backend practice beside B53.
+
+### 2026-12-16: A test that claimed "linear" under a two-second bound could not fail on its claim
+
+- The reading check's case 8 held "9,999 rows in under two seconds" as proof the check is linear in a list's rows. It failed once in a builder's gate at a load of 13.7 (2,231 ms). Measured as a ratio, the check costs 5.7 ms at 1,000 rows and 447 ms at 9,999, about the square: the bound had been passing a claim that was false, and failing on the machine's load.
+- What I do now: a growth claim is tested as the ratio of two sizes run in the same test, with the measured figures in the test's comment; a clock bound is never the proof.
+
+**Promoted:** `scripts/ingest/lib/episode-chapter-readings.test.ts` (case 8, `9b56f932`); carried to the kit's review: its testing practice has T54 (a gate that cannot fail is a bug) and T30 (a flaky test is a real fault) and no line on timing tests.
+
+### 2026-12-16: A newline ended the chain, and a commit went out under a merge's message
+
+- A merge was written on one line and its gate and commit on the next. The merge was refused (the index held staged docs), the next line ran anyway, and the gate passed a tree without the merge: a commit titled as the merge of builder Z held two doc files. It was caught by `git show --stat` before any push, its message corrected, and the merge made again in one chain.
+- What I do now: a merge, its gate and its commit are one line joined by `&&`, the index is clean before a merge, and a merge commit is read with `git show --stat` before the next step.
+
+**Promoted:** nothing in this repo beyond this entry; carried to the kit's review for `practices/pitfalls.md` ▸ git.
+
+### 2026-12-16: The second reading cost 4.09 million tokens against an estimate of 2.5
+
+- The card reused the first wave's figure for the same 45 readers. The brief had grown by half and each reader now read every list's notes (a median of 200 to 400 characters, on 1,127 lists). Past the estimate by more than half, which is the kit's trigger to ask whether the shape is still right: it was (two readings and an adjudicator, 0.2% of rows wrong), and the figure to carry is about 90 thousand tokens a reader of 45 lists with notes.
+- What I do now: an estimate taken from an earlier run of the same shape is scaled by what a reader is newly given to read, and the card says the scale.
+
+**Promoted:** `docs/restructure/2026-12-16-rm78-step3/RECORD.md` ▸ "The second reading, as it ran"; the kit's `docs/runs/depth-log.md` row is owed at its review.
