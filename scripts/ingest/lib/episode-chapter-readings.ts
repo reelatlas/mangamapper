@@ -311,18 +311,29 @@ export function volumesWritten(s: string): Set<number> {
  * directly before a number: `p.10`, `pp 3`, `eps 5`, `episodes 12`, `vols. 2`, `volume 4`, `vol-34`, `v1` */
 const MARKER = /(?<![\p{L}0-9_])(?:(?:pp?|pages?|eps?|episodes?|vols?|volumes?)\.?\s*|vol-|v)(?=\d)/giu;
 const NUMBER_AT = /^\d+(?:\.\d+)?/;
-/** what joins a marker's list: commas, semicolons, spaces, hyphens, en dashes, `~`, `&`, `and`, `to` */
+/** what joins a marker's list inside a parenthesis: commas, semicolons, spaces, hyphens, en dashes, `~`, `&`, `and`,
+ * `to`; outside one a comma or a semicolon separates entries, so only the rest join there */
 const LIST_JOIN = /^(?:\s*(?:[,;\-–~&]|(?:and|to)(?!\p{L}))\s*)+(?=\d)|^\s+(?=\d)/iu;
+const LIST_JOIN_OUTSIDE = /^(?:\s*(?:[-–~&]|(?:and|to)(?!\p{L}))\s*)+(?=\d)|^\s+(?=\d)/iu;
 /** a page marker after a number and a space: that number heads its own pages, a chapter (the converter's own rule) */
 const PAGES_NEXT = /^\s+(?:pp?|pages?)(?!\p{L})/iu;
 /** the numbers a marker governs (the fix round on 98fd501d, decision 2): the number right after a page, episode or
  * volume marker, and every number that continues that marker's list, joined to the one before by commas, semicolons,
- * spaces, hyphens, en dashes, `~`, `&`, `and` or `to`, until any other word or a closing parenthesis. A number of the
+ * spaces, hyphens, en dashes, `~`, `&`, `and` or `to`, until any other word or a closing parenthesis; outside a
+ * parenthesis a comma or a semicolon separates entries and ends the list (`40 pp 1-5, 6` keeps 6; the change on
+ * 6e803935). A number of the
  * list followed by a space and a page marker is a chapter heading its own pages and ends the list, as the converter
  * reads it (`157 (p.18-20, 158 p.1-3)`). Each is never a row's chapter; where the converter's reading names it, the
  * reading answers for it in left_out */
 export function governedNumbers(sentence: string): { from: number; to: number }[] {
   const out: { from: number; to: number }[] = [];
+  // the parentheses open before each character, never below none
+  const open: number[] = [];
+  for (let k = 0, depth = 0; k <= sentence.length; k++) {
+    open.push(depth);
+    const ch = sentence[k];
+    depth = ch === '(' ? depth + 1 : ch === ')' ? Math.max(0, depth - 1) : depth;
+  }
   for (const m of sentence.matchAll(MARKER)) {
     let i = (m.index ?? 0) + m[0].length, first = true;
     for (;;) {
@@ -332,7 +343,7 @@ export function governedNumbers(sentence: string): { from: number; to: number }[
       if (!first && PAGES_NEXT.test(sentence.slice(to))) break;
       out.push({ from: i, to });
       first = false;
-      const j = LIST_JOIN.exec(sentence.slice(to));
+      const j = (open[to] > 0 ? LIST_JOIN : LIST_JOIN_OUTSIDE).exec(sentence.slice(to));
       if (!j) break;
       i = to + j[0].length;
     }

@@ -611,7 +611,14 @@ describe('the fix round on 98fd501d: the check (decisions 1 to 3)', () => {
   });
   it('2: the numbers a marker governs, the list after it too', () => {
     const texts = (s: string) => governedNumbers(s).map((g) => s.slice(g.from, g.to));
-    expect(texts('10, vols 2, 3')).toEqual(['2', '3']);
+    expect(texts('10, vols 2 and 3')).toEqual(['2', '3']);
+    // the change on 6e803935: outside a parenthesis a comma or a semicolon ends the list; inside, it joins
+    expect(texts('10, vols 2, 3')).toEqual(['2']);
+    expect(texts('40 pp 1-5, 6')).toEqual(['1', '5']);
+    expect(texts('40 pp 1-5; 6')).toEqual(['1', '5']);
+    expect(texts('169-171 + ch 172 pp 3-6, 173')).toEqual(['3', '6']);
+    expect(texts('12 pages 5 to 9')).toEqual(['5', '9']);
+    expect(texts('7 (p.1, 3; 5), 9')).toEqual(['1', '3', '5']);
     expect(texts('157 (eps 5, 6)')).toEqual(['5', '6']);
     expect(texts('30, episodes 12 and 13')).toEqual(['12', '13']);
     expect(texts('157 (pp. 3 and 5)')).toEqual(['3', '5']);
@@ -625,7 +632,8 @@ describe('the fix round on 98fd501d: the check (decisions 1 to 3)', () => {
   it('2: a governed number is never a row\'s chapter; left out, it passes', () => {
     const governed = /is a number the sentence gives after a page, episode or volume word .*: never a chapter; put it in left_out/;
     const cases: [string, ReadingRow[], number][] = [
-      ['10, vols 2, 3', [row(10, '10')], 3],
+      ['10, vols 2 and 3', [row(10, '10')], 3],
+      ['12 pages 5 to 9', [row(12, '12')], 9],
       ['157 (eps 5, 6)', [row(157, '157')], 6],
       ['30, episodes 12 and 13', [row(30, '30')], 13],
       ['157 (pp. 3 and 5)', [row(157, '157')], 5],
@@ -641,6 +649,9 @@ describe('the fix round on 98fd501d: the check (decisions 1 to 3)', () => {
       expect(fs.length, `${s}: ${fs.join(' | ')}`).toBe(1);
       expect(fs[0], s).toMatch(governed);
     }
+    // outside a parenthesis a comma ends the list: the number after it may be a row (the change on 6e803935)
+    expect(read('40 pp 1-5, 6', [row(40, '40 pp 1-5', { extent: 'partially_adapted', pages_from: 1, pages_to: 5 }), row(6, '6')])).toEqual([]);
+    expect(read('169-171 + ch 172 pp 3-6, 173', [...[169, 170, 171].map((c) => row(c, '169-171')), row(172, 'ch 172 pp 3-6', { extent: 'partially_adapted', pages_from: 3, pages_to: 6 }), row(173, '173')])).toEqual([]);
     expect(read('157 (p.18-20, 158 p.1-3)', [row(157, '157', { extent: 'partially_adapted', pages_from: 18, pages_to: 20 }), row(158, '158 p.1-3', { extent: 'partially_adapted', pages_from: 1, pages_to: 3 })])).toEqual([]);
     // a number governed in one place and written as a chapter in another stands on the chapter
     expect(read('5 (ep 3), 3', [row(5, '5'), row(3, '3')], [])).toEqual([]);
