@@ -2,7 +2,7 @@
 
 > GENERATED from `scripts/ingest/lib/rulings/**` by `scripts/restructure/gen-rulings.ts` — do not edit by hand. A ruling is an INSTANCE of a rule (`docs/rules.md`); the map is the record, this is the index.
 
-- rulings: 2839 across 389 series/keys · by Sean: 1338 · UNRECORDED reasons: 9 · with a retire condition: 123
+- rulings: 2845 across 390 series/keys · by Sean: 1344 · UNRECORDED reasons: 9 · with a retire condition: 123
 
 ## Retire conditions (re-evaluate when…)
 
@@ -1430,6 +1430,12 @@
 |---|---|---|---|---|
 | `G53` | {"35":"2007-06-12"} | Batch 19 wave 2 lane B3 (ja-WP + en-WP / syoboi / fandom, 2+ sources per row; the contradictions verified R24; Sean ruled B3-7): ep 35: syoboi TID 945 Count 35 = 2007-06-13 00:56 (NTV), i.e. the Tuesday 2007-06-12 24:56 broadcast; en-WP Death Note (2006 TV series) episode table gives ep 35 'Malice' = 2007 | Sean 2026-08-27 · scripts/ingest/research/batch19/out/airdates/death-note.json, https://cal.syoboi.jp/tid/945, https://en.wikipedia.org/wiki/Death_Note_(2006_TV_series) |  |
 
+### delicious-in-dungeon (1)
+
+| rule | value | reason | ruled | retires when |
+|---|---|---|---|---|
+| `N35` | {"chapters":97} | 97 numbered chapters (Harta, ended 2023-09-15, 14 volumes): ja-WP's infobox 「全97話」 and en-WP's chapter list, 1 to 97 with no gap. AniList 86082 reads 111, which is 97 + the 14 unnumbered 'Miscellaneous Monster Tales' bonuses, one a volume (an inference: the arithmetic holds). Sean 2026-12-16: rule it. | Sean 2026-12-16 · docs/restructure/2026-12-15-rm82/wave1/delicious-in-dungeon-total.json, docs/restructure/2026-12-15-rm82/wave1/verify-2026-12-15.md |  |
+
 ### demon-slayer-kimetsu-no-yaiba (7)
 
 | rule | value | reason | ruled | retires when |
@@ -1520,13 +1526,14 @@
 |---|---|---|---|---|
 | `N35` | {"chapters":154,"volumes":20} | Batch 20 wave 9, Sean ruled 2026-09-02: the mainline ceiling is 154 — MU latest_chapter 154 + its own '154 Chapters + 26 Bonus + 6 Side Story', MangaDex lastChapter 154 / lastVolume 20, exactly 154 fandom 'Chapter N' pages beside 51 extras pages, Kodansha's vol-6 目次 validating the numbering. The stored 189 is a UNIT count that matches no source's arithmetic (MU's own unit total is 186). The S1 anchor (46 v6) and continue (47) sit in this space. | Sean 2026-09-02 · scripts/ingest/research/batch20/out/don-t-toy-with-me-miss-nagatoro.json |  |
 
-### dorohedoro (3)
+### dorohedoro (4)
 
 | rule | value | reason | ruled | retires when |
 |---|---|---|---|---|
 | `A3` | {"episode":12,"chapter":41,"volume":null,"source":"manual"} | S1 ends near end of vol 7, final Kaiman/Nikaido scene from ch 41 (partial); minor skips en route. wheredoestheanimeleaveoff.com + mangashed.com + Wikipedia vol list | Sean 2026-08-23 · scripts/ingest/apply-research-batch-3.ts |  |
 | `A43` | {"episode":12,"kind":"partial","chapters":"ch 41"} | finale ends mid-chapter-41; end-of-episode teaser images pull from later vol-7 chapters | Sean 2026-08-23 · scripts/ingest/apply-research-batch-3.ts |  |
 | `C8` | {"continue_from_chapter":42} | S1 ends inside ch 41; continue at 42. | Sean 2026-08-23 · scripts/ingest/apply-research-batch-3.ts |  |
+| `N35` | {"chapters":167} | 167 numbered curses (ended 2018-09-12, 23 volumes): ja-WP's infobox 「全167話＋特別編」, en-WP's per-volume lists summing to 167, and the series' wiki ('Curse 167'). AniList 31133 reads 191, which is 167 + 23 bonus curses, one a volume, + the special chapter in vol 23 (an inference: the arithmetic holds). Sean 2026-12-16: rule it. | Sean 2026-12-16 · docs/restructure/2026-12-15-rm82/wave1/dorohedoro-total.json, docs/restructure/2026-12-15-rm82/wave1/verify-2026-12-15.md |  |
 
 ### dr-stone (9)
 
@@ -2561,7 +2568,7 @@
 | `R21` | {"file":"scripts/ingest/research/batch20/out/killing-bites.json"} | verdict folded as delivered — the ep-11/12 air date is HELD (the entry below): anchors re-land at the MANUAL tier (P8: the mu/afg pins they replace would re-derive), continues through writeCuratedContinue (C7), annotations origin 'research'; the curated deviations are the sibling entries of this wave | Sean 2026-08-28 · scripts/ingest/research/batch20/out/killing-bites.json, scripts/ingest/history/apply-wave7.ts, §12.93 |  |
 | `G53` | {"held":"the ep-11/12 air-date pair"} | the killing-bites date is HELD: the slot check surfaced an ep-11/12 collision — a sourced two-row lane-B follow-up, not a one-row write | Sean 2026-08-28 · scripts/ingest/research/batch20/out/killing-bites.json, scripts/ingest/history/apply-wave7.ts, §12.93, scripts/ingest/research/batch20/WAVE7-RECOVERY.md | RETIRED 2026-09-07 (deep) — the pair LANDED 2026-09-02 (batch 20 wave 9, verified R24): air-dates.ts killing-bites {11: 2018-03-24, 12: 2018-03-31} on syobocal TID 4796 |
 
-### kimi-ni-todoke-from-me-to-you (22)
+### kimi-ni-todoke-from-me-to-you (23)
 
 | rule | value | reason | ruled | retires when |
 |---|---|---|---|---|
@@ -2587,6 +2594,7 @@
 | `C8` | {"continue_from_chapter":76} | S3 finale ends at ch 75; continue at 76. | Sean 2026-08-23 · scripts/ingest/apply-research-batch-3.ts |  |
 | `G26` | continua says ep 43 → ch 86 — ch 86 is unsupported anywhere (mid-vol 21, unadapted; research 2026-08-23); manual ep-44 → ch-75 is the frontier | continua says ep 43 → ch 86 — ch 86 is unsupported anywhere (mid-vol 21, unadapted; research 2026-08-23); manual ep-44 → ch-75 is the frontier | session 2026-08-23 |  |
 | `N11` | {"drop":[44],"shifts":[]} | Netflix lists a ~14-min RECAP special ('S3 Episode 00') as a sixth S3 item and AFL numbers it as a trailing ep 44 — only 43 story episodes exist. Recap rule (N8): excluded; trailing, so no shift. Research batch 10. | session 2026-08-23 |  |
+| `N35` | {"chapters":123} | The last chapter is 123 ('From Me To You'; Bessatsu Margaret, ended 2017-11-13, 30 volumes): ja-WP's infobox 「全123話」 (uncited there), en-WP's chapter list and the series' wiki. Vol 1 opens on a chapter 0, so the installments number 124: 123 is the last printed number, what 'runs to chapter N' means. The side-story run 番外編〜運命の人〜 (12 episodes, 3 volumes) is outside it. AniList 33378 reads 127, reason not found. No publisher page was reachable (Shueisha's was under maintenance). Sean 2026-12-16: rule it. | Sean 2026-12-16 · docs/restructure/2026-12-15-rm82/wave1/kimi-ni-todoke-total.json, docs/restructure/2026-12-15-rm82/wave1/verify-2026-12-15.md |  |
 
 ### kingdom (14)
 
@@ -2774,10 +2782,11 @@
 | `I38` | {"relation":"adaptation","mangaAnilistId":30119} | C2 (2026-09-07, the seed dry run): AniList links the 2026 series to the CLAMP manga (30119 — the 1994 series' own ADAPTATION instrument) with an ALTERNATIVE label, not ADAPTATION, so the I38 pick found no manga and the plan read 'manga none'. The edge-label trap on a re-adaptation: the tag routes, the edge is the fact (I47); a manual override, never a wider filter (I38). | Sean 2026-09-07 · scripts/ingest/seed.ts --dry-run (2026-09-07), https://anilist.co/anime/178868, https://anilist.co/manga/30119, docs/changelog.md §12.148 |  |
 | `I43` | {"franchise":"magic-knight-rayearth"} | C2 (2026-09-07, the second airing sitting; Sean with Cursor: 'C2 as proposed, with four flips'): Magic Knight Rayearth (2026) minted as a series alternative to the base — the membership is ruled with the seed so the row lands in the franchise at creation. | Sean 2026-09-07 · scripts/ingest/lib/rulings/discovery.ts (anilist:178868) |  |
 
-### masamune-kun-s-revenge (1)
+### masamune-kun-s-revenge (2)
 
 | rule | value | reason | ruled | retires when |
 |---|---|---|---|---|
+| `N35` | {"chapters":49} | A SCOPE ruling, not only a count: the ten main volumes end on chapter 49 ('Dead or Love?', Comic Rex 2018年8月号), the story the anime adapts. The publisher numbers the after-story as volume 11 (政宗くんのリベンジ (11) after school; chapters 50 to 56 in the English edition's list), and the sequel 'engagement' is a separate series: both are outside this space by Sean's ruling. Medium confidence on 49 as a number: it is the English edition's numbering (en-WP following Seven Seas, and a second index); no Japanese 第N話 was read, and four half-numbered extras sit beside the 49. AniList 76716 reads 54, reason not found. Sean 2026-12-16: 49. | Sean 2026-12-16 · docs/restructure/2026-12-15-rm82/wave1/masamune-kuns-revenge-total.json, docs/restructure/2026-12-15-rm82/wave1/verify-2026-12-15.md, https://data.ichijinsha.co.jp/detail/75806799 |  |
 | `R21` | {"file":"scripts/ingest/research/batch20/out/masamune-kun-s-revenge.json"} | verdict folded as delivered: anchors re-land at the MANUAL tier (P8: the mu/afg pins they replace would re-derive), continues through writeCuratedContinue (C7), annotations origin 'research'; the curated deviations are the sibling entries of this wave | Sean 2026-09-02 · scripts/ingest/research/batch20/out/masamune-kun-s-revenge.json, scripts/ingest/history/apply-wave8.ts, §12.96 |  |
 
 ### mashle-magic-and-muscles (10)
@@ -3368,7 +3377,7 @@
 | `A11` | {"episode":34,"start_chapter":115} | 114 p.18 tail + 115-118 → majority 115 (majority rule decided this value; sliver rule may differ) | Sean 2026-08-23 · scripts/ingest/apply-start-chapters.ts, docs/changelog.md §12.27, batch 9 verdict (oshi-no-ko) | RETIRED 2026-08-26 — batch 19 E3 (§12.67): lib/sliver.ts re-derived all 27 under A10 and every seed STANDS; the seeding comments became chapters_adapted on Sean's signature (start_without_span 0) |
 | `A10` | {"episode":35,"start_chapter":119} | covers 119-127 (span opens on a whole chapter — sliver and majority rules agree) | Sean 2026-08-23 · scripts/ingest/apply-start-chapters.ts, docs/changelog.md §12.27, batch 9 verdict (oshi-no-ko) | RETIRED 2026-08-26 — batch 19 E3 (§12.67): lib/sliver.ts re-derived all 27 under A10 and every seed STANDS; the seeding comments became chapters_adapted on Sean's signature (start_without_span 0) |
 
-### ouran-high-school-host-club (14)
+### ouran-high-school-host-club (15)
 
 | rule | value | reason | ruled | retires when |
 |---|---|---|---|---|
@@ -3385,6 +3394,7 @@
 | `A43` | {"episodes":[24],"kind":"rearranged","chapters":"33","note":"research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): aired after the Kas… | aired after the Kasanoda chapters it precedes | session 2026-08-23 · scripts/ingest/apply-research-batch-10.ts, scratchpad batch10/ouran-high-school-host-club.json (session scratchpad, not on disk), docs/changelog.md §12.29 |  |
 | `A43` | {"episodes":[25,26],"kind":"divergence","chapters":"anime-original (parallels 25-26)","note":"research-tier batch 10 (2026-08-23, agent-verified 2+ sources, … | Ouran Fair + Éclair are anime-only; Éclair does not exist in the manga | session 2026-08-23 · scripts/ingest/apply-research-batch-10.ts, scratchpad batch10/ouran-high-school-host-club.json (session scratchpad, not on disk), docs/changelog.md §12.29 |  |
 | `A40` | {"table":"series","mapping_mode":"loose"} | pervasive volume-jumping from ep 10 + anime-original finale → loose (sgt-frog class); the MU pin (ch 37) becomes the continue point, not an end anchor. Research-ruled. | session 2026-08-23 · scripts/ingest/apply-research-batch-10.ts, scratchpad batch10/ouran-high-school-host-club.json (session scratchpad, not on disk), docs/changelog.md §12.29 |  |
+| `N35` | {"chapters":83} | The main story ends on chapter 83 (LaLa 2010年11月号, 18 volumes): en-WP's chapter list has vol 18 as 'Chapters 80–83' and the series' wiki has no chapter after 83, only an epilogue extra; ja-WP's prose reaches 第80話. Both reached lineages follow the English edition's numbering; no Japanese 第N話 list was read. AniList 30030 reads 97, which is 83 + 10 Ouran extras + 4 stories of another Hatori work printed in the volumes (an inference: the arithmetic holds on en-WP's lists). Sean 2026-12-16: rule it. | Sean 2026-12-16 · docs/restructure/2026-12-15-rm82/wave1/ouran-high-school-host-club-total.json, docs/restructure/2026-12-15-rm82/wave1/verify-2026-12-15.md |  |
 | `A40` | loose | Volume-jumping from ep 10 and an anime-original finale — the anchors are a borrow-map, not a curve; MU pin → continue point 37 (Sean 2026-08-23). | Sean 2026-08-23 · docs/changelog.md §12.29-31 (2026-08-23, the MU-pin verification session) |  |
 
 ### outlaw-star (11)
@@ -4238,7 +4248,7 @@
 | `T6` | {"20":"filler","21":"mixed","22":"mixed"} | Batch 21 wave 2 (verified R24, w2-flips.md), Sean ruled 2026-09-03 — settled by chapter accounting on two independent sources beyond AFL/AFG; confirmations are pinned so the type_source_disagreement class stops re-listing them (T6). 20 → filler confirmed; 21 → mixed (the seam-episode standing, ruled once for bc 85/88, db 34, dbz 118, TPN 21/22: a page-verified source share beside a story-carrying original act is MIXED); 22 → mixed (the seam-episode standing, ruled once for bc 85/88, db 34, dbz 118, TPN 21/22: a page-verified source share beside a story-carrying original act is MIXED) | Sean 2026-09-03 · scripts/ingest/research/batch21/WAVE2-RECOVERY.md, scripts/ingest/research/batch21/verify/w2-flips.md, scripts/ingest/research/batch21/out/the-promised-neverland-w2.json |  |
 | `T26` | {"episode":22,"skippedKinds":["graft"]} | verifier w2-flips: graft{171} was an unplaced chapter attribution, not a proven tie | Sean 2026-09-04 · scripts/ingest/history/batch21-apply-wave2.ts, scripts/ingest/research/batch21/verify/w2-flips.md |  |
 
-### the-seven-deadly-sins (38)
+### the-seven-deadly-sins (39)
 
 | rule | value | reason | ruled | retires when |
 |---|---|---|---|---|
@@ -4278,6 +4288,7 @@
 | `A43` | {"episodes":[53],"kind":"graft","chapters":"197 + 219 + 225","asterisk_review":"pending (if unset)"} | season opener re-adapts Revival ending + flash-forwards (properly covered eps 61-62) | session 2026-08-23 · scripts/ingest/apply-research-batch-9.ts, docs/changelog.md §12.26, session scratchpad batch9/the-seven-deadly-sins.json |  |
 | `A43` | {"episodes":[69,70],"kind":"rearranged","chapters":"243-249","asterisk_review":"pending (if unset)"} | chapter order shuffled across both eps | session 2026-08-23 · scripts/ingest/apply-research-batch-9.ts, docs/changelog.md §12.26, session scratchpad batch9/the-seven-deadly-sins.json |  |
 | `A43` | {"episodes":[76],"kind":"abridged","chapters":"265-285","asterisk_review":"pending (if unset)"} | finale covers 265-268 then jumps to 272/285 material — ep76→267 soft; season ends mid-arc | session 2026-08-23 · scripts/ingest/apply-research-batch-9.ts, docs/changelog.md §12.26, session scratchpad batch9/the-seven-deadly-sins.json |  |
+| `N35` | {"chapters":346} | 346 chapters (Weekly Shonen Magazine, ended 2020-03-25, 41 volumes): ja-WP's infobox 「全346話」, en-WP's chapter list 1 to 346, and Kodansha's vol 41 page, whose first-printing line names nine magazine issues, matching chapters 338 to 346. AniList 74485 reads 367, reason not found (the 24 unnumbered extras in the volumes do not sum to it). The series' own positions reach 346: with this total its last mapped chapter is the manga's last. Sean 2026-12-16: rule it. | Sean 2026-12-16 · docs/restructure/2026-12-15-rm82/wave1/the-seven-deadly-sins-total.json, docs/restructure/2026-12-15-rm82/wave1/verify-2026-12-15.md, https://www.kodansha.co.jp/comic/products/0000337855 |  |
 | `I43` | {"franchise":"the-seven-deadly-sins","title":"The Seven Deadly Sins","base":true} | The Seven Deadly Sins and Four Knights of the Apocalypse (the ruled separate sequel); one IP. | Sean 2026-09-05 · signed by Sean 2026-09-05 ("Sign the 39 / 97 franchise table"), the 2026-09-05 franchise bootstrap (connected components of series_relations ∪ AniList story / PARENT / SAME_UNIVERSE edges between owned entries; scripts/ingest/research/discovery/PROPOSAL.md §2), docs/franchise-rulings.md "Final rulings" Seven Deadly Sins |  |
 | `I45` | {"anilistId":99540,"standing":"filler","position":52.5,"note":"FILLER — the film adapts no page of the instrument: its story exists only as the film (+ its n… | Wave 5 (verified SOUND WITH NOTES): filler, [], 52.5 and adopted null reproduce on the official site (story / novelty / staffcast), Aniplex, マガポケ, ja-WP, en-WP and the fandom; the verifier replaced the verdict's 'never collected / no mainline number' discriminator (false for 「幻を求めて」, WSM 2018 No. 34) with the direction sentence in the note and dropped 'vol 34/35' (「真昼の決闘」 is vol 34). Sean 2026-09-06: filler, 52.5. Queued: the 7DS shelf (Cursed by Light 128740, Grudge of Edinburgh). | Sean 2026-09-06 · scripts/ingest/research/discovery/out/the-seven-deadly-sins__99540.json, scripts/ingest/research/discovery/verify/the-seven-deadly-sins__99540.md |  |
 

@@ -182,6 +182,69 @@ export const ENTRIES: RulingEntry<ChapterSpace>[] = [
     ruledOn: '2026-12-15',
     cite: ['docs/restructure/2026-12-12-rm58/s2c/totals/seraph-of-the-end-total.json', 'docs/restructure/2026-12-12-rm58/s2c/totals/verify-2026-12-15.md', 'https://www.viz.com/shonenjump/chapters/seraph-of-the-end'],
   },
+  // ---- RM82 wave 1 (2026-12-16): AniList's total read against the publisher's numbering. Researched 2026-12-15,
+  // verified by a second model with a plain client (R24): docs/restructure/2026-12-15-rm82/wave1/verify-2026-12-15.md.
+  // Each value is the last chapter's printed number. Volumes stay AniList's.
+  {
+    seriesId: 'ouran-high-school-host-club',
+    ruleId: 'N35',
+    value: { chapters: 83 },
+    reason:
+      "The main story ends on chapter 83 (LaLa 2010年11月号, 18 volumes): en-WP's chapter list has vol 18 as 'Chapters 80–83' and the series' wiki has no chapter after 83, only an epilogue extra; ja-WP's prose reaches 第80話. Both reached lineages follow the English edition's numbering; no Japanese 第N話 list was read. AniList 30030 reads 97, which is 83 + 10 Ouran extras + 4 stories of another Hatori work printed in the volumes (an inference: the arithmetic holds on en-WP's lists). Sean 2026-12-16: rule it.",
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-16',
+    cite: ['docs/restructure/2026-12-15-rm82/wave1/ouran-high-school-host-club-total.json', 'docs/restructure/2026-12-15-rm82/wave1/verify-2026-12-15.md'],
+  },
+  {
+    seriesId: 'kimi-ni-todoke-from-me-to-you',
+    ruleId: 'N35',
+    value: { chapters: 123 },
+    reason:
+      "The last chapter is 123 ('From Me To You'; Bessatsu Margaret, ended 2017-11-13, 30 volumes): ja-WP's infobox 「全123話」 (uncited there), en-WP's chapter list and the series' wiki. Vol 1 opens on a chapter 0, so the installments number 124: 123 is the last printed number, what 'runs to chapter N' means. The side-story run 番外編〜運命の人〜 (12 episodes, 3 volumes) is outside it. AniList 33378 reads 127, reason not found. No publisher page was reachable (Shueisha's was under maintenance). Sean 2026-12-16: rule it.",
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-16',
+    cite: ['docs/restructure/2026-12-15-rm82/wave1/kimi-ni-todoke-total.json', 'docs/restructure/2026-12-15-rm82/wave1/verify-2026-12-15.md'],
+  },
+  {
+    seriesId: 'delicious-in-dungeon',
+    ruleId: 'N35',
+    value: { chapters: 97 },
+    reason:
+      "97 numbered chapters (Harta, ended 2023-09-15, 14 volumes): ja-WP's infobox 「全97話」 and en-WP's chapter list, 1 to 97 with no gap. AniList 86082 reads 111, which is 97 + the 14 unnumbered 'Miscellaneous Monster Tales' bonuses, one a volume (an inference: the arithmetic holds). Sean 2026-12-16: rule it.",
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-16',
+    cite: ['docs/restructure/2026-12-15-rm82/wave1/delicious-in-dungeon-total.json', 'docs/restructure/2026-12-15-rm82/wave1/verify-2026-12-15.md'],
+  },
+  {
+    seriesId: 'the-seven-deadly-sins',
+    ruleId: 'N35',
+    value: { chapters: 346 },
+    reason:
+      "346 chapters (Weekly Shonen Magazine, ended 2020-03-25, 41 volumes): ja-WP's infobox 「全346話」, en-WP's chapter list 1 to 346, and Kodansha's vol 41 page, whose first-printing line names nine magazine issues, matching chapters 338 to 346. AniList 74485 reads 367, reason not found (the 24 unnumbered extras in the volumes do not sum to it). The series' own positions reach 346: with this total its last mapped chapter is the manga's last. Sean 2026-12-16: rule it.",
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-16',
+    cite: ['docs/restructure/2026-12-15-rm82/wave1/the-seven-deadly-sins-total.json', 'docs/restructure/2026-12-15-rm82/wave1/verify-2026-12-15.md', 'https://www.kodansha.co.jp/comic/products/0000337855'],
+  },
+  {
+    seriesId: 'dorohedoro',
+    ruleId: 'N35',
+    value: { chapters: 167 },
+    reason:
+      "167 numbered curses (ended 2018-09-12, 23 volumes): ja-WP's infobox 「全167話＋特別編」, en-WP's per-volume lists summing to 167, and the series' wiki ('Curse 167'). AniList 31133 reads 191, which is 167 + 23 bonus curses, one a volume, + the special chapter in vol 23 (an inference: the arithmetic holds). Sean 2026-12-16: rule it.",
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-16',
+    cite: ['docs/restructure/2026-12-15-rm82/wave1/dorohedoro-total.json', 'docs/restructure/2026-12-15-rm82/wave1/verify-2026-12-15.md'],
+  },
+  {
+    seriesId: 'masamune-kun-s-revenge',
+    ruleId: 'N35',
+    value: { chapters: 49 },
+    reason:
+      "A SCOPE ruling, not only a count: the ten main volumes end on chapter 49 ('Dead or Love?', Comic Rex 2018年8月号), the story the anime adapts. The publisher numbers the after-story as volume 11 (政宗くんのリベンジ (11) after school; chapters 50 to 56 in the English edition's list), and the sequel 'engagement' is a separate series: both are outside this space by Sean's ruling. Medium confidence on 49 as a number: it is the English edition's numbering (en-WP following Seven Seas, and a second index); no Japanese 第N話 was read, and four half-numbered extras sit beside the 49. AniList 76716 reads 54, reason not found. Sean 2026-12-16: 49.",
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-16',
+    cite: ['docs/restructure/2026-12-15-rm82/wave1/masamune-kuns-revenge-total.json', 'docs/restructure/2026-12-15-rm82/wave1/verify-2026-12-15.md', 'https://data.ichijinsha.co.jp/detail/75806799'],
+  },
 ];
 
 export const CHAPTER_SPACE_OVERRIDES: Record<string, ChapterSpace> = toRecord(ENTRIES);
