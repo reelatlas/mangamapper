@@ -2023,3 +2023,18 @@ Nothing reads the table yet. Removed on my yes, each read first as 0 commits ahe
 
 No stored value changed in stage 2d after RM78's rows. The research agent's definition gained a trap from the wave: a catalog's chapter figure is not the publisher's count until read against it.
 
+### Landed: the labels' move and six ruled totals (2026-12-16, on my yes to calls 10 to 12)
+
+| Step | When (UTC) | Read back |
+|---|---|---|
+| L2 merged, the full gate | 00:5x | 1,055 tests; browser suite 34 passed, 2 skipped; `eca21f15` |
+| Six entries in `CHAPTER_SPACE_OVERRIDES`, the bundles rebuilt, the system census, the full gate | 01:00 | lib hash `43474426b07e…` current in every bundle; `7be1b54f` |
+| The healer's dry run | 01:00 | the six totals and nothing else: 111 → 97, 191 → 167, 127 → 123, 54 → 49, 97 → 83, 367 → 346; no status would change |
+| Deploy of the five functions | 01:00:39 | exit 0; after the hourly run of 00:40 |
+| `heal-source-status` | 01:00:41 | 6 totals changed on 6 series (`ingest_runs` 4206); a second dry run 0; the six rows read back |
+| One real run (`refresh-mu`) | 01:00:52 | `ingest_runs` 4207: ok |
+| Push of `main` | 01:01 | `7be1b54f` on `origin/main` |
+| The census of the live data | 01:0x | `label_outside_list` 0 (it reads the new table's five columns now); `source_status_drift`, `source_status_untold`, `source_totals_drift` 0; `ruling_violation` 1, Detective Conan 1223 as before |
+
+**Stored values changed, all on my yes:** `total_chapters` on six series. Ten totals are now ruled against the publisher's numbering since 2026-12-15; 39 of RM82's 47 remain for research.
+
