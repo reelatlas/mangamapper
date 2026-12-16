@@ -1,0 +1,220 @@
+# RM78 step 3: the waiting lists read into rows (from 2026-12-16)
+
+My go: call 13 of 2026-12-16 ("Call 13, yes"), on the card drafted in
+`docs/restructure/2026-12-12-rm58/wave4b.md` ▸ "Stage 2d". My words at the start of this sitting: "ready to proceed
+as you recommend ... if we can run lots of parallel tasks, let's really push the limits". This file is the step's
+record: the card, the shape a reading comes back in, every brief, then what ran.
+
+## The card
+
+- **What:** the lists that wait in `chapter_anchors.chapters_adapted`, read into `episode_chapters` rows
+- **Counted today, from the rows (2026-12-16 01:4x UTC):** 3,285 waiting; 324 hold no sentence and 85 wait for RM80, so 2,876 are for reading, on 165 series
+- **By reason:** a worded entry 1,664; a chapter another position names 580 (131 by the greedy naming alone); outside START to END 298; cannot be counted 261; its neighbor cannot be counted 70; listed twice 3
+- **Depth:** standard for the three builds; full for the reading
+- **Order:** three builders now; a blind read of each before it is leaned on; the top-up's dry run to me; the trial of 12 series on two models; the wave
+- **Lineup, builds:** three builders (Opus), each in its own worktree from the commit this file is pushed in
+- **Budgets:** N 70 calls, X 150, W 150; about 0.7 million agent tokens; blind reads 0.3 million
+- **Stops:** nothing merges red; no row is written before I have seen its dry run; the migration is applied by the session
+
+## Decided by the session, by principle (mine to reverse)
+
+1. **The greedy naming is narrowed by one rule, the page list.** Inside one parenthesis, once a page marker has set
+   a number aside, the numbers after it are pages too for as long as only digits, hyphens, commas, spaces and `~`
+   stand between them: `17 (p.1-2, 6-23, 33-37, 39-40)` names 17 and nothing else. A letter ends the list. Read
+   from the 131 lists the greedy naming alone holds (`greedy-held.jsonl`): about 85 are held by such a list and
+   nothing else. Not narrowed, because one or two lists do not earn a rule (S69): a count of pages (`last 5
+   pages`), a season (`S1`), a part (`pt.1`), a page total (`of 18`); those stay held and go to the agents.
+2. **A reading keeps its position's owner.** A row read from a stored sentence is `written_by` that position's
+   `source`, its `source_kind` and `certainty` as `WRITER_PROVENANCE` gives them (the fact is still the guide's or
+   the researcher's), and its `verdict` names the reading's file. The model's reading is a way of reading the same
+   words, not a new source.
+3. **A position's rows are written whole by one database function.** One call replaces every row of a position in
+   one transaction, so a list is never half-written (the platform's own mechanism: a function, since the REST
+   layer has no transactions). A derivation writer (`afg`, `afg-continua`, `mu`) never replaces rows a `manual` or
+   `wiki` writer owns (`P8`).
+4. **An agent reads only the words.** No outside source. A list its own words do not settle comes back as
+   `needs_research` with the question.
+
+## The shape of a reading (the contract between the packets, the agents, the check and the writer)
+
+A packet is what an agent is given, one file a series. A reading is what it returns, one file a series:
+
+```json
+{
+  "series_id": "world-trigger",
+  "lists": [
+    {
+      "episode": 85,
+      "sentence": "157 (p.10-19), 158-159, 160 (p.1-11, 14-16)",
+      "outcome": "rows",
+      "rows": [
+        { "chapter": 157, "extent": "partially_adapted", "pages_from": 10, "pages_to": 19, "reshown": false, "first_episode": null, "work": null, "volume": null, "note": null, "read_from": "157 (p.10-19)" },
+        { "chapter": 158, "extent": "whole", "pages_from": null, "pages_to": null, "reshown": false, "first_episode": null, "work": null, "volume": null, "note": null, "read_from": "158-159" },
+        { "chapter": 159, "extent": "whole", "pages_from": null, "pages_to": null, "reshown": false, "first_episode": null, "work": null, "volume": null, "note": null, "read_from": "158-159" },
+        { "chapter": 160, "extent": "partially_adapted", "pages_from": 1, "pages_to": 11, "reshown": false, "first_episode": null, "work": null, "volume": null, "note": null, "read_from": "160 (p.1-11, 14-16)" },
+        { "chapter": 160, "extent": "partially_adapted", "pages_from": 14, "pages_to": 16, "reshown": false, "first_episode": null, "work": null, "volume": null, "note": null, "read_from": "160 (p.1-11, 14-16)" }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": null
+    }
+  ]
+}
+```
+
+- `sentence` is the packet's sentence, copied character for character
+- `outcome` is `rows` or `needs_research`; the second has no rows and a `question`
+- the order of `rows` is the list's order (`seq` is made from it)
+- `extent` is one of the table's five words; `reshown` with `first_episode` where the words name the earlier episode
+- `read_from` is the exact stretch of the sentence a row was read from
+- `left_out` names a chapter the sentence mentions that this episode does not adapt, each with a `why` (`{ "chapter": 79, "why": "held back to ep 32" }`)
+- `remark` is free: a disagreement between the sentence and the stored START and END goes there
+
+## Every builder
+
+1. **Start.** Your worktree begins at the commit this file was pushed in; read `git log -1` first. Run `npm ci`
+   once. Read `CLAUDE.md` (the hard invariants, the commits section) and
+   `docs/restructure/2026-12-14-rm78/DESIGN.md` §2 and §3 before your first edit.
+2. **Not yours.** Another builder's files (the table below); `supabase/functions/refresh-*/index.ts` (the built
+   bundles: never run `build-functions.ts`; the session rebuilds them at the merge); the database (you have no
+   `.env.ingest`: no script of `scripts/ingest/` is run against anything, a dry run included; the session runs
+   every dry run); `main`; a push. If your piece needs a line in another builder's file, do not write it: say the
+   exact line in your reply.
+3. **Rules.** A rule lives in `scripts/ingest/lib/` and is never inlined at a call site (`P2`). No fix that works
+   for one series only (`P9`). A new script is registered where `convert-episode-chapters.ts` is
+   (`scripts/ingest/rosters.ts`, `docs/runbook.md`) and described where the table is (`docs/architecture.md`).
+4. **Tests.** Each rule has a case that fails before it and passes after, beside the file's existing tests
+   (`*.test.ts`, run by `npm test`). A new file of cases is run 20 times before the gate.
+5. **Commits.** One change a commit, conventional prefix, subject under 72 characters, `RM78 step 3` and the
+   ledger ids in the body. Each commit is made on the gate's exit status, in one line, the gate taking a slot:
+   `python3 -I ~/Projects/claude-kit/tooling/gate-slot.py -- sh -c 'npx tsc -b --noEmit && npm run lint && npm test && npm run build && npm run ledger:check && npm run palette:check && npm run fields:check && npm run e2e && node scripts/kit-shape.mjs' > <your folder>/gate-<n>.txt 2>&1 && npx tsc -b --noEmit && git add -A && git commit -m "..."`
+   (the second `npx tsc` is on purpose: the commit hook looks for the gate's first step in the line). Your folder
+   is `/private/tmp/claude-501/s/201709156859/scratchpad/step3/<your letter>/` (make it). A timeout in the browser
+   suite is read as load first: look at the file, wait a minute, run the line again once; a second failure is
+   reported, not retried.
+6. **Stop** at your budget of tool calls and report what stands. What you could not finish is left out of the
+   commits, and said.
+7. **Reply**, as text, ten lines: what was built; each commit's hash and subject; the gate's last result word for
+   word; what the brief asked that was not done, and why; every line you need in another builder's file; every
+   migration you wrote (its file, and what it changes in the live database); what a dry run of any script you
+   changed would now print, in a line; the files changed; your tool-call count. American spelling; where you
+   write words I will read, they are in my voice ("my yes", "my ruling"), never "he".
+
+| builder | what | files it owns | budget |
+|---|---|---|---|
+| N | the greedy naming narrowed | `scripts/ingest/lib/episode-chapters-convert.ts`, `episode-chapters-convert.test.ts` | 70 calls |
+| X | the writer of a position's rows, and the converter's top-up | `scripts/ingest/lib/episode-chapters-write.ts` and its test, `scripts/ingest/lib/episode-chapters.ts` and its test, `scripts/ingest/convert-episode-chapters.ts`, one new migration under `supabase/migrations/`, `src/integrations/supabase/types.ts` if the function must be typed there, `scripts/ingest/lib/db.ts` only if a dry run must refuse the new call | 150 calls |
+| W | the packets, the reading's check, the reading turned into rows | new `scripts/ingest/lib/episode-chapter-readings.ts` and its test, new `scripts/ingest/episode-chapter-packets.ts`, new `scripts/ingest/check-episode-chapter-readings.ts` | 150 calls |
+
+X and W each add a line to `scripts/ingest/rosters.ts`, `docs/runbook.md` and `docs/architecture.md`: merged one
+after the other, the second by hand where the lines meet.
+
+## Builder N: the greedy naming narrowed
+
+**Goal.** `chaptersNamedAnywhere` and the proof's second reading of the same thing (written by hand, apart from
+it: check 9, "whole rows whose chapter any other position's sentence names anywhere = 0") both stop reading the
+numbers of a page list as chapters, by decision 1 above, and nothing else about either changes.
+
+**The rule, in its words.** Inside one parenthesis, once a page marker (`p`, `pp`, `page`, `pages`, each with or
+without a dot and a space, as the reading already knows them) has set a number aside, each number after it is a
+page too for as long as only digits, hyphens, commas, spaces and `~` stand between it and the number before. The
+first letter, or the closing parenthesis, ends the list; a number after that is read as before.
+
+| sentence | names before | names after |
+|---|---|---|
+| `16, 14 (p.21-24), 15 (p.10), 17 (p.1-2, 6-23, 33-37, 39-40)` | 16, 14, 15, 17, and 6 to 23, 33 to 37, 39, 40 | 16, 14, 15, 17 |
+| `32 (pp.1-5, 9-29, 33-38), 33 (pp.1-26), 34 (pp.28-30), 35, 36 (pp.1-14)` | 32 to 36, and 9 to 29, 33 to 38 | 32, 33, 34, 35, 36 |
+| `91 (p1-2, 6-19), 92, 93` | 91, 92, 93, and 6 to 19 | 91, 92, 93 |
+| `1 (graft: p25, 36, 44-65 — bulk of ch 1 backstory as flashback), 11` | 1, 11, 36, 44 to 65 | 1, 11 |
+| `169-171 + ch 172 pp 3-6 (the Shachi/Lin exchange at the shore)` | 169, 170, 171, 172 | the same (no parenthesis holds the list; unchanged) |
+| `56 (+start of 57; ch-55 recap; ch-60 bit)` | 56, 57, 55, 60 | the same |
+| `58 (last 5 pages), 59-60` | 58, 59, 60, 5 | the same (a count of pages is not narrowed) |
+| `212 (pp. 2-10 of 18 — first-time pages)` | 212, 18 | the same (`of` is a letter: the list has ended) |
+| `68, 69 (p.2, 4, 6-8, 10, 11), Kalego Gaiden 1` | 68, 69, 4, 6, 7, 8, 10, 11, 1 | 68, 69, 1 |
+
+Each row is a test case, for both readings. The 131 lists the greedy naming alone holds today, each with the
+sentences that hold it, are `docs/restructure/2026-12-16-rm78-step3/greedy-held.jsonl`: a test reads that file and
+holds, list by list, whether it is still held by the greedy reading of its partners' sentences (commit the
+expected answer as a second fixture beside your test, made by your code and then read by you, every line: a list
+that stops being held must be one whose every holding number sat in a page list). Say the count that clears.
+
+**Ruled out.** Any other narrowing (a count of pages, `S1`, `pt.1`, `of 18`); any change to what the converter
+writes for a list it already converts; `DESIGN.md` (the session amends §3's words).
+
+## Builder X: the writer of a position's rows, and the converter's top-up
+
+**Goal.** One writer through which every later write of `episode_chapters` goes: a position's rows written whole
+or replaced whole in one transaction, held to a dry run's counts; and a top-up mode of
+`convert-episode-chapters.ts` that writes the lists the converter converts and the table does not hold yet.
+
+1. **The row type.** `EpisodeChapterRow` in `lib/episode-chapters-convert.ts` types `pages_from`, `note`, `work`
+   and others as `null` because step 2 wrote none. Add the stored row's full type to `lib/episode-chapters.ts`
+   (every column of the migration `20261215100000` but the key and the times, each with the type the column
+   holds) and have the writer take it; do not edit `episode-chapters-convert.ts` (N's file): its narrow type is
+   assignable to the full one.
+2. **The function.** A migration that only adds one Postgres function taking a batch of lists (each: the series,
+   the episode or the watch position, and its rows in order). For each list, in the one transaction of the call:
+   delete that position's rows, insert the new ones with `seq` 1, 2, 3 in the order given, and return for each
+   list how many rows were deleted and inserted. It runs with the caller's rights, and `execute` is revoked from
+   `public`, `anon` and `authenticated` and granted to `service_role` only: read `~/Projects/claude-kit/practices/backend-and-data.md`
+   (its headings, then the sections on functions and grants) and `~/Projects/claude-kit/practices/pitfalls.md` ▸
+   supabase before writing it. An empty list of rows for a position is refused (this writer never empties a
+   position). The table's own checks stay the judge of a row.
+3. **The lib writer** (`lib/episode-chapters-write.ts`, tested over a fake client as `writeRows` is): given the
+   lists to write and the mode. A dry run reads the table's rows for those positions and says, list by list:
+   new (the position holds no row), the same (its stored rows equal the new ones, column for column: skipped,
+   never rewritten), or a replacement (old rows beside new). `--apply` needs `--expect-rows N` and
+   `--expect-lists M` from the dry run that was read, refuses on any difference before a write, sends chunks of
+   lists through the function, reads the answer of each, and reads the table back at the end; a replacement is
+   refused unless `--replace` is given too. `P8`: a list whose new rows are `written_by` `afg`, `afg-continua` or
+   `mu` never replaces stored rows `written_by` `manual` or `wiki`; that list is refused and named, and nothing of
+   the run is written. One ingest run opened and closed, as `writeRows` does. Keep `writeRows` only if something
+   still calls it.
+4. **The top-up** (`convert-episode-chapters.ts --top-up`, with `--dry-run` or `--apply --expect-rows N
+   --expect-lists M`): compute every list as today; for a position the table already holds, the stored rows must
+   equal the computed ones (a difference is listed, and stops the run: the top-up never replaces); write only the
+   lists the table does not hold. The dry run prints the counts, and every new list with its sentence and rows
+   (there will be about a hundred, and I read each). The existing `--dry-run` and `--apply` of the empty table
+   keep working as they do.
+
+**Ruled out.** Any reader of the table; the readings (W's); the bundles.
+
+## Builder W: the packets, the reading's check, the reading turned into rows
+
+**Goal.** What the step 3 agents are handed and what holds their answer: a read-only exporter of one packet a
+series, a check that holds a reading to its packet, and a pure function that turns a checked reading into the
+table's rows. The shape of a reading is "The shape of a reading" above; its type lives in your lib file.
+
+1. **The packet** (`episode-chapter-packets.ts --out <folder>`, read-only; no default folder; `--series a,b` to
+   narrow): for every series with a list that waits for a reading (every wait reason of the converter but
+   `no_sentence` and `work_not_stored`), one JSON file: the series' id, its title and its kind of source, and each
+   waiting list with its episode, the episode's title and type, its sentence, its wait reason and the converter's
+   `why`, its stored START and END, the notes stored on that position (find where the app reads an episode's
+   notes from, and read the same place), the sentences of the two positions before and the two after with their
+   START and END, and the sentence of every position the converter names as holding it (`partners`). It also
+   writes `index.json`: every series with its count of lists by reason. Use `convertSeries` for the waiting lists:
+   no second reading of what waits.
+2. **The check** (`lib/episode-chapter-readings.ts`, pure; the script `check-episode-chapter-readings.ts --packets
+   <folder> --readings <folder>` prints a line a list and exits nonzero on any failure). A reading passes when:
+   every list of its packet is answered once and no other; `sentence` equals the packet's, character for
+   character; `outcome` is one of the two, with rows on one and a question on the other; each row's `extent` is
+   one of the table's five, its pages in order, `first_episode` only with `reshown` and lower than the episode;
+   each `read_from` is a stretch of the sentence; every chapter the sentence could name is a row or is in
+   `left_out` with a `why`, and no row holds a chapter the sentence could not name. "Could name" is
+   `chaptersNamedAnywhere` of the sentence together with every whole number inside a span the sentence writes
+   (`12-15` could name 12, 13, 14, 15) and every number with a decimal it writes out (`34.5`). The same chapter
+   twice in one list is allowed only where the two rows differ in pages, extent or `reshown`. A failure names the
+   list and the rule it broke, in words an agent can act on.
+3. **Rows from a reading** (pure): a checked reading and its packet give the stored rows: `seq` from the order,
+   `written_by` the position's `source`, `source_kind` and `certainty` from `WRITER_PROVENANCE`, `verdict` the
+   reading file's path as given by the caller, `watch_position` null. Its row type: until X's full type lands,
+   declare the type you need in your own file and say so in your reply; the session joins the two at the merge.
+
+`chaptersNamedAnywhere` is N's to change while you build: import it, do not copy it, and write no test that
+depends on what it names for a page list.
+
+**Ruled out.** Any write to the database; the writer (X's); the agents' brief (the session's).
+
+## As it ran
+
+(written as each piece lands)

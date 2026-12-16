@@ -1,0 +1,146 @@
+# RM82 wave 2: the 39 chapter totals left for research (2026-12-16)
+
+My go: call 13 of 2026-12-16 ("Call 13, yes"), which folded the remaining totals into step 3's plan, and my words
+the same day: "if we can run lots of parallel tasks, let's really push the limits". The run's record is this file.
+
+## The card
+
+- **What:** the 39 closed series of `../sort/research_ranked.txt` (ranks 9 to 47), each chapter total read against the publisher's own numbering
+- **Depth:** standard: one research agent a pair of series, a verifier on a second model over every verdict
+- **Lineup:** 20 `research-agent` (Opus, the project's own role), two series each; then `verdict-verifier` (Fable, one a batch of about ten verdicts, a plain client)
+- **Width:** all 20 sent at once; the harness queues them. What they contend for is the two Wikipedias, so each keeps to one request a second a site
+- **Budget:** 40 tool calls an agent; about 3 million agent tokens for the research, 0.8 million for the verifying
+- **Stops:** nothing is written to the database; every correction is a ruling put to me with its before and after
+- **Kept:** the verdicts in this folder, one JSON a series; the verifier's report beside them
+
+## The brief (every agent gets this, then its two series)
+
+A narrow record question for the mangaMapper catalog, two series, one fact each: how many chapters the finished manga
+has by its publisher's own numbering. Read your agent definition first and follow it, above all its rule on how a
+page is fetched: a plain client name on every request from the first; a page that refuses, shows a CAPTCHA or asks
+for a login is "could not reach", reported with the page you were on just before, and never tried another way (no
+other client name, no mirror, no cached or archived copy); nothing personal in any request. At most one request a
+second to any one site. 2+ independent sources with citations; instant answers and content farms are cross-check
+only. You never touch the database, and you write no file in the repo.
+
+Why this matters: on ten of the fourteen series checked this week, AniList's chapter total was not the publisher's
+count (extras in the volumes, a one-shot, web installments, an after-story volume). Our catalog stores AniList's
+total, and a page says "the manga runs to chapter N" from it.
+
+For each series:
+
+1. The last numbered chapter of the main serialization, as the publisher or the collected volumes number it (the
+   printed number), and the count of installments where that differs (a chapter 0, a split chapter). Say both.
+2. Whether there are extras one catalog counts and another does not (side stories, a 番外編 run, omake, specials, an
+   after-story or sequel volume the publisher numbers on from the main one), named with their count. Where the
+   publisher numbers an after-story on, give both figures and call it a scope call: do not pick.
+3. The date the serialization ended, and the number of volumes.
+4. Then: the figure that is the publisher's main-story numbering, or "cannot be settled". An honest gap beats a
+   plausible guess.
+
+Sources, in this order of weight: the publisher's own series or volume pages and the final volumes' contents (try
+the publisher's own product pages before saying they were not found); the Japanese Wikipedia article's infobox and
+volume list, read through its API
+(`https://ja.wikipedia.org/w/api.php?action=parse&page=<title>&prop=wikitext&format=json&formatversion=2`); the
+English publisher's chapter or volume list; a news report of the ending; then MangaUpdates and AniList as the two
+records in dispute. MangaUpdates' `latest_chapter` is a release record of scanlations: it is never a source for the
+total and is counted as a lineage nowhere. A catalog that may copy AniList (MangaDex) is a cross-check only. Say
+where a citation sits: a reference on the end date does not cite the chapter count beside it.
+
+Output: one verdict JSON a series, in `/private/tmp/claude-501/s/201709156859/scratchpad/rm82w2/verdicts/` (the folder exists), named `<slug>-total.json`, in the shape
+of `docs/restructure/2026-12-15-rm82/wave1/dorohedoro-total.json`, with two fields at the top that a script reads:
+`"call"`, one of `"correct"`, `"keep"`, `"scope_call"`, `"cannot_be_settled"`; and `"proposed_total"`, the number
+the stored total should be (the stored figure itself on `"keep"`; `null` on the last two). Every other figure in
+the file must agree with those two. Each source with its URL, the exact words or figure quoted, and the date read;
+why the catalogs differ, marked "found" or "inferred", with the sum where one holds (main + extras = AniList's);
+what could not be reached. Write the file as you go, so a stop leaves it.
+
+Budget: 40 tool calls for both series. Reply as text, at most 300 words: for each series the call, the proposed
+total and the confidence, the two strongest sources with what each says word for word, the reason for the
+difference marked found or inferred, what you could not reach (the page before and the page that refused), then
+your tool-call count and the file paths. American spelling.
+
+## The series, by agent
+
+### Agent 01
+- **Komi Can’t Communicate** (slug `komi-cant-communicate`): stored total 537 (AniList's, 37 volumes); MangaUpdates' release record 500 (its status line: "37 Volumes (Complete)"); our mapping reaches chapter 129
+- **Blood Blockade Battlefront** (slug `blood-blockade-battlefront`): stored total 33 (AniList's, 10 volumes); MangaUpdates' release record 30 (its status line: "10 Volumes (Complete)"); our mapping reaches chapter 30
+
+### Agent 02
+- **You and I Are Polar Opposites** (slug `you-and-i-are-polar-opposites`): stored total 76 (AniList's, 8 volumes); MangaUpdates' release record 65 (its status line: "8 Volumes (Complete)"); our mapping reaches chapter 65
+- **ReLIFE** (slug `relife`): stored total 238 (AniList's, 15 volumes); MangaUpdates' release record 222 (its status line: "15 Volumes (Complete)  "); our mapping reaches chapter 222
+
+### Agent 03
+- **Elfen Lied** (slug `elfen-lied`): stored total 113 (AniList's, 12 volumes); MangaUpdates' release record 107 (its status line: "12 Volumes (Complete)"); our mapping reaches chapter 71
+- **Attack on Titan** (slug `attack-on-titan`): stored total 141 (AniList's, 34 volumes); MangaUpdates' release record 139 (its status line: "34 Volumes (Complete)"); our mapping reaches chapter 139
+
+### Agent 04
+- **My Dress-Up Darling** (slug `my-dress-up-darling`): stored total 119 (AniList's, 15 volumes); MangaUpdates' release record 115 (its status line: "15 Volumes (Complete)"); our mapping reaches chapter 81
+- **Soul Eater** (slug `soul-eater`): stored total 117 (AniList's, 25 volumes); MangaUpdates' release record 113 (its status line: "25 Tankoubon Volumes (Complete)  "); our mapping reaches chapter 39
+
+### Agent 05
+- **Akame ga Kill!** (slug `akame-ga-kill`): stored total 80 (AniList's, 15 volumes); MangaUpdates' release record 78 (its status line: "15 Volumes (Complete)"); our mapping reaches chapter 38
+- **Food Wars!** (slug `food-wars`): stored total 324 (AniList's, 36 volumes); MangaUpdates' release record 315 (its status line: "36 Volumes (Complete)"); our mapping reaches chapter 315
+
+### Agent 06
+- **Vinland Saga** (slug `vinland-saga`): stored total 224 (AniList's, 29 volumes); MangaUpdates' release record 220 (its status line: "29 Volumes (Complete)"); our mapping reaches chapter 101
+- **OSHI NO KO** (slug `oshi-no-ko`): stored total 171 (AniList's, 16 volumes); MangaUpdates' release record 166 (its status line: "16 Volumes (Complete)"); our mapping reaches chapter 127
+
+### Agent 07
+- **Demon Slayer: Kimetsu no Yaiba** (slug `demon-slayer-kimetsu-no-yaiba`): stored total 207 (AniList's, 23 volumes); MangaUpdates' release record 205 (its status line: "23 Volumes (Complete)"); our mapping reaches chapter 139
+- **Dr. STONE** (slug `dr-stone`): stored total 236 (AniList's, 27 volumes); MangaUpdates' release record 232 (its status line: "27 Volumes (Complete)"); our mapping reaches chapter 232
+
+### Agent 08
+- **A Certain Scientific Railgun** (slug `a-certain-scientific-railgun`): stored total 180 (AniList's, 21 volumes); MangaUpdates' release record 170 (its status line: "21 Volumes (Completed)"); our mapping reaches chapter 96
+- **Twin Star Exorcists** (slug `twin-star-exorcists`): stored total 142 (AniList's, 35 volumes); MangaUpdates' release record 134 (its status line: "35 Volumes (Complete)"); our mapping reaches chapter 15
+
+### Agent 09
+- **Shugo Chara!** (slug `shugo-chara`): stored total 55 (AniList's, 12 volumes); MangaUpdates' release record 48 (its status line: "12 Volumes (Complete)  "); our mapping reaches chapter 41
+- **Kamisama Kiss** (slug `kamisama-kiss`): stored total 154 (AniList's, 25 volumes); MangaUpdates' release record 149 (its status line: "25 Volumes + 25.5 (Complete)"); our mapping reaches chapter 149
+
+### Agent 10
+- **Beelzebub** (slug `beelzebub`): stored total 252 (AniList's, 28 volumes); MangaUpdates' release record 240 (its status line: "28 Volumes (Complete)"); our mapping reaches chapter 121
+- **Deadman Wonderland** (slug `deadman-wonderland`): stored total 58 (AniList's, 13 volumes); MangaUpdates' release record 57 (its status line: "13 Volumes (Complete)"); our mapping reaches chapter 21
+
+### Agent 11
+- **To Love Ru** (slug `to-love-ru`): stored total 167 (AniList's, 18 volumes); MangaUpdates' release record 162 (its status line: "18 Volumes (Complete)"); our mapping reaches chapter 162
+- **Call of the Night** (slug `call-of-the-night`): stored total 203 (AniList's, 20 volumes); MangaUpdates' release record 200 (its status line: "20 Volumes (Complete)"); our mapping reaches chapter 97
+
+### Agent 12
+- **My Hero Academia: Vigilantes** (slug `my-hero-academia-vigilantes`): stored total 133 (AniList's, 15 volumes); MangaUpdates' release record 126 (its status line: "15 Volumes (Complete)"); our mapping reaches chapter 66
+- **JUJUTSU KAISEN** (slug `jujutsu-kaisen`): stored total 272 (AniList's, 30 volumes); MangaUpdates' release record 271 (its status line: "30 Volumes (Complete)"); our mapping reaches chapter 180
+
+### Agent 13
+- **Claymore** (slug `claymore`): stored total 159 (AniList's, 27 volumes); MangaUpdates' release record 155 (its status line: "27 Volumes (Complete)"); our mapping reaches chapter 59
+- **Boruto: Naruto Next Generations** (slug `boruto-naruto-next-generations`): stored total 81 (AniList's, 20 volumes); MangaUpdates' release record 80 (its status line: "20 Volumes (Complete)"); our mapping reaches chapter 67
+
+### Agent 14
+- **Fairy Tail** (slug `fairy-tail`): stored total 549 (AniList's, 63 volumes); MangaUpdates' release record 545 (its status line: "63 Volumes (Complete)"); our mapping reaches chapter 545
+- **Undead Unluck** (slug `undead-unluck`): stored total 244 (AniList's, 27 volumes); MangaUpdates' release record 239 (its status line: "27 Volumes (Complete)"); our mapping reaches chapter 53
+
+### Agent 15
+- **Boarding School Juliet** (slug `boarding-school-juliet`): stored total 121 (AniList's, 16 volumes); MangaUpdates' release record 119 (its status line: "16 Volumes (Complete)"); our mapping reaches chapter 19
+- **Chrono Crusade** (slug `chrono-crusade`): stored total 59 (AniList's, 8 volumes); MangaUpdates' release record 56 (its status line: "8 Volumes (Complete)"); our mapping reaches chapter 30
+
+### Agent 16
+- **Prison School** (slug `prison-school`): stored total 279 (AniList's, 28 volumes); MangaUpdates' release record 277 (its status line: "28 Volumes (Complete)"); our mapping reaches chapter 82
+- **MF GHOST** (slug `mf-ghost`): stored total 275 (AniList's, 23 volumes); MangaUpdates' release record 262 (its status line: "23 Volumes (Complete)"); our mapping reaches chapter 57
+
+### Agent 17
+- **Blade of the Immortal (ONA)** (slug `blade-of-the-immortal-ona`): stored total 219 (AniList's, 30 volumes); MangaUpdates' release record 206 (its status line: "30 Volumes (Complete)  "); our mapping reaches chapter 206
+- **Yu Yu Hakusho: Ghostfiles** (slug `yu-yu-hakusho-ghostfiles`): stored total 176 (AniList's, 19 volumes); MangaUpdates' release record 175 (its status line: "19 Volumes (Complete)  "); our mapping reaches chapter 175
+
+### Agent 18
+- **Rave Master** (slug `rave-master`): stored total 298 (AniList's, 35 volumes); MangaUpdates' release record 289 (its status line: "35 Volumes (Complete)"); our mapping reaches chapter 95
+- **Zatch Bell!** (slug `zatch-bell`): stored total 324 (AniList's, 33 volumes); MangaUpdates' release record 323 (its status line: "33 Tankoubon Volumes (Complete)  "); our mapping reaches chapter 212
+
+### Agent 19
+- **Hellsing** (slug `hellsing`): stored total 92 (AniList's, 10 volumes); MangaUpdates' release record 95 (its status line: "10 Volumes (Complete)"); our mapping reaches chapter 12
+- **Cardcaptor Sakura** (slug `cardcaptor-sakura`): stored total 50 (AniList's, 12 volumes); MangaUpdates' release record 51 (its status line: "12 Volumes (Complete)  "); our mapping reaches chapter 50
+
+### Agent 20
+- **Elemental Gelade** (slug `elemental-gelade`): stored total 96 (AniList's, 18 volumes); MangaUpdates' release record 90 (its status line: "18 Volumes (Complete)"); our mapping reaches chapter None
+
+## As it ran
+
+(written when the wave lands)
