@@ -151,6 +151,17 @@ its `ingest_runs` row and nothing else. It is refused unless it computes exactly
 N rows, while the table holds a row, or on any failed check. Both flags together
 are refused, and so is neither.
 
+RM78 step 3 adds two event entries of the HEAL roster, both read-only.
+`episode-chapter-packets.ts --out <folder>` writes the agents' packets: one JSON
+file a series for every list the converter leaves waiting for a reading (every
+wait reason but `no_sentence` and `work_not_stored`), and `index.json` with each
+series' lists by reason. It reads the database and writes files only, and is
+refused when the folder already holds a file. `check-episode-chapter-readings.ts
+--packets <folder> --readings <folder>` holds every reading to its packet,
+prints a line a list, and exits nonzero on any failure; it runs before any
+reading is turned into rows (`lib/episode-chapter-readings.ts#rowsFromReading`).
+Both take `--series a,b` to narrow.
+
 Research batches since batch 18 apply through the standing ruling maps and
 `npm run heal` — there is no `apply-research-batch-N.ts` any more
 (`scripts/ingest/research/batch18/{validate,curate}.ts` are the landing and
