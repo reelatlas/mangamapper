@@ -33,6 +33,7 @@ import {
   applyPlan,
   heldElsewhere,
   listWords,
+  splitByReading,
   listsOf,
   planWrite,
   positionKey,
@@ -110,8 +111,10 @@ async function topUp(positions: number, seriesCount: number, all: SeriesConversi
   // (no chapter_anchors row; a film's or an OVA's watch position, which the converter never reads): named, never
   // written or stopped on here, since their reading is step 3's
   const outcome = new Map(all.flatMap((s) => s.lists.map((l) => [positionKey({ series_id: s.seriesId, episode: l.episode, watch_position: null }), l] as const)));
-  const elsewhere = heldElsewhere(lists, plan.read);
+  // a position whose every row carries a verdict was written from a reading, never by the converter: counted, not named
+  const { converter: elsewhere, fromReading } = splitByReading(heldElsewhere(lists, plan.read));
   line(`\nHeld, but the converter now leaves it waiting or no longer sees it: ${elsewhere.length} (nothing written there; their reading is step 3's)`);
+  line(`  ${fromReading.length} positions hold rows written from a reading: not the converter's`);
   for (const h of elsewhere) {
     const o = outcome.get(positionKey(h.position));
     const why = !o ? 'the converter no longer sees this position' : o.wait ? `waits: ${o.wait} (${WAIT_WORDS[o.wait]})${o.why ? `, ${o.why}` : ''}` : 'converted, yet not among the lists (a fault: look)';

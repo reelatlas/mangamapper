@@ -221,6 +221,14 @@ export function heldElsewhere(lists: readonly Position[], stored: readonly HeldR
     .sort((a, b) => a.position.series_id.localeCompare(b.position.series_id) || (a.position.episode ?? Infinity) - (b.position.episode ?? Infinity) || (a.position.watch_position ?? Infinity) - (b.position.watch_position ?? Infinity));
 }
 
+/** the held positions no list covers, split: those whose every row carries a `verdict` were written from a reading,
+ * never by the converter, so the top-up counts them in a line; a position with any row whose verdict is empty is
+ * named, as the converter's own rows the converter no longer converts */
+export function splitByReading<T extends { rows: readonly StoredEpisodeChapterRow[] }>(held: readonly T[]): { converter: T[]; fromReading: T[] } {
+  const fromReading = (h: T) => h.rows.length > 0 && h.rows.every((r) => r.verdict !== null);
+  return { converter: held.filter((h) => !fromReading(h)), fromReading: held.filter(fromReading) };
+}
+
 /** a Supabase error as PostgREST gives it: the message, and its details, hint and code where it has them */
 export type DbError = { message: string; details?: string | null; hint?: string | null; code?: string | null };
 export const errorWords = (e: DbError): string =>

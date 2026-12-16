@@ -21,6 +21,7 @@ import {
   readListFlags,
   readStored,
   readTopUpFlags,
+  splitByReading,
   writeRows,
   type ChapterTable,
   type HeldRow,
@@ -295,6 +296,19 @@ describe('step 3: the plan (the dry run)', () => {
   it('names the stored positions no list covers, in order, with their rows', () => {
     const held = [...at('s', 3, [5, 6]), ...at('s', 1, [1]), ...at('t', null, [9], {}, 2.5)].map((r, i) => ({ ...r, id: i + 1 }));
     expect(heldElsewhere([{ series_id: 's', episode: 1, watch_position: null }], held).map((h) => [positionText(h.position), h.rows.map((r) => r.chapter)])).toEqual([['s, episode 3', [5, 6]], ['t, watch position 2.5', [9]]]);
+  });
+});
+
+describe("step 3: the top-up's held positions, split by who wrote them", () => {
+  it('leaves out a position whose every row carries a verdict (a reading wrote it); one empty verdict keeps it named', () => {
+    const held = heldElsewhere([], [
+      ...at('s', 1, [1, 2], { verdict: 'readings/s.json' }),
+      ...at('s', 2, [3, 4]).map((r, i) => ({ ...r, verdict: i === 0 ? 'readings/s.json' : null })),
+      ...at('s', 3, [5]),
+    ].map((r, i) => ({ ...r, id: i + 1 })));
+    const { converter, fromReading } = splitByReading(held);
+    expect(converter.map((h) => positionText(h.position))).toEqual(['s, episode 2', 's, episode 3']);
+    expect(fromReading.map((h) => positionText(h.position))).toEqual(['s, episode 1']);
   });
 });
 

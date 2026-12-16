@@ -160,7 +160,9 @@ yet, held otherwise), every list not held yet with its sentence and rows, every
 list held otherwise with its stored rows beside the computed ones, and every
 held position the converter now leaves waiting or no longer sees, with its
 stored rows, today's sentence and the wait reason (named, never written or
-stopped on: their reading is step 3's). It ends with the exact apply line:
+stopped on: their reading is step 3's); a position whose every row carries a
+`verdict` was written from a reading, not by the converter, and is only counted
+in a line. It ends with the exact apply line:
 `--top-up --apply --expect-rows N --expect-lists M --expect-plan H`, `H` a hash
 of every list it would write, every column of every row, and the ids of the
 stored rows each replaces. That line writes only the lists not held yet, each
