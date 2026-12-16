@@ -6,7 +6,9 @@
 // still the P3 procedure; this proves the bundles are CURRENT. lib/ledger/
 // (the rules records) is excluded: nothing runtime imports it, so a rule-text
 // edit must not demand a deploy. lib/rulings/ IS included — the gates read it.
-// Test files (*.test.ts) are excluded since 2026-12-16 for the same reason.
+// Test files (*.test.ts) are excluded since 2026-12-16 for the same reason,
+// and so is lib/fixtures/ (my call 32, 2026-12-16): fixtures serve the tests,
+// and no bundle imports one.
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { createHash } from 'node:crypto';
@@ -16,7 +18,7 @@ export function libHash(root = process.cwd()): string {
   const walk = (d: string) => {
     for (const f of readdirSync(d)) {
       const p = join(d, f);
-      if (statSync(p).isDirectory()) { if (f !== 'ledger') walk(p); } // lib/ledger is docs-as-code — no bundle imports it
+      if (statSync(p).isDirectory()) { if (f !== 'ledger' && f !== 'fixtures') walk(p); } // lib/ledger is docs-as-code, lib/fixtures serves the tests (call 32, 2026-12-16): no bundle imports either
       else if (f.endsWith('.ts') && !f.endsWith('.test.ts')) files.push(p); // a test file is in no bundle: changing one asks for no rebuild (R30 call 15, 2026-12-16)
     }
   };

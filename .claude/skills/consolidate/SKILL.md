@@ -62,7 +62,9 @@ they are DEPLOYED is read, never assumed.
 
 - **The bundles are rebuilt last, after every edit under `scripts/ingest/lib/`, its tests included** (2026-12-13):
   the lib's hash reads the test files too, so one line fixed in a test after a build made the system census
-  fail "edge bundles: lib-hash STALE" with no bundle's code changed. The system census runs before a deploy.
+  fail "edge bundles: lib-hash STALE" with no bundle's code changed. Since 2026-12-16 the hash leaves out test files
+  (R30 call 15) and `lib/fixtures/` (call 32), which no bundle imports (`scripts/ingest/lib-hash.ts`); rebuilding last
+  still costs nothing. The system census runs before a deploy.
 - **Since 2026-12-13 a push deploys no function: the command below is the one route** (RM43 closed: Lovable
   disconnected and revoked; the push of 07:29:40 UTC was followed by no deploy). Order: the migrations
   (`supabase db push --remote --dry-run`, then `--yes`; `--include-all` for one dated before the last applied),
