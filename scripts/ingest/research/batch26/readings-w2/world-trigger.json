@@ -1,0 +1,99 @@
+{
+  "series_id": "world-trigger",
+  "lists": [
+    {
+      "episode": 73,
+      "sentence": "121 (p.15-19), 122 (part shown: Kitora's Spider lesson, Osamu's excitement about the match), 123 (p.1-8, 12-13, 17-19), 124 (p.1-2, 6-18)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 121,
+          "extent": "partially_adapted",
+          "pages_from": 15,
+          "pages_to": 19,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "121 (p.15-19)"
+        },
+        {
+          "chapter": 122,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "part shown: Kitora's Spider lesson, Osamu's excitement about the match",
+          "read_from": "122 (part shown: Kitora's Spider lesson, Osamu's excitement about the match)"
+        },
+        {
+          "chapter": 123,
+          "extent": "partially_adapted",
+          "pages_from": 1,
+          "pages_to": 8,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "123 (p.1-8, 12-13, 17-19)"
+        },
+        {
+          "chapter": 123,
+          "extent": "partially_adapted",
+          "pages_from": 12,
+          "pages_to": 13,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "123 (p.1-8, 12-13, 17-19)"
+        },
+        {
+          "chapter": 123,
+          "extent": "partially_adapted",
+          "pages_from": 17,
+          "pages_to": 19,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "123 (p.1-8, 12-13, 17-19)"
+        },
+        {
+          "chapter": 124,
+          "extent": "partially_adapted",
+          "pages_from": 1,
+          "pages_to": 2,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "124 (p.1-2, 6-18)"
+        },
+        {
+          "chapter": 124,
+          "extent": "partially_adapted",
+          "pages_from": 6,
+          "pages_to": 18,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "124 (p.1-2, 6-18)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "note: 'pulled forward ch 121 p.15-19, all of 122, 123 p.1-8/12-13/17-19 and 124 p.1-2/6-18'; the note's 'all of 122' is not used: it came from the old Fandom wiki, the same lineage as the episode field, and no quote shows ch 122's opening beats in the episode. Mine, not a page's: the second '121' of the stored sentence is where 122 belongs; how it came to be written twice is not established (the writer is afg, whose page refused this run). Mine, not a page's: ch 122 may well be whole here (both lineages place it in ep 73 alone and the wiki's field gives it no pages), but that is an absence; the ep 73 page has no Long Summary ('The reason given is Long Summary is missing'), so only the two beats its Differences section names are shown; the row is partially_adapted on the word 'part'. Mine, not a page's: the scenes the ep 73 page says are omitted (Katori Squad's appearances; Hyuse's search for Lampyris) are scenes the ch 123 and ch 124 summaries carry, and I took them to sit in the page gaps of 123 and 124; no page gives those scenes page numbers. The stored graft note's ch 136 (p.12, 18-19) is left out of the sentence: see flags_for_sean. START 121 and END 124 stand. Overlap: 121 p.15 is in ep 72's wiki field too ('page 1-2,12-15'); 121 p.1-11, 123 p.9-19 and 124 are re-adapted by ep 74 (our ep 74 sentence), which changes nothing here."
+    }
+  ]
+}

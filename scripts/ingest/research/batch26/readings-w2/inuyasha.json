@@ -1,0 +1,219 @@
+{
+  "series_id": "inuyasha",
+  "lists": [
+    {
+      "episode": 168,
+      "sentence": "361 (scene moved forward: Goryomaru in his cell, Kagura and Hakudoshi), 362, 392 (scene: Shippo poses as Miroku), 411 (scene: Inuyasha at Kagome's school during her make-up test), 378, 359-360, 361 (part: Taichi saved from the root demon), 367-373, 375 (part: the monks find Kikyo), 417 (p.5)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 361,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the chapter's last scene, moved forward to open the episode",
+          "read_from": "361 (scene moved forward: Goryomaru in his cell, Kagura and Hakudoshi)"
+        },
+        {
+          "chapter": 362,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "362"
+        },
+        {
+          "chapter": 392,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "scene: Shippo poses as Miroku",
+          "read_from": "392 (scene: Shippo poses as Miroku)"
+        },
+        {
+          "chapter": 411,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "scene: Inuyasha at Kagome's school during her make-up test",
+          "read_from": "411 (scene: Inuyasha at Kagome's school during her make-up test)"
+        },
+        {
+          "chapter": 378,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "378"
+        },
+        {
+          "chapter": 359,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "359-360"
+        },
+        {
+          "chapter": 360,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "359-360"
+        },
+        {
+          "chapter": 361,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "part: Taichi saved from the root demon",
+          "read_from": "361 (part: Taichi saved from the root demon)"
+        },
+        {
+          "chapter": 367,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "367-373"
+        },
+        {
+          "chapter": 368,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "367-373"
+        },
+        {
+          "chapter": 369,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "367-373"
+        },
+        {
+          "chapter": 370,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "367-373"
+        },
+        {
+          "chapter": 371,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "367-373"
+        },
+        {
+          "chapter": 372,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "367-373"
+        },
+        {
+          "chapter": 373,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "367-373"
+        },
+        {
+          "chapter": 375,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "part: the monks find Kikyo",
+          "read_from": "375 (part: the monks find Kikyo)"
+        },
+        {
+          "chapter": 417,
+          "extent": "moved_scene",
+          "pages_from": 5,
+          "pages_to": 5,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "417 (p.5)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Mine: the stored sentence runs in the episode's scene order, which is why 361 is written twice; the first 361 is the moved cell scene, the second the Taichi strand. The 361 label is my own match: the episode guide has Kagura slay the demon where ch 361 has Sango's powder expel it; both pages share Taichi possessed by the root demon and saved from it. The 362, 378 and 417 (p.5) rows are STORED AND UNPROVEN: their extents (362 and 378 whole, 417 a moved scene) are only what the stored words give under the brief, not a finding; the one chapter-stating source denies 362 and 378 and puts 417 in ep 5 (see flags). START 359 and END 375 stand."
+    }
+  ]
+}

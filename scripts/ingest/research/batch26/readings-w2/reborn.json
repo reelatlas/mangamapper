@@ -1,0 +1,27 @@
+{
+  "series_id": "reborn",
+  "lists": [
+    {
+      "episode": 29,
+      "sentence": "41 ('Malfunction': Hana's crush on the teenage Lambo)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 41,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "'Malfunction': Hana's crush on the teenage Lambo; size not established (whole by the reading brief's default, my ruling of 2026-12-16, call 45)",
+          "read_from": "41 ('Malfunction': Hana's crush on the teenage Lambo)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Mine: no page sizes ch 41's share in the episode or says it is adapted start to end. The row is whole by the brief's default (a parenthesis that only says what happens in a chapter sizes nothing), not by a finding; the protocol's rule that whole needs a quote about the whole chapter pulls the other way, and which wins for an episode's only chapter is Sean's call (flagged 'size not established'). The parenthesis holds only what a chapter-level quote shows: the title (en-WP chapter list) and Hana's crush on the teenage Lambo (en-WP character list: 'the 15-year-old Lambo', cited to Target 41). The date, the kept child behavior and the bazooka misfire rest on vol 5's summary and the episode summaries and stay in the finding. The stored hedge ('loosely, per fandom possibly') is dropped: Moegirl states the pair."
+    }
+  ]
+}

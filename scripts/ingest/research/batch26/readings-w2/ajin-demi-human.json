@@ -1,0 +1,51 @@
+{
+  "series_id": "ajin-demi-human",
+  "lists": [
+    {
+      "episode": 13,
+      "sentence": "22 (the weeding scene), 22.5 (freeing Kō from the trailer; the cliff jump into the sea), 23 (opening beat: the second-wave video)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 22,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the weeding scene",
+          "read_from": "22 (the weeding scene)"
+        },
+        {
+          "chapter": 22.5,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "freeing Kō from the trailer; the cliff jump into the sea",
+          "read_from": "22.5 (freeing Kō from the trailer; the cliff jump into the sea)"
+        },
+        {
+          "chapter": 23,
+          "extent": "few_pages",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "opening beat: the second-wave video",
+          "read_from": "23 (opening beat: the second-wave video)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "22 is START and 22.5 is END, so a named part of each is partially_adapted (the brief's rule 3); no page sizes either share in pages. 23 sits just after END and its words name an opening, so few_pages: ep 14 ('23, 24') owns ch 23, and AllYourAnime says ep 14 adapts ch 23's opening again. The stored words 'escape heavily altered' are dropped from the sentence: the pages support them ('Nagai’s escape from his village life is entirely different between the two'), but they describe the telling of 22 and 22.5 alike, and on 22.5 alone they would read as a word about that chapter only; the named scenes now carry the share. The article walks ch 22's sister scene, Kita's shotgun reveal, 22.5's packing at the house, the old man's truck and Kita's kidnapping of Yamanaka as manga-only. Mine: ep 13's video also names a Wave 3, whose manga counterpart AllYourAnime places in ch 23's closing video, shown in ep 14; I read that as part of the same beat, not a second row. AllYourAnime also says the ep shows 'content much earlier from the manga' (Kō climbing in the trailer) and that ch 22's bribe scene was 'moved up much earlier'; neither names a chapter or an episode, so neither is a row here. START 22 and END 22.5 stand. Rulings read: R12 (batch 15) records ep 13 as 22-22.5 plus ch 23's opening beat, which this reading keeps; A43's 22-24 graft span is contradicted by the pages and goes to flags_for_sean."
+    }
+  ]
+}
