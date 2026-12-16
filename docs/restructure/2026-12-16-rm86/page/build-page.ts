@@ -19,8 +19,8 @@ const { SOURCE_CHAINS, annotationWorkLabel } = await import('../../../../scripts
 const { resolveStored, valueOf } = await import('../../../../scripts/ingest/lib/labels/index');
 
 // ---- the model's words (DESIGN.md; my yes to every recommendation, 2026-12-16) --------------------------------------
-/** The top word: "franchise" is the session's recommendation over "IP" and still my call; it is written here once. */
-const FRANCHISE_WORD = 'franchise';
+/** The top word, written here once: "universe", my ruling of 2026-12-16 over "IP" and "franchise" (DESIGN.md, call 2). */
+const FRANCHISE_WORD = 'universe'; // my ruling of 2026-12-16 (DESIGN.md, call 2); the stored key is still `franchise` until step 3
 
 const KINDS = ['manga', 'light novel', 'novel', 'web novel', 'visual novel', 'game', 'original', 'anime series', 'film', 'OVA', 'special', 'recap'] as const;
 type Kind = (typeof KINDS)[number];
