@@ -91,7 +91,7 @@ export const ANY_VALUE: LabelQuestion[] = [
           { table: 'episode_chapters', column: 'certainty', key: 'derived', who: 'rule' },
         ],
       },
-      { key: 'worked_out', label: 'Worked out', means: 'Computed by a script from our own stored values', status: 'in_use', agreedAt: 'W5',
+      { key: 'best_estimate', label: 'Best estimate', means: 'Inferred by our own rule from what is stored; no source says it. Replaced when research reaches it', status: 'in_use', agreedAt: 'W5',
         stored: [
           { table: 'chapter_anchors', column: 'continue_source', key: 'healer', who: 'rule' },
           { table: 'episode_chapters', column: 'certainty', key: 'worked_out', who: 'rule' },

@@ -1,6 +1,6 @@
 # Labels — the words that classify an episode, a series and a related work
 
-> GENERATED from `scripts/ingest/lib/labels/*.ts` by `scripts/restructure/gen-labels.ts` — do not edit by hand. A word is added, renamed or retired in its record; `labels.test.ts` holds the records to the baseline of 2026-12-16-read-from (RM58).
+> GENERATED from `scripts/ingest/lib/labels/*.ts` by `scripts/restructure/gen-labels.ts` — do not edit by hand. A word is added, renamed or retired in its record; `labels.test.ts` holds the records to the baseline of 2026-12-16-best-estimate (RM58).
 
 - questions: 29 · values: 130 (in use 85 · agreed 41 · retired 4) · stored words on a value: 134 · stored words on no value: 16
 
@@ -200,7 +200,7 @@ How settled is it? · `certainty` · One
 | label | stored key | what it means | status | stored today as |
 |---|---|---|---|---|
 | Derived | `derived` | Read straight from a source by a script | in use (labels page) | `episode_chapters.certainty` `derived` |
-| Worked out | `worked_out` | Computed by a script from our own stored values | in use (W5) | `chapter_anchors.continue_source` `healer`; `episode_chapters.certainty` `worked_out` |
+| Best estimate | `best_estimate` | Inferred by our own rule from what is stored; no source says it. Replaced when research reaches it | in use (W5) | `chapter_anchors.continue_source` `healer`; `episode_chapters.certainty` `worked_out` |
 | Researched | `researched` | Settled by reading several sources | in use (labels page) | `chapter_anchors.source` `manual` (Researched, all of them. Ruled is written from here on); `episode_annotations.origin` `research`; `chapter_anchors.continue_source` `manual` (Hand-set and frozen: no healer may overwrite it); `volume_boundaries.source` `research`; `episode_chapters.written_by` `manual`; `episode_chapters.certainty` `researched` |
 | Ruled | `ruled` | Decided by me | in use (labels page) | `episodes.minted_by` `manual` (Certainty: Ruled, with the source the ruling cites); `episode_annotations.origin` `ruling`; `chapter_anchors.continue_source` `manual` (Hand-set and frozen: no healer may overwrite it); `episode_chapters.certainty` `ruled` |
 
