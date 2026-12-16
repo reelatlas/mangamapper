@@ -1,7 +1,7 @@
 // The labels of the block "Any stored value" (RM58 wave 4b stage 1; the words are Sean's,
 // settled 2026-12-13 on the labels page and in the calls that followed it).
 // One record a question. A word is added, renamed or retired here, in its record;
-// labels.test.ts holds the records to the frozen baseline in ./baseline/2026-12-15-rows/.
+// labels.test.ts holds the records to the frozen baseline in ./baseline/2026-12-16-read-from/.
 // Pure: no database import (P2).
 import type { LabelQuestion } from './types';
 
@@ -9,8 +9,10 @@ const BLOCK = 'Any stored value';
 
 export const ANY_VALUE: LabelQuestion[] = [
   {
-    id: 'source',
-    name: 'Source',
+    // RM80 row 6 (my yes of 2026-12-16): "Source" names only the work an anime adapts; this question is "Read from".
+    // Its id follows its name (types.ts); the words stored under it keep their keys
+    id: 'read_from',
+    name: 'Read from',
     asks: 'Where was it read?',
     block: BLOCK,
     many: 'One or several',
@@ -37,7 +39,7 @@ export const ANY_VALUE: LabelQuestion[] = [
       { key: 'anilist', label: 'AniList', means: 'anilist.co: the catalog we read titles, formats, dates and relations from', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'episodes', column: 'minted_by', key: 'anilist', who: 'rule' },
-          { table: 'watch_order_entries', column: 'origin', key: 'halo', who: 'rule', how: 'The row\'s Source is AniList; its Type carries its own Certainty. A value, not a row, says where it came from' },
+          { table: 'watch_order_entries', column: 'origin', key: 'halo', who: 'rule', how: 'The row is read from AniList; its Type carries its own Certainty. A value, not a row, says where it came from' },
           { table: 'episode_chapters', column: 'source_kind', key: 'anilist', who: 'rule' },
         ],
       },

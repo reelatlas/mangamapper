@@ -1,6 +1,6 @@
 # Labels — the words that classify an episode, a series and a related work
 
-> GENERATED from `scripts/ingest/lib/labels/*.ts` by `scripts/restructure/gen-labels.ts` — do not edit by hand. A word is added, renamed or retired in its record; `labels.test.ts` holds the records to the baseline of 2026-12-15-rows (RM58).
+> GENERATED from `scripts/ingest/lib/labels/*.ts` by `scripts/restructure/gen-labels.ts` — do not edit by hand. A word is added, renamed or retired in its record; `labels.test.ts` holds the records to the baseline of 2026-12-16-read-from (RM58).
 
 - questions: 29 · values: 130 (in use 85 · agreed 41 · retired 4) · stored words on a value: 134 · stored words on no value: 16
 
@@ -174,9 +174,9 @@ Who placed a Filler episode outside the story its creators tell? · `placed_outs
 
 ## Any stored value
 
-### Source
+### Read from
 
-Where was it read? · `source` · One or several
+Where was it read? · `read_from` · One or several
 
 > Six lists today; "research" is how a value was settled, not where it was read
 
@@ -184,7 +184,7 @@ Where was it read? · `source` · One or several
 |---|---|---|---|---|
 | Anime Filler List | `anime_filler_list` | animefillerlist.com: a fan-kept list of each episode's type | in use (labels page) | `episodes.minted_by` `afl`; `episodes.minted_by` `stitch` (Two sources on one row: Anime Filler List for the type, AniList for the seasons its one page was joined from); `episode_chapters.source_kind` `anime_filler_list` |
 | Anime Filler Guide | `anime_filler_guide` | animefillerguide.com: a fan-kept chart of each episode's type and chapters | in use (labels page) | `chapter_anchors.source` `afg` (Certainty: Derived); `chapter_anchors.source` `afg-continua` (One name on screen, two stored: each table is re-derived on its own); `episodes.minted_by` `afg`; `episode_chapters.written_by` `afg`; `episode_chapters.written_by` `afg-continua`; `episode_chapters.source_kind` `anime_filler_guide` |
-| AniList | `anilist` | anilist.co: the catalog we read titles, formats, dates and relations from | in use (labels page) | `episodes.minted_by` `anilist`; `watch_order_entries.origin` `halo` (The row's Source is AniList; its Type carries its own Certainty. A value, not a row, says where it came from); `episode_chapters.source_kind` `anilist` |
+| AniList | `anilist` | anilist.co: the catalog we read titles, formats, dates and relations from | in use (labels page) | `episodes.minted_by` `anilist`; `watch_order_entries.origin` `halo` (The row is read from AniList; its Type carries its own Certainty. A value, not a row, says where it came from); `episode_chapters.source_kind` `anilist` |
 | MangaUpdates | `mangaupdates` | mangaupdates.com: the catalog we read a source's latest chapter from | in use (labels page) | `chapter_anchors.source` `mu` (Certainty: Derived); `episode_chapters.written_by` `mu`; `episode_chapters.source_kind` `mangaupdates` |
 | Wikipedia | `wikipedia` | One site, spelled two ways today | in use (labels page) | `episodes.minted_by` `wiki`; `watch_order_entries.origin` `wiki` (Its source is read from the entry's own record, not assumed); `volume_boundaries.source` `wikipedia`; `episode_chapters.source_kind` `wikipedia` |
 | A fan wiki | `a_fan_wiki` | Named: the One Piece Wiki, Narutopedia | in use (labels page) | `chapter_anchors.source` `wiki` (Researched by hand from the Berserk fan wiki. Certainty: Researched); `episode_chapters.written_by` `wiki`; `episode_chapters.source_kind` `a_fan_wiki` |
