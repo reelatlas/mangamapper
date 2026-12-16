@@ -8,6 +8,12 @@ import { searchAnime } from './anilist';
 import { bridgeViaMangaDex } from './mangaupdates';
 import { politeFetch } from './http';
 import { WIKI_MAXLAG, isMaxlag, wikiGet } from './wikipedia';
+import { matchSlug } from './match';
+import { FakeDb } from './fixtures/fake-db';
+
+// match.ts reads source_map before its AniFiller seed reader; that read is the in-memory stand-in, never the database
+const h = vi.hoisted(() => ({ fake: null as unknown as FakeDb }));
+vi.mock('./db', async () => (await import('./fixtures/fake-db')).fakeDbModule(() => h.fake));
 
 const CONTACT = 'ops@example.test';
 const UA = `mangaMapper/0.1 (ingest; contact: ${CONTACT})`;
@@ -16,6 +22,7 @@ let answer: () => Response = () => new Response('{}', { status: 200 });
 
 beforeEach(() => {
   sent = [];
+  h.fake = new FakeDb({ source_map: [] });
   vi.stubEnv(CONTACT_ENV, CONTACT);
   vi.stubGlobal('fetch', async (url: string, init: RequestInit = {}) => {
     sent.push({ url: String(url), init });
@@ -97,5 +104,27 @@ describe('Wikipedia: maxlag=5 on every API request (G16, b-49)', () => {
     expect(await isMaxlag(res)).toBe(true);
     expect(await res.json()).toEqual({ error: { code: 'maxlag' } });
     expect(await isMaxlag(new Response('{}', { status: 200, headers: { 'content-type': 'application/json' } }))).toBe(false);
+  });
+});
+
+describe('the AniFiller seed reader in match.ts (G16, RM58 call 10)', () => {
+  const SEED = 'https://raw.githubusercontent.com/AniraTeam/AniFiller/main/data/shows/naruto.json';
+  it('sends the contact, and its id mapping is the match', async () => {
+    answer = () => new Response(JSON.stringify({ mappings: { anilist_id: 20, mal_id: 20 } }), { status: 200 });
+    expect(await matchSlug(1, 'naruto', 'Naruto')).toEqual({ anilistId: 20, malId: 20, method: 'anifiller_seed' });
+    expect(sent.map((s) => s.url)).toEqual([SEED]);
+    expect(uaOf(0)).toBe(UA);
+    expect(h.fake.rows('source_map').map((r) => [r.afl_slug, r.anilist_id, r.match_method])).toEqual([['naruto', 20, 'anifiller_seed']]);
+  });
+  it('a 429 is a refusal, not "no seed" and a fall to the title search', async () => {
+    answer = refusedLong();
+    expect(isRefusal(await matchSlug(1, 'naruto', 'Naruto').catch((e) => e))).toBe(true);
+    expect(sent.map((s) => s.url)).toEqual([SEED]);
+    expect(h.fake.rows('source_map')).toEqual([]);
+  });
+  it('unset, it sends nothing', async () => {
+    vi.stubEnv(CONTACT_ENV, '');
+    await expect(matchSlug(1, 'naruto', 'Naruto')).rejects.toThrow('INGEST_CONTACT is not set');
+    expect(sent).toHaveLength(0);
   });
 });

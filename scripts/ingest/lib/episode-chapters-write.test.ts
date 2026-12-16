@@ -1,6 +1,6 @@
 // RM78 step 2, round 4: the script's flags and its write, over a small fake of the one table it writes; RM78 step 3:
 // the writer of a position's rows, below.
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { EPISODE_CHAPTER_COLUMNS, type StoredEpisodeChapterRow } from './episode-chapters';
@@ -125,7 +125,21 @@ describe('the write', () => {
 // never executes the function itself: its SQL is held below by its words, and its cases run by hand against a
 // throwaway local Postgres in supabase/tests/replace-episode-chapters.sh
 
-const MIGRATION = readFileSync(resolve(process.cwd(), 'supabase/migrations/20261216100000_replace_episode_chapters.sql'), 'utf8');
+/** the newest migration that defines replace_episode_chapters, found the way episode-chapters.test.ts finds a check.
+ * It fails loudly, never passing on an older definition, when a newer migration names the function without defining
+ * it (a drop, an alter, a grant), and when no migration defines it */
+function newestDefinition(fn: string): { file: string; sql: string } {
+  const dir = resolve(process.cwd(), 'supabase/migrations');
+  const defines = new RegExp(`create (?:or replace )?function public\\.${fn}\\(`);
+  for (const file of readdirSync(dir).filter((f) => f.endsWith('.sql')).sort().reverse()) {
+    const sql = readFileSync(resolve(dir, file), 'utf8');
+    const said = sql.replace(/--.*$/gm, ''); // a comment says, never defines
+    if (defines.test(said)) return { file, sql };
+    if (new RegExp(`\\b${fn}\\b`).test(said)) throw new Error(`${file} names ${fn} without defining it, a form the reader cannot read`);
+  }
+  throw new Error(`no migration defines ${fn}`);
+}
+const MIGRATION = newestDefinition('replace_episode_chapters').sql;
 
 const at = (series_id: string, episode: number | null, chapters: number[], over: Partial<StoredEpisodeChapterRow> = {}, watch_position: number | null = null): StoredEpisodeChapterRow[] =>
   chapters.map((chapter, i) => ({
