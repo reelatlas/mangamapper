@@ -483,3 +483,18 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 
 
 Tidied: 2026-12-15 at 61cac2b3, since the last (fixed 89, for Sean 2, logged 3; the docs half, by five read-only reviewers and one builder: the docs, skills and agents read against 218 commits, the state rewritten, P27 naming the whole gate, R30 call 15 done on its trigger; calls 22 and 23 of the eighth pass; RM83, RM84, RM85. The code half waits for RM78 step 3, which is in the same files, and is in the state row)
+
+### 2026-12-16: The trial's replies named an open question twice, and the wave's brief went out without it
+
+- In the trial two readers said, in their "least sure" lines, that a stored note and not the sentence was behind a row ("that relies on the note, not on the sentence alone"; "stored notes are not the sentences' words, so I did not use them"). I read the 74 lists the two models disagreed on and wrote seven decisions, and neither line reached them. In the wave 1,127 of 2,056 lists carried notes, the readers split on using them, and it was the cause of most of the rows four blind checkers called wrong.
+- What I do now: a trial's replies are read as a list of open questions beside its differences: every "least sure" line and every "the brief does not say" is answered in the next brief or parked by name on the card, before the wave.
+
+**Promoted:** `docs/restructure/2026-12-16-rm78-step3/RECORD.md` ▸ "The wave, as it ran" (the cause and the next decision); the kit's `skills/orchestrate/briefs.md` (a trial's "least sure" lines are open questions).
+
+### 2026-12-16: A rule keyed on a stored range was written without reading the rule that writes the range
+
+- The wave's brief said a part of a chapter outside the episode's stored START to END is a moved scene. The stored range leaves out the sliver at each edge on purpose (`A10`, `A47`), so the chapter just outside it is the episode's own boundary; the readers saw it, said so in their replies, and split (190 rows one way, 169 the other). 170 lists were read again under the corrected rule.
+- What I do now: before a brief or a gate keys a judgment on a stored value, the ledger rule that writes that value is read (`python3 -I ~/Projects/claude-kit/tooling/ids.py show mm:A10`), and the brief says what the value leaves out.
+
+**Promoted:** `docs/restructure/2026-12-16-rm78-step3/checks/READING-BRIEF-as-sent.md` (rule 3 as corrected) and `RECORD.md` ▸ "The wave, as it ran"; nothing for the kit: its D46 already says a claim work leans on is read at its source.
+
