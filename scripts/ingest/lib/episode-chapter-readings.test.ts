@@ -577,18 +577,27 @@ describe('builder Y: the check on the places (decisions 3 to 9)', () => {
     const s = '6 (complete — pp.106-146)';
     expect(read(s, [P(6, s, { pages_from: 106, pages_to: 146 })])).toEqual([]);
   });
-  it('8: the check of one list is linear in its rows: 9,999 rows in under two seconds', () => {
-    const many = upTo(1, 9999);
-    const commas = many.join(', ');
-    let t = performance.now();
-    expect(read(commas, many.map((c) => P(c, String(c))), [], 10_000)).toEqual([]);
-    expect(performance.now() - t).toBeLessThan(2000);
-    t = performance.now();
-    expect(read('1-9999', many.map((c) => P(c, '1-9999')), [], 10_000)).toEqual([]);
-    expect(performance.now() - t).toBeLessThan(2000);
-    t = performance.now();
-    expect(read(commas, many.map((c) => P(c, commas)), [], 10_000)).toEqual([]);
-    expect(performance.now() - t).toBeLessThan(2000);
+  it('8: the check of one list grows no worse than the square of its rows: 9,999 rows cost under 150 times what 1,000 do', () => {
+    // A ratio, never a clock bound: the two-second bound failed once at a load of 13.7 (2,231 ms, 2026-12-16), and
+    // could not fail on what it claimed: the check is not linear (a comma list: 5.7 ms at 1,000 rows, 447 ms at 9,999,
+    // 78 times), and two seconds let that through. Linear is 10 times, the square 100; a cube would be 1,000. The
+    // longest stored list has under 100 rows.
+    const shapes: Array<(cs: number[]) => [string, ReadingRow[]]> = [
+      (cs) => [cs.join(', '), cs.map((c) => P(c, String(c)))],
+      (cs) => [`1-${cs.length}`, cs.map((c) => P(c, `1-${cs.length}`))],
+      (cs) => [cs.join(', '), cs.map((c) => P(c, cs.join(', ')))],
+    ];
+    const timed = (make: (cs: number[]) => [string, ReadingRow[]], n: number): number => {
+      const [sentence, rows] = make(upTo(1, n));
+      const t = performance.now();
+      expect(read(sentence, rows, [], 10_000)).toEqual([]);
+      return performance.now() - t;
+    };
+    for (const make of shapes) {
+      timed(make, 1000); // warm the path before it is measured
+      const small = Math.max(timed(make, 1000), 1);
+      const big = timed(make, 9999); expect(big / small, `small ${small.toFixed(1)} ms, big ${big.toFixed(1)} ms`).toBeLessThan(150);
+    }
   });
   it('9: a reading never writes few_pages on a row with pages: the lib decides', () => {
     const s = '58 (last 5 pages), 59, 60 (p.1-3)';
