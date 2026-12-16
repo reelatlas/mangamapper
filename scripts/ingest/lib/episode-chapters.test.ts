@@ -73,7 +73,10 @@ describe('RM78: the words of episode_chapters', () => {
   });
 
   it("takes the Certainty list from the registry's Certainty question", () => {
-    expect([...EPISODE_CHAPTER_CERTAINTIES]).toEqual(question('certainty')!.values.filter((v) => v.status !== 'retired').map((v) => v.key));
+    // a value's registry key is its label's name (best_estimate); the stored word is what its `stored` entry for this column says
+    const stored = question('certainty')!.values.filter((v) => v.status !== 'retired')
+      .map((v) => v.stored?.find((s) => s.table === 'episode_chapters' && s.column === 'certainty')?.key);
+    expect([...EPISODE_CHAPTER_CERTAINTIES]).toEqual(stored);
   });
 
   it('lands each writer where the registry lands chapter_anchors.source', () => {
