@@ -190,14 +190,29 @@ export type SeriesConversion = { seriesId: string; lists: ListOutcome[]; rows: E
  * holds 56). Set aside, as surely not a chapter: either side of a fraction (`1/2`); a number directly after `p`, `pp`,
  * `page`, `pages`, `ep`, `eps`, `episode`, `episodes`, `vol`, `volume` (each with or without a dot and a space),
  * `vol-`, or a `v` touching it (`v1`); a number directly followed by `-koma`, `-page`, `-character`, `st`, `nd`, `rd`
- * or `th`. When unsure, it names: a held list is read by step 3 */
+ * or `th`. THE PAGE LIST (RM78 step 3, decision 1): inside a parenthesis, once a page marker (`p`, `pp`, `page`,
+ * `pages`) has set a number aside, each number after it is a page too while only digits, hyphens, commas, spaces and
+ * `~` stand between it and the number before; a letter or the closing parenthesis ends the list, so
+ * `17 (p.1-2, 6-23, 33-37)` names 17 alone, and `212 (pp. 2-10 of 18)` still names 18. When unsure, it names: a held
+ * list is read by step 3 */
 export function chaptersNamedAnywhere(sentence: string | null): { has(chapter: number): boolean } {
   const s = String(sentence ?? '');
   const singles = new Set<number>(), spans: [number, number][] = [];
   const BEFORE = /(?:\b(?:pp?|pages?|eps?|episodes?|vol|volume)\.?\s*|\bvol-|\bv)$/i;
+  const PAGE = /\b(?:pp?|pages?)\.?\s*$/i;
   const AFTER = /^(?:-koma|-page|-character|(?:st|nd|rd|th)(?![a-z]))/i;
+  const inParenthesis = (at: number) => {
+    let depth = 0;
+    for (const ch of s.slice(0, at)) depth = ch === '(' ? depth + 1 : ch === ')' ? Math.max(0, depth - 1) : depth;
+    return depth > 0;
+  };
+  /** where the page list's last number ends; null when no list is open */
+  let pageEnd: number | null = null;
   for (const m of s.matchAll(/(\d+(?:\.\d+)?)(?:\s*[-–—]\s*(\d+(?:\.\d+)?))?/g)) {
     const at = m.index ?? 0, before = s.slice(0, at), after = s.slice(at + m[0].length);
+    const listed = pageEnd !== null && /^[\d\-, ~]*$/.test(s.slice(pageEnd, at));
+    pageEnd = listed || (PAGE.test(before) && inParenthesis(at)) ? at + m[0].length : null;
+    if (pageEnd !== null) continue;
     if (BEFORE.test(before) || /\d\/$/.test(before) || /^\//.test(after) || AFTER.test(after)) continue;
     const a = Number(m[1]);
     if (m[2] === undefined) { singles.add(a); singles.add(Math.floor(a)); continue; }
@@ -483,39 +498,55 @@ export function plainPass(sentence: string | null): { entries: string[]; plain: 
 /** THE GREEDY READING WRITTEN A SECOND TIME, by hand (a character scan, never a call of chaptersNamedAnywhere), for the
  * proof: a number anywhere names its chapter, a dash between two numbers makes a range, and the same few things are set
  * aside (a fraction's sides; a number after p, pp, page(s), ep(s), episode(s), vol, volume, vol-, a touching v; one
- * followed by -koma, -page, -character, st, nd, rd, th) */
-function namedAnywhereByHand(sentence: string | null): (chapter: number) => boolean {
+ * followed by -koma, -page, -character, st, nd, rd, th), and the page list: inside a parenthesis, a number after p, pp,
+ * page(s), and every number after that one with only digits, hyphens, commas, spaces and ~ between, are pages) */
+export function namedAnywhereByHand(sentence: string | null): (chapter: number) => boolean {
   const s = String(sentence ?? ''), low = s.toLowerCase();
   const digit = (ch: string | undefined) => ch !== undefined && ch >= '0' && ch <= '9';
   const letter = (ch: string | undefined) => ch !== undefined && ch.toLowerCase() !== ch.toUpperCase();
-  const tokens: { from: number; to: number; value: number }[] = [];
+  const tokens: { from: number; to: number; value: number; open: number }[] = [];
+  let open = 0; // parentheses open at i, never below none
   for (let i = 0; i < s.length;) {
-    if (!digit(s[i])) { i++; continue; }
+    if (!digit(s[i])) {
+      if (s[i] === '(') open++;
+      if (s[i] === ')' && open > 0) open--;
+      i++;
+      continue;
+    }
     let j = i;
     while (digit(s[j])) j++;
     if (s[j] === '.' && digit(s[j + 1])) { j++; while (digit(s[j])) j++; }
-    tokens.push({ from: i, to: j, value: Number(s.slice(i, j)) });
+    tokens.push({ from: i, to: j, value: Number(s.slice(i, j)), open });
     i = j;
   }
+  const marked = (from: number, words: string[]) => {
+    const t = low.slice(0, from).trimEnd();
+    return words.some((w) => t.endsWith(w) && !letter(t[t.length - w.length - 1]));
+  };
+  const PAGE_WORDS = ['pp.', 'pp', 'p.', 'p', 'pages.', 'pages', 'page.', 'page'];
   const asideBefore = (from: number) => {
     const raw = low.slice(0, from);
     if (raw.endsWith('vol-') && !letter(raw[raw.length - 5])) return true;
     if (raw.endsWith('v') && !letter(raw[raw.length - 2])) return true;
     if (digit(raw[raw.length - 2]) && raw.endsWith('/')) return true;
-    const t = raw.trimEnd();
-    return ['pp.', 'pp', 'p.', 'p', 'pages.', 'pages', 'page.', 'page', 'eps.', 'eps', 'ep.', 'ep', 'episodes.', 'episodes', 'episode.', 'episode', 'vol.', 'vol', 'volume.', 'volume']
-      .some((w) => t.endsWith(w) && !letter(t[t.length - w.length - 1]));
+    return marked(from, [...PAGE_WORDS, 'eps.', 'eps', 'ep.', 'ep', 'episodes.', 'episodes', 'episode.', 'episode', 'vol.', 'vol', 'volume.', 'volume']);
   };
+  /** only the page list's own characters between two numbers */
+  const listGap = (from: number, to: number) => [...s.slice(from, to)].every((ch) => digit(ch) || ch === '-' || ch === ',' || ch === ' ' || ch === '~');
   const asideAfter = (to: number) => {
     const rest = low.slice(to);
     return rest.startsWith('/') || ['-koma', '-page', '-character'].some((w) => rest.startsWith(w)) || (['st', 'nd', 'rd', 'th'].some((w) => rest.startsWith(w)) && !letter(rest[2]));
   };
   const singles: number[] = [], spans: [number, number][] = [];
+  let pageTo = -1; // where the open page list's last number ends; -1, none open
   for (let k = 0; k < tokens.length; k++) {
     const a = tokens[k], gap = tokens[k + 1] ? s.slice(a.to, tokens[k + 1].from) : null;
     const joined = gap !== null && /^\s*[-–—]\s*$/.test(gap);
     const last = joined ? tokens[k + 1] : a;
     if (joined) k++;
+    const page = (pageTo >= 0 && listGap(pageTo, a.from)) || (a.open > 0 && marked(a.from, PAGE_WORDS));
+    pageTo = page ? last.to : -1;
+    if (page) continue;
     if (asideBefore(a.from) || asideAfter(last.to)) continue;
     if (!joined) { singles.push(a.value, Math.floor(a.value)); continue; }
     if (last.value >= a.value) spans.push([Math.floor(a.value), last.value]);
