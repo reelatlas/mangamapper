@@ -141,6 +141,15 @@ Three verifiers on a second model read wave 1's seven verdicts and sent 29 point
 
 ## Where you may read when a page refuses (Sean, 2026-12-16; `docs/FINDINGS.md` call 40)
 
+**SUSPENDED in part, 2026-12-16 12:20 UTC, until Sean says so by name.** The third bullet below (an archived copy of a
+page whose live host refused) is not in force. The kit's own check on a brief refuses that route (kit:R41, his standing
+rule S57), and he was asleep when it did; his words of call 40 and that rule disagree, and the session took the rule's
+side. From this line on, a page whose live host refuses is "could not reach", with the page before it, and is not read
+from an archive. An archived copy of a site that no longer exists (its host does not resolve) is still a source like
+any other. What an agent read from an archive before the suspension stays in its verdict, named as an archive, and the
+list it rests on is marked `held: archive` in the wave's table: nothing that rests on it is ruled or applied until Sean
+has decided. The first two bullets and the last stand.
+
 This section replaces, for batch 26, the sentence of the agent definitions that says a refused page is never read from
 an archived copy. Everything else in their fetch rule stands.
 

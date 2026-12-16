@@ -1,0 +1,83 @@
+{
+ "series_id": "reborn",
+ "summary": "Ep 29 adapts ch 41 (Target 41 'Malfunction' / 故障): Moegirl's episode table gives the episode's source as 目标41(5卷), and the episode's synopses (Bandai Channel, en-WP) carry the chapter's story as en-WP's chapter list and character list give it (the bazooka malfunction, Hana's crush on the 15-year-old Lambo, a teenage Lambo who keeps his childish behavior). No page sizes the share, so the sentence names the story the pages show and stops short of 'whole'; reborn.fandom.com refused at its robots file.",
+ "lists": [
+  {
+   "episode": 29,
+   "sentence": "41 (loosely, per fandom 'possibly')",
+   "question": "Is ch 41 adapted in this episode at all, and whole or in part? The entry says only \"loosely, per fandom 'possibly'\".",
+   "answer": "settled",
+   "finding": "Ch 41 is adapted here: Moegirl's episode table (its 使用原作 column) gives ep 29 as 目标41(5卷), and the episode's synopses (Bandai Channel, the licensor's streaming page; en-WP's season list) match ch 41 as en-WP gives it, titled 'Malfunction' (故障), with vol 5's summary of a teenage Lambo who keeps his childish behavior whom Kyoko's friend tries to date, and the character list citing Target 41 for Hana's crush on the 15-year-old Lambo. No page sizes ch 41's share or says it is adapted start to end, so 'whole' is not shown, and no page read places the episode's other beats (en-WP: Hana's blackmail over Haru, the escape from the house) in or out of the chapter. Kinds tried: two wikis (en-WP through its API, Moegirl as a plain page), the licensor's streaming synopsis, Viz's product page (it served another product), web searches in English, Japanese and Chinese for a chapter summary; the Reborn fandom refused at its robots file.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://zh.moegirl.org.cn/%E5%AE%B6%E5%BA%AD%E6%95%99%E5%B8%88HITMAN_REBORN!",
+     "quote": "各话标题 话数 日文标题 中文标题 使用原作 播放日期 … 目标29 恋人はブロッコリー？ 情人是花椰菜？ 目标41(5卷) 4月28日",
+     "shows": "states the pair: anime ep 29 (目标29, aired 4月28日) uses manga 目标41 from vol 5; the same table writes 原创+目标20 for ep 27 and 原创+目标40 for ep 71 where it sees original framing, and writes ep 29 bare. It does not say the chapter is adapted whole.",
+     "lineage": "Moegirl (萌娘百科) editors; a plain fetch of the article page (its robots file disallows action= URLs, so not its API)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Reborn!_chapters",
+     "quote": "* Target 041. {{nihongo|\"Malfunction\"|故障|\"Koshō\"}} … Another day, Ryohei has a fight against a gang that causes problems in a dojo, but they are defeated by I-pin who becomes a teenager by way of Lambo's bazooka. Lambo also turns into a teenager, whom Kyoko's friend tries to have a date with, but Lambo still retains his childish behavior.",
+     "shows": "ch 41's title (Malfunction / 故障) and vol 5's summary of the chapters after ch 40 'Dojo Busters' and before ch 42 'The Zoo': a teenage Lambo who keeps his childish behavior, whom Kyoko's friend tries to date. The summary covers vol 5 (ch 34-42) and does not number the chapter itself; the title and the order place it.",
+     "lineage": "English Wikipedia editors; the MediaWiki API (action=parse, wikitext)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Reborn!_characters",
+     "quote": "She has a crush on the 15-year-old Lambo in the normal time. At the same time, she hates children (especially the child form Lambo), to the point where she gets [[Urticaria|hives]] when she gets annoyed by them. … <ref>{{cite book |last= Amano |first= Akira |title= Reborn!, Vol. 5 |year= 2007 |publisher= Viz Media |isbn= 978-1-4215-1099-6 |chapter= Target 41 }}</ref>",
+     "shows": "Hana Kurokawa's paragraph (her crush on the 15-year-old Lambo, her dislike of child Lambo) cites Target 41 of vol 5; a chapter-level quote, same lineage as the chapter list",
+     "lineage": "English Wikipedia editors (one lineage with the chapter list); the MediaWiki API (action=parse, wikitext)"
+    },
+    {
+     "url": "https://www.b-ch.com/titles/5045/029",
+     "quote": "恋人はブロッコリー？ 同級生の男子をおサル呼ばわりする黒川花が恋をした相手は何と、大人ランボだった。紹介を迫られ断りきれなかったツナは、渋々ながらも黒川を家に呼んだ。… ランボは痛さに我を忘れて10年バズーカを使用。これで大人ランボ登場か、と一先ずは安心したツナだったが、煙が晴れた場所にはいつもと様子の違う大人ランボが出現し……。",
+     "shows": "the episode's events only (names no chapter): Hana's crush on adult Lambo, Tsuna brings her home, Lambo fires the Ten-Year Bazooka and an adult Lambo unlike his usual self appears",
+     "lineage": "Bandai Channel (the licensed streaming service), the per-episode synopsis in the served HTML; a plain fetch (no robots file: 404)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Reborn!_season_1",
+     "quote": "Kyoko's friend Hana is infatuated with Future Lambo and blackmails Tsuna into letting her meet him by threatening to tell Kyoko that Haru is his girlfriend. When Lambo uses the Ten-Year Bazooka, however, something malfunctions and creates a teen Lambo with young Lambo's mind, and to make matters worse, this Lambo escapes from the house.",
+     "shows": "the episode's events only (names no chapter): the bazooka malfunction and a teen Lambo with young Lambo's mind, which is ch 41's title and its summarized story",
+     "lineage": "English Wikipedia editors (same wiki as the chapter list, a different kind of page: the episode list); the MediaWiki API (action=parse, wikitext)"
+    }
+   ],
+   "sentence_after": "41 (the Ten-Year Bazooka malfunction: Hana's date with a teenage Lambo who keeps child Lambo's behavior)",
+   "reading": {
+    "episode": 29,
+    "sentence": "41 (the Ten-Year Bazooka malfunction: Hana's date with a teenage Lambo who keeps child Lambo's behavior)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 41,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "the Ten-Year Bazooka malfunction: Hana's date with a teenage Lambo who keeps child Lambo's behavior",
+      "read_from": "41 (the Ten-Year Bazooka malfunction: Hana's date with a teenage Lambo who keeps child Lambo's behavior)"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "Mine: the parenthesis names the story the pages show for ch 41, inside the stored START-END (41-41); no page says the chapter is adapted start to end, so under the batch's rule 'whole needs a quote about the whole chapter' the row is read as a part inside the range (the brief's rule 3), not whole. It is not a piece taken from elsewhere (ch 41 is the episode's only chapter), so the moved_scene clause of the size ruling does not apply. The stored hedge ('loosely, per fandom possibly') is dropped: Moegirl states the pair and the events match. The stored loose_parallel note on this episode (\"ep 29 'possibly ch 41' (fandom)\") is superseded by this finding, not quoted as a size."
+   },
+   "repairs": [],
+   "could_not_reach": [
+    {
+     "before": "none: the robots file was this run's first request to the host",
+     "refused": "https://reborn.fandom.com/robots.txt (Cloudflare 'Just a moment...' challenge page instead of the file)",
+     "would_show": "the fandom's Chapter_41 page (a chapter summary that could size ch 41's share, and settle 'whole') and its Episode_29 page (whose field the batch-14 verdict quoted as 'Filler (possibly Chapter 41)'); no page of the host was requested after the refusal"
+    }
+   ],
+   "for_sean": null
+  }
+ ],
+ "flags_for_sean": [
+  "reborn ep 29 'whole' is likely but unshown: ch 41's summarized story is the episode's whole premise; reborn.fandom.com/wiki/Chapter_41 (refused to the agent at its robots file) or the 19-odd pages of Target 41 in vol 5 read against the episode would settle partially_adapted vs whole.",
+  "reborn ep 29 type: stored mixed; Moegirl writes the episode's source as bare 目标41(5卷) where it marks other rows 原创+ (eps 27, 71), while the batch-14 verdict quotes the fandom as 'Filler (possibly Chapter 41)'; the type was not researched here.",
+  "reborn ep 29 note: the stored loose_parallel note ('Mixed episodes with only loose manga basis: ep 29 'possibly ch 41' (fandom)') reads ch 41 as a loose parallel; the sources here show ch 41's own story (the malfunction, Hana's date with the childish teenage Lambo) adapted in the episode, so the note's 'loose' and 'possibly' no longer fit; no ask forces a change, so it is a flag."
+ ]
+}

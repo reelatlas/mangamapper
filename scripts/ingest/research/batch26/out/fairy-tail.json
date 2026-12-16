@@ -1,0 +1,145 @@
+{
+ "series_id": "fairy-tail",
+ "summary": "Settled at medium: ep 155 adapts ch 265 and the first ten pages of ch 266, so the stored 165 should be 265. Ch 165 is a volume-20 chapter whose episodes are 69 and 76. The chapter numbers come from one lineage (the fan wiki, read through the Internet Archive). I matched its chapter summaries to English Wikipedia's episode summary and chapter titles myself. One repair: ep 155's START goes from 266 to 265.",
+ "lists": [
+  {
+   "episode": 155,
+   "sentence": "165, 266",
+   "question": "Is the first number 165 a typo for 265? Neighbors run 261-262, 263-264, then 266 and 267-268, and 165 is already ep 69 and ep 76's chapter.",
+   "answer": "settled",
+   "finding": "The fan wiki's adaptation field for ep 155 reads 'Chapter 265 Chapter 266 (to page 10)'. Its ch 265 page names Episode 155 as the chapter's only episode, and its ch 266 page names Episodes 155 and 156; ep 156's field reads 'Chapter 266 (from page 10)'. English Wikipedia (a different editorship) gives ch 265 the title 花咲く都・クロッカス, which is ep 155's Japanese title, and its ep 155 summary has the Sting and Rogue encounter and the midnight preliminary. Those are ch 265's and ch 266's opening events in the wiki's chapter summaries, a match I made myself from an episode page and chapter pages. Ch 165 (妖精少女のウェンディ, vol 20) is the wiki's chapter for eps 69 and 76.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20261206071552/https://fairytail.fandom.com/wiki/Episode_155",
+     "quote": "Adapted from Chapter 265 Chapter 266 (to page 10)",
+     "shows": "the wiki's adaptation field for ep 155: ch 265 unsplit, then ch 266 up to page 10",
+     "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2026-12-06; read as the Wayback id_ copy by a plain fetch. Live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
+    },
+    {
+     "url": "https://web.archive.org/web/20251207023147/https://fairytail.fandom.com/wiki/Chapter_265",
+     "quote": "Japanese Title 花咲く都・クロッカス ... Anime Episode Episode 155 ... Natsu, Lucy and Happy notice a fight going on in the middle of a street and they realize it's the two Dragon Slayers from Sabertooth , Sting Eucliffe and Rogue Cheney . ... they killed their Dragon parents. Elsewhere, Erza sits alone in Honeybone Lodge, angry the rest of the group is late.",
+     "shows": "ch 265 is the Crocus chapter; its only episode is ep 155; its last beat (Erza waiting at the lodge) is the beat ep 155 moves on from",
+     "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2025-12-07; read as the Wayback id_ copy by a plain fetch. Live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
+    },
+    {
+     "url": "https://web.archive.org/web/20251106024643/https://fairytail.fandom.com/wiki/Chapter_266",
+     "quote": "Anime Episode Episode 155 Episode 156 ... The clock finally hits midnight. The announcer for the tournament, which is a giant pumpkin-man, greets all the guilds as he floats above the city. He declares the Preliminary Event will begin to reduce to total number of teams down from one-hundred thirteen to eight.",
+     "shows": "ch 266 is split between eps 155 and 156; the lodge scene and the midnight announcement open the chapter",
+     "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2025-11-06; read as the Wayback id_ copy by a plain fetch. Live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
+    },
+    {
+     "url": "https://web.archive.org/web/20261209084408/https://fairytail.fandom.com/wiki/Episode_156",
+     "quote": "Adapted from Chapter 266 (from page 10)",
+     "shows": "ep 156 takes ch 266 from page 10 on, the other side of ep 155's 'to page 10'",
+     "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2026-12-09; read as the Wayback id_ copy by a plain fetch. Live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
+    },
+    {
+     "url": "https://web.archive.org/web/20261206071552/https://fairytail.fandom.com/wiki/Episode_155",
+     "quote": "Erza asks Lisanna for a favor, but before she can continue, the clock strikes midnight. ... A huge, spherical Labyrinth then appears behind Mato and he announce the Sky Labyrinth to begin.",
+     "shows": "the episode's closing beats (events only): the midnight announcement and the labyrinth forming",
+     "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2026-12-06; read as the Wayback id_ copy by a plain fetch. Live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Fairy_Tail_season_1",
+     "quote": "| EpisodeNumber   = 155 ... | NativeTitle     = 花咲く都・クロッカス ... encounter the twin dragon slayers, Sting and Rogue, who mock Natsu for not being able to kill Acnologia, and boast of becoming true dragon slayers by killing the dragons who raised them. At midnight, Fairy Tail and the other participating guilds are put through a preliminary event—a race through a massive floating labyrinth",
+     "shows": "events only, no chapter named: ep 155 holds the Sting and Rogue encounter in Crocus and ends on the midnight preliminary; its Japanese title is ch 265's",
+     "lineage": "English Wikipedia, read as wikitext through the MediaWiki API (revision of 2026-10-08)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Fairy_Tail_chapters_(volumes_31%E2%80%9345)",
+     "quote": "{{Numbered list|start=263 |{{nihongo|\"Crime Sorcière\"| ... |{{nihongo|\"Only the Amount of Time Lost\"|すれ違った時間の分だけ|Surechigatta Jikan no Bun dake}} |{{nihongo|\"Crocus, the Capital of Blooming Flowers\"|花咲く都・クロッカス|Hanasaku Miyako Kurokkasu}} |{{nihongo|\"Sky Labyrinth\"|{{ruby-ja|空中迷宮|スカイラビリンス}}|Sukai Rabirinsu}}",
+     "shows": "chapter titles in volume 31: ch 265 is 花咲く都・クロッカス (ep 155's Japanese title) and ch 266 is 空中迷宮 (ep 156's); a title tie, confirmed here by the content beats above",
+     "lineage": "English Wikipedia, read as wikitext through the MediaWiki API; a different editorship from the fan wiki"
+    },
+    {
+     "url": "https://web.archive.org/web/20250821143113/https://fairytail.fandom.com/wiki/Chapter_165",
+     "quote": "Japanese Title 妖精少女のウェンディ ... Volume #20 Arc Oración Seis arc Edolas arc Anime Episode Episode 69 Episode 76",
+     "shows": "ch 165 is a volume-20 Oración Seis / Edolas chapter whose episodes are 69 and 76, not a Grand Magic Games chapter",
+     "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2025-08-21; read as the Wayback id_ copy by a plain fetch. Live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
+    }
+   ],
+   "sentence_after": "265, 266 (p.1-10)",
+   "reading": {
+    "episode": 155,
+    "sentence": "265, 266 (p.1-10)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 265,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "265"
+     },
+     {
+      "chapter": 266,
+      "extent": "partially_adapted",
+      "pages_from": 1,
+      "pages_to": 10,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "266 (p.1-10)"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "265 is whole: the wiki writes it unsplit in ep 155's field while splitting 266 by page, and the ch 265 page names ep 155 alone. 266 p.1-10 is this episode's END share. Ep 156's field takes 266 'from page 10', so page 10 is shared at the seam. Ten pages is more than five, so the share is not a scrap. The stored START 266 becomes 265 (repair). END stays 266. My reading, not a finding: the stored 165 is a one-digit slip for 265. The context's rulings (A6, T6, N35, T26 on eps 69, 246 and 256 and the total) do not touch this row."
+   },
+   "repairs": [
+    {
+     "episode": 155,
+     "field": "start_chapter",
+     "old": "266",
+     "new": "265",
+     "why": "Forced by this ask (ep 155's sentence): the episode opens on ch 265, the Crocus chapter whose title the episode carries, before it reaches ch 266. The stored START 266 is not the first chapter the episode animates (A13).",
+     "sources": [
+      {
+       "url": "https://web.archive.org/web/20261206071552/https://fairytail.fandom.com/wiki/Episode_155",
+       "quote": "Adapted from Chapter 265 Chapter 266 (to page 10)",
+       "shows": "the wiki's adaptation field for ep 155: ch 265 unsplit, then ch 266 up to page 10",
+       "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2026-12-06; read as the Wayback id_ copy by a plain fetch. Live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
+      },
+      {
+       "url": "https://web.archive.org/web/20251207023147/https://fairytail.fandom.com/wiki/Chapter_265",
+       "quote": "Japanese Title 花咲く都・クロッカス ... Anime Episode Episode 155 ... Natsu, Lucy and Happy notice a fight going on in the middle of a street and they realize it's the two Dragon Slayers from Sabertooth , Sting Eucliffe and Rogue Cheney . ... they killed their Dragon parents. Elsewhere, Erza sits alone in Honeybone Lodge, angry the rest of the group is late.",
+       "shows": "ch 265 is the Crocus chapter; its only episode is ep 155; its last beat (Erza waiting at the lodge) is the beat ep 155 moves on from",
+       "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2025-12-07; read as the Wayback id_ copy by a plain fetch. Live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/List_of_Fairy_Tail_chapters_(volumes_31%E2%80%9345)",
+       "quote": "{{Numbered list|start=263 |{{nihongo|\"Crime Sorcière\"| ... |{{nihongo|\"Only the Amount of Time Lost\"|すれ違った時間の分だけ|Surechigatta Jikan no Bun dake}} |{{nihongo|\"Crocus, the Capital of Blooming Flowers\"|花咲く都・クロッカス|Hanasaku Miyako Kurokkasu}} |{{nihongo|\"Sky Labyrinth\"|{{ruby-ja|空中迷宮|スカイラビリンス}}|Sukai Rabirinsu}}",
+       "shows": "chapter titles in volume 31: ch 265 is 花咲く都・クロッカス (ep 155's Japanese title) and ch 266 is 空中迷宮 (ep 156's); a title tie, confirmed here by the content beats above",
+       "lineage": "English Wikipedia, read as wikitext through the MediaWiki API; a different editorship from the fan wiki"
+      }
+     ]
+    }
+   ],
+   "could_not_reach": [
+    {
+     "before": "none (the first request of this task; the context file only)",
+     "refused": "https://fairytail.fandom.com/robots.txt",
+     "would_show": "The live fan wiki answered with a Cloudflare 'Just a moment...' challenge. Its pages were read only through the Internet Archive's copies (Episode_155, Episode_156, Chapter_165, Chapter_265, Chapter_266), as 'Where you may read when a page refuses' allows. web.archive.org/robots.txt returned 404. No live page of the host was fetched. These archive reads were all made before the coordinator suspended the archive allowance mid-run. Nothing more was read after the suspension, and the copies stay cited here as archives with their capture dates."
+    },
+    {
+     "before": "https://web.archive.org/web/20261206071552/https://fairytail.fandom.com/wiki/Episode_155",
+     "refused": "https://www.animefillerguide.com/robots.txt",
+     "would_show": "animefillerguide's Fairy Tail chapter column, which our afg writer reads for this row. Its robots.txt has 'User-agent: ClaudeBot' and 'Disallow: /' (and the same for anthropic-ai and Claude-Web), so no page of the host was read, live or archived."
+    }
+   ],
+   "for_sean": null
+  }
+ ],
+ "flags_for_sean": [
+  "ep 156 (canon) stored '266': the fan wiki's ep 156 field reads 'Chapter 266 (from page 10)' (archived copy, 2026-12-09), so the neighbor's sentence could carry the part, e.g. '266 (p.10-end)'. No ask forces it, so this is a flag, not a repair.",
+  "ep 155's row was written by the afg writer, and animefillerguide's robots.txt refuses ClaudeBot, so I could not see whether that page prints 165 itself. If it does, P8 applies: a re-derive would bring 165 back over a corrected sentence unless the fix sits at the manual tier."
+ ]
+}

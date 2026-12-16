@@ -1,0 +1,74 @@
+{
+ "series_id": "relife",
+ "summary": "Not settled. The publisher-side pages place a flashback of Yoake's and Hishiro's past in chapter 112's title and in volume 8, and two episode-side texts show ep 14's own events (second term, Hishiro's question to Yoake, An as her supervisor, the festival committee); no page I could read says whether chapters 112-115 appear in ep 14 condensed or not at all. The one per-chapter lineage (relife.fandom) answered a Cloudflare challenge on its robots file.",
+ "lists": [
+  {
+   "episode": 14,
+   "sentence": "109-111, 116-128 (112-115 omitted/condensed)",
+   "question": "Are chapters 112-115 omitted in ep 14, or condensed into it (and so seen by the viewer)?",
+   "answer": "could_not_settle",
+   "finding": "Chapter side: BookLive's split edition titles the chapters report112 「夜明と日代の一年半」, 113 「期待の星々」, 114 「オーバーハート」, 115 「だから僕らは笑う」, 116 「そして季節はめぐり」, and honcierge's per-volume summary says volume 8's main matter is Yoake's recollection of his failed first year supporting Hishiro, then a return to the present where she puts her question to him; neither gives per-chapter content for 113-115. Episode side: Bandai Channel's synopsis and en-WP's summary of ep 14 show the second term starting, Hishiro calling Yoake out with 「海崎さんもリライフ被験者なんじゃないですか？」, An becoming her supervisor and the festival committee. Neither names a chapter or shows Yoake's past, and neither says it is left out. So whether 112-115 are cut or condensed here is not established; the tried kinds were a fan wiki (refused), the licensor's per-episode synopsis, en-WP and ja-WP, a split-edition storefront, a per-volume summary, review blogs (one refused by robots) and forums (refused by robots).",
+   "confidence": null,
+   "sources": [
+    {
+     "url": "https://booklive.jp/product/index/title_id/20019824/vol_no/119",
+     "quote": "report.112夜明と日代の一年半 … ついに明かされる日代の過去とは――。",
+     "shows": "chapter 112's own title (Yoake's and Hishiro's year and a half) and the volume-8 blurb (Hishiro's past revealed); the blurb is per volume, not per chapter",
+     "lineage": "comico's split edition on BookLive (publisher-side), og:description of a plain fetch; vol_no 119 = 第112話"
+    },
+    {
+     "url": "https://booklive.jp/product/index/title_id/20019824/vol_no/122",
+     "quote": "report115.だから僕らは笑う",
+     "shows": "chapter 115's title only; vol_no 120 and 121 read 「report113.期待の星々」 and 「report114.オーバーハート」, vol_no 123 「report116.そして季節はめぐり」; titles name no events",
+     "lineage": "same BookLive split edition, plain fetch"
+    },
+    {
+     "url": "https://honcierge.jp/articles/shelf_story/5028",
+     "quote": "8巻のメインは、夜明の過去回想。彼がどのようにして海崎の担当になったか、なぜ小野屋が参加することになったのかなどが描かれます。 実は、日代もリライフの被験者だったことが明かされます。 … 舞台は現在に戻り、日代は「海崎がリライフ被験者なのではないか」という疑問を夜明にぶつけます。",
+     "shows": "volume 8 holds Yoake's flashback of his year with Hishiro, followed by the present-day question; per volume, not per chapter, and it names no episode",
+     "lineage": "ホンシェルジュ per-volume summary (published 2017-12-16, before the OVA), plain fetch; independent of the wiki"
+    },
+    {
+     "url": "https://www.b-ch.com/titles/6184/001",
+     "quote": "二学期が始まり、試験で一位になった大神と狩生が委員長になる。狩生は日代に手を抜いたのではないかと詰め寄るが、日代はどこか上の空で…。実は花火大会以来、海崎のことで頭がいっぱいになっていたのだった。日代はこの気持ちにケリをつけるため、夜明を呼び出し問う。「海崎さんもリライフ被験者なんじゃないですか？」",
+     "shows": "ep 14's events as the distributor tells them; names no chapter and does not mention Yoake's past",
+     "lineage": "Bandai Channel's per-episode synopsis (licensor-side distributor), served HTML of a plain fetch"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/ReLIFE",
+     "quote": "When the new semester begins, Rena is assigned as the female class representative this time, believing that Chizuru held back academically. … Chizuru later asks Ryō if Arata is a test subject of the ReLIFE Experiment. Neither confirming nor denying, Ryō warns her that hypothetically exposing Arata as a test subject would end the ReLIFE Experiment for him … At Chizuru's apartment, An reveals that she will be Chizuru's supervisor from now on.",
+     "shows": "ep 14's events (Episode list, EpisodeNumber 14 (OVA 1), Seed); names no chapter and does not mention Yoake's past",
+     "lineage": "en-WP editors, read through the MediaWiki API (action=parse, wikitext)"
+    },
+    {
+     "url": "https://lostinanime.com/2018/11/relife-kanketsu-hen-01/",
+     "quote": "It focuses more on Chizuru than anything else, as she's put the pieces together and figured out that Arata is almost surely another test subject.",
+     "shows": "ep 14's focus, from a reviewer; names no chapter",
+     "lineage": "Lost in Anime review, plain fetch"
+    }
+   ],
+   "sentence_after": null,
+   "reading": null,
+   "repairs": [],
+   "could_not_reach": [
+    {
+     "before": "none: the first request of this run, made from the context file's ask (relife.json)",
+     "refused": "https://relife.fandom.com/robots.txt",
+     "would_show": "the wiki's robots file; behind it the per-chapter pages Report_112 to Report_116, the only per-chapter summaries found, with any anime-adaptation note (a Cloudflare 'Just a moment...' challenge with a 403; not tried another way)"
+    },
+    {
+     "before": "https://lostinanime.com/2018/11/relife-kanketsu-hen-01/",
+     "refused": "https://randomc.net/robots.txt",
+     "would_show": "robots names ClaudeBot, anthropic-ai and Claude-Web with Disallow: /; the ep 14 review at https://randomc.net/?p=18034 was not fetched"
+    },
+    {
+     "before": "https://honcierge.jp/articles/shelf_story/5028",
+     "refused": "https://myanimelist.net/robots.txt",
+     "would_show": "robots names ClaudeBot, anthropic-ai and Claude-Web with Disallow: /; a forum post a search result previewed (about the anime adding Yoake's regret flashbacks) was not fetched, and a forum would be a lead only"
+    }
+   ],
+   "for_sean": "What settles it: a per-chapter summary of Reports 112-115 read against ep 14 itself. relife.fandom.com/wiki/Report_112 to Report_115 (refused here by Cloudflare; you may be able to open them) carry the per-chapter summaries; the other check is watching ep 14 (Bandai Channel 第14話, needs sign-in for playback) for Yoake's flashback of his first year with Hishiro: present and how long, or absent."
+  }
+ ],
+ "flags_for_sean": []
+}

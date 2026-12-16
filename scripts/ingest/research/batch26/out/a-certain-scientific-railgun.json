@@ -1,0 +1,165 @@
+{
+ "series_id": "a-certain-scientific-railgun",
+ "summary": "Settled at medium: ep 40 (S #16) adapts ch 38 from Mikoto's stand to the knockout, all of ch 39 and most beats of the vol 7 special 'The Iron Bridge is a Sign of Love', not 18-39; START 18 becomes 38. The chapter placement rests on the Toaru wiki read from the Internet Archive (live host refused), with the Japanese Railgun wiki's arc map and en-WP's vol 7 contents agreeing at arc and volume level.",
+ "lists": [
+  {
+   "episode": 40,
+   "sentence": "18-39 (Sisters arc complete)",
+   "question": "does ep 40 adapt chapters 18-39 (the sentence: '18-39 (Sisters arc complete)') or only chapters 38-39 (ep 39's note: 'Chs 38-39 belong to ep 40', ANB S16: 'This episode adapts original manga chapters 38 & 39 from volume 7'), with 25-37 in eps 32-39?",
+   "answer": "settled",
+   "finding": "The Toaru wiki (read from the Internet Archive; live host refused) states ep 40's adapted chapters as 38, 39 and the ch-39 special, and its ch 38 and ch 39 pages summarize the chapters: ep 40 carries ch 38 from Mikoto's stand to the knockout (its opening beats are not placed) and every beat of ch 39's summary, plus the special's baking, crutches meeting and Kuroko scene. The Japanese Railgun wiki's arc map (archive) and en-WP's vol 7 contents and summary agree at arc and volume level only (the arc's chapters through 39 + the special end at S #16; vol 7's order knockout, hospital, cookies); I matched the scenes to the chapters myself from chapter summaries and episode summaries. Not 18-39: chapters 18-37 are named by no source as ep 40's.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20251215090437/https://toarumajutsunoindex.fandom.com/wiki/Toaru_Kagaku_no_Railgun_S_Episode_16",
+     "quote": "\"Siblings\" (姉妹, Shimai?) is the sixteenth episode of the second season of the Toaru Kagaku no Railgun anime adaption, and the 40th episode overall. ... Adapted From[] Toaru Majutsu no Index Light Novel Volume 03 Toaru Kagaku no Railgun Manga Chapter 038 Toaru Kagaku no Railgun Manga Chapter 039 Toaru Kagaku no Railgun Manga Chapter 039 special",
+     "shows": "The wiki's adaptation field for our ep 40 names chapters 38, 39 and the ch-39 special, and no chapter of 18-37. Its synopsis opens on 'Mikoto stands firm in front of Accelerator' and ends on the cookies and Kuroko.",
+     "lineage": "archive of toarumajutsunoindex.fandom.com (the Toaru wiki), captured 2025-12-15 (Wayback raw capture, plain fetch); the chapter pages and the episode pages are one lineage"
+    },
+    {
+     "url": "https://web.archive.org/web/20251210024745/https://toarumajutsunoindex.fandom.com/wiki/Toaru_Kagaku_no_Railgun_Manga_Chapter_038",
+     "quote": "Accelerator cackles over his new ability to control the atmosphere. ... However, the plasma ball he was forming disperses, due to interference from the Sisters. ... Misaka 10032 looks at Touma, who regains consciousness and clenches his fist. Accelerator is confused, but eventually realises that the Sisters worked together to make the city's wind turbines spin ... He attempts to attack Misaka 10032, causing Mikoto to step in between them. Accelerator asks why she and Touma are trying to protect the clones. Mikoto simply declares that the clones are her own sisters ... Touma knocks Accelerator out with a punch, then falls unconscious himself. Adapted From[] ... Adapted To[] Toaru Kagaku no Railgun S Episode 16",
+     "shows": "A chapter-level summary of ch 38: it opens on the plasma dispersing and Touma regaining consciousness, then Mikoto's stand and the knockout. Its only adaptation listed is S ep 16 (our 40). The stand-to-knockout stretch matches the episode summaries; where the opening beats sit is not settled (en-WP's ep 39 summary ends on the turbines disrupting the plasma and Touma gathering strength).",
+     "lineage": "archive of toarumajutsunoindex.fandom.com (the Toaru wiki), captured 2025-12-10 (Wayback raw capture, plain fetch); the chapter pages and the episode pages are one lineage"
+    },
+    {
+     "url": "https://web.archive.org/web/20251206035024/https://toarumajutsunoindex.fandom.com/wiki/Toaru_Kagaku_no_Railgun_Manga_Chapter_039",
+     "quote": "A bit startled by Touma waking up, Mikoto decides to go straight to the point and hands over the expensive cookies she bought before heading to visit him. ... After the visit to Touma's hospital room, Mikoto heads to the courtyard where she stumbles upon Misaka 10032 ... playing on a swing set on a nearby playground ... Misaka 10032 pleads to Mikoto to stay by her side and help her find the reason to exist, admitting her request was selfish of her. Mikoto quickly agrees. ... Adapted To[] Toaru Kagaku no Railgun S Episode 16 Toaru Kagaku no Railgun S Episode 17",
+     "shows": "A chapter-level summary of ch 39 from first beat to last; every paragraph of it appears in the S ep 16 page's synopsis (the hospital visit, the cancellation news, the courtyard, the playground, 10032's plea). The page also lists S ep 17, whose own Adapted From names only the special and ch 40; what of ch 39 is in ep 41 is not established.",
+     "lineage": "archive of toarumajutsunoindex.fandom.com (the Toaru wiki), captured 2025-12-06 (Wayback raw capture, plain fetch); the chapter pages and the episode pages are one lineage"
+    },
+    {
+     "url": "https://web.archive.org/web/20251220030523/https://toarumajutsunoindex.fandom.com/wiki/Toaru_Kagaku_no_Railgun_Manga_Chapter_039_special",
+     "quote": "Saten Ruiko and Misaka Mikoto are making cookies in the former's apartment. ... She then teases Mikoto about whether this is due to the rumoured boyfriend ... Touma approaches, walking with crutches. ... he repeats his goodbye and addresses her as \"Misaka\". After Touma leaves, Kuroko teleports in. ... Adapted To[] Toaru Kagaku no Railgun S Episode 16 Toaru Kagaku no Railgun S Episode 17",
+     "shows": "The special chapter's beats (the baking at Saten's, the crutches meeting and 'Misaka', Kuroko's arrival) are adapted to S eps 16 and 17. The S ep 16 synopsis carries the baking, the meeting and Kuroko; the S ep 17 synopsis carries Saten recalling Mikoto flustered at the word 'boyfriend'.",
+     "lineage": "archive of toarumajutsunoindex.fandom.com (the Toaru wiki), captured 2025-12-20 (Wayback raw capture, plain fetch); the chapter pages and the episode pages are one lineage"
+    },
+    {
+     "url": "https://web.archive.org/web/20251204204517/https://toarumajutsunoindex.fandom.com/wiki/Toaru_Kagaku_no_Railgun_S_Episode_17",
+     "quote": "Adapted From[] Most of this episode is an anime original, though features adapted content: Toaru Kagaku no Railgun Manga Chapter 039 special Toaru Kagaku no Railgun Manga Chapter 040 ... Saten trusted her hunch after remembering how Mikoto was flustered just thinking about the reasons why those cookies had to be baked outside Tokiwadai's dormitory.",
+     "shows": "Ep 41 carries a piece of the special (Saten's recollection of the teasing), as A44 rules; the baking itself is in ep 40.",
+     "lineage": "archive of toarumajutsunoindex.fandom.com (the Toaru wiki), captured 2025-12-04 (Wayback raw capture, plain fetch); the chapter pages and the episode pages are one lineage"
+    },
+    {
+     "url": "https://web.archive.org/web/20220819173933/https://acertainscientificrailgun.fandom.com/ja/wiki/%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AA%E3%83%BC",
+     "quote": "妹達（シスターズ）編[] 原作：第4巻第18話「八月十日①」～第7巻第39話「八月二十二日」、「鉄橋は恋の合図」 アニメ：二期第2話「寿命中断（クリティカル）」～第16話「姉妹」 革命未明（サイレントパーティー）編[] アニメオリジナル アニメ：二期第18話「お引越し」～第24話「Eternal Party」",
+     "shows": "Arc level only: the Sisters arc's chapters, through ch 39 and the special 「鉄橋は恋の合図」, are adapted by S #2-#16 (our 26-40), so the arc's last chapter and the special fall by our ep 40. It does not say which episode adapts which chapter.",
+     "lineage": "archive of acertainscientificrailgun.fandom.com/ja (the Japanese Railgun wiki, separately edited from the English Toaru wiki), captured 2022-08-19 (Wayback raw capture, plain fetch)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_A_Certain_Scientific_Railgun_chapters",
+     "quote": "* 38. {{nihongo|\"August 21, Part 6\"|八月二十一日⑥|...}} * 39. {{nihongo|\"August 22|八月二十二日|...}} * Special. {{nihongo|\"The Iron Bridge is a Sign of Love\"|鉄橋は恋の合図|...}} * 40. ... Summary = After his plasma formation dissipated, Accelerator focuses on Mikoto and Misaka #10032. As Accelerator charges towards the girls, a bloodied Tōma finally knocks him down unconscious. The following day, Mikoto visits Tōma in a hospital ... A special chapter shows Mikoto's visit at Ruiko's apartment as she seeks assistance in baking cookies for Tōma ... Afterwards, Mikoto meets a newly discharged Tōma on the bridge and struggles to give the baked cookies.",
+     "shows": "Vol 7's contents and summary: the knockout, the hospital visit and the special's cookies in that order, with no scene tied to ch 38 or ch 39 by number (only by order and the date titles). The special's content is stated at chapter level.",
+     "lineage": "English Wikipedia editors (chapter list + volume summary), read as wikitext through the MediaWiki API (action=parse)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/A_Certain_Scientific_Railgun_season_2",
+     "quote": "EpisodeNumber = 40 | EpisodeNumber2 = 16 | Title = Sisterhood ... Before Accelerator can attempt to kill them, Tōma manages to regain his footing and uses the remainder of his strength to knock Accelerator out with one final punch. ... Mikoto goes to the hospital to visit Tōma ... The next day, Mikoto borrows Ruiko's kitchen to make some handmade cookies for Tōma as thanks for his help. Despite being too embarrassed to give them to him, Mikoto feels pleased when he finally calls her by her real name.",
+     "shows": "The episode's events, no chapter named: the knockout, the hospital visit, the walk with 10032, the cookies and 'her real name'. Its ep 39 entry ends on the turbines disrupting the plasma and Touma gathering strength to stand.",
+     "lineage": "English Wikipedia editors (episode table on the season-2 page; same editorship as the chapter list), read as wikitext through the MediaWiki API"
+    },
+    {
+     "url": "https://www.kadokawa.co.jp/product/201107000755/",
+     "quote": "上条当麻VS一方通行のバトルについに決着が!　そして新展開はなんと大覇星祭編!!　美琴の体操着姿に刮目せよ――。",
+     "shows": "The publisher puts the battle's settlement in vol 7 (released 2011-12-17). Volume level only.",
+     "lineage": "KADOKAWA's own product page (publisher blurb), plain fetch"
+    },
+    {
+     "url": "https://www.b-ch.com/titles/3619/017",
+     "quote": "勉強会 『最弱』の右拳によって、美琴のクローン『妹達』を巡る事件に幕が引かれ、再び平穏な日常が戻ってきた。",
+     "shows": "The licensor's #17 synopsis opens after the arc was closed by Touma's fist. Events only.",
+     "lineage": "Bandai Channel (licensor streaming page) synopsis, plain fetch"
+    }
+   ],
+   "sentence_after": "38 (from Mikoto's stand before Accelerator to Touma's knockout punch), 39 (all of it: the hospital visit; Mikoto and her sister in the courtyard and on the playground), The Iron Bridge is a Sign of Love (the cookies baked at Saten's; Touma on crutches calls her Misaka; Kuroko's warning)",
+   "reading": {
+    "episode": 40,
+    "sentence": "38 (from Mikoto's stand before Accelerator to Touma's knockout punch), 39 (all of it: the hospital visit; Mikoto and her sister in the courtyard and on the playground), The Iron Bridge is a Sign of Love (the cookies baked at Saten's; Touma on crutches calls her Misaka; Kuroko's warning)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 38,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "from Mikoto's stand before Accelerator to Touma's knockout punch",
+      "read_from": "38 (from Mikoto's stand before Accelerator to Touma's knockout punch)"
+     },
+     {
+      "chapter": 39,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "all of it: the hospital visit; Mikoto and her sister in the courtyard and on the playground",
+      "read_from": "39 (all of it: the hospital visit; Mikoto and her sister in the courtyard and on the playground)"
+     }
+    ],
+    "left_out": [
+     {
+      "chapter": null,
+      "work": "The Iron Bridge is a Sign of Love",
+      "why": "a bonus chapter named by its title: no number to hold a row"
+     }
+    ],
+    "question": null,
+    "remark": "38 is partially_adapted on 'from': the Toaru wiki's ch 38 summary opens on the plasma dispersing and Touma regaining consciousness before Mikoto's stand; those opening beats are not placed (its Adapted To names only S ep 16, while en-WP's ep 39 summary ends on the turbines and Touma gathering strength). 39 is whole on 'all of it': every paragraph of the chapter's own summary is in the S ep 16 synopsis; the chapter page's extra 'S Episode 17' is unexplained (ep 17's own field omits ch 39). The special goes to left_out as a titled bonus chapter; its piece in ep 41 (Saten's recollection) is A44's. START 18 contradicts this list; the repair sets 38 and the A3 contradiction is flagged. Mine, a guess: '18-39 (Sisters arc complete)' reads as the arc span (the ja wiki's 18-39 map) written on the arc's last episode."
+   },
+   "repairs": [
+    {
+     "episode": 40,
+     "field": "start_chapter",
+     "old": "18",
+     "new": "38",
+     "why": "Forced by this ask: the episode's first chapter is 38, the first chapter the Toaru wiki's S ep 16 page lists in its Adapted From field, whose summary's stand-to-knockout stretch opens the episode in both episode summaries. END 39 stands. The stored row is A3's; Sean rules (flagged).",
+     "sources": [
+      {
+       "url": "https://web.archive.org/web/20251215090437/https://toarumajutsunoindex.fandom.com/wiki/Toaru_Kagaku_no_Railgun_S_Episode_16",
+       "quote": "\"Siblings\" (姉妹, Shimai?) is the sixteenth episode of the second season of the Toaru Kagaku no Railgun anime adaption, and the 40th episode overall. ... Adapted From[] Toaru Majutsu no Index Light Novel Volume 03 Toaru Kagaku no Railgun Manga Chapter 038 Toaru Kagaku no Railgun Manga Chapter 039 Toaru Kagaku no Railgun Manga Chapter 039 special",
+       "shows": "The wiki's adaptation field for our ep 40 names chapters 38, 39 and the ch-39 special, and no chapter of 18-37. Its synopsis opens on 'Mikoto stands firm in front of Accelerator' and ends on the cookies and Kuroko.",
+       "lineage": "archive of toarumajutsunoindex.fandom.com (the Toaru wiki), captured 2025-12-15 (Wayback raw capture, plain fetch); the chapter pages and the episode pages are one lineage"
+      },
+      {
+       "url": "https://web.archive.org/web/20251210024745/https://toarumajutsunoindex.fandom.com/wiki/Toaru_Kagaku_no_Railgun_Manga_Chapter_038",
+       "quote": "Accelerator cackles over his new ability to control the atmosphere. ... However, the plasma ball he was forming disperses, due to interference from the Sisters. ... Misaka 10032 looks at Touma, who regains consciousness and clenches his fist. Accelerator is confused, but eventually realises that the Sisters worked together to make the city's wind turbines spin ... He attempts to attack Misaka 10032, causing Mikoto to step in between them. Accelerator asks why she and Touma are trying to protect the clones. Mikoto simply declares that the clones are her own sisters ... Touma knocks Accelerator out with a punch, then falls unconscious himself. Adapted From[] ... Adapted To[] Toaru Kagaku no Railgun S Episode 16",
+       "shows": "A chapter-level summary of ch 38: it opens on the plasma dispersing and Touma regaining consciousness, then Mikoto's stand and the knockout. Its only adaptation listed is S ep 16 (our 40). The stand-to-knockout stretch matches the episode summaries; where the opening beats sit is not settled (en-WP's ep 39 summary ends on the turbines disrupting the plasma and Touma gathering strength).",
+       "lineage": "archive of toarumajutsunoindex.fandom.com (the Toaru wiki), captured 2025-12-10 (Wayback raw capture, plain fetch); the chapter pages and the episode pages are one lineage"
+      }
+     ]
+    }
+   ],
+   "could_not_reach": [
+    {
+     "before": "(the first request of this task)",
+     "refused": "https://toarumajutsunoindex.fandom.com/robots.txt",
+     "would_show": "The Toaru wiki live: Cloudflare 'Just a moment...' challenge (403). Its pages were then read from Internet Archive captures under the protocol's archive clause (web.archive.org robots.txt read first: 404, no refusal)."
+    },
+    {
+     "before": "https://suitablefortreatment.mangabookshelf.com/2013/04/16/a-certain-scientific-railgun-vol-7/",
+     "refused": "https://randomc.net/robots.txt",
+     "would_show": "Random Curiosity's review of S ep 16 (https://randomc.net/?p=10625). Its robots file names ClaudeBot, anthropic-ai and Claude-Web with 'Disallow: /'; not fetched, live or archived."
+    },
+    {
+     "before": "scripts/ingest/research/batch19/out/a-certain-scientific-railgun.json (the repo file naming the page)",
+     "refused": "https://acertainscientificrailgun.fandom.com/robots.txt",
+     "would_show": "The Japanese Railgun wiki live: Cloudflare 'Just a moment...' challenge (403). Its ストーリー page was read from the Internet Archive capture of 2022-08-19."
+    }
+   ],
+   "for_sean": null
+  }
+ ],
+ "flags_for_sean": [
+  "A3 (ep 40, batch 12: chapters_adapted '18-39 (Sisters arc complete)', start_chapter 18): the Toaru wiki's S ep 16 page (archive 2025-12-15) lists only chs 38, 39 and the ch-39 special as Adapted From; this verdict's sentence and START repair contradict the ruled record, so the change is yours to rule.",
+  "A44 [41] names the ch-39 special only for ep 41; the special's own page (archive 2025-12-20) lists Adapted To 'S Episode 16' and 'S Episode 17', and the S ep 16 synopsis carries its baking, crutches meeting and Kuroko scene. This does not contradict A44's position-less ruling on 41; it says the special's bulk is in ep 40 too (batch 18's own note says eps 16 AND 17).",
+  "A43 (eps 32-39 rearranged, chapters '27-39 + Index-side material'): the Toaru wiki's ch 38 page lists only S ep 16 (our 40) and ch 39 lists S eps 16-17, so 38-39 are not in eps 32-39; the ruling's chapter range reaches two chapters past what those rows adapt. Not re-decided.",
+  "Ep 39 (stored '35 (tail...), 36, 37 (remainder...)'), no ask forces it: en-WP's ep 39 summary ends on the turbines disrupting the plasma and Touma gathering strength, which the Toaru wiki's ch 38 summary opens on; ch 38's opening may close ep 39. Not settled.",
+  "The vol 7 special 'The Iron Bridge is a Sign of Love' (鉄橋は恋の合図, printed between chs 39 and 40) is an unnumbered extra: a side_story fact to name on ep 40's row (N35), no number."
+ ]
+}

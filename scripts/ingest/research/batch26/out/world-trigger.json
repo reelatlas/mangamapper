@@ -1,0 +1,217 @@
+{
+ "series_id": "world-trigger",
+ "summary": "Ep 73's stored '121, 121, 123-124' writes 121 twice and omits 122: two differently edited sources put ch 122 in ep 73 (and only there) and share ch 121 between eps 72 and 73, and the World Trigger Wiki gives ep 73 one piece of 121 (p.15-19). The page splits of 121, 123, 124 and the three grafted pages of 136 rest on the wiki alone, so the corrected sentence is settled at medium.",
+ "lists": [
+  {
+   "episode": 73,
+   "sentence": "121, 121, 123-124",
+   "question": "The sentence writes 121 twice with no word to tell the two apart, and omits 122 which the note says is wholly in this episode. Are the two 121 entries two pieces of 121 (the note gives 121 p.15-19 here) or is one a typo for 122; and which pages of 123 and 124 are adapted here (the note gives 123 p.1-8/12-13/17-19 and 124 p.1-2/6-18)?",
+   "answer": "settled",
+   "finding": "Two differently edited sources place ch 122 in ep 73 and in no other episode (the wiki's ch 122 page: 'Anime Episode(s) 73'; programming-cafe: 122 → '1-73') and ch 121 in both eps 72 and 73, and the wiki's ep 73 field gives 121 one piece here, p.15-19, so the second '121' stands where 122 belongs. The wiki's ep 73 field gives the pages the note gives: 123 p.1-8, 12-13, 17-19 and 124 p.1-2, 6-18, plus 136 p.12, 18-19; the page's own omissions (Katori Squad's appearances; Hyuse's search for Lampyris inside Tamakoma's base) are scenes the ch 123 and ch 124 summaries carry, which I matched to those page gaps myself. The page splits and the 136 piece rest on the wiki alone (programming-cafe gives chapters, not pages), hence medium.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://worldtriggerwiki.com/wiki/To_The_Future",
+     "quote": "Adapted Chapters [ edit | edit source ] Chapter 121 (pages 15-19) Chapter 122 Chapter 123 (pages 1-8, 12-13, 17-19) Chapter 124 (pages 1-2, 6-18) Chapter 136 (pages 12, 18-19)",
+     "shows": "Ep 73's page-level field: one piece of 121 (p.15-19), 122 with no pages, the page splits of 123 and 124, and three pages of 136. Its infobox reads 'Adapted Chapter(s) 121 - 124 ; 136'.",
+     "lineage": "worldtriggerwiki.com (World Trigger Wiki on Miraheze; its own banner: 'We have completed moving the wiki here from FANDOM. This is the wiki that will be maintained and updated in the future'; the pages read were last edited Feb-Jun 2025 on this host), its /wiki/ page read by a plain fetch after its own robots file (Miraheze's, 200, no Anthropic agent named) was read first and alone; that file disallows /w/ (the API) for every agent, so the API was not used. Not worldtrigger.fandom.com, which refused, and not a mirror, cache or archive of it"
+    },
+    {
+     "url": "https://worldtriggerwiki.com/wiki/To_The_Future",
+     "quote": "These scenes are omitted in the anime: All of Katori Squad's and Galopoula's agents' appearances (except for Gatlin and Koskero at the beginning of the episode).",
+     "shows": "Ep 73 leaves out Katori Squad's scenes; the ch 123 page places Katori Squad's patrol in ch 123, between its Kitora/Kako opening and Jin's closing pages, which fits the gaps p.9-11 and 14-16. The same section also reads 'Hyuse's flashback and his search for Lampyris inside Tamakoma's base are also omitted from the anime.'",
+     "lineage": "worldtriggerwiki.com (World Trigger Wiki on Miraheze; its own banner: 'We have completed moving the wiki here from FANDOM. This is the wiki that will be maintained and updated in the future'; the pages read were last edited Feb-Jun 2025 on this host), its /wiki/ page read by a plain fetch after its own robots file (Miraheze's, 200, no Anthropic agent named) was read first and alone; that file disallows /w/ (the API) for every agent, so the API was not used. Not worldtrigger.fandom.com, which refused, and not a mirror, cache or archive of it"
+    },
+    {
+     "url": "https://worldtriggerwiki.com/wiki/To_The_Future",
+     "quote": "Additionally, in the manga, Osamu's line about being excited for a match for the first time was said after Kitora's explanation on Spider",
+     "shows": "Ch 122's closing beat (the chapter page's last sentence, Osamu excited about the match) is in ep 73, moved.",
+     "lineage": "worldtriggerwiki.com (World Trigger Wiki on Miraheze; its own banner: 'We have completed moving the wiki here from FANDOM. This is the wiki that will be maintained and updated in the future'; the pages read were last edited Feb-Jun 2025 on this host), its /wiki/ page read by a plain fetch after its own robots file (Miraheze's, 200, no Anthropic agent named) was read first and alone; that file disallows /w/ (the API) for every agent, so the API was not used. Not worldtrigger.fandom.com, which refused, and not a mirror, cache or archive of it"
+    },
+    {
+     "url": "https://worldtriggerwiki.com/wiki/Ai_Kitora_5",
+     "quote": "Pages 19 Anime Episode(s) 73",
+     "shows": "Ch 122 (Ai Kitora 5, 19 pages) is placed in ep 73 alone. Its long summary opens 'Tokieda explains Kitora's past and how she rose to B-Rank as a Gunner' and ends 'With this newfound piece of training, Osamu admits that he is somewhat excited about the upcoming Rank War match.'",
+     "lineage": "worldtriggerwiki.com (World Trigger Wiki on Miraheze; its own banner: 'We have completed moving the wiki here from FANDOM. This is the wiki that will be maintained and updated in the future'; the pages read were last edited Feb-Jun 2025 on this host), its /wiki/ page read by a plain fetch after its own robots file (Miraheze's, 200, no Anthropic agent named) was read first and alone; that file disallows /w/ (the API) for every agent, so the API was not used. Not worldtrigger.fandom.com, which refused, and not a mirror, cache or archive of it (the same wiki as the episode page: one lineage)"
+    },
+    {
+     "url": "https://worldtriggerwiki.com/wiki/An_Evolving_Mikumo_Squad",
+     "quote": "Chapter 119 Chapter 120 (page 1-16) Chapter 121 (page 1-2,12-15)",
+     "shows": "Ep 72 holds the other piece of 121 (p.1-2, 12-15); the page adds 'The Anime cuts to Chapter 121 for two pages and then goes back to Chapter 120'. With ep 73's p.15-19 that is two pieces across two episodes, one in each.",
+     "lineage": "worldtriggerwiki.com (World Trigger Wiki on Miraheze; its own banner: 'We have completed moving the wiki here from FANDOM. This is the wiki that will be maintained and updated in the future'; the pages read were last edited Feb-Jun 2025 on this host), its /wiki/ page read by a plain fetch after its own robots file (Miraheze's, 200, no Anthropic agent named) was read first and alone; that file disallows /w/ (the API) for every agent, so the API was not used. Not worldtrigger.fandom.com, which refused, and not a mirror, cache or archive of it"
+    },
+    {
+     "url": "https://worldtriggerwiki.com/wiki/Galopoula_(chapter)",
+     "quote": "Pages 19 Anime Episode(s) 72 - 74",
+     "shows": "Ch 121 (19 pages) is spread over eps 72 to 74.",
+     "lineage": "worldtriggerwiki.com (World Trigger Wiki on Miraheze; its own banner: 'We have completed moving the wiki here from FANDOM. This is the wiki that will be maintained and updated in the future'; the pages read were last edited Feb-Jun 2025 on this host), its /wiki/ page read by a plain fetch after its own robots file (Miraheze's, 200, no Anthropic agent named) was read first and alone; that file disallows /w/ (the API) for every agent, so the API was not used. Not worldtrigger.fandom.com, which refused, and not a mirror, cache or archive of it"
+    },
+    {
+     "url": "https://worldtriggerwiki.com/wiki/Galopoula_3",
+     "quote": "Pages 18 Anime Episode(s) 73 - 74",
+     "shows": "Ch 124 has 18 pages and is in eps 73-74, so ep 73's p.6-18 runs to the chapter's end; the page's summary carries 'Hyuse is left with Yōtarō in charge at Tamakoma Branch by Jin' and his search for Lampyris, the scene ep 73 omits (the p.3-5 gap).",
+     "lineage": "worldtriggerwiki.com (World Trigger Wiki on Miraheze; its own banner: 'We have completed moving the wiki here from FANDOM. This is the wiki that will be maintained and updated in the future'; the pages read were last edited Feb-Jun 2025 on this host), its /wiki/ page read by a plain fetch after its own robots file (Miraheze's, 200, no Anthropic agent named) was read first and alone; that file disallows /w/ (the API) for every agent, so the API was not used. Not worldtrigger.fandom.com, which refused, and not a mirror, cache or archive of it"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-worldtrigger-list/",
+     "quote": "第73話 未来へ 121～124",
+     "shows": "Ep 73 adapts chapters 121 to 124, 122 included (chapters only, no pages).",
+     "lineage": "programming-cafe.com, a Japanese blog's anime-to-manga table (datePublished 2024-11-05, dateModified 2025-12-07), read by a plain fetch; differently edited from the wiki (its S2 ep 1 row reads '118、123～124' where the wiki gives 120, 121, 123, 124, 125)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-worldtrigger-list/",
+     "quote": "122 第122話 「木虎 藍⑤」 1-73",
+     "shows": "The chapter-to-episode index puts ch 122 in season 1 ep 73 alone; the rows beside it read '121 第121話 「ガロプラ」 1-72,1-73', '123 第123話 「ガロプラ②」 1-73,2-1', '124 第124話 「ガロプラ③」 1-73,2-1' (ep 72 and ep 73 share 121; 123-124 are in ep 73 and S2 ep 1 = our ep 74).",
+     "lineage": "programming-cafe.com, a Japanese blog's anime-to-manga table (datePublished 2024-11-05, dateModified 2025-12-07), read by a plain fetch; differently edited from the wiki (its S2 ep 1 row reads '118、123～124' where the wiki gives 120, 121, 123, 124, 125)"
+    },
+    {
+     "url": "https://thetv.jp/program/0000822515/plot/",
+     "quote": "新たなネイバーによるボーダー本部への侵攻が開始される",
+     "shows": "Events only, no chapters: ep 73 shows the new Neighbors' assault on Border HQ begin (ch 124's opening of the attack, by the wiki's ch 124 summary).",
+     "lineage": "thetv.jp (Kadokawa's TV guide), the program's plot page read by a plain fetch"
+    }
+   ],
+   "sentence_after": "121 (p.15-19), 122, 123 (p.1-8, 12-13, 17-19), 124 (p.1-2, 6-18), 136 (p.12, 18-19)",
+   "reading": {
+    "episode": 73,
+    "sentence": "121 (p.15-19), 122, 123 (p.1-8, 12-13, 17-19), 124 (p.1-2, 6-18), 136 (p.12, 18-19)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 121,
+      "extent": "partially_adapted",
+      "pages_from": 15,
+      "pages_to": 19,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "121 (p.15-19)"
+     },
+     {
+      "chapter": 122,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "122"
+     },
+     {
+      "chapter": 123,
+      "extent": "partially_adapted",
+      "pages_from": 1,
+      "pages_to": 8,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "123 (p.1-8, 12-13, 17-19)"
+     },
+     {
+      "chapter": 123,
+      "extent": "partially_adapted",
+      "pages_from": 12,
+      "pages_to": 13,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "123 (p.1-8, 12-13, 17-19)"
+     },
+     {
+      "chapter": 123,
+      "extent": "partially_adapted",
+      "pages_from": 17,
+      "pages_to": 19,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "123 (p.1-8, 12-13, 17-19)"
+     },
+     {
+      "chapter": 124,
+      "extent": "partially_adapted",
+      "pages_from": 1,
+      "pages_to": 2,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "124 (p.1-2, 6-18)"
+     },
+     {
+      "chapter": 124,
+      "extent": "partially_adapted",
+      "pages_from": 6,
+      "pages_to": 18,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "124 (p.1-2, 6-18)"
+     },
+     {
+      "chapter": 136,
+      "extent": "moved_scene",
+      "pages_from": 12,
+      "pages_to": 12,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "graft: 'S1 finale grafted ch 136 p.12 and 18-19'",
+      "read_from": "136 (p.12, 18-19)"
+     },
+     {
+      "chapter": 136,
+      "extent": "moved_scene",
+      "pages_from": 18,
+      "pages_to": 19,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "graft: 'S1 finale grafted ch 136 p.12 and 18-19'",
+      "read_from": "136 (p.12, 18-19)"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "note: 'S1 finale grafted ch 136 p.12 and 18-19 (post-invasion 'Round 5 begins' beat) twelve chapters ahead of its place' and 'pulled forward ch 121 p.15-19, all of 122, 123 p.1-8/12-13/17-19 and 124 p.1-2/6-18'. Mine: the stored sentence's second '121' is where 122 belongs; how it came to be written twice is not established (the writer is afg, whose page refused this run). START 121 and END 124 stand: 121 p.15-19 is the episode's first chapter and 124 its last mainline one; 136 is a moved piece twelve chapters ahead, never the END. 122 is whole on the wiki's page-level field, which gives pages for every partial chapter of the list and none for 122, and on the chapter page's first beat (Tokieda on Kitora's past) and last beat (Osamu's excitement about the match, which the episode page says the anime keeps, moved) both being in the episode; that is one lineage. Two inconsistencies inside the wiki, unresolved: the ch 123 page counts 18 pages while both the ep 73 and ep 74 fields run 123 to p.19; the ch 136 page's infobox lists 'Anime Episode(s) 77 - 78' only, while the ep 73 page lists 136 p.12, 18-19. Overlap: 121 p.15 is in ep 72's wiki field too ('page 1-2,12-15'); 121 p.1-11, 123 p.9-19 and 124 are re-adapted by ep 74 (our ep 74 sentence), which changes nothing here."
+   },
+   "repairs": [],
+   "could_not_reach": [
+    {
+     "before": "(the first request of this run; no page before it)",
+     "refused": "https://worldtrigger.fandom.com/robots.txt",
+     "would_show": "the fandom World Trigger Wiki's ep 73 and chapter pages (cited by batch 14); the host answered a Cloudflare 'Just a moment...' challenge, so no fandom page was read"
+    },
+    {
+     "before": "the web search results for 'ワールドトリガー 第73話 「未来へ」 あらすじ 東映アニメーション'",
+     "refused": "https://www.at-s.com/robots.txt",
+     "would_show": "at-s.com's per-episode synopsis of S1 ep 73 (events only); the host answered an AWS WAF CAPTCHA ('Human Verification'), so none of its pages was read"
+    },
+    {
+     "before": "https://thetv.jp/program/0000822515/plot/",
+     "refused": "https://www.animefillerguide.com/robots.txt",
+     "would_show": "animefillerguide's per-episode chapter list for ep 73 (the writer of our stored sentence); its robots file names ClaudeBot, anthropic-ai and Claude-Web with 'Disallow: /', so no page of the host was read"
+    }
+   ],
+   "for_sean": null
+  }
+ ],
+ "flags_for_sean": [
+  "world-trigger ep 72 (no ask): stored '119-121' reads 120 and 121 whole, while the World Trigger Wiki's ep 72 page gives 'Chapter 120 (page 1-16)' and 'Chapter 121 (page 1-2,12-15)' (https://worldtriggerwiki.com/wiki/An_Evolving_Mikumo_Squad), and programming-cafe's table reads '第72話 進化する三雲隊 118～121' (adds 118); a neighbor contradiction for a later ask."
+ ]
+}

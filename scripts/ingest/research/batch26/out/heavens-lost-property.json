@@ -1,0 +1,78 @@
+{
+  "series_id": "heavens-lost-property",
+  "summary": "The one ask (ep 12) is not settled. The pages I could read show the episode's events (en-WP: the smile attempts, a double date with shopping, an amusement park and a zoo, then the Harpies' first strike on Nymph) and the chapters' titles only (en-WP: 13 'Multiply', 14 'Smile Attack', 15 'Toy', 20 'Date'), never what any chapter contains. The only per-chapter summary source found, soranootoshimono.fandom, answered a Cloudflare challenge; the Internet Archive could not be reached from here, and MyAnimeList and Random Curiosity disallow Anthropic's agents.",
+  "lists": [
+    {
+      "episode": 12,
+      "sentence": "14 (+capture-arc setup from 13/15; double-date segment possibly ch 20 'Date')",
+      "question": "Which chapters does ep 12 adapt besides 14: is the capture-arc setup from 13/15 a piece of ch 13 and of ch 15 or of one of them, and is the double-date segment ch 20 'Date' at all (the sentence says possibly)?",
+      "answer": "could_not_settle",
+      "finding": "en-WP's episode list shows what happens in ep 12: Tomoki tries to make Ikaros smile, the three go on a double date (shopping, an amusement park, a zoo, the freed animals, Tomoki's arrest), Nymph withdraws into the woods and is hit by a beam announcing the Harpies. For the chapters I found only titles (en-WP: 13 'Multiply', 14 'Smile Attack', 15 'Toy', 20 'Date') and Kadokawa's vol-5 blurb, which shows an Ikaros-Nymph love battle somewhere in vol 5 (chs 19-22 plus extras) but names no chapter, date or zoo. No readable page says what chs 13, 15 or 20 contain, so none of the three can be placed in or out of this episode. I tried the fan wiki's chapter pages, the Manga wiki's chapter list, the Internet Archive, the publisher's pages, ja-WP, moegirl, forum threads, episode-review blogs and searches for e-book stores and chapter reviews in Japanese, Chinese and English.",
+      "confidence": null,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Heaven%27s_Lost_Property_episodes",
+          "quote": "Tomoki tries to get Ikaros to smile. Their friends offer different suggestions, none of which proved effective. Nymph gets an idea that they should go on a date, and it ends up with Tomoki dating both Angeloids. They try shopping, ponder movie suggestions, and head to an amusement park and zoo. ... Nymph, on the other hand, is suddenly hit by a powerful beam which marks the arrival of a pair of Angeloids, called Gamma-Class Harpies.",
+          "shows": "the episode's events only (the smile attempts, the double date, the Harpies' arrival at the close); it names no chapter",
+          "lineage": "English Wikipedia editors; read through the MediaWiki API (action=parse, wikitext), Episode list row 12"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Heaven%27s_Lost_Property_chapters",
+          "quote": "* Chapter 13: Multiply\n* Chapter 14: Smile Attack ... * Chapter 15: Toy ... * Chapter 20: Date",
+          "shows": "the chapters' titles and volumes (13-14 in vol 3, 15 in vol 4, 20 in vol 5); no chapter content, so a title cannot place a scene",
+          "lineage": "English Wikipedia editors; read through the MediaWiki API (action=parse, wikitext)"
+        },
+        {
+          "url": "https://www.kadokawa.co.jp/product/200804000018/",
+          "quote": "空美町に謎の覆面男現る！その名は「マスク・ド・パンツ」！謎のベールに包まれた彼の正体とは！？さらには智樹を巡りイカロス・ニンフ、二人の恋のバトル勃発！その結末は…？新たなエンジェロイドも登場の第5巻！",
+          "shows": "an Ikaros-Nymph love battle over Tomoki is in volume 5; it names no chapter and says nothing of a date or a zoo",
+          "lineage": "Kadokawa, the publisher's product page for vol 5; a plain fetch"
+        },
+        {
+          "url": "https://www.kadokawa.co.jp/product/200804000009/",
+          "quote": "いつも非道い目に遭わされている仕返しとばかりに、イカロスの力を悪用して女湯に忍び込んだ桜井智樹。",
+          "shows": "the vol-3 blurb (chs 10-14) speaks only of the bathhouse story (ch 11); nothing on chs 13 or 14",
+          "lineage": "Kadokawa, the publisher's product page for vol 3; a plain fetch"
+        },
+        {
+          "url": "https://www.kadokawa.co.jp/product/200804000014/",
+          "quote": "またもやイカロスの力を悪用して、女子更衣室に忍び込んだ桜井智樹。",
+          "shows": "the vol-4 blurb (chs 15-18) speaks only of a changing-room story; nothing on ch 15",
+          "lineage": "Kadokawa, the publisher's product page for vol 4; a plain fetch"
+        }
+      ],
+      "sentence_after": null,
+      "reading": null,
+      "repairs": [],
+      "could_not_reach": [
+        {
+          "before": "https://en.wikipedia.org/wiki/List_of_Heaven%27s_Lost_Property_chapters",
+          "refused": "https://soranootoshimono.fandom.com/robots.txt",
+          "would_show": "the robots file answered a Cloudflare challenge page ('Just a moment...'); no page of the host was then requested. Behind it: the wiki's chapter pages ('Multiply', 'Smile_Attack', 'Toy', 'Date') with their plot sections, and the ep 12 page 'Chains of No Escape', the only per-chapter summaries found"
+        },
+        {
+          "before": "https://soranootoshimono.fandom.com/robots.txt",
+          "refused": "https://web.archive.org/robots.txt",
+          "would_show": "could not reach: curl reported 'Failed to connect to web.archive.org port 443 ... Connection refused' and the fetch tool said it is 'unable to fetch from web.archive.org'. Behind it: the archived copies of the fan wiki's chapter pages above"
+        },
+        {
+          "before": "https://en.wikipedia.org/wiki/List_of_Heaven%27s_Lost_Property_chapters",
+          "refused": "https://manga.fandom.com/robots.txt",
+          "would_show": "HTTP 403 with a Cloudflare challenge page. Behind it: the Manga wiki's 'List of Sora no Otoshimono chapters', which a search listed"
+        },
+        {
+          "before": "https://myanimelist.net/robots.txt",
+          "refused": "https://myanimelist.net/forum/?topicid=135325",
+          "would_show": "not requested: the robots file names ClaudeBot, Claude-Web and anthropic-ai with 'Disallow: /'. Behind it: the ep 12 discussion thread batch 17 cited (a forum, a lead only, never a source)"
+        },
+        {
+          "before": "https://randomc.net/robots.txt",
+          "refused": "https://randomc.net/",
+          "would_show": "not requested: the robots file names ClaudeBot ('User-agent: ClaudeBot / Disallow: /'), anthropic-ai and Claude-Web. Behind it: an episode-review blog that sometimes compares episodes with the manga"
+        }
+      ],
+      "for_sean": "What settles it is a summary of chs 13 'Multiply', 15 'Toy' and 20 'Date' read against ep 12's events. Three places a person could look: (1) soranootoshimono.fandom.com/wiki/Multiply, /Toy, /Date and /Smile_Attack in your browser, since the host challenged my fetch; (2) the volumes themselves (vol 3 for ch 13, vol 4 for ch 15, vol 5 for ch 20), or BOOK☆WALKER's trial pages for them; (3) MyAnimeList's ep 12 thread (topicid=135325) as a lead to check against the chapters. The test to read: is the zoo double date with the freed animals in ch 20, and where is Nymph's withdrawal to the woods and the first Harpy beam: in ch 13, in ch 15 or in neither?"
+    }
+  ],
+  "flags_for_sean": []
+}

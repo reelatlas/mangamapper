@@ -1,0 +1,97 @@
+{
+ "series_id": "we-never-learn-bokuben",
+ "summary": "Not settled. The episode's two stories are shown by the licensor and en-WP, its title is the title en-WP lists for ch 54, and ch 44's title belongs to ep 14, but no chapter summary of 54-56 could be read (the fandom wiki, Comic Vine, TV Tropes, MyAnimeList and Shueisha refused; Viz's chapters need sign-in), so neither the extent of 56 nor the START can be proved.",
+ "lists": [
+  {
+   "episode": 15,
+   "sentence": "54, 56 (heavy skipping)",
+   "question": "Does '56 (heavy skipping)' mean 56 is covered start to end and cut down (shortened) or only part of it is shown (partially_adapted)? And the stored START is 44 while the sentence starts at 54 with no word to explain it: is 44 or 54 a typo?",
+   "answer": "could_not_settle",
+   "finding": "The licensor's synopsis and en-WP show ep 15 tells two stories, Asumi's maid housekeeping round and Mafuyu's sleepless test day with her lost key; the episode's title is the title en-WP lists for ch 54, Viz places the housekeeping story in volume 7, and ch 44's title is ep 14's title (en-WP's chapter list and ja-WP's episode list, character for character), so nothing read ties ep 15 to ch 44. No page read places the Mafuyu story in ch 56 (or 55), or says how much of that chapter is shown; ch 56's title only names a 'Predecessor', so the extent of 56 is not established. Tried: the fandom wiki (Cloudflare challenge), the publisher (Shueisha 403; Viz chapter pages need sign-in, the Viz volume blurb read), MangaDex (only ch 1-4 uploaded), Comic Vine, TV Tropes and MyAnimeList (robots refuse Anthropic agents), Japanese chapter-review and episode-guide searches (ABEMA Times' ep-2 article names no chapter).",
+   "confidence": null,
+   "sources": [
+    {
+     "url": "https://bokuben-anime.com/story/2nd/02.html",
+     "quote": "#02 At Times, an Elder's Pride Is in Direct Opposition to X's Circumstances The maid café where Asumi works is starting a housekeeping service. Nariyuki and Asumi go together to their first clients, who turn out to be people they know, like Mafuyu and Uruka. ... On the day of a test, Mafuyu seems to have a more daunting presence than ever. It's because she stayed up all night creating the test and managed to power through her sleepiness. But then after school, Nariyuki spots Mafuyu suspiciously hunting for something under a vending machine.",
+     "shows": "the episode's events only (two stories: the housekeeping service; Mafuyu's sleepless test day and the search under the vending machine); names no chapter",
+     "lineage": "licensor (Aniplex of America's official English site), plain fetch; no robots file on the host (404)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_We_Never_Learn_episodes",
+     "quote": "High Stage begins sending maids to customers as housekeepers and pays Nariyuki to watch Kominami while she works. ... Fumino accidentally falls asleep in Kirisu's class, earning her wrath. Kirisu later stays up all night working, which leads to her falling asleep in class the next day. Nariyuki ends up helping by sneezing loudly to keep her awake. After going home, Kirisu realizes she lost her door key, requiring a passing Nariyuki's help in finding it. ... Once inside, she falls asleep in the hall, causing an embarrassed Nariyuki to put her to bed himself.",
+     "shows": "the episode's events only (Season 2 episode 2, aired 2019-10-13); names no chapter",
+     "lineage": "en-WP editors, read through the MediaWiki API (action=parse, wikitext)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_We_Never_Learn_chapters",
+     "quote": "Volume 7: {{Numbered list|start=52 ... |{{nihongo|\"At Times, an Elder's Pride Is in Direct Opposition to [X]'s Circumstances\"|時には、長老の誇りはXの状況に直接反対|...}} |{{nihongo|\"They Express Words of [X] as a Diversion\"|彼らは戯れに「x」なる言の葉を披瀝する|...}} |{{nihongo|\"Sometimes Fate Leads a Predecessor to Wrestle with [X]\"|運命は時に前任者を抗えめ「x」へといざなう|...}}",
+     "shows": "chapter TITLES only: the episode's English title is the title of ch 54 (third entry from 52); ch 56 is the 'Predecessor' (前任者) chapter. The ch 54 Japanese field is not the episode's ja title (先人の誇りは時に[X]どもの事情と背反す) and reads like a translation of the English, so this entry may have been filled from the episode list: same wiki, one lineage with the source above",
+     "lineage": "en-WP editors, read through the MediaWiki API (action=parse, wikitext)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_We_Never_Learn_chapters",
+     "quote": "Volume 6: {{Numbered list|start=43 |{{nihongo|\"Sometimes a Genius Travels Down Memory Lane with [X]\"|天才は時に[x]をともに分かち追懐する|...}} |{{nihongo|\"He and a Genius Each Consider a Decision Pertaining to [X]\"|天才と彼はその[x]なる判定に銘々慮る|...}}",
+     "shows": "ch 44's title is the title of Season 2 episode 1 (our ep 14), not of ep 15",
+     "lineage": "en-WP editors, read through the MediaWiki API (action=parse, wikitext)"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ぼくたちは勉強ができない",
+     "quote": "第2期 ... | Number = 第1話 | Title = 天才と彼はその[X]なる判定に銘々慮る ... | Number = 第2話 | Title = 先人の誇りは時に[X]どもの事情と背反す",
+     "shows": "the Japanese episode titles: S2 ep 1 carries ch 44's Japanese title character for character; S2 ep 2's Japanese title is not the string en-WP prints for ch 54",
+     "lineage": "ja-WP editors, read through the MediaWiki API (action=parse, wikitext); Wikipedia in another language, but the titles agree only where the strings match"
+    },
+    {
+     "url": "https://www.viz.com/read/manga/we-never-learn-volume-7/product/6118",
+     "quote": "Kominami and Yuiga are going house to house as part of a maid housekeeping service, but they keep running into people they know! Who will be the most embarrassed to have Yuiga in her home?",
+     "shows": "the housekeeping story is in volume 7 (chapters 52-60); the blurb names no chapter and says nothing of the Kirisu story",
+     "lineage": "publisher (Viz Media's volume page, meta description), plain fetch after robots.txt"
+    }
+   ],
+   "sentence_after": null,
+   "reading": null,
+   "repairs": [],
+   "could_not_reach": [
+    {
+     "before": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_We_Never_Learn_episodes&prop=wikitext&format=json",
+     "refused": "https://bokuben.fandom.com/robots.txt",
+     "would_show": "the We Never Learn fandom wiki (the stored row's own lineage, 'fandom + Wikipedia'): its per-episode chapter field and per-chapter summaries of ch 54-56. The robots file itself came back as a Cloudflare 'Just a moment...' challenge, so no page of the host was read"
+    },
+    {
+     "before": "https://www.viz.com/shonenjump/chapters/we-never-learn",
+     "refused": "https://www.viz.com/shonenjump/we-never-learn-chapter-56/chapter/16847?action=read",
+     "would_show": "needs sign-in: the chapter list marks Ch. 54, 55 and 56 'Join to read' (Viz Shonen Jump subscription); the pages of ch 54 (chapter/16828), 55 (16881) and 56 (16847) would show what each chapter holds and whether ep 15 takes all of ch 56. Not fetched"
+    },
+    {
+     "before": "a web search for We Never Learn chapter 56",
+     "refused": "https://comicvine.gamespot.com/robots.txt",
+     "would_show": "Comic Vine's volume issue pages (chapter lists with descriptions); its robots file names ClaudeBot, anthropic-ai and Claude-Web with Disallow: /"
+    },
+    {
+     "before": "a web search for We Never Learn season 2 episode chapters",
+     "refused": "https://myanimelist.net/robots.txt",
+     "would_show": "MyAnimeList forum threads that list episode-to-chapter maps (leads only, never a source); its robots file names anthropic-ai, ClaudeBot and Claude-Web with Disallow: /"
+    },
+    {
+     "before": "a web search for We Never Learn chapter 56",
+     "refused": "https://tvtropes.org/robots.txt",
+     "would_show": "trope examples citing chapter numbers; its robots file names ClaudeBot with Disallow: /"
+    },
+    {
+     "before": "https://en.wikipedia.org/wiki/List_of_We_Never_Learn_chapters",
+     "refused": "https://books.shueisha.co.jp/robots.txt",
+     "would_show": "Shueisha's own page for volume 7 (its blurb and contents); the host answered 403 (CloudFront) on the robots file, so nothing of it was read"
+    },
+    {
+     "before": "a web search for We Never Learn chapter 56",
+     "refused": "https://aiptcomics.com/robots.txt",
+     "would_show": "AIPT's volume reviews (volume-level events); the host answered 403 on the robots file"
+    }
+   ],
+   "for_sean": "A chapter summary of ch 54, 55 and 56 settles both halves: the We Never Learn fandom wiki's chapter pages (bokuben.fandom.com, refused here by a Cloudflare challenge) or the chapters themselves on Viz Shonen Jump (needs sign-in; ch 54 = chapter/16828, 55 = 16881, 56 = 16847), or the Japanese volume 7. Read whether the Kirisu test-day and lost-key story is all of ch 56 (then 56 is whole or shortened) or only part of it, and whether ch 55 is in the episode. On START: the titles say ch 44 is ep 14's chapter and the episode's title is ch 54's, which points to 54, but START 44 is in your A3 ruling (batch 12) and no chapter summary was read, so it stays as ruled until one is."
+  }
+ ],
+ "flags_for_sean": [
+  "A3 ruling (batch 12) on ep 15 stores start_chapter 44, while the episode titles point to ch 44 being ep 14's chapter (en-WP chapter list vol 6 + ja-WP S2 ep 1 title) and ep 15's title to ch 54; not re-decided here, since no chapter summary was readable.",
+  "en-WP's chapter list prints ch 54's Japanese title as '時には、長老の誇りはXの状況に直接反対', which is not the episode's Japanese title (先人の誇りは時に[X]どもの事情と背反す) and reads like a back-translation of the English; that entry is weak as a chapter-title witness."
+ ]
+}

@@ -1,0 +1,287 @@
+{
+ "series_id": "inuyasha",
+ "summary": "Ep 168's double 361 is settled at medium: ch 361 ends on the Goryomaru-cell scene with Kagura and Hakudoshi that the episode opens on, and its Kohaku strand sits in the 359-361 run, so 361 is two rows. The same reading sizes 392 and 411 as scenes and 375 as a part. 362, 378 and 417 (p.5), which Rumic World does not credit to ep 1, are left as stored and flagged.",
+ "lists": [
+  {
+   "episode": 168,
+   "sentence": "361-362, 392, 411, 378, 359-361, 367-373, 375, 417 (p.5)",
+   "question": "The sentence writes chapter 361 twice, bare, in '361-362' and in '359-361', with no word to tell the two apart: is 361 two rows (one a repeat or moved piece) or one chapter written twice by mistake?",
+   "answer": "settled",
+   "finding": "Ch 361 is two rows: Rumic World's chapter guide shows ch 361 holding both the Kohaku/Taichi/Sango strand and, at its end, Goryomaru killing demons in his cell as Kagura looks on and Hakudoshi appears, and its episode guide shows ep 168 opening on that cell scene and reaching Kohaku's rescue of Taichi later, so 361 is a scene moved forward plus a part in the 359-361 run. Matching the same two guides, the episode's Shippo-as-Miroku gag is a scene of ch 392 and Kagome's make-up test a scene of ch 411 (each chapter also credited to a later episode), and ch 375 is credited to eps 1 and 2, of which ep 1 shows Kikyo in the forest. One lineage states the chapters (I matched its episode guide to its chapter guide myself); en-WP's volume and episode summaries corroborate the events without naming chapters.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://furinkan.com/iycompanion/anime/tv8.html",
+     "quote": "Episode 1 : 奈落の心臓 Naraku no shinzo (Naraku's Heart) Kagura guards Goryomaru under orders from Naraku. As she looks on demons attempt to attack him and he fights back, easily killing them. She begins to question him when Hakudoshi interrupts them and asks if she is having second thoughts of betraying Naraku. ... Taichi is possessed and begins to attack his father, forcing Kohaku to attack the boy. Kohaku saves the boy, and Kagura appears to slay the demon. ... Adapted from: Chapter 359: Roots Chapter 360: Memories Chapter 361: Secrets Chapter 367: Where Is the Child? ... Chapter 375: The Hole in Her Chest Chapter 392: A Peaceful Meal Chapter 411: The Kind One",
+     "shows": "The episode's running order: it opens on Goryomaru killing demons in his cell while Kagura looks on and Hakudoshi interrupts; Kohaku's rescue of Taichi comes later in the episode. The site's adaptation field names ch 361 once among the chapters of ep 1.",
+     "lineage": "Rumic World's InuYasha Companion (furinkan.com), its editors' own episode guide and chapter guide; read by a plain fetch (curl, descriptive client name) after its robots.txt (an empty file) was read alone"
+    },
+    {
+     "url": "https://furinkan.com/iycompanion/manga/37.html",
+     "quote": "Chapter 361: 隠した想い Kakushita omoi (Secrets) Inuyasha pursues Taichi through the forest ... Kohaku manages to whip his chain around Taichi's leg while Sango hits him with a powder that expels the demonic root creature ... Meanwhile, in his prison cell, Goryomaru fends off multiple attacks from small demons, killing them with ease. ... as Kagura looks on. ... Hakudoshi appears behind her and tells her to release the prisoner if she is so curious as to why he is being held. ... Pages: 18 (black and white) Anime Adaptation: The Final Act Episode 1: Naraku's Heart",
+     "shows": "Ch 361 holds both strands: the Kohaku/Taichi/Sango strand and, at its end, the Goryomaru-in-his-cell scene with Kagura and Hakudoshi, the scene the episode opens on. So the episode carries 361 in two places.",
+     "lineage": "Rumic World's InuYasha Companion (furinkan.com), its editors' own episode guide and chapter guide; read by a plain fetch (curl, descriptive client name) after its robots.txt (an empty file) was read alone"
+    },
+    {
+     "url": "https://furinkan.com/iycompanion/manga/40.html",
+     "quote": "Chapter 392: 平和な食卓 ... Miroku convinces Shippo to transform into a duplicate and get close to Sango while he goes off to flirt. Sango interrupts his plan and bashes Miroku into the ground. In the present, Kagome arrives home to find that her mother has a cold. ... Anime Adaptation: The Final Act Episode 1: Naraku's Heart The Final Act Episode 19: Kohaku's Shard",
+     "shows": "The Shippo-as-Miroku gag that ep 1 shows (the episode guide: 'Shippo transforms into Miroku so that Miroku can leave on his own and meet some girls. Sango catches him') is a scene of ch 392; the chapter goes on to Kagome's cooking at home, and the site credits ch 392 to ep 19 as well.",
+     "lineage": "Rumic World's InuYasha Companion (furinkan.com), its editors' own episode guide and chapter guide; read by a plain fetch (curl, descriptive client name) after its robots.txt (an empty file) was read alone"
+    },
+    {
+     "url": "https://furinkan.com/iycompanion/manga/42.html",
+     "quote": "Chapter 411: やさしい彼 ... At the end of the school day, Kagome's teacher tells her she has some make-up work to do. Kagome's friends decide to wait for her, while she struggles through her make-up test. ... she has missed every problem on the test ... Anime Adaptation: The Final Act Episode 1: Naraku's Heart The Final Act Episode 3: Meido Zangetsuha",
+     "shows": "The school make-up test that ep 1 shows ('Kagome works on a make-up test alone in her classroom while her friends wait outside') is a scene of ch 411, which also holds the village and shrine scenes; the site credits ch 411 to ep 3 as well.",
+     "lineage": "Rumic World's InuYasha Companion (furinkan.com), its editors' own episode guide and chapter guide; read by a plain fetch (curl, descriptive client name) after its robots.txt (an empty file) was read alone"
+    },
+    {
+     "url": "https://furinkan.com/iycompanion/manga/38.html",
+     "quote": "Chapter 375: 胸の穴 ... Two monks wander through the forest ... the two spy Kikyo sitting in a tree. ... Meanwhile, at the Village of Demon Exterminators Sango has brought Kohaku back to visit their father's grave. ... Anime Adaptation: The Final Act Episode 1: Naraku's Heart The Final Act Episode 2: Kagura's Wind",
+     "shows": "Ch 375 is credited to both ep 1 and ep 2, so ep 1 holds only part of it; the part ep 1 shows is the weakened Kikyo in the forest (the episode guide: 'A weakened Kikyo waits with Kocho and Asuka in a forest').",
+     "lineage": "Rumic World's InuYasha Companion (furinkan.com), its editors' own episode guide and chapter guide; read by a plain fetch (curl, descriptive client name) after its robots.txt (an empty file) was read alone"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Inuyasha_chapters_(199%E2%80%93398)",
+     "quote": "Kohaku meets Sango again, but runs away to keep anyone from finding out that he is acting for himself. Hakudōshi tricks Kagura into freeing Goryomaru, in order to defy Naraku.",
+     "shows": "Events only, at volume level (vol 37, chs 359-368): the Hakudoshi/Kagura/Goryomaru prison strand follows Kohaku's meeting with Sango in the manga, while the episode opens on it; names no chapter for either scene.",
+     "lineage": "en.wikipedia.org editors; read through the MediaWiki API (action=parse, wikitext) after robots.txt was read alone"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Inuyasha:_The_Final_Act",
+     "quote": "After being tricked by Hakudoshi into freeing Goryomaru, defying Naraku, and stealing a jewel shard from Kagome, Kagura releases Kohaku.",
+     "shows": "Events only (episode 168): the Kagura/Hakudoshi/Goryomaru prison strand is in the episode; names no chapter.",
+     "lineage": "en.wikipedia.org editors; read through the MediaWiki API (action=parse, wikitext) after robots.txt was read alone"
+    }
+   ],
+   "sentence_after": "361 (scene moved forward: Goryomaru in his cell, Kagura and Hakudoshi), 362, 392 (scene: Shippo poses as Miroku), 411 (scene: Kagome's make-up test), 378, 359-360, 361 (part: Kohaku frees Taichi of the root), 367-373, 375 (part: Kikyo in the forest), 417 (p.5)",
+   "reading": {
+    "episode": 168,
+    "sentence": "361 (scene moved forward: Goryomaru in his cell, Kagura and Hakudoshi), 362, 392 (scene: Shippo poses as Miroku), 411 (scene: Kagome's make-up test), 378, 359-360, 361 (part: Kohaku frees Taichi of the root), 367-373, 375 (part: Kikyo in the forest), 417 (p.5)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 361,
+      "extent": "moved_scene",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "the chapter's last scene, moved forward to open the episode",
+      "read_from": "361 (scene moved forward: Goryomaru in his cell, Kagura and Hakudoshi)"
+     },
+     {
+      "chapter": 362,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "362"
+     },
+     {
+      "chapter": 392,
+      "extent": "moved_scene",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "scene: Shippo poses as Miroku",
+      "read_from": "392 (scene: Shippo poses as Miroku)"
+     },
+     {
+      "chapter": 411,
+      "extent": "moved_scene",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "scene: Kagome's make-up test",
+      "read_from": "411 (scene: Kagome's make-up test)"
+     },
+     {
+      "chapter": 378,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "378"
+     },
+     {
+      "chapter": 359,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "359-360"
+     },
+     {
+      "chapter": 360,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "359-360"
+     },
+     {
+      "chapter": 361,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "part: Kohaku frees Taichi of the root",
+      "read_from": "361 (part: Kohaku frees Taichi of the root)"
+     },
+     {
+      "chapter": 367,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "367-373"
+     },
+     {
+      "chapter": 368,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "367-373"
+     },
+     {
+      "chapter": 369,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "367-373"
+     },
+     {
+      "chapter": 370,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "367-373"
+     },
+     {
+      "chapter": 371,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "367-373"
+     },
+     {
+      "chapter": 372,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "367-373"
+     },
+     {
+      "chapter": 373,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "367-373"
+     },
+     {
+      "chapter": 375,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "part: Kikyo in the forest",
+      "read_from": "375 (part: Kikyo in the forest)"
+     },
+     {
+      "chapter": 417,
+      "extent": "moved_scene",
+      "pages_from": 5,
+      "pages_to": 5,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "417 (p.5)"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "Mine: the stored sentence runs in the episode's own scene order (cold open, the Shippo gag, the school, ..., Kikyo, then 417), which is why 361 is written twice; the first 361 is the moved cell scene, the second the Kohaku strand. 362, 378 and 417 (p.5) stand as stored (the ask did not reach them; see flags). START 359 and END 375 stand."
+   },
+   "repairs": [],
+   "could_not_reach": [
+    {
+     "before": "(the first request of this run; no page before it)",
+     "refused": "https://inuyasha.fandom.com/robots.txt",
+     "would_show": "inuyasha.fandom's Episode 168 and Chapter 359-375 pages (a second chapter-stating lineage); the host answered a Cloudflare 'Just a moment...' challenge (HTTP 403) in place of its robots file, so nothing on that host was read, live or archived"
+    }
+   ],
+   "for_sean": null
+  }
+ ],
+ "flags_for_sean": [
+  "ep 168: Rumic World's chapter guide prints 'Anime Adaptation: None' for ch 362 and ch 378 and credits ch 417 to Final Act ep 5 only (https://furinkan.com/iycompanion/manga/37.html, /38.html, /42.html), against our stored 362, 378 and 417 (p.5) on ep 168; en-WP's ep-168 summary ('tricked by Hakudoshi into freeing Goryomaru') leans toward some 362 material. One lineage each way: not settled, left as stored.",
+  "ep 169: ch 375 is credited to Final Act eps 1 and 2 (furinkan manga/38.html); ep 169 stores '375-377' bare with START 376, so its 375 would read whole beside ep 168's part.",
+  "ep 186 and ep 170: furinkan credits ch 392 to ep 19 (ours 186) and ch 411 to ep 3 (ours 170) as well as ep 1; ep 168 carries only a scene of each, so the bare 392 on ep 186 and bare 411 on ep 170 may be the chapters' main adaptations (not researched)."
+ ]
+}

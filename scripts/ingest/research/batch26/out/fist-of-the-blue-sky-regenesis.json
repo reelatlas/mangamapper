@@ -1,0 +1,48 @@
+{
+ "series_id": "fist-of-the-blue-sky-regenesis",
+ "summary": "Ep 9's one ask is not settled. The licensor's ep 9 synopsis and ja-WP's Yasaka entry place the grave scene (Erika at Fei Yan's grave, Yasaka seeking her judgment) after Yasaka's defeat in the manga's closing stretch, and Coamix's own index names that stretch's chapters (246-255, vol 22), but no page I could read puts the grave scene, Erika's mercy or the magatama's history in a numbered chapter, so the stored '≈254' can be neither confirmed nor replaced.",
+ "lists": [
+  {
+   "episode": 9,
+   "sentence": "≈254 (vol 22 — Yasaka before Fei Yan's grave, Erika's mercy and the magatama's history; the episode's other half, Guise's burn marks and the Nahash, is anime-original)",
+   "question": "Which chapter or chapters does this episode adapt? The sentence gives only an approximate '≈254 (vol 22 ...)' and the note says '≈246-254 reached over the never-adapted 190-243'.",
+   "answer": "could_not_settle",
+   "finding": "The COAMIX synopsis of ep 9 shows the episode's events (the burn marks on Guise, Erika praying at Fei Yan's grave, Yasaka stepping forward to ask forgiveness, Erika telling the magatama's history, the Nahash closing in) and names no chapter; ja-WP's Yasaka entry places the manga's grave scene after Kenshiro tells him of his Hokuto blood (cited 原作22巻245話) and after the duel he loses, but gives no chapter for the grave scene itself; Coamix's chapter index gives only titles for the closing stretch (251 勾玉の思い, 252 死を賭した願い, 253 桜下の語らい, 254 慈悲深き幼心), and a title is not a chapter summary. Kinds tried: the licensor's episode pages, the publisher's digital index (titles and per-chapter banner images, which show a figure and no scene), ja-WP's article (wikitext via the API), MangaDex's API (no English chapters for the original manga), hokuto.fandom (live host refused; its archived Yasaka page is a stub with no biography), and four web searches for chapter-by-chapter reviews in Japanese and English (none found). What is not established: which chapter or chapters of 246-255 hold the grave scene, Erika's mercy and the magatama's history, and how much of each.",
+   "confidence": null,
+   "sources": [
+    {
+     "url": "https://souten-regenesis.com/story/662.html",
+     "quote": "第9話 赦す者 … 拳志郎と葉親子とヤサカは、ギーズの体に残った「焼け焦げたような痕」から、とどめを刺した何者かの存在に行き当たり、ひとつの答えにたどり着く。教会近くの小高い丘では、飛燕の墓前でエリカが手を合わせていた。許しを請うべくエリカの前に進み出るヤサカ。エリカはヤサカの胸元に光る勾玉を目にし、勾玉に秘められた驚きの来歴を語る。拳志郎の周囲では、にわかにナハシュの民の存在感が色濃くなっていく――。",
+     "shows": "the episode's events only: the Guise burn-mark deduction, the grave scene with Yasaka asking Erika's forgiveness, Erika telling the magatama's history, the Nahash; no chapter named",
+     "lineage": "COAMIX (the licensor's official site), plain fetch of the episode page; the old URL /story/662 without .html now answers 404, the index links /story/662.html"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E8%92%BC%E5%A4%A9%E3%81%AE%E6%8B%B3",
+     "quote": "北斗に対する怨念が自分を本能的に奮い立たせていると思っていたが<ref>原作22巻245話</ref>天授の儀を終えた拳志郎から、自身もまた北斗の血を継ぐ者であることを教えられるが、それでもなお拳志郎への勝負を挑む。敗北するが、飛燕との約束を遵守する拳志郎は命を取らず、上海へ共に連れて行った。 : 飛燕の墓前でエリカと会い、葉から借り受けた拳銃を渡しエリカの裁きを受けようとするが撃たれることはなく、一応の赦しを得た。",
+     "shows": "the manga's grave scene (Yasaka hands Erika a pistol for her judgment and is not shot) comes after his defeat by Kenshiro, which comes after a beat cited to vol 22 ch 245; the grave scene itself carries no chapter citation, and the article does not mention the magatama at all (0 occurrences of 勾玉)",
+     "lineage": "Japanese Wikipedia editors, wikitext read through the MediaWiki API (action=parse)"
+    },
+    {
+     "url": "https://mangahot.jp/site/works/b_R0002",
+     "quote": "246.北斗の末裔!!の巻 … 250.憤怒の一撃!!の巻 251.勾玉の思い!!の巻 252.死を賭した願い!!の巻 253.桜下の語らい!!の巻 254.慈悲深き幼心!!の巻 (完結)255.第62代北斗神拳伝承者!!の巻",
+     "shows": "the publisher's chapter numbers and titles for the closing stretch; titles only, no chapter text, so no scene is placed in a chapter by this page",
+     "lineage": "Coamix's own digital index (マンガほっと, ©Coamix), plain fetch"
+    }
+   ],
+   "sentence_after": null,
+   "reading": null,
+   "repairs": [],
+   "could_not_reach": [
+    {
+     "before": "https://mangahot.jp/site/works/b_R0002",
+     "refused": "https://hokuto.fandom.com/robots.txt",
+     "would_show": "the fan wiki's character and arc pages, the one wiki that might name chapters for the closing Yasaka-Erika scenes; it has no per-chapter pages for Souten no Ken in the Internet Archive's URL list, and the archived Yasaka page (web.archive.org, captured 2026-02-10) is a stub with no biography, so nothing from it is used"
+    }
+   ],
+   "for_sean": "What would settle it is the chapters themselves: vol 22 of 蒼天の拳 (BUNCH COMICS, or the 2025 マンガほっと daily run of chs 246-255) read for where Erika stands at Fei Yan's grave, where Yasaka offers the pistol, and where the magatama's history is told. The titles suggest 252 死を賭した願い (the pistol) and 254 慈悲深き幼心 (Erika's mercy), and the banner of ch 251 勾玉の思い shows a crowned woman, not Erika, which may mean the manga tells the magatama's history in another frame than the anime's; these are leads from titles and an image, not findings. A person could look in the マンガほっと app (Coamix) at chs 251-254, about 80 pages."
+  }
+ ],
+ "flags_for_sean": [
+  "Ep 9 stored sentence (≈254, with 'the magatama's history' named as source content): a web-search summary of the anime's own episode guides frames the magatama as 北極星の勾玉, the Nahash people's treasure, which the manga (no Nahash in chs 1-255, per the series' T6 ruling) cannot carry; whether Erika's magatama story in ep 9 is the manga's or the anime's Nahash version is not established by any page read here and should be checked with the chapters (a lead from a search summary, cross-check only)."
+ ]
+}
