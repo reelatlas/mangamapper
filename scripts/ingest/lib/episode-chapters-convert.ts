@@ -28,6 +28,7 @@ import { sourceKindOf } from './rulings/source-kinds';
 import {
   WRITER_PROVENANCE,
   isEpisodeChapterWriter,
+  isResearchWriter,
   type EpisodeChapterCertainty,
   type EpisodeChapterExtent,
   type EpisodeChapterSourceKind,
@@ -93,7 +94,13 @@ export const LISTED_TWICE = 'listed_twice'; // 1e
 export const SHARED_CHAPTER = 'shared_chapter'; // 1f
 export const NEIGHBOR_UNCOUNTABLE = 'neighbor_uncountable'; // round 3
 export const WAIT_ORDER = [NO_SENTENCE, UNKNOWN_WRITER, WORDED_ENTRY, UNCOUNTABLE_ENTRY, ODD_NUMBER, WORK_NOT_STORED, OUTSIDE_START_END, LISTED_TWICE, SHARED_CHAPTER, NEIGHBOR_UNCOUNTABLE] as const;
-export type WaitReason = (typeof WAIT_ORDER)[number];
+/** the reasons only the second round gives (RM78 step 3, RECORD.md rule 33: kept waiting for research) */
+export const SECOND_ROUND_WAITS = [] as const;
+/** every reason a list can wait for, the first round's in their order, then the second round's */
+export const WAIT_REASONS = [...WAIT_ORDER, ...SECOND_ROUND_WAITS] as const;
+export type WaitReason = (typeof WAIT_REASONS)[number];
+/** the first round's reasons the second round reads again; every other reason stays as the first round gave it */
+export const SECOND_ROUND_FROM: readonly WaitReason[] = [OUTSIDE_START_END, LISTED_TWICE, SHARED_CHAPTER];
 export const WAIT_WORDS: Record<WaitReason, string> = {
   no_sentence: 'no sentence',
   unknown_writer: 'a writer outside the table’s words',
@@ -179,6 +186,24 @@ export type ListOutcome = {
   partners: number[];
   /** a shared_chapter list held by the greedy reading alone (chaptersNamedAnywhere), and by no earlier rule */
   greedy?: true;
+  /** set on a list the second round read again (it waited for a reason of SECOND_ROUND_FROM in the first) */
+  second?: SecondRound;
+};
+
+/** the rules of RECORD.md's "The 603 plain lists" that size a chapter or free a list (27 to 31) */
+export type SizingRule = 27 | 28 | 29 | 30 | 31;
+/** one row the second round sized by a rule: its place, its chapter, the rule, and the position the rule paired it with */
+export type SizedRow = { seq: number; chapter: number; rule: SizingRule; partner: number | null };
+export type SecondRound = {
+  /** the reason the first round gave */
+  first: WaitReason;
+  /** false: the second round left the first round's outcome as it was (its own sentence is not plain, or no rule yet
+   * settles it); the list's `wait` and `why` are then the first round's */
+  read: boolean;
+  /** the rules that sized a row of it or freed it, in order (a converted list only) */
+  rules: SizingRule[];
+  /** each row a rule sized (a converted list only) */
+  sized: SizedRow[];
 };
 
 export type SeriesConversion = { seriesId: string; lists: ListOutcome[]; rows: EpisodeChapterRow[] };
@@ -360,8 +385,29 @@ export function boundaryChapters(seen: Seen[], episodeTypes: ReadonlyMap<number,
   return out;
 }
 
-/** all of one series' positions → each list converted or waiting with its one reason, and the rows */
-export function convertSeries(seriesId: string, positions: ConvertPosition[], facts: SeriesFacts): SeriesConversion {
+/** a sentence made only of digits, spaces, commas, dots and hyphens, every entry plain, no thousands comma: the lists
+ * the packets left out as plain (lib/episode-chapter-readings.ts#hasWords, decision 11, which also allows an en dash:
+ * an en dash is a number written oddly here, so this is the narrower of the two). The second round reads a list only
+ * when its own sentence and the sentence of every position naming one of its chapters is plain, since a list a
+ * sentence with words names went to the reading agents */
+export function plainSentence(sentence: string | null, entries: { read: EntryRead }[]): boolean {
+  return /^[0-9 ,.-]*$/.test(sentence ?? '') && entries.length > 0 && entries.every((e) => e.read.kind === 'plain') && !thousandsMark(sentence);
+}
+
+/** a chapter inside a stored START to END (a null end: no bound). On a researched row a decimal is inside when its
+ * whole part is (rule 30: `64.5` sits in 61 to 64) */
+const insideRange = (c: number, start: number | null, end: number | null) => {
+  const n = Math.floor(c);
+  return (start == null || n >= Number(start)) && (end == null || n <= Number(end));
+};
+
+/** all of one series' positions → each list converted or waiting with its one reason, and the rows. `rounds` 2 adds
+ * the second round (RM78 step 3, RECORD.md "The 603 plain lists: measured, then ruled", rules 27 to 33): a list that
+ * waited in the first round for a chapter outside its START to END, a chapter listed twice or a chapter another
+ * position lists is read again, and written whole or left waiting whole; a list the first round converted is never
+ * read again, and keeps its rows. The default is the first round alone, as the readings' packets read it
+ * (lib/episode-chapter-readings.ts) */
+export function convertSeries(seriesId: string, positions: ConvertPosition[], facts: SeriesFacts, rounds: 1 | 2 = 1): SeriesConversion {
   const ordered = [...positions].sort((a, b) => a.episode - b.episode);
   const read = ordered.map((p) => ({ p, entries: allSegments(p.chapters_adapted).map((entry) => ({ entry, read: readEntry(entry) })) }));
   const seen = read.map(({ p, entries }) => seenOf(p, entries));
@@ -420,7 +466,74 @@ export function convertSeries(seriesId: string, positions: ConvertPosition[], fa
       });
     });
   });
-  return { seriesId, lists, rows };
+  if (rounds === 1) return { seriesId, lists, rows };
+  return { seriesId, ...secondRound(seriesId, { read, seen, greedy, hides, hiddenBy }, lists, rows) };
+}
+
+type RoundOne = {
+  read: { p: ConvertPosition; entries: { entry: string; read: EntryRead }[] }[];
+  seen: Seen[];
+  greedy: ReturnType<typeof chaptersNamedAnywhere>[];
+  hides: (k: number) => boolean;
+  hiddenBy: (k: number) => string;
+};
+
+/** THE SECOND ROUND (RM78 step 3, RECORD.md rules 27 to 33; mine to reverse). One list a position, as the first round
+ * left them (lists[i] is read[i]'s); only a list that waited for a reason of SECOND_ROUND_FROM is read, and it is
+ * written whole or waits whole. Positions are the rows with a sentence, in episode order; two are neighbors when no
+ * other position sits between them, whatever stands between that holds no sentence. A list is read only when its
+ * sentence is plain (plainSentence); everything else keeps the first round's outcome */
+function secondRound(seriesId: string, one: RoundOne, lists: ListOutcome[], rows: EpisodeChapterRow[]): { lists: ListOutcome[]; rows: EpisodeChapterRow[] } {
+  const { read, seen } = one;
+  const out = [...lists];
+  /** the positions, those with a sentence, in episode order (read is in episode order) */
+  const order = read.flatMap((r, k) => (r.entries.length ? [k] : []));
+  const place = new Map(order.map((k, n) => [k, n]));
+  const prevOf = (i: number): number | null => { const n = place.get(i)!; return n > 0 ? order[n - 1] : null; };
+  const nextOf = (i: number): number | null => { const n = place.get(i)!; return n < order.length - 1 ? order[n + 1] : null; };
+  const rowsOf = new Map<number, EpisodeChapterRow[]>();
+  for (const r of rows) rowsOf.set(r.episode, [...(rowsOf.get(r.episode) ?? []), r]);
+  read.forEach(({ p, entries }, i) => {
+    const first = lists[i];
+    if (!first.wait || !SECOND_ROUND_FROM.includes(first.wait)) return;
+    const keep = () => { out[i] = { ...first, second: { first: first.wait!, read: false, rules: [], sized: [] } }; };
+    if (!plainSentence(p.chapters_adapted, entries)) return keep();
+    const before = prevOf(i), after = nextOf(i);
+    // a neighbor whose entries cannot all be read could hide a chapter it shares with this list
+    if ([before, after].some((k) => k !== null && one.hides(k))) return keep();
+    const researched = isResearchWriter(p.source);
+    const all = seen[i].chapters;
+    // rule 31: a number a derived list names twice is one row, at the first place it stands; a researched list waits
+    if (researched && all.some((c, k) => all.indexOf(c) !== k)) return keep();
+    const chapters = all.filter((c, k) => all.indexOf(c) === k);
+    const rules = new Set<SizingRule>();
+    if (chapters.length !== all.length) rules.add(31);
+    const extents: EpisodeChapterExtent[] = [];
+    for (const c of chapters) {
+      const named = read.some((_, k) => k !== i && (one.greedy[k].has(c) || seen[k].names.has(c)));
+      if (named) return keep(); // a shared chapter: its rules come in the commits after this one
+      if (researched) {
+        if (!insideRange(c, p.start_chapter, p.chapter)) return keep();
+      } else {
+        // rule 30: a derived row's START is computed from its neighbor (lib/afg.ts:231-238), so it holds nothing back,
+        // and a decimal never fails a range test there; an integer above END cannot be on a chart row, and stays held
+        if (Number.isInteger(c) && p.chapter != null && c > Number(p.chapter)) return keep();
+        // rule 33: a chapter below the previous position's highest that no earlier position names waits for research
+        if (before !== null && seen[before].chapters.length && c < Math.max(...seen[before].chapters)) return keep();
+        if ((p.start_chapter != null && c < Number(p.start_chapter)) || (p.chapter != null && c > Number(p.chapter))) rules.add(30);
+      }
+      extents.push('whole');
+    }
+    const own = WRITER_PROVENANCE[p.source as EpisodeChapterWriter];
+    const mine: EpisodeChapterRow[] = chapters.map((c, k) => ({
+      series_id: seriesId, episode: p.episode, watch_position: null, seq: k + 1, work: null, volume: null, chapter: c,
+      extent: extents[k], pages_from: null, pages_to: null, reshown: false, first_episode: null,
+      note: null, written_by: p.source as EpisodeChapterWriter, source_kind: own.sourceKind, certainty: extents[k] === 'whole' ? own.certainty : 'worked_out', verdict: null,
+    }));
+    rowsOf.set(p.episode, mine);
+    out[i] = { ...first, wait: null, why: null, partners: [], greedy: undefined, second: { first: first.wait, read: true, rules: [...rules].sort((a, b) => a - b), sized: [] } };
+  });
+  return { lists: out, rows: read.flatMap(({ p }) => rowsOf.get(p.episode) ?? []) };
 }
 
 // ————————————————————————————————— the dry run's counts, and its proof
@@ -440,7 +553,7 @@ const sum = (m: Record<string, number>) => Object.values(m).reduce((a, b) => a +
 
 export function tally(all: SeriesConversion[]): Tally {
   const t: Tally = {
-    lists: { read: 0, converted: 0, waiting: Object.fromEntries(WAIT_ORDER.map((k) => [k, 0])) as Record<WaitReason, number>, waitingByWriter: {} },
+    lists: { read: 0, converted: 0, waiting: Object.fromEntries(WAIT_REASONS.map((k) => [k, 0])) as Record<WaitReason, number>, waitingByWriter: {} },
     entries: { read: 0, plain: 0, worded: 0, uncountable: 0, odd: 0 },
     rows: { total: 0, byExtent: {}, byWriter: {}, byCertainty: {} },
     boundary: { lists: 0, rows: 0 },

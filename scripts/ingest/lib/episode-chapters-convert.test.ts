@@ -595,3 +595,57 @@ describe('examples', () => {
     expect(readEntry('12')).toEqual({ kind: 'plain', chapters: [12] });
   });
 });
+
+// RM78 step 3, RECORD.md "The 603 plain lists: measured, then ruled": the converter's second round. Each case is a
+// real sentence of plain/SHAPES.md with its stored START, END and writer; the first round's answer is shown beside
+// the second's, so each case fails before its rule and passes after it
+describe('the second round (rules 27 to 33)', () => {
+  const two = (ps: P[], f = facts(2000)) => convertSeries('s', ps.map(pos), f, 2);
+  const at = (c: SeriesConversion, episode: number) => c.lists.find((l) => l.episode === episode)!;
+  const rowsAt = (c: SeriesConversion, episode: number) => c.rows.filter((r) => r.episode === episode).map((r) => [r.chapter, r.extent, r.certainty]);
+
+  it('rule 31: a number a derived list names twice is one row, at the first place it stands (to-your-eternity 12)', () => {
+    const series: P[] = [[12, '28, 28, 30-31', { start: 28, end: 31 }]];
+    expect(waits(conv(series))).toEqual([[12, 'listed_twice']]);
+    expect(rowsAt(two(series), 12)).toEqual([[28, 'whole', 'derived'], [30, 'whole', 'derived'], [31, 'whole', 'derived']]);
+    expect(at(two(series), 12).second).toEqual({ first: 'listed_twice', read: true, rules: [31], sized: [] });
+    expect(two([[3, '6-7, 6, 9-10', { start: 6, end: 10 }]]).rows.map((r) => [r.seq, r.chapter])).toEqual([[1, 6], [2, 7], [3, 9], [4, 10]]);
+  });
+  it('rule 31: a researched list that names a number twice waits as today', () => {
+    expect(waits(two([[12, '28, 28, 30-31', { start: 28, end: 31, source: 'manual' }]]))).toEqual([[12, 'listed_twice']]);
+  });
+  it('rule 30: a derived row\'s stored START holds nothing back (a-couple-of-cuckoos 35, read alone)', () => {
+    const series: P[] = [[35, '104-109', { start: 105, end: 109 }]];
+    expect(waits(conv(series))).toEqual([[35, 'outside_start_end']]);
+    expect(rowsAt(two(series), 35).map((r) => r[0])).toEqual([104, 105, 106, 107, 108, 109]);
+    expect(at(two(series), 35).second!.rules).toEqual([30]);
+  });
+  it('rule 30: a decimal is a row and never fails a range test on a derived row (spy-x-family 39)', () => {
+    const series: P[] = [[39, '61, 62.1, 62.2', { start: 61, end: 61 }]];
+    expect(waits(conv(series))).toEqual([[39, 'outside_start_end']]);
+    expect(rowsAt(two(series), 39)).toEqual([[61, 'whole', 'derived'], [62.1, 'whole', 'derived'], [62.2, 'whole', 'derived']]);
+  });
+  it('rule 30: on a researched row a decimal is inside when its whole part is; an integer outside still waits', () => {
+    expect(waits(conv([[47, '61-64, 64.5', { start: 61, end: 64, source: 'manual' }]]))).toEqual([[47, 'outside_start_end']]);
+    expect(rowsAt(two([[47, '61-64, 64.5', { start: 61, end: 64, source: 'manual' }]]), 47).map((r) => r[0])).toEqual([61, 62, 63, 64, 64.5]);
+    expect(at(two([[47, '61-65', { start: 61, end: 64, source: 'manual' }]]), 47).wait).not.toBeNull();
+    expect(at(two([[47, '61-64', { start: 62, end: 64, source: 'wiki' }]]), 47).wait).not.toBeNull();
+  });
+  it('a derived chapter below the previous position\'s highest that no earlier position names stays held (rurouni-kenshin 3)', () => {
+    const series: P[] = [[2, '3', { start: 3, end: 3 }], [3, '2, 4', { start: 4, end: 4 }]];
+    expect(at(two(series), 3).wait).not.toBeNull();
+  });
+  it('reads only the first round\'s three reasons; every other list, and every converted one, is as the first round left it', () => {
+    const series: P[] = [[1, '1-2', { end: 2 }], [2, '2-3', { start: 2 }], [3, '5 (first half)'], [4, 'NOT adapted'], [5, '9-10'], [7, '30, 30', { start: 30, end: 30 }]];
+    const [a, b] = [conv(series), two(series)];
+    expect(b.lists.filter((l) => !l.second)).toEqual(a.lists.filter((l) => l.episode !== 7));
+    expect(b.rows.filter((r) => r.episode !== 7)).toEqual(a.rows);
+    expect(at(b, 7).second!.first).toBe('listed_twice');
+  });
+  it('keeps the first round\'s outcome for a list whose own sentence is not plain, and beside a neighbor that cannot be counted', () => {
+    const kept = two([[1, '7 · 8; 8', { start: 7, end: 8 }]]);
+    expect(at(kept, 1)).toEqual(expect.objectContaining({ wait: 'listed_twice', second: { first: 'listed_twice', read: false, rules: [], sized: [] } }));
+    const beside = two([[1, '10, 12-14', { start: 12, end: 14 }], [2, '4 (most) + minor ch-5 pulls']]);
+    expect(at(beside, 1)).toEqual(expect.objectContaining({ wait: 'outside_start_end' }));
+  });
+});
