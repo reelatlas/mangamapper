@@ -1,0 +1,306 @@
+{
+ "series_id": "the-apothecary-diaries",
+ "question": "Which of the two manga adaptations (Square Enix / Monthly Big Gangan, art Nekokurage; Shogakukan / Monthly Sunday GX, art Minoji Kurata) do animefillerguide.com's per-episode 'manga chapters' numbers for the anime's 48 episodes count in?",
+ "verdict": "the Square Enix manga",
+ "confidence": "high",
+ "confidence_reason": "Five of seven tested episodes fit only the Square Enix numbering, by exact chapter-title matches (ep 12 = SE ch 20 'The Eunuch and the Courtesan'; ep 26 = SE ch 43 'The Caravan'; ep 43 = SE ch 76 'The Festival') and by event matches confirmed on Square Enix's own volume blurbs; the Shogakukan chapters at the same numbers hold material from other episodes. The two remaining tests (eps 4 and 48) fit both and do not discriminate. Two lineages for chapter content: en-WP's volume list (SE titles for all 85 chapters; SG titles only for vols 1-4) and the publishers' own volume pages; the fandom's per-volume SG lists are a third. What would add more: AFG naming the work itself (it does not), or the official anime site's synopses (could not reach).",
+ "tests": [
+  {
+   "episode": 4,
+   "stored_chapters": "5",
+   "episode_title": "The Threat",
+   "episode_events": {
+    "source": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_The_Apothecary_Diaries_episodes&prop=wikitext",
+    "quoted": "The emperor asks Maomao to care for Lady Lihua, whose mysterious illness has persisted despite treatment."
+   },
+   "episode_events_2": {
+    "source": "https://kusuriya.fandom.com/api.php?action=parse&page=Season_1_Episode_04&prop=wikitext",
+    "quoted": "Under direct orders from the [[Emperor]] himself, [[Maomao]] tries to care for an ailing [[Consort|Concubine]] [[Lihua]] (Crunchyroll blurb quoted on the page)"
+   },
+   "square_enix": {
+    "source": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_The_Apothecary_Diaries_volumes&prop=wikitext",
+    "quoted": "Chapter 5. \"Caring for the Consort\" 看病 (Kanbyō)",
+    "reading": "Lihua's care: the episode's plot"
+   },
+   "shogakukan": {
+    "source": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_The_Apothecary_Diaries_volumes&prop=wikitext",
+    "quoted": "Chapter 5. \"Nursing Back to Health\" (Viz title, vol 1)",
+    "reading": "the same Lihua beat; SG ch 4 'Imperial Command' + 5 cover it"
+   },
+   "fits": "both",
+   "note": "Non-discriminating: the two manga run in near step for the first five chapters."
+  },
+  {
+   "episode": 12,
+   "stored_chapters": "19-20",
+   "episode_title": "The Eunuch and the Courtesan",
+   "episode_events": {
+    "source": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_The_Apothecary_Diaries_episodes&prop=wikitext",
+    "quoted": "Maomao is dismissed in the purge, implicated through Fengming's family's [[human trafficking]] ring. ... Maomao returns to the Verdigris brothel, working part-time as a courtesan."
+   },
+   "episode_events_2": {
+    "source": "https://kusuriya.fandom.com/api.php?action=parse&page=Season_1_Episode_12&prop=wikitext",
+    "quoted": "source_ln = Volume 1：Chapter 31 & Epilogue (the end of light novel vol 1)"
+   },
+   "square_enix": {
+    "source": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_The_Apothecary_Diaries_volumes&prop=wikitext",
+    "quoted": "Chapter 19. \"Miscommunication\" すれ違い; Chapter 20. \"The Eunuch and the Courtesan\" 宦官と妓女",
+    "reading": "ch 20's title IS the episode's title; SE vol 4 = ch 15-21"
+   },
+   "shogakukan": {
+    "source": "https://kusuriya.fandom.com/api.php?action=parse&page=Maomao's_Notebook_Volume_05&prop=wikitext",
+    "quoted": "*019. Will|遺言 ... *020. Walking Around Town|街歩き",
+    "reading": "SG's dismissal is ch 13 'Dismissal' (en-WP, vol 3, the last chapter of light novel vol 1's material); SG vol 4 ch 14-18 already carry the outer-court work (Serving in the Outer Court, Alcohol Poisoning, The Smoking Pipe), so SG 19-20 sit after ep 12's content (街歩き = SE ch 28 'A Walk Through the City')"
+   },
+   "fits": "square_enix"
+  },
+  {
+   "episode": 24,
+   "stored_chapters": "38-40",
+   "episode_title": "Jinshi and Maomao",
+   "episode_events": {
+    "source": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_The_Apothecary_Diaries_episodes&prop=wikitext",
+    "quoted": "Lakan rushes to where Fengxian is, and chooses her despite the cost."
+   },
+   "episode_events_2": {
+    "source": "https://kusuriya.fandom.com/api.php?action=parse&page=Season_1_Episode_24&prop=wikitext",
+    "quoted": "source_ln = Volume 2：Epilogue"
+   },
+   "square_enix": {
+    "source": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_The_Apothecary_Diaries_volumes&prop=wikitext",
+    "quoted": "Chapter 38. \"Rose Balsam and Wood Sorrel ②\" 鳳仙花と片喰(中編); Chapter 39. \"... ③\" (後編); Chapter 40. \"Send-Off\" 見送り",
+    "reading": "Fengxian (rose balsam) arc close + send-off = light novel vol 2's end"
+   },
+   "shogakukan": {
+    "source": "https://kusuriya.fandom.com/api.php?action=parse&page=Maomao's_Notebook_Volume_10&prop=wikitext",
+    "quoted": "*038. The Moon Spirit (Part 2)|月精 (後編) *039. Clinic|診療所 *040. Third Time's the Charm (Part 1)|みたび、水晶宮 (前編)",
+    "reading": "light novel vol 3 material (season 2 eps 29-30); SG's Fengxian chapters are 29 鳳仙花と片喰 and 30 見送りの舞 (vol 7-8)"
+   },
+   "fits": "square_enix"
+  },
+  {
+   "episode": 26,
+   "stored_chapters": "43",
+   "episode_title": "Caravan",
+   "episode_events": {
+    "source": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_The_Apothecary_Diaries_episodes&prop=wikitext",
+    "quoted": "The palace prepares for the arrival of a diplomatic delegation which is part of a [[caravan (travellers)|trading caravan]]. ... Maomao and Xiaolan encounter Shisui, the servant girl who caught her cat, while shopping"
+   },
+   "episode_events_2": {
+    "source": "https://kusuriya.fandom.com/api.php?action=parse&page=Season_2_Episode_02&prop=wikitext",
+    "quoted": "The caravan stirs up excitement in the inner palace. (Crunchyroll blurb)"
+   },
+   "square_enix": {
+    "source": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_The_Apothecary_Diaries_volumes&prop=wikitext",
+    "quoted": "Chapter 43. \"The Caravan\" 隊商 (vol 9)",
+    "source_2": "https://magazine.jp.square-enix.com/top/comics/detail/9784757575868/",
+    "quoted_2": "久々に隊商(キャラバン)がやってきた後宮で、小蘭と一緒に買い物を楽しむ猫猫は、そこで子猫を捕まえてくれた女官と再会します。",
+    "reading": "exact title and event match; Square Enix's vol 9 blurb names the same scene"
+   },
+   "shogakukan": {
+    "source": "https://kusuriya.fandom.com/api.php?action=parse&page=Maomao's_Notebook_Volume_11&prop=wikitext",
+    "quoted": "*042. The Shrine of Choosing (Part 1)|選択の廟 (前編) *043. The Shrine of Choosing (Part 2)|選択の廟 (後編)",
+    "source_2": "https://shogakukan-comic.jp/book?isbn=9784091575975",
+    "quoted_2": "遥か西方から隊商（キャラバン）がやってきた！ (SG vol 8, which the fandom lists as ch 30-33, 032 = The Caravan|隊商)",
+    "reading": "SG's caravan is ch 32, three volumes earlier; SG 43 is ep 31's material"
+   },
+   "fits": "square_enix"
+  },
+  {
+   "episode": 36,
+   "stored_chapters": "62-64",
+   "episode_title": "Ka Zuigetsu",
+   "episode_events": {
+    "source": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_The_Apothecary_Diaries_episodes&prop=wikitext",
+    "quoted": "A search party is sent two hours after Jinshi's disappearance. ... one of the assassins panics while digging in a clearing and is surprised by Maomao"
+   },
+   "episode_events_2": {
+    "source": "https://kusuriya.fandom.com/api.php?action=parse&page=Season_2_Episode_12&prop=wikitext",
+    "quoted": "[[Maomao]] discovers [[Jinshi]]'s secret. (Crunchyroll blurb); source_ln = Volume 3：Chapters 18-19 (partial) & Epilogue"
+   },
+   "square_enix": {
+    "source": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_The_Apothecary_Diaries_volumes&prop=wikitext",
+    "quoted": "Chapter 62. \"The Hunt ②\" 狩り (中編); Chapter 63. \"The Hunt ③\" 狩り (後編); Chapter 64. \"The Veiled Noble\" 覆面の御方",
+    "reading": "hunt-assassination aftermath + Jinshi's identity: the episode's plot"
+   },
+   "shogakukan": {
+    "source": "https://kusuriya.fandom.com/api.php?action=parse&page=Maomao's_Notebook_Volume_16&prop=wikitext",
+    "quoted": "*062. Traces|足跡 *063. Shisui and Suirei|子翠と翠苓 *064. Lantern Plant|鬼灯",
+    "reading": "light novel vol 4 material (SE's 足跡 73, 鬼灯 75 = eps 41-42); SG's hunt is 050 The Hunt|狩り ... 053 Moon's Lord|月の君 (vol 13)"
+   },
+   "fits": "square_enix"
+  },
+  {
+   "episode": 43,
+   "stored_chapters": "76-77",
+   "episode_title": "Festival",
+   "episode_events": {
+    "source": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_The_Apothecary_Diaries_episodes&prop=wikitext",
+    "quoted": "Shisui brings Maomao to the harvest festival"
+   },
+   "episode_events_2": {
+    "source": "https://kusuriya.fandom.com/api.php?action=parse&page=Season_2_Episode_19&prop=wikitext",
+    "quoted": "The village holds a festival. Maomao attends, and Shisui introduces some of the village's history to her. (Crunchyroll blurb)"
+   },
+   "square_enix": {
+    "source": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_The_Apothecary_Diaries_volumes&prop=wikitext",
+    "quoted": "Chapter 76. \"The Festival\" 祭り; Chapter 77. \"Where There's a Deal to Be Made\" 取引現場 (vol 15)",
+    "source_2": "https://magazine.jp.square-enix.com/top/comics/detail/9784757597693/",
+    "quoted_2": "子翠の故郷の隠れ里で、猫猫はまたしても好奇心から、祭りの背後で進行していた謀略に巻き込まれていく…。",
+    "reading": "exact title match"
+   },
+   "shogakukan": {
+    "source": "https://kusuriya.fandom.com/api.php?action=parse&page=Maomao's_Notebook_Volume_18&prop=wikitext ; https://kusuriya.fandom.com/api.php?action=parse&page=Maomao's_Notebook_Volume_19&prop=wikitext",
+    "quoted": "*076. The Ambush|奇襲作戦 ... *077. Reunion|再会",
+    "reading": "the fortress raid (SE 82 奇襲作戦 = eps 46-47); SG's festival is 066 Festival|祭り (vol 17)"
+   },
+   "fits": "square_enix"
+  },
+  {
+   "episode": 48,
+   "stored_chapters": "84-85",
+   "episode_title": "The Beginning",
+   "episode_events": {
+    "source": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_The_Apothecary_Diaries_episodes&prop=wikitext",
+    "quoted": "At the New Year, Gyokuyou is named empress and the new crown prince is revealed. ... Maomao returns to the pleasure district and cares for Kyou-u (renamed Chou-u)"
+   },
+   "episode_events_2": {
+    "source": "https://kusuriya.fandom.com/api.php?action=parse&page=Season_2_Episode_24&prop=wikitext",
+    "quoted": "After the war, [[Jinshi]]'s work piles up and [[Maomao]] returns home to the [[Red Light District|Pleasure District]]. (Crunchyroll blurb); source_ln = Volume 4：Chapter 22 & Epilogue"
+   },
+   "square_enix": {
+    "source": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_The_Apothecary_Diaries_volumes&prop=wikitext",
+    "quoted": "Chapter 84. 狐につままれた (Kitsune ni Tsumamareta); Chapter 85. 休息 (Kyūsoku) (vol 17)",
+    "source_2": "https://magazine.jp.square-enix.com/top/comics/detail/9784301006558/",
+    "quoted_2": "発売日：2026年7月24日 ... 『砦編』完結、原作小説第４巻のクライマックスを収録した第１７巻!!",
+    "reading": "vol 17 (ch 82-85) closes light novel vol 4, which ep 48 also closes; ch 85's own summary is 'TBA' on the fandom, so the fit rests on the volume's scope"
+   },
+   "shogakukan": {
+    "source": "https://kusuriya.fandom.com/api.php?action=parse&page=Maomao's_Notebook_Volume_20&prop=wikitext",
+    "quoted": "*083. Fooled by a Fox|狐につままれた *084. New Year|年明け *085. Chou-u|趙迂",
+    "reading": "SG 84-85's titles name ep 48's New Year and Chou-u beats; the two manga's numbers re-converge here (SE 84 = SG 83 狐につままれた; both 090 = 最後の一冊)"
+   },
+   "fits": "both",
+   "note": "Non-discriminating: by the end of light novel vol 4 the two numberings differ by at most one chapter."
+  }
+ ],
+ "whole_run_check": {
+  "note": "Whole-run comparison on one wiki: kusuriya.fandom's 48 episode infoboxes carry BOTH fields, source_manga_main (links 'Manga Chapter NNN' = the Big Gangan manga) and source_notebook (links 'Maomao's Notebook Chapter NNN' = the Sunday GX manga). The stored list equals source_manga_main on 44 of 48 rows (number sets); it diverges from source_notebook from ep 4 on (ep 12: stored 19-20, notebook 13; ep 24: 38-40 vs 29-30; ep 36: 62-64 vs 51-53). The four main-field differences: ep 24 fandom 37(partial)-40 vs stored 38-40; ep 25 fandom 41-42 vs stored 40-41; ep 28 fandom '41 - 47 (partial)' (likely a typo for 46) vs stored 46-47; ep 47 fandom 82-84 vs stored 83-84. The near-identity suggests AFG and this field may be one lineage (not established: AFG's page datePublished is 2025-06-16; the fandom field's history was not read).",
+  "source": "https://kusuriya.fandom.com/api.php?action=parse&page=Season_1_Episode_04&prop=wikitext (and Season_1_Episode_01..Season_2_Episode_24)",
+  "quoted": "|source_manga_main = [[Manga Chapter 005|Ch.5]] |source_notebook = [[Maomao's Notebook Chapter 004|Ch.4]] (partial) - [[Maomao's Notebook Chapter 005|Ch.5]]"
+ },
+ "filler_guide_names_work": {
+  "names_work": false,
+  "source": "https://www.animefillerguide.com/anime/the-apothecary-diaries/",
+  "date_read": "2026-12-15",
+  "page_dates": "datePublished 2025-06-16T03:23:00-05:00; dateModified 2026-09-30T20:09:07-05:00 (JSON-LD on the page)",
+  "quoted": [
+   "# Title Chapters Light Novel 01. Maomao 1 1 02. Chilly Apothecary 2, 3 ...",
+   "Episode 48 (24 of season 2) adapts chapters 84 and 85 of the manga. It’s important to remember that both the anime and the manga were adapted from the light novels. You can’t continue the story through the manga, as the anime has surpassed it.",
+   "Written by: Natsu Hyūga Illustrated by: Touko Shino Published by: Shufunotomo"
+  ],
+  "searched_for": "Square, Shogakukan, Gangan, Sunday, GX, Nekokurage, Kurata, Nanao, Notebook: zero occurrences in the page text",
+  "note": "The page says only 'the manga'. Its infobox credits are the light novel's. Its source is not named. Its 'the anime has surpassed it' line (published 2025-06-16) fits the Square Enix manga, which had not reached light novel vol 4's end until vol 17 (2026-07-24), and does not fit the Shogakukan manga, whose vol 20 (2025-05-19, ch 83-87) was already past ep 48's point. That is a cross-check inference, not a naming."
+ },
+ "each_manga_extent": {
+  "square_enix": {
+   "volumes": "17 (vol 17 on sale 2026-07-24)",
+   "chapters_in_volumes": "1-85 (vol 17 = ch 82-85)",
+   "chapters_serialized": "at least 90: the fandom has pages through Manga Chapter 090 (最後の一冊, no volume yet); the infobox says 'chapters = 90+'. Single wiki, not cross-checked against a magazine table of contents",
+   "passed_ep48_point": "yes: vol 17 holds light novel vol 4's climax (Square Enix: 『砦編』完結、原作小説第４巻のクライマックスを収録), and ep 48 closes light novel vol 4; ch 85 exists in print",
+   "sources": [
+    "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_The_Apothecary_Diaries_volumes&prop=wikitext ('As of July 24, 2026, 17 volumes have been published.')",
+    "https://magazine.jp.square-enix.com/top/comics/detail/9784301006558/",
+    "https://kusuriya.fandom.com/api.php?action=parse&page=Manga_Chapter_090&prop=wikitext"
+   ]
+  },
+  "shogakukan": {
+   "volumes": "23 (vol 23 on sale 2026-12-09)",
+   "chapters_in_volumes": "1-104 (the fandom's vol 23 list ends at 104 The Western Capital-Day Two|西都 二日目)",
+   "passed_ep48_point": "yes, since vol 20 (2025-05-19, ch 83-87): its 084 New Year|年明け and 085 Chou-u|趙迂 are ep 48's beats; ch 85 exists",
+   "sources": [
+    "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_The_Apothecary_Diaries_volumes&prop=wikitext ('As of December 9, 2026, 23 volumes have been published.')",
+    "https://kusuriya.fandom.com/api.php?action=parse&page=Maomao's_Notebook_Volume_20&prop=wikitext",
+    "https://kusuriya.fandom.com/api.php?action=parse&page=Maomao's_Notebook_Volume_23&prop=wikitext",
+    "https://shogakukan-comic.jp/book?isbn=9784091578815"
+   ]
+  },
+  "consequence": "'85' exists in both manga, so the number alone cannot name the work; the content tests do."
+ },
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_The_Apothecary_Diaries_volumes&prop=wikitext",
+   "quoted": "Chapter 20. \"The Eunuch and the Courtesan\" 宦官と妓女; Chapter 43. \"The Caravan\" 隊商; Chapter 76. \"The Festival\" 祭り; Shogakukan section: Chapter 13. \"Dismissal\" (vol 3)",
+   "date_read": "2026-12-15"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_The_Apothecary_Diaries_episodes&prop=wikitext",
+   "quoted": "per-episode titles and summaries for eps 4, 12, 24, 26, 36, 43, 48 (quoted in tests)",
+   "date_read": "2026-12-15"
+  },
+  {
+   "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757575868/",
+   "quoted": "発売日：2021年11月25日 久々に隊商(キャラバン)がやってきた後宮で、小蘭と一緒に買い物を楽しむ猫猫は、そこで子猫を捕まえてくれた女官と再会します。",
+   "date_read": "2026-12-15"
+  },
+  {
+   "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757597693/",
+   "quoted": "発売日：2025年3月25日 隠れ里での祭りの晩に──…。",
+   "date_read": "2026-12-15"
+  },
+  {
+   "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784301006558/",
+   "quoted": "発売日：2026年7月24日 ... 『砦編』完結、原作小説第４巻のクライマックスを収録した第１７巻!!",
+   "date_read": "2026-12-15"
+  },
+  {
+   "url": "https://shogakukan-comic.jp/book?isbn=9784091575975",
+   "quoted": "遥か西方から隊商（キャラバン）がやってきた！ (SG vol 8)",
+   "date_read": "2026-12-15"
+  },
+  {
+   "url": "https://shogakukan-comic.jp/book?isbn=9784091577832",
+   "quoted": "猫猫（マオマオ）は軟禁状態。 (SG vol 17)",
+   "date_read": "2026-12-15"
+  },
+  {
+   "url": "https://shogakukan-comic.jp/book?isbn=9784091578815",
+   "quoted": "子一族が反逆を企てる砦に到着した壬氏率いる禁軍は、猫猫を救出し子昌を討伐することに成功する。 (SG vol 20)",
+   "date_read": "2026-12-15"
+  },
+  {
+   "url": "https://kusuriya.fandom.com/api.php?action=parse&page=The_Apothecary_Diaries_(Manga)&prop=wikitext",
+   "quoted": "|published_by = [[w:c:animanga:Square Enix|Square Enix]] (''Monthly Big Gangan'') |volumes = 17 |chapters = 90+",
+   "date_read": "2026-12-15"
+  },
+  {
+   "url": "https://kusuriya.fandom.com/api.php?action=parse&page=Maomao's_Notebook_Volume_05..23&prop=wikitext",
+   "quoted": "per-volume SG chapter lists (quoted in tests)",
+   "date_read": "2026-12-15"
+  },
+  {
+   "url": "https://kusuriya.fandom.com/api.php?action=parse&page=Season_1_Episode_01..Season_2_Episode_24&prop=wikitext",
+   "quoted": "source_manga_main / source_notebook on all 48 episode pages",
+   "date_read": "2026-12-15"
+  },
+  {
+   "url": "https://www.animefillerguide.com/anime/the-apothecary-diaries/",
+   "quoted": "Episode 48 (24 of season 2) adapts chapters 84 and 85 of the manga.",
+   "date_read": "2026-12-15"
+  }
+ ],
+ "could_not_reach": [
+  {
+   "page_before": "https://kusuriya.fandom.com/api.php?action=parse&page=Season_1_Episode_04&prop=wikitext (cites the official site's episode summary)",
+   "page_refused": "https://kusuriyanohitorigoto.jp/season1/episodes/4.html",
+   "what": "HTTP 403 with a 'Just a moment...' challenge page (Cloudflare). One scripted loop sent one request each to six episode pages there (season1/episodes/4, 12, 24; season2/episodes/2, 12, 24) before the refusal was read; all six returned the same 403. No other route was tried.",
+   "getting_in": "a read in Sean's browser on his go"
+  }
+ ],
+ "not_found": [
+  "No source naming which manga animefillerguide.com's numbers count in: the page does not name it and cites no source.",
+  "SE ch 85's own content summary: the fandom page says 'TBA'; en-WP gives only its title 休息.",
+  "Shogakukan chapter titles beyond vol 4 on en-WP: it lists them for vols 1-4 only. The vol 5-23 titles come from the fandom alone, with the Shogakukan volume blurbs as the second witness at the volume level.",
+  "The fandom source_manga_main field's edit history: not read, so whether AFG copied it is open."
+ ]
+}

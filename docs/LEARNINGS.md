@@ -518,7 +518,9 @@ Tidied: 2026-12-15 at 61cac2b3, since the last (fixed 89, for Sean 2, logged 3; 
 - The reading check's case 8 held "9,999 rows in under two seconds" as proof the check is linear in a list's rows. It failed once in a builder's gate at a load of 13.7 (2,231 ms). Measured as a ratio, the check costs 5.7 ms at 1,000 rows and 447 ms at 9,999, about the square: the bound had been passing a claim that was false, and failing on the machine's load.
 - What I do now: a growth claim is tested as the ratio of two sizes run in the same test, with the measured figures in the test's comment; a clock bound is never the proof.
 
-**Promoted:** `scripts/ingest/lib/episode-chapter-readings.test.ts` (case 8, `9b56f932`); carried to the kit's review: its testing practice has T54 (a gate that cannot fail is a bug) and T30 (a flaky test is a real fault) and no line on timing tests.
+**Came back, the same day:** the ratio form still ran 9,999 rows three times and met the test runner's own five-second clock while another gate loaded the machine. A ratio is not enough: the sizes are small enough to finish under any load and the runner's clock is set far off (`6412b9b5`, 18 runs at a load of 11).
+
+**Promoted:** `scripts/ingest/lib/episode-chapter-readings.test.ts` (case 8, `9b56f932`, then `6412b9b5`); carried to the kit's review: its testing practice has T54 (a gate that cannot fail is a bug) and T30 (a flaky test is a real fault) and no line on timing tests.
 
 ### 2026-12-16: A newline ended the chain, and a commit went out under a merge's message
 
