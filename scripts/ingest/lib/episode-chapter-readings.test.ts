@@ -7,6 +7,7 @@ import type { StoredEpisodeChapterRow } from './episode-chapters';
 import type { HeldRow, PositionClient } from './episode-chapters-write';
 import {
   PACKET_REASONS,
+  applyLines,
   applyReadings,
   readingLists,
   readingsReport,
@@ -33,6 +34,7 @@ import {
   type PacketSource,
   type Reading,
   type ReadingList,
+  type AnchorRow,
   type ReadingFile,
   type ReadingRow,
   type TableReader,
@@ -792,8 +794,15 @@ describe('builder Y: the readings\' apply (decision 13)', () => {
     { name: 'two', path: 'r/two.json', json: { series_id: 'two', lists: [answer(1, '7 (most)', [row(7, '7 (most)', { extent: 'shortened' })]), answer(2, '8 (?)', [], { outcome: 'needs_research', question: 'Is 8 shown?', remark: 'the guide is silent' })] } },
   ];
   const runs: string[] = [];
-  const go = (store: ReturnType<typeof fakeStore>, mode: Parameters<typeof applyReadings>[0]['mode'], o: { readings?: ReadingFile[]; verdict?: string; only?: Set<string> } = {}) =>
-    applyReadings({ client: store.client, packets: files(), readings: o.readings ?? readings(), verdict: o.verdict ?? KEPT, only: o.only, mode, log: () => {}, run: { start: async () => 1, finish: async (_i, status, _c, note) => { runs.push(`${status}: ${note}`); } } });
+  /** chapter_anchors as the packets were made from it */
+  const anchorsOf = (fs: ReturnType<typeof files>): AnchorRow[] => fs.flatMap((f) => f.packet.lists.map((l) => ({ series_id: f.packet.series_id, episode: l.episode, chapters_adapted: l.sentence, source: l.writer })));
+  let anchorReads = 0;
+  const go = (store: ReturnType<typeof fakeStore>, mode: Parameters<typeof applyReadings>[0]['mode'], o: { readings?: ReadingFile[]; verdict?: string; only?: Set<string>; anchors?: AnchorRow[] } = {}) =>
+    applyReadings({
+      client: store.client, packets: files(), readings: o.readings ?? readings(), verdict: o.verdict ?? KEPT, only: o.only, mode, log: () => {},
+      readAnchors: async () => { anchorReads++; return o.anchors ?? anchorsOf(files()); },
+      run: { start: async () => 1, finish: async (_i, status, _c, note) => { runs.push(`${status}: ${note}`); } },
+    });
 
   it('the dry run: every reading checked, its rows planned through the writer, research and unread named', async () => {
     const store = fakeStore();
@@ -859,6 +868,50 @@ describe('builder Y: the readings\' apply (decision 13)', () => {
     ]);
     expect(runs.at(-1)).toBe(`ok: apply-episode-chapter-readings: 2 lists (5 rows) read from ${KEPT}; 0 held the same; 1 lists sent to research (RM78 step 3)`);
     expect((await go(store, { mode: 'dry' })).plan!.counts).toEqual({ new: 0, same: 2, replacement: 0 });
+  });
+  it('5 (the fix round): with no list to write, --apply still holds its three expectations, and the dry run still reports', async () => {
+    const research: ReadingFile[] = [{ name: 'two', path: 'r/two.json', json: { series_id: 'two', lists: [answer(1, '7 (most)', [], { outcome: 'needs_research', question: 'Most of 7?' }), answer(2, '8 (?)', [], { outcome: 'needs_research', question: 'Is 8 shown?' })] } }];
+    const store = fakeStore();
+    const dry = await go(store, { mode: 'dry' }, { readings: research, only: new Set(['two']) });
+    expect(dry.plan!.toWrite).toEqual({ lists: 0, rows: 0, replaced: 0 });
+    expect(store.reads).toEqual([]);
+    const report = readingsReport(dry.got, dry.plan!);
+    expect(report.out).toBe('');
+    expect(report.researchOut).toBe('two, episode 1 (two.json): 7 (most)\n  question: Most of 7?\ntwo, episode 2 (two.json): 8 (?)\n  question: Is 8 shown?\n');
+    const empty = dry.plan!.hash;
+    expect(applyLines(dry.plan!)).toEqual([`--apply --expect-rows 0 --expect-lists 0 --expect-plan ${empty}`]);
+    const held = { mode: 'apply' as const, expectRows: 0, expectLists: 0, expectPlan: empty, replace: false };
+    for (const wrong of [{ expectRows: 1 }, { expectLists: 2 }, { expectPlan: '0123456789ab' }]) await expect(go(store, { ...held, ...wrong }, { readings: research, only: new Set(['two']) }), JSON.stringify(wrong)).rejects.toThrow(/refused, nothing written/);
+    expect((await go(store, held, { readings: research, only: new Set(['two']) })).written).toEqual({ lists: 0, rows: 0 });
+    expect(store.calls).toEqual([]);
+  });
+  it('5 (the fix round): a --series with no packet file is refused by name, before anything else', async () => {
+    const before = anchorReads;
+    await expect(go(fakeStore(), { mode: 'dry' }, { only: new Set(['two', 'ghost', 'nobody']) })).rejects.toThrow('--series ghost, nobody: no packet file of those series in the packets folder; refused, nothing read');
+    await expect(go(fakeStore(), { mode: 'dry' }, { verdict: '/abs', only: new Set(['ghost']) })).rejects.toThrow(/--series ghost: no packet file of that series/);
+    expect(anchorReads).toBe(before);
+  });
+  it('6 (the fix round): every packet list is held to chapter_anchors before any plan, both versions named, dry or not', async () => {
+    const store = fakeStore();
+    const today = anchorsOf(files()).map((a) => (a.series_id === 'two' && a.episode === 1 ? { ...a, chapters_adapted: '7 (all)' } : a.series_id === 'wt' ? { ...a, source: 'manual' } : a)).filter((a) => a.series_id !== 'later');
+    for (const mode of [{ mode: 'dry' as const }, { mode: 'apply' as const, expectRows: 5, expectLists: 2, expectPlan: '0123456789ab', replace: false }]) {
+      const e = await go(store, mode, { anchors: today }).catch((x: Error) => x);
+      expect((e as Error).message).toBe(['3 packet lists are not what chapter_anchors holds today; make the packets again and read them again. Nothing planned or written:',
+        `wt, episode 85 (wt.json): the packet holds ${JSON.stringify(WT)} (writer afg); chapter_anchors holds ${JSON.stringify(WT)} (writer manual) today`,
+        'two, episode 1 (two.json): the packet holds "7 (most)" (writer manual); chapter_anchors holds "7 (all)" (writer manual) today',
+        'later, episode 1 (later.json): the packet holds "9" (writer manual); chapter_anchors holds no such position today'].join('\n'));
+    }
+    expect(store.reads).toEqual([]);
+    expect(store.calls).toEqual([]);
+  });
+  it('7 (the fix round): the printed apply line never carries --replace; a line under it says how many and to add it by hand', async () => {
+    const stored: StoredEpisodeChapterRow = { series_id: 'wt', episode: 85, watch_position: null, seq: 1, work: null, volume: null, chapter: 157, extent: 'whole', pages_from: null, pages_to: null, reshown: false, first_episode: null, note: null, written_by: 'afg', source_kind: null, certainty: 'derived', verdict: 'v' };
+    const { plan } = await go(fakeStore([stored]), { mode: 'dry' });
+    expect(applyLines(plan!)).toEqual([
+      `--apply --expect-rows 5 --expect-lists 2 --expect-plan ${plan!.hash}`,
+      '1 positions would be replaced (their stored rows beside the read ones are in --out): read them, then add --replace to the line by hand',
+    ]);
+    expect(applyLines(plan!).join(' ')).not.toMatch(/--replace(?! to)/);
   });
   it('a replacement needs --replace, and P8 holds a derivation writer off a researched position', async () => {
     const stored = (writer: 'manual' | 'afg'): StoredEpisodeChapterRow => ({ series_id: 'wt', episode: 85, watch_position: null, seq: 1, work: null, volume: null, chapter: 157, extent: 'whole', pages_from: null, pages_to: null, reshown: false, first_episode: null, note: null, written_by: writer, source_kind: null, certainty: 'researched', verdict: 'v' });

@@ -36,7 +36,7 @@ import {
   type EpisodeChapterSourceKind,
   type EpisodeChapterWriter,
 } from './episode-chapters';
-import { applyPlan, listWords, planWrite, positionText, type PositionClient, type PositionList, type RunLog, type WritePlan } from './episode-chapters-write';
+import { applyPlan, listWords, planLists, planWrite, positionText, type PositionClient, type PositionList, type RunLog, type WritePlan } from './episode-chapters-write';
 
 // ————————————————————————————————— the packet
 
@@ -783,18 +783,50 @@ export function readingsReport(got: ReadingLists, plan: WritePlan): { lines: str
   return { lines, out: out ? `${out}\n` : '', researchOut: researchOut ? `${researchOut}\n` : '' };
 }
 
-/** the apply, over the client it is handed: refused on a verdict outside the repo, on any failing list (every reading
- * is checked first), and on a caller's mistake in the lists; then planWrite (the stored rows of the readings' series)
- * and, under `apply`, applyPlan held to the dry run's counts and hash. Nothing else writes */
+/** a chapter_anchors position as the apply reads it, to hold the packets to the table */
+export type AnchorRow = { series_id: string; episode: number; chapters_adapted: string | null; source: string };
+/** every list of the packet files in scope whose sentence or writer is not the stored one today, in words, both
+ * versions (the fix round on 98fd501d, decision 6): any one stops the run, and the packets are made again */
+export function staleLists(packets: readonly PacketFile[], anchors: readonly AnchorRow[], only?: ReadonlySet<string>): string[] {
+  const at = new Map(anchors.map((a) => [`${a.series_id}\t${a.episode}`, a]));
+  return packets.filter((f) => !only || only.has(seriesOfFile(f.name))).flatMap((f) => f.packet.lists.flatMap((l) => {
+    const a = at.get(`${f.packet.series_id}\t${l.episode}`);
+    const here = `${f.packet.series_id}, episode ${l.episode} (${f.name}.json)`;
+    if (!a) return [`${here}: the packet holds ${JSON.stringify(l.sentence)} (writer ${l.writer}); chapter_anchors holds no such position today`];
+    if (a.chapters_adapted === l.sentence && a.source === l.writer) return [];
+    return [`${here}: the packet holds ${JSON.stringify(l.sentence)} (writer ${l.writer}); chapter_anchors holds ${JSON.stringify(a.chapters_adapted)} (writer ${a.source}) today`];
+  }));
+}
+
+/** the apply line a dry run prints (the fix round's decision 7): never with --replace; where the plan replaces stored
+ * rows, a sentence under it says how many positions, and that --replace is added by hand after reading them */
+export function applyLines(plan: WritePlan): string[] {
+  const line = `--apply --expect-rows ${plan.toWrite.rows} --expect-lists ${plan.toWrite.lists} --expect-plan ${plan.hash}`;
+  return plan.counts.replacement
+    ? [line, `${plan.counts.replacement} positions would be replaced (their stored rows beside the read ones are in --out): read them, then add --replace to the line by hand`]
+    : [line];
+}
+
+/** the apply, over the client it is handed: refused on a --series with no packet file, before anything else; on a
+ * verdict outside the repo; on any failing list (every reading is checked first); on a packet list that is not the
+ * stored one today (one read of chapter_anchors, `readAnchors`); and on a caller's mistake in the lists. Then planWrite
+ * (the stored rows of the readings' series) and, under `apply`, applyPlan held to the dry run's counts and hash, the
+ * empty plan too (no silent success). Nothing else writes */
 export async function applyReadings(o: {
   client: PositionClient; packets: readonly PacketFile[]; readings: readonly ReadingFile[]; verdict: string; only?: ReadonlySet<string>;
   mode: { mode: 'dry' } | { mode: 'apply'; expectRows: number; expectLists: number; expectPlan: string; replace: boolean };
-  run: RunLog; log: (s: string) => void;
+  readAnchors: () => Promise<AnchorRow[]>; run: RunLog; log: (s: string) => void;
 }): Promise<{ got: ReadingLists; plan: WritePlan | null; written: { lists: number; rows: number } | null }> {
+  if (o.only) {
+    const have = new Set(o.packets.map((p) => seriesOfFile(p.name)));
+    const none = [...o.only].filter((id) => !have.has(id));
+    if (none.length) throw new Error(`--series ${none.join(', ')}: no packet file of ${none.length === 1 ? 'that series' : 'those series'} in the packets folder; refused, nothing read`);
+  }
   const got = readingLists(o.packets, o.readings, o.verdict, o.only);
   if (got.failures.length) return { got, plan: null, written: null };
-  if (!got.lists.length) return { got, plan: null, written: null };
-  const plan = await planWrite(o.client, got.lists);
+  const stale = staleLists(o.packets, await o.readAnchors(), o.only);
+  if (stale.length) throw new Error(`${stale.length} packet lists are not what chapter_anchors holds today; make the packets again and read them again. Nothing planned or written:\n${stale.join('\n')}`);
+  const plan = got.lists.length ? await planWrite(o.client, got.lists) : planLists([], []);
   if (o.mode.mode === 'dry') return { got, plan, written: null };
   const note = `apply-episode-chapter-readings: ${plan.toWrite.lists} lists (${plan.toWrite.rows} rows) read from ${o.verdict}; ${plan.counts.same} held the same; ${got.research.length} lists sent to research (RM78 step 3)`;
   const written = await applyPlan({

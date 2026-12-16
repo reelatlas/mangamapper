@@ -209,8 +209,14 @@ it), turns each list answered with rows into its position's rows, and writes the
 through the writer of a position's rows (`planWrite`, `applyPlan`). Its
 `--dry-run --out <file> --research-out <file>` prints the counts and the exact
 apply line and writes every list and every list sent to research to the two
-files; `--apply --expect-rows N --expect-lists M --expect-plan H` (with
-`--replace` where a position holds rows) writes them. The readings are kept in
+files, a wave sent wholly to research too; `--apply --expect-rows N
+--expect-lists M --expect-plan H` writes them, and holds the three to the empty
+plan as well. The printed line never carries `--replace`: where positions would
+be replaced, a line under it says how many, and `--replace` is added by hand
+after reading them in `--out`. Before any plan, a `--series` with no packet file
+is refused by name, and every packet list is held to `chapter_anchors` (one
+read): a sentence or a writer that is not the stored one today stops the run,
+both versions named, and the packets are made again. The readings are kept in
 the repo first, at the `--verdict` path, since each row names its file there.
 
 Research batches since batch 18 apply through the standing ruling maps and
