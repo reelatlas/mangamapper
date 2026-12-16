@@ -631,5 +631,3 @@ export const toRuledChapter = (seriesId: string, source: ChapterShiftSource, cha
   }
   return out;
 };
-/** the same, keyed by the manga's AniList id (the volumes backfill iterates manga, not series) */
-export const seriesIdsForManga = (mangaAnilistId: number, seriesRows: { id: string; manga_anilist_id: number | null }[]): string[] => seriesRows.filter((r) => r.manga_anilist_id === mangaAnilistId).map((r) => r.id);

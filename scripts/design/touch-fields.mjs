@@ -13,12 +13,11 @@ const server = createServer((req, res) => { let p = join(root, decodeURIComponen
 const base = `http://127.0.0.1:${server.address().port}`;
 for (const [name, bt, opts] of [['iPhone 390', webkit, { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }], ['iPad 820', webkit, { viewport: { width: 820, height: 1180 }, isMobile: true, hasTouch: true }], ['desktop 1280', chromium, { viewport: { width: 1280, height: 860 } }]]) {
   const b = await bt.launch(); const ctx = await b.newContext(opts); const page = await ctx.newPage();
-  for (const path of ['/']) {
-    await page.goto(base + path); await page.waitForSelector('input');
-    const sizes = await page.evaluate(() => [...document.querySelectorAll('input')].map((i) => `${i.id || i.type}:${getComputedStyle(i).fontSize}/${getComputedStyle(i).lineHeight}`));
-    console.log(name.padEnd(13), path.padEnd(6), sizes.join('  '));
-    if (opts.hasTouch) for (const s of sizes) if (parseFloat(s.split(':')[1]) < 16) { bad++; console.log(`FAIL  ${name} ${path}: ${s} is under 16px`); }
-  }
+  const path = '/';
+  await page.goto(base + path); await page.waitForSelector('input');
+  const sizes = await page.evaluate(() => [...document.querySelectorAll('input')].map((i) => `${i.id || i.type}:${getComputedStyle(i).fontSize}/${getComputedStyle(i).lineHeight}`));
+  console.log(name.padEnd(13), path.padEnd(6), sizes.join('  '));
+  if (opts.hasTouch) for (const s of sizes) if (parseFloat(s.split(':')[1]) < 16) { bad++; console.log(`FAIL  ${name} ${path}: ${s} is under 16px`); }
   await b.close();
 }
 server.close();

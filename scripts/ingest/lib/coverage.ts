@@ -401,11 +401,6 @@ export type WalkResult = {
   note: string;
 };
 
-/** the note of 2026-09-07 led with this prefix, and stored rows may still carry it; a note written since 2026-12-13
- * carries none (the ruled words are read by people). continues.ts#HEALER_NOTE_PREFIXES keeps it so an old healer note
- * on a curated row is still recognized (C7). Never written. */
-export const WALK_NOTE_PREFIX = 'C2 walk (2026-09-07)';
-
 /** derive the continue for ONE anchored canon / mixed row; `finale` = the series is finished and this is its last anchored row */
 export function walkContinue(row: CoverageAnchor, index: CoverageIndex, opts: { finale: boolean; unit?: 'ch' | 'vol' }): WalkResult {
   const facts = rowFacts(row, index);

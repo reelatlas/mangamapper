@@ -12,7 +12,7 @@
 //   npx tsx --env-file=.env.ingest scripts/ingest/audit-ui-truth.ts
 
 import { selectAll } from './lib/db';
-import { anchorNotesRepeated, boundariesBeyondTotal, lockSourceBlock, openFlagGroups, openFlagLine, tableVolumeMismatch, type MangaSeries } from './lib/census-checks';
+import { anchorNotesRepeated, boundariesBeyondTotal, continueBehindUnmapped, jumpsAcrossUnmapped, lockSourceBlock, openFlagGroups, openFlagLine, positionlessUnexplained, secondShowingsUnexplained, tableVolumeMismatch, type MangaSeries } from './lib/census-checks';
 import { censusKindLines, censusKindMark, censusKindSummary } from './lib/census-kinds';
 import { anchorsOnNoncanonRows, continueSourceWithoutKind, originalWithSourceStatus, seriesWithoutSourceStatus } from './lib/census-map';
 import { columns as labelColumns } from './lib/labels';
@@ -31,7 +31,6 @@ import { AIR_DATE_OVERRIDES } from './lib/rulings/air-dates';
 import { EPISODE_TITLE_OVERRIDES } from './lib/rulings/episode-titles';
 import { continueUnprovenanced, curatedOverwritten, isCuratedContinue } from './lib/continues';
 import { buildCoverage, continueAgrees, continueValueAgrees, curatedStandsByRuling, walkContinue, type CoverageAnchor, type CoverageAnnotation } from './lib/coverage';
-import { continueBehindUnmapped, jumpsAcrossUnmapped, positionlessUnexplained, secondShowingsUnexplained } from './lib/census-checks';
 import { sourceKindOf } from './lib/rulings/source-kinds';
 import { ruledContinue } from './lib/rulings/curated-continues';
 import { annotationWorkLabel, isChainWork } from './lib/rulings/source-chains';
@@ -1301,8 +1300,6 @@ async function main() {
     if (v.length > 60) console.log(`   …+${v.length - 60} more`);
   }
   console.log('\nlight_novel-source series:', lightNovel.length, '→', lightNovel.slice(0, 25).join(', '));
-  const eightySix = series.find((s: any) => s.id.includes('86') || s.id.includes('eighty'));
-  console.log('\n86 row:', JSON.stringify(eightySix));
   // RM58 fix 6a: the closing lines total each kind; a class with no kind fails the census by name
   const summary = censusKindSummary(Object.fromEntries(Object.entries(classes).map(([k, v]) => [k, v.length])));
   console.log('\nby kind:');

@@ -184,6 +184,6 @@ export function aniListStructural(media: AniListMedia): unknown {
   return {
     ...rest,
     tags: (tags ?? []).map((t) => ({ name: t.name, isMediaSpoiler: t.isMediaSpoiler })),
-    relations: relations ? { edges: (relations.edges ?? []).map((e) => ({ relationType: e.relationType, node: (({ popularity: _np, ...n }) => n)(e.node as any) })) } : relations,
+    relations: relations ? { edges: (relations.edges ?? []).map((e) => ({ relationType: e.relationType, node: (({ popularity: _np, ...n }) => n)(e.node) })) } : relations,
   };
 }
