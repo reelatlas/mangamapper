@@ -161,13 +161,18 @@ export function buildPackets(src: PacketSource, only?: ReadonlySet<string>): { p
     const ordered = [...bySeries.get(id)!].sort((a, b) => a.episode - b.episode);
     const at = new Map(ordered.map((p, i) => [p.episode, i]));
     const position = (p: ConvertPosition): PacketPosition => ({ episode: p.episode, episode_type: eps.get(p.episode)?.type ?? null, sentence: p.chapters_adapted, start: p.start_chapter, end: p.chapter });
-    // decision 10: the partners by the places, one index of chapter → positions a series
+    // decision 10: a partner is a position whose sentence names a chapter this list names, by the same test that holds
+    // a list in the converter (chaptersNamedAnywhere's `has`: `56.5 (extra)` names 56, `10.5-12` names 10; the fix
+    // round on 98fd501d, decision 4); this list's chapters are its places (namesOf)
     const named = ordered.map((p) => (p.chapters_adapted === null ? [] : namesOf(p.chapters_adapted).named));
-    const holders = new Map<number, number[]>();
-    named.forEach((cs, i) => { for (const c of cs) holders.set(c, [...(holders.get(c) ?? []), i]); });
+    const greedy = ordered.map((p) => chaptersNamedAnywhere(p.chapters_adapted));
     const partnersOf = (i: number): { all: { i: number; common: number[] }[]; shown: PacketPartner[]; more: number } => {
       const common = new Map<number, number[]>();
-      for (const c of named[i]) for (const k of holders.get(c) ?? []) if (k !== i) common.set(k, [...(common.get(k) ?? []), c]);
+      greedy.forEach((g, k) => {
+        if (k === i) return;
+        const cs = named[i].filter((c) => g.has(c));
+        if (cs.length) common.set(k, cs);
+      });
       const ep = ordered[i].episode;
       const all = [...common].map(([k, cs]) => ({ i: k, common: cs })).sort((a, b) => Math.abs(ordered[a.i].episode - ep) - Math.abs(ordered[b.i].episode - ep) || ordered[a.i].episode - ordered[b.i].episode);
       const shown = all.slice(0, PARTNERS_SHOWN).map((x) => ({ ...position(ordered[x.i]), common: x.common }));

@@ -204,6 +204,16 @@ describe('builder Y: the packets (decisions 10 to 12)', () => {
     const [p] = buildPackets(src).packets;
     expect(p.lists.map((l) => [l.episode, l.wait, l.partners.map((x) => [x.episode, x.common])])).toEqual([[1, 'worded_entry', [[2, [5]]]], [2, 'outside_start_end', [[1, [5]]]]]);
   });
+  it('10 (the fix round, decision 4): a partner by the converter\'s own test, a decimal\'s whole part too', () => {
+    for (const [far, near] of [['56.5 (extra)', '56'], ['10.5-12 (end of arc)', '10']]) {
+      const src: PacketSource = { positions: positions('d', [[1, far, null, null], [5, near, null, null]]), series: [{ id: 'd', title: null, source_type: 'manga' }], episodes: episodes('d', 5), notes: [] };
+      const { packets, plain } = buildPackets(src);
+      const l = packets[0]?.lists.find((x) => x.episode === 5);
+      expect(l?.wait, far).toBe('shared_chapter');
+      expect(l?.partners.map((x) => [x.episode, x.common]), far).toEqual([[1, [Number(near)]]]);
+      expect(plain, far).toEqual([]);
+    }
+  });
   it('11: words are anything but digits, spaces, commas, dots, hyphens and en dashes', () => {
     expect(['12-13, 14', '12–13', '12.5', ' 7 ,8'].map(hasWords)).toEqual([false, false, false, false]);
     expect(['12—13', '12 (p.3)', '12a', '12~13', '12/13', null].map(hasWords)).toEqual([true, true, true, true, true, false]);
