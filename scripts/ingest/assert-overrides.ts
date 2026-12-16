@@ -9,7 +9,7 @@
 //   npx tsx --env-file=.env.ingest scripts/ingest/assert-overrides.ts [--dry-run]
 
 import { AFG_CHART_SUPPRESSED } from './lib/rulings/afg-chart-suppressed';
-import { db, selectAll } from './lib/db';
+import { db, selectAll, DRY_RUN } from './lib/db';
 import { EPISODE_TYPE_OVERRIDES } from './lib/resolve';
 import { AIR_DATE_OVERRIDES } from './lib/rulings/air-dates';
 import { EPISODE_TITLE_OVERRIDES } from './lib/rulings/episode-titles';
@@ -30,7 +30,7 @@ import { SOURCE_RELATION_OVERRIDES } from './lib/rulings/source-relations';
 import { CHAPTER_SPACE_OVERRIDES } from './lib/rulings/chapter-spaces';
 import { loadAllEpisodeTies, sideSourceStandingProblem } from './lib/side-source';
 
-const DRY = process.argv.includes('--dry-run');
+const DRY = DRY_RUN;
 
 async function assertMap(label: string, map: Record<string, Record<number, string | null>>, column: 'type' | 'air_date' | 'title') {
   let fixed = 0, checked = 0;

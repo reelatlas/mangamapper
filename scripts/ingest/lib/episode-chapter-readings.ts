@@ -16,7 +16,9 @@
 // writes them through lib/episode-chapters-write.ts (planWrite, applyPlan), the one writer: THE APPLY below is handed
 // the client, never opens one.
 import {
+  MARKER_WORDS,
   NO_SENTENCE,
+  PAGE_NEXT,
   UNKNOWN_WRITER,
   WAIT_ORDER,
   WORK_NOT_STORED,
@@ -312,14 +314,12 @@ export function volumesWritten(s: string): Set<number> {
 
 /** a page, an episode or a volume marker, glued to nothing before it (no letter of any script, digit or underscore),
  * directly before a number: `p.10`, `pp 3`, `eps 5`, `episodes 12`, `vols. 2`, `volume 4`, `vol-34`, `v1` */
-const MARKER = /(?<![\p{L}0-9_])(?:(?:pp?|pages?|eps?|episodes?|vols?|volumes?)\.?\s*|vol-|v)(?=\d)/giu;
+const MARKER = new RegExp(String.raw`(?<![\p{L}0-9_])(?:(?:${MARKER_WORDS})\.?\s*|vol-|v)(?=\d)`, 'giu');
 const NUMBER_AT = /^\d+(?:\.\d+)?/;
 /** what joins a marker's list inside a parenthesis: commas, semicolons, spaces, hyphens, en dashes, `~`, `&`, `and`,
  * `to`; outside one a comma or a semicolon separates entries, so only the rest join there */
 const LIST_JOIN = /^(?:\s*(?:[,;\-–~&]|(?:and|to)(?!\p{L}))\s*)+(?=\d)|^\s+(?=\d)/iu;
 const LIST_JOIN_OUTSIDE = /^(?:\s*(?:[-–~&]|(?:and|to)(?!\p{L}))\s*)+(?=\d)|^\s+(?=\d)/iu;
-/** a page marker after a number and a space: that number heads its own pages, a chapter (the converter's own rule) */
-const PAGES_NEXT = /^\s+(?:pp?|pages?)(?!\p{L})/iu;
 /** the numbers a marker governs (the fix round on 98fd501d, decision 2): the number right after a page, episode or
  * volume marker, and every number that continues that marker's list, joined to the one before by commas, semicolons,
  * spaces, hyphens, en dashes, `~`, `&`, `and` or `to`, until any other word or a closing parenthesis; outside a
@@ -343,7 +343,7 @@ export function governedNumbers(sentence: string): { from: number; to: number }[
       const n = NUMBER_AT.exec(sentence.slice(i));
       if (!n) break;
       const to = i + n[0].length;
-      if (!first && PAGES_NEXT.test(sentence.slice(to))) break;
+      if (!first && PAGE_NEXT.test(sentence.slice(to))) break; // a page marker after a number and a space: that number heads its own pages, a chapter (the converter's own rule)
       out.push({ from: i, to });
       first = false;
       const j = (open[to] > 0 ? LIST_JOIN : LIST_JOIN_OUTSIDE).exec(sentence.slice(to));

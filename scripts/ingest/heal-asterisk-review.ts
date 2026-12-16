@@ -6,10 +6,10 @@
 //   npx tsx --env-file=.env.ingest scripts/ingest/heal-asterisk-review.ts [--dry-run]
 // --dry-run writes nothing and prints what it would write. Opens no ingest run, as heal-stuck-runs does not.
 
-import { db, selectAll } from './lib/db';
+import { db, selectAll, DRY_RUN } from './lib/db';
 import { asteriskPendingTargets } from './lib/census-checks';
 
-const DRY = process.argv.includes('--dry-run');
+const DRY = DRY_RUN;
 
 async function main() {
   const series = await selectAll<{ id: string; asterisk_review: string | null }>('series', 'id, asterisk_review');

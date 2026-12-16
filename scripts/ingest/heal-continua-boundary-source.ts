@@ -6,11 +6,11 @@
 //   npx tsx --env-file=.env.ingest scripts/ingest/heal-continua-boundary-source.ts
 // Converges: a second run finds nothing to relabel.
 
-import { db, selectAll, startRun, finishRun } from './lib/db';
+import { db, selectAll, startRun, finishRun, DRY_RUN } from './lib/db';
 import { CONTINUA_BOUNDARY_SOURCE, continuaBoundaryRelabels } from './lib/anchors';
 import type { AfgContinua } from './lib/afg';
 
-const DRY = process.argv.includes('--dry-run');
+const DRY = DRY_RUN;
 
 async function main() {
   const boundaries = await selectAll<{ manga_anilist_id: number; volume: number; chapter_start: number; chapter_end: number | null; source: string; source_page: string | null }>(

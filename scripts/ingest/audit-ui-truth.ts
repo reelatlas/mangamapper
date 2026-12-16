@@ -32,6 +32,9 @@ import { EPISODE_TITLE_OVERRIDES } from './lib/rulings/episode-titles';
 import { continueUnprovenanced, curatedOverwritten, isCuratedContinue } from './lib/continues';
 import { buildCoverage, continueAgrees, continueValueAgrees, curatedStandsByRuling, walkContinue, type CoverageAnchor, type CoverageAnnotation } from './lib/coverage';
 import { sourceKindOf } from './lib/rulings/source-kinds';
+import { isDerivationWriter } from './lib/episode-chapters';
+import { MU_PIN_WITHHELD_NOTE } from './lib/mu-frontier';
+import { STUCK_AFTER_MS } from './lib/anilist-refresh';
 import { ruledContinue } from './lib/rulings/curated-continues';
 import { annotationWorkLabel, isChainWork } from './lib/rulings/source-chains';
 import { WIKI_PAGES } from './lib/rulings/wiki-pages';
@@ -134,7 +137,7 @@ async function main() {
   // G58: an ingest run still 'running' hours after it started was killed mid-invocation (the edge wall clock) — the
   // outcome the budgeted edge must prevent; heal-stuck-runs marks the backlog, this class reads what is still open
   {
-    const cutoff = new Date(Date.now() - 6 * 3600 * 1000).toISOString();
+    const cutoff = new Date(Date.now() - STUCK_AFTER_MS).toISOString();
     for (const r of await selectAll<any>('ingest_runs', 'id, source, started_at', (q) => q.eq('status', 'running').lt('started_at', cutoff)))
       classes.run_stuck.push(`${r.source} run #${r.id} started ${String(r.started_at).slice(0, 16)} still 'running' — killed mid-invocation (G58); heal-stuck-runs marks it`);
   }
@@ -302,7 +305,7 @@ async function main() {
   {
     const open = await selectAll<{ id: number; series_key: string; detail: { note?: string; pinEpisode?: number; muCoverageChapter?: number } }>('ingest_flags', 'id, series_key, detail', (q) => q.eq('status', 'open').eq('source', 'mangaupdates').eq('kind', 'count_mismatch'));
     for (const f of open) {
-      if (!/^MU frontier pin lands on/.test(String(f.detail?.note ?? '')) || f.detail?.pinEpisode == null || f.detail?.muCoverageChapter == null) continue;
+      if (!String(f.detail?.note ?? '').startsWith(MU_PIN_WITHHELD_NOTE) || f.detail?.pinEpisode == null || f.detail?.muCoverageChapter == null) continue;
       const rows = episodes.filter((e: any) => e.series_id === f.series_key);
       const nonMu = anchors.filter((a: any) => a.series_id === f.series_key && a.source !== 'mu');
       const t = honestTerminal(rows, nonMu, f.detail.pinEpisode, (n) => ANCHOR_SUPPRESSED[f.series_key]?.includes(n) ?? false);
@@ -358,7 +361,7 @@ async function main() {
   // anchor (mu / afg / afg-continua) whose note carries research or repair
   // provenance is a repair that the next re-derive will wipe.
   for (const a of anchors) {
-    if (['mu', 'afg', 'afg-continua'].includes(a.source) && /research-tier|repair|Sean/i.test(a.note ?? '')) {
+    if (isDerivationWriter(a.source) && /research-tier|repair|Sean/i.test(a.note ?? '')) {
       classes.repair_on_derivation_tier.push(`${a.series_id}: ep ${a.episode} ${a.source} note reads research/repair — promote to manual (P8)`);
     }
   }

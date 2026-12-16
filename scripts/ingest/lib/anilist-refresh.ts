@@ -40,6 +40,9 @@ export const resolveOrder = (items: QueueItem[]): QueueItem[] =>
 
 export type DebtRow = { anilistId: number; contentHash: string | null; resolvedHash: string | null; changedAt: string | null };
 export const DEBT_GRACE_MS = 24 * 3600 * 1000;
+/** G58: a run still 'running' this long after it started was killed mid-invocation; no edge or script run legitimately
+ * lasts 6 h (heal-stuck-runs marks it, the census's run_stuck class lists it) */
+export const STUCK_AFTER_MS = 6 * 60 * 60 * 1000;
 /** a resolve input whose staged structure is not what its series was last resolved from, older than the daily run's reach (one day) — the census's violation */
 export const resolveDebt = (rows: DebtRow[], now: Date, graceMs = DEBT_GRACE_MS): DebtRow[] =>
   rows.filter((r) => r.contentHash !== r.resolvedHash && (r.changedAt == null || now.getTime() - new Date(r.changedAt).getTime() > graceMs));

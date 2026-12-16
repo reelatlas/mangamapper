@@ -36,6 +36,7 @@ export type ContinueKind = 'open' | 'walk' | 'default' | 'post_series';
 /** the kinds a writer STORES (C6, amended 2026-12-13): 'default' is never stored as a kind — a stored END + 1 (a row
  * whose note says a skip) takes 'walk' (kindFor); 'hole' is retired: read on a stored row, never written */
 export const STORED_CONTINUE_KINDS = ['open', 'walk', 'post_series'] as const;
+export type StoredContinueKind = (typeof STORED_CONTINUE_KINDS)[number];
 /** every kind a stored row may still carry and be read without error: the stored kinds and the retired 'hole' */
 export const READ_CONTINUE_KINDS: ReadonlySet<string> = new Set([...STORED_CONTINUE_KINDS, 'hole']);
 /** the annotation kinds that say what an episode with no chapters adapts (RM58, 2026-12-13): an episode carrying one

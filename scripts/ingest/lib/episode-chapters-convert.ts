@@ -214,6 +214,15 @@ export type SecondRound = {
 
 export type SeriesConversion = { seriesId: string; lists: ListOutcome[]; rows: EpisodeChapterRow[] };
 
+/** the words of a page, an episode or a volume marker, as one alternation; this reading's BEFORE and the readings'
+ * MARKER (lib/episode-chapter-readings.ts) are both built from it */
+export const MARKER_WORDS = String.raw`pp?|pages?|eps?|episodes?|vols?|volumes?`;
+/** a page marker directly after a number: that number is a chapter, and it ends the page list (`158 p.1-3`) */
+export const PAGE_NEXT = /^\s+(?:pp?|pages?)(?!\p{L})/iu;
+/** a marker directly before a number (chaptersNamedAnywhere's reading): a marker is a marker only when no letter of any
+ * script, no digit and no underscore stands directly before it */
+const BEFORE = new RegExp(String.raw`(?:(?<![\p{L}0-9_])(?:${MARKER_WORDS})\.?\s*|(?<![\p{L}0-9_])vol-|(?<![\p{L}0-9_])v)$`, 'iu');
+
 /** THE GREEDY READING (round 6, the session's rule; only ever holds, never writes): every chapter a sentence could be
  * naming, ANYWHERE in it: outside or inside parentheses and brackets, after words, with a letter suffix (`68a` names
  * 68), in a range with a hyphen, an en or an em dash (a range names every chapter from its lower end's integer part to
@@ -242,10 +251,7 @@ export function chaptersNamedAnywhere(sentence: string | null): { has(chapter: n
   const places: NamedPlace[] = [];
   // a marker is a marker only when no letter of any script, no digit and no underscore stands directly before it (the
   // blind read of 8abc272c: `157 (ép 5)` and `157 (1p 5)` name 5; naming more holds more)
-  const BEFORE = /(?:(?<![\p{L}0-9_])(?:pp?|pages?|eps?|episodes?|vols?|volumes?)\.?\s*|(?<![\p{L}0-9_])vol-|(?<![\p{L}0-9_])v)$/iu;
   const PAGE = /(?<![\p{L}0-9_])(?:pp?|pages?)\.?\s*$/iu;
-  /** a page marker directly after a number: that number is a chapter, and it ends the page list (`158 p.1-3`) */
-  const PAGE_NEXT = /^\s+(?:pp?|pages?)(?!\p{L})/iu;
   const AFTER = /^(?:-koma|-page|-character|(?:st|nd|rd|th)(?![a-z]))/i;
   const inParenthesis = (at: number) => {
     let depth = 0;

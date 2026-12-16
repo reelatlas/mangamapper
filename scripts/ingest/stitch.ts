@@ -16,7 +16,7 @@
 // A ruled extension whose owner has NO AFL page is keyed by the SERIES ID (2026-09-06, the C1 airing sitting): the chain is
 // the ruling, nothing of AFL's merges, the rows come from the wiki writer (G59 A) or AFG.
 
-import { db, selectAll, startRun, finishRun, fileFlagOnce } from './lib/db';
+import { db, selectAll, startRun, finishRun, fileFlagOnce, DRY_RUN } from './lib/db';
 import { type AniListMedia } from './lib/anilist';
 import { stageAniList, registerIds, applyScope, applyEpisodeFloor, filterEpisodeRows } from './lib/resolve';
 import { syncMintedRows } from './lib/minted';
@@ -33,7 +33,6 @@ import { OVERRIDE_CHAINS } from './lib/rulings/override-chains';
 // unheld 2026-08-22 (Sean ruled both ONE series) and was removed with the
 // extraction — a future hold is a ruling, declared in lib/rulings.
 
-const DRY_RUN = process.argv.includes('--dry-run');
 // --only <afl-slug>: apply ONE candidate (a ruled extension from a /discover sitting) and leave the
 // open count_mismatch candidates for their own run — the I42 mint rule applies per ruling
 const ONLY = process.argv.indexOf('--only') > 0 ? process.argv[process.argv.indexOf('--only') + 1] : null;

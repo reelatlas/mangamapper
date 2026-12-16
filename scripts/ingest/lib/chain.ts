@@ -12,7 +12,7 @@ import { windowedEnd } from './window';
 import { namesAndOrigins, shortNamesOf } from './names';
 import { db, selectAll } from './db';
 import { mediaByIds, type AniListMedia } from './anilist';
-import { stageAniList, searchTextFor } from './resolve';
+import { chainStatus, stageAniList, searchTextFor } from './resolve';
 import { slugify } from './slug';
 import { deriveSourceKind, mangaStatusFor, seriesHasSource, SOURCE_STATUS_OVERRIDES, stagedSourceStatus } from './rulings/source-kinds';
 import { deriveSourceRelation, MANGA_LINK_OVERRIDES, pickMangaNode } from './rulings/source-relations';
@@ -177,13 +177,7 @@ export function aggregate(chain: AniListMedia[], aflSlug: string | null, fallbac
   const tail = chain[chain.length - 1];
   const releasing = chain.find((m) => m.status === 'RELEASING');
   const statuses = new Set(chain.map((m) => m.status));
-  const status = statuses.has('RELEASING')
-    ? 'airing'
-    : statuses.has('NOT_YET_RELEASED')
-      ? 'upcoming'
-      : statuses.has('HIATUS')
-        ? 'hiatus'
-        : 'finished';
+  const status = chainStatus(statuses);
 
   const allTotalsKnown = chain.every((m) => m.episodes != null);
   const weightSum = chain.reduce((s, m) => s + m.popularity, 0) || 1;

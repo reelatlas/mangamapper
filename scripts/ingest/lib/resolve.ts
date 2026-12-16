@@ -268,6 +268,11 @@ export type StitchedVolatileInput = {
   now: string;
 };
 
+/** a chain's airing status from its components' AniList statuses, in this order: any RELEASING airing, any
+ * NOT_YET_RELEASED upcoming, any HIATUS hiatus, else finished (read by chain.ts#aggregate and stitchedVolatileUpdate) */
+export const chainStatus = (statuses: ReadonlySet<string | null | undefined>): 'airing' | 'upcoming' | 'hiatus' | 'finished' =>
+  statuses.has('RELEASING') ? 'airing' : statuses.has('NOT_YET_RELEASED') ? 'upcoming' : statuses.has('HIATUS') ? 'hiatus' : 'finished';
+
 /**
  * The series patch of the volatile refresh, pure (no database): aggregates from the components as staged now, and the
  * source status and the chapter and volume totals from the head (G61). Before 2026-12-15 this path wrote no manga_status and then stamped resolved, so a
@@ -287,7 +292,7 @@ export function stitchedVolatileUpdate(i: StitchedVolatileInput) {
   };
   applyEpisodeFloor(seriesId, volatile, i.topEpisode);
   applyCommunityCap(seriesId, volatile);
-  const status = statuses.has('RELEASING') ? 'airing' : statuses.has('NOT_YET_RELEASED') ? 'upcoming' : statuses.has('HIATUS') ? 'hiatus' : 'finished';
+  const status = chainStatus(statuses);
   // the WINDOW is volatile too (2026-09-04, the fist-of-the-blue-sky 1987 catch): the head's start, the tail's end when
   // finished, P6-windowed — before this, a stitched series' dates were written once at stitch time and never re-derived
   const startDate = fuzzyDate(media[0].startDate);

@@ -5,8 +5,7 @@
 //   npx tsx --env-file=.env.ingest scripts/ingest/heal-stuck-runs.ts [--dry-run]
 // --dry-run (RM58 fix 4): reads the stuck runs, prints what it would mark, writes nothing.
 import { db, selectAll, DRY_RUN } from './lib/db';
-
-export const STUCK_AFTER_MS = 6 * 60 * 60 * 1000; // no edge or script run legitimately lasts 6 h
+import { STUCK_AFTER_MS } from './lib/anilist-refresh';
 
 async function main() {
   const cutoff = new Date(Date.now() - STUCK_AFTER_MS).toISOString();

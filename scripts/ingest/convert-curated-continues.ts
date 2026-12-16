@@ -15,13 +15,13 @@
 // CONVERT = value and kind := the walk's; note := the generated note + ' | ' + the curated note (the research facts
 // are kept); continue_source stays 'manual' (the ruling converts, it does not re-derive). Dry-run first (P40).
 //   npx tsx --env-file=.env.ingest scripts/ingest/convert-curated-continues.ts [--dry-run] [seriesId ...]
-import { db, selectAll } from './lib/db';
+import { db, selectAll, DRY_RUN } from './lib/db';
 import { seriesHasInstrument, sourceKindOf } from './lib/rulings/source-kinds';
 import { buildCoverage, continueValueAgrees, curatedStandsByRuling, kindFor, walkContinue, type CoverageAnchor, type CoverageAnnotation } from './lib/coverage';
 import { isCuratedContinue } from './lib/continues';
 import { ruledContinue } from './lib/rulings/curated-continues';
 
-const DRY = process.argv.includes('--dry-run');
+const DRY = DRY_RUN;
 const ONLY = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 const TAG = 'CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor)';
 const WALK_PREFIX = /^C2 walk \(2026-09-07\): /;

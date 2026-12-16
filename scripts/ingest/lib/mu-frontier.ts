@@ -54,6 +54,9 @@ export type FrontierResult =
 // condition that retires it. The delete-at-entry still runs, so a standing
 // bad pin heals on the next pass; the suppression only blocks the rewrite.
 export { MU_FRONTIER_SUPPRESSED } from './rulings/mu-frontier-suppressed';
+/** the opening words of the note on a flag that withholds an MU frontier pin landing on a row that cannot take an anchor
+ * (A1 / A44); the writer below and the readers (this file's re-file check, the census's G56 outcome check) use it */
+export const MU_PIN_WITHHELD_NOTE = 'MU frontier pin lands on';
 
 // nonMuMaxEp/nonMuMaxCh: the series' anchor maxima EXCLUDING source 'mu'
 // (undefined when the series has no non-MU anchors at all).
@@ -259,7 +262,7 @@ export async function applyMuFrontier(
     if (pinRedundant(terminal, coverage.chapter)) {
       const stale = await selectAll<{ id: number; detail: unknown }>('ingest_flags', 'id, detail', (q) => q.eq('series_key', s.id).eq('source', 'mangaupdates').eq('kind', 'count_mismatch').eq('status', 'open'));
       for (const f of stale) {
-        if (!/^MU frontier pin lands on/.test(String((f.detail as { note?: string })?.note ?? ''))) continue;
+        if (!String((f.detail as { note?: string })?.note ?? '').startsWith(MU_PIN_WITHHELD_NOTE)) continue;
         await db.from('ingest_flags').update({ status: 'dismissed', resolved_at: new Date().toISOString(), detail: { ...(f.detail as object), dismissed: `G56: the honest terminal ep ${terminal!.episode} → ch ${terminal!.chapter} (${terminal!.source}) already reaches MU's ch ${coverage.chapter} — the pin is redundant` } }).eq('id', f.id);
       }
       return 'skipped_terminal';
@@ -271,7 +274,7 @@ export async function applyMuFrontier(
       pinEpisode: episode,
       episodeType: epRow.type,
       muCoverageChapter: coverage.chapter,
-      note: `MU frontier pin lands on a ${epRow.type} episode — A1 forbids the anchor; withheld for research to place the honest terminal on the last canon/mixed episode (D1 episode-type refusal)`,
+      note: `${MU_PIN_WITHHELD_NOTE} a ${epRow.type} episode — A1 forbids the anchor; withheld for research to place the honest terminal on the last canon/mixed episode (D1 episode-type refusal)`,
     });
     return 'refused_episode_type';
   }

@@ -13,6 +13,7 @@
 // Pure predicates here; the DB write helper is what every apply uses so the
 // marker can never be forgotten (P2).
 import { isParallelSeries } from './rulings/source-relations';
+import type { StoredContinueKind } from './coverage';
 
 export type ContinueSource = 'manual' | 'healer' | 'source';
 
@@ -35,7 +36,7 @@ export const continueUnprovenanced = (r: ContinueRow): boolean => r.continue_cha
 
 /** C6 (amended 2026-12-13): a stored continue names the walk's reason — open | walk | post_series ('parity' / 'unseen'
  * retired 2026-09-07; 'hole' retired 2026-12-13, read on a stored row, never written) */
-export type StoredContinueKind = 'open' | 'walk' | 'post_series';
+export type { StoredContinueKind } from './coverage';
 /** 'hole' / 'parity' / 'unseen' stay in the TYPE so the history scripts that once wrote them still compile; the writer refuses them at runtime */
 export type CuratedContinue = { chapter: number; kind: StoredContinueKind | 'hole' | 'parity' | 'unseen'; note: string };
 /** the kinds retired 2026-09-07, which the retired-kind healer restamps (restampedKind); 'hole' is not among them: a hole

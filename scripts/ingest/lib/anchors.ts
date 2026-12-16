@@ -13,6 +13,7 @@ import { isAnchorSuppressed } from './rulings/anchor-suppressed';
 import { isParallelSeries } from './rulings/source-relations';
 import { toRuledChapter } from './rulings/chapter-spaces';
 import { volumeForChapter, type VolumeBound } from './volumes';
+import { EPISODE_CHAPTER_DERIVATION_WRITERS } from './episode-chapters';
 
 // THE VOLUME AT WRITE (2026-09-06, the consolidate after wave 6): heal-anchor-volumes re-derived 1385 volumes in one day — one-piece's
 // 1029 AFG anchors alone — because the anchor writers left `volume` NULL and the daily AFG refresh re-wrote them null, so the healer
@@ -361,7 +362,7 @@ const VOLUME_STALE_MARGIN = 20;
 
 /** the derived tiers (P8) whose rows a chart sync reads beside its own: afg is its own; it never takes an afg-continua
  *  row's episode (the continua outranks the chart), and takes a mu row's only with a flag filed first (A48) */
-export const DERIVED_SOURCES = ['afg', 'afg-continua', 'mu'] as const;
+export const DERIVED_SOURCES = EPISODE_CHAPTER_DERIVATION_WRITERS; // P8's derivation tier, written once (lib/episode-chapters.ts)
 /** a stored anchor row, every column as read (`*`), so a flag that names a removed or replaced row can put it back */
 export type StoredAnchor = { episode: number; chapter: number; source: string; [column: string]: unknown };
 export type SyncResult = { anchors: number; withheld: boolean; held: number; removed: number; replaced: number };

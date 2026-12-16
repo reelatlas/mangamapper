@@ -13,16 +13,14 @@
 //   - loose series (borrow-maps) and series without an instrument are skipped (A40 / T25).
 // Re-runnable; converges in one pass. --dry-run prints every change, the stored value first, without writing.
 //   npx tsx --env-file=.env.ingest scripts/ingest/heal-coverage-continues.ts [--dry-run] [seriesId ...]
-import { db, selectAll } from './lib/db';
+import { db, selectAll, DRY_RUN } from './lib/db';
 import { seriesHasInstrument, sourceKindOf } from './lib/rulings/source-kinds';
 import { ANCHOR_SUPPRESSED } from './lib/rulings/anchor-suppressed';
 import { buildCoverage, continueAgrees, continueValueAgrees, kindFor, walkContinue, type CoverageAnchor, type CoverageAnnotation } from './lib/coverage';
-import { isCuratedContinue } from './lib/continues';
+import { isCuratedContinue, UNWRITTEN_CONTINUE_KINDS } from './lib/continues'; // the kinds a curated row may carry that the healer brings to the walk's own where the value agrees (C6)
 
-const DRY = process.argv.includes('--dry-run');
+const DRY = DRY_RUN;
 const ONLY = process.argv.slice(2).filter((a) => !a.startsWith('--'));
-/** the kinds a curated row may carry that the healer brings to the walk's own where the value agrees (C6) */
-const RESTAMPABLE = new Set(['parity', 'unseen', 'hole']);
 const quote = (note: string | null | undefined): string => (note ? `"${String(note).slice(0, 150)}"` : '(no note)');
 
 async function main() {
@@ -48,7 +46,7 @@ async function main() {
       const w = walkContinue(row, index, { finale: s.status === 'finished' && row === last, unit });
       if (isCuratedContinue(row) || row.continue_source === 'source') {
         // C7: never the healer's to change; C6 (amended): a retired kind, or none, on an agreeing value is restamped
-        if (row.continue_chapter != null && continueValueAgrees(row, w) && row.continue_kind !== kindFor(w) && (row.continue_kind == null || RESTAMPABLE.has(row.continue_kind))) {
+        if (row.continue_chapter != null && continueValueAgrees(row, w) && row.continue_kind !== kindFor(w) && (row.continue_kind == null || UNWRITTEN_CONTINUE_KINDS.has(row.continue_kind))) {
           lines.push(`  ep${row.episode}: curated continue ${row.continue_chapter} — kind ${row.continue_kind ?? 'null'} → ${kindFor(w)} (C6 vocabulary; value and note kept)`);
           if (!DRY) await db.from('chapter_anchors').update({ continue_kind: kindFor(w) }).eq('series_id', s.id).eq('episode', row.episode);
           restamped++;
