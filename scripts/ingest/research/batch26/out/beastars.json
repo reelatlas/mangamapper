@@ -1,0 +1,113 @@
+{
+  "series_id": "beastars",
+  "summary": "Ep 40's one ask is settled at medium confidence: chapter 149 is adapted here, not skipped. The archived fan-wiki chapter page puts the blood-stained futon, Haru's return with the tomato-juice explanation and Legoshi's promise of marriage in ch 149, and en-WP's episode summary shows the same three beats in ep 40. No page I read says the whole chapter is in the episode (its second strand, Melon threatening Agata at the Shishigumi base, and the white-fur beat are not shown in any episode page), so the sentence gives ch 149 as a named part. Tried for this second pass: Viz's and other booksellers' volume 17 listings and a volume 17 review search (volume-level text only), a Japanese per-chapter ネタバレ search (nothing at chapter level), the wiki in another language (its Español page is a Fandom host too, not read), and the Internet Archive's copies of the fan wiki's Chapter 143, 144, 148, 149 and 150 pages, which answered. The wiki's Episode 40 page has no archive capture (the archive lists Episode_01 to Episode_36 only).",
+  "lists": [
+    {
+      "episode": 40,
+      "sentence": "149, 143 (part), 144 (part)",
+      "question": "Is chapter 149 adapted in this episode as the bare entry says (whole, or cut down without the white-fur transformation), or skipped as the note's 'White-fur transformation (149) skipped' may mean?",
+      "answer": "settled",
+      "finding": "The archived Beastars Wiki page for ch 149 puts these in the chapter: the blood-stained futon, Haru returning to say she spilled tomato juice, and Legoshi's promise that they will marry and have a family. en-WP's ep 40 summary shows the same beats, so ch 149 is adapted in ep 40 and is not skipped (sources tried: Viz's and booksellers' volume 17 pages and a volume 17 review search, volume-level only; a Japanese per-chapter ネタバレ search, no chapter text; the fan wiki through the Internet Archive, after the live host answered a challenge). Whether the rest of the chapter is in the episode is not established: no episode page I read shows the white-fur beat or the chapter's second strand (Melon threatening Agata at the Shishigumi base, Legoshi watching through the window).",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://web.archive.org/web/20260130110717/https://beastars.fandom.com/wiki/Chapter_149_(Beastars)",
+          "quote": "Facing a bulging blanket covered in blood, Legoshi wonders what happened while he was sleeping. Unable to dare lift the blood-stained futon, of which he does not sense even the slightest sign of life, his body becomes frozen and his fur instantly turns completely white. ... Haru explains that she spilled tomato juice on his futon, so Legoshi wonders if perhaps the trauma messed up his sense of smell. ... Legoshi promises Haru that they will get married, have kids and live together ... At the Shishigumi base, Melon threatens Agata with his gun, claiming that his life will depend on how he answers his questions.",
+          "shows": "a CHAPTER summary of ch 149 ('The Second Coming of the White Fox (白狐再臨, Byakko sairin?) is Chapter 149'): its first strand is the blood-stained futon, the white fur, Haru's return (tomato juice) and the marriage promise; its second strand is Melon at the Shishigumi base with Legoshi watching",
+          "lineage": "archive of beastars.fandom.com (Beastars Wiki, fan editors), captured 2026-01-30 (20260130110717); a plain fetch of the Wayback copy after web.archive.org's robots file (404, no rules). One lineage with the live wiki"
+        },
+        {
+          "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Beastars_episodes&prop=wikitext&format=json&formatversion=2",
+          "quote": "|EpisodeNumber       = 40 ... |Title               = The Red In Our Lives ... |ShortSummary        = Legoshi panics believing he devoured Haru in his sleep, but she appears at his door and cleans up spilled tomato juice. Convinced of his happiness, Legoshi proposes marriage, which Haru accepts on the condition they attend the Meteor Festival as a couple.",
+          "shows": "the EPISODE's events only (no chapter named): the panic, Haru's return with the tomato juice and the proposal, matched by me to ch 149's first strand on the chapter page above",
+          "lineage": "English Wikipedia editors; read through the MediaWiki API (action=parse, wikitext), plain fetch"
+        },
+        {
+          "url": "https://web.archive.org/web/20250112125641/https://beastars.fandom.com/wiki/Chapter_148_(Beastars)",
+          "quote": "The next morning, Legoshi wakes up next to a bulky blanket covered in what appears to be blood.",
+          "shows": "ch 148 ends on the discovery of the blood-stained blanket, so the panic that ep 40 opens on is ch 149's opening",
+          "lineage": "archive of beastars.fandom.com (Beastars Wiki), captured 2025-01-12 (20250112125641); plain fetch of the Wayback copy. Same lineage as the ch 149 page"
+        },
+        {
+          "url": "https://web.archive.org/web/20260109101958/https://beastars.fandom.com/wiki/Chapter_150_(Beastars)",
+          "quote": "Destroying the entire window, Legoshi pounces on Melon and grabs him by the neck.",
+          "shows": "ch 150 is the fight with Melon at the Shishigumi base that follows ch 149's closing strand; read to place the chapter boundary, not used for ep 40's events",
+          "lineage": "archive of beastars.fandom.com (Beastars Wiki), captured 2026-01-09 (20260109101958); plain fetch of the Wayback copy. Same lineage as the ch 149 page"
+        },
+        {
+          "url": "https://www.viz.com/read/manga/beastars-volume-17/product/6995/",
+          "quote": "Then, Haru’s patience grows thin with Legoshi’s insistence that their relationship remain chaste. And all too soon, Legoshi runs afoul of the law again.",
+          "shows": "the publisher's volume 17 blurb (chapters 143-151); volume-level, names no chapter. A kind of source tried, not relied on",
+          "lineage": "Viz Media (the English licensor); plain fetch of the product page"
+        }
+      ],
+      "sentence_after": "149 (part: Legoshi's morning-after panic, Haru's return, the marriage promise), 143 (part), 144 (part)",
+      "reading": {
+        "episode": 40,
+        "sentence": "149 (part: Legoshi's morning-after panic, Haru's return, the marriage promise), 143 (part), 144 (part)",
+        "outcome": "rows",
+        "rows": [
+          {
+            "chapter": 149,
+            "extent": "partially_adapted",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "work": null,
+            "volume": null,
+            "note": "the morning-after strand; the chapter's Melon-at-the-Shishigumi-base strand is not shown in any episode page read",
+            "read_from": "149 (part: Legoshi's morning-after panic, Haru's return, the marriage promise)"
+          },
+          {
+            "chapter": 143,
+            "extent": "moved_scene",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "work": null,
+            "volume": null,
+            "note": null,
+            "read_from": "143 (part)"
+          },
+          {
+            "chapter": 144,
+            "extent": "moved_scene",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "work": null,
+            "volume": null,
+            "note": null,
+            "read_from": "144 (part)"
+          }
+        ],
+        "left_out": [],
+        "question": null,
+        "remark": "149 is the episode's own START and END, so its named part is partially_adapted. 143 (part) and 144 (part) are kept as stored: the ask does not cover them, and I did not re-read them against the episode. They sit away from the run and nothing sizes them, so under the size ruling they read as moved_scene. One related reading: the archived ch 143 page has Legoshi asking the Shishigumi 'why don't they try calling Louis', the beat ep 40's summary reworks. My reading, not a finding: the stored note's 'White-fur transformation (149) skipped' names a beat, not the chapter. No episode page I read mentions the white fur, but that is silence, not proof either way."
+      },
+      "repairs": [],
+      "could_not_reach": [
+        {
+          "before": "none (the first pass's first request; the context file only)",
+          "refused": "https://beastars-eng.fandom.com/robots.txt",
+          "would_show": "the Fandom host answered with a 403 and a Cloudflare 'Just a moment...' challenge. On this second pass the fan wiki (beastars.fandom.com) was read only through the Internet Archive's copies, under the protocol's 'Where you may read when a page refuses'. Its live pages were not fetched."
+        },
+        {
+          "before": "WebSearch results for '\"Beastars\" \"chapter 149\" Legoshi'",
+          "refused": "https://tvtropes.org/robots.txt",
+          "would_show": "TV Tropes' per-chapter recap of the arc. Its robots.txt has 'User-agent: ClaudeBot / Disallow: /', so no page of the host was read, live or archived"
+        },
+        {
+          "before": "WebSearch results for 'Beastars chapter 149 \"White Fox\" Legoshi white fur Haru summary'",
+          "refused": "https://comicvine.gamespot.com/robots.txt",
+          "would_show": "Comic Vine's volume 17 page. Its robots.txt has 'User-agent: ClaudeBot / Disallow: /', so no page of the host was read, live or archived"
+        }
+      ],
+      "for_sean": null
+    }
+  ],
+  "flags_for_sean": []
+}

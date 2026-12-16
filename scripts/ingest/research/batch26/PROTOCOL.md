@@ -131,8 +131,32 @@ Three verifiers on a second model read wave 1's seven verdicts and sent 29 point
   a page. A page that came down before its refusal was read is recorded in the verdict and nothing from it is used.
 - **A repair's `why` says which ask forces it.** A neighbor's stored value the sources contradict, which no ask
   forces, is one line in `flags_for_sean` (which may hold that, beside a wrong episode type), not a repair.
+- **The context's `rulings` are my standing rulings on this series** (from `docs/rulings.md`; in contexts made after
+  wave 1). Read them before anything else. A question a ruling already answers (which numbering our stored positions
+  follow, a chapter total, a typing) is answered by citing the ruling's id, and research goes to what it leaves open.
+  Where a page contradicts a ruling, say so with the page in `flags_for_sean`; do not re-decide it. (Wave 1: Saint
+  Seiya's numbering was researched and put to me though `V6` and `N22` had ruled it on the publisher's own pages.)
 - **A verdict does not contradict itself:** a chapter named in one list's finding and denied in the next, a row
   called `whole` beside a remark that its last beat is another episode's.
+
+## Where you may read when a page refuses (Sean, 2026-12-16; `docs/FINDINGS.md` call 40)
+
+This section replaces, for batch 26, the sentence of the agent definitions that says a refused page is never read from
+an archived copy. Everything else in their fetch rule stands.
+
+- **Another source first, and widely.** A refusal is the start of a wider search, not its end: the publisher's and the
+  licensor's own pages, a bookseller's or an e-book store's contents, a library or a national database, the wiki in
+  another language, a chapter-by-chapter review, an episode guide that names chapters. Say in `finding` which kinds you
+  tried.
+- **A login, a payment or a credential is not worked past.** Record it in `could_not_reach` with the words "needs
+  sign-in" and what the page would show; Sean may be able to open it.
+- **An archived copy, in one case.** Where a public page's live host answers a challenge, a 403 or a country block, you
+  may read the Internet Archive's copy of that page (`web.archive.org`, after its own robots file, read first and
+  alone). The source's `lineage` says "archive of <host>, captured <date>", and it is the same lineage as the live page
+  would be. Record the live refusal in `could_not_reach` all the same.
+- **Still a stop:** a robots file that names an Anthropic agent with `Disallow: /` (no page of that host, live or
+  archived); any changed client name, any proxy, any answer to a CAPTCHA or a challenge. None of these is done on any
+  instruction.
 
 ## Waves (P12: seven a wave; a wave that reads the web is never wider)
 

@@ -1,7 +1,8 @@
 // AFG refresh (edge runner, bundled — see build-functions.ts). AFG is the
 // chapter-anchor authority: pages update slowly (historically months behind
 // AFL), so a daily tick with a 13-day staleness window cycles the catalog
-// ~biweekly, ≤25 pages per run at 10s courtesy pacing. Changed pages re-sync
+// ~biweekly, ≤25 pages per run at 10s courtesy pacing, under the shared G58 time
+// budget (lib/edge-budget.ts): a page the budget defers leads the next run. Changed pages re-sync
 // anchors via the shared syncAnchors path (monotonicity filter, alignment
 // gate, volumes-staleness event trigger included).
 
@@ -13,6 +14,7 @@ import { contentHash } from '../../../scripts/ingest/lib/hash';
 import { applyContinua, syncAnchors } from '../../../scripts/ingest/lib/anchors';
 import { slugify } from '../../../scripts/ingest/lib/slug';
 import { cronHandler } from '../../../scripts/ingest/lib/cron-auth';
+import { budgetSpent, deferredNote, errorsNote } from '../../../scripts/ingest/lib/edge-budget';
 
 declare const Deno: {
   env: { get(k: string): string | undefined };
@@ -46,8 +48,11 @@ async function run() {
     const reg = await selectAll<{ series_id: string; external_id: string }>('series_external_ids', 'series_id, external_id', (q) => q.eq('source', 'afg'));
     for (const r of reg) bySlug.set(r.external_id, r.series_id);
 
+    let deferred = 0;
     let refused = false;
     for (const s of batch) {
+      // G58: a page the budget defers is never started; it keeps its old fetched_at, so it leads the next run
+      if (budgetSpent(Date.now())) { deferred++; continue; }
       try {
         const res = await politeFetch(`${AFG_BASE}/anime/${s.slug}/`, {
           etag: s.etag,
@@ -114,16 +119,17 @@ async function run() {
           if (c === 'withheld') counters.flagged++;
         }
       } catch (e) {
-        notes.push(`${s.slug}: ${String(e).slice(0, 100)}`);
         // G16 (b-29): a host still refusing after the waits is not asked for the next page; every page
         // not reached keeps its old fetched_at, so it leads the next daily run (deferred, never skipped)
         if (isRefusal(e)) { refused = true; break; }
+        // a refusal is named once, by the REFUSED clause, never also as a page error (RM42)
+        notes.push(`${s.slug}: ${String(e).slice(0, 100)}`);
       }
     }
 
     const notReached = refused ? batch.length - counters.fetched : 0;
-    await finishRun(runId, 'ok', counters, `edge afg refresh: batch of ${batch.length}${refused ? `; REFUSED by the host, ${notReached} page${notReached === 1 ? '' : 's'} left for the next run (G16)` : ''}`);
-    return { ok: true, batch: batch.length, refused, ...counters, errors: notes };
+    await finishRun(runId, 'ok', counters, `edge afg refresh: batch of ${batch.length}${deferredNote(deferred)}${errorsNote(notes)}${refused ? `; REFUSED by the host, ${notReached} page${notReached === 1 ? '' : 's'} left for the next run (G16)` : ''}`);
+    return { ok: true, batch: batch.length, deferred, refused, ...counters, errors: notes };
   } catch (err) {
     await finishRun(runId, 'error', counters, String(err).slice(0, 300));
     return { ok: false, error: String(err).slice(0, 300), ...counters };

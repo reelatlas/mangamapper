@@ -1,0 +1,169 @@
+{
+ "series_id": "ajin-demi-human",
+ "summary": "Settled at medium: ep 13 is not a compression of 22-24. AllYourAnime's chapter walk puts ep 13 on chapters 22 and 22.5, lining up with the manga only at the weeding scene, the freeing of Kō and the cliff jump, plus a closing bit of ch 23 (Sato's Wave 2 video, which ja-WP also pairs with 5巻23話 and S1 ep 13); ch 23's body and ch 24 are walked against ep 14. The stored bare '22' and '22.5' are not adapted start to end, so the sentence names the scenes; the chapter-level scene placement has one lineage, since the Ajin wiki refused.",
+ "lists": [
+  {
+   "episode": 13,
+   "sentence": "22, 22.5 (escape heavily altered), 23 (opening beat: the second-wave video)",
+   "question": "is ep 13's share a compression of the village arc 22-24 (ep 12's note: 'The village-arc 22-24 compression belongs to ep 13'; this episode's note: 'village arc compressed into S1 end'), or 22, 22.5 and only ch 23's opening beat (the sentence: '23 (opening beat: the second-wave video)'), with 23-24 in ep 14 ('23, 24')?",
+   "answer": "settled",
+   "finding": "Not a 22-24 compression: AllYourAnime heads the episode 'Chapters 22-22.5', walks it against ch 22 and 22.5 (a major departure that lines up with the manga only at the weeding scene of ch 22 and at freeing Kō from the trailer and the cliff jump of 22.5), and gives ch 23 only 'just a bit', Sato's Wave 2 video; ja-WP pairs that second-wave list with 5巻23話 and 第1期13話. Ch 24's events (Tosaki's fiancee flashback, the committee meeting, Kei's call, the hospital-room confrontation) are walked in AllYourAnime's ep-14 article ('Chapters 23-24'), which also says ep 14 'incorporates Chapter 23's opening'. The scene placement inside 22 and 22.5 rests on AllYourAnime's chapter walk alone, matched by me against en-WP's ep-13 summary, so the answer is medium.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20200927204003/http://www.allyouranime.net/ajin-animemanga-comparison-episode-13/",
+     "quote": "Ajin Episode 13/Chapters 22-22.5:",
+     "shows": "the comparison assigns ep 13 to chapters 22 and 22.5 (a header; the body below sizes the share)",
+     "lineage": "AllYourAnime.net's per-episode anime/manga comparison (Thomas Daniell, 2016-12-15 for S1 ep 13); archive: Internet Archive Wayback capture of 2020-09-27 20:40:03 UTC, read by a plain fetch (curl, descriptive client name). The live host www.allyouranime.net does not resolve (curl exit 6, resolver SERVFAIL; checked 2026-12-16, after the archive read); the domain is still registered"
+    },
+    {
+     "url": "https://web.archive.org/web/20200927204003/http://www.allyouranime.net/ajin-animemanga-comparison-episode-13/",
+     "quote": "Episode 13 is another major departure from the manga, that eventually wraps around to line up again with the source material. Nagai’s escape from his village life is entirely different between the two",
+     "shows": "the escape is retold, not cut down: ch 22 and 22.5 are not adapted start to end",
+     "lineage": "AllYourAnime.net's per-episode anime/manga comparison (Thomas Daniell, 2016-12-15 for S1 ep 13); archive: Internet Archive Wayback capture of 2020-09-27 20:40:03 UTC, read by a plain fetch (curl, descriptive client name). The live host www.allyouranime.net does not resolve (curl exit 6, resolver SERVFAIL; checked 2026-12-16, after the archive read); the domain is still registered"
+    },
+    {
+     "url": "https://web.archive.org/web/20200927204003/http://www.allyouranime.net/ajin-animemanga-comparison-episode-13/",
+     "quote": "The anime very briefly alligns with the manga as Nagai and Yamanaka pluck weeds from the field. The manga’s scene ends shortly, leading into Nagai realizing that the villagers may believe he’s an Ajin.",
+     "shows": "the weeding scene is the ch 22 share that lines up (the walk places it before 'This forms the end of Chapter 22')",
+     "lineage": "AllYourAnime.net's per-episode anime/manga comparison (Thomas Daniell, 2016-12-15 for S1 ep 13); archive: Internet Archive Wayback capture of 2020-09-27 20:40:03 UTC, read by a plain fetch (curl, descriptive client name). The live host www.allyouranime.net does not resolve (curl exit 6, resolver SERVFAIL; checked 2026-12-16, after the archive read); the domain is still registered"
+    },
+    {
+     "url": "https://web.archive.org/web/20200927204003/http://www.allyouranime.net/ajin-animemanga-comparison-episode-13/",
+     "quote": "Instead the manga opens with Nagai’s sister, still in the hospital, overhearing nurses talk about how they’re afraid a massacre might happen at the hospital, since they have an Ajin’s sibling. This scene is cut entirely from the anime",
+     "shows": "ch 22's opening scene is not in the episode (a statement about the chapter's opening, not a silence)",
+     "lineage": "AllYourAnime.net's per-episode anime/manga comparison (Thomas Daniell, 2016-12-15 for S1 ep 13); archive: Internet Archive Wayback capture of 2020-09-27 20:40:03 UTC, read by a plain fetch (curl, descriptive client name). The live host www.allyouranime.net does not resolve (curl exit 6, resolver SERVFAIL; checked 2026-12-16, after the archive read); the domain is still registered"
+    },
+    {
+     "url": "https://web.archive.org/web/20200927204003/http://www.allyouranime.net/ajin-animemanga-comparison-episode-13/",
+     "quote": "Mr. Kita appears and shoots Nagai with a shotgun, proving to everyone he is, in fact, an Ajin. Nagai escapes as the villagers rally with Mr. Kita to hunt him down. This forms the end of Chapter 22. I don’t then know why the next chapter is 22.5.",
+     "shows": "the chapter boundary: what follows in the walk is ch 22.5",
+     "lineage": "AllYourAnime.net's per-episode anime/manga comparison (Thomas Daniell, 2016-12-15 for S1 ep 13); archive: Internet Archive Wayback capture of 2020-09-27 20:40:03 UTC, read by a plain fetch (curl, descriptive client name). The live host www.allyouranime.net does not resolve (curl exit 6, resolver SERVFAIL; checked 2026-12-16, after the archive read); the domain is still registered"
+    },
+    {
+     "url": "https://web.archive.org/web/20200927204003/http://www.allyouranime.net/ajin-animemanga-comparison-episode-13/",
+     "quote": "Instead Nagai opens up the trailer and frees Kou. This scene is in the manga, with a bit more dialogue and annoyance from Nagai that it’s come to this.",
+     "shows": "freeing Kō from the trailer is a 22.5 scene adapted in ep 13",
+     "lineage": "AllYourAnime.net's per-episode anime/manga comparison (Thomas Daniell, 2016-12-15 for S1 ep 13); archive: Internet Archive Wayback capture of 2020-09-27 20:40:03 UTC, read by a plain fetch (curl, descriptive client name). The live host www.allyouranime.net does not resolve (curl exit 6, resolver SERVFAIL; checked 2026-12-16, after the archive read); the domain is still registered"
+    },
+    {
+     "url": "https://web.archive.org/web/20200927204003/http://www.allyouranime.net/ajin-animemanga-comparison-episode-13/",
+     "quote": "The show finally returns to Manga content, with both Nagai and Kou jumping from the cliff side and out into the ocean. However, the anime not only cuts some dialogue, but adds in an affirmation from Nagai that he’ll fight Satou.",
+     "shows": "the cliff jump into the sea, the last 22.5 beat before the walk reaches ch 23, is adapted in ep 13",
+     "lineage": "AllYourAnime.net's per-episode anime/manga comparison (Thomas Daniell, 2016-12-15 for S1 ep 13); archive: Internet Archive Wayback capture of 2020-09-27 20:40:03 UTC, read by a plain fetch (curl, descriptive client name). The live host www.allyouranime.net does not resolve (curl exit 6, resolver SERVFAIL; checked 2026-12-16, after the archive read); the domain is still registered"
+    },
+    {
+     "url": "https://web.archive.org/web/20200927204003/http://www.allyouranime.net/ajin-animemanga-comparison-episode-13/",
+     "quote": "The anime then concludes on just a bit of content from Chapter 23, as Satou sits down for another terrorist video, warning everyone he’s beginning Wave 2 of his plan. This involves killing 15 officials, bumped up from 11 in the Manga",
+     "shows": "ch 23's share in ep 13 is a small closing piece: Sato's Wave 2 video",
+     "lineage": "AllYourAnime.net's per-episode anime/manga comparison (Thomas Daniell, 2016-12-15 for S1 ep 13); archive: Internet Archive Wayback capture of 2020-09-27 20:40:03 UTC, read by a plain fetch (curl, descriptive client name). The live host www.allyouranime.net does not resolve (curl exit 6, resolver SERVFAIL; checked 2026-12-16, after the archive read); the domain is still registered"
+    },
+    {
+     "url": "https://web.archive.org/web/20200217013515/http://www.allyouranime.net/ajin-animemanga-comparison-season-2-episode-1/",
+     "quote": "The anime then incorporates Chapter 23’s opening, as Satou lays out his plans for Phase 2, a targeted list of individuals who he’ll kill until the government gives into his demands. Anime viewers would already be familiar with this list, as Satou presented it at the end of the first season",
+     "shows": "the list video ep 13 ends on is ch 23's opening, and ep 14 adapts that opening again",
+     "lineage": "AllYourAnime.net's Season 2 comparison series (same site and lineage as the ep-13 article); archive: Internet Archive Wayback capture of 2020-02-17 01:35:15 UTC, read by a plain fetch (curl, descriptive client name). The live host does not resolve (checked 2026-12-16, after the archive read)"
+    },
+    {
+     "url": "https://web.archive.org/web/20200217013515/http://www.allyouranime.net/ajin-animemanga-comparison-season-2-episode-1/",
+     "quote": "Chapter 24 then starts with flashback mentioned previously before moving onto Tosaki’s meeting with the minister that was adapted earlier in the episode, very loosely.",
+     "shows": "ch 24's opening events are walked against ep 14 (S2 ep 1), not ep 13",
+     "lineage": "AllYourAnime.net's Season 2 comparison series (same site and lineage as the ep-13 article); archive: Internet Archive Wayback capture of 2020-02-17 01:35:15 UTC, read by a plain fetch (curl, descriptive client name). The live host does not resolve (checked 2026-12-16, after the archive read)"
+    },
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=parse&pageid=2815193&prop=wikitext&format=json&formatversion=2",
+     "quote": "第2ウェーブの暗殺リストには原作では11名、アニメ版では15名が載っている<ref>5巻23話、第1期13話。</ref>",
+     "shows": "an independent page pairs the second-wave list with vol 5 ch 23 and with S1 ep 13 (our ep 13)",
+     "lineage": "ja.wikipedia 亜人 (漫画), per-character 原作/アニメ版 notes with 巻話 / 第N期M話 refs, read through the MediaWiki API (action=parse, wikitext)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&pageid=53863330&prop=wikitext&format=json&formatversion=2",
+     "quote": "Kei releases Ko and they try to escape together, but they are intercepted by Tosaki who shoots them with tranquilizer darts.",
+     "shows": "events only: ep 13 holds the freeing of Kō, matching AllYourAnime's 22.5 scene; names no chapter",
+     "lineage": "en.wikipedia List of Ajin: Demi-Human episodes, ShortSummary field, read through the MediaWiki API (action=parse by pageid); shows events only, names no chapter"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&pageid=53863330&prop=wikitext&format=json&formatversion=2",
+     "quote": "Sato makes another public broadcast, announcing a 'Second Wave' action to assassinate 15 people involved in the conspiracy against Ajin",
+     "shows": "events only: ep 13 ends on the second-wave broadcast; names no chapter",
+     "lineage": "en.wikipedia List of Ajin: Demi-Human episodes, ShortSummary field, read through the MediaWiki API (action=parse by pageid); shows events only, names no chapter"
+    }
+   ],
+   "sentence_after": "22 (the weeding scene), 22.5 (freeing Kō from the trailer; the cliff jump into the sea), 23 (opening beat: the second-wave video)",
+   "reading": {
+    "episode": 13,
+    "sentence": "22 (the weeding scene), 22.5 (freeing Kō from the trailer; the cliff jump into the sea), 23 (opening beat: the second-wave video)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 22,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "the weeding scene",
+      "read_from": "22 (the weeding scene)"
+     },
+     {
+      "chapter": 22.5,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "freeing Kō from the trailer; the cliff jump into the sea",
+      "read_from": "22.5 (freeing Kō from the trailer; the cliff jump into the sea)"
+     },
+     {
+      "chapter": 23,
+      "extent": "few_pages",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "opening beat: the second-wave video",
+      "read_from": "23 (opening beat: the second-wave video)"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "22 is START and 22.5 is END, so a named part of each is partially_adapted (the brief's rule 3); no page sizes either share in pages. 23 sits just after END and its words name an opening, so few_pages: ep 14 ('23, 24') owns ch 23, and AllYourAnime says ep 14 adapts ch 23's opening again. The stored words 'escape heavily altered' are dropped from the sentence: the pages support them ('Nagai’s escape from his village life is entirely different between the two'), but they describe the telling of 22 and 22.5 alike, and on 22.5 alone they would read as a word about that chapter only; the named scenes now carry the share. The article walks ch 22's sister scene, Kita's shotgun reveal, 22.5's packing at the house, the old man's truck and Kita's kidnapping of Yamanaka as manga-only. Mine: ep 13's video also names a Wave 3, whose manga counterpart AllYourAnime places in ch 23's closing video, shown in ep 14; I read that as part of the same beat, not a second row. AllYourAnime also says the ep shows 'content much earlier from the manga' (Kō climbing in the trailer) and that ch 22's bribe scene was 'moved up much earlier'; neither names a chapter or an episode, so neither is a row here. START 22 and END 22.5 stand. Rulings read: R12 (batch 15) records ep 13 as 22-22.5 plus ch 23's opening beat, which this reading keeps; A43's 22-24 graft span is contradicted by the pages and goes to flags_for_sean."
+   },
+   "repairs": [],
+   "could_not_reach": [
+    {
+     "before": "https://en.wikipedia.org/w/api.php (List of Ajin: Demi-Human episodes)",
+     "refused": "https://ajin.fandom.com/robots.txt",
+     "would_show": "the Ajin wiki's Chapter 22 / 22.5 / 23 / 24 summaries and its Chapters and Volumes table (the source batches 15-19 read through the API): a second chapter-level lineage for the scene placement. Cloudflare 'Just a moment...' challenge; not tried another way."
+    },
+    {
+     "before": "https://ja.wikipedia.org/w/api.php (亜人 (漫画), 書誌情報)",
+     "refused": "https://www.kodansha.co.jp/robots.txt",
+     "would_show": "the publisher's volume 5 page (chapter contents). The robots file names ClaudeBot / anthropic-ai / Claude-Web with Disallow: /; no page of the host was read."
+    },
+    {
+     "before": "a web search for Ajin chapter 22.5 (result: tankobonbon.com/products/9781941220450)",
+     "refused": "https://tankobonbon.com/robots.txt",
+     "would_show": "Vertical's English volume 5 contents (chapters 20-24 and 22.5). The robots file reads User-agent: * Disallow: /; no page of the host was read."
+    },
+    {
+     "before": "https://tankobonbon.com/robots.txt",
+     "refused": "https://comic-days.com/robots.txt",
+     "would_show": "Kodansha's Comic Days chapter pages for 亜人 (per-chapter titles). The request came back as a 404 page carrying a reCAPTCHA key, read as a refusal; no page of the host was read."
+    }
+   ],
+   "for_sean": null
+  }
+ ],
+ "flags_for_sean": [
+  "ajin-demi-human eps 12-13, ruling A43 (graft, chapters '22-24 + later-manga material', 'village arc compressed into S1 end') and ep 12's batch-15 note 'The village-arc 22-24 compression belongs to ep 13': AllYourAnime's S2 ep-1 article (https://web.archive.org/web/20200217013515/http://www.allyouranime.net/ajin-animemanga-comparison-season-2-episode-1/, 'Chapter 24 then starts with flashback...') walks ch 24 against ep 14, and its ep-13 article gives ep 13 only 22, 22.5 and 'just a bit of content from Chapter 23'; the page contradicts the ruling's 22-24 span for ep 13. Not re-decided here; the ruling R12 (batch 15: 'ep 13 = 22-22.5+23 opening beat') agrees with the page.",
+  "ajin-demi-human ep 12: the stored '22 (opening beat, grafted)' does not match AllYourAnime's ep-13 walk, which gives ch 22's opening as Kei's sister overhearing the nurses ('This scene is cut entirely from the anime') and says ch 22's bribe scene was 'moved up much earlier'; en-WP's ep-12 summary shows Kita recognising Kei from the news. Which ch 22 scene ep 12 carries (the recognition, the bribe, or both) is not established from the pages I saved, so the word 'opening' may be wrong; this ask does not force a repair."
+ ]
+}

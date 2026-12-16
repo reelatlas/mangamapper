@@ -1,0 +1,95 @@
+{
+  "series_id": "btooom",
+  "summary": "The one ask (ep 12's exact pages in ch 47 and ch 48) is still not settled after a widened search. The fan wiki's archived pages (its live host gave a Cloudflare challenge) have no chapter page for ch 46-51; its Kiyoshi Taira page places his family delusion in 'chapters 46-47', the attack at the tower in 'chapters 48-49' and his suicide in 'chapter 49', and its Bonds page shows ep 12 playing them in that order. That is one lineage at two-chapter grain: it fixes no page, does not place the delusion in ch 47 rather than 46, and says nothing of ch 50's content.",
+  "lists": [
+    {
+      "episode": 12,
+      "sentence": "47 (closing pages ~86-98, relocated), 48 (from ~p 118), 49, 50 (complete, to its last page)",
+      "question": "What are the exact pages of ch 47's closing stretch (written ~86-98) and the start page of ch 48 (written ~p 118), given the tildes mark them approximate?",
+      "answer": "could_not_settle",
+      "finding": "Kinds tried: the fan wiki's chapter, character and episode pages (the Internet Archive's copies, since the live host gave a challenge) and its Spanish and Russian editions (no page past ch 6 archived), the publisher's and the English licensor's volume 8 pages (194 and 192 pages, volume blurbs), an e-book store's chapter listing (mechacomic: storefront parts, no scene text), a blog review of volume 8 (the publisher's blurb restated) and web searches for Japanese and English chapter reviews (none found). What answered: the wiki's chapter list titles ch 47 'PRELUDE TO COLLAPSE' and ch 48 'THIN AIR' with no chapter page, its Kiyoshi Taira page cites 'chapters 46-47' for his delusion of his family, 'chapters 48-49' for his attack at the tower and 'chapter 49' (with 'anime episode 12') for his suicide, and its Bonds page and en-WP show ep 12 opening on that delusion, then the attack and the suicide. No page I read numbers a page of ch 47 or ch 48, or splits the delusion between ch 46 and ch 47, so 86, 98 and 118 stay unconfirmed and no scene-named sentence can rest on a quote about ch 47 alone.",
+      "confidence": null,
+      "sources": [
+        {
+          "url": "https://www.shinchosha.co.jp/book/771665/",
+          "quote": "<th>頁数</th> <td>194ページ</td>",
+          "shows": "vol 8 (BUNCH COMICS, ISBN 978-4-10-771665-1) is 194 pages: the frame the stored vol-8 page numbers sit in; it numbers no chapter",
+          "lineage": "Shinchosha (the publisher), the book's own detail page; read by me with a plain fetch (HTTP 200, 2026-12-16; robots file read first, no Anthropic agent named)"
+        },
+        {
+          "url": "https://www.shinchosha.co.jp/book/771665/",
+          "quote": "重症の平清を治療するために再び彼の元に戻ろうとする。しかし突如飛来して二人を襲うホーミング式BIM。",
+          "shows": "vol 8 holds the return to the wounded Taira and the Homing BIM attack; events only, no chapter or page",
+          "lineage": "Shinchosha (the publisher), the volume blurb; the same plain fetch"
+        },
+        {
+          "url": "https://api.mangadex.org/manga/805c3a24-64c3-410f-9216-c828ab6b60f2/aggregate",
+          "quote": "\"8\":{\"volume\":\"8\",\"count\":24,\"chapters\":{\"49\":{\"chapter\":\"49\"",
+          "shows": "MangaDex files chapters 46, 47, 48 and 49 under vol 8 (and 50 under vol 9); its per-upload page counts (47 to 56, credits included) are scanlation uploads and size no page of the print volume",
+          "lineage": "MangaDex's scanlation index (uploaders' metadata), read through its public API with a plain client name (HTTP 200)"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Btooom!_episodes",
+          "quote": "When Ryōta begins climbing the ladder, he hears a Homing BIM approaching and figures out that Kiyoshi has turned against them.",
+          "shows": "ep 11's last beat: the Homing BIM attack begins; events only, no chapter named",
+          "lineage": "en.wikipedia episode table, read through the MediaWiki API (revisions content) with a plain client name"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Btooom!_episodes",
+          "quote": "Kiyoshi, having hallucinations of his son Yuzuhiko Taira and his wife Akiho Taira both waiting for his return, targets Ryōta from the forest with his Homing BIM.",
+          "shows": "ep 12 opens on Kiyoshi's delirium and attack; events only, no chapter or page named",
+          "lineage": "en.wikipedia episode table, the same API read"
+        },
+        {
+          "url": "https://web.archive.org/web/20260206110608/https://btooom.fandom.com/wiki/Kiyoshi_Taira",
+          "quote": "he gives into his delusions of his family telling him to survive. [ 11 ] He attacks Ryōta and Himiko who arrive at the abandoned communications tower. [ 12 ] ... ↑ Btooom! manga chapters 46-47 ↑ Btooom! manga chapters 48-49 ↑ Btooom! manga chapter 49 ↑ Btooom! anime episode 12",
+          "shows": "the delusion is placed in ch 46-47 together (not ch 47 alone), the attack at the tower in ch 48-49, the suicide in ch 49 (notes 13 and 14: chapter 49, anime episode 12); no page numbers",
+          "lineage": "archive of btooom.fandom.com, captured 2026-02-06 (raw capture read with a plain client name); the same lineage as the live wiki, whose host gave me a Cloudflare challenge"
+        },
+        {
+          "url": "https://web.archive.org/web/20260210062310/https://btooom.fandom.com/wiki/Bonds",
+          "quote": "Yuzuhiko's illusion tells his father that he misses him, and Taira states that he does not have eight chips.",
+          "shows": "ep 12 opens on Taira's delusion (the ladder fall, the illusions of his son and wife) before the Homing BIM attack; events only, the page names no chapter",
+          "lineage": "archive of btooom.fandom.com, captured 2026-02-10 (raw capture read with a plain client name); the same lineage as the Kiyoshi Taira page"
+        },
+        {
+          "url": "https://web.archive.org/web/20260210062310/https://btooom.fandom.com/wiki/Bonds",
+          "quote": "He apologizes to Ryōta, Himiko, his son, and his wife before targeting himself with the Homing BIM.",
+          "shows": "Taira's suicide is in ep 12 (the event the Taira page cites to chapter 49); events only",
+          "lineage": "archive of btooom.fandom.com, captured 2026-02-10; the same lineage"
+        },
+        {
+          "url": "https://web.archive.org/web/20251013155951/https://btooom.fandom.com/wiki/Chapters",
+          "quote": "47. \"PRELUDE TO COLLAPSE\" 48. \"THIN AIR\" 49. \"PARTING\"",
+          "shows": "vol 8's chapter titles; ch 46-51 carry no link, so the wiki had no chapter page for ch 47 or ch 48 in this capture",
+          "lineage": "archive of btooom.fandom.com, captured 2025-10-13; the same lineage"
+        }
+      ],
+      "sentence_after": null,
+      "reading": null,
+      "repairs": [],
+      "could_not_reach": [
+        {
+          "before": "none on that host: btooom.fandom.com/robots.txt was my first request to it (fetched alone, per the protocol)",
+          "refused": "https://btooom.fandom.com/robots.txt: a Cloudflare 'Just a moment...' managed challenge; the wiki was then read only from web.archive.org's captures, under the protocol's archive rule",
+          "would_show": "the live wiki; its archived chapter list shows no Chapter 47 or Chapter 48 page exists"
+        },
+        {
+          "before": "https://api.mangadex.org/manga/805c3a24-64c3-410f-9216-c828ab6b60f2/aggregate",
+          "refused": "https://api.mangadex.org/robots.txt: 'User-agent: * Disallow: /at-home/' (the page-image server); not requested",
+          "would_show": "the images of ch 47 and ch 48, where the delusion pages and ep 12's pick-up page in ch 48 could be read"
+        },
+        {
+          "before": "web search results for 'Btooom chapter 47 Taira' (a ComicVine volume page among them)",
+          "refused": "https://comicvine.gamespot.com/robots.txt: 'User-agent: ClaudeBot Disallow: /' (also anthropic-ai, Claude-Web); no page of the host requested",
+          "would_show": "ComicVine's volume 8 page, which lists chapter titles and may carry a volume synopsis"
+        }
+      ],
+      "for_sean": "The printed pages settle it: Shinchosha's BTOOOM! vol 8 (194 pp, ISBN 978-4-10-771665-1, or its e-book) read beside eps 11 and 12 gives where Taira's delusion starts (ch 46 or ch 47) and ends in ch 47, and the ch 48 page ep 12 resumes on; give the answer in the volume's own pagination and say so (Yen Press's English vol 8 is 192 pages and paginates differently). The fan wiki has no chapter page to look at for ch 47 or 48. The series' one ruling (R21, 2026-08-28) takes the batch-20 verdict as delivered and does not fix these pages: that verdict itself says 'Exact ep 11 / ep 12 seam inside ch 48 is approximate' and leaves open whether ep 12 also re-plays ch 48's opening Ryota-childhood flashback (vol 8 pp 100-103), which the same look at the book answers."
+    }
+  ],
+  "flags_for_sean": [
+    "btooom ep 11 and ep 12 (and the stored notes on ep 12): the page figures are in vol 8's own pagination ('vol 8 pp ~54-60', 'ch 48 pp 99-117', '48 (from ~p 118)'), while the reading brief reads 'p.' figures as pages of the chapter (world-trigger's '157 (p.10-19)'); a reader or the five-page scrap script could take p 118 as a page of ch 48, so whichever way the pages are settled, the sentence should state the pagination.",
+    "btooom ep 11 (our own words, not a page): the batch-20 verdict behind R21 gives ep 11's share of ch 48 two ways, 'ch 48 pp 99-117' in the rearranged note stored on ep 12 and 'ch 48 pp 117-119' (with ch 47 'pp 71-81' against the note's 'pp ~52-81') in its summary; the look at vol 8 that settles ep 12's ask settles these too."
+  ]
+}

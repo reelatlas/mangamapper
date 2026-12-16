@@ -384,7 +384,7 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 
 **Correction:** 2026-12-16, the tidy's audit: my call 12 in the same file, ruled the same day, sharpens this. A site is off for an agent when its robots file names a token that covers a person's own agent (`anthropic-ai`, `Claude-Web`, `Claude-User`) or bars such agents at large; where it names `ClaudeBot` alone, the site's own channel for programs (an API, a dump) is used and its pages are not crawled. The kit's bullet still says it without that case: carried to the kit's review. Still so after its review of 2026-12-16 (`dd457db`); the mark is on the entry's last line.
 
-**Promoted:** as above, and the narrowing by my call 12 waits for the kit's `skills/orchestrate/briefs.md`, put to me as a kit question on 2026-12-16 (it would make a robots file naming `ClaudeBot` alone no refusal for a site's API): kit: pending
+**Promoted:** as above. The narrowing by my call 12 stays this project's: the kit keeps its stricter bullet (`skills/orchestrate/briefs.md`), and the difference is a row of `CLAUDE.md` ▸ "Where this project differs from the kit" (my yes of 2026-12-16, `docs/FINDINGS.md` call 38).
 
 ### 2026-12-14: An event script chose a stored word by its own test and wrote one no label names
 

@@ -1,0 +1,84 @@
+{
+ "series_id": "blood-blockade-battlefront",
+ "summary": "Ep 12's one ask is not settled in this batch's shape. The pages show the episode is the climax of the anime-original King of Despair / White / Black storyline (ja-WP, Anime! Anime!, AFL, the official #12 synopsis, en-WP, ANN), so the stored list of S1 chapters 1-14 is the season's list and is not supported for this episode; but no page read states a chapter for it, and the only manga tie found is a two-character cameo from ch 1's TV show, so no sentence with a chapter can be written.",
+ "lists": [
+  {
+   "episode": 12,
+   "sentence": "S1 out of order: 1 (+2-3 elem.), 4, 5, 6, 8, 11, 9, 12, 13, 14; 11-12 anime-original",
+   "question": "Does ep 12 adapt chapters 1, 4, 5, 6, 8, 11, 9, 12, 13, 14 (the sentence reads like the whole of season 1 out of order), and are 11-12 anime-original as the same sentence says? Which chapters does this one filler episode actually adapt, and how much of each?",
+   "answer": "could_not_settle",
+   "finding": "The stored sentence is the season's list, not this episode's: what the pages show of ep 12 is the climax of the anime-original thread, the King of Despair breaking the barrier, Klaus's fight with him, Femt's coin game with Leo, White's death and re-sealing, Black's release (official #12 synopsis, en-WP, ANN, all events only), and ja-WP calls the King of Despair 「テレビアニメ版オリジナルキャラクターにして、オリジナルエピソードの敵役」 while Anime! Anime! and ja-WP call White anime-original and AFL files ep 12 as Anime Canon. The only manga tie read is ja-WP's line that the two TV hosts of 「魔封街結社」 (ch 1's title) appear again in ep 12, a character appearance that places no chapter scene. No page read states a chapter for ep 12 (the per-episode fan wiki served a Cloudflare challenge and the one per-episode chapter list seen, a MyAnimeList stack, is refused to ClaudeBot by robots.txt), so no sentence can be written: the stored list of 1-14 is not supported, but what replaces it has no chapter to hold a row.",
+   "confidence": null,
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E8%A1%80%E7%95%8C%E6%88%A6%E7%B7%9A&prop=wikitext&format=json&formatversion=2",
+     "quote": "; 絶望王（XXXX / BLANK） … : テレビアニメ版オリジナルキャラクターにして、オリジナルエピソードの[[敵役]]。 … 半神召喚事件の際にレオの義眼に目をつけ、フェムトとアリギュラを巻き込んで第二次大崩落を引き起こそうとした。 … クラウスとレオにその期待を託し交戦した結果、事件から手を引いた。",
+     "shows": "The King of Despair, the villain of ep 12's climax (the Second Great Collapse, the fight with Klaus and Leo), is an anime-original character and the antagonist of the anime's original episodes. States the storyline's standing; names no chapter.",
+     "lineage": "Wikipedia (ja), the article's character section, read as wikitext through the MediaWiki parse API with a plain descriptive client name"
+    },
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E8%A1%80%E7%95%8C%E6%88%A6%E7%B7%9A&prop=wikitext&format=json&formatversion=2",
+     "quote": "基本的に設定やシナリオは原作を踏襲しているものの、レオとアニメオリジナルキャラクターであるホワイトの関わりがエピソードとエピソードを繋ぐ縦軸として随所に挿入され、一話完結型の原作に連続性を持たせた構成になっている。 … ; グァバラ＆ノモナイ … : 「魔封街結社」＆テレビアニメ第1期第12話「Hello,world!」に登場。",
+     "shows": "The White thread is an anime-original through-line inserted across the season; separately, the two TV-show hosts Guabara and Nomonai appear in 「魔封街結社」 (the title of manga ch 1, and of anime ep 1) and again in ep 12. A character appearance only; it places no chapter scene in ep 12.",
+     "lineage": "Wikipedia (ja), the same article as above (one lineage), anime section and character section, MediaWiki parse API"
+    },
+    {
+     "url": "https://animeanime.jp/article/2015/03/08/22260.html",
+     "quote": "そんな本作にサプライズな発表がされた、アニメオリジナルのキャラクターが登場するという。 … 釘宮理恵さんが演じるのは、主人公の少年レオの前に現れる謎多き美少女ホワイトである。 … キャラクターづくりにあたっては、松本理恵監督自らが原案を描き起こした。これを原作者・内藤泰弘さんが監修した。",
+     "shows": "White is an anime-original character, designed by the director and supervised by the author (a design supervision, not a statement that her story is in the manga). Published 2015-03-08 (the page's datePublished 2015-03-08T11:40:28+09:00). Names no chapter and no episode.",
+     "lineage": "Anime! Anime! (press, independent of Wikipedia), a plain fetch with a descriptive client name after its robots file (ClaudeBot: Crawl-delay 5, no Disallow)"
+    },
+    {
+     "url": "https://www.animefillerlist.com/shows/blood-blockade-battlefront",
+     "quote": "Manga Canon Episodes: 1-10 , 13-24 Anime Canon Episodes: 11-12 … 12 Hello, World Anime Canon 2015-10-04",
+     "shows": "AFL puts ep 12 in its 'Anime Canon' bucket (its bucket for anime-original content), not 'Manga Canon'. A viewing-guide label: names no chapter and is not a type witness.",
+     "lineage": "Anime Filler List, a plain fetch of the series page with a descriptive client name after its robots file"
+    },
+    {
+     "url": "https://kekkaisensen.com/1st/images/story/012/t_001.png",
+     "quote": "この街を支えていた\"結界\"は、紐育大崩落を再び起こそうとする絶望王によって破壊されてしまった。しかし「術士協会」の長老は、クラウスたちに「まだ\"結界\"は壊れ切ったわけではない」と告げる。残された最後の\"結界\"とは……?ライブラのメンバーたちは、事態の中核にいるはずのレオを探して、ヘルサレムズ・ロットの街中を疾走する。一方その頃、当のレオは、堕落王フェムトと対面していた。",
+     "shows": "The licensor's own #12 synopsis: the episode is the King of Despair's attack on the barrier, the 術士協会 (which ja-WP calls an organization that first appeared as a TV-anime original), Libra's search for Leo, and Leo facing Femt. Events only; names no chapter.",
+     "lineage": "TVアニメ『血界戦線』公式サイト, story page https://kekkaisensen.com/1st/story/12.html; the synopsis is an image (white text on transparency), not text: read by eye after laying it on black, so the quote cannot be grepped from the page bytes. Plain fetch; the host has no robots file (404)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Blood_Blockade_Battlefront_episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "| EpisodeNumber   = 12 | Title           = Hello, World! … | ShortSummary    = The members of Libra gather to defend Leo as he rushes to reach the King of Despair in order to confront him, not only for Black and White's sake, but to save the city as well.",
+     "shows": "Events only: the episode is the Leo / King of Despair / Black and White confrontation; names no chapter.",
+     "lineage": "Wikipedia (en), the episode list read as wikitext through the MediaWiki parse API (one lineage with ja-WP under the protocol)"
+    },
+    {
+     "url": "https://www.animenewsnetwork.com/review/blood-blockade-battlefront/episode-12/.94063",
+     "quote": "Klaus steps up to the plate to beat Satan back without killing William. … Femt keeps prodding him with his cane … They'll flip a coin … Will is able to free himself from the King of Despair's control … Leo closes out his letter to Michaela with an apology",
+     "shows": "Events only: Klaus's fight with the King of Despair, Femt's coin game with Leo in the catacombs, White's ghost and Black's release, Leo's letter to his sister. Names no chapter.",
+     "lineage": "Anime News Network episode review, a plain fetch with a descriptive client name after its robots file"
+    }
+   ],
+   "sentence_after": null,
+   "reading": null,
+   "repairs": [],
+   "could_not_reach": [
+    {
+     "before": "(none: the run's first web request, made from the task's context file)",
+     "refused": "https://kekkai-sensen.fandom.com/robots.txt",
+     "would_show": "the robots file, then (through api.php) the Episode 12 page's chapter field and the Chapter 1 page's anime field: the fan wiki's per-episode chapter claim. It served a Cloudflare 'Just a moment...' challenge instead of the robots file; no page of the host was requested after it."
+    },
+    {
+     "before": "a web search results page (query: Kekkai Sensen anime episodes which manga chapters adapted ...)",
+     "refused": "https://myanimelist.net/stacks/45687",
+     "would_show": "a user-made per-episode chapter list for the series (the search snippet reads 'EP 11: Anime original' and 'EP 12: Anime original'; a snippet, cross-check only). Not requested: https://myanimelist.net/robots.txt lists ClaudeBot, Claude-Web and anthropic-ai under Disallow: /."
+    },
+    {
+     "before": "a web search results page (query: 血界戦線 アニメ 第12話 オリジナル 絶望王 ...)",
+     "refused": "https://anime.eiga.com/news/interview/15",
+     "would_show": "a possible staff interview on the original storyline. Not requested: https://anime.eiga.com/robots.txt has 'User-agent: ClaudeBot' with 'Disallow: /'."
+    }
+   ],
+   "for_sean": "Two things would settle it. (1) A per-episode statement of the chapters: the Kekkai Sensen fan wiki's Episode 12 page (kekkai-sensen.fandom.com/wiki/Episode_12, refused here) or a person reading ep 12 against manga vols 1-6; the pages read show only the anime-original King of Despair climax plus a two-character cameo from ch 1's TV show. (2) A form for the answer the pages point to: this batch's shape has no reading for an episode whose list holds no chapter (the check needs one row), so if you accept that ep 12 adapts nothing, the stored sentence would be emptied, not rewritten, and that is a call on the shape, not a research finding."
+  }
+ ],
+ "flags_for_sean": [
+  "ep 12 is stored filler and still carries START 1 / END 14 and a continue (C1) of 14 from the A3 and C1 rulings of 2026-08-23 ('S1 soft ceiling'); A1 says a filler row takes no anchor. The pages read here show ep 12 as the anime-original climax, which fits the filler type and not the anchor. Not a repair: the ask does not settle a sentence, and the ruling is yours to revisit.",
+  "ep 12's own type (filler) is consistent with every page read: no type flag.",
+  "Process: kekkai-sensen.fandom.com served a Cloudflare challenge to the robots request itself, so the series' one per-episode chapter source is unreadable to agents today; MyAnimeList and anime.eiga.com refuse ClaudeBot in robots.txt."
+ ]
+}

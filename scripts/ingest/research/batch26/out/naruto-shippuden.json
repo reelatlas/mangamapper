@@ -1,0 +1,326 @@
+{
+ "series_id": "naruto-shippuden",
+ "summary": "Both asks settle at medium on Narutopedia's chapter and episode pages read from the Internet Archive, matched against en-WP's episode summaries, it-WP's titles, Viz's novel blurbs and ja-WP. Ep 206 adapts 468 (closing scene), 469 (all but its Ao/Fu strand) and 470, so START moves 470 -> 468; ep 455's novel half is vol 2 (暗夜篇) and its ch-678 share is a sliver of frame.",
+ "lists": [
+  {
+   "episode": 206,
+   "sentence": "468-470",
+   "question": "The sentence says 468-470 but the stored START and END are 470 to 470, with no word to explain the gap and no jump in the list. Does ep 206 adapt 468, 469 and 470, or only 470 (ep 204's words graft a 470 beat forward into ep 204)?",
+   "answer": "settled",
+   "finding": "Ep 206 adapts all three: ch 468's closing scene (B's enka lesson with Sabu cut short by Kisame; the Kage talks and Sakura's arrival before it are in ep 205), ch 469 except its Ao/Fu strand (Fu's trap on Ao is in ep 207), and ch 470 (Sakura's insistence and exit, Sai's ink clone, Samehada eating B's attacks; the chapter's two debut techniques, Headbutt and Yosaku Cut, are ep 206's debuts). So the stored START 470 is wrong and START is 468; ep 204's ch-470 piece is the graft ruling A43 already records. Kinds tried: the wiki in other languages (Narutopedia's es/pl/fr editions sit on the refused naruto.fandom.com host; it-WP's chapter list, read), a chapter-by-chapter recap (only daddyjim.ai, an aggregator kept as cross-check), Viz's own pages (the novels' product pages, read; its chapter pages carry titles only), the publisher (Shueisha down or refused), then Narutopedia's chapter and episode pages from the Internet Archive.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20241011015944/https://naruto.fandom.com/wiki/The_Eight-Tails_and_the_Nine-Tails",
+     "quote": "The Kage agree to dedicate all necessary resources to protecting them both. Naruto's training with senjutsu is interrupted by the arrival of Sakura's group, so that she may speak with him. Meanwhile, B begins to learn how to become a better singer from Sabu. They are interrupted by the arrival of Kisame.",
+     "shows": "ch 468 closes on B's singing lesson with Sabu and Kisame's arrival; the chapter page's anime field reads 'Naruto Shippūden #205, Naruto Shippūden #206'",
+     "lineage": "archive of naruto.fandom.com (Narutopedia), captured 2024-10-11, read as the raw capture (id_) from web.archive.org; the live host refused at its robots file"
+    },
+    {
+     "url": "https://web.archive.org/web/20251119084555/https://naruto.fandom.com/wiki/Sakura%27s_Confession!!",
+     "quote": "Kisame and Killer B begin to fight. Elsewhere, the Fourth Raikage is put in charge of the Shinobi Alliance before he and the other Kage return to their villages to prepare for the battles ahead. Ao also continues his pursuit of Danzō, but he falls into a trap and his body is taken over by Fū Yamanaka.",
+     "shows": "ch 469 holds the fight's start, the Raikage made Alliance leader, Ao's fall to Fu's trap, then Sakura's confession",
+     "lineage": "archive of naruto.fandom.com (Narutopedia), captured 2025-11-19, read as the raw capture (id_) from web.archive.org; the live host refused at its robots file"
+    },
+    {
+     "url": "https://web.archive.org/web/20251120014318/https://naruto.fandom.com/wiki/Killer_B_vs._Kisame!!",
+     "quote": "Sakura leaves without another word. She then starts her own search for Sasuke, unaware that Sai is leaving behind an ink clone. Elsewhere, the battle between Kisame and Killer B starts to heat up. B tries various times to attack Kisame, but Kisame's Samehada absorbs his chakra before any of the attacks can connect.",
+     "shows": "ch 470's whole summary (Sakura's insistence and exit, Sai's clone, Samehada absorbing B's attacks); its debut list reads 'Headbutt' and 'Yosaku Cut'; anime field '#204, #206'",
+     "lineage": "archive of naruto.fandom.com (Narutopedia), captured 2025-11-20, read as the raw capture (id_) from web.archive.org; the live host refused at its robots file"
+    },
+    {
+     "url": "https://web.archive.org/web/20260109094745/https://naruto.fandom.com/wiki/Sakura%27s_Feelings",
+     "quote": "Unbeknownst to Sakura, Sai creates an ink clone that he leaves behind with Naruto, Yamato, and Kakashi.",
+     "shows": "ep 206 runs through ch 470's Sakura beats to Sai's ink clone; its synopsis opens on Mifune appointing the Raikage (ch 469) and ends on B's attacks devoured by Samehada and his headbutt; manga field 'Naruto Chapter #468, Naruto Chapter #469, Naruto Chapter #470'; debuts 'Headbutt' 'Yosaku Cut'",
+     "lineage": "archive of naruto.fandom.com (Narutopedia), captured 2026-01-09, read as the raw capture (id_) from web.archive.org; the live host refused at its robots file"
+    },
+    {
+     "url": "https://web.archive.org/web/20260210024200/https://naruto.fandom.com/wiki/The_Tailed_Beast_vs._The_Tailless_Tailed_Beast",
+     "quote": "Using his Mind Puppet Switch Cursed Seal Technique, Fū transfers his consciousness into a puppet he leaves lying in a tree, which he rigs to attack Ao",
+     "shows": "ch 469's Ao/Fu trap is in ep 207 (the technique is a debut on both the ch-469 page and the ep-207 page); the ep-207 manga field lists 471-473 only",
+     "lineage": "archive of naruto.fandom.com (Narutopedia), captured 2026-02-10, read as the raw capture (id_) from web.archive.org; the live host refused at its robots file"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Naruto:_Shippuden_season_10&prop=wikitext&format=json&formatversion=2&redirects=1",
+     "quote": "Ay is elected leader of First Shinobi Alliance and leaves to find and discipline his brother while the other Kage proceed to meet up with their respective feudal lords to inform them of the change of events. Meanwhile, Killer Bee meets with Sabu and proceeds to learn Enka when they are approached by Kisame and a fight soon breaks out.",
+     "shows": "events only, a second wording of ep 206: the Raikage's election and B's lesson cut short by Kisame",
+     "lineage": "en.wikipedia season 10 episode list, MediaWiki API (wikitext)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Naruto:_Shippuden_season_10&prop=wikitext&format=json&formatversion=2&redirects=1",
+     "quote": "Naruto finds Sakura with Kiba, Lee and Sai as she needs to talk to him.",
+     "shows": "events only: ep 205 ends on Sakura's group reaching Naruto, the ch-468 beat before the Sabu scene",
+     "lineage": "en.wikipedia season 10 episode list, MediaWiki API"
+    },
+    {
+     "url": "https://it.wikipedia.org/w/api.php?action=parse&page=Capitoli_di_Naruto&prop=wikitext&format=json&formatversion=2&redirects=1",
+     "quote": "* 469. {{nihongo|La dichiarazione di Sakura!|サクラの告白!!|Sakura no kokuhaku!!}}\n* 470. {{nihongo|Killer Bee contro Kisame!|キラービーVS鬼鮫!!|Kirābī VS Kisame!!}}",
+     "shows": "the chapters' Japanese titles, the same numbering as the archive's pages (469 Sakura's confession, 470 Killer B vs. Kisame); titles only",
+     "lineage": "it.wikipedia 'Capitoli di Naruto', MediaWiki API"
+    },
+    {
+     "url": "https://web.archive.org/web/20260109094745/https://naruto.fandom.com/wiki/Sakura%27s_Feelings",
+     "quote": "Meanwhile, Killer B attempts to train in enka with Sabu, but their session is crashed by Kisame, who had been sent to retrieve the Eight-Tails' jinchūriki.",
+     "shows": "ep 206 carries ch 468's closing scene",
+     "lineage": "archive of naruto.fandom.com (Narutopedia), captured 2026-01-09, read as the raw capture (id_) from web.archive.org; the live host refused at its robots file"
+    }
+   ],
+   "sentence_after": "468 (from Killer B's enka lesson with Sabu to Kisame's arrival), 469 (part: the Raikage made Alliance leader, Kisame and B begin to fight, Sakura's confession; its Ao/Fu trap is in ep 207), 470",
+   "reading": {
+    "episode": 206,
+    "sentence": "468 (from Killer B's enka lesson with Sabu to Kisame's arrival), 469 (part: the Raikage made Alliance leader, Kisame and B begin to fight, Sakura's confession; its Ao/Fu trap is in ep 207), 470",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 468,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "from Killer B's enka lesson with Sabu to Kisame's arrival",
+      "read_from": "468 (from Killer B's enka lesson with Sabu to Kisame's arrival)"
+     },
+     {
+      "chapter": 469,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "part: the Raikage made Alliance leader, Kisame and B begin to fight, Sakura's confession; its Ao/Fu trap is in ep 207",
+      "read_from": "469 (part: the Raikage made Alliance leader, Kisame and B begin to fight, Sakura's confession; its Ao/Fu trap is in ep 207)"
+     },
+     {
+      "chapter": 470,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "470"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "Mine: START moves 470 -> 468 (A10: the ch-468 share is a closing scene of unknown size, no sliver wording). Ch 470 is read whole on its full summary matched beat by beat to ep 206 and its two debut techniques; ep 204's ch-470 piece is a graft (A43) and changes nothing here. Ep 205's and ep 207's own sentences are not in this context."
+   },
+   "repairs": [
+    {
+     "episode": 206,
+     "field": "start_chapter",
+     "old": "470",
+     "new": "468",
+     "why": "Forced by this ask (the sentence 468-470 against START/END 470-470): the archive's ch 468 page closes on B's lesson with Sabu and Kisame's arrival and lists ep 206; ep 206's synopsis and en-WP's both carry that scene; A10 counts a leading partial of unknown size.",
+     "sources": [
+      {
+       "url": "https://web.archive.org/web/20241011015944/https://naruto.fandom.com/wiki/The_Eight-Tails_and_the_Nine-Tails",
+       "quote": "Meanwhile, B begins to learn how to become a better singer from Sabu. They are interrupted by the arrival of Kisame.",
+       "shows": "the scene is ch 468's",
+       "lineage": "archive of naruto.fandom.com (Narutopedia), captured 2024-10-11, read as the raw capture (id_) from web.archive.org; the live host refused at its robots file"
+      },
+      {
+       "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Naruto:_Shippuden_season_10&prop=wikitext&format=json&formatversion=2&redirects=1",
+       "quote": "Meanwhile, Killer Bee meets with Sabu and proceeds to learn Enka when they are approached by Kisame and a fight soon breaks out.",
+       "shows": "events only: the scene is in ep 206",
+       "lineage": "en.wikipedia season 10 episode list, MediaWiki API"
+      }
+     ]
+    }
+   ],
+   "could_not_reach": [
+    {
+     "before": "none: the first fetch of the task, made after reading the context file",
+     "refused": "https://naruto.fandom.com/robots.txt",
+     "would_show": "Narutopedia live; a Cloudflare 'Just a moment...' challenge. Its chapter and episode pages were then read from the Internet Archive under the protocol's archive clause (2026-12-16)"
+    },
+    {
+     "before": "https://en.wikipedia.org/w/api.php?action=parse&page=Naruto:_Shippuden_season_20&prop=wikitext&format=json&formatversion=2&redirects=1",
+     "refused": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Naruto_chapters_(Part_II)&prop=wikitext&format=json&formatversion=2&redirects=1",
+     "would_show": "en-WP's Part II volume list (titles, per-volume summaries); 'You are making too many requests to the API' twice, the second after a minute's wait"
+    },
+    {
+     "before": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/ (named in a web search result; not opened)",
+     "refused": "https://www.tv-tokyo.co.jp/robots.txt",
+     "would_show": "the broadcaster's synopses; 'User-agent: anthropic-ai' 'Disallow: /' — no page of the host, live or archived"
+    },
+    {
+     "before": "https://www.animefillerguide.com/ (none of its pages opened)",
+     "refused": "https://www.animefillerguide.com/robots.txt",
+     "would_show": "AFG's chapter column (cross-check only); 'User-agent: ClaudeBot' and 'User-agent: anthropic-ai' 'Disallow: /'"
+    },
+    {
+     "before": "https://www.s-manga.net/ (none of its pages opened)",
+     "refused": "https://www.s-manga.net/robots.txt",
+     "would_show": "Shueisha's comics site; 403 'The Amazon CloudFront distribution is configured to block access from your country.'"
+    }
+   ],
+   "for_sean": null
+  },
+  {
+   "episode": 455,
+   "sentence": "678 (Infinite-Tsukuyomi frame cutback only: Team 7 waiting under Susanoo, Sasuke pondering Itachi's memories) + Itachi Shinden novel (the massacre night: Shisui's eye, the coup, Tobi's help)",
+   "question": "Which volume of the Itachi Shinden novel does ep 455 adapt (the sentence writes none, while eps 451 and 458 write v1 and v2), and is 678's 'frame cutback only' a part of the chapter or a scrap?",
+   "answer": "settled",
+   "finding": "The novel is volume 2, 暗夜篇 / Book of Dark Night (Viz: Vol. 2, Midnight): Viz's blurb puts the Anbu mission, Shisui's death and the 'tragic night' in Vol. 2, ja-WP calls 暗夜篇 the Anbu-years book, and Narutopedia's ep 455 page sets the episode's Izumi death against 'Itachi Shinden: Book of Dark Night'. Ch 678 is a sliver here: the chapter's own beats (Sakura and Kakashi rebuffed, the dreams, the glow fading, Black Zetsu stabbing Madara) are in eps 451 and 458, while ep 455 carries only the chapter's situation as a frame, Team 7 waiting inside Susanoo for the light to pass. Kinds tried: the wiki in other languages (Narutopedia's es/pl/fr editions sit on the refused naruto.fandom.com host; it-WP's chapter list, read), a chapter-by-chapter recap (only daddyjim.ai, an aggregator kept as cross-check), Viz's own pages (the novels' product pages, read; its chapter pages carry titles only), the publisher (Shueisha down or refused), then Narutopedia's chapter and episode pages from the Internet Archive.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260206182754/https://naruto.fandom.com/wiki/My_Will_Is",
+     "quote": "The dreamscape of several shinobi are shown after which the glow from the moon fades allowing Team 7 to emerge from Susanoo's protection and confirming Black Zetsu's suspicions that they were unaffected by the genjutsu.",
+     "shows": "ch 678 is Team 7 inside Susanoo while the glow lasts, then the glow fading, Madara, and Black Zetsu's stab; its anime field reads 'Naruto Shippūden #429, Naruto Shippūden #450, Naruto Shippūden #451, Naruto Shippūden #455, Naruto Shippūden #458'",
+     "lineage": "archive of naruto.fandom.com (Narutopedia), captured 2026-02-06, read as the raw capture (id_) from web.archive.org; the live host refused at its robots file"
+    },
+    {
+     "url": "https://web.archive.org/web/20260206182754/https://naruto.fandom.com/wiki/My_Will_Is",
+     "quote": "Sakura tries to find out just what is going on outside Susanoo's protection, but Sasuke dismisses her, stating that she would be of no help either way.",
+     "shows": "ch 678's opening beat",
+     "lineage": "archive of naruto.fandom.com (Narutopedia), captured 2026-02-06, read as the raw capture (id_) from web.archive.org; the live host refused at its robots file"
+    },
+    {
+     "url": "https://web.archive.org/web/20251007192503/https://naruto.fandom.com/wiki/Moonlit_Night",
+     "quote": "Team 7 continues to wait for the light of the Infinite Tsukuyomi to subside. Sasuke continues to ponder about Itachi's memories.",
+     "shows": "ep 455's whole manga share is this frame (manga field 'Naruto Chapter #678'), then the memories",
+     "lineage": "archive of naruto.fandom.com (Narutopedia), captured 2025-10-07, read as the raw capture (id_) from web.archive.org; the live host refused at its robots file"
+    },
+    {
+     "url": "https://web.archive.org/web/20251007192503/https://naruto.fandom.com/wiki/Moonlit_Night",
+     "quote": "However, in Itachi Shinden: Book of Dark Night, Itachi kills Izumi himself.",
+     "shows": "the wiki sets ep 455's massacre-night event against Book of Dark Night (vol 2)",
+     "lineage": "archive of naruto.fandom.com (Narutopedia), captured 2025-10-07, read as the raw capture (id_) from web.archive.org; the live host refused at its robots file"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Naruto:_Shippuden_season_20&prop=wikitext&format=json&formatversion=2&redirects=1",
+     "quote": "Sakura asks Sasuke about what is happening outside, but he shuts her down. Kakashi tries speaking up, but is shut down as well.",
+     "shows": "events only: ch 678's opening beats are in ep 451 (en-WP's season-20 summaries read close to Narutopedia's own; counted as that lineage)",
+     "lineage": "en.wikipedia season 20 episode list, MediaWiki API"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Naruto:_Shippuden_season_20&prop=wikitext&format=json&formatversion=2&redirects=1",
+     "quote": "Meanwhile, back on the battlefield, the light of the Infinite Tsukuyomi fades and Sasuke dispels his Susanoo.",
+     "shows": "events only: the glow fading, ch 678's turn, is in ep 458",
+     "lineage": "en.wikipedia season 20 episode list, MediaWiki API"
+    },
+    {
+     "url": "https://www.viz.com/manga-books/novel/naruto-novels-volume-5-0/product/4989",
+     "quote": "Together with his sworn friend Shisui, Itachi takes on a mission to assassinate a spy in the village in order to join the Anbu. The rivalry between the Uchiha clan and the village grows ever more fierce, until finally death comes for his friend. Despairing at both his clan and the village, Itachi heads into the tragic night with his new eye and a fatal resolve.",
+     "shows": "the publisher's blurb of Vol. 2 (Midnight): the Anbu entry, Shisui's death and the massacre night",
+     "lineage": "Viz Media product page, plain fetch, meta description"
+    },
+    {
+     "url": "https://www.viz.com/manga-books/novel/naruto-novels-volume-4-0/product/4949",
+     "quote": "The birth of Sasuke, meeting his friend Shisui, the academy, genin, chunin, and then the Anbu—Itachi races down the path of glory toward his dream of becoming the first Uchiha Hokage, unaware of the darkness that lies ahead…",
+     "shows": "Vol. 1 (Daylight) stops before the darkness",
+     "lineage": "Viz Media product page, plain fetch (same lineage as Vol. 2's blurb)"
+    },
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-&prop=wikitext&format=json&formatversion=2&redirects=1",
+     "quote": "; NARUTO -ナルト- イタチ真伝 暗夜篇\n: 著 - 矢野隆・岸本斉史\n: {{ISBN|978-4-08-703380-9}}\n: イタチの暗部時代を描く物語。『NARUTO 疾風伝』の枠で当作の内容がアニメ化されている。",
+     "shows": "暗夜篇 tells Itachi's Anbu years (光明篇, the entry before it, his childhood)",
+     "lineage": "ja.wikipedia NARUTO -ナルト- article, MediaWiki API"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Naruto:_Shippuden_season_20&prop=wikitext&format=json&formatversion=2&redirects=1",
+     "quote": "Shisui entrusts Itachi with his remaining eye, and commits suicide, awakening Itachi's Mangekyō Sharingan.",
+     "shows": "events only: ep 455 holds Shisui's death and, later, the massacre night",
+     "lineage": "en.wikipedia season 20 episode list, MediaWiki API"
+    }
+   ],
+   "sentence_after": "678 (sliver: the frame of Team 7 waiting under Susanoo for the Infinite Tsukuyomi's light to subside; the chapter's beats are eps 451 and 458's) + Itachi Shinden novel v2 (the massacre night: Shisui's eye, the coup, Tobi's help)",
+   "reading": {
+    "episode": 455,
+    "sentence": "678 (sliver: the frame of Team 7 waiting under Susanoo for the Infinite Tsukuyomi's light to subside; the chapter's beats are eps 451 and 458's) + Itachi Shinden novel v2 (the massacre night: Shisui's eye, the coup, Tobi's help)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 678,
+      "extent": "few_pages",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "sliver: the frame of Team 7 waiting under Susanoo for the Infinite Tsukuyomi's light to subside; the chapter's beats are eps 451 and 458's",
+      "read_from": "678 (sliver: the frame of Team 7 waiting under Susanoo for the Infinite Tsukuyomi's light to subside; the chapter's beats are eps 451 and 458's)"
+     },
+     {
+      "chapter": null,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": "Itachi Shinden novel",
+      "volume": 2,
+      "note": "the massacre night: Shisui's eye, the coup, Tobi's help",
+      "read_from": "Itachi Shinden novel v2 (the massacre night: Shisui's eye, the coup, Tobi's help)"
+     }
+    ],
+    "left_out": [
+     {
+      "chapter": 7,
+      "why": "Team 7: a team's name, not a chapter"
+     },
+     {
+      "chapter": 458,
+      "why": "an episode number (ep 458 holds ch 678's glow fading and Black Zetsu's stab), not a chapter"
+     }
+    ],
+    "question": null,
+    "remark": "Mine: the novel row is another work's volume, read as written; ja-WP says the anime's Itachi arc follows the novels only at its opening and ending, so 'whole' here is the sentence's reading, not a claim that all of vol 2 is animated. T26 (Sean 2026-08-26, re-ruled 2026-09-05) already rules the novel a side_source; the ch-678 sliver bears on its 'ep 455 stays mixed', put in flags."
+   },
+   "repairs": [],
+   "could_not_reach": [
+    {
+     "before": "none: the first fetch of the task, made after reading the context file",
+     "refused": "https://naruto.fandom.com/robots.txt",
+     "would_show": "Narutopedia live; a Cloudflare 'Just a moment...' challenge. Its chapter and episode pages were then read from the Internet Archive under the protocol's archive clause (2026-12-16)"
+    },
+    {
+     "before": "https://en.wikipedia.org/w/api.php?action=parse&page=Naruto:_Shippuden_season_20&prop=wikitext&format=json&formatversion=2&redirects=1",
+     "refused": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Naruto_chapters_(Part_II)&prop=wikitext&format=json&formatversion=2&redirects=1",
+     "would_show": "en-WP's Part II volume list (titles, per-volume summaries); 'You are making too many requests to the API' twice, the second after a minute's wait"
+    },
+    {
+     "before": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/ (named in a web search result; not opened)",
+     "refused": "https://www.tv-tokyo.co.jp/robots.txt",
+     "would_show": "the broadcaster's synopses; 'User-agent: anthropic-ai' 'Disallow: /' — no page of the host, live or archived"
+    },
+    {
+     "before": "https://www.animefillerguide.com/ (none of its pages opened)",
+     "refused": "https://www.animefillerguide.com/robots.txt",
+     "would_show": "AFG's chapter column (cross-check only); 'User-agent: ClaudeBot' and 'User-agent: anthropic-ai' 'Disallow: /'"
+    },
+    {
+     "before": "https://www.s-manga.net/ (none of its pages opened)",
+     "refused": "https://www.s-manga.net/robots.txt",
+     "would_show": "Shueisha's comics site; 403 'The Amazon CloudFront distribution is configured to block access from your country.'"
+    },
+    {
+     "before": "https://ja.wikipedia.org/w/api.php?action=parse&page=NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-&prop=wikitext&format=json&formatversion=2&redirects=1",
+     "refused": "https://j-books.shueisha.co.jp/robots.txt",
+     "would_show": "Shueisha's JUMP j BOOKS blurbs for 光明篇 / 暗夜篇; 'User-Agent: *' 'Disallow: /'"
+    },
+    {
+     "before": "https://www.shueisha.co.jp/robots.txt (allowed)",
+     "refused": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-703380-9",
+     "would_show": "Shueisha's book page for 暗夜篇; HTTP 503 'メンテナンスのお知らせ' (光明篇's the same)"
+    }
+   ],
+   "for_sean": null
+  }
+ ],
+ "flags_for_sean": [
+  "ep 455 (stored mixed; T26/T6 record 'ep 455 stays mixed (disputed ch-678 frame)'): the archive's pages make its ch-678 tie a sliver of frame whose beats are eps 451/458's; under T28 that reads filler + side_source{Itachi Shinden 暗夜篇} + graft{678}, and the row's START/END 678 would be position-less (A44). Yours to re-rule.",
+  "ep 207 (stored 471-473, not asked): ch 469's Ao/Fu trap (Fu's Mind Puppet Switch Cursed Seal Technique on Ao) is in ep 207 on the archive's ep-207 page and en-WP; its sentence names no 469.",
+  "ep 205 (not in this context): the archive's ch 468 page lists eps 205 and 206; ch 468's Kage talks and Sakura's arrival are ep 205's."
+ ]
+}
