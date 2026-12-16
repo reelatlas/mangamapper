@@ -9,6 +9,8 @@ import {
   checkFolders,
   checkReading,
   couldName,
+  extentsByPages,
+  namesOf,
   stretchOf,
   volumesWritten,
   readPacketSource,
@@ -69,6 +71,7 @@ const wtReading = (): Reading => ({
   ])],
 });
 /** the failures of a reading of one list, flattened */
+const upTo = (a: number, b: number) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 const failuresOf = (p: Packet, r: unknown) => { const c = checkReading(p, r); return [...c.failures, ...c.lists.flatMap((l) => l.failures)]; };
 /** a broken copy of the passing reading: `edit` changes its one list */
 const broken = (edit: (l: ReadingList) => void, p = wtPacket(), r = wtReading()) => { edit(r.lists[0]); return failuresOf(p, r); };
@@ -173,7 +176,7 @@ describe('what a sentence could name', () => {
   });
   it('a span counts where both its ends are named, a parenthesis between the first and the dash', () => {
     const { named, could } = couldName('24 (2nd half)-28');
-    expect(named).toEqual([24, 28]);
+    expect(named).toEqual([24, 25, 26, 27, 28]); // builder Y, decision 4: every whole number of a worded span is answered
     expect([25, 26, 27].map(could)).toEqual([true, true, true]);
     expect([23, 29, 2].map(could)).toEqual([false, false, false]);
   });
@@ -200,7 +203,7 @@ describe('the check: a passing reading', () => {
     const cases: [string, ReadingRow[], ReadingList['left_out']][] = [
       ['78, 80-81 (ch 79 held back to ep 32)', [row(78, '78'), row(80, '80-81'), row(81, '80-81')], [{ chapter: 79, why: 'held back to ep 32' }]],
       ['58 (last 5 pages), 59-60', [row(58, '58 (last 5 pages)', { extent: 'few_pages' }), row(59, '59-60'), row(60, '59-60')], [{ chapter: 5, why: 'a count of pages' }]],
-      ['34.5, 60, 61 (p.1-12), 67 (p.1-2)', [row(34.5, '34.5'), row(60, '60'), row(61, '61 (p.1-12)', { extent: 'partially_adapted', pages_from: 1, pages_to: 12 }), row(67, '67 (p.1-2)', { extent: 'few_pages', pages_from: 1, pages_to: 2 })], []],
+      ['34.5, 60, 61 (p.1-12), 67 (p.1-2)', [row(34.5, '34.5'), row(60, '60'), row(61, '61 (p.1-12)', { extent: 'partially_adapted', pages_from: 1, pages_to: 12 }), row(67, '67 (p.1-2)', { extent: 'partially_adapted', pages_from: 1, pages_to: 2 })], []],
       ['126 (+ grafted 129)', [row(126, '126'), row(129, 'grafted 129', { extent: 'moved_scene' })], []],
     ];
     for (const [s, rows, left_out] of cases) {
@@ -342,18 +345,18 @@ describe('the check, tightened and loosened on the blind read (the session\'s de
     const rows = [row(78, '78'), row(80, '80-81'), row(81, '80-81')];
     only(failuresOf(packet([list(1, s)]), { series_id: 'wt', lists: [answer(1, s, rows, { left_out: [{ chapter: 79, why: 'held back', episode: 32 } as never] })] }), /left_out chapter 79: the field "episode" is not in the contract/);
   });
-  it('6: one page end alone is allowed; a row with pages is not whole', () => {
+  it('6: one page end alone is allowed; a row with pages may be whole (builder Y, decision 7)', () => {
     expect(failuresOf(sp(), sr([], { extent: 'partially_adapted', pages_from: 16 }))).toEqual([]);
     expect(failuresOf(sp(), sr([], { extent: 'partially_adapted', pages_to: 6 }))).toEqual([]);
-    only(failuresOf(sp(), sr([], { pages_from: 16 })), /row 2 \(chapter 158\): a row with pages is not whole/);
+    expect(failuresOf(sp(), sr([], { pages_from: 106, pages_to: 146 }))).toEqual([]); // `6 (complete — pp.106-146)`
   });
   it('7: every whole-number field below 2,147,483,648', () => {
     const big = 2 ** 31;
-    only(failuresOf(sp(), sr([], { extent: 'few_pages', pages_from: big })), /pages_from must be a whole page number from 1 up, below 2,147,483,648/);
-    only(failuresOf(sp(), sr([], { extent: 'few_pages', pages_to: big })), /pages_to must be a whole page number from 1 up, below 2,147,483,648/);
+    only(failuresOf(sp(), sr([], { extent: 'partially_adapted', pages_from: big })), /pages_from must be a whole page number from 1 up, below 2,147,483,648/);
+    only(failuresOf(sp(), sr([], { extent: 'partially_adapted', pages_to: big })), /pages_to must be a whole page number from 1 up, below 2,147,483,648/);
     only(failuresOf(sp(), sr([], { volume: big })), /volume must be a whole number below 2,147,483,648/);
     only(failuresOf(sp(), sr([], { reshown: true, first_episode: big })), /first_episode must be a whole episode number from 0 up, below 2,147,483,648/);
-    expect(failuresOf(sp(), sr([], { extent: 'few_pages', pages_from: big - 1, pages_to: big - 1, volume: big - 1 }))).toEqual([]);
+    expect(failuresOf(sp(), sr([], { extent: 'partially_adapted', pages_from: big - 1, pages_to: big - 1, volume: big - 1 }))).toEqual([]);
     const r = sr(); r.lists[0].episode = big;
     expect(failuresOf(sp(), r)).toContain('answer 1: episode 2147483648 is not a whole number from 0 up, below 2,147,483,648');
   });
@@ -416,6 +419,119 @@ describe('the check, third round: one reading of spans, the converter\'s', () =>
     expect(r([vrow(2, 'Volumes 2-3'), vrow(3, 'Volumes 2-3')])).toEqual([]);
     only(r([vrow(2, 'Volumes 2-3'), vrow(3, 'novel')]), /row 3 \(volume 3\): read_from "novel" does not hold volume 3 after a volume word/);
     expect(r([vrow(2, 'Volumes 2-3'), vrow(3, 'Volumes 2-3'), vrow(4, 'Volumes 2-3')])[0]).toMatch(/row 4 \(volume 4\): the sentence writes no volume 4/);
+  });
+});
+
+describe('builder Y: the check on the places (decisions 3 to 9)', () => {
+  const only = (fs: string[], words: RegExp) => { expect(fs.length, fs.join(' | ')).toBe(1); expect(fs[0]).toMatch(words); };
+  const P = (c: number, from: string, o: Partial<ReadingRow> = {}): ReadingRow => row(c, from, o);
+  const read = (s: string, rows: ReadingRow[], left_out: ReadingList['left_out'] = [], episode = 30) =>
+    failuresOf(packet([list(episode, s)]), { series_id: 'wt', lists: [answer(episode, s, rows, { left_out })] });
+
+  it('3: a row\'s chapter is named at a place inside its read_from, where the stretch stands (a page list names nothing)', () => {
+    const s = '14 (p.10-19), 15';
+    const pages = P(14, '14 (p.10-19)', { extent: 'partially_adapted', pages_from: 10, pages_to: 19 });
+    expect(read(s, [pages, P(15, '15')])).toEqual([]);
+    only(read(s, [pages, P(15, '10-19')]), /row 2 \(chapter 15\): read_from "10-19" does not name chapter 15 where it stands in the sentence/);
+    // the same stretch twice: one place is a page, the other the chapter
+    expect(read('20 (p.5), 5', [P(20, '20 (p.5)', { extent: 'partially_adapted', pages_from: 5, pages_to: 5 }), P(5, '5')])).toEqual([]);
+    only(read('20 (p.5), 5', [P(20, '20 (p.5)', { extent: 'partially_adapted', pages_from: 5, pages_to: 5 }), P(5, '(p.5)')]), /read_from "\(p.5\)" does not name chapter 5/);
+    expect(namesOf(s).namings.map((n) => [n.text, n.from, n.to])).toEqual([['14', 0, 2], ['15', 14, 16]]);
+  });
+  it('4: every whole number of a named span is answered, a worded span too', () => {
+    only(read('24 (2nd half)-28', [P(24, '24 (2nd half)', { extent: 'partially_adapted' }), P(28, '28')]), /the sentence names 25, 26, 27, neither a row nor left out/);
+    expect(read('24 (2nd half)-28', [24, 25, 26, 27, 28].map((c) => P(c, '24 (2nd half)-28')))).toEqual([]);
+  });
+  it('4: a decimal removes no whole number a span names', () => {
+    const s = '10-20, 15.5';
+    const span = upTo(10, 20).map((c) => P(c, '10-20'));
+    expect(read(s, [...span, P(15.5, '15.5')])).toEqual([]);
+    only(read(s, [...span.filter((r) => r.chapter !== 15), P(15.5, '15.5')]), /the sentence names 15, neither a row nor left out/);
+    expect(couldName(s).named).toEqual([...upTo(10, 15), 15.5, ...upTo(16, 20)]);
+  });
+  it('4: a span that starts on a decimal names it, and the whole numbers after, never its integer part', () => {
+    const s = '10.5-12';
+    expect(couldName(s).named).toEqual([10.5, 11, 12]);
+    expect(read(s, [10.5, 11, 12].map((c) => P(c, s)))).toEqual([]);
+    expect(read(s, [10, 10.5, 11, 12].map((c) => P(c, s)))).toContain('row 1 (chapter 10): the sentence does not name chapter 10; a row holds only a chapter its words name (a page span names no chapter)');
+    expect(couldName('56.5').named).toEqual([56.5]);
+    expect(couldName('56.5').could(56)).toBe(false);
+  });
+  it('4: a span of more than 10,000 chapters is no list\'s', () => {
+    expect(read('1-20000', [P(1, '1-20000'), P(20000, '1-20000')])).toContain('the sentence writes "1-20000", a span of more than 10,000 chapters; no list is that long: answer needs_research with the question');
+  });
+  it('5: a row counted in volumes answers for its volume only, never for a chapter', () => {
+    const s = '12, vol 12';
+    only(read(s, [row(null, 'vol 12', { volume: 12 })]), /the sentence names 12, neither a row nor left out/);
+    expect(read(s, [P(12, '12'), row(null, 'vol 12', { volume: 12 })])).toEqual([]);
+    expect(couldName('10, novel Volumes 2-3').named).toEqual([10]); // decision 2: the plural is set aside
+  });
+  it('6: the same chapter twice passes where the two are read from different places', () => {
+    const s = '40 (part), 38, 40 (end)';
+    const part = { extent: 'partially_adapted' as const };
+    expect(read(s, [P(40, '40 (part)', part), P(38, '38'), P(40, '40 (end)', part)])).toEqual([]);
+    only(read(s, [P(40, '40 (part)', part), P(38, '38'), P(40, '40 (part)', part)]), /rows 1 and 3 are chapter 40 twice with the same pages, extent, reshown, first_episode and work, read from the same place/);
+    // the same stretch written twice is two places; a third row has none left
+    expect(read('40, 41, 40', [P(40, '40'), P(41, '41'), P(40, '40')])).toEqual([]);
+    only(read('40, 41, 40', [P(40, '40'), P(41, '41'), P(40, '40'), P(40, '40')]), /rows 1 and 4 are chapter 40 twice/);
+  });
+  it('7: a row with pages may be whole', () => {
+    const s = '6 (complete — pp.106-146)';
+    expect(read(s, [P(6, s, { pages_from: 106, pages_to: 146 })])).toEqual([]);
+  });
+  it('8: the check of one list is linear in its rows: 9,999 rows in under two seconds', () => {
+    const many = upTo(1, 9999);
+    const commas = many.join(', ');
+    let t = performance.now();
+    expect(read(commas, many.map((c) => P(c, String(c))), [], 10_000)).toEqual([]);
+    expect(performance.now() - t).toBeLessThan(2000);
+    t = performance.now();
+    expect(read('1-9999', many.map((c) => P(c, '1-9999')), [], 10_000)).toEqual([]);
+    expect(performance.now() - t).toBeLessThan(2000);
+    t = performance.now();
+    expect(read(commas, many.map((c) => P(c, commas)), [], 10_000)).toEqual([]);
+    expect(performance.now() - t).toBeLessThan(2000);
+  });
+  it('9: a reading never writes few_pages on a row with pages: the lib decides', () => {
+    const s = '58 (last 5 pages), 59, 60 (p.1-3)';
+    const rows = [P(58, '58 (last 5 pages)', { extent: 'few_pages' }), P(59, '59'), P(60, '60 (p.1-3)', { extent: 'partially_adapted', pages_from: 1, pages_to: 3 })];
+    expect(read(s, rows, [{ chapter: 5, why: 'a count of pages' }])).toEqual([]);
+    rows[2].extent = 'few_pages';
+    only(read(s, rows, [{ chapter: 5, why: 'a count of pages' }]), /row 3 \(chapter 60\): few_pages is not written on a row with pages; the lib decides it from the page count/);
+    only(read('60 (p.3)', [P(60, '60 (p.3)', { extent: 'few_pages', pages_from: 3 })]), /few_pages is not written on a row with pages/);
+  });
+});
+
+describe('builder Y: five pages or fewer is the lib\'s (decision 9)', () => {
+  const pg = (c: number, from: number | null, to: number | null, o: Partial<ReadingRow> = {}) => row(c, String(c), { extent: 'partially_adapted', pages_from: from, pages_to: to, ...o });
+  const whole = (c: number) => row(c, String(c));
+  it('a chapter of five pages or fewer at the list\'s edge is few_pages; inside, or longer, it stays', () => {
+    expect(extentsByPages([pg(67, 1, 2)])).toEqual(['few_pages']);
+    expect(extentsByPages([whole(12), whole(13), pg(14, 1, 3)])).toEqual(['whole', 'whole', 'few_pages']);
+    expect(extentsByPages([pg(14, 18, 22), whole(15), whole(16)])).toEqual(['few_pages', 'whole', 'whole']);
+    expect(extentsByPages([whole(12), pg(13, 1, 3), whole(14)])).toEqual(['whole', 'partially_adapted', 'whole']);
+    expect(extentsByPages([pg(14, 1, 6), whole(15)])).toEqual(['partially_adapted', 'whole']);
+  });
+  it('counts a chapter\'s pages together, over every row of it', () => {
+    expect(extentsByPages([pg(14, 1, 3), pg(14, 9, 10), whole(15)])).toEqual(['few_pages', 'few_pages', 'whole']);
+    expect(extentsByPages([pg(14, 1, 3), pg(14, 9, 11), whole(15)])).toEqual(['partially_adapted', 'partially_adapted', 'whole']);
+    expect(extentsByPages([pg(14, 1, 3), whole(15), pg(14, 9, 10)])).toEqual(['few_pages', 'whole', 'few_pages']); // first and last
+  });
+  it('needs both page ends on every row, and leaves what the words gave', () => {
+    expect(extentsByPages([pg(14, 3, null), whole(15)])).toEqual(['partially_adapted', 'whole']);
+    expect(extentsByPages([pg(14, 1, 3), pg(14, null, null), whole(15)])).toEqual(['partially_adapted', 'partially_adapted', 'whole']);
+    expect(extentsByPages([pg(14, 1, 3, { extent: 'whole' }), whole(15)])).toEqual(['whole', 'whole']);
+    expect(extentsByPages([pg(14, 1, 3, { extent: 'moved_scene' }), whole(15)])).toEqual(['moved_scene', 'whole']);
+    expect(extentsByPages([pg(14, 1, 3, { reshown: true }), whole(15)])).toEqual(['partially_adapted', 'whole']);
+  });
+  it('another work\'s chapter is a chapter of its own', () => {
+    expect(extentsByPages([whole(45), pg(45, 1, 2, { work: 'Kanna' })])).toEqual(['whole', 'few_pages']);
+    expect(extentsByPages([pg(45, 1, 2), whole(46), row(45, '45', { work: 'Kanna' })])).toEqual(['few_pages', 'whole', 'whole']);
+  });
+  it('rowsFromReading stores it', () => {
+    const s = '12, 13 (p.1-4)';
+    const r: Reading = { series_id: 'wt', lists: [answer(9, s, [whole(12), row(13, '13 (p.1-4)', { extent: 'partially_adapted', pages_from: 1, pages_to: 4 })])] };
+    expect(rowsFromReading(packet([list(9, s)]), r, 'v.json').lists[0].rows.map((x) => [x.chapter, x.extent, x.pages_from, x.pages_to])).toEqual([[12, 'whole', null, null], [13, 'few_pages', 1, 4]]);
   });
 });
 

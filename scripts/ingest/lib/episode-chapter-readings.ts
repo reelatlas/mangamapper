@@ -216,77 +216,94 @@ const LEFT_OUT_FIELDS = ['chapter', 'why', 'work'];
 
 // ————————————————————————————————— what a sentence could name
 
-const NUMBER = String.raw`\d+(?:\.\d+)?`;
-/** every number written, whole: `34.5` is one number, `p.10` writes 10 */
-const WRITTEN = new RegExp(NUMBER, 'g');
-/** THE WORDED SPAN, the one span this file reads itself (every plain span is the converter's, read through
- * chaptersNamedAnywhere): a number, one parenthesis, then a hyphen or an en dash touching both the closing parenthesis
- * and the next number (`24 (2nd half)-28`, `20 (cont.)-23`, `12 (recap)–15`); never an em dash, never a space at the
- * dash; both ends must be numbers the greedy reading names (the session's decision of 2026-12-16, third round) */
-const WORDED_SPAN = new RegExp(String.raw`(?<!\d)(?<!\d\.)(${NUMBER})\s*\([^()]*\)[-–](${NUMBER})(?![\d])`, 'g');
 /** a volume number written after a volume word (`vol`, `vol.`, `vols`, `vols.`, `volume`, `volumes`, or a `v` touching
  * it), or a span of them (`vol 1-3` names 1, 2 and 3) */
 const VOLUME = /(?:\b(?:vols?\.?|volumes?)\s*|\bv)(\d+)(?:\s*[-–—]\s*(\d+))?(?!\d)/gi;
-/** the widest stretch between two written numbers whose whole numbers are tried, one by one, for the must-answer side
- * (`named`); wider, nothing between them is asked for (it errs toward passing; `could` is never bounded) */
-const ENUMERATE_LIMIT = 10_000;
+/** the most whole numbers one span may name: a span wider is no list's (the check fails it, and the list goes to
+ * research); a span of volumes that wide names its two ends */
+export const SPAN_LIMIT = 10_000;
 
-const numbersOf = (s: string) => (s.match(WRITTEN) ?? []).map(Number);
 /** the volume numbers a stretch writes after a volume word, every one of a span */
 export function volumesWritten(s: string): Set<number> {
   const out = new Set<number>();
   for (const m of s.matchAll(VOLUME)) {
     const a = Number(m[1]), b = m[2] === undefined ? a : Number(m[2]);
-    if (b < a || b - a > ENUMERATE_LIMIT) { out.add(a); out.add(b); continue; }
+    if (b < a || b - a > SPAN_LIMIT) { out.add(a); out.add(b); continue; }
     for (let n = a; n <= b; n++) out.add(n);
   }
   return out;
 }
 
-/** the chapters a sentence could name, the check's two sides (the session's decisions of 2026-12-16, third round).
- * `could(c)`: a whole number passes where chaptersNamedAnywhere (the converter's greedy reading, imported, never
- * copied) names it, which covers every plain span and leaves out a span of pages, or where it lies inside a worded
- * span (WORDED_SPAN); a number that is not whole only where the sentence writes it out (`34.5`). `named`: the numbers
- * the sentence writes, and the whole numbers between them, that `could` holds and the greedy reading names: each must
- * be a row or be left out with a why. So a number it names that is not a chapter (`last 5 pages`, `S1`) is answered */
-export function couldName(sentence: string): { could: (chapter: number) => boolean; named: number[] } {
-  const greedy = chaptersNamedAnywhere(sentence);
-  const written = numbersOf(sentence);
-  const decimals = new Set(written.filter((n) => !Number.isInteger(n)));
-  const worded: [number, number][] = [];
-  for (const m of sentence.matchAll(WORDED_SPAN)) {
-    const a = Number(m[1]), b = Number(m[2]);
-    if (greedy.has(a) && greedy.has(b) && a <= b) worded.push([a, b]);
-  }
-  const could = (c: number) => (Number.isInteger(c) ? greedy.has(c) || worded.some(([a, b]) => a <= c && c <= b) : decimals.has(c));
-  // the candidates for the must-answer side: every number written, and the whole numbers between two numbers written
-  // next to each other; which of them the sentence names is the greedy reading's word alone. A whole number the greedy
-  // reading names only as a decimal's integer part (`34.5` holds 34) is never asked for unless it is written itself
-  // (it errs toward passing: `30-40, 34.5` does not ask for 34)
-  const candidates = new Set(written);
-  for (let k = 0; k + 1 < written.length; k++) {
-    const lo = Math.min(written[k], written[k + 1]), hi = Math.max(written[k], written[k + 1]);
-    if (hi - lo <= ENUMERATE_LIMIT) for (let n = Math.ceil(lo); n <= Math.floor(hi); n++) candidates.add(n);
-  }
-  const writtenSet = new Set(written);
-  for (const d of decimals) if (!writtenSet.has(Math.floor(d))) candidates.delete(Math.floor(d));
-  const named = [...candidates].filter((c) => greedy.has(c)).sort((x, y) => x - y);
-  return { could, named };
+/** one thing the sentence names, where it stands (`from` its first character, `to` after its last), and every chapter
+ * it names: a number names itself as written (`34.5` names 34.5, never 34); a span names its ends as written and every
+ * whole number between (`10.5-12` names 10.5, 11 and 12, never 10) */
+export type Naming = { from: number; to: number; values: number[]; text: string };
+/** what a sentence names, the check's one reading (RM78 step 3, builder Y, decisions 3 and 4): the places of
+ * chaptersNamedAnywhere (the converter's greedy reading, imported, never copied), and THE WORDED SPAN, the one span this
+ * file reads itself: two places with one parenthesis between, then a hyphen or an en dash touching the closing
+ * parenthesis and the next place (`24 (2nd half)-28`, `20 (cont.)-23`, `12 (recap)–15`; never an em dash, never a space
+ * at the dash), its low end before its high. `could(c)`: some naming names c. `named`: every chapter some naming names,
+ * each a row or left out with a why, so a number it names that is not a chapter (`last 5 pages`, `S1`) is answered.
+ * `at(c)`: the namings that name c. `tooWide`: each span of more than SPAN_LIMIT whole numbers, in words */
+export type SentenceNames = { namings: Naming[]; could: (chapter: number) => boolean; named: number[]; at: (chapter: number) => Naming[]; tooWide: string[] };
+const WORDED_GAP = /^\s*\([^()]*\)[-–]$/;
+export function namesOf(sentence: string): SentenceNames {
+  const { places } = chaptersNamedAnywhere(sentence);
+  const namings: Naming[] = [], tooWide: string[] = [];
+  const span = (lo: number, hi: number, from: number, to: number) => {
+    const text = sentence.slice(from, to);
+    const first = Math.ceil(lo), last = Math.floor(hi);
+    if (last - first + 1 > SPAN_LIMIT) { tooWide.push(text); namings.push({ from, to, values: [lo, hi], text }); return; }
+    const values: number[] = [];
+    if (!Number.isInteger(lo)) values.push(lo);
+    for (let n = first; n <= last; n++) values.push(n);
+    if (!Number.isInteger(hi) && hi !== lo) values.push(hi);
+    namings.push({ from, to, values, text });
+  };
+  places.forEach((p, k) => {
+    if (p.kind === 'number') namings.push({ from: p.from, to: p.to, values: [p.value], text: sentence.slice(p.from, p.to) });
+    else span(p.lo, p.hi, p.from, p.to);
+    const q = places[k + 1];
+    if (!q || !WORDED_GAP.test(sentence.slice(p.to, q.from))) return;
+    const lo = p.kind === 'number' ? p.value : p.hi, hi = q.kind === 'number' ? q.value : q.lo;
+    if (lo <= hi) span(lo, hi, p.from, q.to);
+  });
+  const of = new Map<number, Naming[]>();
+  for (const n of namings) for (const v of new Set(n.values)) of.set(v, [...(of.get(v) ?? []), n]);
+  return { namings, could: (c) => of.has(c), named: [...of.keys()].sort((x, y) => x - y), at: (c) => of.get(c) ?? [], tooWide };
 }
+/** the two sides of namesOf, as the tests and the first builds read them */
+export const couldName = (sentence: string): { could: (chapter: number) => boolean; named: number[] } => {
+  const n = namesOf(sentence);
+  return { could: n.could, named: n.named };
+};
 
-/** a stretch of the sentence that cuts no number: some place it stands where the character before it and the character
- * after it are neither digits nor a dot between digits (`7-160` cuts `157-160`) */
-export function stretchOf(sentence: string, stretch: string): boolean {
-  const digit = (ch: string | undefined) => ch !== undefined && ch >= '0' && ch <= '9';
-  for (let i = sentence.indexOf(stretch); i >= 0; i = sentence.indexOf(stretch, i + 1)) {
-    const j = i + stretch.length;
-    const before = sentence[i - 1], after = sentence[j];
-    const cutBefore = digit(before) || (before === '.' && digit(sentence[i - 2]) && digit(sentence[i]));
-    const cutAfter = digit(after) || (after === '.' && digit(sentence[j - 1]) && digit(sentence[j + 1]));
-    if (!cutBefore && !cutAfter) return true;
-  }
-  return false;
+const digit = (ch: string | undefined) => ch !== undefined && ch >= '0' && ch <= '9';
+/** a stretch standing at `i` cuts no number: the character before it and the character after it are neither digits nor
+ * a dot between digits (`7-160` cuts `157-160`) */
+const cutsNone = (sentence: string, i: number, length: number) => {
+  const j = i + length, before = sentence[i - 1], after = sentence[j];
+  const cutBefore = digit(before) || (before === '.' && digit(sentence[i - 2]) && digit(sentence[i]));
+  const cutAfter = digit(after) || (after === '.' && digit(sentence[j - 1]) && digit(sentence[j + 1]));
+  return !cutBefore && !cutAfter;
+};
+/** every place a stretch stands in the sentence: `all` its starts, `whole` the starts where it cuts no number */
+export function placesOf(sentence: string, stretch: string): { all: number[]; whole: number[] } {
+  const all: number[] = [];
+  if (stretch) for (let i = sentence.indexOf(stretch); i >= 0; i = sentence.indexOf(stretch, i + 1)) all.push(i);
+  return { all, whole: all.filter((i) => cutsNone(sentence, i, stretch.length)) };
 }
+/** a stretch of the sentence that cuts no number, at some place it stands */
+export const stretchOf = (sentence: string, stretch: string): boolean => placesOf(sentence, stretch).whole.length > 0;
+/** the starts, among `whole` (sorted), of a stretch `length` long that holds the naming whole */
+const holding = (whole: readonly number[], length: number, n: Naming): number[] => {
+  const lo = n.to - length, hi = n.from;
+  let a = 0, b = whole.length;
+  while (a < b) { const m = (a + b) >> 1; if (whole[m] < lo) a = m + 1; else b = m; }
+  const out: number[] = [];
+  for (let k = a; k < whole.length && whole[k] <= hi; k++) out.push(whole[k]);
+  return out;
+};
 
 // ————————————————————————————————— the check
 
@@ -308,10 +325,18 @@ const BELOW = '2,147,483,648';
 const extraFields = (o: Record<string, unknown>, fields: string[], where: string) =>
   Object.keys(o).filter((k) => !fields.includes(k)).map((k) => `${where}: the field ${JSON.stringify(k)} is not in the contract; remove it (anything to say goes in remark)`);
 
-/** one row of a list: every field of the contract, each held to the column it lands in */
-function rowFailures(row: unknown, n: number, list: PacketList): string[] {
+/** the places a list's read_from stretches stand, each found once a list (the check of a list is linear in its rows) */
+type Stretches = (stretch: string) => { all: number[]; whole: number[] };
+const stretchesOf = (sentence: string): Stretches => {
+  const seen = new Map<string, { all: number[]; whole: number[] }>();
+  return (x) => { let got = seen.get(x); if (!got) seen.set(x, (got = placesOf(sentence, x))); return got; };
+};
+
+/** one row of a list: every field of the contract, each held to the column it lands in. `at`: the places in the
+ * sentence where its read_from stands and holds what the row names (its chapter, or its volume) */
+function rowFailures(row: unknown, n: number, list: PacketList, names: SentenceNames, stretches: Stretches): { failures: string[]; at: number[] } {
   const at = `row ${n}`;
-  if (!isObj(row)) return [`${at} is not an object: write each row as { chapter, extent, pages_from, pages_to, reshown, first_episode, work, volume, note, read_from }`];
+  if (!isObj(row)) return { failures: [`${at} is not an object: write each row as { chapter, extent, pages_from, pages_to, reshown, first_episode, work, volume, note, read_from }`], at: [] };
   const c = row.chapter, v = row.volume;
   const me = isNum(c) ? `${at} (chapter ${c})` : c === null && isInt(v) ? `${at} (volume ${v})` : at;
   const out: string[] = extraFields(row, ROW_FIELDS, me);
@@ -324,7 +349,8 @@ function rowFailures(row: unknown, n: number, list: PacketList): string[] {
     if (!nullOr(row[k], (x) => isWhole(x, 1))) out.push(`${me}: ${k} must be a whole page number from 1 up, below ${BELOW}, or null, not ${JSON.stringify(row[k])}`);
   }
   if (isWhole(row.pages_from, 1) && isWhole(row.pages_to, 1) && row.pages_from > row.pages_to) out.push(`${me}: pages_from ${row.pages_from} is after pages_to ${row.pages_to}; write the pages in order`);
-  if (row.extent === 'whole' && (row.pages_from != null || row.pages_to != null)) out.push(`${me}: a row with pages is not whole; give the extent that says how much (partially_adapted, few_pages, shortened, moved_scene)`);
+  // decision 5 of 2026-12-16 (builder Y, decision 9): five pages or fewer is the lib's rule, never a reading's
+  if (row.extent === 'few_pages' && (row.pages_from != null || row.pages_to != null)) out.push(`${me}: few_pages is not written on a row with pages; the lib decides it from the page count (five pages or fewer, at the list's edge). Write the extent the words give (partially_adapted where they give only pages) and the pages as written`);
   if (typeof row.reshown !== 'boolean') out.push(`${me}: reshown must be true or false`);
   if (!nullOr(row.first_episode, (x) => isWhole(x, 0))) out.push(`${me}: first_episode must be a whole episode number from 0 up, below ${BELOW}, or null`);
   else if (row.first_episode !== null && row.reshown !== true) out.push(`${me}: first_episode is set but reshown is not true; a first episode is named only for a chapter shown again`);
@@ -332,17 +358,28 @@ function rowFailures(row: unknown, n: number, list: PacketList): string[] {
   if (!nullOr(row.work, text)) out.push(`${me}: work must be the other work's name, or null for the series' own source (never an empty string)`);
   if (c !== null && !nullOr(v, (x) => isWhole(x, 0))) out.push(`${me}: volume must be a whole number below ${BELOW}, or null`);
   if (!nullOr(row.note, text)) out.push(`${me}: note must be words or null (never an empty string)`);
-  if (!text(row.read_from)) out.push(`${me}: read_from must be the stretch of the sentence the row was read from`);
-  else if (!list.sentence.includes(row.read_from)) out.push(`${me}: read_from ${JSON.stringify(row.read_from)} is not a stretch of the sentence; copy it from the sentence exactly`);
-  else if (!stretchOf(list.sentence, row.read_from)) out.push(`${me}: read_from ${JSON.stringify(row.read_from)} cuts a number of the sentence; start and end it on whole numbers`);
-  else if (isNum(c) && !couldName(row.read_from).could(c)) out.push(`${me}: read_from ${JSON.stringify(row.read_from)} does not name chapter ${c}; it is the stretch that names the chapter, the number itself or a span that holds it (a page span names no chapter)`);
-  else if (c === null && isInt(v) && !volumesWritten(row.read_from).has(v)) out.push(`${me}: read_from ${JSON.stringify(row.read_from)} does not hold volume ${v} after a volume word; it is the stretch that writes the volume`);
-  if (isNum(c) && !couldName(list.sentence).could(c)) {
-    out.push(Number.isInteger(c)
-      ? `${me}: the sentence does not name chapter ${c}; a row holds only a chapter its words name (a page span names no chapter)`
-      : `${me}: the sentence does not write ${c} out; a chapter that is not a whole number is only one the sentence writes`);
+  let found: number[] = [];
+  const r = row.read_from;
+  if (!text(r)) out.push(`${me}: read_from must be the stretch of the sentence the row was read from`);
+  else {
+    const { all, whole } = stretches(r);
+    if (!all.length) out.push(`${me}: read_from ${JSON.stringify(r)} is not a stretch of the sentence; copy it from the sentence exactly`);
+    else if (!whole.length) out.push(`${me}: read_from ${JSON.stringify(r)} cuts a number of the sentence; start and end it on whole numbers`);
+    else if (isNum(c)) {
+      if (!names.could(c)) {
+        out.push(Number.isInteger(c)
+          ? `${me}: the sentence does not name chapter ${c}; a row holds only a chapter its words name (a page span names no chapter)`
+          : `${me}: the sentence does not write ${c} out; a chapter that is not a whole number is only one the sentence writes`);
+      } else {
+        found = [...new Set(names.at(c).flatMap((x) => holding(whole, r.length, x)))].sort((a, b) => a - b);
+        if (!found.length) out.push(`${me}: read_from ${JSON.stringify(r)} does not name chapter ${c} where it stands in the sentence; it is the stretch that names the chapter, the number itself or a span that holds it (a page span names no chapter)`);
+      }
+    } else if (c === null && isInt(v)) {
+      if (!volumesWritten(r).has(v)) out.push(`${me}: read_from ${JSON.stringify(r)} does not hold volume ${v} after a volume word; it is the stretch that writes the volume`);
+      else found = whole;
+    }
   }
-  return out;
+  return { failures: out, at: found };
 }
 
 /** one list of the reading, against the packet's list */
@@ -364,8 +401,9 @@ function listFailures(answer: Record<string, unknown>, list: PacketList): string
   if (outcome !== 'rows') return out;
   if (!rows.length) { out.push('outcome rows needs at least one row; a list its words do not settle is needs_research with a question'); return out; }
   if (answer.question !== null && answer.question !== undefined) out.push('a list answered with rows has no question (null); if a question remains, answer needs_research instead');
-  rows.forEach((r, k) => out.push(...rowFailures(r, k + 1, list)));
-  const { could, named } = couldName(list.sentence);
+  const names = namesOf(list.sentence), stretches = stretchesOf(list.sentence);
+  for (const w of names.tooWide) out.push(`the sentence writes ${JSON.stringify(w)}, a span of more than ${SPAN_LIMIT.toLocaleString('en-US')} chapters; no list is that long: answer needs_research with the question`);
+  const found = rows.map((r, k) => { const f = rowFailures(r, k + 1, list, names, stretches); out.push(...f.failures); return f.at; });
   const asRows = rows.filter(isObj);
   const rowChapters = new Set(asRows.map((r) => r.chapter).filter(isNum));
   const leftChapters = new Set<number>();
@@ -375,25 +413,27 @@ function listFailures(answer: Record<string, unknown>, list: PacketList): string
     out.push(...extraFields(x, LEFT_OUT_FIELDS, where));
     if (!text(x.why)) out.push(`${where}: say why the episode leaves it out`);
     if (x.work !== undefined && !nullOr(x.work, text)) out.push(`${where}: work must be the other work's name, or left out for the series' own source`);
-    if (!could(x.chapter)) out.push(`${where}: the sentence does not name it; left_out holds only a chapter the sentence mentions`);
+    if (!names.could(x.chapter)) out.push(`${where}: the sentence does not name it; left_out holds only a chapter the sentence mentions`);
     const work = x.work ?? null;
     if (asRows.some((r) => r.chapter === x.chapter && (r.work ?? null) === work)) out.push(`chapter ${x.chapter}${work === null ? '' : ` of ${work}`} is both a row and left out; it is one or the other`);
     leftChapters.add(x.chapter);
   });
-  // a row counted in volumes answers its volume's number: the greedy reading sets aside only `vol` and `volume` (and a
-  // touching `v`), so `Volumes 2-3` is named there as chapters 2 and 3, and the volume rows for 2 and 3 answer them
-  const rowVolumes = new Set(asRows.filter((r) => r.chapter === null).map((r) => r.volume).filter(isInt));
-  const missing = named.filter((c) => !rowChapters.has(c) && !leftChapters.has(c) && !rowVolumes.has(c));
-  if (missing.length) out.push(`the sentence names ${missing.join(', ')}, neither a row nor left out; make each a row, or put it in left_out with a why (a page count, a season, an episode: say so)`);
-  // the same chapter twice: only where the two rows differ in pages, extent, reshown, first_episode or work
-  const seen = new Map<string, number>();
+  // decision 5 of builder Y: a row counted in volumes answers for its volume only, never for a chapter the sentence names
+  const missing = names.named.filter((c) => !rowChapters.has(c) && !leftChapters.has(c));
+  if (missing.length) out.push(`the sentence names ${missing.join(', ')}, neither a row nor left out; make each a row, or put it in left_out with a why (a page count, a season, an episode: say so; a row counted in volumes answers for no chapter)`);
+  // the same chapter twice: only where the two rows differ in pages, extent, reshown, first_episode or work, or are
+  // read from different places of the sentence (decision 6 of builder Y: `40 (part), 38, 40 (end)`); each row of the
+  // same kind takes the first place of its read_from not taken already
+  const taken = new Map<string, { row: number; at: Set<number> }>();
   rows.forEach((r, k) => {
     if (!isObj(r) || !(isNum(r.chapter) || r.chapter === null)) return;
     const unit = r.chapter === null ? ['volume', r.volume ?? null] : ['chapter', r.chapter];
     const key = JSON.stringify([r.work ?? null, ...unit, r.pages_from ?? null, r.pages_to ?? null, r.extent, r.reshown, r.first_episode ?? null]);
-    const first = seen.get(key);
-    if (first !== undefined) out.push(`rows ${first} and ${k + 1} are ${unit.join(' ')} twice with the same pages, extent, reshown, first_episode and work; merge them, or write what tells them apart`);
-    else seen.set(key, k + 1);
+    const kin = taken.get(key);
+    if (!kin) { taken.set(key, { row: k + 1, at: new Set(found[k].slice(0, 1)) }); return; }
+    const free = found[k].find((i) => !kin.at.has(i));
+    if (free === undefined) out.push(`rows ${kin.row} and ${k + 1} are ${unit.join(' ')} twice with the same pages, extent, reshown, first_episode and work, read from the same place; merge them, or write what tells them apart (each read_from the stretch where the sentence writes that row)`);
+    else kin.at.add(free);
   });
   return out;
 }
@@ -480,8 +520,32 @@ export type ReadingRows = {
   needsResearch: { episode: number; question: string }[];
 };
 
+/** five pages or fewer: the most a chapter's pages may come to for the lib to call it a few pages */
+export const FEW_PAGES = 5;
+/** decision 5 of 2026-12-16 (builder Y, decision 9): the extents of a list's rows once the lib has set `few_pages` from
+ * the pages. A chapter (of its work) is a few pages when it is the first or the last chapter of its list and every
+ * row of it carries both page ends, together FEW_PAGES pages or fewer. Only rows the reading wrote `partially_adapted`
+ * and not re-shown become `few_pages`: a whole chapter whose pages say where it sits (decision 11), a shortened one, a
+ * moved scene and a re-shown scrap keep what their words give, and so does a chapter with any such row */
+export function extentsByPages(rows: readonly ReadingRow[]): EpisodeChapterExtent[] {
+  const out = rows.map((r) => r.extent);
+  if (!rows.length) return out;
+  const unit = (r: ReadingRow) => (r.chapter === null ? null : JSON.stringify([r.work ?? null, r.chapter]));
+  for (const edge of new Set([unit(rows[0]), unit(rows[rows.length - 1])])) {
+    if (edge === null) continue;
+    const of = rows.flatMap((r, k) => (unit(r) === edge ? [k] : []));
+    const scrap = of.every((k) => {
+      const r = rows[k];
+      return r.extent === 'partially_adapted' && !r.reshown && r.pages_from !== null && r.pages_to !== null;
+    });
+    if (scrap && of.reduce((n, k) => n + rows[k].pages_to! - rows[k].pages_from! + 1, 0) <= FEW_PAGES) for (const k of of) out[k] = 'few_pages';
+  }
+  return out;
+}
+
 /** a checked reading and its packet → the stored rows. Refused (thrown) on a reading the check fails, and on a list
- * whose position's writer is not one of the table's words. `verdict` is the reading's file, as the caller names it */
+ * whose position's writer is not one of the table's words. `verdict` is the reading's file, as the caller names it.
+ * The extents are the reading's, with few_pages set by the lib from the pages (extentsByPages) */
 export function rowsFromReading(packet: Packet, reading: Reading, verdict: string): ReadingRows {
   const c = checkReading(packet, reading);
   if (!c.ok) throw new Error(`the reading of ${packet.series_id} fails its check; run check-episode-chapter-readings.ts and fix it first`);
@@ -493,12 +557,13 @@ export function rowsFromReading(packet: Packet, reading: Reading, verdict: strin
     if (a.outcome === 'needs_research') { out.needsResearch.push({ episode: list.episode, question: a.question! }); continue; }
     if (!isEpisodeChapterWriter(list.writer)) throw new Error(`${packet.series_id} ep ${list.episode}: its position's writer ${JSON.stringify(list.writer)} is not one of the table's words`);
     const own = WRITER_PROVENANCE[list.writer];
+    const extents = extentsByPages(a.rows);
     out.lists.push({
       series_id: packet.series_id,
       episode: list.episode,
       rows: a.rows.map((r, k) => ({
         series_id: packet.series_id, episode: list.episode, watch_position: null, seq: k + 1,
-        work: r.work, volume: r.volume, chapter: r.chapter, extent: r.extent, pages_from: r.pages_from, pages_to: r.pages_to,
+        work: r.work, volume: r.volume, chapter: r.chapter, extent: extents[k], pages_from: r.pages_from, pages_to: r.pages_to,
         reshown: r.reshown, first_episode: r.first_episode, note: r.note,
         written_by: list.writer as EpisodeChapterWriter, source_kind: own.sourceKind, certainty: own.certainty, verdict,
       })),
