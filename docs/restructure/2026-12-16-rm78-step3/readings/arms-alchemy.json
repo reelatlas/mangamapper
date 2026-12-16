@@ -20,7 +20,7 @@
     },
     {
      "chapter": 80,
-     "extent": "partially_adapted",
+     "extent": "moved_scene",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -33,7 +33,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "80 is just after END 79 and ep 24 carries the bulk (80 whole), so read as the boundary part, not a moved scene; the note calls it a graft."
+   "remark": "settled: 80 is moved_scene by step 3 (a piece the words call interleaved from is a moved_scene wherever it sits, even just after END), note: 'its opening Victor-battle material is intercut into ep23 around ch79, with the bulk of the chapter carried by ep24'."
   },
   {
    "episode": 24,
@@ -42,20 +42,20 @@
    "rows": [
     {
      "chapter": 80,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Buso Renkin Finale; the bulk of the chapter",
      "read_from": "80 ('Buso Renkin Finale')"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 23 takes only intercut opening material of ch 80; a scrap elsewhere changes nothing here."
+   "remark": "settled: 80 is partially_adapted by the note rule (a bare entry set by a note's explicit words), note: 'with the bulk of the chapter carried by ep24'; the parenthesis is the chapter's title and sizes nothing."
   },
   {
    "episode": 25,
@@ -77,7 +77,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 26: \"81 ('Period', second half)\"."
+   "remark": "ep 26 names the second half."
   },
   {
    "episode": 26,
@@ -98,14 +98,14 @@
     },
     {
      "chapter": 83,
-     "extent": "whole",
+     "extent": "shortened",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "condensed into the finale's closing/ED montage",
      "read_from": "83 ('After')"
     }
    ],
@@ -116,7 +116,7 @@
     }
    ],
    "question": null,
-   "remark": "Note on ep 26 says ch 83 is condensed into the closing montage; the sentence gives no such word, so whole."
+   "remark": "settled: 83 is shortened by the note rule, note: 'Ch83 'Buso Renkin After' (39 pp, drawn for vol 10) is condensed into the finale's closing/ED montage'; step 1's 'condensed' comes before step 2's scrap words, and no neighbor holds the chapter."
   }
  ]
 }

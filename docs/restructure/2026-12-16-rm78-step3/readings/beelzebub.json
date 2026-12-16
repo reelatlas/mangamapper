@@ -15,13 +15,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "festival-opening and maid-cafe pages; pre-match tail is ep 35's",
      "read_from": "69 (the festival-opening and maid-cafe pages; ch 69's pre-match tail is ep 35's)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 69 is split with ep 35 ('69-73'): pre-match tail is ep 35's."
+   "remark": "note: partial note says ch 69 straddles the episode boundary and ep 35 finishes it. Ep 35 lists 69 inside a bare span."
   },
   {
    "episode": 35,
@@ -37,7 +37,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "pre-match tail of 69; the opening is ep 34's",
      "read_from": "69-73"
     },
     {
@@ -91,7 +91,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 69 split at the boundary; ep 34: \"69 (the festival-opening and maid-cafe pages; ch 69's pre-match tail is ep 35's)\"."
+   "remark": "Split at the boundary: ep 34 gives its share of 69 as a part: \"69 (the festival-opening and maid-cafe pages; ch 69's pre-match tail is ep 35's)\", so 69 is partially_adapted here too."
   },
   {
    "episode": 58,
@@ -143,13 +143,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "graft",
      "read_from": "123 (graft)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "123 is a graft outside stored 116-118."
+   "remark": "note: graft note on 123: \"a roster scene pulled forward out of order\" (a piece). Divergence note on 116 says its opening is cut and a flashback to ep 48 opens the episode; it is weightless and not in the sentence, so 116 stays whole. 123 lies outside START 116 to END 118."
   }
  ]
 }

@@ -4,11 +4,42 @@
   {
    "episode": 6,
    "sentence": "Extra: Zero, 13-14",
-   "outcome": "needs_research",
-   "rows": [],
-   "left_out": [],
-   "question": "\"Extra: Zero\" is a bonus chapter outside the main numbering: which chapter number or volume does it take, and is it whole in this episode? The sentence gives no number for it.",
-   "remark": "13-14 alone read as whole, stored 13-14."
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 13,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "13-14"
+    },
+    {
+     "chapter": 14,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "13-14"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": null,
+     "work": "Extra: Zero",
+     "why": "a bonus chapter named by its title: no number to hold a row"
+    }
+   ],
+   "question": null,
+   "remark": "settled: 'Extra: Zero' is a left_out titled entry, not a research question (shape: a bonus chapter named by its title is a titled entry); 13-14 is a plain span, whole (rule 1). The graft note 'opens with bonus chapter 'Extra: Zero' (Draken backstory) outside the main numbering' is of the bonus only."
   }
  ]
 }

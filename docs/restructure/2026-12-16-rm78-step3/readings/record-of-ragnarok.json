@@ -33,7 +33,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 12 says '19 (pp.19-69), 20 (pp.1-16, 32-52)': ch 19 is split at the boundary, so partial here (pages not stated in this sentence)."
+   "remark": "ch 19 is split: ep 12's words '19 (pp.19-69)' give its share as pages (51), so ch 19 is partially_adapted here too"
   },
   {
    "episode": 12,
@@ -79,7 +79,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "ch 20 pp.17-31 are in ep 13 (note: 'ch 20 is split THREE ways')"
   },
   {
    "episode": 13,
@@ -131,13 +131,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Shakespeare's debut pulled into ep13",
      "read_from": "24 (pp.1-26)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 24 pp.1-26 lies outside stored START-END 20-22, so moved_scene."
+   "remark": "note: 'William Shakespeare's debut (ch-24 material) was pulled into ep13' and ch 24 is 'split pp.1-26 (ep13) / pp.27-54 (ep14)'; 24 sits past END 22 with 23 skipped, so a moved piece"
   },
   {
    "episode": 14,
@@ -189,13 +189,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "3-page closing hook",
      "read_from": "25 (pp.1-3)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "25 pp.1-3 is just after END 24."
+   "remark": "ch 25 pp.1-3 follows END 24 directly; the note calls it a 'SLIVER', but it carries pages so it is partially_adapted; ep 15 adapts 25 from p.4"
   },
   {
    "episode": 15,
@@ -246,7 +246,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "27"
+     "read_from": "27, 28"
     },
     {
      "chapter": 28,
@@ -258,7 +258,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "28"
+     "read_from": "27, 28"
     },
     {
      "chapter": 29,
@@ -345,7 +345,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chs 32-33 lie outside stored END 30, so moved_scene."
+   "remark": "note: ch 32 pp.6-8, 30-32 and ch 33 pp.27-60 are 'pulled forward' (Loki/Buddha confrontation) from chs 32-33, past END 30 with ch 31 skipped"
   },
   {
    "episode": 18,
@@ -379,7 +379,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 31 is bare and outside stored START-END 34-34 (list jumps back), so whole."
+   "remark": "31 is a bare main-line chapter before START 34: the list jumps, so whole. note: the episode plays 34 first and then goes back to 31; rows follow the sentence order. Ch 34 pp.28-30 are in ep 19"
   },
   {
    "episode": 19,
@@ -502,7 +502,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "37"
+     "read_from": "37, 38"
     },
     {
      "chapter": 38,
@@ -514,7 +514,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "38"
+     "read_from": "37, 38"
     }
    ],
    "left_out": [],
@@ -536,7 +536,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "41"
+     "read_from": "41, 42"
     },
     {
      "chapter": 42,
@@ -548,7 +548,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "42"
+     "read_from": "41, 42"
     },
     {
      "chapter": 43,
@@ -577,7 +577,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "ch 43 pp.16-21 are deferred to ep 23 (note)"
   },
   {
    "episode": 23,
@@ -623,7 +623,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Notes say ep 23 also re-shows 43 pp.22-43 as a recap; the sentence does not list it, so no row."
+   "remark": "note: a recap note says the premiere re-shows ch 43 pp.22-43 from ep 22; the sentence does not list those pages, so no row, quoted: 'The S2-part-2 premiere re-shows the Round-6 announcement and Buddha's declaration for humanity'"
   },
   {
    "episode": 24,
@@ -674,7 +674,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "47"
+     "read_from": "47, 48"
     },
     {
      "chapter": 48,
@@ -686,7 +686,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "48"
+     "read_from": "47, 48"
     },
     {
      "chapter": 49,
@@ -720,7 +720,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "52"
+     "read_from": "52, 53, 54"
     },
     {
      "chapter": 53,
@@ -732,7 +732,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "53"
+     "read_from": "52, 53, 54"
     },
     {
      "chapter": 54,
@@ -744,7 +744,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "54"
+     "read_from": "52, 53, 54"
     },
     {
      "chapter": 55,
@@ -755,13 +755,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "3-page closing tease",
      "read_from": "55 (pp.21-23)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "55 pp.21-23 is just after END 54; ep 28 takes 55 pp.1-18."
+   "remark": "ch 55 pp.21-23 follows END 54; the note calls it a 'SLIVER' but it carries pages, so partially_adapted"
   },
   {
    "episode": 28,
@@ -783,7 +783,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: a recap note says the episode 'serves mostly as a quick recap' of ch 54 beats and S1-S2 matches; the sentence lists only 55 pp.1-18, which the other note calls first-time, so reshown false and no row for 54"
   },
   {
    "episode": 29,
@@ -799,7 +799,7 @@
      "first_episode": 27,
      "work": null,
      "volume": null,
-     "note": "recap — re-shown from ep 27",
+     "note": "recap, re-shown from ep 27",
      "read_from": "54 (pp.17-24, recap — re-shown from ep 27)"
     },
     {
@@ -829,7 +829,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 54 is outside stored START-END 55-56 but is a re-showing, so it keeps the extent its words give (partial) rather than moved_scene."
+   "remark": "note: a recap note says ch 55's Nostradamus scene (pp.1-18) is also re-staged here; the sentence gives 55 from p.19 only, so no extra row"
   },
   {
    "episode": 30,
@@ -846,7 +846,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "57"
+     "read_from": "57, 58"
     },
     {
      "chapter": 58,
@@ -858,7 +858,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "58"
+     "read_from": "57, 58"
     },
     {
      "chapter": 59,
@@ -926,7 +926,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "64"
+     "read_from": "64, 65"
     },
     {
      "chapter": 65,
@@ -938,7 +938,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "65"
+     "read_from": "64, 65"
     },
     {
      "chapter": 66,
@@ -967,7 +967,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "ch 66 pp.10-26 are in ep 34"
   },
   {
    "episode": 34,
@@ -1018,7 +1018,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "68"
+     "read_from": "68, 69, 70"
     },
     {
      "chapter": 69,
@@ -1030,7 +1030,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "69"
+     "read_from": "68, 69, 70"
     },
     {
      "chapter": 70,
@@ -1042,7 +1042,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "70"
+     "read_from": "68, 69, 70"
     },
     {
      "chapter": 71,
@@ -1134,7 +1134,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "74"
+     "read_from": "74, 75"
     },
     {
      "chapter": 75,
@@ -1146,7 +1146,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "75"
+     "read_from": "74, 75"
     },
     {
      "chapter": 76,
@@ -1260,7 +1260,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "80"
+     "read_from": "80, 81"
     },
     {
      "chapter": 81,
@@ -1272,7 +1272,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "81"
+     "read_from": "80, 81"
     }
    ],
    "left_out": [],

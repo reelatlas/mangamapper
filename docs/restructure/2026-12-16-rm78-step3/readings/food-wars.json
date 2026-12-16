@@ -39,7 +39,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "fragment",
+     "note": null,
      "read_from": "9 (fragment)"
     },
     {
@@ -51,13 +51,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "fragment",
+     "note": null,
      "read_from": "17 (fragment)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "9 and 17 lie outside START 4 to END 5; the stored graft note says they are pulled far forward, so moved_scene."
+   "remark": "note: \"grafts Ice Queen (ch 9) + ch 17 material pulled far forward\"; 9 and 17 are pieces far from the run 4-5"
   },
   {
    "episode": 15,
@@ -103,7 +103,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Jump 34 to 40 inside START 34 - END 41. Ep 16 has 41 (tail) and ep 19 has 40 (fragment): scraps elsewhere, 40 and 41 stay whole."
+   "remark": "list jumps from 34 to 40; 41 (tail) is ep 16's scrap, so 41 stays whole here; note names a 102 graft that this sentence does not write"
   },
   {
    "episode": 16,
@@ -119,7 +119,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "tail",
+     "note": null,
      "read_from": "41 (tail)"
     },
     {
@@ -167,13 +167,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "fragment",
+     "note": null,
      "read_from": "102 (fragment)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "41 (tail) is the end of ep 15's chapter, outside START 42; ep 15 has 41 bare. 102 is the graft in the stored note."
+   "remark": "41 sits just before START 42 and the entry says tail; 102 is a fragment far from the run (note: \"+102 graft\")"
   },
   {
    "episode": 19,
@@ -189,7 +189,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "fragment",
+     "note": null,
      "read_from": "40 (fragment)"
     },
     {
@@ -201,7 +201,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "tail",
+     "note": null,
      "read_from": "44 (tail)"
     },
     {
@@ -237,13 +237,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "fragment",
+     "note": null,
      "read_from": "50 (fragment)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "40, 44 (tail) and 50 sit outside START 45 - END 46; the stored note says the 44-58 presentations are interleaved. 40 and 50 fragments read as moved_scene for lying outside; 44 is a tail (few_pages by its word)."
+   "remark": "40 and 50 are fragments away from the run 45-46; 44 (tail) is just before START"
   },
   {
    "episode": 20,
@@ -337,7 +337,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "49-50 sit just after stored END 48 (the episode's own edge, partial); 54 and 56 are away from the 46-50 run, so moved scenes (note: 44-58 interleaved). Ep 19 has 46 and 50 (fragment), ep 21 has 49-50 bare, ep 22 has 56 and 48 (fragment): overlaps named, nothing changed."
+   "remark": "49-50 continue the run 46-48 past END 48, read as parts at the boundary; 54 and 56 are fragments away from the run; note: interleaved prelims zone"
   },
   {
    "episode": 21,
@@ -401,7 +401,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "fragment",
+     "note": null,
      "read_from": "55 (fragment)"
     },
     {
@@ -413,13 +413,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "fragment",
+     "note": null,
      "read_from": "57 (fragment)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "55 and 57 lie outside START 49 - END 52; interleaved per the stored note."
+   "remark": "55 and 57 are fragments away from the run 49-52; note: interleaved prelims zone"
   },
   {
    "episode": 22,
@@ -435,7 +435,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "fragment",
+     "note": null,
      "read_from": "48 (fragment)"
     },
     {
@@ -489,7 +489,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "48 lies outside START 53 - END 57. Ep 21 takes 55 and 57 as fragments (scraps elsewhere), so they stay whole here. Jump 53 to 55."
+   "remark": "48 is a fragment away from the run; list jumps 53 to 55; partners 21 and 23 take fragments of 55, which change nothing here"
   },
   {
    "episode": 23,
@@ -547,7 +547,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "53 just before stored START 54, so partial. Jump 54, 55 to 58 inside the range (56-57 not written). Ep 20 takes a fragment of 54; ep 22 has 53 and 55-57; ep 21 a fragment of 55: overlaps only."
+   "remark": "53 sits just before START 54, 55 is a fragment inside the range; list jumps 55 to 58"
   },
   {
    "episode": 46,
@@ -563,7 +563,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "final reveal scene skipped",
+     "note": null,
      "read_from": "149 (final reveal scene skipped)"
     },
     {
@@ -617,7 +617,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 49 backfills 149-151 (the skipped material)."
+   "remark": "note: \"what ep 46 skips is the Azami-Joichiro reveal/takeover material (end of ch 149 + chs 150-151)\"; 150-151 are not written in the sentence, so no rows; list jumps 149 to 152"
   },
   {
    "episode": 49,
@@ -670,11 +670,11 @@
      "work": null,
      "volume": null,
      "note": "backfilled",
-     "read_from": "then 149-151 backfilled"
+     "read_from": "149-151 backfilled"
     },
     {
      "chapter": 150,
-     "extent": "moved_scene",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -682,11 +682,11 @@
      "work": null,
      "volume": null,
      "note": "backfilled",
-     "read_from": "then 149-151 backfilled"
+     "read_from": "149-151 backfilled"
     },
     {
      "chapter": 151,
-     "extent": "moved_scene",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -694,12 +694,12 @@
      "work": null,
      "volume": null,
      "note": "backfilled",
-     "read_from": "then 149-151 backfilled"
+     "read_from": "149-151 backfilled"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "149-151 are outside START 164 - END 166 and the words say backfilled; ep 46 skipped the final reveal scene of 149, which is what is backfilled. Whether all of 149 is shown is unstated."
+   "remark": "settled: 149 moved_scene by rule 3 (a scene of a chapter away from the run 164-166): note: \"end of ch 149 + chs 150-151\", \"the skipped reveal is backfilled in ep 49\"; 150-151 whole by rule 3's \"a chapter the words say was skipped earlier and is adapted here\" (note: \"what ep 46 skips is ... chs 150-151\"), not moved_scene; the list jumps from 166 back to 149, outside START 164 to END 166"
   },
   {
    "episode": 56,
@@ -757,7 +757,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Jump 194 to 200 inside START 193 - END 201. Ep 57 has 201 (tail): a scrap elsewhere, 201 stays whole."
+   "remark": "list jumps 194 to 200; 201 (tail) in ep 57 is a scrap and changes nothing here; note: Joichiro-backstory lift, ep 57 inside the zone"
   },
   {
    "episode": 57,
@@ -773,7 +773,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "tail",
+     "note": null,
      "read_from": "201 (tail)"
     },
     {
@@ -827,7 +827,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "201 (tail) is outside START 202. Ep 58 has 205 (tail), a scrap elsewhere, so 205 stays whole."
+   "remark": "201 sits just before START 202 and the entry says tail; 205 (tail) in ep 58 is a scrap and changes nothing here"
   },
   {
    "episode": 58,
@@ -903,13 +903,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "tail",
+     "note": null,
      "read_from": "205 (tail)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "205 (tail) lies outside START 195 - END 199; ep 57 has 205 whole."
+   "remark": "205 (tail) is the last entry and a scrap by its words; note says ep 57's 200-205 content airs before 195-199"
   },
   {
    "episode": 60,
@@ -937,7 +937,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "211 partial",
+     "note": null,
      "read_from": "210-211 (211 partial)"
     },
     {
@@ -967,7 +967,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Jump 211 to 215 inside START 210 - END 216; the stored note says ep 61 resumes 211."
+   "remark": "note: \"ep 60 covers 210 + first part of 211, then jumps to 215-216; ep 61 resumes 211\"; list jumps 211 to 215"
   }
  ]
 }

@@ -33,7 +33,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Packet says 2 is 'named in ep 27', but ep 27's sentence ('34-38 ...') names no chapter 2; its words mention a recap of S1/S2 only."
+   "remark": "Ep 27's recap of S1/S2 names no chapter; nothing changes here."
   },
   {
    "episode": 3,
@@ -49,8 +49,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "5 confirmed",
-     "read_from": "5-6"
+     "note": "5 confirmed; 6 inferred",
+     "read_from": "5-6 (5 confirmed; 6 inferred)"
     },
     {
      "chapter": 6,
@@ -61,13 +61,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "6 inferred",
-     "read_from": "5-6"
+     "note": "5 confirmed; 6 inferred",
+     "read_from": "5-6 (5 confirmed; 6 inferred)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "The hedge 'inferred' sizes nothing."
+   "remark": "The hedge (6 inferred) sizes nothing. Rearranged note: ep 3 adapts 5-6, then ep 4 backtracks to 4."
   },
   {
    "episode": 5,
@@ -108,12 +108,12 @@
      "work": null,
      "volume": null,
      "note": "possibly ch 17 'Camp' pulled forward",
-     "read_from": "ch 17 'Camp' pulled forward"
+     "read_from": "island-survival half possibly ch 17 'Camp' pulled forward"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 17 rests on the hedge 'possibly'; row kept per the hedge rule, note carries it."
+   "remark": "The hedge 'possibly' sizes nothing, so ch 17 is read as the words say: pulled forward, a half of the episode. No note."
   },
   {
    "episode": 10,
@@ -122,7 +122,7 @@
    "rows": [
     {
      "chapter": 21,
-     "extent": "moved_scene",
+     "extent": "shortened",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -135,7 +135,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "settled: 21 not moved_scene by rule 3 (\"a whole main-line chapter is never a moved scene\"; \"relocated\" moves the chapter, it names no piece); shortened by the note's words: note: \"vol-5 culture-festival chapter pulled into mid-S1; manga's rival-school gym-defeat scene cut\""
   },
   {
    "episode": 12,
@@ -143,8 +143,8 @@
    "outcome": "needs_research",
    "rows": [],
    "left_out": [],
-   "question": "Which chapters give the capture-arc setup (13, 15 or both), and how much of each? Is ch 20 'Date' in the episode at all?",
-   "remark": "The sentence writes 13/15 as alternatives and ch 20 only as 'possibly'; 14 alone is whole."
+   "question": "Which chapters does ep 12 adapt besides 14: is the capture-arc setup from 13/15 a piece of ch 13 and of ch 15 or of one of them, and is the double-date segment ch 20 'Date' at all (the sentence says possibly)?",
+   "remark": "Stored range 14; the slash pair 13/15 and the hedged 20 are not readable as rows. Rearranged note: capture/Harpies climax becomes the Christmas-set S1 finale."
   },
   {
    "episode": 13,
@@ -160,7 +160,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Christmas party ending anime-original",
+     "note": null,
      "read_from": "15"
     },
     {
@@ -173,12 +173,12 @@
      "work": null,
      "volume": null,
      "note": "13 elements",
-     "read_from": "13 elements"
+     "read_from": "+13 elements"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "13 is outside stored START 15 to END 15; no pages given."
+   "remark": "Christmas party ending is anime-original, no chapter."
   },
   {
    "episode": 14,
@@ -238,13 +238,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "+Daedalus/Chaos warning dream as arc setup",
+     "note": null,
      "read_from": "25"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 21 plays 26 before 25 per notes."
+   "remark": "The Daedalus/Chaos warning dream is named without a chapter: no row. note: \"anime plays ch 26 (quiz/remedial) before ch 25\" is order only; ch 26 is ep 20's."
   },
   {
    "episode": 22,
@@ -290,7 +290,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Uranus mecha battle is anime-original."
+   "remark": "Uranus mecha battle is anime-original, no chapter."
   },
   {
    "episode": 25,
@@ -306,13 +306,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "partial graft",
-     "read_from": "31 (partial graft: Tomoki claims Nymph/Astraea, Nymph's wings regrow"
+     "note": "partial graft: Tomoki claims Nymph/Astraea, Nymph's wings regrow",
+     "read_from": "31 (partial graft: Tomoki claims Nymph/Astraea, Nymph's wings regrow; the Chaos-return battle itself is anime-original)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Called a partial graft; read as moved_scene (rule 3), no pages given."
+   "remark": "The words call it a graft of a part, so a moved piece although 31 sits in the stored range. Loose-parallel note on 46-53 names chapters only a note names: not a row."
   },
   {
    "episode": 26,
@@ -328,13 +328,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "+anime-original wrap-up",
+     "note": null,
      "read_from": "33"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Anime-original wrap-up named without a chapter: no row. Loose-parallel note on 46-53 not a row."
   },
   {
    "episode": 27,
@@ -405,39 +405,39 @@
    "left_out": [
     {
      "chapter": 2,
-     "why": "S2 is a season name, not a chapter"
+     "why": "the 2 of 'S1/S2', a season, not a chapter"
     },
     {
      "chapter": 39,
-     "why": "loosely parallels 39-45 with a divergent ending; not adapted"
+     "why": "'climax loosely parallels 39-45 with a divergent ending': a hedge, not adapted here"
     },
     {
      "chapter": 40,
-     "why": "loosely parallels 39-45 with a divergent ending; not adapted"
+     "why": "'climax loosely parallels 39-45 with a divergent ending': a hedge, not adapted here"
     },
     {
      "chapter": 41,
-     "why": "loosely parallels 39-45 with a divergent ending; not adapted"
+     "why": "'climax loosely parallels 39-45 with a divergent ending': a hedge, not adapted here"
     },
     {
      "chapter": 42,
-     "why": "loosely parallels 39-45 with a divergent ending; not adapted"
+     "why": "'climax loosely parallels 39-45 with a divergent ending': a hedge, not adapted here"
     },
     {
      "chapter": 43,
-     "why": "loosely parallels 39-45 with a divergent ending; not adapted"
+     "why": "'climax loosely parallels 39-45 with a divergent ending': a hedge, not adapted here"
     },
     {
      "chapter": 44,
-     "why": "loosely parallels 39-45 with a divergent ending; not adapted"
+     "why": "'climax loosely parallels 39-45 with a divergent ending': a hedge, not adapted here"
     },
     {
      "chapter": 45,
-     "why": "loosely parallels 39-45 with a divergent ending; not adapted"
+     "why": "'climax loosely parallels 39-45 with a divergent ending': a hedge, not adapted here"
     }
    ],
    "question": null,
-   "remark": "The recap and the loose parallel with 39-45 name no chapters and size nothing."
+   "remark": "The ~40min recap of S1/S2 is time, not a chapter span; 'climax loosely parallels 39-45' is a hedge naming chapters outside the run, no row. Divergence note on 39-45: \"unadapted in any anime\"; not a row. Ep 1's 2 is a partner overlap with no chapter words here."
   }
  ]
 }

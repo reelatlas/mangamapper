@@ -21,7 +21,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 35 names 'Kalego Gaiden 1', another work's chapter 1; unrelated to this row."
+   "remark": null
   },
   {
    "episode": 26,
@@ -67,7 +67,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 27 gives '51 (p.4-19) + 52-53': a share of 51 that is not a scrap, so 51 is split here too."
+   "remark": "ch 51 is split with ep 27: \"51 (p.4-19) + 52-53\" (16 pages, more than five)"
   },
   {
    "episode": 27,
@@ -201,13 +201,13 @@
      "first_episode": null,
      "work": "Kalego Gaiden",
      "volume": null,
-     "note": null,
+     "note": "spin-off chapter woven in",
      "read_from": "Kalego Gaiden 1"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored note: Kalego Gaiden 1 is a spin-off chapter woven in. Ep 36 takes 69 (p.1, 12-20)."
+   "remark": "note: graft on Kalego Gaiden 1 \"spin-off chapter woven in\": the chapter itself, whole. Ep 36 takes the rest of ch 69 (p.1, 12-20)."
   },
   {
    "episode": 36,
@@ -224,7 +224,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "69 (p.1"
+     "read_from": "69 (p.1, 12-20)"
     },
     {
      "chapter": 69,
@@ -265,7 +265,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored note: ch 73 pulled ahead of 71-72 (they are ep 37's)."
+   "remark": "note: rearranged 69-74 \"ch 73 pulled ahead of 71-72\": order only. Ep 35 holds other pages of ch 69."
   },
   {
    "episode": 38,
@@ -335,7 +335,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored note: 76/77 split to interleave three battles; ep 39 has 76 (p.12-20), 77 (p.11-19)."
+   "remark": "note: rearranged 75-82 \"76/77 split to interleave three battles\": order only; ep 39 holds 76 p.12-20 and 77 p.11-19."
   },
   {
    "episode": 39,
@@ -417,7 +417,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "76, 77 and 82 lie outside stored START 79 to END 81 but are the other halves of the 76/77 split (note: 'split to interleave three battles') and A47's note says the tail of 82 is ep 40's; read as partial, not moved. Ep 40 gives 82 (p.3-20)."
+   "remark": "note: \"the tail of ch 82 is ep 40's; END stays 81\" (82 p.1-2 sits just after END). Ch 78 is ep 38's; list jumps 77 to 79."
   },
   {
    "episode": 40,
@@ -520,7 +520,7 @@
     },
     {
      "chapter": 89,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -533,7 +533,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 42 gives '89 (p.4-20, one chapter expanded)', not a scrap: 89 is split here too."
+   "remark": "settled: 89 is partially_adapted, not whole: this list's last chapter is ep 42's first and ep 42 gives its share as pages adding to 17, more than five (a split at the boundary); ep 42: '89 (p.4-20, one chapter expanded)'."
   },
   {
    "episode": 42,
@@ -555,7 +555,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: divergence 90-91 \"ch 90 'Sabbath' + 91 unadapted in S2\"; chs 90 and 91 are not in the sentence."
   },
   {
    "episode": 44,
@@ -613,7 +613,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: rearranged 92-95 \"finale order swapped (43 = 94; 44 = 92+93+95 partial)\": order only."
   },
   {
    "episode": 45,
@@ -659,7 +659,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 44: '95 (p.1-4, 8-13)', not a scrap, so 95 is split here. Ep 46 starts with 97 bare."
+   "remark": "ch 95 is split with the previous episode: ep 44 \"92, 93 (p.1-19), 95 (p.1-4, 8-13)\" (10 pages, more than five). Ep 46 begins \"97-99\" bare, so 97 stays whole."
   },
   {
    "episode": 46,
@@ -705,7 +705,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 47 takes 99 (p.17-20), four pages, a scrap; 99 stays whole here. Ep 45 also has 97."
+   "remark": "ep 47 takes \"99 (p.17-20)\", four pages, a scrap: 99 stays whole here."
   },
   {
    "episode": 47,
@@ -797,7 +797,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 50 takes 106 (p.18-19), two pages, a scrap; 106 stays whole. Ep 48 ends with 104."
+   "remark": "ep 50 takes \"106 (p.18-19)\", two pages, a scrap: 106 stays whole here."
   },
   {
    "episode": 50,
@@ -837,7 +837,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "woven in as a mid-episode flashback",
+     "note": "mid-episode flashback during the Iruma/Lied eating scene",
      "read_from": "90"
     },
     {
@@ -855,7 +855,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "106 is outside stored START 107 but is the tail of ep 49's chapter (ep 49 ends '104-106'); read as partial. 90 is a flashback graft per the stored note."
+   "remark": "note: graft on 90 \"ch 90 (skipped in S2) is woven in as a MID-EPISODE flashback during the Iruma/Lied eating scene ... not a cold open\": a piece, so a moved scene. Ch 106 p.18-19 sits just before START (107)."
   },
   {
    "episode": 52,
@@ -889,7 +889,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 53 takes 112 (p.18-19), a scrap; 112 stays whole."
+   "remark": "ep 53 takes \"112 (p.18-19)\", two pages, a scrap: 112 stays whole here."
   },
   {
    "episode": 53,
@@ -993,7 +993,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 62 has 138 (p.14-22); pages 14-15 overlap."
+   "remark": null
   },
   {
    "episode": 62,
@@ -1039,7 +1039,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 61 has 138 (p.1-15); pages 14-15 overlap."
+   "remark": "note: rearranged 141-147 says ch 141 \"is held back to ep 65\"; ch 141 is not in the sentence."
   },
   {
    "episode": 63,
@@ -1067,22 +1067,22 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "the bulk; airs here FIRST",
+     "note": "the bar party, the bulk; airs here first",
      "read_from": "145 (教師陣の宴 — the bar party, the bulk; airs here FIRST, ahead of 143-144)"
     }
    ],
    "left_out": [
     {
      "chapter": 143,
-     "why": "named only as coming after; ep 64 adapts 143-144"
+     "why": "named only as airing after ch 145; adapted in ep 64"
     },
     {
      "chapter": 144,
-     "why": "named only as coming after; ep 64 adapts 143-144"
+     "why": "named only as airing after ch 145; adapted in ep 64"
     }
    ],
    "question": null,
-   "remark": "Stored note: ch 145 animated here ahead of 143-144 (A41 reorder); 145 is within START to END so partial, not moved."
+   "remark": "note: rearranged 145 \"ch 145 (the teachers' bar party) is animated at ep 63, ahead of chs 143-144 (ep 64)\": order only."
   },
   {
    "episode": 64,
@@ -1116,7 +1116,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored note: two-part episode airs 144 first, then 143. Ep 63 names 143-144 as coming after its 145."
+   "remark": "note: rearranged 144, 143 \"Two-part episode airs its segments in reverse manga order: ch 144 first, ch 143 second\": order only."
   }
  ]
 }

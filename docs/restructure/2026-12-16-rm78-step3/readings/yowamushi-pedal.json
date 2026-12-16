@@ -45,7 +45,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 3 sits just after END 2, the episode's own boundary; ep 2 has 3 (from p.6)."
+   "remark": "note: 'the tail of ch 3 is ep 2's; END stays 2'. 3 sits just after END 2."
   },
   {
    "episode": 2,
@@ -74,7 +74,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "4"
+     "read_from": "4, 5"
     },
     {
      "chapter": 5,
@@ -86,7 +86,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "5"
+     "read_from": "4, 5"
     },
     {
      "chapter": 6,
@@ -161,7 +161,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "A note names Special Chapter 1 p.4-5 as borrowed; the sentence does not, so no row."
+   "remark": "note: 'Special Chapter 1 p.4-5 borrowed (sliver, <=5 pages) alongside chs 6-9; kept out of mainline chapters': named only by a note, no row. Ep 4 also takes a sliver of 9 (p.18)."
   },
   {
    "episode": 4,
@@ -190,7 +190,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "10"
+     "read_from": "10, 11, 12, 13"
     },
     {
      "chapter": 11,
@@ -202,7 +202,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "11"
+     "read_from": "10, 11, 12, 13"
     },
     {
      "chapter": 12,
@@ -214,7 +214,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "12"
+     "read_from": "10, 11, 12, 13"
     },
     {
      "chapter": 13,
@@ -226,12 +226,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "13"
+     "read_from": "10, 11, 12, 13"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 9 sits just before START 10, the episode's own boundary; ep 3 has 9 (p.9-20). Pages are written, so partially_adapted rather than few_pages."
+   "remark": "'sliver' is a scrap word but the entry carries a page number, so partially_adapted with its page; 9 sits just before START 10."
   },
   {
    "episode": 5,
@@ -248,7 +248,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "14"
+     "read_from": "14, 15"
     },
     {
      "chapter": 15,
@@ -260,7 +260,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "15"
+     "read_from": "14, 15"
     },
     {
      "chapter": 16,
@@ -277,7 +277,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "16 p.1-19: whether that is the whole chapter is not stated."
+   "remark": null
   },
   {
    "episode": 6,
@@ -335,7 +335,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "20 is split: ep 7 says '20 (conclusion)'. Read from the span with the neighbor's words."
+   "remark": "ep 7 gives 20 as '20 (conclusion)', a part, so 20 is split at the boundary: partially_adapted here too."
   },
   {
    "episode": 7,
@@ -392,7 +392,7 @@
     },
     {
      "chapter": 24,
-     "extent": "partially_adapted",
+     "extent": "few_pages",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -405,7 +405,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 20 sits just before START 21 and ch 24 just after END; both are the episode's own boundary. Ep 6 has '17-20' bare, ep 8 has '24-30' bare; nothing changes here. 'conclusion' and 'lead-in' are not on the scrap-word list, so partially_adapted."
+   "remark": "settled: 24 is few_pages, not partially_adapted: 'lead-in' names the head of the chapter (an opening, 'start of') at the list's last edge (rule 2), and ep 8's bare '24-30' holds the chapter; read_from for 21, 22, 23 is each its own entry (read_from is the exact stretch). 20 (conclusion) sits just before START 21 (rule 3)."
   },
   {
    "episode": 8,
@@ -499,7 +499,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "24 stays whole; ep 7 takes only a lead-in (a scrap)."
+   "remark": "24 stays whole: ep 7 takes only a lead-in (a scrap)."
   },
   {
    "episode": 9,
@@ -551,8 +551,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "34-35 partial"
+     "note": "partial, concluded in ep10",
+     "read_from": "31-35 (34-35 partial, concluded in ep10)"
     },
     {
      "chapter": 35,
@@ -563,13 +563,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "34-35 partial"
+     "note": "partial, concluded in ep10",
+     "read_from": "31-35 (34-35 partial, concluded in ep10)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 10 gives the conclusions of 34 and 35."
+   "remark": null
   },
   {
    "episode": 10,
@@ -585,7 +585,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "conclusion",
      "read_from": "34 (conclusion)"
     },
     {
@@ -597,7 +597,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "conclusion",
      "read_from": "35 (conclusion)"
     },
     {
@@ -667,13 +667,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "40 (partial)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "ep 12 opens with '40 (conclusion)'."
   },
   {
    "episode": 12,
@@ -702,7 +702,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "41"
+     "read_from": "41, 42, 43"
     },
     {
      "chapter": 42,
@@ -714,7 +714,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "42"
+     "read_from": "41, 42, 43"
     },
     {
      "chapter": 43,
@@ -726,12 +726,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "43"
+     "read_from": "41, 42, 43"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 40 sits just before START 41; ep 11 has '38, 39, 40 (partial)'."
+   "remark": "40 sits just before START 41."
   },
   {
    "episode": 13,
@@ -771,13 +771,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "graft",
+     "note": "flashback to the previous Inter-High grafted in",
      "read_from": "ch135 graft"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Mixed episode. 135 is a graft (flashback to the previous Inter-High); ep 37 adapts it properly."
+   "remark": "note: 'Flashback to previous Inter-High (ch135 'Transfer of the Crown') grafted into the 1000km-ride episode; ch135 adapted properly in ep37'. 135 is a piece placed here, moved_scene; not re-shown here since ep 37 adapts it later."
   },
   {
    "episode": 16,
@@ -817,8 +817,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "53-54 partial"
+     "note": "partial, concluded in ep17",
+     "read_from": "51-54 (53-54 partial, concluded in ep17)"
     },
     {
      "chapter": 54,
@@ -829,13 +829,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "53-54 partial"
+     "note": "partial, concluded in ep17",
+     "read_from": "51-54 (53-54 partial, concluded in ep17)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 17 gives the conclusions of 53 and 54."
+   "remark": null
   },
   {
    "episode": 17,
@@ -851,7 +851,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "conclusion",
      "read_from": "53 (conclusion)"
     },
     {
@@ -863,7 +863,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "conclusion",
      "read_from": "54 (conclusion)"
     },
     {
@@ -876,7 +876,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "55"
+     "read_from": "55, 56, 57"
     },
     {
      "chapter": 56,
@@ -888,7 +888,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "56"
+     "read_from": "55, 56, 57"
     },
     {
      "chapter": 57,
@@ -900,7 +900,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "57"
+     "read_from": "55, 56, 57"
     }
    ],
    "left_out": [],
@@ -969,13 +969,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "graft",
+     "note": "flashback material grafted in",
      "read_from": "ch149 graft"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "149 is a flashback graft, outside the Grande Road range's place."
+   "remark": "note: 'Ch149 'The Two Aces' flashback material grafted in; chapter belongs to the Grande Road range'."
   },
   {
    "episode": 25,
@@ -1027,8 +1027,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "85-86 partial"
+     "note": "partial, concluded in ep26",
+     "read_from": "82-86 (85-86 partial, concluded in ep26)"
     },
     {
      "chapter": 86,
@@ -1039,13 +1039,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "85-86 partial"
+     "note": "partial, concluded in ep26",
+     "read_from": "82-86 (85-86 partial, concluded in ep26)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 26 gives the conclusions of 85 and 86."
+   "remark": null
   },
   {
    "episode": 26,
@@ -1061,7 +1061,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "conclusion",
      "read_from": "85 (conclusion)"
     },
     {
@@ -1073,7 +1073,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "conclusion",
      "read_from": "86 (conclusion)"
     },
     {
@@ -1097,7 +1097,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "88 (partial)"
     }
    ],
@@ -1119,7 +1119,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "conclusion",
      "read_from": "88 (conclusion)"
     },
     {
@@ -1173,7 +1173,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Interleaved with ep 28 per note: 90 skipped here."
+   "remark": "note: 'ep27 runs 88-89, 91-93 skipping 90; ep28 re-covers 89/91/93 and adds 90, 94-96'. 90 is named only by a note and adds no row; 'interleaved' sizes nothing."
   },
   {
    "episode": 28,
@@ -1189,7 +1189,7 @@
      "first_episode": 27,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "re-covers 89",
      "read_from": "89"
     },
     {
@@ -1213,7 +1213,7 @@
      "first_episode": 27,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "re-covers 91",
      "read_from": "91"
     },
     {
@@ -1225,7 +1225,7 @@
      "first_episode": 27,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "re-covers 93",
      "read_from": "93"
     },
     {
@@ -1238,7 +1238,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "94"
+     "read_from": "94, 95, 96"
     },
     {
      "chapter": 95,
@@ -1250,7 +1250,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "95"
+     "read_from": "94, 95, 96"
     },
     {
      "chapter": 96,
@@ -1262,12 +1262,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "96"
+     "read_from": "94, 95, 96"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Note: ep 28 re-covers 89/91/93 from ep 27 (bare there); 92 is not in this sentence."
+   "remark": "note: 'ep27 runs 88-89, 91-93 skipping 90; ep28 re-covers 89/91/93 and adds 90, 94-96'; read as reshown from ep 27 for 89, 91, 93 ('re-covers'); 'interleaved' sizes nothing."
   },
   {
    "episode": 29,
@@ -1331,13 +1331,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "101 concluded in ep30"
+     "note": "concluded in ep30",
+     "read_from": "97-101 (101 concluded in ep30)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 30 gives 101 (conclusion)."
+   "remark": null
   },
   {
    "episode": 30,
@@ -1366,7 +1366,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "102"
+     "read_from": "102, 103, 104, 105"
     },
     {
      "chapter": 103,
@@ -1378,7 +1378,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "103"
+     "read_from": "102, 103, 104, 105"
     },
     {
      "chapter": 104,
@@ -1390,7 +1390,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "104"
+     "read_from": "102, 103, 104, 105"
     },
     {
      "chapter": 105,
@@ -1402,7 +1402,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "105"
+     "read_from": "102, 103, 104, 105"
     },
     {
      "chapter": 174,
@@ -1413,8 +1413,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "graft",
-     "read_from": "[+ chs 174-175 graft]"
+     "note": "Arakita backstory grafted",
+     "read_from": "chs 174-175 graft"
     },
     {
      "chapter": 175,
@@ -1425,13 +1425,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "graft",
-     "read_from": "[+ chs 174-175 graft]"
+     "note": "Arakita backstory grafted",
+     "read_from": "chs 174-175 graft"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 101 sits just before START 102; ep 29 has '97-101 (101 concluded in ep30)'. Chs 174-175 are a graft from the Grande Road range, away from the run."
+   "remark": "note: 'Arakita backstory grafted from chs 174-175 (Grande Road range)'; the entry calls them a graft, so moved_scene. 101 sits just before START 102."
   },
   {
    "episode": 31,
@@ -1495,8 +1495,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "110 concluded in ep32"
+     "note": "concluded in ep32",
+     "read_from": "106-110 (110 concluded in ep32)"
     }
    ],
    "left_out": [],
@@ -1559,7 +1559,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 110 sits just before START 111; ch 113 is split with ep 33: '113 (conclusion), 114-119'."
+   "remark": null
   },
   {
    "episode": 33,
@@ -1653,7 +1653,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 113 sits just before START 114; ep 32 has '113 (partial)'."
+   "remark": "113 sits just before START 114."
   },
   {
    "episode": 37,
@@ -1689,12 +1689,12 @@
      "extent": "whole",
      "pages_from": null,
      "pages_to": null,
-     "reshown": true,
-     "first_episode": 13,
+     "reshown": false,
+     "first_episode": null,
      "work": null,
      "volume": null,
      "note": "ch135 partly pre-shown in ep13",
-     "read_from": "ch135 partly pre-shown in ep13"
+     "read_from": "133-136"
     },
     {
      "chapter": 136,
@@ -1711,7 +1711,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Read_from for 135 is the words about it; the span writes it as 133-136."
+   "remark": "settled: 135 is not reshown and has no first_episode: 'partly pre-shown in ep13' is the brief's own 'not re-shown' case ('75-76 partly pre-shown as flashbacks in eps 14-16'), the chapter's own adaptation, the words in note; read_from is the span '133-136' the row was read from. Ep 13 grafts a piece of 135, which changes nothing here."
   },
   {
    "episode": 38,
@@ -1763,8 +1763,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "140 concluded in Grande Road ep1"
+     "note": "concluded in Grande Road ep1",
+     "read_from": "137-140 (140 concluded in Grande Road ep1)"
     }
    ],
    "left_out": [],

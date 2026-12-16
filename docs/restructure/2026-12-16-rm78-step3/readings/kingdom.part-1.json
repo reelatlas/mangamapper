@@ -39,13 +39,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "pulled forward into ep1",
      "read_from": "5 (p.13-19)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "ch 5 p.13-19 is outside stored START-END 1-2 (note: pulled forward into ep1); ep3 has 5 (p.1-11)"
+   "remark": "note: \"ch 5 p.13-19 (Sei Kyou intro) pulled forward into ep1\"; ep3 shows 5 p.1-11 (same chapter, other pages)"
   },
   {
    "episode": 2,
@@ -79,7 +79,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "the pages sit on 4 (ep3 opens \"4 (p.17)\"); 3 read whole"
+   "remark": "ep3 shows 4 (p.17), a one-page scrap; pages on the last chapter of the span"
   },
   {
    "episode": 3,
@@ -149,7 +149,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "4 just before stored START 5 and 8 just after END 7, partial. Note: 5 p.13-19 is in ep 1."
+   "remark": "4 sits just before START and 8 just after END: own boundary. note: \"ep3 shows p.1-11\" of ch 5; p.13-19 are in ep1"
   },
   {
    "episode": 4,
@@ -253,7 +253,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep4 has 10 (p.1-13) and ep5 10 (p.13-18): p.13 named by both; ep6 has 13 (p.1-5) and ep5 13 (p.5-16): p.5 named by both (note: unresolved page ordering)"
+   "remark": "note: \"fandom splits ch 13 oddly: p.5-16 in ep5, p.1-5 opening ep6; pcafe assigns 13 wholly to ep6 - unresolved page ordering\"; read as the entry says"
   },
   {
    "episode": 6,
@@ -299,7 +299,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "13 just before stored START 14, partial; ep 5 has 13 (p.5-16), overlap at p.5 named."
+   "remark": "note: fandom splits ch 13 as p.5-16 in ep5, p.1-5 here; pcafe puts 13 wholly in ep6 (unresolved)"
   },
   {
    "episode": 7,
@@ -351,13 +351,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "2-page flashforward closing the episode",
+     "note": null,
      "read_from": "19 (p.9-10)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "19 just after stored END 18, partial (the note's flashforward is not a graft word); ep 8 has 19 (p.1-8)."
+   "remark": "note: \"ch 19 p.9-10 shown as a 2-page flashforward closing ep7; ep8 opens with 19 p.1-8\". Read as partially_adapted by its pages (chapter 19 continues the run at the END edge); the flashforward wording could make it a moved piece; unsure"
   },
   {
    "episode": 8,
@@ -415,7 +415,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: ep7 shows 19 p.9-10 as a flashforward; this episode opens with p.1-8"
   },
   {
    "episode": 11,
@@ -432,7 +432,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "30-33"
+     "read_from": "30-33 (33 part)"
     },
     {
      "chapter": 31,
@@ -444,7 +444,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "30-33"
+     "read_from": "30-33 (33 part)"
     },
     {
      "chapter": 32,
@@ -456,7 +456,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "30-33"
+     "read_from": "30-33 (33 part)"
     },
     {
      "chapter": 33,
@@ -473,7 +473,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep12 gives 33 (tail): split at the boundary"
+   "remark": "ep12 has 33 (tail)"
   },
   {
    "episode": 12,
@@ -531,7 +531,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "33 (tail) lies outside stored START-END 34-36; ep11 has 33 (part)"
+   "remark": "ep11 has 33 (part)"
   },
   {
    "episode": 13,
@@ -548,7 +548,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "37-40"
+     "read_from": "37-40 (40 part)"
     },
     {
      "chapter": 38,
@@ -560,7 +560,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "37-40"
+     "read_from": "37-40 (40 part)"
     },
     {
      "chapter": 39,
@@ -572,7 +572,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "37-40"
+     "read_from": "37-40 (40 part)"
     },
     {
      "chapter": 40,
@@ -589,7 +589,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep14 gives 40 (tail): split at the boundary"
+   "remark": null
   },
   {
    "episode": 14,
@@ -618,7 +618,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "41-44"
+     "read_from": "41-44 (44 part)"
     },
     {
      "chapter": 42,
@@ -630,7 +630,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "41-44"
+     "read_from": "41-44 (44 part)"
     },
     {
      "chapter": 43,
@@ -642,7 +642,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "41-44"
+     "read_from": "41-44 (44 part)"
     },
     {
      "chapter": 44,
@@ -722,84 +722,11 @@
   {
    "episode": 16,
    "sentence": "48, 96-100",
-   "outcome": "rows",
-   "rows": [
-    {
-     "chapter": 48,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "48"
-    },
-    {
-     "chapter": 96,
-     "extent": "moved_scene",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "grafted onto ch 48 aftermath",
-     "read_from": "96-100"
-    },
-    {
-     "chapter": 97,
-     "extent": "moved_scene",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "grafted onto ch 48 aftermath",
-     "read_from": "96-100"
-    },
-    {
-     "chapter": 98,
-     "extent": "moved_scene",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "grafted onto ch 48 aftermath",
-     "read_from": "96-100"
-    },
-    {
-     "chapter": 99,
-     "extent": "moved_scene",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "grafted onto ch 48 aftermath",
-     "read_from": "96-100"
-    },
-    {
-     "chapter": 100,
-     "extent": "moved_scene",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "grafted onto ch 48 aftermath",
-     "read_from": "96-100"
-    }
-   ],
+   "outcome": "needs_research",
+   "rows": [],
    "left_out": [],
-   "question": null,
-   "remark": "96-100 read as moved_scene on the stored note (grafted, manga-later, ahead of the campaign arc); the words alone show a jump from 48 to 96; ep23 also names 94-96"
+   "question": "Are chapters 96-100 adapted whole in ep 16, or only the Ryo Fui-faction intro taken from them? The note says 'Ryo Fui-faction intro (96-100, manga-later) grafted onto ch 48 aftermath' ('intro' may be a piece word or the chapters' role), and ep 23 also names 96 in '94-96 (per fandom)'; no other episode names 97-100.",
+   "remark": "settled: needs_research, as the second reading has it, by 'a graft note on a bare chapter' (the words do not say piece or whole: 96 is named in ep 23's own run, so a piece here, but 97-100 are named by no other episode) and 'an honest needs research beats a plausible guess'; note: 'Ryo Fui-faction intro (96-100, manga-later) grafted onto ch 48 aftermath ahead of the campaign arc (49-73); mainline resumes at 49 in ep17'."
   },
   {
    "episode": 19,
@@ -816,7 +743,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "59-63"
+     "read_from": "59-63 (63 part)"
     },
     {
      "chapter": 60,
@@ -828,7 +755,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "59-63"
+     "read_from": "59-63 (63 part)"
     },
     {
      "chapter": 61,
@@ -840,7 +767,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "59-63"
+     "read_from": "59-63 (63 part)"
     },
     {
      "chapter": 62,
@@ -852,7 +779,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "59-63"
+     "read_from": "59-63 (63 part)"
     },
     {
      "chapter": 63,
@@ -898,7 +825,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "64-67"
+     "read_from": "64-67 (67 part)"
     },
     {
      "chapter": 65,
@@ -910,7 +837,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "64-67"
+     "read_from": "64-67 (67 part)"
     },
     {
      "chapter": 66,
@@ -922,7 +849,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "64-67"
+     "read_from": "64-67 (67 part)"
     },
     {
      "chapter": 67,
@@ -1049,13 +976,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "return-to-present",
      "read_from": "82"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "ch 82 also appears in ep48 as \"82 (wrap)\"; stored note: ep22 caps the campaign with 82 and skips 74-81"
+   "remark": "note: \"ep22 caps the campaign (71-73) with ch 82's return-to-present, skipping the 74-81 flashback\"; 82 is bare and the END of the stored range, so whole. ep48 has \"82 (wrap)\" (a scrap of it), which changes nothing here; list jumps 73 to 82"
   },
   {
    "episode": 23,
@@ -1113,7 +1040,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "94-96 are outside stored START-END 104-104; the note says fandom credits fragments of 94-96 (extent not stated, read as moved_scene); ep16 also lists 96; ep24 gives 104 (tail)"
+   "remark": "note: \"fandom credits fragments of 94-96 to ep23 (mainline is 104)\"; fragments away from the run (START/END 104) are moved_scene. ep16 also lists 96 (graft 96-100), overlap only"
   },
   {
    "episode": 24,
@@ -1171,7 +1098,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "ep23 has 104 (part)"
   },
   {
    "episode": 25,
@@ -1199,7 +1126,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "pcafe leaves 109 unmapped",
+     "note": null,
      "read_from": "108-112 (pcafe leaves 109 unmapped)"
     },
     {
@@ -1241,7 +1168,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "the note on 109 (\"possibly trimmed\") is a hedge and sizes nothing; ep26 has 112 (tail), a scrap, so 112 stays whole here"
+   "remark": "note: \"pcafe leaves ch 109 unmapped ... (fandom includes it) - possibly trimmed\"; a hedge, sizes nothing: 108-112 whole. ep26 has 112 (tail), a scrap, so 112 stays whole"
   },
   {
    "episode": 26,
@@ -1417,7 +1344,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep28 has 124 (tail), a scrap: 124 stays whole here"
+   "remark": "ep28 has 124 (tail), a scrap: 124 stays whole"
   },
   {
    "episode": 28,
@@ -1557,7 +1484,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep33 has 149 (tail), a scrap: 149 stays whole here"
+   "remark": "ep33 has 149 (tail), a scrap: 149 stays whole"
   },
   {
    "episode": 33,
@@ -1656,7 +1583,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "167-170"
+     "read_from": "167-170 (170 part)"
     },
     {
      "chapter": 168,
@@ -1668,7 +1595,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "167-170"
+     "read_from": "167-170 (170 part)"
     },
     {
      "chapter": 169,
@@ -1680,7 +1607,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "167-170"
+     "read_from": "167-170 (170 part)"
     },
     {
      "chapter": 170,
@@ -1748,48 +1675,11 @@
   {
    "episode": 44,
    "sentence": "74, 184-185",
-   "outcome": "rows",
-   "rows": [
-    {
-     "chapter": 74,
-     "extent": "moved_scene",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "intro of the grafted flashback",
-     "read_from": "74"
-    },
-    {
-     "chapter": 184,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "184-185"
-    },
-    {
-     "chapter": 185,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "184-185"
-    }
-   ],
+   "outcome": "needs_research",
+   "rows": [],
    "left_out": [],
-   "question": null,
-   "remark": "74 is outside stored START-END 184-185 (note: graft of 74-82 into the Third Faction arc); ep43 has 184 (head) and ep48 has 185 (tail), both scraps, so 184 and 185 stay whole"
+   "question": "Is chapter 74 adapted whole in ep 44, or only its intro? The graft note says both 'skipped by S1, is grafted into the Third Faction arc' (a skipped chapter adapted late: whole) and '74 in ep44 (intro)' (a piece word), and no other episode names 74.",
+   "remark": "settled: needs_research, as neither reading has it, by 'a graft note on a bare chapter' and 'entry against note' (the note's words say both a skipped chapter adapted here and an intro, a piece; the first reading's moved_scene and the second's whole each take one); note: 'Sei's Kantan-childhood / Escape-from-Zhao flashback (vol 7-8), skipped by S1, is grafted into the Third Faction arc: 74 in ep44 (intro)'. 184 and 185 would stay whole: ep 43's 184 (head) and ep 48's 185 (tail) are scraps."
   },
   {
    "episode": 46,
@@ -1798,44 +1688,44 @@
    "rows": [
     {
      "chapter": 77,
-     "extent": "moved_scene",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "skipped by S1, grafted in",
      "read_from": "77-79"
     },
     {
      "chapter": 78,
-     "extent": "moved_scene",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "skipped by S1, grafted in",
      "read_from": "77-79"
     },
     {
      "chapter": 79,
-     "extent": "moved_scene",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "skipped by S1, grafted in",
      "read_from": "77-79"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "read as moved_scene on the stored graft note (74-82 flashback grafted into the arc); the words alone are a bare span; ep47 has 79 (tail), a scrap"
+   "remark": "settled: 77-79 are whole, as the second reading has them, by 'how a note was filed sizes nothing', 'a graft note on a bare chapter' (skipped chapters adapted late: whole) and 'a whole main-line chapter is never a moved scene' (inside START 77 to END 79); note: 'skipped by S1, is grafted into the Third Faction arc: ... 77-79 ep46'. 'Flashback' there names the manga's own vol 7-8 arc, not a piece. Ep 47's 79 (tail) is a scrap and changes nothing here."
   },
   {
    "episode": 47,
@@ -1856,32 +1746,32 @@
     },
     {
      "chapter": 80,
-     "extent": "moved_scene",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "skipped by S1, grafted in",
      "read_from": "80-81"
     },
     {
      "chapter": 81,
-     "extent": "moved_scene",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "skipped by S1, grafted in",
      "read_from": "80-81"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "80-81 read as moved_scene on the stored graft note; 79 (tail) is outside stored START-END 80-81"
+   "remark": "settled: 80 and 81 are whole, as the second reading has them, by 'how a note was filed sizes nothing', 'a graft note on a bare chapter' (skipped chapters adapted late) and 'a whole main-line chapter is never a moved scene' (inside START 80 to END 81); note: 'skipped by S1, is grafted into the Third Faction arc: ... 80-81 ep47'. 79 (tail) is a scrap at the list's first entry."
   },
   {
    "episode": 48,
@@ -1897,7 +1787,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "wrap",
+     "note": "wrap of the grafted 74-82 flashback",
      "read_from": "82 (wrap)"
     },
     {
@@ -1939,7 +1829,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "82 (wrap) read as moved_scene on the stored graft note, extent of \"wrap\" not stated; ep22 also lists 82; ep49 lists 187-189 whole, overlap at 187"
+   "remark": "note: \"82 wrap in ep48\" of the grafted flashback; 82 is away from the run (186-187) and ep22 also names 82. note rearranged 185-191: interleaved, sizes nothing"
   },
   {
    "episode": 49,
@@ -1997,7 +1887,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep50 has 188 as a palace scene and 189 (tail); both stay as this list writes them; ep48 also has 187"
+   "remark": "note rearranged 185-191: sources split 188/189 across eps 48-50, sizes nothing. ep50 has 188 with a description and 189 (tail); no description of 188 here, so 188 stays whole"
   },
   {
    "episode": 50,
@@ -2006,7 +1896,7 @@
    "rows": [
     {
      "chapter": 188,
-     "extent": "moved_scene",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -2055,7 +1945,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "188 (a named scene) and 189 (tail) are outside stored START-END 190-191; ep49 lists 187-189 bare; ep49 has 190 (head) and ep51 has 191 (tail), scraps"
+   "remark": "settled: 188 is whole, as the second reading has it, by 'a parenthesis that only says what happens sizes nothing' (ep 49 names 188 bare, with no description of its own) and 'a whole main-line chapter is never a moved scene' (no piece word); 'interleaved' in the note is an order word. 188 and 189 sit before START 190: the list runs 188-191. Ep 51's 191 (tail) is a scrap."
   },
   {
    "episode": 51,
@@ -2135,7 +2025,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep54 has 197 (tail), a scrap: 197 stays whole here"
+   "remark": "ep54 has 197 (tail), a scrap: 197 stays whole"
   },
   {
    "episode": 54,
@@ -2239,7 +2129,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep60 has 213 (tail), a scrap: 213 stays whole here"
+   "remark": "ep60 has 213 (tail), a scrap: 213 stays whole"
   },
   {
    "episode": 60,
@@ -2331,7 +2221,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep60 has 215 (head), a scrap: 215 stays whole here"
+   "remark": "ep60 has 215 (head), a scrap: 215 stays whole"
   },
   {
    "episode": 62,
@@ -2423,7 +2313,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep62 has 220 (head), a scrap: 220 stays whole here"
+   "remark": "ep62 has 220 (head), a scrap: 220 stays whole"
   },
   {
    "episode": 64,
@@ -2469,7 +2359,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep63 has 222 (head) and ep65 has 224 (tail), scraps: both stay whole here"
+   "remark": "ep63 has 222 (head) and ep65 224 (tail), scraps: whole here"
   },
   {
    "episode": 65,
@@ -2515,7 +2405,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: \"226 p.9-18 (Ren Pa / Mou Gou banter) unaccounted - likely trimmed\""
   },
   {
    "episode": 67,
@@ -2549,7 +2439,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep68 has 231 (tail), a scrap: 231 stays whole here"
+   "remark": "ep68 has 231 (tail), a scrap: 231 stays whole"
   },
   {
    "episode": 68,
@@ -2595,7 +2485,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "ep69 has 233 (tail), a scrap: 233 stays whole"
   },
   {
    "episode": 69,
@@ -2653,7 +2543,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "ep70 has 236 (tail), a scrap: 236 stays whole"
   },
   {
    "episode": 70,
@@ -2723,7 +2613,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "ep71 has 240-242 bare; the head here is this episode's own scrap"
   },
   {
    "episode": 71,
@@ -2769,7 +2659,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep70 has 240 (head), a scrap: 240 stays whole here"
+   "remark": "ep70 has 240 (head), a scrap: 240 stays whole"
   },
   {
    "episode": 75,
@@ -2851,7 +2741,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep76 also lists 255 (part) and 257 (part); the interleaving is in the stored note"
+   "remark": "note rearranged 250-261 (interleaved, sizes nothing) says \"257 (Jo, opening)\"; entry says part. note also names 254 (\"absent from fandom's lists (pcafe: ep75)\"), not in the sentence so no row. List jumps 253 to 255"
   },
   {
    "episode": 76,
@@ -2921,7 +2811,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "255 just before stored START 256, partial. Ep 75 also takes parts of 255 and 257; ep 77 sentence is empty."
+   "remark": "note: ep77 = \"256 (part)\"; this list has 256 bare so whole, overlap only"
   },
   {
    "episode": 78,
@@ -2979,7 +2869,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "261 just before stored START 262, partial."
+   "remark": null
   },
   {
    "episode": 79,
@@ -3107,7 +2997,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "268 just before and 272 just after the stored 269-272 range edges, partial."
+   "remark": null
   },
   {
    "episode": 81,
@@ -3171,13 +3061,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "to the tower reaching the wall",
      "read_from": "276 (to the tower reaching the wall)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "272 just before stored START 273, partial. 276 is up to the tower reaching the wall; ep 82 re-enters on its tail."
+   "remark": "note: \"ch 276 straddles the hiatus boundary: its climax closes ep 81, and ep 82 re-enters on the same beat\"; ep82 has 276 (tail, re-entered)"
   }
  ]
 }

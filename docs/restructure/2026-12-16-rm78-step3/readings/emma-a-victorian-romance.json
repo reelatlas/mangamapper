@@ -21,7 +21,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 24 names Further Tales chs 3-4 (another work), not main ch 3; this list stays bare."
+   "remark": "ch 3 is a bare entry; ep 24 names 'Further Tales chs 3-4', another work's chapter, so the shared 3 is not this chapter; list jumps 1 to 3 to 7 as stored"
   },
   {
    "episode": 24,
@@ -61,7 +61,7 @@
      "first_episode": null,
      "work": "Further Tales",
      "volume": null,
-     "note": "appear in the ending montage",
+     "note": "material appears in the ending montage",
      "read_from": "Further Tales chs 3-4 'Brighton by the Sea' material and Ernest appear in the ending montage"
     },
     {
@@ -73,13 +73,13 @@
      "first_episode": null,
      "work": "Further Tales",
      "volume": null,
-     "note": "appear in the ending montage",
+     "note": "material appears in the ending montage",
      "read_from": "Further Tales chs 3-4 'Brighton by the Sea' material and Ernest appear in the ending montage"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Anime-original epilogue is not a chapter. Ep 3 lists main ch 3, a different work from Further Tales ch 3."
+   "remark": "note: side_story \"the ending incorporates vol-8 (Further Tales) content ... into the epilogue\"; Further Tales chs 3-4 are another work's chapters, read as an ending-montage scrap"
   }
  ]
 }

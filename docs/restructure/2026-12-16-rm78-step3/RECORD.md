@@ -579,3 +579,66 @@ must not pull END backward; the count of such rows is read from the second readi
 - **Before it:** builder Z's two fixes on `main` (a worded span with a spaced dash; a titled entry in `left_out`), since the readers run the check
 - **Estimate:** 2.5 million tokens for the readers, up to 0.8 for the adjudicators, 0.4 for the checkers
 - **Stops:** an error rate above 1 row in 20 in the checkers' sample; no row is written before its dry run is mine
+
+### The 603 plain lists: measured, then ruled (mine to reverse)
+
+Two workers, read-only. `plain/SHAPES.md`: where a stored START and END come from, and every list by shape.
+`plain/CALIBRATION.md`: what a chart overlap turned out to be wherever the catalog also holds a researched record of
+the same episodes (414 instances on 90 series whose chart page matches the stored rows 100%).
+
+**What the first found.** A derived row's START is not read from the chart: it is the lowest listed chapter at or
+above the previous row's END (`lib/afg.ts:231-238`, `A21`). So "outside its START to END" on a derived row is no
+evidence about the chapter; on a researched row it is the researcher's own value (`A10`, `A47`). The old reader
+counts a chapter two lists share as finished by both.
+
+**What the second found**, counting only instances where the researched side carries pages or a part word (so it
+cannot be the chart copied):
+
+| the chart's shape | instances, series | split across both | the next most common |
+|---|---|---|---|
+| adjacent lists share one chapter | 168, 19 | 59% | one side not researched 25% |
+| adjacent lists share two | 29, 7 | 55% | earlier whole and later a scrap 14% |
+| adjacent lists share three or more | 16, 3 | 38% | a moved scene 25% |
+| a stray chapter an earlier list holds | 34, 12 | 21% | a moved scene 56% |
+| a stray chapter no earlier list holds | 8, 3 | 0% | a moved scene 62%; too few to rule on |
+
+Its limits, said: 86% of the plain researched sentences equal the chart's own list, so "whole in both" may be the
+chart copied; Naruto Shippuden gives 118 of the 414 and My Hero Academia 56; the researched episodes are not a
+random sample.
+
+**The rules, each `worked_out`, for the converter's second round** (a list is still written whole or waits whole):
+
+27. **Two neighboring lists (no list between) that share one or two chapters at their facing edges** (the end of
+    the earlier, the start of the later), and two identical neighboring lists: each shared chapter is
+    `partially_adapted` in both. The boundary case, extended; measured as the commonest truth by far, and the safe
+    side (the reader is sent back a chapter, never past one)
+28. **A researched range is evidence.** Where a `manual` row's START leaves out a chapter the previous position
+    ends on (the chapter is START − 1), it is `few_pages` there and stays `whole` in the previous one (`A10`: a
+    researched START leaves out only scraps); the mirror at a researched END (`A47`)
+29. **A stray chapter an earlier list already holds** (apart from the later list's run, or shared but not at the
+    facing edges): a `moved_scene` in the later list; the earlier list keeps it as it has it
+30. **A derived row's stored START holds nothing back** (it is computed). A decimal chapter is a row
+31. **A number a derived list names twice is one row**
+32. **A list held only by a neighbor's words is converted once that neighbor's reading is applied**, the
+    neighbor's rows standing in for its sentence (65 lists; after the wave's apply)
+33. **Not ruled, kept waiting for research, counted by reason:** a stray chapter no earlier list holds (about 90
+    lists; a flashback to a chapter never adapted, or a skipped chapter adapted late, and eight instances cannot
+    say which); three or more shared chapters; a chapter outside a researched range that rule 28 does not cover
+34. **Found, a repair of its own:** on 22 Saint Seiya rows the sentence reads one chapter above its START and END
+    (a shift of batch 20 moved the numbers and not the sentence): put to me with each before and after
+
+### The second reading, as it ran (2026-12-16, 04:5x to 05:4x UTC; nothing written to the database)
+
+| piece | agents | tokens | what came back |
+|---|---|---|---|
+| builder Z, before it | 1 on Opus, 30 calls | 0.09 M | `21b9cb85`, `dec3c587`, merged `17f15953`: the check reads a worded span with a spaced dash; a `left_out` entry may name a chapter by its title. The first reading still passed, 2,056 of 2,056 |
+| the readers | 45 on Sonnet, six at a time, 13 minutes | 4.09 M (estimated 2.5) | 141 reading files, 2,056 lists, every one passing the check: 2,008 with rows (6,724 rows), 48 sent to research; 585 lists whose remark quotes a note |
+| the two readings compared, by script (`checks/compare.py`) | | | 1,827 lists the same rows; 4 the same but for `first_episode`; 20 both sent to research; 154 the same chapters with a field differing (whole to partially adapted 61, whole to shortened 25, moved scene to whole 18, a few pages to partially adapted 17); 49 where one wrote rows and the other asked for research; 2 with different chapters. 205 to settle (`checks/second-disagreements.json`) |
+| the adjudicators (`checks/ADJUDICATE-BRIEF.md`) | 8 on Opus, at most 28 lists each | 0.95 M | 205 settled, each passing the check: 158 as the second reading had them, 32 as the first, 15 as neither; 23 of them sent to research |
+| the final reading, the second with the 205 laid over (`readings/`; the first is at `d8c28c58`) | | | `2056 lists: 2056 ok, 0 failed`; 2,013 with rows, 43 to research |
+| the apply's dry run, read-only | | | 2,013 lists to 6,743 rows, every position new, none replaced: whole 3,919, partially adapted 1,964, a few pages 492 (256 by the words, 236 by the lib's count of pages), moved scene 291, shortened 77; `manual` 6,560, `afg` 183; plan `b280578987b9`. `wave-dry-2026-12-16.txt` and `wave-research-2026-12-16.txt` beside this file, replacing the first reading's |
+| the blind check (`checks/CHECK-BRIEF.md`) | 5 on Opus, a fresh sample of 200 lists, 634 rows, drawn across every extent, re-shown rows, other works' rows, lists a note set, lists a note did not set, settled lists and the lists sent to research | | below, when it is back |
+
+**What the adjudicators found in the brief itself** (two places where it says two things): "interlude" is listed
+as a moved word while a moved scene "needs a word for a piece" (The Prince of Tennis 8, kept whole); "beginning"
+is not said to be a scrap word or a part word (Gintama 357, 363).

@@ -8,14 +8,14 @@
    "rows": [
     {
      "chapter": 64,
-     "extent": "moved_scene",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "grafts the skipped S1-era ch 64",
+     "note": "skipped S1-era ch 64 grafted before the return-to-present",
      "read_from": "64"
     },
     {
@@ -45,7 +45,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "64 lies outside the stored START 79 to END 80 and the note calls it a graft, so moved_scene. Ep 31 '80-83' takes the rest of 80."
+   "remark": "settled: 64 is whole, as the second reading has it, by 'a graft note on a bare chapter' (the words say a skipped chapter is adapted here) and 'a whole main-line chapter is never a moved scene'; note: 'grafts the skipped S1-era ch 64 before the return-to-present; ends mid-80'. 64 sits outside START 79 to END 80: the list jumps."
   },
   {
    "episode": 31,
@@ -103,7 +103,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 30 '64, 79 (p.8-21), 80 (p.1-13)' gives its share of 80 as pages 1-13 (not a scrap), so 80 is split here. Ep 32 '83-88' shares 83 bare."
+   "remark": "split at the boundary: ep 30 gives 80 as 'p.1-13' (13 pages), so 80 is partial here too; 83 is also ep 32's first, both bare"
   },
   {
    "episode": 33,
@@ -173,7 +173,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "85 lies outside the stored START 88 to END 91; bare, so it stays whole (the list jumps). Ep 34 takes only '90 (p.21 tail)', a scrap, so 90 stays whole here."
+   "remark": "85 sits outside 88-91: the list jumps; bare, so whole; ep 34 takes 90 'p.21 tail' (a scrap), which changes nothing here; the partial note does not name a chapter and sizes nothing"
   },
   {
    "episode": 34,
@@ -189,7 +189,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail",
      "read_from": "90 (p.21 tail)"
     },
     {
@@ -231,7 +231,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "90 just before stored START 91; it carries a page number so partial, not a scrap row. Ep 33 (85, 88-91) names 90 and 91 bare: overlap only."
+   "remark": "90 carries a page number, so partially_adapted with its page, not few_pages; 90 sits just before START 91, the episode's own boundary"
   },
   {
    "episode": 36,
@@ -289,7 +289,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 37 takes 100 (p.17-21) and 101 (p.9-19); the page ranges overlap at 100 p.17 and 101 p.9-13, left as written."
+   "remark": "the rearranged note sizes nothing"
   },
   {
    "episode": 37,
@@ -383,7 +383,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Overlaps with ep 36 (100, 101) and ep 38 (102, 106), as written."
+   "remark": "the rearranged note sizes nothing"
   },
   {
    "episode": 38,
@@ -435,7 +435,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "spliced between 107 and 108",
      "read_from": "111 (p.12-13)"
     },
     {
@@ -465,7 +465,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "111 (p.12-13) lies outside the stored START 102 to END 109 (the note: ch 111 spliced between 107/108), so moved_scene. Ep 39 '109 (p.13-19), ...' gives its share of 109 as pages, so 109 is split here."
+   "remark": "note: rearranged 'ch 111 spliced between 107/108': 111 p.12-13 is a piece away from the run, moved_scene; 109 is split at the boundary, ep 39 gives '109 (p.13-19)' (7 pages), so partial here too"
   },
   {
    "episode": 39,
@@ -535,7 +535,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 38 takes 111 (p.12-13), which overlaps p.12 here; left as written."
+   "remark": "111 is inside START 109 to END 112, so its pages are partial; ep 38 names 111 p.12-13, an overlap that changes nothing here"
   },
   {
    "episode": 41,
@@ -593,7 +593,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 42 '120 (p.7-19), 121-122' gives its share of 120 as pages (not a scrap), so 120 is split here."
+   "remark": "split at the boundary: ep 42 gives 120 as '120 (p.7-19)' (13 pages), so 120 is partial here too"
   },
   {
    "episode": 42,
@@ -639,7 +639,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 41 '117-120' has 120 bare, split at the boundary."
+   "remark": null
   },
   {
    "episode": 44,
@@ -667,7 +667,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "first pages grafted between 126 and 127",
      "read_from": "133 (p.1-3)"
     },
     {
@@ -697,7 +697,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "133 (p.1-3) lies outside the stored START 126 to END 128 (the note: grafts first pages of ch 133), so moved_scene. Ep 46 '133-135' has 133 bare; this is a scrap, so it stays whole there."
+   "remark": "note: 'grafts first pages of ch 133 between 126/127': a piece away from the run, moved_scene; ep 46 writes 133-135 bare"
   },
   {
    "episode": 46,
@@ -743,7 +743,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 44 takes only 133 (p.1-3), a scrap, so 133 stays whole here."
+   "remark": "ep 44 takes 133 p.1-3, a scrap, which changes nothing here"
   }
  ]
 }

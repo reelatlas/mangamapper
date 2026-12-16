@@ -15,7 +15,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "tail",
+     "note": null,
      "read_from": "49 (tail)"
     },
     {
@@ -57,16 +57,65 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 49 tail lies outside stored START-END 50-52; a scrap by words, so few_pages."
+   "remark": null
   },
   {
    "episode": 43,
    "sentence": "95 (flashback, cold open), 94-96",
-   "outcome": "needs_research",
-   "rows": [],
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 95,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "flashback moved to the cold open",
+     "read_from": "95 (flashback, cold open)"
+    },
+    {
+     "chapter": 94,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "94-96"
+    },
+    {
+     "chapter": 95,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "94-96"
+    },
+    {
+     "chapter": 96,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "94-96"
+    }
+   ],
    "left_out": [],
-   "question": "Ch 95 is written twice: '95 (flashback, cold open)' and inside '94-96'. Is the rest of ch 95 adapted in this episode after its cold-open flashback, or is the cold open all of 95's share?",
-   "remark": null
+   "question": null,
+   "remark": "settled: rows, not needs_research, by the brief's 'A chapter the sentence writes twice, once with words and once bare or inside a span (\"95 (flashback, cold open), 94-96\"), is two rows, each as its own words say'; the worded 95 is moved_scene by 'one entry carries both a moved word and a scrap word ... it is a moved_scene' (note: \"Act 95's childhood-massacre flashback is moved to the cold open, ahead of Act 94's training\"); the 95 in the span is whole"
   },
   {
    "episode": 49,
@@ -124,7 +173,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 50 takes '115 (tail)', a scrap, so 115 stays whole here."
+   "remark": "ep 50 takes only '115 (tail)', a scrap, so 115 stays whole here"
   },
   {
    "episode": 50,
@@ -140,7 +189,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "tail",
+     "note": null,
      "read_from": "115 (tail)"
     },
     {
@@ -194,7 +243,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 51 takes '119 (tail)', consistent with 119 partial here."
+   "remark": "'to the telegraph reveal' read as 'up to' on the last chapter, 119; ep 51 has '119 (tail)'"
   },
   {
    "episode": 51,
@@ -210,7 +259,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "tail",
+     "note": null,
      "read_from": "119 (tail)"
     },
     {
@@ -240,7 +289,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "'opening only' at the last entry is a scrap word; ep 52 has '121 (bulk)'"
   },
   {
    "episode": 52,
@@ -338,13 +387,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "130 to the fight pause",
+     "note": "to the fight pause",
      "read_from": "130 to the fight pause"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 55 takes '130 (tail)'."
+   "remark": "note: 'Sojiro killing Senkaku at the river is anime-original'"
   },
   {
    "episode": 55,
@@ -360,7 +409,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "tail",
+     "note": null,
      "read_from": "130 (tail)"
     },
     {
@@ -402,7 +451,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "'first half' applied to ch 133, the last chapter of the span."
+   "remark": "'first half' read on the last chapter, 133; ep 56 has '133 (tail)'"
   },
   {
    "episode": 56,
@@ -418,7 +467,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "tail",
+     "note": null,
      "read_from": "133 (tail)"
     },
     {
@@ -500,13 +549,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "146 to the lock-in",
+     "note": "to the lock-in",
      "read_from": "146 to the lock-in"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 61 takes '146 (tail)'."
+   "remark": null
   },
   {
    "episode": 61,
@@ -522,7 +571,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "tail",
+     "note": null,
      "read_from": "146 (tail)"
     },
     {
@@ -603,7 +652,7 @@
     }
    ],
    "question": null,
-   "remark": "Notes say the reveal of 179 is pulled forward; the sentence does not name 179, so no row."
+   "remark": "note: ep 97 also ends on a reveal pulled forward from Act 179 ('the reveal is pulled forward so that ep 98's Kenshin fights in a state of shock'); the sentence does not list 179, so no row"
   }
  ]
 }

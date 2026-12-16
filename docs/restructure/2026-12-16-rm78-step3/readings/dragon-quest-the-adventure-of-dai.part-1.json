@@ -32,7 +32,7 @@
     },
     {
      "chapter": 3,
-     "extent": "partially_adapted",
+     "extent": "few_pages",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -75,13 +75,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "1 panel; cold open graft",
+     "note": "cold open graft, 1 panel",
      "read_from": "6 (1 panel)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Page count of ch 3 is approximate (\"~6\"), so no pages are given. Grafts 183, 99, 6 sit outside START 1 to END 3; ch 6 is also taken by eps 2 and 3 and 99 by ep 28."
+   "remark": "settled: 3 few_pages (second): 'first ~6 pages' is a scrap word at the run's edge ('first or last pages', rule 2), and a scrap word still makes a boundary chapter few_pages (ep 2 has '3 (bulk)'); no pages kept, the count being approximate; note: 'cold-open/prologue material pulled forward from much later chapters'"
   },
   {
    "episode": 2,
@@ -133,13 +133,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "6 (partial)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "ep 1 takes 6 (1 panel) as a far graft; ep 3 gives 6 (completion)."
   },
   {
    "episode": 3,
@@ -179,13 +179,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "8 (partial)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "ep 1 takes 6 (1 panel) as a cold-open graft; ep 4 gives 8 (tail)."
   },
   {
    "episode": 4,
@@ -249,13 +249,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "12: partial",
      "read_from": "9-12 (12: partial)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 3 gives 8 as \"(partial)\"; this list gives its tail, which sits before START 9."
+   "remark": null
   },
   {
    "episode": 5,
@@ -307,7 +307,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "15 (partial)"
     }
    ],
@@ -346,14 +346,14 @@
     },
     {
      "chapter": 17,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial in ep 7 too",
      "read_from": "16-20"
     },
     {
@@ -389,13 +389,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "20: partial",
      "read_from": "16-20 (20: partial)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Note says part of ch 17 (Crocodine/Maam material) is re-used in ep 7; the entry writes 17 inside a plain span, so it stays whole here."
+   "remark": "settled: 17 partially_adapted (second): a note's words count, note: \"fandom lists '17 (partial)' on both episodes and the ch-17 page credits eps 6 and 7\""
   },
   {
    "episode": 7,
@@ -411,7 +411,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "rearranged",
+     "note": "partial, rearranged",
      "read_from": "17 (partial, rearranged)"
     },
     {
@@ -453,7 +453,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 17 is outside START 20 to END 22 and is called rearranged; ep 6 lists 17 inside its span."
+   "remark": "note: rearranged note \"part of ch 17 (Crocodine/Maam material) re-used in ep 7; fandom lists '17 (partial)' on both episodes\"; 17 is a part of a chapter away from the run (START 20), so moved_scene; ep 6 holds 16-20, 'rearranged' sizes nothing."
   },
   {
    "episode": 9,
@@ -517,7 +517,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "bulk",
+     "note": "31: bulk",
      "read_from": "27-31 (31: bulk)"
     }
    ],
@@ -587,7 +587,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "35: partial",
      "read_from": "32-35 (35: partial)"
     }
    ],
@@ -663,7 +663,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 10 gives 35 as \"(partial)\"; this list gives its tail."
+   "remark": null
   },
   {
    "episode": 12,
@@ -843,7 +843,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "54: partial",
      "read_from": "51-54 (54: partial)"
     }
    ],
@@ -901,7 +901,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "57 (partial)"
     }
    ],
@@ -952,20 +952,20 @@
     },
     {
      "chapter": 60,
-     "extent": "few_pages",
+     "extent": "moved_scene",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "relocated Crocodine-sends-Dai beat; a scrap",
+     "note": "relocated Crocodine-sends-Dai beat, a scrap",
      "read_from": "60 (the relocated Crocodine-sends-Dai beat — a scrap; ep 18 owns ch 60)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 60 is past END 59; the entry calls it a scrap and ep 18 takes the bulk."
+   "remark": "settled: 60 moved_scene (second): one entry carrying a moved word ('relocated') and a scrap word ('a scrap') is a moved_scene (rule 3); note: 'a relocation, not first-time coverage'"
   },
   {
    "episode": 18,
@@ -1023,7 +1023,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "ep 17 takes only the relocated Crocodine-sends-Dai beat of 60."
   },
   {
    "episode": 23,
@@ -1075,13 +1075,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "82 (partial)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Note calls ch 82 a scrap and rearranged (Hyunckel/Horkins scene played earlier); the entry says only \"(partial)\", so it is partially_adapted."
+   "remark": "note: partial note \"ch 82's pages in ep 23 are a scrap (the Hyunckel/Horkins Carl-survivor interlude + Baran's arrival lines)\"; the entry's own word is (partial), which wins, so partially_adapted; rearranged note: the Carl-survivor scene is played earlier than its position in ch 82."
   },
   {
    "episode": 24,
@@ -1097,7 +1097,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ep 23 gives 82 (partial)",
      "read_from": "82"
     },
     {
@@ -1151,7 +1151,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: ep 23 gives 82 as \"82 (partial)\" (its note calls it a scrap), so 82 is partially_adapted here by the boundary rule."
+   "remark": "split at the boundary: ep 23 gives its share as \"82 (partial)\", so 82 is partially_adapted here too (ep 23's note calls that share a scrap)."
   },
   {
    "episode": 25,
@@ -1221,7 +1221,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: partial note \"ep 25 plays only ch 90's opening summoning beat; ch 90 belongs to ep 26\"."
   },
   {
    "episode": 26,
@@ -1291,7 +1291,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "divergence note (cuts and softenings, canon stands) sizes nothing."
   },
   {
    "episode": 27,
@@ -1349,7 +1349,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 98 is past END 97; words name an opening fragment (a scrap) and \"rearranged\" (moved forward per note); scrap read first. Ep 28 starts on 98."
+   "remark": "note: rearranged note \"Ch 98's Teran-castle opening ... is moved FORWARD into ep 27 ... again as the episode's closing beat\"; ch 98 sits just after END 97, so a scrap word makes it few_pages and 'rearranged' sizes nothing."
   },
   {
    "episode": 28,
@@ -1407,7 +1407,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 27 takes only a fragment of 98, so 98 stays whole. Note: two pages of ch 196 are pulled forward here (not in the sentence); ep 1 also takes a partial of 99."
+   "remark": "note: graft note on ch 196 (pp 10, 12) pulled forward into Larhart's account: a chapter only a note names, not a row; the ep-1 cold open is re-used in the same flashback. Ep 27 takes only an opening fragment of 98, a scrap, so 98 stays whole."
   },
   {
    "episode": 29,
@@ -1465,7 +1465,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 28 takes only the opening of 101, so 101 stays whole."
+   "remark": "ep 28 takes only 101 (opening), a scrap, so 101 stays whole."
   },
   {
    "episode": 30,
@@ -1529,7 +1529,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "108 (partial)"
     }
    ],
@@ -1587,7 +1587,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "111 (partial)"
     }
    ],
@@ -1609,7 +1609,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "111 (partial)"
     },
     {
@@ -1645,7 +1645,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "114 (partial)"
     }
    ],
@@ -1667,7 +1667,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "114 (partial)"
     },
     {
@@ -1761,13 +1761,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "124 (partial)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Note mentions an unnumbered side chapter not adapted here; not in the sentence."
+   "remark": "note: side_story note names the unnumbered bonus 'The Hero Avan' (vol 13 back matter) as NOT adapted here: not in the sentence, so no row."
   },
   {
    "episode": 36,
@@ -1783,7 +1783,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ep 35 gives 124 (partial)",
      "read_from": "124"
     },
     {
@@ -1831,13 +1831,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "128 (partial)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: ep 35 gives \"124 (partial)\", so 124 is partially_adapted here."
+   "remark": "split at the boundary: ep 35 gives \"124 (partial)\", so 124 is partially_adapted here too. note: partial note on 128 \"Ep 36 carries Maam's arrival and first strike; ep 37 carries the rescue of Dai\"."
   },
   {
    "episode": 37,
@@ -1935,7 +1935,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "134 (partial)"
     },
     {
@@ -1965,7 +1965,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Note says a chapter is split non-contiguously with ep 39 (list-space numbers); the sentence is read as written."
+   "remark": "note: abridged note over 132-136 says 'cuts and compressions keep the row canon', so no row is shortened; rearranged note: the summit chapter (134 printed) is split non-contiguously, opening here, remainder in ep 39."
   },
   {
    "episode": 39,
@@ -2029,13 +2029,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "140 (partial)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 134 is before START 137 and called a rearranged remainder; ep 38 gives 134 as \"(partial)\"."
+   "remark": "note: rearranged note \"ep 39 returns to ch 135's remainder (list-space number) alongside 138-141\"; 134 is a part of a chapter away from the run (START 137), so moved_scene; ep 38 holds its opening."
   },
   {
    "episode": 40,
@@ -2169,13 +2169,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "149 (partial)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 42 also takes 146 as a partial out of running order."
+   "remark": "ep 42 gives \"146 (partial, out of running order — the Lankarks smithy)\", a far-off part, so 146 stays whole here as written; ep 42's note says the fandom marks 146 '(partial)' on ep 41."
   },
   {
    "episode": 42,
@@ -2191,7 +2191,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "out of running order — the Lankarks smithy",
+     "note": "partial, out of running order, the Lankarks smithy",
      "read_from": "146 (partial, out of running order — the Lankarks smithy)"
     },
     {
@@ -2245,7 +2245,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 146 is before START 149 and out of running order; ep 41 lists 146 bare inside its span."
+   "remark": "note: rearranged note \"Ep 42 OPENS on ch 147's remaining Lankarks-smithy pages — a non-adjacent relocated opener, so the START stays 150\" (list-space numbers); 146 is a part away from the run, so moved_scene."
   },
   {
    "episode": 43,
@@ -2297,7 +2297,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "156 (partial)"
     }
    ],
@@ -2319,7 +2319,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "156 (partial)"
     },
     {
@@ -2361,7 +2361,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 45 says its 158 is a graft \"cut from ep 44\"; this list writes 158 bare."
+   "remark": "ep 45 takes 158 (graft — Chiu's nose boast, cut from ep 44); this entry is bare, so 158 stays whole."
   },
   {
    "episode": 45,
@@ -2413,7 +2413,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "graft — Chiu's nose boast, cut from ep 44",
+     "note": "graft, Chiu's nose boast, cut from ep 44",
      "read_from": "158 (graft — Chiu's nose boast, cut from ep 44)"
     },
     {
@@ -2425,13 +2425,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "partial — Zaboera's imprisonment, pulled forward from ep 46's block",
+     "note": "partial, Zaboera's imprisonment, pulled forward from ep 46's block",
      "read_from": "165 (partial — Zaboera's imprisonment, pulled forward from ep 46's block)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "158 and 165 are outside START 160 to END 162; ep 44 lists 158 bare, ep 46 lists 165 bare."
+   "remark": "note: rearranged note \"Two fragments air out of running order in ep 45 ... Neither inflates the END (A4)\"."
   },
   {
    "episode": 46,
@@ -2483,13 +2483,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "p. 15 only",
      "read_from": "166 (p. 15 only)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 45 pulls a part of 165 forward; 165 stays whole here. Ch 166 is one page and closes the episode."
+   "remark": "ep 45 takes a pulled-forward piece of 165 (Zaboera's imprisonment), a far-off part, so 165 stays whole here. note: partial note \"a single page (p. 15) ... closes the episode as its last shot\"."
   },
   {
    "episode": 47,
@@ -2541,13 +2541,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "169 (partial)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 46 takes only p. 15 of 166 (one page, a scrap), so 166 stays whole."
+   "remark": "ep 46 takes only p. 15 of 166 (a scrap), so 166 stays whole."
   },
   {
    "episode": 48,
@@ -2669,7 +2669,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "177 (partial)"
     }
    ],
@@ -2739,7 +2739,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "181 (partial)"
     }
    ],
@@ -2797,7 +2797,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "184 (partial)"
     },
     {
@@ -2809,13 +2809,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "cold-open graft",
+     "note": "cold-open graft, partial",
      "read_from": "cold-open graft: 188 (partial)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 188 is past END 183. Ep 1 also takes a partial of 183."
+   "remark": "note: rearranged note on 188: the ch-189 (list-space) cold open is a flashback played straight, with ch 189 adapted in running order in ep 53."
   },
   {
    "episode": 52,
@@ -2867,7 +2867,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial",
      "read_from": "187 (partial)"
     },
     {
@@ -2879,7 +2879,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "graft",
+     "note": "graft, partial",
      "read_from": "grafts: 189 (partial)"
     },
     {
@@ -2891,18 +2891,18 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "1 panel; graft",
+     "note": "graft, 1 panel",
      "read_from": "193 (1 panel)"
     }
    ],
    "left_out": [
     {
      "chapter": 1,
-     "why": "a panel count ('1 panel'), not a chapter"
+     "why": "a panel count, '(1 panel)', not a chapter"
     }
    ],
    "question": null,
-   "remark": "Chs 189 and 193 are past END 187 and called grafts."
+   "remark": "note: graft note \"a single panel of ch 194 ... appears in ep 52\" (list-space number 194 is printed 193); rearranged note: Hyunckel's scenes of ch 190 (printed 189) are added much earlier than his appearance."
   }
  ]
 }

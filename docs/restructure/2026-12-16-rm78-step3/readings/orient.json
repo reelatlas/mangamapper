@@ -63,13 +63,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "trailing teaser, not the END",
-     "read_from": "ch 47 pp. 1-5 as a trailing teaser"
+     "note": "trailing teaser",
+     "read_from": "ch 47 pp. 1-5"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "47 pp.1-5 is read as pages of the chapter just after END 46, so partially_adapted (the teaser words would make it few_pages but a row with pages never is)."
+   "remark": "47 sits just after END 46; it carries pages, so partially_adapted (never few_pages with pages). Notes: divergence (added scenes) sizes nothing; partial note says pp. 6-18 are adapted in ep 13."
   },
   {
    "episode": 24,
@@ -139,7 +139,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "111 sits just before START 112. Note (partial): two-page carry-over of ep 23's cliffhanger."
   }
  ]
 }

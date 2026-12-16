@@ -20,7 +20,7 @@
     },
     {
      "chapter": 102,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -33,7 +33,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 67 has \"102 (p.9-18), 103 (p.1-14)\": ch 102 is shared with a non-adjacent episode, overlap only"
+   "remark": "settled: 102 is partially_adapted by the split at the boundary: the next position, ep 67 (ep 66 holds none), opens '102 (p.9-18)', ten pages, more than five."
   },
   {
    "episode": 67,
@@ -67,7 +67,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 65 has 101-102 bare and ep 69 has 103-104 bare: overlaps"
+   "remark": "note: divergence note sizes nothing here (studio-made gag and tag inside the adapted pages)."
   },
   {
    "episode": 69,
@@ -76,7 +76,7 @@
    "rows": [
     {
      "chapter": 103,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -101,7 +101,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 67 has \"103 (p.1-14)\": overlap"
+   "remark": "settled: 103 is partially_adapted by the split at the boundary: the previous position, ep 67 (ep 68 holds none), ends '103 (p.1-14)', fourteen pages, more than five."
   },
   {
    "episode": 84,
@@ -135,7 +135,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 85 has \"133 (p.6-9)\" (4 pages, a scrap by count), so ch 133 stays whole here"
+   "remark": "Ep 85 takes \"133 (p.6-9)\" (four pages, a scrap), so 133 stays whole here; ep 87 also writes 133 bare."
   },
   {
    "episode": 85,
@@ -157,7 +157,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 84 and ep 87 have ch 133 bare"
+   "remark": "note: \"partial 133 (p.6-9)\" agrees with the entry; the divergence note (anime-original bathhouse material) sizes nothing."
   },
   {
    "episode": 87,
@@ -191,7 +191,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 85 has \"133 (p.6-9)\": overlap"
+   "remark": "Ep 85 takes only \"133 (p.6-9)\" (four pages, a scrap), so 133 stays whole here; ep 84 also writes it bare."
   },
   {
    "episode": 88,
@@ -213,7 +213,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "a note calls it the whole of ch 135 (17 pages); written as the sentence has it, with pages"
+   "remark": "note: the partial note says \"the whole of ch 135 in running order ... 17 pages\", but the entry carries page numbers, which size it partially_adapted with its pages; the script decides afterward."
   }
  ]
 }

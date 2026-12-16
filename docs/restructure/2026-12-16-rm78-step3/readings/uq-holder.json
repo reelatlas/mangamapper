@@ -1,63 +1,63 @@
 {
-  "series_id": "uq-holder",
-  "lists": [
+ "series_id": "uq-holder",
+ "lists": [
+  {
+   "episode": 12,
+   "sentence": "132-134; + ch 96 relocated as the closing scene",
+   "outcome": "rows",
+   "rows": [
     {
-      "episode": 12,
-      "sentence": "132-134; + ch 96 relocated as the closing scene",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 132,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "132-134"
-        },
-        {
-          "chapter": 133,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "132-134"
-        },
-        {
-          "chapter": 134,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "132-134"
-        },
-        {
-          "chapter": 96,
-          "extent": "moved_scene",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": "relocated as the closing scene",
-          "read_from": "ch 96 relocated as the closing scene"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": null
+     "chapter": 132,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "132-134"
+    },
+    {
+     "chapter": 133,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "132-134"
+    },
+    {
+     "chapter": 134,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "132-134"
+    },
+    {
+     "chapter": 96,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "relocated as the closing scene",
+     "read_from": "ch 96 relocated as the closing scene"
     }
-  ]
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "note: 'The finale's closing scene is manga ch 96 ... about 38 chapters behind the frontier'; 'closing scene' read as a scene of ch 96, not the whole chapter; the divergence note on 133-134 sizes nothing"
+  }
+ ]
 }

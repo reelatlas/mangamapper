@@ -57,7 +57,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "608 continues the run written at the start edge; 609 is just outside START 610 and is bare so whole. \"Kubo-original Royal Guard material\" is not a chapter."
+   "remark": "609 is a bare chapter outside START 610 to END 611 (ep 26 ends 609): the list jumps, stays whole. '+ Kubo-original Royal Guard material' names no chapter. note (graft 608-611): 'largely Kubo-original around brief manga material' does not say piece or whole of a chapter, so it sizes nothing."
   },
   {
    "episode": 30,
@@ -127,7 +127,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "625 p.17 lies outside stored START 617 to END 620: moved scene, one page. Ep 32 has 625-628."
+   "remark": "625 p.17 is a page of a chapter away from the run (ep 32 has 625 bare). note (graft 620): '~12 min original Uryu-vs-Ichigo footage', sizes nothing."
   },
   {
    "episode": 31,
@@ -221,7 +221,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "612-614 \"flashback pages\" lie outside stored START 621 to END 624: moved scenes, no pages named."
+   "remark": "612-614 flashback pages: a flashback piece of each chapter, away from the run; no earlier list in view holds them, so reshown stays false."
   },
   {
    "episode": 32,
@@ -279,7 +279,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "\"fragments\" names no chapter and is not read. Ep 30 has 625 p.17, a one-page scrap that changes nothing here."
+   "remark": "'+ fragments' names no chapter. Ep 30 takes only '625 p.17', a scrap, so 625 stays whole."
   },
   {
    "episode": 33,
@@ -325,7 +325,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Interleave with eps 34, 36, 38 (630 pp.6-9, pp.10-17; 635 pp.13-17). All three chapters are inside stored START 629 to END 635."
+   "remark": "note (rearranged 630-654): page-precise interleave of eps 33-39. 635 is the stored END; ep 34 takes 635 pp.13-17."
   },
   {
    "episode": 34,
@@ -395,7 +395,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 33 has 635 (pp.6-12)."
+   "remark": "note (rearranged 630-654): page-precise interleave of eps 33-39. The note adds '640 p.4 single-page fragment' not in the sentence."
   },
   {
    "episode": 35,
@@ -489,7 +489,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "647 (pp.7-14) is ep 39's and 649 (pp.15-17) ep 37's."
+   "remark": "note (rearranged 630-654): page-precise interleave of eps 33-39."
   },
   {
    "episode": 36,
@@ -571,7 +571,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "630 (pp.6-9) lies outside stored START 640 to END 644: moved scene. Ep 33 has 630 (pp.1-5), ep 38 630 (pp.10-17); ep 35 has 644 (pp.10-17)."
+   "remark": "note (rearranged 630-654): page-precise interleave of eps 33-39. 630 pp.6-9 is a piece away from the run (START 640)."
   },
   {
    "episode": 37,
@@ -653,7 +653,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "650-654 (pp.1-5) read as 650-653 whole and 654 pp.1-5: the parenthesis sits on the last number; ep 39 has 654 (pp.16-17). The words do not say whether the pages apply to every chapter of the span."
+   "remark": "note (rearranged 630-654): page-precise interleave of eps 33-39."
   },
   {
    "episode": 38,
@@ -723,7 +723,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 33 has 630 (pp.1-5), ep 36 630 (pp.6-9)."
+   "remark": "note (rearranged 630-654): page-precise interleave of eps 33-39."
   },
   {
    "episode": 39,
@@ -829,7 +829,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "647 is far from the run (ep 35 also takes 647 pp.1-7, 14-17)."
+   "remark": "note: 'zone-closing fragments 647 pp.7-14 (completing ep35's deferral) and 654 pp.16-17 (ep37's cliffhanger tail)'; 654 sits just before START 655. The note also names 'a 1-page 615 flashback sliver (not a chapter credit)', not a row."
   }
  ]
 }

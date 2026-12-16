@@ -45,7 +45,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 287 names a ch-55 recap (a scrap elsewhere): 55 stays whole here."
+   "remark": "Ep 287 recaps 55 and ep 217 names 53; neither changes this list."
   },
   {
    "episode": 287,
@@ -73,37 +73,37 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "start of",
      "read_from": "start of 57"
     },
     {
      "chapter": 55,
-     "extent": "few_pages",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": true,
-     "first_episode": 218,
+     "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "recap",
      "read_from": "ch-55 recap"
     },
     {
      "chapter": 60,
-     "extent": "few_pages",
+     "extent": "moved_scene",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "bit",
      "read_from": "ch-60 bit"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Extent of the ch-55 recap is my reading: the words say only 'recap'; I took it as a scrap. Stored END is 56; 57, 55, 60 are outside it."
+   "remark": "settled: 55 whole, reshown, first_episode null (second): 'recap' re-shows ep 218's chapter and carries no size word, and first_episode is never picked from the partners; 60 moved_scene (second): 'bit' is a scrap word, but ch 60 is away from the run (ep 289's chapter, not the neighbor's), and a part of a chapter away from the run is a moved_scene (rule 3; few_pages is a scrap of a chapter the neighboring episode owns)"
   },
   {
    "episode": 288,
@@ -137,7 +137,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 287 takes only 'start of 57', a scrap: 57 stays whole."
+   "remark": "Ep 287 takes only the start of 57, a scrap."
   },
   {
    "episode": 289,
@@ -171,7 +171,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 287 takes a 'ch-60 bit', a scrap: 60 stays whole."
+   "remark": "Ep 287 has only a 'ch-60 bit'."
   },
   {
    "episode": 290,
@@ -211,13 +211,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "63 partial",
      "read_from": "61-63 (63 partial)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "63 is after END 62; adjacent."
   },
   {
    "episode": 291,
@@ -257,13 +257,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "65 partial",
      "read_from": "63-65 (65 partial)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "63 is split with ep 290: '61-63 (63 partial)'."
+   "remark": "Ep 290 says '61-63 (63 partial)', so 63 is split here too."
   },
   {
    "episode": 292,
@@ -297,7 +297,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "65 is split with ep 291: '63-65 (65 partial)'."
+   "remark": "Ep 291 says '63-65 (65 partial)', so 65 is split here too."
   },
   {
    "episode": 293,
@@ -326,7 +326,7 @@
      "work": null,
      "volume": null,
      "note": "grafted scenes",
-     "read_from": "grafted scenes from 68, 70"
+     "read_from": "grafted scenes from 68"
     },
     {
      "chapter": 70,
@@ -338,12 +338,12 @@
      "work": null,
      "volume": null,
      "note": "grafted scenes",
-     "read_from": "grafted scenes from 68, 70"
+     "read_from": "70"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "No pages given for the grafted scenes."
+   "remark": "note: graft over 68, 70: 'v18 Omnipotence scenes grafted forward; re-adapted in Part 2'."
   }
  ]
 }

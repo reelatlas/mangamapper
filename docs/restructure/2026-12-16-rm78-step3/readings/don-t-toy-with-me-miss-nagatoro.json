@@ -1,75 +1,75 @@
 {
-  "series_id": "don-t-toy-with-me-miss-nagatoro",
-  "lists": [
+ "series_id": "don-t-toy-with-me-miss-nagatoro",
+ "lists": [
+  {
+   "episode": 12,
+   "sentence": "43-46; ch 8 epilogue (post-credits scene, first animated here)",
+   "outcome": "rows",
+   "rows": [
     {
-      "episode": 12,
-      "sentence": "43-46; ch 8 epilogue (post-credits scene, first animated here)",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 43,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "43-46"
-        },
-        {
-          "chapter": 44,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "43-46"
-        },
-        {
-          "chapter": 45,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "43-46"
-        },
-        {
-          "chapter": 46,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "43-46"
-        },
-        {
-          "chapter": 8,
-          "extent": "moved_scene",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": "post-credits scene, first animated here",
-          "read_from": "ch 8 epilogue (post-credits scene, first animated here)"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": "Ch 8 epilogue is outside START 43 to END 46, so moved_scene."
+     "chapter": 43,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "43-46"
+    },
+    {
+     "chapter": 44,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "43-46"
+    },
+    {
+     "chapter": 45,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "43-46"
+    },
+    {
+     "chapter": 46,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "43-46"
+    },
+    {
+     "chapter": 8,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "post-credits scene, first animated here",
+     "read_from": "ch 8 epilogue (post-credits scene, first animated here)"
     }
-  ]
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "note: 'The post-credits scene animates the EPILOGUE of ch 8 ... first-time pages reached out of order 38 chapters behind the END'; ch 43 'plays the same material chronologically' and ch 46 'relocates' a scene: order and padding only, both stay whole."
+  }
+ ]
 }

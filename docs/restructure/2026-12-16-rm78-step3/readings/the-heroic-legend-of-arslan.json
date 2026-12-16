@@ -16,7 +16,7 @@
      "work": null,
      "volume": null,
      "note": "Kashan arrival, tail",
-     "read_from": "20 (Kashan arrival, tail"
+     "read_from": "20 (Kashan arrival, tail)"
     },
     {
      "chapter": 21,
@@ -57,7 +57,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 20 lies before the stored START 21."
+   "remark": "20 lies just before START 21; note: 'ep10 then adapts only ch20's Kashan-arrival tail.'"
   },
   {
    "episode": 25,
@@ -73,13 +73,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "part",
-     "read_from": "71 (part"
+     "note": null,
+     "read_from": "71 (part)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'Ep25 adapts only part of ch71'."
   }
  ]
 }

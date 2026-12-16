@@ -93,7 +93,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored START 271. 270 is just before it (partially_adapted); 267 and 269 are away from the run (moved_scene, the stored note says an exact interleave with ep 117)."
+   "remark": "note: \"exact interleave ... ep 117 = 267 (p.1-18, 20), 268, 269 (p.1-14, 17), 270 (p.1-18); ep 118 = 267 (p.19), 269 (p.15-16), 270 (p.2, 19), 271-272, 273 (p.1-11)\"; 267 and 269 sit away from the run 271-273 (moved_scene by position), 270 is just before START; 273 split with ep 119 (p.12-19)"
   },
   {
    "episode": 119,
@@ -151,7 +151,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 120 takes 276 p.1-3, 14-21: the other part of the split; no row change here."
+   "remark": "note: \"ch 276 split non-linearly: ep 119 p.4-13; ep 120 p.1-3, 14-21\""
   },
   {
    "episode": 120,
@@ -209,7 +209,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 119 takes 276 p.4-13: the other part of the split."
+   "remark": "note: \"ch 276 split non-linearly: ep 119 p.4-13; ep 120 p.1-3, 14-21\""
   },
   {
    "episode": 121,
@@ -267,7 +267,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: \"ch 282 split: ep 121 p.1-4 (head fragment, does not set END); ep 122 p.5-17\"; pages given, so partially_adapted (the lib sets few_pages by count)"
   },
   {
    "episode": 122,
@@ -325,7 +325,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 121 takes 282 p.1-4."
+   "remark": "note: \"ch 282 split: ep 121 p.1-4 (head fragment, does not set END); ep 122 p.5-17\""
   },
   {
    "episode": 123,
@@ -383,7 +383,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 124 takes 288 (p.1) and 289 (p.2-19)."
+   "remark": "note: \"ep 123 = 288 (p.2-17) + 289 (p.1); ep 124 = 288 (p.1) + 289 (p.2-19); single-page swaps\""
   },
   {
    "episode": 124,
@@ -441,7 +441,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "288 p.1 is just before START 289."
+   "remark": "note: \"ep 123 = 288 (p.2-17) + 289 (p.1); ep 124 = 288 (p.1) + 289 (p.2-19); single-page swaps\""
   },
   {
    "episode": 125,
@@ -487,7 +487,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 126 takes 294 p.8-17 after the ch 220 graft."
+   "remark": "note: \"ch 294 split: ep 125 p.1-8; ep 126 p.8-17 (after the ch 220 graft)\""
   },
   {
    "episode": 126,
@@ -503,7 +503,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Twice backstory grafted into the war climax",
      "read_from": "220 (p.1-11)"
     },
     {
@@ -533,7 +533,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "220 (p.1-11) is outside stored START-END 294-295; note: 'Twice backstory grafted into the war climax', so moved_scene. Ep 108 also has 220 (p.8, 12-15): an overlap, not marked reshown."
+   "remark": "note: \"ch 220 p.1-11 (Twice backstory) grafted into the war climax\" and \"ch 294 split: ep 125 p.1-8; ep 126 p.8-17 (after the ch 220 graft)\"; partner ep 108 also holds 220 (p.8, 12-15), an overlap that changes nothing here"
   },
   {
    "episode": 127,
@@ -579,7 +579,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "298 (p.1-3) and 300 (p.8) are outside stored START-END 296-296, so moved_scene. Note: substantial anime-original war-aftermath material; type mixed."
+   "remark": "note: \"exact map: ep 127 = 296 + 298 (p.1-3) + 300 (p.8); ep 128 = 297 + 298 (p.4-19); ep 129 = 299-300\"; 298 and 300 pages sit away from the stored run 296-296 (moved_scene by position); the anime-original divergence note sizes nothing"
   },
   {
    "episode": 128,
@@ -613,7 +613,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 127 takes 298 p.1-3."
+   "remark": "note: \"ep 128 = 297 + 298 (p.4-19)\""
   },
   {
    "episode": 129,
@@ -647,7 +647,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 127 takes only 300 (p.8), a single page, a scrap elsewhere: 300 stays whole here."
+   "remark": "note: \"ep 129 = 299-300\"; ep 127 has only 300 (p.8), one page, a scrap elsewhere, so 300 stays whole here"
   },
   {
    "episode": 134,
@@ -705,7 +705,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 135 takes 316 p.12-17."
+   "remark": "note: \"ch 316 split: ep 134 p.1-11; ep 135 p.12-17\""
   },
   {
    "episode": 135,
@@ -763,7 +763,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 134 takes 316 p.1-11."
+   "remark": "note: \"ch 316 split: ep 134 p.1-11; ep 135 p.12-17\""
   },
   {
    "episode": 137,
@@ -821,7 +821,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: \"ch 326 p.1 is ep 137's last shot; ep 138 adapts p.2-17\"; pages given, so partially_adapted"
   },
   {
    "episode": 138,
@@ -867,7 +867,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 137 has 326 p.1."
+   "remark": "note: \"ch 326 p.1 is ep 137's last shot; ep 138 adapts p.2-17\""
   },
   {
    "episode": 140,
@@ -925,7 +925,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 141 takes 335 p.11-15."
+   "remark": "note: \"ch 335 split p.1-10 | p.11-15 across the pair\""
   },
   {
    "episode": 141,
@@ -983,7 +983,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: \"ch 338 split p.1-5 | p.5-15\""
   },
   {
    "episode": 142,
@@ -1029,7 +1029,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 141 takes 338 p.1-5; the sentence's p.5-15 overlaps p.5 as the note writes it."
+   "remark": "note: \"ch 338 split p.1-5 | p.5-15\""
   },
   {
    "episode": 147,
@@ -1075,7 +1075,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 148 takes 355 p.9-15 (overlap at p.9 as written)."
+   "remark": "note: \"ch 355 split p.1-9 | p.9-15\""
   },
   {
    "episode": 148,
@@ -1145,7 +1145,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Note: 357's last page (p.15) held back to ep 150; 359 p.1-3 not animated, p.15-18 open ep 149."
+   "remark": "note: \"ch 359: p.1-3 not animated, p.4-14 in ep 148, p.15-18 opens ep 149\"; \"ch 357's last page held back from ep 148 and grafted into ep 150\""
   },
   {
    "episode": 149,
@@ -1203,7 +1203,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: \"p.15-18 opens ep 149\"; pages given, so partially_adapted"
   },
   {
    "episode": 150,
@@ -1219,7 +1219,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "last page grafted from ep 148",
      "read_from": "357 (p.15)"
     },
     {
@@ -1273,7 +1273,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "357 (p.15) is outside stored START-END 363-366, so moved_scene; note: last page held back from ep 148 and grafted into ep 150."
+   "remark": "note: \"ch 357's last page held back from ep 148 and grafted into ep 150\""
   },
   {
    "episode": 152,
@@ -1319,7 +1319,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 153 takes 372 p.11-15."
+   "remark": "note: \"ch 372 split p.1-10 | p.11-15\""
   },
   {
    "episode": 153,
@@ -1377,7 +1377,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: \"ch 375 split p.1-13 | p.14-15\""
   },
   {
    "episode": 154,
@@ -1435,7 +1435,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 160 takes 377 (p.1) (overlap)."
+   "remark": "note: \"ch 377 p.1 skipped in ep 154 and used as the cold open of ep 160\" (p.1 is not a row here); \"ch 375 split p.1-13 | p.14-15\"; pages given, so partially_adapted"
   },
   {
    "episode": 155,
@@ -1493,7 +1493,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 156 takes 382 p.8-17."
+   "remark": "note: \"ch 382 split p.1-7 | p.8-17\""
   },
   {
    "episode": 156,
@@ -1551,7 +1551,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 155 takes 382 p.1-7; ep 157 takes 385 p.12-17."
+   "remark": "note: \"ch 385 split p.1-11 | p.12-17\""
   },
   {
    "episode": 157,
@@ -1633,7 +1633,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Note: 387 p.1-3 not animated; 390 p.13 opens ep 158."
+   "remark": "note: \"ch 390 split p.1-12 | p.13 (final page opens ep 158); 387 p.1-3 not animated in ep 157\""
   },
   {
    "episode": 158,
@@ -1703,7 +1703,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: \"ch 390 split p.1-12 | p.13 (final page opens ep 158)\"; pages given, so partially_adapted"
   },
   {
    "episode": 160,
@@ -1719,7 +1719,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "cold open of the Final Season premiere",
      "read_from": "377 (p.1)"
     },
     {
@@ -1749,7 +1749,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "377 (p.1) is outside stored START-END 399-400, so moved_scene (note: cold open, skipped in ep 154). The note also says a recap of 396-398 comes first; the sentence does not list it, so no rows for it. 399-400 read shortened from the note 'abridged ... condensed adaptation'."
+   "remark": "note: \"ch 377 p.1 skipped in ep 154 and used as the cold open of ep 160\"; \"the abridged note stays for 399-400 (condensed adaptation)\"; the recap of 396-398 is named only by a note, not the sentence: \"396-398 (recap) + 399-400\""
   },
   {
    "episode": 161,
@@ -1795,7 +1795,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "No notes or partners."
+   "remark": null
   },
   {
    "episode": 163,
@@ -1853,7 +1853,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 164 takes 410 p.9-15."
+   "remark": "note: \"ch 410 split p.1-8 | p.9-15\""
   },
   {
    "episode": 164,
@@ -1911,7 +1911,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 163 takes 410 p.1-8."
+   "remark": "note: \"ch 410 split p.1-8 | p.9-15\""
   },
   {
    "episode": 165,
@@ -1969,7 +1969,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 166 takes 417 p.11-15. Note: this ep also swaps the order of Nana's rejection and Deku's vestige entry."
+   "remark": "note: \"ch 417 split p.1-10 | p.11-15; ep 165 also swaps the order of Nana's rejection and Deku's vestige entry within 414-417\" (order sizes nothing)"
   },
   {
    "episode": 166,
@@ -2027,7 +2027,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: \"ch 417 split p.1-10 | p.11-15\""
   },
   {
    "episode": 168,
@@ -2085,7 +2085,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Note: 426 p.14 is absent from this ep; 425 p.13-14 and 426 p.13-14 are replayed at ep 169's open."
+   "remark": "note: \"two-page fragments of 425/426 (426 p.14 absent from ep 168) replayed at ep 169's open\"; partner ep 169's 425 (p.13-14) is a two-page scrap, so 425 stays whole here"
   },
   {
    "episode": 169,
@@ -2097,11 +2097,11 @@
      "extent": "moved_scene",
      "pages_from": 13,
      "pages_to": 14,
-     "reshown": false,
+     "reshown": true,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "two-page fragment replayed at ep 169's open",
      "read_from": "425 (p.13-14)"
     },
     {
@@ -2113,7 +2113,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "426 p.14 absent from ep 168",
      "read_from": "426 (p.13-14)"
     },
     {
@@ -2167,7 +2167,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored START 427. 426 is just before it (partially_adapted); 425 is away (moved_scene). The stored note calls these fragments a replay of ep 168; the sentence does not say re-shown, so reshown is false."
+   "remark": "settled: 425 is reshown, as the second reading has it, by 'reshown: true ... a replay' (ep 168 holds 425 whole), first_episode null as the words name no 're-shown from' episode; 426 is not reshown, as the first reading has it, by 'not re-shown: a chapter adapted here of which a part was shown earlier' (only p.13 of the row was in ep 168); note: 'two-page fragments of 425/426 (426 p.14 absent from ep 168) replayed at ep 169's open to pair with 427-428'; 'ch 429 split: p.3, 5-14 in ep 169; p.3-4, 14-19 in ep 170'."
   },
   {
    "episode": 170,
@@ -2213,7 +2213,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "429 p.3 and p.14 are shown in both ep 169 and 170 per the note."
+   "remark": "note: \"ch 429 split: p.3, 5-14 in ep 169; p.3-4, 14-19 in ep 170 (p.3 and p.14 shown in both)\""
   }
  ]
 }

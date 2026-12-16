@@ -79,7 +79,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: A47 says the tail of the last chapter is the next episode's; END stays one before; the sentence gives it as pages."
   },
   {
    "episode": 56,
@@ -125,7 +125,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: A47 says the tail of the last chapter is the next episode's; END stays one before; the sentence gives it as pages."
   },
   {
    "episode": 57,
@@ -229,7 +229,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: A47 says the tail of the last chapter is the next episode's; END stays one before; the sentence gives it as pages."
   },
   {
    "episode": 60,
@@ -609,7 +609,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: A47 says the tail of the last chapter is the next episode's; END stays one before; the sentence gives it as pages."
   },
   {
    "episode": 69,
@@ -1169,7 +1169,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: A47 says the tail of the last chapter is the next episode's; END stays one before; the sentence gives it as pages."
   },
   {
    "episode": 86,
@@ -1295,7 +1295,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: A47 says the tail of the last chapter is the next episode's; END stays one before; the sentence gives it as pages."
   },
   {
    "episode": 90,
@@ -1455,7 +1455,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: A47 says the tail of the last chapter is the next episode's; END stays one before; the sentence gives it as pages."
   },
   {
    "episode": 94,
@@ -1559,7 +1559,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: A47 says the tail of the last chapter is the next episode's; END stays one before; the sentence gives it as pages."
   },
   {
    "episode": 100,
@@ -1581,7 +1581,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: graft note over 424-426 says \"DBZ 201B-205A footage re-inserted (Great Saiyaman bus rescue alt-form of 424 p.3-8 ... then 426 p.1-8)\"; the entry already gives pages, so it stands. Ch 425 named only by the note: \"no direct counterpart - covered loosely by the DBZ 204 filler footage in ep 102\"."
   },
   {
    "episode": 102,
@@ -1603,7 +1603,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: graft note over 424-426 says \"DBZ 201B-205A footage re-inserted (Great Saiyaman bus rescue alt-form of 424 p.3-8 ... then 426 p.1-8)\"; the entry already gives pages, so it stands. Ch 425 named only by the note: \"no direct counterpart - covered loosely by the DBZ 204 filler footage in ep 102\"."
   },
   {
    "episode": 103,
@@ -1637,7 +1637,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: graft note over 426-427, 431-432, 434-437, 440-441, 443-445 says \"International-only episodes (never broadcast in Japan) built from DBZ footage ... carry manga material that the Japanese eps ... had condensed\"; read as the episode adapting its chapters, not a piece of one, so bare chapters stay whole."
   },
   {
    "episode": 104,
@@ -1717,7 +1717,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "\"approx.\" is a hedge on the half; kept as the words give"
+   "remark": "\"first half, approx.\" / \"second half, approx.\" are the entry's words for a part; approx. is a hedge, kept in note; the neighbor episode shows the other half."
   },
   {
    "episode": 106,
@@ -1751,7 +1751,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "\"approx.\" is a hedge on the half; kept as the words give"
+   "remark": "note: graft note over 426-427, 431-432, 434-437, 440-441, 443-445 says \"International-only episodes (never broadcast in Japan) built from DBZ footage ... carry manga material that the Japanese eps ... had condensed\"; read as the episode adapting its chapters, not a piece of one, so bare chapters stay whole. \"first half, approx.\" / \"second half, approx.\" are the entry's words for a part; approx. is a hedge, kept in note; the neighbor episode shows the other half."
   },
   {
    "episode": 108,
@@ -1821,7 +1821,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "stored START-END 434-437 matches"
+   "remark": "note: graft note over 426-427, 431-432, 434-437, 440-441, 443-445 says \"International-only episodes (never broadcast in Japan) built from DBZ footage ... carry manga material that the Japanese eps ... had condensed\"; read as the episode adapting its chapters, not a piece of one, so bare chapters stay whole. note: \"ch 437 p.3-6 (Trunks & Goten mug Mighty Mask) is held back from ep 108 and inserted in ep 109 after 438 p.1-2\"; p.3-6 is not in this sentence, so 437 here is p.1-2 and p.7-end only."
   },
   {
    "episode": 109,
@@ -1867,7 +1867,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "order jumps back from 437 to 438 as written; ep 108 also takes 437 (p.1-2,7-end)"
+   "remark": "note: \"ch 437 p.3-6 (Trunks & Goten mug Mighty Mask) is held back from ep 108 and inserted in ep 109 after 438 p.1-2\"; 437 p.3-6 is a row here by the sentence, just before START 438, so partially_adapted."
   },
   {
    "episode": 111,
@@ -1901,7 +1901,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: graft note over 426-427, 431-432, 434-437, 440-441, 443-445 says \"International-only episodes (never broadcast in Japan) built from DBZ footage ... carry manga material that the Japanese eps ... had condensed\"; read as the episode adapting its chapters, not a piece of one, so bare chapters stay whole."
   },
   {
    "episode": 112,
@@ -1981,7 +1981,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: graft note over 426-427, 431-432, 434-437, 440-441, 443-445 says \"International-only episodes (never broadcast in Japan) built from DBZ footage ... carry manga material that the Japanese eps ... had condensed\"; read as the episode adapting its chapters, not a piece of one, so bare chapters stay whole. note: A47 says the tail of the last chapter is the next episode's; END stays one before; the sentence gives it as pages."
   },
   {
    "episode": 114,

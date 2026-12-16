@@ -16,7 +16,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "aired 100-103, 105, 106, 104, 107, 108"
+     "read_from": "100-108"
     },
     {
      "chapter": 101,
@@ -28,7 +28,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "aired 100-103, 105, 106, 104, 107, 108"
+     "read_from": "100-108"
     },
     {
      "chapter": 102,
@@ -40,7 +40,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "aired 100-103, 105, 106, 104, 107, 108"
+     "read_from": "100-108"
     },
     {
      "chapter": 103,
@@ -52,7 +52,19 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "aired 100-103, 105, 106, 104, 107, 108"
+     "read_from": "100-108"
+    },
+    {
+     "chapter": 104,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "aired after 106",
+     "read_from": "100-108"
     },
     {
      "chapter": 105,
@@ -64,7 +76,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "aired 100-103, 105, 106, 104, 107, 108"
+     "read_from": "100-108"
     },
     {
      "chapter": 106,
@@ -76,19 +88,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "aired 100-103, 105, 106, 104, 107, 108"
-    },
-    {
-     "chapter": 104,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "aired 100-103, 105, 106, 104, 107, 108"
+     "read_from": "100-108"
     },
     {
      "chapter": 107,
@@ -100,7 +100,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "aired 100-103, 105, 106, 104, 107, 108"
+     "read_from": "100-108"
     },
     {
      "chapter": 108,
@@ -112,7 +112,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "aired 100-103, 105, 106, 104, 107, 108"
+     "read_from": "100-108"
     },
     {
      "chapter": 112,
@@ -123,7 +123,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "graft",
      "read_from": "grafts 112, 123"
     },
     {
@@ -135,232 +135,22 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "graft",
      "read_from": "grafts 112, 123"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Rows follow the aired order in the parentheses. Grafts 112 and 123 lie outside stored START-END 100-108, so moved_scene."
+   "remark": "'aired 100-103, 105, 106, 104, 107, 108' is an order word, sizing nothing; rows follow the span. 'grafts 112, 123' read as moved pieces by the word graft; the note says only 'grafts 112/123 — wiki flags heavily modified' and ep 14 names 123 inside its run, so whole-vs-piece for 112 and 123 is the least certain part"
   },
   {
    "episode": 14,
    "sentence": "109-111, 116-128 (112-115 omitted/condensed)",
-   "outcome": "rows",
-   "rows": [
-    {
-     "chapter": 109,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "109-111"
-    },
-    {
-     "chapter": 110,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "109-111"
-    },
-    {
-     "chapter": 111,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "109-111"
-    },
-    {
-     "chapter": 116,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "116-128"
-    },
-    {
-     "chapter": 117,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "116-128"
-    },
-    {
-     "chapter": 118,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "116-128"
-    },
-    {
-     "chapter": 119,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "116-128"
-    },
-    {
-     "chapter": 120,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "116-128"
-    },
-    {
-     "chapter": 121,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "116-128"
-    },
-    {
-     "chapter": 122,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "116-128"
-    },
-    {
-     "chapter": 123,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "116-128"
-    },
-    {
-     "chapter": 124,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "116-128"
-    },
-    {
-     "chapter": 125,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "116-128"
-    },
-    {
-     "chapter": 126,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "116-128"
-    },
-    {
-     "chapter": 127,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "116-128"
-    },
-    {
-     "chapter": 128,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "116-128"
-    }
-   ],
-   "left_out": [
-    {
-     "chapter": 112,
-     "why": "omitted/condensed"
-    },
-    {
-     "chapter": 113,
-     "why": "omitted/condensed"
-    },
-    {
-     "chapter": 114,
-     "why": "omitted/condensed"
-    },
-    {
-     "chapter": 115,
-     "why": "omitted/condensed"
-    }
-   ],
-   "question": null,
-   "remark": "112-115 are 'omitted/condensed' (ambiguous); left out as the words put them away."
+   "outcome": "needs_research",
+   "rows": [],
+   "left_out": [],
+   "question": "Are chapters 112-115 omitted in ep 14, or condensed into it (and so seen by the viewer)?",
+   "remark": "settled: needs_research by the brief's 'anything you would be guessing': '112-115 omitted/condensed' does not say whether the four chapters are left out (left_out) or condensed here (shortened rows, seen); 109-111 and 116-128 are bare. Overlap: ep 13 names 'grafts 112, 123'"
   },
   {
    "episode": 16,
@@ -526,7 +316,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "184-186 lie outside stored START-END 189-198 (list jumps); bare so not moved_scene; extent from 'condensed'."
+   "remark": "184-186 lie before START 189 with 187-188 between; the entry says 'condensed' so they are shortened rows. The divergence note on 157-188 adds no row"
   },
   {
    "episode": 17,
@@ -681,55 +471,55 @@
    "left_out": [
     {
      "chapter": 199,
-     "why": "skipped"
+     "why": "skipped, per the sentence (199-210 skipped)"
     },
     {
      "chapter": 200,
-     "why": "skipped"
+     "why": "skipped, per the sentence (199-210 skipped)"
     },
     {
      "chapter": 201,
-     "why": "skipped"
+     "why": "skipped, per the sentence (199-210 skipped)"
     },
     {
      "chapter": 202,
-     "why": "skipped"
+     "why": "skipped, per the sentence (199-210 skipped)"
     },
     {
      "chapter": 203,
-     "why": "skipped"
+     "why": "skipped, per the sentence (199-210 skipped)"
     },
     {
      "chapter": 204,
-     "why": "skipped"
+     "why": "skipped, per the sentence (199-210 skipped)"
     },
     {
      "chapter": 205,
-     "why": "skipped"
+     "why": "skipped, per the sentence (199-210 skipped)"
     },
     {
      "chapter": 206,
-     "why": "skipped"
+     "why": "skipped, per the sentence (199-210 skipped)"
     },
     {
      "chapter": 207,
-     "why": "skipped"
+     "why": "skipped, per the sentence (199-210 skipped)"
     },
     {
      "chapter": 208,
-     "why": "skipped"
+     "why": "skipped, per the sentence (199-210 skipped)"
     },
     {
      "chapter": 209,
-     "why": "skipped"
+     "why": "skipped, per the sentence (199-210 skipped)"
     },
     {
      "chapter": 210,
-     "why": "skipped"
+     "why": "skipped, per the sentence (199-210 skipped)"
     }
    ],
    "question": null,
-   "remark": null
+   "remark": "note: on 199-210 only: 'shrine visit/third term/graduation trip skipped'"
   }
  ]
 }

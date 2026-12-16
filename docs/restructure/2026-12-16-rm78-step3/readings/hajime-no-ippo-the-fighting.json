@@ -57,7 +57,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 84 gives '337 (p.9)-340', so 337 is split here; this list names no pages, so none are written."
+   "remark": "337 is split: ep 84 gives \"337 (p.9)-340\" (p.9 on, more than five pages). note: no notes on this list."
   },
   {
    "episode": 84,
@@ -74,7 +74,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "337 (p.9)"
+     "read_from": "337 (p.9)-340"
     },
     {
      "chapter": 338,
@@ -115,7 +115,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 83 also ends on 337 ('334-337')."
+   "remark": "Ep 83 holds 337 bare in 334-337; the stored START 337 is shared."
   },
   {
    "episode": 87,
@@ -185,7 +185,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 88 gives '351 (p.8)-354', so 351 is split here; no pages written."
+   "remark": "351 is split: ep 88 gives \"351 (p.8)-354\" (p.8 on, more than five pages)."
   },
   {
    "episode": 88,
@@ -202,7 +202,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "351 (p.8)"
+     "read_from": "351 (p.8)-354"
     },
     {
      "chapter": 352,
@@ -243,7 +243,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 87 also ends on 351."
+   "remark": null
   },
   {
    "episode": 89,
@@ -371,7 +371,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "357 sits just before stored START 358, partial; ep 89 has 357 (p.1-17), disjoint."
+   "remark": "357 sits just before stored START 358: the episode's own boundary. note: 359 p.14, 360 p.17-19, 361 p.16-19 \"not animated\" agrees with the pages."
   },
   {
    "episode": 91,
@@ -533,7 +533,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "368 sits just before stored START? No: START is 368, so in range. Rearranged note on 370 is intra-chapter only and sizes nothing."
   },
   {
    "episode": 94,
@@ -707,7 +707,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Note: 378 p.1-4 dropped."
+   "remark": "note: \"378 p.1-4 ... dropped\" agrees with the pages."
   },
   {
    "episode": 97,
@@ -777,7 +777,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "384 sits just after stored END 383, partial; ep 98 has 384 (p.5-19)."
+   "remark": "384 sits just after stored END 383: the episode's own boundary. note: \"the tail of ch 384 is ep 98's\"."
   },
   {
    "episode": 98,
@@ -975,7 +975,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 99 ends on 392 p.1-10; p.10 is named by both."
+   "remark": "note: \"only p.1-10 of 395 ... animated; p.11-19 dropped\" agrees."
   },
   {
    "episode": 101,
@@ -1008,102 +1008,41 @@
     },
     {
      "chapter": 415,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 1,
      "pages_to": 2,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "grafted onto the Battle of Hawk finale",
+     "note": null,
      "read_from": "415 (p.1-2, 4-19)"
     },
     {
      "chapter": 415,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 4,
      "pages_to": 19,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "grafted onto the Battle of Hawk finale",
+     "note": null,
      "read_from": "415 (p.1-2, 4-19)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "415 is called a graft in the notes (episode goes 397-398 -> 415); read as moved_scene. Ch 399 is not adapted per notes."
+   "remark": "settled: 415 partially_adapted with its pages by rule 3, pages of a chapter inside START 397 to END 415; the graft note says the chapter itself is adapted here, not a piece: note: \"Submarine Wars Arc opener (ch 415) grafted onto the Battle of Hawk finale: episode goes 397-398 -> 415\"; the list jumps 398 to 415 (note: \"Post-War Arc skipped; adapted out of order as the final eps 124-127\"); 399 named only by a note: \"ch 399 'Delicious Moment' ... is not adapted in any episode\""
   },
   {
    "episode": 102,
    "sentence": "416-420 (page-split)",
-   "outcome": "rows",
-   "rows": [
-    {
-     "chapter": 416,
-     "extent": "partially_adapted",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "page-split",
-     "read_from": "416-420"
-    },
-    {
-     "chapter": 417,
-     "extent": "partially_adapted",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "page-split",
-     "read_from": "416-420"
-    },
-    {
-     "chapter": 418,
-     "extent": "partially_adapted",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "page-split",
-     "read_from": "416-420"
-    },
-    {
-     "chapter": 419,
-     "extent": "partially_adapted",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "page-split",
-     "read_from": "416-420"
-    },
-    {
-     "chapter": 420,
-     "extent": "partially_adapted",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "page-split",
-     "read_from": "416-420"
-    }
-   ],
+   "outcome": "needs_research",
+   "rows": [],
    "left_out": [],
-   "question": null,
-   "remark": "'page-split' names no pages, so each chapter is partially_adapted without pages and the note says why. Ep 103 takes 418 p.7-8 and 419 p.11-14 (scraps, change nothing here)."
+   "question": "The sentence 416-420 carries the word (page-split) with no chapter or page given: which chapters of 416-420 are split by pages with another episode (ep 103 shows 418 p.7-8 and 419 p.11-14), and are the others whole?",
+   "remark": "settled: needs_research, not five partially_adapted rows: \"(page-split)\" is neither a word about the telling nor a part word the brief places on a chapter, so which of 416-420 it splits would be a guess (\"anything you would be guessing\"); ep 103's \"418 (p.7-8), 419 (p.11-14)\" are scraps that change nothing here"
   },
   {
    "episode": 103,
@@ -1119,7 +1058,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "recap + restart + flash-forward stitched",
+     "note": null,
      "read_from": "418 (p.7-8)"
     },
     {
@@ -1131,7 +1070,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "recap + restart + flash-forward stitched",
+     "note": null,
      "read_from": "419 (p.11-14)"
     },
     {
@@ -1227,7 +1166,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "flash-forward",
+     "note": null,
      "read_from": "503 (p.16-19)"
     },
     {
@@ -1239,13 +1178,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "flash-forward",
+     "note": null,
      "read_from": "504 (p.2-16)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "418-419 and 503-504 are outside stored START 425 to END 430. The notes call the opener a recap; 418-419 are in ep 102 (416-420), but the words do not say which part is the recap, so reshown stays false. 421-424 not adapted per notes."
+   "remark": "418, 419, 503, 504 sit away from stored 425-430 and carry pages: moved pieces. note: graft \"Rising opener stitches recap + restart + flash-forward\" does not say which chapters are recap, so no reshown is set; ep 102 also holds 418-419. Abridged note on 421-424: \"Not Adapted into the Anime\"; not a row."
   },
   {
    "episode": 115,
@@ -1262,7 +1201,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "497 (p.6)"
+     "read_from": "497 (p.6)-502"
     },
     {
      "chapter": 498,
@@ -1344,7 +1283,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "542 (p.6)"
+     "read_from": "542 (p.6)-551"
     },
     {
      "chapter": 543,
@@ -1503,7 +1442,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Rearranged note sizes nothing."
   },
   {
    "episode": 125,
@@ -1597,7 +1536,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "402 just before and 406 just after the stored 403-405, partial; ep 124 has 402 (p.2-15), ep 126 has 406 (p.6-19)."
+   "remark": "402 sits just before stored START 403 and 406 just after END 405: the episode's own boundaries. note: \"the tail of ch 406 is ep 126's\"."
   },
   {
    "episode": 126,
@@ -1749,7 +1688,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "410 just before stored START 411, partial; ep 126 has 410 (p.1-12)."
+   "remark": "410 sits just before stored START 411: the episode's own boundary."
   }
  ]
 }

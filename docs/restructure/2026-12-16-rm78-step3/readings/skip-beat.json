@@ -39,13 +39,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "daikon reveal cliffhanger",
-     "read_from": "opening of 4"
+     "note": "opening, daikon reveal cliffhanger",
+     "read_from": "opening of 4 (daikon reveal cliffhanger)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 4 lies past the stored END 3; ep 3 has \"4-5\" bare, so no split is read."
+   "remark": null
   },
   {
    "episode": 3,
@@ -54,14 +54,14 @@
    "rows": [
     {
      "chapter": 4,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "the performance and aftermath",
      "read_from": "4-5"
     },
     {
@@ -79,7 +79,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 2 takes only the \"opening of 4\", a scrap; ch 4 stays whole."
+   "remark": "settled: 4 partially_adapted, as the second reading, by 'A note's words count as the entry's words do' (the brief's own example \"ch 7 is split: its opening fight ends ep 3\"): note: \"Ch 4 split: ep 2 ends on the daikon stage entrance, the performance and aftermath open ep 3\". The first reading's 'a scrap elsewhere changes nothing' covers a bare chapter no words size; this note's words size it. Ep 2: \"2-3 + opening of 4 (daikon reveal cliffhanger)\"."
   },
   {
    "episode": 10,
@@ -107,13 +107,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Bo gig + Sho guest reveal",
-     "read_from": "opening of 20"
+     "note": "opening: Bo gig + Sho guest reveal",
+     "read_from": "opening of 20 (Bo gig + Sho guest reveal)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 20 lies past the stored END 19. Ep 11 has \"20-24 (compressed)\" with ch 20 bare."
+   "remark": null
   },
   {
    "episode": 11,
@@ -129,7 +129,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "compressed",
+     "note": null,
      "read_from": "20-24 (compressed)"
     },
     {
@@ -141,7 +141,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "compressed",
+     "note": null,
      "read_from": "20-24 (compressed)"
     },
     {
@@ -153,7 +153,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "compressed",
+     "note": null,
      "read_from": "20-24 (compressed)"
     },
     {
@@ -165,7 +165,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "compressed",
+     "note": null,
      "read_from": "20-24 (compressed)"
     },
     {
@@ -177,13 +177,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "compressed",
+     "note": null,
      "read_from": "20-24 (compressed)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 10 takes only the opening of 20, a scrap."
+   "remark": "note: 'Entire Bo's arc (5 chapters) compressed into a single episode'. The 'partial' note on 20 ('Ch 20 split: ... bulk in ep 11') is not read as sizing; the entry's own word 'compressed' covers 20-24, and ep 10's share of 20 is only an opening."
   },
   {
    "episode": 20,
@@ -200,7 +200,7 @@
      "work": null,
      "volume": null,
      "note": "Ren/Lory thread of 51 only",
-     "read_from": "51-54 (Ren/Lory thread of 51 only"
+     "read_from": "51-54 (Ren/Lory thread of 51 only; chs 46-50 skipped)"
     },
     {
      "chapter": 52,
@@ -242,23 +242,23 @@
    "left_out": [
     {
      "chapter": 46,
-     "why": "skipped (\"chs 46-50 skipped\")"
+     "why": "chs 46-50 skipped"
     },
     {
      "chapter": 47,
-     "why": "skipped (\"chs 46-50 skipped\")"
+     "why": "chs 46-50 skipped"
     },
     {
      "chapter": 48,
-     "why": "skipped (\"chs 46-50 skipped\")"
+     "why": "chs 46-50 skipped"
     },
     {
      "chapter": 49,
-     "why": "skipped (\"chs 46-50 skipped\")"
+     "why": "chs 46-50 skipped"
     },
     {
      "chapter": 50,
-     "why": "skipped (\"chs 46-50 skipped\")"
+     "why": "chs 46-50 skipped"
     }
    ],
    "question": null,

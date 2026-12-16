@@ -15,8 +15,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "all partial and all restaged",
-     "read_from": "145-149"
+     "note": "restaged",
+     "read_from": "145-149, all partial"
     },
     {
      "chapter": 146,
@@ -27,8 +27,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "all partial and all restaged",
-     "read_from": "145-149"
+     "note": "restaged",
+     "read_from": "145-149, all partial"
     },
     {
      "chapter": 147,
@@ -39,8 +39,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "all partial and all restaged",
-     "read_from": "145-149"
+     "note": "restaged",
+     "read_from": "145-149, all partial"
     },
     {
      "chapter": 148,
@@ -51,8 +51,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "all partial and all restaged",
-     "read_from": "145-149"
+     "note": "restaged",
+     "read_from": "145-149, all partial"
     },
     {
      "chapter": 149,
@@ -63,13 +63,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "all partial and all restaged",
-     "read_from": "145-149"
+     "note": "restaged",
+     "read_from": "145-149, all partial"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Falco's thread through 146-149 is held back for eps 115-116 (sentence's own words)."
+   "remark": "all five chapters are parts by the entry's own words (\"all partial\"); Falco's thread is held back for eps 115-116, whose partner lists name 145-149 with their own shares"
   },
   {
    "episode": 115,
@@ -78,7 +78,7 @@
    "rows": [
     {
      "chapter": 145,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -90,7 +90,7 @@
     },
     {
      "chapter": 146,
-     "extent": "few_pages",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -127,7 +127,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "147 is split with ep 116: its first words are '147 (cont.: the Harn brothers blast out of their concrete...'. 151 lies outside START 145 - END 147 and the words say lifted forward. Ep 114 also shows 145-147 in full and ep 118 has 151."
+   "remark": "settled: 145 partially_adapted by rule 1's exception, ep 114 naming 145 with a description of its own (\"the Harn brothers freed from their concrete block (145\"): note: \"ep 115 re-opens on ch 145 for Falco's own debut\"; 146 partially_adapted, not few_pages: \"closing pages\" sits on the middle entry, not the list's edge (rule 2), and the sentence gives \"Ch 146's main body\" to ep 114"
   },
   {
    "episode": 116,
@@ -148,7 +148,7 @@
     },
     {
      "chapter": 148,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -160,7 +160,7 @@
     },
     {
      "chapter": 149,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -173,7 +173,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 114 also covers 145-149 as all partial; this list is written as its own words say."
+   "remark": "settled: 148-149 partially_adapted by rule 1's exception, ep 114 naming them with a description of its own (\"the whole Kenshiro vs Solia duel to Solia's death (147-149)\", \"145-149, all partial\"): note: \"eps 115-116 run the Falco thread of 145-149 straight through\""
   },
   {
    "episode": 117,
@@ -207,7 +207,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: ch 143-144 held back four episodes; \"Ein's past and Joseph are anime-original\" sizes nothing"
   },
   {
    "episode": 118,
@@ -241,7 +241,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 115 lifts a flashback of ch 151 forward into itself (a part elsewhere); this list is as written."
+   "remark": "ep 115 lifts a flashback of 151 forward; that is its own row and changes nothing here"
   },
   {
    "episode": 119,
@@ -271,20 +271,28 @@
      "volume": null,
      "note": null,
      "read_from": "153 (the electrified second gate, the blackout and Jakoh stabbing his own general's leg, the nunchaku at the last gate, Falco's flashback of Raoh telling him to kill Jakoh and of his mother's prayer, Saiya's debut with the detonator, Falco taking the ancestor's cape)"
+    },
+    {
+     "chapter": 154,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "opening exchange",
+     "read_from": "the opening exchange of ch 154"
     }
    ],
    "left_out": [
     {
-     "chapter": 154,
-     "why": "the opening exchange of ch 154 is a tail that is ep 120's under A47"
-    },
-    {
      "chapter": 47,
-     "why": "A47 is a rule id, not a chapter"
+     "why": "A47 is a ledger rule id, not a chapter"
     }
    ],
    "question": null,
-   "remark": "Ep 120 starts on 154 (cont.)."
+   "remark": "settled: 154 a few_pages row, not left_out, by rule 2: the sentence shows \"the opening exchange of ch 154\" here, a scrap at the list's last entry whose chapter is ep 120's (\"that tail is ep 120's\"); note: \"ep 119's closing pages are ch 154's opening, which ep 120 starts on and replays\""
   },
   {
    "episode": 120,
@@ -300,7 +308,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "cont.",
+     "note": null,
      "read_from": "154 (cont.: the Kenshiro/Falco duel -- Gento Hakuka Dan, Shou no Rin, Tenshou Bu, and Kenshiro sealing his own right leg at the Jouketsukai point)"
     },
     {
@@ -330,7 +338,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "154's head is ep 119's scrap; \"cont.\" makes it a part here"
   },
   {
    "episode": 123,
@@ -351,14 +359,14 @@
     },
     {
      "chapter": 162,
-     "extent": "whole",
+     "extent": "shortened",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Two manga sequences are cut",
      "read_from": "161-163"
     },
     {
@@ -370,27 +378,64 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "the duel from p 13 is ep 124's",
+     "note": null,
      "read_from": "ch 163 pp 1-12 of 19"
     }
    ],
    "left_out": [
     {
      "chapter": 19,
-     "why": "a page count (of 19 pages), not a chapter"
+     "why": "a page count (\"of 19\" pages), not a chapter"
     }
    ],
    "question": null,
-   "remark": null
+   "remark": "settled: 162 shortened by the note's words on a bare chapter: note: \"Two manga sequences are cut ... ch 162's middle pages\"; 163 pp 1-12 as both readings have it, \"the duel from p 13 is ep 124's\""
   },
   {
    "episode": 124,
    "sentence": "163 (cont., pp 13-19 — the Ken/Asura clash, compressed) - 165",
-   "outcome": "needs_research",
-   "rows": [],
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 163,
+     "extent": "partially_adapted",
+     "pages_from": 13,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "163 (cont., pp 13-19 — the Ken/Asura clash, compressed)"
+    },
+    {
+     "chapter": 164,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "163 (cont., pp 13-19 — the Ken/Asura clash, compressed) - 165"
+    },
+    {
+     "chapter": 165,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "165"
+    }
+   ],
    "left_out": [],
-   "question": "Does the span 163 - 165 include chapter 164 (the sentence writes only 163 and 165)?",
-   "remark": "The check refuses a row for 164: the sentence does not name it. 163 is pp 13-19, compressed."
+   "question": null,
+   "remark": "settled: rows, not needs_research, by the worded-span rule: \"163 (cont., pp 13-19 ...) - 165\" is 163 to 165, so 164 whole; \"compressed\" sits inside 163's parenthesis, which its cont. and pages already size; Falco's death held to the last minutes is an order word, it sizes nothing"
   },
   {
    "episode": 126,
@@ -442,18 +487,18 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "the Shachi/Lin exchange at the shore, played mid-episode",
+     "note": null,
      "read_from": "ch 172 pp 3-6"
     }
    ],
    "left_out": [
     {
      "chapter": 47,
-     "why": "A47 is a rule id, not a chapter"
+     "why": "A47 is a ledger rule id, not a chapter"
     }
    ],
    "question": null,
-   "remark": "172 is just after END 171 (A47 leaves it out); ep 127 starts 172 whole-ish."
+   "remark": "172 pp 3-6 sit just after END 171; ep 127 starts on 172 pp 1-2"
   },
   {
    "episode": 127,
@@ -470,7 +515,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "172-173"
+     "read_from": "172-173 (the fight's opening exchange closes the row; the Shachi/Leia boat flashback is played early — see the rearranged annotation)"
     },
     {
      "chapter": 173,
@@ -482,12 +527,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "172-173"
+     "read_from": "172-173 (the fight's opening exchange closes the row; the Shachi/Leia boat flashback is played early — see the rearranged annotation)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 126 takes ch 172 pp 3-6 (4 pages, a scrap), so 172 stays whole. The Shachi/Leia boat flashback played early names no chapter."
+   "remark": "ep 126 takes only pp 3-6 of 172, a scrap that changes nothing here; the boat flashback of 173 is played early (order only)"
   },
   {
    "episode": 128,
@@ -504,7 +549,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "174-176"
+     "read_from": "174-176 (176 up to the Tensho Honretsu and the rag pulling the red-water lever; ch 176's closing pages open ep 129)"
     },
     {
      "chapter": 175,
@@ -516,7 +561,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "174-176"
+     "read_from": "174-176 (176 up to the Tensho Honretsu and the rag pulling the red-water lever; ch 176's closing pages open ep 129)"
     },
     {
      "chapter": 176,
@@ -527,13 +572,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "up to the Tensho Honretsu and the rag pulling the red-water lever",
-     "read_from": "176 up to the Tensho Honretsu and the rag pulling the red-water lever"
+     "note": null,
+     "read_from": "174-176 (176 up to the Tensho Honretsu and the rag pulling the red-water lever; ch 176's closing pages open ep 129)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split with ep 129 (176 cont.), as the sentence says."
+   "remark": "176 up to the Tensho Honretsu; its closing pages open ep 129 (ep 129 gives it as \"cont.\")"
   },
   {
    "episode": 129,
@@ -549,7 +594,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "cont.",
+     "note": null,
      "read_from": "176 (cont.: Leia and Tao reach Jukei at the holy marsh)"
     },
     {
@@ -562,12 +607,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "- 177"
+     "read_from": "177"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: the twenty-years-ago flashback of 177 is played earlier in the episode (order only)"
   },
   {
    "episode": 130,
@@ -583,13 +628,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "closing beat withheld",
-     "read_from": "178 (Kosem's Raoh-pendant flashback"
+     "note": null,
+     "read_from": "178 (Kosem's Raoh-pendant flashback, the Boro night raid on the training camp, Chain's reunion, Buron's massacre and Kenshiro killing him; ch 178's closing beat — Kosem's death at Buron's hands — is withheld and restaged in ep 131)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "The closing beat of 178 (Kosem's death) is withheld and restaged in ep 131 per the words; ep 131's sentence names only ch 179, so that restaging is not read here."
+   "remark": "entry: \"ch 178's closing beat — Kosem's death at Buron's hands — is withheld and restaged in ep 131\"; the divergence note calls it \"a complete chapter\" with \"Kosem ... kept alive past the death the chapter gives him\", which I read as the same withheld ending, so the entry's words stand"
   },
   {
    "episode": 131,
@@ -605,13 +650,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "two segments only",
-     "read_from": "179 (two segments only"
+     "note": null,
+     "read_from": "179 (two segments only: Kenshiro killing Xie — restaged from the manga's Valley of No Return to the anime's prison camp — and Han's body reaching Hyoh's castle, Hyoh's manga debut and his vow of vengeance. Everything else in the row is anime-original.)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 133 has the pages of 179 that ep 131 left behind."
+   "remark": "note: \"Only two segments of ch 179 are adapted\"; ep 133 takes the pages ep 131 left behind"
   },
   {
    "episode": 133,
@@ -627,7 +672,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "the pages ep 131 left behind",
+     "note": null,
      "read_from": "179 (Jūkei's revelation to Leia and Tao that Hyoh is Kenshiro's brother + the 20-odd-years-ago flashback — the pages ep 131 left behind when it took only ch 179's Xie fight and Han's-corpse-reaching-Hyoh scenes)"
     },
     {
@@ -639,46 +684,46 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "closing teaser",
+     "note": null,
      "read_from": "180 closing pages only"
     },
     {
      "chapter": 181,
-     "extent": "few_pages",
+     "extent": "moved_scene",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "forward-grafted cold open",
+     "note": null,
      "read_from": "a forward-grafted cold open from ch 181-182"
     },
     {
      "chapter": 182,
-     "extent": "few_pages",
+     "extent": "moved_scene",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "forward-grafted cold open",
+     "note": null,
      "read_from": "a forward-grafted cold open from ch 181-182"
     }
    ],
    "left_out": [
     {
-     "chapter": 20,
-     "why": "20-odd years ago, a span of years, not a chapter"
+     "chapter": 47,
+     "why": "A47 is a ledger rule id, not a chapter"
     },
     {
-     "chapter": 47,
-     "why": "A47 is a rule id, not a chapter"
+     "chapter": 20,
+     "why": "a span of years (\"20-odd-years-ago\"), not a chapter"
     }
    ],
    "question": null,
-   "remark": "180 and 181-182 lie outside START 179 - END 179. Scrap words ('closing pages only', 'cold open') settle the extent before the position. Which of 181 or 182 the cold open comes from (or both) is not stated; read as the span."
+   "remark": "settled: 181-182 moved_scene by rule 3, one entry with a moved word and a scrap word (\"a forward-grafted cold open\"); note: \"A fragment lifted forward, not a position\"; the scene's own chapter, 181 or 182, is not told, so both are written"
   },
   {
    "episode": 134,
@@ -694,7 +739,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "from its opening; closing Kaioh-debut pages were in ep 133",
+     "note": null,
      "read_from": "180 (from its opening — Jūkei leaving Leia and Tao to go to Hyoh's palace, then Shachi and Lin at the razed village; its closing Kaioh-debut pages were played at the end of ep 133)"
     },
     {
@@ -712,7 +757,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 133 has a cold open from 181-182, a scrap elsewhere: 181 stays whole."
+   "remark": "180 from its opening; its closing Kaioh-debut pages were played in ep 133; ep 133's cold open from ch 181-182 is another row there and changes nothing here"
   },
   {
    "episode": 135,
@@ -746,7 +791,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 133 has a cold open from 181-182, a scrap elsewhere."
+   "remark": "ep 133's cold open from ch 181-182 is a lifted piece there and changes nothing here"
   },
   {
    "episode": 136,
@@ -802,7 +847,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: \"The chapter is intact but padded and re-timed\""
   },
   {
    "episode": 138,
@@ -841,12 +886,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "188 (Hyoh stops Shachi in the village, the coffin is opened, Shachi tears out his left eye and offers it, Hyoh rides on and his scar flashes"
+     "read_from": "188 (Hyoh stops Shachi in the village, the coffin is opened, Shachi tears out his left eye and offers it, Hyoh rides on and his scar flashes; the jeweller scene — ch 188's closing pages — is played FIRST, see the rearranged annotation)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "The jeweller scene (ch 188's closing pages) is played first, per the words; it is inside the entry, so 188 stays whole."
+   "remark": "note: rearranged: \"The anime swaps the halves of ch 188\", the jeweller scene played first; both halves are here, an order word"
   },
   {
    "episode": 140,
@@ -874,13 +919,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "opening only",
+     "note": null,
      "read_from": "190 (opening only: Kenshiro wakes, reverses the waterfall, and Shachi names Kaioh's death as his one wish)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 141 has 189 closing pages (a scrap elsewhere), so 189 stays whole. The ch-190 opening is played before the ch-189 murder, the list order is as written."
+   "remark": "190 is the last entry, \"opening only\"; ep 141 takes 189's closing pages, a scrap that changes nothing here; note: the ch-190 opening is played before the ch-189 murder (order only)"
   },
   {
    "episode": 141,
@@ -896,7 +941,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "closing pages, deferred from ep 140",
+     "note": null,
      "read_from": "189 (closing pages, deferred from ep 140: Hyoh reaches the castle, is shown Sayaka's body and told Kenshiro killed her, and his matouki rises)"
     },
     {
@@ -914,7 +959,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 140 has the opening of 190 (a scrap elsewhere), so 190 stays whole."
+   "remark": "189 is the first entry, \"closing pages, deferred from ep 140\"; ep 140's 190 is an opening only, a scrap that changes nothing here"
   },
   {
    "episode": 142,
@@ -1010,18 +1055,18 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "opening bedroom pages",
+     "note": null,
      "read_from": "ch 196's opening bedroom pages"
     }
    ],
    "left_out": [
     {
      "chapter": 47,
-     "why": "A47 is a rule id, not a chapter"
+     "why": "A47 is a ledger rule id, not a chapter"
     }
    ],
    "question": null,
-   "remark": "196 lies outside START 194 - END 195 (A47 holds the END at 195); its words are a scrap (opening pages) which ep 145 continues. Ep 145 has 195-196 bare."
+   "remark": "note: graft note on 196 (\"The Jūkei flashback ... ep 144 grafts it forward\") is not written in the sentence, so no row; 196's opening pages sit just after END 195 and ep 145 continues them"
   },
   {
    "episode": 145,
@@ -1055,7 +1100,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 144 has the opening bedroom pages of 196 (a scrap elsewhere), so 196 stays whole."
+   "remark": "ep 144 names 195 whole and 196's opening pages only (a scrap), so both stay whole here"
   },
   {
    "episode": 146,
@@ -1072,7 +1117,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "197-198"
+     "read_from": "197-198 (198 to the statue's tears and Shachi rising)"
     },
     {
      "chapter": 198,
@@ -1083,13 +1128,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "to the statue's tears and Shachi rising",
-     "read_from": "198 to the statue's tears and Shachi rising"
+     "note": null,
+     "read_from": "197-198 (198 to the statue's tears and Shachi rising)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "198 to the statue's tears and Shachi rising; ep 147 starts on 199"
   },
   {
    "episode": 148,
@@ -1117,13 +1162,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Kaioh-mother flashback, played out of order",
-     "read_from": "202's Kaioh-mother flashback"
+     "note": null,
+     "read_from": "202's Kaioh-mother flashback, played out of order"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored note says rearranged; the flashback is read as a part of 202 inside START 201 - END 202."
+   "remark": "note: \"The ch-202 flashback pages air here and nowhere else\"; 202 is a piece (the flashback) inside the range 201-202"
   },
   {
    "episode": 149,
@@ -1132,15 +1177,15 @@
    "rows": [
     {
      "chapter": 203,
-     "extent": "partially_adapted",
+     "extent": "shortened",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "the Raoh-in-Asura flashback is dropped",
-     "read_from": "ch 203's Raoh-in-Asura flashback is dropped"
+     "note": "flashback dropped",
+     "read_from": "203-205"
     },
     {
      "chapter": 204,
@@ -1169,16 +1214,53 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "203 is read as the chapter minus its dropped flashback."
+   "remark": "settled: 203 shortened by rule 1, the chapter covered with a cut (\"ch 203's Raoh-in-Asura flashback is dropped\"; note: \"which is never animated\"); 205 moved_scene by rule 3, a piece the words call \"pulled forward\", \"wherever it sits\" (note: \"Zebra's defeat ... is pulled forward to before the descent\"); ep 150 takes 205 \"cont.\""
   },
   {
    "episode": 150,
    "sentence": "205 (cont.: the fall into the depths, the Ryuma-Ouen gas and the Hokuto Gyakushiso — pages the manga plays BEFORE Zebra's death, which ep 149 pulled forward) - 207",
-   "outcome": "needs_research",
-   "rows": [],
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 205,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "205 (cont.: the fall into the depths, the Ryuma-Ouen gas and the Hokuto Gyakushiso — pages the manga plays BEFORE Zebra's death, which ep 149 pulled forward)"
+    },
+    {
+     "chapter": 206,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "205 (cont.: the fall into the depths, the Ryuma-Ouen gas and the Hokuto Gyakushiso — pages the manga plays BEFORE Zebra's death, which ep 149 pulled forward) - 207"
+    },
+    {
+     "chapter": 207,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "207"
+    }
+   ],
    "left_out": [],
-   "question": "Does the span 205 - 207 include chapter 206 (the sentence writes only 205 and 207)?",
-   "remark": "The check refuses a row for 206: the sentence does not name it. 205 is cont. (split with ep 149 which pulled Zebra death forward)."
+   "question": null,
+   "remark": "settled: rows, not needs_research, by the worded-span rule: \"205 (cont.: ...) - 207\" is 205 to 207, so 206 whole; 205 partially_adapted by \"cont.\""
   },
   {
    "episode": 151,
@@ -1195,7 +1277,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "208-209"
+     "read_from": "208-209 (209 to Kuroyasha's death and Bat's unmasking; ep 152 finishes the chapter)"
     },
     {
      "chapter": 209,
@@ -1206,13 +1288,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "to Kuroyasha's death and Bat's unmasking",
-     "read_from": "209 to Kuroyasha's death and Bat's unmasking"
+     "note": null,
+     "read_from": "208-209 (209 to Kuroyasha's death and Bat's unmasking; ep 152 finishes the chapter)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 152 finishes the chapter, per the sentence."
+   "remark": "209 to Kuroyasha's death and Bat's unmasking; ep 152 finishes the chapter"
   }
  ]
 }

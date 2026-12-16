@@ -54,7 +54,7 @@
    "rows": [
     {
      "chapter": 73,
-     "extent": "whole",
+     "extent": "shortened",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -66,7 +66,7 @@
     },
     {
      "chapter": 104,
-     "extent": "whole",
+     "extent": "shortened",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -79,7 +79,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "settled: 73 and 104 are shortened, not whole: 'merged' is a shortened word (rule 1) and a word about the telling covers every chapter it is said of. The list jumps 73 to 104, as START 73 and END 104 store."
   },
   {
    "episode": 30,
@@ -206,7 +206,7 @@
     },
     {
      "chapter": 74,
-     "extent": "whole",
+     "extent": "shortened",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -218,7 +218,7 @@
     },
     {
      "chapter": 107,
-     "extent": "whole",
+     "extent": "shortened",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -231,7 +231,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "settled: 74 and 107 are shortened, not whole: 'merged' is a shortened word (rule 1) covering both chapters of '74+107'. The note 'Motto = 3 segments/ep in mostly random order' is about order and sizes nothing (order words size nothing). The list jumps 49, 87-88, 74+107."
   },
   {
    "episode": 34,
@@ -277,7 +277,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: \"Motto = 3 segments/ep in mostly random order\" (order only). Neighbor ep 33 \"74+107 (merged)\" names none of these."
   },
   {
    "episode": 37,
@@ -347,7 +347,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "59 is outside stored START 81 to END 137 and the words say scenes of it, placed here."
+   "remark": "59 scenes added to 81, chapter 59 is away from the run: moved_scene. note: \"3 segments/ep in mostly random order\" (order only)."
   },
   {
    "episode": 38,
@@ -405,7 +405,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: random order (order only). Neighbor ep 39 \"64 + 65 (partial)\" names none of these."
   },
   {
    "episode": 39,
@@ -463,7 +463,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "\"(partial)\" read as on the last chapter, 65. note: random order (order only)."
   },
   {
    "episode": 40,
@@ -479,12 +479,12 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "115a; merged",
+     "note": "115a",
      "read_from": "115a+156 (merged)"
     },
     {
      "chapter": 156,
-     "extent": "whole",
+     "extent": "shortened",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -533,7 +533,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "115a is read as chapter 115, partially_adapted by the \"a\" after the number."
+   "remark": "settled: 115 is partially_adapted by the 'a' after the number (rule 1, which wins over 'merged'); 156 is shortened, not whole: 'merged' is a shortened word (rule 1). The 'random order' note sizes nothing."
   },
   {
    "episode": 41,
@@ -591,7 +591,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: random order (order only)."
   },
   {
    "episode": 42,
@@ -637,7 +637,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: random order (order only)."
   },
   {
    "episode": 43,
@@ -678,7 +678,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "116-117"
+     "read_from": "116-117 + 118 (last part)"
     },
     {
      "chapter": 117,
@@ -690,7 +690,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "116-117"
+     "read_from": "116-117 + 118 (last part)"
     },
     {
      "chapter": 118,
@@ -702,12 +702,12 @@
      "work": null,
      "volume": null,
      "note": "last part",
-     "read_from": "118 (last part)"
+     "read_from": "116-117 + 118 (last part)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "\"116-117 + 118 (last part)\": the part applies to 118 only."
+   "remark": "\"(last part)\" read as on 118. note: random order (order only)."
   },
   {
    "episode": 44,
@@ -715,8 +715,8 @@
    "outcome": "needs_research",
    "rows": [],
    "left_out": [],
-   "question": "Does \"merged opening\" mean 119 and 122 are each only an opening scrap, or that the episode opens on the merged chapters whole? 119 and 122 are also outside stored START 159 to END 162.",
-   "remark": null
+   "question": "Is \"119+122 (merged opening)\" two chapters merged and adapted end to end (shortened), or only a merged opening scrap of 119 and 122 at the episode edge (few_pages)?",
+   "remark": "\"merged\" and \"opening\" point to different extents; 159-162 would be whole."
   }
  ]
 }

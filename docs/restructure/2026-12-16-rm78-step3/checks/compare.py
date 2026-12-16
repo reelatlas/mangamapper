@@ -1,33 +1,40 @@
-import json,os,sys,collections
-B='/private/tmp/claude-501/s/201709156859/scratchpad/step3/'
-P=B+'packets/'; models=sys.argv[1:] or ['sonnet','haiku']
-def key(r): return (r.get('chapter'),r.get('volume'),r.get('work'),r.get('extent'),r.get('pages_from'),r.get('pages_to'),bool(r.get('reshown')),r.get('first_episode'))
-def load(m,s):
-    f=B+f'trial/{m}/{s}.json'
-    if not os.path.exists(f): return None
-    try: return {l['episode']:l for l in json.load(open(f))['lists']}
-    except Exception as e: return 'BAD:'+str(e)[:50]
-series=sorted({f[:-5] for m in models for f in (os.listdir(B+f'trial/{m}') if os.path.isdir(B+f'trial/{m}') else []) if f.endswith('.json')})
-tot=collections.Counter(); dis=[]
-for s in series:
-    pk={l['episode']:l for l in json.load(open(P+s+'.json'))['lists']}
-    R={m:load(m,s) for m in models}
-    line=[s,str(len(pk))]
-    for m in models:
-        r=R[m]
-        if not isinstance(r,dict): line.append(f'{m}: {r}'); continue
-        nr=sum(1 for l in r.values() if l.get('outcome')=='needs_research'); rows=sum(len(l.get('rows') or []) for l in r.values())
-        line.append(f'{m}: rows {rows}, research {nr}')
-    if all(isinstance(R[m],dict) for m in models) and len(models)==2:
-        a,b=R[models[0]],R[models[1]]; same=0
-        for e in pk:
-            la,lb=a.get(e),b.get(e)
-            if not la or not lb: dis.append((s,e,'missing')); continue
-            if la.get('outcome')!=lb.get('outcome'): dis.append((s,e,'outcome')); tot['outcome differs']+=1; continue
-            if la.get('outcome')=='needs_research': same+=1; tot['both research']+=1; continue
-            if sorted(map(str,map(key,la['rows'])))==sorted(map(str,map(key,lb['rows']))): same+=1; tot['same rows']+=1
-            else: dis.append((s,e,'rows')); tot['rows differ']+=1
-        line.append(f'agree {same}/{len(pk)}')
-    print(' | '.join(line))
-print(dict(tot))
-json.dump(dis,open(B+'trial/disagreements.json','w'))
+import json,os,collections,sys
+S='/private/tmp/claude-501/s/012739196640/scratchpad/second/'
+A='docs/restructure/2026-12-16-rm78-step3/readings/'; B=S+'all/'; P='docs/restructure/2026-12-16-rm78-step3/packets/'
+def key(r,fe=True): 
+    k=(r.get('chapter'),r.get('volume'),r.get('work'),r.get('extent'),r.get('pages_from'),r.get('pages_to'),bool(r.get('reshown')))
+    return k+((r.get('first_episode'),) if fe else ())
+def ck(r): return (r.get('chapter'),r.get('volume'),r.get('work'))
+tot=collections.Counter(); dis=[]; trans=collections.Counter(); notes=collections.Counter()
+for f in sorted(os.listdir(B)):
+    pk={l['episode']:l for l in json.load(open(P+f))['lists']}
+    a={l['episode']:l for l in json.load(open(A+f))['lists']}; b={l['episode']:l for l in json.load(open(B+f))['lists']}
+    for e,pl in pk.items():
+        la,lb=a[e],b[e]; hasnote=bool(pl.get('notes'))
+        if la['outcome']!=lb['outcome']:
+            k='outcome: rows→research' if la['outcome']=='rows' else 'outcome: research→rows'
+        elif la['outcome']=='needs_research': k='both research'
+        elif sorted(map(str,(key(r) for r in la['rows'])))==sorted(map(str,(key(r) for r in lb['rows']))): k='same rows'
+        elif sorted(map(str,(key(r,False) for r in la['rows'])))==sorted(map(str,(key(r,False) for r in lb['rows']))): k='same but first_episode'
+        elif sorted(map(str,(ck(r) for r in la['rows'])))==sorted(map(str,(ck(r) for r in lb['rows']))): k='same chapters, a field differs'
+        else: k='different chapters'
+        tot[k]+=1; notes[(k,hasnote)]+=1
+        if k not in('same rows','both research','same but first_episode'):
+            dis.append({'file':f,'episode':e,'kind':k,'has_note':hasnote})
+        if k=='same chapters, a field differs':
+            da=collections.defaultdict(list); db=collections.defaultdict(list)
+            for r in la['rows']: da[ck(r)].append(r)
+            for r in lb['rows']: db[ck(r)].append(r)
+            for c in da:
+                if len(da[c])==1 and len(db[c])==1:
+                    x,y=da[c][0],db[c][0]
+                    if x['extent']!=y['extent']: trans[(x['extent'],y['extent'])]+=1
+                    elif bool(x.get('reshown'))!=bool(y.get('reshown')): trans[('reshown %s'%bool(x.get('reshown')),'reshown %s'%bool(y.get('reshown')))]+=1
+                    elif (x.get('pages_from'),x.get('pages_to'))!=(y.get('pages_from'),y.get('pages_to')): trans[('pages','pages differ')]+=1
+print(sum(tot.values()),dict(tot))
+print('with a note / without:'); 
+for k in tot: print('  ',k,notes[(k,True)],'/',notes[(k,False)])
+print('extent moves, first → second (lists whose chapters agree):')
+for (x,y),n in trans.most_common(24): print('  ',n,x,'→',y)
+json.dump(dis,open(S+'disagreements.json','w'))
+print('to adjudicate',len(dis))

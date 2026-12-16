@@ -4,81 +4,11 @@
   {
    "episode": 1,
    "sentence": "1-5 (start of 5) + grafted Bebin/Kage from 8-9; Domas 3-4 cut",
-   "outcome": "rows",
-   "rows": [
-    {
-     "chapter": 1,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "1-5"
-    },
-    {
-     "chapter": 2,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "1-5"
-    },
-    {
-     "chapter": 5,
-     "extent": "few_pages",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "start of 5"
-    },
-    {
-     "chapter": 8,
-     "extent": "moved_scene",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "grafted Bebin/Kage from 8-9"
-    },
-    {
-     "chapter": 9,
-     "extent": "moved_scene",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "grafted Bebin/Kage from 8-9"
-    }
-   ],
-   "left_out": [
-    {
-     "chapter": 3,
-     "why": "Domas 3-4 cut"
-    },
-    {
-     "chapter": 4,
-     "why": "Domas 3-4 cut"
-    }
-   ],
-   "question": null,
-   "remark": "read_from for rows 1-2 is the span '1-5'; 3-4 are cut by the words, 5 only its start. Ch 8-9 are also named by ep 2 and ep 3 sentences (overlap)."
+   "outcome": "needs_research",
+   "rows": [],
+   "left_out": [],
+   "question": "Does 'Domas 3-4 cut' mean chapters 3 and 4 are left out of ep 1 whole, or only their Domas scenes are cut (3 and 4 then shortened or partially_adapted rows of the span '1-5')?",
+   "remark": "settled: needs_research, not 3-4 in left_out: the span '1-5' names 3 and 4, and 'Domas 3-4 cut' (the note says the same: 'Bebin-catches-Kage pulled forward; Domas 3-4 cut') does not say whether the chapters or a strand of them is cut. The rest reads by the brief: 1-2 whole, 5 few_pages ('start of 5'), 8 and 9 moved_scene ('grafted', 'pulled forward')."
   },
   {
    "episode": 2,
@@ -86,7 +16,7 @@
    "outcome": "needs_research",
    "rows": [],
    "left_out": [],
-   "question": "What exact chapters between about 6 and 13 does ep 2 adapt, and where does ch 8 sit? The span is approximate (~).",
+   "question": "\"~6-13\" is an approximate span: which chapters does ep 2 adapt, and is ch 8 (\"deathbed ch 8 rearranged\") whole?",
    "remark": null
   },
   {
@@ -181,7 +111,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "stored START-END is 14-17, but the sentence also lists 9-10 and 13 (tail); the episode note says the 8-13 flashback was linearized. 9-10 are bare outside START-END so stay whole (the list jumps). Ep 2's approximate span ~6-13 overlaps 9, 10, 13."
+   "remark": "9-10 and 13 lie before stored START 14: the list jumps, bare chapters stay whole. Ep 1 grafts a piece of 8-9 and ep 2 lists ~6-13: far-off overlaps change nothing here. note: \"deathbed/succession flashback linearized\" is an order note."
   },
   {
    "episode": 11,
@@ -189,7 +119,7 @@
    "outcome": "needs_research",
    "rows": [],
    "left_out": [],
-   "question": "What exact chapters between about 63 and 68 does ep 11 adapt? The span is approximate (~).",
+   "question": "\"~63-68\" is an approximate span: which chapters does ep 11 adapt?",
    "remark": null
   },
   {
@@ -198,222 +128,17 @@
    "outcome": "needs_research",
    "rows": [],
    "left_out": [],
-   "question": "What exact chapters between about 106 and 117 does ep 18 adapt? The span is approximate (~).",
-   "remark": null
+   "question": "\"~106-117\" is an approximate span: which chapters does ep 18 adapt?",
+   "remark": "note: says ep 18 is \"its own mainline ~110-117\", also approximate."
   },
   {
    "episode": 19,
    "sentence": "118-130, 131-134 (young-Miranjo/Bosse backstory fragments grafted into the flashback block; sub-bounds approximate)",
-   "outcome": "rows",
-   "rows": [
-    {
-     "chapter": 118,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "118-130"
-    },
-    {
-     "chapter": 119,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "118-130"
-    },
-    {
-     "chapter": 120,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "118-130"
-    },
-    {
-     "chapter": 121,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "118-130"
-    },
-    {
-     "chapter": 122,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "118-130"
-    },
-    {
-     "chapter": 123,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "118-130"
-    },
-    {
-     "chapter": 124,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "118-130"
-    },
-    {
-     "chapter": 125,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "118-130"
-    },
-    {
-     "chapter": 126,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "118-130"
-    },
-    {
-     "chapter": 127,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "118-130"
-    },
-    {
-     "chapter": 128,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "118-130"
-    },
-    {
-     "chapter": 129,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "118-130"
-    },
-    {
-     "chapter": 130,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "118-130"
-    },
-    {
-     "chapter": 131,
-     "extent": "moved_scene",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "fragments grafted into the flashback block; sub-bounds approximate",
-     "read_from": "131-134 (young-Miranjo/Bosse backstory fragments grafted into the flashback block; sub-bounds approximate)"
-    },
-    {
-     "chapter": 132,
-     "extent": "moved_scene",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "fragments grafted into the flashback block; sub-bounds approximate",
-     "read_from": "131-134 (young-Miranjo/Bosse backstory fragments grafted into the flashback block; sub-bounds approximate)"
-    },
-    {
-     "chapter": 133,
-     "extent": "moved_scene",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "fragments grafted into the flashback block; sub-bounds approximate",
-     "read_from": "131-134 (young-Miranjo/Bosse backstory fragments grafted into the flashback block; sub-bounds approximate)"
-    },
-    {
-     "chapter": 134,
-     "extent": "moved_scene",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "fragments grafted into the flashback block; sub-bounds approximate",
-     "read_from": "131-134 (young-Miranjo/Bosse backstory fragments grafted into the flashback block; sub-bounds approximate)"
-    }
-   ],
+   "outcome": "needs_research",
+   "rows": [],
    "left_out": [],
-   "question": null,
-   "remark": "131-134 are grafted fragments, so moved_scene though they sit just after END 130; ep 20 (~131-143) names 131-134 too (overlap only). The sentence says sub-bounds are approximate."
+   "question": "With 'sub-bounds approximate', where does ep 19's run end and ep 20's begin, and are 131-134 grafted fragments (moved_scene) or chapters adapted here? The note puts them at '~131-134' and ep 20 holds '~131-143'.",
+   "remark": "settled: needs_research, not rows, by the needs_research rule for 'an approximate span (\"~178-185\", \"sub-bounds approximate\")': the sentence says 'sub-bounds approximate' and the note writes '~131-134'."
   },
   {
    "episode": 20,
@@ -421,7 +146,7 @@
    "outcome": "needs_research",
    "rows": [],
    "left_out": [],
-   "question": "What exact chapters between about 131 and 143 does ep 20 adapt? The span is approximate (~).",
+   "question": "\"~131-143\" is an approximate span: which chapters does ep 20 adapt, given ep 19 grafts fragments of 131-134?",
    "remark": null
   },
   {
@@ -430,8 +155,8 @@
    "outcome": "needs_research",
    "rows": [],
    "left_out": [],
-   "question": "What exact chapters between about 150 and 155 does ep 23 adapt? The span is approximate (~).",
-   "remark": null
+   "question": "\"~150-155\" is an approximate span: which chapters does ep 23 adapt?",
+   "remark": "note: the finale has an original epilogue expansion; part one ends at ch 155."
   }
  ]
 }

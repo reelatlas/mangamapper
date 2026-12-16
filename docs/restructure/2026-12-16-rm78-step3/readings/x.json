@@ -44,29 +44,90 @@
     },
     {
      "chapter": 48.5,
-     "extent": "few_pages",
+     "extent": "moved_scene",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "cold open",
-     "read_from": "the cold open is the vol-12 bonus 48.5"
+     "note": "the cold open is the vol-12 bonus 48.5 Seiichiro Aoki",
+     "read_from": "48.5"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Cold open is the vol-12 bonus 48.5, outside START 39 to END 41; read as a cold open (few_pages by the words)."
+   "remark": "settled: 48.5 is moved_scene, not few_pages: a bonus chapter out of its order is a moved scene wherever it sits, and an entry with a moved word and a scrap word ('cold open') is a moved scene (rule 3); note: 'Pulled forward as the framing device; not mainline'. 48.5 is the series' own numbering, work null. A note never adds a row: 'Saiki's death is relocated ... the relocated beat carries no position' (49-50)."
   },
   {
    "episode": 19,
    "sentence": "51-53 (volume 13's back half, the Yamanote Line block; Karen's flashback = bonus 53.5; Nataku's cloning reveal grafted from vol 12)",
-   "outcome": "needs_research",
-   "rows": [],
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 51,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "51-53"
+    },
+    {
+     "chapter": 52,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "51-53"
+    },
+    {
+     "chapter": 53,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "51-53"
+    },
+    {
+     "chapter": 53.5,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Karen's flashback = bonus 53.5",
+     "read_from": "53.5"
+    },
+    {
+     "chapter": null,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": 12,
+     "note": "Nataku's cloning reveal grafted from vol 12",
+     "read_from": "Nataku's cloning reveal grafted from vol 12"
+    }
+   ],
    "left_out": [],
-   "question": "Which vol-12 chapter holds Nataku's cloning reveal grafted into ep 19, and is 51-53 whole or only volume 13's back half?",
-   "remark": "The sentence grafts a scene from vol 12 without naming a chapter, so a row cannot be written."
+   "question": null,
+   "remark": "settled: rows, not research: 'volume 13's back half' places the span in its volume and sizes no chapter, so 51-53 are whole (rule 1); 53.5 is moved_scene, a bonus chapter out of its order called a flashback (rule 3); added: 'Nataku's cloning reveal grafted from vol 12' is a row counted in volumes (shape: chapter null, its volume), moved_scene by the word 'grafted' on a piece (rule 3); note: 'The Nataku-learns-he-was-cloned-from-Tojo's-granddaughter scene is also moved: in the manga it is KAMUI who learns this, from Nataku's creator, in vol 12'."
   }
  ]
 }

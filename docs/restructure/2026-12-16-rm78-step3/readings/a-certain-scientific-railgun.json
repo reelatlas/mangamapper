@@ -16,7 +16,7 @@
      "work": null,
      "volume": null,
      "note": "Level Upper main story",
-     "read_from": "1-16"
+     "read_from": "1-16 (Level Upper main story)"
     },
     {
      "chapter": 2,
@@ -28,7 +28,7 @@
      "work": null,
      "volume": null,
      "note": "Level Upper main story",
-     "read_from": "1-16"
+     "read_from": "1-16 (Level Upper main story)"
     },
     {
      "chapter": 3,
@@ -40,7 +40,7 @@
      "work": null,
      "volume": null,
      "note": "Level Upper main story",
-     "read_from": "1-16"
+     "read_from": "1-16 (Level Upper main story)"
     },
     {
      "chapter": 4,
@@ -52,7 +52,7 @@
      "work": null,
      "volume": null,
      "note": "Level Upper main story",
-     "read_from": "1-16"
+     "read_from": "1-16 (Level Upper main story)"
     },
     {
      "chapter": 5,
@@ -64,7 +64,7 @@
      "work": null,
      "volume": null,
      "note": "Level Upper main story",
-     "read_from": "1-16"
+     "read_from": "1-16 (Level Upper main story)"
     },
     {
      "chapter": 6,
@@ -76,7 +76,7 @@
      "work": null,
      "volume": null,
      "note": "Level Upper main story",
-     "read_from": "1-16"
+     "read_from": "1-16 (Level Upper main story)"
     },
     {
      "chapter": 7,
@@ -88,7 +88,7 @@
      "work": null,
      "volume": null,
      "note": "Level Upper main story",
-     "read_from": "1-16"
+     "read_from": "1-16 (Level Upper main story)"
     },
     {
      "chapter": 8,
@@ -100,7 +100,7 @@
      "work": null,
      "volume": null,
      "note": "Level Upper main story",
-     "read_from": "1-16"
+     "read_from": "1-16 (Level Upper main story)"
     },
     {
      "chapter": 9,
@@ -112,7 +112,7 @@
      "work": null,
      "volume": null,
      "note": "Level Upper main story",
-     "read_from": "1-16"
+     "read_from": "1-16 (Level Upper main story)"
     },
     {
      "chapter": 10,
@@ -124,7 +124,7 @@
      "work": null,
      "volume": null,
      "note": "Level Upper main story",
-     "read_from": "1-16"
+     "read_from": "1-16 (Level Upper main story)"
     },
     {
      "chapter": 11,
@@ -136,7 +136,7 @@
      "work": null,
      "volume": null,
      "note": "Level Upper main story",
-     "read_from": "1-16"
+     "read_from": "1-16 (Level Upper main story)"
     },
     {
      "chapter": 12,
@@ -148,7 +148,7 @@
      "work": null,
      "volume": null,
      "note": "Level Upper main story",
-     "read_from": "1-16"
+     "read_from": "1-16 (Level Upper main story)"
     },
     {
      "chapter": 13,
@@ -160,7 +160,7 @@
      "work": null,
      "volume": null,
      "note": "Level Upper main story",
-     "read_from": "1-16"
+     "read_from": "1-16 (Level Upper main story)"
     },
     {
      "chapter": 14,
@@ -172,7 +172,7 @@
      "work": null,
      "volume": null,
      "note": "Level Upper main story",
-     "read_from": "1-16"
+     "read_from": "1-16 (Level Upper main story)"
     },
     {
      "chapter": 15,
@@ -184,7 +184,7 @@
      "work": null,
      "volume": null,
      "note": "Level Upper main story",
-     "read_from": "1-16"
+     "read_from": "1-16 (Level Upper main story)"
     },
     {
      "chapter": 16,
@@ -196,12 +196,12 @@
      "work": null,
      "volume": null,
      "note": "Level Upper main story",
-     "read_from": "1-16"
+     "read_from": "1-16 (Level Upper main story)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "partner numbers (6, 1, 11, 2, 3) are page counts or other chapters, not these chapters"
   },
   {
    "episode": 32,
@@ -217,7 +217,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail pages",
      "read_from": "25 (tail pages)"
     },
     {
@@ -246,7 +246,7 @@
     },
     {
      "chapter": 28,
-     "extent": "partially_adapted",
+     "extent": "few_pages",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -259,7 +259,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored START is 26, the sentence also names the tail of 25 (a scrap by its words, so few_pages before position is weighed). Ep 33 takes the bulk of 28, so 28 is split."
+   "remark": "settled: 28 is few_pages by the extent order's step 2 (the entry's own scrap word 'first pages' on the list's last entry, and ep 33 holds the chapter: '28 (bulk: remaining pages)'); the entry's own words come before the split-at-the-boundary rule, which is for a bare chapter."
   },
   {
    "episode": 33,
@@ -293,7 +293,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 32 takes the first pages of 28; ep 34 takes the last few pages of 29."
+   "remark": "ch 28: ep 32 has only 'first pages + a couple of mid pages' of it"
   },
   {
    "episode": 34,
@@ -327,7 +327,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored START is 30; the sentence also names the tail of 29 (a scrap by its words). Ep 33 has \"29 (most; last few pages left for ep 34)\"."
+   "remark": null
   },
   {
    "episode": 35,
@@ -378,7 +378,7 @@
     }
    ],
    "question": null,
-   "remark": "Ch 37 is outside stored START-END 31-32 and the words say pulled forward; \"~6 pages\" is a count, not a page range, so no pages are set. Other episodes (36, 37, 39) also take parts of 37."
+   "remark": "note: 'Ch 37 ... is interleaved as fragments across eps 35, 36, 37 and 39 rather than adapted in one place'; 37 is a pulled-forward piece here; page count only, no page numbers"
   },
   {
    "episode": 36,
@@ -424,7 +424,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 37 is outside stored START-END 32-33; a fragment of it is placed here. Other episodes (35, 37, 39) also take parts of 37."
+   "remark": "note: 'Ch 37 ... is interleaved as fragments across eps 35, 36, 37 and 39'"
   },
   {
    "episode": 37,
@@ -467,7 +467,7 @@
     }
    ],
    "question": null,
-   "remark": "Ch 37 is outside stored START-END 34-34. \"11 pages\" is a count, not a page range, so no pages are set. Ep 39 has \"37 (remainder: all but the Accelerator-flashback pages used in ep 37)\"."
+   "remark": "note: 'Ch 37 ... interleaved as fragments across eps 35, 36, 37 and 39'; 11 is a page count, no page numbers"
   },
   {
    "episode": 38,
@@ -547,7 +547,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 38 takes most of 35, so 35 is split; the scrap is by this sentence's own words. Ch 37 is shared with eps 35, 36, 37."
+   "remark": "note: 'Ch 37 ... interleaved as fragments across eps 35, 36, 37 and 39'"
   },
   {
    "episode": 40,
@@ -564,7 +564,7 @@
      "work": null,
      "volume": null,
      "note": "Sisters arc complete",
-     "read_from": "18-39"
+     "read_from": "18-39 (Sisters arc complete)"
     },
     {
      "chapter": 19,
@@ -576,7 +576,7 @@
      "work": null,
      "volume": null,
      "note": "Sisters arc complete",
-     "read_from": "18-39"
+     "read_from": "18-39 (Sisters arc complete)"
     },
     {
      "chapter": 20,
@@ -588,7 +588,7 @@
      "work": null,
      "volume": null,
      "note": "Sisters arc complete",
-     "read_from": "18-39"
+     "read_from": "18-39 (Sisters arc complete)"
     },
     {
      "chapter": 21,
@@ -600,7 +600,7 @@
      "work": null,
      "volume": null,
      "note": "Sisters arc complete",
-     "read_from": "18-39"
+     "read_from": "18-39 (Sisters arc complete)"
     },
     {
      "chapter": 22,
@@ -612,7 +612,7 @@
      "work": null,
      "volume": null,
      "note": "Sisters arc complete",
-     "read_from": "18-39"
+     "read_from": "18-39 (Sisters arc complete)"
     },
     {
      "chapter": 23,
@@ -624,7 +624,7 @@
      "work": null,
      "volume": null,
      "note": "Sisters arc complete",
-     "read_from": "18-39"
+     "read_from": "18-39 (Sisters arc complete)"
     },
     {
      "chapter": 24,
@@ -636,7 +636,7 @@
      "work": null,
      "volume": null,
      "note": "Sisters arc complete",
-     "read_from": "18-39"
+     "read_from": "18-39 (Sisters arc complete)"
     },
     {
      "chapter": 25,
@@ -648,7 +648,7 @@
      "work": null,
      "volume": null,
      "note": "Sisters arc complete",
-     "read_from": "18-39"
+     "read_from": "18-39 (Sisters arc complete)"
     },
     {
      "chapter": 26,
@@ -660,7 +660,7 @@
      "work": null,
      "volume": null,
      "note": "Sisters arc complete",
-     "read_from": "18-39"
+     "read_from": "18-39 (Sisters arc complete)"
     },
     {
      "chapter": 27,
@@ -672,7 +672,7 @@
      "work": null,
      "volume": null,
      "note": "Sisters arc complete",
-     "read_from": "18-39"
+     "read_from": "18-39 (Sisters arc complete)"
     },
     {
      "chapter": 28,
@@ -684,7 +684,7 @@
      "work": null,
      "volume": null,
      "note": "Sisters arc complete",
-     "read_from": "18-39"
+     "read_from": "18-39 (Sisters arc complete)"
     },
     {
      "chapter": 29,
@@ -696,7 +696,7 @@
      "work": null,
      "volume": null,
      "note": "Sisters arc complete",
-     "read_from": "18-39"
+     "read_from": "18-39 (Sisters arc complete)"
     },
     {
      "chapter": 30,
@@ -708,7 +708,7 @@
      "work": null,
      "volume": null,
      "note": "Sisters arc complete",
-     "read_from": "18-39"
+     "read_from": "18-39 (Sisters arc complete)"
     },
     {
      "chapter": 31,
@@ -720,7 +720,7 @@
      "work": null,
      "volume": null,
      "note": "Sisters arc complete",
-     "read_from": "18-39"
+     "read_from": "18-39 (Sisters arc complete)"
     },
     {
      "chapter": 32,
@@ -732,7 +732,7 @@
      "work": null,
      "volume": null,
      "note": "Sisters arc complete",
-     "read_from": "18-39"
+     "read_from": "18-39 (Sisters arc complete)"
     },
     {
      "chapter": 33,
@@ -744,7 +744,7 @@
      "work": null,
      "volume": null,
      "note": "Sisters arc complete",
-     "read_from": "18-39"
+     "read_from": "18-39 (Sisters arc complete)"
     },
     {
      "chapter": 34,
@@ -756,7 +756,7 @@
      "work": null,
      "volume": null,
      "note": "Sisters arc complete",
-     "read_from": "18-39"
+     "read_from": "18-39 (Sisters arc complete)"
     },
     {
      "chapter": 35,
@@ -768,7 +768,7 @@
      "work": null,
      "volume": null,
      "note": "Sisters arc complete",
-     "read_from": "18-39"
+     "read_from": "18-39 (Sisters arc complete)"
     },
     {
      "chapter": 36,
@@ -780,7 +780,7 @@
      "work": null,
      "volume": null,
      "note": "Sisters arc complete",
-     "read_from": "18-39"
+     "read_from": "18-39 (Sisters arc complete)"
     },
     {
      "chapter": 37,
@@ -792,7 +792,7 @@
      "work": null,
      "volume": null,
      "note": "Sisters arc complete",
-     "read_from": "18-39"
+     "read_from": "18-39 (Sisters arc complete)"
     },
     {
      "chapter": 38,
@@ -804,7 +804,7 @@
      "work": null,
      "volume": null,
      "note": "Sisters arc complete",
-     "read_from": "18-39"
+     "read_from": "18-39 (Sisters arc complete)"
     },
     {
      "chapter": 39,
@@ -816,12 +816,12 @@
      "work": null,
      "volume": null,
      "note": "Sisters arc complete",
-     "read_from": "18-39"
+     "read_from": "18-39 (Sisters arc complete)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Eps 32-39 take parts and scraps of 25-37 (see their sentences); this list reads as its own words say, 18-39 whole."
+   "remark": "eps 32-39 also adapt parts of chs 25-37 by their own words (e.g. 'Sisters arc' retold there); this list says complete, so whole; the overlap changes nothing here; note on ep 32: 'Chs 38-39 belong to ep 40'"
   },
   {
    "episode": 50,
@@ -856,11 +856,11 @@
    "left_out": [
     {
      "chapter": 10032,
-     "why": "a character name (10032), not a chapter"
+     "why": "a name (a Sister number), not a chapter"
     }
    ],
    "question": null,
-   "remark": "Ep 51 has \"45 (Balloon Hunter half)\"."
+   "remark": null
   },
   {
    "episode": 51,
@@ -906,7 +906,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 50 has \"45 (first half...)\"; ep 52 has \"47 (second half...)\"."
+   "remark": "note: 'ch 47's Misuzu lunch / Touma drink-line scene is placed before ch 46's ending' (order only, sizes nothing)"
   },
   {
    "episode": 52,
@@ -952,7 +952,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "ch 49: ep 53 has it bare; this opening beat is a scrap, so ep 53's stays whole"
   },
   {
    "episode": 53,
@@ -969,7 +969,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "49, 50"
+     "read_from": "49"
     },
     {
      "chapter": 50,
@@ -981,12 +981,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "49, 50"
+     "read_from": "50"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 52 takes only \"49 (opening beat only)\", a scrap, so 49 stays whole here."
+   "remark": "ep 52 takes only 'opening beat only' of 49, a scrap, so 49 stays whole"
   },
   {
    "episode": 55,
@@ -1003,7 +1003,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "53, 54"
+     "read_from": "53"
     },
     {
      "chapter": 54,
@@ -1015,7 +1015,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "53, 54"
+     "read_from": "54"
     },
     {
      "chapter": 55,
@@ -1032,7 +1032,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "ep 56 begins with 55 bare"
   },
   {
    "episode": 56,
@@ -1078,7 +1078,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 55 takes only \"55 (opening beat only...)\", a scrap, so 55 stays whole here."
+   "remark": "ep 55 takes only an opening beat of 55, a scrap, so 55 stays whole here"
   },
   {
    "episode": 57,
@@ -1135,7 +1135,7 @@
     },
     {
      "chapter": 61,
-     "extent": "few_pages",
+     "extent": "moved_scene",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -1149,11 +1149,11 @@
    "left_out": [
     {
      "chapter": 10032,
-     "why": "a character name (10032), not a chapter"
+     "why": "a name (a Sister number, 10032), not a chapter"
     }
    ],
    "question": null,
-   "remark": "Ch 61 is outside stored START-END 57-59 and the episode note calls it pulled forward; read as a scrap by the sentence's own words (opening beat, cold close). Ep 56 takes only the opening scene of 57, a scrap, so 57 stays whole."
+   "remark": "settled: 61 is moved_scene by step 3 (a moved word with a scrap word is a moved_scene; 61 sits away from the run, past 60) and the note rule, note: 'ch 61's opening (Keitz with 10032, facility alarm) is pulled forward as the episode's cold close; the rest of 61 is in ep 58'. Ep 56's '57 (opening scene only ...)' is a scrap elsewhere, so 57 stays whole."
   },
   {
    "episode": 58,
@@ -1199,7 +1199,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 61 is also taken in part by ep 57 (opening beat, cold close) and ep 59 (tail: Touma/Saten beats, expanded): scraps, so 61 stays whole here."
+   "remark": "61: ep 57 takes only the opening beat (a scrap) and ep 59 only a 'tail' (a scrap), so 61 stays whole here; note on ep 57: 'the rest of 61 is in ep 58'"
   },
   {
    "episode": 59,
@@ -1228,7 +1228,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "62, 63"
+     "read_from": "62"
     },
     {
      "chapter": 63,
@@ -1240,7 +1240,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "62, 63"
+     "read_from": "63"
     },
     {
      "chapter": 64,
@@ -1257,7 +1257,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored START is 62; the sentence also names the tail of 61 (a scrap by its words). Ep 60 also touches 63 (explanation, referenced only) and takes the second half of 64."
+   "remark": "note on ep 60: 'ch 63 proper was adapted in ep 59'; ep 60 has only an explanation piece of 63"
   },
   {
    "episode": 60,
@@ -1297,26 +1297,26 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Parts 1-3 bulk; Kuroko-thread tail deferred to ep 61",
+     "note": "Parts 1-3 bulk: Gensei/Misaki traps, Kuroko blinds the puppet; Kuroko-thread tail deferred to ep 61",
      "read_from": "65 (Parts 1-3 bulk: Gensei/Misaki traps, Kuroko blinds the puppet; Kuroko-thread tail deferred to ep 61)"
     }
    ],
    "left_out": [
     {
      "chapter": 1,
-     "why": "a part number of ch 65 (\"Parts 1-3\"), not a chapter"
+     "why": "Parts 1-3 are parts of chapter 65, not chapters"
     },
     {
      "chapter": 2,
-     "why": "a part number of ch 65 (\"Parts 1-3\"), not a chapter"
+     "why": "Parts 1-3 are parts of chapter 65, not chapters"
     },
     {
      "chapter": 3,
-     "why": "a part number of ch 65 (\"Parts 1-3\"), not a chapter"
+     "why": "Parts 1-3 are parts of chapter 65, not chapters"
     }
    ],
    "question": null,
-   "remark": "63 sits just before the stored START 64, read as the boundary part; the note says ch 63 proper was adapted in ep 5 (not named in the words as a re-showing)."
+   "remark": "note: 'ch 63's explanation of Exterior's boost/limiter/self-destruct codes appears here (codes referenced, not shown), after ch 63 proper was adapted in ep 59'; 63 sits just before START 64, a part, so partially_adapted"
   },
   {
    "episode": 61,
@@ -1362,7 +1362,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 60 takes the bulk of 65 (Parts 1-3), so 65 is split; read as a scrap by this sentence's own words (tail)."
+   "remark": "note: 'opens by finishing ch 65 (...) and closes on ch 67's first page; core is ch 66'; entry words say tail and opening beat only (scraps), which win"
   },
   {
    "episode": 62,
@@ -1383,7 +1383,7 @@
     },
     {
      "chapter": 68,
-     "extent": "few_pages",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -1408,7 +1408,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 61 takes the opening beat of 67 only (a scrap), so 67 stays whole. \"glimpsed only\" read as a snippet; ep 63 takes ch 68 properly."
+   "remark": "settled: 68 is partially_adapted by step 1 ('X only': 'glimpsed only'); it is not few_pages, since step 2 needs the episode's edge and 68 stands between 67 and 69. note: 'skipping 68 apart from a glimpse of Misaki reaching Kouzaku'; ep 63 adapts 68."
   },
   {
    "episode": 63,
@@ -1442,7 +1442,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Two named scenes of 68, so partially_adapted; ep 62 only glimpses 68. Ch 69 lies between 68 and 70 and is not named here (ep 62 has it)."
+   "remark": "note: 'ep 63 then adapts ch 68 (...) followed by ch 70'; 69 is in the stored range but is ep 62's; 68 is partial in both episodes by each one's own description"
   },
   {
    "episode": 73,
@@ -1459,7 +1459,7 @@
      "work": null,
      "volume": null,
      "note": "Dream Ranker",
-     "read_from": "71-96"
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 72,
@@ -1470,8 +1470,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 73,
@@ -1482,8 +1482,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 73.5,
@@ -1495,7 +1495,7 @@
      "work": null,
      "volume": null,
      "note": "Dream Ranker",
-     "read_from": "incl. 73.5"
+     "read_from": "73.5"
     },
     {
      "chapter": 74,
@@ -1506,8 +1506,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 75,
@@ -1518,8 +1518,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 76,
@@ -1530,8 +1530,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 77,
@@ -1542,8 +1542,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 78,
@@ -1554,8 +1554,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 79,
@@ -1566,8 +1566,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 80,
@@ -1578,8 +1578,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 81,
@@ -1590,8 +1590,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 82,
@@ -1602,8 +1602,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 83,
@@ -1614,8 +1614,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 84,
@@ -1626,8 +1626,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 85,
@@ -1638,8 +1638,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 86,
@@ -1650,8 +1650,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 87,
@@ -1662,8 +1662,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 88,
@@ -1674,8 +1674,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 89,
@@ -1686,8 +1686,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 90,
@@ -1698,8 +1698,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 91,
@@ -1710,8 +1710,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 92,
@@ -1722,8 +1722,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 93,
@@ -1734,8 +1734,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 94,
@@ -1746,8 +1746,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 95,
@@ -1758,8 +1758,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     },
     {
      "chapter": 96,
@@ -1770,13 +1770,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Dream Ranker",
-     "read_from": "71-96"
+     "note": null,
+     "read_from": "71-96 (Dream Ranker incl. 73.5)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "73.5 is written out in the sentence (\"incl. 73.5\")."
+   "remark": "73.5 written out in the sentence (\"incl. 73.5\"), so a row"
   }
  ]
 }

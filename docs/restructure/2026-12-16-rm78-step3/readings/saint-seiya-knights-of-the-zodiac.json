@@ -33,7 +33,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 24's back half is also named by eps 29 and 30 (and ep 31 '24-25'); ep 25 words are bare, so both rows whole. Notes: ch 22 deferred (tail only in ep 24)."
+   "remark": "Eps 29 and 30 name ch 24's 'back half ... first-time pages' and ep 31 names 24-25; far-off parts change nothing here, so 24 is written as this entry's bare span. The note names ch 22 only (\"ep 24 uses only its Moses-attacks-Marin tail, the Babel duel starts at the end of ep 25\"): no row added."
   },
   {
    "episode": 29,
@@ -55,7 +55,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 25 already names 24 bare; this list's words give the back half. Next ep 30 names the other back-half scenes."
+   "remark": "note: ch 24's back half airs here for the first time (batch 19 note); not reshown."
   },
   {
    "episode": 30,
@@ -77,7 +77,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 29 names the earlier back-half scenes of ch 24."
+   "remark": "Ep 29 gives the other beats of ch 24's back half."
   },
   {
    "episode": 31,
@@ -98,132 +98,56 @@
     },
     {
      "chapter": 25,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Capella/Dante",
      "read_from": "24-25"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: ep 30 (before) ends on ch 24 with \"24 (back half — Shaina arrives, the cliff jump, Saori's cosmo turns the crows, Capella / Dante / Algol arrive; first-time pages)\", so 24 is partially_adapted here. Ch 25 is also in eps 27-28 (bare)."
+   "remark": "settled: 25 partially_adapted, as the second reading, by 'A note's words count as the entry's words do': note: \"Manga: ... Ikki destroys Capella and Dante (ch 25) -> Perseus Algol (ch 25). Anime: Algol (eps 27-28) -> Jamian (eps 29-30) -> Capella/Dante (ep 31)\", so ep 31 carries only ch 25's Capella/Dante share; eps 27-28 write '25' bare. 24 partially_adapted in both, by 'A split at the boundary': ep 30 \"24 (back half — Shaina arrives, the cliff jump, Saori's cosmo turns the crows, Capella / Dante / Algol arrive; first-time pages)\"."
   },
   {
    "episode": 43,
    "sentence": "30",
-   "outcome": "rows",
-   "rows": [
-    {
-     "chapter": 30,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "30"
-    }
-   ],
+   "outcome": "needs_research",
+   "rows": [],
    "left_out": [],
-   "question": null,
-   "remark": "Sentence says 30 but stored START/END is 29-29; the note on this list explains: stored numbering migrated -1 (phantom ch 30 removed, Sean 2026-08-25); the sentence is read as written, bare chapter outside START-END stays whole."
+   "question": "The sentence writes '30' but the stored START and END is 29 to 29; the note says the Taurus duel sits inside ch 29 and the numbering moved by -1 (phantom ch 30 removed). Is this episode's row a part of ch 29 (the Taurus duel, pp. 64-144 of vol 8), and can the sentence be rewritten in the current numbering?",
+   "remark": "settled: needs_research, as the second reading, by 'anything you would be guessing' and the check's hold on the sentence: note: \"In the tankobon the Taurus duel is not a chapter of its own - it sits inside ch 29 ... The stored numbering follows Wikipedia, which splits it out as ch 30 ... | space migration −1 (phantom ch 30 removed, Sean 2026-08-25)\". The note explains the gap, but a row read from '30' would name a chapter that is now another one (the first reading's 'whole 30'), and a row for 29 is not in the sentence."
   },
   {
    "episode": 44,
    "sentence": "30-31",
-   "outcome": "rows",
-   "rows": [
-    {
-     "chapter": 30,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "30-31"
-    },
-    {
-     "chapter": 31,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "30-31"
-    }
-   ],
+   "outcome": "needs_research",
+   "rows": [],
    "left_out": [],
-   "question": null,
-   "remark": "Sentence 30-31 vs stored START/END 29-30: same -1 shift as ep 43 (note there: space migration -1); read as written."
+   "question": "The sentence writes '30-31' but the stored START and END is 29 to 30, with no word on this list to explain it: are the chapters 29 and 30 in the current numbering (the -1 move ep 43's note names), or 30 and 31 as written?",
+   "remark": "settled: needs_research, as the second reading, by the brief's needs_research case 'a sentence that contradicts its stored START and END with no word to explain it and no jump the list itself shows'; the first reading borrowed ep 43's note (\"space migration −1 (phantom ch 30 removed, Sean 2026-08-25)\"), another episode's words."
   },
   {
    "episode": 62,
    "sentence": "38",
-   "outcome": "rows",
-   "rows": [
-    {
-     "chapter": 38,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "38"
-    }
-   ],
+   "outcome": "needs_research",
+   "rows": [],
    "left_out": [],
-   "question": null,
-   "remark": "Sentence 38 vs stored START/END 37-37: -1 shift as in eps 43/44 (list shows it; no word on this list explains it). Ep 63 '38-39' and ep 64 (38, a part) also name ch 38."
+   "question": "The sentence writes '38' but the stored START and END is 37 to 37, with no word on this list to explain it: is the chapter 37 or 38?",
+   "remark": "settled: needs_research, as the second reading, by the brief's needs_research case 'a sentence that contradicts its stored START and END with no word to explain it and no jump the list itself shows'; the first reading assumed a -1 shift no word on this list states. Ep 61 writes '37', ep 63 '38-39' (stored 37-38), ep 64 '38 (...)' (stored 38-38)."
   },
   {
    "episode": 63,
    "sentence": "38-39",
-   "outcome": "rows",
-   "rows": [
-    {
-     "chapter": 38,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "38-39"
-    },
-    {
-     "chapter": 39,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "38-39"
-    }
-   ],
+   "outcome": "needs_research",
+   "rows": [],
    "left_out": [],
-   "question": null,
-   "remark": "Sentence 38-39 vs stored START/END 37-38: -1 shift. Ep 64 (after) names 38 as a part but 38 is not this list's last chapter, so nothing changes."
+   "question": "The sentence writes '38-39' but the stored START and END is 37 to 38, with no word on this list to explain it: are the chapters 37 and 38, or 38 and 39?",
+   "remark": "settled: needs_research, as the second reading, by the brief's needs_research case 'a sentence that contradicts its stored START and END with no word to explain it and no jump the list itself shows'; the first reading assumed a -1 shift no word on this list states. Ep 62 '38' (stored 37), ep 64 '38 (the arrow strikes the wall, ...)' (stored 38)."
   },
   {
    "episode": 64,
@@ -239,13 +163,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "anime-original trial gauntlet between those beats",
+     "note": "the close of ch 38; the trial gauntlet between is anime-original",
      "read_from": "38 (the arrow strikes the wall, Aiolos's testament revealed in Greek, Hyoga rejoins the party; the trial gauntlet between those beats is anime-original)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Named scenes of ch 38; the anime-original middle is not sized (note: inserted inside an adapted chapter). Eps 62/63 name 38 bare."
+   "remark": "note: partial note on 38 \"(close - the arrow's impact, the Greek inscription, Aiolos's testament, Hyoga rejoins)\" and \"ep 63 ends on the arrow being fired and ep 65 opens inside Capricorn\"; the parenthesis alone only describes, so the size rests on that note. Ep 62 and 63 also write 38. Anime-original middle (divergence note) sizes nothing."
   },
   {
    "episode": 100,
@@ -254,26 +178,26 @@
    "rows": [
     {
      "chapter": 46,
-     "extent": "few_pages",
+     "extent": "moved_scene",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "replayed as her flashback; first-time pages",
+     "note": "opening, replayed as her flashback; first-time pages",
      "read_from": "46 (opening - Julian Solo's 16th-birthday party and Saori's refused proposal, replayed as her flashback; first-time pages)"
     },
     {
      "chapter": 48,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Athena's audience with Poseidon",
      "read_from": "48 (Athena's audience with Poseidon: the 30-day deluge, the 150-day flood, his offer to take the whole rainfall on her alone, her acceptance)"
     }
    ],
@@ -292,7 +216,7 @@
     }
    ],
    "question": null,
-   "remark": "46 'opening' read as a scrap (few_pages) from words only; it is also called a flashback. Ch 46's Kido-mansion raid not adapted (stays inside ch 46, not a separate chapter). Ep 101 takes the tail of 48 (a scrap), so 48 stays whole here."
+   "remark": "settled: 46 moved_scene, as the second reading, by 'Where the chapter sits': one entry carries a scrap word ('opening') and a moved word ('replayed as her flashback'), so it is a moved_scene; note: \"Ep 100 plays its opening (Julian Solo's 16th-birthday party and Saori's refused proposal) as Saori's memory; ep 104 plays the rest ... as a second flashback\"; 'first-time pages': not reshown. 48 partially_adapted, as the second reading, by the exception in 'A parenthesis that only says what happens in the chapter sizes nothing': another episode names the same chapter with a description of its own, so each description is that episode's share and the chapter is partially_adapted in both ('a scrap elsewhere changes nothing' governs only a chapter this list has bare): ep 101 \"48 (tail - the seven Mammoth Pillars ...)\". Ch 46's Kido-mansion raid not adapted (no row: a strand of 46, not a chapter)."
   },
   {
    "episode": 101,
@@ -313,7 +237,7 @@
     },
     {
      "chapter": 49,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -326,7 +250,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 102 takes the tail of 49 (a scrap), so 49 stays whole."
+   "remark": "settled: 49 partially_adapted, as the second reading, by the exception in 'A parenthesis that only says what happens in the chapter sizes nothing': another episode names the same chapter with a description of its own, so each description is that episode's share and the chapter is partially_adapted in both ('a scrap elsewhere changes nothing' governs only a chapter this list has bare): ep 102 \"49 (tail - Rising Billows hurls Seiya to the surface, his return and first landed Ryusei Ken)\". 48 tail few_pages in both (a scrap word on the first entry)."
   },
   {
    "episode": 102,
@@ -354,13 +278,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "named scenes",
+     "note": null,
      "read_from": "50 (the Pegasus Cloth turns gold, Baian's Scale pulverised; Shun reaches the South Pacific pillar and is met by Io of Scylla; Shiryu and Kiki arrive, Kiki stays on Thetis)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 50 is split with ep 103 (next), which names other scenes of 50 (\"Seiya cannot dent the North Pacific pillar; Shaina rescues Kiki ...\"): both partially_adapted."
+   "remark": "50: ep 103 names '50 (Seiya cannot dent the North Pacific pillar; ...)' with its own description, so each is that episode's share. note: the 49-53 note says each episode carries one chapter's tail plus the next chapter's head."
   },
   {
    "episode": 103,
@@ -376,7 +300,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "named scenes",
+     "note": null,
      "read_from": "50 (Seiya cannot dent the North Pacific pillar; Shaina rescues Kiki and hands over the Libra Cloth; the shield brings the pillar down and the sea ceiling drops)"
     },
     {
@@ -388,13 +312,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "named scenes",
+     "note": null,
      "read_from": "51 (Io's six beasts - Eagle Clutch, Wolf's Fang, Queen Bee's Stinger, Serpent Strangler, Vampire Inhale, Grizzly Slap - and Shun's Spider Net)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "50 shared with ep 102 (other scenes); 51 split with ep 104, whose words are \"51 (rest - Casting Net, Spiral Duct, ...)\"."
+   "remark": "50: ep 102 names 50 with its own description. 51: ep 104 names '51 (rest - ...)', so each is that episode's share."
   },
   {
    "episode": 104,
@@ -415,7 +339,7 @@
     },
     {
      "chapter": 52,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -452,7 +376,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 46 is outside stored START-END 51-53, a part placed here: moved_scene. Ep 100 plays the opening of 46. Ep 105 takes the tail of 52 (scrap), so 52 whole."
+   "remark": "settled: 52 partially_adapted, as the second reading, by the exception in 'A parenthesis that only says what happens in the chapter sizes nothing': another episode names the same chapter with a description of its own, so each description is that episode's share and the chapter is partially_adapted in both ('a scrap elsewhere changes nothing' governs only a chapter this list has bare): ep 105 \"52 (tail - Kiki brings the Libra Cloth, Shun's nunchaku, Io impales himself, the South Pacific pillar falls)\". 51 rest, 53 opening (a scrap word at the run's end before the jump) and 46 moved_scene (a flashback away from the run, first-time: not reshown) agree in both; note on 46 (ep 100's list): \"ep 104 plays the rest (the light at Cape Sounion, the trident, Thetis, the descent to the undersea temple and Julian donning the Scale) as a second flashback\"."
   },
   {
    "episode": 105,
@@ -473,7 +397,7 @@
     },
     {
      "chapter": 53,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -487,11 +411,11 @@
    "left_out": [
     {
      "chapter": 54,
-     "why": "closing shot is ch 54's opening panel, left to ep 106"
+     "why": "the closing shot is ch 54's opening panel and is left to ep 106"
     }
    ],
    "question": null,
-   "remark": "Ep 104 takes only the opening of 53 (scrap), so 53 whole."
+   "remark": "settled: 53 partially_adapted, as the second reading, by the exception in 'A parenthesis that only says what happens in the chapter sizes nothing': another episode names the same chapter with a description of its own, so each description is that episode's share and the chapter is partially_adapted in both ('a scrap elsewhere changes nothing' governs only a chapter this list has bare): ep 104 \"53 (opening - Shiryu reaches the Indian Ocean pillar and is cut by Krishna's golden lance)\". 52 tail few_pages and 54 left_out (the sentence's own words, 'left to ep 106') agree in both."
   },
   {
    "episode": 106,
@@ -512,7 +436,7 @@
     },
     {
      "chapter": 55,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -525,7 +449,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 105 leaves ch 54's opening panel to this episode (a scrap elsewhere changes nothing). Ep 107 takes the tail of 55 (scrap), so 55 whole."
+   "remark": "settled: 55 partially_adapted, as the second reading, by the exception in 'A parenthesis that only says what happens in the chapter sizes nothing': another episode names the same chapter with a description of its own, so each description is that episode's share and the chapter is partially_adapted in both ('a scrap elsewhere changes nothing' governs only a chapter this list has bare): ep 107 \"55 (tail - Kasa of Lyumnades unmasked, the Thunder Wave and Great Capture, Shun felled by the Salamander Shock)\". 54 whole in both: ep 105's words give 54 away (\"is ch 54's opening panel and is left to ep 106\"), no share of its own."
   },
   {
    "episode": 107,
@@ -581,7 +505,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "The parenthesis only describes the chapter's beats; no other episode names 57."
   },
   {
    "episode": 109,
@@ -590,7 +514,7 @@
    "rows": [
     {
      "chapter": 58,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -603,7 +527,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 110 takes the tail of 58 (scrap), so 58 whole."
+   "remark": "settled: 58 partially_adapted, as the second reading, by the exception in 'A parenthesis that only says what happens in the chapter sizes nothing': another episode names the same chapter with a description of its own, so each description is that episode's share and the chapter is partially_adapted in both ('a scrap elsewhere changes nothing' governs only a chapter this list has bare): ep 110 \"58 (tail - the Galaxian Explosion and the removed helmet)\"."
   },
   {
    "episode": 110,
@@ -637,7 +561,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Note on this list: an anime-original Sorrento flashback is inserted into ch 58-59 material (not in the sentence)."
+   "remark": "note: an anime-original Sorrento flashback is inserted into otherwise faithful ch 58-59 material; sizes nothing."
   },
   {
    "episode": 111,
@@ -671,7 +595,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 112 takes the tail of 61."
+   "remark": null
   },
   {
    "episode": 112,
@@ -687,7 +611,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail",
      "read_from": "61 (tail - Sorrento felled by the Nebula Storm, Kiki brings the Libra Cloth and the South Atlantic pillar falls; Ikki returns from the Golden Triangle and lands the Hoo Genma Ken)"
     },
     {
@@ -699,13 +623,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Ch 62's three Golden Arrow shots are held back to ep 113",
      "read_from": "62 (Kanon's Cape Sounion flashback: Saga's twin, the prison, the trident, Athena's urn, Poseidon freed and the plan to keep him asleep in Julian Solo)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "61 (tail) is read as a scrap (few_pages); 62 as a part (the Kanon flashback), just after END 61. The sentence holds the Golden Arrow shots of 62 back to ep 113."
+   "remark": "62 lies just after END 61; note: \"A47 (Sean 2026-09-02): the tail of ch 62 is ep 113's; END stays 61\". Ep 113 words the first two Golden Arrow shots and Shiryu taking the third under 63; counts differ from this sentence's 'three'."
   },
   {
    "episode": 113,
@@ -721,7 +645,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "the first two Golden Arrow shots",
+     "note": "first two Golden Arrow shots",
      "read_from": "62 (the first two Golden Arrow shots - back into Seiya's chest, then into Shaina's back)"
     },
     {
@@ -751,7 +675,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 62: ep 112 carries the Kanon flashback part and says the Golden Arrow shots are held back to ep 113."
+   "remark": "62: ep 112 names 62 with its own description (the Kanon flashback); note: \"ep 112 takes the whole Kanon / Cape Sounion flashback, ep 113 takes the two Golden Arrow shots that the manga intercuts with it\"."
   }
  ]
 }

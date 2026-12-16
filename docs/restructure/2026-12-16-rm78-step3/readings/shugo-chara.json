@@ -33,7 +33,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Partner eps 43/44 are '26 (pt.1)'/'26 (pt.2)', yet their 'common' lists name 1 and 2; the words give no overlap with 1-2, so nothing changes. Ep 2 names ch 2 bare."
+   "remark": "Ep 43's sentence is '26 (pt.1)' and ep 44's '26 (pt.2)'; the packet lists them as partners of ch 1 and 2 but their words name only ch 26, so nothing here changes. Ch 2 is also bare in ep 2."
   },
   {
    "episode": 2,
@@ -55,7 +55,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 1 '1-2' also names ch 2, bare."
+   "remark": "Ch 2 is also in ep 1 ('1-2'), bare in both; neither says a part. Ep 44's '26 (pt.2)' is listed as a partner but names ch 26."
   },
   {
    "episode": 43,
@@ -78,11 +78,11 @@
    "left_out": [
     {
      "chapter": 1,
-     "why": "part number (pt.1), not a chapter"
+     "why": "\"pt.1\" is the part number of ch 26, not a chapter"
     }
    ],
    "question": null,
-   "remark": "Ep 44 has 26 (pt.2)."
+   "remark": "Ep 44 gives '26 (pt.2)'. Packet partner list also shows ch 1 as common with ep 1, which this sentence does not name."
   },
   {
    "episode": 44,
@@ -105,11 +105,11 @@
    "left_out": [
     {
      "chapter": 2,
-     "why": "part number (pt.2), not a chapter"
+     "why": "\"pt.2\" is the part number of ch 26, not a chapter"
     }
    ],
    "question": null,
-   "remark": "Ep 43 has 26 (pt.1)."
+   "remark": "Ep 43 gives '26 (pt.1)'. Packet partners also show ch 2 and ch 1 as common, which this sentence does not name."
   },
   {
    "episode": 75,
@@ -131,7 +131,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chs 29 also in eps 76 and 77 (bare / part-worded in 77 only for ch 30)."
+   "remark": "Ch 29 is also in eps 76 ('29-30') and 77 ('29-30 (bulk 30)'), bare there; their words change nothing here."
   },
   {
    "episode": 76,
@@ -165,7 +165,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 77 '29-30 (bulk 30)' also names 29 and 30; its words do not make 29 or 30 a share of this list's boundary."
+   "remark": "Ch 29-30 also appear in eps 75 and 77; ep 77 writes '(bulk 30)'. Written as this list's own words say."
   },
   {
    "episode": 77,
@@ -182,7 +182,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "29-30"
+     "read_from": "29-30 (bulk 30)"
     },
     {
      "chapter": 30,
@@ -194,12 +194,12 @@
      "work": null,
      "volume": null,
      "note": "bulk 30",
-     "read_from": "bulk 30"
+     "read_from": "29-30 (bulk 30)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "'(bulk 30)' read as the bulk of ch 30: partially_adapted on 30; 29 bare. Ep 79 follows with ch 30."
+   "remark": "'(bulk 30)' is a word about a part, said of the last chapter, 30."
   },
   {
    "episode": 79,
@@ -233,7 +233,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: ep 77 (before) has \"29-30 (bulk 30)\", so 30 is partially_adapted here too."
+   "remark": "settled: 30 partially_adapted, as the first reading, by 'A split at the boundary': this list's first chapter is the previous episode's last, and ep 77 gives its share as a part: \"29-30 (bulk 30)\" ('the bulk' is a part word); the second reading wrote it bare and set that aside. 31 stays whole: ep 80 \"31-32 (32 first part)\" names 31 bare, its part word sits on 32. Ep 76 also writes \"29-30\" bare."
   },
   {
    "episode": 80,
@@ -250,7 +250,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "31-32"
+     "read_from": "31-32 (32 first part)"
     },
     {
      "chapter": 32,
@@ -261,13 +261,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "first part",
-     "read_from": "32 first part"
+     "note": "32 first part",
+     "read_from": "31-32 (32 first part)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Note on this list: ch 32 split, remainder in ep 97."
+   "remark": "note: \"ch32 split: first part in ep81 (broadcast 80), remainder in ep97 after the 15-episode anime-original Lulu stretch\". The note's episode number (81) is the numbering of another count; entry says first part, consistent."
   },
   {
    "episode": 97,
@@ -283,7 +283,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "remainder",
      "read_from": "32-33"
     },
     {
@@ -301,7 +301,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: ep 80 (before) has \"31-32 (32 first part)\", so 32 is partially_adapted here (remainder)."
+   "remark": "note: \"ch32 split: first part in ep81 (broadcast 80), remainder in ep97 after the 15-episode anime-original Lulu stretch\" -> 32 partially_adapted here."
   }
  ]
 }

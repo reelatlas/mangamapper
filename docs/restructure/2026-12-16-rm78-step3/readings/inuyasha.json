@@ -7,7 +7,7 @@
    "outcome": "needs_research",
    "rows": [],
    "left_out": [],
-   "question": "Chapter 361 is written twice ('361-362' and '359-361') with no word to tell the two apart: is it shown twice (two stretches, which pages) or is one a slip for 360?",
+   "question": "The sentence writes chapter 361 twice, bare, in '361-362' and in '359-361', with no word to tell the two apart: is 361 two rows (one a repeat or moved piece) or one chapter written twice by mistake?",
    "remark": null
   },
   {
@@ -222,7 +222,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "375, 371-372, 374 and 365-366 lie outside the stored START 376 to END 407; bare, so they stay whole (the list jumps). Overlaps: 375 and 371-372 with ep 168, 380 with ep 170, 403/406/407 with ep 171, 403 with ep 172."
+   "remark": "the list jumps (375 before START 376, 380-382, 400, 403, 371-372, 374, 404, 365-366 outside or out of order); every entry is bare, so bare whole; the abridged and rearranged notes size nothing"
   },
   {
    "episode": 170,
@@ -352,7 +352,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "409, 380, 512 and 505-506 lie outside the stored START 383 to END 411; bare, so they stay whole. Overlaps: 411 with ep 168, 380 with ep 169, 410 with ep 171, 409 with ep 172, 512 with eps 184 and 185."
+   "remark": "the list jumps (409, 411, 380, 512, 505-506 outside 383-411); all bare, so whole; notes size nothing"
   },
   {
    "episode": 171,
@@ -602,7 +602,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored START 386 to END 436; 422, 403, 406-408 and 397-399 are bare so they stay whole where outside it. Overlaps: 410 with ep 170, 399 and 403 with ep 172, 403/406/407 with ep 169."
+   "remark": "the list jumps (422, 432-436, 403, 397-399 outside or out of order); all bare, so whole; notes size nothing"
   },
   {
    "episode": 172,
@@ -816,7 +816,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "'non-linear' describes the order, not the extent. Bare chapters outside the stored START 425 to END 438 stay whole. Overlaps: 409 with ep 170, 403 with ep 169 and 171, 399 with ep 171, 439 with ep 173."
+   "remark": "'(non-linear)' is an order word and sizes nothing; 439 is also ep 173's first, both bare; the list jumps beyond 425-438; notes size nothing"
   },
   {
    "episode": 173,
@@ -946,7 +946,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 172 '409, 438-439, ...' lists 439 bare too; both whole. Ep 174 '448-449, ...' shares 448 bare."
+   "remark": "439 also in ep 172 and 448 also in ep 174, all bare"
   },
   {
    "episode": 186,
@@ -1028,7 +1028,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored START 521 to END 525; 392 lies outside and the entry's note calls it a graft (a flashback), so moved_scene. Ep 168 also lists 392; its words do not say it is shown again, so reshown stays false. Ep 187 shares 525 bare."
+   "remark": "note: graft 392 + 521-525, 'Kohaku's-shard flashback': read as ch 392 being the flashback piece away from the run, and 521-525 the run itself, whole; the note's filing lists both, which sizes nothing; ep 168 also writes 392 bare, which changes nothing here"
   }
  ]
 }

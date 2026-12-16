@@ -7,8 +7,8 @@
    "outcome": "needs_research",
    "rows": [],
    "left_out": [],
-   "question": "Which chapters does ep 12 adapt? The sentence lists 1 (+2-3 elem.) and 4-14 out of order yet also says \"11-12 anime-original\", and stored START 1 to END 14 does not say which of 11-12 it covers or how \"+2-3 elem.\" is counted.",
-   "remark": "Contradiction inside the sentence: 11 and 12 are listed as chapters and called anime-original."
+   "question": "Does ep 12 adapt chapters 1, 4, 5, 6, 8, 11, 9, 12, 13, 14 (the sentence reads like the whole of season 1 out of order), and are 11-12 anime-original as the same sentence says? Which chapters does this one filler episode actually adapt, and how much of each?",
+   "remark": "The sentence contradicts itself on 11-12 (listed, then anime-original), and '1 (+2-3 elem.)' has no span; the note says the White/Black storyline is woven through every S1 episode."
   }
  ]
 }

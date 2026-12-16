@@ -51,13 +51,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "graft",
+     "note": "graft; Tokaido-road opening",
      "read_from": "graft: 62 (p1-5)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "62 is outside stored START-END 58-60; read as a graft"
+   "remark": "note: \"Act 62 p1-5 (Tokaido-road opening) grafted into ep 25 ahead of order\"; ep 26 has the rest of 62."
   },
   {
    "episode": 26,
@@ -73,7 +73,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail",
      "read_from": "60 (p17-19 tail)"
     },
     {
@@ -121,13 +121,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "64 (p1)"
+     "note": "sliver",
+     "read_from": "sliver: 64 (p1)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "60 pp.17-19 is just before START 61; 64 p1 (the \"sliver\") is just after END 63. Ep 25 takes graft 62 (p1-5) (overlap)."
+   "remark": "60 sits just before START 61 (the boundary of ep 25's range); 64 just after END 63. Pages given, so partially_adapted, not few_pages."
   },
   {
    "episode": 27,
@@ -173,7 +173,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 26 takes 64 p1 as a sliver"
+   "remark": null
   },
   {
    "episode": 31,
@@ -214,12 +214,12 @@
      "work": null,
      "volume": null,
      "note": "graft",
-     "read_from": "76 (p6-8)"
+     "read_from": "graft: 76 (p6-8)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "76 p6-8 is a graft (moved_scene); ep 32 takes the rest of 76."
+   "remark": "note: \"Act 76 p6-8 pulled forward into ep 31; ep 32 adapts the rest of 76\"."
   },
   {
    "episode": 32,
@@ -277,7 +277,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 31 grafts 76 p6-8"
+   "remark": null
   },
   {
    "episode": 37,
@@ -330,12 +330,12 @@
      "work": null,
      "volume": null,
      "note": "graft",
-     "read_from": "91 (p3-5)"
+     "read_from": "graft: 91 (p3-5)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "91 p3-5 is a graft (moved_scene); ep 38 takes the rest of 91."
+   "remark": "note: \"Act 91 p3-5 pulled forward into ep 37; ep 38 adapts 91 p1-2, 6-19\"."
   },
   {
    "episode": 38,
@@ -393,7 +393,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 37 grafts 91 p3-5"
+   "remark": null
   },
   {
    "episode": 39,
@@ -439,7 +439,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 40 opens on 96 p1-2"
+   "remark": "note: \"Act 96 p1-2 held back to open ep 40\"."
   },
   {
    "episode": 40,
@@ -485,7 +485,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "96 p1-2 is just before START 97 (the cold-open words are kept in note; a row with pages is never few_pages)."
+   "remark": "note: \"Act 96 p1-2 held back to open ep 40\"; 96 sits just before START 97. Pages given, so partially_adapted."
   },
   {
    "episode": 41,
@@ -507,7 +507,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 40 takes 98 p1-6"
+   "remark": null
   },
   {
    "episode": 45,
@@ -535,13 +535,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "103 (p9-12)"
+     "note": "sliver",
+     "read_from": "sliver: 103 (p9-12)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "103 p9-12 (the \"sliver\") is just after END 102."
+   "remark": "note (divergence 100-102, anime-original battles) sizes nothing; note: \"Act 103 p9-12 (morning-after coda) shown in ep 45\"."
   },
   {
    "episode": 46,
@@ -587,7 +587,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 45 shows 103 p9-12; p9 is named by both"
+   "remark": null
   }
  ]
 }

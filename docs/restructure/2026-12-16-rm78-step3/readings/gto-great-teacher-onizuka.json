@@ -70,31 +70,31 @@
    "left_out": [
     {
      "chapter": 1,
-     "why": "named only in the parenthesis (eps 1-2 = 1-11), the span of both episodes together; this episode is 7-11"
+     "why": "in the parenthesis \"eps 1-2 = 1-11\": chapters 1-6 are ep 1's, not this episode's (1 and 2 also read as episode numbers)"
     },
     {
      "chapter": 2,
-     "why": "named only in the parenthesis (eps 1-2 = 1-11), the span of both episodes together; this episode is 7-11"
+     "why": "in the parenthesis \"eps 1-2 = 1-11\": chapters 1-6 are ep 1's, not this episode's (1 and 2 also read as episode numbers)"
     },
     {
      "chapter": 3,
-     "why": "named only in the parenthesis (eps 1-2 = 1-11), the span of both episodes together; this episode is 7-11"
+     "why": "in the parenthesis \"eps 1-2 = 1-11\": chapters 1-6 are ep 1's, not this episode's (1 and 2 also read as episode numbers)"
     },
     {
      "chapter": 4,
-     "why": "named only in the parenthesis (eps 1-2 = 1-11), the span of both episodes together; this episode is 7-11"
+     "why": "in the parenthesis \"eps 1-2 = 1-11\": chapters 1-6 are ep 1's, not this episode's (1 and 2 also read as episode numbers)"
     },
     {
      "chapter": 5,
-     "why": "named only in the parenthesis (eps 1-2 = 1-11), the span of both episodes together; this episode is 7-11"
+     "why": "in the parenthesis \"eps 1-2 = 1-11\": chapters 1-6 are ep 1's, not this episode's (1 and 2 also read as episode numbers)"
     },
     {
      "chapter": 6,
-     "why": "named only in the parenthesis (eps 1-2 = 1-11), the span of both episodes together; this episode is 7-11"
+     "why": "in the parenthesis \"eps 1-2 = 1-11\": chapters 1-6 are ep 1's, not this episode's (1 and 2 also read as episode numbers)"
     }
    ],
    "question": null,
-   "remark": "Parenthesis '(eps 1-2 = 1-11)' gives the pair's total; this episode is stored 7-11."
+   "remark": "The parenthesis \"(eps 1-2 = 1-11)\" says eps 1-2 together cover chapters 1-11; it adds no row here, only 7-11 are written for ep 2."
   },
   {
    "episode": 39,
@@ -152,7 +152,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "102 is also in ep 40 ('102 + 107 (graft)') and ep 41 ('102-105'); neither gives it as a part."
+   "remark": "102 is also in eps 40 and 41, both bare there (\"102 + 107 (graft)\", \"102-105\"); no neighbor gives a part, so whole."
   },
   {
    "episode": 40,
@@ -186,7 +186,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "107 is outside stored START-END 102-102; stored note: Lesson 107 transplanted into the Okinawa plot, fragment only."
+   "remark": "note: \"an Uchiyamada strand from vol-14 Lesson 107 'White Collar Blues' transplanted into the Okinawa plot. Fragment only\" sets 107 as a moved scene; 102 is bare and stays whole (ep 39 and 41 also bare on 102)."
   },
   {
    "episode": 41,
@@ -244,7 +244,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "102 is also in ep 39 and ep 40, bare."
+   "remark": "102 also in ep 39 (99-102) and ep 40 (102 bare); no part words anywhere, so whole."
   }
  ]
 }

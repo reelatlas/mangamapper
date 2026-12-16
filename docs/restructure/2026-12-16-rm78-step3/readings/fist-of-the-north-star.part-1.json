@@ -27,13 +27,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "ch 5 = Club's fight only"
+     "note": "Club's fight only; the Southern Cross journey stays behind",
+     "read_from": "4-5 (ch 5 = Club's fight only; the Southern Cross journey stays behind)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 4's words fold in a part of ch 5 (a scrap), which changes nothing here."
+   "remark": "note: 'Club (ch 5) is fought in Dorado instead of at the Southern Cross gate' (rearranged, no size). Ep 4 also names ch 5 (Bloody-Cross realisation), so ch 5 is partial in both."
   },
   {
    "episode": 4,
@@ -49,8 +49,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "7 (Mr. Heart's fight"
+     "note": "Mr. Heart's fight",
+     "read_from": "7 (Mr. Heart's fight; ch 5's Bloody-Cross realisation is also folded in)"
     },
     {
      "chapter": 5,
@@ -61,13 +61,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Bloody-Cross realisation folded in",
      "read_from": "ch 5's Bloody-Cross realisation is also folded in"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 5 is outside START-END 7 to 7; its realisation scene is placed here."
+   "remark": "note: 'Mr. Heart (ch 7) during a prisoner escape instead of in Shin's palace' (rearranged, no size). Ep 22 says ch 7 is 'already animated in ep 4', so 7 is whole. Ch 5 sits away from the run 7 and ep 3 takes the rest of it."
   },
   {
    "episode": 11,
@@ -84,7 +84,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "17-20 (ch 20 to Toyo's death)"
+     "read_from": "17-20"
     },
     {
      "chapter": 18,
@@ -96,7 +96,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "17-20 (ch 20 to Toyo's death)"
+     "read_from": "17-20"
     },
     {
      "chapter": 19,
@@ -108,7 +108,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "17-20 (ch 20 to Toyo's death)"
+     "read_from": "17-20"
     },
     {
      "chapter": 20,
@@ -119,13 +119,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "to Toyo's death",
      "read_from": "17-20 (ch 20 to Toyo's death)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 12 (after) gives '20 (cont.)', so 20 is split. The far-off partners 123 and 133 change nothing here."
   },
   {
    "episode": 12,
@@ -141,7 +141,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "cont.",
      "read_from": "20 (cont.)-23 (ch 23 up to Jackal executing his own frightened men)"
     },
     {
@@ -177,13 +177,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "up to Jackal executing his own frightened men",
      "read_from": "20 (cont.)-23 (ch 23 up to Jackal executing his own frightened men)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 13 starts at 23; ep 11 ends at 20."
+   "remark": "note: Joker (anime-original) extends the chase the manga resolves inside ch 22; sizes nothing. Ch 23 'up to' is split with ep 13's '23-25'."
   },
   {
    "episode": 13,
@@ -199,7 +199,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "split with ep 12",
      "read_from": "23-25"
     },
     {
@@ -229,7 +229,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: ep 12 reads '23 (ch 23 up to Jackal executing his own frightened men)', a part, so 23 is partial here; pages unknown."
+   "remark": "Ep 12 (before) gives '23 (ch 23 up to Jackal executing his own frightened men)', a part, so 23 is split here."
   },
   {
    "episode": 22,
@@ -246,7 +246,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "6, 8-10"
+     "read_from": "6"
     },
     {
      "chapter": 8,
@@ -258,7 +258,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "8-10 (ch 7 = Mr. Heart, already animated in ep 4)"
+     "read_from": "8-10"
     },
     {
      "chapter": 9,
@@ -270,7 +270,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "8-10 (ch 7 = Mr. Heart, already animated in ep 4)"
+     "read_from": "8-10"
     },
     {
      "chapter": 10,
@@ -282,17 +282,17 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "8-10 (ch 7 = Mr. Heart, already animated in ep 4)"
+     "read_from": "8-10"
     }
    ],
    "left_out": [
     {
      "chapter": 7,
-     "why": "already animated in ep 4"
+     "why": "Mr. Heart, already animated in ep 4"
     }
    ],
    "question": null,
-   "remark": null
+   "remark": "note: 'ch 6 and 8-10 are animated only in the Part 1 finale' (held back 17 episodes); ch 7 is named only to be left out."
   },
   {
    "episode": 23,
@@ -308,13 +308,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "to Mamiya's village and Rei's introduction",
      "read_from": "26 (to Mamiya's village and Rei's introduction)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 24 (after) opens '26 (cont.)', so 26 is split. The note's anime-only additions size nothing."
   },
   {
    "episode": 24,
@@ -330,7 +330,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "cont.",
      "read_from": "26 (cont.)-27"
     },
     {
@@ -348,7 +348,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: each episode adds anime-only material; sizes nothing."
   },
   {
    "episode": 28,
@@ -388,22 +388,59 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "to the apparent mutual kill",
      "read_from": "34-36 (ch 36 to the apparent mutual kill)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 29 (after) opens '36 (cont...)', so 36 is split."
   },
   {
    "episode": 29,
    "sentence": "36 (cont.; includes the Gojiba fight, which the manga plays BEFORE ep 28's Ken/Rei duel) - 38",
-   "outcome": "needs_research",
-   "rows": [],
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 36,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "cont.; includes the Gojiba fight",
+     "read_from": "36 (cont.; includes the Gojiba fight, which the manga plays BEFORE ep 28's Ken/Rei duel) - 38"
+    },
+    {
+     "chapter": 37,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "36 (cont.; includes the Gojiba fight, which the manga plays BEFORE ep 28's Ken/Rei duel) - 38"
+    },
+    {
+     "chapter": 38,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "36 (cont.; includes the Gojiba fight, which the manga plays BEFORE ep 28's Ken/Rei duel) - 38"
+    }
+   ],
    "left_out": [],
-   "question": "Does ep 29 include chapter 37 between 36 (cont.) and 38? The sentence is a dash span with parenthetical words and does not write 37 out.",
-   "remark": "Check: the sentence does not name chapter 37; a row holds only a chapter its words name. Ch 36 is also in ep 28."
+   "question": null,
+   "remark": "settled: rows 36 partially_adapted, 37 and 38 whole (second): a worded span is a row a chapter whether its dash is tight or spaced, the brief's own example '36 (cont.; the Gojiba fight) - 38'; note: 'the anime holds it back and plays it here'"
   },
   {
    "episode": 30,
@@ -431,13 +468,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "ch 41's Ken/Jagi sparring flashback lifted forward"
+     "note": "Ken/Jagi sparring flashback lifted forward",
+     "read_from": "ch 41's Ken/Jagi sparring flashback lifted forward — see the graft annotation"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 41 is outside START-END 39 to 39; lifted forward from ch 41."
+   "remark": "note: 'The Ken/Jagi sparring flashback and Ryuken's warning ... are ch 41 in the manga; the anime lifts them forward into ep 30 and re-shows them as a soft-focus recap in ep 31. Not counted in ep 30's END'. Ep 31's own '40-41' is bare, so 41 stays whole there."
   },
   {
    "episode": 31,
@@ -471,7 +508,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 30 lifts a flashback from ch 41 forward (a scrap there), which changes nothing here; the packet's notes say ep 31 re-shows it as a recap, but this sentence says nothing of it."
+   "remark": "Ep 30 names 41 as a lifted flashback (a scrap-like piece), and its note says ep 31 re-shows it as a soft-focus recap; this list's own words are bare, so no reshown. The piece is ep 30's row."
   },
   {
    "episode": 34,
@@ -505,7 +542,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 47 is also named by eps 119, 126, 133, 144 (not read here)."
+   "remark": "Partners 119, 126, 133, 144 name ch 47 in their own far-off runs and change nothing here. note: Amiba arc anime-original padding sizes nothing."
   },
   {
    "episode": 37,
@@ -533,13 +570,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "ch 53 to the shelter flashback"
+     "note": "to the shelter flashback; closing pages replaced by an anime-original scene",
+     "read_from": "52-53 (ch 53 to the shelter flashback; its closing pages — Uighur's manga introduction — are replaced by an anime-original scene)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Closing pages of ch 53 replaced by an anime-original scene."
+   "remark": "Ch 53's closing pages (Uighur's manga introduction) are not adapted anywhere in this episode."
   },
   {
    "episode": 42,
@@ -567,13 +604,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "ch 59 minus the Uighur-revival pages"
+     "note": "minus the Uighur-revival pages, which ep 43 plays",
+     "read_from": "58-59 (ch 59 minus the Uighur-revival pages, which ep 43 plays)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 43 plays the Uighur-revival pages of ch 59."
+   "remark": "Ep 43 (after) names 'ch 59's Uighur revival, deferred from ep 42'. note: Cassandra escape rebuilt frame sizes nothing."
   },
   {
    "episode": 43,
@@ -613,13 +650,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Raoh's answer 'the heavens' to Ryuken",
-     "read_from": "a grafted fragment of ch 61"
+     "note": "grafted fragment: Raoh's answer 'the heavens' to Ryuken",
+     "read_from": "a grafted fragment of ch 61 — Raoh's answer 'the heavens' to Ryuken"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "59 is just before START 60, ep 42 leaves out the Uighur-revival pages, which ep 43 plays. 61 is a graft; ep 44 has 61 in full."
+   "remark": "note: graft 61 'Raoh's answer to Ryuken ... closes ep 43; in the manga it belongs to the tiger-test scene of ch 61'; rearranged 59 'deferred one episode'. Ch 59 is just before START and the rest is in ep 42, so partial."
   },
   {
    "episode": 44,
@@ -636,7 +673,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "61 (the Ryuken tiger test in full)"
+     "read_from": "61 (the Ryuken tiger test in full) - 62"
     },
     {
      "chapter": 62,
@@ -648,12 +685,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "62"
+     "read_from": "61 (the Ryuken tiger test in full) - 62"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 43 grafts a fragment of ch 61, a scrap, which changes nothing here."
+   "remark": "Ep 43 takes only a grafted fragment of 61 (Raoh's answer), a scrap, so 61 stays whole here."
   },
   {
    "episode": 54,
@@ -662,32 +699,32 @@
    "rows": [
     {
      "chapter": 78,
-     "extent": "partially_adapted",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "78 (Komaku's report to Yuda) - 79 (Toki's Shinreidai and Rei's white-haired revival)"
+     "note": "Komaku's report to Yuda",
+     "read_from": "78 (Komaku's report to Yuda)"
     },
     {
      "chapter": 79,
-     "extent": "partially_adapted",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "78 (Komaku's report to Yuda) - 79 (Toki's Shinreidai and Rei's white-haired revival)"
+     "note": "Toki's Shinreidai and Rei's white-haired revival",
+     "read_from": "79 (Toki's Shinreidai and Rei's white-haired revival)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "The parentheses name scenes of each chapter, read as parts; the sentence gives no pages. Unsure whether they only describe whole chapters."
+   "remark": "settled: 78 and 79 whole (second): a parenthesis that only says what happens sizes nothing, the brief's own example '78 (Komaku's report to Yuda)', and no other episode names 78 or 79; note: 'Half the episode is the manga's Shinreidai sequence ... the other half ... is anime-original' sizes the episode, not the chapters"
   },
   {
    "episode": 55,
@@ -703,8 +740,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "80 (minus the Nanto-Rokuseiken betrayal pages, held back to ep 58) - 81 (to the dam breaking and the ground turning to mud)"
+     "note": "minus the Nanto-Rokuseiken betrayal pages, held back to ep 58",
+     "read_from": "80 (minus the Nanto-Rokuseiken betrayal pages, held back to ep 58)"
     },
     {
      "chapter": 81,
@@ -715,13 +752,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "80 (minus the Nanto-Rokuseiken betrayal pages, held back to ep 58) - 81 (to the dam breaking and the ground turning to mud)"
+     "note": "to the dam breaking and the ground turning to mud",
+     "read_from": "81 (to the dam breaking and the ground turning to mud)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "The betrayal pages of ch 80 are held back to ep 58 (a part of ch 80, which stays here minus them)."
+   "remark": "note: 'pages in which Rei reveals that Yuda betrayed ... are cut from this episode; the anime stages them in ep 58'. Ep 56 opens '81 (cont.'."
   },
   {
    "episode": 56,
@@ -737,8 +774,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "81 (cont.: Ken kills Komaku and seals the dam) - 82 (to Rei entering the house; his death is ep 57)"
+     "note": "cont.",
+     "read_from": "81 (cont.: Ken kills Komaku and seals the dam)"
     },
     {
      "chapter": 82,
@@ -749,13 +786,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "81 (cont.: Ken kills Komaku and seals the dam) - 82 (to Rei entering the house; his death is ep 57)"
+     "note": "to Rei entering the house; his death is ep 57",
+     "read_from": "82 (to Rei entering the house; his death is ep 57)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 57 takes only the closing pages of 82 (Rei's death)."
   },
   {
    "episode": 57,
@@ -771,13 +808,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "82 (closing pages only"
+     "note": "closing pages only — Rei's death",
+     "read_from": "82 (closing pages only — Rei's death)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored START is empty; END 82."
+   "remark": "note: 'Clip show until Rei's death at the end ... only ch 82's closing pages are adapted'; the recap names no chapter, so reshown stays false."
   },
   {
    "episode": 58,
@@ -793,13 +830,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "the betrayal passage, partial",
      "read_from": "80 (the betrayal passage, partial)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 80 is also in ep 55 (minus the betrayal pages, held back here)."
+   "remark": "note: 'ep 58 revisits ch 80's betrayal passage (earlier material ... a flashback, not junk'. Ep 55's words say those pages were cut there and staged in ep 58, so this is their first adaptation, not a re-showing; the entry's 'partial' sets the extent."
   },
   {
    "episode": 84,
@@ -815,13 +852,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "first half",
      "read_from": "110 (first half)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 85 gives '110 (second half)'."
   },
   {
    "episode": 85,
@@ -837,13 +874,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "second half",
      "read_from": "110 (second half)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 84 gives '110 (first half)'."
   },
   {
    "episode": 88,
@@ -859,13 +896,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "first part",
      "read_from": "113 (first part)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 89 gives '113 (cont.)'."
   },
   {
    "episode": 89,
@@ -881,13 +918,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "cont.",
      "read_from": "113 (cont.)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 88 gives '113 (first part)'."
   },
   {
    "episode": 93,
@@ -903,13 +940,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "first part",
      "read_from": "117 (first part)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 94 takes '117-118'."
   },
   {
    "episode": 94,
@@ -925,7 +962,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "split with ep 93",
      "read_from": "117-118"
     },
     {
@@ -943,7 +980,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: ep 93 reads '117 (first part)', so 117 is partial here; pages unknown."
+   "remark": "Ep 93 (before) gives '117 (first part)', a part, so 117 is split here."
   },
   {
    "episode": 102,
@@ -971,13 +1008,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "grafted: Jado and his bikers ambush",
      "read_from": "grafted 129"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 129 is outside START-END 126 to 126; grafted."
+   "remark": "note: graft 129 'Jado and his bikers ambushing the blinded Kenshiro belong to ch 129 ... the anime lifts them forward into ep 102'; Running-order END stays 126."
   },
   {
    "episode": 104,
@@ -1011,7 +1048,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 102 grafts a scene of ch 129 (a scrap), which changes nothing here."
+   "remark": "Ep 102 takes a grafted piece of 129 (the Jado ambush); this list's own 129 is bare, so whole."
   },
   {
    "episode": 108,
@@ -1039,13 +1076,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "135-136 (136 up to Raoh's fatal wounding)"
+     "note": "up to Raoh's fatal wounding",
+     "read_from": "136 up to Raoh's fatal wounding"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'Ch 136 is split across the last two episodes. Ep 108 carries the fight to Raoh's fatal wounding'; the closing pages go to ep 109 (a clip show)."
   },
   {
    "episode": 110,
@@ -1061,13 +1098,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "137 (minus its closing pages"
+     "note": "minus its closing pages, replaced by the cloaked Kenshiro collapsing in a village",
+     "read_from": "137 (minus its closing pages — Kenshiro on Kokuoh killing the Imperial Executioner in front of the doubled bounty posters — which the anime cuts entirely and replaces with the cloaked Kenshiro collapsing in a village)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'Ch 137 is the whole of the row, but the frame is rebuilt' says the row holds only 137; the entry's 'minus its closing pages' sets the extent. The note's ch 150 is a reference to when the capital material appears in the manga, not a row."
   },
   {
    "episode": 112,
@@ -1095,13 +1132,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "ch 139 to its last pages"
+     "note": "to its last pages — the reunion with Bat, Lin and Rihaku",
+     "read_from": "139 (ch 139 to its last pages — the reunion with Bat, Lin and Rihaku)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: the ch-137 tail is a deletion, not a relocation; sizes nothing here."
   },
   {
    "episode": 113,
@@ -1141,13 +1178,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "140-142 (ch 142 to Geira's death only"
+     "note": "to Geira's death only; closing pages held back to ep 117",
+     "read_from": "142 to Geira's death only; its closing pages — bounty hunters going after Asuka, Ein racing home to save her, and Ein meeting Kenshiro's army with her — are held back, and arrive at ep 117"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Closing pages of ch 142 are held back to ep 117."
+   "remark": "note: 'The chapter's remaining pages ... are cut here and reach the screen at ep 117.'"
   }
  ]
 }

@@ -4,20 +4,58 @@
   {
    "episode": 1,
    "sentence": "出張版 (the unnumbered prequel extra), 1",
-   "outcome": "needs_research",
-   "rows": [],
-   "left_out": [],
-   "question": "How is the unnumbered 出張版 extra recorded as a row, since it has no chapter number? Ch 1 is plain.",
-   "remark": "uncountable: the shape has no row for an unnumbered extra."
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 1,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "1"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": null,
+     "work": "出張版",
+     "why": "a bonus chapter named by its title: no number to hold a row"
+    }
+   ],
+   "question": null,
+   "remark": "settled: rows, 出張版 a titled left_out entry (second): the shape's rule for a bonus chapter named by its title with no number; ch 1 bare, whole; note: 'The unnumbered 出張版 tankōbon extra ... opens the anime'"
   },
   {
    "episode": 2,
    "sentence": "2 (+ 出張版後編 per the fandom)",
-   "outcome": "needs_research",
-   "rows": [],
-   "left_out": [],
-   "question": "How is the unnumbered 出張版後編 recorded as a row, and is 'per the fandom' enough to count it? Ch 2 is plain.",
-   "remark": "uncountable: the shape has no row for an unnumbered extra."
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 2,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "2"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": null,
+     "work": "出張版後編",
+     "why": "a bonus chapter named by its title: no number to hold a row"
+    }
+   ],
+   "question": null,
+   "remark": "settled: rows, 出張版後編 a titled left_out entry (second): the shape's rule for a bonus chapter named by its title with no number; 'per the fandom' hedges only that entry; ch 2 bare, whole; note: 'The 出張版 extra's second half per the fandom'"
   },
   {
    "episode": 7,
@@ -45,13 +83,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "a back-reach — rearranged",
+     "note": "a back-reach, rearranged",
      "read_from": "12 (a back-reach — rearranged)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "12 is outside stored START-END 15-15 and bare, so whole; the list jumps."
+   "remark": "12 is outside START-END 15; the list jumps back, order words size nothing. note: 'Ch 12 is played after ch 13-15'."
   },
   {
    "episode": 13,
@@ -79,13 +117,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "the syringe-and-waking beat only",
      "read_from": "11 (the syringe-and-waking beat only — ch 11 runs on past it, unadapted)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'Only ch 11's closing pages are animated, as ep 13's post-credits epilogue'; the entry's 'beat only' sizes it a part (rule 1); the note's closing pages would be a scrap. Ch 10 reaches back (note: rearranged)."
   }
  ]
 }

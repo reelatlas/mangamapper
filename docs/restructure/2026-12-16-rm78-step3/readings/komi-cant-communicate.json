@@ -281,7 +281,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "The list jumps (27, then 21-22, 28, 31-32, 30); 21, 22, 31, 32 lie outside stored START 27 to END 30 but are bare, so whole."
+   "remark": "List jumps (27, 21-22, 28, 31-32, 30); 21-22 sit outside START-END and stay whole. 30 (ED credits) is the closing scrap."
   },
   {
    "episode": 7,
@@ -375,7 +375,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "47.5 is half of an omake chapter outside stored START 38 to END 44, so moved_scene. Ep 8 has 47 (a different chapter)."
+   "remark": "47.5 is a bonus chapter away from the run, half of it. Ep 8 holds 47 bare; 47.5 is a separate chapter."
   },
   {
    "episode": 8,
@@ -433,7 +433,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 7 has 47.5, not 47."
+   "remark": null
   },
   {
    "episode": 10,
@@ -503,7 +503,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "57.5 lies outside stored END 57; its own words name a credits scrap, so few_pages rather than moved_scene. The list jumps 55 to 58 to 57."
+   "remark": "58 sits after END and stays whole (list jumps)."
   },
   {
    "episode": 14,
@@ -585,7 +585,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Pages of 85.5 lie outside stored START 59 to END 83, so moved_scene. The list jumps 60 to 75."
+   "remark": "List jumps; 85.5 is a bonus chapter away from the run, page 2 only."
   },
   {
    "episode": 23,
@@ -679,7 +679,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "124.5 is bare and outside stored END 124, so whole; 128.5 p.2 lies outside START 119 to END 124, so moved_scene."
+   "remark": "note (rearranged 114-129): \"omake 128.5 in ep 23\"; 125/123 skipped per that note. 124.5 bare, in its place after 124."
   }
  ]
 }

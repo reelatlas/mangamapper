@@ -33,7 +33,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 2 gives its share 2 (p.10-40)."
   },
   {
    "episode": 2,
@@ -79,7 +79,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 4 sits just after END 3, the episode's own boundary; ep 3 starts on ch 4 p.4."
+   "remark": "4 (p.2-3) is after END 3; ep 3 opens on 4 (p.4-20)."
   },
   {
    "episode": 3,
@@ -137,7 +137,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": ""
   },
   {
    "episode": 6,
@@ -265,7 +265,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 21 sits just after END 20, the episode's own boundary; ep 8 has 21 (p.3-20)."
+   "remark": "21 (p.1-2) is after END 20."
   },
   {
    "episode": 8,
@@ -323,7 +323,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 20 sits just before START 21, the episode's own boundary."
+   "remark": "20 (p.20) is just before START 21."
   },
   {
    "episode": 9,
@@ -381,7 +381,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: abridged \"ep 9 animates ch 25 p.1-16 and p.20 and drops p.17-19\": agrees with the pages written."
   },
   {
    "episode": 12,
@@ -555,7 +555,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 41 sits just after END 40, the episode's own boundary; ep 15 has 41 (p.4-20)."
+   "remark": "41 (p.1-3) is after END 40."
   },
   {
    "episode": 15,
@@ -707,7 +707,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 46 sits just before START 47, the episode's own boundary."
+   "remark": "46 (p.17-20) is just before START 47."
   },
   {
    "episode": 17,
@@ -777,7 +777,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 55 sits just after END 54, the episode's own boundary; ep 18 has 55 (p.2-21)."
+   "remark": "55 (p.1) is after END 54."
   },
   {
    "episode": 18,
@@ -835,7 +835,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: rearranged 58 (reorder inside one chapter; sizes nothing)."
   },
   {
    "episode": 19,
@@ -1021,7 +1021,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: rearranged 69 (p.8-13) back-jump; the pages are written, so partially_adapted."
   },
   {
    "episode": 24,
@@ -1079,7 +1079,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: graft \"A 2-page beat lifted forward out of running order\": 80 is moved_scene."
   }
  ]
 }

@@ -33,7 +33,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 5 lies before stored START 6; its own words name closing pages, a scrap."
+   "remark": "Stored START and END are both 6; ch 5 is the scrap at the head by its words."
   },
   {
    "episode": 10,
@@ -50,7 +50,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "10 - 11"
+     "read_from": "10 - 11 (partial)"
     },
     {
      "chapter": 11,
@@ -67,7 +67,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 20 also names 11 ('11-15 (vol 3)'); this list is written as its own words say."
+   "remark": "Ep 20 holds 11 bare in \"11-15 (vol 3)\"; its share is not given as a part."
   },
   {
    "episode": 20,
@@ -76,15 +76,15 @@
    "rows": [
     {
      "chapter": 11,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "vol 3",
-     "read_from": "11-15 (vol 3)"
+     "note": null,
+     "read_from": "11-15"
     },
     {
      "chapter": 12,
@@ -95,8 +95,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "vol 3",
-     "read_from": "11-15 (vol 3)"
+     "note": null,
+     "read_from": "11-15"
     },
     {
      "chapter": 13,
@@ -107,8 +107,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "vol 3",
-     "read_from": "11-15 (vol 3)"
+     "note": null,
+     "read_from": "11-15"
     },
     {
      "chapter": 14,
@@ -119,8 +119,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "vol 3",
-     "read_from": "11-15 (vol 3)"
+     "note": null,
+     "read_from": "11-15"
     },
     {
      "chapter": 15,
@@ -131,13 +131,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "vol 3",
-     "read_from": "11-15 (vol 3)"
+     "note": null,
+     "read_from": "11-15"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 11 also appears in ep 10 ('10 - 11 (partial)'); stored START is null, END 15. Read '(vol 3)' as a label, the numbers as chapters."
+   "remark": "settled: 11 is partially_adapted, as the second reading has it, by 'a split at the boundary' (ep 10 gives its share as '10 - 11 (partial)', the brief's own example); '(vol 3)' sizes nothing and the abridged note over 1-14 names no chapter's size. Stored START is null; the sentence gives 11-15."
   }
  ]
 }

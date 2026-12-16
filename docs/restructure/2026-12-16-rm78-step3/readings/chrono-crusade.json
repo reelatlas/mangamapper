@@ -33,7 +33,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Hedge sizes nothing."
+   "remark": "Hedge ('loose, divergent') sizes nothing. note: divergence over 27-30, no size words."
   },
   {
    "episode": 20,
@@ -67,7 +67,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Hedge sizes nothing."
+   "remark": "Hedge sizes nothing. note: divergence over 27-30, no size words."
   }
  ]
 }

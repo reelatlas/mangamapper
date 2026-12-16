@@ -69,7 +69,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 4: \"204 (p.14), 205-206\""
+   "remark": null
   },
   {
    "episode": 4,
@@ -115,7 +115,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 3: \"200-203, 204 (p.1-13)\"; ch 204 lies outside stored START 205 to END 206; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 5,
@@ -161,7 +161,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 6: \"209 (p.10-end), 210, 211 (p.1-5)\""
+   "remark": null
   },
   {
    "episode": 6,
@@ -207,7 +207,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 5: \"207-208, 209 (p.1-10)\"; split at the boundary with ep 7: \"211 (p.6-end)\"; ch 209 lies outside stored START 210 to END 210; read as the boundary split, the tail or head being the neighbor episode's; ch 211 lies outside stored START 210 to END 210; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 7,
@@ -229,7 +229,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 6: \"209 (p.10-end), 210, 211 (p.1-5)\""
+   "remark": null
   },
   {
    "episode": 8,
@@ -263,7 +263,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 9: \"213 (p.5-end), 214-215\""
+   "remark": null
   },
   {
    "episode": 9,
@@ -309,7 +309,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 8: \"212, 213 (p.1-4)\"; ch 213 lies outside stored START 214 to END 215; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 10,
@@ -367,7 +367,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 11: \"219 (p.13-end), 220-222\""
+   "remark": null
   },
   {
    "episode": 11,
@@ -425,7 +425,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 10: \"216-218, 219 (p.1-12)\"; ch 219 lies outside stored START 220 to END 222; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 12,
@@ -483,7 +483,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 13: \"226 (p.9-end), 227-229, 230 (p.1-6)\""
+   "remark": null
   },
   {
    "episode": 13,
@@ -553,7 +553,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 12: \"223-225, 226 (p.1-8)\"; split at the boundary with ep 14: \"230 (p.7-end), 231-232, 233 (p.1-11)\"; ch 226 lies outside stored START 227 to END 230; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 14,
@@ -611,7 +611,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 13: \"226 (p.9-end), 227-229, 230 (p.1-6)\"; split at the boundary with ep 15: \"233 (p.12-end), 234-236, 237 (p.1-4)\"; ch 230 lies outside stored START 231 to END 233; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 15,
@@ -681,7 +681,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 14: \"230 (p.7-end), 231-232, 233 (p.1-11)\"; split at the boundary with ep 16: \"237 (p.4-end), 238-240, 241 (p.1-7)\"; ch 233 lies outside stored START 234 to END 237; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 16,
@@ -751,7 +751,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 15: \"233 (p.12-end), 234-236, 237 (p.1-4)\"; split at the boundary with ep 17: \"241 (p.8-end), 242, 243 (p.1-8)\"; ch 237 lies outside stored START 238 to END 241; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 17,
@@ -797,7 +797,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 16: \"237 (p.4-end), 238-240, 241 (p.1-7)\"; split at the boundary with ep 18: \"243 (p.9-end), 244-245\"; ch 241 lies outside stored START 242 to END 243; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 18,
@@ -843,7 +843,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 17: \"241 (p.8-end), 242, 243 (p.1-8)\"; ch 243 lies outside stored START 244 to END 245; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 19,
@@ -877,7 +877,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 20: \"247 (p.15), 248-250\""
+   "remark": null
   },
   {
    "episode": 20,
@@ -935,7 +935,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 19: \"246, 247 (p.1-14)\"; ch 247 lies outside stored START 248 to END 250; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 21,
@@ -993,7 +993,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 22: \"254 (p.4-end), 255-257\"; ch 254 lies outside stored START 251 to END 253; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 22,
@@ -1051,7 +1051,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 21: \"251-253, 254 (p.1-3)\""
+   "remark": null
   },
   {
    "episode": 23,
@@ -1097,7 +1097,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 24: \"260 (p.12-end), 261-263\""
+   "remark": null
   },
   {
    "episode": 24,
@@ -1155,7 +1155,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 23: \"258-259, 260 (p.1-11)\"; ch 260 lies outside stored START 261 to END 263; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 25,
@@ -1213,7 +1213,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 26: \"265 (p.12-end), 266 (altered form), 267, 268 (p.1-12)\"; pages shown out of order, as the sentence writes them; note: research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Kanzenshuu page order: 264 p.11-end, 265 p.1-8, then 264 p.1-9, 265 p.9-11 - the Guru/Nail scenes are shown before the Krillin/Bulma scenes of the same chapters"
+   "remark": "note: \"Kanzenshuu page order: 264 p.11-end, 265 p.1-8, then 264 p.1-9, 265 p.9-11\"; chapters shown in two stretches each, rows in the order written"
   },
   {
    "episode": 26,
@@ -1271,7 +1271,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 25: \"264 (p.11-end), 265 (p.1-8), 264 (p.1-9), 265 (p.9-11)\"; split at the boundary with ep 27: \"268 (p.13-end), 269, 270 (p.1-8)\"; ch 265 lies outside stored START 266 to END 268; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": "note: \"Kanzenshuu marks ch 266 (Vegeta's Laughter, Freeza's Rage) as adapted only in altered form\"; sizes nothing, a word about the telling, row kept whole"
   },
   {
    "episode": 27,
@@ -1317,7 +1317,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 26: \"265 (p.12-end), 266 (altered form), 267, 268 (p.1-12)\"; split at the boundary with ep 28: \"270 (p.9-end), 271, 272 (p.1-8)\"; ch 268 lies outside stored START 269 to END 270; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 28,
@@ -1363,7 +1363,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 27: \"268 (p.13-end), 269, 270 (p.1-8)\"; split at the boundary with ep 29: \"272 (p.9-end), 273-274\"; ch 270 lies outside stored START 271 to END 272; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 29,
@@ -1409,7 +1409,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 28: \"270 (p.9-end), 271, 272 (p.1-8)\"; ch 272 lies outside stored START 273 to END 274; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 31,
@@ -1467,7 +1467,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 32: \"282 (p.10-end), 283-284\""
+   "remark": null
   },
   {
    "episode": 32,
@@ -1513,7 +1513,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 31: \"279-281, 282 (p.1-9)\"; ch 282 lies outside stored START 283 to END 284; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 33,
@@ -1547,7 +1547,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 34: \"286 (p.14), 287, 288 (p.1-8)\""
+   "remark": null
   },
   {
    "episode": 34,
@@ -1593,7 +1593,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 33: \"285, 286 (p.1-13)\"; split at the boundary with ep 35: \"288 (p.9-end), 289-291, 292 (p.1-11)\"; ch 286 lies outside stored START 287 to END 288; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 35,
@@ -1663,7 +1663,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 34: \"286 (p.14), 287, 288 (p.1-8)\"; split at the boundary with ep 36: \"292 (p.12-end), 293, 294 (p.1-11)\"; ch 288 lies outside stored START 289 to END 292; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 36,
@@ -1709,7 +1709,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 35: \"288 (p.9-end), 289-291, 292 (p.1-11)\"; split at the boundary with ep 37: \"294 (p.12-end), 295-296\"; ch 292 lies outside stored START 293 to END 294; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 37,
@@ -1755,7 +1755,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 36: \"292 (p.12-end), 293, 294 (p.1-11)\"; ch 294 lies outside stored START 295 to END 296; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 38,
@@ -1813,7 +1813,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 39: \"300 (p.6-end), 301-302\""
+   "remark": null
   },
   {
    "episode": 39,
@@ -1859,7 +1859,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 38: \"297-299, 300 (p.1-5)\"; ch 300 lies outside stored START 301 to END 302; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 40,
@@ -1905,7 +1905,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 41: \"305 (p.9-end), 306\""
+   "remark": null
   },
   {
    "episode": 41,
@@ -1939,7 +1939,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 40: \"303-304, 305 (p.1-8)\"; ch 305 lies outside stored START 306 to END 306; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 42,
@@ -1973,7 +1973,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 43: \"308 (p.8-end), 309-310\""
+   "remark": null
   },
   {
    "episode": 43,
@@ -2019,7 +2019,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 42: \"307, 308 (p.1-7)\"; ch 308 lies outside stored START 309 to END 310; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 45,
@@ -2053,7 +2053,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 46: \"314 (p.11-end), 315, 316 (p.1-2)\""
+   "remark": null
   },
   {
    "episode": 46,
@@ -2099,7 +2099,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 45: \"313, 314 (p.1-11)\"; split at the boundary with ep 47: \"316 (p.2-end), 317\"; ch 314 lies outside stored START 315 to END 315; read as the boundary split, the tail or head being the neighbor episode's; ch 316 lies outside stored START 315 to END 315; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 47,
@@ -2133,7 +2133,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 46: \"314 (p.11-end), 315, 316 (p.1-2)\""
+   "remark": null
   },
   {
    "episode": 48,
@@ -2179,7 +2179,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 49: \"320 (p.2-end), 321 (p.1-8)\"; ch 320 lies outside stored START 318 to END 319; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 49,
@@ -2213,7 +2213,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 48: \"318-319, 320 (p.1)\"; split at the boundary with ep 50: \"321 (p.9-end), 322\""
+   "remark": null
   },
   {
    "episode": 50,
@@ -2247,7 +2247,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 49: \"320 (p.2-end), 321 (p.1-8)\"; ch 321 lies outside stored START 322 to END 322; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 51,
@@ -2281,7 +2281,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 52: \"324 (p.12-end), 325, 326 (p.1-11)\""
+   "remark": null
   },
   {
    "episode": 52,
@@ -2327,7 +2327,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 51: \"323, 324 (p.1-11)\"; split at the boundary with ep 53: \"326 (p.12-end), 327, 328 (p.1-10)\"; ch 324 lies outside stored START 325 to END 326; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   },
   {
    "episode": 53,
@@ -2373,7 +2373,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary with ep 52: \"324 (p.12-end), 325, 326 (p.1-11)\"; split at the boundary with ep 54: \"328 (p.11-end), 329 (p.1-10)\"; ch 326 lies outside stored START 327 to END 328; read as the boundary split, the tail or head being the neighbor episode's"
+   "remark": null
   }
  ]
 }

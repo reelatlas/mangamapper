@@ -4,11 +4,96 @@
   {
    "episode": 1,
    "sentence": "248-253; 249 (sliver)",
-   "outcome": "needs_research",
-   "rows": [],
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 248,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "248-253"
+    },
+    {
+     "chapter": 249,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "248-253"
+    },
+    {
+     "chapter": 250,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "248-253"
+    },
+    {
+     "chapter": 251,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "248-253"
+    },
+    {
+     "chapter": 252,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "248-253"
+    },
+    {
+     "chapter": 253,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "248-253"
+    },
+    {
+     "chapter": 249,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "sliver",
+     "read_from": "249 (sliver)"
+    }
+   ],
    "left_out": [],
-   "question": "Does 249 appear once (as a sliver of it) or twice (whole in the span and again as a sliver)? The sentence writes 249 twice.",
-   "remark": null
+   "question": null,
+   "remark": "settled: rows, as the second reading, by 'A chapter the sentence writes twice, once with words and once bare or inside a span, is two rows, each as its own words say': 249 inside 248-253 is whole, \"249 (sliver)\" is a scrap word on the list's last entry, few_pages; the first reading's needs_research is for a chapter written twice with no word to tell the two apart, and 'sliver' tells them apart. 253 is bare in ep 2 too; ep 8 writes \"247-248 (interlude, first-time)\", which changes nothing here."
   },
   {
    "episode": 2,
@@ -114,7 +199,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "245 is outside stored START 253 to END 259; the words call it an interlude, not a part or graft, so it stays whole. 253 is bare in ep 1 too; 259 bare in ep 3."
+   "remark": "settled: 245 whole, as the first reading, by 'A whole main-line chapter is never a moved scene': moved_scene needs a word for a piece (scene, flashback, fragment, ...) or page numbers or a bonus chapter, and \"(interlude, first-time)\" names none; 'interlude' moves a piece only where the words name a piece, and 'first-time' says the chapter is adapted here. The list jumps from the run 253-259 to 245, outside START 253 to END 259."
   },
   {
    "episode": 3,
@@ -312,7 +397,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "240 is far outside stored START 268 to END 269; the words call it an interlude, not a part, so it stays whole."
+   "remark": "settled: 240 whole, as the first reading, by 'A whole main-line chapter is never a moved scene': \"(interlude, first-time)\" carries no word for a piece and no pages. The list jumps from 268-269 to 240, outside START 268 to END 269."
   },
   {
    "episode": 6,
@@ -440,7 +525,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "242, 247 and 248 are outside stored START 272 to END 273; the words call them interludes, not parts, so they stay whole. Ep 1 also has 248 (bare)."
+   "remark": "settled: 242, 247 and 248 whole, as the first reading, by 'A whole main-line chapter is never a moved scene': \"(interlude, first-time)\" carries no word for a piece and no pages. The list jumps from 272-273 to 242 and 247-248, outside START 272 to END 273. Overlap: ep 1 writes 248 inside its span \"248-253\" while this list calls 248 first-time; by 'Anything else another episode says' this list is written as its own words say."
   },
   {
    "episode": 13,
@@ -570,7 +655,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 14 takes only \"305 (sliver)\": a scrap elsewhere, 305 stays whole here."
+   "remark": null
   },
   {
    "episode": 14,
@@ -682,13 +767,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "sliver",
      "read_from": "305 (sliver)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "305 is outside stored START 306 to END 313; \"sliver\" is the scrap word and decides first. Ep 13 has 305 bare."
+   "remark": "305 sliver just before START 306 at the list edge; 305 is bare whole in ep 13."
   },
   {
    "episode": 17,
@@ -770,7 +855,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 18 has 331-336 bare; no part named."
+   "remark": null
   },
   {
    "episode": 18,
@@ -858,13 +943,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "sliver",
      "read_from": "338 (sliver)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "338 is outside stored START 331 to END 336; \"sliver\" is the scrap word. Ep 19 has 336-340 bare (includes 338)."
+   "remark": "338 sliver after END 336 at the list edge."
   },
   {
    "episode": 19,
@@ -934,7 +1019,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 18 takes only \"338 (sliver)\" and 336 bare; 338 stays whole here."
+   "remark": null
   }
  ]
 }

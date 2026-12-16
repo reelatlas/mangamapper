@@ -81,7 +81,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "189 remainder: its Hyunckel scenes ran in ep 52 (ep 52: '189 (partial)' graft). 187 completion follows ep 52 '187 (partial)'. 192 partial; ep 54 '192 (tail)'. Ep 51 '188 (partial)' cold-open graft elsewhere."
+   "remark": "settled: rows (first): the note's 190 is the sentence's 189 by the note's own words, note: '[chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)]', and 'Hyunckel's Field-of-Death scenes from ch 190 ... in ep 52; the rest of 190 runs in ep 53' is the sentence's '189 (remainder; its Hyunckel scenes ran in ep 52)'; so 190 is bare and whole and entry and note agree"
   },
   {
    "episode": 54,
@@ -110,7 +110,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "193"
+     "read_from": "193, 194, 195, 196"
     },
     {
      "chapter": 194,
@@ -122,7 +122,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "194"
+     "read_from": "193, 194, 195, 196"
     },
     {
      "chapter": 195,
@@ -134,7 +134,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "195"
+     "read_from": "193, 194, 195, 196"
     },
     {
      "chapter": 196,
@@ -146,12 +146,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "196"
+     "read_from": "193, 194, 195, 196"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "192 (tail) lies outside stored START 193; read as few_pages from its words; ep 53 '192 (partial)'."
+   "remark": "192 (tail) sits just before START 193 and is a scrap word at the first entry. Ep 53 gives 192 (partial); ep 52 names 193 (1 panel) as a graft, a scrap elsewhere, so 193 stays whole."
   },
   {
    "episode": 56,
@@ -168,7 +168,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "201"
+     "read_from": "201, 202, 203"
     },
     {
      "chapter": 202,
@@ -180,7 +180,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "202"
+     "read_from": "201, 202, 203"
     },
     {
      "chapter": 203,
@@ -192,7 +192,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "203"
+     "read_from": "201, 202, 203"
     },
     {
      "chapter": 204,
@@ -209,7 +209,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 57 opens 204 (bulk): the split is consistent."
   },
   {
    "episode": 57,
@@ -238,7 +238,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "205"
+     "read_from": "205, 206, 207, 208"
     },
     {
      "chapter": 206,
@@ -250,7 +250,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "206"
+     "read_from": "205, 206, 207, 208"
     },
     {
      "chapter": 207,
@@ -262,7 +262,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "207"
+     "read_from": "205, 206, 207, 208"
     },
     {
      "chapter": 208,
@@ -274,7 +274,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "208"
+     "read_from": "205, 206, 207, 208"
     },
     {
      "chapter": 209,
@@ -285,18 +285,18 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "1 panel",
      "read_from": "209 (1 panel)"
     }
    ],
    "left_out": [
     {
      "chapter": 1,
-     "why": "a panel count (\"1 panel\"), not a chapter"
+     "why": "a panel count (1 panel), not a chapter"
     }
    ],
    "question": null,
-   "remark": "209 (1 panel) lies outside stored END 208; ep 58 has 209 bare, which stays whole."
+   "remark": "note: partial note on 209 (1 panel): \"the closing panel is ch 209's first panel, which ep 58 opens on\"; a closing panel just after END 208 is a scrap. Ep 58 lists 209 bare."
   },
   {
    "episode": 58,
@@ -313,7 +313,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "209"
+     "read_from": "209, 210, 211, 212"
     },
     {
      "chapter": 210,
@@ -325,7 +325,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "210"
+     "read_from": "209, 210, 211, 212"
     },
     {
      "chapter": 211,
@@ -337,7 +337,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "211"
+     "read_from": "209, 210, 211, 212"
     },
     {
      "chapter": 212,
@@ -349,7 +349,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "212"
+     "read_from": "209, 210, 211, 212"
     },
     {
      "chapter": 213,
@@ -366,7 +366,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 57 takes only 209 (1 panel), a scrap elsewhere, so 209 stays whole here."
   },
   {
    "episode": 59,
@@ -395,7 +395,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "214"
+     "read_from": "214, 215, 216"
     },
     {
      "chapter": 215,
@@ -407,7 +407,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "215"
+     "read_from": "214, 215, 216"
     },
     {
      "chapter": 216,
@@ -419,7 +419,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "216"
+     "read_from": "214, 215, 216"
     },
     {
      "chapter": 217,
@@ -436,7 +436,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 60 note: ch 217 straddles eps 59/60, ep 59 has only its opening (序盤); the sentence says opening, a scrap at the last entry."
   },
   {
    "episode": 60,
@@ -465,7 +465,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "218"
+     "read_from": "218, 219"
     },
     {
      "chapter": 219,
@@ -477,7 +477,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "219"
+     "read_from": "218, 219"
     },
     {
      "chapter": 220,
@@ -494,7 +494,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: \"Printed ch 220 ... is only OPENED here (Flora naming Leona the fifth apostle); its remainder is animated nowhere\"; \"opening\" at the last entry is a scrap word, so few_pages."
   },
   {
    "episode": 62,
@@ -511,7 +511,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "221"
+     "read_from": "221, 222"
     },
     {
      "chapter": 222,
@@ -523,7 +523,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "222"
+     "read_from": "221, 222"
     },
     {
      "chapter": 223,
@@ -540,7 +540,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 223 split at its middle across eps 62/63."
   },
   {
    "episode": 63,
@@ -569,7 +569,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "224"
+     "read_from": "224, 225"
     },
     {
      "chapter": 225,
@@ -581,7 +581,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "225"
+     "read_from": "224, 225"
     },
     {
      "chapter": 226,
@@ -598,7 +598,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: ch 226 stops midway; ep 64 takes the second half."
   },
   {
    "episode": 64,
@@ -627,7 +627,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "227"
+     "read_from": "227, 228"
     },
     {
      "chapter": 228,
@@ -639,7 +639,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "228"
+     "read_from": "227, 228"
     },
     {
      "chapter": 229,
@@ -656,7 +656,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: ch 229 stops midway; ep 65 opens on the second half."
   },
   {
    "episode": 65,
@@ -685,7 +685,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "230"
+     "read_from": "230, 231, 232"
     },
     {
      "chapter": 231,
@@ -697,7 +697,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "231"
+     "read_from": "230, 231, 232"
     },
     {
      "chapter": 232,
@@ -709,12 +709,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "232"
+     "read_from": "230, 231, 232"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 232 is adapted whole; ep 66 starts clean on 233."
   },
   {
    "episode": 66,
@@ -731,7 +731,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "233"
+     "read_from": "233, 234, 235"
     },
     {
      "chapter": 234,
@@ -743,7 +743,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "234"
+     "read_from": "233, 234, 235"
     },
     {
      "chapter": 235,
@@ -755,7 +755,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "235"
+     "read_from": "233, 234, 235"
     },
     {
      "chapter": 236,
@@ -772,7 +772,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: ch 236 straddles eps 66/67, ep 66 has only its 序盤 (opening); ep 67 carries the bulk."
   },
   {
    "episode": 67,
@@ -801,7 +801,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "237"
+     "read_from": "237, 238, 239"
     },
     {
      "chapter": 238,
@@ -813,7 +813,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "238"
+     "read_from": "237, 238, 239"
     },
     {
      "chapter": 239,
@@ -825,12 +825,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "239"
+     "read_from": "237, 238, 239"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 66 takes only the opening of 236."
   },
   {
    "episode": 68,
@@ -847,7 +847,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "240"
+     "read_from": "240, 241"
     },
     {
      "chapter": 241,
@@ -859,7 +859,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "241"
+     "read_from": "240, 241"
     },
     {
      "chapter": 242,
@@ -876,7 +876,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 242 straddles eps 68/69; ep 69 opens with the reveal and carries the chapter."
   },
   {
    "episode": 69,
@@ -905,7 +905,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "243"
+     "read_from": "243, 244, 245"
     },
     {
      "chapter": 244,
@@ -917,7 +917,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "244"
+     "read_from": "243, 244, 245"
     },
     {
      "chapter": 245,
@@ -929,7 +929,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "245"
+     "read_from": "243, 244, 245"
     },
     {
      "chapter": 246,
@@ -946,7 +946,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "The abridged note over 242-246 names cut scenes inside chapters (a chess scene cut, a finish shortened), not a chapter condensed start to end, and its kind sizes nothing, so the whole chapters stay whole. Ep 70 opens 246 (remainder)."
   },
   {
    "episode": 70,
@@ -975,7 +975,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "247"
+     "read_from": "247, 248, 249"
     },
     {
      "chapter": 248,
@@ -987,7 +987,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "248"
+     "read_from": "247, 248, 249"
     },
     {
      "chapter": 249,
@@ -999,7 +999,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "249"
+     "read_from": "247, 248, 249"
     },
     {
      "chapter": 250,
@@ -1016,7 +1016,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "250 (tail) lies outside stored END 249; read as few_pages from its words."
+   "remark": "note: \"dragonquest.fandom alone records an unquantified share of ch 250 ... at the end of ep 70\"; the sentence says tail, a scrap at the last entry."
   },
   {
    "episode": 71,
@@ -1045,7 +1045,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "251"
+     "read_from": "251, 252"
     },
     {
      "chapter": 252,
@@ -1057,7 +1057,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "252"
+     "read_from": "251, 252"
     },
     {
      "chapter": 253,
@@ -1074,7 +1074,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 253 straddles eps 71/72, ep 71 has its opening (Hadlar's final stance); opening at the last entry is a scrap."
   },
   {
    "episode": 72,
@@ -1103,7 +1103,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "254"
+     "read_from": "254, 255"
     },
     {
      "chapter": 255,
@@ -1115,7 +1115,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "255"
+     "read_from": "254, 255"
     },
     {
      "chapter": 256,
@@ -1132,7 +1132,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 256 straddles eps 72/73, both sources credit both. Ep 71 takes only 253 (opening), a scrap elsewhere; 253 here is read from the words \"from its opening\"."
   },
   {
    "episode": 73,
@@ -1161,7 +1161,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "257"
+     "read_from": "257, 258"
     },
     {
      "chapter": 258,
@@ -1173,7 +1173,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "258"
+     "read_from": "257, 258"
     },
     {
      "chapter": 259,
@@ -1190,7 +1190,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 259 straddles eps 73/74; ep 73 carries its bulk."
   },
   {
    "episode": 74,
@@ -1219,7 +1219,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "260"
+     "read_from": "260, 261"
     },
     {
      "chapter": 261,
@@ -1231,7 +1231,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "261"
+     "read_from": "260, 261"
     },
     {
      "chapter": 262,
@@ -1248,7 +1248,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "262 (closing hook only) lies outside stored END 261; ep 75 has 262 bare, which stays whole."
+   "remark": "note: ch 259 ep 74 opens on its 終盤 (the send-off and the reunion), a stated part and not named a scrap word, so partially_adapted. note: 262 \"only ch 262's opening hook ... ends ep 74; ep 75 STARTS on 262\"; closing hook only at the last entry is a scrap."
   },
   {
    "episode": 75,
@@ -1265,7 +1265,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "262"
+     "read_from": "262, 263"
     },
     {
      "chapter": 263,
@@ -1277,7 +1277,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "263"
+     "read_from": "262, 263"
     },
     {
      "chapter": 264,
@@ -1288,7 +1288,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "to its 終盤",
+     "note": null,
      "read_from": "264 (to its 終盤)"
     },
     {
@@ -1306,7 +1306,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 74 takes 262 (closing hook only), a scrap, so 262 stays whole. 265 is next to END 264 but the words say relocated."
+   "remark": "note: 265 \"The Vearn -> Mistvearn 'Avan is alive' exchange ... is played EARLIER than its manga position ... A relocated fragment\"; a fragment relocated is a moved_scene. Ep 74 takes only the closing hook of 262, a scrap elsewhere, so 262 stays whole."
   },
   {
    "episode": 76,
@@ -1335,7 +1335,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "265"
+     "read_from": "265, 266, 267"
     },
     {
      "chapter": 266,
@@ -1347,7 +1347,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "266"
+     "read_from": "265, 266, 267"
     },
     {
      "chapter": 267,
@@ -1359,12 +1359,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "267"
+     "read_from": "265, 266, 267"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "264 (終盤) follows ep 75 '264 (to its 終盤)'."
+   "remark": "note: 264 straddles eps 75/76, ep 76 opens on the remainder. Ep 75 holds a relocated fragment of 265; this list's own words are bare, and the 265 note says ep 76 carries 265 in running order, so whole."
   },
   {
    "episode": 77,
@@ -1381,7 +1381,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "268"
+     "read_from": "268, 269, 270"
     },
     {
      "chapter": 269,
@@ -1393,7 +1393,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "269"
+     "read_from": "268, 269, 270"
     },
     {
      "chapter": 270,
@@ -1405,7 +1405,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "270"
+     "read_from": "268, 269, 270"
     },
     {
      "chapter": 271,
@@ -1422,7 +1422,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 271 straddles eps 77/78; ep 78 carries the remainder."
   },
   {
    "episode": 78,
@@ -1451,7 +1451,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "272"
+     "read_from": "272, 273"
     },
     {
      "chapter": 273,
@@ -1463,7 +1463,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "273"
+     "read_from": "272, 273"
     },
     {
      "chapter": 274,
@@ -1480,7 +1480,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 274 straddles eps 78/79, partial on both."
   },
   {
    "episode": 79,
@@ -1509,7 +1509,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "275"
+     "read_from": "275, 276, 277"
     },
     {
      "chapter": 276,
@@ -1521,7 +1521,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "276"
+     "read_from": "275, 276, 277"
     },
     {
      "chapter": 277,
@@ -1533,7 +1533,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "277"
+     "read_from": "275, 276, 277"
     },
     {
      "chapter": 278,
@@ -1550,7 +1550,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "278 (opening) lies outside stored END 278? no: inside; ep 80 '278 (rest)'."
+   "remark": "note: 278 straddles eps 79/80 (coco13 '278の序盤まで'); opening at the last entry is a scrap."
   },
   {
    "episode": 80,
@@ -1579,7 +1579,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "279"
+     "read_from": "279, 280"
     },
     {
      "chapter": 280,
@@ -1591,7 +1591,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "280"
+     "read_from": "279, 280"
     },
     {
      "chapter": 281,
@@ -1608,7 +1608,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "281 (opening) lies outside stored END 280; ep 81 has 281 bare."
+   "remark": "note: ch 281 single-source, \"only the fandom's straddle mark credits a share of ch 281; coco13 and Toei stop at 280\"; the sentence says opening, a scrap at the last entry, just after END 280."
   },
   {
    "episode": 81,
@@ -1625,7 +1625,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "281"
+     "read_from": "281, 282, 283"
     },
     {
      "chapter": 282,
@@ -1637,7 +1637,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "282"
+     "read_from": "281, 282, 283"
     },
     {
      "chapter": 283,
@@ -1649,12 +1649,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "283"
+     "read_from": "281, 282, 283"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 80 takes only '281 (opening)', a scrap, so 281 stays whole here."
+   "remark": "Ep 80 takes only 281 (opening), a scrap elsewhere, so 281 stays whole. note: the 281 note says it is marked partial on ep 80 AND ep 81 on the fandom but \"coco13 assigns the chapter wholly to ep 81\"; the entry is bare and the note names no share for ep 81, so whole. Sentence's why also says ep 80."
   },
   {
    "episode": 83,
@@ -1671,7 +1671,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "287"
+     "read_from": "287, 288, 289"
     },
     {
      "chapter": 288,
@@ -1683,7 +1683,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "288"
+     "read_from": "287, 288, 289"
     },
     {
      "chapter": 289,
@@ -1695,7 +1695,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "289"
+     "read_from": "287, 288, 289"
     },
     {
      "chapter": 290,
@@ -1712,7 +1712,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "290 (opening) lies outside stored END 289; ep 84 '290 (bulk)'."
+   "remark": "note: 290 is partial on the fandom ep 83 and 84 pages; coco13 assigns it to ep 84 only. Opening is a scrap word just after END 289."
   },
   {
    "episode": 84,
@@ -1741,7 +1741,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "291"
+     "read_from": "291, 292, 293"
     },
     {
      "chapter": 292,
@@ -1753,7 +1753,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "292"
+     "read_from": "291, 292, 293"
     },
     {
      "chapter": 293,
@@ -1765,12 +1765,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "293"
+     "read_from": "291, 292, 293"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 83 takes only the opening of 290."
   },
   {
    "episode": 85,
@@ -1787,7 +1787,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "294"
+     "read_from": "294, 295, 296"
     },
     {
      "chapter": 295,
@@ -1799,7 +1799,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "295"
+     "read_from": "294, 295, 296"
     },
     {
      "chapter": 296,
@@ -1811,7 +1811,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "296"
+     "read_from": "294, 295, 296"
     },
     {
      "chapter": 299,
@@ -1822,7 +1822,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial, rearranged - the White Garden half pulled forward",
      "read_from": "299 (partial, rearranged - the White Garden half pulled forward)"
     },
     {
@@ -1834,13 +1834,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial, rearranged - Him's arrival pulled forward",
      "read_from": "300 (partial, rearranged - Him's arrival pulled forward)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "299 and 300 are outside stored START-END 294-296 and the words say rearranged, pulled forward. Ep 86 '299 (partial - the White Garden half, split with ep 85)'."
+   "remark": "note: \"the White Garden half of ch 299 ... and the opening of ch 300 (Him's rescue) are pulled FORWARD into ep 85 ... the rest of both chapters runs in ep 86\"; pulled forward is a moved word and both chapters are far from END 296."
   },
   {
    "episode": 86,
@@ -1880,19 +1880,19 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial - the White Garden half, split with ep 85",
      "read_from": "299 (partial - the White Garden half, split with ep 85)"
     },
     {
      "chapter": 300,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "rest of ch 300 after Him's arrival, which ep 85 pulled forward",
      "read_from": "300"
     },
     {
@@ -1910,7 +1910,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "300 whole although ep 85 shows part of it pulled forward ('300 (partial, rearranged - Him's arrival pulled forward)'). 301 (partial) lies outside stored END 300; ep 87 has 301 bare."
+   "remark": "settled: 300 partially_adapted (second): a note's words count, note: 'the opening of ch 300 (Him's rescue) are pulled FORWARD into ep 85 ... and the rest of both chapters runs in ep 86', and ep 85 names 300 with a description of its own; read_from 297 and 298 each its own entry (first)"
   },
   {
    "episode": 87,
@@ -1919,14 +1919,14 @@
    "rows": [
     {
      "chapter": 301,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "bulk and the settlement; ep 86 has only its opening",
      "read_from": "301"
     },
     {
@@ -1950,7 +1950,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "remainder, rearranged - the Kaiser-Phoenix/Komma-no-Tsue double attack, played after 302",
      "read_from": "299 (remainder, rearranged - the Kaiser-Phoenix/Komma-no-Tsue double attack, played after 302)"
     },
     {
@@ -1967,20 +1967,20 @@
     },
     {
      "chapter": 304,
-     "extent": "partially_adapted",
+     "extent": "few_pages",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "partial - the closing Douloura impact; ep 88 owns 304",
      "read_from": "304 (partial - the closing Douloura impact; ep 88 owns 304)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "299 remainder rearranged, played after 302, outside stored 301-303. 304 (partial) is the closing Douloura impact; ep 88 '304 (bulk)'. 301 whole although ep 86 has '301 (partial)'."
+   "remark": "settled: 301 partially_adapted (second): a split at the boundary, ep 86's last entry '301 (partial)'; 304 few_pages (second): the entry's 'the closing Douloura impact; ep 88 owns 304' is a scrap at the last entry of the chapter the next episode owns, and a scrap word still makes a boundary chapter few_pages; note: 'shows at most the impact flash of ch 304'"
   },
   {
    "episode": 88,
@@ -2009,7 +2009,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "305"
+     "read_from": "305, 306"
     },
     {
      "chapter": 306,
@@ -2021,12 +2021,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "306"
+     "read_from": "305, 306"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 87 gives 304 only a closing impact flash, a scrap elsewhere."
   },
   {
    "episode": 89,
@@ -2043,7 +2043,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "307"
+     "read_from": "307, 308, 309"
     },
     {
      "chapter": 308,
@@ -2055,7 +2055,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "308"
+     "read_from": "307, 308, 309"
     },
     {
      "chapter": 309,
@@ -2067,7 +2067,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "309"
+     "read_from": "307, 308, 309"
     },
     {
      "chapter": 310,
@@ -2078,13 +2078,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "first third - the Phoenix Wing deflection and Popp and Brokeena consumed by their own Medroa",
      "read_from": "310 (first third - the Phoenix Wing deflection and Popp and Brokeena consumed by their own Medroa)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 310 straddles eps 89/90, \"Not an A47 hold - the tail is the episode's climax\"; a stated first third is partially_adapted."
   },
   {
    "episode": 90,
@@ -2100,7 +2100,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "the remainder; ep 89 took its first third",
      "read_from": "310"
     },
     {
@@ -2113,7 +2113,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "311"
+     "read_from": "311, 312, 313"
     },
     {
      "chapter": 312,
@@ -2125,7 +2125,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "312"
+     "read_from": "311, 312, 313"
     },
     {
      "chapter": 313,
@@ -2137,12 +2137,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "313"
+     "read_from": "311, 312, 313"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 89 gives its share as '310 (first third - the Phoenix Wing deflection and Popp and Brokeena consumed by their own Medroa)', not a scrap: split at the boundary."
+   "remark": "Ep 89 gives 310 (first third - ...), a part, so 310 is split at the boundary; note: 310 \"ep 89 takes its opening pages, ep 90 its bulk\"."
   },
   {
    "episode": 91,
@@ -2159,7 +2159,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "314"
+     "read_from": "314, 315, 316"
     },
     {
      "chapter": 315,
@@ -2171,7 +2171,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "315"
+     "read_from": "314, 315, 316"
     },
     {
      "chapter": 316,
@@ -2183,7 +2183,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "316"
+     "read_from": "314, 315, 316"
     },
     {
      "chapter": 317,
@@ -2200,7 +2200,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 317 straddles eps 91/92, ep 91 has only its 序盤 (opening, Myst choosing Hyunckel); read as the opening scrap word at the last entry."
   },
   {
    "episode": 92,
@@ -2229,7 +2229,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "318"
+     "read_from": "318, 319, 320"
     },
     {
      "chapter": 319,
@@ -2241,7 +2241,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "319"
+     "read_from": "318, 319, 320"
     },
     {
      "chapter": 320,
@@ -2253,7 +2253,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "320"
+     "read_from": "318, 319, 320"
     },
     {
      "chapter": 321,
@@ -2270,7 +2270,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "321 (序盤) lies outside stored END 320; ep 93 '321 (remainder)'."
+   "remark": "note: 321 straddles eps 92/93, ep 92 closes on Vearn's proposal; 序盤 read as the opening scrap word at the last entry just after END 320."
   },
   {
    "episode": 93,
@@ -2299,7 +2299,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "322"
+     "read_from": "322, 323"
     },
     {
      "chapter": 323,
@@ -2311,7 +2311,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "323"
+     "read_from": "322, 323"
     },
     {
      "chapter": 324,
@@ -2328,7 +2328,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 324 straddles eps 93/94 (coco13 '序盤まで' on 93); 序盤 read as the opening scrap word at the last entry."
   },
   {
    "episode": 94,
@@ -2357,7 +2357,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "325"
+     "read_from": "325, 326, 327"
     },
     {
      "chapter": 326,
@@ -2369,7 +2369,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "326"
+     "read_from": "325, 326, 327"
     },
     {
      "chapter": 327,
@@ -2381,12 +2381,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "327"
+     "read_from": "325, 326, 327"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 324 straddles eps 93/94."
   },
   {
    "episode": 95,
@@ -2403,7 +2403,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "328"
+     "read_from": "328, 329, 330, 331"
     },
     {
      "chapter": 329,
@@ -2415,7 +2415,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "329"
+     "read_from": "328, 329, 330, 331"
     },
     {
      "chapter": 330,
@@ -2427,7 +2427,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "330"
+     "read_from": "328, 329, 330, 331"
     },
     {
      "chapter": 331,
@@ -2439,7 +2439,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "331"
+     "read_from": "328, 329, 330, 331"
     },
     {
      "chapter": 332,
@@ -2456,7 +2456,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 332 straddles eps 95/96, ep 95 has only its 序盤; read as the opening scrap word at the last entry."
   },
   {
    "episode": 96,
@@ -2472,7 +2472,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "bulk; ep 95 took its opening",
      "read_from": "332 (bulk; ep 95 took its opening)"
     },
     {
@@ -2485,7 +2485,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "333"
+     "read_from": "333, 334"
     },
     {
      "chapter": 334,
@@ -2497,7 +2497,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "334"
+     "read_from": "333, 334"
     },
     {
      "chapter": 335,
@@ -2508,13 +2508,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "closing sliver — ep 97 starts on it",
      "read_from": "335 (closing sliver — ep 97 starts on it)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "335 (closing sliver) lies outside stored END 334; ep 97 has 335 bare."
+   "remark": "note: 335 \"the fandom credits ep 96 with a closing sliver of it ... ep 97 STARTS on 335 and owns the chapter\"; sliver is a scrap word. The rearranged note (Gomez-at-Romos / Nova-to-Ozam scenes pulled forward) is \"a reorder within the chapter 334, not a coverage change\", so no row changes."
   },
   {
    "episode": 97,
@@ -2531,7 +2531,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "335"
+     "read_from": "335, 336, 337"
     },
     {
      "chapter": 336,
@@ -2543,7 +2543,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "336"
+     "read_from": "335, 336, 337"
     },
     {
      "chapter": 337,
@@ -2555,7 +2555,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "337"
+     "read_from": "335, 336, 337"
     },
     {
      "chapter": 338,
@@ -2572,7 +2572,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 96 takes only a closing sliver of 335, a scrap elsewhere, so 335 stays whole. note: ep 97 plays only the opening of 338; opening at the last entry is a scrap."
   },
   {
    "episode": 98,
@@ -2601,7 +2601,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "339"
+     "read_from": "339, 340, 341"
     },
     {
      "chapter": 340,
@@ -2613,7 +2613,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "340"
+     "read_from": "339, 340, 341"
     },
     {
      "chapter": 341,
@@ -2625,7 +2625,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "341"
+     "read_from": "339, 340, 341"
     },
     {
      "chapter": 342,
@@ -2642,7 +2642,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "The abridged note over 338-341 names line-level cuts inside adapted chapters, not a chapter condensed, so those stay whole. note: ep 98 plays only the opening of 342; opening at the last entry is a scrap."
   },
   {
    "episode": 99,
@@ -2671,7 +2671,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "343"
+     "read_from": "343, 344"
     },
     {
      "chapter": 344,
@@ -2683,7 +2683,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "344"
+     "read_from": "343, 344"
     },
     {
      "chapter": 345,
@@ -2700,7 +2700,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: ep 99 plays only the opening of 345; the finale carries the rest."
   },
   {
    "episode": 100,
@@ -2729,7 +2729,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "346"
+     "read_from": "346, 347, 348"
     },
     {
      "chapter": 347,
@@ -2741,7 +2741,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "347"
+     "read_from": "346, 347, 348"
     },
     {
      "chapter": 348,
@@ -2753,12 +2753,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "348"
+     "read_from": "346, 347, 348"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 99 takes only the opening of 345."
   }
  ]
 }

@@ -27,13 +27,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "start",
      "read_from": "21 (start)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 18 says '21 (cont. from ep 17)'; ep 17's own word 'start' kept it a scrap."
+   "remark": "Ep 18 continues 21 ('cont. from ep 17'); 21 is the scrap of this episode's tail."
   },
   {
    "episode": 18,
@@ -49,7 +49,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "cont. from ep 17",
      "read_from": "21 (cont. from ep 17)"
     },
     {
@@ -67,7 +67,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 17: '20, 21 (start)'."
+   "remark": "Ep 17 takes only the start of 21."
   }
  ]
 }

@@ -39,7 +39,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Titanic Infernal thread; Shō/Arrow vs Faerie pages deferred to ep 60",
      "read_from": "213-215 (Titanic Infernal thread; the Shō/Arrow vs Faerie pages of 213-215 are deferred to ep 60)"
     },
     {
@@ -51,7 +51,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Titanic Infernal thread; Shō/Arrow vs Faerie pages deferred to ep 60",
      "read_from": "213-215 (Titanic Infernal thread; the Shō/Arrow vs Faerie pages of 213-215 are deferred to ep 60)"
     },
     {
@@ -63,13 +63,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Titanic Infernal thread; Shō/Arrow vs Faerie pages deferred to ep 60",
      "read_from": "213-215 (Titanic Infernal thread; the Shō/Arrow vs Faerie pages of 213-215 are deferred to ep 60)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "213-215 are a thread of each chapter, no page numbers given. Ep 60 takes the other thread of 213-215."
+   "remark": "note: 'the split is by THREAD ... ep 59 = 211-212 + the Titanic Infernal thread of 213-215'. Ep 60 names 213-215 with its own thread, so each is partial in both."
   },
   {
    "episode": 60,
@@ -85,7 +85,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Shō/Arrow vs Faerie thread",
      "read_from": "213-215 (Shō/Arrow vs Faerie thread — re-tread of chapters already partially shown in ep 59)"
     },
     {
@@ -97,7 +97,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Shō/Arrow vs Faerie thread",
      "read_from": "213-215 (Shō/Arrow vs Faerie thread — re-tread of chapters already partially shown in ep 59)"
     },
     {
@@ -109,7 +109,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Shō/Arrow vs Faerie thread",
      "read_from": "213-215 (Shō/Arrow vs Faerie thread — re-tread of chapters already partially shown in ep 59)"
     },
     {
@@ -127,7 +127,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "The words call 213-215 a re-tread of chapters partly shown in ep 59, but the thread is ep 59's other half, so not marked reshown."
+   "remark": "note: 'ep 60 = the Shō/Arrow vs Faerie thread of 213-215 + 216'. 'Re-tread of chapters already partially shown in ep 59' is the other thread of the same chapters, not a re-showing of material, so reshown stays false."
   }
  ]
 }

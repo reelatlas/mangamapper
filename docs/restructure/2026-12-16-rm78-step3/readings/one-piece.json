@@ -33,7 +33,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 94 has 157-158; the notes put the middle of ch 158 (p.4-13) in ep 94"
+   "remark": "Two stretches of 158, both with pages. Notes (partial, rearranged) agree: ep 94 takes the middle p.4-13."
   },
   {
    "episode": 94,
@@ -67,7 +67,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 93 has 158 (p.2-3, 14-16), a part of ch 158 that this sentence does not name as a part; 157 is outside START 158 to END 158 and is read as a jump of the list"
+   "remark": "157 sits outside the stored 158 to 158, a bare main-line chapter, so the list jumps and it stays whole. Ep 93 gives 158 as (p.2-3, 14-16), five pages in all, a scrap, so 158 stays whole here. Ep 93's note says ep 94 takes 158 p.4-13 with ch 157 p.12-17; that is another episode's words and changes nothing here."
   },
   {
    "episode": 195,
@@ -125,7 +125,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ch 303 other pages are in ep 203 (p.16-18) and ep 207 (303-305)"
+   "remark": "Divergence note (studio replaces the landing beat) sizes nothing. Ep 203 and ep 207 name other pages of 303."
   },
   {
    "episode": 203,
@@ -147,7 +147,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 195 and ep 207 also touch ch 303"
+   "remark": "Ep 207 has 303-305 bare; ep 195 has other pages of 303."
   },
   {
    "episode": 207,
@@ -193,7 +193,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ch 303 pages in ep 195 (p.2-3, 10-11, 14) and ep 203 (p.16-18) are scraps elsewhere; ep 208 has 305-306"
+   "remark": "Ep 195 (303 p.2-3, 10-11, 14; five pages) and ep 203 (303 p.16-18; three pages) each take a scrap of 303, so 303 stays whole here. The ep 203 note (rearranged: 303 split across four episodes, ep 207 p.4-9, 13) is another list's note and changes nothing here."
   },
   {
    "episode": 208,
@@ -227,7 +227,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 209 has 306 (p.17-19), a three-page tail, read as a scrap elsewhere: 306 stays whole"
+   "remark": "Ep 209 takes 306 (p.17-19), three pages, a scrap, so 306 stays whole. Ep 207 also has 305 bare."
   },
   {
    "episode": 209,
@@ -261,7 +261,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "306 sits just before START 307. Notes (divergence 307-308, partial 306 p.17-19) agree with the pages."
   },
   {
    "episode": 210,
@@ -295,7 +295,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Divergence note 307-308 sizes nothing."
   },
   {
    "episode": 211,
@@ -363,7 +363,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Divergence note on 313 p.8-9 (Chopper beat deferred to ep 215) sizes nothing here; ep 217 takes 313 (p.12-19)."
   },
   {
    "episode": 217,
@@ -431,7 +431,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 226 has 318 bare; divergence note (anime-original codas) sizes nothing."
   },
   {
    "episode": 226,
@@ -440,20 +440,20 @@
    "rows": [
     {
      "chapter": 318,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "neighbor ep 219 gives 318 (p.2-17)",
      "read_from": "318"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 219 has 317 (p.2-21), 318 (p.2-17): far-off overlap, 318 written as the sentence says"
+   "remark": "settled: 318 partially_adapted by 'A split at the boundary': ep 219 is the position just before, its last chapter is this list's first, and its share is pages adding up to more than five: '317 (p.2-21), 318 (p.2-17)'."
   },
   {
    "episode": 417,
@@ -487,7 +487,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 418 has 523 (p.14-17) and ep 419 has 523 (p.18-19), scraps elsewhere: 523 stays whole"
+   "remark": "Ep 418 takes 523 (p.14-17), four pages, and ep 419 523 (p.18-19), two pages: scraps, so 523 stays whole. Ep 418's note says ep 417 covers 522 p.15-19 and 523 p.2-13; that is another list's note and changes nothing here. Ep 416 also has 522 bare."
   },
   {
    "episode": 418,
@@ -509,7 +509,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Note (partial, NEW and SOLE) agrees with the pages."
   },
   {
    "episode": 419,
@@ -555,7 +555,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "524 is just after END 523. Eps 420 and 421 also take 524 (overlap)."
+   "remark": "524 sits just after END 523. Rearranged note: ep 420 goes back to p.2-3, 6-7 and ep 421 takes the rest."
   },
   {
    "episode": 420,
@@ -589,7 +589,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Back-jump inside 524 per the rearranged note; pages as written."
   },
   {
    "episode": 421,
@@ -611,7 +611,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 419 and ep 420 take pages of ch 524"
+   "remark": "Ep 419 (524 p.8-9, 13-14, four pages) and ep 420 (524 p.2-3, 6-7, four pages) each take a scrap, so 524 stays whole. Ep 419's rearranged note says ep 421 takes p.4-5, 10-12 and 15-19; that is another list's note and changes nothing here."
   },
   {
    "episode": 737,
@@ -633,7 +633,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 738 has 794-795"
+   "remark": "'first half' is a part. Ep 738 has 794-795 bare."
   },
   {
    "episode": 738,
@@ -649,7 +649,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "neighbor ep 737 gives 794 (first half)",
      "read_from": "794-795"
     },
     {
@@ -667,7 +667,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary: ep 737 has \"794 (first half)\", so 794 is partial here too"
+   "remark": "Split at the boundary: 794 is ep 737's last chapter and ep 737's words are '794 (first half)', a part, so 794 is partially_adapted here too. Ep 739 has 795 bare."
   },
   {
    "episode": 886,
@@ -689,7 +689,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 887 has 907 bare"
+   "remark": "Recap note (Enies Lobby, Fish-Man Island, weight none) names no chapter of this sentence, adds no row and sets nothing here. Divergence note sizes nothing. Ep 887 has 907 bare."
   },
   {
    "episode": 887,
@@ -705,13 +705,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "neighbor ep 886 gives 907 (p.7-16)",
      "read_from": "907"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "split at the boundary: ep 886 has \"907 (p.7-16)\", so 907 is partial here too, pages not written"
+   "remark": "Split at the boundary: 907 is ep 886's last chapter and ep 886's words are '907 (p.7-16)', ten pages, so 907 is partially_adapted here too."
   }
  ]
 }

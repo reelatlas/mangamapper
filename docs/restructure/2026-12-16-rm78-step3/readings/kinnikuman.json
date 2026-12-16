@@ -33,7 +33,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Note calls 23 a graft from the Kaiju arc, but it sits inside the stored START 23 to END 33 and the sentence is bare, so whole; the list jumps 23 to 33."
+   "remark": "note: \"Ep 9A adapts ch 23 ... dropped into the middle of the 20th Chojin Olympics run; ep 9B resumes the arc at ch 33\". The partner on 33 is the script reading \"eps 32,33\" in ep 33's words; no overlap in chapters."
   },
   {
    "episode": 16,
@@ -67,7 +67,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "The partner hit on 46-47 is the script reading \"eps 45,46,47\" in ep 45's words."
   },
   {
    "episode": 32,
@@ -101,7 +101,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 33 words: '98 (second half; ep 32B animates the wax-hold opening ...)'."
+   "remark": "note: \"Chapter 98 straddles the 32/33 boundary: ep 32B animates the wax-hold sequence\"."
   },
   {
    "episode": 33,
@@ -124,11 +124,11 @@
    "left_out": [
     {
      "chapter": 33,
-     "why": "33 is an episode number (ep 33, ep 32 and 33 in the parenthesis), not a chapter"
+     "why": "an episode number in the words (eps 32,33), not a chapter"
     }
    ],
    "question": null,
-   "remark": "Ep 32 words: '97-98 (98 straddled with ep 33, ...)'. Ep 9 partner shares only the number 33 as an episode named in its reason, not this chapter."
+   "remark": "Ep 9 holds ch 33 too, a script false overlap on the words \"eps 32,33\"."
   },
   {
    "episode": 34,
@@ -196,7 +196,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 34 words: '100 straddled with ep 35A'."
+   "remark": "\"finished from ep 34B\" is a continuation, not a re-showing."
   },
   {
    "episode": 40,
@@ -212,13 +212,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "110"
+     "note": "ep 40A",
+     "read_from": "110 (ep 40A; ep 40B ラーメンマンとの誓いの巻 has no identified manga counterpart - see flags)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 40B has no identified manga counterpart (the sentence's own words); not a chapter, so no row."
+   "remark": "The parenthesis says which half of the episode carries 110 and that ep 40B has no manga counterpart; it sizes no part of 110."
   },
   {
    "episode": 44,
@@ -246,13 +246,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "ch 117 only its opening beat",
-     "read_from": "116-117 (ch 117 only its opening beat)"
+     "note": "only its opening beat",
+     "read_from": "117 (ch 117 only its opening beat)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 45 finishes 117 ('117 (finished from ep 44B)'); this list's own words call its share an opening beat, a scrap."
+   "remark": "Ep 45 after: \"117 (finished from ep 44B)\". Scrap word \"opening beat\" on the last entry makes it few_pages."
   },
   {
    "episode": 45,
@@ -287,19 +287,19 @@
    "left_out": [
     {
      "chapter": 46,
-     "why": "episode number (ep 46A)"
+     "why": "an episode number (eps 45,46,47), not a chapter"
     },
     {
      "chapter": 47,
-     "why": "episode number (eps 45,46,47)"
+     "why": "an episode number (eps 45,46,47), not a chapter"
     },
     {
      "chapter": 119,
-     "why": "part of the label partial{118-119} of the stored fact, not a chapter this episode names as its own"
+     "why": "named only in the words about the stored fact partial{118-119}; this episode takes 117-118"
     }
    ],
    "question": null,
-   "remark": "Ep 44 words: '116-117 (ch 117 only its opening beat)'."
+   "remark": "note: \"ch 118 with ep 45B (Robin Mask turning on Warsman)\"."
   },
   {
    "episode": 46,
@@ -333,7 +333,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Both chapters partial by the sentence and the note \"Both of ep 46's chapters are shared\"."
   },
   {
    "episode": 47,
@@ -349,7 +349,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "shared with ep 46",
+     "note": null,
      "read_from": "119-120"
     },
     {
@@ -367,7 +367,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: ep 46 words '118-119 (118 straddled with ep 45, 119 straddled with ep 47)'; this list's own words are bare."
+   "remark": "Boundary split: ep 46 before gives \"119 straddled with ep 47\"; note (partial 118-119): \"ch 119 with ep 47A (the 30-minute overheat limit)\"."
   },
   {
    "episode": 115,
@@ -400,20 +400,20 @@
     },
     {
      "chapter": 263,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "hold and declaration; straddles into ep 116",
      "read_from": "261-263"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 116 takes only '263 (tail, straddled from ep 115B)', a scrap, so 263 stays whole here."
+   "remark": "settled: 263 is partially_adapted, as the second reading has it, by 'a note's words count as the entry's words do' (a bare entry set by the note's explicit split, over 'a scrap elsewhere changes nothing here'); note: 'Ch 263 ... straddles the boundary: ep 115B carries the hold and the declaration, ep 116A the peeling and the astonishing face beneath'."
   },
   {
    "episode": 116,
@@ -459,7 +459,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Entry says tail (scrap word) on the first entry; ep 115 note describes a larger split but the entry's explicit words win."
   },
   {
    "episode": 118,
@@ -500,12 +500,12 @@
      "work": null,
      "volume": null,
      "note": "270 straddled with ep 119A",
-     "read_from": "270 straddled with ep 119A, which carries the keyhole's secret"
+     "read_from": "270 straddled with ep 119A"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: \"ep 118B shows the Apollon Window surfacing\"."
   },
   {
    "episode": 119,

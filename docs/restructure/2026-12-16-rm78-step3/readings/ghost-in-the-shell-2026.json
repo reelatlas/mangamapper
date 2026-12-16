@@ -15,7 +15,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "complete",
      "read_from": "1 (complete — pp.2-9)"
     },
     {
@@ -27,13 +27,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "pp.10-~43",
+     "note": "pp.10-~43; the last ~5-6 pages open ep 2",
      "read_from": "2 (pp.10-~43 — the Relief Center raid through the remote punch on the Home Minister)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "The page end is written approximate (~43); read as 43. Ep 2 takes ch 2 pp.45-49."
+   "remark": "The end page of ch 2 is written \"~43\", approximate; stored as 43. The partial note says the chapter runs pp.10-49 and ep 2 takes pp.45-49."
   },
   {
    "episode": 2,
@@ -49,8 +49,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "2 (final 5 pp, pp.45-49"
+     "note": "final 5 pp",
+     "read_from": "2 (final 5 pp, pp.45-49 — the disbandment order and the founding of the 攻殻機動隊)"
     },
     {
      "chapter": 3,
@@ -61,18 +61,18 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "~pp.50-77",
-     "read_from": "3 (opening — ~pp.50-77"
+     "note": "opening; ~pp.50-77",
+     "read_from": "3 (opening — ~pp.50-77; Batou's stakeout through the culprit's discovery)"
     }
    ],
    "left_out": [
     {
      "chapter": 5,
-     "why": "a page count ('final 5 pp'), not a chapter"
+     "why": "a page count (final 5 pp), not a chapter"
     }
    ],
    "question": null,
-   "remark": "Page start of ch 3 written approximate (~pp.50-77)."
+   "remark": "Stored START and END are 3 and 3; the sentence also names the ch 2 tail (pp.45-49). The partial note (2, 3) says this is carried on purpose (A10 default). Page numbers make both rows partially_adapted, not few_pages. The start page of ch 3 is written \"~pp.50\"."
   },
   {
    "episode": 3,
@@ -89,7 +89,7 @@
      "work": null,
      "volume": null,
      "note": "~pp.78-94",
-     "read_from": "3 (~pp.78-94"
+     "read_from": "3 (~pp.78-94 — the alley fight; the market chase; the Malles mansion and the 'every Puppet Master was itself a puppet' reveal)"
     },
     {
      "chapter": 4,
@@ -100,7 +100,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "complete",
      "read_from": "4 (complete)"
     },
     {
@@ -112,13 +112,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "complete",
      "read_from": "5 (complete)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "The start page of ch 3 is written \"~pp.78\". Ep 2 holds ch 3 ~pp.50-77."
   },
   {
    "episode": 4,
@@ -134,7 +134,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "complete",
      "read_from": "6 (complete — pp.106-146)"
     }
    ],
@@ -156,13 +156,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "complete",
      "read_from": "7 (complete — from p.148)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: divergence note (renames only) sizes nothing."
   },
   {
    "episode": 6,
@@ -178,7 +178,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "complete",
      "read_from": "8 (complete)"
     }
    ],
@@ -200,18 +200,18 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "9 (most of the chapter"
+     "note": "most of the chapter; closing pages are ep 8's",
+     "read_from": "9 (most of the chapter — the Megatech runaway body; the Puppet Master's self-declaration and asylum demand before Aramaki; Section 6's snatch; the recovery and Kusanagi's dive. The chapter's closing pages are ep 8's)"
     }
    ],
    "left_out": [
     {
      "chapter": 6,
-     "why": "'Section 6' is a name, not a chapter"
+     "why": "a name (Section 6), not a chapter"
     }
    ],
    "question": null,
-   "remark": "The closing pages are ep 8's."
+   "remark": "Ep 8 takes \"9 (closing pages ...)\"."
   },
   {
    "episode": 8,
@@ -220,7 +220,7 @@
    "rows": [
     {
      "chapter": 9,
-     "extent": "partially_adapted",
+     "extent": "few_pages",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -228,7 +228,7 @@
      "work": null,
      "volume": null,
      "note": "closing pages",
-     "read_from": "9 (closing pages"
+     "read_from": "9 (closing pages — Batou pulls Kusanagi's ghost out of the dying Puppet Master; Nakamura arrested; the case tied off)"
     },
     {
      "chapter": 10,
@@ -239,18 +239,18 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "opening: the shipboard raid to the broadcast",
-     "read_from": "10 (opening"
+     "note": "opening",
+     "read_from": "10 (opening — the September-2030 shipboard raid; the misfire on the leader; the drone evidence against Foreign Minister Hidaka; the broadcast that exposes her)"
     }
    ],
    "left_out": [
     {
      "chapter": 2030,
-     "why": "the year (September 2030), not a chapter"
+     "why": "a year (September-2030), not a chapter"
     }
    ],
    "question": null,
-   "remark": "Ep 7: 'The chapter's closing pages are ep 8's' (ch 9 split); ep 9 takes the 'middle third' of ch 10, so ch 10 is split here too."
+   "remark": "settled: 9 few_pages by rule 2, \"closing pages\" a scrap word at the list's first entry, the chapter ep 7's (\"9 (most of the chapter ... The chapter's closing pages are ep 8's)\"); note: \"The ch-9 closing pages are the smaller, INFERRED segment\", \"weight: unsized\"; 10 partially_adapted as both readings have it (note: \"SIGNIFICANT for the ch-10 opening (the whole B-part\"; ep 9 takes the \"middle third\"); the INTERMISSION half is anime-original per the divergence note, no row"
   },
   {
    "episode": 9,
@@ -267,12 +267,12 @@
      "work": null,
      "volume": null,
      "note": "middle third",
-     "read_from": "10 (middle third"
+     "read_from": "10 (middle third — the Diet debate and the Justice Ministry's squeeze on Aramaki; the leak investigation and the Ghorantl/Mesamia false flags; Togusa hospitalised; the trial and Kusanagi's speech; the recess; the escape; the hostage and the helicopter demand)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 8 takes the opening of ch 10."
+   "remark": "Ep 8 holds the opening of ch 10; the partial note says this row breaks off mid-scene and the chapter continues after it."
   }
  ]
 }

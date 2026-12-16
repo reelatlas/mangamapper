@@ -33,7 +33,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 25 says '27 (26 + front of 27 in ep 24)': the front of 27 is here, so 27 is split."
+   "remark": "ep 25 says '27 (26 + front of 27 in ep 24)': 27 is split between eps 24 and 25, so partially_adapted here"
   },
   {
    "episode": 25,
@@ -49,18 +49,18 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "front of 27 in ep 24",
      "read_from": "27 (26 + front of 27 in ep 24)"
     }
    ],
    "left_out": [
     {
      "chapter": 26,
-     "why": "26 + front of 27 in ep 24"
+     "why": "adapted in ep 24"
     }
    ],
    "question": null,
-   "remark": "Ep 24 takes 26 and the front of 27; this episode has the rest of 27. Ep 24 sentence '26-27'."
+   "remark": "26 and the front of 27 are named as ep 24's; ep 24 lists 26-27"
   },
   {
    "episode": 37,
@@ -94,7 +94,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 38 takes only '42 (tail)', a scrap, so 42 stays whole here."
+   "remark": "ep 38 takes only the tail of 42 (a scrap), so 42 stays whole here"
   },
   {
    "episode": 38,
@@ -110,7 +110,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail",
      "read_from": "42 (tail)"
     },
     {
@@ -141,15 +141,15 @@
    "left_out": [
     {
      "chapter": 44,
-     "why": "44-45 skipped"
+     "why": "skipped"
     },
     {
      "chapter": 45,
-     "why": "44-45 skipped"
+     "why": "skipped"
     }
    ],
    "question": null,
-   "remark": "Ep 39 has '46 (reprise)'; this is 46's first showing."
+   "remark": "note: partial note says 'compresses; 44-45 dropped': general, sizes no chapter. ep 39 reprises 46 as a bridge; 46 here is its own adaptation"
   },
   {
    "episode": 39,
@@ -162,10 +162,10 @@
      "pages_from": null,
      "pages_to": null,
      "reshown": true,
-     "first_episode": 38,
+     "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "reprise; re-adapts 46 as a bridge",
      "read_from": "46 (reprise)"
     },
     {
@@ -206,7 +206,7 @@
     },
     {
      "chapter": 52,
-     "extent": "moved_scene",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -218,7 +218,7 @@
     },
     {
      "chapter": 53,
-     "extent": "moved_scene",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -240,7 +240,7 @@
     }
    ],
    "question": null,
-   "remark": "Graft of 52-53 from the entry's notes."
+   "remark": "settled: rows, as neither reading has them: 46 is reshown by 'reshown: true ... re-adapted' with first_episode null by 'first_episode only where the words name the episode' (the first reading's 38 was picked from the partner) and whole as its bare entry says; note: 're-adapts 46 as a bridge'; 52 and 53 are whole by 'a graft note on a bare chapter' (the words graft the chapters themselves onto 49 across the sentence's '50-51 skipped', no piece word) and 'a whole main-line chapter is never a moved scene' (both inside START 46 to END 53); note: 'grafts 52-53 onto 49'."
   }
  ]
 }

@@ -16,7 +16,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "1-2"
+     "read_from": "1-2 (first half of 2)"
     },
     {
      "chapter": 2,
@@ -28,12 +28,12 @@
      "work": null,
      "volume": null,
      "note": "first half of 2",
-     "read_from": "2 (first half of 2)"
+     "read_from": "1-2 (first half of 2)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep note (graft): the premiere opens with Act I recap material from a separate Act I chapter space, not converted; it is no chapter here so no row. Ep 2 takes the second half of 2."
+   "remark": "note: graft 'Act I recap material (separate Act I chapter space, not converted)' names no chapter of this space, so no row"
   },
   {
    "episode": 2,
@@ -142,7 +142,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "8-9"
+     "read_from": "8-9 (9 partial)"
     },
     {
      "chapter": 9,
@@ -153,13 +153,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "partial",
-     "read_from": "9 partial"
+     "note": "9 partial",
+     "read_from": "8-9 (9 partial)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 5 has \"9 (remainder)\". The \"8-9\" span in the sentence is read with 8 whole."
+   "remark": null
   },
   {
    "episode": 5,
@@ -234,7 +234,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "29-32"
+     "read_from": "29-32 (first half of 32)"
     },
     {
      "chapter": 30,
@@ -246,7 +246,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "29-32"
+     "read_from": "29-32 (first half of 32)"
     },
     {
      "chapter": 31,
@@ -258,7 +258,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "29-32"
+     "read_from": "29-32 (first half of 32)"
     },
     {
      "chapter": 32,
@@ -270,7 +270,7 @@
      "work": null,
      "volume": null,
      "note": "first half of 32",
-     "read_from": "32 (first half of 32)"
+     "read_from": "29-32 (first half of 32)"
     }
    ],
    "left_out": [],
@@ -304,7 +304,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "33-35"
+     "read_from": "33-35 (first half of 35)"
     },
     {
      "chapter": 34,
@@ -316,7 +316,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "33-35"
+     "read_from": "33-35 (first half of 35)"
     },
     {
      "chapter": 35,
@@ -328,7 +328,7 @@
      "work": null,
      "volume": null,
      "note": "first half of 35",
-     "read_from": "35 (first half of 35)"
+     "read_from": "33-35 (first half of 35)"
     }
    ],
    "left_out": [],
@@ -396,7 +396,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "47-49"
+     "read_from": "47-49 (to penultimate page of 49)"
     },
     {
      "chapter": 48,
@@ -408,7 +408,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "47-49"
+     "read_from": "47-49 (to penultimate page of 49)"
     },
     {
      "chapter": 49,
@@ -420,12 +420,12 @@
      "work": null,
      "volume": null,
      "note": "to penultimate page of 49",
-     "read_from": "49 (to penultimate page of 49)"
+     "read_from": "47-49 (to penultimate page of 49)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "No page numbers are given (\"to penultimate page\"), so none are set."
+   "remark": null
   },
   {
    "episode": 18,
@@ -454,7 +454,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "50-52"
+     "read_from": "50-52 (to penultimate page of 52)"
     },
     {
      "chapter": 51,
@@ -466,7 +466,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "50-52"
+     "read_from": "50-52 (to penultimate page of 52)"
     },
     {
      "chapter": 52,
@@ -478,12 +478,12 @@
      "work": null,
      "volume": null,
      "note": "to penultimate page of 52",
-     "read_from": "52 (to penultimate page of 52)"
+     "read_from": "50-52 (to penultimate page of 52)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored START is 50; the sentence also names the last page of 49 (a scrap by its words)."
+   "remark": null
   },
   {
    "episode": 19,
@@ -512,7 +512,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "53-55"
+     "read_from": "53-55 (to 5th-to-last page)"
     },
     {
      "chapter": 54,
@@ -524,7 +524,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "53-55"
+     "read_from": "53-55 (to 5th-to-last page)"
     },
     {
      "chapter": 55,
@@ -541,7 +541,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored START is 53; the sentence also names the last page of 52 (a scrap by its words)."
+   "remark": null
   },
   {
    "episode": 20,
@@ -570,7 +570,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "56-58"
+     "read_from": "56-58 (to 6th-to-last page)"
     },
     {
      "chapter": 57,
@@ -582,7 +582,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "56-58"
+     "read_from": "56-58 (to 6th-to-last page)"
     },
     {
      "chapter": 58,
@@ -604,7 +604,7 @@
     }
    ],
    "question": null,
-   "remark": "Stored START is 56; the sentence also names the last 4 pages of 55 (a scrap by its words)."
+   "remark": null
   },
   {
    "episode": 21,
@@ -655,7 +655,7 @@
     }
    ],
    "question": null,
-   "remark": "Stored START is 59; the sentence also names the last 5 pages of 58 (a scrap by its words)."
+   "remark": null
   },
   {
    "episode": 22,
@@ -672,7 +672,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "61-63"
+     "read_from": "61-63 (to 4th-to-last page of 63)"
     },
     {
      "chapter": 62,
@@ -684,7 +684,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "61-63"
+     "read_from": "61-63 (to 4th-to-last page of 63)"
     },
     {
      "chapter": 63,
@@ -696,7 +696,7 @@
      "work": null,
      "volume": null,
      "note": "to 4th-to-last page of 63",
-     "read_from": "63 (to 4th-to-last page of 63)"
+     "read_from": "61-63 (to 4th-to-last page of 63)"
     }
    ],
    "left_out": [],
@@ -764,7 +764,7 @@
     }
    ],
    "question": null,
-   "remark": "Stored START is 64; the sentence also names the last 3 pages of 63 (a scrap by its words)."
+   "remark": null
   },
   {
    "episode": 24,
@@ -781,7 +781,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "67-70"
+     "read_from": "67-70 (to mid 6th-to-last page of 70)"
     },
     {
      "chapter": 68,
@@ -793,7 +793,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "67-70"
+     "read_from": "67-70 (to mid 6th-to-last page of 70)"
     },
     {
      "chapter": 69,
@@ -805,7 +805,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "67-70"
+     "read_from": "67-70 (to mid 6th-to-last page of 70)"
     },
     {
      "chapter": 70,
@@ -817,7 +817,7 @@
      "work": null,
      "volume": null,
      "note": "to mid 6th-to-last page of 70",
-     "read_from": "70 (to mid 6th-to-last page of 70)"
+     "read_from": "67-70 (to mid 6th-to-last page of 70)"
     }
    ],
    "left_out": [],
@@ -885,7 +885,7 @@
     }
    ],
    "question": null,
-   "remark": "Stored START is 71; the sentence also names the last ~5 pages of 70 (a scrap by its words)."
+   "remark": null
   },
   {
    "episode": 32,
@@ -902,7 +902,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "89-92"
+     "read_from": "89-92 (to 3rd-to-last page of 92)"
     },
     {
      "chapter": 90,
@@ -914,7 +914,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "89-92"
+     "read_from": "89-92 (to 3rd-to-last page of 92)"
     },
     {
      "chapter": 91,
@@ -926,7 +926,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "89-92"
+     "read_from": "89-92 (to 3rd-to-last page of 92)"
     },
     {
      "chapter": 92,
@@ -938,7 +938,7 @@
      "work": null,
      "volume": null,
      "note": "to 3rd-to-last page of 92",
-     "read_from": "92 (to 3rd-to-last page of 92)"
+     "read_from": "89-92 (to 3rd-to-last page of 92)"
     }
    ],
    "left_out": [],
@@ -1030,7 +1030,7 @@
     }
    ],
    "question": null,
-   "remark": "Stored START is 93; the sentence also names the last 2 pages of 92 (a scrap by its words)."
+   "remark": null
   },
   {
    "episode": 34,
@@ -1047,7 +1047,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "98-100"
+     "read_from": "98-100 (to p.13 of 100)"
     },
     {
      "chapter": 99,
@@ -1059,7 +1059,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "98-100"
+     "read_from": "98-100 (to p.13 of 100)"
     },
     {
      "chapter": 100,
@@ -1070,8 +1070,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "to p.13 of 100",
-     "read_from": "100 (to p.13 of 100)"
+     "note": null,
+     "read_from": "98-100 (to p.13 of 100)"
     }
    ],
    "left_out": [],
@@ -1158,7 +1158,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "100 is just before START 101; partner ep 34 ends 100 to p.13, ep 36 starts 105 from p.8."
+   "remark": null
   },
   {
    "episode": 36,
@@ -1174,7 +1174,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "from p.8",
+     "note": null,
      "read_from": "105 (from p.8)"
     },
     {
@@ -1187,7 +1187,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "106-110"
+     "read_from": "106-110 (to p.17 of 110)"
     },
     {
      "chapter": 107,
@@ -1199,7 +1199,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "106-110"
+     "read_from": "106-110 (to p.17 of 110)"
     },
     {
      "chapter": 108,
@@ -1211,7 +1211,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "106-110"
+     "read_from": "106-110 (to p.17 of 110)"
     },
     {
      "chapter": 109,
@@ -1223,7 +1223,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "106-110"
+     "read_from": "106-110 (to p.17 of 110)"
     },
     {
      "chapter": 110,
@@ -1234,8 +1234,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "to p.17 of 110",
-     "read_from": "110 (to p.17 of 110)"
+     "note": null,
+     "read_from": "106-110 (to p.17 of 110)"
     }
    ],
    "left_out": [],
@@ -1455,7 +1455,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "146-149"
+     "read_from": "146-149 (149 partial)"
     },
     {
      "chapter": 147,
@@ -1467,7 +1467,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "146-149"
+     "read_from": "146-149 (149 partial)"
     },
     {
      "chapter": 148,
@@ -1479,7 +1479,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "146-149"
+     "read_from": "146-149 (149 partial)"
     },
     {
      "chapter": 149,
@@ -1490,8 +1490,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "partial",
-     "read_from": "149 partial"
+     "note": "149 partial",
+     "read_from": "146-149 (149 partial)"
     }
    ],
    "left_out": [],
@@ -1583,7 +1583,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "154-158"
+     "read_from": "154-158 (158 partial)"
     },
     {
      "chapter": 155,
@@ -1595,7 +1595,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "154-158"
+     "read_from": "154-158 (158 partial)"
     },
     {
      "chapter": 156,
@@ -1607,7 +1607,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "154-158"
+     "read_from": "154-158 (158 partial)"
     },
     {
      "chapter": 157,
@@ -1619,7 +1619,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "154-158"
+     "read_from": "154-158 (158 partial)"
     },
     {
      "chapter": 158,
@@ -1630,8 +1630,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "partial",
-     "read_from": "158 partial"
+     "note": "158 partial",
+     "read_from": "154-158 (158 partial)"
     }
    ],
    "left_out": [],
@@ -1711,7 +1711,7 @@
      "work": null,
      "volume": null,
      "note": "the pre-game lead-in",
-     "read_from": "170-171"
+     "read_from": "170-171 (the pre-game lead-in)"
     },
     {
      "chapter": 171,
@@ -1723,7 +1723,7 @@
      "work": null,
      "volume": null,
      "note": "the pre-game lead-in",
-     "read_from": "170-171"
+     "read_from": "170-171 (the pre-game lead-in)"
     },
     {
      "chapter": 172,
@@ -1836,7 +1836,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep notes call the cour compressed (\"abridged\", 170-216) but say it is \"never so a row is downgraded\", so the rows stay whole; the reorder (ep 53 = 189-197 comes before) is why END 180 is below ep 53's."
+   "remark": "note: abridged 170-216 'this is condensed SOURCE ... coverage is real but compressed, never so a row is downgraded'; it names no chapter of this list as cut, so rows stay whole; note: rearranged 170-171, 172-180, 181-187 'ep 54 = 170-180', END 180 below ep 53's 197 is a reorder of the source"
   }
  ]
 }

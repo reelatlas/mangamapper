@@ -27,13 +27,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "opening",
      "read_from": "154 (opening)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: divergence on 154 (\"Vylk ... gives Emma the pen cap\") and 161 are anime-original share, sizing nothing. Notes name 155-159 (\"only the OUTCOME is carried ... ch 155-159 are never adapted\") and 165 (\"one conversation pulled forward, not the chapter\") that the sentence does not; no rows added."
   },
   {
    "episode": 23,
@@ -120,7 +120,7 @@
     }
    ],
    "question": null,
-   "remark": null
+   "remark": "\"compressed\" read as on 178 (the entry it sits on). Notes name 179-181 (not adapted) and the Seven Walls promise relocated into the finale montage; no rows added."
   }
  ]
 }

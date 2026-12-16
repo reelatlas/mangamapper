@@ -33,7 +33,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Partner ep 34's '34.5' shares only the number 34 as a match; it is chapter 34.5, not 34."
+   "remark": "34 is bare here; ep 34 lists 34.5 not 34 (partner common [34]); sentence read as written."
   },
   {
    "episode": 26,
@@ -67,7 +67,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 27 takes 46 (p.15-19), five pages, a scrap; 46 stays whole here."
+   "remark": "46: ep 27 takes 46 (p.15-19), five pages, a scrap, so 46 stays whole here."
   },
   {
    "episode": 27,
@@ -113,7 +113,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "46 just before stored START 47, partial; 47 p.1-2 is ep 28."
+   "remark": "note: \"exact interleave now known ... ep 27 = 46 (p.15-19), 47 (p.3-19), 48\"; matches the sentence. 46 sits just before START 47, the episode boundary, so partially_adapted."
   },
   {
    "episode": 28,
@@ -171,7 +171,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "47 (p.1-2) and 57 (p.4) lie outside stored 49-50; ep 31 has 56-57 and its remainder of 57."
+   "remark": "settled: 47 is moved_scene, as the first reading has it, by rule 3 'where the chapter sits' (pages of a chapter away from the run: the chapter just before START 49 is 48, held by ep 27, and the list does not write 48) and not by 'a split at the boundary' (ep 27's last chapter is 48); note: 'ep 28 = 47 (p.1-2), 49-50, 57 (p.4). Ch 57's remainder (p.1-3, 5-19) is ep 31'."
   },
   {
    "episode": 31,
@@ -205,7 +205,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 28 takes only 57 (p.4), a scrap; 57 stays whole here."
+   "remark": "57: ep 28 takes 57 (p.4) only, one page, a scrap, so 57 stays whole. 56 is shared bare with ep 30."
   },
   {
    "episode": 34,
@@ -221,7 +221,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "graft",
+     "note": "bonus/fractional chapter woven in",
      "read_from": "34.5"
     },
     {
@@ -263,7 +263,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "34.5 is outside stored 60-61 and the note calls it a graft (a bonus chapter woven in), so moved_scene; if the entry's bare word is taken alone it would be whole. 67 (p.1-2) lies beyond END 61."
+   "remark": "note: graft \"bonus/fractional chapter(s) 34.5 woven into this episode beyond the mainline\": a bonus chapter, moved_scene. 67 p.1-2 is far from START 60 to END 61: moved_scene; 61 p.13-15 is ep 35 (partner)."
   },
   {
    "episode": 35,
@@ -333,7 +333,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "61, 66 and 67 lie outside stored START 63 to END 64 (the page interleave in the notes)."
+   "remark": "settled: 61 and 66 are moved_scene, as the first reading has them, by rule 3 'where the chapter sits' (pages of chapters away from the run: the chapters just before START 63 and just after END 64 are 62 and 65, and the list writes neither, so 61 and 66 continue no run at that edge); note: 'ep 35 = 61 (p.13-15), 63 (p.6-19), 64 (p.1-15), 66 (p.3-10), 67 (p.2-5)'."
   },
   {
    "episode": 36,
@@ -379,7 +379,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "64 (p.16-17) lies before stored START 66."
+   "remark": "settled: 64 is moved_scene, as the first reading has it, by rule 3 'where the chapter sits' (pages of a chapter away from the run: the chapter just before START 66 is 65, which the list does not write) and not by 'a split at the boundary' (ep 35's last chapter is 67); note: 'ep 36 = 64 (p.16-17), 66 (p.10-19), 67 (p.5-17)'."
   },
   {
    "episode": 49,
@@ -425,7 +425,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 50 takes 94 (p18-22), five pages, a scrap; 94 stays whole here."
+   "remark": "94: ep 50 takes 94 (p18-22), five pages, a scrap, so 94 stays whole here."
   },
   {
    "episode": 50,
@@ -483,7 +483,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "94 just before stored START 95, partial."
+   "remark": "94 sits just before START 95 (boundary), 97 pages 1-15 inside the range."
   },
   {
    "episode": 51,
@@ -529,7 +529,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: ep 50 gives '94 (p18-22), 95, 96, 97 (p1-15)', so 97 is partly here too; ep 52 has '99-101' bare, nothing changed."
+   "remark": "97: ep 50 words its share \"97 (p1-15)\", fifteen pages, so the chapter is split and partially_adapted here too (no pages written in this sentence). 99 shared bare with ep 52."
   },
   {
    "episode": 59,
@@ -575,7 +575,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 60 takes 113 (p17), one page, a scrap; 113 stays whole here."
+   "remark": "113: ep 60 takes 113 (p17), one page, a scrap, so 113 stays whole."
   },
   {
    "episode": 60,
@@ -645,7 +645,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Notes: ch 115 aired out of order, p15-17 pulled forward here; ep 62 goes back for p1-14."
+   "remark": "note: \"ch 115 aired out of order (60 pulls p15-17 forward; 62 goes back for p1-14)\": pulled forward, so moved_scene for 115 here. 113 p17 is the sentence's own page; ep 59 has 113 bare."
   },
   {
    "episode": 61,
@@ -674,7 +674,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "118, 119, 120"
+     "read_from": "118"
     },
     {
      "chapter": 119,
@@ -686,7 +686,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "118, 119, 120"
+     "read_from": "119"
     },
     {
      "chapter": 120,
@@ -698,7 +698,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "118, 119, 120"
+     "read_from": "120"
     },
     {
      "chapter": 121,
@@ -715,7 +715,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "121 just after stored END 120, partial; ep 62 has 121 (p10-17)."
+   "remark": "117 inside START 117; 121 just after END 120 (boundary): partially_adapted. Ep 60 has 117 (p1-10), ep 62 has 121 (p10-17)."
   },
   {
    "episode": 62,
@@ -761,7 +761,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Notes: ch 115 aired out of order, ep 62 'goes back for p1-14'; inside stored 115-122, so partially_adapted, not a moved scene."
+   "remark": "note: \"62 goes back for p1-14\" of 115; p.15-17 pulled forward into ep 60 (overlap named, row as the entry says)."
   },
   {
    "episode": 76,
@@ -806,7 +806,7 @@
     },
     {
      "chapter": 159,
-     "extent": "partially_adapted",
+     "extent": "moved_scene",
      "pages_from": 3,
      "pages_to": 4,
      "reshown": false,
@@ -819,7 +819,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "159 sits right after stored END 158, so partial (the episode's own edge); the note says pulled forward, which the brief would make moved scene wherever it sits. Not settled."
+   "remark": "settled: 159 is moved_scene, as the second reading has it, by rule 3 (pages the words call pulled forward are a moved_scene wherever they sit, over the edge rule) and 'a note's words count as the entry's words do'; note: 'ch 159 p.3-4 pulled forward to close ep 76'."
   },
   {
    "episode": 77,
@@ -877,7 +877,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 76 takes 159 (p.3-4), pulled forward."
+   "remark": "note: p.3-4 of 159 pulled forward to close ep 76 (overlap, nothing changes here)."
   },
   {
    "episode": 79,
@@ -923,7 +923,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: ep 80 gives '166 (p.1, 4-17), 167-168', so 166 is partly here."
+   "remark": "166: ep 80 words its share \"166 (p.1, 4-17)\", fifteen pages, so the chapter is split and partially_adapted here too."
   },
   {
    "episode": 80,
@@ -981,7 +981,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "ep 79 has 166 bare."
   },
   {
    "episode": 82,
@@ -1027,7 +1027,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 83 also lists 174 bare; no word splits it, so whole in both. The list jumps over 173, which ep 83 takes."
+   "remark": "The list jumps from 172 to 174 (173 is ep 83's); 174 shared bare with ep 83."
   },
   {
    "episode": 83,
@@ -1073,7 +1073,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 82 also lists 174 bare; overlap named, nothing changed."
+   "remark": "174 shared bare with ep 82."
   },
   {
    "episode": 90,
@@ -1177,7 +1177,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: ep 96 gives '204 (p4-15), 205, 206', so 204 is partly here."
+   "remark": "204: ep 96 words its share \"204 (p4-15)\", twelve pages, so the chapter is split and partially_adapted here too (no pages written in this sentence)."
   },
   {
    "episode": 96,
@@ -1223,7 +1223,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "ep 95 has 204 bare."
   },
   {
    "episode": 99,
@@ -1269,7 +1269,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 100 takes 216 (p.11-13), three pages, a scrap; 216 stays whole here."
+   "remark": "216: ep 100 takes 216 (p.11-13), three pages, a scrap, so 216 stays whole."
   },
   {
    "episode": 100,
@@ -1339,7 +1339,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "216 just before stored START 217, partial. Ep 109 grafts 218 (p.9-11): disjoint."
+   "remark": "216 just before START 217 (boundary): partially_adapted. Ep 109 names 218 (p.9-11), a far part; nothing changes here."
   },
   {
    "episode": 102,
@@ -1397,7 +1397,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "231 (p.2-6) is a graft per the note, outside stored 243-245. Ep 110 has 231 (p.1, 6-15)."
+   "remark": "note: graft \"Hawks' visit to Best Jeanist pulled forward from MVA-era ch 231 'Path' into the Agency arc\": moved_scene. Ep 110 has 231 (p.1, 6-15), far overlap named only."
   },
   {
    "episode": 103,
@@ -1455,7 +1455,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "245 just before stored START 246, partial. Ep 105 has 248 (p.13); ep 113 has 246 (p.4-8)."
+   "remark": "note: \"ch 246 split: p.8-17 in ep 103, p.4-8 ... deferred to ep 113\"; matches. 245 just before START 246 (boundary)."
   },
   {
    "episode": 105,
@@ -1483,13 +1483,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "padded with anime-original scenes",
      "read_from": "249"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "248 just before stored START 249, partial; ep 103 has 248 (p.1-12)."
+   "remark": "note: \"one manga chapter padded with anime-original scenes (Endeavor patrol montage, Endeavor/Fuyumi flashback, Ending released early)\": the chapter is whole, padding in note. 248 p.13 just before START 249 (boundary), pages so partially_adapted."
   },
   {
    "episode": 108,
@@ -1571,7 +1571,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "220 just before stored START 221, partial (p.1-11 flashback is ep 126). Ep 109 has 224 (p.6-15): p.6 overlap named."
+   "remark": "note: \"ch 220 p.1-11 ... cut from ep 108; adapted as a flashback opening ep 126; ep 108 uses only p.8, 12-15\"; matches. 220 is just before START 221 (boundary)."
   },
   {
    "episode": 109,
@@ -1587,7 +1587,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "grafted as Izuku's narrated cold open",
+     "note": "Destro/MLA origin pages grafted as Izuku's narrated cold open",
      "read_from": "218 (p.9-11)"
     },
     {
@@ -1677,7 +1677,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "218 is far from the run and the note calls it a graft: moved scene. 224 just before stored START 225, partial."
+   "remark": "note: graft \"Destro/MLA origin pages from ch 218 grafted as Izuku's narrated cold open\": moved_scene (graft plus cold open). 224 just before START 225 (boundary)."
   },
   {
    "episode": 110,
@@ -1747,7 +1747,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 102 takes 231 (p.2-6); overlap at p.6 named, nothing changed."
+   "remark": "Ep 102 has 231 (p.2-6) as a grafted piece; far overlap named only."
   },
   {
    "episode": 111,
@@ -1887,7 +1887,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 113 gives 240 (p.12-13, 15); p.15 is in both."
+   "remark": "note: \"ch 240 split: p.1-11, 14-15 in ep 112; p.12-13, 15 ... open ep 113\"; matches."
   },
   {
    "episode": 113,
@@ -1903,7 +1903,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "fragment grafted in",
      "read_from": "240 (p.12-13, 15)"
     },
     {
@@ -1915,7 +1915,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "fragment grafted in",
      "read_from": "240 (p.12-13, 15)"
     },
     {
@@ -1927,7 +1927,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "deferred from ep 103",
      "read_from": "246 (p.4-8)"
     },
     {
@@ -1981,7 +1981,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "240 and 246 are far from the 256-257 run and the note calls them stitched grafts: moved scenes. 258 just after stored END 257, partial."
+   "remark": "note: graft \"240 fragments + 246 (p4-8) + 256-257 + 258 fragments ... finale stitches MVA close + Agency-era scene\": 240 and 246 are far from START 256, moved_scene. note: partial \"ep 113 shows 258 p.14, 16-17 as epilogue teasers\": a closing teaser at the end of the list, few_pages."
   },
   {
    "episode": 114,
@@ -1997,7 +1997,7 @@
      "first_episode": 113,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "re-adapts ch 258 in full",
      "read_from": "258-260"
     },
     {
@@ -2027,7 +2027,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 113 shows 258 (p.14, 16-17), a scrap; note: 'ep 114 re-adapts ch 258 in full'."
+   "remark": "note: \"ep 113 shows 258 p.14, 16-17 as epilogue teasers; ep 114 re-adapts ch 258 in full\": whole, re-shown from ep 113. Ep 113's share is three pages, a scrap."
   },
   {
    "episode": 115,
@@ -2073,7 +2073,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "ep 116 has 263 (p.18-19)."
   },
   {
    "episode": 116,
@@ -2131,7 +2131,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "263 just before stored START 264, partial."
+   "remark": "263 just before START 264 (boundary)."
   },
   {
    "episode": 117,
@@ -2213,7 +2213,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 118 takes 267 (p.19), 269 (p.15-16), 270 (p.2, 19); p.2 of 270 overlaps."
+   "remark": "note: \"ep 117 = 267 (p.1-18, 20), 268, 269 (p.1-14, 17), 270 (p.1-18)\"; matches the sentence."
   }
  ]
 }

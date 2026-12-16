@@ -40,12 +40,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "25-27 (ch 27 continues into ep 17)"
+     "read_from": "27 (ch 27 continues into ep 17)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 17: 'ch 27 shared with ep 16'"
+   "remark": null
   },
   {
    "episode": 17,
@@ -62,7 +62,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "27-30 (ch 27 shared with ep 16; ch 30 continues into ep 18)"
+     "read_from": "27-30 (ch 27 shared with ep 16"
     },
     {
      "chapter": 28,
@@ -98,12 +98,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "27-30 (ch 27 shared with ep 16; ch 30 continues into ep 18)"
+     "read_from": "ch 30 continues into ep 18"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: \"ch 27 runs across eps 16-17 and ch 30 runs across eps 17-18\"; the rearranged note is about broadcast order."
   },
   {
    "episode": 18,
@@ -120,7 +120,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "30-32 (ch 30 tail carried over from ep 17)"
+     "read_from": "ch 30 tail carried over from ep 17"
     },
     {
      "chapter": 31,
@@ -149,7 +149,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ch 30 is read as its 'tail' (words name a tail at the episode's edge); ep 17 gives its own share as 'continues into ep 18'"
+   "remark": "ep 17 gives ch 30 as continuing into ep 18; here the words say \"tail\"."
   },
   {
    "episode": 24,
@@ -190,7 +190,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "41-43 (ch 43 continues into ep 26)"
+     "read_from": "ch 43 continues into ep 26"
     }
    ],
    "left_out": [],
@@ -241,7 +241,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: the rearranged note lists the manga order; sizes nothing."
   },
   {
    "episode": 93,
@@ -281,13 +281,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "ch 58's closing pages air first-time at ep 130",
-     "read_from": "56-58 (the Martial Arts Tea Ceremony arc; Satsuki and the monkey dropped — ch 58's closing pages air first-time at ep 130)"
+     "note": null,
+     "read_from": "ch 58's closing pages air first-time at ep 130"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "'Satsuki and the monkey dropped' names no chapter, so 56 and 57 stay whole; 58 is partial because its closing pages air at ep 130. The stored position sits far behind the running order (episode note: reorder regime)."
+   "remark": "note: \"ch 58's closing pages (Satsuki's reveal) were dropped here and air first-time at ep 130\". \"Satsuki and the monkey dropped\" is not tied to a chapter, so 56-57 stay whole. The list sits far from its neighbors by the ruled reorder regime."
   }
  ]
 }

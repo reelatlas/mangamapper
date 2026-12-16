@@ -45,7 +45,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 3 re-uses ch 4's Klaus/Maria material from this episode; its words give no part or pages, so 4 stays whole here."
+   "remark": "Ep 3 says ch 4's Klaus/Maria material is re-used from ep 2 and split across eps 2 and 3; this list's own words are bare, so whole. Rearranged note sizes nothing."
   },
   {
    "episode": 3,
@@ -91,7 +91,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "4 is outside stored START 6 to END 7, so a moved_scene (a part); re-used from ep 2 per the words."
+   "remark": "settled: 4 moved_scene by rule 3, a part of a chapter away from the run (START 6; 5 is the chapter just before it, and ep 2's last): note: \"ch 4's Klaus/Maria 'fire him' material is split across eps 2 and 3; ep 3's first NEW chapter is 6\"; reshown with first_episode 2 by the entry's \"re-used from ep 2\", as both readings have it"
   },
   {
    "episode": 17,
@@ -112,7 +112,7 @@
     },
     {
      "chapter": 100,
-     "extent": "few_pages",
+     "extent": "moved_scene",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -125,7 +125,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 44 has 100 bare; a scrap elsewhere changes nothing there."
+   "remark": "settled: 100 moved_scene by rule 3, a gag of a chapter away from the run, not few_pages, which is a scrap of the neighboring episode's chapter; ch 100's own episode is ep 44: note: \"ch 100's Britney magical-girl manga is used as a short cold-open gag in ep 17 and adapted in full in ep 44\""
   },
   {
    "episode": 44,
@@ -147,7 +147,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 17 names a cold-open gag of ch 100 only (a scrap); this list stays whole."
+   "remark": "note: ch 100 \"adapted in full in ep 44\"; ep 17's cold-open gag is that episode's row."
   }
  ]
 }

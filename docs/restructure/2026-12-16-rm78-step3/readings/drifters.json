@@ -16,7 +16,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "40-45"
+     "read_from": "40-45 (Act 45 pp 1-9 of 18 only)"
     },
     {
      "chapter": 41,
@@ -28,7 +28,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "40-45"
+     "read_from": "40-45 (Act 45 pp 1-9 of 18 only)"
     },
     {
      "chapter": 42,
@@ -40,7 +40,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "40-45"
+     "read_from": "40-45 (Act 45 pp 1-9 of 18 only)"
     },
     {
      "chapter": 43,
@@ -52,7 +52,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "40-45"
+     "read_from": "40-45 (Act 45 pp 1-9 of 18 only)"
     },
     {
      "chapter": 44,
@@ -64,7 +64,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "40-45"
+     "read_from": "40-45 (Act 45 pp 1-9 of 18 only)"
     },
     {
      "chapter": 45,
@@ -75,18 +75,18 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Act 45 pp 1-9 of 18 only",
      "read_from": "40-45 (Act 45 pp 1-9 of 18 only)"
     }
    ],
    "left_out": [
     {
      "chapter": 18,
-     "why": "a page count (\"of 18\"), not a chapter"
+     "why": "a page count (pp 1-9 of 18), not a chapter"
     }
    ],
    "question": null,
-   "remark": null
+   "remark": "note: the divergence note (anime-original closing montage) and the partial note (only Act 45 pp 1-9; pp 10-18 first appear in the OVA block) size nothing beyond the entry; the pages are on the last chapter of the span."
   }
  ]
 }

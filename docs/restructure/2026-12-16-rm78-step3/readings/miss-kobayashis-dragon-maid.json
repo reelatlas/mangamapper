@@ -44,20 +44,20 @@
     },
     {
      "chapter": 40,
-     "extent": "partially_adapted",
+     "extent": "moved_scene",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "elements",
+     "note": "elements woven in",
      "read_from": "40 (elements)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 8 lies before stored START 11 and is bare, so whole; the list jumps. Ep 25 also has 40."
+   "remark": "settled: 40 is moved_scene, as the second reading has it, by rule 3 ('elements' is a piece word) and 'a note's words count as the entry's words do' (woven in from finale material); note: 'ch-40 elements woven in; ch 40 proper is finale material'. Ep 25 holds 40 bare. 8 sits before START 11: the list jumps."
   },
   {
    "episode": 12,
@@ -78,32 +78,32 @@
     },
     {
      "chapter": 28,
-     "extent": "whole",
+     "extent": "moved_scene",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "commute-dream flashback",
      "read_from": "28"
     },
     {
      "chapter": 32,
-     "extent": "whole",
+     "extent": "moved_scene",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "commute-dream flashback",
      "read_from": "32"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Note calls 28 and 32 a commute-dream flashback, but the sentence is bare and they sit inside stored START 12 to END 32, so whole. Ep 16 'Kanna ch 12' is another work's chapter."
+   "remark": "settled: 28 and 32 are moved_scene, as the second reading has them, by 'a note's words count as the entry's words do' (a bare entry set by a note's explicit words, as 'ch 90 is woven in as a mid-episode flashback' is moved_scene); note: '28/32 as commute-dream flashback'. Ep 16's 'Kanna ch 12' is another work's chapter."
   },
   {
    "episode": 16,
@@ -161,7 +161,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: \"Kanna ch 12 adapted (ep16)\". Ep 12's ch 12 is the main series."
   },
   {
    "episode": 24,
@@ -265,7 +265,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 3 takes only elements of ch 40 ('40 (elements)'); this list's own words are bare."
+   "remark": "Ep 3 takes only elements of 40 (a scrap elsewhere changes nothing here)."
   }
  ]
 }

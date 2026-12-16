@@ -15,8 +15,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "2-5"
+     "note": "parenthesis names the story title parts, sizes nothing",
+     "read_from": "2-5 (Nosferatu Zodd 1-4)"
     },
     {
      "chapter": 3,
@@ -27,8 +27,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "2-5"
+     "note": "parenthesis names the story title parts, sizes nothing",
+     "read_from": "2-5 (Nosferatu Zodd 1-4)"
     },
     {
      "chapter": 4,
@@ -39,8 +39,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "2-5"
+     "note": "parenthesis names the story title parts, sizes nothing",
+     "read_from": "2-5 (Nosferatu Zodd 1-4)"
     },
     {
      "chapter": 5,
@@ -51,18 +51,18 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "2-5"
+     "note": "parenthesis names the story title parts, sizes nothing",
+     "read_from": "2-5 (Nosferatu Zodd 1-4)"
     }
    ],
    "left_out": [
     {
      "chapter": 1,
-     "why": "part number of the arc Nosferatu Zodd, not a chapter"
+     "why": "a part number of the title Nosferatu Zodd 1-4, not a chapter"
     }
    ],
    "question": null,
-   "remark": "'(Nosferatu Zodd 1-4)' is the arc's own part numbering, not chapters."
+   "remark": "The 1-4 in the parenthesis are the title's parts, not chapters."
   },
   {
    "episode": 12,
@@ -78,8 +78,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "15-17"
+     "note": "Casca 1-3 names the title parts",
+     "read_from": "15-17 (Casca 1-3)"
     },
     {
      "chapter": 16,
@@ -90,8 +90,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "15-17"
+     "note": "Casca 1-3 names the title parts",
+     "read_from": "15-17 (Casca 1-3)"
     },
     {
      "chapter": 17,
@@ -102,8 +102,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "15-17"
+     "note": "Casca 1-3 names the title parts",
+     "read_from": "15-17 (Casca 1-3)"
     },
     {
      "chapter": 18,
@@ -114,26 +114,26 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "opening of 18",
      "read_from": "opening of 18"
     }
    ],
    "left_out": [
     {
      "chapter": 1,
-     "why": "part number of the arc Casca, not a chapter"
+     "why": "a part number of the title Casca 1-3, not a chapter"
     },
     {
      "chapter": 2,
-     "why": "part number of the arc Casca, not a chapter"
+     "why": "a part number of the title Casca 1-3, not a chapter"
     },
     {
      "chapter": 3,
-     "why": "part number of the arc Casca, not a chapter"
+     "why": "a part number of the title Casca 1-3, not a chapter"
     }
    ],
    "question": null,
-   "remark": "'(Casca 1-3)' is the arc's part numbering, not chapters."
+   "remark": "18 sits just after END 17; the word opening makes it a scrap."
   },
   {
    "episode": 16,
@@ -149,8 +149,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "24 (2nd half)"
+     "note": "2nd half",
+     "read_from": "24 (2nd half)-28"
     },
     {
      "chapter": 25,
@@ -209,13 +209,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "first pages of 29",
      "read_from": "first pages of 29"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "29 sits just after END 28; first pages is a scrap word."
   },
   {
    "episode": 20,
@@ -224,14 +224,14 @@
    "rows": [
     {
      "chapter": 48,
-     "extent": "few_pages",
+     "extent": "moved_scene",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "fragments, presented as present-day cold open",
+     "note": "fragments; presented as present-day cold open",
      "read_from": "48 (fragments: Godot/Erica year-away material, presented as present-day cold open)"
     },
     {
@@ -261,7 +261,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "48 is outside stored 41-42; the words call it a cold open (scrap), kept few_pages."
+   "remark": "settled: 48 is moved_scene by step 3 (a moved word with a scrap word is a moved_scene; 'fragments' of a chapter far from 41-42) and the note rule, note: 'ch 48's Godot material is grafted forward into ep 20'. Ep 21's '48 (bulk)' is its own share."
   },
   {
    "episode": 21,
@@ -309,7 +309,7 @@
      "extent": "moved_scene",
      "pages_from": null,
      "pages_to": null,
-     "reshown": true,
+     "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
@@ -355,7 +355,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "43 is just before START 44. Ch 40 fragments are a recap; the first episode is not named in the words. Ep 20 also has 48 (fragments)."
+   "remark": "settled: 40 is not reshown by the reshown rule (a recap inside the story of material no earlier episode adapted is not re-shown), note: 'ch 40 survives only as fragments in ep 21'. 43 sits just before START 44."
   },
   {
    "episode": 22,
@@ -467,18 +467,18 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "58"
+     "note": "57 skipped",
+     "read_from": "58 (57 skipped)"
     }
    ],
    "left_out": [
     {
      "chapter": 57,
-     "why": "57 skipped"
+     "why": "skipped"
     }
    ],
    "question": null,
-   "remark": null
+   "remark": "57 is named as skipped. Divergence note: \"57, 59-66, 69 skipped\"."
   },
   {
    "episode": 23,
@@ -530,7 +530,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "opening of 73",
      "read_from": "opening of 73"
     }
    ],
@@ -549,7 +549,7 @@
     }
    ],
    "question": null,
-   "remark": null
+   "remark": "The list jumps from 70 to 73 over the skipped 71-72; 73 is a scrap by its word opening, outside END 70."
   }
  ]
 }

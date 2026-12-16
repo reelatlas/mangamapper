@@ -7,8 +7,8 @@
    "outcome": "needs_research",
    "rows": [],
    "left_out": [],
-   "question": "Which chapter or volume does ep 9 adapt? The sentence gives only an approximate '≈254' (vol 22), no span, and its stored START and END are 254 to 254.",
-   "remark": "Approximate chapter number."
+   "question": "Which chapter or chapters does this episode adapt? The sentence gives only an approximate '≈254 (vol 22 ...)' and the note says '≈246-254 reached over the never-adapted 190-243'.",
+   "remark": "approximate chapter number, no exact span; the note's '≈246-254' is also approximate."
   }
  ]
 }

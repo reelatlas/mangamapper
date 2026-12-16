@@ -1,110 +1,123 @@
-ajin-demi-human, episode 15 (ajin-demi-human.json): 25 (+ Sakurai's airliner assassination: ch 23's off-page kill dramatised with ch 19-20's hijack material)
-  question: Which chapters besides 25 does ep 15 adapt: does 'ch 23's off-page kill' and 'ch 19-20's hijack material' make rows for 23, 19 and 20, and with what extent?
-  remark: The sentence names 25 plus material from chapters outside stored START-END 25-25 without saying how much; guessing would be a plausible row.
+attack-on-titan, episode 72 (attack-on-titan.json): 110-112
+  question: Ep 72's sentence names 110-112 but its stored START is 111, and ep 71 ('110-111') already holds 110: is ch 110 adapted again in ep 72, or is the 110 a typo or a leftover? (112 would be partially_adapted either way: ep 73 writes '112 (half)'.)
+  remark: settled: needs_research by the brief's list (a sentence that contradicts its stored START and END with no word to explain it and no jump the list itself shows: '110-112' is a plain span).
+attack-on-titan, episode 89 (attack-on-titan.json): 135-139 + vol-34 extended-ending pages
+  question: What are the 'vol-34 extended-ending pages' as a row: a volume-34 piece (with which pages) placed in ep 89 beyond chapters 135-139, which read as five whole rows?
+  remark: settled: needs_research by the check rule (a list that cannot pass becomes needs_research, never forced): a volume row needs the volume written after a volume word, and the sentence writes 'vol-34', so the graft cannot be a row as the shape stands, and dropping it would leave part of the sentence unread. note: 'finale grafts the vol-34 extra pages (Ymir silhouette, grave visit, future flash-forward) beyond ch 139's magazine version'.
+beastars, episode 40 (beastars.json): 149, 143 (part), 144 (part)
+  question: Is chapter 149 adapted in this episode as the bare entry says (whole, or cut down without the white-fur transformation), or skipped as the note's 'White-fur transformation (149) skipped' may mean?
+  remark: settled: needs_research by entry against note (both explicit and disagree, or the note's words do not say whether the chapter or only its transformation is skipped). Entry: '149, 143 (part), 144 (part)'. Note: 'White-fur transformation (149) skipped; Zoolympics/artificial-meat plot anime-original; Shishigumi bait scheme reworks 143-144.'
+black-lagoon, episode 9 (black-lagoon.json): 3-4 (parts 2-3 split)
+  question: In '3-4 (parts 2-3 split)', what do 'parts 2-3 split' mean: are chapters 3 and 4 each partly shown here with the rest in ep 10 (which writes '3-4' bare), or is something else split, and how much of 3 and 4 does each episode show?
+  remark: settled: needs_research by the brief's 'anything you would be guessing': 'parts 2-3 split' names no chapter a part word sits on, and its 2 and 3 may be part numbers or chapters. note: 'vol-1 material moved after the Nazi and Calm Down arcs'.
+black-lagoon, episode 10 (black-lagoon.json): 3-4
+  question: Ep 9 writes '3-4 (parts 2-3 split)' for the same chapters 3-4 that this episode writes bare: is each of 3 and 4 adapted whole here, or only the share that ep 9 leaves?
+  remark: settled: needs_research by the split at the boundary, which turns on whether ep 9's words give its share as a part, and ep 9's 'parts 2-3 split' is itself unsettled.
 blood-blockade-battlefront, episode 12 (blood-blockade-battlefront.json): S1 out of order: 1 (+2-3 elem.), 4, 5, 6, 8, 11, 9, 12, 13, 14; 11-12 anime-original
-  question: Which chapters does ep 12 adapt? The sentence lists 1 (+2-3 elem.) and 4-14 out of order yet also says "11-12 anime-original", and stored START 1 to END 14 does not say which of 11-12 it covers or how "+2-3 elem." is counted.
-  remark: Contradiction inside the sentence: 11 and 12 are listed as chapters and called anime-original.
+  question: Does ep 12 adapt chapters 1, 4, 5, 6, 8, 11, 9, 12, 13, 14 (the sentence reads like the whole of season 1 out of order), and are 11-12 anime-original as the same sentence says? Which chapters does this one filler episode actually adapt, and how much of each?
+  remark: The sentence contradicts itself on 11-12 (listed, then anime-original), and '1 (+2-3 elem.)' has no span; the note says the White/Black storyline is woven through every S1 episode.
 btooom, episode 12 (btooom.json): 47 (closing pages ~86-98, relocated), 48 (from ~p 118), 49, 50 (complete, to its last page)
-  question: What are the exact pages of ch 47's closing pages and the exact first page of ch 48's part? The sentence gives only approximate pages (~86-98, ~p 118).
-cells-at-work-code-black, episode 1 (cells-at-work-code-black.json): 出張版 (the unnumbered prequel extra), 1
-  question: How is the unnumbered 出張版 extra recorded as a row, since it has no chapter number? Ch 1 is plain.
-  remark: uncountable: the shape has no row for an unnumbered extra.
-cells-at-work-code-black, episode 2 (cells-at-work-code-black.json): 2 (+ 出張版後編 per the fandom)
-  question: How is the unnumbered 出張版後編 recorded as a row, and is 'per the fandom' enough to count it? Ch 2 is plain.
-  remark: uncountable: the shape has no row for an unnumbered extra.
+  question: What are the exact pages of ch 47's closing stretch (written ~86-98) and the start page of ch 48 (written ~p 118), given the tildes mark them approximate?
+  remark: Approximate page numbers; the sentence also says 'relocated'.
+fairy-tail, episode 155 (fairy-tail.json): 165, 266
+  question: Is the first number 165 a typo for 265? Neighbors run 261-262, 263-264, then 266 and 267-268, and 165 is already ep 69 and ep 76's chapter.
+  remark: settled: needs_research (second): a number suspected a typo; 165 sits far from START and END 266, the neighbors run 261-262, 263-264, then 266, 267-268, ch 265 is in no neighbor, and 165 is already ep 69's and ep 76's chapter, so a whole row read as a jump would be a guess
 fist-of-the-blue-sky-regenesis, episode 9 (fist-of-the-blue-sky-regenesis.json): ≈254 (vol 22 — Yasaka before Fei Yan's grave, Erika's mercy and the magatama's history; the episode's other half, Guise's burn marks and the Nahash, is anime-original)
-  question: Which chapter or volume does ep 9 adapt? The sentence gives only an approximate '≈254' (vol 22), no span, and its stored START and END are 254 to 254.
-  remark: Approximate chapter number.
-fist-of-the-north-star, episode 29 (fist-of-the-north-star.part-1.json): 36 (cont.; includes the Gojiba fight, which the manga plays BEFORE ep 28's Ken/Rei duel) - 38
-  question: Does ep 29 include chapter 37 between 36 (cont.) and 38? The sentence is a dash span with parenthetical words and does not write 37 out.
-  remark: Check: the sentence does not name chapter 37; a row holds only a chapter its words name. Ch 36 is also in ep 28.
-fist-of-the-north-star, episode 124 (fist-of-the-north-star.part-2.json): 163 (cont., pp 13-19 — the Ken/Asura clash, compressed) - 165
-  question: Does the span 163 - 165 include chapter 164 (the sentence writes only 163 and 165)?
-  remark: The check refuses a row for 164: the sentence does not name it. 163 is pp 13-19, compressed.
-fist-of-the-north-star, episode 150 (fist-of-the-north-star.part-2.json): 205 (cont.: the fall into the depths, the Ryuma-Ouen gas and the Hokuto Gyakushiso — pages the manga plays BEFORE Zebra's death, which ep 149 pulled forward) - 207
-  question: Does the span 205 - 207 include chapter 206 (the sentence writes only 205 and 207)?
-  remark: The check refuses a row for 206: the sentence does not name it. 205 is cont. (split with ep 149 which pulled Zebra death forward).
+  question: Which chapter or chapters does this episode adapt? The sentence gives only an approximate '≈254 (vol 22 ...)' and the note says '≈246-254 reached over the never-adapted 190-243'.
+  remark: approximate chapter number, no exact span; the note's '≈246-254' is also approximate.
 gantz, episode 6 (gantz.json): 25 (tail) + 26; intro scenes grafted forward from chs 27/29 (Kato's brother, Tetsuo, Ryota+grandmother)
-  question: Which chapters does the episode touch: 25 (tail), 26, and the grafted intro scenes from 'chs 27/29' (which scene from which chapter, and how many pages)?
-  remark: The check would not accept rows for chs 27 and 29 (the sentence writes them as 'chs 27/29'): the sentence does not name chapter 27; the sentence does not name chapter 29.
-gantz, episode 21 (gantz.json): 80 (all but its opening page or two — ch 80 split with ep 20) - 90, heavily compressed: eleven chapters in one episode; ch 90 is carried to its final page (Kurono alone in the Gantz room, 8 pts / 46 total, then leaving)
-  question: Chapters 80 to 90 are one episode ('80 ... - 90, heavily compressed: eleven chapters'); which chapters does it carry and in what extent each, given ch 80 is all but its opening page or two and ch 90 is carried to its final page?
-  remark: The check would not accept rows for chs 81-89 (the span is written with ' - ' and names no chapter between 80 and 90) and wants 8 and 46 ('8 pts / 46 total') as left_out; the sentence itself reads 80 (all but opening) to 90.
+  question: Are chs 27 and 29 each adapted as a scene (a moved piece) in this episode, as 'intro scenes grafted forward from chs 27/29' says, given the sentence writes them as 'chs 27/29' and so names no chapter to hold a row?
+  remark: check: the sentence does not name chapter 27 or 29 in a form a row can hold. Words read: 25 (tail) = few_pages, 26 = whole, 27 and 29 = moved_scene pieces (note rearranged 27-30: redistributed across eps 6-7 ahead of their manga order).
 golden-kamuy, episode 12 (golden-kamuy.json): 55-62 rearranged (56-59 → OVA 1; 63-69 → OVA 3)
-  question: Does ep 12 adapt any of chapter 56, as the stored note says ('+partial 56'), when the sentence sends 56-59 to OVA 1, and are 55 and 60-62 shown whole or only partly ('rearranged')?
-  remark: Sentence: 55-62 rearranged, 56-59 to OVA 1, 63-69 to OVA 3; note says '55-62 (+partial 56)'. They disagree on 56.
+  question: What does ep 12 adapt of 55-62 given "56-59 -> OVA 1; 63-69 -> OVA 3" in the sentence but a graft note saying "(+partial 56)" and "bulk offloaded to the OVAs": are 56-59 all out of this episode, is 56 a partial here, and are 55, 60, 61, 62 whole?
+  remark: note: "finale stitches three arc openings; bulk offloaded to OVAs" with "55-62 (+partial 56)" disagrees with the entry's "56-59 -> OVA 1".
 golden-kamuy, episode 24 (golden-kamuy.json): ~135-139 (through 138 'Loss' + 139 as cliffhanger)
-  question: What chapters does ep 24 adapt? The sentence gives an approximate span (~135-139, 'through 138 Loss + 139 as cliffhanger'); is 139 shown in full or as a closing cliffhanger scrap, and does it start at 135?
+  question: What is the exact span of ep 24: is it 135-139 or ~135-139, is 138 the last chapter adapted whole, and is 139 adapted whole or only a cliffhanger piece?
+  remark: The sentence is approximate ("~135-139 (through 138 'Loss' + 139 as cliffhanger)").
+hajime-no-ippo-the-fighting, episode 102 (hajime-no-ippo-the-fighting.json): 416-420 (page-split)
+  question: The sentence 416-420 carries the word (page-split) with no chapter or page given: which chapters of 416-420 are split by pages with another episode (ep 103 shows 418 p.7-8 and 419 p.11-14), and are the others whole?
+  remark: settled: needs_research, not five partially_adapted rows: "(page-split)" is neither a word about the telling nor a part word the brief places on a chapter, so which of 416-420 it splits would be a guess ("anything you would be guessing"); ep 103's "418 (p.7-8), 419 (p.11-14)" are scraps that change nothing here
 heavens-lost-property, episode 12 (heavens-lost-property.json): 14 (+capture-arc setup from 13/15; double-date segment possibly ch 20 'Date')
-  question: Which chapters give the capture-arc setup (13, 15 or both), and how much of each? Is ch 20 'Date' in the episode at all?
-  remark: The sentence writes 13/15 as alternatives and ch 20 only as 'possibly'; 14 alone is whole.
+  question: Which chapters does ep 12 adapt besides 14: is the capture-arc setup from 13/15 a piece of ch 13 and of ch 15 or of one of them, and is the double-date segment ch 20 'Date' at all (the sentence says possibly)?
+  remark: Stored range 14; the slash pair 13/15 and the hedged 20 are not readable as rows. Rearranged note: capture/Harpies climax becomes the Christmas-set S1 finale.
 inuyasha, episode 168 (inuyasha.json): 361-362, 392, 411, 378, 359-361, 367-373, 375, 417 (p.5)
-  question: Chapter 361 is written twice ('361-362' and '359-361') with no word to tell the two apart: is it shown twice (two stretches, which pages) or is one a slip for 360?
+  question: The sentence writes chapter 361 twice, bare, in '361-362' and in '359-361', with no word to tell the two apart: is 361 two rows (one a repeat or moved piece) or one chapter written twice by mistake?
 kamisama-kiss, episode 10 (kamisama-kiss.json): 25, 50 (goukon merges ch 50's group date - Kohiruimaki, Tanaka, Sato, Yamada, Tomoe's jealous kick, snake-Mizuki scare - with ch 25's beats, restaged at Christmas; flashback half grafts ~chs 96-101 past-arc material)
-  question: The sentence says the flashback half 'grafts ~chs 96-101 past-arc material': which chapters or pages of 96-101 does ep 10 show? Also how much of ch 25 and of ch 50 is shown.
-  remark: Approximate span ('~chs 96-101'), so no rows; ep 29 '96-101 (vol 17)' lists the same chapters.
+  question: The sentence names an approximate span '~chs 96-101' for the flashback half, and says ch 50's group date is merged with ch 25's beats: which chapters of 96-101 appear, and is ch 50 adapted whole, shortened or only its group-date part?
 kamisama-kiss, episode 13 (kamisama-kiss.json): 1-30 (vols 1-5) reordered; finale = 26-30
-  question: '1-30 (vols 1-5) reordered' has no chapter list: which chapters does this mixed episode show and in what extent (the other S1 episodes already take 1-12 and 14-30 in part)?
-  remark: Uncountable entry: a span that overlaps most other episodes' lists, 'reordered', no way to tell what it adds.
-naruto-shippuden, episode 134 (naruto-shippuden.part-1.json): 383, 371, 380, 366-367 (fragments re-interleaved: Pain honours the fallen Jiraiya and Zetsu emerges (383), Tobi on Sasuke shedding the snake's skin (371), the crow-clone Itachi and the summons to the Uchiha hideout (380 'Faces...!!'), re-cover/expansion of the Naruto-clone ambush, the Tobi roadblock and Kisame at the hideout gate (366-367))
-  question: Does 'fragments re-interleaved' size each of 383, 371, 380 and 366-367 as a part, and is 366-367 a re-showing of ep 126 (365-367)? The first item 383 is bare and the parenthesis sits on the last item.
-  remark: Items sit outside START 383-383 (371, 380, 366-367); the extent of each depends on how the parenthesis attaches.
+  question: Does ep 13 adapt all of chapters 1-30 (the sentence's span, 'reordered') or only the finale 26-30, given eps 1-12 each adapt their own part of 1-30?
+kingdom, episode 16 (kingdom.part-1.json): 48, 96-100
+  question: Are chapters 96-100 adapted whole in ep 16, or only the Ryo Fui-faction intro taken from them? The note says 'Ryo Fui-faction intro (96-100, manga-later) grafted onto ch 48 aftermath' ('intro' may be a piece word or the chapters' role), and ep 23 also names 96 in '94-96 (per fandom)'; no other episode names 97-100.
+  remark: settled: needs_research, as the second reading has it, by 'a graft note on a bare chapter' (the words do not say piece or whole: 96 is named in ep 23's own run, so a piece here, but 97-100 are named by no other episode) and 'an honest needs research beats a plausible guess'; note: 'Ryo Fui-faction intro (96-100, manga-later) grafted onto ch 48 aftermath ahead of the campaign arc (49-73); mainline resumes at 49 in ep17'.
+kingdom, episode 44 (kingdom.part-1.json): 74, 184-185
+  question: Is chapter 74 adapted whole in ep 44, or only its intro? The graft note says both 'skipped by S1, is grafted into the Third Faction arc' (a skipped chapter adapted late: whole) and '74 in ep44 (intro)' (a piece word), and no other episode names 74.
+  remark: settled: needs_research, as neither reading has it, by 'a graft note on a bare chapter' and 'entry against note' (the note's words say both a skipped chapter adapted here and an intro, a piece; the first reading's moved_scene and the second's whole each take one); note: 'Sei's Kantan-childhood / Escape-from-Zhao flashback (vol 7-8), skipped by S1, is grafted into the Third Faction arc: 74 in ep44 (intro)'. 184 and 185 would stay whole: ep 43's 184 (head) and ep 48's 185 (tail) are scraps.
 naruto-shippuden, episode 206 (naruto-shippuden.part-2.json): 468-470
-  question: The sentence is "468-470" but the stored START and END are 470 to 470, with no word to explain it (ep 204 grafts 470 forward from here). Which chapters does ep 206 adapt: 468, 469 and 470, or only 470?
-  remark: Sentence contradicts stored START/END with no explaining word.
+  question: The sentence says 468-470 but the stored START and END are 470 to 470, with no word to explain the gap and no jump in the list. Does ep 206 adapt 468, 469 and 470, or only 470 (ep 204's words graft a 470 beat forward into ep 204)?
+  remark: The check's wait reads '468 outside 470 to 470'; ep 204's sentence has '470 (grafted forward: the Sabu/enka beat)'.
 naruto-shippuden, episode 455 (naruto-shippuden.part-2.json): 678 (Infinite-Tsukuyomi frame cutback only: Team 7 waiting under Susanoo, Sasuke pondering Itachi's memories) + Itachi Shinden novel (the massacre night: Shisui's eye, the coup, Tobi's help)
-  question: The sentence gives 678 as a frame cutback only plus Itachi Shinden novel material, but names no novel volume. Which volume (or part) of the Itachi Shinden novel does ep 455 adapt?
-  remark: A novel row is counted in volumes and the sentence names none; 678 (frame cutback only) would be a few_pages row.
+  question: Which volume of the Itachi Shinden novel does ep 455 adapt (the sentence writes none, while eps 451 and 458 write v1 and v2), and is 678's 'frame cutback only' a part of the chapter or a scrap?
+  remark: note: 'refinement of the stored 451-458 graft: 452-454 and 456-457 adapt no manga pages at all (novel-only); 455 is the only mid-block episode any source ties to a manga chapter (678, Narutopedia; disputed by afg)'. A novel with no volume written cannot hold a row.
+orange, episode 13 (orange.json): 21-22 (ch 21 = the Valentine's Day chapter, from its opening letter page; ch 22 = LAST LETTER, complete, through the time capsule burial)
+  question: Does ep 13 adapt ch 21 whole (its opening letter page being the chapter's first page), or only from that page on (a part)? The entry says 'ch 21 = the Valentine's Day chapter, from its opening letter page' and, by contrast, 'ch 22 = LAST LETTER, complete'.
+  remark: settled: needs_research, not whole: 'from' is a part word in 'The words on the entry', yet its object is the chapter's 'opening letter page'; the words do not settle which, no note or partner speaks to 21, and calling a part whole is the costliest mistake.
+project-arms, episode 2 (project-arms.json): 3-4 (bulk = 4)
+  question: In '3-4 (bulk = 4)', is 'bulk' said of ch 4 (only the bulk of 4 is here, 4 partially_adapted) or of the episode (most of the episode is ch 4, so ch 3 here is a small share, a scrap or a part of the chapter ep 1's '1-3' also holds)?
+  remark: settled: needs_research, not whole and whole: 'the bulk' is a part word, but 'bulk = 4' can as well say the episode's weight lies on 4; the words do not settle which chapter is a part, and ep 1 ('1-3') holds ch 3 too.
+project-arms, episode 42 (project-arms.json): 139-154
+  question: Is 139-154 ep 42's own run? The abridged note on 121-154 says the chapters 'are compressed into three episodes and partly re-ordered' and 'Interior chapter boundaries in this stretch are not individually attestable', so START 139 is an approximate sub-bound; if it holds, each chapter is shortened.
+  remark: settled: needs_research, neither whole nor shortened rows, by 'A note's words count as the entry's words do' with the needs_research rule for 'an approximate span ("sub-bounds approximate")': note: 'Interior chapter boundaries in this stretch are not individually attestable'; its 'compressed into three episodes' would make each row shortened.
 project-arms, episode 48 (project-arms.json): ~178-185, 191-192 (186-190 relocated to ep 44)
-  question: What are the exact chapters of the approximate span ~178-185 that ep 48 adapts? (191-192 are plain; 186-190 are relocated to ep 44.)
+  question: What are the chapters of "~178-185" (approximate span), and does ep 48 take 178-185 whole before 191-192?
+  remark: 186-190 relocated to ep 44 (ruled in ep 44 and its note).
+ranking-of-kings, episode 1 (ranking-of-kings.json): 1-5 (start of 5) + grafted Bebin/Kage from 8-9; Domas 3-4 cut
+  question: Does 'Domas 3-4 cut' mean chapters 3 and 4 are left out of ep 1 whole, or only their Domas scenes are cut (3 and 4 then shortened or partially_adapted rows of the span '1-5')?
+  remark: settled: needs_research, not 3-4 in left_out: the span '1-5' names 3 and 4, and 'Domas 3-4 cut' (the note says the same: 'Bebin-catches-Kage pulled forward; Domas 3-4 cut') does not say whether the chapters or a strand of them is cut. The rest reads by the brief: 1-2 whole, 5 few_pages ('start of 5'), 8 and 9 moved_scene ('grafted', 'pulled forward').
 ranking-of-kings, episode 2 (ranking-of-kings.json): ~6-13 (Kage backstory 11-13; deathbed ch 8 rearranged)
-  question: What exact chapters between about 6 and 13 does ep 2 adapt, and where does ch 8 sit? The span is approximate (~).
+  question: "~6-13" is an approximate span: which chapters does ep 2 adapt, and is ch 8 ("deathbed ch 8 rearranged") whole?
 ranking-of-kings, episode 11 (ranking-of-kings.json): ~63-68
-  question: What exact chapters between about 63 and 68 does ep 11 adapt? The span is approximate (~).
+  question: "~63-68" is an approximate span: which chapters does ep 11 adapt?
 ranking-of-kings, episode 18 (ranking-of-kings.json): ~106-117
-  question: What exact chapters between about 106 and 117 does ep 18 adapt? The span is approximate (~).
+  question: "~106-117" is an approximate span: which chapters does ep 18 adapt?
+  remark: note: says ep 18 is "its own mainline ~110-117", also approximate.
+ranking-of-kings, episode 19 (ranking-of-kings.json): 118-130, 131-134 (young-Miranjo/Bosse backstory fragments grafted into the flashback block; sub-bounds approximate)
+  question: With 'sub-bounds approximate', where does ep 19's run end and ep 20's begin, and are 131-134 grafted fragments (moved_scene) or chapters adapted here? The note puts them at '~131-134' and ep 20 holds '~131-143'.
+  remark: settled: needs_research, not rows, by the needs_research rule for 'an approximate span ("~178-185", "sub-bounds approximate")': the sentence says 'sub-bounds approximate' and the note writes '~131-134'.
 ranking-of-kings, episode 20 (ranking-of-kings.json): ~131-143
-  question: What exact chapters between about 131 and 143 does ep 20 adapt? The span is approximate (~).
+  question: "~131-143" is an approximate span: which chapters does ep 20 adapt, given ep 19 grafts fragments of 131-134?
 ranking-of-kings, episode 23 (ranking-of-kings.json): ~150-155
-  question: What exact chapters between about 150 and 155 does ep 23 adapt? The span is approximate (~).
-rurouni-kenshin, episode 43 (rurouni-kenshin.json): 95 (flashback, cold open), 94-96
-  question: Ch 95 is written twice: '95 (flashback, cold open)' and inside '94-96'. Is the rest of ch 95 adapted in this episode after its cold-open flashback, or is the cold open all of 95's share?
-sket-dance, episode 18 (sket-dance.json): 54; vol-3 omake
-  question: Which volume-3 omake is meant, and does it count as a row? The check does not read "vol-3" as a volume word, so no volume row can be held to the sentence.
-  remark: Check: the sentence writes no volume 3 after a volume word (vol, vol., vols, volume, volumes, v). Ch 54 itself is bare and whole.
-sket-dance, episode 21 (sket-dance.json): 39; vol-5 special 'Resort Dance'
-  question: Which volume-5 special 'Resort Dance' is meant, and does it count as a row? The check does not read "vol-5" as a volume word, so no volume row can be held to the sentence.
-  remark: Check: the sentence writes no volume 5 after a volume word (vol, vol., vols, volume, volumes, v). Ch 39 itself is bare and whole; stored note: 39 rearranged after 66.
-sket-dance, episode 40 (sket-dance.json): 74; Biscuit Dance omake
-  question: Which volume holds the "Biscuit Dance" omake? The sentence names it without a chapter or a volume number, so no row can be written for it (ch 74 itself is bare and whole).
-the-prince-of-tennis-national-tournament, episode 1 (the-prince-of-tennis-national-tournament.json): 248-253; 249 (sliver)
-  question: Does 249 appear once (as a sliver of it) or twice (whole in the span and again as a sliver)? The sentence writes 249 twice.
-to-love-ru-darkness, episode 8 (to-love-ru-darkness.json): 12, First Love (vol 3 bonus chapter)
-  question: Which chapter number does the vol 3 bonus chapter "First Love" take, and is it a whole chapter in this episode? The sentence names it only by title, so it cannot be a row.
-  remark: Ch 12 alone reads as whole; the bonus chapter has no number in the sentence.
-to-love-ru-darkness, episode 12 (to-love-ru-darkness.json): Room (vol 4 bonus chapter), 17
-  question: Which chapter number does the vol 4 bonus chapter "Room" take, and how much of it does the episode use? The sentence names it only by title.
-  remark: Ch 17 alone reads as whole; the bonus chapter has no number in the sentence.
-to-love-ru-darkness, episode 17 (to-love-ru-darkness.json): Adhesion Panic (vol 12 bonus chapter), 25
-  question: Which chapter number does the vol 12 bonus chapter "Adhesion Panic" take, and how much of it does the episode use? The sentence names it only by title.
-  remark: Ch 25 alone reads as whole; the bonus chapter has no number in the sentence.
-to-love-ru-darkness, episode 18 (to-love-ru-darkness.json): 29, Bath (vol 12 bonus chapter)
-  question: Which chapter number does the vol 12 bonus chapter "Bath" take, and how much of it does the episode use? The sentence names it only by title.
-  remark: Ch 29 alone reads as whole; the bonus chapter has no number in the sentence.
+  question: "~150-155" is an approximate span: which chapters does ep 23 adapt?
+  remark: note: the finale has an original epilogue expansion; part one ends at ch 155.
+reborn, episode 29 (reborn.json): 41 (loosely, per fandom 'possibly')
+  question: Is ch 41 adapted in this episode at all, and whole or in part? The entry says only "loosely, per fandom 'possibly'".
+  remark: settled: needs_research by the hedge rule 'Where the hedge is all the entry says' and 'anything you would be guessing': the parenthesis is only a hedge, and 'possibly' doubts that 41 is adapted here at all (note: "ep 29 'possibly ch 41' (fandom)"; the anime order writes '41?')
+relife, episode 14 (relife.json): 109-111, 116-128 (112-115 omitted/condensed)
+  question: Are chapters 112-115 omitted in ep 14, or condensed into it (and so seen by the viewer)?
+  remark: settled: needs_research by the brief's 'anything you would be guessing': '112-115 omitted/condensed' does not say whether the four chapters are left out (left_out) or condensed here (shortened rows, seen); 109-111 and 116-128 are bare. Overlap: ep 13 names 'grafts 112, 123'
+saint-seiya-knights-of-the-zodiac, episode 43 (saint-seiya-knights-of-the-zodiac.json): 30
+  question: The sentence writes '30' but the stored START and END is 29 to 29; the note says the Taurus duel sits inside ch 29 and the numbering moved by -1 (phantom ch 30 removed). Is this episode's row a part of ch 29 (the Taurus duel, pp. 64-144 of vol 8), and can the sentence be rewritten in the current numbering?
+  remark: settled: needs_research, as the second reading, by 'anything you would be guessing' and the check's hold on the sentence: note: "In the tankobon the Taurus duel is not a chapter of its own - it sits inside ch 29 ... The stored numbering follows Wikipedia, which splits it out as ch 30 ... | space migration −1 (phantom ch 30 removed, Sean 2026-08-25)". The note explains the gap, but a row read from '30' would name a chapter that is now another one (the first reading's 'whole 30'), and a row for 29 is not in the sentence.
+saint-seiya-knights-of-the-zodiac, episode 44 (saint-seiya-knights-of-the-zodiac.json): 30-31
+  question: The sentence writes '30-31' but the stored START and END is 29 to 30, with no word on this list to explain it: are the chapters 29 and 30 in the current numbering (the -1 move ep 43's note names), or 30 and 31 as written?
+  remark: settled: needs_research, as the second reading, by the brief's needs_research case 'a sentence that contradicts its stored START and END with no word to explain it and no jump the list itself shows'; the first reading borrowed ep 43's note ("space migration −1 (phantom ch 30 removed, Sean 2026-08-25)"), another episode's words.
+saint-seiya-knights-of-the-zodiac, episode 62 (saint-seiya-knights-of-the-zodiac.json): 38
+  question: The sentence writes '38' but the stored START and END is 37 to 37, with no word on this list to explain it: is the chapter 37 or 38?
+  remark: settled: needs_research, as the second reading, by the brief's needs_research case 'a sentence that contradicts its stored START and END with no word to explain it and no jump the list itself shows'; the first reading assumed a -1 shift no word on this list states. Ep 61 writes '37', ep 63 '38-39' (stored 37-38), ep 64 '38 (...)' (stored 38-38).
+saint-seiya-knights-of-the-zodiac, episode 63 (saint-seiya-knights-of-the-zodiac.json): 38-39
+  question: The sentence writes '38-39' but the stored START and END is 37 to 38, with no word on this list to explain it: are the chapters 37 and 38, or 38 and 39?
+  remark: settled: needs_research, as the second reading, by the brief's needs_research case 'a sentence that contradicts its stored START and END with no word to explain it and no jump the list itself shows'; the first reading assumed a -1 shift no word on this list states. Ep 62 '38' (stored 37), ep 64 '38 (the arrow strikes the wall, ...)' (stored 38).
+shadows-house, episode 2 (shadows-house.json): 7 (tail)-12
+  question: Is ch 9 ('The Desooting Room') adapted in ep 2 condensed (shortened), or omitted from it? The entry 7 (tail)-12 is bare on 9; the note says shadowscans finds it 'omitted/condensed' though the wiki assigns it to ep 2.
+  remark: settled: needs_research, as the second reading, by 'Entry against note' and 'anything you would be guessing': a bare entry is set by a note's explicit words, and "omitted/condensed" names two outcomes that answer the viewer's question opposite ways (the first reading wrote 9 whole and set the note aside, which the current brief does not allow). note: "ch 9 'The Desooting Room' was omitted/condensed in the anime even though the wiki assigns it to ep 2". A note never adds a row: "episode borrows elements from ch 20-21 ahead of their proper adaptation in eps 4-5". The rest would be 7 (tail) few_pages (a scrap word at the list's first edge; ep 1 "7 partial, concluded in ep 2"), 8-12 whole.
 to-love-ru, episode 44 (to-love-ru.json): 119+122 (merged opening); 159-162
-  question: Does "merged opening" mean 119 and 122 are each only an opening scrap, or that the episode opens on the merged chapters whole? 119 and 122 are also outside stored START 159 to END 162.
-tokyo-mew-mew, episode 25 (tokyo-mew-mew.json): 14 (the cocoon planting relocated from ch 12-13 — see annotations)
-  question: Is the whole of ch 14 adapted here, with the cocoon-planting scene from ch 12-13 added as a moved scene, or is only part of ch 14 here? The sentence names ch 14 only, with a relocated scene whose chapter it does not settle.
-  remark: Stored START and END are 14 to 14; the sentence gives no extent for ch 14 and no pages for the 12-13 scene.
-tokyo-revengers, episode 6 (tokyo-revengers.json): Extra: Zero, 13-14
-  question: "Extra: Zero" is a bonus chapter outside the main numbering: which chapter number or volume does it take, and is it whole in this episode? The sentence gives no number for it.
-  remark: 13-14 alone read as whole, stored 13-14.
-trigun, episode 8 (trigun.json): 6 (closing pages) - 9
-  question: Does ep 8 adapt 7 and 8 whole between the closing pages of 6 and 9 (stored START-END 7-9)? The sentence '6 (closing pages) - 9' names only 6 and 9.
-  remark: Check refused rows 7 and 8: 'the sentence does not name chapter 7'. Reading would be 6 few_pages, 7-9 whole.
+  question: Is "119+122 (merged opening)" two chapters merged and adapted end to end (shortened), or only a merged opening scrap of 119 and 122 at the episode edge (few_pages)?
+  remark: "merged" and "opening" point to different extents; 159-162 would be whole.
+vampire-knight, episode 25 (vampire-knight.json): 41-43 (partial/rearranged: Artemis scythe ch 41, battle ch 42, senate destruction ch 43 grafted in)
+  question: Entry: '41-43 (partial/rearranged: Artemis scythe ch 41, battle ch 42, senate destruction ch 43 grafted in)'; note: 'climax compresses/rearranges chs 41-46'. Are 41 and 42 each adapted whole, shortened, or only in part (the Artemis scythe, the battle), and is 43 only the senate-destruction scene grafted into the battle?
+  remark: settled: research, not the first reading's rows: the entry's 'partial' would sit on the last chapter of the span (words after a plain span), yet the colon gives each chapter a description, and the note's explicit 'compresses' (a shortened word) on the same chapters disagrees with 'partial' (entry against note, both explicit); note: 'climax compresses/rearranges chs 41-46 (senate destruction ch 43 grafted into ep 25 battle)'.
+we-never-learn-bokuben, episode 15 (we-never-learn-bokuben.json): 54, 56 (heavy skipping)
+  question: Does '56 (heavy skipping)' mean 56 is covered start to end and cut down (shortened) or only part of it is shown (partially_adapted)? And the stored START is 44 while the sentence starts at 54 with no word to explain it: is 44 or 54 a typo?
+  remark: settled: research, not the first reading's partially_adapted: 'heavy skipping' is on neither the shortened nor the part list, and reading it either way would be a guess (needs_research: anything you would be guessing); added: the sentence's 54 contradicts the stored START 44 with no jump the list shows (needs_research: a sentence that contradicts its START). 54 alone reads whole.
 world-trigger, episode 73 (world-trigger.json): 121, 121, 123-124
-  question: Ep 73 writes 121 twice ('121, 121, 123-124') with no word to tell the two apart: are they two stretches of ch 121 (which pages) or a repeat?
-  remark: Notes say ep 73 pulled forward ch 121 p.15-19, all of 122, 123 p.1-8/12-13/17-19 and 124 p.1-2/6-18; the sentence itself names no pages and no 122.
-x, episode 19 (x.json): 51-53 (volume 13's back half, the Yamanote Line block; Karen's flashback = bonus 53.5; Nataku's cloning reveal grafted from vol 12)
-  question: Which vol-12 chapter holds Nataku's cloning reveal grafted into ep 19, and is 51-53 whole or only volume 13's back half?
-  remark: The sentence grafts a scene from vol 12 without naming a chapter, so a row cannot be written.
+  question: The sentence writes 121 twice with no word to tell the two apart, and omits 122 which the note says is wholly in this episode. Are the two 121 entries two pieces of 121 (the note gives 121 p.15-19 here) or is one a typo for 122; and which pages of 123 and 124 are adapted here (the note gives 123 p.1-8/12-13/17-19 and 124 p.1-2/6-18)?
+  remark: note: 'pulled forward ch 121 p.15-19, all of 122, 123 p.1-8/12-13/17-19 and 124 p.1-2/6-18'; graft note on 136 (p.12 and 18-19) names a chapter not in the sentence.

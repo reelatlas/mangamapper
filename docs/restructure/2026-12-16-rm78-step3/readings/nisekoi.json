@@ -1,136 +1,136 @@
 {
-  "series_id": "nisekoi",
-  "lists": [
+ "series_id": "nisekoi",
+ "lists": [
+  {
+   "episode": 24,
+   "sentence": "61-62 + part of 63",
+   "outcome": "rows",
+   "rows": [
     {
-      "episode": 24,
-      "sentence": "61-62 + part of 63",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 61,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "61-62"
-        },
-        {
-          "chapter": 62,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "61-62"
-        },
-        {
-          "chapter": 63,
-          "extent": "partially_adapted",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "part of 63"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": "Stored END 62 leaves out the uncountable \"part of 63\"; 63 is read as the part that follows 62, not a graft."
+     "chapter": 61,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "61-62"
     },
     {
-      "episode": 26,
-      "sentence": "67 (first half condensed to 45s cold open), 68-69",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 67,
-          "extent": "few_pages",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": "first half condensed to 45s cold open",
-          "read_from": "67 (first half condensed to 45s cold open)"
-        },
-        {
-          "chapter": 68,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "68-69"
-        },
-        {
-          "chapter": 69,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "68-69"
-        }
-      ],
-      "left_out": [
-        {
-          "chapter": 45,
-          "why": "45 seconds of running time, not a chapter"
-        }
-      ],
-      "question": null,
-      "remark": "\"first half condensed to 45s cold open\": a cold open is a scrap by its words, so few_pages."
+     "chapter": 62,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "61-62"
     },
     {
-      "episode": 32,
-      "sentence": "106, then 100 (aired in that order)",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 106,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "106"
-        },
-        {
-          "chapter": 100,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "100 (aired in that order)"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": "100 lies outside stored START-END (106-106); bare, so whole. The list jumps by its own words (\"then 100 (aired in that order)\"); the note says 106 airs before 100."
+     "chapter": 63,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "part of 63",
+     "read_from": "part of 63"
     }
-  ]
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "63 lies just after END 62, the episode's own edge, so a part of it is partially_adapted."
+  },
+  {
+   "episode": 26,
+   "sentence": "67 (first half condensed to 45s cold open), 68-69",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 67,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "first half condensed to 45s cold open",
+     "read_from": "67 (first half condensed to 45s cold open)"
+    },
+    {
+     "chapter": 68,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "68-69"
+    },
+    {
+     "chapter": 69,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "68-69"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 45,
+     "why": "45 seconds of running time, not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "settled: 67 few_pages, not partially_adapted, by 'A scrap, from words only': 'cold open' is a scrap word on the list's first entry, and 'a scrap word still makes it few_pages' (Where the chapter sits); 'first half condensed' goes in note. 45 is a duration (45s)."
+  },
+  {
+   "episode": 32,
+   "sentence": "106, then 100 (aired in that order)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 106,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "106"
+    },
+    {
+     "chapter": 100,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "aired in that order",
+     "read_from": "100 (aired in that order)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "note: 'airs 106 before 100'. 100 is outside START 106 to END 106 and bare; the list jumps back, so it stays whole."
+  }
+ ]
 }

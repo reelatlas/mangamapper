@@ -45,41 +45,16 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "the list jumps from 16 to 18; ch 17 is not named"
   },
   {
    "episode": 15,
    "sentence": "54, 56 (heavy skipping)",
-   "outcome": "rows",
-   "rows": [
-    {
-     "chapter": 54,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "54"
-    },
-    {
-     "chapter": 56,
-     "extent": "partially_adapted",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "heavy skipping",
-     "read_from": "56 (heavy skipping)"
-    }
-   ],
+   "outcome": "needs_research",
+   "rows": [],
    "left_out": [],
-   "question": null,
-   "remark": "Read 'heavy skipping' as only part of 56 shown; the sentence names no pages, so this is a judgment on the words."
+   "question": "Does '56 (heavy skipping)' mean 56 is covered start to end and cut down (shortened) or only part of it is shown (partially_adapted)? And the stored START is 44 while the sentence starts at 54 with no word to explain it: is 44 or 54 a typo?",
+   "remark": "settled: research, not the first reading's partially_adapted: 'heavy skipping' is on neither the shortened nor the part list, and reading it either way would be a guess (needs_research: anything you would be guessing); added: the sentence's 54 contradicts the stored START 44 with no jump the list shows (needs_research: a sentence that contradicts its START). 54 alone reads whole."
   },
   {
    "episode": 26,
@@ -107,18 +82,18 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "vol-17 route scene grafted into the ending",
      "read_from": "ch-149 graft"
     }
    ],
    "left_out": [
     {
      "chapter": 69,
-     "why": "only its title is carried; the resolution is anime-original"
+     "why": "only the title is carried; resolution anime-original"
     }
    ],
    "question": null,
-   "remark": "Stored END is 69; 69 is not adapted per the words. 149 is a graft, so moved_scene."
+   "remark": "note: \"vol-17 route scene grafted into the ending\" (graft, ch 149) sets 149 as a moved scene. Other note (rearranged 64-68): \"festival arc moved to close the season\", order only. Stored END 69 but the sentence says only ch 69's title is carried, its resolution anime-original; ch 69 left out."
   }
  ]
 }

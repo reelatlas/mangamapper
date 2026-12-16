@@ -27,13 +27,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "counted as AniList's 14th chapter",
+     "note": "Epilogue; AniList's 14th chapter",
      "read_from": "Epilogue (13.5; counted as AniList's 14th chapter)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Epilogue is written out as 13.5 in the sentence; stored START and END are both 13."
+   "remark": "The Epilogue is written 13.5 in the sentence and sits after START/END 13; the stored range stops at 13."
   }
  ]
 }

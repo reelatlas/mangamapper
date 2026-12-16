@@ -4,36 +4,11 @@
   {
    "episode": 13,
    "sentence": "21-22 (ch 21 = the Valentine's Day chapter, from its opening letter page; ch 22 = LAST LETTER, complete, through the time capsule burial)",
-   "outcome": "rows",
-   "rows": [
-    {
-     "chapter": 21,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "from its opening letter page",
-     "read_from": "ch 21 = the Valentine's Day chapter, from its opening letter page"
-    },
-    {
-     "chapter": 22,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "complete, through the time capsule burial",
-     "read_from": "ch 22 = LAST LETTER, complete, through the time capsule burial"
-    }
-   ],
+   "outcome": "needs_research",
+   "rows": [],
    "left_out": [],
-   "question": null,
-   "remark": "\"from its opening letter page\" read as the chapter from its start, so whole; no pages are written"
+   "question": "Does ep 13 adapt ch 21 whole (its opening letter page being the chapter's first page), or only from that page on (a part)? The entry says 'ch 21 = the Valentine's Day chapter, from its opening letter page' and, by contrast, 'ch 22 = LAST LETTER, complete'.",
+   "remark": "settled: needs_research, not whole: 'from' is a part word in 'The words on the entry', yet its object is the chapter's 'opening letter page'; the words do not settle which, no note or partner speaks to 21, and calling a part whole is the costliest mistake."
   }
  ]
 }

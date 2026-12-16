@@ -79,7 +79,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: ep 111 gives \"186 (p.4-21), 187\", so ch 186 is partially_adapted here; this sentence gives no pages."
+   "remark": "186 is split at the boundary: ep 111 gives '186 (p.4-21), 187' (18 pages), so 186 is partially_adapted here too."
   },
   {
    "episode": 111,
@@ -113,7 +113,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 110 \"183-186\" has 186 too; 186 (p.4-21) is the share here."
+   "remark": null
   },
   {
    "episode": 112,
@@ -159,7 +159,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'the tail of ch 190 is ep 113's; END stays 189' (A47); the 190 pages sit just after END."
   },
   {
    "episode": 113,
@@ -205,7 +205,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 112 has 190 (p.1-5); p.6 is in neither sentence (note on ep 113)."
+   "remark": "note: 'fandom page fields skip ch 190 p.6 entirely (ep 112 takes p.1-5, ep 113 takes p.7-19)'."
   },
   {
    "episode": 114,
@@ -309,7 +309,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 117 has 200 (p.7-19)."
+   "remark": null
   },
   {
    "episode": 117,
@@ -355,7 +355,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 116 has 200 (p.1-6)."
+   "remark": null
   },
   {
    "episode": 119,
@@ -377,7 +377,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 120 has 206 (p.17-19). Note: \"206 stretched with padding\"."
+   "remark": "note: '206 stretched with padding' (partial note on 206-209), sizes nothing."
   },
   {
    "episode": 120,
@@ -435,7 +435,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: '206 stretched with padding', sizes nothing."
   },
   {
    "episode": 121,
@@ -551,7 +551,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'the tail of ch 216 is ep 123's; END stays 215' (A47)."
   },
   {
    "episode": 123,
@@ -597,7 +597,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 122 has 216 (p.1-4)."
+   "remark": null
   },
   {
    "episode": 124,
@@ -643,7 +643,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'only p.3 of ch 221 appears (single-page sliver/flash-forward); the chapter proper is adapted in ep 125'."
   },
   {
    "episode": 125,
@@ -747,7 +747,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "229 is bare and ep 127 \"227-229\" is bare too, so no split. 231 pages 1-10 and 19 are two rows. Note says the episode reopens with 229 after the 128-137 filler."
+   "remark": "note: 229 'straddles the 128-137 filler; ep 138 reopens with it' (rearranged); the entry is bare, so 229 stays whole; ep 127 also lists '227-229'."
   },
   {
    "episode": 146,
@@ -803,7 +803,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Note: the episode is mostly anime-original (graft) and adapts the closing minutes of 247 only; the sentence says 247 (p.16-end). Ep 146 has 247 (p.1-15)."
+   "remark": "note: 'mixed tail of the graft: mostly anime-original, but its closing minutes adapt ch 247 p.16-end'."
   },
   {
    "episode": 152,
@@ -919,7 +919,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 262 and 263 come ahead of their order (note: rearranged); 263 is just after END 262."
+   "remark": "note: 'ep 153 closes on 262 p.15-19 + 263 p.1-2 ... ahead of those chapters' bodies; ep 159 returns for 262 p.1-14 and 263 p.3-10'. 262 is the stored END, so its pages sit inside the range; 263 p.1-2 is just after END (A47: 'the tail of ch 263 is ep 154's')."
   },
   {
    "episode": 154,
@@ -953,7 +953,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 159 has 264 (p.19-21), a far-off part; the note on 154 says either a split or a short re-show. Ep 153 has 263 (p.1-2)."
+   "remark": "note: 'ep 154 carries the chapter (its field states 264 unqualified) and ep 159 states 264 p.19-21 — either a p.1-18 / p.19-21 split or a short re-show in 159'; hedged, so 264 stays whole here."
   },
   {
    "episode": 155,
@@ -986,20 +986,20 @@
     },
     {
      "chapter": 267,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "roughly p.1-8",
      "read_from": "267"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Note says ep 155 carries roughly p.1-8 of 267, and eps 159 and 160 take other pages; the words give 267 bare so whole."
+   "remark": "settled: 267 is partially_adapted by the note rule (a bare entry set by a note's explicit words), note: 'ch 267 'Legions of the Reglets' is split in episode order but across the reorder: ep 155 carries roughly p.1-8 (by complement — its field states 267 unqualified), ep 159 p.9-15, ep 160 p.16-19'; the pages are approximate, so none are written."
   },
   {
    "episode": 156,
@@ -1033,7 +1033,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'padding and expanded flashback' (divergence note) sizes nothing."
   },
   {
    "episode": 159,
@@ -1103,7 +1103,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "All five chapters are inside stored START 262 to END 267. Overlaps: ep 153 262 (p.15-19), 263 (p.1-2); ep 154 263 (p.11-19), 264; ep 155 265 (p.16-20), 267; ep 160 267 (p.16-19); ep 161 265 (p.11-15)."
+   "remark": "note on 264: 'either a p.1-18 / p.19-21 split or a short re-show in 159' is a hedge, so reshown stays false."
   },
   {
    "episode": 160,
@@ -1149,7 +1149,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "267 p.16-19 sits just before START 268."
   },
   {
    "episode": 161,
@@ -1165,7 +1165,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "relocated Renji/Yylfordt fragment",
      "read_from": "265 (p.11-15)"
     },
     {
@@ -1195,7 +1195,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "265 (p.11-15) lies outside stored START 269 to END 270: moved scene (note: the relocated Renji/Yylfordt fragment that opens the ep)."
+   "remark": "note: ch 265 'the relocated Renji/Yylfordt fragment that opens ep 161 and is never its START (A12)': a piece away from the run, moved_scene."
   },
   {
    "episode": 162,
@@ -1339,13 +1339,13 @@
      "first_episode": null,
      "work": "Colorful Bleach omake",
      "volume": null,
-     "note": null,
+     "note": "side story, V Jump",
      "read_from": "Colorful Bleach omake Part 21"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Colorful Bleach omake Part 21 is a side series, not a mainline chapter (note: END stays 277); written as a row of that work with chapter 21 = Part 21."
+   "remark": "note: 'Ep 164 also animates Colorful Bleach omake Part 21 — Kubo's V Jump side series, not a mainline chapter: labelled, never converted to a mainline number; END stays 277'. Read as another work's chapter 21, extent bare so whole."
   },
   {
    "episode": 167,
@@ -1362,7 +1362,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "284"
+     "read_from": "284, 285"
     },
     {
      "chapter": 285,
@@ -1374,7 +1374,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "285"
+     "read_from": "284, 285"
     },
     {
      "chapter": 286,
@@ -1391,7 +1391,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 190 has 286 (p.9-21)."
+   "remark": null
   },
   {
    "episode": 190,
@@ -1425,7 +1425,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 167 has 286 (p.1-8)."
+   "remark": null
   },
   {
    "episode": 192,
@@ -1442,7 +1442,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "290"
+     "read_from": "290, 291"
     },
     {
      "chapter": 291,
@@ -1454,7 +1454,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "291"
+     "read_from": "290, 291"
     },
     {
      "chapter": 292,
@@ -1471,7 +1471,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 193 has 292 (p.9-19)."
+   "remark": null
   },
   {
    "episode": 193,
@@ -1505,7 +1505,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 192 has 292 (p.1-8)."
+   "remark": null
   },
   {
    "episode": 200,
@@ -1551,7 +1551,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'ep 200 closes on p.1-3 ... ep 201 carries p.4-19' (A47)."
   },
   {
    "episode": 201,
@@ -1597,7 +1597,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 200 has 308 (p.1-3)."
+   "remark": null
   },
   {
    "episode": 284,
@@ -1619,7 +1619,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Note: three quarters of the episode is an anime-original flashback; the sentence gives 376 (p.1-7) only. The note says the share is 5-7 pages."
+   "remark": "note: 'the remaining three quarters of the episode is an anime-original flashback with no chapter behind it'."
   },
   {
    "episode": 364,
@@ -1710,14 +1710,14 @@
    "rows": [
     {
      "chapter": 470,
-     "extent": "whole",
+     "extent": "moved_scene",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Ginjo-backstory bulk, out of order",
      "read_from": "470"
     },
     {
@@ -1771,7 +1771,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "470 lies outside stored START 473 to END 476 and is bare, so it stays whole: the list jumps. Ep 364 has 470 (p.1-5, 17-19); the note says p.6-16 are ep 365's."
+   "remark": "settled: 470 is moved_scene by the note rule with step 3 (a bare entry set by a note's explicit words, a part of a chapter away from the run), note: 'ch 470 is SPLIT ... ep 365 goes back for the Ginjo-backstory bulk (p.6-16) out of order'; the note's words make it a part, so the whole-main-line-chapter rule does not hold it; the pages are the note's, not the sentence's, so none are written. Ep 364 holds 470 (p.1-5, 17-19)."
   }
  ]
 }

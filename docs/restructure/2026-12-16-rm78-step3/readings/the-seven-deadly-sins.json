@@ -33,7 +33,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 35 names 3 (\"126, Side Story 3\") but that is Side Story 3, a different work."
+   "remark": "Ep 35 partner lists \"Side Story 3\" (a side story, not main ch 3): no overlap."
   },
   {
    "episode": 3,
@@ -79,7 +79,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 94 \"Side Story 5\" is another work; ch 5 is not shared."
+   "remark": "Ep 94 partner lists \"Side Story 5\" (not main ch 5): no overlap."
   },
   {
    "episode": 35,
@@ -96,7 +96,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "126"
+     "read_from": "126, Side Story 3"
     },
     {
      "chapter": 3,
@@ -107,13 +107,13 @@
      "first_episode": null,
      "work": "Side Story",
      "volume": null,
-     "note": null,
+     "note": "non-main chapter",
      "read_from": "Side Story 3"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Side Story 3 is read as the side story numbered 3 (work \"Side Story\"), not main ch 3 (ep 2)."
+   "remark": "note: graft \"pairs ch 126 with Gowther Side Story 3 (non-main chapter)\"; Side Story 3 is another work's chapter, bare: whole. Note rearranged 120-146 (order only)."
   },
   {
    "episode": 80,
@@ -207,7 +207,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Overlaps: 271 also in eps 78 and 79; 272 in ep 83, 84; 292 in eps 83, 84 and ep 85 (\"292 (part)\"). Written as its own words say."
+   "remark": "note: rearranged 268-296 \"interleaved scene-by-scene\" (order only, general). Bare entries stay whole; 271 and 289, 292 are also bare or partial in other episodes (ep 85 \"292 (part)\") which changes nothing here."
   },
   {
    "episode": 83,
@@ -277,7 +277,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "272 is outside stored START 281 to END 294 and bare, so whole. Ep 85 has \"292 (part)\"; written as its own words say."
+   "remark": "272 is outside 281-294: whole main-line chapter, the list jumps. note: interleaved (order only). Ep 85 \"292 (part)\" changes nothing here."
   },
   {
    "episode": 84,
@@ -359,7 +359,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "272 is outside stored START 282 to END 293 and bare, so whole. Ep 85 has \"292 (part)\"."
+   "remark": "272 is outside 282-293: whole main-line chapter, the list jumps. note: interleaved (order only). Ep 85 \"292 (part)\" changes nothing here."
   },
   {
    "episode": 85,
@@ -417,7 +417,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "292 is outside stored START 294 to END 296 but the words say part, not a move; kept partially_adapted."
+   "remark": "292 (part) is two chapters before START 294 (293 is between), so by rule 3 it could be a moved_scene; read as partially_adapted on the entry word \"part\". note: interleaved (order only)."
   },
   {
    "episode": 94,
@@ -434,7 +434,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "327"
+     "read_from": "327, Side Story 5"
     },
     {
      "chapter": 5,
@@ -445,13 +445,13 @@
      "first_episode": null,
      "work": "Side Story",
      "volume": null,
-     "note": null,
+     "note": "non-main chapter",
      "read_from": "Side Story 5"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Side Story 5 is read as the side story numbered 5 (work \"Side Story\"), not main ch 5 (ep 3)."
+   "remark": "note: graft \"one chapter padded with Escanor side story\"; Side Story 5 is another work's chapter, bare: whole."
   }
  ]
 }

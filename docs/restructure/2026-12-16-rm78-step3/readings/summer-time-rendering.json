@@ -15,7 +15,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "final pages",
+     "note": null,
      "read_from": "138 (final pages)"
     },
     {
@@ -33,7 +33,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "\"original epilogue\" is anime-original with no chapter number, so it has no row."
+   "remark": "The sentence's 'original epilogue' is anime-original and has no chapter, so it holds no row. The graft note on 139 ('anime-original epilogue scenes around the final chapter') does not call 139 a piece; 139 is read as written, bare."
   }
  ]
 }

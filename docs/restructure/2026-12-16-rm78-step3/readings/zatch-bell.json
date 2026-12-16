@@ -21,7 +21,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 51 names ch 1 as common but its sentence is ch 22 only; no effect here."
+   "remark": "ep 51's sentence is chapter 22 only; its common=[1] looks like a packet artifact; no change here"
   },
   {
    "episode": 8,
@@ -67,7 +67,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 139 lists ch 212 (pp. 2-10 of 18); the \"common 18\" is a page count, not a chapter. No effect here."
+   "remark": "ep 139 names 212 only (common=[18] looks like a packet artifact); no change here"
   },
   {
    "episode": 10,
@@ -76,14 +76,14 @@
    "rows": [
     {
      "chapter": 22,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Japan half",
      "read_from": "22-25"
     },
     {
@@ -125,7 +125,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 51 takes the Germany half of ch 22 (\"22 (Germany half...)\"); ep 51 is not a neighbor, so ch 22 stays as written here. Notes say this ep animates the Japan half."
+   "remark": "settled: 22 is partially_adapted, not whole: a note's words count as the entry's and set a bare entry; note: 'Ch 22 ... is split across two episodes 41 apart: ep 10 animates its Japan half (Naomi, Shin Akiyama, Eshros), ep 51 animates its Germany half'. A note never adds a row: 'Ch 21 ... is skipped when ep 10 animates 22-25'."
   },
   {
    "episode": 19,
@@ -183,7 +183,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 18 (\"40, 52-53\") and ep 20 (\"43-46\") share chs 40 and 43 with bare words; no part named, so whole. Stored note: record sits below ep 18 (reorder, rendered as stored). Ep 51 \"common 41\" is a held-back-41-episodes figure, not a chapter."
+   "remark": "neighbors 18 ('40, 52-53') and 20 ('43-46') name 40 and 43 bare; reorder note ('this episode's record sits below ep 18') sizes nothing; ep 51's common=[41] looks like a packet artifact"
   },
   {
    "episode": 51,
@@ -199,22 +199,22 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Germany half — Brago vs Furigaro; first and only adaptation, held back 41 episodes from the S1 Germany arc",
-     "read_from": "22 (Germany half"
+     "note": "Germany half; first and only adaptation, held back 41 episodes from the S1 Germany arc",
+     "read_from": "22 (Germany half — Brago vs Furigaro; first and only adaptation, held back 41 episodes from the S1 Germany arc)"
     }
    ],
    "left_out": [
     {
      "chapter": 1,
-     "why": "a count of episodes in \"held back 41 episodes\", not a chapter (1 is the S1 arc word)"
+     "why": "a number that is a count (\"41 episodes\" / S1), not a chapter"
     },
     {
      "chapter": 41,
-     "why": "a count of episodes (\"held back 41 episodes\"), not a chapter"
+     "why": "a number that is a count of episodes (\"held back 41 episodes\"), not a chapter"
     }
    ],
    "question": null,
-   "remark": "Ep 10 animates the Japan half of ch 22 (notes); backfill, stored END 22 is inside START-END so not a moved scene."
+   "remark": "note: graft note \"ep 10 animates its Japan half ... ep 51 animates its Germany half\"; stored START=END=22 so the chapter sits in the range, partially_adapted rather than moved_scene; divergence note says no END anchor is issued (position question for the writer)"
   },
   {
    "episode": 56,
@@ -260,7 +260,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 57 says \"109-110 (both partial; 109 shared with ep 56, 110 shared with ep 58)\": ch 109 is split, so partially_adapted here."
+   "remark": "split at the boundary: ep 57 gives \"109-110 (both partial; 109 shared with ep 56, 110 shared with ep 58)\", so 109 is partially_adapted here"
   },
   {
    "episode": 57,
@@ -276,8 +276,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "both partial; 109 shared with ep 56",
-     "read_from": "109-110"
+     "note": "both partial",
+     "read_from": "109-110 (both partial; 109 shared with ep 56, 110 shared with ep 58)"
     },
     {
      "chapter": 110,
@@ -288,8 +288,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "both partial; 110 shared with ep 58",
-     "read_from": "109-110"
+     "note": "both partial",
+     "read_from": "109-110 (both partial; 109 shared with ep 56, 110 shared with ep 58)"
     }
    ],
    "left_out": [],
@@ -316,7 +316,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 57 says \"109-110 (both partial; 109 shared with ep 56, 110 shared with ep 58)\": ch 110 is split, so partially_adapted here."
+   "remark": "split at the boundary: ep 57 gives \"109-110 (both partial; 109 shared with ep 56, 110 shared with ep 58)\", so 110 is partially_adapted here"
   },
   {
    "episode": 103,
@@ -332,13 +332,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "opening beat only — partial",
+     "note": "opening beat only; partial",
      "read_from": "173 (opening beat only — partial)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 109 has 173 bare and is the full adaptation (note)."
+   "remark": "note: graft note \"Ep 103's only manga content is the opening of ch 173\"; \"opening\" is a scrap word at the list's edge, so few_pages; ch 173 is properly adapted at ep 109; no END anchor per the note"
   },
   {
    "episode": 109,
@@ -360,7 +360,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 103 takes only \"173 (opening beat only — partial)\", a scrap; ch 173 stays whole here."
+   "remark": "ep 103 takes only \"173 (opening beat only — partial)\", a scrap, so 173 stays whole here; note: \"Ch 173 is properly adapted at ep 109\""
   },
   {
    "episode": 116,
@@ -381,20 +381,20 @@
     },
     {
      "chapter": 183,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Kyle/Jill resolution",
      "read_from": "182-183"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 117 takes \"183 (closing scene only; ...)\", a scrap; ch 183 stays whole here. Stored note says ep 116 takes the Kyle/Jill resolution."
+   "remark": "settled: 183 is partially_adapted, not whole: a note's words count as the entry's ('ch 7 is split' is partially_adapted) and set a bare entry, which ep 117's scrap ('closing scene only') would not; note: 'Ch 183 'Kyle's Shout' is split: ep 116 takes the Kyle/Jill resolution, ep 117 takes the chapter's closing Riou/Rodeux scene'."
   },
   {
    "episode": 117,
@@ -411,12 +411,12 @@
      "work": null,
      "volume": null,
      "note": "closing scene only; ch 183 is otherwise adapted at ep 116",
-     "read_from": "183 (closing scene only"
+     "read_from": "183 (closing scene only; ch 183 is otherwise adapted at ep 116)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: \"ep 117 takes the chapter's closing Riou/Rodeux scene\"; \"closing\" is a scrap word at the edge, so few_pages"
   },
   {
    "episode": 136,
@@ -444,13 +444,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "207 partial — its opening pages only: the return-device room and the 28-character keypad; finished at ep 137",
-     "read_from": "207 (207 partial — its opening pages only"
+     "note": "its opening pages only; finished at ep 137",
+     "read_from": "207 (207 partial — its opening pages only: the return-device room and the 28-character keypad; finished at ep 137)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 137: \"207 opens at ep 136 and is completed here\". Stored note: pp. 1-2 here."
+   "remark": "note: \"ep 136's closing scene animates its opening pages\"; \"opening pages\" is a scrap word at the list's last entry; ep 137's \"207 opens at ep 136 and is completed here\""
   },
   {
    "episode": 137,
@@ -466,8 +466,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "207 opens at ep 136 and is completed here",
-     "read_from": "207-208 (207 opens at ep 136 and is completed here"
+     "note": "opens at ep 136 and is completed here",
+     "read_from": "207-208 (207 opens at ep 136 and is completed here; 208 ends on the double-page spread of Faudo rising)"
     },
     {
      "chapter": 208,
@@ -478,13 +478,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ends on the double-page spread of Faudo rising",
      "read_from": "207-208 (207 opens at ep 136 and is completed here; 208 ends on the double-page spread of Faudo rising)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Own words call 207 completed here (partial); ep 136 takes only its opening pages."
+   "remark": "207 \"completed here\" reads as finished-from-ep-136, partially_adapted; ep 136 takes only opening pages (pp. 1-2 per this ep's note); note: \"ep 136's closing scene animates pp. 1-2, ep 137 carries the rest\""
   },
   {
    "episode": 139,
@@ -500,7 +500,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "pp. 2-10 of 18 — first-time pages",
+     "note": "first-time pages; the schism is at p. 10",
      "read_from": "212 (pp. 2-10 of 18"
     }
    ],
@@ -511,7 +511,7 @@
     }
    ],
    "question": null,
-   "remark": "Ep 8 \"common 18\" is a page count, not a chapter."
+   "remark": "note: divergence note says ch 212 second half and 213-323 are never animated (chapters only a note names, not rows); 'partners' entry for ep 8 (common=[18]) looks like a packet artifact"
   }
  ]
 }

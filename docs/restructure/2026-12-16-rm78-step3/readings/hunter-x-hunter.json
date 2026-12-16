@@ -157,7 +157,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "7 just after stored END 6, partial; ep 7 has 7 (p.3-9, 12-19)."
+   "remark": null
   },
   {
    "episode": 7,
@@ -203,7 +203,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "8 just after stored END 7, partial. Note: 7 p.9-11 (graft) moved to ep 18, overlapping p.9 here; names only."
+   "remark": "Graft note on ep 7 (p.9-11 moved to filler ep 18) overlaps the entry's p.3-9 only at p.9; the entry's own pages are read as written. 8 (p.2-4) sits just after END 7: the boundary."
   },
   {
    "episode": 8,
@@ -249,7 +249,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "neighbor sentences: ep 7 \"7 (p.3-9, 12-19), 8 (p.2-4)\"; ep 9 \"10 (p.11-19), 11\""
+   "remark": null
   },
   {
    "episode": 9,
@@ -283,7 +283,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "neighbor sentences: ep 8 \"8 (p.5-19), 9, 10 (p.1-10)\""
+   "remark": null
   },
   {
    "episode": 10,
@@ -327,7 +327,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "neighbor sentences: ep 12 \"13 (p.18-19), 14\""
+   "remark": null
   },
   {
    "episode": 12,
@@ -361,7 +361,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "13 just before stored START 14, partial."
+   "remark": "13 (p.18-19) sits just before START 14: the boundary, split with ep 11's 13 (p.2-18)."
   },
   {
    "episode": 13,
@@ -407,7 +407,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "17 just after stored END 16, partial."
+   "remark": null
   },
   {
    "episode": 14,
@@ -477,7 +477,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "neighbor sentences: ep 13 \"15 (p.2-19), 16, 17 (p.1-3)\"; ep 15 \"19 (p.11-19), 20 (p.2-14)\""
+   "remark": null
   },
   {
    "episode": 15,
@@ -511,7 +511,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "neighbor sentences: ep 14 \"17 (p.4-19), 18 (p.1, 3-19), 19 (p.1, 3-10)\"; ep 16 \"20 (p.15-19), 21 (p.1-18)\""
+   "remark": null
   },
   {
    "episode": 16,
@@ -545,7 +545,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "20 just before stored 21, partial."
+   "remark": null
   },
   {
    "episode": 17,
@@ -579,7 +579,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "21 just before stored 22, partial. Note: 22 p.18-19 lot drawing moved to ep 21 (p.18 overlap named)."
+   "remark": "21 (p.19) sits just before START 22: the boundary. note: 'Fourth Phase lot drawing moved from outside Trick Tower (end of ch 22) to the ship' is ch 22 p.18-19, which ep 21's list holds; this list's 22 (p.2-18) is read as written."
   },
   {
    "episode": 21,
@@ -661,7 +661,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "22 just before stored START 23 and 25 just after END 24, partial."
+   "remark": "22 (p.18-19) just before START 23 and 25 (p.10) just after END 24 are the boundary. note: 'Fourth Phase lot drawing moved ... to the ship en route to Zevil Island, after the wholly original island-hotel/storm arc' describes the 22 (p.18-19) piece, which sits at the run's edge, so it is read as the boundary (partially_adapted), not a moved scene."
   },
   {
    "episode": 22,
@@ -719,7 +719,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note on the episode: graft 26 (p.4-5); neighbor sentences: ep 21 \"22 (p.18-19), 23 (p.1, 4-19), 24 (p.1, 3-19), 25 (p.10)\"; ep 24 \"26 (p.4-5), 28 (p.19), 29 (p.2-19), 30 (p.2-16)\""
+   "remark": "note: 'two pages of ch 26 relocated into ep 24': the entry's pages (2-3, 6-19) already leave out p.4-5."
   },
   {
    "episode": 23,
@@ -765,7 +765,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "neighbor sentences: ep 24 \"26 (p.4-5), 28 (p.19), 29 (p.2-19), 30 (p.2-16)\""
+   "remark": null
   },
   {
    "episode": 24,
@@ -781,7 +781,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "two pages relocated into ep 24",
+     "note": "relocated from ch 26",
      "read_from": "26 (p.4-5)"
     },
     {
@@ -823,7 +823,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "26 p.4-5 is far from the 28-30 run and the note calls it relocated (graft): moved scene. 28 just before stored START 29: partial."
+   "remark": "note: 'two pages of ch 26 relocated into ep 24' sets 26 (p.4-5) as a moved scene (it is also away from the run 29-30). 28 (p.19) sits just before START 29: the boundary."
   },
   {
    "episode": 25,
@@ -869,7 +869,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "30 just before and 32 just after stored 31, partial."
+   "remark": "30 (p.16-19) just before START 31 and 32 (p.1-2) just after END 31 are the boundary."
   },
   {
    "episode": 26,
@@ -903,7 +903,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "33 just after stored 32, partial."
+   "remark": "33 (p.1-3) just after END 32: the boundary; ep 27 and 28 give 33 as p.4-8 and p.9-19."
   },
   {
    "episode": 27,
@@ -931,7 +931,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ch 35 recap resolution placed here",
      "read_from": "35 (p.13, 16)"
     },
     {
@@ -943,13 +943,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ch 35 recap resolution placed here",
      "read_from": "35 (p.13, 16)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "moved_scene: chapter(s) 35 lie outside the stored START-END 33-33; note on the episode: rearranged 33-35; neighbor sentences: ep 26 \"32 (p.3-19), 33 (p.1-3)\"; ep 28 \"33 (p.9-19), 34 (p.1-15)\"; ep 29 \"34 (p.15-19), 35 (p.2-13, 17-19)\"; ep 30 \"35 (p.14-15), 36 (p.2-19), 37 (p.2-15, 18-19)\""
+   "remark": "note: 'Kurapika vs Hisoka (manga: declared ch 33 p.4-8, resolved only in Satotz's recap ch 35) fought first' puts the ch 35 pieces (p.13, 16) here, away from the run START 33 END 33: moved_scene."
   },
   {
    "episode": 28,
@@ -983,7 +983,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note on the episode: rearranged 33-35; neighbor sentences: ep 27 \"33 (p.4-8), 35 (p.13, 16)\"; ep 29 \"34 (p.15-19), 35 (p.2-13, 17-19)\"; ep 26 \"32 (p.3-19), 33 (p.1-3)\""
+   "remark": null
   },
   {
    "episode": 29,
@@ -1029,7 +1029,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "34 just before stored 35, partial."
+   "remark": "34 (p.15-19) just before START 35: the boundary, split with ep 28's 34 (p.1-15)."
   },
   {
    "episode": 30,
@@ -1087,7 +1087,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "35 just before stored START 36, partial."
+   "remark": "35 (p.14-15) just before START 36: the boundary."
   },
   {
    "episode": 36,
@@ -1121,7 +1121,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "44 just after stored END 43, partial."
+   "remark": "44 p.1-9 sits just after END 43: the boundary."
   },
   {
    "episode": 41,
@@ -1215,7 +1215,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note on the episode: rearranged 53-63; neighbor sentences: ep 42 \"62 (p.7-), 55 (part), 63 (part)\"; ep 43 \"56-58 (extortion-trio backtrack)\"; ep 44 \"59 + 63 (60-62 in eps 41-42)\""
+   "remark": "The list jumps from 56 to 60 (57-59 are in eps 43-44). note: 'ep 41 = 53-55(part) + 56(part) + 60-61 + 62 p.1-6' agrees with the entries."
   },
   {
    "episode": 42,
@@ -1243,7 +1243,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ability flashback",
      "read_from": "55 (part)"
     },
     {
@@ -1261,7 +1261,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "moved_scene: chapter(s) 55 lie outside the stored START-END 62-63; note on the episode: rearranged 53-63; neighbor sentences: ep 41 \"53-54, 55 (part), 56 (part), 60-61, 62 (p.1-6)\"; ep 44 \"59 + 63 (60-62 in eps 41-42)\""
+   "remark": "note: 'ep 42 = 62(rest) + 55 ability-flashback + 63(part)': 55 (part) is the flashback piece, away from the run START 62 END 63, so moved_scene. Ep 41 also holds 55 (part); the words do not say this flashback re-shows material ep 41 adapted, so reshown is false."
   },
   {
    "episode": 43,
@@ -1270,14 +1270,14 @@
    "rows": [
     {
      "chapter": 56,
-     "extent": "whole",
+     "extent": "few_pages",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "extortion-trio backtrack",
+     "note": "56(tail)",
      "read_from": "56-58 (extortion-trio backtrack)"
     },
     {
@@ -1307,7 +1307,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note on the episode: rearranged 53-63; neighbor sentences: ep 41 \"53-54, 55 (part), 56 (part), 60-61, 62 (p.1-6)\""
+   "remark": "settled: 56 is few_pages, as the second reading has it, by 'a note's words count as the entry's words do' and 'a scrap, from words only' (a tail at the list's first entry); 'backtrack' is an order word and sizes nothing; note: 'eps 43-44 backtrack to 56(tail)-58'. Ep 41's 56 (part) is another episode's share and changes nothing here."
   },
   {
    "episode": 44,
@@ -1328,14 +1328,14 @@
     },
     {
      "chapter": 63,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "63(rest)",
      "read_from": "63 (60-62 in eps 41-42)"
     }
    ],
@@ -1354,7 +1354,7 @@
     }
    ],
    "question": null,
-   "remark": "60-62 are the words of the entry itself (\"60-62 in eps 41-42\"); 63 bare here, ep 42 has \"63 (part)\"; note on the episode: rearranged 53-63; neighbor sentences: ep 42 \"62 (p.7-), 55 (part), 63 (part)\"; ep 41 \"53-54, 55 (part), 56 (part), 60-61, 62 (p.1-6)\""
+   "remark": "settled: 63 is partially_adapted, as the second reading has it, by 'a note's words count as the entry's words do' (a bare entry set by a note's explicit 'rest'); note: 'eps 43-44 backtrack to ... 59 + 63(rest)'. Ep 42 holds 63 (part). 60-62 left out by the sentence's own words."
   },
   {
    "episode": 45,
@@ -1363,32 +1363,32 @@
    "rows": [
     {
      "chapter": 83,
-     "extent": "partially_adapted",
+     "extent": "moved_scene",
      "pages_from": 4,
      "pages_to": 11,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "grafted",
      "read_from": "83 (p.4-11, 16-18)"
     },
     {
      "chapter": 83,
-     "extent": "partially_adapted",
+     "extent": "moved_scene",
      "pages_from": 16,
      "pages_to": 18,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "grafted",
      "read_from": "83 (p.4-11, 16-18)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "note on the episode: graft 83 (p.4-11, 16-18); neighbor sentences: ep 56 \"80 (p.18-19), 81, 82, 83, 84\""
+   "remark": "settled: both rows moved_scene, as the second reading has them, by 'a note's words count as the entry's words do' and rule 3 (a piece the words call a graft is a moved_scene wherever it sits); note: 'ch 83 p.4-11, 16-18 grafted into ep 45 with original training and the anime-original Melody train meeting'. Ep 56 adapts 83 in its main-line place."
   },
   {
    "episode": 47,
@@ -1422,7 +1422,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "neighbor sentences: ep 48 \"66 (p.13-18), 67, 68 (p.1-3)\""
+   "remark": null
   },
   {
    "episode": 48,
@@ -1468,7 +1468,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "68 just after stored END 67, partial."
+   "remark": "68 (p.1-3) sits just after END 67: the boundary; ep 49 gives 68 (p.4-19)."
   },
   {
    "episode": 49,
@@ -1502,7 +1502,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "neighbor sentences: ep 48 \"66 (p.13-18), 67, 68 (p.1-3)\""
+   "remark": null
   },
   {
    "episode": 50,
@@ -1530,13 +1530,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "graft",
+     "note": null,
      "read_from": "72 (p.1-3, graft)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "moved_scene: chapter(s) 72 lie outside the stored START-END 70-70; note on the episode: graft 72 (p.1-3); neighbor sentences: ep 51 \"71, 72\""
+   "remark": "note: 'opening 3 pages of ch 72 (Troupe intro) pulled ahead into ep 50's close, then ch 72 adapted in full in ep 51' agrees with the entry's graft word: moved_scene."
   },
   {
    "episode": 51,
@@ -1570,7 +1570,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note on the episode: graft 72 (p.1-3); neighbor sentences: ep 50 \"70, 72 (p.1-3, graft)\""
+   "remark": "Ep 50 takes only 72 (p.1-3, graft), a scrap; 72 stays whole here. note: 'ch 72 adapted in full in ep 51'."
   },
   {
    "episode": 53,
@@ -1616,7 +1616,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note on the episode: partial 76-80; neighbor sentences: ep 54 \"76 (p.19), 77, 78, 79 (p.1-6), 80 (p.1)\""
+   "remark": "note: '77 p.1-6 previewed in ep 53 then re-adapted whole in ep 54'; this list's own adaptation is 77 (p.1-6), read as written."
   },
   {
    "episode": 54,
@@ -1637,14 +1637,14 @@
     },
     {
      "chapter": 77,
-     "extent": "partially_adapted",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "p.1-6 previewed in ep 53 then re-adapted whole",
      "read_from": "77"
     },
     {
@@ -1686,7 +1686,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "77 is split at the boundary: ep 53 (75, 76 (p.1-18), 77 (p.1-6)) gives pages 1-6 of it, so partial here by the split rule (pages null); the stored note says 77 is re-adapted whole in ep 54, which the rule does not take: a researcher may want it whole. 76 and 80 are just outside stored 77-79, partial."
+   "remark": "settled: 77 is whole, as neither reading has it: whole by 'a note's words count as the entry's words do' (a bare entry set by the note's explicit 'whole', over the boundary split the first reading used), and reshown false by 'not re-shown: a chapter adapted here of which a part was shown earlier' (the second reading's reshown and first_episode 53 fall); note: '77 p.1-6 previewed in ep 53 then re-adapted whole in ep 54'. 76 (p.19) and 80 (p.1) sit at the edges of START 77 to END 79."
   },
   {
    "episode": 55,
@@ -1720,7 +1720,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note on the episode: partial 76-80; neighbor sentences: ep 54 \"76 (p.19), 77, 78, 79 (p.1-6), 80 (p.1)\"; ep 56 \"80 (p.18-19), 81, 82, 83, 84\""
+   "remark": "note: '79 split p.1-6/p.6-19 across 54-55; 80 split p.1 / p.3-17 / p.18-19 across 54-56' agrees with the entries."
   },
   {
    "episode": 56,
@@ -1749,7 +1749,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "81, 82, 83, 84"
+     "read_from": "81"
     },
     {
      "chapter": 82,
@@ -1761,7 +1761,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "81, 82, 83, 84"
+     "read_from": "82"
     },
     {
      "chapter": 83,
@@ -1773,7 +1773,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "81, 82, 83, 84"
+     "read_from": "83"
     },
     {
      "chapter": 84,
@@ -1785,12 +1785,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "81, 82, 83, 84"
+     "read_from": "84"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "80 just before stored START 81, partial. 83 (p.4-11, 16-18) is also in ep 45 as a graft; named only."
+   "remark": "80 (p.18-19) just before START 81: the boundary. note: 'ch 83 adapted in mainline position here; its p.4-11, 16-18 were pre-grafted into ep 45': 83 stays whole; the overlap is ep 45's graft."
   },
   {
    "episode": 57,
@@ -1807,7 +1807,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "85, 86, 87, 88"
+     "read_from": "85"
     },
     {
      "chapter": 86,
@@ -1819,7 +1819,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "85, 86, 87, 88"
+     "read_from": "86"
     },
     {
      "chapter": 87,
@@ -1831,7 +1831,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "85, 86, 87, 88"
+     "read_from": "87"
     },
     {
      "chapter": 88,
@@ -1843,7 +1843,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "85, 86, 87, 88"
+     "read_from": "88"
     },
     {
      "chapter": 89,
@@ -1860,7 +1860,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "89 just after stored END 88, partial; ep 58 starts at 89 bare."
+   "remark": "89 (p.1-2) just after END 88: the boundary; ep 58 has 89 bare, a scrap elsewhere changes nothing there."
   },
   {
    "episode": 58,
@@ -1894,7 +1894,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "neighbor sentences: ep 57 \"85, 86, 87, 88, 89 (p.1-2)\""
+   "remark": "Ep 57 takes only 89 (p.1-2), a scrap; 89 stays whole here."
   },
   {
    "episode": 60,
@@ -1940,7 +1940,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "neighbor sentences: ep 61 \"96 (p.7-15), 97, 98 (p.1-13)\""
+   "remark": "96 (p.1-6) is the split with ep 61's 96 (p.7-15)."
   },
   {
    "episode": 61,
@@ -1986,7 +1986,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "neighbor sentences: ep 60 \"94, 95, 96 (p.1-6)\"; ep 62 \"98 p.13-19, 99-101 + graft 102 p.16-18\""
+   "remark": null
   },
   {
    "episode": 62,
@@ -2051,12 +2051,12 @@
      "work": null,
      "volume": null,
      "note": "graft",
-     "read_from": "102 p.16-18"
+     "read_from": "graft 102 p.16-18"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "102 p.16-18 is called a graft and sits after the run: moved scene."
+   "remark": "'graft 102 p.16-18' is a graft word on a chapter after END 101: moved_scene. 98 p.13-19 overlaps ep 61's 98 (p.1-13) at p.13 only."
   },
   {
    "episode": 70,
@@ -2194,7 +2194,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note on the episode: rearranged 142-145; neighbor sentences: ep 80 \"142 (tail — Jispa's death), 143, 144, 145 (tail), 146, 147, 148\""
+   "remark": "The list jumps from 142 to 144 and 145 (143 is in ep 80). note: 'ep 79 collects the badlands training from ch 142, 144 and 145 ... leaving ch 143 (Countdown) and ch 144's Release massacre to open ep 80' agrees with the three (part) entries; 143 is named only by the note and adds no row."
   },
   {
    "episode": 80,
@@ -2227,19 +2227,19 @@
     },
     {
      "chapter": 144,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "'Release' massacre",
      "read_from": "144"
     },
     {
      "chapter": 145,
-     "extent": "few_pages",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -2288,7 +2288,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note on the episode: rearranged 142-145; neighbor sentences: ep 79 \"140, 141, 142 (part), 144 (part), 145 (part)\""
+   "remark": "settled: 144 is partially_adapted, as the second reading has it, by 'a note's words count as the entry's words do' (the note gives ep 80 only a part of 144, ep 79 holds 144 (part)); note: 'leaving ch 143 (Countdown) and ch 144's 'Release' massacre to open ep 80'; 145 (tail) is partially_adapted by 'a scrap, from words only' (the edge is the list's first or last entry, and 145 is mid-list, so 'tail' is a part word, not a scrap)."
   },
   {
    "episode": 82,
@@ -2352,13 +2352,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "part — through Killua's sumo win over Bopobo and the walk to the lighthouse",
+     "note": "through Killua's sumo win over Bopobo and the walk to the lighthouse",
      "read_from": "156 (part — through Killua's sumo win over Bopobo and the walk to the lighthouse)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "neighbor sentences: ep 83 \"156 (part), 157, 158, 159, 160 (part — the Tsezguerra alliance and the sports list)\""
+   "remark": null
   },
   {
    "episode": 83,
@@ -2422,13 +2422,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "part — the Tsezguerra alliance and the sports list",
+     "note": "the Tsezguerra alliance and the sports list",
      "read_from": "160 (part — the Tsezguerra alliance and the sports list)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "neighbor sentences: ep 82 \"152, 153, 154, 155, 156 (part — through Killua's sumo win over Bopobo and the walk to the lighthouse)\"; ep 84 \"160 (part — Bopobo's revolt and death), 161, 162, 163 (part)\""
+   "remark": "First and last entries' (part) words and the neighbors' (part) shares agree at the boundary chapters."
   },
   {
    "episode": 84,
@@ -2444,7 +2444,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "part — Bopobo's revolt and death",
+     "note": "Bopobo's revolt and death",
      "read_from": "160 (part — Bopobo's revolt and death)"
     },
     {
@@ -2486,7 +2486,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "neighbor sentences: ep 83 \"156 (part), 157, 158, 159, 160 (part — the Tsezguerra alliance and the sports list)\"; ep 85 \"163 (part), 164, 165, 166 (part — through Killua's hands being revealed)\""
+   "remark": "First and last entries' (part) words and the neighbors' (part) shares agree at the boundary chapters."
   },
   {
    "episode": 85,
@@ -2538,13 +2538,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "part — through Killua's hands being revealed",
+     "note": "through Killua's hands being revealed",
      "read_from": "166 (part — through Killua's hands being revealed)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "neighbor sentences: ep 84 \"160 (part — Bopobo's revolt and death), 161, 162, 163 (part)\"; ep 86 \"166 (part), 167, 168, 169 (part — Razor's answer about Ging, Hisoka's exit, Genthru's call)\""
+   "remark": "First and last entries' (part) words and the neighbors' (part) shares agree at the boundary chapters."
   },
   {
    "episode": 86,
@@ -2596,13 +2596,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "part — Razor's answer about Ging, Hisoka's exit, Genthru's call",
+     "note": "Razor's answer about Ging, Hisoka's exit, Genthru's call",
      "read_from": "169 (part — Razor's answer about Ging, Hisoka's exit, Genthru's call)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "neighbor sentences: ep 85 \"163 (part), 164, 165, 166 (part — through Killua's hands being revealed)\"; ep 87 \"169 (part), 170, 171, 172, 173\""
+   "remark": "First and last entries' (part) words and the neighbors' (part) shares agree at the boundary chapters."
   },
   {
    "episode": 87,
@@ -2672,7 +2672,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "neighbor sentences: ep 86 \"166 (part), 167, 168, 169 (part — Razor's answer about Ging, Hisoka's exit, Genthru's call)\""
+   "remark": null
   },
   {
    "episode": 90,
@@ -2718,7 +2718,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "neighbor sentences: ep 91 \"181 (part), 182, 183 (part — through the quiz announcement and the cloaked man disarming Genthru's Countdown)\""
+   "remark": null
   },
   {
    "episode": 91,
@@ -2758,13 +2758,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "part — through the quiz announcement and the cloaked man disarming Genthru's Countdown",
+     "note": "through the quiz announcement and the cloaked man disarming Genthru's Countdown",
      "read_from": "183 (part — through the quiz announcement and the cloaked man disarming Genthru's Countdown)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "neighbor sentences: ep 90 \"179, 180, 181 (part)\"; ep 92 \"183 (part), 184, 185 p.1-11\""
+   "remark": "First and last entries' (part) words and the neighbors' (part) shares agree at the boundary chapters."
   },
   {
    "episode": 92,
@@ -2810,7 +2810,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "neighbor sentences: ep 91 \"181 (part), 182, 183 (part — through the quiz announcement and the cloaked man disarming Genthru's Countdown)\""
+   "remark": "First and last entries' (part) words and the neighbors' (part) shares agree at the boundary chapters."
   }
  ]
 }

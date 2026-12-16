@@ -28,7 +28,7 @@
      "work": null,
      "volume": null,
      "note": "pp 15-16 relocated to after the credits",
-     "read_from": "ch 24 pp 1-16 with pp 15-16 relocated to after the credits"
+     "read_from": "ch 24 pp 1-16"
     },
     {
      "chapter": 25,
@@ -51,18 +51,18 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "of 16",
+     "note": null,
      "read_from": "ch 26 pp 1-11 of 16"
     }
    ],
    "left_out": [
     {
      "chapter": 16,
-     "why": "a page count (pp 1-11 of 16 pages)"
+     "why": "a page count (pp 1-16, 1-11 of 16), not a chapter"
     }
    ],
    "question": null,
-   "remark": "Ch 24 pp 15-16 are moved within the episode (after the credits) but stay inside 23-26; kept as one row of pp 1-16 as the sentence writes it."
+   "remark": "Pages as written; ch 24 pp 15-16 moved within this episode (note: \"moved from immediately after Mitty's release to a post-credits scene at the end of the episode\"), so one row."
   }
  ]
 }

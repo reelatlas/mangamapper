@@ -1,39 +1,39 @@
 {
-  "series_id": "noragami",
-  "lists": [
+ "series_id": "noragami",
+ "lists": [
+  {
+   "episode": 10,
+   "sentence": "9 (part), 12 (part)",
+   "outcome": "rows",
+   "rows": [
     {
-      "episode": 10,
-      "sentence": "9 (part), 12 (part)",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 9,
-          "extent": "partially_adapted",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "9 (part)"
-        },
-        {
-          "chapter": 12,
-          "extent": "partially_adapted",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "12 (part)"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": "Chapters 10-11 inside stored START 9 to END 12 are not named by the sentence."
+     "chapter": 9,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "9 (part)"
+    },
+    {
+     "chapter": 12,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "12 (part)"
     }
-  ]
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  }
+ ]
 }

@@ -33,7 +33,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+   "remark": "ch 2 sits just after END 1; note: \"the tail of ch 2 is ep 2's\""
   },
   {
    "episode": 2,
@@ -229,7 +229,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+   "remark": null
   },
   {
    "episode": 6,
@@ -275,7 +275,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+   "remark": null
   },
   {
    "episode": 7,
@@ -379,7 +379,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+   "remark": null
   },
   {
    "episode": 9,
@@ -425,7 +425,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+   "remark": null
   },
   {
    "episode": 12,
@@ -477,13 +477,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Xiaomei's narrator interlude moved earlier into ep 12",
      "read_from": "31 (p.1-3)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 31 p.1-3 sits past stored END 27-29 and the note calls it Xiaomei interlude moved earlier into this ep: moved_scene. Ep 13 lists 30-32 bare."
+   "remark": "note: \"Xiaomei's narrator interlude that opens ch 31 is moved earlier into ep 12\"; ch 31 is away from the run 27-29 (ch 30 skipped)"
   },
   {
    "episode": 13,
@@ -529,7 +529,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 12 takes only p.1-3 of ch 31 (a scrap elsewhere); ch 31 stays whole here."
+   "remark": "ch 31 p.1-3 is shown in ep 12 (a scrap there); the list reads as written"
   },
   {
    "episode": 14,
@@ -691,7 +691,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+   "remark": null
   },
   {
    "episode": 17,
@@ -819,7 +819,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+   "remark": "note: rearranged 48: \"ep 18 adapts ch 48 p.2-16 and its final page p.20; the p.17-19 slice is deferred to ep 19\""
   },
   {
    "episode": 19,
@@ -877,7 +877,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+   "remark": null
   },
   {
    "episode": 20,
@@ -969,7 +969,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+   "remark": "note: \"the tail of ch 71 is ep 27's\""
   },
   {
    "episode": 27,
@@ -1073,7 +1073,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: \"ep 29 pulls ch 80 p.14-18 forward; ep 30 then adapts p.2-13 followed by p.19-20\"; ch 80 sits just after END 79"
   },
   {
    "episode": 30,
@@ -1235,7 +1235,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+   "remark": null
   },
   {
    "episode": 38,
@@ -1293,7 +1293,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+   "remark": null
   },
   {
    "episode": 39,
@@ -1513,7 +1513,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+   "remark": null
   },
   {
    "episode": 44,
@@ -1559,7 +1559,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+   "remark": null
   },
   {
    "episode": 48,
@@ -1663,7 +1663,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+   "remark": null
   },
   {
    "episode": 50,
@@ -1709,7 +1709,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: abridged: \"ch 138's last page and ch 139 p.2-18 ... are not adapted\"; ep 50 \"adds anime-original battle beats\""
   }
  ]
 }

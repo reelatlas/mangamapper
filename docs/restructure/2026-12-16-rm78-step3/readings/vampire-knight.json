@@ -27,13 +27,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "continues into ep 5",
-     "read_from": "5 partial"
+     "note": "5 partial, continues into ep 5",
+     "read_from": "5 (5 partial, continues into ep 5)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 5 begins '5 (tail)-7'."
+   "remark": "ep 5 follows with \"5 (tail)-7 (7 partial)\""
   },
   {
    "episode": 5,
@@ -49,7 +49,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail",
      "read_from": "5 (tail)"
     },
     {
@@ -62,7 +62,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "5 (tail)-7"
+     "read_from": "5 (tail)-7 (7 partial)"
     },
     {
      "chapter": 7,
@@ -73,13 +73,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "7 partial",
      "read_from": "7 (7 partial)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 4 has 5 as '5 partial, continues into ep 5'; ep 6 starts '7 (tail)'."
+   "remark": "ch 5 opening is the tail of the chapter ep 4 began (\"5 partial, continues into ep 5\"); 6 is bare inside the span"
   },
   {
    "episode": 6,
@@ -95,7 +95,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail",
      "read_from": "7 (tail)"
     },
     {
@@ -125,7 +125,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "ch 8 inside the span; the 7 tail follows ep 5's \"7 partial\""
   },
   {
    "episode": 9,
@@ -153,8 +153,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "15 partial"
+     "note": "15 partial",
+     "read_from": "15 (15 partial)"
     }
    ],
    "left_out": [],
@@ -175,7 +175,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail",
      "read_from": "15 (tail)"
     },
     {
@@ -227,7 +227,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 14 re-treads 21 ('recap sliver') and 22 ('partial re-tread: Maria wakes'); the stored note says the ep 14 opener re-treads the aftermath of 21-22. Written as this list's own words say."
+   "remark": "note: partial note 21-22 \"Guilty opener (ep 14) re-treads the chs 21-22 aftermath\" describes ep 14's share; ep 14 gives \"21 (recap sliver), 22 (partial re-tread: Maria wakes), 24\": a scrap and a far-off part elsewhere, which change nothing here."
   },
   {
    "episode": 14,
@@ -240,10 +240,10 @@
      "pages_from": null,
      "pages_to": null,
      "reshown": true,
-     "first_episode": 13,
+     "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "recap sliver",
      "read_from": "21 (recap sliver)"
     },
     {
@@ -252,7 +252,7 @@
      "pages_from": null,
      "pages_to": null,
      "reshown": true,
-     "first_episode": 13,
+     "first_episode": null,
      "work": null,
      "volume": null,
      "note": "partial re-tread: Maria wakes",
@@ -273,7 +273,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "21 is outside stored START 22 to END 24 but is a recap sliver (a scrap by its words), so few_pages. 23 is ep 16's."
+   "remark": "note: \"Guilty opener (ep 14) re-treads the chs 21-22 aftermath (Maria wakes, Zero's dream) before adapting ch 24\". 21 and 22 re-shown from ep 13 (episode not named in the words). Ch 23 is not named (ep 16 holds it)."
   },
   {
    "episode": 18,
@@ -301,7 +301,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "31 partial",
      "read_from": "31 partial"
     }
    ],
@@ -323,7 +323,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail",
      "read_from": "31 (tail)"
     },
     {
@@ -341,7 +341,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored note says ch 32 is never adapted by any episode; the sentence does not name 32."
+   "remark": "note: abridged note on 32 says \"ch 32 'The Make-Believe Sandbox' is never adapted by any episode\"; ch 32 is not in the sentence."
   },
   {
    "episode": 20,
@@ -369,7 +369,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "35 partial",
      "read_from": "35 partial"
     }
    ],
@@ -391,7 +391,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail",
      "read_from": "35 (tail)"
     },
     {
@@ -414,48 +414,11 @@
   {
    "episode": 25,
    "sentence": "41-43 (partial/rearranged: Artemis scythe ch 41, battle ch 42, senate destruction ch 43 grafted in)",
-   "outcome": "rows",
-   "rows": [
-    {
-     "chapter": 41,
-     "extent": "partially_adapted",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "partial/rearranged",
-     "read_from": "Artemis scythe ch 41"
-    },
-    {
-     "chapter": 42,
-     "extent": "partially_adapted",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "partial/rearranged",
-     "read_from": "battle ch 42"
-    },
-    {
-     "chapter": 43,
-     "extent": "moved_scene",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "grafted in",
-     "read_from": "senate destruction ch 43 grafted in"
-    }
-   ],
+   "outcome": "needs_research",
+   "rows": [],
    "left_out": [],
-   "question": null,
-   "remark": "'partial/rearranged' stands before the three chapters; read as applying to 41 and 42, 43 a graft (moved_scene) by its words. Sean's eye on whether 41-42 are all partial."
+   "question": "Entry: '41-43 (partial/rearranged: Artemis scythe ch 41, battle ch 42, senate destruction ch 43 grafted in)'; note: 'climax compresses/rearranges chs 41-46'. Are 41 and 42 each adapted whole, shortened, or only in part (the Artemis scythe, the battle), and is 43 only the senate-destruction scene grafted into the battle?",
+   "remark": "settled: research, not the first reading's rows: the entry's 'partial' would sit on the last chapter of the span (words after a plain span), yet the colon gives each chapter a description, and the note's explicit 'compresses' (a shortened word) on the same chapters disagrees with 'partial' (entry against note, both explicit); note: 'climax compresses/rearranges chs 41-46 (senate destruction ch 43 grafted into ep 25 battle)'."
   },
   {
    "episode": 26,
@@ -472,7 +435,7 @@
      "work": null,
      "volume": null,
      "note": "heavily condensed",
-     "read_from": "44-46 (heavily condensed"
+     "read_from": "44-46"
     },
     {
      "chapter": 45,
@@ -484,7 +447,7 @@
      "work": null,
      "volume": null,
      "note": "heavily condensed",
-     "read_from": "44-46 (heavily condensed"
+     "read_from": "44-46"
     },
     {
      "chapter": 46,
@@ -496,25 +459,25 @@
      "work": null,
      "volume": null,
      "note": "heavily condensed",
-     "read_from": "44-46 (heavily condensed"
+     "read_from": "44-46"
     }
    ],
    "left_out": [
     {
      "chapter": 47,
-     "why": "named only as parallel to the near-anime-original final scene"
+     "why": "named only as parallel to the anime-original final scene; not adapted here"
     },
     {
      "chapter": 48,
-     "why": "named only as parallel to the near-anime-original final scene"
+     "why": "named only as parallel to the anime-original final scene; not adapted here"
     },
     {
      "chapter": 49,
-     "why": "named only as parallel to the near-anime-original final scene"
+     "why": "named only as parallel to the anime-original final scene; not adapted here"
     }
    ],
    "question": null,
-   "remark": null
+   "remark": "note: divergence 41-46 \"ep 26 final scene almost anime-original per ja.wikipedia (manga unfinished at broadcast), paralleling chs 47-49 outcomes\"; 47-49 are named only in the words, no rows."
   }
  ]
 }

@@ -27,13 +27,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Ciel-McMillan conversation moved to ep 49",
      "read_from": "69-70"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 49 has \"70 (one relocated scene)\" and the note says the Ciel-McMillan conversation of ch 70 moved from ep 48 to ep 49: ch 70 is split, partially_adapted here"
+   "remark": "note: \"ch70's Ciel-McMillan conversation is moved from ep48's block to ep49's opening\": a scene of 70 is taken out, so 70 is partially_adapted here; ep 49 names it \"one relocated scene\"."
   },
   {
    "episode": 49,
@@ -79,7 +79,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "70 is next to START 71 but the words say relocated (note: moved from ep 48 block), so a moved scene."
+   "remark": "note: \"the tail of ch 72 is ep 50's; END stays 71\". 70 sits before START and is a relocated scene."
   },
   {
    "episode": 50,
@@ -113,7 +113,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 49 has \"72 (p.1-5)\"; \"p.6-end\" read as from p.6"
+   "remark": null
   },
   {
    "episode": 51,
@@ -210,7 +210,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "78-80"
+     "read_from": "78-80 (ch80 all but its final pages)"
     },
     {
      "chapter": 79,
@@ -222,7 +222,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "78-80"
+     "read_from": "78-80 (ch80 all but its final pages)"
     },
     {
      "chapter": 80,
@@ -239,7 +239,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 54 has \"80 (final pages)\""
+   "remark": null
   },
   {
    "episode": 54,
@@ -273,7 +273,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ch 80 lies outside stored START-END 81-81; read as a scrap by its words; ep 53 has the rest"
+   "remark": null
   },
   {
    "episode": 55,
@@ -369,13 +369,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "opening pages: the German werewolf-forest prologue, as the closing/teaser scene",
+     "note": "opening pages: werewolf-forest prologue, closing/teaser scene",
      "read_from": "86 (opening pages: the German werewolf-forest prologue, as the closing/teaser scene)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "ch 86 lies outside stored START-END 85-85; ep 58 has 86 in full"
+   "remark": "note: \"ch85 standalone epilogue ... plus the ch86 werewolf-forest prologue as a season-ending teaser; ep58 restarts ch86 in full\"."
   },
   {
    "episode": 58,
@@ -421,7 +421,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 57 takes only the opening pages of 86 as a teaser"
+   "remark": "Ep 57 takes only the opening pages of 86 as a teaser (a scrap), so 86 stays whole here."
   },
   {
    "episode": 59,
@@ -569,7 +569,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "p.22 of ch 92 is also the last page of ep 61's stretch"
+   "remark": null
   },
   {
    "episode": 66,
@@ -603,7 +603,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "p.15 of ch 101 is also the first page of ep 67's stretch"
+   "remark": null
   },
   {
    "episode": 67,
@@ -649,7 +649,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 68 has \"103-104\" bare; the scrap of 103 here changes nothing there"
+   "remark": "note: \"C-part tease stops one page short of ch103's reaper-genealogy reveal\"; read as a scrap of 103 from \"opening page(s)\"."
   },
   {
    "episode": 68,
@@ -683,7 +683,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 67 takes only opening page(s) of 103"
+   "remark": "Ep 67 takes only the opening page(s) of 103 (a scrap), so 103 stays whole here."
   },
   {
    "episode": 69,
@@ -763,7 +763,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note: wiki.gg claims a single page of ch 109 was animated; not in the sentence"
+   "remark": "note: \"(+1 page of 109 per wiki.gg)\": the finale runs into ch108 and wiki.gg claims one page of ch109; it does not say 108 is partial, and 109 is only in the note, so no row."
   }
  ]
 }

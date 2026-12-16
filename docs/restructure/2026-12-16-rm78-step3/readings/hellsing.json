@@ -21,7 +21,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: \"front half ... is anime-original\" agrees."
   },
   {
    "episode": 6,
@@ -74,12 +74,12 @@
      "work": null,
      "volume": null,
      "note": "tail of 7",
-     "read_from": "tail of 7"
+     "read_from": "+ tail of 7"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "7 is outside stored START 8 to END 10; ep 5 has its first half."
+   "remark": "Ep 5 says 7 is its first half and concludes in ep 6; this list's own words give a tail, so few_pages. Ep 10 note on 10 (Jan Valentine's end rewritten) sizes nothing."
   },
   {
    "episode": 7,
@@ -96,7 +96,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "11-12"
+     "read_from": "11-12 (both partial)"
     },
     {
      "chapter": 12,
@@ -108,12 +108,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "11-12"
+     "read_from": "11-12 (both partial)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Notes say the anime-original duel recycles ch 5-6 beats from ep 3; the sentence names no 5-6, so no rows for them."
+   "remark": "Graft note on 5-6 (\"recycles Anderson-fight beats from Sword Dancer 2-3 ... no new chapter content\") names chapters only a note names: not a row. note: partial note on 11-12 agrees."
   },
   {
    "episode": 10,
@@ -129,13 +129,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "relocated: the succession flashback",
-     "read_from": "2 (Order 02 relocated"
+     "note": "Order 02 relocated: the succession flashback",
+     "read_from": "2 (Order 02 relocated: the succession flashback inside anime-original surgery framing)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Notes also say a prologue of Order 19 is transplanted; the sentence does not name 19, so no row."
+   "remark": "note: \"relocated to ep 10 as Integra's flashback\". The entry's own word is flashback inside anime-original framing, so a piece moved from its slot, not a whole chapter. Graft note on 19 (prologue, 1-2 pages) names a chapter only a note names: not a row."
   }
  ]
 }

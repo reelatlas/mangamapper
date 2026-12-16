@@ -1,205 +1,205 @@
 {
-  "series_id": "dragon-ball-z",
-  "lists": [
+ "series_id": "dragon-ball-z",
+ "lists": [
+  {
+   "episode": 17,
+   "sentence": "210 (p.1-4)",
+   "outcome": "rows",
+   "rows": [
     {
-      "episode": 17,
-      "sentence": "210 (p.1-4)",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 210,
-          "extent": "partially_adapted",
-          "pages_from": 1,
-          "pages_to": 4,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "210 (p.1-4)"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": "Eps 18 and 19 also list 210."
-    },
-    {
-      "episode": 18,
-      "sentence": "210",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 210,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "210"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": "Ep 17 takes only p.1-4 of 210, a scrap, so bare 210 stays whole; ep 19 also lists 210."
-    },
-    {
-      "episode": 19,
-      "sentence": "210-211",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 210,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "210-211"
-        },
-        {
-          "chapter": 211,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "210-211"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": "Eps 17 (p.1-4) and 18 also list 210."
-    },
-    {
-      "episode": 43,
-      "sentence": "246 (p.10-14)",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 246,
-          "extent": "partially_adapted",
-          "pages_from": 10,
-          "pages_to": 14,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "246 (p.10-14)"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": null
-    },
-    {
-      "episode": 100,
-      "sentence": "323 (p.1-11, altered form)",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 323,
-          "extent": "partially_adapted",
-          "pages_from": 1,
-          "pages_to": 11,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": "altered form",
-          "read_from": "323 (p.1-11, altered form)"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": "Ep 101 also lists 323."
-    },
-    {
-      "episode": 101,
-      "sentence": "323-324",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 323,
-          "extent": "partially_adapted",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "323-324"
-        },
-        {
-          "chapter": 324,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "323-324"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": "Ep 100's words: '323 (p.1-11, altered form)', pages that are not a scrap, so 323 is split here; pages left null."
-    },
-    {
-      "episode": 107,
-      "sentence": "329",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 329,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "329"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": "Ep 118 takes only p.11-14 of 329, a scrap, so bare 329 stays whole."
-    },
-    {
-      "episode": 118,
-      "sentence": "329 (p.11-14)",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 329,
-          "extent": "partially_adapted",
-          "pages_from": 11,
-          "pages_to": 14,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "329 (p.11-14)"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": "Ep 107 also lists 329."
+     "chapter": 210,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 4,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "210 (p.1-4)"
     }
-  ]
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "note: 'Kanzenshuu's ch-210 reverse index is eps 17/18/19 with disjoint ranges p.1-4 / p.5-9 / p.10-End'; 'The remainder of the episode ... is anime-original'."
+  },
+  {
+   "episode": 18,
+   "sentence": "210",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 210,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "210"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 17 gives '210 (p.1-4)', four pages, a scrap, so this bare 210 stays whole; ep 19 also lists 210 bare. Ep 17's note (not this list's) gives eps 18/19 as p.5-9 / p.10-End; no note on this episode, so it is not used."
+  },
+  {
+   "episode": 19,
+   "sentence": "210-211",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 210,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "210-211"
+    },
+    {
+     "chapter": 211,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "210-211"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 18 lists 210 bare and ep 17 gives 210 as p.1-4 (a scrap); 211 continues in ep 20 ('211'). Nothing here says a part."
+  },
+  {
+   "episode": 43,
+   "sentence": "246 (p.10-14)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 246,
+     "extent": "partially_adapted",
+     "pages_from": 10,
+     "pages_to": 14,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "246 (p.10-14)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "note: 'the episode adapts ch 246's last five pages'; the rest of the episode is anime-original."
+  },
+  {
+   "episode": 100,
+   "sentence": "323 (p.1-11, altered form)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 323,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 11,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "altered form",
+     "read_from": "323 (p.1-11, altered form)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "note: 'Kanzenshuu marks ch 323 p.1-11 as adapted in ALTERED FORM ... Nova Strike drives Goku underground'. Ep 101 lists '323-324'."
+  },
+  {
+   "episode": 101,
+   "sentence": "323-324",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 323,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "323-324"
+    },
+    {
+     "chapter": 324,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "323-324"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Split at the boundary: ep 100 gives '323 (p.1-11, altered form)', eleven pages."
+  },
+  {
+   "episode": 107,
+   "sentence": "329",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 329,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "329"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 118 gives '329 (p.11-14)', four pages, a scrap far off, so 329 stays whole here. Ep 118's note (not this list's) says ep 107 holds p.1-10; not used."
+  },
+  {
+   "episode": 118,
+   "sentence": "329 (p.11-14)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 329,
+     "extent": "partially_adapted",
+     "pages_from": 11,
+     "pages_to": 14,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "329 (p.11-14)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "note: 'roughly the first eighteen minutes have no chapter behind them'; 'Four of the chapter's fourteen pages'. Ep 107 lists '329' bare."
+  }
+ ]
 }

@@ -1,336 +1,336 @@
 {
-  "series_id": "detective-conan",
-  "lists": [
+ "series_id": "detective-conan",
+ "lists": [
+  {
+   "episode": 510,
+   "sentence": "624 (conclusion of the 622-624 arson case), 638 (opening of the 638-640 paper-airplane case)",
+   "outcome": "rows",
+   "rows": [
     {
-      "episode": 510,
-      "sentence": "624 (conclusion of the 622-624 arson case), 638 (opening of the 638-640 paper-airplane case)",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 624,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "624 (conclusion of the 622-624 arson case)"
-        },
-        {
-          "chapter": 638,
-          "extent": "partially_adapted",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": "opening of the 638-640 paper-airplane case",
-          "read_from": "638 (opening of the 638-640 paper-airplane case)"
-        }
-      ],
-      "left_out": [
-        {
-          "chapter": 622,
-          "why": "named only as the case the part belongs to: 622-624 arson case begun in ep 509"
-        },
-        {
-          "chapter": 623,
-          "why": "named only as the case the part belongs to: 622-624 arson case begun in ep 509"
-        },
-        {
-          "chapter": 639,
-          "why": "named only as the case the part belongs to: 638-640 case finished in ep 511"
-        },
-        {
-          "chapter": 640,
-          "why": "named only as the case the part belongs to: 638-640 case finished in ep 511"
-        }
-      ],
-      "question": null,
-      "remark": "Ep 511 says 638 is straddled with ep 510's B-part, so 638 is split here. Note says the A-part concludes the case begun in ep 509; 624 read whole."
+     "chapter": 624,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "conclusion of the 622-624 arson case",
+     "read_from": "624 (conclusion of the 622-624 arson case)"
     },
     {
-      "episode": 511,
-      "sentence": "638-640 (638 straddled with ep 510's B-part)",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 638,
-          "extent": "partially_adapted",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": "638 straddled with ep 510's B-part",
-          "read_from": "638-640 (638 straddled with ep 510's B-part)"
-        },
-        {
-          "chapter": 639,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "638-640 (638 straddled with ep 510's B-part)"
-        },
-        {
-          "chapter": 640,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "638-640 (638 straddled with ep 510's B-part)"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": null
-    },
-    {
-      "episode": 513,
-      "sentence": "628-629 (629 straddled with ep 514)",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 628,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "628-629 (629 straddled with ep 514)"
-        },
-        {
-          "chapter": 629,
-          "extent": "partially_adapted",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": "629 straddled with ep 514",
-          "read_from": "628-629 (629 straddled with ep 514)"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": null
-    },
-    {
-      "episode": 514,
-      "sentence": "629-630 (629 straddled with ep 513)",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 629,
-          "extent": "partially_adapted",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": "629 straddled with ep 513",
-          "read_from": "629-630 (629 straddled with ep 513)"
-        },
-        {
-          "chapter": 630,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "629-630 (629 straddled with ep 513)"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": null
-    },
-    {
-      "episode": 524,
-      "sentence": "654 (closing pages, grafted cold open — A12: neither START nor END), 635-636",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 654,
-          "extent": "few_pages",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": "closing pages, grafted cold open",
-          "read_from": "654 (closing pages, grafted cold open — A12: neither START nor END)"
-        },
-        {
-          "chapter": 635,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "635-636"
-        },
-        {
-          "chapter": 636,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "635-636"
-        }
-      ],
-      "left_out": [
-        {
-          "chapter": 12,
-          "why": "A12 is a rule id, not a chapter"
-        }
-      ],
-      "question": null,
-      "remark": "654 is outside START 635 to END 636; the words name closing pages (a scrap), which wins over moved_scene (step 2 before 3)."
-    },
-    {
-      "episode": 525,
-      "sentence": "637 (the static-electricity trick — the case's last file)",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 637,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "637 (the static-electricity trick — the case's last file)"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": null
-    },
-    {
-      "episode": 584,
-      "sentence": "706-708 (706 straddled with ep 583; 708 straddled with ep 585)",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 706,
-          "extent": "partially_adapted",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": "706 straddled with ep 583",
-          "read_from": "706-708 (706 straddled with ep 583; 708 straddled with ep 585)"
-        },
-        {
-          "chapter": 707,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "706-708 (706 straddled with ep 583; 708 straddled with ep 585)"
-        },
-        {
-          "chapter": 708,
-          "extent": "partially_adapted",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": "708 straddled with ep 585",
-          "read_from": "706-708 (706 straddled with ep 583; 708 straddled with ep 585)"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": null
-    },
-    {
-      "episode": 585,
-      "sentence": "708 (conclusion of the 705-708 purse-snatcher case, straddled with ep 584), 712 (opening of the Kirin's Horn case, straddled with ep 586)",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 708,
-          "extent": "partially_adapted",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": "straddled with ep 584",
-          "read_from": "708 (conclusion of the 705-708 purse-snatcher case, straddled with ep 584)"
-        },
-        {
-          "chapter": 712,
-          "extent": "partially_adapted",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": "opening of the Kirin's Horn case, straddled with ep 586",
-          "read_from": "712 (opening of the Kirin's Horn case, straddled with ep 586)"
-        }
-      ],
-      "left_out": [
-        {
-          "chapter": 705,
-          "why": "named only as part of the 705-708 case, adapted in ep 584"
-        },
-        {
-          "chapter": 706,
-          "why": "named only as part of the 705-708 case, adapted in ep 584"
-        },
-        {
-          "chapter": 707,
-          "why": "named only as part of the 705-708 case, adapted in ep 584"
-        }
-      ],
-      "question": null,
-      "remark": "Note says 712 is pulled forward past 709-711; the sentence does not say so and 712 is inside START 708 to END 712, so partially_adapted."
+     "chapter": 638,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "opening of the 638-640 paper-airplane case",
+     "read_from": "638 (opening of the 638-640 paper-airplane case)"
     }
-  ]
+   ],
+   "left_out": [
+    {
+     "chapter": 622,
+     "why": "names the arson case 622-624, not adapted here"
+    },
+    {
+     "chapter": 623,
+     "why": "names the arson case 622-624, not adapted here"
+    },
+    {
+     "chapter": 639,
+     "why": "names the paper-airplane case 638-640, finished in ep 511"
+    },
+    {
+     "chapter": 640,
+     "why": "names the paper-airplane case 638-640, finished in ep 511"
+    }
+   ],
+   "question": null,
+   "remark": "note: 'File 638 straddles the 510/511 boundary: ep 510's B-part ends on the SOS decode and ep 511's ytv synopsis re-opens on it'. Ep 511 gives '638 straddled with ep 510's B-part'. 624's parenthesis names the case, not a part of the chapter; the graft note says nothing of a piece."
+  },
+  {
+   "episode": 511,
+   "sentence": "638-640 (638 straddled with ep 510's B-part)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 638,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "638 straddled with ep 510's B-part",
+     "read_from": "638-640 (638 straddled with ep 510's B-part)"
+    },
+    {
+     "chapter": 639,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "638-640 (638 straddled with ep 510's B-part)"
+    },
+    {
+     "chapter": 640,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "638-640 (638 straddled with ep 510's B-part)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "note: 'File 638 straddles the 510/511 boundary: ep 510's B-part ends on the SOS decode and ep 511's ytv synopsis re-opens on it'. Ep 510: '638 (opening of the 638-640 paper-airplane case)'."
+  },
+  {
+   "episode": 513,
+   "sentence": "628-629 (629 straddled with ep 514)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 628,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "628-629 (629 straddled with ep 514)"
+    },
+    {
+     "chapter": 629,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "629 straddled with ep 514",
+     "read_from": "628-629 (629 straddled with ep 514)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "note: 'File 629 ... straddles the 513/514 boundary: ep 513 stops after Conan shows the floor stains do not match the chair legs'. Ep 514: '629-630 (629 straddled with ep 513)'."
+  },
+  {
+   "episode": 514,
+   "sentence": "629-630 (629 straddled with ep 513)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 629,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "629 straddled with ep 513",
+     "read_from": "629-630 (629 straddled with ep 513)"
+    },
+    {
+     "chapter": 630,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "629-630 (629 straddled with ep 513)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "note: 'ep 514 resumes inside the same file with Megure ordering the flat searched'. Ep 513: '628-629 (629 straddled with ep 514)'."
+  },
+  {
+   "episode": 524,
+   "sentence": "654 (closing pages, grafted cold open — A12: neither START nor END), 635-636",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 654,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "closing pages, grafted cold open",
+     "read_from": "654 (closing pages, grafted cold open — A12: neither START nor END)"
+    },
+    {
+     "chapter": 635,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "635-636"
+    },
+    {
+     "chapter": 636,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "635-636"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 12,
+     "why": "a rule id (A12), not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "settled: 654 moved_scene (second): one entry carrying a moved word ('grafted') and a scrap word ('closing pages', 'cold open') is a moved_scene (rule 3); note: 'a relocated fragment from the 654/655 junction'"
+  },
+  {
+   "episode": 525,
+   "sentence": "637 (the static-electricity trick — the case's last file)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 637,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "the static-electricity trick, the case's last file",
+     "read_from": "637 (the static-electricity trick — the case's last file)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "The parenthesis only says what happens; no note."
+  },
+  {
+   "episode": 584,
+   "sentence": "706-708 (706 straddled with ep 583; 708 straddled with ep 585)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 706,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "706 straddled with ep 583",
+     "read_from": "706-708 (706 straddled with ep 583; 708 straddled with ep 585)"
+    },
+    {
+     "chapter": 707,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "706-708 (706 straddled with ep 583; 708 straddled with ep 585)"
+    },
+    {
+     "chapter": 708,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "708 straddled with ep 585",
+     "read_from": "706-708 (706 straddled with ep 583; 708 straddled with ep 585)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "note: 'File 708 ... straddles the 584/585 boundary: ep 584 carries its opening'. Ep 585: '708 (conclusion ..., straddled with ep 584)'. 706's straddle with ep 583 is the entry's own words."
+  },
+  {
+   "episode": 585,
+   "sentence": "708 (conclusion of the 705-708 purse-snatcher case, straddled with ep 584), 712 (opening of the Kirin's Horn case, straddled with ep 586)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 708,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "conclusion of the 705-708 case, straddled with ep 584",
+     "read_from": "708 (conclusion of the 705-708 purse-snatcher case, straddled with ep 584)"
+    },
+    {
+     "chapter": 712,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "opening of the Kirin's Horn case, straddled with ep 586; pulled forward",
+     "read_from": "712 (opening of the Kirin's Horn case, straddled with ep 586)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 705,
+     "why": "names the purse-snatcher case 705-708, not adapted here"
+    },
+    {
+     "chapter": 706,
+     "why": "names the purse-snatcher case 705-708, not adapted here"
+    },
+    {
+     "chapter": 707,
+     "why": "names the purse-snatcher case 705-708, not adapted here"
+    }
+   ],
+   "question": null,
+   "remark": "settled: 712 moved_scene (second): a note's words count, note: 'File 712 is pulled forward past 709-711, which eps 589-590 adapt a month later', and 'pulled forward' is a moved word wherever it sits; 705-707 left_out as named only in the case's span"
+  }
+ ]
 }

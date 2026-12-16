@@ -39,7 +39,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "40 (part)"
     },
     {
@@ -63,13 +63,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "end",
      "read_from": "40 (end)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: rearranged note: ch 38 is \"interleaved inside ch 40\"; \"Chapters otherwise adapted whole\". 40 is written twice, each as its own words say."
   },
   {
    "episode": 12,
@@ -85,7 +85,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "2nd half",
      "read_from": "44 (2nd half)"
     },
     {
@@ -145,13 +145,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ending grafted as an S2 tease",
      "read_from": "ending of 53 grafted"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: graft note: \"S1 finale grafts ch-53 ending as an S2 tease\". Ep 14 lists 53 bare."
   },
   {
    "episode": 13,
@@ -197,7 +197,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 14 takes '54 (end)' and '50 (end)': scraps, so they stay whole here."
+   "remark": "The list jumps 50 to 52 to 54 inside START 50 to END 54. Ep 14 has 54 (end) and 50 (end), and ep 15 has 51; those are their own shares."
   },
   {
    "episode": 14,
@@ -218,14 +218,14 @@
     },
     {
      "chapter": 54,
-     "extent": "few_pages",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "end",
      "read_from": "54 (end)"
     },
     {
@@ -249,7 +249,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "a",
      "read_from": "56 (a)"
     },
     {
@@ -261,13 +261,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "end",
      "read_from": "50 (end)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "settled: 54 is partially_adapted by step 1 (a part word) and not few_pages, since step 2's edge is the first or last entry or the end of a run before a jump, and 54 stands inside the run 53-56. 50 (end) is the last entry, few_pages in both."
   },
   {
    "episode": 16,
@@ -307,7 +307,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "half",
      "read_from": "62 (half)"
     },
     {
@@ -331,13 +331,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "b",
      "read_from": "56 (b)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 14 has 56 (a); ep 17 has 62 (half)."
   },
   {
    "episode": 17,
@@ -365,7 +365,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "half",
      "read_from": "62 (half)"
     },
     {
@@ -389,13 +389,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "a",
      "read_from": "65 (a)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 18 has 65b and ep 21 has 65 (end)."
   },
   {
    "episode": 18,
@@ -411,7 +411,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "b",
      "read_from": "65b"
     },
     {
@@ -423,7 +423,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "b",
      "read_from": "66b"
     },
     {
@@ -447,7 +447,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "a",
      "read_from": "68a"
     },
     {
@@ -459,13 +459,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "b",
      "read_from": "69b"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 20 lists 68 bare and ep 21 lists 69 (part); those are their own shares."
   },
   {
    "episode": 20,
@@ -523,7 +523,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 18 has '68a' and ep 21 parts of 65-69; not a boundary split, so 68 stays whole. The list jumps 70, 68, 79."
+   "remark": "The list jumps 70, 68, 79, 80 inside START 68 to END 80. Ep 18 has 68a; its share changes nothing here."
   },
   {
    "episode": 21,
@@ -563,19 +563,19 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "69 (part)"
     },
     {
      "chapter": 65,
-     "extent": "few_pages",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "end",
      "read_from": "65 (end)"
     },
     {
@@ -587,7 +587,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "start",
      "read_from": "66 (start)"
     },
     {
@@ -617,7 +617,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "settled: 65 is partially_adapted by step 1 (a part word) because step 2's edge is the first or last entry or the end of a run just before the list jumps, and 65 opens the run 65-66; 66 (start) ends that run before the jump to 75, so it is few_pages in both readings."
   },
   {
    "episode": 22,
@@ -633,7 +633,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "a",
      "read_from": "89 (a)"
     },
     {
@@ -669,7 +669,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "93 (part)"
     },
     {
@@ -699,7 +699,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "93 (part) is a part of a chapter away from START 83 to END 89. Ep 23 has 89 (b); ep 24 lists 93 inside 91-99."
   },
   {
    "episode": 23,
@@ -727,7 +727,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "b",
      "read_from": "89 (b)"
     },
     {
@@ -751,7 +751,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "parts",
      "read_from": "90 (parts)"
     },
     {
@@ -763,7 +763,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "b",
      "read_from": "91 (b)"
     },
     {
@@ -775,13 +775,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "a",
      "read_from": "92 (a)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 22 has 89 (a); ep 24 says \"91b/92a in ep 23\"."
   },
   {
    "episode": 24,
@@ -797,7 +797,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "91b in ep 23",
      "read_from": "91-99 (91b/92a in ep 23)"
     },
     {
@@ -809,7 +809,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "92a in ep 23",
      "read_from": "91-99 (91b/92a in ep 23)"
     },
     {
@@ -893,13 +893,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ep 25 takes 99 (part)",
      "read_from": "91-99 (91b/92a in ep 23)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "91 and 92 are split with ep 23 ('91 (b)', '92 (a)'), taken as partial here; 99 is split with ep 25 ('99 (part)')."
+   "remark": "settled: 91 and 92 are partially_adapted by the split at the boundary (the previous episode, ep 23, ends '91 (b), 92 (a)', its share given as parts, and this list's own words '91b/92a in ep 23' put those parts there), so neither is adapted here start to end; 99 is partially_adapted by the split at the boundary, ep 25 opening '99 (part)'. 93 (ep 22) and 98 (ep 25's second entry) are overlaps away from the boundary and stay whole."
   },
   {
    "episode": 25,
@@ -975,7 +975,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "part",
+     "note": "part; Haru's college thread pulled forward",
      "read_from": "119 (part)"
     },
     {
@@ -987,7 +987,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "part",
+     "note": "part; Gosha's silhouette pulled forward",
      "read_from": "73 (part)"
     },
     {
@@ -999,13 +999,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "part",
+     "note": "part; Meat-Loving Day gang intro pulled forward",
      "read_from": "156 (part)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "98-100 continue the run at its start edge (START 101); 119, 73, 156 are far away (note: pulled forward). Ep 26 has 101 (tail), a scrap, so 101 stays whole."
+   "remark": "note: graft note: \"Haru's college thread (119), Meat-Loving Day gang intro (156) and Gosha's silhouette (73) pulled forward into the S3 premiere\". 98-100 are read as the run that leads to START 101 (parts of chapters before the start). Ep 24 lists 91-99 whole; ep 26 has 101 (tail)."
   },
   {
    "episode": 26,
@@ -1021,7 +1021,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail",
      "read_from": "101 (tail)"
     },
     {
@@ -1033,7 +1033,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part; graduation kiss as flashback/graft",
      "read_from": "105 (part)"
     },
     {
@@ -1045,7 +1045,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part; flashback/graft",
      "read_from": "143 (part)"
     },
     {
@@ -1069,7 +1069,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part; pulled forward",
      "read_from": "138 (part)"
     },
     {
@@ -1081,13 +1081,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "113 (part)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: rearranged note: \"Graduation kiss (105) and Louis's meat-drunk-lion scene (143) as flashback/graft; rats' origin (138) pulled forward; 110 plays before 104-109\". 101 (tail) is the first entry and a scrap word, though ep 25 lists 101 bare."
   },
   {
    "episode": 27,
@@ -1103,7 +1103,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "114 (part)"
     },
     {
@@ -1115,7 +1115,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "125 (part)"
     },
     {
@@ -1127,7 +1127,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "102 (part)"
     },
     {
@@ -1139,7 +1139,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "103 (part)"
     },
     {
@@ -1151,7 +1151,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "end",
      "read_from": "104 (end)"
     },
     {
@@ -1175,13 +1175,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "start",
      "read_from": "107 (start)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "106 is a bare chapter outside stored 114-114: the list jumps."
+   "remark": "The stored START and END (114 to 114) cover only the first entry; the rest of the sentence lies 7 to 12 chapters away, and the note says: \"KINES pusher fight (113-114) plays before Gosha's introduction (104-107) and Sagwan (108-109); Yahya-Gosha history (103, 111-112) told in ep 28; Louis/Azuki hotel night (136) pulled forward\". Read by position: parts away from the range are moved_scene, 106 is a bare main-line chapter (a jump), 104 (end) ends a run before the list skips 105 and 107 (start) is the last entry. Ep 28 also lists 107 (part), 103 (part)."
   },
   {
    "episode": 28,
@@ -1197,7 +1197,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "107 (part)"
     },
     {
@@ -1209,7 +1209,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "136 (part)"
     },
     {
@@ -1221,7 +1221,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "143 (part)"
     },
     {
@@ -1233,7 +1233,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "111 (part)"
     },
     {
@@ -1245,7 +1245,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "103 (part)"
     },
     {
@@ -1281,13 +1281,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "115 (part)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: rearranged note: \"Yahya-Gosha history (103, 111-112) told in ep 28; Louis/Azuki hotel night (136) pulled forward\"; it says where they are told and does not size them. 136, 143, 111, 103, 115 are parts away from START 107 to END 109. Ep 27 also lists 107 (start) and 103 (part)."
   },
   {
    "episode": 29,
@@ -1303,7 +1303,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part; Yahya's ivory briefing pulled forward",
      "read_from": "124 (part)"
     },
     {
@@ -1315,7 +1315,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "photo",
+     "note": "photo; Kyuu's photo pulled forward",
      "read_from": "158 (photo)"
     },
     {
@@ -1327,7 +1327,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "114 (part)"
     },
     {
@@ -1339,7 +1339,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "155 (part)"
     },
     {
@@ -1351,7 +1351,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part; Kopi Luwak maze visit pulled forward",
      "read_from": "145 (part)"
     },
     {
@@ -1387,13 +1387,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "start",
      "read_from": "118 (start)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: graft note: \"Yahya's ivory briefing (124) with Kyuu's photo (158), and the Shishigumi's Kopi Luwak maze visit (145), pulled forward ahead of the Yahya dinner (116-117)\". 118 (start) is the last entry, just after END 117; ep 30 lists 118 bare."
   },
   {
    "episode": 30,
@@ -1421,7 +1421,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "120 (part)"
     },
     {
@@ -1433,7 +1433,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part; Ai's arc relocated to Gohin's clinic",
      "read_from": "86 (part)"
     },
     {
@@ -1445,7 +1445,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "119 (part)"
     },
     {
@@ -1469,13 +1469,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "end",
      "read_from": "120 (end)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 29 has '124 (part)' and '118 (start)'; a far-off part and a scrap, so 124 and 118 stay whole."
+   "remark": "note: rearranged note: \"Ai's arc (86) relocated to Gohin's clinic; Yahya vs Melon (124) precedes Legoshi's 121-122 date\". Ep 29 has 118 (start) and 124 (part) as its own shares. 120 is written twice."
   },
   {
    "episode": 31,
@@ -1515,7 +1515,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part; pulled forward",
      "read_from": "136 (part)"
     },
     {
@@ -1527,13 +1527,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part; pulled forward",
      "read_from": "137 (part)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: graft note: \"Louis-Juno tea (136) and Juno's breakdown at Legoshi's (137) pulled forward\". Ep 28 also lists 136 (part)."
   },
   {
    "episode": 32,
@@ -1561,7 +1561,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part; relocated to the grave",
      "read_from": "107 (part)"
     },
     {
@@ -1573,13 +1573,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part; pulled forward",
      "read_from": "145 (part)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: graft note: \"MELDA hand-off at Deshico's (145) pulled forward; Gosha overhearing the rabbit confession (107) relocated to the grave\"."
   },
   {
    "episode": 34,
@@ -1596,7 +1596,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "130, 131, 132, 133, 134"
+     "read_from": "130"
     },
     {
      "chapter": 131,
@@ -1608,7 +1608,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "130, 131, 132, 133, 134"
+     "read_from": "131"
     },
     {
      "chapter": 132,
@@ -1620,7 +1620,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "130, 131, 132, 133, 134"
+     "read_from": "132"
     },
     {
      "chapter": 133,
@@ -1632,7 +1632,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "130, 131, 132, 133, 134"
+     "read_from": "133"
     },
     {
      "chapter": 134,
@@ -1644,7 +1644,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "130, 131, 132, 133, 134"
+     "read_from": "134"
     },
     {
      "chapter": 135,
@@ -1655,13 +1655,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "135 (part)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Partial note: \"Gosha-Yahya hospital fight (135) cut; Leano's rooftop talk moved to the childhood dinner table\"; it does not size the other chapters."
   },
   {
    "episode": 35,
@@ -1677,7 +1677,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "part",
+     "note": "part; Louis's solo Kopi Luwak visit",
      "read_from": "145 (part)"
     },
     {
@@ -1701,7 +1701,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "part",
+     "note": "part; Melon's mask",
      "read_from": "138 (part)"
     },
     {
@@ -1713,7 +1713,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "part",
+     "note": "part; bathhouse memory shown live",
      "read_from": "141 (part)"
     },
     {
@@ -1731,7 +1731,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "138 is next to START 139 (boundary part); 141 is two away across 140, with 145 and 147 away from the run, read as moved scenes (note: graft). Eps 36 and 37 also take 141 (part)."
+   "remark": "settled: 138 is partially_adapted by step 3 (a part of the chapter just before START 139 is the episode's own boundary, not something moved); the note's words 'Melon's mask (138)' call it no graft or flashback, and how a note was filed sizes nothing. 141, 145 and 147 are parts away from the run, moved_scene in both."
   },
   {
    "episode": 36,
@@ -1759,7 +1759,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "part",
+     "note": "part; Ogma's dinner pulled forward",
      "read_from": "157 (part)"
     },
     {
@@ -1783,13 +1783,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "part",
+     "note": "part; Melon-as-lecturer reveal",
      "read_from": "145 (part)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "141 is just after END 140; eps 35 and 37 also take 141 (part)."
+   "remark": "note: graft note: \"Ogma's '10 million yen' dinner (157) pulled forward; Melon-as-lecturer reveal (145)\". 141 sits just after END 140 and is read as a part at the edge; ep 37 also has 141 (part)."
   },
   {
    "episode": 37,
@@ -1805,13 +1805,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "141 (part)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "'+ anime-original' adds no chapter."
+   "remark": "\"+ anime-original\" names no chapter. Divergence note: \"Dorin's rooftop death and Haru's suspicion are anime-original\". Ep 35 and ep 36 also list 141 (part)."
   },
   {
    "episode": 38,
@@ -1827,7 +1827,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "146 (part)"
     },
     {
@@ -1851,13 +1851,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "start",
      "read_from": "153 (start)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "123 is a bare chapter outside stored 146-146: the list jumps."
+   "remark": "123 is a bare main-line chapter outside START 146 to END 146 (the list jumps); note: rearranged note says \"B-Strike canine reunion (123) relocated after 141\", which puts it in this episode. 153 (start) is the last entry; ep 39 lists 153 bare."
   },
   {
    "episode": 39,
@@ -1885,7 +1885,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "154 (part)"
     },
     {
@@ -1897,7 +1897,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part; Melon's school flashback",
      "read_from": "150 (part)"
     },
     {
@@ -1909,7 +1909,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "146 (part)"
     },
     {
@@ -1921,7 +1921,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "147 (part)"
     },
     {
@@ -1939,53 +1939,16 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "153 is a bare chapter outside stored 146-148: the list jumps."
+   "remark": "note: rearranged note: \"Jack's depression chapters (152-154) moved here without the Cherryton-hideout framing; Melon's school flashback (150) told early\". 153 is bare and kept whole (the list jumps); ep 38 has 153 (start). 154 (part) and 150 (part) are parts away from START 146 to END 148."
   },
   {
    "episode": 40,
    "sentence": "149, 143 (part), 144 (part)",
-   "outcome": "rows",
-   "rows": [
-    {
-     "chapter": 149,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "149"
-    },
-    {
-     "chapter": 143,
-     "extent": "moved_scene",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "143 (part)"
-    },
-    {
-     "chapter": 144,
-     "extent": "moved_scene",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "144 (part)"
-    }
-   ],
+   "outcome": "needs_research",
+   "rows": [],
    "left_out": [],
-   "question": null,
-   "remark": "The note on this episode says 149 is skipped; the sentence lists it bare. Read as the sentence."
+   "question": "Is chapter 149 adapted in this episode as the bare entry says (whole, or cut down without the white-fur transformation), or skipped as the note's 'White-fur transformation (149) skipped' may mean?",
+   "remark": "settled: needs_research by entry against note (both explicit and disagree, or the note's words do not say whether the chapter or only its transformation is skipped). Entry: '149, 143 (part), 144 (part)'. Note: 'White-fur transformation (149) skipped; Zoolympics/artificial-meat plot anime-original; Shishigumi bait scheme reworks 143-144.'"
   },
   {
    "episode": 41,
@@ -2001,7 +1964,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "158 (part)"
     },
     {
@@ -2013,13 +1976,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part; Ten debuts",
      "read_from": "156 (part)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "156 (part) is a part away from START 158 to END 158; note: rearranged note: \"Louis's for-sale walk (158) without the basement; Kyuu (159-161) cut entirely; Ten (156) debuts\"."
   },
   {
    "episode": 42,
@@ -2041,7 +2004,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 29 has 155 (part) as its own share, which changes nothing here. Rearranged note: \"Bill/chick chapter relocated\"."
   },
   {
    "episode": 43,
@@ -2057,7 +2020,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "festival exposition",
+     "note": "part; festival exposition",
      "read_from": "166 (part, festival exposition)"
     },
     {
@@ -2069,7 +2032,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "150 (part)"
     },
     {
@@ -2081,13 +2044,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "151 (part)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: graft note: \"the episode OPENS with ch-166 Festival of Odd Souls exposition ... grafted ahead of the mainline 150-151 material\". The rearranged note says it \"re-covers 150-151 after ep 42 reached 155\"; that speaks of the position back-step, and no earlier list holds 151, so reshown is left false. Ep 39 has 150 (part)."
   },
   {
    "episode": 45,
@@ -2103,7 +2066,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part; pulled far forward",
      "read_from": "189 (part)"
     },
     {
@@ -2115,7 +2078,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "162 (part)"
     },
     {
@@ -2127,13 +2090,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "163 (part)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: rearranged note: \"Gosha/Toki story (189) pulled far forward\"."
   },
   {
    "episode": 46,
@@ -2149,7 +2112,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "164 (part)"
     },
     {
@@ -2179,7 +2142,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Notes: \"quiz (167-168) kept\"; 165 and 166 are not in the sentence and are not rows."
   },
   {
    "episode": 47,
@@ -2195,7 +2158,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part; Melon's spots",
      "read_from": "181 (part)"
     },
     {
@@ -2207,7 +2170,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part; Day-of-Depravity pyres",
      "read_from": "156 (part)"
     },
     {
@@ -2219,7 +2182,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "abridged",
      "read_from": "172-176 (abridged)"
     },
     {
@@ -2231,7 +2194,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "abridged",
      "read_from": "172-176 (abridged)"
     },
     {
@@ -2243,7 +2206,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "abridged",
      "read_from": "172-176 (abridged)"
     },
     {
@@ -2255,7 +2218,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "abridged",
      "read_from": "172-176 (abridged)"
     },
     {
@@ -2267,13 +2230,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "abridged",
      "read_from": "172-176 (abridged)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 48 also takes '176-179 (abridged)'."
+   "remark": "note: rearranged note: \"181 (part, Melon's spots), 156 (part, Day-of-Depravity pyres ...), 172-176 (Rexmas turf-war fight, abridged)\". 181 and 156 are parts away from START 172 to END 176. Ep 48 also lists 176 (abridged); its note says the exact 47/48 boundary inside the Savon fight (176 vs 178) is scene-correlated only."
   },
   {
    "episode": 48,
@@ -2289,7 +2252,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "abridged",
      "read_from": "176-179 (abridged)"
     },
     {
@@ -2301,7 +2264,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "abridged",
      "read_from": "176-179 (abridged)"
     },
     {
@@ -2313,7 +2276,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "abridged",
      "read_from": "176-179 (abridged)"
     },
     {
@@ -2325,7 +2288,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "abridged",
      "read_from": "176-179 (abridged)"
     },
     {
@@ -2337,7 +2300,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "187 (part)"
     },
     {
@@ -2349,7 +2312,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "abridged",
      "read_from": "190-196 (abridged)"
     },
     {
@@ -2361,7 +2324,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "abridged",
      "read_from": "190-196 (abridged)"
     },
     {
@@ -2373,7 +2336,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "abridged",
      "read_from": "190-196 (abridged)"
     },
     {
@@ -2385,7 +2348,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "abridged",
      "read_from": "190-196 (abridged)"
     },
     {
@@ -2397,7 +2360,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "abridged",
      "read_from": "190-196 (abridged)"
     },
     {
@@ -2409,7 +2372,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "abridged",
      "read_from": "190-196 (abridged)"
     },
     {
@@ -2421,13 +2384,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "abridged",
      "read_from": "190-196 (abridged)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 47 also lists 176 (abridged); the boundary inside the Savon fight is scene-correlated only."
   }
  ]
 }

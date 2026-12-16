@@ -57,7 +57,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 10 is shown here in pp.1-2 and 6-7 and in ep 6 as \"10 (p.3-5, 8-19)\"; the pages do not overlap. Stored notes: rearranged 3-23 after 13."
+   "remark": null
   },
   {
    "episode": 6,
@@ -115,7 +115,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 5 carries \"10 (p.1-2, 6-7)\": the same chapter, other pages."
+   "remark": null
   },
   {
    "episode": 11,
@@ -173,7 +173,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 12 has \"28 (p.9-19)\": the two split ch 28."
+   "remark": null
   },
   {
    "episode": 12,
@@ -231,7 +231,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 11 has \"28 (p.1-8)\": the two split ch 28."
+   "remark": null
   },
   {
    "episode": 16,
@@ -265,7 +265,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'A47 (Sean 2026-09-02): the tail of ch 50 is ep 17's; END stays 49.' 50 lies just after END."
   },
   {
    "episode": 17,
@@ -299,25 +299,63 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 16 has \"50 (p.1-2)\": the two split ch 50."
+   "remark": null
   },
   {
    "episode": 18,
    "sentence": "54; vol-3 omake",
-   "outcome": "needs_research",
-   "rows": [],
-   "left_out": [],
-   "question": "Which volume-3 omake is meant, and does it count as a row? The check does not read \"vol-3\" as a volume word, so no volume row can be held to the sentence.",
-   "remark": "Check: the sentence writes no volume 3 after a volume word (vol, vol., vols, volume, volumes, v). Ch 54 itself is bare and whole."
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 54,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "54"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": null,
+     "work": "vol-3 omake",
+     "why": "a bonus chapter named by its title: no number to hold a row"
+    }
+   ],
+   "question": null,
+   "remark": "settled: rows with the omake as a titled left_out entry, as the second reading, by the shape's titled-entry rule (a bonus chapter the sentence names with no chapter number); the first reading's needs_research rested on the check not reading 'vol-3' as a volume, and the omake is not a whole volume, so no volume row is right either. note: \"B-segments drawn from unnumbered volume omake ... ep 18 = a vol-3 omake ... Never convert these to mainline numbers.\" 54 bare: whole."
   },
   {
    "episode": 21,
    "sentence": "39; vol-5 special 'Resort Dance'",
-   "outcome": "needs_research",
-   "rows": [],
-   "left_out": [],
-   "question": "Which volume-5 special 'Resort Dance' is meant, and does it count as a row? The check does not read \"vol-5\" as a volume word, so no volume row can be held to the sentence.",
-   "remark": "Check: the sentence writes no volume 5 after a volume word (vol, vol., vols, volume, volumes, v). Ch 39 itself is bare and whole; stored note: 39 rearranged after 66."
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 39,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "39"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": null,
+     "work": "vol-5 special 'Resort Dance'",
+     "why": "a bonus chapter named by its title: no number to hold a row"
+    }
+   ],
+   "question": null,
+   "remark": "settled: rows with the special as a titled left_out entry, as the second reading, by the shape's titled-entry rule: the sentence names the bonus chapter by its title 'Resort Dance' with no chapter number. note: \"ep 21 = vol-5 special 'Resort Dance' ... Never convert these to mainline numbers.\" 39 bare: whole; the reorder note (39 after 66) sizes nothing."
   },
   {
    "episode": 24,
@@ -351,7 +389,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 25 has 42 bare (\"42-44\"), so ch 42 stays a scrap here."
+   "remark": null
   },
   {
    "episode": 25,
@@ -397,7 +435,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 24 takes only the \"opening portion\" of 42, a scrap; 42 stays whole here."
+   "remark": "Ep 24 takes only '42 (opening portion)', a scrap, so 42 stays whole here."
   },
   {
    "episode": 36,
@@ -455,7 +493,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'A47 (Sean 2026-09-02): the tail of ch 59 is ep 37's; END stays 58.' 59 lies just after END."
   },
   {
    "episode": 37,
@@ -513,16 +551,35 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 36 has \"59 (p.1-3)\": the two split ch 59."
+   "remark": null
   },
   {
    "episode": 40,
    "sentence": "74; Biscuit Dance omake",
-   "outcome": "needs_research",
-   "rows": [],
-   "left_out": [],
-   "question": "Which volume holds the \"Biscuit Dance\" omake? The sentence names it without a chapter or a volume number, so no row can be written for it (ch 74 itself is bare and whole).",
-   "remark": null
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 74,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "74"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": null,
+     "work": "Biscuit Dance omake",
+     "why": "a bonus chapter named by its title: no number to hold a row"
+    }
+   ],
+   "question": null,
+   "remark": "settled: rows with the omake as a titled left_out entry, as the second reading, by the shape's titled-entry rule: named by its title 'Biscuit Dance' with no number. note: \"ep 40 = a 'Biscuit Dance' chibi omake\". 74 bare: whole; the reorder note (74 after 91) sizes nothing."
   },
   {
    "episode": 63,
@@ -580,7 +637,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 64 has \"136 (p.10-21)\": the two split ch 136."
+   "remark": null
   },
   {
    "episode": 64,
@@ -638,7 +695,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "List jumps from 138 to 145 inside the stored 136-145; ch 139-144 are not named."
+   "remark": null
   }
  ]
 }

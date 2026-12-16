@@ -8,14 +8,14 @@
    "rows": [
     {
      "chapter": 2,
-     "extent": "few_pages",
+     "extent": "moved_scene",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "climax only, as cold open",
      "read_from": "2 (Strah suppression climax only, as cold open)"
     },
     {
@@ -33,7 +33,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 2 is outside stored START-END 4-4; read as a cold-open scrap."
+   "remark": "settled: 2 moved_scene (second): ch 2 is away from the run (START 4; ep 1 is '1, 3'), and a part of a chapter away from the run is a moved_scene (rule 3); 'cold open' is a scrap word, but few_pages is a scrap of a chapter the neighboring episode owns, and no episode holds ch 2; note: 'cold open adapts only ch 2's Strah Yoma-suppression climax'"
   },
   {
    "episode": 3,
@@ -73,13 +73,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "opening cathedral fight only",
      "read_from": "7 (opening cathedral fight only)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'ch 7 is split: its opening fight ... ends ep 3'."
   },
   {
    "episode": 4,
@@ -95,7 +95,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "opening fight replayed as cold open, then continues",
      "read_from": "7-11"
     },
     {
@@ -149,7 +149,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "7 is split with ep 3: '5-6, 7 (opening cathedral fight only)'. Notes say the cold open replays it; the sentence does not, so reshown false."
+   "remark": "settled: 7 partially_adapted, reshown false (first): a split at the boundary, ep 3 '7 (opening cathedral fight only)'; not re-shown, since the row is the chapter's own adaptation of its rest, of which a part was shown earlier (the brief's 'not re-shown' case); note: 'ep 4's cold open replays it and continues', kept in the row's note"
   },
   {
    "episode": 7,
@@ -201,13 +201,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "through the four-on-one Yoki release",
      "read_from": "21 (through the four-on-one Yoki release)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'ch 21 is split at the purge team's Yoki release'."
   },
   {
    "episode": 8,
@@ -223,7 +223,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "four-on-one fight, purge team defeated",
      "read_from": "21 (four-on-one fight, purge team defeated)"
     },
     {
@@ -259,13 +259,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "to Clare cradling Teresa's head",
      "read_from": "22-24 (to Clare cradling Teresa's head)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "21 is outside stored START 22 but is the split with ep 7 ('21 (through the four-on-one Yoki release)')."
+   "remark": "Ep 7 gives 21 its own description, so each is a share. note: 'ch 24's closing scene ... is shown as ep 9's cold open'."
   },
   {
    "episode": 9,
@@ -281,7 +281,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "closing scene",
      "read_from": "24 (closing scene: Clare brings Teresa's head to Rubel)"
     },
     {
@@ -311,7 +311,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "24 is outside stored START 25 but is the split with ep 8 ('22-24 (to Clare cradling Teresa's head)')."
+   "remark": "note: 'ch 24's closing scene ... is shown as ep 9's cold open'; the entry's named scene sizes it partially_adapted (rule 1) over the note's scrap word."
   },
   {
    "episode": 10,
@@ -328,7 +328,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "27-29 (29 through the awakened's death)"
+     "read_from": "27-29"
     },
     {
      "chapter": 28,
@@ -340,7 +340,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "27-29 (29 through the awakened's death)"
+     "read_from": "27-29"
     },
     {
      "chapter": 29,
@@ -351,7 +351,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "29 through the awakened's death",
+     "note": "through the awakened's death",
      "read_from": "27-29 (29 through the awakened's death)"
     },
     {
@@ -369,7 +369,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 11 opens with the rest of 29 (closing scene)."
+   "remark": "note: 'Galatea/Ermita ... scene from ch 30 is pulled forward to open ep 10'; ch 29 split at the awakened's death."
   },
   {
    "episode": 11,
@@ -385,7 +385,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "closing scene",
      "read_from": "29 (closing scene: Helen/Clare/Deneve confess prior awakenings)"
     },
     {
@@ -409,13 +409,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "opening flashback played as present action",
      "read_from": "31 (Miria's top-five warning + sword-touching oath, ch 31's opening flashback played as present action)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "29 split with ep 10 ('29 through the awakened's death'); stored START-END is 30-30. Ep 10 also grafts a scene of 30."
+   "remark": "Ep 10 grafts a scene of 30 (a piece elsewhere, nothing here). note on 31: 'ch 31's present-day material ... opens ep 12', so 31 is a split at the boundary, not a moved piece."
   },
   {
    "episode": 12,
@@ -473,7 +473,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "31 is split with ep 11: '31 (Miria's top-five warning + sword-touching oath, ...)'."
+   "remark": "Ep 11: '31 (Miria's top-five warning + sword-touching oath, ch 31's opening flashback played as present action)' gives its share as a part; so 31 is split here."
   },
   {
    "episode": 16,
@@ -525,13 +525,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "through Clare finding awakened Jean",
      "read_from": "43-46 (46 through Clare finding awakened Jean)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'ch 46 is split'."
   },
   {
    "episode": 17,
@@ -547,7 +547,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "closing scene",
      "read_from": "46 (closing scene: Clare pulls Jean back)"
     },
     {
@@ -595,13 +595,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "cold open ... as closing teaser",
      "read_from": "50 (cold open of ch 50 -- Eva's Pieta hunt routed -- as closing teaser)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "46 split with ep 16; outside stored START 47."
+   "remark": "note: 'ep 17 closes with ch 50's cold open ... as a teaser; ep 18 replays it'."
   },
   {
    "episode": 18,
@@ -647,7 +647,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 17 takes only a cold open of 50, a scrap: 50 stays whole."
+   "remark": "Ep 17 takes only a cold-open teaser of 50, a scrap; its note says ep 18 replays it but that note is not on this list."
   },
   {
    "episode": 19,
@@ -693,7 +693,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 20 takes 54 (closing scene), a scrap, so 54 stays whole here."
+   "remark": "settled: 55 few_pages, 54 whole (first): 'closing scene' of ch 55 is a scrap at the list's last entry, of the chapter just after END that the neighbor ep 20 owns (rule 2; the brief counts one scene of a neighbor's chapter a scrap, '30 (+ Enzio scene from 29)'); ep 20's '54 (closing scene: Deneve discovers Undine's true form)' is a scrap elsewhere, which changes nothing here"
   },
   {
    "episode": 20,
@@ -739,7 +739,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 19 takes 55 (closing scene), a scrap, so 55 stays whole here."
+   "remark": "settled: 54 few_pages, 55 whole (first): 'closing scene' of ch 54 is a scrap at the list's first entry, of the chapter just before START that the neighbor ep 19 owns (rule 2; the brief counts one scene of a neighbor's chapter a scrap, '30 (+ Enzio scene from 29)'); ep 19's '55 (closing scene: Raki saves child Priscilla, Isley appears)' is a scrap elsewhere, which changes nothing here"
   }
  ]
 }

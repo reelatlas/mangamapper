@@ -7,8 +7,8 @@
    "outcome": "needs_research",
    "rows": [],
    "left_out": [],
-   "question": "Does ep 12 adapt any of chapter 56, as the stored note says ('+partial 56'), when the sentence sends 56-59 to OVA 1, and are 55 and 60-62 shown whole or only partly ('rearranged')?",
-   "remark": "Sentence: 55-62 rearranged, 56-59 to OVA 1, 63-69 to OVA 3; note says '55-62 (+partial 56)'. They disagree on 56."
+   "question": "What does ep 12 adapt of 55-62 given \"56-59 -> OVA 1; 63-69 -> OVA 3\" in the sentence but a graft note saying \"(+partial 56)\" and \"bulk offloaded to the OVAs\": are 56-59 all out of this episode, is 56 a partial here, and are 55, 60, 61, 62 whole?",
+   "remark": "note: \"finale stitches three arc openings; bulk offloaded to OVAs\" with \"55-62 (+partial 56)\" disagrees with the entry's \"56-59 -> OVA 1\"."
   },
   {
    "episode": 13,
@@ -102,7 +102,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 18 takes '75-76 (flashback bulk)'; the two share 75-76 as a split."
+   "remark": "note: \"Chs 75-76 are split: present-day frames ... in ep13, the Tanigaki Matagi flashback bulk in ep18\". Ep 18 names 75-76 with its own description \"(flashback bulk)\", so each description is that episode's share: partial in both."
   },
   {
    "episode": 14,
@@ -184,7 +184,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 15 has 81 (p.16-19); the pages are read as written."
+   "remark": "81 is split with ep 15 (81 p.16-19)."
   },
   {
    "episode": 15,
@@ -290,7 +290,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored START is 82, the sentence opens on 81 (p.16-19), the end of ep 14's 81 (p.2-13); read as the continuation, partially_adapted."
+   "remark": "note: chapters 84 and 88-89 are named only by a note (\"OVA 2 carries 83 p.15-16, 84, 85 p.1-14; chs 88-89 are adapted nowhere\"); no row added. 81 p.2-13 is ep 14, 81 p.16-19 here; 81 is just before START (82)."
   },
   {
    "episode": 16,
@@ -402,13 +402,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "look-ahead per the stored note",
+     "note": "look-ahead",
      "read_from": "97 (p.5-12)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "97 (p.5-12) is past stored END 95; ep 17 opens on 97-100. Stored note: shown as a look-ahead."
+   "remark": "note: \"97 p.5-12 shown as a look-ahead (episode is titled after ch 97) with ep17 adapting 97 in full - END kept at 95\"; 96 adapted nowhere, so 97 continues the run at the end edge: partial. Ep 17 has 97 in its own run."
   },
   {
    "episode": 17,
@@ -417,7 +417,7 @@
    "rows": [
     {
      "chapter": 97,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -466,7 +466,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 16 has 97 (p.5-12), a look-ahead per the stored note on ep 16, which says ep 17 adapts 97 in full; kept whole."
+   "remark": "settled: 97 partially_adapted by the split at the boundary: ep 16's last entry is \"97 (p.5-12)\", eight pages, more than five; a note on ep 16 is not in this packet and decides nothing here"
   },
   {
    "episode": 18,
@@ -482,7 +482,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "present-day frame only",
      "read_from": "102 (p.2-5)"
     },
     {
@@ -512,7 +512,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "75-76 are outside stored START-END 102-102 and named a flashback bulk; ep 13 has the present-day frames of the same chapters. Stored note calls 102 (p.2-5) a graft; read as its pages."
+   "remark": "settled: 75-76 moved_scene by rule 3, \"flashback bulk\" a part of chapters away from the run (START 102 to END 102), placed here; not rule 1's parenthesis exception, which is for words that only say what happens: note: \"the Tanigaki Matagi flashback bulk in ep18 behind a ch 102 (p.2-5) frame\"; ep 13 has \"75-76 (present-day frames)\""
   },
   {
    "episode": 19,
@@ -582,7 +582,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "108, 101 and 103 lie outside stored START-END 113-114; stored note: non-monotonic backfill."
+   "remark": "note: \"non-monotonic backfill of 101/103 ... Everything page-level; nothing adapted in full.\" 108, 101 and 103 are pages away from the run 113-114, so moved scenes."
   },
   {
    "episode": 21,
@@ -688,7 +688,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "118 and 119 precede stored START 120 and continue the run written at that edge, so partial."
+   "remark": "118 and 119 continue the run into START (120)."
   },
   {
    "episode": 24,
@@ -696,8 +696,8 @@
    "outcome": "needs_research",
    "rows": [],
    "left_out": [],
-   "question": "What chapters does ep 24 adapt? The sentence gives an approximate span (~135-139, 'through 138 Loss + 139 as cliffhanger'); is 139 shown in full or as a closing cliffhanger scrap, and does it start at 135?",
-   "remark": null
+   "question": "What is the exact span of ep 24: is it 135-139 or ~135-139, is 138 the last chapter adapted whole, and is 139 adapted whole or only a cliffhanger piece?",
+   "remark": "The sentence is approximate (\"~135-139 (through 138 'Loss' + 139 as cliffhanger)\")."
   },
   {
    "episode": 28,
@@ -779,7 +779,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 32 has 151 (p.11-18) and 154 (p.1-7); stored note: the Manslayer block was lifted from ep 28's run to ep 32."
+   "remark": "note: \"The Manslayer (Youichirou) block is lifted out of ep28's chapter run and aired as ep32\" (152-153 and 154 p.1-7 named only in the note and ep 32); no row added from the note. 151 p.11-18 is ep 32."
   },
   {
    "episode": 30,
@@ -831,13 +831,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "split with ep 31",
      "read_from": "163-166"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 31: '166 (part), 167-170'; 166 is split."
+   "remark": "Split at the boundary: ep 31 gives \"166 (part), 167-170\", so 166 is partial here."
   },
   {
    "episode": 31,
@@ -853,7 +853,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "166 (part)"
     },
     {
@@ -907,7 +907,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "166 is outside stored START 167; ep 30 ends on 163-166; read as the split. Ep 32 takes only the tail of 170 (a scrap), so 170 stays whole."
+   "remark": "166 is also the last of ep 30 (163-166). 170 is also ep 32 as \"frame: 170 (tail)\", a scrap, so whole here."
   },
   {
    "episode": 32,
@@ -971,18 +971,25 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "frame",
+     "note": "frame: tail",
      "read_from": "frame: 170 (tail)"
-    }
-   ],
-   "left_out": [
+    },
     {
      "chapter": 171,
-     "why": "bracketed '+171 (part) per programming-cafe' only; the sentence does not state it as read"
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "per programming-cafe",
+     "read_from": "[+171 (part) per programming-cafe]"
     }
    ],
+   "left_out": [],
    "question": null,
-   "remark": "Bracket '[+171 (part) per programming-cafe]' not read as a row. Ep 28 has 151 (p.2-10), 154 (p.8-19)."
+   "remark": "settled: 171 a partially_adapted row, not left_out, by rule 3: the sentence puts \"171 (part)\" in this episode, the chapter just after END 170, and \"per programming-cafe\" names a source, kept in note; note: \"ep32's Karafuto-side frame is the tail of 170\"; ep 37's 171-172 is another episode's and changes nothing here"
   },
   {
    "episode": 33,
@@ -1040,7 +1047,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 38 has 176 (p.1-7)."
+   "remark": "176 p.1-7 is ep 38. The note on 171-175 concerns the skipped Sekiya arc, no row added."
   },
   {
    "episode": 34,
@@ -1104,13 +1111,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "split with ep 35",
      "read_from": "180-184"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 35: '184 (part), 185-189'; 184 is split."
+   "remark": "Split at the boundary: ep 35 gives \"184 (part)\", so 184 is partial here."
   },
   {
    "episode": 35,
@@ -1126,7 +1133,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "184 (part)"
     },
     {
@@ -1186,13 +1193,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "split with ep 36",
      "read_from": "185-189"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 34 ends '180-184'; ep 36 starts '189 (part)', so 189 is split."
+   "remark": "184 split with ep 34 (\"180-184\") and 189 with ep 36 (\"189 (part)\"), by the boundary rule."
   },
   {
    "episode": 36,
@@ -1208,7 +1215,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "189 (part)"
     },
     {
@@ -1310,7 +1317,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "201 (p.1-2) is past stored END 200; ep 37 opens on 201-203. Ep 39 and ep 40 take other parts of 191-200."
+   "remark": "note: \"S3-finale epilogue montage skims vol 20; S4 eps 39-40 adapt 191-200 in full and ep37 opens with 201\" (the sentence's pages are kept). 201 is just after END."
   },
   {
    "episode": 37,
@@ -1355,7 +1362,7 @@
     },
     {
      "chapter": 171,
-     "extent": "moved_scene",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -1367,7 +1374,7 @@
     },
     {
      "chapter": 172,
-     "extent": "moved_scene",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -1380,7 +1387,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "171-172 outside stored START-END 201-203; stored note: interleaved with the mainline. Ep 36 has 201 (p.1-2) (a scrap) and ep 39 '201 (part)'."
+   "remark": "settled: 171-172 whole by rule 3 (chapters \"interleaved with\" the run are whole) and the graft-note rule (the chapter itself adapted here): note: \"Vol-18 Kadokura/Kirawus vs Sekiya chapters interleaved with the mainline 201-203\"; the list jumps 203 to 171, outside START 201 to END 203"
   },
   {
    "episode": 38,
@@ -1438,7 +1445,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 33 has 176 (p.8-20)."
+   "remark": "note: \"Backfill of the S3 skip; mainline position stays 203\". 176 p.8-20 is ep 33."
   },
   {
    "episode": 39,
@@ -1526,13 +1533,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "201 (part)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "201 (part) is outside stored START-END 191-196. Ep 36 has parts of 191-196 and 201."
+   "remark": "note: \"Backfill of the vol-20 chapters skimmed in ep36; mainline position stays 203\". 191-196 are bare here (ep 36 has pages of them; the entry's words win). 201 (part) is away from the run: moved scene."
   },
   {
    "episode": 40,
@@ -1602,7 +1609,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 58 has 278-282 bare."
+   "remark": "note: \"A scene from ch 281 ... pulled forward into the Koito flashback\"."
   },
   {
    "episode": 42,
@@ -1672,7 +1679,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 43 has 211 (p.6-17)."
+   "remark": "211 is just after END; p.6-17 is ep 43."
   },
   {
    "episode": 43,
@@ -1748,7 +1755,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "reduced to two pages (p.15, 18)",
+     "note": null,
      "read_from": "216 (p.15, 18)"
     },
     {
@@ -1760,7 +1767,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "reduced to two pages (p.15, 18)",
+     "note": null,
      "read_from": "216 (p.15, 18)"
     },
     {
@@ -1772,13 +1779,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "shown as a teaser",
+     "note": "teaser",
      "read_from": "217 (p.2-3)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "216 and 217 follow stored END 215 and continue the run, so partial with their pages (217 carries pages, so not a scrap row). Ep 42 shares 211 (p.1-5) and ep 44 shares 217 (p.4, 9-17): disjoint pages."
+   "remark": "note: \"Ch 216 reduced to two pages (p.15, 18); 217 p.2-3 shown as a teaser\". Pages as written, so partial. Ep 44 has 217 p.4, 9-17."
   },
   {
    "episode": 44,
@@ -1860,7 +1867,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 43 has 217 (p.2-3)."
+   "remark": "217 pages 2-3 are ep 43."
   },
   {
    "episode": 45,
@@ -1930,7 +1937,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 46 has 227 (p.13-17)."
+   "remark": "note: chapters 223 and 228 are named only by the note (\"Ch 223 skipped by TV; ch 228 ... adapted in OVA 5\"); no row added."
   },
   {
    "episode": 46,
@@ -2000,7 +2007,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "227 precedes stored START 229; ep 45 has 227 (p.1-12)."
+   "remark": "227 continues the run at the head edge; 228 not named."
   },
   {
    "episode": 47,
@@ -2070,7 +2077,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 46 has 232 (p.1-10)."
+   "remark": null
   },
   {
    "episode": 49,
@@ -2128,7 +2135,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "244 is past stored END 243; ep 50 opens on 244-248."
+   "remark": "244 is just after END; ep 50 has 244-248."
   },
   {
    "episode": 50,
@@ -2198,7 +2205,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 49 has 244 (p.4-8), five pages, a scrap by count; 244 stays whole."
+   "remark": "244 is also ep 49's \"244 (p.4-8)\": five pages, a scrap, so whole here."
   },
   {
    "episode": 52,
@@ -2268,7 +2275,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 53: '258 (latter half), 259-263'."
+   "remark": "Ep 53 has \"258 (latter half)\"."
   },
   {
    "episode": 53,
@@ -2350,7 +2357,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 52: '254-258 (first half)'."
+   "remark": null
   },
   {
    "episode": 55,
@@ -2402,13 +2409,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "271 split with ep56",
      "read_from": "268-271 (271 split with ep56)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 56: '271 (part), 272-274'."
+   "remark": null
   },
   {
    "episode": 56,
@@ -2424,7 +2431,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "part",
      "read_from": "271 (part)"
     },
     {
@@ -2466,7 +2473,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "271 precedes stored START 272; ep 55 ends '271 split with ep56'."
+   "remark": null
   },
   {
    "episode": 58,
@@ -2536,7 +2543,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 40 takes a graft scene of 281; this list has it bare."
+   "remark": "281 is also ep 40's \"281 (graft)\", a scene: a scrap elsewhere changes nothing, whole here."
   },
   {
    "episode": 61,
@@ -2612,13 +2619,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "298 split with ep62",
      "read_from": "293-298 (298 split with ep62)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 62 starts '298-302'."
+   "remark": null
   },
   {
    "episode": 62,
@@ -2634,7 +2641,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "split with ep 61",
      "read_from": "298-302"
     },
     {
@@ -2688,7 +2695,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 61: '293-298 (298 split with ep62)', so 298 is split here too. Stored note: 303-314 are reserved for a later announced production."
+   "remark": "Split at the boundary: ep 61 gives \"293-298 (298 split with ep62)\". note: chapters 303-314 are reserved for a later season; the note adds no row."
   }
  ]
 }

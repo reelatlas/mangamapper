@@ -45,7 +45,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "14 is also the whole of ep 16 (\"14\"); ep 14 ends 11-12 and ep 16 \"14\" are bare, so no split; ep 26 \"14 (p.21-24)\", ep 29 \"14\", ep 30 \"14\" are other episodes."
+   "remark": "Chapter 14 is also bare in ep 16, 29, 30 and 14 pp.21-24 in ep 26; 12 is also ep 14's last: neighbors give no part words, so whole."
   },
   {
    "episode": 16,
@@ -67,7 +67,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Overlaps ep 15 \"12-14\" (bare 14), ep 26 \"14 (p.21-24)\", ep 29 and ep 30 \"14\"; none changes this list."
+   "remark": "Ch 14 is bare in ep 15 ('12-14') as well; no word says part."
   },
   {
    "episode": 17,
@@ -89,7 +89,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 26 has \"15 (p.10)\", a one-page scrap; it changes nothing here."
+   "remark": null
   },
   {
    "episode": 26,
@@ -113,23 +113,23 @@
      "extent": "moved_scene",
      "pages_from": 21,
      "pages_to": 24,
-     "reshown": false,
+     "reshown": true,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "re-adapted fragment",
      "read_from": "14 (p.21-24)"
     },
     {
      "chapter": 15,
-     "extent": "partially_adapted",
+     "extent": "moved_scene",
      "pages_from": 10,
      "pages_to": 10,
-     "reshown": false,
+     "reshown": true,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "re-adapted fragment",
      "read_from": "15 (p.10)"
     },
     {
@@ -183,7 +183,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "15 is next to START 16 (boundary part); 14 is two before it, away from the run, a moved scene (note: rearranged)."
+   "remark": "settled: 14 and 15 moved_scene, reshown, first_episode null (second): a note's words count as the entry's, note: 'the re-adapted ch-14/15 reaction scenes are interior/late fragments' (fragments: a moved piece; re-adapted: a re-showing of eps 15-17's chapters), and no episode is named; ch 15 is not a boundary split, since ep 17 already holds it whole"
   },
   {
    "episode": 27,
@@ -229,7 +229,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: ep 26 gives \"17 (p.1-2, 6-23, 33-37, 39-40)\", most of ch 17, so ch 17 is partially_adapted here; no pages are given in this sentence."
+   "remark": "settled: 17 partially_adapted (first): a split at the boundary, ep 26's last entry gives its share as pages adding to more than five, '17 (p.1-2, 6-23, 33-37, 39-40)' (27 pages)"
   },
   {
    "episode": 29,
@@ -275,7 +275,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "14 lies outside stored START 21 to END 22 and is bare, so it stays whole: the list jumps. Ep 30 has 14 and 22 as well; ep 15, 16, 26 have 14."
+   "remark": "14 is a bare main-line chapter outside START 21 to END 22: the list jumps, stays whole."
   },
   {
    "episode": 30,
@@ -321,7 +321,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "14 lies outside stored START 22 to END 23 and is bare, so it stays whole: the list jumps. Ep 29 also has 14 and 22 (bare both)."
+   "remark": "14 is a bare main-line chapter outside START 22 to END 23: the list jumps, stays whole."
   }
  ]
 }

@@ -21,7 +21,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 76 (165-166) and ep 155 (165, 266) also name 165; ep 76 resumes the chapter, so pages 1-16 here are the share."
+   "remark": "note: 'sixteen pages of ch 165 carry the whole close of the Oracion Seis arc'; the other half of the episode is anime-original (Daphne arc), not a chapter. Ep 76 resumes at ch 165 from p.17."
   },
   {
    "episode": 76,
@@ -37,7 +37,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "split with ep 69",
      "read_from": "165-166"
     },
     {
@@ -55,41 +55,16 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: ep 69 reads '165 (p.1-16)', so 165 is partial here; pages left null since this sentence gives none (ep 69's notes say it resumes from p.17). Ep 155 also names 165."
+   "remark": "Ep 69 (before) gives 165 as '165 (p.1-16)', sixteen pages, so 165 is split here. Ep 155's far-off '165' changes nothing here."
   },
   {
    "episode": 155,
    "sentence": "165, 266",
-   "outcome": "rows",
-   "rows": [
-    {
-     "chapter": 165,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "165"
-    },
-    {
-     "chapter": 266,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "266"
-    }
-   ],
+   "outcome": "needs_research",
+   "rows": [],
    "left_out": [],
-   "question": null,
-   "remark": "165 is outside the stored START-END 266 to 266: the list jumps (165 sits far from 261-268). Chapter 165 is also in eps 69 and 76; possibly a typo for 265, unverified."
+   "question": "Is the first number 165 a typo for 265? Neighbors run 261-262, 263-264, then 266 and 267-268, and 165 is already ep 69 and ep 76's chapter.",
+   "remark": "settled: needs_research (second): a number suspected a typo; 165 sits far from START and END 266, the neighbors run 261-262, 263-264, then 266, 267-268, ch 265 is in no neighbor, and 165 is already ep 69's and ep 76's chapter, so a whole row read as a jump would be a guess"
   },
   {
    "episode": 245,
@@ -117,13 +92,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "split with ep 246",
      "read_from": "379-380"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: ep 246 reads '380 (p.22-end)', so 380 is partial here; pages left null since this sentence gives none (ep 246's notes say ep 245 stops at p.21)."
+   "remark": "Ep 246 (after) gives '380 (p.22-end)', a part, so 380 is split here; ep 246's note says ep 245 stops at p.21."
   },
   {
    "episode": 246,
@@ -145,7 +120,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "'p.22-end' read as pages_from 22, to the end of the chapter."
+   "remark": "note: 'the sole animation of Mard Geer Tartaros's debut'; rest of ch 380 is adapted by ep 245. 'p.22-end' has no end page number."
   },
   {
    "episode": 256,
@@ -161,13 +136,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "398 (from p.12 to the end"
+     "note": "from p.12 to the end",
+     "read_from": "398 (from p.12 to the end; ch 398 p.6-11 replaced by the anime-original Laxus vs Tempester fight)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Pages 6-11 of ch 398 are replaced by an anime-original fight; the sentence's from p.12 is read as the row."
+   "remark": "ch 398 p.6-11 are replaced by the anime-original Laxus vs Tempester fight (note: 'Those manga pages are not adapted anywhere'); not a row, the pages are not here."
   }
  ]
 }

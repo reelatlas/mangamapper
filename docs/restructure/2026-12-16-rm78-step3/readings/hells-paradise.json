@@ -81,7 +81,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "66 is outside stored START 67 to END 74 but bare, so whole: the list jumps. Eps 19 and 21 also name 66; ep 25 takes a 3-page sliver of 71 (a scrap)."
+   "remark": "66 sits just before stored START 67 and is bare, so it stays whole; the list jumps 67 to 71. Eps 19 (63-67) and 21 (66) also name 66 bare. Ep 25's relocated 3-page sliver of 71 is a scrap and changes nothing here."
   },
   {
    "episode": 25,
@@ -146,7 +146,7 @@
      "work": null,
      "volume": null,
      "note": "3-page relocated sliver",
-     "read_from": "3-page relocated sliver of ch 71"
+     "read_from": "a 3-page relocated sliver of ch 71"
     },
     {
      "chapter": 94,
@@ -157,13 +157,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "4-page peek, pulled forward",
-     "read_from": "4-page peek at ch 94"
+     "note": "4-page peek",
+     "read_from": "a 4-page peek at ch 94"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Pages for 71 (p.1-3) and 94 (p.11-14) come from the entry's annotation, not the sentence; neither moves position."
+   "remark": "note: \"the season finale pulls four pages of ch 94 forward as a peek and re-stages three pages of ch 71\"; page numbers (94 p.11-14, 71 p.1-3) are the note's, the sentence gives the counts."
   }
  ]
 }

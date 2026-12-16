@@ -57,7 +57,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'ep 2 lifts only ch 2 pp4-5 and jumps to chs 5-7'; ch 2 pp4-5 is away from the run 5-7."
   },
   {
    "episode": 3,
@@ -103,7 +103,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 4 gives 10 (latter part): ch 10 is split."
   },
   {
    "episode": 4,
@@ -161,7 +161,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 3 gives 10 (opening part), ep 5 13 (latter part): both ends are splits."
   },
   {
    "episode": 5,
@@ -219,7 +219,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 4 gives 13 (opening part): ch 13 is split."
   },
   {
    "episode": 6,
@@ -253,7 +253,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'chs 2 (from p6) to 4 are animated after the Mater arc, in eps 6-7'. Ep 2 took ch 2 pp4-5."
   },
   {
    "episode": 7,
@@ -287,7 +287,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: chs 2 (from p6) to 4 are animated after the Mater arc, in eps 6-7."
   },
   {
    "episode": 9,
@@ -384,7 +384,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "23, 24"
+     "read_from": "23"
     },
     {
      "chapter": 24,
@@ -396,7 +396,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "23, 24"
+     "read_from": "24"
     },
     {
      "chapter": 25,
@@ -425,7 +425,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'Ch 25 Regenerate is split: ep 11 closes on p1 and pp5-6, ep 12 takes the remainder.' Ch 25 sits just after END 24."
   },
   {
    "episode": 12,
@@ -441,7 +441,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "the pages ep 11 left",
      "read_from": "25 (the pages ep 11 left)"
     },
     {
@@ -459,7 +459,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 11 reads '25 (p1, p5-6)'; the words here give no pages."
+   "remark": "note: 'ep 12 takes the remainder' of ch 25; ep 11 has p1 and pp5-6."
   },
   {
    "episode": 20,
@@ -505,7 +505,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'Ch 34 is split down the middle between eps 20 and 21'."
   },
   {
    "episode": 21,
@@ -563,7 +563,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: ch 37 is split between eps 21 and 22; ch 34 split with ep 20."
   },
   {
    "episode": 22,
@@ -597,7 +597,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'Ch 37 Merge is split between eps 21 and 22.'"
   },
   {
    "episode": 26,
@@ -613,13 +613,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "the episode page pins pp 12-13",
+     "note": "the Earl's 'the prologue is over' message and Komui's/Bookman's explanation of the Heart",
      "read_from": "29 (the Earl's 'the prologue is over' message and Komui's/Bookman's explanation of the Heart; the episode page pins pp 12-13)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'The canon share is the Earl's prologue is over message and the explanation of the Heart'; 'Ch 29 is animated AFTER the Krory arc (chs 31-42, eps 19-24)': the list steps back from 42 to 29, then on to 43. Yeegar scenes are anime-original."
   },
   {
    "episode": 38,
@@ -635,13 +635,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "opening through Tyki's encounter with Daisya",
      "read_from": "43 (opening through Tyki's encounter with Daisya)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 39 gives 43 (closing pages: Daisya's death): ch 43 is split. note: 'Ch 43 (17 pages) is stretched across two episodes with heavy anime-original padding'."
   },
   {
    "episode": 39,
@@ -657,7 +657,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "closing pages: Daisya's death",
      "read_from": "43 (closing pages: Daisya's death)"
     },
     {
@@ -675,7 +675,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 38 gives the opening of 43 through Tyki's encounter with Daisya. Ep 51 takes only the last page of 44 (a scrap there, changes nothing here)."
   },
   {
    "episode": 51,
@@ -691,7 +691,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "last page",
      "read_from": "44 (last page)"
     },
     {
@@ -721,7 +721,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored START is empty; 44 'last page' read as a scrap from words."
+   "remark": "note: 'Ep 51 opens on ch 44's last page ... that page belongs to ep 39's coverage, so it does not move the position'; chs 45 and 46 split down the middle with ep 52. The words do not say re-shown, so reshown stays false."
   },
   {
    "episode": 52,
@@ -779,7 +779,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: chs 45 and 46 are each split down the middle between eps 51 and 52."
   },
   {
    "episode": 53,
@@ -842,7 +842,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "51, 52"
+     "read_from": "51"
     },
     {
      "chapter": 52,
@@ -854,7 +854,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "51, 52"
+     "read_from": "52"
     },
     {
      "chapter": 53,
@@ -871,7 +871,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'the tail of ch 53 is ep 55's; END stays 52.' Ch 53 sits just after END."
   },
   {
    "episode": 55,
@@ -985,7 +985,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ch 63 sits just before START 64; it carries page numbers, so partially_adapted with its pages."
   },
   {
    "episode": 65,
@@ -1019,7 +1019,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'ch 78 is stretched over three episodes'; the abridged kind sizes nothing here."
   },
   {
    "episode": 67,
@@ -1053,7 +1053,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: ch 78 is stretched over three episodes."
   },
   {
    "episode": 68,
@@ -1087,7 +1087,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'the tail of ch 81 is ep 69's; END stays 80.' Ch 81 sits just after END."
   },
   {
    "episode": 69,
@@ -1201,7 +1201,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'ep 71 closes on ch 86 p11-14; ch 86 p1-10 and p15-end are held for ep 72'. Ch 86 sits just after END 85."
   },
   {
    "episode": 72,
@@ -1235,7 +1235,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'ep 71 closes on ch 86 p11-14; ch 86 p1-10 and p15-end are held for ep 72'."
   },
   {
    "episode": 78,
@@ -1513,11 +1513,11 @@
      "extent": "partially_adapted",
      "pages_from": 1,
      "pages_to": 2,
-     "reshown": false,
-     "first_episode": null,
+     "reshown": true,
+     "first_episode": 87,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "re-shows p1-2",
      "read_from": "119 (p1-2, p9-16)"
     },
     {
@@ -1559,7 +1559,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "settled: 119 p1-2 reshown, first_episode 87 (second): a note's words count, note: 'ep 87 shows ch 119 p1-7, ep 88 re-shows p1-2 then continues at p9-16', which names the episode"
   },
   {
    "episode": 89,
@@ -1675,7 +1675,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'ep 90 takes ch 127 p1 and p5-12; ep 91 takes p1-4 and p13-19'."
   },
   {
    "episode": 91,
@@ -1745,7 +1745,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'the tail of ch 130 is ep 92's; END stays 129.' Ch 130 sits just after END. Ch 127 p1-4 overlaps ep 90's p1 (own words stand)."
   },
   {
    "episode": 92,
@@ -1905,7 +1905,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ch 135 sits just before START 136; it carries page numbers, so partially_adapted with its pages."
   },
   {
    "episode": 98,
@@ -1963,7 +1963,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored END 143 does not reach the glimpse of 144; 144 is read as a scrap from the words."
+   "remark": "note: 'the ch 141 page assigns itself here, and chs 143-144 are re-adapted properly in ep 99'. Ch 143 is bare so whole; ch 144 is only a glimpse at the end of the list. The note's 're-adapted in ep 99' is that episode's share; reshown not set here."
   },
   {
    "episode": 99,
@@ -1997,7 +1997,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 98 takes only 'a 1-page glimpse of ch 144'; a scrap elsewhere changes nothing here, so 144 stays whole."
+   "remark": "Ep 98 has 143 bare and only a 1-page glimpse of 144 (a scrap there, changes nothing here). The shared_chapter wait is ep 98's 143; no word on this list calls either chapter a part or re-shown."
   },
   {
    "episode": 102,
@@ -2052,7 +2052,7 @@
    "rows": [
     {
      "chapter": 169,
-     "extent": "partially_adapted",
+     "extent": "moved_scene",
      "pages_from": 8,
      "pages_to": 18,
      "reshown": false,
@@ -2072,7 +2072,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "165, 166, 167, 168"
+     "read_from": "165"
     },
     {
      "chapter": 166,
@@ -2084,7 +2084,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "165, 166, 167, 168"
+     "read_from": "166"
     },
     {
      "chapter": 167,
@@ -2096,7 +2096,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "165, 166, 167, 168"
+     "read_from": "167"
     },
     {
      "chapter": 168,
@@ -2108,12 +2108,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "165, 166, 167, 168"
+     "read_from": "168"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 169 is just after END 168 and ep 105 takes 169 (p1-7), so it is split; the words place pp.8-18 first as a flash-forward. If that counts as a moved scene it is moved_scene."
+   "remark": "settled: 169 moved_scene (second): the entry carries a moved word ('flash-forward', material pulled forward) and a scrap word ('cold open'), which is a moved_scene (rule 3); note: 'opens with ch 169 p8-18 ... as a flash-forward before adapting chs 165-168 in order'; read_from each entry as written (second)"
   },
   {
    "episode": 105,
@@ -2243,7 +2243,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'ch 170 Ten Days Later... is skipped entirely and ch 171 is reduced to p1-5 and p13-18'. Ch 170 is not in the sentence."
   },
   {
    "episode": 106,
@@ -2441,7 +2441,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'the tail of ch 190 is ep 109's; END stays 189.' Ch 187 sits just before START 188; ch 190 just after END."
   },
   {
    "episode": 109,
@@ -2661,7 +2661,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'the tail of ch 201 is ep 113's; END stays 200.' Ch 201 sits just after END."
   },
   {
    "episode": 113,
@@ -2712,7 +2712,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "203, 204"
+     "read_from": "203"
     },
     {
      "chapter": 204,
@@ -2724,7 +2724,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "203, 204"
+     "read_from": "204"
     },
     {
      "chapter": 205,
@@ -2741,7 +2741,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'the tail of ch 205 is ep 115's; END stays 204.' Ch 205 sits just after END."
   },
   {
    "episode": 115,
@@ -2809,7 +2809,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "206 is a bonus chapter inside the stored span, so whole with the words in note."
+   "remark": "settled: 206 whole (first): a bonus chapter is a moved_scene only where taken from elsewhere or out of its order (rule 3); 206 sits in its own order (ep 115 ends on 205, then 207, 208), so its parenthesis only names it and sizes nothing; note: 'ch 207 p6-17 is skipped and ch 208 is adapted only to p20'"
   }
  ]
 }

@@ -33,7 +33,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "chapter 2 sits just after END; ep 2 says '2 (p.1-6, 12-23), 3 (p.7-20)'. note: 'cold-close with the first two pages of ch 2'"
   },
   {
    "episode": 2,
@@ -79,7 +79,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "ep 1 takes only p.1-2 of ch 2 (a scrap, changes nothing). Note says pages dropped inside the chapters: 'pages dropped inside the adapted chapters (fandom page splits)' (2 p.7-11, 3 p.1-6)"
   },
   {
    "episode": 4,
@@ -124,7 +124,7 @@
     },
     {
      "chapter": 17,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 1,
      "pages_to": 2,
      "reshown": false,
@@ -137,7 +137,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "17 lies outside stored START 13 to END 14, so moved_scene; ep 5 reads 17 (p.3-19)."
+   "remark": "settled: 17 (p.1-2) is partially_adapted, not moved_scene: it is the chapter that continues the run at this list's last edge, split with ep 5 whose share is pages adding to 17, more than five (rule 3, the stored range leaves out a sliver at the edge; a split at the boundary); ep 5: '17 (p.3-19), 8 (p.11), 18'. The list jumps 14 to 17. Note on 14 (p.12-15): 'Shizuru's manga debut (ch 14) dropped from ep 4 ... relocated to ep 22'."
   },
   {
    "episode": 5,
@@ -165,7 +165,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "one page of the otherwise-unadapted ch 8 spliced in",
      "read_from": "8 (p.11)"
     },
     {
@@ -183,7 +183,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "8 (p.11) lies outside stored START 17 to END 18; ep 4 words 17 (p.1-2), so 17 here is partial."
+   "remark": "ep 4 takes p.1-2 of 17 (a scrap). note: graft 8 (p.11) 'one page of the otherwise-unadapted ch 8 spliced into the resurrection episode'"
   },
   {
    "episode": 10,
@@ -217,7 +217,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 11 words '28 (second half), 29'."
+   "remark": "split at the boundary: ep 11 says '28 (second half), 29'"
   },
   {
    "episode": 11,
@@ -251,7 +251,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 10 words '27, 28 (first half)'."
+   "remark": "split at the boundary: ep 10 says '27, 28 (first half)'"
   },
   {
    "episode": 12,
@@ -285,7 +285,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 13 words '31 (second half), 32'."
+   "remark": "split at the boundary: ep 13 says '31 (second half), 32'"
   },
   {
    "episode": 13,
@@ -319,7 +319,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 12 words '30, 31 (first half)'."
+   "remark": "split at the boundary: ep 12 says '30, 31 (first half)'"
   },
   {
    "episode": 14,
@@ -353,7 +353,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 15 words '34 (second half), 35'."
+   "remark": "split at the boundary: ep 15 says '34 (second half), 35'"
   },
   {
    "episode": 15,
@@ -387,7 +387,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 14 words '33, 34 (first half)'."
+   "remark": "split at the boundary: ep 14 says '33, 34 (first half)'"
   },
   {
    "episode": 18,
@@ -421,7 +421,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 19 words '40 (second half), 41'."
+   "remark": "split at the boundary: ep 19 says '40 (second half), 41'"
   },
   {
    "episode": 19,
@@ -455,7 +455,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 18 words '39, 40 (first half)'."
+   "remark": "split at the boundary: ep 18 says '39, 40 (first half)'"
   },
   {
    "episode": 20,
@@ -489,7 +489,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 21 words '43 (second half), 44'."
+   "remark": "split at the boundary: ep 21 says '43 (second half), 44'"
   },
   {
    "episode": 21,
@@ -523,7 +523,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 20 words '42, 43 (first half)'."
+   "remark": "split at the boundary: ep 20 says '42, 43 (first half)'"
   },
   {
    "episode": 22,
@@ -557,7 +557,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 23 words '47 (second half), 48 (first half)'."
+   "remark": "split at the boundary: ep 23 says '47 (second half), 48 (first half)'; notes on 45 (never animated) and 14 (p.12-15) 'relocated to ep 22' name chapters the sentence does not, not added"
   },
   {
    "episode": 23,
@@ -591,7 +591,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 22 words '46, 47 (first half)'."
+   "remark": "splits at both edges: ep 22 says '46, 47 (first half)'; ep 24 says '48 (second half), 49 (first half)'"
   },
   {
    "episode": 24,
@@ -625,7 +625,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 23 words '47 (second half), 48 (first half)'."
+   "remark": "splits at both edges: ep 23 says '47 (second half), 48 (first half)'; ep 25 says '49 (2nd half)-50'"
   },
   {
    "episode": 25,
@@ -642,7 +642,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "49 (2nd half)"
+     "read_from": "49 (2nd half)-50"
     },
     {
      "chapter": 50,
@@ -654,12 +654,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "50"
+     "read_from": "49 (2nd half)-50"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Words '(2nd half)' applied to 49 only, the chapter they sit on; ep 24 words 49 (first half)."
+   "remark": "split at the boundary: ep 24 says '48 (second half), 49 (first half)'"
   },
   {
    "episode": 26,
@@ -693,7 +693,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 27 words '52 (second half)-53, 54 (p.1)'."
+   "remark": "split at the boundary: ep 27 says '52 (second half)-53, 54 (p.1)'. Note 'saga-final ch 51 opens the next season' is about ordering, sizes nothing"
   },
   {
    "episode": 27,
@@ -709,7 +709,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "second half",
+     "note": null,
      "read_from": "52 (second half)-53"
     },
     {
@@ -739,7 +739,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 54 sits just after END 53, the episode's own boundary; ep 28 has '54, 55 (first half)'. Ep 26 has '51, 52 (first half)'."
+   "remark": "split at the boundary: ep 26 says '51, 52 (first half)'; 54 p.1 sits just after END, ep 28 has 54 bare"
   },
   {
    "episode": 28,
@@ -773,7 +773,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 27 words '52 (second half)-53, 54 (p.1)'."
+   "remark": "ep 27 takes only p.1 of 54 (a scrap, 54 stays whole); 55 split: ep 29 says '55 (second half), 56'"
   },
   {
    "episode": 29,
@@ -807,7 +807,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 28 words '54, 55 (first half)'."
+   "remark": "split at the boundary: ep 28 says '54, 55 (first half)'"
   },
   {
    "episode": 30,
@@ -841,7 +841,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 31 words '58 (second half), 59'."
+   "remark": "split at the boundary: ep 31 says '58 (second half), 59'"
   },
   {
    "episode": 31,
@@ -875,7 +875,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 30 words '57, 58 (first half)'."
+   "remark": "split at the boundary: ep 30 says '57, 58 (first half)'"
   },
   {
    "episode": 34,
@@ -909,7 +909,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 35 words '63 (second half), 64'."
+   "remark": "split at the boundary: ep 35 says '63 (second half), 64'"
   },
   {
    "episode": 35,
@@ -943,7 +943,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 34 words '62, 63 (first half)'."
+   "remark": "split at the boundary: ep 34 says '62, 63 (first half)'; ep 36 says '64 (end only), 65, 66 (start only)'; ep 36 takes only the end of 64 (a scrap, 64 stays whole)"
   },
   {
    "episode": 36,
@@ -989,7 +989,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "64 and 66 sit outside stored START 65 to END 65; read as scraps by their words ('end only', 'start only'); ep 35 has 64 and ep 37 has 66 bare."
+   "remark": "64 sits just before START, 66 just after END; ep 35 has 64 (second half) and ep 37 has '66-67'"
   },
   {
    "episode": 37,
@@ -1023,7 +1023,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "ep 36 takes only the start of 66 (a scrap, 66 stays whole). Divergence note (anime additions, no manga content displaced) sizes nothing"
   },
   {
    "episode": 38,
@@ -1057,7 +1057,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 39 words '69 (second half), 70'."
+   "remark": "split at the boundary: ep 39 says '69 (second half), 70'"
   },
   {
    "episode": 39,
@@ -1091,7 +1091,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 38 words '68, 69 (first half)'."
+   "remark": "split at the boundary: ep 38 says '68, 69 (first half)'"
   },
   {
    "episode": 40,
@@ -1125,7 +1125,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 41 words '72 (second half), 73'."
+   "remark": "split at the boundary: ep 41 says '72 (second half), 73'"
   },
   {
    "episode": 41,
@@ -1159,7 +1159,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 40 words '71, 72 (first half)'."
+   "remark": "split at the boundary: ep 40 says '71, 72 (first half)'"
   },
   {
    "episode": 42,
@@ -1193,7 +1193,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 43 words '75 (second half), 76'."
+   "remark": "split at the boundary: ep 43 says '75 (second half), 76'"
   },
   {
    "episode": 43,
@@ -1227,7 +1227,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 42 words '74, 75 (first half)'."
+   "remark": "split at the boundary: ep 42 says '74, 75 (first half)'"
   },
   {
    "episode": 45,
@@ -1261,7 +1261,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 46 words '80 (second half), 81'."
+   "remark": "split at the boundary: ep 46 says '80 (second half), 81'"
   },
   {
    "episode": 46,
@@ -1295,7 +1295,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 45 words '79, 80 (first half)'."
+   "remark": "split at the boundary: ep 45 says '79, 80 (first half)'"
   },
   {
    "episode": 47,
@@ -1329,7 +1329,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 48 words '83 (second half), 84'."
+   "remark": "split at the boundary: ep 48 says '83 (second half), 84'"
   },
   {
    "episode": 48,
@@ -1363,7 +1363,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 47 words '82, 83 (first half)'."
+   "remark": "split at the boundary: ep 47 says '82, 83 (first half)'"
   },
   {
    "episode": 49,
@@ -1397,7 +1397,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 50 words '86 (second half), 87'."
+   "remark": "split at the boundary: ep 50 says '86 (second half), 87'"
   },
   {
    "episode": 50,
@@ -1431,7 +1431,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 49 words '85, 86 (first half)'."
+   "remark": "split at the boundary: ep 49 says '85, 86 (first half)'"
   },
   {
    "episode": 51,
@@ -1465,7 +1465,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "ep 52 takes only the end of 89 (a scrap, 89 stays whole)"
   },
   {
    "episode": 52,
@@ -1481,7 +1481,7 @@
      "first_episode": 51,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "cold-open re-covers only the ending of ch 89",
      "read_from": "89 (end only)"
     },
     {
@@ -1511,7 +1511,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "89 lies outside stored START 90 to END 91; the notes say the cold-open re-covers the ending of ch 89, already in ep 51 '88-89'."
+   "remark": "note: 'cold-open re-covers only the ending of ch 89 (already anchored to ep 51)'; ep 51 says '88-89'. 89 sits just before START"
   },
   {
    "episode": 53,
@@ -1545,7 +1545,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 54 words '93 (second half), 94'."
+   "remark": "split at the boundary: ep 54 says '93 (second half), 94'"
   },
   {
    "episode": 54,
@@ -1579,7 +1579,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 53 words '92, 93 (first half)'."
+   "remark": "split at the boundary: ep 53 says '92, 93 (first half)'"
   },
   {
    "episode": 55,
@@ -1613,7 +1613,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 56 words '96 (second half), 97'."
+   "remark": "split at the boundary: ep 56 says '96 (second half), 97'"
   },
   {
    "episode": 56,
@@ -1647,7 +1647,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 55 words '95, 96 (first half)'."
+   "remark": "split at the boundary: ep 55 says '95, 96 (first half)'"
   },
   {
    "episode": 59,
@@ -1681,7 +1681,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 60 words '101 (second half), 102'."
+   "remark": "split at the boundary: ep 60 says '101 (second half), 102'"
   },
   {
    "episode": 60,
@@ -1715,7 +1715,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Split at the boundary: neighbor ep 59 words '100, 101 (first half)'."
+   "remark": "split at the boundary: ep 59 says '100, 101 (first half)'"
   },
   {
    "episode": 69,
@@ -1749,7 +1749,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "no partner episode names these chapters; the '2nd half' words are the entry's own"
   },
   {
    "episode": 73,
@@ -1783,7 +1783,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "no partner episode names these chapters; the '2nd half' words are the entry's own"
   },
   {
    "episode": 78,
@@ -1817,7 +1817,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "no partner episode names these chapters; the '2nd half' words are the entry's own"
   },
   {
    "episode": 82,
@@ -1851,7 +1851,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "no partner episode names these chapters; the '2nd half' words are the entry's own"
   },
   {
    "episode": 86,
@@ -1885,7 +1885,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "no partner episode names these chapters; the '2nd half' words are the entry's own"
   },
   {
    "episode": 90,
@@ -1919,7 +1919,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "no partner episode names these chapters; the '2nd half' words are the entry's own"
   },
   {
    "episode": 112,
@@ -1928,7 +1928,7 @@
    "rows": [
     {
      "chapter": 170,
-     "extent": "moved_scene",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -1936,11 +1936,11 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "170 + 172 + 175 (graft"
+     "read_from": "170"
     },
     {
      "chapter": 172,
-     "extent": "moved_scene",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -1948,11 +1948,11 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "170 + 172 + 175 (graft"
+     "read_from": "172"
     },
     {
      "chapter": 175,
-     "extent": "moved_scene",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -1960,12 +1960,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "170 + 172 + 175 (graft"
+     "read_from": "175"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "171 and 173-174 are not on TV (not put in left_out: the check does not find them in the sentence, which writes 171/173-174). The word graft covers the three chapters, all inside stored START 170 to END 175; read as moved_scene by that word."
+   "remark": "settled: 170, 172 and 175 are whole, not moved_scene: a whole main-line chapter is never a moved scene, and the graft note says the chapters themselves are stitched, not pieces (graft note on a bare chapter: whole); note: 'three non-contiguous epilogue chapters stitched'. 171, 173 and 174 are named by the sentence as not on TV ('171/173-174'); left_out was refused by the check: 'the sentence does not name it', so they stand here."
   }
  ]
 }

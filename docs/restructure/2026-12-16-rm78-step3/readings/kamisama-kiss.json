@@ -45,7 +45,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 13 '1-30 (vols 1-5) reordered; finale = 26-30' overlaps these chapters; it is its own list."
+   "remark": "the rearranged note and ep 13's reordered span size nothing"
   },
   {
    "episode": 2,
@@ -91,7 +91,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 13 '1-30 (vols 1-5) reordered; finale = 26-30' overlaps these chapters; it is its own list."
+   "remark": "the rearranged note and ep 13's reordered span size nothing"
   },
   {
    "episode": 3,
@@ -125,7 +125,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 13 '1-30 (vols 1-5) reordered; finale = 26-30' overlaps these chapters; it is its own list."
+   "remark": "the rearranged note and ep 13's reordered span size nothing"
   },
   {
    "episode": 4,
@@ -171,7 +171,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 13 '1-30 (vols 1-5) reordered; finale = 26-30' overlaps these chapters; it is its own list."
+   "remark": "the rearranged note and ep 13's reordered span size nothing"
   },
   {
    "episode": 5,
@@ -229,7 +229,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 13 '1-30 (vols 1-5) reordered; finale = 26-30' overlaps these chapters; it is its own list."
+   "remark": "the rearranged note and ep 13's reordered span size nothing"
   },
   {
    "episode": 6,
@@ -263,7 +263,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 13 '1-30 (vols 1-5) reordered; finale = 26-30' overlaps these chapters; it is its own list."
+   "remark": "the rearranged note and ep 13's reordered span size nothing"
   },
   {
    "episode": 7,
@@ -297,7 +297,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 13 '1-30 (vols 1-5) reordered; finale = 26-30' overlaps these chapters; it is its own list."
+   "remark": "the rearranged note and ep 13's reordered span size nothing"
   },
   {
    "episode": 8,
@@ -331,7 +331,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 13 '1-30 (vols 1-5) reordered; finale = 26-30' overlaps these chapters; it is its own list."
+   "remark": "the rearranged note and ep 13's reordered span size nothing"
   },
   {
    "episode": 9,
@@ -365,7 +365,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 13 '1-30 (vols 1-5) reordered; finale = 26-30' overlaps these chapters; it is its own list."
+   "remark": "the rearranged note and ep 13's reordered span size nothing"
   },
   {
    "episode": 10,
@@ -373,8 +373,8 @@
    "outcome": "needs_research",
    "rows": [],
    "left_out": [],
-   "question": "The sentence says the flashback half 'grafts ~chs 96-101 past-arc material': which chapters or pages of 96-101 does ep 10 show? Also how much of ch 25 and of ch 50 is shown.",
-   "remark": "Approximate span ('~chs 96-101'), so no rows; ep 29 '96-101 (vol 17)' lists the same chapters."
+   "question": "The sentence names an approximate span '~chs 96-101' for the flashback half, and says ch 50's group date is merged with ch 25's beats: which chapters of 96-101 appear, and is ch 50 adapted whole, shortened or only its group-date part?",
+   "remark": null
   },
   {
    "episode": 11,
@@ -383,7 +383,7 @@
    "rows": [
     {
      "chapter": 37,
-     "extent": "moved_scene",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -391,11 +391,11 @@
      "work": null,
      "volume": null,
      "note": "vol 7 graft: Mizuki-in-town",
-     "read_from": "37-38 (vol 7 graft: Mizuki-in-town = ch 37; amusement-park date + hairpin gift = ch 38)"
+     "read_from": "37-38"
     },
     {
      "chapter": 38,
-     "extent": "moved_scene",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -403,12 +403,12 @@
      "work": null,
      "volume": null,
      "note": "vol 7 graft: amusement-park date + hairpin gift",
-     "read_from": "37-38 (vol 7 graft: Mizuki-in-town = ch 37; amusement-park date + hairpin gift = ch 38)"
+     "read_from": "37-38"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "The words call both a graft, so moved_scene though inside the stored START 37 to END 38. Ep 15 says chs 37-38 were already grafted into S1 ep 11."
+   "remark": "settled: 37 and 38 are whole, as the second reading has them, by 'a whole main-line chapter is never a moved scene' (no piece word; 'graft' moves the chapters themselves) and 'a parenthesis that only says what happens sizes nothing'; note: 'ep11 adapts vol 7 chs 37-38 grafted into S1'. Ep 15 says 37-38 were skipped there, already grafted into ep 11."
   },
   {
    "episode": 12,
@@ -466,7 +466,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "29 lies outside the stored START 26 to END 28; bare, so it stays whole. 'interleaved' read as the order of the list."
+   "remark": "'interleaved' is an order word and 'heavily altered' is not a size word; 29 sits outside START 26 to END 28, the list jumps; all whole"
   },
   {
    "episode": 13,
@@ -474,8 +474,8 @@
    "outcome": "needs_research",
    "rows": [],
    "left_out": [],
-   "question": "'1-30 (vols 1-5) reordered' has no chapter list: which chapters does this mixed episode show and in what extent (the other S1 episodes already take 1-12 and 14-30 in part)?",
-   "remark": "Uncountable entry: a span that overlaps most other episodes' lists, 'reordered', no way to tell what it adds."
+   "question": "Does ep 13 adapt all of chapters 1-30 (the sentence's span, 'reordered') or only the finale 26-30, given eps 1-12 each adapt their own part of 1-30?",
+   "remark": null
   },
   {
    "episode": 14,
@@ -491,7 +491,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "compressed",
+     "note": null,
      "read_from": "31-34 (compressed; Kayako-rival thread cut, chs 35-36's egg-contest resolution dropped and replaced by an anime library-purification finish built from ch 33-34 beats)"
     },
     {
@@ -503,7 +503,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "compressed",
+     "note": null,
      "read_from": "31-34 (compressed; Kayako-rival thread cut, chs 35-36's egg-contest resolution dropped and replaced by an anime library-purification finish built from ch 33-34 beats)"
     },
     {
@@ -515,7 +515,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "compressed",
+     "note": null,
      "read_from": "31-34 (compressed; Kayako-rival thread cut, chs 35-36's egg-contest resolution dropped and replaced by an anime library-purification finish built from ch 33-34 beats)"
     },
     {
@@ -527,22 +527,22 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "compressed",
+     "note": null,
      "read_from": "31-34 (compressed; Kayako-rival thread cut, chs 35-36's egg-contest resolution dropped and replaced by an anime library-purification finish built from ch 33-34 beats)"
     }
    ],
    "left_out": [
     {
      "chapter": 35,
-     "why": "egg-contest resolution dropped and replaced by an anime library-purification finish"
+     "why": "egg-contest resolution dropped"
     },
     {
      "chapter": 36,
-     "why": "egg-contest resolution dropped and replaced by an anime library-purification finish"
+     "why": "egg-contest resolution dropped"
     }
    ],
    "question": null,
-   "remark": null
+   "remark": "'compressed' covers the span 31-34"
   },
   {
    "episode": 15,
@@ -559,7 +559,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "39-40 (chs 37-38 skipped here - already grafted into S1 ep11)"
+     "read_from": "39-40"
     },
     {
      "chapter": 40,
@@ -571,7 +571,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "39-40 (chs 37-38 skipped here - already grafted into S1 ep11)"
+     "read_from": "39-40"
     }
    ],
    "left_out": [
@@ -585,7 +585,7 @@
     },
     {
      "chapter": 1,
-     "why": "the 1 in 'S1' is a season, not a chapter"
+     "why": "the 1 of 'S1', a season, not a chapter"
     }
    ],
    "question": null,
@@ -635,7 +635,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 17 '43-45, ...' has 43 bare; this is a scrap, so it stays whole there."
+   "remark": "43 sits just after END 42, a scrap at the edge"
   },
   {
    "episode": 17,
@@ -693,7 +693,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 16 takes 43 (opening only) and ep 18 has 46 bare; the scraps change nothing here."
+   "remark": "ep 16 takes only the opening of 43, a scrap, which changes nothing here"
   },
   {
    "episode": 18,
@@ -739,7 +739,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 17 takes only 46 (opening only), a scrap, so 46 stays whole here."
+   "remark": "ep 17 takes only the opening of 46, a scrap, which changes nothing here"
   },
   {
    "episode": 19,
@@ -755,8 +755,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "altered: Kayako farewell chat restaged as the Himemiko town outing",
-     "read_from": "49, 51 (49 altered: the Kayako farewell chat is restaged as the Himemiko town outing and Ookuninushi's love-isn't-taboo stance is inverted; ch 50's group date skipped - its beats were pulled into S1 ep10)"
+     "note": "49 altered",
+     "read_from": "49"
     },
     {
      "chapter": 51,
@@ -778,11 +778,11 @@
     },
     {
      "chapter": 1,
-     "why": "the 1 in 'S1' is a season, not a chapter"
+     "why": "the 1 of 'S1', a season, not a chapter"
     }
    ],
    "question": null,
-   "remark": "Ep 20 takes only ch 51's tail, a scrap, so 51 stays whole."
+   "remark": "the list jumps over 50; ep 20 takes only ch 51's tail, a scrap, which changes nothing here"
   },
   {
    "episode": 20,
@@ -822,13 +822,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "tail: Botanmaru's mountain-trouble plea",
-     "read_from": "ch 51's tail: Botanmaru's mountain-trouble plea"
+     "note": "plus ch 51's tail",
+     "read_from": "(plus ch 51's tail: Botanmaru's mountain-trouble plea)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "51 lies outside the stored START 52 to END 53; the words name a scrap (tail), which comes first."
+   "remark": "51 sits just before START 52, a tail scrap"
   },
   {
    "episode": 21,
@@ -874,7 +874,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "56 sits just after END 55, a scrap at the edge"
   },
   {
    "episode": 22,
@@ -891,7 +891,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "56-58 (58 only through the ward-break/compound purification; its cavern tail opens ep 23)"
+     "read_from": "56-58"
     },
     {
      "chapter": 57,
@@ -903,7 +903,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "56-58 (58 only through the ward-break/compound purification; its cavern tail opens ep 23)"
+     "read_from": "56-58"
     },
     {
      "chapter": 58,
@@ -914,13 +914,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "only through the ward-break/compound purification",
-     "read_from": "56-58 (58 only through the ward-break/compound purification; its cavern tail opens ep 23)"
+     "note": "only through the ward-break/compound purification; cavern tail opens ep 23",
+     "read_from": "58 only through the ward-break/compound purification"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 21 takes only 56's opening, a scrap, so 56 stays whole. Ep 23 takes the tail of 58."
+   "remark": "ep 21 takes only the opening of 56, a scrap, which changes nothing here"
   },
   {
    "episode": 23,
@@ -936,7 +936,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "tail: soul hunt, Raijiuyuu cavern, Jiro shields Nanami",
+     "note": "tail",
      "read_from": "58 (tail: soul hunt, Raijiuyuu cavern, Jiro shields Nanami)"
     },
     {
@@ -966,7 +966,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "58 lies outside the stored START 59 to END 60; the words name a scrap (tail), which comes first. Ep 22 gives 58 only through the ward-break."
+   "remark": "58 sits just before START 59, a tail at the edge; ep 22 gives 58 as a part, consistent"
   },
   {
    "episode": 24,
@@ -975,7 +975,7 @@
    "rows": [
     {
      "chapter": 64,
-     "extent": "moved_scene",
+     "extent": "whole",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -1000,7 +1000,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "64 is 'pulled forward', so moved_scene. No stored START to END was in the sentence's neighborhood to compare; 61 bare is whole."
+   "remark": "settled: 64 is whole, as the second reading has it, by rule 3 ('pulled forward' makes a moved_scene only of a piece, and a whole chapter is never one: no piece word, no pages) and 'a parenthesis that only says what happens sizes nothing'; note: 'ch 64 grafted forward into ep 24 ahead of 61-63' names the chapter itself. 64 is START to END; 61 sits outside it: the list jumps."
   },
   {
    "episode": 25,
@@ -1017,7 +1017,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "62-63 (memory dive resolution + Toshigami; zodiac dragon changed to a sheep for 2015)"
+     "read_from": "62-63"
     },
     {
      "chapter": 63,
@@ -1029,13 +1029,13 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "62-63 (memory dive resolution + Toshigami; zodiac dragon changed to a sheep for 2015)"
+     "read_from": "62-63"
     }
    ],
    "left_out": [
     {
      "chapter": 2015,
-     "why": "a year, not a chapter"
+     "why": "the year 2015, not a chapter"
     }
    ],
    "question": null,
@@ -1056,7 +1056,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "80-85 (vol 14)"
+     "read_from": "80-85"
     },
     {
      "chapter": 81,
@@ -1068,7 +1068,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "80-85 (vol 14)"
+     "read_from": "80-85"
     },
     {
      "chapter": 82,
@@ -1080,7 +1080,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "80-85 (vol 14)"
+     "read_from": "80-85"
     },
     {
      "chapter": 83,
@@ -1092,7 +1092,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "80-85 (vol 14)"
+     "read_from": "80-85"
     },
     {
      "chapter": 84,
@@ -1104,7 +1104,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "80-85 (vol 14)"
+     "read_from": "80-85"
     },
     {
      "chapter": 85,
@@ -1116,12 +1116,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "80-85 (vol 14)"
+     "read_from": "80-85"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "'vol 14' read as where the chapters sit, not a count."
+   "remark": "the partial note's 'OAD2 86-89' guess does not name these chapters and sizes nothing"
   },
   {
    "episode": 29,
@@ -1138,7 +1138,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "96-101 (vol 17)"
+     "read_from": "96-101"
     },
     {
      "chapter": 97,
@@ -1150,7 +1150,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "96-101 (vol 17)"
+     "read_from": "96-101"
     },
     {
      "chapter": 98,
@@ -1162,7 +1162,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "96-101 (vol 17)"
+     "read_from": "96-101"
     },
     {
      "chapter": 99,
@@ -1174,7 +1174,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "96-101 (vol 17)"
+     "read_from": "96-101"
     },
     {
      "chapter": 100,
@@ -1186,7 +1186,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "96-101 (vol 17)"
+     "read_from": "96-101"
     },
     {
      "chapter": 101,
@@ -1198,12 +1198,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "96-101 (vol 17)"
+     "read_from": "96-101"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "'vol 17' read as where the chapters sit. Ep 10 says its flashback half grafts ~chs 96-101; it is its own list."
+   "remark": "ep 10 lists approximate 'chs 96-101' flashback material, an overlap that changes nothing here"
   },
   {
    "episode": 30,
@@ -1261,7 +1261,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "'vol 25, timeskip' read as description."
+   "remark": "settled: rows, all whole, as the first reading has them, by 'how a note was filed sizes nothing' and 'a note's words count ... where they say, of a chapter this list names' (the divergence note names no chapter, so it sets no row); the note: 'manga shows the shrine return with their son; OVA only a glimpse'. '(vol 25, timeskip)' sizes nothing."
   }
  ]
 }

@@ -45,16 +45,65 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 8 takes only 'closing pages' of 6, a scrap: 6 stays whole here. Ep 12 re-uses ch5's Rem dream as a flashback, a scrap: 5 stays whole."
+   "remark": "ep 8 '6 (closing pages) - 9' takes closing pages of 6: a scrap elsewhere changes nothing here; ep 12 re-uses ch 5's Rem dream as a flashback, changes nothing here"
   },
   {
    "episode": 8,
    "sentence": "6 (closing pages) - 9",
-   "outcome": "needs_research",
-   "rows": [],
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 6,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "closing pages",
+     "read_from": "6 (closing pages)"
+    },
+    {
+     "chapter": 7,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "6 (closing pages) - 9"
+    },
+    {
+     "chapter": 8,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "6 (closing pages) - 9"
+    },
+    {
+     "chapter": 9,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "6 (closing pages) - 9"
+    }
+   ],
    "left_out": [],
-   "question": "Does ep 8 adapt 7 and 8 whole between the closing pages of 6 and 9 (stored START-END 7-9)? The sentence '6 (closing pages) - 9' names only 6 and 9.",
-   "remark": "Check refused rows 7 and 8: 'the sentence does not name chapter 7'. Reading would be 6 few_pages, 7-9 whole."
+   "question": null,
+   "remark": "settled: rows, not research: '6 (closing pages) - 9' is a worded spaced span, rows 6 to 9 (a worded span is a row a chapter, tight or spaced); 6 is few_pages: 'closing pages' is a scrap word at the list's first edge, on the chapter just before START 7 (rules 2 and 3); 7-9 whole. Ep 7 '4-6' holds the rest of 6."
   },
   {
    "episode": 9,
@@ -63,7 +112,7 @@
    "rows": [
     {
      "chapter": 18,
-     "extent": "partially_adapted",
+     "extent": "moved_scene",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -75,7 +124,7 @@
     },
     {
      "chapter": 19,
-     "extent": "partially_adapted",
+     "extent": "moved_scene",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -88,7 +137,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 19 sits just after END 18, the episode's own boundary; the words 'bus sequence only' size both chapters as parts. Notes: the sequence is pulled forward on purpose."
+   "remark": "settled: 18 and 19 are moved_scene, not partially_adapted: a note's words count as the entry's, and a piece the words call pulled forward is a moved scene wherever it sits (rule 3); note: 'Wolfwood's manga introduction (the bus sequence spanning ch18 into ch19) is pulled forward to ep9, roughly nine chapters ahead'. Ep 15 '17-20' holds 18-19 in its own run, which changes nothing here."
   },
   {
    "episode": 12,
@@ -137,7 +186,7 @@
      "pages_from": null,
      "pages_to": null,
      "reshown": true,
-     "first_episode": 7,
+     "first_episode": null,
      "work": null,
      "volume": null,
      "note": "Rem dream re-used as the climax flashback",
@@ -146,7 +195,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 5 is a scene outside START-END 13-15, re-used; first_episode 7 from the partner (ep 7 = 4-6)."
+   "remark": "ch 5 is in ep 7's list; the words give no episode number, so first_episode is null; note on arc order sizes nothing"
   },
   {
    "episode": 15,
@@ -199,12 +248,12 @@
      "work": null,
      "volume": null,
      "note": "stops partway into ch20, at Dominique's defeat",
-     "read_from": "17-20 (stops partway into ch20"
+     "read_from": "17-20 (stops partway into ch20, at Dominique's defeat)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 9 adapts the bus sequence of 18-19 (pulled forward); ep 16 takes the later part of 20. Both change nothing here."
+   "remark": "note: bus sequence of 18-19 'pulled forward to ep9' and ep 9 lists 18-19 as a piece; the entry here is a bare span, so 18-19 stay as its words say; ep 16 takes the rest of 20"
   },
   {
    "episode": 16,
@@ -232,13 +281,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "chapter's middle never animated",
+     "note": "the Angel Arm / Fifth Moon climax; ch 20's middle is never animated",
      "read_from": "20 (the Angel Arm / Fifth Moon climax through the chapter's closing 'the news spreads' beat; ch 20's middle — Knives' resurrection, the brothers, Wolfwood's assignment — is never animated)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "16 is outside stored START-END 20 and the words call it re-staged: moved_scene. Ep 15 also ends partway into 20."
+   "remark": "note: 'relocates ch 16's E.G. Mine confrontation into this episode'; ep 15 also names ch 20 (stops partway)"
   }
  ]
 }

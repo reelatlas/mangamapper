@@ -45,243 +45,25 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 2 shares ch 3 ('3-4 (bulk = 4)'); its words give no part or pages, so ch 3 stays whole here"
+   "remark": "settled: 3 whole, not needs_research, by 'A split at the boundary': ep 2's words give no part of 3 (it is bare in '3-4 (bulk = 4)'; the word sits on 4), so the rule does not split it; ep 2's own list goes to research on that question."
   },
   {
    "episode": 2,
    "sentence": "3-4 (bulk = 4)",
-   "outcome": "rows",
-   "rows": [
-    {
-     "chapter": 3,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "3-4"
-    },
-    {
-     "chapter": 4,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "bulk = 4",
-     "read_from": "3-4"
-    }
-   ],
+   "outcome": "needs_research",
+   "rows": [],
    "left_out": [],
-   "question": null,
-   "remark": "'bulk = 4' says where the episode's weight lies; read as a note, not a part. Ch 3 also ends ep 1 ('1-3')."
+   "question": "In '3-4 (bulk = 4)', is 'bulk' said of ch 4 (only the bulk of 4 is here, 4 partially_adapted) or of the episode (most of the episode is ch 4, so ch 3 here is a small share, a scrap or a part of the chapter ep 1's '1-3' also holds)?",
+   "remark": "settled: needs_research, not whole and whole: 'the bulk' is a part word, but 'bulk = 4' can as well say the episode's weight lies on 4; the words do not settle which chapter is a part, and ep 1 ('1-3') holds ch 3 too."
   },
   {
    "episode": 42,
    "sentence": "139-154",
-   "outcome": "rows",
-   "rows": [
-    {
-     "chapter": 139,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "139-154"
-    },
-    {
-     "chapter": 140,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "139-154"
-    },
-    {
-     "chapter": 141,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "139-154"
-    },
-    {
-     "chapter": 142,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "139-154"
-    },
-    {
-     "chapter": 143,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "139-154"
-    },
-    {
-     "chapter": 144,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "139-154"
-    },
-    {
-     "chapter": 145,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "139-154"
-    },
-    {
-     "chapter": 146,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "139-154"
-    },
-    {
-     "chapter": 147,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "139-154"
-    },
-    {
-     "chapter": 148,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "139-154"
-    },
-    {
-     "chapter": 149,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "139-154"
-    },
-    {
-     "chapter": 150,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "139-154"
-    },
-    {
-     "chapter": 151,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "139-154"
-    },
-    {
-     "chapter": 152,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "139-154"
-    },
-    {
-     "chapter": 153,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "139-154"
-    },
-    {
-     "chapter": 154,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "139-154"
-    }
-   ],
+   "outcome": "needs_research",
+   "rows": [],
    "left_out": [],
-   "question": null,
-   "remark": "ep 43 starts at 155; 154 is named there only as a closure bound. Episode note says the stretch is compressed, but the entry's own words are a bare span."
+   "question": "Is 139-154 ep 42's own run? The abridged note on 121-154 says the chapters 'are compressed into three episodes and partly re-ordered' and 'Interior chapter boundaries in this stretch are not individually attestable', so START 139 is an approximate sub-bound; if it holds, each chapter is shortened.",
+   "remark": "settled: needs_research, neither whole nor shortened rows, by 'A note's words count as the entry's words do' with the needs_research rule for 'an approximate span (\"sub-bounds approximate\")': note: 'Interior chapter boundaries in this stretch are not individually attestable'; its 'compressed into three episodes' would make each row shortened."
   },
   {
    "episode": 43,
@@ -376,15 +158,15 @@
    "left_out": [
     {
      "chapter": 154,
-     "why": "named as ep 42's, the closure bound before this span"
+     "why": "named in 'by closure between ep 42's 154': adapted by ep 42"
     },
     {
      "chapter": 162,
-     "why": "named as ep 45's, the closure bound after this span"
+     "why": "named in 'ep 45's 162': adapted by ep 45"
     }
    ],
    "question": null,
-   "remark": null
+   "remark": "The span is derived by closure from the neighbors (\"en-WP synopsis\"); rows follow the sentence as written."
   },
   {
    "episode": 44,
@@ -454,7 +236,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 48 says '186-190 relocated to ep 44', agreeing with this list; the jump from 161 to 186 is the list's own."
+   "remark": "note: \"exactly 186-190 ... the anime stages the identical fight on the BRIDGE before the island\" is a staging change; ep 48 says \"186-190 relocated to ep 44\", which agrees. Order words size nothing."
   },
   {
    "episode": 45,
@@ -524,7 +306,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 43's sentence names 162 only as a closure bound, so 162 stays whole"
+   "remark": "ch 162 is named by ep 43 only in its closure words, not as a row; nothing changes here."
   },
   {
    "episode": 48,
@@ -532,8 +314,8 @@
    "outcome": "needs_research",
    "rows": [],
    "left_out": [],
-   "question": "What are the exact chapters of the approximate span ~178-185 that ep 48 adapts? (191-192 are plain; 186-190 are relocated to ep 44.)",
-   "remark": null
+   "question": "What are the chapters of \"~178-185\" (approximate span), and does ep 48 take 178-185 whole before 191-192?",
+   "remark": "186-190 relocated to ep 44 (ruled in ep 44 and its note)."
   }
  ]
 }

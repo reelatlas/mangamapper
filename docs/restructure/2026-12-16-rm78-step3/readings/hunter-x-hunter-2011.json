@@ -45,7 +45,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 83 reads '288 (p.9-10), 194 (p.6-7, 10-15), 195-196': 194 is split at the boundary, so partially_adapted here. Ep 81 '191-192' shares 192 bare, so it stays whole."
+   "remark": "split at the boundary: ep 83 gives 194 as 'p.6-7, 10-15' (8 pages), so 194 is partial here too; 192 is also ep 81's last, both bare, stays whole"
   },
   {
    "episode": 83,
@@ -61,7 +61,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "a flash-forward",
+     "note": "Netero phone call, flash-forward graft",
      "read_from": "288 (p.9-10)"
     },
     {
@@ -115,7 +115,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "288 is far from the 194-196 run and the note calls it a graft (flash-forward), so moved scene; its linear adaptation is eps 121-122 (they list 288), a later episode, so not reshown. 194 just before stored START 195, partial; ep 82 has 194 bare."
+   "remark": "note: 'exactly ch 288 p.9-10 (Netero's phone call with the world leaders), a flash-forward of material whose linear adaptation is eps 121-122'; 194 sits just before START 195, the episode's own boundary"
   },
   {
    "episode": 121,
@@ -185,7 +185,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 122 '287-288, 290', ep 125 '290-291, ...' and ep 127 share chapters bare; ep 83 takes 288 (p.9-10), a scrap. Nothing changes here."
+   "remark": "ep 122 also writes 287-288, 290 bare and ep 83 takes 288 p.9-10 (a scrap graft); both change nothing here"
   },
   {
    "episode": 122,
@@ -231,7 +231,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "287 and 288 lie outside the stored START 290 to END 290; bare, so they stay whole. Ep 121 '286-290' lists the same chapters bare."
+   "remark": "287 and 288 sit outside the stored 290-290: the list jumps, bare main-line chapters stay whole; ep 121 writes the same 286-290 bare"
   }
  ]
 }

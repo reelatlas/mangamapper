@@ -16,7 +16,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "1-4"
+     "read_from": "1-4 (ch 4 split with ep 2)"
     },
     {
      "chapter": 2,
@@ -28,7 +28,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "1-4"
+     "read_from": "1-4 (ch 4 split with ep 2)"
     },
     {
      "chapter": 3,
@@ -40,7 +40,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "1-4"
+     "read_from": "1-4 (ch 4 split with ep 2)"
     },
     {
      "chapter": 4,
@@ -51,13 +51,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ch 4 split with ep 2",
      "read_from": "1-4 (ch 4 split with ep 2)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Anime-only Bum Hunter (Muroto) closing scene is not a chapter, so no row. Ch 4 split: ep 2 says '4 (tail)'."
+   "remark": "The anime-only Bum Hunter (Muroto) closing scene is not a chapter, so it has no row; the stored note (divergence) says the same. Ep 2 takes \"4 (tail)\"."
   },
   {
    "episode": 2,
@@ -73,7 +73,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail",
      "read_from": "4 (tail)"
     },
     {
@@ -145,13 +145,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ch 10 split with ep 3",
      "read_from": "10 (ch 10 split with ep 3)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 4 shared with ep 1 ('ch 4 split with ep 2'); ch 10 split with ep 3 ('10 (tail)')."
+   "remark": "Ch 4: the tail is ep 1 sharing it; ep 1 holds the rest. Ch 10: ep 3 takes \"10 (tail)\"."
   },
   {
    "episode": 3,
@@ -167,7 +167,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail",
      "read_from": "10 (tail)"
     },
     {
@@ -257,7 +257,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 2 holds the rest of ch 10 (\"ch 10 split with ep 3\")."
   },
   {
    "episode": 4,
@@ -274,7 +274,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "18-22"
+     "read_from": "18-22 (chs 21-22 interleaved with ep 5)"
     },
     {
      "chapter": 19,
@@ -286,7 +286,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "18-22"
+     "read_from": "18-22 (chs 21-22 interleaved with ep 5)"
     },
     {
      "chapter": 20,
@@ -298,7 +298,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "18-22"
+     "read_from": "18-22 (chs 21-22 interleaved with ep 5)"
     },
     {
      "chapter": 21,
@@ -327,7 +327,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chs 21-22 'interleaved with ep 5', which says '21-22 (tails)'; a scrap elsewhere changes nothing here, so they stay whole."
+   "remark": "Interleaved is an order word and sizes nothing; chs 21-22 stay whole here. Ep 5 takes only \"21-22 (tails)\", a scrap, which changes nothing here."
   },
   {
    "episode": 5,
@@ -343,7 +343,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tails",
      "read_from": "21-22 (tails)"
     },
     {
@@ -355,7 +355,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tails",
      "read_from": "21-22 (tails)"
     },
     {
@@ -368,7 +368,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "23-25"
+     "read_from": "23-25 (ch 25 split with ep 6)"
     },
     {
      "chapter": 24,
@@ -380,7 +380,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "23-25"
+     "read_from": "23-25 (ch 25 split with ep 6)"
     },
     {
      "chapter": 25,
@@ -391,13 +391,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ch 25 split with ep 6",
      "read_from": "23-25 (ch 25 split with ep 6)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 4 says chs 21-22 interleaved with ep 5."
+   "remark": "Chs 21-22: \"tails\" is a scrap at the first entry; ep 4 holds the interleaved bulk. Ch 25: the entry says split with ep 6, which takes \"25 (tail)\"."
   },
   {
    "episode": 6,
@@ -405,8 +405,8 @@
    "outcome": "needs_research",
    "rows": [],
    "left_out": [],
-   "question": "Which chapters does the episode touch: 25 (tail), 26, and the grafted intro scenes from 'chs 27/29' (which scene from which chapter, and how many pages)?",
-   "remark": "The check would not accept rows for chs 27 and 29 (the sentence writes them as 'chs 27/29'): the sentence does not name chapter 27; the sentence does not name chapter 29."
+   "question": "Are chs 27 and 29 each adapted as a scene (a moved piece) in this episode, as 'intro scenes grafted forward from chs 27/29' says, given the sentence writes them as 'chs 27/29' and so names no chapter to hold a row?",
+   "remark": "check: the sentence does not name chapter 27 or 29 in a form a row can hold. Words read: 25 (tail) = few_pages, 26 = whole, 27 and 29 = moved_scene pieces (note rearranged 27-30: redistributed across eps 6-7 ahead of their manga order)."
   },
   {
    "episode": 7,
@@ -423,7 +423,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "27-28"
+     "read_from": "27-28 (Kato vs bullies, Kishimoto clone/old home)"
     },
     {
      "chapter": 28,
@@ -435,7 +435,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "27-28"
+     "read_from": "27-28 (Kato vs bullies, Kishimoto clone/old home)"
     },
     {
      "chapter": 29,
@@ -446,8 +446,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "slivers of 29-30"
+     "note": "slivers",
+     "read_from": "slivers of 29-30 (Hojo/stalker intro)"
     },
     {
      "chapter": 30,
@@ -458,13 +458,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "slivers of 29-30"
+     "note": "slivers",
+     "read_from": "slivers of 29-30 (Hojo/stalker intro)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 8 has 29-30 whole; the slivers here are this episode's scraps."
+   "remark": "Ch 27: ep 6 grafts intro scenes of it; that changes nothing here. Chs 29-30 are \"slivers\" just after END 28 and continue the run, so a scrap at the edge; the rearranged note (27-30) says the Hojo/stalker intro was moved ahead of its manga order, which could also read as a moved scene."
   },
   {
    "episode": 8,
@@ -481,7 +481,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "29-31"
+     "read_from": "29-31 (biker gang / Hojo deaths, second summons; ch 31 split with ep 9)"
     },
     {
      "chapter": 30,
@@ -493,7 +493,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "29-31"
+     "read_from": "29-31 (biker gang / Hojo deaths, second summons; ch 31 split with ep 9)"
     },
     {
      "chapter": 31,
@@ -504,13 +504,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ch 31 split with ep 9",
      "read_from": "29-31 (biker gang / Hojo deaths, second summons; ch 31 split with ep 9)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 7 takes slivers of 29-30 (a scrap, no change here)."
+   "remark": "Ep 7 holds slivers of 29-30, a scrap, which changes nothing here. Ep 9 takes \"31 (tail)\"."
   },
   {
    "episode": 9,
@@ -526,7 +526,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail",
      "read_from": "31 (tail)"
     },
     {
@@ -538,8 +538,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "opens with ch 32 'Forgotten' content",
-     "read_from": "ch 32 'Forgotten' content"
+     "note": null,
+     "read_from": "31 (tail)-34 (ch 34 split with ep 10); opens with ch 32 'Forgotten' content"
     },
     {
      "chapter": 33,
@@ -551,7 +551,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "31 (tail)-34"
+     "read_from": "31 (tail)-34 (ch 34 split with ep 10); opens with ch 32 'Forgotten' content"
     },
     {
      "chapter": 34,
@@ -562,13 +562,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ch 34 split with ep 10",
      "read_from": "34 (ch 34 split with ep 10)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 32 is not in the span's own numbers a bare entry but sits inside 31-34; 'opens with ch 32 content' is read as a note, not a move."
+   "remark": "\"opens with ch 32 'Forgotten' content\" is an order word; ch 32 sits inside the span and stays whole."
   },
   {
    "episode": 10,
@@ -584,7 +584,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail",
      "read_from": "34 (tail)"
     },
     {
@@ -597,7 +597,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "34 (tail)-38"
+     "read_from": "34 (tail)-38 (ch 38 split with ep 11)"
     },
     {
      "chapter": 36,
@@ -609,7 +609,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "34 (tail)-38"
+     "read_from": "34 (tail)-38 (ch 38 split with ep 11)"
     },
     {
      "chapter": 37,
@@ -621,7 +621,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "34 (tail)-38"
+     "read_from": "34 (tail)-38 (ch 38 split with ep 11)"
     },
     {
      "chapter": 38,
@@ -632,13 +632,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ch 38 split with ep 11",
      "read_from": "38 (ch 38 split with ep 11)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 9 holds the rest of ch 34; ep 11 takes \"38 (tail)\"."
   },
   {
    "episode": 11,
@@ -654,7 +654,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail",
      "read_from": "38 (tail)"
     },
     {
@@ -667,7 +667,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "38 (tail)-41"
+     "read_from": "38 (tail)-41 (clean boundary with ep 12)"
     },
     {
      "chapter": 40,
@@ -679,7 +679,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "38 (tail)-41"
+     "read_from": "38 (tail)-41 (clean boundary with ep 12)"
     },
     {
      "chapter": 41,
@@ -691,12 +691,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "38 (tail)-41"
+     "read_from": "38 (tail)-41 (clean boundary with ep 12)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 10 holds the rest of ch 38."
   },
   {
    "episode": 12,
@@ -713,7 +713,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "42-46"
+     "read_from": "42-46 (ch 46 split with ep 13)"
     },
     {
      "chapter": 43,
@@ -725,7 +725,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "42-46"
+     "read_from": "42-46 (ch 46 split with ep 13)"
     },
     {
      "chapter": 44,
@@ -737,7 +737,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "42-46"
+     "read_from": "42-46 (ch 46 split with ep 13)"
     },
     {
      "chapter": 45,
@@ -749,7 +749,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "42-46"
+     "read_from": "42-46 (ch 46 split with ep 13)"
     },
     {
      "chapter": 46,
@@ -760,13 +760,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "46 (ch 46 split with ep 13)"
+     "note": "ch 46 split with ep 13",
+     "read_from": "42-46 (ch 46 split with ep 13)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 21's sentence is listed as a partner on ch 46 but names 80-90; no effect here."
+   "remark": "Ep 13 takes \"46 (tail)\"."
   },
   {
    "episode": 13,
@@ -782,7 +782,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail",
      "read_from": "46 (tail)"
     },
     {
@@ -795,7 +795,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "46 (tail)-53"
+     "read_from": "46 (tail)-53 (Tanaka boss defeated)"
     },
     {
      "chapter": 48,
@@ -807,7 +807,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "46 (tail)-53"
+     "read_from": "46 (tail)-53 (Tanaka boss defeated)"
     },
     {
      "chapter": 49,
@@ -819,7 +819,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "46 (tail)-53"
+     "read_from": "46 (tail)-53 (Tanaka boss defeated)"
     },
     {
      "chapter": 50,
@@ -831,7 +831,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "46 (tail)-53"
+     "read_from": "46 (tail)-53 (Tanaka boss defeated)"
     },
     {
      "chapter": 51,
@@ -843,7 +843,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "46 (tail)-53"
+     "read_from": "46 (tail)-53 (Tanaka boss defeated)"
     },
     {
      "chapter": 52,
@@ -855,7 +855,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "46 (tail)-53"
+     "read_from": "46 (tail)-53 (Tanaka boss defeated)"
     },
     {
      "chapter": 53,
@@ -867,12 +867,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "46 (tail)-53"
+     "read_from": "46 (tail)-53 (Tanaka boss defeated)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 12 holds the rest of ch 46."
   },
   {
    "episode": 14,
@@ -889,7 +889,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "54-55"
+     "read_from": "54-55 (Tanaka aftermath; ch 55 split with ep 15)"
     },
     {
      "chapter": 55,
@@ -900,13 +900,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
-     "read_from": "ch 55 split with ep 15"
+     "note": "ch 55 split with ep 15",
+     "read_from": "54-55 (Tanaka aftermath; ch 55 split with ep 15)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 15 takes \"55 (tail)\"."
   },
   {
    "episode": 15,
@@ -922,7 +922,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail",
      "read_from": "55 (tail)"
     },
     {
@@ -935,7 +935,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "55 (tail)-59"
+     "read_from": "55 (tail)-59 (ch 59 split with ep 16)"
     },
     {
      "chapter": 57,
@@ -947,7 +947,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "55 (tail)-59"
+     "read_from": "55 (tail)-59 (ch 59 split with ep 16)"
     },
     {
      "chapter": 58,
@@ -959,7 +959,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "55 (tail)-59"
+     "read_from": "55 (tail)-59 (ch 59 split with ep 16)"
     },
     {
      "chapter": 59,
@@ -970,13 +970,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ch 59 split with ep 16",
      "read_from": "59 (ch 59 split with ep 16)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 14 holds the rest of ch 55; ep 16 takes \"59 (tail)\"."
   },
   {
    "episode": 16,
@@ -992,7 +992,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail",
      "read_from": "59 (tail)"
     },
     {
@@ -1005,7 +1005,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "59 (tail)-62"
+     "read_from": "59 (tail)-62 (ch 62 split with ep 17)"
     },
     {
      "chapter": 61,
@@ -1017,7 +1017,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "59 (tail)-62"
+     "read_from": "59 (tail)-62 (ch 62 split with ep 17)"
     },
     {
      "chapter": 62,
@@ -1028,13 +1028,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ch 62 split with ep 17",
      "read_from": "62 (ch 62 split with ep 17)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 15 holds the rest of ch 59; ep 17 takes \"62 (tail)\"."
   },
   {
    "episode": 17,
@@ -1050,7 +1050,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail",
      "read_from": "62 (tail)"
     },
     {
@@ -1080,7 +1080,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Anime-only Bum Hunter (Kajiura) scene is not a chapter, so no row. Ep 18 takes '64 (tail)', a scrap, so 64 stays whole."
+   "remark": "The anime-only Bum Hunter (Kajiura) intro scene is not a chapter, so it has no row; the stored note (divergence) says the same. Ep 16 holds the rest of ch 62."
   },
   {
    "episode": 18,
@@ -1096,7 +1096,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail",
      "read_from": "64 (tail)"
     },
     {
@@ -1109,7 +1109,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "64 (tail)-68"
+     "read_from": "64 (tail)-68 (ch 68 split with ep 19)"
     },
     {
      "chapter": 66,
@@ -1121,7 +1121,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "64 (tail)-68"
+     "read_from": "64 (tail)-68 (ch 68 split with ep 19)"
     },
     {
      "chapter": 67,
@@ -1133,7 +1133,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "64 (tail)-68"
+     "read_from": "64 (tail)-68 (ch 68 split with ep 19)"
     },
     {
      "chapter": 68,
@@ -1144,13 +1144,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ch 68 split with ep 19",
      "read_from": "68 (ch 68 split with ep 19)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 17 holds the rest of ch 64; ep 19 takes \"68 (tail)\"."
   },
   {
    "episode": 19,
@@ -1166,7 +1166,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail",
      "read_from": "68 (tail)"
     },
     {
@@ -1179,7 +1179,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "68 (tail)-74"
+     "read_from": "68 (tail)-74 (ch 74 split with ep 20)"
     },
     {
      "chapter": 70,
@@ -1191,7 +1191,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "68 (tail)-74"
+     "read_from": "68 (tail)-74 (ch 74 split with ep 20)"
     },
     {
      "chapter": 71,
@@ -1203,7 +1203,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "68 (tail)-74"
+     "read_from": "68 (tail)-74 (ch 74 split with ep 20)"
     },
     {
      "chapter": 72,
@@ -1215,7 +1215,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "68 (tail)-74"
+     "read_from": "68 (tail)-74 (ch 74 split with ep 20)"
     },
     {
      "chapter": 73,
@@ -1227,7 +1227,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "68 (tail)-74"
+     "read_from": "68 (tail)-74 (ch 74 split with ep 20)"
     },
     {
      "chapter": 74,
@@ -1238,13 +1238,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ch 74 split with ep 20",
      "read_from": "74 (ch 74 split with ep 20)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 18 holds the rest of ch 68; ep 20 takes \"74 (tail)\"."
   },
   {
    "episode": 20,
@@ -1260,7 +1260,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail",
      "read_from": "74 (tail)"
     },
     {
@@ -1273,7 +1273,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "74 (tail)-80"
+     "read_from": "74 (tail)-80 (ch 80 split with ep 21)"
     },
     {
      "chapter": 76,
@@ -1285,7 +1285,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "74 (tail)-80"
+     "read_from": "74 (tail)-80 (ch 80 split with ep 21)"
     },
     {
      "chapter": 77,
@@ -1297,7 +1297,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "74 (tail)-80"
+     "read_from": "74 (tail)-80 (ch 80 split with ep 21)"
     },
     {
      "chapter": 78,
@@ -1309,7 +1309,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "74 (tail)-80"
+     "read_from": "74 (tail)-80 (ch 80 split with ep 21)"
     },
     {
      "chapter": 79,
@@ -1321,7 +1321,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "74 (tail)-80"
+     "read_from": "74 (tail)-80 (ch 80 split with ep 21)"
     },
     {
      "chapter": 80,
@@ -1332,22 +1332,164 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ch 80 split with ep 21",
      "read_from": "80 (ch 80 split with ep 21)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 19 holds the rest of ch 74. Ep 21 takes ch 80 \"all but its opening page or two\"."
   },
   {
    "episode": 21,
    "sentence": "80 (all but its opening page or two — ch 80 split with ep 20) - 90, heavily compressed: eleven chapters in one episode; ch 90 is carried to its final page (Kurono alone in the Gantz room, 8 pts / 46 total, then leaving)",
-   "outcome": "needs_research",
-   "rows": [],
-   "left_out": [],
-   "question": "Chapters 80 to 90 are one episode ('80 ... - 90, heavily compressed: eleven chapters'); which chapters does it carry and in what extent each, given ch 80 is all but its opening page or two and ch 90 is carried to its final page?",
-   "remark": "The check would not accept rows for chs 81-89 (the span is written with ' - ' and names no chapter between 80 and 90) and wants 8 and 46 ('8 pts / 46 total') as left_out; the sentence itself reads 80 (all but opening) to 90."
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 80,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "all but its opening page or two",
+     "read_from": "80 (all but its opening page or two — ch 80 split with ep 20)"
+    },
+    {
+     "chapter": 81,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "heavily compressed",
+     "read_from": "80 (all but its opening page or two — ch 80 split with ep 20) - 90, heavily compressed: eleven chapters in one episode"
+    },
+    {
+     "chapter": 82,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "heavily compressed",
+     "read_from": "80 (all but its opening page or two — ch 80 split with ep 20) - 90, heavily compressed: eleven chapters in one episode"
+    },
+    {
+     "chapter": 83,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "heavily compressed",
+     "read_from": "80 (all but its opening page or two — ch 80 split with ep 20) - 90, heavily compressed: eleven chapters in one episode"
+    },
+    {
+     "chapter": 84,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "heavily compressed",
+     "read_from": "80 (all but its opening page or two — ch 80 split with ep 20) - 90, heavily compressed: eleven chapters in one episode"
+    },
+    {
+     "chapter": 85,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "heavily compressed",
+     "read_from": "80 (all but its opening page or two — ch 80 split with ep 20) - 90, heavily compressed: eleven chapters in one episode"
+    },
+    {
+     "chapter": 86,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "heavily compressed",
+     "read_from": "80 (all but its opening page or two — ch 80 split with ep 20) - 90, heavily compressed: eleven chapters in one episode"
+    },
+    {
+     "chapter": 87,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "heavily compressed",
+     "read_from": "80 (all but its opening page or two — ch 80 split with ep 20) - 90, heavily compressed: eleven chapters in one episode"
+    },
+    {
+     "chapter": 88,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "heavily compressed",
+     "read_from": "80 (all but its opening page or two — ch 80 split with ep 20) - 90, heavily compressed: eleven chapters in one episode"
+    },
+    {
+     "chapter": 89,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "heavily compressed",
+     "read_from": "80 (all but its opening page or two — ch 80 split with ep 20) - 90, heavily compressed: eleven chapters in one episode"
+    },
+    {
+     "chapter": 90,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "heavily compressed",
+     "read_from": "80 (all but its opening page or two — ch 80 split with ep 20) - 90, heavily compressed: eleven chapters in one episode"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 8,
+     "why": "points won in the mission (8 pts), not a chapter"
+    },
+    {
+     "chapter": 46,
+     "why": "a points total (46 total), not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "settled: rows, not needs_research, by the worded-span rule (\"a worded span is a row a chapter ... whether its dash is tight or spaced\"): 80 (all but its opening page or two) - 90 is 80 to 90; 80 partially_adapted by its own part words, split with ep 20 (\"74 (tail)-80 (ch 80 split with ep 21)\"); 81-90 shortened by \"heavily compressed\", a word about the telling after the span; 8 and 46 left_out as numbers that are names (\"8 pts / 46 total\"); note: \"Eleven chapters compressed into one episode\""
   }
  ]
 }

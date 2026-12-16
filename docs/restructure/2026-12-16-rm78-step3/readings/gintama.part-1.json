@@ -8,7 +8,7 @@
    "rows": [
     {
      "chapter": 2,
-     "extent": "few_pages",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -32,7 +32,7 @@
     },
     {
      "chapter": 4,
-     "extent": "few_pages",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -45,7 +45,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 7 says \"2(3/4)\". Ep 12 says \"4(3/4)\"."
+   "remark": "settled: 2 and 4 partially_adapted by rule 1, \"part\" and \"X only\" in \"beginning part only\", which comes before rule 2's scrap words; partners ep 7 \"2(3/4)\" and ep 12 \"4(3/4)\" are far off and change nothing here"
   },
   {
    "episode": 7,
@@ -67,7 +67,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 4 says \"2(beginning part only), 3, 4(beginning part only)\". Stored note: rearranged 2-2 after 7."
+   "remark": null
   },
   {
    "episode": 12,
@@ -89,7 +89,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 4 says \"2(beginning part only), 3, 4(beginning part only)\". Stored note: rearranged 4-4 after 11."
+   "remark": null
   },
   {
    "episode": 14,
@@ -123,7 +123,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored note: graft 23."
+   "remark": null
   },
   {
    "episode": 34,
@@ -157,7 +157,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 35 says \"86(1/2)\"."
+   "remark": null
   },
   {
    "episode": 35,
@@ -179,7 +179,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 34 says \"85, 86(1/2)\"."
+   "remark": null
   },
   {
    "episode": 41,
@@ -225,7 +225,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 42 says \"61(1/2), 62, 63\"."
+   "remark": null
   },
   {
    "episode": 42,
@@ -271,7 +271,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 41 says \"59, 60, 61(1/2)\"."
+   "remark": null
   },
   {
    "episode": 44,
@@ -351,7 +351,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 108 says \"185, 186\"."
+   "remark": null
   },
   {
    "episode": 108,
@@ -385,7 +385,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 107 says \"184, 185(1/2)\". Shared chapter split at the boundary; ep 107/129 words give 185(1/2)/208(1/2)."
+   "remark": "split at the boundary: ep 107 '184, 185(1/2)'"
   },
   {
    "episode": 111,
@@ -407,7 +407,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored note: rearranged 172-172 after 194."
+   "remark": null
   },
   {
    "episode": 120,
@@ -429,7 +429,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored note: rearranged 187-187 after 202."
+   "remark": null
   },
   {
    "episode": 121,
@@ -463,7 +463,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 122 says \"190(3/5), 191\". Stored note: rearranged 189-190 after 202."
+   "remark": null
   },
   {
    "episode": 122,
@@ -497,7 +497,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 121 says \"189, 190(2/5)\"."
+   "remark": null
   },
   {
    "episode": 127,
@@ -531,7 +531,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 128 says \"205(1/2), 206\"."
+   "remark": null
   },
   {
    "episode": 128,
@@ -565,7 +565,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 127 says \"204, 205(1/2)\"."
+   "remark": null
   },
   {
    "episode": 129,
@@ -599,7 +599,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 130 says \"208, 209\"."
+   "remark": null
   },
   {
    "episode": 130,
@@ -633,7 +633,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 129 says \"207, 208(1/2)\". Shared chapter split at the boundary; ep 107/129 words give 185(1/2)/208(1/2)."
+   "remark": "split at the boundary: ep 129 '207, 208(1/2)'"
   },
   {
    "episode": 131,
@@ -667,7 +667,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 132 says \"197(1/2), 198\". Stored note: rearranged 196-197 after 209."
+   "remark": null
   },
   {
    "episode": 132,
@@ -701,7 +701,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 131 says \"196, 197(1/2)\"."
+   "remark": null
   },
   {
    "episode": 133,
@@ -735,7 +735,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 134 says \"200(1/2), 201\"."
+   "remark": null
   },
   {
    "episode": 134,
@@ -769,7 +769,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 133 says \"199, 200(1/2)\"."
+   "remark": null
   },
   {
    "episode": 145,
@@ -815,7 +815,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 146 says \"227(2/4), 228\"."
+   "remark": null
   },
   {
    "episode": 146,
@@ -849,7 +849,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 145 says \"225, 226, 227(2/4)\"."
+   "remark": null
   },
   {
    "episode": 148,
@@ -883,7 +883,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 149 says \"234(1/3), 235\"."
+   "remark": null
   },
   {
    "episode": 149,
@@ -917,7 +917,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 148 says \"233, 234(2/3)\"."
+   "remark": null
   },
   {
    "episode": 169,
@@ -951,7 +951,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 170 says \"250(1/2), 251\"."
+   "remark": null
   },
   {
    "episode": 170,
@@ -985,7 +985,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 169 says \"249, 250(1/2)\"."
+   "remark": null
   },
   {
    "episode": 177,
@@ -1019,7 +1019,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 178 says \"255(1/2), 256, 257(1/2)\". Stored note: rearranged 254-255 after 264."
+   "remark": null
   },
   {
    "episode": 178,
@@ -1065,7 +1065,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 177 says \"254, 255(1/2)\". Ep 179 says \"257(1/2), 258\"."
+   "remark": null
   },
   {
    "episode": 179,
@@ -1099,7 +1099,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 178 says \"255(1/2), 256, 257(1/2)\"."
+   "remark": null
   },
   {
    "episode": 180,
@@ -1145,7 +1145,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 181 says \"261(1/4), 262\"."
+   "remark": null
   },
   {
    "episode": 181,
@@ -1179,7 +1179,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 180 says \"259, 260, 261(3/4)\"."
+   "remark": null
   },
   {
    "episode": 186,
@@ -1213,7 +1213,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 187 says \"271(1/2), 272\"."
+   "remark": null
   },
   {
    "episode": 187,
@@ -1247,7 +1247,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 186 says \"270, 271(1/2)\"."
+   "remark": null
   },
   {
    "episode": 195,
@@ -1281,7 +1281,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 196 says \"283(1/2), 284\"."
+   "remark": null
   },
   {
    "episode": 196,
@@ -1315,7 +1315,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 195 says \"282, 283(1/2)\"."
+   "remark": null
   },
   {
    "episode": 198,
@@ -1349,7 +1349,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 199 says \"288(1/2), 289\"."
+   "remark": null
   },
   {
    "episode": 199,
@@ -1383,7 +1383,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 198 says \"287, 288(1/2)\"."
+   "remark": null
   },
   {
    "episode": 202,
@@ -1417,7 +1417,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 203 says \"325(1/2), 326\". Stored note: graft 324-326."
+   "remark": "note: graft note says 'Gintama' opens with post-timeskip gag chapters L324-325(+326)': the chapters themselves are adapted here, so the bare ones stay whole"
   },
   {
    "episode": 203,
@@ -1451,7 +1451,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 202 says \"324, 325(1/2)\". Stored note: graft 324-326."
+   "remark": "note: graft note says 'Gintama' opens with post-timeskip gag chapters L324-325(+326)': the chapters themselves are adapted here, so the bare ones stay whole"
   },
   {
    "episode": 220,
@@ -1519,7 +1519,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 226 says \"341(1/4), 342\". Stored note: rearranged 340-341 after 343."
+   "remark": null
   },
   {
    "episode": 226,
@@ -1553,7 +1553,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 225 says \"340, 341(3/4)\"."
+   "remark": null
   },
   {
    "episode": 227,
@@ -1569,13 +1569,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "Gintama×Sket Dance crossover chapter; whole episode",
-     "read_from": "360.1"
+     "note": "special; Gintama x Sket Dance crossover chapter",
+     "read_from": "special 360.1"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored START and END are 360; the sentence writes the crossover chapter 360.1 and says no mainline Lesson is adapted."
+   "remark": "note: 'no mainline Lesson adapted' is read as no main chapter; the special is the series' own numbered row 360.1"
   },
   {
    "episode": 232,
@@ -1609,7 +1609,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 233 says \"354(1/4), 355, 356(1/4)\"."
+   "remark": null
   },
   {
    "episode": 233,
@@ -1655,7 +1655,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 232 says \"353, 354(3/4)\". Ep 234 says \"356(3/4), 357(1/2)\"."
+   "remark": null
   },
   {
    "episode": 234,
@@ -1689,7 +1689,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 233 says \"354(1/4), 355, 356(1/4)\". Ep 235 says \"357(1/2), 358, 359(1/2)\"."
+   "remark": null
   },
   {
    "episode": 235,
@@ -1735,7 +1735,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 234 says \"356(3/4), 357(1/2)\". Ep 236 says \"359(1/2), 360\"."
+   "remark": null
   },
   {
    "episode": 236,
@@ -1769,7 +1769,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 235 says \"357(1/2), 358, 359(1/2)\". Ep 227 says \"special 360.1 (Gintama×Sket Dance crossover chapter; whole episode; no mainline Lesson adapted)\"."
+   "remark": "partner ep 227 names 360 only as special 360.1, a different chapter"
   },
   {
    "episode": 237,
@@ -1803,7 +1803,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 238 says \"345(1/2), 346\". Stored note: rearranged 344-345 after 360."
+   "remark": null
   },
   {
    "episode": 238,
@@ -1837,7 +1837,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 237 says \"344, 345(1/2)\"."
+   "remark": null
   },
   {
    "episode": 241,
@@ -1871,7 +1871,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 242 says \"363(1/2), 364\"."
+   "remark": null
   }
  ]
 }

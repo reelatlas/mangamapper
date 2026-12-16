@@ -45,7 +45,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored 62-65 and the sentence agree; ep 24 says \"65 pulled into ep 23\", so 65 is here."
+   "remark": "The list jumps 63 to 65; ep 24's words say '65 pulled into ep 23', so 65 is whole here and 64 is ep 24's."
   },
   {
    "episode": 24,
@@ -74,7 +74,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "66"
+     "read_from": "66 (65 pulled into ep 23)"
     }
    ],
    "left_out": [
@@ -84,7 +84,7 @@
     }
    ],
    "question": null,
-   "remark": null
+   "remark": "The parenthesis is about 65, not 66, so 66 stays whole."
   },
   {
    "episode": 48,
@@ -93,14 +93,14 @@
    "rows": [
     {
      "chapter": 132,
-     "extent": "few_pages",
+     "extent": "moved_scene",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "opening pages, cold-open flashback",
      "read_from": "132 (opening pages, cold-open flashback)"
     },
     {
@@ -118,7 +118,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 132 is outside the stored 135-135; the words (opening pages, cold-open) name a scrap, which comes first in the order."
+   "remark": "settled: 132 is moved_scene, not few_pages: it sits away from the run 135 and carries a moved word and a scrap word together ('cold-open flashback'), which makes it a moved scene (rule 3); not re-shown, since the note says the scene was cut from ep 46; note: 'ch 132's opening scene (Mizuha heading to the beach), cut from ep 46 ... is ep 48's cold-open flashback'."
   }
  ]
 }

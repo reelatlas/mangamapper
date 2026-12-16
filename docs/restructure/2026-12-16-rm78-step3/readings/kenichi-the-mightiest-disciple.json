@@ -27,13 +27,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "elements only; bulk of 145 in ep 53",
      "read_from": "145 (elements only; bulk of 145 in ep 53)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 53 lists 145 bare; this list's words say bulk is in ep 53."
+   "remark": null
   },
   {
    "episode": 52,
@@ -49,7 +49,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Spark arc",
      "read_from": "158-166"
     },
     {
@@ -61,7 +61,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Spark arc",
      "read_from": "158-166"
     },
     {
@@ -73,7 +73,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Spark arc",
      "read_from": "158-166"
     },
     {
@@ -85,7 +85,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Spark arc",
      "read_from": "158-166"
     },
     {
@@ -97,7 +97,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Spark arc",
      "read_from": "158-166"
     },
     {
@@ -109,7 +109,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Spark arc",
      "read_from": "158-166"
     },
     {
@@ -121,7 +121,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Spark arc",
      "read_from": "158-166"
     },
     {
@@ -133,7 +133,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Spark arc",
      "read_from": "158-166"
     },
     {
@@ -145,18 +145,18 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Spark arc",
      "read_from": "158-166"
     }
    ],
    "left_out": [
     {
      "chapter": 157,
-     "why": "wiki marks 157, the arc opening, as unadapted"
+     "why": "the arc opening, marked unadapted by the wiki"
     }
    ],
    "question": null,
-   "remark": null
+   "remark": "the hedge 'most of the Spark arc' is about the arc; sizes no chapter. note: rearranged note says arcs swapped in airing order; sizes nothing"
   },
   {
    "episode": 53,
@@ -165,14 +165,14 @@
    "rows": [
     {
      "chapter": 145,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "bulk of 145 in ep 53 (ep 51)",
      "read_from": "145-146"
     },
     {
@@ -227,15 +227,15 @@
    "left_out": [
     {
      "chapter": 144,
-     "why": "named only as the start of the Eclair arc 144-150; ep 51 has it"
+     "why": "named only as the first chapter of the Eclair arc 144-150; ep 51 has it"
     },
     {
      "chapter": 147,
-     "why": "unmarked on wiki chapter page, only 'presumed covered'"
+     "why": "unmarked on wiki chapter page, only 'presumed covered': no row claimed"
     }
    ],
    "question": null,
-   "remark": "Ep 51 says only elements of 145 are there, so 145 stays whole here. 147 is inside START-END but the sentence only presumes it."
+   "remark": "settled: 145 is partially_adapted, as the second reading has it, by 'a split at the boundary' (ep 51, the run's previous episode before the arc swap, gives its share as a part: '145 (elements only; bulk of 145 in ep 53)', not a scrap word); note: 'ep 52 adapts Spark (158-166) before ep 53 returns to finish the Christopher Eclair arc (145-150)'."
   },
   {
    "episode": 54,
@@ -294,15 +294,15 @@
    "left_out": [
     {
      "chapter": 168,
-     "why": "unmarked, possibly compressed or skipped"
+     "why": "unmarked on wiki chapter pages, possibly compressed or skipped"
     },
     {
      "chapter": 169,
-     "why": "unmarked, possibly compressed or skipped"
+     "why": "unmarked on wiki chapter pages, possibly compressed or skipped"
     }
    ],
    "question": null,
-   "remark": null
+   "remark": "168-169 are named only by a hedge"
   },
   {
    "episode": 55,
@@ -318,7 +318,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Apachai Flashback arc",
      "read_from": "106-109"
     },
     {
@@ -330,7 +330,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Apachai Flashback arc",
      "read_from": "106-109"
     },
     {
@@ -342,7 +342,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Apachai Flashback arc",
      "read_from": "106-109"
     },
     {
@@ -354,7 +354,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "Apachai Flashback arc",
      "read_from": "106-109"
     }
    ],
@@ -365,7 +365,7 @@
     }
    ],
    "question": null,
-   "remark": null
+   "remark": "the list jumps back to 106-109; whole main-line chapters, words say they were skipped earlier and are adapted here"
   },
   {
    "episode": 57,
@@ -405,7 +405,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "first half only",
      "read_from": "180 (first half only per Battle 180 infobox)"
     }
    ],
@@ -427,7 +427,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "deferred from earlier in the YOMI Introduction arc",
      "read_from": "173-174"
     },
     {
@@ -439,13 +439,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "deferred from earlier in the YOMI Introduction arc",
      "read_from": "173-174"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Words say 'deferred from earlier'; within START-END, no scene named."
+   "remark": "the list jumps back to 173-174; whole main-line chapters"
   },
   {
    "episode": 59,
@@ -492,19 +492,19 @@
    "left_out": [
     {
      "chapter": 189,
-     "why": "arc opening 189-192 skipped"
+     "why": "arc opening skipped"
     },
     {
      "chapter": 190,
-     "why": "arc opening 189-192 skipped"
+     "why": "arc opening skipped"
     },
     {
      "chapter": 191,
-     "why": "arc opening 189-192 skipped"
+     "why": "arc opening skipped"
     },
     {
      "chapter": 192,
-     "why": "arc opening 189-192 skipped"
+     "why": "arc opening skipped"
     }
    ],
    "question": null,
@@ -560,13 +560,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "184 concludes in ep 61",
      "read_from": "181-184"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "'184 concludes in ep 61': 184 is split; ep 61 has '184 (conclusion)'."
+   "remark": "ep 61: '184 (conclusion)': 184 is split between eps 60 and 61"
   },
   {
    "episode": 61,
@@ -582,7 +582,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "conclusion",
      "read_from": "184 (conclusion)"
     },
     {
@@ -642,13 +642,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "first half; epilogue graft: the DofD invitation",
      "read_from": "196 (first half — epilogue graft: the DofD invitation)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: graft note 'finale epilogue grafts the first half of Battle 196 (DofD invitation)'"
   }
  ]
 }

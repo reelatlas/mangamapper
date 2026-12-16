@@ -753,7 +753,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "stored note: chapters out of publication order (rearranged); rendered as the sentence gives them"
+   "remark": "note: rearranged 457-458 after 491 sizes nothing (order only)"
   },
   {
    "episode": 297,
@@ -1515,7 +1515,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "stored note: chapters out of publication order (rearranged); rendered as the sentence gives them"
+   "remark": "note: rearranged 419-501 sizes nothing (order only)"
   },
   {
    "episode": 330,
@@ -2219,7 +2219,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "settled: 648 few_pages by rule 2, \"(beginning)\" a scrap word (\"start of\") at the list's last entry, the chapter ep 358's (\"648-651\"); not rule 1, whose part words (\"begun\") it does not use"
   },
   {
    "episode": 358,
@@ -2289,7 +2289,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "settled: 648 whole by \"a scrap elsewhere changes nothing here\": ep 357's \"648(beginning)\" is a scrap, not a part, so no split at the boundary"
   },
   {
    "episode": 359,
@@ -2545,7 +2545,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "settled: 675 few_pages by rule 2, \"(beginning)\" a scrap word (\"start of\") at the list's last entry; ep 364's \"675(remaining)\" is that episode's share, and a scrap word on the entry still makes it few_pages (rule 3)"
   },
   {
    "episode": 364,

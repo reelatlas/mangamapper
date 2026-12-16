@@ -1,235 +1,235 @@
 {
-  "series_id": "dagashi-kashi",
-  "lists": [
+ "series_id": "dagashi-kashi",
+ "lists": [
+  {
+   "episode": 5,
+   "sentence": "16, 40, 24, 29",
+   "outcome": "rows",
+   "rows": [
     {
-      "episode": 5,
-      "sentence": "16, 40, 24, 29",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 16,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "16"
-        },
-        {
-          "chapter": 40,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "40"
-        },
-        {
-          "chapter": 24,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "24"
-        },
-        {
-          "chapter": 29,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "29"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": "Ch 40 is outside START 16 to END 29 and bare, so whole; the list jumps. Note says ch 40 disputed. Ep 10 takes only gag fragments of 16."
+     "chapter": 16,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "16"
     },
     {
-      "episode": 10,
-      "sentence": "6, 26, 31, 16 (gag fragments only; episode is otherwise anime-original)",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 6,
-          "extent": "few_pages",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": "gag fragments only",
-          "read_from": "6, 26, 31, 16 (gag fragments only; episode is otherwise anime-original)"
-        },
-        {
-          "chapter": 26,
-          "extent": "few_pages",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": "gag fragments only",
-          "read_from": "6, 26, 31, 16 (gag fragments only; episode is otherwise anime-original)"
-        },
-        {
-          "chapter": 31,
-          "extent": "few_pages",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": "gag fragments only",
-          "read_from": "6, 26, 31, 16 (gag fragments only; episode is otherwise anime-original)"
-        },
-        {
-          "chapter": 16,
-          "extent": "few_pages",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": "gag fragments only",
-          "read_from": "6, 26, 31, 16 (gag fragments only; episode is otherwise anime-original)"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": "Words name gag fragments only, read as scraps for all four; 31 is outside START 6 to END 26. The scrap wins over moved_scene (step 2 before 3)."
+     "chapter": 40,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "40"
     },
     {
-      "episode": 17,
-      "sentence": "109-110, 113 (Taratara scene grafted)",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 109,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "109-110"
-        },
-        {
-          "chapter": 110,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "109-110"
-        },
-        {
-          "chapter": 113,
-          "extent": "moved_scene",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": "Taratara scene grafted",
-          "read_from": "113 (Taratara scene grafted)"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": null
+     "chapter": 24,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "24"
     },
     {
-      "episode": 22,
-      "sentence": "120, 123 (first part)",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 120,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "120"
-        },
-        {
-          "chapter": 123,
-          "extent": "partially_adapted",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": "first part",
-          "read_from": "123 (first part)"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": "Ep 23: 123 (rest)."
-    },
-    {
-      "episode": 23,
-      "sentence": "123 (rest), 124",
-      "outcome": "rows",
-      "rows": [
-        {
-          "chapter": 123,
-          "extent": "partially_adapted",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": "rest",
-          "read_from": "123 (rest)"
-        },
-        {
-          "chapter": 124,
-          "extent": "whole",
-          "pages_from": null,
-          "pages_to": null,
-          "reshown": false,
-          "first_episode": null,
-          "work": null,
-          "volume": null,
-          "note": null,
-          "read_from": "124"
-        }
-      ],
-      "left_out": [],
-      "question": null,
-      "remark": "Ep 22: 123 (first part)."
+     "chapter": 29,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "29"
     }
-  ]
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "The list jumps (40 lies outside START 16 to END 29); bare main-line chapters stay whole. Note: 'Vol-1/2/3 chapters interleaved; ch 40 ... disputed' sizes nothing. Ep 10's 'gag fragments only' on 16 is a scrap elsewhere."
+  },
+  {
+   "episode": 10,
+   "sentence": "6, 26, 31, 16 (gag fragments only; episode is otherwise anime-original)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 6,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "gag fragment",
+     "read_from": "6"
+    },
+    {
+     "chapter": 26,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "gag fragment",
+     "read_from": "26"
+    },
+    {
+     "chapter": 31,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "gag fragment",
+     "read_from": "31"
+    },
+    {
+     "chapter": 16,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "gag fragments only; episode is otherwise anime-original",
+     "read_from": "16 (gag fragments only; episode is otherwise anime-original)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "settled: all four moved_scene (neither): note: 'only gag fragments come from the manga (26 = American Cola mix ...; 16 per bastek66; 6, 31 per WDTALO only)' sets the bare 6, 26, 31 as pieces, and the entry's 'gag fragments only' sets 16; in an anime-original episode of a non-linear sampler (note: 'taken out of order') the list writes no run and no chapter belongs to a neighbor, so each is a piece taken from elsewhere and placed here (moved_scene's own definition, rule 3), neither a boundary part nor an edge scrap"
+  },
+  {
+   "episode": 17,
+   "sentence": "109-110, 113 (Taratara scene grafted)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 109,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "109-110"
+    },
+    {
+     "chapter": 110,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "109-110"
+    },
+    {
+     "chapter": 113,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Taratara scene grafted",
+     "read_from": "113 (Taratara scene grafted)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "note: 'the manga scene is Saya+Kokonotsu during the shop reopening ... the anime pulled it forward from its native post-112 slot'."
+  },
+  {
+   "episode": 22,
+   "sentence": "120, 123 (first part)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 120,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "120"
+    },
+    {
+     "chapter": 123,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "first part",
+     "read_from": "123 (first part)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "note: 'Ch 123 ... split across ep 22's second half and ep 23's opening'; notes on 118 and 122 (skipped) add no row."
+  },
+  {
+   "episode": 23,
+   "sentence": "123 (rest), 124",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 123,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "rest",
+     "read_from": "123 (rest)"
+    },
+    {
+     "chapter": 124,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "124"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "note: 'Ch 123 ... split across ep 22's second half and ep 23's opening'; ep 22 gives '123 (first part)'."
+  }
+ ]
 }

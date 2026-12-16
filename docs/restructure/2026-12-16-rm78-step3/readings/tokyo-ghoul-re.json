@@ -129,7 +129,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 15 has 73 and 81 bare and ep 16 has only 74 p.1 (a scrap), so nothing here is split."
+   "remark": "List jumps 76 to 81 (77-80 are in ep 15 or unadapted per the note). 73 and 81 are also bare in ep 15's list, so each is whole in both."
   },
   {
    "episode": 16,
@@ -295,7 +295,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 74 is outside the stored 83-98, so its page is a moved scene. Ep 14 has 74 whole in its own words."
+   "remark": "74 p.1 sits away from the run (START 83); ep 14 holds 74 bare."
   },
   {
    "episode": 17,
@@ -461,7 +461,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 103, 117, 118 are shared with ep 18 by pages, each in its own words."
+   "remark": "Chapters 100 and 104 are not in this list; the note says 104, 113 and 115 are adapted in no episode."
   },
   {
    "episode": 18,
@@ -627,7 +627,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 103, 117, 118 are shared with ep 17 by pages, each in its own words."
+   "remark": "note: the note says ch 114 p.1-5 is what ep 18 uses and 113 is cut; no row added for 113. Ep 17 holds the other pages of 103, 117, 118."
   },
   {
    "episode": 19,
@@ -805,7 +805,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Chapter 127 is skipped inside the run (the abridged note says whole chapters are cut in linear runs); the note's words size no row."
   },
   {
    "episode": 20,
@@ -935,7 +935,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Chapters 140-142 are skipped inside the run."
   }
  ]
 }

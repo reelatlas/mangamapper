@@ -39,13 +39,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "mob-reveal epilogue pulled forward from the Tri-Magic-Athalon arc",
-     "read_from": "graft: 81"
+     "note": "mob-reveal epilogue pulled forward",
+     "read_from": "graft: 81 (mob-reveal epilogue pulled forward from the Tri-Magic-Athalon arc; episode title = ch 81's title)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Stored START 73 and END 72 disagree with the sentence's 73-74; the graft of 81 is the sentence's own words."
+   "remark": "note: \"adapts ch 81's reveal scene (mob learns Mash has no magic) well ahead of manga order\". Stored END 72 is below START 73 and the sentence runs 73-74; the sentence is read as written."
   }
  ]
 }

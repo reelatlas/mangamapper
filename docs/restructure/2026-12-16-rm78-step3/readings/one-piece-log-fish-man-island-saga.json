@@ -69,7 +69,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "The abridged note over 598-653 ('condensation ... continuous coverage') is how it was filed and sizes nothing; every entry carries page numbers, so each stretch is partially_adapted."
   },
   {
    "episode": 2,
@@ -399,7 +399,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "618 pp.3-4 lies just after END 617; ep 11 re-starts 618 at p.4."
+   "remark": "618 (pp. 3-4) sits just after END 617, so it is partially_adapted; the ep 10 note (partial 618 pp. 3-4) says 'ep 11 starts on 618 and re-shows them', and ep 11's own words are 618 (pp. 4-19); no earlier episode's words name it here, so reshown stays false."
   },
   {
    "episode": 11,
@@ -491,7 +491,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "620 p.17 lies just before START 621; ep 11 ends 620 at p.16."
+   "remark": "620 (p. 17) sits just before START 621: partially_adapted with its page; ep 11 takes 620 (pp. 2-16)."
   },
   {
    "episode": 13,
@@ -851,7 +851,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "636 pp.18-19 lies just before START 637."
+   "remark": "636 (pp. 18-19) sits just before START 637: partially_adapted; ep 17 takes 636 (pp. 2-17). The abridged note over 598-653 sizes nothing."
   },
   {
    "episode": 19,

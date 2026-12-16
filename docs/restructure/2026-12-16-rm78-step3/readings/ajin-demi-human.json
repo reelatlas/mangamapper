@@ -8,7 +8,7 @@
    "rows": [
     {
      "chapter": 1,
-     "extent": "partially_adapted",
+     "extent": "shortened",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -21,7 +21,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "settled: 1 is shortened by step 1 (cut down yet covered end to end: 'minus torture panels' takes panels out of the chapter, not a part of its story)."
   },
   {
    "episode": 3,
@@ -54,7 +54,7 @@
     },
     {
      "chapter": 5,
-     "extent": "partially_adapted",
+     "extent": "moved_scene",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -67,7 +67,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 5 is just after END 4 and its words do not say pulled forward, so read as boundary part; if the pulls come from far on, it is a moved scene."
+   "remark": "settled: 5 is moved_scene by step 3 (a piece the words call pulled is a moved_scene wherever it sits: 'minor ch-5 pulls', pieces pulled ahead of the rest of 4), not the boundary part it would be with no moved word."
   },
   {
    "episode": 5,
@@ -125,7 +125,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "6 sits just before START 7; the sentence names \"final scenes\", not a scrap word."
+   "remark": "6 is just before START; 'final scenes' is not one of the scrap words, so partially_adapted."
   },
   {
    "episode": 6,
@@ -183,7 +183,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "14 lies away from the run; ch 13 is not named."
   },
   {
    "episode": 12,
@@ -229,7 +229,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Graft named in the words; partner ep 13 has 22 whole."
+   "remark": "note: 'ep 12's only manga graft is ch 22's opening beat'; entry has both a scrap word and 'grafted', so moved_scene."
   },
   {
    "episode": 13,
@@ -245,7 +245,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ep 12 takes ch 22's opening beat",
      "read_from": "22"
     },
     {
@@ -275,7 +275,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 22 shares with ep 12's grafted opening beat (scrap, no change). Ep 14 has 23 bare."
+   "remark": "ep 12 grafts only ch 22's opening beat, a scrap, so 22 stays whole. The note's 'village arc compressed' does not name a chapter, so it sizes nothing. 'heavily altered' is about the telling, not a cut. ep 14 has 23 bare."
   },
   {
    "episode": 14,
@@ -292,7 +292,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "23"
+     "read_from": "23, 24"
     },
     {
      "chapter": 24,
@@ -304,21 +304,70 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "24"
+     "read_from": "23, 24"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 13 takes only an opening beat of 23; ep 15's sentence also mentions ch 23's off-page kill."
+   "remark": "ep 13 takes only an opening beat of 23 (a scrap), so 23 stays whole here. The season-wide divergence note sizes nothing."
   },
   {
    "episode": 15,
    "sentence": "25 (+ Sakurai's airliner assassination: ch 23's off-page kill dramatised with ch 19-20's hijack material)",
-   "outcome": "needs_research",
-   "rows": [],
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 25,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "25"
+    },
+    {
+     "chapter": 23,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Sakurai's airliner assassination: off-page kill dramatised",
+     "read_from": "ch 23's off-page kill"
+    },
+    {
+     "chapter": 19,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "hijack material",
+     "read_from": "ch 19-20's hijack material"
+    },
+    {
+     "chapter": 20,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "hijack material",
+     "read_from": "ch 19-20's hijack material"
+    }
+   ],
    "left_out": [],
-   "question": "Which chapters besides 25 does ep 15 adapt: does 'ch 23's off-page kill' and 'ch 19-20's hijack material' make rows for 23, 19 and 20, and with what extent?",
-   "remark": "The sentence names 25 plus material from chapters outside stored START-END 25-25 without saying how much; guessing would be a plausible row."
+   "question": null,
+   "remark": "settled: the sentence names 23, 19 and 20, so they are rows; each is moved_scene by step 3 (pieces of chapters away from the run: 'off-page kill', 'hijack material') and the graft-note rule, note: 'The airliner assassination re-uses manga material the anime had skipped' and 'aspects of his terrorist activity have been adapted from earlier chapters'; ep 14 holds 23 in its run. A moved_scene needs no amount, so no research is needed."
   },
   {
    "episode": 16,
@@ -352,7 +401,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 17 has ch 28 bare (its body)."
+   "remark": "note: 'Ep 16 closes by pulling ch 28's opening scene forward'."
   },
   {
    "episode": 17,
@@ -361,20 +410,20 @@
    "rows": [
     {
      "chapter": 28,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "body; opening pulled forward to ep 16",
      "read_from": "28"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 16: \"26, 28 (opening scene only, pulled forward)\" is a scrap elsewhere; ep 19 doubles back to 27/27.5."
+   "remark": "settled: 28 is partially_adapted by the note rule (a note's words count as the entry's), note: 'ep 16 pulls ch 28's opening forward, ep 17 adapts ch 28's body'; the chapter is split between eps 16 and 17 by this episode's own note, which the scrap-elsewhere rule (about another episode's words) does not override."
   },
   {
    "episode": 19,
@@ -408,7 +457,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "'opening scene only' read as an opening scrap (few_pages); the note on 27/27.5 'severely truncated' agrees with abridged. 27.5 is written out in the sentence."
   }
  ]
 }

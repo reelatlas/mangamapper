@@ -67,7 +67,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 2 takes 3 (first half), so ch 3 is split."
+   "remark": null
   },
   {
    "episode": 5,
@@ -101,7 +101,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 6 takes the tail of 8."
+   "remark": null
   },
   {
    "episode": 6,
@@ -135,16 +135,35 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "8 sits just before START 9; ep 5 holds 8 (most)."
   },
   {
    "episode": 8,
    "sentence": "12, First Love (vol 3 bonus chapter)",
-   "outcome": "needs_research",
-   "rows": [],
-   "left_out": [],
-   "question": "Which chapter number does the vol 3 bonus chapter \"First Love\" take, and is it a whole chapter in this episode? The sentence names it only by title, so it cannot be a row.",
-   "remark": "Ch 12 alone reads as whole; the bonus chapter has no number in the sentence."
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 12,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "12"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": null,
+     "work": "First Love (vol 3 bonus chapter)",
+     "why": "a bonus chapter named by its title: no number to hold a row"
+    }
+   ],
+   "question": null,
+   "remark": "settled: the titled bonus 'First Love' is a left_out titled entry, not a research question (shape: a bonus chapter named by its title, with no number, is a titled entry); 12 is bare, whole (rule 1). The graft note's words 'cosplay-cafe segment from the vol-3 bonus chapter' are of the bonus, not of 12. A note never adds a row: 'ch11 ... is skipped in ep8 (ch12) and placed at the end of ep9 after ch13'."
   },
   {
    "episode": 9,
@@ -178,7 +197,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 11 is outside the stored 13-13 and the sentence writes it bare, so it stays whole: the list jumps. The notes say it is placed at the end of ep 9."
+   "remark": "11 is outside START to END; the rearranged note says it is skipped in ep 8 and placed at the end of ep 9, so it stays whole. Ep 11 grafts 11's final pages into its remodel scene, a scrap that changes nothing here."
   },
   {
    "episode": 10,
@@ -212,7 +231,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 11 takes the tail of 15."
+   "remark": null
   },
   {
    "episode": 11,
@@ -258,16 +277,35 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 9 shows ch 11 whole; the final pages are reused here as a graft."
+   "remark": "note: 'anime-original Nana scenes (Mea's apartment remodel) merged with ch11's final pages' (divergence on 16); 16 kept whole, not shortened, since the words say no cut. 11 is also in ep 9's list (whole); 'grafted' makes this a moved piece."
   },
   {
    "episode": 12,
    "sentence": "Room (vol 4 bonus chapter), 17",
-   "outcome": "needs_research",
-   "rows": [],
-   "left_out": [],
-   "question": "Which chapter number does the vol 4 bonus chapter \"Room\" take, and how much of it does the episode use? The sentence names it only by title.",
-   "remark": "Ch 17 alone reads as whole; the bonus chapter has no number in the sentence."
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 17,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "merges the vol-4 bonus chapter 'Room' with ch17",
+     "read_from": "17"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": null,
+     "work": "Room (vol 4 bonus chapter)",
+     "why": "a bonus chapter named by its title: no number to hold a row"
+    }
+   ],
+   "question": null,
+   "remark": "settled: the titled bonus 'Room' is a left_out titled entry (shape: titled entry); 17 is shortened, not whole, because a note's words count as the entry's words do and 'merged' is a shortened word (rule 1); note: 'season finale merges the vol-4 bonus chapter 'Room' with ch17 'Trigger''. A note never adds a row: 'chs 18 'Exchange' and 19 'Nostalgia' are only animated in Darkness OVA 3 and OVA 2'."
   },
   {
    "episode": 14,
@@ -313,25 +351,63 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 27 is outside the stored 20-20 and written bare, so it stays whole (the notes call it a graft between the two halves of 20)."
+   "remark": "note: graft note says ch 27 'inserted mid-episode between the two halves of ch20'; the chapter itself is adapted here, so whole despite lying outside START to END."
   },
   {
    "episode": 17,
    "sentence": "Adhesion Panic (vol 12 bonus chapter), 25",
-   "outcome": "needs_research",
-   "rows": [],
-   "left_out": [],
-   "question": "Which chapter number does the vol 12 bonus chapter \"Adhesion Panic\" take, and how much of it does the episode use? The sentence names it only by title.",
-   "remark": "Ch 25 alone reads as whole; the bonus chapter has no number in the sentence."
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 25,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "merged with ch25",
+     "read_from": "25"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": null,
+     "work": "Adhesion Panic (vol 12 bonus chapter)",
+     "why": "a bonus chapter named by its title: no number to hold a row"
+    }
+   ],
+   "question": null,
+   "remark": "settled: the titled bonus 'Adhesion Panic' is a left_out titled entry (shape: titled entry); 25 is shortened, not whole, because a note's words count as the entry's words do and 'merged' is a shortened word (rule 1); note: 'Yui train segment pulled forward from the vol-12 bonus chapter and merged with ch25'."
   },
   {
    "episode": 18,
    "sentence": "29, Bath (vol 12 bonus chapter)",
-   "outcome": "needs_research",
-   "rows": [],
-   "left_out": [],
-   "question": "Which chapter number does the vol 12 bonus chapter \"Bath\" take, and how much of it does the episode use? The sentence names it only by title.",
-   "remark": "Ch 29 alone reads as whole; the bonus chapter has no number in the sentence."
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 29,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "merged with ch29",
+     "read_from": "29"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": null,
+     "work": "Bath (vol 12 bonus chapter)",
+     "why": "a bonus chapter named by its title: no number to hold a row"
+    }
+   ],
+   "question": null,
+   "remark": "settled: the titled bonus 'Bath' is a left_out titled entry (shape: titled entry); 29 is shortened, not whole, because a note's words count as the entry's words do and 'merged' is a shortened word (rule 1); note: 'Mikan-in-the-bath segment pulled forward from the vol-12 bonus chapter and merged with ch29'."
   },
   {
    "episode": 20,
@@ -377,7 +453,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 21 takes the tail of 33."
+   "remark": null
   },
   {
    "episode": 21,
@@ -423,7 +499,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "33 sits just before START 34; ep 20 holds 33 (most)."
   },
   {
    "episode": 23,
@@ -451,7 +527,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "fragments: school scene and the Mikado/Yami first-meeting dialogue, relocated to the nurse's office",
+     "note": null,
      "read_from": "38 (fragments: school scene and the Mikado/Yami first-meeting dialogue, relocated to the nurse's office)"
     },
     {
@@ -463,13 +539,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "first third",
+     "note": null,
      "read_from": "40 (first third)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 38 sits just before START 39, the episode's own boundary; the relocation is of the scenes inside the nurse's office, not of the chapter. Ep 24 has 40 (rest ...)."
+   "remark": "note: partial note on 38 says 'only ch38's opening school scene and the Mikado/Yami first-meeting dialogue are used'. 38 sits just before START 39, the episode's own boundary."
   },
   {
    "episode": 24,

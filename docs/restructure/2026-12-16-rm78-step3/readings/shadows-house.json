@@ -16,7 +16,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "1-7"
+     "read_from": "1-7 (7 partial, concluded in ep 2)"
     },
     {
      "chapter": 2,
@@ -28,7 +28,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "1-7"
+     "read_from": "1-7 (7 partial, concluded in ep 2)"
     },
     {
      "chapter": 3,
@@ -40,7 +40,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "1-7"
+     "read_from": "1-7 (7 partial, concluded in ep 2)"
     },
     {
      "chapter": 4,
@@ -52,7 +52,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "1-7"
+     "read_from": "1-7 (7 partial, concluded in ep 2)"
     },
     {
      "chapter": 5,
@@ -64,7 +64,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "1-7"
+     "read_from": "1-7 (7 partial, concluded in ep 2)"
     },
     {
      "chapter": 6,
@@ -76,7 +76,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "1-7"
+     "read_from": "1-7 (7 partial, concluded in ep 2)"
     },
     {
      "chapter": 7,
@@ -87,95 +87,22 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "concluded in ep 2",
-     "read_from": "7 partial, concluded in ep 2"
+     "note": "7 partial, concluded in ep 2",
+     "read_from": "1-7 (7 partial, concluded in ep 2)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Entry words: '7 partial, concluded in ep 2'; ep 2 opens '7 (tail)'."
   },
   {
    "episode": 2,
    "sentence": "7 (tail)-12",
-   "outcome": "rows",
-   "rows": [
-    {
-     "chapter": 7,
-     "extent": "few_pages",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "tail",
-     "read_from": "7 (tail)-12"
-    },
-    {
-     "chapter": 8,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "7 (tail)-12"
-    },
-    {
-     "chapter": 9,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "7 (tail)-12"
-    },
-    {
-     "chapter": 10,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "7 (tail)-12"
-    },
-    {
-     "chapter": 11,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "7 (tail)-12"
-    },
-    {
-     "chapter": 12,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": null,
-     "read_from": "7 (tail)-12"
-    }
-   ],
+   "outcome": "needs_research",
+   "rows": [],
    "left_out": [],
-   "question": null,
-   "remark": "Ep 1: \"1-7 (7 partial, concluded in ep 2)\" - ch 7 is split; own word 'tail' read as a scrap. Notes: ch 9 reportedly omitted/condensed (scanlator page) and a graft of ch 20-21 elements (fandom trivia); neither is in the sentence."
+   "question": "Is ch 9 ('The Desooting Room') adapted in ep 2 condensed (shortened), or omitted from it? The entry 7 (tail)-12 is bare on 9; the note says shadowscans finds it 'omitted/condensed' though the wiki assigns it to ep 2.",
+   "remark": "settled: needs_research, as the second reading, by 'Entry against note' and 'anything you would be guessing': a bare entry is set by a note's explicit words, and \"omitted/condensed\" names two outcomes that answer the viewer's question opposite ways (the first reading wrote 9 whole and set the note aside, which the current brief does not allow). note: \"ch 9 'The Desooting Room' was omitted/condensed in the anime even though the wiki assigns it to ep 2\". A note never adds a row: \"episode borrows elements from ch 20-21 ahead of their proper adaptation in eps 4-5\". The rest would be 7 (tail) few_pages (a scrap word at the list's first edge; ep 1 \"7 partial, concluded in ep 2\"), 8-12 whole."
   },
   {
    "episode": 4,
@@ -192,7 +119,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "17-20"
+     "read_from": "17-20 (20 partial, concluded in ep 5)"
     },
     {
      "chapter": 18,
@@ -204,7 +131,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "17-20"
+     "read_from": "17-20 (20 partial, concluded in ep 5)"
     },
     {
      "chapter": 19,
@@ -216,7 +143,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "17-20"
+     "read_from": "17-20 (20 partial, concluded in ep 5)"
     },
     {
      "chapter": 20,
@@ -227,13 +154,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "concluded in ep 5",
-     "read_from": "20 partial, concluded in ep 5"
+     "note": "20 partial, concluded in ep 5",
+     "read_from": "17-20 (20 partial, concluded in ep 5)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 5 opens '20 (tail)'."
   },
   {
    "episode": 5,
@@ -249,8 +176,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "tail",
-     "read_from": "20 (tail)-24"
+     "note": "20 (tail)",
+     "read_from": "20 (tail)-24 (24 partial, concluded in ep 6)"
     },
     {
      "chapter": 21,
@@ -262,7 +189,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "20 (tail)-24"
+     "read_from": "20 (tail)-24 (24 partial, concluded in ep 6)"
     },
     {
      "chapter": 22,
@@ -274,7 +201,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "20 (tail)-24"
+     "read_from": "20 (tail)-24 (24 partial, concluded in ep 6)"
     },
     {
      "chapter": 23,
@@ -286,7 +213,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "20 (tail)-24"
+     "read_from": "20 (tail)-24 (24 partial, concluded in ep 6)"
     },
     {
      "chapter": 24,
@@ -297,13 +224,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "concluded in ep 6",
-     "read_from": "24 partial, concluded in ep 6"
+     "note": "24 partial, concluded in ep 6",
+     "read_from": "20 (tail)-24 (24 partial, concluded in ep 6)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 4 ends 20 partial; 'tail' read as a scrap from words only."
+   "remark": "Ep 4 gives 20 as partial; ep 6 opens '24 (tail)'."
   },
   {
    "episode": 6,
@@ -319,7 +246,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "tail",
+     "note": "24 (tail)",
      "read_from": "24 (tail)-28"
     },
     {
@@ -390,7 +317,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "42-46"
+     "read_from": "42-46 (46 partial, concluded in ep 11)"
     },
     {
      "chapter": 43,
@@ -402,7 +329,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "42-46"
+     "read_from": "42-46 (46 partial, concluded in ep 11)"
     },
     {
      "chapter": 44,
@@ -414,7 +341,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "42-46"
+     "read_from": "42-46 (46 partial, concluded in ep 11)"
     },
     {
      "chapter": 45,
@@ -426,7 +353,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "42-46"
+     "read_from": "42-46 (46 partial, concluded in ep 11)"
     },
     {
      "chapter": 46,
@@ -437,13 +364,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "concluded in ep 11",
-     "read_from": "46 partial, concluded in ep 11"
+     "note": "46 partial, concluded in ep 11",
+     "read_from": "42-46 (46 partial, concluded in ep 11)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 11 opens '46 (tail)'."
   },
   {
    "episode": 11,
@@ -460,7 +387,7 @@
      "work": null,
      "volume": null,
      "note": "tail",
-     "read_from": "46 (tail)-48"
+     "read_from": "46 (tail)-48 (48 sliver, bulk in ep 14)"
     },
     {
      "chapter": 47,
@@ -472,7 +399,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "46 (tail)-48"
+     "read_from": "46 (tail)-48 (48 sliver, bulk in ep 14)"
     },
     {
      "chapter": 48,
@@ -483,8 +410,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "sliver, bulk in ep 14",
-     "read_from": "48 sliver, bulk in ep 14"
+     "note": "48 sliver, bulk in ep 14",
+     "read_from": "46 (tail)-48 (48 sliver, bulk in ep 14)"
     },
     {
      "chapter": 51,
@@ -501,7 +428,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapters 49-50 are skipped (jump the list shows; note: ep 11 skips 49-50, ep 14 rewinds to 48). 'sliver' read as a scrap (few_pages). 51 'condensed' = shortened; not reshown (ep 15's re-adaptation is later)."
+   "remark": "note: \"ep 11 slivers ch 48, skips 49-50, condenses 51, then ends on anime-original scenes\". Chapters 49-50 are skipped (named only by the note, no row). Ep 14 adapts 48-50 and ep 15 adapts 51 in its own run; those are later episodes, so 51 is not reshown here."
   },
   {
    "episode": 14,
@@ -518,7 +445,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "48-50"
+     "read_from": "48-50 (50 partial, concluded in ep 15), 75 (post-credits flashforward)"
     },
     {
      "chapter": 49,
@@ -530,7 +457,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "48-50"
+     "read_from": "48-50 (50 partial, concluded in ep 15), 75 (post-credits flashforward)"
     },
     {
      "chapter": 50,
@@ -541,8 +468,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "concluded in ep 15",
-     "read_from": "50 partial, concluded in ep 15"
+     "note": "50 partial, concluded in ep 15",
+     "read_from": "48-50 (50 partial, concluded in ep 15), 75 (post-credits flashforward)"
     },
     {
      "chapter": 75,
@@ -559,7 +486,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 11 took only a sliver of 48 (scrap), so 48 stays whole. Ch 75 is outside stored START-END 48-50 and called a flashforward: moved_scene (could be read as a few_pages closing teaser)."
+   "remark": "note: \"ch 75 'The Promise' shown early as ep 14 post-credits and ep 15 flashbacks; properly adapted in ep 24\". 75 is far from the run (48-50), a flashforward piece."
   },
   {
    "episode": 15,
@@ -575,8 +502,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "tail",
-     "read_from": "50 (tail)-54"
+     "note": "50 (tail)",
+     "read_from": "50 (tail)-54 (54 partial, concluded in ep 16), 75 (flashbacks)"
     },
     {
      "chapter": 51,
@@ -588,7 +515,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "50 (tail)-54"
+     "read_from": "50 (tail)-54 (54 partial, concluded in ep 16), 75 (flashbacks)"
     },
     {
      "chapter": 52,
@@ -600,7 +527,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "50 (tail)-54"
+     "read_from": "50 (tail)-54 (54 partial, concluded in ep 16), 75 (flashbacks)"
     },
     {
      "chapter": 53,
@@ -612,7 +539,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "50 (tail)-54"
+     "read_from": "50 (tail)-54 (54 partial, concluded in ep 16), 75 (flashbacks)"
     },
     {
      "chapter": 54,
@@ -623,8 +550,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "concluded in ep 16",
-     "read_from": "54 partial, concluded in ep 16"
+     "note": "54 partial, concluded in ep 16",
+     "read_from": "50 (tail)-54 (54 partial, concluded in ep 16), 75 (flashbacks)"
     },
     {
      "chapter": 75,
@@ -641,7 +568,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 75 flashbacks are outside stored 50-54; ch 75 also shown early in ep 14 post-credits and properly adapted in ep 24."
+   "remark": "Ep 11 condensed 51 and says 'readapted fully in ep 15'; this list's own words are bare, so 51 stays whole and is not marked reshown. note: \"ch 75 'The Promise' shown early as ep 14 post-credits and ep 15 flashbacks; properly adapted in ep 24\"."
   },
   {
    "episode": 16,
@@ -657,8 +584,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "tail",
-     "read_from": "54 (tail)-57"
+     "note": "54 (tail)",
+     "read_from": "54 (tail)-57 (57 partial, concluded in ep 17), 76 (flashbacks)"
     },
     {
      "chapter": 55,
@@ -670,7 +597,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "54 (tail)-57"
+     "read_from": "54 (tail)-57 (57 partial, concluded in ep 17), 76 (flashbacks)"
     },
     {
      "chapter": 56,
@@ -682,7 +609,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "54 (tail)-57"
+     "read_from": "54 (tail)-57 (57 partial, concluded in ep 17), 76 (flashbacks)"
     },
     {
      "chapter": 57,
@@ -693,8 +620,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "concluded in ep 17",
-     "read_from": "57 partial, concluded in ep 17"
+     "note": "57 partial, concluded in ep 17",
+     "read_from": "54 (tail)-57 (57 partial, concluded in ep 17), 76 (flashbacks)"
     },
     {
      "chapter": 76,
@@ -711,7 +638,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 76 flashbacks outside stored 54-57; properly adapted in ep 24."
+   "remark": "note: \"ch 76 'Unfading Scars' shown early as ep 16 flashbacks; properly adapted in ep 24\"."
   },
   {
    "episode": 17,
@@ -727,8 +654,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "tail",
-     "read_from": "57 (tail)-60"
+     "note": "57 (tail)",
+     "read_from": "57 (tail)-60 (60 partial, concluded in ep 18)"
     },
     {
      "chapter": 58,
@@ -740,7 +667,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "57 (tail)-60"
+     "read_from": "57 (tail)-60 (60 partial, concluded in ep 18)"
     },
     {
      "chapter": 59,
@@ -752,7 +679,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "57 (tail)-60"
+     "read_from": "57 (tail)-60 (60 partial, concluded in ep 18)"
     },
     {
      "chapter": 60,
@@ -763,13 +690,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "concluded in ep 18",
-     "read_from": "60 partial, concluded in ep 18"
+     "note": "60 partial, concluded in ep 18",
+     "read_from": "57 (tail)-60 (60 partial, concluded in ep 18)"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "Ep 18 opens '60 (tail)'."
   },
   {
    "episode": 18,
@@ -785,7 +712,7 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "tail",
+     "note": "60 (tail)",
      "read_from": "60 (tail)-61"
     },
     {
@@ -820,7 +747,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "65-66"
+     "read_from": "65-66, 67 (post-credits opening only)"
     },
     {
      "chapter": 66,
@@ -832,7 +759,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "65-66"
+     "read_from": "65-66, 67 (post-credits opening only)"
     },
     {
      "chapter": 67,
@@ -849,7 +776,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 21 carries the bulk of ch 67."
+   "remark": "note: \"ch 67 split: ep 20 post-credits opens it, ep 21 (title = ch 67 title) carries the bulk\". 67 sits just after END 66."
   },
   {
    "episode": 21,
@@ -858,14 +785,14 @@
    "rows": [
     {
      "chapter": 67,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ep 21 carries the bulk",
      "read_from": "67-68"
     },
     {
@@ -883,7 +810,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 20 takes only the post-credits opening of 67 (a scrap), so 67 stays whole."
+   "remark": "settled: 67 partially_adapted, as the second reading, by 'A note's words count as the entry's words do': note: \"ch 67 split: ep 20 post-credits opens it, ep 21 (title = ch 67 title) carries the bulk\" ('the bulk' is a part word); the first reading's 'a scrap elsewhere changes nothing' governs a bare chapter with no words of its own, and here the note's words size it. Ep 20's share is \"67 (post-credits opening only)\"."
   },
   {
    "episode": 24,
@@ -895,24 +822,24 @@
      "extent": "whole",
      "pages_from": null,
      "pages_to": null,
-     "reshown": true,
-     "first_episode": 14,
+     "reshown": false,
+     "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "partly pre-shown as flashbacks in eps 14-16",
-     "read_from": "75-76 partly pre-shown as flashbacks in eps 14-16"
+     "note": "75-76 partly pre-shown as flashbacks in eps 14-16",
+     "read_from": "75-78 (75-76 partly pre-shown as flashbacks in eps 14-16)"
     },
     {
      "chapter": 76,
      "extent": "whole",
      "pages_from": null,
      "pages_to": null,
-     "reshown": true,
-     "first_episode": 16,
+     "reshown": false,
+     "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "partly pre-shown as flashbacks in eps 14-16",
-     "read_from": "75-76 partly pre-shown as flashbacks in eps 14-16"
+     "note": "75-76 partly pre-shown as flashbacks in eps 14-16",
+     "read_from": "75-78 (75-76 partly pre-shown as flashbacks in eps 14-16)"
     },
     {
      "chapter": 77,
@@ -941,7 +868,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "first_episode 14 for 75 and 16 for 76 from the partners (ep 14 post-credits 75; ep 16 flashback 76; ep 15 also shows 75)."
+   "remark": "settled: 75 and 76 not reshown and first_episode null, as the second reading, by 'The rest' (reshown): \"75-76 partly pre-shown as flashbacks in eps 14-16\" is the brief's own example of a chapter's own adaptation of which a part was shown earlier, the words in note; first_episode is never picked from the partners (the first reading took 14 and 16 from them). Eps 14-16 hold the flashback pieces of 75-76."
   }
  ]
 }

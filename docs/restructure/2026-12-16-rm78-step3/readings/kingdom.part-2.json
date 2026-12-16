@@ -15,7 +15,7 @@
      "first_episode": 81,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "tail, re-entered",
      "read_from": "276 (tail, re-entered)"
     },
     {
@@ -69,7 +69,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "276 is outside stored START 277 to END 280; the entry words it as a re-entered tail and ep 81 (276 (to the tower reaching the wall)) shows it before; read as few_pages, reshown from 81."
+   "remark": "note: \"ep 82 re-enters on the same beat\" after ep 81's 276 (to the tower reaching the wall); the tail is the same beat shown again, ep 81 named in the note (\"closes ep 81\")."
   },
   {
    "episode": 84,
@@ -325,7 +325,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 304 p.5-13 is claimed by neither episode (\"ep 88 takes p.1-4 and ep 89 opens at p.14; likely trimmed\"); no row for it."
   },
   {
    "episode": 89,
@@ -395,7 +395,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 304 pages 304 (p.14-17) lie outside stored START 305 to END 308; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": "note: 304 p.5-13 is claimed by neither episode (\"ep 88 takes p.1-4 and ep 89 opens at p.14; likely trimmed\"); no row for it."
   },
   {
    "episode": 90,
@@ -477,7 +477,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 308 pages 308 (p.17-20) lie outside stored START 309 to END 312; the sentence's pages are read as written (the adjacent episode's share, see the notes). Chapter 313 pages 313 (p.1-4) lie outside stored START 309 to END 312; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": null
   },
   {
    "episode": 91,
@@ -651,7 +651,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 326 pages 326 (p.15-end) lie outside stored START 327 to END 329; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": null
   },
   {
    "episode": 96,
@@ -709,7 +709,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 333 pages 333 (p.1-5) lie outside stored START 330 to END 332; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": "note: \"333 p.16-18 unaccounted\"; the sentence's own pages stand."
   },
   {
    "episode": 97,
@@ -779,7 +779,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: \"333 p.16-18 unaccounted\"; the sentence's own pages stand."
   },
   {
    "episode": 98,
@@ -1001,7 +1001,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 354 pages 354 (p.16-18) lie outside stored START 355 to END 359; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": null
   },
   {
    "episode": 103,
@@ -1083,7 +1083,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 359 pages 359 (p.14-18) lie outside stored START 360 to END 363; the sentence's pages are read as written (the adjacent episode's share, see the notes). Chapter 364 pages 364 (p.1-5) lie outside stored START 360 to END 363; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": "note: 364 (p.1-5) is named only by the stored note (\"ch 364's opening 5 pages ... close the S3 finale; ep 104 opens at p.6\"), not by this sentence, so no row; END stays 363."
   },
   {
    "episode": 104,
@@ -1141,7 +1141,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 367 pages 367 (p.1-5) lie outside stored START 364 to END 366; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": "note: 367 (p.1-5) closes ep 104, named in the sentence as 367 (p.1-5), just after END 366: partially_adapted with its pages; note says \"ep 105 opens at p.6 ... and finishes the chapter\"."
   },
   {
    "episode": 105,
@@ -1315,7 +1315,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 373 pages 373 (p.14-18) lie outside stored START 374 to END 376; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": null
   },
   {
    "episode": 108,
@@ -1361,7 +1361,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 376 pages 376 (p.16-18) lie outside stored START 377 to END 378; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": null
   },
   {
    "episode": 109,
@@ -1581,7 +1581,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 388 pages 388 (p.18) lie outside stored START 389 to END 391; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": null
   },
   {
    "episode": 114,
@@ -1743,7 +1743,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 400 pages 400 (p.19-20) lie outside stored START 401 to END 403; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": null
   },
   {
    "episode": 119,
@@ -1847,7 +1847,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 412 pages 412 (p.16-18) lie outside stored START 413 to END 415; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": null
   },
   {
    "episode": 123,
@@ -2009,7 +2009,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 427 pages 427 (p.15-end) lie outside stored START 428 to END 430; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": null
   },
   {
    "episode": 127,
@@ -2311,7 +2311,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 453 pages 453 (p.1-2) lie outside stored START 449 to END 452; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": null
   },
   {
    "episode": 133,
@@ -2485,7 +2485,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 463 pages 463 (p.1-2) lie outside stored START 460 to END 462; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": null
   },
   {
    "episode": 136,
@@ -2717,7 +2717,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 477 pages 477 (p.19) lie outside stored START 478 to END 480; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": null
   },
   {
    "episode": 141,
@@ -2787,7 +2787,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 480 pages 480 (p.19) lie outside stored START 481 to END 484; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": "note: 485 p.1-13 is named only by the stored note (\"not listed by fandom for either episode; ep142 opens at 485 p.14\"), not by this sentence, so no row."
   },
   {
    "episode": 142,
@@ -2857,7 +2857,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 485 pages 485 (p.14-17) lie outside stored START 486 to END 489; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": null
   },
   {
    "episode": 146,
@@ -2985,7 +2985,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 505 pages 505 (p.12-end) lie outside stored START 506 to END 509; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": null
   },
   {
    "episode": 150,
@@ -3055,7 +3055,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 522 pages 522 (p.1-2) lie outside stored START 518 to END 521; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": null
   },
   {
    "episode": 151,
@@ -3183,7 +3183,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 525 pages 525 (p.10-end) lie outside stored START 526 to END 529; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": null
   },
   {
    "episode": 153,
@@ -3253,7 +3253,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 529 pages 529 (p.16-end) lie outside stored START 530 to END 533; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": null
   },
   {
    "episode": 154,
@@ -3381,7 +3381,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Chapter 536 pages 536 (p.20) lie outside stored START 537 to END 540; the sentence's pages are read as written (the adjacent episode's share, see the notes)."
+   "remark": "note: pages skipped are \"538 p.13-18, 539 p.14-18 and 540 p.1-10\"; the sentence's own page ranges already leave them out."
   }
  ]
 }

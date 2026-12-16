@@ -33,7 +33,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 4 writes \"4-5 (front half of ch 5)\": the words sit on ch 5, so ch 4 is whole in both."
+   "remark": "Ep 4's words give 4 bare ('4-5 (front half of ch 5)'), so 4 is whole in both."
   },
   {
    "episode": 4,
@@ -62,7 +62,7 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "5 (front half of ch 5)"
+     "read_from": "4-5 (front half of ch 5)"
     }
    ],
    "left_out": [],
@@ -123,7 +123,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "note: 'The belled cat ribbon ... beat from ch 6 is relocated from volume 2 to the closing scene of ep 13.'"
   },
   {
    "episode": 17,
@@ -145,16 +145,53 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 27 takes only the confession of ch 16 and ep 28 the self-introduction; each in its own words."
+   "remark": "Ep 27 takes the confession and ep 28 Alto's naming from the same chapter."
   },
   {
    "episode": 25,
    "sentence": "14 (the cocoon planting relocated from ch 12-13 — see annotations)",
-   "outcome": "needs_research",
-   "rows": [],
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 14,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "14"
+    },
+    {
+     "chapter": 12,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "the cocoon planting relocated from ch 12-13"
+    },
+    {
+     "chapter": 13,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "the cocoon planting relocated from ch 12-13"
+    }
+   ],
    "left_out": [],
-   "question": "Is the whole of ch 14 adapted here, with the cocoon-planting scene from ch 12-13 added as a moved scene, or is only part of ch 14 here? The sentence names ch 14 only, with a relocated scene whose chapter it does not settle.",
-   "remark": "Stored START and END are 14 to 14; the sentence gives no extent for ch 14 and no pages for the 12-13 scene."
+   "question": null,
+   "remark": "settled: rows, not research: 14's parenthesis only says what is placed in the episode and sizes nothing, so 14 is whole (rule 1); 12 and 13 are moved_scene by the moved word 'relocated' on a piece (rule 3) and the graft note calling it a scene, while ep 28 holds 12-13 in its own run (graft note on a chapter a partner names); note: 'a scene the anime deletes from ep 28's cat arc and converts into this set-up'."
   },
   {
    "episode": 27,
@@ -183,12 +220,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "restaged from ch 12"
+     "read_from": "the first cat transformation restaged from ch 12"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 12 is the first cat transformation, restaged; ep 28 has 12-13 in its own words."
+   "remark": "note: divergence note says ep 27 'keeps only ch 16's opening confession'. Ep 17 and ep 28 hold other pieces of 16."
   },
   {
    "episode": 28,
@@ -234,7 +271,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 27 restages the cat transformation from ch 12."
+   "remark": "note: graft note on 16: 'ep 28 pulls the naming back into the ch 12-13 arc'. Eps 25 and 27 take pieces of 12-13 and do not change this bare span."
   },
   {
    "episode": 36,
@@ -268,7 +305,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 38 takes the opening of ch 20 and ep 41 the other half of 21."
+   "remark": "Ep 38 names ch 20 (pp 108-121) and ep 41 names the red-tide half of 21 with its own descriptions, and ep 41 says the Mew Project half 'was animated at ep 36'; each description is that episode's share, so both partially_adapted."
   },
   {
    "episode": 38,
@@ -284,8 +321,8 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "closing beats: Kish carried off, 'He saw all of it', Masaya's 'I knew you were a Mew Mew'",
-     "read_from": "19 (closing beats, pp 102-107: Kish carried off, 'He saw all of it', Masaya's 'I knew you were a Mew Mew')"
+     "note": null,
+     "read_from": "19 (closing beats, pp 102-107"
     },
     {
      "chapter": 20,
@@ -296,13 +333,13 @@
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "the title page, 'I'd play along' / 'I LOVE YOU' pp 118-119, 'our little secret' pp 120-121",
-     "read_from": "20 (pp 108-121: the title page, 'I'd play along' / 'I LOVE YOU' pp 118-119, 'our little secret' pp 120-121)"
+     "note": null,
+     "read_from": "20 (pp 108-121"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ch 19 sits just before START 20, the episode's own boundary. Ep 36 has 20 (Alto = Ryou reveal), a different part of ch 20 per the notes."
+   "remark": "note: partial note 19-20: 'Ep 38 takes only the closing pages of ch 19 (pp 102-107) and only the opening scene of ch 20 (pp 108-121)'. Pages inside parentheses (118-119, 120-121) are only the description of the 108-121 stretch."
   },
   {
    "episode": 40,
@@ -324,7 +361,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "\"Rescue Mission\" is the chapter title, not a part."
+   "remark": "The parenthesis only says what happens in the chapter; no other episode names 18."
   },
   {
    "episode": 41,
@@ -341,12 +378,12 @@
      "work": null,
      "volume": null,
      "note": null,
-     "read_from": "21 (the Tokyo-harbour red-tide half of the chapter - Pie's pollution chimera anima, the Mew Mews fighting the fish monsters, Lettuce going underwater and the third mew aqua; the Mew Project history half of the same chapter was animated at ep 36)"
+     "read_from": "21 (the Tokyo-harbour red-tide half of the chapter"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 36 took the other half of ch 21."
+   "remark": "Its own words say the other half of 21 was animated at ep 36 (ep 36 holds 21 as its own row); this changes nothing here."
   },
   {
    "episode": 51,
@@ -368,7 +405,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 52 writes \"26 (tail)\", a scrap, so ch 26 stays whole here."
+   "remark": "Ep 52 takes only the tail of 26 ('26 (tail) - 27'), a scrap elsewhere, so 26 stays whole here."
   },
   {
    "episode": 52,
@@ -402,7 +439,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "26 is the first entry and the words say tail, so few_pages. note: divergence note on 27 says the mock wedding and study-abroad departure are swapped for a hook into a la Mode; that sizes nothing. The side_story note names no chapter."
   }
  ]
 }
