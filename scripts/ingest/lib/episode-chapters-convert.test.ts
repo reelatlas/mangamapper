@@ -322,7 +322,7 @@ describe('round 6: the greedy reading holds a list another sentence names anywhe
     expect(miss[0].offenders).toEqual(['s, 44: 100 → #1 100 whole | ep 17: 68 (+ ch 100 cold-open gag only)']);
   });
   it('both readings agree, number by number, on every sentence above', () => {
-    const sentences = ['65b, 66b, 67, 68a, 69b', '99 (opens on the tail of 98)', '56 (+start of 57; ch-55 recap; ch-60 bit)', '135-139 + vol-34 extended-ending pages', '52, 54, 56.5', '61(1/2)', '212 (pp. 2-10 of 18 …)', '100 (partial - selected 4-koma strips only)', '300 (the duel) is animated in ep 114', 'v1 ch 30 (from the respawn)', '30 (2nd half)', '12–13, 14—15', '20-18', '10.5-12', ...PAGE_LISTS.map(([sentence]) => sentence), '40 pp 1-5, 6', '7 (p.2 ~ 4, 9.5)'];
+    const sentences = ['65b, 66b, 67, 68a, 69b', '99 (opens on the tail of 98)', '56 (+start of 57; ch-55 recap; ch-60 bit)', '135-139 + vol-34 extended-ending pages', '52, 54, 56.5', '61(1/2)', '212 (pp. 2-10 of 18 …)', '100 (partial - selected 4-koma strips only)', '300 (the duel) is animated in ep 114', 'v1 ch 30 (from the respawn)', '30 (2nd half)', '12–13, 14—15', '20-18', '10.5-12', ...PAGE_LISTS.map(([sentence]) => sentence), '40 pp 1-5, 6', '7 (p.2 ~ 4, 9.5)', '157 (p.18-20, 158 p.1-3)', '157 (p.18-20, 158)', '10 (p.3-5, 11 pp. 2-4, 12 page 1)', '157 (1p 5)', '157 (_p 5)', '157 (ép 5)', '157 (1p 5, 9)'];
     for (const sentence of sentences) {
       const mine = chaptersNamedAnywhere(sentence);
       const st = [{ series_id: 's', episode: 1, chapters_adapted: sentence }];
@@ -347,6 +347,15 @@ describe('RM78 step 3, decision 1: a page list inside a parenthesis names no cha
     ['7 (p.2 ~ 4, 9.5)', [7], 'a tilde joins the list; a decimal in it is a page too'],
     ['7 (p.2. 9)', [7, 9], 'a dot is not one of the list’s characters: the list has ended'],
     ['7 (p.2, ep 4, 9)', [7, 9], 'a letter ends the list; 4 is set aside after ep, and 9 is read as before'],
+    // the blind read of 8abc272c: a number of the list followed by a page marker is a chapter and ends the list
+    ['157 (p.18-20, 158 p.1-3)', [157, 158], 'a page marker after 158 makes it a chapter; 18-20 and 1-3 stay pages'],
+    ['157 (p.18-20, 158)', [157], 'the rule’s accepted risk: a chapter in a page list with no marker after it is read as a page'],
+    ['10 (p.3-5, 11 pp. 2-4, 12 page 1)', [10, 11, 12], 'each marker after a number ends the list, and the next marker opens one'],
+    // and a marker glued to a letter of any script, a digit or an underscore is no marker (naming more holds more)
+    ['157 (1p 5)', [1, 5, 157], 'a digit before p (the 1 is a number of its own, named as before)'],
+    ['157 (_p 5)', [5, 157], 'an underscore before p'],
+    ['157 (ép 5)', [5, 157], 'a letter outside ASCII before p'],
+    ['157 (1p 5, 9)', [1, 5, 9, 157], 'no marker, so no page list'],
   ])('%s names %j (%s)', (sentence, after) => {
     expect(named((c) => chaptersNamedAnywhere(sentence).has(c))).toEqual(after);
     expect(named(namedAnywhereByHand(sentence))).toEqual(after);

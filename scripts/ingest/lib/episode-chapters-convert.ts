@@ -193,13 +193,19 @@ export type SeriesConversion = { seriesId: string; lists: ListOutcome[]; rows: E
  * or `th`. THE PAGE LIST (RM78 step 3, decision 1): inside a parenthesis, once a page marker (`p`, `pp`, `page`,
  * `pages`) has set a number aside, each number after it is a page too while only digits, hyphens, commas, spaces and
  * `~` stand between it and the number before; a letter or the closing parenthesis ends the list, so
- * `17 (p.1-2, 6-23, 33-37)` names 17 alone, and `212 (pp. 2-10 of 18)` still names 18. When unsure, it names: a held
- * list is read by step 3 */
+ * `17 (p.1-2, 6-23, 33-37)` names 17 alone, and `212 (pp. 2-10 of 18)` still names 18. A number of the list that a page
+ * marker directly follows is a chapter, and ends the list: `157 (p.18-20, 158 p.1-3)` names 157 and 158 (`157 (p.18-20,
+ * 158)` names 157 alone: the rule's accepted risk). A marker of any kind is one only when no letter of any script, no
+ * digit and no underscore stands directly before it. When unsure, it names: a held list is read by step 3 */
 export function chaptersNamedAnywhere(sentence: string | null): { has(chapter: number): boolean } {
   const s = String(sentence ?? '');
   const singles = new Set<number>(), spans: [number, number][] = [];
-  const BEFORE = /(?:\b(?:pp?|pages?|eps?|episodes?|vol|volume)\.?\s*|\bvol-|\bv)$/i;
-  const PAGE = /\b(?:pp?|pages?)\.?\s*$/i;
+  // a marker is a marker only when no letter of any script, no digit and no underscore stands directly before it (the
+  // blind read of 8abc272c: `157 (ép 5)` and `157 (1p 5)` name 5; naming more holds more)
+  const BEFORE = /(?:(?<![\p{L}0-9_])(?:pp?|pages?|eps?|episodes?|vol|volume)\.?\s*|(?<![\p{L}0-9_])vol-|(?<![\p{L}0-9_])v)$/iu;
+  const PAGE = /(?<![\p{L}0-9_])(?:pp?|pages?)\.?\s*$/iu;
+  /** a page marker directly after a number: that number is a chapter, and it ends the page list (`158 p.1-3`) */
+  const PAGE_NEXT = /^\s+(?:pp?|pages?)(?!\p{L})/iu;
   const AFTER = /^(?:-koma|-page|-character|(?:st|nd|rd|th)(?![a-z]))/i;
   const inParenthesis = (at: number) => {
     let depth = 0;
@@ -210,7 +216,7 @@ export function chaptersNamedAnywhere(sentence: string | null): { has(chapter: n
   let pageEnd: number | null = null;
   for (const m of s.matchAll(/(\d+(?:\.\d+)?)(?:\s*[-–—]\s*(\d+(?:\.\d+)?))?/g)) {
     const at = m.index ?? 0, before = s.slice(0, at), after = s.slice(at + m[0].length);
-    const listed = pageEnd !== null && /^[\d\-, ~]*$/.test(s.slice(pageEnd, at));
+    const listed = pageEnd !== null && /^[\d\-, ~]*$/.test(s.slice(pageEnd, at)) && !PAGE_NEXT.test(after);
     pageEnd = listed || (PAGE.test(before) && inParenthesis(at)) ? at + m[0].length : null;
     if (pageEnd !== null) continue;
     if (BEFORE.test(before) || /\d\/$/.test(before) || /^\//.test(after) || AFTER.test(after)) continue;
@@ -499,7 +505,9 @@ export function plainPass(sentence: string | null): { entries: string[]; plain: 
  * proof: a number anywhere names its chapter, a dash between two numbers makes a range, and the same few things are set
  * aside (a fraction's sides; a number after p, pp, page(s), ep(s), episode(s), vol, volume, vol-, a touching v; one
  * followed by -koma, -page, -character, st, nd, rd, th), and the page list: inside a parenthesis, a number after p, pp,
- * page(s), and every number after that one with only digits, hyphens, commas, spaces and ~ between, are pages) */
+ * page(s), and every number after that one with only digits, hyphens, commas, spaces and ~ between, are pages, unless
+ * a space and a page marker follow it: then it is a chapter and the list ends. A marker glued to a letter of any script,
+ * a digit or an underscore before it is no marker) */
 export function namedAnywhereByHand(sentence: string | null): (chapter: number) => boolean {
   const s = String(sentence ?? ''), low = s.toLowerCase();
   const digit = (ch: string | undefined) => ch !== undefined && ch >= '0' && ch <= '9';
@@ -519,15 +527,23 @@ export function namedAnywhereByHand(sentence: string | null): (chapter: number) 
     tokens.push({ from: i, to: j, value: Number(s.slice(i, j)), open });
     i = j;
   }
+  /** a marker glued to what stands before it is no marker: a letter of any script, a digit or an underscore */
+  const anyLetter = (ch: string | undefined) => ch !== undefined && /^\p{L}$/u.test(ch);
+  const glued = (ch: string | undefined) => anyLetter(ch) || digit(ch) || ch === '_';
   const marked = (from: number, words: string[]) => {
     const t = low.slice(0, from).trimEnd();
-    return words.some((w) => t.endsWith(w) && !letter(t[t.length - w.length - 1]));
+    return words.some((w) => t.endsWith(w) && !glued(t[t.length - w.length - 1]));
   };
   const PAGE_WORDS = ['pp.', 'pp', 'p.', 'p', 'pages.', 'pages', 'page.', 'page'];
+  /** a page marker after a number and at least one space: that number is a chapter, and the page list ends */
+  const pageNext = (to: number) => {
+    const rest = low.slice(to), t = rest.trimStart();
+    return t.length < rest.length && ['pages', 'page', 'pp', 'p'].some((w) => t.startsWith(w) && !anyLetter(t[w.length]));
+  };
   const asideBefore = (from: number) => {
     const raw = low.slice(0, from);
-    if (raw.endsWith('vol-') && !letter(raw[raw.length - 5])) return true;
-    if (raw.endsWith('v') && !letter(raw[raw.length - 2])) return true;
+    if (raw.endsWith('vol-') && !glued(raw[raw.length - 5])) return true;
+    if (raw.endsWith('v') && !glued(raw[raw.length - 2])) return true;
     if (digit(raw[raw.length - 2]) && raw.endsWith('/')) return true;
     return marked(from, [...PAGE_WORDS, 'eps.', 'eps', 'ep.', 'ep', 'episodes.', 'episodes', 'episode.', 'episode', 'vol.', 'vol', 'volume.', 'volume']);
   };
@@ -544,7 +560,7 @@ export function namedAnywhereByHand(sentence: string | null): (chapter: number) 
     const joined = gap !== null && /^\s*[-–—]\s*$/.test(gap);
     const last = joined ? tokens[k + 1] : a;
     if (joined) k++;
-    const page = (pageTo >= 0 && listGap(pageTo, a.from)) || (a.open > 0 && marked(a.from, PAGE_WORDS));
+    const page = (pageTo >= 0 && listGap(pageTo, a.from) && !pageNext(last.to)) || (a.open > 0 && marked(a.from, PAGE_WORDS));
     pageTo = page ? last.to : -1;
     if (page) continue;
     if (asideBefore(a.from) || asideAfter(last.to)) continue;
