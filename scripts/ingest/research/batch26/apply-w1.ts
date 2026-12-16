@@ -16,6 +16,7 @@
 //   npx tsx --env-file=.env.ingest scripts/ingest/research/batch26/apply-w1.ts --dry-run
 import { readdirSync } from 'node:fs';
 import { db, selectAll } from '../../lib/db';
+import { boundsFor } from '../../lib/anchors';
 import { applyResearchedPlan, planResearchedChanges, readResearchInput, researchApplyFlags, type AnchorClient } from '../../lib/anchor-research-write';
 import { HELD_FILES, OUT, RULINGS } from './rulings-w1';
 import { changesOf, planLines, readMode, readVerdict } from './w1-common';
@@ -45,7 +46,7 @@ async function main() {
   const mode = readMode(process.argv);
   if ('refused' in mode) { console.error(`${NAME} refused: ${mode.refused}`); process.exitCode = 2; return; }
   const changes = changesOf(RULINGS, HELD_FILES);
-  const input = await readResearchInput(selectAll, changes.map((c) => c.series_id));
+  const input = await readResearchInput(selectAll, changes.map((c) => c.series_id), boundsFor);
   const plan = planResearchedChanges(input, changes, { note: NOTE });
   const positions = new Set(RULINGS.map((r) => `${r.series}#${r.episode}`)).size;
   console.log(`${NAME} ${RULINGS.length} ruled entries on ${positions} positions (rulings-w1.ts), values from ${OUT}${mode.mode === 'dry' ? ' — DRY RUN, nothing written' : ''}`);

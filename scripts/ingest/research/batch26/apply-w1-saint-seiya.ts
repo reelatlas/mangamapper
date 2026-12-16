@@ -3,21 +3,23 @@
 //   (a) the four lists of the verdict: the sentence replaced by sentence_after (the rows come from the reading after,
 //       readings-w1.ts --map saint-seiya);
 //   (b) the verdict's five neighbor repairs;
-//   (c) the plain sentences still in Wikipedia's numbering: every other position whose sentence has no words
-//       (episode-chapter-readings.ts#hasWords) and whose highest chapter stands above its stored END by exactly N22's shift, moved by N22's own map entry (lib/sentence-shift.ts#shiftSentence, the
-//       shift and its first chapter read from the rulings, never typed here).
+//   (c) the plain sentences still in Wikipedia's numbering: the positions lib/sentence-shift.ts#shiftedSentences
+//       chooses by N22's own map entry (the shift and its first chapter read from the rulings, never typed here): a
+//       sentence with no words that the move brings inside its stored START to END; a worded one it would move is
+//       named for my eye, never moved. This script lists and prints; it chooses nothing.
 // All three go through the one writer (lib/anchor-research-write.ts): `old` held to the value read, every gate, P8,
 // a compare-and-set. The dry run also names the lists the lib's converter leaves waiting today beside (c), and every
 // position whose new sentence still sits outside its stored START to END. Notes and asterisk_review: nothing written,
-// for apply-w1.ts's reasons (and here a replaced note would drop N22's per-row marker, which the migration selects on).
+// for apply-w1.ts's reasons. After the apply, a second dry run names (a) and (b) as standing; the positions of (c) are
+// not chosen again (their sentences then sit inside START to END) and are not named.
 //   npx tsx --env-file=.env.ingest scripts/ingest/research/batch26/apply-w1-saint-seiya.ts --dry-run
 //   --apply --expect-changes N --expect-plan H    only on my ruling of the dry run
 import { db, selectAll } from '../../lib/db';
 import { applyResearchedPlan, planResearchedChanges, readResearchInput, researchApplyFlags, type AnchorClient, type ResearchChange } from '../../lib/anchor-research-write';
 import { SECOND_ROUND_WAITS, convertSeries, workNotStored, type ConvertPosition } from '../../lib/episode-chapters-convert';
-import { hasWords } from '../../lib/episode-chapter-readings';
 import { ALL_RULINGS } from '../../lib/rulings/index';
-import { sentenceInside, shiftSentence, spaceShiftOf } from '../../lib/sentence-shift';
+import { sentenceInside, shiftedSentences, spaceShiftOf } from '../../lib/sentence-shift';
+import { boundsFor } from '../../lib/anchors';
 import { SS, SS_RULINGS } from './rulings-w1-saint-seiya';
 import { changesOf, planLines, readMode, readVerdict } from './w1-common';
 
@@ -31,21 +33,14 @@ async function main() {
   const ruled = changesOf(SS_RULINGS, []);
   const partA = new Set(SS_RULINGS.filter((r) => r.kind === 'sentence').map((r) => r.episode));
   const partB = new Set(SS_RULINGS.filter((r) => r.kind === 'repair').map((r) => r.episode));
-  const input = await readResearchInput(selectAll, [SS]);
+  const input = await readResearchInput(selectAll, [SS], boundsFor);
   const mine = input.anchors.filter((a) => a.series_id === SS);
 
-  // (c): every other position whose sentence is one shift above its END
-  const why = `N22 made to the words: the sentence is in Wikipedia's numbering, its highest chapter one shift above the stored END; every chapter from ${shift.from_chapter} moves by ${shift.shift} (N22's entry, the rulings); a proposal on the dry run I lifted the hold to on 2026-12-16`;
-  const partC: ResearchChange[] = [], notMoved: string[] = [];
-  for (const a of mine) {
-    if (a.chapters_adapted == null || partA.has(a.episode) || partB.has(a.episode)) continue;
-    const s = shiftSentence(a.chapters_adapted, shift, { start: a.start_chapter, end: a.chapter });
-    // (c) is the PLAIN sentences: a worded one was written by research, often after N22's re-migration, in the true space
-    // with a tail past END; it is named for my eye, never moved
-    if (s.moved && hasWords(a.chapters_adapted)) notMoved.push(`ep ${a.episode} ${JSON.stringify(a.chapters_adapted.slice(0, 90))}… (START ${a.start_chapter ?? '·'}, END ${a.chapter}): worded, one shift above END; not moved (the shift would give ${JSON.stringify(s.sentence.slice(0, 40))}…, ${sentenceInside(s.sentence, { start: a.start_chapter, end: a.chapter }) ? 'inside' : 'outside'} START to END)`);
-    else if (s.moved) partC.push({ series_id: SS, episode: a.episode, field: 'chapters_adapted', old: a.chapters_adapted, new: s.sentence, why });
-    else if (s.why === 'off END by another amount') notMoved.push(`ep ${a.episode} ${JSON.stringify(a.chapters_adapted)} (START ${a.start_chapter ?? '·'}, END ${a.chapter}): above END by another amount, not moved`);
-  }
+  // (c): the lib chooses (plain sentences the ruled shift brings inside START to END)
+  const why = `N22 made to the words: the sentence is in Wikipedia's numbering; every chapter from ${shift.from_chapter} moves by ${shift.shift} (N22's entry, the rulings), which brings it inside the stored START to END; a proposal on the dry run I lifted the hold to on 2026-12-16`;
+  const chosen = shiftedSentences(mine, shift, new Set([...partA, ...partB]));
+  const partC: ResearchChange[] = chosen.moved.map((m) => ({ series_id: SS, episode: m.episode, field: 'chapters_adapted', old: m.old, new: m.new, why }));
+  const notMoved = chosen.worded.map((w) => `ep ${w.episode} ${JSON.stringify(w.sentence.slice(0, 90))}…: worded, named and not moved (the shift would give ${JSON.stringify(w.would.slice(0, 50))}…)`);
   const C = new Set(partC.map((c) => c.episode));
   const plan = planResearchedChanges(input, [...ruled, ...partC]);
   const inPart = (set: Set<number>) => (sid: string, ep: number) => sid === SS && set.has(ep);
@@ -68,7 +63,7 @@ async function main() {
   const fmt = (xs: Iterable<number>) => [...xs].sort((a, b) => a - b).join(', ') || 'none';
   console.log(`\nwaiting today (the converter's second round, ${SECOND_ROUND_WAITS.join(' / ')}): ${waiting.size}: ${fmt(waiting)}`);
   console.log(`  in (c), not waiting: ${fmt([...C].filter((e) => !waiting.has(e)))}`);
-  console.log(`  waiting, not in (c): ${[...waiting].filter((e) => !C.has(e)).sort((a, b) => a - b).map((e) => `${e}${partA.has(e) ? ' (a)' : partB.has(e) ? ' (b)' : ` (${shiftSentence(mine.find((a) => a.episode === e)?.chapters_adapted ?? '', shift, { start: mine.find((a) => a.episode === e)?.start_chapter ?? null, end: mine.find((a) => a.episode === e)?.chapter ?? 0 }).why})`}`).join(', ') || 'none'}`);
+  console.log(`  waiting, not in (c): ${[...waiting].filter((e) => !C.has(e)).sort((a, b) => a - b).map((e) => `${e}${partA.has(e) ? ' (a)' : partB.has(e) ? ' (b)' : ' (not chosen by the shift)'}`).join(', ') || 'none'}`);
 
   // every changed position's new sentence against its START to END after the change
   const outside = plan.positions.filter((p) => !sentenceInside(String(p.set.chapters_adapted), { start: p.set.start_chapter as number | null, end: p.set.chapter as number }));

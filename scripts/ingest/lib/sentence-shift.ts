@@ -4,14 +4,17 @@
 // the ruling's own map entry (spaceShiftOf reads it from the rulings: the shift and the first chapter it applies to;
 // no number and no series here, P9). What it reads as a chapter is the converter's own reading
 // (episode-chapters-convert.ts#chaptersNamedAnywhere) less every number a page, episode or volume word governs
-// (episode-chapter-readings.ts#governedNumbers), so `p.30-40` and `(ep 30)` never move.
-// THE UNIT IS THE SENTENCE, never the number: a sentence moves only when the highest chapter it names stands above the
-// position's stored END by exactly the shift's size (the sign the ruling gives), every chapter from the ruling's first
-// one then moves together; a sentence whose chapters already sit at or below END is left as it is, so a second run
-// changes nothing. A per-number test ("leave a number already inside START to END") would break a span whose low end
-// is already inside: `36-37` on START 35, END 36 would become `36-36`, not `35-36`.
+// (episode-chapter-readings.ts#governedNumbers), and less a count: a number joined to a word by a hyphen (`30-day`) or
+// followed by a unit word (`30 days`, `12 pages`); so `p.30-40`, `(ep 30)` and `the 30-day deluge` never move.
+// THE UNIT IS THE SENTENCE, never the number: every chapter from the ruling's first one moves together, and the move is
+// made only when the moved sentence sits inside the position's stored START to END and the sentence as stored does
+// not. So a sentence already in the ruled numbering stays (a second run changes nothing), and one whose move would
+// leave it outside stays too (`36, 37` on 36..36: moved it would start below START). A duplicate the move makes
+// collapses as a span does (`29-30` and `29, 30` both become `29`). shiftedSentences chooses the positions of a series
+// a ruled shift moves: the plain sentences (no words, episode-chapter-readings.ts#hasWords) the rule moves; a worded
+// one it would move is named, never moved (research wrote it, often after the migration, in the ruled numbering).
 import { chaptersNamedAnywhere } from './episode-chapters-convert';
-import { governedNumbers } from './episode-chapter-readings';
+import { governedNumbers, hasWords } from './episode-chapter-readings';
 import type { RulingEntry } from './rulings/types';
 
 /** a space migration's own words: every chapter number from `from_chapter` up moves by `shift` */
@@ -27,10 +30,12 @@ export function spaceShiftOf(rulings: readonly RulingEntry[], seriesId: string):
   return distinct.length ? { shift: distinct[0].shift, from_chapter: distinct[0].from_chapter } : null;
 }
 
-/** the chapters a sentence names, where they stand: the converter's places less those a marker governs */
+/** a count, not a chapter: what follows the number is a hyphen and a word, or a space and a unit word */
+const COUNT_AFTER = /^(?:-\p{L}|\s+(?:days?|nights?|weeks?|months?|years?|hours?|minutes?|seconds?|pages?|panels?|chapters?|episodes?|volumes?|times)(?![\p{L}0-9_]))/iu;
+/** the chapters a sentence names, where they stand: the converter's places less those a marker governs and counts */
 export function chapterPlaces(sentence: string) {
   const governed = new Set(governedNumbers(sentence).map((g) => g.from));
-  return chaptersNamedAnywhere(sentence).places.filter((p) => !governed.has(p.from));
+  return chaptersNamedAnywhere(sentence).places.filter((p) => !governed.has(p.from) && !COUNT_AFTER.test(sentence.slice(p.to)));
 }
 /** the lowest and highest chapter a sentence names, or null when it names none */
 export function chapterBounds(sentence: string): { lo: number; hi: number } | null {
@@ -43,24 +48,49 @@ export function sentenceInside(sentence: string, at: { start: number | null; end
   return !!b && (at.start == null || b.lo >= at.start) && b.hi <= at.end;
 }
 
-export type ShiftAnswer = { sentence: string; moved: boolean; why: 'moved' | 'names no chapter' | 'below the shift' | 'inside END already' | 'off END by another amount' };
-/** the sentence in the ruled space, or the sentence as it is with why (see the header: the unit is the sentence) */
+export type ShiftWhy = 'moved' | 'names no chapter' | 'below the shift' | 'inside START to END already' | 'outside START to END when moved';
+export type ShiftAnswer = { sentence: string; moved: boolean; why: ShiftWhy };
+/** every chapter from the shift's first one moved, a duplicate the move makes collapsed */
+function moved(sentence: string, shift: SpaceShift): string {
+  const move = (n: number) => (n >= shift.from_chapter ? n + shift.shift : n);
+  let out = '', i = 0, last: number | null = null;
+  for (const p of chapterPlaces(sentence)) {
+    const gap = sentence.slice(i, p.from);
+    i = p.to;
+    if (p.kind === 'number') {
+      const v = move(p.value);
+      if (last === v && /^\s*,\s*$/.test(gap)) continue; // `29, 30` -> `29`: the list's duplicate collapses
+      out += gap + String(v);
+      last = v;
+    } else {
+      const lo = move(p.lo), hi = move(p.hi);
+      out += gap + (lo === hi ? String(lo) : sentence.slice(p.from, p.to).replace(/\d+(?:\.\d+)?/g, (d) => String(move(Number(d)))));
+      last = hi;
+    }
+  }
+  return out + sentence.slice(i);
+}
+/** the sentence in the ruled space, or the sentence as it is with why (the header: the sentence is the unit) */
 export function shiftSentence(sentence: string, shift: SpaceShift, at: { start: number | null; end: number }): ShiftAnswer {
-  const places = chapterPlaces(sentence);
   const b = chapterBounds(sentence);
   if (!b) return { sentence, moved: false, why: 'names no chapter' };
   if (b.hi < shift.from_chapter) return { sentence, moved: false, why: 'below the shift' };
-  if (b.hi + shift.shift === at.end) { // the highest chapter, moved, is END
-    const move = (n: number) => (n >= shift.from_chapter ? n + shift.shift : n);
-    let out = '', i = 0;
-    for (const p of places) {
-      out += sentence.slice(i, p.from);
-      if (p.kind === 'number') out += String(move(p.value));
-      else { const lo = move(p.lo), hi = move(p.hi); out += lo === hi ? String(lo) : sentence.slice(p.from, p.to).replace(/\d+(?:\.\d+)?/g, (d) => String(move(Number(d)))); }
-      i = p.to;
-    }
-    out += sentence.slice(i);
-    return { sentence: out, moved: true, why: 'moved' };
+  if (sentenceInside(sentence, at)) return { sentence, moved: false, why: 'inside START to END already' };
+  const out = moved(sentence, shift);
+  return sentenceInside(out, at) ? { sentence: out, moved: true, why: 'moved' } : { sentence, moved: false, why: 'outside START to END when moved' };
+}
+
+export type ShiftPosition = { episode: number; chapters_adapted: string | null; start_chapter: number | null; chapter: number };
+/** the positions of a series a ruled shift moves (`moved`: its plain sentences the rule moves) and those it names for a
+ * person (`worded`: a sentence with words the rule would move), `skip` the episodes another part of the run owns */
+export function shiftedSentences(positions: readonly ShiftPosition[], shift: SpaceShift, skip: ReadonlySet<number> = new Set()) {
+  const out = { moved: [] as { episode: number; old: string; new: string }[], worded: [] as { episode: number; sentence: string; would: string }[] };
+  for (const p of positions) {
+    if (p.chapters_adapted == null || skip.has(p.episode)) continue;
+    const s = shiftSentence(p.chapters_adapted, shift, { start: p.start_chapter, end: p.chapter });
+    if (!s.moved) continue;
+    if (hasWords(p.chapters_adapted)) out.worded.push({ episode: p.episode, sentence: p.chapters_adapted, would: s.sentence });
+    else out.moved.push({ episode: p.episode, old: p.chapters_adapted, new: s.sentence });
   }
-  return { sentence, moved: false, why: b.hi <= at.end ? 'inside END already' : 'off END by another amount' };
+  return out;
 }

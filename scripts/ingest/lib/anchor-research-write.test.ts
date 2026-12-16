@@ -2,6 +2,7 @@
 // to, and the apply's compare-and-set, over a fake client that runs each UPDATE as one statement. Pure; no DB.
 import { describe, expect, it } from 'vitest';
 import { applyResearchedPlan, planResearchedChanges, researchApplyFlags, type AnchorClient, type ResearchChange, type ResearchInput, type StoredAnchor } from './anchor-research-write';
+import { EPISODE_CHAPTER_DERIVATION_WRITERS, EPISODE_CHAPTER_RESEARCH_WRITERS } from './episode-chapters';
 
 const row = (o: Partial<StoredAnchor> & { episode: number }): StoredAnchor => ({ series_id: 's', chapter: 6, start_chapter: 5, chapters_adapted: '5-6', volume: 1, source: 'manual', note: null, ...o });
 const input = (anchors: StoredAnchor[], type = 'canon'): ResearchInput => ({
@@ -32,10 +33,61 @@ describe('planResearchedChanges', () => {
     expect(plan.positions).toEqual([]);
     expect(plan.changes).toBe(0);
   });
-  it('P8: a derivation-tier row moves to the manual tier', () => {
-    const plan = planResearchedChanges(input([row({ episode: 2, source: 'afg' })]), [change({})]);
+  it.each(EPISODE_CHAPTER_DERIVATION_WRITERS.map((w) => [w]))('P8: a %s row moves to the manual tier', (source) => {
+    const plan = planResearchedChanges(input([row({ episode: 2, source })]), [change({})]);
     expect(plan.positions[0].set.source).toBe('manual');
-    expect(plan.positions[0].expect.source).toBe('afg');
+    expect(plan.positions[0].expect.source).toBe(source);
+  });
+  it.each(EPISODE_CHAPTER_RESEARCH_WRITERS.map((w) => [w]))('P8: a %s row keeps its tier', (source) => {
+    expect(planResearchedChanges(input([row({ episode: 2, source })]), [change({})]).positions[0].set.source).toBe(source);
+  });
+  it('START above END after the changes is held, both named', () => {
+    const end = planResearchedChanges(input([row({ episode: 2 })]), [change({ field: 'end_chapter', old: '6', new: '3' })]);
+    expect(end.positions[0].held).toContain('START 5 is above END 3');
+    expect(researchApplyFlags(end)).toBeNull();
+    const start = planResearchedChanges(input([row({ episode: 2 })]), [change({ field: 'start_chapter', old: '5', new: '9' })]);
+    expect(start.positions[0].held).toContain('START 9 is above END 6');
+  });
+  it.each([[''], [' '], ['1e1'], ['0x10'], ['7 '], ['null'], ['-1'], ['07'], ['6.']])('a START written as %j is refused by name, never coerced', (v) => {
+    const plan = planResearchedChanges(input([row({ episode: 2 })]), [change({ field: 'start_chapter', old: '5', new: v })]);
+    expect(plan.positions).toEqual([]);
+    expect(plan.refused).toEqual([`s ep 2 start_chapter: ${JSON.stringify(v)} is not a chapter number (digits, or digits with a decimal part)`]);
+  });
+  it('a decimal END, as the numeric column holds (545.5), is a chapter number', () => {
+    const plan = planResearchedChanges(input([row({ episode: 2, chapters_adapted: '5-6, 6.5' })]), [change({ field: 'end_chapter', old: '6', new: '6.5' })]);
+    expect(plan.refused).toEqual([]);
+    expect(plan.positions[0].set.chapter).toBe(6.5);
+  });
+  it('a second change of one field of one position is refused, both named; never last-wins', () => {
+    const plan = planResearchedChanges(input([row({ episode: 2 })]), [change({ new: 'A 5, 6' }), change({ new: 'B 5, 6' })]);
+    expect(plan.refused).toEqual(['s ep 2 chapters_adapted: changed twice ("A 5, 6" and "B 5, 6"); one change a field']);
+    expect(researchApplyFlags(plan)).toBeNull();
+  });
+  it('a change whose old is its new is no change: not planned, not counted, no tier move', () => {
+    const plan = planResearchedChanges(input([row({ episode: 2, source: 'afg' })]), [change({ old: '5-6', new: '5-6' })]);
+    expect(plan.positions).toEqual([]);
+    expect(plan.changes).toBe(0);
+    expect(plan.standing).toEqual(['s ep 2 chapters_adapted: its old and new are both "5-6"; no change']);
+  });
+  it('a stored NULL is matched by no old, "" included', () => {
+    const plan = planResearchedChanges(input([row({ episode: 2, chapters_adapted: null })]), [change({ old: '', new: '5-6' })]);
+    expect(plan.refused).toEqual(['s ep 2 chapters_adapted: stored null, the verdict was written against ""']);
+  });
+  it('a START change is read against the stored previous position\'s END (A47 on ep - 1)', () => {
+    const stored = [row({ episode: 2, chapter: 7, chapters_adapted: '5-6, 7 (teaser)', volume: 2 }), row({ episode: 3, start_chapter: 8, chapter: 9, chapters_adapted: '7 (rest), 8-9', volume: 2 })];
+    const plan = planResearchedChanges(input(stored), [change({ episode: 3, field: 'start_chapter', old: '8', new: '7' })]);
+    expect(plan.positions[0].held).toEqual([expect.stringMatching(/^A47 would move END 7 -> 6 on ep 2, against this START 7/)]);
+    expect(researchApplyFlags(plan)).toBeNull();
+  });
+  it('a sentence-only change keeps the stored volume', () => {
+    const plan = planResearchedChanges(input([row({ episode: 2, volume: 9 })]), [change({})]);
+    expect(plan.positions[0].set.volume).toBe(9);
+  });
+  it('an END change with no boundary table writes no volume (null, as volumeAtWrite answers)', () => {
+    const noTable: ResearchInput = { ...input([row({ episode: 2, chapter: 7, volume: 2, chapters_adapted: '5-7' })]), bounds: new Map() };
+    const plan = planResearchedChanges(noTable, [change({ field: 'end_chapter', old: '7', new: '6' }), change({ old: '5-7', new: '5-6' })]);
+    expect(plan.positions[0].set.volume).toBeNull();
+    expect(plan.positions[0].gates).toContain('volume v2 -> v· (no boundary row for the new END)');
   });
   it('A44: a position ruled position-less is held', () => {
     const a = row({ series_id: 'sailor-moon', episode: 74 });
@@ -61,7 +113,7 @@ describe('planResearchedChanges', () => {
   it('derives the volume of a moved END from the boundary table', () => {
     const plan = planResearchedChanges(input([row({ episode: 2, chapter: 7, volume: 2, chapters_adapted: '5-7' })]), [change({ old: '5-7', new: '5-6' }), change({ field: 'end_chapter', old: '7', new: '6' })]);
     expect(plan.positions[0].set).toMatchObject({ chapter: 6, volume: 1 });
-    expect(plan.positions[0].gates).toContain('volume v2 -> v1 (derived from the boundary table)');
+    expect(plan.positions[0].gates).toContain("volume v2 -> v1 (the boundary table's for the new END)");
   });
   it('appends the batch\'s note words after the stored note once, and expects the stored note', () => {
     const plan = planResearchedChanges(input([row({ episode: 2, note: 'old words' })]), [change({})], { note: 'batch words' });
@@ -77,13 +129,14 @@ describe('planResearchedChanges', () => {
   });
 });
 
-/** a fake client: each update(...)…select() is ONE statement over the rows, its filters its WHERE */
+/** a fake client with SQL's NULL semantics: each update(...)…select() is ONE statement over the rows, its filters its
+ * WHERE; `= x` never matches a NULL (nor `= NULL` anything), only IS NULL does */
 function fakeClient(tables: Record<string, Record<string, unknown>[]>): AnchorClient {
   const filtered = (table: string, onRun: (rows: Record<string, unknown>[]) => Record<string, unknown>[]) => {
     const tests: ((r: Record<string, unknown>) => boolean)[] = [];
     const run = () => onRun(tables[table].filter((r) => tests.every((t) => t(r))));
     const f = {
-      eq: (c: string, v: unknown) => (tests.push((r) => r[c] === v), f),
+      eq: (c: string, v: unknown) => (tests.push((r) => v != null && r[c] != null && r[c] === v), f),
       is: (c: string, v: null) => (tests.push((r) => r[c] === v), f),
       in: (c: string, vs: readonly unknown[]) => (tests.push((r) => vs.includes(r[c])), f),
       select: () => Promise.resolve({ data: run(), error: null }),
@@ -132,6 +185,16 @@ describe('applyResearchedPlan', () => {
     const held = planResearchedChanges(input([stored], 'filler'), [change({})]);
     await expect(applyResearchedPlan({ client: fakeClient({ chapter_anchors: table, series: [] }), plan: held, expectChanges: 1, expectPlan: held.hash, log })).rejects.toThrow(/held by a gate/);
     expect(table[0].chapters_adapted).toBe('5-6');
+  });
+  it('a NULL the plan read is compared by IS: a row whose NULL START was filled since the dry run is not written', async () => {
+    const stored = row({ episode: 2, start_chapter: null });
+    const plan = planResearchedChanges(input([stored]), [change({})]);
+    const same = [{ ...stored }];
+    await applyResearchedPlan({ client: fakeClient({ chapter_anchors: same, series: [] }), plan, expectChanges: 1, expectPlan: plan.hash, log });
+    expect(same[0].chapters_adapted).toBe('5, 6 (part)');
+    const filled = [{ ...stored, start_chapter: 4 }];
+    await expect(applyResearchedPlan({ client: fakeClient({ chapter_anchors: filled, series: [] }), plan, expectChanges: 1, expectPlan: plan.hash, log })).rejects.toThrow(/not what the plan read/);
+    expect(filled[0].chapters_adapted).toBe('5-6');
   });
   it('review sets asterisk_review pending only where it is null', async () => {
     const stored = row({ episode: 2 });
