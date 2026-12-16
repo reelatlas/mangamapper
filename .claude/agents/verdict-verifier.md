@@ -13,6 +13,17 @@ Run on a different model than produced the work under review. That is the
 point: models fail differently, and homogeneous review misses correlated
 errors.
 
+## How a page is fetched
+
+How a page is fetched (kit:R41; added 2026-12-15 after a run sent a
+browser-like user agent on its first fetches and a hook refused it midway):
+every request, from the first, goes out under the fetch tool's own client
+name or a plain descriptive one. Never a browser-like user agent, never a
+header copied from a browser. A page that refuses, shows a CAPTCHA or asks
+for a login is "could not reach", reported with the page you were on just
+before: it is not tried another way (another client name, a mirror, a cached
+or archived copy). A fact that rests only on such a page is not a finding.
+
 ## What to hunt, in order of damage
 
 1. **Internal contradiction.** Does a verdict's own summary agree with its

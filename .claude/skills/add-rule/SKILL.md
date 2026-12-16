@@ -46,10 +46,9 @@ If you cannot name a witness, the rule is a hunch — go research first
 `npx tsx scripts/ingest/build-functions.ts`, then deploy every function under
 `supabase/functions/_src` (refresh-afl / afg / anilist / mu / discovery). `npm run system:census` proves
 the bundles carry the current lib-hash (`P4`); it cannot prove they were
-deployed — that is your step, do it now, not later. A push to `main` that
-carries the rebuilt bundles has deployed them (2026-12-08; cause not
-confirmed): the consolidate skill ▸ "2. Lib → edges" has what is read before
-the push and after it.
+deployed — that is your step, do it now, not later. Since 2026-12-13 a push
+deploys no function (RM43): the consolidate skill ▸ "2. Lib → edges" has the
+order, the command and the read-back.
 
 ## 4. The outcome audit class (`P5`)
 
@@ -71,6 +70,11 @@ the gate now refuses is a triage fork, never an auto-delete (`A6`).
 
 `npm run census` before and after. A class that moved without an
 explanation is an unshipped bug. `ruling_violation` MUST be 0 (`P18`).
+
+## 6a. A new stored word
+
+A new stored word: its record in `scripts/ingest/lib/labels/`, and the
+baseline moved by a kept script on Sean's word.
 
 ## 7. The ledger record — last, with everything filled in
 

@@ -186,7 +186,9 @@ Three lanes carry airing shows, all on the crons (`docs/runbook.md`):
   commit that changes a built bundle is treated as a deploy the moment it
   is pushed to `main`: what the new code requires of
   production is read before the push, the push stays off the cron minutes,
-  and `supabase functions list` is read after it. The evidence:
+  a bundle that must not go live yet stays off `main`, and `supabase
+  functions list` is read after it (the five show an updated time after the
+  push; if they do not, the command deploys them). The evidence:
   changelog §12.161's added line.
 - **Secrets for scripts**: `SUPABASE_URL` + `SUPABASE_SECRET_KEY` +
   `INGEST_CONTACT` from the gitignored `.env.ingest` (and the API keys the
