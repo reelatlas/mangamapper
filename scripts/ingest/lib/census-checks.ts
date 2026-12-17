@@ -222,7 +222,8 @@ export type ReadFromCensusRow = {
   episode: number | null;
   watch_position: number | null;
   chapter: number | null;
-  tells: string;
+  /** null: not said (20261217100400) */
+  tells: string | null;
   kind: string;
   site: string | null;
   url: string | null;

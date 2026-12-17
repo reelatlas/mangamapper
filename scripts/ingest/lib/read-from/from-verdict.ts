@@ -9,7 +9,7 @@
 //   site      the register's record for the URL (siteOf), its id; for words with no URL, the record of the address they
 //             open with, or of the reader they name where they say its page images were read; null where none
 //   archived  the URL is the Internet Archive's copy of a page, or the lineage says the page was one
-//   kind      the lineage's own opening where it names one (LINEAGE_KINDS), or a scan where words with no URL say page
+//   kind      the lineage's own opening where it names one (LINEAGE_KIND_OPENINGS, ./types.ts), or a scan where words with no URL say page
 //             images were read (SCAN_READ); else the register record's kind (an archive's copy: the inner page's
 //             site's); else another_site
 //   tells     NEVER A GUESS (the blind read of 2026-12-17; P6): set only where it is known, in this order, and else null
@@ -30,17 +30,13 @@
 // Pure: no database, no file read, no clock (P2).
 import { isEpisodeChapterSourceKind, type EpisodeChapterWriter, type ReadFromEntry } from '../episode-chapters';
 import { readFromFaults } from '../episode-chapters-write';
-import { SITES, siteOf } from './index';
+import { SITES, kindOfLineage, siteOf } from './index';
 import type { ReadFromKind, ReadFromSite, Tells } from './types';
 
-/** a lineage's own opening that names its kind: the verdict's words win over the host's record (a fan scan on a host
- * whose record is a catalog is a scan). An archive's copy is not a kind (call 76): `archive of` takes the inner site's */
-export const LINEAGE_KINDS: readonly { opens: RegExp; kind: ReadFromKind }[] = [
-  { opens: /^fan scan\s*:/i, kind: 'scan_reader' },
-  { opens: /^sean'?s viewing\b/i, kind: 'my_viewing' },
-  { opens: /^subtitles\s*:/i, kind: 'subtitle_track' },
-  { opens: /^stills\s*:/i, kind: 'stills' },
-];
+// A lineage's own opening that names its kind (the verdict's words win over the host's record: a fan scan on a host
+// whose record is a catalog is a scan) is read from the one list of them, LINEAGE_KIND_OPENINGS in ./types.ts, through
+// its kindOfLineage, the same the census's read_from_outside_register reads (one fact, one home). An archive's copy is
+// not a kind (call 76): `archive of` takes the inner site's.
 /** what a kind named by the verdict's words tells, rule (i) */
 const TELLS_OF_SAID_KIND: Partial<Record<ReadFromKind, Tells>> = { scan_reader: 'chapters', my_viewing: 'episode', subtitle_track: 'episode', stills: 'episode' };
 
@@ -66,12 +62,6 @@ export function hostOf(url: string): string | null {
 }
 /** the address is the Internet Archive's copy of a page (web.archive.org/web/<stamp>/<url>) */
 export const isArchiveCopy = (url: string): boolean => WAYBACK.test(url.trim());
-
-/** the kind a lineage's opening names, or null */
-export function kindOfLineage(lineage: string | null): ReadFromKind | null {
-  const t = (lineage ?? '').trim();
-  return LINEAGE_KINDS.find((k) => k.opens.test(t))?.kind ?? null;
-}
 
 /** a page's title, as a wiki's address gives it: `/wiki/<title>`, or `page=` / `titles=` of its API; `_` read as a
  * space; the inner page's for an archive's copy; null where the address names none */

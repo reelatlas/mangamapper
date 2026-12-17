@@ -4,10 +4,12 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { readFromOffList, readFromOutsideRegister, readFromWordsUnused, researchedListsWithoutReadFrom, type PositionChapterRow, type ReadFromCensusRow } from '../census-checks';
 import { READING_READ_FROM_KEYS } from '../episode-chapter-readings';
 import { readFromListFaults } from '../episode-chapters-write';
-import { ADDRESS_TELLS, hostOf, isArchiveCopy, kindOfLineage, pageTitleOf, readDayOf, readFromOfVerdict, readerNamed, tellsOf } from './from-verdict';
-import { SITES } from './index';
+import * as fromVerdict from './from-verdict';
+import { ADDRESS_TELLS, hostOf, isArchiveCopy, pageTitleOf, readDayOf, readFromOfVerdict, readerNamed, tellsOf } from './from-verdict';
+import { LINEAGE_KIND_OPENINGS, SITES, kindOfLineage } from './index';
 
 // vitest runs from the repo root (vite.config.ts)
 const R = join(process.cwd(), 'scripts/ingest/research');
@@ -266,6 +268,16 @@ describe('the pieces', () => {
     expect(readDayOf(null)).toBeNull();
   });
 
+  it("the function's lineage openings ARE the register's constant (one fact, one home): no list of its own, each opening its kind and its tells", () => {
+    expect(Object.keys(fromVerdict)).not.toContain('LINEAGE_KINDS');
+    expect(Object.keys(fromVerdict)).not.toContain('kindOfLineage');
+    for (const [open, kind] of LINEAGE_KIND_OPENINGS) {
+      const r = run([{ lineage: `${open} words after it` }]);
+      expect(r.entries.map((e) => e.kind), open).toEqual([kind]);
+      expect(r.placed[0].tellsBy, open).toBe('lineage');
+    }
+  });
+
   it('kindOfLineage: the four openings only; an archive is not a kind', () => {
     expect(kindOfLineage('fan scan: uploader not shown')).toBe('scan_reader');
     expect(kindOfLineage("Sean's viewing, 2026-12-17")).toBe('my_viewing');
@@ -294,5 +306,29 @@ describe("a tells not said, in the reading contract's sources (lib/episode-chapt
   it('a null tells is taken; a word outside the three is refused, by name', () => {
     expect(readFromListFaults([source], READING_READ_FROM_KEYS, 'sources')).toEqual([]);
     expect(readFromListFaults([{ ...source, tells: 'link' }], READING_READ_FROM_KEYS, 'sources')).toEqual(['source 1: tells: "link" is not one of mapping, chapters, episode']);
+  });
+});
+
+describe("R32's four census classes over sources whose tells is not said (lib/census-checks.ts, after the rebase)", () => {
+  // relife 14's real sources as the back-fill would store them, on a position of one researched row
+  const placed = run(list('batch26/out/relife.json', 14).sources).entries;
+  const at = { series_id: 'relife', episode: 14, watch_position: null };
+  const stored: ReadFromCensusRow[] = placed.map((e) => ({ ...at, chapter: e.chapter, tells: e.tells, kind: e.kind, site: e.site, url: e.url, archived: e.archived, lineage: e.lineage, written_by: e.written_by }));
+  const rows: PositionChapterRow[] = [{ ...at, chapter: 116, written_by: 'manual', certainty: 'researched' }];
+  it('the rows hold nulls and words both', () => {
+    expect(stored.some((r) => r.tells === null)).toBe(true);
+    expect(stored.some((r) => r.tells !== null)).toBe(true);
+  });
+  it('read_from_word_unused reads a null as no word: it lists only the words no row holds, and none for the null', () => {
+    const unused = readFromWordsUnused(stored);
+    expect(unused.some((w) => /null/.test(w))).toBe(false);
+    expect(unused).toContain("tells 'mapping': held by no read-from row");
+    expect(unused.some((w) => w.startsWith("tells 'chapters'") || w.startsWith("tells 'episode'"))).toBe(false);
+    expect(readFromWordsUnused([{ kind: 'stills', tells: null }])).toContain("tells 'episode': held by no read-from row");
+  });
+  it('the other three read the rows whole: the position is no backlog, nothing off its list, hosts with no record listed', () => {
+    expect(researchedListsWithoutReadFrom(rows, stored)).toEqual([]);
+    expect(readFromOffList(rows, stored)).toEqual([]);
+    expect(readFromOutsideRegister(stored).some((l) => l.includes('booklive.jp'))).toBe(true);
   });
 });

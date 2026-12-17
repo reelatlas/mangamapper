@@ -1,4 +1,4 @@
-# RM96 piece 3: the back-fill's dry run, read 2026-12-17 after the blind read's fixes (npx tsx --env-file=.env.ingest scripts/ingest/backfill-read-from.ts --dry-run); the whole output (under 400 lines). Nothing was written.
+# RM96 piece 3: the back-fill's dry run, read 2026-12-17 after the blind read's fixes and the rebase onto main 7c1759d4 (npx tsx --env-file=.env.ingest scripts/ingest/backfill-read-from.ts --dry-run); the whole output (under 400 lines). Nothing was written.
 
 [backfill-read-from] 23664 rows of episode_chapters read; 4283 positions hold researched rows (a research writer's), 0 of them hold read-from rows already; 4283 candidates — DRY RUN, nothing written
   read-from rows stored today: 0
