@@ -15,7 +15,7 @@
 //   the row meets the table's own checks (tableFaults), so no chunk is refused by the table after earlier chunks.
 // - RM96 (my rulings of 2026-12-17, calls 76, 77 and 80): a position's sources, episode_chapters_read_from. A list may
 //   carry `read_from`, written in the same call as its rows (replace_episode_chapters, 20261217100300: given, the
-//   position's sources are replaced whole; not given, left as they are); and a position's sources alone, for a
+//   position's sources are replaced whole; not given, a replaced list's are removed with it); and a position's sources alone, for a
 //   back-fill that must not touch its rows (planReadFromWrite, applyReadFromPlan; replace_episode_chapters_read_from,
 //   20261217100200). An entry is refused before anything is read unless it names exactly the table's own columns but
 //   the position's, each value of its kind and inside its vocabulary, and no source stands twice (readFromFaults).
@@ -128,7 +128,7 @@ export const REPLACE_FN = 'replace_episode_chapters';
 /** a position: an episode, or a film or an OVA by its watch position (exactly one is set) */
 export type Position = { series_id: string; episode: number | null; watch_position: number | null };
 /** one position's list: its rows in the list's order, seq 1, 2, 3 ... RM96: `read_from`, where given, the sources it
- * was read from, written with its rows and replacing the position's sources whole; absent, they are left as they are */
+ * was read from, written with its rows and replacing the position's sources whole; absent, a list sent over stored sources removes them (a list that no longer stands takes its sources with it) */
 export type PositionList = Position & { rows: StoredEpisodeChapterRow[]; read_from?: ReadFromEntry[] };
 /** a stored row as read, with its key: a list carries the ids of the rows it replaces */
 export type HeldRow = StoredEpisodeChapterRow & { id: number };
@@ -224,9 +224,10 @@ export function dayFault(v: string): string | null {
   const t = new Date(Date.UTC(y, mo - 1, d));
   return t.getUTCFullYear() === y && t.getUTCMonth() === mo - 1 && t.getUTCDate() === d ? null : `${JSON.stringify(v)} is not a day of the calendar`;
 }
-/** a path inside the repo: relative, `/` between folders, no `..` (the verdict of a source names its file so) */
+/** a path inside the repo: relative, `/` between folders, no `..`, no scheme (`https:`, `file:`, a drive `C:`) and no
+ * leading `~` (the verdict of a source names its file so; the table's verdict check reads the same) */
 export function repoPathFault(v: string): string | null {
-  return v.startsWith('/') || /^[A-Za-z]:/.test(v) || v.split('/').includes('..') || v.includes('\\') ? `${JSON.stringify(v)} is not a path inside the repo (relative, with / between folders, no ..)` : null;
+  return /^(\/|~|[A-Za-z][A-Za-z0-9+.-]*:)/.test(v) || v.split('/').includes('..') || v.includes('\\') ? `${JSON.stringify(v)} is not a path inside the repo (relative, with / between folders, no .., no scheme, no ~)` : null;
 }
 
 /** what the table, or the two functions, would refuse in one source, or what makes it no source (RM96): a value
@@ -352,17 +353,18 @@ const byPosition = <T extends Position>(xs: readonly T[]): Map<string, T[]> => {
 
 export type ListKind = 'new' | 'same' | 'replacement';
 /** one list beside what its position holds. `p8`: a replacement P8 refuses (new rows of a derivation writer over a
- * research writer's stored rows). `storedReadFrom` (RM96): the position's stored sources, read only when the list
- * carries `read_from` (else empty); a list whose rows are the same and whose sources are not is a replacement */
+ * research writer's stored rows). `storedReadFrom` (RM96): the position's stored sources; a list whose rows are the
+ * same and whose sources are not is a replacement, and a list sent without `read_from` removes them (the sources of a
+ * list that no longer stands do not survive it: the second blind read, 2026-12-17) */
 export type ListPlan = { list: PositionList; stored: HeldRow[]; kind: ListKind; p8: boolean; storedReadFrom: HeldReadFrom[] };
 export type WritePlan = {
   lists: ListPlan[];
   counts: { new: number; same: number; replacement: number };
   /** the lists a write sends (new and replacements) and their rows: what --expect-lists and --expect-rows hold */
   toWrite: { lists: number; rows: number; replaced: number };
-  /** RM96: of the lists a write sends, those that carry `read_from`, their sources and the stored sources they replace
-   * (the plan's hash holds them) */
-  readFrom: { lists: number; rows: number; replaced: number };
+  /** RM96: of the lists a write sends, those that carry `read_from`, their sources and the stored sources they replace;
+   * `removed`, the stored sources the lists sent without `read_from` take away (the plan's hash holds them all) */
+  readFrom: { lists: number; rows: number; replaced: number; removed: number };
   refusedByP8: ListPlan[];
   /** what --expect-plan holds: a hash over every list a write sends, every column of its rows, the ids it replaces, and
    * where it carries `read_from` its sources and the ids of the stored sources they replace */
@@ -374,26 +376,28 @@ export type WritePlan = {
 /** the plan's fingerprint: the lists a write sends in a fixed order (by position), each with every column of every row
  * in its order and the sorted ids of the stored rows it replaces; twelve hex digits of its sha256. RM96: a list that
  * carries `read_from` adds its sources (every column, in a fixed order) and the sorted ids of the position's stored
- * sources; a list without it hashes exactly as before */
+ * sources; a list without it over stored sources adds the ids of those it removes; a list without it over none hashes
+ * exactly as before */
 export function planHash(plans: readonly ListPlan[]): string {
   const sent = plans
     .filter((p) => p.kind !== 'same')
     .map((p) => {
       const base = [positionKey(p.list), p.list.rows.map((r) => EPISODE_CHAPTER_COLUMNS.map((c) => r[c])), p.stored.map((r) => r.id).sort((a, b) => a - b)] as unknown[];
-      return p.list.read_from === undefined ? base : [...base, sourcesInOrder(p.list.read_from), p.storedReadFrom.map((r) => r.id).sort((a, b) => a - b)];
+      const held = p.storedReadFrom.map((r) => r.id).sort((a, b) => a - b);
+      if (p.list.read_from !== undefined) return [...base, sourcesInOrder(p.list.read_from), held];
+      return held.length ? [...base, 'removes', held] : base;
     })
     .sort((a, b) => ((a[0] as string) < (b[0] as string) ? -1 : (a[0] as string) > (b[0] as string) ? 1 : 0));
   return createHash('sha256').update(JSON.stringify(sent)).digest('hex').slice(0, 12);
 }
 
 /** each list beside the stored rows of its position (pure). The stored rows may hold other positions; they are not
- * planned, and heldElsewhere names them. `storedReadFrom` (RM96): the stored sources of the lists' series, read when
- * some list carries `read_from` */
+ * planned, and heldElsewhere names them. `storedReadFrom` (RM96): the stored sources of the lists' series */
 export function planLists(lists: readonly PositionList[], stored: readonly HeldRow[], storedReadFrom: readonly HeldReadFrom[] = []): WritePlan {
   const at = byPosition(stored), sourcesAt = byPosition(storedReadFrom);
   const plans: ListPlan[] = lists.map((list) => {
     const held = [...(at.get(positionKey(list)) ?? [])].sort((a, b) => a.seq - b.seq);
-    const heldSources = list.read_from === undefined ? [] : [...(sourcesAt.get(positionKey(list)) ?? [])].sort((a, b) => a.id - b.id);
+    const heldSources = [...(sourcesAt.get(positionKey(list)) ?? [])].sort((a, b) => a.id - b.id);
     const sourcesSame = list.read_from === undefined || sameSources(heldSources, list.read_from);
     const kind: ListKind = held.length === 0 ? 'new' : sameRows(held, list.rows) && sourcesSame ? 'same' : 'replacement';
     // P8 holds for sources as for rows: a derivation writer's never replace a research writer's (the blind read's fix 5)
@@ -409,7 +413,10 @@ export function planLists(lists: readonly PositionList[], stored: readonly HeldR
     lists: plans,
     counts: { new: of('new').length, same: of('same').length, replacement: of('replacement').length },
     toWrite: { lists: sent.length, rows: sent.reduce((n, p) => n + p.list.rows.length, 0), replaced: sent.reduce((n, p) => n + p.stored.length, 0) },
-    readFrom: { lists: sentSources.length, rows: sentSources.reduce((n, p) => n + p.list.read_from!.length, 0), replaced: sentSources.reduce((n, p) => n + p.storedReadFrom.length, 0) },
+    readFrom: {
+      lists: sentSources.length, rows: sentSources.reduce((n, p) => n + p.list.read_from!.length, 0), replaced: sentSources.reduce((n, p) => n + p.storedReadFrom.length, 0),
+      removed: sent.filter((p) => p.list.read_from === undefined).reduce((n, p) => n + p.storedReadFrom.length, 0),
+    },
     refusedByP8: plans.filter((p) => p.p8),
     hash: planHash(plans),
     read: [...stored],
@@ -502,14 +509,13 @@ export async function readStoredReadFrom(client: PositionClient, seriesIds: read
 const refusedWords = (faults: readonly string[]) => `${faults.slice(0, 20).join('; ')}${faults.length > 20 ? `; … and ${faults.length - 20} more` : ''}`;
 
 /** the lists beside what the table holds: refused on a caller's mistake before anything is read. `scope` 'all' reads
- * the whole table (the top-up names the held positions no list covers); else the series of the lists. RM96: where some
- * list carries `read_from`, the stored sources of the lists' series are read too; else that table is not read */
+ * the whole table (the top-up names the held positions no list covers); else the series of the lists. RM96: the
+ * stored sources of the lists' series are read too, since a list sent without `read_from` removes its position's */
 export async function planWrite(client: PositionClient, lists: readonly PositionList[], scope: 'series' | 'all' = 'series'): Promise<WritePlan> {
   const faults = listFaults(lists);
   if (faults.length) throw new Error(`the lists are refused, nothing read or written: ${refusedWords(faults)}`);
   const stored = await readStored(client, scope === 'all' ? 'all' : lists.map((l) => l.series_id));
-  const withSources = lists.filter((l) => l.read_from !== undefined);
-  return planLists(lists, stored, withSources.length ? await readStoredReadFrom(client, withSources.map((l) => l.series_id)) : []);
+  return planLists(lists, stored, lists.length ? await readStoredReadFrom(client, lists.map((l) => l.series_id)) : []);
 }
 
 export type ListMode = { mode: 'dry' } | { mode: 'apply'; expectRows: number; expectLists: number; expectPlan: string; replace: boolean } | { refused: string };
@@ -564,7 +570,8 @@ function answerFaults(chunk: readonly ListPlan[], data: unknown): string[] {
     const a = data[i] as Partial<Position & { deleted: number; inserted: number; read_from_deleted: number; read_from_inserted: number }> | null;
     if (!a || a.series_id !== p.list.series_id || (a.episode ?? null) !== p.list.episode || (a.watch_position ?? null) !== p.list.watch_position) return [`answer ${i + 1} is not ${positionText(p.list)}`];
     if (a.deleted !== p.stored.length || a.inserted !== p.list.rows.length) return [`${positionText(p.list)}: deleted ${a.deleted}, inserted ${a.inserted}; read ${p.stored.length}, sent ${p.list.rows.length}`];
-    if (p.list.read_from === undefined) return 'read_from_inserted' in a || 'read_from_deleted' in a ? [`${positionText(p.list)}: the answer counts sources, none were sent`] : [];
+    if (p.list.read_from === undefined && p.storedReadFrom.length === 0) return 'read_from_inserted' in a || 'read_from_deleted' in a ? [`${positionText(p.list)}: the answer counts sources, none were sent or stored`] : [];
+    if (p.list.read_from === undefined) return a.read_from_deleted !== p.storedReadFrom.length || a.read_from_inserted !== 0 ? [`${positionText(p.list)}: sources deleted ${a.read_from_deleted}, inserted ${a.read_from_inserted}; read ${p.storedReadFrom.length} to remove, sent none`] : [];
     if (a.read_from_deleted !== p.storedReadFrom.length || a.read_from_inserted !== p.list.read_from.length) return [`${positionText(p.list)}: sources deleted ${a.read_from_deleted}, inserted ${a.read_from_inserted}; read ${p.storedReadFrom.length}, sent ${p.list.read_from.length}`];
     return [];
   });
@@ -598,6 +605,8 @@ export async function applyPlan(o: {
       const payload = chunk.map((p) => ({
         series_id: p.list.series_id, episode: p.list.episode, watch_position: p.list.watch_position, replaces: p.stored.map((r) => r.id), rows: p.list.rows.map(rowPayload),
         ...(p.list.read_from !== undefined ? { read_from: p.list.read_from.map(sourcePayload), read_from_replaces: p.storedReadFrom.map((r) => r.id) } : {}),
+        // a list without read_from over stored sources removes them, held to their ids; over none it sends as before
+        ...(p.list.read_from === undefined && p.storedReadFrom.length ? { read_from_replaces: p.storedReadFrom.map((r) => r.id) } : {}),
       }));
       const { data, error } = await client.rpc(REPLACE_FN, { lists: payload });
       if (error) throw new Error(`${REPLACE_FN} at list ${i + 1}: ${errorWords(error)} (that call wrote nothing)`);
@@ -606,9 +615,9 @@ export async function applyPlan(o: {
       lists += chunk.length;
       rows += chunk.reduce((n, p) => n + p.list.rows.length, 0);
     }
-    const withSources = sent.filter((p) => p.list.read_from !== undefined);
-    const back = planLists(sent.map((p) => p.list), await readStored(client, sent.map((p) => p.list.series_id)), withSources.length ? await readStoredReadFrom(client, withSources.map((p) => p.list.series_id)) : []);
-    const off = back.lists.filter((p) => p.kind !== 'same');
+    const back = planLists(sent.map((p) => p.list), await readStored(client, sent.map((p) => p.list.series_id)), await readStoredReadFrom(client, sent.map((p) => p.list.series_id)));
+    // a list sent without read_from leaves its position no source
+    const off = back.lists.filter((p) => p.kind !== 'same' || (p.list.read_from === undefined && p.storedReadFrom.length > 0));
     if (off.length) throw new Error(`read back, ${off.length} lists are not the rows written: ${named(off)}`);
   } catch (e) {
     const words = `${(e as Error).message}; ${lists} lists (${rows} rows) were written whole before it, ${sent.length - lists} were not; a dry run now names the written ones the same`;

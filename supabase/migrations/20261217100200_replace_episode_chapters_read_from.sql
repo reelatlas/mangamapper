@@ -19,6 +19,7 @@
 -- the caller's rights (security invoker), and only the service role may call it. This migration only adds the
 -- function: no table, column, row, check or grant on a table changes. The gate never executes it: its cases run by
 -- hand against a throwaway local Postgres, supabase/tests/replace-episode-chapters.sh.
+-- It was never deployed in another signature: the four-argument form of this branch's first commit was applied nowhere.
 create or replace function public.replace_episode_chapters_read_from(series text, episode integer, watch_position numeric, rows jsonb, chapter_rows jsonb, replaces jsonb)
 returns jsonb
 language plpgsql

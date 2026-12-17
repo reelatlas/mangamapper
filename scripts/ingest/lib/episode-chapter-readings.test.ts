@@ -1091,6 +1091,20 @@ describe('RM96: a reading says where a list was read (its `sources`)', () => {
     const wiki = packet([list(1, '7 (most)', { writer: 'wiki' }), list(2, '8 (?)', { writer: 'wiki' })], 'two');
     expect(rowsFromReading(wiki, manualReading([source('stills')]), 'v.json').lists[0].read_from![0].written_by).toBe('wiki');
   });
+  it("the dry run says, before the write, how many stored sources a list rewritten without sources removes", async () => {
+    const KEPT = 'docs/restructure/2026-12-17-rm96/readings';
+    const anchors: AnchorRow[] = manualPacket().lists.map((l) => ({ series_id: 'two', episode: l.episode, chapters_adapted: l.sentence, source: l.writer }));
+    const held = { series_id: 'two', episode: 1, watch_position: null, chapter: 6, tells: 'mapping' as const, kind: 'stills' as const, site: null, url: null, archived: false, read_on: null, lineage: null, verdict: null, written_by: 'manual' as const };
+    const row6 = { series_id: 'two', episode: 1, watch_position: null, seq: 1, work: null, volume: null, chapter: 6, extent: 'whole' as const, pages_from: null, pages_to: null, reshown: false, first_episode: null, note: null, written_by: 'manual' as const, source_kind: null, certainty: 'researched' as const, verdict: null };
+    const store = fakeStore([row6], { sources: [held] });
+    const { got, plan } = await applyReadings({
+      client: store.client, packets: [{ name: 'two', packet: manualPacket() }], readings: [{ name: 'two', path: 'r/two.json', json: manualReading() }], verdict: KEPT, mode: { mode: 'dry' }, log: () => {},
+      readAnchors: async () => anchors, run: { start: async () => 1, finish: async () => {} },
+    });
+    const report = readingsReport(got, plan!);
+    expect(report.lines).toContain('  sources removed: 1 stored sources of lists replaced without sources');
+    expect(report.out).toContain('\n  removes 1 stored sources (the list they were read for no longer stands)');
+  });
   it('the plan\'s hash covers them, the dry run says them, and the apply writes them with the rows', async () => {
     const KEPT = 'docs/restructure/2026-12-17-rm96/readings';
     const files = [{ name: 'two', packet: manualPacket() }];

@@ -143,10 +143,17 @@ begin
   perform t.say('its sources stand in the order given', t.sources('u', 1) = 'licensor:https://example.jp/1,a_fan_wiki:https://w.example/1:archived');
   perform t.say('archived, read_on and the chapter are stored as given', (select bool_or(archived) and bool_and(read_on = date '2026-12-17') and max(chapter) = 2 from public.episode_chapters_read_from where series_id = 'u'));
 
-  -- 12. a list without read_from leaves the position's sources as they are, and answers as before
-  a := public.replace_episode_chapters(jsonb_build_array(t.l('u', 1, t.ids('u', 1), jsonb_build_array(t.r(1, 'manual')))));
-  perform t.say('a list without read_from answers without the read_from keys', a = '[{"series_id": "u", "episode": 1, "watch_position": null, "deleted": 2, "inserted": 1}]'::jsonb);
-  perform t.say('and leaves the sources as they were', t.sources('u', 1) = 'licensor:https://example.jp/1,a_fan_wiki:https://w.example/1:archived');
+  -- 12. the second blind read's case: a list of 2 and 3 with a source tied to chapter 2, rewritten as 50 and 51 with
+  -- no read_from. The sources of a list that no longer stands do not survive it: they go in the same call, counted
+  a := public.replace_episode_chapters(jsonb_build_array(t.lr('u', 2, '[]', jsonb_build_array(t.r(2, 'manual'), t.r(3, 'manual')), jsonb_build_array(t.src('stills', null, '{"chapter": 2}')))));
+  perform t.refused('a list rewritten without read_from, its stored sources unread, is refused', jsonb_build_array(t.l('u', 2, t.ids('u', 2), jsonb_build_array(t.r(50, 'manual'), t.r(51, 'manual')))), 'list 1 (u episode 2): the sources stored were ids');
+  a := public.replace_episode_chapters(jsonb_build_array(t.l('u', 2, t.ids('u', 2), jsonb_build_array(t.r(50, 'manual'), t.r(51, 'manual'))) || jsonb_build_object('read_from_replaces', t.srcids('u', 2))));
+  perform t.say('a list rewritten without read_from takes its stored sources with it: read_from_deleted 1, inserted 0', a = '[{"series_id": "u", "episode": 2, "watch_position": null, "deleted": 2, "inserted": 2, "read_from_deleted": 1, "read_from_inserted": 0}]'::jsonb);
+  perform t.say('and no chapter-2 source stands on the list of 50 and 51', t.sources('u', 2) is null);
+  -- a position with no stored sources, its list giving neither key, is written and answered as before RM96
+  a := public.replace_episode_chapters(jsonb_build_array(t.l('u', 2, t.ids('u', 2), jsonb_build_array(t.r(50, 'manual')))));
+  perform t.say('with no stored sources, a list without read_from answers as before', a = '[{"series_id": "u", "episode": 2, "watch_position": null, "deleted": 2, "inserted": 1}]'::jsonb);
+  perform t.refused('read_from_replaces not an array', jsonb_build_array(t.l('u', 2, t.ids('u', 2), jsonb_build_array(t.r(50, 'manual'))) || '{"read_from_replaces": 3}'), 'read_from_replaces not as an array of whole numbers');
 
   -- 13. given again, they are replaced whole, held to the ids the caller read
   a := public.replace_episode_chapters(jsonb_build_array(t.lr('u', 1, t.ids('u', 1), jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('subtitle_track', null, '{"tells": "episode"}')))));
@@ -173,6 +180,9 @@ begin
   perform t.refused('empty words in lineage', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"lineage": " "}')))), 'episode_chapters_read_from_words_check');
   perform t.refused('an empty url', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', '')))), 'episode_chapters_read_from_words_check');
   perform t.refused('a verdict from the root', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"verdict": "/private/tmp/v.json"}')))), 'episode_chapters_read_from_verdict_check');
+  perform t.refused('a verdict that is a web address', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"verdict": "https://evil.example/x.json"}')))), 'episode_chapters_read_from_verdict_check');
+  perform t.refused('a verdict that is a file address', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"verdict": "file:///etc/passwd"}')))), 'episode_chapters_read_from_verdict_check');
+  perform t.refused('a verdict in a home folder', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"verdict": "~/x.json"}')))), 'episode_chapters_read_from_verdict_check');
   perform t.refused('a verdict that climbs out', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"verdict": "docs/../v.json"}')))), 'episode_chapters_read_from_verdict_check');
   perform t.refused('a day that is no day', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"read_on": "2026-02-30"}')))), 'list 1 (u episode 1)');
   perform t.refused('the same page twice, in other words', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('licensor', 'https://example.jp/1'), t.src('licensor', 'https://example.jp/1', '{"lineage": "again"}')))), 'episode_chapters_read_from_episode_page_key');
@@ -222,9 +232,10 @@ begin
   perform t.say('alone: no refused call changed a source or a row', t.sources('u', 1) = 'episode_writeup:https://blog.example/1,stills:-' and t.ids('u', 1) = held);
   -- the blind read's case: a dry run read the list (chapter 1) and its sources; the list is then rewritten as chapters
   -- 50 and 51; the call planned against the old rows is refused, and no chapter-1 source stands on the new list
-  perform public.replace_episode_chapters(jsonb_build_array(t.l('u', 1, held, jsonb_build_array(t.r(50, 'manual'), t.r(51, 'manual')))));
-  perform t.refused_alone('alone: a list rewritten since the plan read it', 'u', 1, null, jsonb_build_array(t.src('stills', null, '{"chapter": 1}')), held, t.srcids('u', 1), '(u episode 1): the rows stored were ids');
-  perform t.say('alone: after it the rewritten list keeps its sources as they were', t.sources('u', 1) = 'episode_writeup:https://blog.example/1,stills:-');
+  hs := t.srcids('u', 1);
+  perform public.replace_episode_chapters(jsonb_build_array(t.l('u', 1, held, jsonb_build_array(t.r(50, 'manual'), t.r(51, 'manual'))) || jsonb_build_object('read_from_replaces', hs)));
+  perform t.refused_alone('alone: a list rewritten since the plan read it', 'u', 1, null, jsonb_build_array(t.src('stills', null, '{"chapter": 1}')), held, hs, '(u episode 1): the rows stored were ids');
+  perform t.say('alone: after it the rewritten list holds no source', t.sources('u', 1) is null);
 
   -- 18. who may call the alone function, and with what rights
   perform t.say('alone: anon cannot execute it', not has_function_privilege('anon', 'public.replace_episode_chapters_read_from(text, integer, numeric, jsonb, jsonb, jsonb)', 'execute'));

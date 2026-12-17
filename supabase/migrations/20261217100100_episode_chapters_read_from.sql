@@ -34,7 +34,7 @@ create table public.episode_chapters_read_from (
   constraint episode_chapters_read_from_position_check check ((episode is null) <> (watch_position is null)),
   constraint episode_chapters_read_from_chapter_check check (chapter is null or chapter <> 'NaN'),
   constraint episode_chapters_read_from_words_check check ((site is null or site ~ '\S') and (url is null or url ~ '\S') and (lineage is null or lineage ~ '\S') and (verdict is null or verdict ~ '\S')),
-  constraint episode_chapters_read_from_verdict_check check (verdict is null or (verdict !~ '^(/|[A-Za-z]:)' and verdict !~ '(^|/)\.\.(/|$)' and strpos(verdict, chr(92)) = 0)),
+  constraint episode_chapters_read_from_verdict_check check (verdict is null or (verdict !~ '^(/|~|[A-Za-z][A-Za-z0-9+.-]*:)' and verdict !~ '(^|/)\.\.(/|$)' and strpos(verdict, chr(92)) = 0)),
   constraint episode_chapters_read_from_tells_check check (tells in ('mapping', 'chapters', 'episode')),
   constraint episode_chapters_read_from_kind_check check (kind in ('anime_filler_list', 'anime_filler_guide', 'anilist', 'mangaupdates', 'wikipedia', 'a_fan_wiki', 'another_site', 'scan_reader', 'licensor', 'episode_writeup', 'subtitle_track', 'my_viewing', 'stills')),
   constraint episode_chapters_read_from_written_by_check check (written_by in ('afg', 'manual', 'wiki', 'mu', 'afg-continua'))

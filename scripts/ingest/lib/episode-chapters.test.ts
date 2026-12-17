@@ -275,7 +275,7 @@ describe('RM96: the words of where a fact was read, and episode_chapters_read_fr
     expect(TABLE).toMatch(/^\s*chapter numeric,/m);
     expect(READ_FROM).toMatch(/constraint episode_chapters_read_from_chapter_check check \(chapter is null or chapter <> 'NaN'\)/);
     expect(READ_FROM).toMatch(/constraint episode_chapters_read_from_words_check check \(\(site is null or site ~ '\\S'\) and \(url is null or url ~ '\\S'\) and \(lineage is null or lineage ~ '\\S'\) and \(verdict is null or verdict ~ '\\S'\)\)/);
-    expect(READ_FROM).toMatch(/constraint episode_chapters_read_from_verdict_check check \(verdict is null or \(verdict !~ '\^\(\/\|\[A-Za-z\]:\)' and verdict !~ '\(\^\|\/\)\\\.\\\.\(\/\|\$\)' and strpos\(verdict, chr\(92\)\) = 0\)\)/);
+    expect(READ_FROM).toMatch(/constraint episode_chapters_read_from_verdict_check check \(verdict is null or \(verdict !~ '\^\(\/\|~\|\[A-Za-z\]\[A-Za-z0-9\+\.-\]\*:\)' and verdict !~ '\(\^\|\/\)\\\.\\\.\(\/\|\$\)' and strpos\(verdict, chr\(92\)\) = 0\)\)/);
   });
 
   it('stops the same source twice on one position, a source one PAGE (the blind read\'s fix 2): with a url its page, with none its words', () => {

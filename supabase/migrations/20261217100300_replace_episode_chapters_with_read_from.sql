@@ -2,8 +2,11 @@
 -- (20261216100000) replaced, so a list written through it carries the sources it was read from in the same
 -- transaction. Each list may now carry `read_from`, an optional json array: GIVEN, the position's rows of
 -- episode_chapters_read_from (20261217100100) are deleted and these inserted in the order given, after its chapter
--- rows, and the list's answer adds `read_from_deleted` and `read_from_inserted`; NOT GIVEN, the position's read-from
--- rows are left as they are and the answer is what it was, so every caller of today keeps working unchanged. The
+-- rows, and the list's answer adds `read_from_deleted` and `read_from_inserted`; NOT GIVEN, the sources of the list
+-- the call replaces do not survive it (the second blind read, 2026-12-17: a source tied to chapter 2 must not stand on
+-- a list of 50 and 51): the position's stored sources are deleted with its rows, held to `read_from_replaces` (the
+-- list gives it where the caller read stored sources), and the answer counts them. A position with no stored sources,
+-- whose list gives neither key, is written and answered exactly as before, so every caller of today keeps working. The
 -- function's signature is kept (one argument, the lists): a call writes up to a hundred positions, and the key that
 -- says whose sources these are is the list's own position, so the new argument is a key of each list, not a second
 -- argument of the call that would have to name every position again (and a new signature would leave the old one
@@ -80,11 +83,11 @@ begin
     if l ? 'read_from' and (jsonb_typeof(l->'read_from') <> 'array' or jsonb_array_length(l->'read_from') = 0) then
       raise exception 'replace_episode_chapters: list % (%): read_from, where given, is a json array of at least one source; this writer never empties a position''s sources', at, l->>'series_id';
     end if;
-    if l ? 'read_from' and (jsonb_typeof(l->'read_from_replaces') is distinct from 'array' or exists (
+    if (l ? 'read_from' or l ? 'read_from_replaces') and (jsonb_typeof(l->'read_from_replaces') is distinct from 'array' or exists (
       select 1 from jsonb_array_elements(l->'read_from_replaces') v
       where case jsonb_typeof(v) when 'number' then v::text::numeric <> trunc(v::text::numeric) else true end
     )) then
-      raise exception 'replace_episode_chapters: list % (%) gives read_from without the ids of the stored sources it replaces (read_from_replaces, an array of whole numbers)', at, l->>'series_id';
+      raise exception 'replace_episode_chapters: list % (%) gives read_from without the ids of the stored sources it replaces, or read_from_replaces not as an array of whole numbers', at, l->>'series_id';
     end if;
   end loop;
 
@@ -160,17 +163,22 @@ begin
         ) then
           raise exception 'a source''s writer is not the writer of the list''s rows (P8)';
         end if;
-        if e is not null then
-          with deleted as (delete from public.episode_chapters_read_from x where x.series_id = s and x.episode = e returning x.id)
-          select coalesce(array_agg(deleted.id order by deleted.id), '{}') into sources_gone from deleted;
-        else
-          with deleted as (delete from public.episode_chapters_read_from x where x.series_id = s and x.watch_position = w returning x.id)
-          select coalesce(array_agg(deleted.id order by deleted.id), '{}') into sources_gone from deleted;
-        end if;
-        select coalesce(array_agg(v::text::bigint order by v::text::bigint), '{}') into sources_want from jsonb_array_elements(l->'read_from_replaces') v;
-        if sources_gone <> sources_want then
-          raise exception 'the sources stored were ids %, the caller planned against ids %: a source was written or removed since its read; refused, nothing of this call is written', sources_gone, sources_want;
-        end if;
+      end if;
+      -- the position's stored sources go with the list they were read for, given read_from or not, held to the ids the
+      -- caller read (none given: none stored)
+      if e is not null then
+        with deleted as (delete from public.episode_chapters_read_from x where x.series_id = s and x.episode = e returning x.id)
+        select coalesce(array_agg(deleted.id order by deleted.id), '{}') into sources_gone from deleted;
+      else
+        with deleted as (delete from public.episode_chapters_read_from x where x.series_id = s and x.watch_position = w returning x.id)
+        select coalesce(array_agg(deleted.id order by deleted.id), '{}') into sources_gone from deleted;
+      end if;
+      select coalesce(array_agg(v::text::bigint order by v::text::bigint), '{}') into sources_want from jsonb_array_elements(coalesce(l->'read_from_replaces', '[]'::jsonb)) v;
+      if sources_gone <> sources_want then
+        raise exception 'the sources stored were ids %, the caller planned against ids %: a source was written or removed since its read; refused, nothing of this call is written', sources_gone, sources_want;
+      end if;
+      sources_made := 0;
+      if l ? 'read_from' then
         insert into public.episode_chapters_read_from (series_id, episode, watch_position, chapter, tells, kind, site, url, archived, read_on, lineage, verdict, written_by)
           select s, e, w, r.chapter, r.tells, r.kind, r.site, r.url, r.archived, r.read_on, r.lineage, r.verdict, r.written_by
           from jsonb_array_elements(l->'read_from') with ordinality as x(value, n)
@@ -186,7 +194,7 @@ begin
 
     answer := answer || jsonb_build_array(
       jsonb_build_object('series_id', s, 'episode', e, 'watch_position', w, 'deleted', cardinality(gone), 'inserted', made)
-      || case when l ? 'read_from' then jsonb_build_object('read_from_deleted', cardinality(sources_gone), 'read_from_inserted', sources_made) else '{}'::jsonb end
+      || case when l ? 'read_from' or l ? 'read_from_replaces' then jsonb_build_object('read_from_deleted', cardinality(sources_gone), 'read_from_inserted', sources_made) else '{}'::jsonb end
     );
   end loop;
   return answer;

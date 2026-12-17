@@ -288,7 +288,8 @@ export type ReadingReadFrom = Omit<ReadFromEntry, 'written_by' | 'verdict'>;
 export const READING_READ_FROM_KEYS: readonly string[] = READ_FROM_ENTRY_KEYS.filter((k) => k !== 'written_by' && k !== 'verdict');
 /** RM96: the switch a later piece flips, when every list a research writer's position answers with rows must say where
  * it was read. Off: a list without `sources` checks and applies as before. checkReading reads it unless told.
- * For the next piece: while it is off, a research list rewritten without sources keeps the old list's sources. */
+ * For the next piece: while it is off, a research list rewritten without sources loses the old list's sources (the
+ * sources of a list that no longer stands do not survive it) and stands with none until it is read again. */
 export const READ_FROM_REQUIRED_FOR_RESEARCH = false;
 
 export type ReadingList = {
@@ -848,12 +849,15 @@ export function readingsReport(got: ReadingLists, plan: WritePlan): { lines: str
   ];
   // RM96: the sources a write sends with its lists, said only where a reading gave some (the plan's hash holds them)
   if (plan.readFrom.lists) lines.push(`  sources: ${plan.readFrom.rows} on ${plan.readFrom.lists} lists${plan.readFrom.replaced ? `, replacing ${plan.readFrom.replaced} stored sources` : ''}; by kind: ${tallyBy(sent.flatMap((p) => (p.list.read_from ?? []).map((e) => e.kind)))}`);
+  if (plan.readFrom.removed) lines.push(`  sources removed: ${plan.readFrom.removed} stored sources of lists replaced without sources`);
   if (plan.refusedByP8.length) lines.push(`  P8: ${plan.refusedByP8.length} lists of a derivation writer would replace a researched position's rows; --apply refuses the run: ${plan.refusedByP8.map((p) => positionText(p.list)).join('; ')}`);
   const said = (p: WritePlan['lists'][number]) => got.sentences.get(positionText(p.list));
   const out = plan.lists.map((p) => {
     const at = said(p);
     const head = `${positionText(p.list)} [${p.kind}] (${at?.file ?? '?'}.json): ${at?.sentence ?? '?'}`;
-    return p.kind === 'replacement' ? `${head}\n  stored: ${listWords(p.stored)}\n  read:   ${listWords(p.list.rows)}` : `${head}\n  → ${listWords(p.list.rows)}`;
+    // RM96: a list sent without sources over stored ones says, before the write, how many it removes
+    const removes = p.kind !== 'same' && p.list.read_from === undefined && p.storedReadFrom.length ? `\n  removes ${p.storedReadFrom.length} stored sources (the list they were read for no longer stands)` : '';
+    return p.kind === 'replacement' ? `${head}\n  stored: ${listWords(p.stored)}\n  read:   ${listWords(p.list.rows)}${removes}` : `${head}\n  → ${listWords(p.list.rows)}${removes}`;
   }).join('\n');
   const researchOut = got.research.map((r) => `${r.series_id}, episode ${r.episode} (${r.file}.json): ${r.sentence}\n  question: ${r.question}${r.remark ? `\n  remark: ${r.remark}` : ''}`).join('\n');
   return { lines, out: out ? `${out}\n` : '', researchOut: researchOut ? `${researchOut}\n` : '' };

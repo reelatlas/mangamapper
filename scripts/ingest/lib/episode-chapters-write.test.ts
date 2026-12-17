@@ -518,6 +518,9 @@ describe('RM96: one source, as a list carries it', () => {
     [{ read_on: 20261217 }, 'read_on: 20261217 is not a day written YYYY-MM-DD'],
     [{ verdict: '/private/tmp/v.json' }, 'verdict: "/private/tmp/v.json" is not a path inside the repo'],
     [{ verdict: 'docs/../v.json' }, 'verdict: "docs/../v.json" is not a path inside the repo'],
+    [{ verdict: 'https://evil.example/x.json' }, 'verdict: "https://evil.example/x.json" is not a path inside the repo'],
+    [{ verdict: 'file:///etc/passwd' }, 'verdict: "file:///etc/passwd" is not a path inside the repo'],
+    [{ verdict: '~/x.json' }, 'verdict: "~/x.json" is not a path inside the repo'],
   ] as const)('%j is refused: %s', (over, words) => {
     expect(readFromFaults({ ...src('licensor'), ...over })).toEqual([expect.stringContaining(words)]);
   });
@@ -532,6 +535,7 @@ describe('RM96: one source, as a list carries it', () => {
     expect([dayFault('2024-02-29'), dayFault('2026-12-17')]).toEqual([null, null]);
     expect(dayFault('2025-02-29')).toMatch(/not a day of the calendar/);
     expect(dayFault('2026-1-7')).toMatch(/not a day written YYYY-MM-DD/);
+    expect(repoPathFault('docs/v~1.json')).toBeNull();
     expect(repoPathFault('scripts/ingest/research/batch26/out/relife.json')).toBeNull();
     for (const v of ['C:/v.json', 'docs\\v.json', '../v.json']) expect(repoPathFault(v), v).not.toBeNull();
   });
@@ -582,12 +586,12 @@ describe('RM96: sources with a list of rows', () => {
     const plan = planLists([withSources(listsOf(at('s', 1, [1]))[0], [src('stills', null, { written_by: 'afg' })])], held, [{ ...storedSrc('s', 1, src('licensor', 'https://a')), id: 50 }]);
     expect([plan.lists[0].kind, plan.refusedByP8.length]).toEqual(['replacement', 1]);
   });
-  it('reads the sources table only when some list carries read_from, for the series of the lists', async () => {
+  it('reads the stored sources of the lists\' series, every plan: a list sent without read_from removes its position\'s', async () => {
     const store = fakeStore();
     await planWrite(store.client, listsOf(at('s', 1, [1])));
-    expect(store.sourceReads).toEqual([]);
-    await planWrite(store.client, [...listsOf(at('t', 1, [1])), withSources(listsOf(at('s', 1, [1], manual))[0], [src('stills')])]);
     expect(store.sourceReads).toEqual([['s']]);
+    await planWrite(store.client, [...listsOf(at('t', 1, [1])), withSources(listsOf(at('s', 1, [1], manual))[0], [src('stills')])]);
+    expect(store.sourceReads.at(-1)).toEqual(['s', 't']);
   });
   it('plans a list by its rows and, where it carries them, its sources: in any order the same, a changed source a replacement', () => {
     const rows = at('s', 1, [1, 2], manual);
@@ -596,15 +600,15 @@ describe('RM96: sources with a list of rows', () => {
     const l = listsOf(rows)[0];
     const plan = (read_from?: ReadFromEntry[]) => planLists([read_from ? withSources(l, read_from) : l], held, sources);
     expect(plan().lists[0].kind).toBe('same');
-    expect(plan().lists[0].storedReadFrom).toEqual([]);
+    expect(plan().lists[0].storedReadFrom.map((r) => r.id)).toEqual([50, 51]);
     expect(plan([src('stills'), src('licensor', 'https://a')]).lists[0].kind).toBe('same');
     const changed = plan([src('licensor', 'https://a'), src('stills', null, { archived: true })]);
     expect(changed.lists[0].kind).toBe('replacement');
     expect(changed.lists[0].storedReadFrom.map((r) => r.id)).toEqual([50, 51]);
-    expect(changed.readFrom).toEqual({ lists: 1, rows: 2, replaced: 2 });
+    expect(changed.readFrom).toEqual({ lists: 1, rows: 2, replaced: 2, removed: 0 });
     expect(changed.toWrite).toEqual({ lists: 1, rows: 2, replaced: 2 });
     const fresh = planLists([withSources(listsOf(at('s', 2, [3], manual))[0], [src('my_viewing')])], held, sources);
-    expect([fresh.lists[0].kind, fresh.readFrom]).toEqual(['new', { lists: 1, rows: 1, replaced: 0 }]);
+    expect([fresh.lists[0].kind, fresh.readFrom]).toEqual(['new', { lists: 1, rows: 1, replaced: 0, removed: 0 }]);
     expect(sameSources([src('stills')], [src('stills', null, { read_on: null })])).toBe(false);
   });
   it('fingerprints the sources: changed, or a stored source changed, it differs; reordered it does not; a list without read_from hashes as before RM96', () => {
@@ -623,8 +627,39 @@ describe('RM96: sources with a list of rows', () => {
     const before = (plans: readonly ListPlan[]) => createHash('sha256').update(JSON.stringify(plans.filter((p) => p.kind !== 'same')
       .map((p) => [positionKey(p.list), p.list.rows.map((r) => EPISODE_CHAPTER_COLUMNS.map((c) => r[c])), p.stored.map((r) => r.id).sort((a, b) => a - b)] as const)
       .sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0)))).digest('hex').slice(0, 12);
-    const plain = planLists(listsOf([...at('s', 1, [1, 2], manual), ...at('t', 4, [9])]), held, stored(50));
+    // with no stored sources a list without read_from plans and hashes as on main; over stored ones the hash moves
+    const plain = planLists(listsOf([...at('s', 1, [1, 2], manual), ...at('t', 4, [9])]), held, []);
     expect(plain.hash).toBe(before(plain.lists));
+    expect(plain.readFrom).toEqual({ lists: 0, rows: 0, replaced: 0, removed: 0 });
+    const over = planLists(listsOf([...at('s', 1, [1, 2], manual), ...at('t', 4, [9])]), held, stored(50));
+    expect(over.hash).not.toBe(plain.hash);
+    expect(planLists(listsOf([...at('s', 1, [1, 2], manual), ...at('t', 4, [9])]), held, stored(51)).hash).not.toBe(over.hash);
+    expect(over.readFrom.removed).toBe(1);
+  });
+  it("the second blind read's case: chapters 2 and 3 with a source of chapter 2, rewritten as 50 and 51 without read_from: the plan says it removes the source, the write removes it, the read-back confirms", async () => {
+    const store = fakeStore(at('s', 1, [2, 3], manual), { sources: [storedSrc('s', 1, src('stills', null, { chapter: 2 }))] });
+    const lists = listsOf(at('s', 1, [50, 51], manual));
+    const plan = await planWrite(store.client, lists);
+    expect([plan.lists[0].kind, plan.readFrom.removed, plan.lists[0].storedReadFrom.map((r) => r.id)]).toEqual(['replacement', 1, [5001]]);
+    expect(await apply(store, plan, { replace: true }).go()).toEqual({ lists: 1, rows: 2 });
+    expect(store.calls[0].lists[0].read_from_replaces).toEqual([5001]);
+    expect('read_from' in store.calls[0].lists[0]).toBe(false);
+    expect([store.table().map((r) => r.chapter), store.sources()]).toEqual([[50, 51], []]);
+    // a position with no stored sources sends as on main: no source key at all
+    const bare = fakeStore(at('s', 1, [2], manual));
+    await apply(bare, await planWrite(bare.client, lists), { replace: true }).go();
+    expect(Object.keys(bare.calls[0].lists[0])).toEqual(['series_id', 'episode', 'watch_position', 'replaces', 'rows']);
+  });
+  it('the removal is held: a source written since the plan refuses the call; an answer that does not count it, or a source left at the read-back, refuses the run', async () => {
+    const lists = listsOf(at('s', 1, [50], manual));
+    const late = fakeStore(at('s', 1, [2], manual));
+    const plan = await planWrite(late.client, lists);
+    late.sources().push({ ...storedSrc('s', 1, src('stills')), id: 6000 });
+    await expect(apply(late, plan, { replace: true }).go()).rejects.toThrow('the sources stored were ids 6000, the caller planned against ids');
+    const quiet = fakeStore(at('s', 1, [2], manual), { sources: [storedSrc('s', 1, src('stills'))], answer: (a) => a.map((x) => ({ ...(x as object), read_from_deleted: 0 })) });
+    await expect(apply(quiet, await planWrite(quiet.client, lists), { replace: true }).go()).rejects.toThrow('s, episode 1: sources deleted 0, inserted 0; read 1 to remove, sent none');
+    const back = fakeStore(at('s', 1, [2], manual), { sources: [storedSrc('s', 1, src('stills'))], afterSourcesRpc: (x) => { x.push({ ...storedSrc('s', 1, src('my_viewing')), id: 6001 }); } });
+    await expect(apply(back, await planWrite(back.client, lists), { replace: true }).go()).rejects.toThrow('read back, 1 lists are not the rows written: s, episode 1');
   });
   it('writes the rows and the sources in one call, each source with every column but its position; a list without read_from sends none', async () => {
     const store = fakeStore(at('s', 1, [1], manual), { sources: [storedSrc('s', 1, src('stills'))] });

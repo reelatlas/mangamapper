@@ -3,7 +3,7 @@
 // tests and the readings' apply (episode-chapter-readings.test.ts). No clock: ids count up from 1000. RM96: the fake
 // also holds episode_chapters_read_from (ids from 5000), takes a list's `read_from` as the replaced function does
 // (20261217100300: given, the position's sources replaced whole after its rows, held to `read_from_replaces`, each a
-// chapter of the rows and of their writer; not given, left), and does what replace_episode_chapters_read_from does
+// chapter of the rows and of their writer; not given, the position's stored sources removed, held the same way), and does what replace_episode_chapters_read_from does
 // (20261217100200: one position's sources alone, held to `chapter_rows` and `replaces`, refused where the position
 // holds no row, where a source is not a chapter of its rows or not of their writer).
 import type { StoredEpisodeChapterRow } from '../episode-chapters';
@@ -92,12 +92,12 @@ export function fakeStore(rows: StoredEpisodeChapterRow[] = [], o: {
         if (l.read_from !== undefined) {
           const bad = againstRows(l.read_from, after.filter(here), "list's");
           if (bad) return Promise.resolve({ data: null, error: { message: `list ${n + 1}: ${bad}` } });
-          const heldIds = afterSources.filter(here).map((r) => r.id);
-          if (sorted(heldIds) !== sorted(l.read_from_replaces ?? [-1])) return Promise.resolve({ data: null, error: { message: `list ${n + 1}: the sources stored were ids ${heldIds}, the caller planned against ids ${l.read_from_replaces}` } });
-          const sourcesGone = heldIds.length;
-          afterSources = [...afterSources.filter((r) => !here(r)), ...l.read_from.map((r) => source(l, r))];
-          Object.assign(said, { read_from_deleted: sourcesGone, read_from_inserted: l.read_from.length });
         }
+        // the position's stored sources go with the list, given read_from or not, held to read_from_replaces (none: [])
+        const heldIds = afterSources.filter(here).map((r) => r.id);
+        if (sorted(heldIds) !== sorted(l.read_from_replaces ?? [])) return Promise.resolve({ data: null, error: { message: `list ${n + 1}: the sources stored were ids ${heldIds}, the caller planned against ids ${l.read_from_replaces ?? []}` } });
+        afterSources = [...afterSources.filter((r) => !here(r)), ...(l.read_from ?? []).map((r) => source(l, r))];
+        if (l.read_from !== undefined || l.read_from_replaces !== undefined) Object.assign(said, { read_from_deleted: heldIds.length, read_from_inserted: (l.read_from ?? []).length });
         answer.push(said);
       }
       table = after;
