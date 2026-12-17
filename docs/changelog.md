@@ -1154,6 +1154,10 @@
    19-23 / 39 (chain_source) and 18 / 93-95 (AFL's loose Mixed bucket),
    beelzebub 15 / 26-28 / 51, rurouni TV ep 95 (identity). Batch 22 opens on
    the boruto follow-up (lanes I + C) with the batch-21 tooling copied.
+184. ✅ **A RECORD FOR EVERY SITE THE RESEARCH CITES; THE BACK-FILL'S PLAN FINAL (2026-12-17, the eighth sitting, its last piece).**
+
+    `6394ac94`: 147 records for the 152 hosts the verdicts cited with none (273 in all; 98.6% of 25,203 source entries resolve, from 90.7%). Read blind three times: two `not surveyed` records were more open than a repo file (a challenge, a refusal: the builder had searched the verdicts only, then searched the whole repo and corrected 27); 22 it then opened on a verifier's "fetched" were read one by one, 7 kept (the file says a plain client, raw bytes or curl), 15 returned to `not surveyed` with the fetch as a note; one `tells` emptied; five chapter-review sites are `another_site`. Deployed 23:06 UTC, read back (MU 4494), `system:census` OK. The back-fill's dry run from main: 3,753 positions, 12,925 rows, every row with its site, plan `1bc951aba107` (call 86, awaiting me).
+
 183. ✅ **RM96, PIECES 3 AND 4 LIVE: A VERDICT'S SOURCES BECOME ROWS, THE CENSUS LISTS THE BACKLOG, THE WRITER REFUSES A NEW LIST WITH NO SOURCE; THE BACK-FILL TO A DRY RUN (2026-12-17, the eighth sitting, overnight into the morning; my calls 79 and 80).**
 
     **Piece 4 (`7c1759d4`).** Ledger record `R32`, a researched list names what it was read from. Four census classes: `researched_list_without_read_from` (a queue: 4,232 positions in 157 series, counted a second way by its blind read), `read_from_outside_register` and `read_from_word_unused` (listings), `read_from_off_list` (a violation, 0). `system:census` prints the register's coverage (90.7%) and the doors due to look again, and fails on a broken record. Census after it: the four new lines and no other count moved (223 series verified, 0 failing, `ruling_violation` 0).

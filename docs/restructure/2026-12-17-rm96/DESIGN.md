@@ -29,7 +29,7 @@ And on how it is run: "as much as we can run in parallel … let's make sure we 
 |---|---|---|
 | 1 | The five words, the table, the one writer (with the rows, and alone for a back-fill), the reading contract's optional field | LIVE 2026-12-17 (`9cfb3f1e`; migrations and deploy 10:54 UTC; §12.182) |
 | 2 | The register of sites and its generated doc; the fetch tool reads its hosts from it | LIVE 2026-12-17 (`c108d8e0`; deploy 11:04 UTC; §12.182) |
-| 3 | A verdict's sources to read-from rows (one lib function for the exporter and the back-fill); the back-fill's dry run to me | LIVE 2026-12-17 (`caf179ea`; migration 12:34, deploy 12:35 UTC; §12.183). THE BACK-FILL IS A DRY RUN AWAITING ME: plan `c257053b37e3` |
+| 3 | A verdict's sources to read-from rows (one lib function for the exporter and the back-fill); the back-fill's dry run to me | LIVE 2026-12-17 (`caf179ea`; migration 12:34, deploy 12:35 UTC; §12.183). THE BACK-FILL IS A DRY RUN AWAITING ME: plan `1bc951aba107` (since `6394ac94`: 147 more site records, every row with its site) |
 | 4 | The checks: the writer's gate switched on; the census's lists | LIVE 2026-12-17 (`7c1759d4`; R32); the writer's gate ON since `48c9efc9` (deploy 12:44 UTC) |
 | 5 | The prose homes point at the register and lose what it replaces (a tidy) | last |
 
@@ -46,3 +46,4 @@ Each builder works in its own worktree and is read blind before its merge; every
 - **`tells` may be not said.** A source's `tells` is set only where the lineage, the page's address, the site's record or the entry's own words make it certain; a wrong word is worse than none (the reads found 11,678 defaults, then 36, 10 and 1 wrong).
 - **A position's sources are the sources its stored rows were read from.** The back-fill declines a position whose rows are of an older list than its sentence.
 - **The series-level option is not taken.** Attaching a research file's whole pile of citations to every episode of its series would reach 465 more positions with 46,783 rows and claim each list rests on pages about other episodes. Mine to reopen.
+- **"Read by a plain script" needs a file that says so.** A verifier's "fetched" names no client: it is a note on a `not surveyed` record, not a standing.
