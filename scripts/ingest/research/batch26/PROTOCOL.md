@@ -159,6 +159,12 @@ search. The archived copy and the live page are one lineage, never two.
 2026-12-16). The session tallies, by host, what every settled list rested on after each wave (live and archive apart);
 a host at two or more that is not yet in the agent definition's list is proposed to him with what it answered, and
 joins the list on his yes.
+**Twice is confirmation, not a wait** (my words, 2026-12-17: "not waiting for something to happen twice, but like if we
+do something once in an effective way, we want to try to do it again … stress test it, try it in different situations
+… we don't always have to wait for it in order to like, make a new data point"). A source, a method or a shape that
+gave a reliable result once may be given its record at once, where its value is plain, and is then tried on other
+lists to stress it; the tally above is the floor (at two it is always put to me), never the gate. What is weighed is
+what a record costs against what it would save, never a count.
 
 This section replaces, for batch 26, the sentence of the agent definitions that says a refused page is never read from
 an archived copy. Everything else in their fetch rule stands.
