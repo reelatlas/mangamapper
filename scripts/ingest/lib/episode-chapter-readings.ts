@@ -292,9 +292,11 @@ export const READING_READ_FROM_KEYS: readonly string[] = READ_FROM_ENTRY_KEYS.fi
  * applies as before. On: checkReading refuses a research writer's (`manual`, `wiki`) list answered with rows and no
  * `sources`, saying how to supply them (READ_FROM_HOW_TO_SUPPLY); a derivation writer's list is never asked.
  * checkReading reads it unless told.
+ * ON since 2026-12-17 (my call 80; RM96 piece 3 merged `caf179ea`: the batch-26 exporter writes `sources` on each
+ * reading from its verdict's sources).
  * For the next piece: while it is off, a research list rewritten without sources loses the old list's sources (the
  * sources of a list that no longer stands do not survive it) and stands with none until it is read again. */
-export const READ_FROM_REQUIRED_FOR_RESEARCH = false;
+export const READ_FROM_REQUIRED_FOR_RESEARCH = true;
 /** R32: a case's word on the switch, read by checkReading and passed through by every function that calls it
  * (checkFolders, rowsFromReading, readingLists, applyReadings). Absent: READ_FROM_REQUIRED_FOR_RESEARCH. The scripts
  * never pass it; the tests of the reading contract that are not about R32 pass `false`, so the suite stands whichever
