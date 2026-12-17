@@ -1,15 +1,117 @@
 {
  "series_id": "relife",
- "summary": "Settled at medium on Sean's viewing of ep 14's opening and close (2026-12-17), placed on Weeb Central's scan and the archived fan wiki: the episode opens on a short flashback (about 1.5 minutes) drawn from the close of report 112 and one scene of 113, and it ends on report 139's closing scene (Hishiro asleep, Kaizaki's 'I love her after all'), so ep 14's END moves from 128 to 139. Whether 129-138 appear in the episode's middle, and which episode if any adapts them, is not established.",
+ "summary": "Episode 14 settled at medium on Crunchyroll's English subtitle tracks of episodes 14 and 15 (read whole, calibrated on Sean's viewing) matched scene by scene to Weeb Central's fan scan, the archived wiki and the printed titles: the episode adapts parts of 111-113, 116-118, 124-126, 128, 130, 139 and 140, ends on 139's closing scene, and shows none of 131-138, which episode 15 (opening on the festival day) does not hold either, so END moves 128 to 139 and START 109 to 116. Episode 15's START and sentence must change in the same apply, but its first chapter is not read; Oga's brother scene and Yoake's 'chance' line are not placed.",
  "lists": [
   {
    "episode": 14,
    "sentence": "109-111, 116-128 (112-115 omitted/condensed)",
    "question": "Are chapters 112-115 omitted in ep 14, or condensed into it (and so seen by the viewer)?",
    "answer": "settled",
-   "finding": "Sean watched ep 14's opening and close: before the opening credits, about 1.5 minutes of flashback show Yoake recruiting her ('the first test subject'), people eating at tables and her stuck at her desk, with no scolding and no collapse; after the ending credits the last scene is the two alone in a classroom, she asleep, he almost touching her hair, sitting beside her and saying to himself that he loves her. On the scan, the first meeting and 'You have been selected as the very first subject' are report 112's last story slices (20-22 of 25), her school life going wrong (at her desk, eating alone among chatter) is report 113's slice 12 of 24, the higher-ups and the scolding are elsewhere in 113 and 114, Yoake's collapse and An's rally are 114 and 115, and the dozing scene with 'I love her after all' is report 139's close (slices 16-24 of 26), which the archived wiki's Report 139 and en-WP's ep 14 summary both describe; it is not in 128 or 129 or 130 at the slices read, so END moves from 128 to 139. Not established: whether ep 14's middle shows any of 129-138 (en-WP says only that the two 'oversee preparations'), and whether Sean's line 'why don't you try a little harder with this chance' is Yoake's pitch at 112's close or his proposition at 115's slice 24.",
+   "finding": "Read whole, Crunchyroll's English track of episode 14, calibrated on Sean's viewing, and matched scene by scene to the scan, the archived wiki and the printed titles, shows the episode opens on 112's close and a scene of 113, then plays 124's cafeteria scene, 111's close into 116 (the question, An's handover, her haircut), 117 and 118, 125 and 126 (the officers), 128's classroom talk, 130's finished plans, 140's costumes and ends on 139's closing scene, with no line of 131-138's quarrel, collapse, illness, missing money or apology and none of the slices read of 109, 110, 119-123 or 127. Episode 15's track, also read whole, opens on the festival day and holds no beat of 129-139, so 139's scene was not moved there from a later place: it closes the run, END is 139 by A8, and 131-138 are adapted by no episode the two tracks cover. Not placed: Yoake's 'chance' line at 00:48 (Sean's 'try a little harder'), Oga's four-minute talk about his brother (16:02-19:58) and the curtains in the preparation scene; the page side rests on one fan scan, so medium.",
    "confidence": "medium",
    "sources": [
+    {
+     "url": "https://subf2m.co/subtitles/relife-kanketsu-hen/english/2930735",
+     "quote": "I'm in love with her.",
+     "shows": "the file for ReLIFE: Final Arc episode 1 (our 14), read whole (357 events): 00:05-00:34 her job-hunting despair and Yoake's congratulations on her selection as the Kanto branch's first test subject; 00:34-00:48 no lines; 00:48-01:07 Yoake urges her to use her chance and involve herself with the people around her (Sean's 'try a little harder' line), she says she is trying; 01:27-02:47 opening song; 02:49-05:46 the cafeteria: Kaizaki back in make-up tests, the girls' results a shock, Kariu asks whether Hishiro let her win, Tamarai asks whether it is about Kaizaki; 06:01-07:52 she has Yoake meet her at school, asks whether Kaizaki is a test subject (his mature air, the old MD player, the smoking), he neither confirms nor denies, says finding out would end his experiment, then that she has changed and will have someone else in charge; 07:52-11:05 An's entrance and her introduction again, the reasons for the change, Hishiro's trick question, her pressing him, An's challenge (are you suspecting him out of a wish?); 11:20-12:12 Yoake recalls the start of her second year (her haircut, the extension); 12:24-14:07 homeroom chooses the festival officers: Kaizaki's thoughts on school events, Oga's push, Hishiro's name on the board; 14:11-14:24 the class has chosen an English-style cafe, outfits the first problem; 14:25-15:30 why she volunteered (losing class rep, his fireworks-day words, heard again), 'let's do our best'; 15:41-16:01 Kaizaki shows Oga her plans: budget, schedule, shifts, forms; 16:02-19:58 Oga's quarrel with Kariu over visiting his home and his brother shut in after bullying at work, Kaizaki's 'act normal', Hishiro's defense of Kariu, Kaizaki's thoughts on Oga's brother; 20:02-21:23 preparation in the classroom: building, Tamarai in her costume, the curtains got through the volleyball team, Hishiro sends Kaizaki for fasteners; 21:23-22:10 no lines; 22:10-23:22 he finds her asleep ('she wore herself out'), a wordless stretch of about 47 seconds, then his avowal to himself; 23:25-23:40 the next-episode skit. No line of Hishiro's quarrel with the class, her collapse, her illness, the missing money or her apology. Calibrated: 'Another rejection.' at 00:05.35, the test-subject line at 00:24.60 and this line at 23:22.39 match Sean's viewing",
+     "lineage": "subtitles: Crunchyroll's English track as ripped (HorribleSubs script, retimed; uploader Etherious2), subf2m.co, English, read 2026-12-17; plain curl under the client name mangamapper-research/1.0, after the robots files of subf2m.co and isubcdn.com, read first and alone; the zip and the two files read were deleted after reading"
+    },
+    {
+     "url": "https://subf2m.co/subtitles/relife-kanketsu-hen/english/2930735",
+     "quote": "The Aoba Festival is about to begin!",
+     "shows": "the file for episode 2 (our 15), read whole: it opens at 00:00 on the festival day (the 'Aoba Fest' sign, the gates opening at 10), the class in costumes, Kariu in a sweatshirt over her maid outfit, Hishiro straightening Kaizaki's tie before going to headquarters; then the cafe, the photo Kaizaki takes, Amatsu sending the two off together, Hishiro's arm and her 'hug me' test, the after-party, Yoake on what remains of Kaizaki, career guidance (Oga recalls his brother and Kaizaki's 'act normal'), Yoake on the memory erasure, An's report and her fear for two subjects, the class photo; the story ends at 22:06, the preview at 23:25. No line of 129-138's beats (the plan decided alone, the quarrel, the collapse, the illness, the missing money, the apology) and none of 139's",
+     "lineage": "subtitles: Crunchyroll's English track as ripped (HorribleSubs script, retimed; uploader Etherious2), subf2m.co, English, read 2026-12-17; plain curl under the client name mangamapper-research/1.0, after the robots files of subf2m.co and isubcdn.com, read first and alone; the zip and the two files read were deleted after reading"
+    },
+    {
+     "url": "https://subf2m.co/subtitles/relife-kanketsu-hen/english/2930735",
+     "quote": "ReLIFE Kankentsu-hen - OVA (1-4) (source Cranchyroll)",
+     "shows": "the entry's release line and uploader (Etherious2, online 2022-11-12, 4 files, 167,145 bytes; the page says 'Transcript (By listening)', which the files' script title 'HorribleSubs' contradicts): the identity of the two tracks above",
+     "lineage": "subf2m.co entry page, plain curl after its robots file (Disallow only /subtitles/searchbytitle), read 2026-12-17"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYXB79R74DN90HHR1G4JA",
+     "quote": "What happened? For you to have to call me out here.",
+     "shows": "the scan's chapter 111, slice 22 (26 slices, 26 the end card): Hishiro waits outside the school and Yoake arrives, the call-out the track has at 06:01-06:12; 111's slice 1 (her apology for spying on the confession) has no line in the track",
+     "lineage": "fan scan: uploader not shown on the slices read (the same rip's credits name Whiteout Scans on 112, 113, 139, 140), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool, list relife-14-v3"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYXB820EP5V9C7H1P706H",
+     "quote": "SORRY KAIZAKI-SAN ... ONLY HALF OF IT WAS THE TRUTH",
+     "shows": "the scan's chapter 117, slice 1: Yoake's thought over a meal with Kaizaki about a half-true story; not a line of the track. The chapter is placed by its printed title (next source) and by sitting between 116's last scene and 118's first",
+     "lineage": "fan scan: uploader not shown on the slices read (the same rip's credits name Whiteout Scans on 112, 113, 139, 140), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool, list relife-14-v3"
+    },
+    {
+     "url": "https://booklive.jp/product/index/title_id/20019824/vol_no/124",
+     "quote": "report117.改めまして、日代さん",
+     "shows": "chapter 117's printed title ('let me introduce myself again, Hishiro-san'), which is An's line at the track's 08:17 ('Let me introduce myself again'); a title, no events",
+     "lineage": "comico's split edition on BookLive (publisher-side), og:description of a plain fetch saved by the earlier pass (2026-12-16), read again from that copy"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYXB8H2706X724CKB31TX",
+     "quote": "IF KAIZAKI-SAN TRULY IS A SUBJECT YOU SHOULD JUST CLEAR THINGS UP.",
+     "shows": "the scan's chapter 118, slice 1: Hishiro presses Yoake to tell her, the track's 09:55-10:12",
+     "lineage": "fan scan: uploader not shown on the slices read (the same rip's credits name Whiteout Scans on 112, 113, 139, 140), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool, list relife-14-v3"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYXB82988K3WEFAANSSGY",
+     "quote": "HISHIRON LOOKS JUST AS SHOCKED SO YOU SHOULD PROBABLY GO EASY ON HER.",
+     "shows": "the scan's chapter 124: slice 1 is Yoake's report dated August 27th on the test results given the day before; slice 8 Tamarai's plea and Kariu's 'you didn't intentionally do worse, right?' (the track's 03:21-03:29); slice 18 An, Kaizaki and Oga over cups, surprised that Hishiro lost the silver pin (the track's 02:53-03:15). The track plays this scene before the call-out of 111 and 116",
+     "lineage": "fan scan: uploader not shown on the slices read (the same rip's credits name Whiteout Scans on 112, 113, 139, 140), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool, list relife-14-v3"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYXB89CWWNQFVMWKJ8VGE",
+     "quote": "WE HAVE TO SELECT SOMEONE.",
+     "shows": "the scan's chapter 125, slice 12: the homeroom on the festival officers, Kaizaki's thought that such events come in the second term and he is getting excited (the track's 12:24-12:56); slice 1 (a girl by a flower, Yoake's '...hey') is not placed",
+     "lineage": "fan scan: uploader not shown on the slices read (the same rip's credits name Whiteout Scans on 112, 113, 139, 140), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool, list relife-14-v3"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYXB8H01VFQF7D69ADA5Z",
+     "quote": "HISHIRO KAIZAKI",
+     "shows": "the scan's chapter 126, slice 10: the two names chalked under the festival heading, Hishiro at the board (the track's 13:47-14:07 board captions); slice 1 (Oga leaning on Kaizaki) is not placed",
+     "lineage": "fan scan: uploader not shown on the slices read (the same rip's credits name Whiteout Scans on 112, 113, 139, 140), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool, list relife-14-v3"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYXB8FAGH72C5HMJ9QC9J",
+     "quote": "ON THE DAY OF THE FIREWORKS DISPLAY. … THAT'S WHAT YOU SAID.",
+     "shows": "the scan's chapter 128: slices 20-25 (earlier passes) are the classroom talk the track has at 14:25-15:30 (why she joined the committee, the lost class rep, his fireworks-day words); this pass's slices 5 (a group walking home, 'are you two going out?') and 12 (Kaizaki glancing at her holding his arm) have no line in the track",
+     "lineage": "fan scan: Whiteout Scans (named on the pages), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool, list relife-14-v3"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYXB80RCT4EKWA63H393F",
+     "quote": "Hishiro-san's skills are impressive so she's going forward all by herself",
+     "shows": "the scan's chapter 130, read by the earlier passes: slice 16 Kaizaki's remark, 19 a stack of papers lands on his desk, 20 roles, budget and schedule, 21 she sends him to his make-up tests: the track's 15:41-16:01 shows the same finished plans, told as a boast to Oga; 130's 'it's a waste of time' (slice 10) has no line in the track",
+     "lineage": "fan scan: Whiteout Scans (named on the pages), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool, list relife-14-v3"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYXB8ZA28C38KSAS8YRAW",
+     "quote": "report140. Fingernails Scratch",
+     "shows": "the scan's chapter 140, slice 2 (identified by its printed title card): Tamarai in a finished maid outfit, Kariu balking at wearing one, Hishiro clapping, the track's 20:10-20:53 (Tamarai's costume praised, Rena's ready to try on); slices 8 and 16 (Kaizaki walking home at sunset; 'that would be... for the best, right?' to a silent Yoake) have no line in either track",
+     "lineage": "fan scan: Whiteout Scans (named on the pages), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool, list relife-14-v3"
+    },
+    {
+     "url": "https://booklive.jp/product/index/title_id/20019824/vol_no/148",
+     "quote": "report140.爪跡",
+     "shows": "chapter 140's printed title, matching the scan's title card; vol_no 149 to 153 read 141「ほころび」, a bonus report, 142「こぼれる」, 143「三つ編みメガネ」, 144「煙のように」: titles only, none places episode 15's opening",
+     "lineage": "comico's split edition on BookLive (publisher-side), og:description of a plain fetch after its robots file, read 2026-12-17"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYXB8CEC8V3JH18ZPGK1N",
+     "quote": "I love her after all.",
+     "shows": "the scan's chapter 139: the closing scene runs from slice 14 to 25 (the second read; 26 is the end card): Kaizaki back, Hishiro asleep at her desk, his hand over her hair, the avowal, the track's 22:10-23:22; this pass's slice 9 (Kariu telling Kaizaki he has covered for Hishiro) has no line in the track; slice 12 (Hishiro with a clipboard, smiling among classmates) is the cooperation the track's preparation scene shows in spirit, not in its lines",
+     "lineage": "fan scan: Whiteout Scans (named on the pages), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool, list relife-14-v3"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYXB7396JJDTXA8PRPGSJ",
+     "quote": "WHAT ARE YOU SAYING...! EVEN THOUGH HISHIRO-SAN TOOK ALL HER COURAGE",
+     "shows": "the slices read of the chapters no track line matches: 109 slices 10 (Kariu's cookies) and 20 (Kaizaki angry at Yoake for refusing to walk her home); 110 slices 1 (Yoake to Kaizaki at night on memories that disappear) and 13 (Yoake and An walking); 119 slice 1 (An's office memory: the supports switched); 120 slice 1 (An and Yoake with Amagase on two subjects' memories); 121 slice 1 (second-term morning); 122 slice 1 (Hishiro on Kaizaki's arm); 123 slice 1 (An's message to Hishiro); 127 slices 1, 12, 20 (a phone call about the committee, Oga and An, An's report); 132 slice 1 (Hishiro's farewell at a former school); 134 slice 1 ('What happened, Hishiro-san!'); 135 slice 1 (Hishiro's office past); 137 slice 1 (the money missing): what each shows, not whether an unread slice is in the episode",
+     "lineage": "fan scan: uploader not shown on the slices read (the same rip's credits name Whiteout Scans on 112, 113, 139, 140), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool, list relife-14-v3"
+    },
+    {
+     "url": "https://web.archive.org/web/20221219115406/https://relife.fandom.com/wiki/Report_131",
+     "quote": "Arriving in the class from the retry tests, Arata finds Chizuru in the middle of an argument with the other students.",
+     "shows": "131's quarrel; with Report_133 (her collapse in front of the class) and Report_138 ('she apologizes to the class') it gives the conflict arc's beats, which neither track carries",
+     "lineage": "archive of relife.fandom.com, captured 2022-12-19 (plain fetch of the capture by the earlier pass; the live host answers a challenge); one lineage with the wiki's other pages"
+    },
     {
      "url": "https://www.b-ch.com/titles/6184/001",
      "quote": "it says she's been the first test subject",
@@ -19,14 +121,14 @@
     {
      "url": "https://weebcentral.com/chapters/01J76XYXB7NSR1FW67A1QFDNF3",
      "quote": "You have been selected as the very first subject",
-     "shows": "report 112 (identified by its printed title card, 'report112. Yoake and Hishiro's Year and a Half', slice 23): slice 20 of 25 is the first meeting at night ('Nice to meet you, Hishiro Chizuru-san'), 21 Yoake reciting her record ('do you want to talk?'), 22 'Congratulations ... the very first subject of the ReLIFE laboratory in the Kanto region'; 23 the title card, 24 the end card, 25 the group's translation note: so the first meeting and the selection are the chapter's last story slices",
-     "lineage": "fan scan: Whiteout Scans (named on the pages), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool"
+     "shows": "report 112 (identified by its printed title card, 'report112. Yoake and Hishiro's Year and a Half', slice 23): slice 20 of 25 is the first meeting at night ('Nice to meet you, Hishiro Chizuru-san'), 21 Yoake reciting her record ('do you want to talk?'), 22 'Congratulations ... the very first subject of the ReLIFE laboratory in the Kanto region'; 23 the title card, 24 the end card, 25 the group's translation note: so the first meeting and the selection are the chapter's last story slices; this pass's slice 19 (shoes walking at night, 'My life') is the track's 00:13 'How did my life turn out like this?', so the episode's opening runs from slice 19 to 22",
+     "lineage": "fan scan: Whiteout Scans (named on the pages), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool, list relife-14-v3"
     },
     {
      "url": "https://weebcentral.com/chapters/01J76XYXB7K1MB9Q3DAGBDY29Q",
      "quote": "That's how Hishiro-san's ReLIFE started ... And how everything went wrong.",
-     "shows": "report 113 (printed title card 'report113. Shooting for the Stars', slice 3 of 24): slice 12 is the montage of her school life going wrong: class 2-3, Hishiro at her desk with a pen, eating alone at a cafeteria table among chatter ('She was indifferent'), sitting out in PE; slices 1, 2 and 8 are the higher-ups (Amagase handing Yoake the pill; a meeting that wants her to experience a love relationship), 16 her move against the bullying, 20 and 23 Yoake scolded ('Stop doing unnecessary things!!', 'too involved with the subject'): Sean saw no scolding",
-     "lineage": "fan scan: Whiteout Scans (named on the pages), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool"
+     "shows": "report 113 (printed title card 'report113. Shooting for the Stars', slice 3 of 24): slice 12 is the montage of her school life going wrong: class 2-3, Hishiro at her desk with a pen, eating alone at a cafeteria table among chatter ('She was indifferent'), sitting out in PE; slices 1, 2 and 8 are the higher-ups (Amagase handing Yoake the pill; a meeting that wants her to experience a love relationship), 16 her move against the bullying, 20 and 23 Yoake scolded ('Stop doing unnecessary things!!', 'too involved with the subject'): Sean saw no scolding; this pass's slices 5, 7, 9, 13 and 14 are the higher-ups' scenario and Yoake's reports (one with his hand to his head at his desk), none a line of the track; Yoake's 'chance' line at the track's 00:48 is placed by no slice read",
+     "lineage": "fan scan: Whiteout Scans (named on the pages), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool, list relife-14-v3"
     },
     {
      "url": "https://weebcentral.com/chapters/01J76XYXB7PXQ0C53AQBZCZXBA",
@@ -38,12 +140,6 @@
      "url": "https://weebcentral.com/chapters/01J76XYXB7488H1MN3RYWKT6J6",
      "quote": "I think you would be able to succeed the ReLIFE experiment if you continue",
      "shows": "report 115 (matched by events against the archived wiki's Report 115): slice 8 of 27 Yoake in a sickbed with An, 14 An rallying him, 20 his apology to Hishiro, 24 his proposition to continue one last year until graduation; whether ep 14 shows any of it, or whether Sean's 'try a little harder with this chance' line is slice 24's, is not established",
-     "lineage": "fan scan: Whiteout Scans (named on the pages), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool"
-    },
-    {
-     "url": "https://weebcentral.com/chapters/01J76XYXB8CEC8V3JH18ZPGK1N",
-     "quote": "I love her after all.",
-     "shows": "report 139 (matched by events against the archived wiki's Report 139): slice 16 of 26 Kaizaki finds Hishiro asleep with her head on her arms ('Hishi...'), 19 the empty classroom at sunset, he sits by her and reads her notebook, 21-22 his monologue and his hand over her hair, 23 the hand pulls back ('--it's useless'), 24 seated at the next desk, head down, 'I love her after all' over an overhead shot of the two; slices 25-26 not read",
      "lineage": "fan scan: Whiteout Scans (named on the pages), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool"
     },
     {
@@ -191,24 +287,30 @@
      "lineage": "fan scan: uploader not shown, weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool"
     },
     {
-     "url": "https://weebcentral.com/chapters/01J76XYXB8FAGH72C5HMJ9QC9J",
-     "quote": "ON THE DAY OF THE FIREWORKS DISPLAY. … TO MAKE PLENTY OF ENJOYABLE MEMORIES. … THAT'S WHAT YOU SAID.",
-     "shows": "earlier pass: the scan's Chapter 128, slices 24 to 26 of 26: its last story pages are Kaizaki and Hishiro seated in a classroom, he recalling her fireworks-day wish (friends, a romance, memories); slice 26 is the end card (a cultural-festival omake). Not matched to en-WP's last ep 14 beat (Kaizaki's inner confession as Hishiro dozes): the two pages neither show nor exclude it",
-     "lineage": "fan scan: uploader not shown, weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool"
-    },
-    {
      "url": "https://www.animenewsnetwork.com/review/relife-final-arc/bd-dvd/.146342",
      "quote": "While the first episode focuses mostly on building up Hishiro as a co-protagonist",
      "shows": "earlier pass: ep 14 is centred on Hishiro; events at the level of focus only: no scene, no order, no flashback, no chapter",
      "lineage": "Anime News Network review of the North American BD+DVD by Nick Creamer, dated May 2nd 2019 on the page; plain fetch after ANN's robots file (names no Anthropic agent)"
     }
    ],
-   "sentence_after": "112 (flashback scene: the first meeting and her selection as the first subject), 113 (flashback scene: her first school days going wrong, at her desk and eating alone), 109-111, 116-128, 139 (from Kaizaki's return to the classroom to its end: Hishiro asleep at her desk, his 'I love her after all')",
+   "sentence_after": "111 (its closing pages: Hishiro calls Yoake out at school), 112 (part: her job-hunting despair and her selection as the first subject, shown at the head of the episode), 113 (part: her school days going wrong, shown at the head of the episode), 116 (part: Yoake deflects her question and hands her to An; her new haircut as her second year began), 117 (part: An introduces herself again), 118 (part: Hishiro presses Yoake for the truth), 124 (part: the test results and Kariu's challenge in the cafeteria, shown before the question to Yoake), 125 (part: the homeroom that chooses the festival officers), 126 (part: Kaizaki and Hishiro named the officers), 128 (part: why she joined the committee, and his fireworks-day words), 130 (part: her finished plans, budget and schedule), 140 (part: the finished maid costumes, shown before the closing scene), 139 (part: the closing scene, Hishiro asleep at her desk and Kaizaki admitting to himself that he loves her)",
    "reading": {
     "episode": 14,
-    "sentence": "112 (flashback scene: the first meeting and her selection as the first subject), 113 (flashback scene: her first school days going wrong, at her desk and eating alone), 109-111, 116-128, 139 (from Kaizaki's return to the classroom to its end: Hishiro asleep at her desk, his 'I love her after all')",
+    "sentence": "111 (its closing pages: Hishiro calls Yoake out at school), 112 (part: her job-hunting despair and her selection as the first subject, shown at the head of the episode), 113 (part: her school days going wrong, shown at the head of the episode), 116 (part: Yoake deflects her question and hands her to An; her new haircut as her second year began), 117 (part: An introduces herself again), 118 (part: Hishiro presses Yoake for the truth), 124 (part: the test results and Kariu's challenge in the cafeteria, shown before the question to Yoake), 125 (part: the homeroom that chooses the festival officers), 126 (part: Kaizaki and Hishiro named the officers), 128 (part: why she joined the committee, and his fireworks-day words), 130 (part: her finished plans, budget and schedule), 140 (part: the finished maid costumes, shown before the closing scene), 139 (part: the closing scene, Hishiro asleep at her desk and Kaizaki admitting to himself that he loves her)",
     "outcome": "rows",
     "rows": [
+     {
+      "chapter": 111,
+      "extent": "few_pages",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "the call-out (slice 22) to the chapter's end (25 at most; 26 is the end card): at most four or five story slices, a scrap at the head of the episode's run (the track's 06:01-06:21); a webtoon has no printed pages, so a share is sized in story slices (one tall strip of one to three panels, about a page's content; title, end and credit slices not counted), and five slices or fewer is a scrap by the size ruling; the rest of 111 (slice 1, her apology for spying) has no line in the track",
+      "read_from": "111 (its closing pages: Hishiro calls Yoake out at school)"
+     },
      {
       "chapter": 112,
       "extent": "moved_scene",
@@ -218,8 +320,8 @@
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "the pre-credits flashback's first beat: the scan's slices 20-22 of 25, the chapter's last story slices (the first meeting; 'the very first subject'); the episode plays it at its head, before 109-111 (Sean's viewing); the rest of 112 (the reverse-order run of flashbacks from the fireworks night, slice 1 read in the third pass) is placed by no source; ep 13's stored graft of 112 may be some of the same pages, not checked; Sean's line 'why don't you try a little harder with this chance' may be Yoake's pitch here or his proposition at report 115's slice 24, not established",
-      "read_from": "112 (flashback scene: the first meeting and her selection as the first subject)"
+      "note": "slices 19-22 of 25: her night walk, the CV and the selection (the track's 00:05-00:34, before the opening song): four story slices, scene-sized by the size ruling; whether ep 13's stored graft of 112 is the same pages is not established (its en-WP row names the selection)",
+      "read_from": "112 (part: her job-hunting despair and her selection as the first subject, shown at the head of the episode)"
      },
      {
       "chapter": 113,
@@ -230,200 +332,116 @@
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "the scan's slice 12 of 24: her school life going wrong, at her desk and eating alone at a cafeteria table (Sean: 'sitting at tables with some eating', 'her at her desk ... not able to write'); his 'hand on her head' is not on that slice (she writes there); the higher-ups (slices 1, 2, 8) and Yoake scolded (20, 23) are not what he saw",
-      "read_from": "113 (flashback scene: her first school days going wrong, at her desk and eating alone)"
-     },
-     {
-      "chapter": 109,
-      "extent": "whole",
-      "pages_from": null,
-      "pages_to": null,
-      "reshown": false,
-      "first_episode": null,
-      "work": null,
-      "volume": null,
-      "note": "as stored; not the question and not read this pass; Sean places the present day's first scene, after the opening credits, on three girls at a lunch table",
-      "read_from": "109-111"
-     },
-     {
-      "chapter": 110,
-      "extent": "whole",
-      "pages_from": null,
-      "pages_to": null,
-      "reshown": false,
-      "first_episode": null,
-      "work": null,
-      "volume": null,
-      "note": "as stored; not the question and not read this pass; Sean places the present day's first scene, after the opening credits, on three girls at a lunch table",
-      "read_from": "109-111"
-     },
-     {
-      "chapter": 111,
-      "extent": "whole",
-      "pages_from": null,
-      "pages_to": null,
-      "reshown": false,
-      "first_episode": null,
-      "work": null,
-      "volume": null,
-      "note": "as stored; not the question and not read this pass; Sean places the present day's first scene, after the opening credits, on three girls at a lunch table",
-      "read_from": "109-111"
+      "note": "slice 12 of 24, her school life going wrong (the wordless 00:34-00:48 by Sean's viewing; the track has no lines there): one slice, scene-sized; Yoake's 'chance' line that follows (00:48-01:07) is placed by no slice read of 113 or 114",
+      "read_from": "113 (part: her school days going wrong, shown at the head of the episode)"
      },
      {
       "chapter": 116,
-      "extent": "whole",
+      "extent": "partially_adapted",
       "pages_from": null,
       "pages_to": null,
       "reshown": false,
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "as stored; the scan's slices 1 and 7 of 27 (third pass) are the end of the flashback (the winter offer and her answer), which Sean did not recognize in the opening, then the present-day question to Yoake and An's handover; not paged through",
-      "read_from": "116-128"
+      "note": "the latter part (the question, the deflection, 'you have changed', An's handover: the track's 06:21-07:52, matched to the archived wiki's Report 116 plot) and one beat of its first part, her haircut at the start of her second year, which the track plays later as Yoake's memory (11:20-12:12); the winter offer to repeat the year (slices 1 and 7) has no line in the track",
+      "read_from": "116 (part: Yoake deflects her question and hands her to An; her new haircut as her second year began)"
      },
      {
       "chapter": 117,
-      "extent": "whole",
+      "extent": "partially_adapted",
       "pages_from": null,
       "pages_to": null,
       "reshown": false,
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "as stored; not the question",
-      "read_from": "116-128"
+      "note": "An's introduction again and the reasons for the change (the track's 07:52-09:50): placed by the printed title 「改めまして、日代さん」 and by its place between 116's last scene and 118's first; slice 1 (Yoake's half-true story to Kaizaki) has no line in the track",
+      "read_from": "117 (part: An introduces herself again)"
      },
      {
       "chapter": 118,
-      "extent": "whole",
+      "extent": "partially_adapted",
       "pages_from": null,
       "pages_to": null,
       "reshown": false,
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "as stored; not the question",
-      "read_from": "116-128"
-     },
-     {
-      "chapter": 119,
-      "extent": "whole",
-      "pages_from": null,
-      "pages_to": null,
-      "reshown": false,
-      "first_episode": null,
-      "work": null,
-      "volume": null,
-      "note": "as stored; not the question",
-      "read_from": "116-128"
-     },
-     {
-      "chapter": 120,
-      "extent": "whole",
-      "pages_from": null,
-      "pages_to": null,
-      "reshown": false,
-      "first_episode": null,
-      "work": null,
-      "volume": null,
-      "note": "as stored; not the question",
-      "read_from": "116-128"
-     },
-     {
-      "chapter": 121,
-      "extent": "whole",
-      "pages_from": null,
-      "pages_to": null,
-      "reshown": false,
-      "first_episode": null,
-      "work": null,
-      "volume": null,
-      "note": "as stored; not the question",
-      "read_from": "116-128"
-     },
-     {
-      "chapter": 122,
-      "extent": "whole",
-      "pages_from": null,
-      "pages_to": null,
-      "reshown": false,
-      "first_episode": null,
-      "work": null,
-      "volume": null,
-      "note": "as stored; not the question",
-      "read_from": "116-128"
-     },
-     {
-      "chapter": 123,
-      "extent": "whole",
-      "pages_from": null,
-      "pages_to": null,
-      "reshown": false,
-      "first_episode": null,
-      "work": null,
-      "volume": null,
-      "note": "as stored; not the question",
-      "read_from": "116-128"
+      "note": "slice 1, Hishiro pressing Yoake (the track's 09:55-10:12), through An's challenge and Hishiro's denial (to 11:05), not read past slice 1",
+      "read_from": "118 (part: Hishiro presses Yoake for the truth)"
      },
      {
       "chapter": 124,
-      "extent": "whole",
+      "extent": "partially_adapted",
       "pages_from": null,
       "pages_to": null,
       "reshown": false,
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "as stored; not the question",
-      "read_from": "116-128"
+      "note": "slices 1, 8 and 18 (the August 27th results, Tamarai's plea, the silver pin) are one cafeteria scene, the track's 02:49-05:46, played before the call-out of 111 and 116: more than five slices, so partially_adapted by the size ruling though moved",
+      "read_from": "124 (part: the test results and Kariu's challenge in the cafeteria, shown before the question to Yoake)"
      },
      {
       "chapter": 125,
-      "extent": "whole",
+      "extent": "partially_adapted",
       "pages_from": null,
       "pages_to": null,
       "reshown": false,
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "as stored; not the question",
-      "read_from": "116-128"
+      "note": "slice 12, the homeroom on the officers and Kaizaki's thoughts (the track's 12:24-12:56); slice 1 not placed",
+      "read_from": "125 (part: the homeroom that chooses the festival officers)"
      },
      {
       "chapter": 126,
-      "extent": "whole",
+      "extent": "partially_adapted",
       "pages_from": null,
       "pages_to": null,
       "reshown": false,
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "as stored; not the question",
-      "read_from": "116-128"
-     },
-     {
-      "chapter": 127,
-      "extent": "whole",
-      "pages_from": null,
-      "pages_to": null,
-      "reshown": false,
-      "first_episode": null,
-      "work": null,
-      "volume": null,
-      "note": "as stored; not the question",
-      "read_from": "116-128"
+      "note": "slice 10, the two names on the board (the track's 13:47-14:07 captions); slice 1 not placed",
+      "read_from": "126 (part: Kaizaki and Hishiro named the officers)"
      },
      {
       "chapter": 128,
-      "extent": "whole",
+      "extent": "partially_adapted",
       "pages_from": null,
       "pages_to": null,
       "reshown": false,
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "as stored; the scan's slices 20-26 of 26 read (the committee talk in the classroom, then the fireworks-day wish recalled); Sean did not see the wish recalled at the episode's end, which is 139's scene; whether the episode shows 128's close elsewhere is not established; not paged through",
-      "read_from": "116-128"
+      "note": "slices 20-25 (earlier passes), the classroom talk (the track's 14:25-15:30); slices 5 and 12 (the walk home, her hold on his arm) have no line in the track; 129's continuation of the talk (her wish to change, her childhood) has none either, and the track's 15:14-15:25 is wordless",
+      "read_from": "128 (part: why she joined the committee, and his fireworks-day words)"
+     },
+     {
+      "chapter": 130,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "slices 16-21 (earlier passes), her finished plans landing on Kaizaki (the track's 15:41-16:01, told as his boast to Oga, with no conflict); the one-line report at 14:11 that the class chose an English-style cafe sits between 129's vote and 130's stamped application and is no scene of either",
+      "read_from": "130 (part: her finished plans, budget and schedule)"
+     },
+     {
+      "chapter": 140,
+      "extent": "moved_scene",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "slice 2 (title card 'report140. Fingernails Scratch'): the finished maid outfits, the track's 20:10-20:53 inside the preparation scene (20:02-21:23) that plays before 139's closing scene; how many slices the scene runs is not read, so a moved_scene by the size ruling; the curtains and the fasteners in the same scene are placed by no slice read",
+      "read_from": "140 (part: the finished maid costumes, shown before the closing scene)"
      },
      {
       "chapter": 139,
@@ -434,13 +452,13 @@
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "the episode's last scene, after the ending credits (Sean's viewing; en-WP's ep 14 summary): the scan's slices 16-24 of 26 (Kaizaki finds her asleep, his hand over her hair, 'I love her after all'); slices 25-26 not read; a webtoon has no printed pages, so the share is sized by slices, about the last third of the chapter, more than a scrap; the chapter's first part (Rena's talk to the class, the preparation going on, his make-up tests passed: the archived wiki's Report 139) may be the festival-preparation footage under the ending credits, not established",
-      "read_from": "139 (from Kaizaki's return to the classroom to its end: Hishiro asleep at her desk, his 'I love her after all')"
+      "note": "slices 14-25 of 26 (the second read): Kaizaki back, Hishiro asleep, his hand over her hair, his avowal: the track's 22:10-23:22 and Sean's viewing, the episode's last scene: twelve story slices, more than a scrap; the first part (Rena's talk to the class, slice 9) has no line in the track",
+      "read_from": "139 (part: the closing scene, Hishiro asleep at her desk and Kaizaki admitting to himself that he loves her)"
      }
     ],
     "left_out": [],
     "question": null,
-    "remark": "mine: the stored sentence's trailing '(112-115 omitted/condensed)' made the coverage reader print 116-128 as never adapted (spanReadings, 2026-12-17); the new sentence prints 112:never 113:never (moved scenes), 109-111 and 116-128 whole, 139:part/closes/share (the slice numbers stayed out of the sentence, since the check reads numbers there as chapters). 114 and 115 are not in the sentence: Sean saw neither the higher-ups' scolding nor Yoake's collapse, and the one line that might be 115's proposition is unplaced. 129-138 are not in the sentence: no source places them in ep 14 (en-WP: the two 'oversee preparations'), and ep 15's stored START 129 now sits behind this END 139 (flagged)."
+    "remark": "mine: the stored '(112-115 omitted/condensed)' is answered: 112 and 113 are scenes at the head of the episode (moved_scene rows by the size ruling); 114 and 115 have no line in the track, which was read whole (no scolding, no collapse at work, no An rallying Yoake, no proposition to repeat the year). The bare '109-111, 116-128' is replaced by the parts the track and the pages place; 109, 110, 119-123 and 127 leave the sentence because no slice read of them is a line of the track (slices 1 of each and a few more; a wordless use or an unread slice is not excluded); 129 leaves it because the track carries only a one-line report of its outcome. Order on screen: 112, 113, opening song, 124, 111, 116, 117, 118, 116's haircut, 125, 126, 128, 130, Oga's talk (unplaced), 140, credits, 139. Size on a webtoon: story slices stand for pages (title, end and credit slices not counted); five or fewer is a scrap. 112 (four slices), 113 (one), 111 (four or five) are scrap-sized, 140's size is not read; 124, 128, 130 and 139 run past five. spanReadings on this sentence (2026-12-17): every chapter part/share, none whole and none never; so the moved_scene and few_pages rows (111, 112, 113, 140) sit under words the walk reads as part, the shape the second read named (walk_touch_offrows) and put to Sean as his choice; the stored sentence read 109-111 whole and 116-128 never. START: 116 (sliverStart 'not-preceding': 111's close is a scrap and 112, 113 and 124 are shown out of order, A10, A12); START 111 is the alternative if a scrap of the run's first chapter is to count. END: 139 (sliverEnd 'next-not-on-end' against 129, 'no-next' without a next anchor). 140 is the largest chapter touched, which A8 says the END is not."
    },
    "repairs": [
     {
@@ -448,31 +466,100 @@
      "field": "end_chapter",
      "old": "128",
      "new": "139",
-     "why": "forced by this ask (list 14, what the episode adapts): the episode's last scene is report 139's closing scene, first-time and load-bearing (Kaizaki realizing he loves her); A4/A8: END is the furthest mainline chapter adapted in running order, and 139 follows 128 with 129-138 jumped; A10/A47: the share is no scrap (slices 16-24 of 26, about a third of the chapter; on a webtoon a share is sized by slices since there are no printed pages), and A47's held tail does not apply, since the next episode's stored START is 129, not 139. START stays 109: the opening flashback scenes of 112 and 113 are moved pieces, never a START (A12)",
+     "why": "forced by this ask (what episode 14 adapts): A8, END is the last mainline chapter in running order: the episode's last scene is 139's close (slices 14-25, more than a scrap), after 128's classroom talk, 130's plans and 140's costumes; episode 15's track, read whole, opens on the festival day and holds no beat of 129-138, so 139 is not a scene pulled ahead of chapters a later episode holds (the second read's reading C fails) and the jump over 131-138 is a skip; 140's costume scene, played before 139, is a moved scene, and A8 does not let the largest chapter touched set the END; A41: no back-jump inside the run needs a rearranged annotation for the END, while 112, 113 and 124 are played out of order, a `rearranged` note the apply adds (A41); A47 does not apply (the next START is not 139). Must land in the same apply as episode 15's repairs below",
      "sources": [
+      {
+       "url": "https://subf2m.co/subtitles/relife-kanketsu-hen/english/2930735",
+       "quote": "I'm in love with her.",
+       "shows": "the file for ReLIFE: Final Arc episode 1 (our 14), read whole (357 events): 00:05-00:34 her job-hunting despair and Yoake's congratulations on her selection as the Kanto branch's first test subject; 00:34-00:48 no lines; 00:48-01:07 Yoake urges her to use her chance and involve herself with the people around her (Sean's 'try a little harder' line), she says she is trying; 01:27-02:47 opening song; 02:49-05:46 the cafeteria: Kaizaki back in make-up tests, the girls' results a shock, Kariu asks whether Hishiro let her win, Tamarai asks whether it is about Kaizaki; 06:01-07:52 she has Yoake meet her at school, asks whether Kaizaki is a test subject (his mature air, the old MD player, the smoking), he neither confirms nor denies, says finding out would end his experiment, then that she has changed and will have someone else in charge; 07:52-11:05 An's entrance and her introduction again, the reasons for the change, Hishiro's trick question, her pressing him, An's challenge (are you suspecting him out of a wish?); 11:20-12:12 Yoake recalls the start of her second year (her haircut, the extension); 12:24-14:07 homeroom chooses the festival officers: Kaizaki's thoughts on school events, Oga's push, Hishiro's name on the board; 14:11-14:24 the class has chosen an English-style cafe, outfits the first problem; 14:25-15:30 why she volunteered (losing class rep, his fireworks-day words, heard again), 'let's do our best'; 15:41-16:01 Kaizaki shows Oga her plans: budget, schedule, shifts, forms; 16:02-19:58 Oga's quarrel with Kariu over visiting his home and his brother shut in after bullying at work, Kaizaki's 'act normal', Hishiro's defense of Kariu, Kaizaki's thoughts on Oga's brother; 20:02-21:23 preparation in the classroom: building, Tamarai in her costume, the curtains got through the volleyball team, Hishiro sends Kaizaki for fasteners; 21:23-22:10 no lines; 22:10-23:22 he finds her asleep ('she wore herself out'), a wordless stretch of about 47 seconds, then his avowal to himself; 23:25-23:40 the next-episode skit. No line of Hishiro's quarrel with the class, her collapse, her illness, the missing money or her apology. Calibrated: 'Another rejection.' at 00:05.35, the test-subject line at 00:24.60 and this line at 23:22.39 match Sean's viewing",
+       "lineage": "subtitles: Crunchyroll's English track as ripped (HorribleSubs script, retimed; uploader Etherious2), subf2m.co, English, read 2026-12-17; plain curl under the client name mangamapper-research/1.0, after the robots files of subf2m.co and isubcdn.com, read first and alone; the zip and the two files read were deleted after reading"
+      },
+      {
+       "url": "https://subf2m.co/subtitles/relife-kanketsu-hen/english/2930735",
+       "quote": "The Aoba Festival is about to begin!",
+       "shows": "the file for episode 2 (our 15), read whole: it opens at 00:00 on the festival day (the 'Aoba Fest' sign, the gates opening at 10), the class in costumes, Kariu in a sweatshirt over her maid outfit, Hishiro straightening Kaizaki's tie before going to headquarters; then the cafe, the photo Kaizaki takes, Amatsu sending the two off together, Hishiro's arm and her 'hug me' test, the after-party, Yoake on what remains of Kaizaki, career guidance (Oga recalls his brother and Kaizaki's 'act normal'), Yoake on the memory erasure, An's report and her fear for two subjects, the class photo; the story ends at 22:06, the preview at 23:25. No line of 129-138's beats (the plan decided alone, the quarrel, the collapse, the illness, the missing money, the apology) and none of 139's",
+       "lineage": "subtitles: Crunchyroll's English track as ripped (HorribleSubs script, retimed; uploader Etherious2), subf2m.co, English, read 2026-12-17; plain curl under the client name mangamapper-research/1.0, after the robots files of subf2m.co and isubcdn.com, read first and alone; the zip and the two files read were deleted after reading"
+      },
       {
        "url": "https://weebcentral.com/chapters/01J76XYXB8CEC8V3JH18ZPGK1N",
        "quote": "I love her after all.",
-       "shows": "report 139's slices 16-24 of 26: the scene",
-       "lineage": "fan scan: Whiteout Scans (named on the pages), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool"
+       "shows": "the scan's chapter 139: the closing scene runs from slice 14 to 25 (the second read; 26 is the end card): Kaizaki back, Hishiro asleep at her desk, his hand over her hair, the avowal, the track's 22:10-23:22; this pass's slice 9 (Kariu telling Kaizaki he has covered for Hishiro) has no line in the track; slice 12 (Hishiro with a clipboard, smiling among classmates) is the cooperation the track's preparation scene shows in spirit, not in its lines",
+       "lineage": "fan scan: Whiteout Scans (named on the pages), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool, list relife-14-v3"
       },
       {
        "url": "https://web.archive.org/web/20221219115406/https://relife.fandom.com/wiki/Report_139",
-       "quote": "he realizes that he cannot help loving her after all",
-       "shows": "report 139 holds the scene",
-       "lineage": "archive of relife.fandom.com, captured 2022-12-19"
+       "quote": "As he is about to stroke the sleeping Chizuru's hair, he realizes that he cannot help loving her after all.",
+       "shows": "report 139 ends on the scene Sean saw: Kaizaki back from his make-up tests finds Hishiro sleeping at her desk, sits beside her, reads her notes, and realizes he loves her; the chapter's first part is Rena's talk with the class and the preparation going on 'with an entirely new spirit of co-operation'",
+       "lineage": "archive of relife.fandom.com, captured 2022-12-19 (plain fetch of the capture; the live host answers a Cloudflare challenge)"
+      }
+     ]
+    },
+    {
+     "episode": 14,
+     "field": "start_chapter",
+     "old": "109",
+     "new": "116",
+     "why": "forced by this ask: the sentence no longer holds 109 or 110 (no slice read of them is a line of the track); the first chapter of the run on screen is 111's close, a scene of four or five story slices, a scrap by A10's five-page bar (slices counted as pages), and 112, 113 (a far-earlier opener, A12) and 124 (played early) never set the START; the run proper opens on 116's question at 06:21. START 111 is the alternative if Sean counts the scrap",
+     "sources": [
+      {
+       "url": "https://subf2m.co/subtitles/relife-kanketsu-hen/english/2930735",
+       "quote": "I'm in love with her.",
+       "shows": "the file for ReLIFE: Final Arc episode 1 (our 14), read whole (357 events): 00:05-00:34 her job-hunting despair and Yoake's congratulations on her selection as the Kanto branch's first test subject; 00:34-00:48 no lines; 00:48-01:07 Yoake urges her to use her chance and involve herself with the people around her (Sean's 'try a little harder' line), she says she is trying; 01:27-02:47 opening song; 02:49-05:46 the cafeteria: Kaizaki back in make-up tests, the girls' results a shock, Kariu asks whether Hishiro let her win, Tamarai asks whether it is about Kaizaki; 06:01-07:52 she has Yoake meet her at school, asks whether Kaizaki is a test subject (his mature air, the old MD player, the smoking), he neither confirms nor denies, says finding out would end his experiment, then that she has changed and will have someone else in charge; 07:52-11:05 An's entrance and her introduction again, the reasons for the change, Hishiro's trick question, her pressing him, An's challenge (are you suspecting him out of a wish?); 11:20-12:12 Yoake recalls the start of her second year (her haircut, the extension); 12:24-14:07 homeroom chooses the festival officers: Kaizaki's thoughts on school events, Oga's push, Hishiro's name on the board; 14:11-14:24 the class has chosen an English-style cafe, outfits the first problem; 14:25-15:30 why she volunteered (losing class rep, his fireworks-day words, heard again), 'let's do our best'; 15:41-16:01 Kaizaki shows Oga her plans: budget, schedule, shifts, forms; 16:02-19:58 Oga's quarrel with Kariu over visiting his home and his brother shut in after bullying at work, Kaizaki's 'act normal', Hishiro's defense of Kariu, Kaizaki's thoughts on Oga's brother; 20:02-21:23 preparation in the classroom: building, Tamarai in her costume, the curtains got through the volleyball team, Hishiro sends Kaizaki for fasteners; 21:23-22:10 no lines; 22:10-23:22 he finds her asleep ('she wore herself out'), a wordless stretch of about 47 seconds, then his avowal to himself; 23:25-23:40 the next-episode skit. No line of Hishiro's quarrel with the class, her collapse, her illness, the missing money or her apology. Calibrated: 'Another rejection.' at 00:05.35, the test-subject line at 00:24.60 and this line at 23:22.39 match Sean's viewing",
+       "lineage": "subtitles: Crunchyroll's English track as ripped (HorribleSubs script, retimed; uploader Etherious2), subf2m.co, English, read 2026-12-17; plain curl under the client name mangamapper-research/1.0, after the robots files of subf2m.co and isubcdn.com, read first and alone; the zip and the two files read were deleted after reading"
       },
       {
-       "url": "https://www.b-ch.com/titles/6184/001",
-       "quote": "I think I'm in love with her",
-       "shows": "the episode ends on it (Sean's words)",
-       "lineage": "Sean's viewing, 2026-12-17: ReLIFE: Final Arc episode 1 'Seed' (our episode 14)"
+       "url": "https://weebcentral.com/chapters/01J76XYXB79R74DN90HHR1G4JA",
+       "quote": "What happened? For you to have to call me out here.",
+       "shows": "the scan's chapter 111, slice 22 (26 slices, 26 the end card): Hishiro waits outside the school and Yoake arrives, the call-out the track has at 06:01-06:12; 111's slice 1 (her apology for spying on the confession) has no line in the track",
+       "lineage": "fan scan: uploader not shown on the slices read (the same rip's credits name Whiteout Scans on 112, 113, 139, 140), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool, list relife-14-v3"
       },
       {
-       "url": "https://en.wikipedia.org/wiki/ReLIFE",
-       "quote": "As Chizuru dozes off after school, Arata internally confesses his feelings for Chizuru.",
-       "shows": "the episode ends on it (en-WP's ep 14 summary)",
-       "lineage": "en-WP editors, MediaWiki API"
+       "url": "https://web.archive.org/web/20250808061459/https://relife.fandom.com/wiki/Report_116",
+       "quote": "Chizuru resolves to attempt ReLIFE a second time. Fast forward half a year, Ryo deflects Chizuru's query as to whether Arata is also a ReLIFE test subject. … he will no longer be her support starting from the second term. … The first part of this chapter took place sometime in the first two months of 2013.  The latter part of this chapter took place on August 19th, 2013, right where Report 111 left off.",
+       "shows": "earlier pass: chapter 116 is in two parts: the flashback's close (Hishiro decides to repeat the year), then the present-day question to Yoake, his warning, and An introduced as her new support; no anime or episode field",
+       "lineage": "archive of relife.fandom.com, captured 2025-08-08 (plain fetch of the capture; the live host answers a Cloudflare challenge; same wiki as Report_112: one lineage)"
+      }
+     ]
+    },
+    {
+     "episode": 15,
+     "field": "start_chapter",
+     "old": "129",
+     "new": "NOT EARNED: the festival day's first chapter, 141 at the earliest",
+     "why": "forced by this ask: once episode 14 holds 128, 130, 139 and 140's costumes and its END is 139, a START of 129 is a false back-jump, and episode 15's track (read whole) opens on the festival day with no beat of 129-138; the chapter it opens on is not read: 141's first slice is the eve (the second read), the archived wiki puts 148 on September 25th, and no page of 141-147 was read. The new value is not earned and this row cannot be applied as written; it must be set by the read named in for_sean and land in the same apply as episode 14's END",
+     "sources": [
+      {
+       "url": "https://subf2m.co/subtitles/relife-kanketsu-hen/english/2930735",
+       "quote": "The Aoba Festival is about to begin!",
+       "shows": "the file for episode 2 (our 15), read whole: it opens at 00:00 on the festival day (the 'Aoba Fest' sign, the gates opening at 10), the class in costumes, Kariu in a sweatshirt over her maid outfit, Hishiro straightening Kaizaki's tie before going to headquarters; then the cafe, the photo Kaizaki takes, Amatsu sending the two off together, Hishiro's arm and her 'hug me' test, the after-party, Yoake on what remains of Kaizaki, career guidance (Oga recalls his brother and Kaizaki's 'act normal'), Yoake on the memory erasure, An's report and her fear for two subjects, the class photo; the story ends at 22:06, the preview at 23:25. No line of 129-138's beats (the plan decided alone, the quarrel, the collapse, the illness, the missing money, the apology) and none of 139's",
+       "lineage": "subtitles: Crunchyroll's English track as ripped (HorribleSubs script, retimed; uploader Etherious2), subf2m.co, English, read 2026-12-17; plain curl under the client name mangamapper-research/1.0, after the robots files of subf2m.co and isubcdn.com, read first and alone; the zip and the two files read were deleted after reading"
+      },
+      {
+       "url": "https://weebcentral.com/chapters/01J76XYXB8JRFF78VWR9377JYD",
+       "quote": "September 24th, day before the Aoba Festival",
+       "shows": "141's slice 1 is the eve of the festival, not the festival day episode 15 opens on",
+       "lineage": "fan scan: Whiteout Scans, weebcentral.com (images on scans.lastation.us), read 2026-12-17 by the second read (verify/w6-scan-12.md), not by me"
+      }
+     ]
+    },
+    {
+     "episode": 15,
+     "field": "chapters_adapted",
+     "old": "129-156",
+     "new": "NOT EARNED: <the festival day's first chapter>-156",
+     "why": "forced by this ask: episode 15's track, read whole, holds no beat of 129-138 (the plan decided alone, the quarrel, the collapse, the illness, the missing money, the apology) and none of 139; 139's close and 140's costumes are episode 14's; '129-156' tells a viewer of episode 15 they have seen 129-138. Its first chapter is unread, as above; 156 is kept as stored and was not checked. Must land in the same apply",
+     "sources": [
+      {
+       "url": "https://subf2m.co/subtitles/relife-kanketsu-hen/english/2930735",
+       "quote": "The Aoba Festival is about to begin!",
+       "shows": "the file for episode 2 (our 15), read whole: it opens at 00:00 on the festival day (the 'Aoba Fest' sign, the gates opening at 10), the class in costumes, Kariu in a sweatshirt over her maid outfit, Hishiro straightening Kaizaki's tie before going to headquarters; then the cafe, the photo Kaizaki takes, Amatsu sending the two off together, Hishiro's arm and her 'hug me' test, the after-party, Yoake on what remains of Kaizaki, career guidance (Oga recalls his brother and Kaizaki's 'act normal'), Yoake on the memory erasure, An's report and her fear for two subjects, the class photo; the story ends at 22:06, the preview at 23:25. No line of 129-138's beats (the plan decided alone, the quarrel, the collapse, the illness, the missing money, the apology) and none of 139's",
+       "lineage": "subtitles: Crunchyroll's English track as ripped (HorribleSubs script, retimed; uploader Etherious2), subf2m.co, English, read 2026-12-17; plain curl under the client name mangamapper-research/1.0, after the robots files of subf2m.co and isubcdn.com, read first and alone; the zip and the two files read were deleted after reading"
+      },
+      {
+       "url": "https://subf2m.co/subtitles/relife-kanketsu-hen/english/2930735",
+       "quote": "I'm in love with her.",
+       "shows": "the file for ReLIFE: Final Arc episode 1 (our 14), read whole (357 events): 00:05-00:34 her job-hunting despair and Yoake's congratulations on her selection as the Kanto branch's first test subject; 00:34-00:48 no lines; 00:48-01:07 Yoake urges her to use her chance and involve herself with the people around her (Sean's 'try a little harder' line), she says she is trying; 01:27-02:47 opening song; 02:49-05:46 the cafeteria: Kaizaki back in make-up tests, the girls' results a shock, Kariu asks whether Hishiro let her win, Tamarai asks whether it is about Kaizaki; 06:01-07:52 she has Yoake meet her at school, asks whether Kaizaki is a test subject (his mature air, the old MD player, the smoking), he neither confirms nor denies, says finding out would end his experiment, then that she has changed and will have someone else in charge; 07:52-11:05 An's entrance and her introduction again, the reasons for the change, Hishiro's trick question, her pressing him, An's challenge (are you suspecting him out of a wish?); 11:20-12:12 Yoake recalls the start of her second year (her haircut, the extension); 12:24-14:07 homeroom chooses the festival officers: Kaizaki's thoughts on school events, Oga's push, Hishiro's name on the board; 14:11-14:24 the class has chosen an English-style cafe, outfits the first problem; 14:25-15:30 why she volunteered (losing class rep, his fireworks-day words, heard again), 'let's do our best'; 15:41-16:01 Kaizaki shows Oga her plans: budget, schedule, shifts, forms; 16:02-19:58 Oga's quarrel with Kariu over visiting his home and his brother shut in after bullying at work, Kaizaki's 'act normal', Hishiro's defense of Kariu, Kaizaki's thoughts on Oga's brother; 20:02-21:23 preparation in the classroom: building, Tamarai in her costume, the curtains got through the volleyball team, Hishiro sends Kaizaki for fasteners; 21:23-22:10 no lines; 22:10-23:22 he finds her asleep ('she wore herself out'), a wordless stretch of about 47 seconds, then his avowal to himself; 23:25-23:40 the next-episode skit. No line of Hishiro's quarrel with the class, her collapse, her illness, the missing money or her apology. Calibrated: 'Another rejection.' at 00:05.35, the test-subject line at 00:24.60 and this line at 23:22.39 match Sean's viewing",
+       "lineage": "subtitles: Crunchyroll's English track as ripped (HorribleSubs script, retimed; uploader Etherious2), subf2m.co, English, read 2026-12-17; plain curl under the client name mangamapper-research/1.0, after the robots files of subf2m.co and isubcdn.com, read first and alone; the zip and the two files read were deleted after reading"
       }
      ]
     }
@@ -569,7 +656,7 @@
      "would_show": "not a refusal: a search returned this post (a Taiwanese anime blog) for an ep-14 flashback query; the address now redirects to an unrelated gambling site (anettestudio.cz) and the Internet Archive holds no capture of it (availability endpoint empty), so what it said is unknown"
     }
    ],
-   "for_sean": "Settled; what is still open is the episode's middle. If you want it closed: in ep 14, between the cultural-festival officers being chosen and the ending credits, look for the class meeting where Hishiro decides the festival plan alone ('This looks like a dictatorship!!', report 129), a quarrel with a classmate over it (131), Hishiro collapsing in front of the class (133) or the missing money (137-138); and in the first minute and a half, whether Yoake's line about 'this chance' comes right after the first meeting (112) or after a scene with her in a winter uniform (115's proposition). The pages to match are on Weeb Central."
+   "for_sean": "Decided by the tracks: episode 14 ends on 139 (A8), and 131-138 are in neither episode 14 nor episode 15. Open: episode 15's first chapter, which the two repairs of episode 15 need before they can be applied. 1. Recommended: before the apply, one paced read of Weeb Central's chapter 141 (its last story slices, about 20-23) and 142 (its first): find the festival morning (Hishiro straightening Kaizaki's tie; Kariu in a sweatshirt over her maid outfit; the gates opening at 10); that chapter is episode 15's START and its sentence becomes '<that>-156'. 2. If that read cannot come first, hold episode 14's END at 128 too, so END 139 beside START 129 (a false back-jump of ten) never ships. Also open, none of it moving the END: Oga's talk about his brother (16:02-19:58, about four minutes) is placed by no page read (124-128, 132, 134, 135, 137, 139, 140 slices read); the C3 ruling's words 'OVA jumped 157-188 (Oga/Kariu arc etc.)' are a lead to the 157-188 stretch. Yoake's 'chance' line at 00:48-01:07 (your 'try a little harder') is on no slice read of 113 (5, 7, 9, 12, 13, 14) or 114 (6): 113's slices 10-11 and 15-19 are where to look. The third line of flags_for_sean ('no ask forces a repair of ep 15') is superseded by this list's repairs."
   }
  ],
  "flags_for_sean": [

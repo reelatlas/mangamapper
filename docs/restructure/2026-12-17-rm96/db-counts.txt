@@ -1,0 +1,75 @@
+## chapter_anchors.source
+"n": 4833,	      "v": "manual"
+"n": 4516,	      "v": "afg"
+"n": 54,	      "v": "afg-continua"
+"n": 17,	      "v": "mu"
+"n": 5,	      "v": "wiki"
+## chapter_anchors.continue_source
+"n": 5529,	      "v": "(empty)"
+"n": 3005,	      "v": "healer"
+"n": 891,	      "v": "manual"
+## episode_annotations.basis
+"n": 3414,	      "v": "(empty)"
+"n": 61,	      "v": "community"
+"n": 60,	      "v": "author"
+"n": 1,	      "v": "studio"
+## episode_annotations.origin
+"n": 3146,	      "v": "research"
+"n": 390,	      "v": "ruling"
+## episode_chapters.certainty
+"n": 12284,	      "v": "researched"
+"n": 7961,	      "v": "derived"
+"n": 3420,	      "v": "worked_out"
+## episode_chapters.source_kind
+"n": 12601,	      "v": "(empty)"
+"n": 11064,	      "v": "anime_filler_guide"
+## episode_chapters.written_by
+"n": 12601,	      "v": "manual"
+"n": 11064,	      "v": "afg"
+## episode_correspondence.origin
+"n": 63,	      "v": "research"
+## ingest_flags.source
+"n": 411,	      "v": "resolve"
+"n": 276,	      "v": "afg"
+"n": 272,	      "v": "afl"
+"n": 186,	      "v": "wikipedia"
+"n": 126,	      "v": "mangaupdates"
+"n": 60,	      "v": "research"
+## ingest_fractionals.source
+"n": 38,	      "v": "ruling"
+"n": 16,	      "v": "wikipedia"
+## series.source_type
+"n": 276,	      "v": "manga"
+"n": 44,	      "v": "light_novel"
+"n": 39,	      "v": "original"
+"n": 9,	      "v": "visual_novel"
+"n": 4,	      "v": "video_game"
+"n": 2,	      "v": "manhwa"
+"n": 1,	      "v": "webtoon"
+## series.source_relation
+"n": 335,	      "v": "adaptation"
+"n": 39,	      "v": "(empty)"
+"n": 1,	      "v": "parallel"
+## series_arcs.origin
+"n": 8,	      "v": "ruling"
+## series_external_ids.source
+"n": 375,	      "v": "anilist"
+"n": 373,	      "v": "mal"
+"n": 291,	      "v": "afl"
+"n": 144,	      "v": "afg"
+## source_map.confidence
+"n": 201,	      "v": "1"
+"n": 158,	      "v": "0.95"
+"n": 5,	      "v": "0.85"
+## volume_boundaries.source
+"n": 3012,	      "v": "wikipedia"
+"n": 182,	      "v": "research"
+## watch_order_entries.origin
+"n": 815,	      "v": "halo"
+"n": 39,	      "v": "wiki"
+## related_work_external_ids.source
+"n": 789,	      "v": "anilist"
+"n": 768,	      "v": "mal"
+"n": 11,	      "v": "wiki"
+      "files": 164,
+      "n": 6932
