@@ -22,5 +22,8 @@ export const W6_RULINGS: Ruling[] = [
   { series: 'we-never-learn-bokuben', episode: 15, field: 'chapters_adapted', file: WN, list: 15, kind: 'sentence', confidence: 'medium', why: `"heavy skipping" is dropped as unproved: ch 54 and ch 56 were each paged through and every scene an episode source names is there, in order, nothing shown cut. START 44 stays (A40, a loose series). Fan scan only (a rip of Viz's vol 7); read twice (verify/w6-scan-1.md, w6-scan-3.md)` },
 ];
 
-/** the five lists whose rows come from the verdict's reading */
-export const W6_RULED_LISTS = W6_RULINGS.filter((r) => r.kind === 'sentence');
+/** the four lists whose rows come from the verdict's reading. we-never-learn-bokuben 15 is not among them: its new
+ * sentence "54, 56" is a plain list (two bare numbers), so no packet holds it and it waits for no reading (found at the
+ * apply, 2026-12-17: readings-w1.ts refused "0 packet files hold the list"); a plain list's rows are the conversion's
+ * (convert-episode-chapters.ts, an event script, RM78), not a reading's */
+export const W6_RULED_LISTS = W6_RULINGS.filter((r) => r.kind === 'sentence' && r.series !== 'we-never-learn-bokuben');

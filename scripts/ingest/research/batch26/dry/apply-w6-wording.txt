@@ -1,0 +1,10 @@
+[batch26 apply-w6-wording] 1 typed changes — DRY RUN, nothing written
+  btooom ep 12 chapters_adapted: "47 (p.31-46: Taira's delusion at the tower, relocated), 48 (from p.21: the lock-on and the Homing BIM attack), 49 (to p.43: Taira's death and Ryota's grief; its closing flashback of his son and the thugs is not in the episode), 50 (complete, to its last page)" -> "47 (p.31-46: Taira's delusion at the tower, relocated), 48 (from p.21: the lock-on and the Homing BIM attack), 49 (to p.43: Taira's death and Ryota's grief), 50 (complete, to its last page)"
+    [canon] START 47 -> 47, END 50 -> 50
+    gate: A10 START 47 holds (lead-is-start)
+    gate: A47 END 50 holds (no-next; next START none)
+    gate: tier manual -> manual
+    why (chapters_adapted): the walk reads "not in the episode" as chapter 49 not adapted; the episode adapts it to p.43. What is left out (the closing flashback, p.44-46) stays in the row's note
+  plan 2bcdc5d09972
+
+To write them: npx tsx --env-file=.env.ingest scripts/ingest/research/batch26/apply-w6-wording.ts --apply --expect-changes 1 --expect-plan 2bcdc5d09972

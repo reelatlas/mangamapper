@@ -234,6 +234,7 @@ const anchorEntry = ([sid, ep, ch, start, adapted, vol, note]: AnchorRow): Rulin
     ruledBy: 'session', ruledOn: RULED_ON, cite: cite(sid),
   };
   if (sid === 'boruto-naruto-next-generations' && ep === 293) e.supersedes = 'the bare boruto ep-293 → 67 anchor (pre-batch-11; no full record)';
+  if (sid === 'blood-blockade-battlefront' && ep === 12) e.retiresWhen = "OVERTAKEN 2026-12-17 (batch 26 wave 6, Sean ruled call 59; research/batch26/rulings-w6-bbb.ts, written by apply-w6-bbb.ts) — the season's list left the filler finale (A1) for its own episodes: ep 1 '1-2', 2 '4', 3 '5', 4 '6', 5 '8', 6 '11', 7 '9' (rearranged), 8 '12', 9 '13', 10 '14'; ep 12 holds no position";
   return e;
 };
 
@@ -242,7 +243,9 @@ const continueEntry = ([sid, ep, cont, why]: ContinueRow): RulingEntry => {
   const end = anchor?.[2] ?? null;
   // continue = END (mid-chapter) → C1; continue below covered chapters (a skip note) → C3; else parity → C2
   const ruleId = end != null && cont === end ? 'C1' : end != null && cont < end ? 'C3' : 'C2';
-  return { seriesId: sid, ruleId, value: { episode: ep, continue_chapter: cont }, reason: why, ruledBy: 'session', ruledOn: RULED_ON, cite: cite(sid) };
+  const e: RulingEntry = { seriesId: sid, ruleId, value: { episode: ep, continue_chapter: cont }, reason: why, ruledBy: 'session', ruledOn: RULED_ON, cite: cite(sid) };
+  if (sid === 'blood-blockade-battlefront' && ep === 12) e.retiresWhen = "OVERTAKEN 2026-12-17 (batch 26 wave 6, Sean ruled call 59; research/batch26/rulings-w6-bbb.ts) — the continue went with ep 12's position (A1); ep 10 is ch 14 by its pages (both ends read), so the season's continue is its END + 1, derived, never stored on a loose series (A40)";
+  return e;
 };
 
 const annotationEntry = ([sid, eps, kind, chapters, note]: AnnotationRow): RulingEntry => {

@@ -1,0 +1,27 @@
+{
+  "series_id": "fist-of-the-blue-sky-regenesis",
+  "lists": [
+    {
+      "episode": 9,
+      "sentence": "254 (p.10-22: Erika at Fei Yan's grave, Yasaka's pistol, the magatama's history, Erika's mercy; the chapter gives the scene, the anime's words make the magatama a Nahash treasure; the rest of the episode, Guise's burn marks and the Nahash, is anime-original)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 254,
+          "extent": "partially_adapted",
+          "pages_from": 10,
+          "pages_to": 22,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "Coamix's digital index (mangahot) 254, the cemetery stretch: from p.10 (its lower two-thirds; its top third is the port) to the chapter's last page, p.22 (the scan's folios 135-147; the book the scan was made from is not named on the pages read); pp.1-9, the voyage back to Shanghai and the port, are placed in ep 9 by no episode source read and named in no other episode's sentence; the chapter is identified by its title on the scan ('Chapter 259' in the scan's numbering, five above the mangahot index); fan scan only",
+          "read_from": "254 (p.10-22: Erika at Fei Yan's grave, Yasaka's pistol, the magatama's history, Erika's mercy; the chapter gives the scene, the anime's words make the magatama a Nahash treasure; the rest of the episode, Guise's burn marks and the Nahash, is anime-original)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "START 254 and END 254 stand (old 254/254, new 254/254), in Coamix's digital index (mangahot), the numbering N35 rules. pages_from 10 rests on the episode sources being silent about the ship and the port: the COAMIX synopsis opens on Kenshiro, the Ye father and daughter and Yasaka working out Guise's burn marks (the same group as the chapter's p.9) and names no ship or port; TheTVDB's port scene is Tian Xue-Fang and the army (the second reader's reading), not the chapter's arrival; so pp.1-9 are placed by no episode source read, and only the episode itself would place them. The request scene of the scan's 'Chapter 257' (mangahot 252 by inference) is placed in ep 9 by no episode source read; TheTVDB's episode 8 line tells it as episode 8's, a lead in the same lineage as the episode 9 overview. Mine: the stored '≈' and the note's '≈246-254' were written when no chapter text had been read; the pages put the episode's manga beats inside one chapter, 254."
+    }
+  ]
+}

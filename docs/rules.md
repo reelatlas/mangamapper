@@ -3055,7 +3055,7 @@ A run-end MU pin landing on an episode whose type is not canon or mixed is refus
 
 ### G37 · MU_FRONTIER_SUPPRESSED: declarative per-entry suppression
 
-For an entry whose MU pin is wrong for a reason NO structural gate can derive, a curated MU_FRONTIER_SUPPRESSED entry in the lib blocks the rewrite; the delete-at-entry still heals the standing pin. Each entry carries its reasoning and its retiring condition, and surfaces as the mu_suppressed census class.
+For an entry whose MU pin is wrong for a reason NO structural gate can derive, a curated MU_FRONTIER_SUPPRESSED entry in the lib blocks the rewrite; the delete on a refusal still heals the standing pin. Each entry carries its reasoning and its retiring condition, and surfaces as the mu_suppressed census class. REWORDED 2026-12-17 (Sean, call 60; the meaning unchanged): since RM95 the writer deletes on a refusal or a skip, no longer on entry (G38).
 
 *Why:* Sole member prisma-illya: its seasons adapt THREE manga in one chapter space, so MU's "Vol 2, Chap 14" is S1's first-manga completion and the run-end assumption lands it on the 3rei!!-adapting movie ep 42. Retires when the D2 split lands.
 
@@ -3065,6 +3065,7 @@ For an entry whose MU pin is wrong for a reason NO structural gate can derive, a
 - audit: `mu_suppressed`
 - witnesses: fate-kaleid-liner-prisma-illya
 - aliases: MU_FRONTIER_SUPPRESSED, MU suppression record
+- retired wording (P38): “the delete-at-entry still heals the standing pin”
 - see: G32, G26, G38, P20
 
 ### G38 · 'mu' anchors are re-derived every run

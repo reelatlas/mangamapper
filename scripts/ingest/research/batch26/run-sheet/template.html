@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en" data-theme="syntax">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Batch 26: my run sheet</title>
+<style>
+/* the product's own tokens (src/index.css, the syntax palette), as the RM86 page carries them; no value of its own */
+:root, [data-theme='syntax'] {
+  color-scheme: dark;
+  --background: 220 13% 8%;
+  --foreground: 210 17% 82%;
+  --card: 220 13% 10%;
+  --popover: 220 13% 14%;
+  --primary: 199 89% 70%;
+  --secondary: 220 9% 20%;
+  --muted: 220 9% 15%;
+  --muted-foreground: 210 10% 55%;
+  --type-canon: 199 72% 62%;
+  --type-mixed: 38 80% 62%;
+  --type-filler: 330 62% 64%;
+  --syntax-number: 36 90% 65%;
+  --syntax-key: 185 80% 60%;
+  --syntax-string: 142 70% 60%;
+  --border: 220 9% 25%;
+  --ring: 199 89% 70%;
+  --radius: 0.125rem;
+  --spacing: 0.25rem;
+  --font-mono: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --text-xs: 0.75rem;
+  --text-xs--line-height: calc(1 / 0.75);
+  --text-sm: 0.875rem;
+  --text-sm--line-height: calc(1.25 / 0.875);
+  --text-label: var(--text-xs);
+  --text-body: var(--text-sm);
+  --text-heading-3: 18px;
+  --text-heading-3--line-height: 1.25;
+  --spacing-loose: calc(var(--spacing) * 6);
+  --spacing-region: calc(var(--spacing) * 4);
+  --spacing-tight: calc(var(--spacing) * 3);
+  --spacing-label: calc(var(--spacing) * 1);
+  --spacing-label-block: calc(var(--spacing) * 2);
+}
+* { box-sizing: border-box; border-color: hsl(var(--border)); }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: hsl(var(--background)); color: hsl(var(--foreground)); font-family: var(--font-mono); font-size: var(--text-body); line-height: var(--text-sm--line-height); }
+.container { margin-inline: auto; padding-inline: 2rem; padding-block: var(--spacing-loose) calc(var(--spacing) * 24); max-width: 1000px; }
+@media (width < 640px) { .container { padding-inline: var(--spacing-region); } }
+h1 { font-size: var(--text-heading-3); line-height: var(--text-heading-3--line-height); font-weight: 600; margin: 0; color: hsl(var(--syntax-string)); }
+h2 { font-size: var(--text-body); line-height: var(--text-sm--line-height); font-weight: 600; margin: 0; color: hsl(var(--syntax-key)); }
+h3 { font-size: var(--text-label); line-height: var(--text-xs--line-height); font-weight: 400; margin: var(--spacing-region) 0 var(--spacing-label-block); color: hsl(var(--muted-foreground)); }
+.sub { margin: var(--spacing-label) 0 0; color: hsl(var(--syntax-key)); font-size: var(--text-label); line-height: var(--text-xs--line-height); }
+.desc { margin: var(--spacing-label-block) 0 0; color: hsl(var(--muted-foreground)); max-width: 72ch; }
+.how { margin: var(--spacing-tight) 0 0; padding: 0; list-style: none; color: hsl(var(--muted-foreground)); }
+.how li { padding-left: 2ch; text-indent: -2ch; margin-top: var(--spacing-label); }
+.how li::before { content: '· '; color: hsl(var(--syntax-key)); }
+.block { margin-top: calc(var(--spacing) * 10); }
+.block > header { padding-bottom: var(--spacing-label-block); border-bottom: 1px dashed hsl(var(--border)); margin-bottom: var(--spacing-tight); }
+.block > header .sub { color: hsl(var(--foreground)); }
+.item { background: hsl(var(--card)); border: 1px dashed hsl(var(--border)); border-radius: var(--radius); margin-bottom: var(--spacing-label-block); padding: var(--spacing-tight); }
+.item.done { border-style: solid; }
+.item.skipped { opacity: 0.55; }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--spacing-label) var(--spacing-tight); }
+.id { color: hsl(var(--syntax-number)); font-variant-numeric: tabular-nums; min-width: 4ch; }
+.title { color: hsl(var(--syntax-string)); font-weight: 600; overflow-wrap: anywhere; }
+.tag { color: hsl(var(--muted-foreground)); font-size: var(--text-label); line-height: var(--text-xs--line-height); }
+.tag.settles { color: hsl(var(--type-mixed)); }
+.line { margin: var(--spacing-label-block) 0 0; color: hsl(var(--muted-foreground)); overflow-wrap: anywhere; }
+.line b { font-weight: 400; color: hsl(var(--syntax-key)); }
+.line .stored { color: hsl(var(--foreground)); }
+.open { display: inline-flex; align-items: center; min-height: 2.75rem; margin-top: var(--spacing-label-block); padding: var(--spacing-label) var(--spacing-tight); border: 1px solid hsl(var(--primary)); border-radius: var(--radius); color: hsl(var(--primary)); text-decoration: none; }
+.open:hover { background: hsl(var(--secondary)); }
+.q { margin-top: var(--spacing-tight); padding-top: var(--spacing-tight); border-top: 1px dashed hsl(var(--border)); }
+.q .text { display: flex; gap: var(--spacing-tight); }
+.q .text .id { color: hsl(var(--muted-foreground)); }
+.opts { display: flex; flex-wrap: wrap; gap: var(--spacing-label-block); margin: var(--spacing-label-block) 0 0; padding-left: calc(4ch + var(--spacing-tight)); }
+@media (width < 640px) { .opts { padding-left: 0; } }
+button { font: inherit; color: hsl(var(--foreground)); background: transparent; border: 1px solid hsl(var(--border)); border-radius: var(--radius); padding: var(--spacing-label) var(--spacing-tight); cursor: pointer; text-align: left; min-height: 2.75rem; }
+button:hover { background: hsl(var(--secondary)); }
+button[aria-pressed='true'] { border-color: hsl(var(--syntax-string)); color: hsl(var(--syntax-string)); background: hsl(var(--muted)); }
+button.quiet { color: hsl(var(--muted-foreground)); border-style: dashed; }
+button.quiet[aria-pressed='true'] { border-color: hsl(var(--type-mixed)); color: hsl(var(--type-mixed)); border-style: solid; }
+.foot { display: flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-label-block) var(--spacing-tight); margin-top: var(--spacing-tight); padding-top: var(--spacing-tight); border-top: 1px dashed hsl(var(--border)); }
+input[type='text'] { font: inherit; font-size: 1rem; color: hsl(var(--foreground)); background: hsl(var(--background)); border: 1px solid hsl(var(--border)); border-radius: var(--radius); padding: var(--spacing-label) var(--spacing-label-block); flex: 1 1 24ch; min-width: 0; min-height: 2.75rem; }
+input[type='text']::placeholder { color: hsl(var(--muted-foreground)); }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid hsl(var(--ring)); outline-offset: 2px; }
+.bar { position: fixed; inset: auto 0 0 0; background: hsl(var(--popover)); border-top: 1px solid hsl(var(--border)); }
+.bar .in { margin-inline: auto; max-width: 1000px; padding: var(--spacing-label-block) 2rem; display: flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-label-block) var(--spacing-region); }
+@media (width < 640px) { .bar .in { padding-inline: var(--spacing-region); } }
+.bar .count { color: hsl(var(--syntax-number)); font-variant-numeric: tabular-nums; }
+.bar .grow { flex: 1 1 auto; color: hsl(var(--muted-foreground)); }
+.bar button.go { border-color: hsl(var(--primary)); color: hsl(var(--primary)); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>Batch 26: my run sheet</h1>
+    <p class="sub">What only I can open: an episode to watch, a page behind a sign-in or a browser check</p>
+    <p class="desc">Each row is one thing to open and one question, answered with a button. Nothing here changes any data: my answers come back to the session as text.</p>
+    <ul class="how">
+      <li>Open the link, look, press the answer. "Can't tell" is an answer.</li>
+      <li>"Skip for now" leaves that list as it stands today, marked to look at again later.</li>
+      <li>When I stop, "Copy my answers" puts every answer on the clipboard; I paste it in the chat.</li>
+      <li>My answers stay in this browser if I close the page and come back.</li>
+    </ul>
+  </header>
+  <main id="sheet"></main>
+</div>
+<div class="bar"><div class="in">
+  <span><span class="count" id="done">0</span> of <span class="count"><!--TOTAL--></span> answered · <span class="count" id="skips">0</span> skipped</span>
+  <span class="grow" id="status" role="status" aria-live="polite"></span>
+  <button type="button" class="go" id="copy">Copy my answers</button>
+  <button type="button" class="quiet" id="reset">Clear all</button>
+</div></div>
+<script>
+const DATA = /*DATA*/;
+const KEY = 'mangamapper-batch26-run-sheet-v1';
+const CANT = "can't tell";
+let state = { a: {}, skip: {}, note: {} };
+try { const s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s && s.a && s.skip && s.note) state = s; } catch { /* a fresh sheet */ }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* private window: answers live until the page closes */ } };
+const el = (tag, attrs = {}, ...kids) => {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) { if (v == null) continue; if (k === 'class') n.className = v; else if (k === 'text') n.textContent = v; else n.setAttribute(k, v); }
+  for (const k of kids) if (k != null) n.append(k);
+  return n;
+};
+const items = DATA.flatMap((s) => s.groups.flatMap((g) => g.items));
+function tally() {
+  let done = 0;
+  for (const it of items) if (!state.skip[it.id]) for (const q of it.qs) if (state.a[q.id]) done++;
+  document.getElementById('done').textContent = String(done);
+  document.getElementById('skips').textContent = String(items.filter((it) => state.skip[it.id]).length);
+}
+function mark(card, it) {
+  card.classList.toggle('skipped', !!state.skip[it.id]);
+  card.classList.toggle('done', !state.skip[it.id] && it.qs.every((q) => state.a[q.id]));
+}
+function render() {
+  const root = document.getElementById('sheet');
+  root.textContent = '';
+  for (const s of DATA) {
+    const block = el('section', { class: 'block' });
+    block.append(el('header', {}, el('h2', { text: s.title }), el('p', { class: 'sub', text: s.sub }), el('p', { class: 'desc', text: s.desc })));
+    for (const g of s.groups) {
+      if (g.title) block.append(el('h3', { text: g.title + (g.stored ? ' · stored today: "' + g.stored + '"' : '') }));
+      for (const it of g.items) {
+        const card = el('article', { class: 'item' });
+        card.append(el('div', { class: 'head' }, el('span', { class: 'id', text: it.id }), el('span', { class: 'title', text: it.title }), it.settles ? el('span', { class: 'tag' + (it.settles === 'settles this list' ? ' settles' : ''), text: it.settles }) : null));
+        if (it.stored) card.append(el('p', { class: 'line' }, el('b', { text: 'stored today ' }), el('span', { class: 'stored', text: '"' + it.stored + '"' })));
+        card.append(el('p', { class: 'line' }, el('b', { text: 'look at ' }), it.where));
+        if (it.url) card.append(el('a', { class: 'open', href: it.url, target: '_blank', rel: 'noopener noreferrer', text: 'Open ' + new URL(it.url).hostname.replace(/^www\./, '') + ' ↗' }));
+        for (const q of it.qs) {
+          const row = el('div', { class: 'q' }, el('div', { class: 'text' }, it.qs.length > 1 ? el('span', { class: 'id', text: q.id }) : null, el('span', { text: q.q })));
+          const opts = el('div', { class: 'opts', role: 'group', 'aria-label': q.id + ': ' + q.q });
+          for (const o of [...q.opts, CANT]) {
+            const b = el('button', { type: 'button', class: o === CANT ? 'quiet' : null, 'aria-pressed': String(state.a[q.id] === o), text: o });
+            b.addEventListener('click', () => {
+              state.a[q.id] = state.a[q.id] === o ? undefined : o;
+              for (const x of opts.children) x.setAttribute('aria-pressed', String(state.a[q.id] === x.textContent));
+              save(); mark(card, it); tally();
+            });
+            opts.append(b);
+          }
+          row.append(opts); card.append(row);
+        }
+        const skip = el('button', { type: 'button', class: 'quiet', 'aria-pressed': String(!!state.skip[it.id]), text: 'Skip for now' });
+        skip.addEventListener('click', () => { state.skip[it.id] = !state.skip[it.id]; skip.setAttribute('aria-pressed', String(!!state.skip[it.id])); save(); mark(card, it); tally(); });
+        const note = el('input', { type: 'text', placeholder: 'A note, if I have one', 'aria-label': 'Note for ' + it.id, value: state.note[it.id] || '' });
+        note.addEventListener('input', () => { state.note[it.id] = note.value; save(); });
+        card.append(el('div', { class: 'foot' }, skip, note));
+        mark(card, it); block.append(card);
+      }
+    }
+    root.append(block);
+  }
+  tally();
+}
+function answers() {
+  const out = ['Run sheet answers (batch 26):'];
+  for (const it of items) {
+    if (state.skip[it.id]) { out.push(it.id + ': skip for now'); }
+    else for (const q of it.qs) if (state.a[q.id]) out.push(q.id + ': ' + state.a[q.id]);
+    if ((state.note[it.id] || '').trim()) out.push(it.id + ' note: ' + state.note[it.id].trim());
+  }
+  return out.length > 1 ? out.join('\n') : '';
+}
+document.getElementById('copy').addEventListener('click', async () => {
+  const text = answers(), status = document.getElementById('status');
+  if (!text) { status.textContent = 'Nothing answered yet'; return; }
+  try { await navigator.clipboard.writeText(text); status.textContent = 'Answers copied: paste them in the chat'; }
+  catch { window.prompt('Copy these answers, then paste them in the chat', text); }
+});
+document.getElementById('reset').addEventListener('click', () => {
+  if (!window.confirm('Clear every answer on this sheet?')) return;
+  state = { a: {}, skip: {}, note: {} }; save(); render(); document.getElementById('status').textContent = 'Sheet cleared';
+});
+render();
+</script>
+</body>
+</html>

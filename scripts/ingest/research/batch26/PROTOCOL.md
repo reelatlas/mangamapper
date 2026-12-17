@@ -239,6 +239,12 @@ an archived copy. Everything else in their fetch rule stands.
     the volume's cover, contents, logo and copyright pages, and a two-page spread is one image. So a page in a
     sentence is the chapter's own story page, found from a printed folio on a page read, never the image's number,
     and the verdict says which folio fixed the count. A list still says how its own chapters were identified.
+  - *A sentence says what the episode adapts; what it leaves out is a note's.* The coverage walk reads a stretch's
+    words (`lib/coverage.ts#spanReadings`): "not in", "relocated" and the like read as the chapter NOT adapted. btooom
+    12's "49 (to p.43: …; its closing flashback … is not in the episode)" read as 49 never adapted and was corrected
+    the hour it was applied (2026-12-17). So a stretch carries the chapter's own pages and the scene adapted, the
+    cut or unplaced part goes in the row's note, and a new sentence is read through `spanReadings` (each chapter's
+    touch printed) before it is put to me.
   - *`whole` on a scan is earned by paging through.* A chapter's two ends and spot pages earn "from … through …"
     at most. Of the four chapters this trial first read at both ends and then read through, two were not whole
     (orange 21: its opening pages are another episode's; btooom 49: its closing flashback is not in the anime) and

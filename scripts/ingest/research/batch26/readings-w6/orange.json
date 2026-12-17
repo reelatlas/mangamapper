@@ -1,0 +1,39 @@
+{
+  "series_id": "orange",
+  "lists": [
+    {
+      "episode": 13,
+      "sentence": "21 (most: from its February letter page through the friends' cheer as Kakeru takes the chocolates), 22 (LAST LETTER, complete, through the time capsule burial)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 21,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "most: scan pp.4-34 placed in ep 13 by my matching to en-WP and the licensor; p.3 (undated locker greeting) and pp.35-37 (Suwa's after-scene) unplaced, named by no episode source and by no other episode; pp.1, 2, 38 carry no story; scan page numbers, not printed ones; fan scan only",
+          "read_from": "21 (most: from its February letter page through the friends' cheer as Kakeru takes the chocolates)"
+        },
+        {
+          "chapter": 22,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "kept as stored ('complete'); scan pp.1 and 51 of 51 story pages read; the closing coda after the burial (p.51) is not placed in the episode by any source",
+          "read_from": "22 (LAST LETTER, complete, through the time capsule burial)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Mine: the unplaced stretches are four of the chapter's 35 story pages; nothing shows them in another episode (ep 12 ends on LETTER 20's last page, and ep 13 is the last), so watching ep 13 decides between 'most' and whole. START 21 and END 22 stand."
+    }
+  ]
+}
