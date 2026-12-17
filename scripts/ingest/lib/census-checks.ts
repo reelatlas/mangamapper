@@ -10,7 +10,7 @@ import { repeatedSegment } from './note-text';
 import { EXTENT_TOUCH, formatNumbers, rowFacts, SAYS_WHAT_IT_ADAPTS, spanReadings, strongestTouch, walkContinue, type CoverageAnchor, type CoverageAnnotation, type CoverageIndex, type Touch } from './coverage';
 import { EPISODE_CHAPTER_SOURCE_KINDS, READ_FROM_TELLS, isEpisodeChapterExtent, isResearchWriter, type EpisodeChapterWriter } from './episode-chapters';
 import { positionKey, sourceFaultsAgainstRows } from './episode-chapters-write';
-import { SITES, siteOf } from './read-from';
+import { SITES, kindOfLineage, siteOf } from './read-from';
 import { hostOfEntry } from './read-from/coverage';
 
 export type BoundaryRow = { manga_anilist_id: number; volume: number; chapter_start: number; chapter_end: number | null; source: string; source_page: string | null };
@@ -268,28 +268,28 @@ export function countBySeries(list: readonly { series_id: string }[]): [string, 
 
 /** why one read-from row stands outside the register (lib/read-from/), or null: its `url` resolves to no record; its
  * `site` names no record's id; the two name different records; or its `kind` differs from its record's kind (the
- * url's record where the url resolves, an archive's copy resolving to its page's; else the site's) with no reason
- * stored beside it: an archive's copy whose record is the archive's own (a record holding web.archive.org), or words
- * of the research's own (`lineage`) that say what the source was */
-export function readFromOutsideReason(r: Pick<ReadFromCensusRow, 'kind' | 'site' | 'url' | 'archived' | 'lineage'>, sites = SITES): string | null {
+ * url's record where the url resolves, else the site's) with nothing stored that explains it. An archive's copy is
+ * compared with its page's own site (siteOf resolves web.archive.org/web/<stamp>/<page> to the page's record), so a
+ * copy filed under the inner site needs no excuse, and one filed under the archive's own record is listed. The one
+ * excuse: a lineage that opens with a kind word (LINEAGE_KIND_OPENINGS: "fan scan:", "Sean's viewing", "subtitles:",
+ * "stills:") naming the row's own kind. Resolved against the register itself (SITES, siteOf), never a copy */
+export function readFromOutsideReason(r: Pick<ReadFromCensusRow, 'kind' | 'site' | 'url' | 'lineage'>): string | null {
   const byUrl = r.url !== null ? siteOf(r.url) : null;
-  const bySite = r.site !== null ? sites.find((s) => s.id === r.site) ?? null : null;
+  const bySite = r.site !== null ? SITES.find((s) => s.id === r.site) ?? null : null;
   if (r.url !== null && !byUrl) return 'url resolves to no record';
   if (r.site !== null && !bySite) return `site '${r.site}' names no record`;
   if (byUrl && bySite && byUrl.site.id !== bySite.id) return `site '${bySite.id}', url resolves to '${byUrl.site.id}'`;
   const record = byUrl?.site ?? bySite;
   if (!record || record.kind === r.kind) return null;
-  const archiveOwn = r.archived && record.hosts.includes('web.archive.org');
-  const said = r.lineage !== null && r.lineage.trim() !== '';
-  return archiveOwn || said ? null : `kind ${r.kind}, its record '${record.id}' ${record.kind}`;
+  return kindOfLineage(r.lineage) === r.kind ? null : `kind ${r.kind}, its record '${record.id}' ${record.kind}`;
 }
 
 /** read_from_outside_register (R32, a listing): the rows readFromOutsideReason names, one line a host (an archive's
  * copy by its page's host; a row with no url by its site), most rows first, each reason with its count */
-export function readFromOutsideRegister(readFrom: readonly ReadFromCensusRow[], sites = SITES): string[] {
+export function readFromOutsideRegister(readFrom: readonly ReadFromCensusRow[]): string[] {
   const by = new Map<string, Map<string, number>>();
   for (const r of readFrom) {
-    const why = readFromOutsideReason(r, sites);
+    const why = readFromOutsideReason(r);
     if (!why) continue;
     const host = r.url !== null ? hostOfEntry(r.url) : `(no url) site ${r.site}`;
     const reasons = by.get(host) ?? new Map<string, number>();

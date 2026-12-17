@@ -10,6 +10,7 @@ import { buildCoverage, type CoverageAnchor } from './coverage';
 import { CENSUS_CLASS_KINDS } from './census-kinds';
 import { countBySeries, listWithoutReadFromLine, readFromOffList, readFromOutsideReason, readFromOutsideRegister, readFromWordsUnused, researchedListsWithoutReadFrom, type PositionChapterRow, type ReadFromCensusRow } from './census-checks';
 import { EPISODE_CHAPTER_SOURCE_KINDS, READ_FROM_TELLS } from './episode-chapters';
+import { LINEAGE_KIND_OPENINGS, SITES } from './read-from';
 
 const finished = new Map<number, MangaSeries[]>([[7, [{ id: 'dragon-ball', total_chapters: 194, manga_status: 'finished' }]]]);
 const row = (b: Partial<BoundaryRow>): BoundaryRow => ({ manga_anilist_id: 7, volume: 1, chapter_start: 1, chapter_end: 10, source: 'wikipedia', source_page: 'List of Dragon Ball chapters', ...b });
@@ -262,14 +263,25 @@ describe('R32: where a researched list was read (RM96 piece 4; my rulings of 202
     expect(readFromOutsideReason(src({ url: null, site: 'no-such-site' }))).toBe("site 'no-such-site' names no record");
     expect(readFromOutsideReason(src({ site: 'opwiki' }))).toBe("site 'opwiki', url resolves to 'bandai-channel'");
     expect(readFromOutsideReason(src({ kind: 'a_fan_wiki' }))).toBe("kind a_fan_wiki, its record 'bandai-channel' licensor");
-    // a reason stored beside it: the research's own words, or an archive's copy whose record is the archive's own
-    expect(readFromOutsideReason(src({ kind: 'a_fan_wiki', lineage: 'a fan wiki mirrored on the licensor\'s host' }))).toBeNull();
-    expect(readFromOutsideReason(src({ kind: 'licensor', site: 'wayback-machine', url: null, archived: true }))).toBeNull();
-    expect(readFromOutsideReason(src({ kind: 'licensor', site: 'wayback-machine', url: null, archived: false }))).toBe("kind licensor, its record 'wayback-machine' another_site");
+    // the one excuse: a lineage opening with a kind word that names the row's own kind (LINEAGE_KIND_OPENINGS)
+    expect(readFromOutsideReason(src({ kind: 'a_fan_wiki', lineage: 'read 2026-12-16' }))).toBe("kind a_fan_wiki, its record 'bandai-channel' licensor");
+    expect(readFromOutsideReason(src({ kind: 'a_fan_wiki', lineage: 'a fan wiki mirrored on the licensor\'s host' }))).toBe("kind a_fan_wiki, its record 'bandai-channel' licensor");
+    expect(readFromOutsideReason(src({ kind: 'scan_reader', lineage: 'fan scan: uploader not shown, read 2026-12-16' }))).toBeNull();
+    expect(readFromOutsideReason(src({ kind: 'my_viewing', lineage: "Sean's viewing of the episode" }))).toBeNull();
+    expect(readFromOutsideReason(src({ kind: 'subtitle_track', lineage: '  subtitles: subf2m.co' }))).toBeNull();
+    expect(readFromOutsideReason(src({ kind: 'stills', lineage: 'stills: 6 minutes' }))).toBeNull();
+    // a kind word that names another kind than the row's explains nothing
+    expect(readFromOutsideReason(src({ kind: 'stills', lineage: 'fan scan: a page' }))).toBe("kind stills, its record 'bandai-channel' licensor");
+    expect(LINEAGE_KIND_OPENINGS.map(([o]) => o)).toEqual(['fan scan:', "Sean's viewing", 'subtitles:', 'stills:']);
+    // an archive's copy filed under the archive's own record is listed, archived or not
+    for (const archived of [true, false]) expect(readFromOutsideReason(src({ kind: 'licensor', site: 'wayback-machine', url: null, archived }))).toBe("kind licensor, its record 'wayback-machine' another_site");
     // an archive's copy resolves to its page's record, and its kind is that record's
     const archived = { site: 'tv-tokyo', url: 'https://web.archive.org/web/2012/http://www.tv-tokyo.co.jp/anime/', archived: true };
     expect(readFromOutsideReason(src({ ...archived }))).toBeNull();
     expect(readFromOutsideReason(src({ ...archived, kind: 'episode_writeup' }))).toBe("kind episode_writeup, its record 'tv-tokyo' licensor");
+    // resolved against the register itself: the functions take no copy of it
+    expect([readFromOutsideReason.length, readFromOutsideRegister.length]).toEqual([1, 1]);
+    expect(readFromOutsideReason(src({ url: null, site: SITES[0].id, kind: SITES[0].kind }))).toBeNull();
     // a source with neither a url nor a site names nothing to look up
     expect(readFromOutsideReason(src({ url: null, site: null, kind: 'stills' }))).toBeNull();
     expect(readFromOutsideRegister([

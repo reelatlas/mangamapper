@@ -101,10 +101,10 @@ line after it. Never point Sean at the file for the baseline.**
 `episode_chapters_read_from`, one a source. They come from the verdict: each
 of its sources for that episode, with its kind, what it tells (`mapping`,
 `chapters` or `episode`), whether the copy was an archive's, and its site,
-the id of its record in `scripts/ingest/lib/read-from/` (`siteOf` finds it
-from the URL). A host with no record gets one there before the verdict's
-sources are written (`docs/runbook.md` §7); the census lists a source whose
-site has none (`read_from_outside_register`). A reading carries them as the
+the id of its record in `scripts/ingest/lib/read-from/` where one exists
+(`siteOf` finds it from the URL). A citation of a site with no record is
+written as it is, and the census lists it (`read_from_outside_register`);
+the record is added when the list is seen (`docs/runbook.md` §7). A reading carries them as the
 list's `sources`; the readings' apply writes them with the rows, through the
 one writer.
 
