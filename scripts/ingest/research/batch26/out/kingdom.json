@@ -1,13 +1,13 @@
 {
  "series_id": "kingdom",
- "summary": "Ep 44 settled at medium: it carries one scene of ch 74 (Ei Sei spending time with Kou), not the chapter, on the archived wiki's episode and chapter pages; 184-185 stand as its chapters, but no page shows either whole here: the wiki also names 184 for ep 43 and 185 for ep 48, whose synopsis has ch 185's closing scenes, and no page sizes ep 44's shares, so both read partially_adapted. Ep 16 stays open: the archived wiki puts ep 16's Ryo Fui scenes in ch 96's close and ch 97, but no episode page shows the scenes of chs 98-100, so their share is not established.",
+ "summary": "Ep 44 settled at medium: it carries one scene of ch 74 (Ei Sei spending time with Kou), not the chapter, on the archived wiki's episode and chapter pages; 184-185 stand as its chapters, but no page shows either whole here: the wiki also names 184 for ep 43 and 185 for ep 48, whose synopsis has ch 185's closing scenes, and no page sizes ep 44's shares, so both read partially_adapted. Ep 16 stays open after the fan-scan pass: chapters 48 and 98-100 are read and mapped page by page on Weeb Central, and episode 17 opens on ch 49, but no source shows which of those chapters' scenes the episode keeps or how it ends; only the episode itself can settle it.",
  "lists": [
   {
    "episode": 16,
    "sentence": "48, 96-100",
    "question": "Are chapters 96-100 adapted whole in ep 16, or only the Ryo Fui-faction intro taken from them? The note says 'Ryo Fui-faction intro (96-100, manga-later) grafted onto ch 48 aftermath' ('intro' may be a piece word or the chapters' role), and ep 23 also names 96 in '94-96 (per fandom)'; no other episode names 97-100.",
    "answer": "could_not_settle",
-   "finding": "The wiki's Episode 16 page names chs 48 and 96-100, as programming-cafe's table does, and its chapter pages put two of the scenes NHK's synopsis gives ep 16 in chs 96-97: ch 96 closes on Heki telling Shin it was Ryo Fui and a messenger announcing his arrival (the chapter opens on Yuu Ren killing Kyou Shou and Kyou Kai's resolve), and ch 97 is Ryo Fui's entrance, with Shin unable to speak. For chs 98-100 (Ryo Fui owning the assassination attempt, Sai Taku, Mou Bu's call to revive the Six Great Generals, the faction's departure, Sei and Shin's balcony talk) no episode page I read shows the scenes, only that Mou Bu and Sai Taku are introduced and Ketsu Shi and Sou Jou mentioned, so their share in ep 16, and whether 97 is all of it, are not established. Kinds tried: the broadcaster's synopses (NHK, archived), a fan correspondence table (programming-cafe), the wiki's chapter and episode pages (kingdom.fandom, archived), Wikipedia (ja, en) and the publisher's chapter titles through en-WP; MyAnimeList and Comic Vine bar Anthropic agents.",
+   "finding": "The chapter side is now read (fan scan only, 31 page images, chapters identified by their printed titles: 'Chapter 48: Recruitment', 'Chapter 98: A Report to the Throne', 'Chapter 99: The Six Great Generals', 'Chapter 100: The Two'): ch 48 (printed pp.115-132) is Xin's life with Ten three months on (dinner, night practice) closing on the Wei call-up; ch 98 (pp.23-40) is Lü Buwei's admission ('...me, Lü Buwei!', p.26) through Changwen's 'endure' (about seven pages), Cai Ze's exit (p.35) and Meng Wu's report; ch 99 (pp.41-58) is the Six Great Generals exchange ending 'We shall take our leave!'; ch 100 (pp.60-78) is the faction's exit, Zheng and Xin on the wall (Lü Buwei the merchant who backed Zheng's father, 'The next war', p.74) and a closing narration. The head and the tail are bounded: the wiki's Episode 15 page ends on ch 47's 'first castle', and episode 17 opens on ch 49 (programming-cafe gives ch 49 to S1 ep 17; NHK's and the wiki's ep 17 synopses open on the Wei campaign, the Keiyou front, Wei's three armies and 150,000 men, which the wiki's Chapter 49 page has as that chapter's opening), but the wiki's Episode 17 page carries no chapters field, and its cast has Ten between Xin and Zheng though ch 49 has no Ten, so where ch 48's call-up airs is not shown. No episode page I found shows which of the court scenes after the entrance ep 16 keeps (the admission, which presupposes an attempt the anime had not yet shown; Cai Ze; Meng Wu's speech; the wall talk) or how it closes, so no share of 48 or 98-100 can be worded and the list stays open.",
    "confidence": null,
    "sources": [
     {
@@ -48,9 +48,69 @@
     },
     {
      "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/",
-     "quote": "第96話 呂氏派 … 1-16 … 第97話 未知なる男 … 1-16 … 第98話 上奏 … 1-16 … 第99話 六大将軍 … 1-16 … 第100話 二人 … 1-16 (each episode figure in the same table row as its chapter)",
-     "shows": "A second lineage naming chs 96-100 (and 48) for S1 ep 16; no size.",
+     "quote": "第96話 呂氏派 … 1-16 … 第97話 未知なる男 … 1-16 … 第98話 上奏 … 1-16 … 第99話 六大将軍 … 1-16 … 第100話 二人 … 1-16 … 第49話 伍 … 1-17 (each episode figure in the same table row as its chapter)",
+     "shows": "A second lineage naming chs 96-100 and 48 for S1 ep 16 (no size), and ch 49 for S1 ep 17.",
      "lineage": "programming-cafe.com (the site owner's own anime-to-manga correspondence table; read by a plain fetch of the live page)"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%80%E3%83%A0_(%E3%82%A2%E3%83%8B%E3%83%A1)",
+     "quote": "信はその後土地と家を貰い河了貂と同居、一方咸陽では呂不韋陣営が帰還した。呂不韋は昌平君、蒙武、李斯、蔡沢の四柱らを率いて参内し、政陣営は圧倒的な力の差を見せつけられる。",
+     "shows": "The anime's events after the rebellion, in its own order, under 第1シリーズ: Shin's land and house and life with Ten, then Ryo Fui's return with the four pillars and the court scene. It names no episode and no chapter; the next sentence opens '3ヶ月後' on the Wei campaign.",
+     "lineage": "ja.wikipedia.org, article キングダム (アニメ), section ストーリー / 第1シリーズ (Wikipedia editors; read through the MediaWiki API, action=parse, 2026-12-16)"
+    },
+    {
+     "url": "https://web.archive.org/web/20251213072354/https://kingdom.fandom.com/wiki/Chapter_48",
+     "quote": "Three months have passed since Sei Kyou's Rebellion, Shin is working at Kei village's granary. … Ten is preparing dinner. … therefore they are recruiting people for infantry. Shin is all fired up for his first Campaign.",
+     "shows": "Ch 48 ('Recruitment', 募集) is three months after the rebellion: Shin at the granary, dinner with Ten, his training, and the next day's call-up for the Wei campaign, which closes the chapter. It does not show which of these scenes ep 16 carries.",
+     "lineage": "archive of kingdom.fandom.com, captured 2025-12-13 (Kingdom Wiki editors, the same lineage as the wiki's Episode 16 page; read by a plain fetch of the Wayback Machine's raw copy, because the live host answers a Cloudflare challenge)"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYTQFVDXNQESJ8TDECPBD",
+     "quote": "Chapter 48: Recruitment … 'it says we're gonna attack the State of Wei, so they're recruiting foot soldiers' … 'You're finally getting your first campaign.' 'Hell yeah!!'",
+     "shows": "Ch 48 by its printed title (matching the wiki's 'Recruitment' and programming-cafe's 第48話 募集), printed pp.115-132. Read: files 1, 2, 5, 9, 13, 15, 16, 17 of 17 (p.115 title and a dragon prologue; a two-page battle spread; a column of conscripts, 'And Xin was riding on that wind'; Xin home, Ten 'I just finished cooking dinner'; night practice, 'after three months', his shoulder healed from the fight with Zuo Ci (Sa Ji); the notice board; Ten reads the call-up; p.132 the last page). Both ends and spot checks: 'from … through' wording at most.",
+     "lineage": "fan scan: uploader not shown (the site badges chapters 1-141 as an official translation; the pages use the English edition's names, Xin, Zheng, Lü Buwei), weebcentral.com (images on hot.planeptune.us), read 2026-12-17 through the wave's shared tool"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYTQGYVCTDEZG4F9C249Y",
+     "quote": "Chapter 98: A Report to the Throne … '...me, Lü Buwei!' … 'Zheng... is that how great the gap is between you two?' … 'For now, endure.' … '...will only serve the strong.' … 'Wait.'",
+     "shows": "Ch 98 by its printed title (上奏), printed pp.23-40. Read: files 1, 2, 4, 7, 10, 13, 15, 17 of 17: p.26 the admission; p.29 Zheng waves it off and Xin sees the gap; p.32 Changwen restrains Xin; p.35 Cai Ze ('Please hurry and mature, High King') leaves and Meng Wu says 'Wait'; p.37 Li Si named ('Keeper of Laws') and Zheng lets Meng Wu speak; p.40 the last page, 'The six... great generals?' and 'it would destroy the kingdom'. The admission runs from p.26 to Xin restrained on p.32, more than five pages.",
+     "lineage": "fan scan: uploader not shown (the site badges chapters 1-141 as an official translation; the pages use the English edition's names, Xin, Zheng, Lü Buwei), weebcentral.com (images on hot.planeptune.us), read 2026-12-17 through the wave's shared tool"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYTQGPMJGGTK7YGYYCYSY",
+     "quote": "Chapter 99: The Six Great Generals … 'Without King Zhao and the six general system, Qin has clearly lost that military might.' … '...because right over there is a man stronger than you.' … 'We shall take our leave!'",
+     "shows": "Ch 99 by its printed title (六大将軍), printed pp.41-58 (file 19 is a blank 'KINGDOM' page). Read: files 1, 2, 6, 11, 16, 18, 19: p.41 opens on 'The six... great generals?'; p.46 Meng Wu's case; Cai Ze names Changping and Wang Qi as stronger; Lü Buwei's answer; p.58 the faction leaves.",
+     "lineage": "fan scan: uploader not shown (the site badges chapters 1-141 as an official translation; the pages use the English edition's names, Xin, Zheng, Lü Buwei), weebcentral.com (images on hot.planeptune.us), read 2026-12-17 through the wave's shared tool"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYTQGZ6YC9JE2MXKMCG4D",
+     "quote": "Chapter 100: The Two … 'What fun is there in certainty?' … 'Let's go get some fresh air.' … 'Until 12 or 13 years ago, Lü Buwei was a mere merchant from another kingdom.' … 'The next war.'",
+     "shows": "Ch 100 by its printed title (二人), printed pp.60-78. Read: files 1, 3, 6, 9, 12, 15, 17, 19 of 19: Lü Buwei and Li Si outside, Cai Ze on 'the Minister of the Right's nature'; Zheng stamping on the throne and Xin taking him out; on the wall, Lü Buwei the merchant who made Zheng's father king; the mountain tribes; p.74 'The next war'; Changwen rallying the officials ('the four pillars'); p.78 narration on the gap between the factions. The talk of the two runs from about p.65 to p.74, more than five pages.",
+     "lineage": "fan scan: uploader not shown (the site badges chapters 1-141 as an official translation; the pages use the English edition's names, Xin, Zheng, Lü Buwei), weebcentral.com (images on hot.planeptune.us), read 2026-12-17 through the wave's shared tool"
+    },
+    {
+     "url": "https://web.archive.org/web/20261208172115/https://kingdom.fandom.com/wiki/Episode_15",
+     "quote": "Adapted From Chapter 44 to Chapter 47 … Ka Ryo Ten is depressed when she discovers Shin's house, which is only a shed. … this is his first castle!",
+     "shows": "Episode 15 closes on ch 47's last beat (the house, 'first castle'), so ep 16's ch 48 material begins after it.",
+     "lineage": "archive of kingdom.fandom.com, captured 2026-12-08 (Kingdom Wiki editors, the same lineage as the wiki's Episode 16 page; read by a plain fetch of the Wayback Machine's raw copy, because the live host answers a Cloudflare challenge)"
+    },
+    {
+     "url": "https://web.archive.org/web/20160706233200/http://www9.nhk.or.jp:80/anime/kingdom/archive/17.html",
+     "quote": "中国統一を目指す政（せい）は、その第一歩として隣国・魏へと秦軍を侵攻させる。15万をはるかに超える大軍であった。戦場に向かう歩兵軍の中には漂（ひょう）との約束である天下の大将軍を目指す信（しん）の姿もあり",
+     "shows": "Episode 17's opening events (the invasion of Wei, more than 150,000 men, Xin among the infantry); names no chapter.",
+     "lineage": "archive of www9.nhk.or.jp, captured 2016-07-06 (NHK's own synopsis; the live host answers 403)"
+    },
+    {
+     "url": "https://web.archive.org/web/20261209033943/https://kingdom.fandom.com/wiki/Episode_17",
+     "quote": "Shin participates in his first campaign. The battle for control of Keiyou , the gateway to Wei , intensifies. Wei sent 3 armies from the rear to defend it … Each side engaged 150,000 men in the confrontation.",
+     "shows": "Episode 17's opening events; this page (and its 2025-12-05 capture) carries no 'Adapted From' field, so it gives ep 17 no first chapter. Its cast list opens 'Shin, Hyou mentioned, Ka Ryo Ten, Ei Sei, Shou Bun Kun, Heki'.",
+     "lineage": "archive of kingdom.fandom.com, captured 2026-12-09 (Kingdom Wiki editors, the same lineage as the wiki's Episode 16 page; read by a plain fetch of the Wayback Machine's raw copy, because the live host answers a Cloudflare challenge)"
+    },
+    {
+     "url": "https://web.archive.org/web/20251215093653/https://kingdom.fandom.com/wiki/Chapter_49",
+     "quote": "As the conflict at the borders from Qin and Wei are intensifying, Qin want to conquer the city of Keiyou at the borders of Wei. Both states are raising their armies. Wei raises three armies from behind Keiyou",
+     "shows": "Ch 49 opens on the events episode 17's synopses open on (Keiyou, Wei's three armies, 150,000 men, Ei Sei and Shou Bun Kun on Wei); its cast has no Ka Ryo Ten.",
+     "lineage": "archive of kingdom.fandom.com, captured 2025-12-15 (Kingdom Wiki editors, the same lineage as the wiki's Episode 16 page; read by a plain fetch of the Wayback Machine's raw copy, because the live host answers a Cloudflare challenge)"
     }
    ],
    "sentence_after": null,
@@ -76,9 +136,29 @@
      "before": "https://myanimelist.net/robots.txt",
      "refused": "https://comicvine.gamespot.com/robots.txt",
      "would_show": "Comic Vine's per-volume pages; its robots file has 'User-agent: ClaudeBot / Disallow: /' (and anthropic-ai, Claude-Web)"
+    },
+    {
+     "before": "https://weebcentral.com/chapters/01J76XYTQGYVCTDEZG4F9C249Y",
+     "refused": "https://hot.planeptune.us/manga/Kingdom/0098-001.png",
+     "would_show": "In the first pass the shared tool refused this image host (not one of its three). The session surveyed it (robots: 'User-agent: *', 'Crawl-delay: 10', no disallow) and added it to the tool; the second pass read 31 page images through it."
+    },
+    {
+     "before": "https://namu.wiki/robots.txt",
+     "refused": "https://namu.wiki/w/%ED%82%B9%EB%8D%A4(%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98)",
+     "would_show": "the Korean wiki's Kingdom anime article (whether it carries per-episode notes is not known); it answered a Cloudflare 403 'Attention Required!', and no archived copy of it was found."
+    },
+    {
+     "before": "https://web.archive.org/web/20251212192244id_/https://kingdom.fandom.com/wiki/Chapter_47",
+     "refused": "https://baike.baidu.com/robots.txt",
+     "would_show": "Baidu Baike's per-episode synopses (分集剧情) of 王者天下 season 1; its robots file has 'User-agent: * / Disallow: /', so no page was read."
+    },
+    {
+     "before": "https://www.b-ch.com/titles/3313/016",
+     "refused": "https://www.b-ch.com/titles/3313/016 (playback)",
+     "would_show": "needs: Sean's browser, needs sign-in (Bandai Channel: 'この動画を購入／視聴するにはログインが必要です'; or Hulu, U-NEXT, ABEMA). The episode itself, start to end, against the pages: (1) Xin and Ten's home three months on (ch 48: dinner, night practice); (2) after Lü Buwei's entrance (ch 97), does he say he was behind an attempt on the king (ch 98 pp.26-32)? (3) Cai Ze's 'I will only serve the strong' and exit (ch 98 p.35); (4) Meng Wu's report and the Six Great Generals exchange, Cai Ze naming Changping and Wang Qi (ch 98 p.35 to ch 99 p.58); (5) Lü Buwei and Li Si outside, 'What fun is there in certainty?' (ch 100 opening); (6) Zheng and Xin on the wall: Lü Buwei the merchant, the mountain tribes, 'The next war' (ch 100 pp.65-74); (7) the closing scene: Ten reading the Wei call-up and 'Hell yeah' (ch 48 pp.130-132), or something else."
     }
    ],
-   "for_sean": "What is settled: ep 16 carries ch 96's closing Ryo Fui scene (not the chapter's Kyou Kai opening, which the pages give no sign of) and ch 97's entrance. What would settle the rest is a scene-level account of ep 16 (the episode itself, or a full recap) showing whether it carries ch 98's admission and Mou Bu's hearing, ch 99's Six Great Generals speech and ch 100's balcony talk. My inference, shown by no page: in the anime no assassination attempt preceded this episode, so ch 98's admission at least may not be adapted as printed."
+   "for_sean": "Settled: ep 16 carries ch 96's closing Ryo Fui scene and ch 97's entrance; the chapter pages of 48 and 98-100 are now read and mapped (sources). The single missing fact is the episode's own scene list after Lü Buwei's entrance and its closing scene: whether it keeps the admission (ch 98 pp.26-32), Meng Wu's report and speech (ch 98 p.35 to ch 99), the wall talk (ch 100 pp.65-74), and whether it ends on Ten reading the Wei call-up (ch 48's last pages). Watch S1 ep 16 「呂不韋」 (Bandai Channel b-ch.com/titles/3313/016 with a sign-in, or Hulu, U-NEXT, ABEMA) with the seven scenes in the run sheet. A lead, not a source: the 2ch live-thread digest of the 2013 rebroadcast (aniban.ldblog.jp/archives/31120283.html) has viewers' lines about 'strongest in China', a 'yokai' old man, the four pillars, 奇貨居くべし and 初陣 near the end."
   },
   {
    "episode": 44,
@@ -225,6 +305,7 @@
   "kingdom.fandom.com answers this client a Cloudflare challenge; its pages were read from the Internet Archive under the protocol's archive case (one lineage with the live wiki). Our stored ep 23 sentence credits 96 '(per fandom)', while programming-cafe gives ch 96 to S1 ep 16 and names no episode for 94-95; ep 23's page was not read, so this is unchecked.",
   "kingdom ep 44 (184-185): the wiki's Episode 43 page says it 'covers the 182nd to 184th chapters' and its Episode 48 page names 'Chapter 185 to Chapter 187' (its synopsis has ch 185's closing scenes), so 184 and 185 are shared with eps 43 and 48; whether ep 44 holds either whole is not shown, and no page sizes the shares, so the reading writes both partially_adapted on the stored span.",
   "kingdom ep 44 (74): the stored batch-14 graft note quotes subculview 'Sei's Past 7巻74話〜8巻81話 -> S2 eps 7-9' (our 45-47), which would not put ch 74 in ep 44, while the same note says '74 in ep44 (intro)'; the wiki's Episode 44 page names ch 74 for ep 44, programming-cafe names no episode for ch 74 and gives ch 75 to S2 ep 7 (our 45); subculview could not be reached.",
-  "kingdom ruling A18 ('ep 22 skips 74-81 (adapted later in S2)'): a scene of ch 74 in ep 44 (S2 ep 6) fits 'adapted later in S2'; what the pages show of ch 74 in S2 is that scene, so whether the whole chapter is ever adapted is not established. For the rest, the wiki's Episode 45 page names 75-76; 77-81 sit in eps 46-47 in our stored sentences (those pages not read in this list)."
+  "kingdom ruling A18 ('ep 22 skips 74-81 (adapted later in S2)'): a scene of ch 74 in ep 44 (S2 ep 6) fits 'adapted later in S2'; what the pages show of ch 74 in S2 is that scene, so whether the whole chapter is ever adapted is not established. For the rest, the wiki's Episode 45 page names 75-76; 77-81 sit in eps 46-47 in our stored sentences (those pages not read in this list).",
+  "kingdom ep 16: the page map of chapters 48 and 98-100 (scene pages and sizes) rests on a fan scan only (Weeb Central, images on hot.planeptune.us, 31 page images, read 2026-12-17); it needs its second check (another scan, an official page, or Sean by hand) before any share worded from it is applied."
  ]
 }

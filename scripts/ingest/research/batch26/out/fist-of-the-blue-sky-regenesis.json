@@ -1,48 +1,116 @@
 {
  "series_id": "fist-of-the-blue-sky-regenesis",
- "summary": "Ep 9's one ask is not settled. The licensor's ep 9 synopsis and ja-WP's Yasaka entry place the grave scene (Erika at Fei Yan's grave, Yasaka seeking her judgment) after Yasaka's defeat in the manga's closing stretch, and Coamix's own index names that stretch's chapters (246-255, vol 22), but no page I could read puts the grave scene, Erika's mercy or the magatama's history in a numbered chapter, so the stored '≈254' can be neither confirmed nor replaced.",
+ "summary": "Ep 9 settled at medium on a fan scan: its manga beats (Erika at Fei Yan's grave, Yasaka's pistol, the magatama's history, Erika's mercy) are all in chapter 254 of Coamix's digital index (mangahot), the numbering N35 rules, from the chapter's p.10 to its last page, p.22, matched to the licensor's synopsis and TheTVDB's overview; START and END 254 stand. The anime's telling makes the magatama a Nahash treasure, so the chapter gives the scene, not the words. The scan runs five above the mangahot index; Coamix's Zenon reader numbers the same chapters one lower (search-result titles, not read), a question for Sean's ruling, and the official check (Zenon's 慈悲深き幼心, its pp.10 and 19) is on the run sheet.",
  "lists": [
   {
    "episode": 9,
    "sentence": "≈254 (vol 22 — Yasaka before Fei Yan's grave, Erika's mercy and the magatama's history; the episode's other half, Guise's burn marks and the Nahash, is anime-original)",
    "question": "Which chapter or chapters does this episode adapt? The sentence gives only an approximate '≈254 (vol 22 ...)' and the note says '≈246-254 reached over the never-adapted 190-243'.",
-   "answer": "could_not_settle",
-   "finding": "The COAMIX synopsis of ep 9 shows the episode's events (the burn marks on Guise, Erika praying at Fei Yan's grave, Yasaka stepping forward to ask forgiveness, Erika telling the magatama's history, the Nahash closing in) and names no chapter; ja-WP's Yasaka entry places the manga's grave scene after Kenshiro tells him of his Hokuto blood (cited 原作22巻245話) and after the duel he loses, but gives no chapter for the grave scene itself; Coamix's chapter index gives only titles for the closing stretch (251 勾玉の思い, 252 死を賭した願い, 253 桜下の語らい, 254 慈悲深き幼心), and a title is not a chapter summary. Kinds tried: the licensor's episode pages, the publisher's digital index (titles and per-chapter banner images, which show a figure and no scene), ja-WP's article (wikitext via the API), MangaDex's API (no English chapters for the original manga), hokuto.fandom (live host refused; its archived Yasaka page is a stub with no biography), and four web searches for chapter-by-chapter reviews in Japanese and English (none found). What is not established: which chapter or chapters of 246-255 hold the grave scene, Erika's mercy and the magatama's history, and how much of each.",
-   "confidence": null,
+   "answer": "settled",
+   "finding": "A fan scan on Weeb Central (Souten Scans), identified by its chapter titles against Coamix's digital index (mangahot) (scan 'Chapter 259: The Merciful Heart of the Child!!' = mangahot 254 慈悲深き幼心; the scan runs five above that index at 249, 253 and 254), shows the chapter's pp.1-9 as the voyage back to Shanghai and the port, and from p.10 (its lower two-thirds) to its last page, p.22, the cemetery: Erika's flowers at the grave, Yasaka's pistol, the magatama at his chest, Erika's telling of its history (a sacred treasure lost from the Temple with the Ten Lost Tribes, sought by Hitler), and her asking only a prayer for Fei-yan. I matched those pages to the episode's beats in the COAMIX synopsis and TheTVDB's overview, which tells the same jewel as a Nahash treasure listed in the Book of Hope and wanted by the Germans: the chapter gives the scene, not the anime's words. The chapter placement rests on the fan scan alone (medium); the scan was not calibrated on a list held at high confidence; the three title pages are a check inside this list.",
+   "confidence": "medium",
    "sources": [
     {
      "url": "https://souten-regenesis.com/story/662.html",
      "quote": "第9話 赦す者 … 拳志郎と葉親子とヤサカは、ギーズの体に残った「焼け焦げたような痕」から、とどめを刺した何者かの存在に行き当たり、ひとつの答えにたどり着く。教会近くの小高い丘では、飛燕の墓前でエリカが手を合わせていた。許しを請うべくエリカの前に進み出るヤサカ。エリカはヤサカの胸元に光る勾玉を目にし、勾玉に秘められた驚きの来歴を語る。拳志郎の周囲では、にわかにナハシュの民の存在感が色濃くなっていく――。",
-     "shows": "the episode's events only: the Guise burn-mark deduction, the grave scene with Yasaka asking Erika's forgiveness, Erika telling the magatama's history, the Nahash; no chapter named",
-     "lineage": "COAMIX (the licensor's official site), plain fetch of the episode page; the old URL /story/662 without .html now answers 404, the index links /story/662.html"
+     "shows": "the episode's events only (no chapter named): Guise's burn marks, Erika praying at Fei Yan's grave, Yasaka stepping forward to ask her forgiveness, Erika seeing the magatama at his chest and telling its history, the Nahash closing in; it names no ship and no port",
+     "lineage": "COAMIX (the licensor's official site), plain fetch of the episode page (read in the first pass, not fetched again; the second reader matched the quote on the page, w6-scan-5.md)"
     },
     {
-     "url": "https://ja.wikipedia.org/wiki/%E8%92%BC%E5%A4%A9%E3%81%AE%E6%8B%B3",
-     "quote": "北斗に対する怨念が自分を本能的に奮い立たせていると思っていたが<ref>原作22巻245話</ref>天授の儀を終えた拳志郎から、自身もまた北斗の血を継ぐ者であることを教えられるが、それでもなお拳志郎への勝負を挑む。敗北するが、飛燕との約束を遵守する拳志郎は命を取らず、上海へ共に連れて行った。 : 飛燕の墓前でエリカと会い、葉から借り受けた拳銃を渡しエリカの裁きを受けようとするが撃たれることはなく、一応の赦しを得た。",
-     "shows": "the manga's grave scene (Yasaka hands Erika a pistol for her judgment and is not shot) comes after his defeat by Kenshiro, which comes after a beat cited to vol 22 ch 245; the grave scene itself carries no chapter citation, and the article does not mention the magatama at all (0 occurrences of 勾玉)",
-     "lineage": "Japanese Wikipedia editors, wikitext read through the MediaWiki API (action=parse)"
+     "url": "https://thetvdb.com/series/fist-of-the-blue-sky/episodes/6691531",
+     "quote": "At Liu Fei Yan's funeral Yasaka offers Erika a gun to kill him in retaliation for the death of Fei Yan, but she refuses. She reveals that the North Star jewel he holds was a secret treasure of the Nahash people. It is listed in the Book of Hope and wanted by the Germans. Yasaka tells the Qing Ban group about the Nahash who created the Heaven Dipper Sacred Yin Fist which killed Fei Yan",
+     "shows": "the episode's events in order, scene by scene (page header '蒼天の拳 - 赦す者', 'Season 2 / Episode 9', 'Originally Aired May 28, 2018'): the burn-mark deduction, the port, the weapons delivery, the gun offered and refused, the jewel told as a Nahash treasure sought by the Germans, the Nahash and Heaven Dipper Sacred Yin Fist, the attack; names no chapter. Its port scene is Tian Xue-Fang and the army (the second reader's reading, w6-scan-5.md), not the chapter's arrival in Shanghai",
+     "lineage": "TheTVDB contributors' English episode overview (a second, independent episode-side page), plain fetch after its robots file, read first and alone (User-agent: *; no Anthropic agent; /series/ allowed); the second reader matched the quote on the page"
+    },
+    {
+     "url": "https://www.thetvdb.com/series/fist-of-the-blue-sky/episodes/6691530",
+     "quote": "Yasaka also wants to apologise to Erika … they return together.",
+     "shows": "a lead, not a placement: TheTVDB's episode 8 overview tells Yasaka wanting to apologise to Erika, so the request scene of the scan's 'Chapter 257' (mangahot 252 by inference) reads as episode 8's, not episode 9's; names no chapter",
+     "lineage": "TheTVDB contributors' English episode overview, the same lineage as the episode 9 overview above (one lineage, so it settles nothing alone); read by the second reader (w6-scan-5.md, plain fetch after the robots file), the quote as that reader gives it, not fetched again for this revision; the address is from a web-search result list (id 6691530, the one before episode 9's 6691531), not read against the page by me"
     },
     {
      "url": "https://mangahot.jp/site/works/b_R0002",
-     "quote": "246.北斗の末裔!!の巻 … 250.憤怒の一撃!!の巻 251.勾玉の思い!!の巻 252.死を賭した願い!!の巻 253.桜下の語らい!!の巻 254.慈悲深き幼心!!の巻 (完結)255.第62代北斗神拳伝承者!!の巻",
-     "shows": "the publisher's chapter numbers and titles for the closing stretch; titles only, no chapter text, so no scene is placed in a chapter by this page",
-     "lineage": "Coamix's own digital index (マンガほっと, ©Coamix), plain fetch"
+     "quote": "249.西斗のけじめ!!の巻 … 252.死を賭した願い!!の巻 253.桜下の語らい!!の巻 254.慈悲深き幼心!!の巻 (完結)255.第62代北斗神拳伝承者!!の巻",
+     "shows": "Coamix's digital index (mangahot), the numbering our stored positions follow (N35): its numbers and titles are the key that identifies the scan's chapters (titles only, no chapter text)",
+     "lineage": "Coamix's own digital index (マンガほっと, ©Coamix), plain fetch (first pass; the second reader fetched it again)"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYVKK63WK9AW9SPTWDW4Z",
+     "quote": "scan p.2: \"Chapter 259: The Merciful Heart of the Child!!\"; scan p.23: \"Chapter 259 by Souten Scans\"",
+     "shows": "the scan's 'Chapter 259' is Coamix's digital index (mangahot) 254 慈悲深き幼心 (title match). Weeb Central's Souten no Ken (series 01J76XY8D36YQ3CRM7FH5SDZ8A, 'Souten no Ken', 2001, Buronson / Hara Tetsuo; the original manga, not ReGenesis) lists 260 chapters; its 254 ('Integrity of Seito!!' = mangahot 249 西斗のけじめ), 258 ('Conversation Under the Cherry Blossoms!!' = mangahot 253 桜下の語らい) and 259 carry the mangahot titles five numbers lower, so the scan runs five above the mangahot index from 249 to 254 (the second reader read the same at scan 260 = mangahot 255 第62代北斗神拳伝承者, w6-scan-5.md). Scan p.1 of 253 and 254 is a group notice page; scan p.23 a credits page. The scan's titles check the titles, not the numbers",
+     "lineage": "fan scan: Souten Scans (its credits page: scans Drax, translator Akromata, hokutonogun.com), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool (wcget.py, list fist-regenesis-9: plain client name, robots files of both hosts read first and alone by the tool, 11 s between requests); each image viewed, then deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYVKK63WK9AW9SPTWDW4Z",
+     "quote": "scan p.9 (folio 134): \"Ye told me ... about your mother\"; scan p.10: \"...take us straight to Erika!\"; scan p.15 (folio 140): Yasaka holds out a pistol to Erika at the grave; scan p.19 (folio 144): \"It's a very secret and sacred treasure\" / \"The stone, along with the Ten Lost Tribes of Israel, disappeared from the Temple a long time ago\" / \"And Hitler... is looking for the jewel\"; scan p.20: \"...please say a prayer for Fei-yan. That's all I ask\"",
+     "shows": "mangahot 254, scan pp.2-3, 7, 9-11, 15, 17, 19-23 read (13 of the scan's 23 files; scan p.1 and pp.4-6, 8, 12-14, 16, 18 not read; the shared tool's log for the list holds exactly those 13). Scan p.2 is the chapter's title page (p.1) and scan p.3 a two-page spread (pp.2-3), so from scan p.4 the scan page is the chapter page: the chapter has 22 pages (the scan's folios 126-147; chapter page = folio - 125; the book the scan was made from is not named on the pages read). pp.1-9 (scan pp.2-9): the ship back to Shanghai and a long-haired woman meeting Kenshiro at the port ('Ye told me ... about your mother'; p.9 is wholly the port). p.10: its top third the port ('take us straight to Erika!'), its lower two-thirds the cemetery. From p.10 to the last page p.22 (folio 147, a wordless view of the cemetery): Erika lays flowers at a grave (p.11), Yasaka approaches and holds out a pistol (p.15), bares the magatama at his chest and Erika sees it (p.17), Erika tells its history (p.19), asks him only to pray for Fei-yan (p.20), he prays (p.21)",
+     "lineage": "fan scan: Souten Scans (its credits page: scans Drax, translator Akromata, hokutonogun.com), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool (wcget.py, list fist-regenesis-9: plain client name, robots files of both hosts read first and alone by the tool, 11 s between requests); each image viewed, then deleted; the second reader read scan pp.2, 3, 9, 10, 15, 19 and 22 again and they hold (w6-scan-5.md)"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYVKK1GYGQ4XS98Y57F31",
+     "quote": "scan p.2: \"Chapter 257: A Hundred Flowers Blossom!!\"; scan p.4: \"...and allow me to see Erika?\" / \"...I must beg her forgiveness\" / \"...then I don't deserve to live!\"",
+     "shows": "the scan's 'Chapter 257' (7 files; scan pp.2 and 4 read) shows Yasaka asking Kenshiro to let him see Erika and beg her forgiveness at the risk of his life; its title matches no title of Coamix's digital index (mangahot) 249-255, so its mangahot number is not established by title (by the five-above pattern and by events it would be mangahot 252 死を賭した願い, an inference). The scene is placed in ep 9 by no episode source read; TheTVDB's episode 8 overview tells it as episode 8's (the source above, a lead)",
+     "lineage": "fan scan: Souten Scans (its credits page: scans Drax, translator Akromata, hokutonogun.com), weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool (wcget.py, list fist-regenesis-9: plain client name, robots files of both hosts read first and alone by the tool, 11 s between requests); each image viewed, then deleted"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E8%92%BC%E5%A4%A9%E3%81%AE%E6%8B%B3",
+     "quote": "北斗に対する怨念が自分を本能的に奮い立たせていると思っていたが<ref>原作22巻245話</ref>天授の儀を終えた拳志郎から、自身もまた北斗の血を継ぐ者であることを教えられるが、それでもなお拳志郎への勝負を挑む。敗北するが、飛燕との約束を遵守する拳志郎は命を取らず、上海へ共に連れて行った。 … 飛燕の墓前でエリカと会い、葉から借り受けた拳銃を渡しエリカの裁きを受けようとするが撃たれることはなく、一応の赦しを得た。",
+     "shows": "two passages of the Yasaka entry, joined here by the ellipsis: the manga's grave scene (the pistol, Erika's judgment, forgiveness) follows Yasaka's defeat; names no chapter for it; agrees in events with the scan's mangahot 254. Its ref 原作22巻245話 sits on the Hokuto-blood passage, which is mangahot 246 北斗の末裔, so ja-WP's count fits the Zenon reader's numbering, one lower (the second reader's reading, w6-scan-5.md)",
+     "lineage": "Japanese Wikipedia editors, wikitext through the MediaWiki API (first pass)"
     }
    ],
-   "sentence_after": null,
-   "reading": null,
+   "sentence_after": "254 (p.10-22: Erika at Fei Yan's grave, Yasaka's pistol, the magatama's history, Erika's mercy; the chapter gives the scene, the anime's words make the magatama a Nahash treasure; the rest of the episode, Guise's burn marks and the Nahash, is anime-original)",
+   "reading": {
+    "episode": 9,
+    "sentence": "254 (p.10-22: Erika at Fei Yan's grave, Yasaka's pistol, the magatama's history, Erika's mercy; the chapter gives the scene, the anime's words make the magatama a Nahash treasure; the rest of the episode, Guise's burn marks and the Nahash, is anime-original)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 254,
+      "extent": "partially_adapted",
+      "pages_from": 10,
+      "pages_to": 22,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "Coamix's digital index (mangahot) 254, the cemetery stretch: from p.10 (its lower two-thirds; its top third is the port) to the chapter's last page, p.22 (the scan's folios 135-147; the book the scan was made from is not named on the pages read); pp.1-9, the voyage back to Shanghai and the port, are placed in ep 9 by no episode source read and named in no other episode's sentence; the chapter is identified by its title on the scan ('Chapter 259' in the scan's numbering, five above the mangahot index); fan scan only",
+      "read_from": "254 (p.10-22: Erika at Fei Yan's grave, Yasaka's pistol, the magatama's history, Erika's mercy; the chapter gives the scene, the anime's words make the magatama a Nahash treasure; the rest of the episode, Guise's burn marks and the Nahash, is anime-original)"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "START 254 and END 254 stand (old 254/254, new 254/254), in Coamix's digital index (mangahot), the numbering N35 rules. pages_from 10 rests on the episode sources being silent about the ship and the port: the COAMIX synopsis opens on Kenshiro, the Ye father and daughter and Yasaka working out Guise's burn marks (the same group as the chapter's p.9) and names no ship or port; TheTVDB's port scene is Tian Xue-Fang and the army (the second reader's reading), not the chapter's arrival; so pp.1-9 are placed by no episode source read, and only the episode itself would place them. The request scene of the scan's 'Chapter 257' (mangahot 252 by inference) is placed in ep 9 by no episode source read; TheTVDB's episode 8 line tells it as episode 8's, a lead in the same lineage as the episode 9 overview. Mine: the stored '≈' and the note's '≈246-254' were written when no chapter text had been read; the pages put the episode's manga beats inside one chapter, 254."
+   },
    "repairs": [],
    "could_not_reach": [
     {
-     "before": "https://mangahot.jp/site/works/b_R0002",
-     "refused": "https://hokuto.fandom.com/robots.txt",
-     "would_show": "the fan wiki's character and arc pages, the one wiki that might name chapters for the closing Yasaka-Erika scenes; it has no per-chapter pages for Souten no Ken in the Internet Archive's URL list, and the archived Yasaka page (web.archive.org, captured 2026-02-10) is a stub with no biography, so nothing from it is used"
+     "before": "https://weebcentral.com/chapters/01J76XYVKK63WK9AW9SPTWDW4Z (the fan scan read, scan p.10)",
+     "refused": "https://comic-zenon.com/episode/2550912964933788375 (Coamix's Zenon reader, its 252 桜下の語らい = mangahot 253), then the next episode, 慈悲深き幼心 (Zenon 253 by search-result titles); needs: Sean's browser (a GigaViewer reader, never read or probed by an agent)",
+     "would_show": "慈悲深き幼心, p.10 of the chapter: the cemetery should open on that page's lower two-thirds, after the port; the official check that the grave scene begins at p.10. The chapter's own header also settles the numbering question in flags_for_sean: the number Zenon prints on 慈悲深き幼心 (253 by the search-result titles; 254 in the mangahot index)"
+    },
+    {
+     "before": "https://weebcentral.com/chapters/01J76XYVKK63WK9AW9SPTWDW4Z (the fan scan read, scan p.19)",
+     "refused": "https://comic-zenon.com/episode/2550912964933788375 (Coamix's Zenon reader, its 252 桜下の語らい = mangahot 253), then the next episode, 慈悲深き幼心; needs: Sean's browser (a GigaViewer reader, never read or probed by an agent)",
+     "would_show": "慈悲深き幼心, p.19 of the chapter: Erika telling Yasaka the magatama's history (the Temple, the Ten Lost Tribes, Hitler); the official check of the scene and of the magatama flag's wording"
+    },
+    {
+     "before": "https://weebcentral.com/chapters/01J76XYVKK1GYGQ4XS98Y57F31 (the scan's 'Chapter 257', p.4)",
+     "refused": "https://comic-zenon.com/episode/2550912964933788364 (Coamix's Zenon reader, its 250 勾玉の思い = mangahot 251), then the episodes after it; needs: Sean's browser (a GigaViewer reader, never read or probed by an agent)",
+     "would_show": "the page where Yasaka asks Kenshiro to let him see Erika and beg her forgiveness (the scan's p.4 of its 'Chapter 257'): which chapter holds it (mangahot 252 死を賭した願い by inference); needed only if ep 9 is found to show that request"
     }
    ],
-   "for_sean": "What would settle it is the chapters themselves: vol 22 of 蒼天の拳 (BUNCH COMICS, or the 2025 マンガほっと daily run of chs 246-255) read for where Erika stands at Fei Yan's grave, where Yasaka offers the pistol, and where the magatama's history is told. The titles suggest 252 死を賭した願い (the pistol) and 254 慈悲深き幼心 (Erika's mercy), and the banner of ch 251 勾玉の思い shows a crowned woman, not Erika, which may mean the manga tells the magatama's history in another frame than the anime's; these are leads from titles and an image, not findings. A person could look in the マンガほっと app (Coamix) at chs 251-254, about 80 pages."
+   "for_sean": null
   }
  ],
  "flags_for_sean": [
-  "Ep 9 stored sentence (≈254, with 'the magatama's history' named as source content): a web-search summary of the anime's own episode guides frames the magatama as 北極星の勾玉, the Nahash people's treasure, which the manga (no Nahash in chs 1-255, per the series' T6 ruling) cannot carry; whether Erika's magatama story in ep 9 is the manga's or the anime's Nahash version is not established by any page read here and should be checked with the chapters (a lead from a search summary, cross-check only)."
+  "fan scan only: fist-of-the-blue-sky-regenesis ep 9, the placement of the grave scene in Coamix's digital index (mangahot) 254 (p.10 to its last page) rests on one Weeb Central scan (Souten Scans), 13 of the scan's 23 files read, identified by chapter title; not calibrated on a list held at high confidence (the three title pages are a check inside this list); the second check is Zenon's 慈悲深き幼心 pp.10 and 19 (run sheet) or the printed volume itself.",
+  "Numbering (fist-of-the-blue-sky-regenesis ep 9, the second reader's point 1): Coamix's Zenon reader numbers the same chapters one lower (慈悲深き幼心 = 253, 桜下の語らい = 252, 勾玉の思い = 250, 北斗の末裔 = 245; search-result titles, not read) and ja-WP's 22巻245話 fits that count; the scan's titles check the titles, not the numbers, and the run sheet's first entry would show Zenon's number; which edition our numbers follow is Sean's ruling (N35 says the mangahot index)",
+  "Ep 9 magatama (the first pass's flag, now read): mangahot 254, p.19 of the chapter, has Erika tell Yasaka the magatama's history at the grave (a secret, sacred treasure lost from the Temple with the Ten Lost Tribes of Israel, sought by Hitler); TheTVDB's ep 9 overview has her call it a treasure of the Nahash people listed in the Book of Hope and wanted by the Germans. Same scene and moment, the anime's Nahash framing: the sentence says the chapter gives the scene, the anime's words make the magatama a Nahash treasure.",
+  "Ep 9's stored rearranged note (no ask forces a repair; not a repair field): its '≈254' and '≈246-254' can lose the '≈' at 254, which the pages now place in the mangahot index; the note's 246 end is not read here.",
+  "Ep 9, episode side: the chapter's pp.1-9 (the ship back to Shanghai, the meeting at the port) and Yasaka's request to Kenshiro to see Erika (the scan's 'Chapter 257', mangahot 252 by inference) are placed in ep 9 by no episode source read; TheTVDB's episode 8 overview ('Yasaka also wants to apologise to Erika … they return together.') is a lead that the request is episode 8's, one lineage with the episode 9 overview. Only the episode itself settles either, and the sentence claims neither.",
+  "N35 (supports the ruling, no change): Weeb Central's scan numbers Souten no Ken in 260 units; its 254, 258 and 259 carry the mangahot titles of 249, 253 and 254 (the second reader adds 260 = 255), so the scan runs five above Coamix's digital index (mangahot) by 249, consistent with the ruled 255 chapters. Where the five extra units arise was not read.",
+  "hokuto.fandom.com (first pass): its robots file answered a challenge (Cloudflare 'Just a moment...'; before: https://mangahot.jp/site/works/b_R0002, refused: https://hokuto.fandom.com/robots.txt). The wiki has no per-chapter Souten no Ken pages in the Internet Archive's URL list, and the archived Yasaka page (web.archive.org, captured 2026-02-10) is a stub with no biography; nothing from the wiki is used.",
+  "Process: the first two page images of the first pass (scan 253 and 254, p.1) were the group's notice page, four more (scan 255, 256, 258, 260 p.2) wordless vignettes and two (scan 258, 259 p.23) credits pages; 29 of the 40 images were used in all (list fist-regenesis-9), and the pages folder is empty. This revision fetched no page and no image. The second reader's report (w6-scan-5.md) records one robots probe of comic-zenon.com it should not have made, nothing from it used."
  ]
 }

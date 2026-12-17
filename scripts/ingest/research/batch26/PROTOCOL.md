@@ -233,6 +233,14 @@ an archived copy. Everything else in their fetch rule stands.
     pages would settle it. `wcget.py` counts it. A sweep that serves several lists of one series at once (the first
     story page of every chapter in a stretch, read together against the episodes' beats) is counted across those
     lists and its number is given in the brief: ranking-of-kings 11, 18, 19 and 20 had 80 between the four.
+  - *`whole` on a scan is earned by paging through.* A chapter's two ends and spot pages earn "from … through …"
+    at most. Of the four chapters this trial first read at both ends and then read through, two were not whole
+    (orange 21: its opening pages are another episode's; btooom 49: its closing flashback is not in the anime) and
+    two were (we-never-learn 54 and 56). So a chapter the verdict newly calls whole is paged through, its pages
+    counted apart from the 40 (at most five such chapters a list); a chapter stored as whole before the batch and
+    not the question keeps its row with the note "as stored; pages N read, not paged through". Paging through shows
+    what the chapter holds; that the episode shows all of it still rests on the episode's sources, and a page no
+    summary places is "placed by no summary, none says cut", never "cut".
   - *A sweep before a hunt.* Where two or more neighboring lists of one series are open and no source gives a
     chapter's content, the first story page of every chapter in the stretch is read in one paced run and each
     chapter placed against the episodes' beats, before any single boundary is hunted page by page: three passes
