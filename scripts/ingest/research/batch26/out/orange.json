@@ -1,38 +1,44 @@
 {
  "series_id": "orange",
- "summary": "Settled at medium: LETTER 21 is whole in ep 13. A fan scan on Weeb Central shows the chapter opening on the morning before its February 14th letter page and closing that same day on Suwa's 'one more dream' line; the licensor's synopses and en-WP place that whole day in ep 13. Calibration lined up: the site's 'Letter 22' is the final chapter (title page 'his last day', last story page «End»), and its 'Letter 20' closes on ep 12's last beat. The chapter side rests on the fan scan alone.",
+ "summary": "Settled at medium, fan scan only: LETTER 21 is most of the chapter in ep 13, not whole. The scan, read through, matches pp.4-34 beat by beat to the ep 13 summaries, while p.3 (an undated locker greeting) and pp.35-37 (Suwa's after-scene, ending on 'we'll know for sure tomorrow') are named by no episode source. The numbering check was inside this list (LETTER 21's printed 'LETTER 21' spread; Letters 20 and 22 identified by the site's label and content), not a calibration against a list held at high confidence; ch 22 is kept as stored.",
  "lists": [
   {
    "episode": 13,
    "sentence": "21-22 (ch 21 = the Valentine's Day chapter, from its opening letter page; ch 22 = LAST LETTER, complete, through the time capsule burial)",
    "question": "Does ep 13 adapt ch 21 whole (its opening letter page being the chapter's first page), or only from that page on (a part)? The entry says 'ch 21 = the Valentine's Day chapter, from its opening letter page' and, by contrast, 'ch 22 = LAST LETTER, complete'.",
    "answer": "settled",
-   "finding": "A fan scan read on Weeb Central (chapter side: fan scan only) shows LETTER 21 opening, after its title spread, on a morning greeting at the shoe lockers and then the letter page headed February 14th, and closing on the same day with Suwa's 'one more dream' line and 'we'll know for sure tomorrow'; LETTER 20's last page is ep 12's last beat, and LETTER 22 opens on Kakeru's last day. The licensor's synopses and en-WP show ep 13 opening on Valentine's Day and running through the next day to the burial, so the whole chapter falls inside ep 13's events, which I matched myself from the scan's pages against the two episode summaries. The chapter's middle (scan pp.5-35) was not read, and whether the episode shows the opening locker greeting is not established.",
+   "finding": "A fan scan read through on Weeb Central (scan pp.1-38; chapter side: fan scan only) shows LETTER 21 as p.3, an undated locker greeting; p.4, the letter page dated February 14th; pp.4-34, the chocolates, three missed chances, the Ueda collision, the getabako confrontation, the embrace and the friends' cheer; and pp.35-37, Suwa's after-scene with the friends ending on 'we'll know for sure tomorrow'. I matched pp.4-34 beat by beat, in order, to en-WP's and the licensor's ep 13 summaries (ep 12 ends on LETTER 20's last page), but no episode source names p.3 or pp.35-37, so those stretches are unplaced and 21 reads as most of the chapter, not whole. Ch 22 is kept as stored on its pages 1 and 51 of 51 read; its closing coda after the burial (p.51, «End») is placed in the episode by no source.",
    "confidence": "medium",
    "sources": [
     {
      "url": "https://weebcentral.com/chapters/01J76XZ0MZ2ASCN2B7K38W331N",
-     "quote": "p.3: \"KAKERU... GOOD MORNING!\" / \"MORNING!\" (at the shoe lockers). p.4: \"February 14th • The day before Kakeru passed away. • We made Valentine's Day chocolates in Home Ec.\"",
-     "shows": "LETTER 21's opening, scan pp.1-4 of 38 (the scan's own numbering): p.1 a wordless title spread lettered 'orange LETTER 21'; p.2 a blank page with the 'orange' logo; p.3 the first story page, a morning greeting between Naho and Kakeru at the shoe lockers (the page carries no date); p.4 the letter page headed February 14th, then the Home Ec chocolate-making. The chapter's story opens on the morning of the day the letter page dates, not before it.",
-     "lineage": "fan scan: uploader not shown on the reader page or the pages read, weebcentral.com, read 2026-12-16 (plain fetch, client 'mangamapper-research/1.0', 31 s between requests; images from official.lowee.us, its robots file read first and alone; each image viewed, then deleted)"
+     "quote": "p.1: \"orange LETTER 21\" (printed on the title spread). p.3: \"KAKERU... GOOD MORNING!\" / \"MORNING!\" p.4: \"February 14th • The day before Kakeru passed away. • We made Valentine's Day chocolates in Home Ec.\"",
+     "shows": "LETTER 21's opening, scan pp.1-4 of 38 (the scan's own numbering). The chapter's number is printed on p.1, the title spread ('orange LETTER 21'). p.2 is a blank page with the 'orange' logo. p.3, the first story page, is an undated locker greeting between Naho and Kakeru. p.4 is the letter page dated February 14th, followed by the Home Ec chocolate-making.",
+     "lineage": "fan scan: uploader not shown, weebcentral.com (images on official.lowee.us), read 2026-12-16; the series page says 'Official Translation: Yes'. No credit page among LETTER 21's 38 images; the images' embedded metadata was not inspected. Plain fetch, client 'mangamapper-research/1.0', no Referer, 31 s between requests to either host, robots files of both hosts read first and alone; each image viewed, then deleted"
     },
     {
      "url": "https://weebcentral.com/chapters/01J76XZ0MZ2ASCN2B7K38W331N",
-     "quote": "p.36: \"MORE IMPORTANTLY, I HAVE ONE MORE DREAM I NEED TO MAKE COME TRUE!\" ... \"SHE DIDN'T EVEN MAKE ME CHOCOLATE.\" p.37: \"TOMORROW... WE'LL KNOW FOR SURE TOMORROW.\"",
-     "shows": "LETTER 21's close, scan pp.36-38 of 38: p.36 Suwa in the classroom with Takako, Azusa and Hagita, the 'one more dream' line, still on Valentine's Day (the chocolate); p.37 Hagita and Suwa, 'we'll know for sure tomorrow', with closing captions on a world split off from the one the letters came from; p.38 a wordless vignette of the six friends. The chapter closes on Valentine's Day, the day before the next chapter's. Pages 5-35 were not read.",
-     "lineage": "fan scan: uploader not shown on the reader page or the pages read, weebcentral.com, read 2026-12-16 (plain fetch, client 'mangamapper-research/1.0', 31 s between requests; images from official.lowee.us, its robots file read first and alone; each image viewed, then deleted)"
+     "quote": "p.9: \"I WON'T GO OUT WITH ANYONE. ... NOT EVEN YOU, NAHO.\" p.14: \"WATCH WHERE YOU'RE WALKING!\" / \"UEDA-SENPAI...!\" p.20: \"YOU'VE BEEN AVOIDING ME... HAVEN'T YOU?\" / \"BECAUSE I HURT YOU, NAHO... ON NEW YEAR'S EVE.\" p.32: \"THE ONES YOU'RE HOLDING BEHIND YOUR BACK.\" p.34: \"THATTA BOY!!\"",
+     "shows": "LETTER 21's middle, scan pp.5-34, read through; the stretches below are each matched by me to the episode sources' beats, in the same order. pp.4-11: the chocolates, the letter's three missed chances (after Home Ec; after break, Kakeru with a first-year's chocolates; after 5th period at the vending machines), and the letter's close ('Change the future. Good luck.') = en-WP 'After missing three chances to deliver the box of chocolates at school' / licensor 'バレンタインデーのチョコを翔に渡せずにいる菜穂'. pp.12-16: Naho runs after Kakeru, bumps Ueda-senpai, the box is dropped and crushed ('I GUESS THEY'RE TRASH NOW') = en-WP 'her fourth and final chance is ruined when she drops the box of chocolates after bumping into Ueda'. pp.17-22: the note in his shoe locker, 'you've been avoiding me', New Year's Eve, her apology = en-WP 'Naho meets with Kakeru by his getabako, where she confronts him for avoiding her ... apologizes again' / licensor '大晦日の出来事以来、菜穂と距離を置こうとする翔'. pp.23-30: 'because I'm weak ... I pushed you away', 'I want to go out with you ... to make you happy', the embrace = en-WP 'He admits that he was keeping his distance ... She expresses a desire to date him in order to keep him happy ... After they embrace'. pp.31-34: he asks for the chocolates behind her back; the four friends at the window cheer = en-WP 'Kakeru asks Naho to give him the box of chocolates that was behind her back, while Suwa, Takako, Hagita and Azusa cheer from the sidelines'.",
+     "lineage": "fan scan: uploader not shown, weebcentral.com (images on official.lowee.us), read 2026-12-16; the series page says 'Official Translation: Yes'. No credit page among LETTER 21's 38 images; the images' embedded metadata was not inspected. Plain fetch, client 'mangamapper-research/1.0', no Referer, 31 s between requests to either host, robots files of both hosts read first and alone; each image viewed, then deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ0MZ2ASCN2B7K38W331N",
+     "quote": "p.35: \"ARE YOU REALLY OKAY?\" p.36: \"MORE IMPORTANTLY, I HAVE ONE MORE DREAM I NEED TO MAKE COME TRUE!\" p.37: \"TOMORROW... WE'LL KNOW FOR SURE TOMORROW.\"",
+     "shows": "LETTER 21's close, scan pp.35-38: pp.35-37 are Suwa's after-scene with Takako, Azusa and Hagita (p.35 'are you really okay?'; p.36 Suwa's 'one more dream' line; p.37, the last story page, 'we'll know for sure tomorrow' and captions on a world split off from the one the letters came from). p.38 is a wordless vignette of the six. No episode source names this after-scene: en-WP goes from the cheer to 'The next day'. Unplaced.",
+     "lineage": "fan scan: uploader not shown, weebcentral.com (images on official.lowee.us), read 2026-12-16; the series page says 'Official Translation: Yes'. No credit page among LETTER 21's 38 images; the images' embedded metadata was not inspected. Plain fetch, client 'mangamapper-research/1.0', no Referer, 31 s between requests to either host, robots files of both hosts read first and alone; each image viewed, then deleted"
     },
     {
      "url": "https://weebcentral.com/chapters/01J76XZ0MZCMR2RQ5HNE8P7KBG",
      "quote": "\"VALENTINE'S DAY... JUST WAIT! PLEASE! WAIT FOR IT!\" / \"I DON'T CARE IF I MESS UP. OR IF HE HATES ME. I JUST DON'T WANT TO LOSE... KAKERU.\"",
-     "shows": "LETTER 20's last page, scan p.33 of 33: Naho calling after Kakeru to wait for Valentine's Day. This is the beat en-WP gives as ep 12's last ('Naho urges Kakeru to wait until Valentine's Day ... she will not lose him'), so LETTER 21 does not begin inside ep 12.",
-     "lineage": "fan scan: uploader not shown on the reader page or the pages read, weebcentral.com, read 2026-12-16 (plain fetch, client 'mangamapper-research/1.0', 31 s between requests; images from official.lowee.us, its robots file read first and alone; each image viewed, then deleted)"
+     "shows": "LETTER 20's last page, scan p.33 of 33. No chapter number is printed on it; identified by the site's label 'Letter 20' and by content. It is the beat en-WP gives as ep 12's last ('Naho urges Kakeru to wait until Valentine's Day'), so LETTER 21 does not begin inside ep 12.",
+     "lineage": "fan scan: uploader not shown, weebcentral.com (images on official.lowee.us), read 2026-12-16; the series page says 'Official Translation: Yes'. No credit page among LETTER 21's 38 images; the images' embedded metadata was not inspected. Plain fetch, client 'mangamapper-research/1.0', no Referer, 31 s between requests to either host, robots files of both hosts read first and alone; each image viewed, then deleted"
     },
     {
      "url": "https://weebcentral.com/chapters/01J76XZ0MZFV8KA9BV2S5PDTQT",
-     "quote": "p.1: \"HIS LAST DAY.\" / \"I WILL NOT LET THIS BE...\" p.51: \"NO MATTER HOW MANY TIMES IT TAKES... WE'LL SAVE YOU.\" «End»",
-     "shows": "CALIBRATION on the established chapter, LETTER 22 (LAST LETTER), scan pp.1, 51, 52, 53 of 53: p.1 the chapter's title page, the morning of Kakeru's last day at the shoe lockers; p.51 the series' last story page, adult Naho and Suwa walking on, marked «End»; p.52 a blank 'orange' logo page; p.53 a wordless colour spread of the six as students and as adults. The site's 'Letter 22' is the final chapter and opens on the day after Valentine's Day, as the official ep 13 synopsis ('翔の最後の日') and en-WP ('The next day') have it.",
-     "lineage": "fan scan: uploader not shown on the reader page or the pages read, weebcentral.com, read 2026-12-16 (plain fetch, client 'mangamapper-research/1.0', 31 s between requests; images from official.lowee.us, its robots file read first and alone; each image viewed, then deleted)"
+     "quote": "p.1: \"HIS LAST DAY.\" p.51: \"NO MATTER HOW MANY TIMES IT TAKES... WE'LL SAVE YOU.\" «End»",
+     "shows": "LETTER 22, scan pp.1 and 51 of its 51 story pages (pp.52-53, a blank logo page and a wordless spread, also seen). No chapter number is printed on p.1 (only the 'orange' logo); identified by the site's label 'Letter 22' and by content: the morning of Kakeru's last day, the day after Valentine's Day (en-WP ep 13 'The next day'). p.51 is a future-timeline coda after the burial (adult Naho and Suwa, «End»), which no episode source places in ep 13.",
+     "lineage": "fan scan: uploader not shown, weebcentral.com (images on official.lowee.us), read 2026-12-16; the series page says 'Official Translation: Yes'. No credit page among LETTER 21's 38 images; the images' embedded metadata was not inspected. Plain fetch, client 'mangamapper-research/1.0', no Referer, 31 s between requests to either host, robots files of both hosts read first and alone; each image viewed, then deleted"
     },
     {
      "url": "https://api.mangadex.org/manga/cffdc4f4-0cd9-409b-b88c-62aaf2882e07/aggregate",
@@ -43,7 +49,7 @@
     {
      "url": "https://ja.wikipedia.org/wiki/Orange_(高野苺の漫画)",
      "quote": "話数のカウント単位は「LETTER ○」。 ... 『月刊アクション』2015年6月号 - 2015年10月号 ... 話数 = 全22話（本編）",
-     "shows": "The numbering our rows use: chapters are 'LETTER n', 22 in the main story (N35), volume 5 collecting five monthly issues (18-22). Weeb Central's 'Letter 21' matched on three counts: its title spread is lettered 'LETTER 21', 'Letter 22' is the final chapter ending «End», and its x.5 entries (4.5, 8.5, 12.5, 17.5, 22.5) are extras outside the count.",
+     "shows": "The numbering our rows use: chapters are 'LETTER n', 22 in the main story (N35), volume 5 collecting five monthly issues (18-22). Weeb Central's 'Letter 21' prints 'LETTER 21' on its title spread; 'Letter 20' and 'Letter 22' print no number on the pages read and are identified by the site's label and content; the site's x.5 entries (4.5, 8.5, 12.5, 17.5, 22.5) are extras outside the count.",
      "lineage": "ja-WP, MediaWiki API (action=parse, wikitext)"
     },
     {
@@ -71,23 +77,23 @@
      "lineage": "WaniKani community book club (forum posts), read live through Discourse's topic JSON (/t/59837.json?print=true); the forum's robots file (User-agent: *) disallows /t/*/*.rss but not /t/<id>.json and names no Anthropic agent"
     }
    ],
-   "sentence_after": "21 (whole: the Valentine's Day chapter, opening on the morning before its Valentine's Day letter page and closing on Suwa's 'one more dream' line), 22 (LAST LETTER, complete, through the time capsule burial)",
+   "sentence_after": "21 (most: from its February letter page through the friends' cheer as Kakeru takes the chocolates), 22 (LAST LETTER, complete, through the time capsule burial)",
    "reading": {
     "episode": 13,
-    "sentence": "21 (whole: the Valentine's Day chapter, opening on the morning before its Valentine's Day letter page and closing on Suwa's 'one more dream' line), 22 (LAST LETTER, complete, through the time capsule burial)",
+    "sentence": "21 (most: from its February letter page through the friends' cheer as Kakeru takes the chocolates), 22 (LAST LETTER, complete, through the time capsule burial)",
     "outcome": "rows",
     "rows": [
      {
       "chapter": 21,
-      "extent": "whole",
+      "extent": "partially_adapted",
       "pages_from": null,
       "pages_to": null,
       "reshown": false,
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "whole: the scan shows the chapter opening and closing on Valentine's Day, between ep 12's last beat (LETTER 20's last page) and LETTER 22's next day, both inside ep 13; fan scan only",
-      "read_from": "21 (whole: the Valentine's Day chapter, opening on the morning before its Valentine's Day letter page and closing on Suwa's 'one more dream' line)"
+      "note": "most: scan pp.4-34 placed in ep 13 by my matching to en-WP and the licensor; p.3 (undated locker greeting) and pp.35-37 (Suwa's after-scene) unplaced, named by no episode source and by no other episode; pp.1, 2, 38 carry no story; scan page numbers, not printed ones; fan scan only",
+      "read_from": "21 (most: from its February letter page through the friends' cheer as Kakeru takes the chocolates)"
      },
      {
       "chapter": 22,
@@ -98,13 +104,13 @@
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "complete, as stored; not re-read in this pass beyond the calibration pages",
+      "note": "kept as stored ('complete'); scan pp.1 and 51 of 51 story pages read; the closing coda after the burial (p.51) is not placed in the episode by any source",
       "read_from": "22 (LAST LETTER, complete, through the time capsule burial)"
      }
     ],
     "left_out": [],
     "question": null,
-    "remark": "Mine: the stored 'from its opening letter page' reads as a part, but the letter page is the chapter's second story page, after one page of the same morning; the chapter is all one day and the episode owns that day, so 21 is whole. START 21 and END 22 stand."
+    "remark": "Mine: the unplaced stretches are four of the chapter's 35 story pages; nothing shows them in another episode (ep 12 ends on LETTER 20's last page, and ep 13 is the last), so watching ep 13 decides between 'most' and whole. START 21 and END 22 stand."
    },
    "repairs": [],
    "could_not_reach": [
@@ -124,28 +130,24 @@
      "would_show": "Random Curiosity's per-episode reviews. Its robots file names 'User-agent: ClaudeBot Disallow: /' and 'User-agent: anthropic-ai Disallow: /', a stop for that site, live or archived."
     },
     {
-     "before": "https://comic-action.com/robots.txt (first pass)",
-     "refused": "https://comic-action.com/episode/2550912965407070141",
-     "would_show": "Futabasha's webアクション chapter page: '公開終了しました' and a sign-in to buy. Not a challenge, so not an archive case; no chapter text there."
+     "before": "https://weebcentral.com/chapters/01J76XZ0MZ2ASCN2B7K38W331N (LETTER 21 read through on the fan scan)",
+     "refused": "Comic Action (Futabasha's reader; agents barred by Sean's ruling on GigaViewer readers) or the printed volume 5 (Futabasha, ISBN 978-4-575-84709-3; in English, Seven Seas' Orange: The Complete Collection 2)",
+     "would_show": "needs: Sean's browser or the book. The first pass's comic-action address (episode/2550912965407070141) is not tied to LETTER 21 and showed '公開終了しました' with a sign-in to buy, so it is no entry; a person needs LETTER 21 (第21話) as a paid chapter on Comic Action, or volume 5. Pages: the chapter's first story page and its last three story pages. Look for: the locker greeting directly before the letter page dated 2月14日, and Suwa's after-scene (夢がもう1つ) closing on 明日; this is the official second check of the fan scan."
     },
     {
-     "before": "https://weebcentral.com/chapters/01J76XZ0MZ2ASCN2B7K38W331N (LETTER 21 read on the fan scan)",
-     "refused": "https://comic-action.com/episode/2550912965407070141",
-     "would_show": "needs: Sean's browser. Futabasha's own reader (Comic Action; agents barred by Sean's ruling on GigaViewer readers; the first pass found this orange chapter page showing '公開終了しました' and a sign-in to buy; the chapter it is was not recorded, and the reader's episode list leads to 第21話). Page: LETTER 21's first story page. Look for: the morning greeting at the shoe lockers directly before the letter page dated 2月14日, the official second check of the fan scan's opening."
-    },
-    {
-     "before": "https://weebcentral.com/chapters/01J76XZ0MZ2ASCN2B7K38W331N (LETTER 21 read on the fan scan)",
-     "refused": "https://comic-action.com/episode/2550912965407070141",
-     "would_show": "needs: Sean's browser. Same reader, 第21話's last story page. Look for: Suwa's 夢がもう1つある line and the 明日 line closing the chapter on Valentine's Day, the official second check of the fan scan's close."
+     "before": "https://en.wikipedia.org/wiki/Orange_(manga) (ep 13 summary, read through the API)",
+     "refused": "orange episode 13 itself (a streaming service; address unidentified, needs sign-in)",
+     "would_show": "needs: Sean's browser. The episode, not a page: look for whether ep 13 shows the morning locker greeting before the Home Ec chocolates (LETTER 21 scan p.3) and Suwa's after-scene with the friends after Kakeru takes the chocolates (scan pp.35-37), and whether it shows LETTER 22's post-burial coda (scan p.51). If it shows p.3 and pp.35-37, 21 is whole."
     }
    ],
    "for_sean": null
   }
  ],
  "flags_for_sean": [
-  "fan scan only: orange ep 13, LETTER 21's extent rests on one Weeb Central scan (pages 1-4 and 36-38 of 38 read); a second check is an official copy (two run-sheet entries, Comic Action) or another group's scan.",
-  "Weeb Central's pages for orange are served from official.lowee.us, not scans.lastation.us as the survey and the brief say; I read that host's robots file first and alone ('User-agent: * / Crawl-delay: 10', no Anthropic agent) before any image. The host's name, the series page's 'Official Translation: Yes' and the English lettering suggest the pages may be a copy of a licensed English edition; no credit was on the pages I read, so this is not established.",
-  "LETTER 22 (no ask forces it): the scan's last story page (p.51) is a future-timeline coda after the burial (adult Naho and Suwa, «End»). en-WP's ep 13 summary ends on the time capsule burial; whether the episode shows the coda was not checked, so the stored 'complete, through the time capsule burial' is kept as stored.",
+  "fan scan only: orange ep 13, LETTER 21's extent rests on one Weeb Central scan, read through (38 of 38 images); the second check is an official copy (Comic Action's paid 第21話 or volume 5) or the episode itself (run sheet).",
+  "Weeb Central's orange pages are served from official.lowee.us, not scans.lastation.us as SCAN-SURVEY.md and the protocol say; both hosts' robots files were read first and alone ('User-agent: * / Crawl-delay: 10', no Anthropic agent). The protocol's line should name both hosts. The host's name, the series page's 'Official Translation: Yes' and the English lettering suggest a copy of a licensed English edition; no credit was on the pages, so not established.",
+  "LETTER 22 (no ask forces it): the scan's last story page (p.51) is a future-timeline coda after the burial; en-WP's and ja-WP's summaries end on the burial. Kept as stored ('complete'); whether ep 13 shows the coda is open (run sheet).",
+  "process (second read, point 8): the pages first read in this pass (21 pp.1-4, 36-38) were the ones the brief named (the first and last three); chapter 21 is now read through, so no part of this verdict rests on a choice of pages.",
   "Vol 4/5 boundary (no ask forces it): Futabasha's blurbs on k-manga give vol 4 = 『orange』第13話～第17話 and vol 5 = 第18話～最終話 (https://comic.k-manga.jp/title/73990/pv). That agrees with batch 20's ja-WP issue arithmetic (v5 = 18-22) against the fandom's v5 = 17-22. If the stored volume table carries the fandom split, ch 17 sits in the wrong volume.",
   "process: in this pass I read twelve page images of ch 21 from MangaDex's at-home endpoint without first reading api.mangadex.org/robots.txt, which says 'User-agent: *' / 'Disallow: /at-home/' (and the pages were a fan scan of a licensed manga). Nothing from them is used in this verdict, and the session removed the files.",
   "The orange fan wiki (orangetakanoichigo.fandom.com, 26 pages, read from the archive) has chapter pages for Letter 1 only and episode pages without chapter fields; its ep 13 plot is en-WP's text. It cannot be a second lineage for any orange chapter question."
