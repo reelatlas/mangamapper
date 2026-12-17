@@ -44,11 +44,11 @@ SECTIONS = [
     {
         "key": "W", "title": "Episodes to watch",
         "sub": "Two lists are open only because no page says what the episode itself shows",
-        "desc": "Any service I have will do; the address is the one the research found.",
+        "desc": "Both stream on Crunchyroll in the US (JustWatch, read 2026-12-17). Bandai Channel, the address the research found, plays only in Japan.",
         "items": [
             {
                 "title": "Kingdom, season 1, episode 16", "settles": "settles this list", "stored": "48, 96-100",
-                "where": "the whole episode (Bandai Channel needs a sign-in)", "url": "https://www.b-ch.com/titles/3313/016",
+                "where": "the whole episode, on Crunchyroll (Bandai Channel is locked to Japan)", "url": "https://www.crunchyroll.com/search?q=kingdom",
                 "qs": [
                     {"q": "Xin and Ten at home three months on: dinner, night practice (chapter 48)", "opts": ["in it", "not in it"]},
                     {"q": "After Lü Buwei enters, he says he was behind an attempt on the king (chapter 98, p.26-32)", "opts": ["in it", "not in it"]},
@@ -62,7 +62,7 @@ SECTIONS = [
             {
                 "title": "ReLIFE, episode 14 (the first of the four final episodes)", "settles": "settles this list",
                 "stored": "109-111, 116-128 (112-115 omitted/condensed)",
-                "where": "the opening and the last scene (Bandai Channel needs a sign-in)", "url": "https://www.b-ch.com/titles/6184/001",
+                "where": "the opening and the last scene, on Crunchyroll: the four final episodes, 14 to 17 (Bandai Channel is locked to Japan)", "url": "https://www.crunchyroll.com/search?q=relife",
                 "qs": [
                     {"q": "Before the credits: a flashback of Hishiro's first year (her first meeting with Yoake, his collapse at work, the winter offer to repeat the year)", "opts": ["none", "one short scene", "several minutes"]},
                     {"q": "The last scene of the episode", "opts": ["Kaizaki and Hishiro in an empty classroom, he recalls her fireworks-day wish", "something else"]},
@@ -102,7 +102,7 @@ SECTIONS = [
     {
         "key": "A", "title": "Project ARMS: 22 pages, free to open",
         "sub": "Three lists wait on these: episodes 2, 42 and 48",
-        "desc": "The scan site the agents read does not carry this series, and MangaDex bars agents from its page images. No sign-in; each link opens the exact page. Faster than answering: open each in order, press Cmd+Shift+3, and tell the session the shots are on my Desktop.",
+        "desc": "The scan site the agents read does not carry this series, and MangaDex bars agents from its page images, so the session does not page through its reader, in my browser either: I open a page and it reads my screenshot. Fastest: open each link in order, press Cmd+Shift+3, and say the shots are on my Desktop. The first one is done.",
         "groups": [
             {"title": "Episode 2", "stored": "3-4 (bulk = 4)", "items": [
                 arms(3, "last", ("Chapter 3 ends on", ["Claw seizing Katsumi as a hostage", "later in the fight", "something else"])),
@@ -196,9 +196,26 @@ def number(sections):
     return out
 
 
+# what I have answered, by question id: the row stays in its place with the answer and takes no buttons
+DONE = {
+    "V1.1": "shows the approach on the ladder again, then the lock-on (my screenshots, 2026-12-17)",
+    "A1": "later in the fight: Hayato faces Claw and tells Ryo and Katsumi to run (my screenshot, 2026-12-17)",
+    "H1": "read in my browser 2026-12-17: the page has no summary",
+    "H2": "read in my browser 2026-12-17: its plot summary is empty",
+    "H3": "read in my browser 2026-12-17: three sentences, the spring flower viewing; nothing of episode 12",
+}
 DATA = number(SECTIONS)
-TOTAL = sum(len(it["qs"]) for s in DATA for g in s["groups"] for it in g["items"])
+seen = set()
+for s_ in DATA:
+    for g_ in s_["groups"]:
+        for it_ in g_["items"]:
+            for q_ in it_["qs"]:
+                if q_["id"] in DONE:
+                    q_["done"] = DONE[q_["id"]]
+                    seen.add(q_["id"])
+assert seen == set(DONE), f"an answered id is not a question of the sheet: {sorted(set(DONE) - seen)}"
+TOTAL = sum(1 for s in DATA for g in s["groups"] for it in g["items"] for q in it["qs"] if "done" not in q)
 TEMPLATE = open(os.path.join(HERE, "template.html"), encoding="utf-8").read()
 page = TEMPLATE.replace("/*DATA*/", json.dumps(DATA, ensure_ascii=False).replace("</", "<\\/")).replace("<!--TOTAL-->", html.escape(str(TOTAL)))
 open(os.path.join(HERE, "run-sheet.html"), "w", encoding="utf-8").write(page)
-print(f"run-sheet.html: {len(DATA)} sections, {sum(len(g['items']) for s in DATA for g in s['groups'])} things to open, {TOTAL} questions")
+print(f"run-sheet.html: {len(DATA)} sections, {sum(len(g['items']) for s in DATA for g in s['groups'])} things to open, {TOTAL} questions open, {len(DONE)} answered")

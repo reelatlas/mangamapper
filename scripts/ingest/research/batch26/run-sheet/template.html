@@ -80,6 +80,9 @@ button:hover { background: hsl(var(--secondary)); }
 button[aria-pressed='true'] { border-color: hsl(var(--syntax-string)); color: hsl(var(--syntax-string)); background: hsl(var(--muted)); }
 button.quiet { color: hsl(var(--muted-foreground)); border-style: dashed; }
 button.quiet[aria-pressed='true'] { border-color: hsl(var(--type-mixed)); color: hsl(var(--type-mixed)); border-style: solid; }
+.answered { margin: var(--spacing-label-block) 0 0; padding-left: calc(4ch + var(--spacing-tight)); color: hsl(var(--syntax-string)); }
+.answered b { font-weight: 400; color: hsl(var(--syntax-key)); }
+@media (width < 640px) { .answered { padding-left: 0; } }
 .foot { display: flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-label-block) var(--spacing-tight); margin-top: var(--spacing-tight); padding-top: var(--spacing-tight); border-top: 1px dashed hsl(var(--border)); }
 input[type='text'] { font: inherit; font-size: 1rem; color: hsl(var(--foreground)); background: hsl(var(--background)); border: 1px solid hsl(var(--border)); border-radius: var(--radius); padding: var(--spacing-label) var(--spacing-label-block); flex: 1 1 24ch; min-width: 0; min-height: 2.75rem; }
 input[type='text']::placeholder { color: hsl(var(--muted-foreground)); }
@@ -130,13 +133,13 @@ const el = (tag, attrs = {}, ...kids) => {
 const items = DATA.flatMap((s) => s.groups.flatMap((g) => g.items));
 function tally() {
   let done = 0;
-  for (const it of items) if (!state.skip[it.id]) for (const q of it.qs) if (state.a[q.id]) done++;
+  for (const it of items) if (!state.skip[it.id]) for (const q of it.qs) if (!q.done && state.a[q.id]) done++;
   document.getElementById('done').textContent = String(done);
   document.getElementById('skips').textContent = String(items.filter((it) => state.skip[it.id]).length);
 }
 function mark(card, it) {
   card.classList.toggle('skipped', !!state.skip[it.id]);
-  card.classList.toggle('done', !state.skip[it.id] && it.qs.every((q) => state.a[q.id]));
+  card.classList.toggle('done', !state.skip[it.id] && it.qs.every((q) => q.done || state.a[q.id]));
 }
 function render() {
   const root = document.getElementById('sheet');
@@ -154,6 +157,7 @@ function render() {
         if (it.url) card.append(el('a', { class: 'open', href: it.url, target: '_blank', rel: 'noopener noreferrer', text: 'Open ' + new URL(it.url).hostname.replace(/^www\./, '') + ' ↗' }));
         for (const q of it.qs) {
           const row = el('div', { class: 'q' }, el('div', { class: 'text' }, it.qs.length > 1 ? el('span', { class: 'id', text: q.id }) : null, el('span', { text: q.q })));
+          if (q.done) { row.append(el('p', { class: 'answered' }, el('b', { text: 'answered ' }), q.done)); card.append(row); continue; }
           const opts = el('div', { class: 'opts', role: 'group', 'aria-label': q.id + ': ' + q.q });
           for (const o of [...q.opts, CANT]) {
             const b = el('button', { type: 'button', class: o === CANT ? 'quiet' : null, 'aria-pressed': String(state.a[q.id] === o), text: o });
@@ -182,7 +186,7 @@ function answers() {
   const out = ['Run sheet answers (batch 26):'];
   for (const it of items) {
     if (state.skip[it.id]) { out.push(it.id + ': skip for now'); }
-    else for (const q of it.qs) if (state.a[q.id]) out.push(q.id + ': ' + state.a[q.id]);
+    else for (const q of it.qs) if (!q.done && state.a[q.id]) out.push(q.id + ': ' + state.a[q.id]);
     if ((state.note[it.id] || '').trim()) out.push(it.id + ' note: ' + state.note[it.id].trim());
   }
   return out.length > 1 ? out.join('\n') : '';

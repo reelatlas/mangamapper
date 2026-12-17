@@ -57,6 +57,12 @@
           "quote": "* Chapter 13: Multiply\n* Chapter 14: Smile Attack ... * Chapter 15: Toy ... * Chapter 20: Date",
           "shows": "our numbering's titles and volumes (13-14 in vol 3, 15 in vol 4, 20 in vol 5), the side the scan's titles were matched to",
           "lineage": "English Wikipedia editors; read through the MediaWiki API (action=parse, wikitext)"
+        },
+        {
+          "url": "https://soranootoshimono.fandom.com/wiki/Date",
+          "quote": "Date is the 20th chapter of Sora no Otoshimono manga. ... Toy is the 15th chapter of the Sora no Otoshimono manga. ... Multiply is the 13th chapter of Sora no Otoshimono manga. ... Spring has arrived and Tomoki plans to go flower gazing with everyone.",
+          "shows": "the fan wiki's three chapter pages, read live: Date (Chapter 20, Volume 5, Nymph Arc, released Jan 14, 2010; no summary), Toy (Chapter 15, Volume 4; its 'Plot Summary' heading is empty), Multiply (Chapter 13, Volume 3; a three-sentence plot that opens on spring flower gazing, Ikaros with her watermelon and Nymph watching a daytime soap). A second lineage for the chapters' numbers, titles and volumes, and for ch 13's opening as the scan shows it; no summary of ch 15 or ch 20, so the chapter side of 15 and 20 still rests on the scan alone",
+          "lineage": "fan wiki (soranootoshimono.fandom.com), read in Sean's browser on his go, 2026-12-17 (the live host answers an agent's own request with a challenge; the pages https://soranootoshimono.fandom.com/wiki/Toy and /wiki/Multiply read the same way)"
         }
       ],
       "sentence_after": "14, 15 (opening page: the painted-on smile mask washed off Ikaros's face), 20",
@@ -112,21 +118,6 @@
           "before": "https://www.kadokawa.co.jp/product/200804000014/",
           "refused": "https://bookwalker.jp/de88a1c68c-9fe8-45d2-920d-f3672642fb43/?sample=1&from=1",
           "would_show": "needs: Sean's browser (the publisher's trial reader; bookwalker.jp's robots file names ClaudeBot with 'Disallow: /', per the survey, so it was not requested). Page: vol 4's first story page, ch 15's opening. Look for: Tomoki washing the painted-on smile mask off Ikaros's face on one page, the next page already the Harpies' ambush planning (the official second check of the 15 row)"
-        },
-        {
-          "before": "https://web.archive.org/web/20250915120644/https://soranootoshimono.fandom.com/wiki/Manga",
-          "refused": "https://soranootoshimono.fandom.com/wiki/Date",
-          "would_show": "needs: Sean's browser (live page answers a Cloudflare challenge; the archive holds no capture). Page: the chapter page for ch 20 'Date'. Look for: whether its summary carries Sohara left behind and Ikaros's first reactor pang at the amusement park (the two passages no episode summary places), and a second lineage for 20 whole"
-        },
-        {
-          "before": "https://web.archive.org/web/20250915120644/https://soranootoshimono.fandom.com/wiki/Manga",
-          "refused": "https://soranootoshimono.fandom.com/wiki/Toy",
-          "would_show": "needs: Sean's browser (live page answers a Cloudflare challenge; the archive holds no capture). Page: the chapter page for ch 15 'Toy'. Look for: whether its summary opens on the face-mask wash before the Harpies battle"
-        },
-        {
-          "before": "https://web.archive.org/web/20250915120644/https://soranootoshimono.fandom.com/wiki/Manga",
-          "refused": "https://soranootoshimono.fandom.com/wiki/Multiply",
-          "would_show": "needs: Sean's browser (live page answers a Cloudflare challenge; the archive holds no capture). Page: the chapter page for ch 13 'Multiply'. Look for: any event of ep 12 in the summary (the scan's pages read show a spring flower-viewing and the Synapse deciding Nymph's termination, neither named in the episode's summaries)"
         },
         {
           "before": "https://api.mangadex.org/manga/f66c2b61-7eda-4047-a5ff-97945db0589c/feed",

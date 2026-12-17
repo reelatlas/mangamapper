@@ -45,6 +45,12 @@
      "quote": "「いい加減に……」「ちいっ!!」 (reader page 30, the trial's last; volume p. 29, chapter page 27)",
      "shows": "the vol-1 trial ('maxPageNum' 30: reader pages 0-30) ends inside ch 1, mid-fight; it does not reach ch 3-6",
      "lineage": "publisher's trial reader, shogakukan.tameshiyo.me, read 2026-12-16 (robots file read first and alone: 'User-agent: * / Disallow:'; plain client; pages served as base64 JPEG to a plain request)"
+    },
+    {
+     "url": "https://mangadex.org/chapter/c4953ffa-ec91-4099-9f3f-1e6fd81965b9/18",
+     "quote": "It's my fault that the two of you got involved in all this. So now I'm going to get you out of it... I'll take care of this guy. Hurry up and get out of here! ... What are you waiting for!? Run!!",
+     "shows": "chapter 3 'Resonance', its last page (18 of 18, printed page 78): Hayato faces Claw and tells Ryo, who holds Katsumi, to run. Katsumi is already out of Claw's hands on this page, so the hostage-taking en-WP gives as episode 1's last beat falls before the chapter's end, and chapter 3 closes later in the fight, on Hayato standing up to Claw",
+     "lineage": "read in Sean's browser (his screenshot of the page he opened), mangadex.org, the upload 'Viz Media (Ex-Licenses)' by Lymus (Viz's English edition), 2026-12-17"
     }
    ],
    "sentence_after": null,
@@ -80,11 +86,6 @@
      "before": "https://archive.org/metadata/projectarms0000mina (a Viz Media 2003 'Project arms' lending copy; its record lists vol 1's ISBN 1569318891 first and describes v. 1)",
      "refused": "https://ia600503.us.archive.org/fulltext/inside.php?item_id=projectarms0000mina&doc=projectarms0000mina&path=/22/items/projectarms0000mina&q=Activation: 'Item not available. The item is not available due to issues with the item's content.'",
      "would_show": "where Viz's chapter-title page 'Activation' falls in the volume (search inside the book's text)"
-    },
-    {
-     "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
-     "refused": "https://mangadex.org/chapter/c4953ffa-ec91-4099-9f3f-1e6fd81965b9 (Viz's ch 3 'Resonance'; or the borrowable Viz vol 1 at https://archive.org/details/projectarms0000mina, needs sign-in) - needs: Sean's browser (not read by an agent: Weeb Central does not carry the series; MangaDex's page endpoint /at-home/ is disallowed by its robots file)",
-     "would_show": "chapter 3 共振, last page: does ch 3 close on Claw seizing Katsumi (ep 1's last beat), or later in the Claw fight (Hayato standing up to Claw, the police around the building)"
     },
     {
      "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
