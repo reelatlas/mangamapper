@@ -70,6 +70,7 @@ class FakeQuery implements PromiseLike<{ data: any; error: { message: string } |
   delete() { this.op = 'delete'; return this; }
   eq(c: string, v: unknown) { this.filters.push((r) => same(r[c], v)); return this; }
   neq(c: string, v: unknown) { this.filters.push((r) => !same(r[c], v)); return this; }
+  lte(c: string, v: unknown) { this.filters.push((r) => r[c] != null && v != null && Number(r[c]) <= Number(v)); return this; } // the MU frontier's G56 reads (RM95)
   in(c: string, vs: unknown[]) { this.filters.push((r) => vs.some((v) => same(r[c], v))); return this; }
   is(c: string, v: null) { this.filters.push((r) => (v === null ? r[c] == null : r[c] === v)); return this; }
   not(c: string, op: string, v: unknown) { this.filters.push((r) => (op === 'is' ? r[c] != null : !same(r[c], v))); return this; }

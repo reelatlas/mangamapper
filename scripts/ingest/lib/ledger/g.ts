@@ -489,7 +489,7 @@ export const RULES: Rule[] = [
       { path: 'scripts/ingest/lib/mu-frontier.ts', symbol: 'applyMuFrontier' },
     ],
     layer: 'writer',
-    auditClass: ['mu_frontier_applied', 'active_anchored'],
+    auditClass: ['mu_frontier_applied', 'mu_frontier_unchanged', 'active_anchored'],
     witnesses: ['my-hero-academia', 'naruto'],
     status: 'live',
     see: ['G32', 'G38', 'G39', 'effective total', 'anchor-freshness rule'],
@@ -608,8 +608,8 @@ export const RULES: Rule[] = [
     family: 'G',
     title: '\'mu\' anchors are re-derived every run',
     statement:
-      'Applying the MU frontier re-derives the series\' \'mu\' anchor through the gate stack on every run of every caller (audit-manga-coverage, mu-backfill, refresh-mu). AMENDED 2026-12-16 (RM95, C7): the gates run first and read no \'mu\' row; a refusal or a skip then DELETES every stored \'mu\' row, and a pin REPLACES the stored set (delete, then insert) unless that set is already exactly the one row the pin would write — every column the writer writes equal, START and chapters list empty — in which case nothing is written and the caller counts the series unchanged (applyMuFrontier returns \'unchanged\'; the coverage audit\'s mu_frontier_unchanged). A moved pin is replaced whole, its continue with it, for the coverage healer to derive again; an unchanged pin keeps the healer\'s continue on its row. A rule fix therefore heals every series on the next pass; a repaired value in any column the writer owns differs and is replaced (invariant 7); a suppressed series loses its pin. The same contract holds for afg-continua anchors. THE COVERAGE FLOOR (Sean 2026-09-04, four-knights): latest_known never sits below a chapter MU\'s own anime-coverage field names (\'Vol 14, Chap 120 Page 12 (S2)\' — that chapter exists even when MU\'s release-derived count lags scanlation at 103), nor below the volume table\'s last bounded chapter; lib/mu-latest.ts#bestLatestKnown (pure, unit-tested) is the one derivation every writer uses (the coverage healer, mu-backfill, the refresh-mu edge).',
-    why: 'Derivation-tier rows are wipe-and-rebuild by contract — which is exactly why a repaired value on a mu row does not survive (hikaru ep-75 wipe → invariant 7: repairs live at the manual tier).',
+      'Applying the MU frontier re-derives the series\' \'mu\' anchor through the gate stack on every run of every caller (audit-manga-coverage, mu-backfill, refresh-mu). AMENDED 2026-12-16 (RM95, C7): the gates run first; the only one that can receive a \'mu\' row is the curated-precedence read at the pin episode, and it lets a \'mu\' holder through (every other read excludes \'mu\'), so they answer as they did when the delete ran first. A refusal or a skip then DELETES every stored \'mu\' row, and a pin REPLACES the stored set (delete, then insert) unless that set is already exactly the one row the pin would write — every column the writer writes equal, its volume the boundary table\'s (V11, lib/anchors.ts#volumeAtWrite; MU\'s own only where the table gives none), START and chapters list empty — in which case nothing is written and applyMuFrontier returns \'unchanged\'. The coverage audit counts it in mu_frontier_unchanged and its run\'s unchanged counter; mu-backfill and the refresh-mu edge discard the result. A moved pin is replaced whole, its continue with it, for the coverage healer to derive again; an unchanged pin keeps the continue on its row. A rule fix therefore heals every series on the next pass; a repaired value in any column the writer owns differs and is replaced (invariant 7); a suppressed series loses its pin. Accepted trade-off: a gate that throws (a failed read) now leaves the stored pin where it stood, where before the row was already deleted; the next run decides it. afg-continua anchors are re-derived on every run too, but in place: lib/anchors.ts#applyContinua upserts its pin at the pin episode, carries the continue across from the stored row at that episode (C7), and deletes the continua rows at other episodes. THE COVERAGE FLOOR (Sean 2026-09-04, four-knights): latest_known never sits below a chapter MU\'s own anime-coverage field names (\'Vol 14, Chap 120 Page 12 (S2)\' — that chapter exists even when MU\'s release-derived count lags scanlation at 103), nor below the volume table\'s last bounded chapter; lib/mu-latest.ts#bestLatestKnown (pure, unit-tested) is the one derivation every writer uses (the coverage healer, mu-backfill, the refresh-mu edge).',
+    why: 'Derivation-tier rows are wipe-and-rebuild by contract — which is exactly why a repaired value on a mu row does not survive (hikaru ep-75 wipe → invariant 7: repairs live at the manual tier). Since 2026-12-16 (RM95) that holds for the columns the writer owns; the continue columns on an unchanged pin survive, since the pin is not rewritten — the audit, the volume healer and the continue healer had dropped and restored fifteen post_series continues on every heal.',
     ruledBy: 'session',
     ruledOn: '2026-08-23',
     origin: 'lib/mu-frontier.ts header; data-pipeline §10 "MU-frontier rule"',
@@ -624,7 +624,7 @@ export const RULES: Rule[] = [
     witnesses: ['the-seven-deadly-sins-four-knights-of-the-apocalypse'],
     status: 'live',
     see: ['G31', 'G22', 'G37', 'invariant 7', 'hikaru ep-75 wipe'],
-    retiredPhrases: ["Applying the MU frontier first DELETES the series' existing 'mu' anchor", "'mu' anchors are wiped and re-derived every run"],
+    retiredPhrases: ["Applying the MU frontier first DELETES the series' existing 'mu' anchor", "'mu' anchors are wiped and re-derived every run", 'The same contract holds for afg-continua anchors'],
     amendedOn: ['2026-12-16'],
   },
   {
