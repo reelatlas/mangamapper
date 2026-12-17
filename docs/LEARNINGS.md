@@ -655,3 +655,20 @@ Tidied: 2026-12-16 at c478d348, since the last (fixed 36, for Sean 4, logged 2; 
 - What I do now: a new word for a checked column is `in_use` with its stored entry; `agreed` is for a value no column may hold yet (Confidence, Differs from its source).
 
 **Promoted:** `scripts/ingest/lib/labels/types.ts` ▸ `LabelValue.status` (the comment says what `labels.test.ts` holds).
+
+### 2026-12-17: Building the register of where research reads found a robots bar no prose home held, and a lib file no bundle imports still moves the bundles' hash
+
+- Batch 26's verdicts (2026-12-16) record animefillerguide.com's robots file naming `ClaudeBot`, `anthropic-ai` and `Claude-Web` with `Disallow: /`, ten times, in `could_not_reach`; none of the fifteen prose homes of a host's standing says so, and the roster still names it the anchors' source, read on the pipeline's schedule. A standing written only in a verdict is found again only by a session that reads every verdict. The register's record holds it now, and whether that file binds the scheduled refresh (no Anthropic agent) is put to me, not settled.
+- Every `.ts` file under `scripts/ingest/lib/` is in `libHash` (only `ledger/`, `fixtures/` and test files are left out), so the register's records move every bundle's hash and `system:census` asks for the `P3` rebuild, though no bundle imports `lib/read-from/`.
+- A generated doc is held current by `system:census` step 6, which is not in the gate; `docs/read-from.md` is also held by `ledger:check`, which is.
+- What I do now: a host's standing met in a verdict goes into its record in `scripts/ingest/lib/read-from/`, not only into the verdict; a record's change is followed by `npm run ledger:docs` and, at merge, the bundles' rebuild.
+
+**Promoted:** `docs/architecture.md` ▸ "The Read-from register" (the register is a standing's home; held by `ledger-check`; its files are in the lib hash); the AFG record's notes in `scripts/ingest/lib/read-from/sites-pipeline.ts` (rendered in `docs/read-from.md`); kit: nothing, a fact of this repo's homes.
+
+### 2026-12-17: The register's homes cited line numbers, and 48 of 81 records pointed at other text by the same commit
+
+- RM96's first build cited each fact's home as a path and its lines. Adding one pointer line to PROTOCOL.md and research-agent.md in the same commit moved every line below it, so the blind read found 48 of 81 records citing other words than they meant; and the lines were taken from LIST.md, written against an older tree.
+- A home is now a path and a `mark`, a run of 10 to 60 characters found exactly once in its file; `checkSites` fails when a mark is gone or found twice, so a moved line moves with its words and a rewritten one fails the gate.
+- The same read found records more open than their files (an archived Fandom page, MyAnimeList's pages, GitHub's pages, a whole blog platform by suffix) and two more closed (Moegirl, TheTVDB): a record is held to the latest dated reading of that host, and where two files disagree on a door the narrower one stands until I rule.
+
+**Promoted:** `scripts/ingest/lib/read-from/types.ts` ▸ `Home` (the mark) and `STANDING_MEANS` (each standing's meaning); `scripts/ingest/lib/read-from/index.ts` ▸ `checkSites` (the mark found once); kit: nothing, a fact of this repo's register.

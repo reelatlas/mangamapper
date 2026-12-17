@@ -17,6 +17,9 @@ Read both, fully:
 2. Your context file — the CURRENT stored state for this series. It tells you
    what already exists so you never silently contradict it.
 
+A site's standing (whether you may read it, how, its cap, the day that was read) is one record in
+`docs/read-from.md` (RM96, 2026-12-17): look a host up there before its first page.
+
 How a page is fetched (kit:R41; added 2026-12-15 after a run sent a
 browser-like user agent on its first fetches and a hook refused it midway):
 every request, from the first, goes out under the fetch tool's own client

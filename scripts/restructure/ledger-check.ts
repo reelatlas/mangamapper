@@ -12,6 +12,8 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { ALL_RULES, FAMILIES, isRuleId, rule } from '../ingest/lib/ledger';
 import type { Rule } from '../ingest/lib/ledger';
+import { SITES, checkSites } from '../ingest/lib/read-from';
+import { AS_OF, READ_FROM_DOC, TOOL_HOSTS_JSON, renderReadFromDoc, renderToolHosts } from './read-from-doc';
 
 const ROOT = process.cwd();
 const errors: string[] = [];
@@ -135,9 +137,22 @@ function checkRetiredPhrases() {
   }
 }
 
+// RM96 — the Read-from register: its records pass their own check (ids, hosts, closed lists, every home's mark found
+// once in its file), and its two generated files (docs/read-from.md, tool-hosts.json) are what the records render
+// today. The page is rendered for the day it says it was written for, so a new day alone never fails this check.
+function checkReadFrom() {
+  const read = (p: string) => (existsSync(join(ROOT, p)) ? readFileSync(join(ROOT, p), 'utf8') : null);
+  for (const e of checkSites(SITES, { read })) errors.push(`read-from: ${e}`);
+  const doc = read(READ_FROM_DOC);
+  const day = doc ? AS_OF.exec(doc)?.[1] : undefined;
+  if (!doc || !day || doc !== renderReadFromDoc(day)) errors.push(`read-from: ${READ_FROM_DOC} is behind the records — run npm run ledger:docs`);
+  if (read(TOOL_HOSTS_JSON) !== renderToolHosts()) errors.push(`read-from: ${TOOL_HOSTS_JSON} is behind the records — run npm run ledger:docs`);
+}
+
 function main() {
   const { ids } = checkRules();
   checkRetiredPhrases();
+  checkReadFrom();
   if (process.argv.includes('--citations')) checkCitations(ids);
   const perFamily: Record<string, { n: number; noAudit: number; planned: number; superseded: number }> = {};
   for (const r of ALL_RULES) {
@@ -151,6 +166,7 @@ function main() {
     console.log(`  ${k}  ${name.padEnd(36)} ${String(f.n).padStart(3)} rules · ${f.noAudit} live data rules without audit class · ${f.planned} planned · ${f.superseded} superseded`);
   }
   console.log(`  total ${ALL_RULES.length} rules`);
+  console.log(`  read-from: ${SITES.length} records (docs/read-from.md)`);
   for (const w of warns) console.log(`  warn: ${w}`);
   for (const e of errors) console.log(`  ERROR: ${e}`);
   console.log(errors.length ? `[ledger-check] ${errors.length} error(s)` : '[ledger-check] OK');

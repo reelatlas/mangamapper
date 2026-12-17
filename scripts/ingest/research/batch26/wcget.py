@@ -1,6 +1,8 @@
 """One paced, logged request to a surveyed reader site or its image hosts, shared by every agent of a wave.
 
-Hosts: Weeb Central and its three image hosts; twbzmg.com and its two (SCAN-SURVEY-3.md), added 2026-12-17.
+Hosts: read from scripts/ingest/lib/read-from/tool-hosts.json, the hosts whose record in the Read-from register
+(docs/read-from.md, RM96) says they are read through this tool only; written by `npm run ledger:docs`. Without that
+file every host is refused. Today: Weeb Central and its three image hosts; twbzmg.com and its two (SCAN-SURVEY-3.md).
 
 usage:
   python3 -I wcget.py --list <list-name> --out <file> <url>            fetch one URL to a file
@@ -24,6 +26,7 @@ The tool refuses to run without it. Written 2026-12-17 for batch 26's wave 6 (PR
 source"): three readers 30 s apart each was a promise each agent kept alone; one clock keeps it for all of them.
 """
 import fcntl
+import json
 import os
 import re
 import sys
@@ -34,8 +37,24 @@ import urllib.request
 LOCKDIR = os.environ.get("WCGET_DIR", "")
 UA = "mangamapper-research/1.0"
 GAP = 12
-HOSTS = ("weebcentral.com", "scans.lastation.us", "official.lowee.us", "hot.planeptune.us",
-         "www.twbzmg.com", "s1.bzcdn.net", "s2.bzcdn.net")
+HOSTS_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "lib", "read-from", "tool-hosts.json")
+
+
+def tool_hosts():
+    """The register's hosts for this tool. None (every host refused) when the file is missing or unreadable, or when its
+    `hosts` is anything but a list of strings (null, a number, a mapping, a list holding anything else)."""
+    try:
+        with open(HOSTS_FILE, encoding="utf-8") as f:
+            data = json.load(f)
+    except (OSError, ValueError):
+        return ()
+    hosts = data.get("hosts") if isinstance(data, dict) else None
+    if not isinstance(hosts, list) or not all(isinstance(h, str) for h in hosts):
+        return ()
+    return tuple(hosts)
+
+
+HOSTS = tool_hosts()
 IMG = re.compile(r"\.(png|jpe?g|webp)(\?|$)", re.I)
 ANTHROPIC = ("claudebot", "anthropic-ai", "claude-web", "claude-user", "claude-searchbot", "anthropic")
 
@@ -135,7 +154,9 @@ def get(url, listname, kind):
     host = url.split("/")[2]
     path = "/" + url.split("/", 3)[3] if url.count("/") >= 3 else "/"
     if host not in HOSTS:
-        die(2, f"REFUSED by the tool: {host} is not one of {HOSTS}. A new image host is reported to the session, not fetched.")
+        if not HOSTS:
+            die(2, f"REFUSED by the tool: no list of hosts in {HOSTS_FILE} (run npm run ledger:docs), so every host is refused.")
+        die(2, f"REFUSED by the tool: {host} is not one of {HOSTS} (docs/read-from.md). A new image host is reported to the session, not fetched.")
     stop = os.path.join(LOCKDIR, f"stop-{host}")
     if os.path.exists(stop):
         die(3, f"HOST STOPPED: {host}: {open(stop).read().strip()}. Report it; do not work past it.")

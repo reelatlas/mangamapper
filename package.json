@@ -20,7 +20,7 @@
     "ledger:check": "tsx scripts/restructure/ledger-check.ts --citations",
     "palette:check": "tsx scripts/design/check-palette.ts",
     "fields:check": "node scripts/design/touch-fields.mjs",
-    "ledger:docs": "tsx scripts/restructure/gen-docs.ts && tsx scripts/restructure/gen-rulings.ts && tsx scripts/restructure/gen-labels.ts",
+    "ledger:docs": "tsx scripts/restructure/gen-docs.ts && tsx scripts/restructure/gen-rulings.ts && tsx scripts/restructure/gen-labels.ts && tsx scripts/restructure/gen-read-from.ts",
     "system:census": "tsx scripts/restructure/system-census.ts",
     "e2e": "playwright test"
   },
