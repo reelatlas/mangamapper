@@ -1,7 +1,7 @@
 // The pipeline's automated sources (LIST.md section 4; docs/architecture.md §1, the roster of 2026-08-22, and
 // docs/runbook.md §1). Each stages its raw pull in the table its `pipeline` names. LIST.md's row "the research path"
 // has no record: it is how a value was settled, not a place it was read from.
-import { ARCH, B26, FINDINGS, LIST, RUNBOOK } from './homes';
+import { ARCH, B26, CALL_84, LIST, ROBOTS, RUNBOOK } from './homes';
 import type { ReadFromSite } from './types';
 
 export const PIPELINE_SITES: ReadFromSite[] = [
@@ -23,8 +23,9 @@ export const PIPELINE_SITES: ReadFromSite[] = [
       { path: ARCH, mark: '| **animefillerlist.com** (AFL) | **Episode-type authority**' },
       { path: RUNBOOK, mark: "| `refresh-afl` | hourly at :40 | ≤20 stalest pages" },
       { path: LIST, mark: '| AFL (`animefillerlist.com`) | episode types' },
+      { path: ROBOTS, mark: '**One group, for every program (`*`):** `Crawl-delay: 10`' },
     ],
-    notes: 'The episode-type authority (G5). The standing is the roster census of 2026-08-22; no agent survey of its robots file is written.',
+    notes: 'The episode-type authority (G5). The standing is the roster census of 2026-08-22. Its robots file, read 2026-12-17: one group for every program (`*`) with `Crawl-delay: 10` and no agent named; refresh-afl waits those 10 seconds between pages (HOST_DELAY_MS).',
     cited: { entries: 208, files: 83 },
   },
   {
@@ -83,10 +84,13 @@ export const PIPELINE_SITES: ReadFromSite[] = [
       { path: B26('world-trigger'), mark: '"refused": "https://www.animefillerguide.com/robots.txt"' },
       { path: B26('fairy-tail'), mark: '"refused": "https://www.animefillerguide.com/robots.txt"' },
       { path: LIST, mark: '| AFG (`animefillerguide.com`) | chapter anchors' },
-      { path: FINDINGS, mark: "84. **RULED 2026-12-17, evening: a scheduled script of ours" },
+      CALL_84,
+      { path: ROBOTS, mark: '**Under its heading "# Training crawlers"** it bars 32 names' },
     ],
+    ruledBy: 'call 84',
+    ruledOn: '2026-12-17',
     notes:
-      "Batch 26's agents read its robots file on 2026-12-16: `ClaudeBot`, `anthropic-ai` and `Claude-Web` with `Disallow: /` (10 refusals recorded). No prose home says so; the roster (2026-08-22) names it the anchors' source and the pipeline still reads it on its schedule. Whether that file binds the scheduled refresh, which is no Anthropic agent, is put to me (call 84); \"Nothing changes until I say\": the scheduled pipeline's reading continues unchanged until I rule, and no agent reads its pages.",
+      "Its robots file, read whole 2026-12-17: every program (`*`) is allowed (`Allow: /`, its content signal `search=yes,ai-train=no,use=reference`; a second group bars `/wp-admin/` only), and under \"# Training crawlers\" it bars `ClaudeBot`, `anthropic-ai` and `Claude-Web` with `Disallow: /` (batch 26's agents recorded 10 refusals on 2026-12-16). My call 84 (2026-12-17, evening): a scheduled script of ours is not a lab's agent; refresh-afg goes on under the project's own client name, inside the file's rule for every program. No research agent reads its pages. If the site asks us to stop, it comes to me.",
     cited: { entries: 817, files: 109 },
   },
   {

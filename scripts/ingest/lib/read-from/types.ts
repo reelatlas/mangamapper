@@ -44,7 +44,6 @@ export const STANDING_MEANS = {
   'an API or a dump': "read through the site's own channel for programs (an API, a feed, a dump), never by crawling its pages",
   'a chapter listing only': 'its chapter list is read; its pages are not (scripts, a refused image host, or a barred path)',
   'ruled, not yet run': 'ruled usable, and a step of mine comes before the first request',
-  'held for my ruling': 'a question about it is put to me; nothing more is read on it until I rule',
   'behind a script': "what would be read (pages, a track) is built by the site's own script; no address a plain client may read",
   'hard-subbed or none': 'the video carries its words burned in, or no track at all: nothing to read as text',
   'barred by its robots file': 'its robots file names an Anthropic agent, or bars every agent from the path that would be read',
@@ -65,7 +64,6 @@ export const STANDINGS = Object.keys(STANDING_MEANS) as Standing[];
 /** a closed door: no agent reads the site's pages today. Each carries a day to look again (lookAgainOn) */
 export const CLOSED_STANDINGS: readonly Standing[] = [
   'ruled, not yet run',
-  'held for my ruling',
   'behind a script',
   'hard-subbed or none',
   'barred by its robots file',

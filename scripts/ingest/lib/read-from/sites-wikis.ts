@@ -1,16 +1,14 @@
 // Wikis, catalogs and databases (LIST.md section 3, "Wikis and catalogs"), and the fan sites the verdicts cite most
 // that no prose home gives a standing (LIST.md section 2 and section 5: `not surveyed`, with only what the verdicts
 // show).
-import { AGENT, ARCH, B26, FINDINGS, LIST, PROTOCOL, READERS, RESEARCH, SOURCES, SUB2, VERIFIER } from './homes';
+import { AGENT, ARCH, B26, CALL_83, CALL_84, FINDINGS, LIST, PROTOCOL, READERS, RESEARCH, ROBOTS, SOURCES, SUB2, VERIFIER } from './homes';
 
-const CALL_84 = { path: FINDINGS, mark: "84. **RULED 2026-12-17, evening: a scheduled script of ours" };
-const CALL_83 = { path: FINDINGS, mark: '83. **RULED 2026-12-17, evening: (a), with the API first' };
 import { citedSite } from './types';
 import type { ReadFromSite } from './types';
 
-/** the words every record of a Fandom wiki carries until Sean rules on an archived copy of a Fandom page */
-const FANDOM_ARCHIVE_OPEN_QUESTION =
-  "Two statements disagree, and the call is mine. PROTOCOL.md: a robots file that names an Anthropic agent with `Disallow: /` is still a stop, no page of that host, live or archived; READERS.md: Fandom's file disallows the whole site to `ClaudeBot`, and under my call 12 a file that names `ClaudeBot` alone leaves the site's own channel for programs, its api.php, open while its pages are not crawled. Against them: my call 40 (an archive's copy of a page whose live host answers a challenge) and the 120 batch-26 source entries that rest on an archived Fandom page. Put to me 2026-12-17; until I rule, no archived Fandom page is read.";
+/** the words every record of a Fandom wiki carries since Sean's call 83 */
+const FANDOM_ARCHIVE_RULED =
+  "My call 83 (2026-12-17, evening): an archive's copy of a Fandom page may be read, labeled an archive, where the live host answers a challenge, a 403 or a country block; the wiki's own api.php and its dumps come first; its live pages are not crawled; what was read before the ruling stands (120 batch-26 source entries rest on an archived Fandom page). Fandom's robots file names `ClaudeBot` alone, which my call 12 reads as a bar on crawling the live pages.";
 
 export const WIKI_SITES: ReadFromSite[] = [
   {
@@ -24,7 +22,7 @@ export const WIKI_SITES: ReadFromSite[] = [
     serves: 'per-episode chapter fields and per-chapter pages, a wiki a series',
     standing: 'an API or a dump',
     standingReadOn: '2026-12-14',
-    how: '`<wiki>.fandom.com/api.php` (action=query or parse) through scripts/ingest/lib/request.ts, a request a second; never its pages',
+    how: "first `<wiki>.fandom.com/api.php` (action=query or parse) through scripts/ingest/lib/request.ts, a request a second; then, where the live host answers a challenge, a 403 or a country block, the Internet Archive's copy of that page, labeled an archive (the wayback-machine record); never its live pages",
     confidenceCap: null,
     homes: [
       { path: AGENT, mark: 'Fandom/wiki access' },
@@ -39,7 +37,7 @@ export const WIKI_SITES: ReadFromSite[] = [
     ],
     ruledBy: 'RM73 call 12',
     ruledOn: '2026-12-14',
-    notes: `${FANDOM_ARCHIVE_OPEN_QUESTION} Its robots file was read in my Chrome (a plain fetch of it answers 403). A wiki's pages in every language are one lineage. Its terms forbid automated access without written permission and never name the API (ARCH Access). static.wikia.nocookie.net is the family's image host: an image is not a page. The verdicts cite it 72 times in 3 files: images of Re:Zero's light-novel tables of contents (rezero) and two of the Ranma 1/2 wiki's (ranma).`,
+    notes: `${FANDOM_ARCHIVE_RULED} Its robots file was read in my Chrome (a plain fetch of it answers 403). A wiki's pages in every language are one lineage. Its terms forbid automated access without written permission and never name the API (ARCH Access). static.wikia.nocookie.net is the family's image host: an image is not a page. The verdicts cite it 72 times in 3 files: images of Re:Zero's light-novel tables of contents (rezero) and two of the Ranma 1/2 wiki's (ranma).`,
     cited: { entries: 12175, files: 450 },
   },
   {
@@ -69,14 +67,14 @@ export const WIKI_SITES: ReadFromSite[] = [
     serves: 'per-episode chapter fields for Kingdom',
     standing: 'a challenge',
     standingReadOn: '2026-12-17',
-    how: 'not read while its robots address answers a challenge; never its pages',
+    how: "its live pages are not read while its robots address answers a challenge; the family's api.php first, then the Internet Archive's copy of a page, labeled an archive (the fandom record)",
     confidenceCap: null,
     homes: [
       { path: SUB2, mark: '| 19 | kingdom.fandom.com | fan wiki |' },
       { path: AGENT, mark: "kingdom.fandom's per-episode field DROPS a chapter" },
       CALL_83,
     ],
-    notes: `Its own record for its latest reading: its robots address answered 403 "Just a moment..." to the subtitle survey on 2026-12-17 (and to kingdom's verdict). The family's channel for programs, api.php under my call 12 (the fandom record), was not tried on this wiki. ${FANDOM_ARCHIVE_OPEN_QUESTION} Its per-episode field drops a chapter about once a sub-block: programming-cafe and the licensor's synopsis restore them.`,
+    notes: `Its own record for its latest reading: its robots address answered 403 "Just a moment..." to the subtitle survey on 2026-12-17 (and to kingdom's verdict). The family's channel for programs, api.php under my call 12 (the fandom record), was not tried on this wiki. ${FANDOM_ARCHIVE_RULED} Its per-episode field drops a chapter about once a sub-block: programming-cafe and the licensor's synopsis restore them.`,
   },
   {
     id: 'anidb-fandom',
@@ -210,13 +208,15 @@ export const WIKI_SITES: ReadFromSite[] = [
     kind: 'another_site',
     tells: ['episode'],
     serves: 'forum topics, anime and manga data',
-    standing: 'held for my ruling',
-    standingReadOn: '2026-12-17',
-    how: 'not read until I rule; then `api.myanimelist.net/v2/…` with the X-MAL-CLIENT-ID header, my client ID in .env.ingest',
+    standing: 'an API or a dump',
+    standingReadOn: '2026-12-14',
+    how: "a script of ours under the project's own client name, run by hand (none is scheduled today), never an agent's fetch: `api.myanimelist.net/v2/…` with the X-MAL-CLIENT-ID header, my client ID in .env.ingest, which no agent reads",
     confidenceCap: null,
     joinKey: 'mal_id',
-    homes: [{ path: ARCH, mark: "| MyAnimeList's API (forum topics, anime and manga data)" }, CALL_84],
-    notes: 'Worked 2026-12-14 (a forum topic read back). Whether the bar in myanimelist.net\'s robots file (read 2026-12-16) reaches a program of ours is put to me (call 84): "Nothing changes until I say".',
+    homes: [{ path: ARCH, mark: "| MyAnimeList's API (forum topics, anime and manga data)" }, CALL_84, { path: ROBOTS, mark: 'Its API host (`api.myanimelist.net`) serves no robots file' }],
+    ruledBy: 'call 84',
+    ruledOn: '2026-12-17',
+    notes: "Worked 2026-12-14 (a forum topic read back). My call 84 (2026-12-17, evening): a program of ours under the project's own client name is not what the lines naming Anthropic's agents in myanimelist.net's robots file bar. That file allows every program (`*`) but twelve paths, and the API host serves no robots file (both read 2026-12-17). MyAnimeList's agreement allows its content through the API only, so its pages stay their own record.",
   },
   {
     id: 'annict',

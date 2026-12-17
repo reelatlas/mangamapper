@@ -130,22 +130,39 @@ describe('a broken copy of the register fails the check', () => {
 });
 
 describe('no record reads more open than the files', () => {
-  it('a Fandom wiki is read through api.php only, and an archived Fandom page waits for my ruling', () => {
+  it("a Fandom wiki is read through api.php first, then an archive's copy, labeled, and never its live pages (my call 83)", () => {
     expect(byId('fandom').standing).toBe('an API or a dump');
-    expect(byId('fandom').how).toContain('api.php');
+    expect(byId('fandom').how).toMatch(/^first `<wiki>\.fandom\.com\/api\.php`/);
     expect(byId('kingdom-fandom').standing).toBe('a challenge');
     expect(byId('kingdom-fandom').notes).toContain('was not tried on this wiki');
     for (const id of ['fandom', 'kingdom-fandom']) {
-      expect(byId(id).how).not.toMatch(/archive/i);
-      expect(byId(id).notes).toContain('Put to me 2026-12-17; until I rule, no archived Fandom page is read');
+      expect(byId(id).how, id).toMatch(/api\.php first|^first .*api\.php/);
+      expect(byId(id).how, id).toContain('labeled an archive');
+      expect(byId(id).how, id).toMatch(/answers a challenge/); // call 83's condition sits in `how` itself, not only in the notes (the blind read of 2026-12-17)
+      expect(byId(id).how, id).toContain('live pages');
+      expect(byId(id).notes, id).toContain('My call 83 (2026-12-17, evening)');
+      expect(byId(id).notes, id).not.toMatch(/until I rule/i);
+      expect(byId(id).homes.some((h) => h.mark.startsWith('83. **')), id).toBe(true);
     }
-    expect(byId('wayback-machine').how).toContain('no archived Fandom page until I rule');
+    expect(byId('wayback-machine').how).not.toMatch(/until I rule/i);
+    expect(byId('wayback-machine').how).toContain("names a token for a person's own agent");
+    expect(byId('wayback-machine').homes.some((h) => h.mark.startsWith('83. **'))).toBe(true);
   });
-  it('a question put to me holds its site closed: MAL\'s API waits on call 84, and AFG\'s scheduled reading goes on unchanged', () => {
-    expect(byId('myanimelist-api').standing).toBe('held for my ruling');
-    expect(lookAgainOn(byId('myanimelist-api'))).not.toBeNull();
-    for (const id of ['myanimelist-api', 'anime-filler-guide']) expect(byId(id).homes.some((h) => h.mark.startsWith('84. **'))).toBe(true); // call 84, ruled 2026-12-17 evening; the records' words follow in the next change
-    expect(byId('anime-filler-guide').notes).toContain('continues unchanged until I rule, and no agent reads its pages');
+  it("my call 84: MAL's API is read by a script of ours, AFG's scheduled reading goes on, and no agent reads either site's pages", () => {
+    expect(byId('myanimelist-api').standing).toBe('an API or a dump');
+    expect(byId('myanimelist-api').how).toContain('which no agent reads');
+    expect(byId('myanimelist-api').how).toContain("never an agent's fetch");
+    for (const id of ['myanimelist-api', 'anime-filler-guide']) {
+      expect(byId(id).homes.some((h) => h.mark.startsWith('84. **')), id).toBe(true);
+      expect([byId(id).ruledBy, byId(id).ruledOn], id).toEqual(['call 84', '2026-12-17']);
+      expect(byId(id).notes, id).not.toMatch(/until I rule|put to me/i);
+    }
+    for (const id of ['anime-filler-guide', 'myanimelist']) expect(byId(id).standing, id).toBe('barred by its robots file');
+    expect(byId('anime-filler-guide').notes).toContain('No research agent reads its pages');
+    expect(byId('anime-filler-guide').how).toMatch(/^for an agent: not read, live or archived/);
+  });
+  it('no standing waits on a ruling of mine: the word left the list with its last record', () => {
+    expect((STANDINGS as string[]).includes('held for my ruling')).toBe(false);
   });
   it("MangaKatana's image host could not be reached on 2026-12-17; the site is its listing", () => {
     expect([byId('mangakatana-images').standing, lookAgainOn(byId('mangakatana-images'))]).toEqual(['could not reach', '2027-03-17']);

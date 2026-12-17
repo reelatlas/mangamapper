@@ -18,6 +18,11 @@ export const VERIFIER = '.claude/agents/verdict-verifier.md';
 export const ARCH = 'docs/architecture.md';
 export const RUNBOOK = 'docs/runbook.md';
 export const FINDINGS = 'docs/FINDINGS.md';
+/** what three robots files say for every program, read 2026-12-17 */
+export const ROBOTS = 'docs/restructure/2026-12-17-rm96/ROBOTS.md';
+/** my calls 83 and 84 in docs/FINDINGS.md, by the words each opens with */
+export const CALL_83 = { path: FINDINGS, mark: '83. **RULED 2026-12-17, evening: (a), with the API first' };
+export const CALL_84 = { path: FINDINGS, mark: '84. **RULED 2026-12-17, evening: a scheduled script of ours' };
 /** batch 26's verdicts, where a refusal is recorded with the robots file's own words */
 export const B26 = (series: string) => `scripts/ingest/research/batch26/out/${series}.json`;
 /** any verdict file, by its path under scripts/ingest/research (`batch20/out/pluto.json`) */

@@ -3,8 +3,8 @@
 > GENERATED from `scripts/ingest/lib/read-from/*.ts` by `scripts/restructure/gen-read-from.ts` (`npm run ledger:docs`) — do not edit by hand. A site is added, or its standing moved, in its record; `npm run ledger:check` fails while this page or `tool-hosts.json` is behind the records (RM96, my call 78 of 2026-12-17).
 
 - as of: 2026-12-17
-- records: 273 · kinds: 13 · closed doors: 74 (each looked at again 90 days after its reading unless its record names a day)
-- by standing: read by a plain script 42 · read through the shared tool only 2 · an API or a dump 11 · a chapter listing only 7 · ruled, not yet run 1 · held for my ruling 1 · behind a script 2 · hard-subbed or none 1 · barred by its robots file 27 · a challenge 12 · refused 12 · a sign-in 1 · lending only 1 · not carried 2 · could not reach 9 · Sean's, by hand 5 · dropped 1 · not judged 3 · not surveyed 133
+- records: 273 · kinds: 13 · closed doors: 73 (each looked at again 90 days after its reading unless its record names a day)
+- by standing: read by a plain script 42 · read through the shared tool only 2 · an API or a dump 12 · a chapter listing only 7 · ruled, not yet run 1 · behind a script 2 · hard-subbed or none 1 · barred by its robots file 27 · a challenge 12 · refused 12 · a sign-in 1 · lending only 1 · not carried 2 · could not reach 9 · Sean's, by hand 5 · dropped 1 · not judged 3 · not surveyed 133
 - the shared fetch tool (`scripts/ingest/research/batch26/wcget.py`) reaches only: `hot.planeptune.us`, `official.lowee.us`, `s1.bzcdn.net`, `s2.bzcdn.net`, `scans.lastation.us`, `weebcentral.com`, `www.twbzmg.com`
 - an archive's copy of a page (`web.archive.org/web/<stamp>/<url>`) resolves to the page's own site, labeled archived, one lineage with the live page, and is read only where that site's record and my rulings allow
 - each record's homes are the repo files its facts were read from, each with a mark (a run of words found once in the file); the record also holds what this page leaves out: `serves`, `tells`, `notes`, `joinKey`, `pipeline` and the verdicts' citation count
@@ -30,7 +30,6 @@ Closed doors whose day to look again is 2026-12-17 or earlier.
 | an API or a dump | read through the site's own channel for programs (an API, a feed, a dump), never by crawling its pages |  |
 | a chapter listing only | its chapter list is read; its pages are not (scripts, a refused image host, or a barred path) |  |
 | ruled, not yet run | ruled usable, and a step of mine comes before the first request | yes |
-| held for my ruling | a question about it is put to me; nothing more is read on it until I rule | yes |
 | behind a script | what would be read (pages, a track) is built by the site's own script; no address a plain client may read | yes |
 | hard-subbed or none | the video carries its words burned in, or no track at all: nothing to read as text | yes |
 | barred by its robots file | its robots file names an Anthropic agent, or bars every agent from the path that would be read | yes |
@@ -49,13 +48,13 @@ Closed doors whose day to look again is 2026-12-17 or earlier.
 
 | site | hosts | standing | how it is read | cap | homes |
 |---|---|---|---|---|---|
-| Anime Filler List `anime-filler-list` | `www.animefillerlist.com`, `animefillerlist.com` | read by a plain script (2026-08-22) | the pipeline: refresh-afl hourly at :40, the 20 stalest pages, a 6-day window; server-rendered HTML parsed by row class |  | `architecture.md`, `runbook.md`, `LIST.md` |
+| Anime Filler List `anime-filler-list` | `www.animefillerlist.com`, `animefillerlist.com` | read by a plain script (2026-08-22) | the pipeline: refresh-afl hourly at :40, the 20 stalest pages, a 6-day window; server-rendered HTML parsed by row class |  | `architecture.md`, `runbook.md`, `LIST.md`, `ROBOTS.md` |
 
 ## Anime Filler Guide (`anime_filler_guide`)
 
 | site | hosts | standing | how it is read | cap | homes |
 |---|---|---|---|---|---|
-| Anime Filler Guide `anime-filler-guide` | `www.animefillerguide.com`, `animefillerguide.com` | barred by its robots file (2026-12-16); look again 2027-03-16 | for an agent: not read, live or archived. The pipeline reads it: refresh-afg daily 09:20 UTC, the 25 stalest pages, a 13-day window, under the project's own client name, raw HTML kept |  | `architecture.md`, `world-trigger.json`, `fairy-tail.json`, `LIST.md`, `FINDINGS.md` |
+| Anime Filler Guide `anime-filler-guide` | `www.animefillerguide.com`, `animefillerguide.com` | barred by its robots file (2026-12-16); ruled: call 84, 2026-12-17; look again 2027-03-16 | for an agent: not read, live or archived. The pipeline reads it: refresh-afg daily 09:20 UTC, the 25 stalest pages, a 13-day window, under the project's own client name, raw HTML kept |  | `architecture.md`, `world-trigger.json`, `fairy-tail.json`, `LIST.md`, `FINDINGS.md`, `ROBOTS.md` |
 
 ## AniList (`anilist`)
 
@@ -80,9 +79,9 @@ Closed doors whose day to look again is 2026-12-17 or earlier.
 
 | site | hosts | standing | how it is read | cap | homes |
 |---|---|---|---|---|---|
-| Fandom wikis `fandom` | `static.wikia.nocookie.net`, `*.fandom.com` | an API or a dump (2026-12-14); ruled: RM73 call 12, 2026-12-14 | `<wiki>.fandom.com/api.php` (action=query or parse) through scripts/ingest/lib/request.ts, a request a second; never its pages |  | `research-agent.md`, `READERS.md`, `architecture.md`, `PROTOCOL.md`, `verdict-verifier.md`, `FINDINGS.md` |
+| Fandom wikis `fandom` | `static.wikia.nocookie.net`, `*.fandom.com` | an API or a dump (2026-12-14); ruled: RM73 call 12, 2026-12-14 | first `<wiki>.fandom.com/api.php` (action=query or parse) through scripts/ingest/lib/request.ts, a request a second; then, where the live host answers a challenge, a 403 or a country block, the Internet Archive's copy of that page, labeled an archive (the wayback-machine record); never its live pages |  | `research-agent.md`, `READERS.md`, `architecture.md`, `PROTOCOL.md`, `verdict-verifier.md`, `FINDINGS.md` |
 | Fandom's database dumps `fandom-dumps` | `s3.amazonaws.com/wikia_xml_dumps/…` | an API or a dump (2026-12-14) | the link read in my browser from the wiki's Special:Statistics (that page refuses a script); the file itself answers a plain fetch. Kept in the ignored `.sources/fandom/` |  | `SOURCES.md`, `architecture.md` |
-| The Kingdom wiki (kingdom.fandom.com) `kingdom-fandom` | `kingdom.fandom.com` | a challenge (2026-12-17); look again 2027-03-17 | not read while its robots address answers a challenge; never its pages |  | `SUB-SURVEY-2.md`, `research-agent.md`, `FINDINGS.md` |
+| The Kingdom wiki (kingdom.fandom.com) `kingdom-fandom` | `kingdom.fandom.com` | a challenge (2026-12-17); look again 2027-03-17 | its live pages are not read while its robots address answers a challenge; the family's api.php first, then the Internet Archive's copy of a page, labeled an archive (the fandom record) |  | `SUB-SURVEY-2.md`, `research-agent.md`, `FINDINGS.md` |
 | The AniDB fan wiki (anidb.fandom.com) `anidb-fandom` | `anidb.fandom.com` | Sean's, by hand (2026-12-12); look again 2027-03-12 | my Chrome, on my go; a plain request answers 403 with a browser check |  | `architecture.md` |
 | OPwiki (the German One Piece wiki) `opwiki` | `opwiki.org` | read by a plain script (2026-12-14) | its pages, without a login |  | `SOURCES.md`, `research-agent.md` |
 | The World Trigger wiki's own new home (worldtriggerwiki.com) `worldtriggerwiki` | `worldtriggerwiki.com` | read by a plain script (2026-12-16); ruled: call 49, 2026-12-16 | its robots file first and alone (open); then its pages |  | `FINDINGS.md` |
@@ -106,7 +105,7 @@ Closed doors whose day to look again is 2026-12-17 or earlier.
 | AniraTeam/AniFiller `anifiller-seed` | a kind, no host | not surveyed (2026-08-22) | read once as a seed; never shipped (no license) |  | `architecture.md`, `LIST.md` |
 | Dropped from the roster: Jikan, Simkl, the SEO clones `dropped-2026-08` | `skipthefiller.com`, `animefillerlist.tv` | dropped (2026-08-22); look again 2026-11-20 | not read |  | `architecture.md`, `LIST.md` |
 | MyAnimeList's pages (myanimelist.net) `myanimelist` | `myanimelist.net` | barred by its robots file (2026-12-16); look again 2027-03-16 | not read, live or archived; its API has its own record |  | `kingdom.json`, `SOURCES.md`, `LIST.md` |
-| MyAnimeList's API (api.myanimelist.net) `myanimelist-api` | `api.myanimelist.net` | held for my ruling (2026-12-17); look again 2027-03-17 | not read until I rule; then `api.myanimelist.net/v2/…` with the X-MAL-CLIENT-ID header, my client ID in .env.ingest |  | `architecture.md`, `FINDINGS.md` |
+| MyAnimeList's API (api.myanimelist.net) `myanimelist-api` | `api.myanimelist.net` | an API or a dump (2026-12-14); ruled: call 84, 2026-12-17 | a script of ours under the project's own client name, run by hand (none is scheduled today), never an agent's fetch: `api.myanimelist.net/v2/…` with the X-MAL-CLIENT-ID header, my client ID in .env.ingest, which no agent reads |  | `architecture.md`, `FINDINGS.md`, `ROBOTS.md` |
 | Annict `annict` | `api.annict.com` | an API or a dump (2026-12-14) | `api.annict.com/v1/…` with a Bearer token on my account (ANNICT_TOKEN in .env.ingest) |  | `architecture.md` |
 | Notify.moe `notify-moe` | `notify.moe` | an API or a dump (2026-12-14); ruled: RM73 call 8, 2026-12-14 | `notify.moe/api/anime/<id>` and `/api/episode/<id>`, no key; its terms ask for the API, not its pages |  | `READERS.md`, `architecture.md` |
 | Japan's Media Arts Database `media-arts-database` | `mediaarts-db.artmuseums.go.jp`, `mediag.bunka.go.jp` | an API or a dump (2026-12-14); ruled: RM73 call 9, 2026-12-14 | its SPARQL endpoint (`/sparql`), paced: a fast burst got a 429. The base chapter list to 2017, by printed number and order, for a series whose magazine printed its numbers |  | `READERS.md`, `architecture.md` |
@@ -193,7 +192,7 @@ Closed doors whose day to look again is 2026-12-17 or earlier.
 | Syoboi Calendar (cal.syoboi.jp) `syoboi-calendar` | `cal.syoboi.jp` | ruled, not yet run (2026-12-14); ruled: RM73 call 2, 2026-12-14; look again 2027-03-14 | not read until the condition is met; then its API and feeds (db.php, json.php), as its page for programs asks: one request at a time, a second apart |  | `architecture.md`, `SOURCES.md`, `READERS.md`, `research-agent.md`, `LIST.md` |
 | Japanese search pages and review sites that bar agents `japanese-search-and-review` | `search.yahoo.co.jp`, `www.bing.com`, `duckduckgo.com`, `filmarks.com`, `www.anikore.jp`, `detail.chiebukuro.yahoo.co.jp`, `sakuhindb.com`, `bibi-star.jp` | barred by its robots file (2026-12-16); look again 2027-03-16 | not read, live or archived |  | `PROTOCOL.md`, `jp-recaps-kingdom-16-relife-14.md` |
 | Reddit `reddit` | `www.reddit.com` | refused (2026-12-14); look again 2027-03-14 | my browser, for the threads a question needs; its API was asked for on another project and not granted |  | `SOURCES.md`, `architecture.md` |
-| The Internet Archive's Wayback Machine `wayback-machine` | `web.archive.org` | read by a plain script (2026-12-16); ruled: call 40, 2026-12-16 | its own robots file first and alone; only for a public page whose live host answers a challenge, a 403 or a country block, or a page that is gone (404 or no host); labeled "archive of <host>, captured <date>" ("page gone" added where it is), the url the archive's own; the live refusal still recorded in could_not_reach. Still a stop: a host whose robots file names an Anthropic agent with Disallow: /, no page of it live or archived; and no archived Fandom page until I rule (the fandom record) |  | `PROTOCOL.md`, `FINDINGS.md`, `research-agent.md`, `verdict-verifier.md`, `LIST.md` |
+| The Internet Archive's Wayback Machine `wayback-machine` | `web.archive.org` | read by a plain script (2026-12-16); ruled: call 40, 2026-12-16 | its own robots file first and alone; only for a public page whose live host answers a challenge, a 403 or a country block, or a page that is gone (404 or no host); labeled "archive of <host>, captured <date>" ("page gone" added where it is), the url the archive's own; the live refusal still recorded in could_not_reach. Still a stop: a host whose robots file bars every agent, or names a token for a person's own agent, with Disallow: /, no page of it live or archived. A Fandom page's copy may be read, the wiki's api.php first (my call 83, the fandom record) |  | `PROTOCOL.md`, `FINDINGS.md`, `research-agent.md`, `verdict-verifier.md`, `LIST.md` |
 | The Internet Archive's lending library (archive.org) `internet-archive-lending` | `archive.org` | lending only (2026-12-17); look again 2027-03-17 | its search API reads; a volume is access-restricted (borrowed), so no page is read |  | `SCAN-SURVEY-2.md`, `SUB-SURVEY-2.md` |
 | GitHub's pages (github.com) `github-pages` | `github.com` | barred by its robots file (2026-12-17); look again 2027-03-17 | not read; a repository is read through GitHub's channels for programs (the github-api record) |  | `SUB-SURVEY-2.md` |
 | GitHub's channels for programs (api.github.com, raw.githubusercontent.com) `github-api` | `api.github.com`, `raw.githubusercontent.com` | an API or a dump (2026-12-17); ruled: call 73, 2026-12-17 | the API unauthenticated and raw files; their robots files answer 404 |  | `SUB-SURVEY-2.md`, `LIST.md`, `FINDINGS.md` |
@@ -443,7 +442,6 @@ Closed doors whose day to look again is 2026-12-17 or earlier.
 | 2027-03-17 | The Kingdom wiki (kingdom.fandom.com) `kingdom-fandom` | a challenge (2026-12-17) |
 | 2027-03-17 | Kitsu (kitsu.app) `kitsu-app` | barred by its robots file (2026-12-17) |
 | 2027-03-17 | MangaKatana's image host (i1.mangakatana.com) `mangakatana-images` | could not reach (2026-12-17) |
-| 2027-03-17 | MyAnimeList's API (api.myanimelist.net) `myanimelist-api` | held for my ruling (2026-12-17) |
 | 2027-03-17 | MyComicShop `mycomicshop` | a challenge (2026-12-17) |
 | 2027-03-17 | Namu Wiki `namu-wiki` | a challenge (2026-12-17) |
 | 2027-03-17 | NHK (www9.nhk.or.jp) `nhk` | refused (2026-12-17) |
