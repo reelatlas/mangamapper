@@ -1,6 +1,6 @@
 {
  "series_id": "ranking-of-kings",
- "summary": "Ep 23 settled at medium on the scan site's copy of the official English digital edition read against the licensor and Lost in Anime: it opens on Daida's marriage announcement in ch 149 (START 150 -> 149 proposed under A10), carries 150-151 whole and 155 to 'PART 1: THE END' (END 155, I37, confirmed), with 152-154 unread and bracketed. Ep 11 is placed at both edges but not settled: START 63 stands (ch 63 ends with Daida in the dark), 64-65 are whole in it, and ch 68's end is ep 12's, but its closing beats were found on no page read; eps 18, 19 and 20 got no page and carry a run sheet an agent can read. Calibration lined up (ch 8 p.1 'CHAPTER 8', Kage's 'That was your win!'; p.14, volume page 135, Bosse's funeral), and the numbering matched ours by volume (69 p.1 is the vol 6 cover, 68 p.14 'VOLUME 5 FIN.', 155 p.15 'PART 1: THE END'), by event, and by the number each page prints.",
+ "summary": "Wave 6 read 38 more pages of the scan site's copy of the official English digital edition for eps 18-20 and settled none of them whole, but placed their middles: ep 18 runs at least from 112 into 118 (END 117 -> 118 proposed; its first chapter, somewhere in 107-112, is open), ep 19 holds 122-127 with both edges open, and ep 20 opens 136 inside it while 142-143 are ep 21's, so its stored END 143 is too far. Ep 11 got no new page this pass (the tool budget ran out after eps 18-20); eps 1, 2 and 23 stand as settled. Every page still owed is in its list's could_not_reach, readable by an agent with a fresh budget.",
  "lists": [
   {
    "episode": 1,
@@ -660,25 +660,155 @@
    "sentence": "~106-117",
    "question": "\"~106-117\" is an approximate span: which chapters does ep 18 adapt?",
    "answer": "could_not_settle",
-   "finding": "The licensor's synopsis puts Bosse, held by the underworld criminals of his own will, telling Bebin of meeting Miranjo and of the Houma and Gyakuza kingdoms in ep 18. No readable page gives chapter-level content between ch 14 and ch 156 (the fandom's chapter pages stop at 14 and resume at 156; MangaDex chapters carry no titles), so no chapter can be bound to the episode. The vol 9 blurb ('The sinful past of Bosse and Miranjo is revealed'; 105-117 on the fandom page and in MangaDex's volume tags) places the material in vol 9 as a zone, not the start or end chapter. Neither scan pass (2026-12-16) read a page of these chapters: both budgets went to the calibration and to eps 11 and 23.",
+   "finding": "On the scan site's copy of the official English digital edition, chs 112, 113 and 114 open inside ep 18's telling (Bosse in his cell telling Bebin Miranjo is 'like a child, a mother, and a teacher'; the Houma arriving in Gyakuza; the Houma's hospitals and schools), and chs 117 and 118 open on ep 18's fight beats (Ouken overcoming Despa's lightning; Despa felled), so ep 18 runs at least from 112 into 118, with 115 and 116 placed by their neighbors, not read. Chs 105 and 106 open on ep 17's beats (Ouken roused, Zokku's poison mist; Apeas on the ground as Bojji runs past: Lost in Anime ep 17), so the stored START 106 is not ep 18's, but 107 to 111 are not placed: 110 p.1 and 111 p.1 are the Bojji-Ouken fight ('IMMORTAL?!'), which ep 17 and ep 18 both carry, and where ep 17 ends in them no page read shows. The chapter side rests on the scan alone; the episode side on the licensor, Lost in Anime and ANN.",
    "confidence": null,
    "sources": [
     {
      "url": "https://osama-ranking.com/story/?id=ep18",
      "quote": "冥府の罪人たちに自ら捕らえられたボッス。牢屋へとやってきたベビンは、ボッスにその真意を問いかける。ボッスが語り始めたのはミランジョとの出会い、そしてホウマ国とギャクザ国という2つの国の悲しい過去だった。",
-     "shows": "events only: the write-up names no chapter; ep 18's content",
-     "lineage": "licensor (osama-ranking.com STORY page)"
+     "shows": "events only: the write-up names no chapter; ep 18's content: Bosse in the cell, Bebin, the telling of Miranjo, Houma and Gyakuza",
+     "lineage": "licensor (osama-ranking.com STORY page), a plain fetch on 2026-12-16"
     },
     {
-     "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Volume_9",
-     "quote": "The sinful past of [[Bosse]] and [[Miranjo]] is revealed.",
-     "shows": "the vol 9 zone (105-117 listed on the same page)",
-     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (volume page, translated publisher copy)"
+     "url": "https://osama-ranking.com/story/?id=ep17",
+     "quote": "かつて冥府を治めた王、サトゥン。その息子であるデスハー、デスパー、オウケンたち兄弟は、それぞれが超能力をその身に秘めていた。ボッス王の城で罪人たちを探すボッジとカゲの前に、不老不死の力を持つオウケンが立ちはだかる・・・",
+     "shows": "events only: the write-up names no chapter; ep 17 ends on Ouken standing before Bojji and Kage",
+     "lineage": "licensor (osama-ranking.com STORY page), a plain fetch on 2026-12-16"
+    },
+    {
+     "url": "https://lostinanime.com/2022/02/ousama-ranking-17/",
+     "quote": "He and Kage come upon Apeas and offer aid, getting a bit of information in return.",
+     "shows": "events only: the write-up names no chapter; ep 17 has Bojji and Kage finding the wounded Apeas, and (same review) Zokku's poison gas and Bojji's first clash with Ouken",
+     "lineage": "Lost in Anime (Guardian Enzo), a plain fetch on 2026-12-16 (robots: no Anthropic agent named), the lines checked in the raw page text"
+    },
+    {
+     "url": "https://lostinanime.com/2022/02/ousama-ranking-18/",
+     "quote": "It seems as if Bosse is intentionally showing the imprisoned Daida memories of his past with Miranjo as he relates it to Bebin.",
+     "shows": "events only: the write-up names no chapter; ep 18's telling to Bebin, with Daida shown the memories",
+     "lineage": "Lost in Anime (Guardian Enzo), a plain fetch on 2026-12-16 (robots: no Anthropic agent named), the lines checked in the raw page text"
+    },
+    {
+     "url": "https://lostinanime.com/2022/02/ousama-ranking-18/",
+     "quote": "Despa does arrive in the nick of time, and using the captain’s spear as a lightning rod is able to call in an air strike from Desha.  But Oukan has figured out how to channel the lighting to the right side of his body",
+     "shows": "events only: the write-up names no chapter; ep 18 carries Despa's lightning strike and Ouken channelling it",
+     "lineage": "Lost in Anime (Guardian Enzo), a plain fetch on 2026-12-16 (robots: no Anthropic agent named), the lines checked in the raw page text"
+    },
+    {
+     "url": "https://lostinanime.com/2022/02/ousama-ranking-18/",
+     "quote": "With Despa down things are looking despa-rate indeed, but Kage (perhaps involuntarily, prompted by that desperation) shows us a new side of himself.",
+     "shows": "events only: the write-up names no chapter; ep 18 ends with Despa down and Kage's new side",
+     "lineage": "Lost in Anime (Guardian Enzo), a plain fetch on 2026-12-16 (robots: no Anthropic agent named), the lines checked in the raw page text"
+    },
+    {
+     "url": "https://www.animenewsnetwork.com/review/ranking-of-kings/episode-18/.182871",
+     "quote": "The battle against Ouken continues in all its futility; it seems impossible to defeat an immortal whose ability extends to his armor and weaponry, leading to both Bojji and Despa gaining serious injuries.",
+     "shows": "events only: the review names no chapter; ep 18 carries the Ouken fight to Bojji's and Despa's injuries",
+     "lineage": "Anime News Network (Lynzee Loveridge), a plain fetch on 2026-12-16 (robots: only /sponsor/ disallowed), the lines checked in the raw page text"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64KJWTT0CE9GB2ARP1W",
+     "quote": "OHHHHH! / AIYEEE! [described: the horned Ouken roused by the mirror, soldiers collapsed in the courtyard; the caption 'CHAPTER 105']",
+     "shows": "scan p.4 of ch 105 (its first story page, after the vol 9 front matter): Ouken roused, no ep 18 beat; ep 17 has Miranjo summoning Ouken (Lost in Anime ep 17)",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64KJWTT0CE9GB2ARP1W",
+     "quote": "POISON MIST",
+     "shows": "scan p.18 of ch 105 (its closing framed picture; p.19 is a roster of the criminals, an extra): Zokku's poison mist, an ep 17 beat (Lost in Anime ep 17), no ep 18 beat",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64KMS61S3AA11ZEHZ1R",
+     "quote": "OH, PRINCE BOJJI. / I'VE ALWAYS WATCHED OVER YOU.",
+     "shows": "scan p.1 of ch 106: a ruff-collared man (Apeas's costume, as ch 125 p.1 names him) on the ground as Bojji runs past, remembering the young Bojji; the encounter Lost in Anime puts in ep 17, no ep 18 beat",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64KBQVT9Y9TMYQ0X4MP",
+     "quote": "[described: Bojji darting round Ouken in a courtyard, striking him; the caption 'CHAPTER 110']",
+     "shows": "scan p.1 of ch 110: the Bojji-Ouken fight, which ep 17 and ep 18 both carry; not bound to either (p.15 is an unframed gag picture, an extra)",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64KPMMM58KQ101PTZEG",
+     "quote": "IMMORTAL?! / OH NO!",
+     "shows": "scan p.1 of ch 111: Kage learning Ouken is immortal, Bojji shaking before him; the fight, which ep 17 and ep 18 both carry; not bound to either",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64KZYJ117BZ4ADJDJPE",
+     "quote": "MIRANJO IS... ...LIKE A CHILD, A MOTHER, AND A TEACHER TO ME.",
+     "shows": "scan p.1 of ch 112: Bosse (in Daida's body) on the cell floor speaking to the mustached Bebin, then Daida in the dark seeing a light: the licensor's ep 18 cell scene and Lost in Anime's memories shown to Daida; ch 112 opens inside ep 18, mid-conversation",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64KZ1ZKPD1PMH5PYW5N",
+     "quote": "GYAKUZA WAS THE POOREST OF LANDS. / WELCOME TO GYAKUZA.",
+     "shows": "scan p.1 of ch 113: the Houma, the child Miranjo and her mother among them, arriving in Gyakuza: the licensor's ep 18 telling of Houma and Gyakuza",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64KJNKTAE4BETJ1YZM1",
+     "quote": "...IF THE HOUMA WERE ROBBERS... ...WHY DID THEY BUILD HOSPITALS AND SCHOOLS?",
+     "shows": "scan p.1 of ch 114: the Houma-Gyakuza past at night: ep 18's telling",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64KF2PHSRY0BCCWV0DF",
+     "quote": "HE'S OVER-COME THE LIGHTNING. / THIS IS BAD. / WE'LL ALL... ...BE KILLED.",
+     "shows": "scan p.1 of ch 117: Ouken roaring through the lightning, Despa (fur collar, striped breeches) thinking they will all be killed: Lost in Anime's ep 18 lightning beat; ch 117 opens inside ep 18",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64KF2PHSRY0BCCWV0DF",
+     "quote": "You can't beat him, and I can't stop him while his instincts drive him to slay his enemies. / You're useless!",
+     "shows": "scan p.15 of ch 117 (p.16 is a spot): a framed picture in the lighter lettering of this edition's extras, Miranjo's mirror on a chair and a small horned imp; placed in no episode here; ch 117's last story page (p.14) was not read",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64KM48WD2RBENXF0KGY",
+     "quote": "DES-PAAA! [described: Despa felled face down, Bojji crying out, Kage in tears; the caption 'CHAPTER 118']",
+     "shows": "scan p.6 of ch 118 (its first story page, after the vol 10 front matter; p.4 is a blank page): Despa downed, the beat with which Lost in Anime and ANN close ep 18; ch 118 opens inside ep 18",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64KM48WD2RBENXF0KGY",
+     "quote": "You can do it, Ouken! You can learn to use your sword without killing! / I will, Despa!",
+     "shows": "scan p.20 of ch 118 (p.21 a spot): a framed picture in the extras' lighter lettering, young Despa and Ouken at sword practice; placed in no episode here; ch 118's last story page was not read",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
     }
    ],
    "sentence_after": null,
    "reading": null,
-   "repairs": [],
+   "repairs": [
+    {
+     "episode": 18,
+     "field": "end_chapter",
+     "old": "117",
+     "new": "118",
+     "why": "Forced by ep 18's ask (which chapters does ep 18 adapt): ch 118 opens (p.6, its first story page) on Despa felled and Bojji crying out, the beat with which Lost in Anime and ANN close ep 18, so ep 18 reaches into 118; the episode's last beat (Kage's new power) is likely on the pages after it. The share of 118 is not sized (pp.7-19 unread): under A4 and your Dai ruling an unsized trailing share advances the END, and its existence rests on two kinds of page (the scan and the two reviews); if you hold that it is 5 pages or fewer, END stays 117 and 118 is a part in ep 18's sentence. Ep 19's stored START 118 is not touched.",
+     "sources": [
+      {
+       "url": "https://weebcentral.com/chapters/01J76XZ64KM48WD2RBENXF0KGY",
+       "quote": "DES-PAAA! [described: Despa felled face down, Bojji crying out, Kage in tears; the caption 'CHAPTER 118']",
+       "shows": "scan p.6 of ch 118 (its first story page, after the vol 10 front matter; p.4 is a blank page): Despa downed, the beat with which Lost in Anime and ANN close ep 18; ch 118 opens inside ep 18",
+       "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+      },
+      {
+       "url": "https://lostinanime.com/2022/02/ousama-ranking-18/",
+       "quote": "With Despa down things are looking despa-rate indeed, but Kage (perhaps involuntarily, prompted by that desperation) shows us a new side of himself.",
+       "shows": "events only: the write-up names no chapter; ep 18 ends with Despa down and Kage's new side",
+       "lineage": "Lost in Anime (Guardian Enzo), a plain fetch on 2026-12-16 (robots: no Anthropic agent named), the lines checked in the raw page text"
+      },
+      {
+       "url": "https://www.animenewsnetwork.com/review/ranking-of-kings/episode-18/.182871",
+       "quote": "The battle against Ouken continues in all its futility; it seems impossible to defeat an immortal whose ability extends to his armor and weaponry, leading to both Bojji and Despa gaining serious injuries.",
+       "shows": "events only: the review names no chapter; ep 18 carries the Ouken fight to Bojji's and Despa's injuries",
+       "lineage": "Anime News Network (Lynzee Loveridge), a plain fetch on 2026-12-16 (robots: only /sponsor/ disallowed), the lines checked in the raw page text"
+      }
+     ]
+    }
+   ],
    "could_not_reach": [
     {
      "before": "https://ousamaranking.fandom.com/wiki/Episode_11 (no chapter field; batch 15 had cited MyAnimeList episode threads)",
@@ -692,57 +822,152 @@
     },
     {
      "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
-     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KJWTT0CE9GB2ARP1W, chapter 105, its first story page (after the vol 9 cover); an agent can read this: out of budget",
-     "would_show": "whether Bosse is already held by the underworld criminals, the start of ep 18 by the licensor"
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KMJ74Y1FDMAA9QR8V, chapter 107, p.1; an agent can read this: out of budget",
+     "would_show": "whether ch 107 is still ep 17's fight (Bojji's retreat, his return to save Zokku) or already ep 18's"
     },
     {
      "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
-     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KMS61S3AA11ZEHZ1R, chapter 106, p.1; an agent can read this: out of budget",
-     "would_show": "whether Bebin comes to Bosse's cell and Bosse begins his telling (ep 18's opening)"
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KPBQFJQ4QGDQKAJA1, chapter 108, p.1; an agent can read this: out of budget",
+     "would_show": "the same for ch 108"
     },
     {
      "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
-     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KBQVT9Y9TMYQ0X4MP, chapter 110, p.1; an agent can read this: out of budget",
-     "would_show": "whether the telling has reached Miranjo's first meeting or the Houma and Gyakuza kingdoms"
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KW8D77TB4PDCJ2ADT, chapter 109, p.1; an agent can read this: out of budget",
+     "would_show": "the same for ch 109"
     },
     {
      "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
-     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KF2PHSRY0BCCWV0DF, chapter 117, its last page; an agent can read this: out of budget",
-     "would_show": "whether the Houma and Gyakuza flashback ends here (vol 9 ends at 117 plus the extra 117.5)"
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KBQVT9Y9TMYQ0X4MP, chapter 110, its last story page (p.14; p.15 is a gag extra); an agent can read this: out of budget",
+     "would_show": "where ch 110's fight stands: ep 17's close or ep 18's run"
     },
     {
      "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
-     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KM48WD2RBENXF0KGY, chapter 118, its first story page (after the vol 10 cover); an agent can read this: out of budget",
-     "would_show": "whether the flashback continues into vol 10 or the story returns to Ouken's fight"
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KPMMM58KQ101PTZEG, chapter 111, its last story page (p.14 or p.15); an agent can read this: out of budget",
+     "would_show": "whether Bebin's visit to Bosse's cell (ep 18's opening, licensor) begins at the end of 111, before 112 p.1's answer"
+    },
+    {
+     "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KM48WD2RBENXF0KGY, chapter 118, pp.7-19 (its story after Despa's fall); an agent can read this: out of budget",
+     "would_show": "where Kage's new power (ep 18's close) gives way to Kage swallowing Ouken and Bojji stabbed (ep 19's first beats, Lost in Anime ep 19), which sizes 118's share in ep 18"
     }
    ],
-   "for_sean": "Read the tankōbon (or the Russian, Vietnamese or Spanish uploads on MangaDex, whose feed has them) at the chapter boundaries named here, against the licensor's synopsis and the review quoted; a per-chapter summary from any second lineage would do the same. For ep 18: chapters 104-118, where Bosse's telling to Bebin begins and where the Houma/Gyakuza flashback ends. The pages in could_not_reach are the first to read; an agent can read them on Weeb Central (the numbering is ours: calibrated on ch 8) with a fresh image budget."
+   "for_sean": "Settled by the scan: chs 112-118 carry ep 18 (112, 113, 114, 117 and 118 opened inside it; 115-116 bracketed), and 105-106 open on ep 17's beats; the END repair 117 -> 118 is proposed. Open: ep 18's first chapter, somewhere from 107 to 112: the first pages of 107-109 and the last story pages of 110 and 111 (could_not_reach) settle it, readable by an agent on Weeb Central with a fresh image budget. The stored START 106 is contradicted by 106 p.1 (ep 17's Apeas encounter) but its replacement is not yet shown."
   },
   {
    "episode": 19,
    "sentence": "118-130, 131-134 (young-Miranjo/Bosse backstory fragments grafted into the flashback block; sub-bounds approximate)",
    "question": "With 'sub-bounds approximate', where does ep 19's run end and ep 20's begin, and are 131-134 grafted fragments (moved_scene) or chapters adapted here? The note puts them at '~131-134' and ep 20 holds '~131-143'.",
    "answer": "could_not_settle",
-   "finding": "The licensor's synopses put Despa, Bojji and Kage waking by the great river and the Four Heavenly Kings reaching Mitsumata against Ouken in ep 19, and Bojji learning Miranjo's tragic past by the river in ep 20; the ep 19 synopsis names none of the young-Miranjo/Bosse material, which is silence, not proof that ep 19 lacks it. No readable page gives chapter-level content between ch 14 and ch 156 (the fandom's chapter pages stop at 14 and resume at 156; MangaDex chapters carry no titles), so no chapter can be bound to the episode. The vol 11 blurb names that material ('A young Miranjo has lost everything. The adventurer Bosse decides to raise her'), and MangaDex's scanlator volume tags put vol 10 at 118-129 and vol 11 from 130, against our notes' 118-130 and 131: the boundary itself is unproven. Neither scan pass (2026-12-16) read a page of these chapters: both budgets went to the calibration and to eps 11 and 23.",
+   "finding": "On the scan site's copy of the official English digital edition, ch 122 opens on Kage's mother calling him in the river land, ch 124 closes on Bebin's two snakes coiled over the fallen, ch 125 opens on Apeas finding the mirror empty and chs 126 and 127 open on the Four Heavenly Kings fighting Ouken together, all ep 19 beats (licensor; Lost in Anime ep 19), so 122-127 are ep 19's (123 placed by its neighbors, not read). Both edges are open: ch 118 opens on Despa felled, ep 18's closing beat, and ep 19's first beats (Kage swallowing Ouken, Bojji stabbed, the three waking by the river) were found on no page read, so ep 19's start in 118-121 is not shown; at the far end chs 128-131 tell Miranjo's past in the manga's own order after the Four Kings' fight (by the river in 128-129, Bosse taking in the child Miranjo in 130, the two adventuring in 131), which Lost in Anime puts partly in ep 19 and the licensor in ep 20, and no page read divides it. So neither the stored END 130 nor '131-134' as grafted fragments is established; the chapter side rests on the scan alone.",
    "confidence": null,
    "sources": [
     {
      "url": "https://osama-ranking.com/story/?id=ep19",
      "quote": "オウケンとの戦いで瀕死の重傷を負ったデスパー、ボッジ、カゲ。三人が目を覚ますと、そこは大きな川の流れる不思議な世界だった。一方、残されたミツマタに斬り掛かるオウケン。その窮地に、ボッス王国四天王が駆け付ける——",
-     "shows": "events only: the write-up names no chapter; ep 19's content",
-     "lineage": "licensor (osama-ranking.com STORY page)"
+     "shows": "events only: the write-up names no chapter; ep 19's content: the three by the great river, the Four Heavenly Kings come to Mitsumata's aid",
+     "lineage": "licensor (osama-ranking.com STORY page), a plain fetch on 2026-12-16"
     },
     {
      "url": "https://osama-ranking.com/story/?id=ep20",
-     "quote": "大きな川のほとりでミランジョの悲劇的な過去を知るボッジ。",
-     "shows": "events only: the write-up names no chapter; the licensor puts Miranjo's tragic past in ep 20",
-     "lineage": "licensor (osama-ranking.com STORY page)"
+     "quote": "大きな川のほとりでミランジョの悲劇的な過去を知るボッジ。そして、ミランジョの心が揺れ始める。生の世界へと戻ったボッジ、カゲ、デスパーの前に現れたボッスは、瀕死のボッジに向かい、こん棒を振り上げる・・・",
+     "shows": "events only: the write-up names no chapter; ep 20's content: Miranjo's past by the river, the return to the living, Bosse raising his club over Bojji",
+     "lineage": "licensor (osama-ranking.com STORY page), a plain fetch on 2026-12-16"
     },
     {
-     "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Volume_11",
-     "quote": "A young [[Miranjo]] has lost everything. The adventurer [[Bosse]] decides to raise her.",
-     "shows": "the young-Miranjo/Bosse material is vol 11's",
-     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (volume page, translated publisher copy)"
+     "url": "https://lostinanime.com/2022/02/ousama-ranking-19/",
+     "quote": "Kage, Bojji, and Despa all appear in the land between life and death (complete with the River Styx), and it seems as if it was Miranjo’s power that brought them there.",
+     "shows": "events only: the write-up names no chapter; ep 19's river land (same review: Kage swallowing Ouken and Bojji stabbed first, Kage's mother, the Four Kings fighting together)",
+     "lineage": "Lost in Anime (Guardian Enzo), a plain fetch on 2026-12-16 (robots: no Anthropic agent named), the lines checked in the raw page text"
+    },
+    {
+     "url": "https://lostinanime.com/2022/02/ousama-ranking-19/",
+     "quote": "for the first time in the series we see Bosse’s big four fighting together on the same side",
+     "shows": "events only: the write-up names no chapter; the Four Heavenly Kings fighting Ouken together is ep 19's",
+     "lineage": "Lost in Anime (Guardian Enzo), a plain fetch on 2026-12-16 (robots: no Anthropic agent named), the lines checked in the raw page text"
+    },
+    {
+     "url": "https://lostinanime.com/2022/02/ousama-ranking-19/",
+     "quote": "What the Gyakuza did to Miranjo was certainly horrible, but does that justify Bosse going on a murder spree than included their children?",
+     "shows": "events only: the write-up names no chapter; part of Miranjo's past (the Gyakuza's cruelty, Bosse's revenge) is in ep 19",
+     "lineage": "Lost in Anime (Guardian Enzo), a plain fetch on 2026-12-16 (robots: no Anthropic agent named), the lines checked in the raw page text"
+    },
+    {
+     "url": "https://lostinanime.com/2022/02/ousama-ranking-18/",
+     "quote": "With Despa down things are looking despa-rate indeed, but Kage (perhaps involuntarily, prompted by that desperation) shows us a new side of himself.",
+     "shows": "events only: the write-up names no chapter; ep 18 ends with Despa down and Kage's new side",
+     "lineage": "Lost in Anime (Guardian Enzo), a plain fetch on 2026-12-16 (robots: no Anthropic agent named), the lines checked in the raw page text"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64KM48WD2RBENXF0KGY",
+     "quote": "DES-PAAA! [described: Despa felled face down, Bojji crying out, Kage in tears; the caption 'CHAPTER 118']",
+     "shows": "scan p.6 of ch 118 (its first story page, after the vol 10 front matter; p.4 is a blank page): Despa downed, the beat with which Lost in Anime and ANN close ep 18; ch 118 opens inside ep 18",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64KM48WD2RBENXF0KGY",
+     "quote": "You can do it, Ouken! You can learn to use your sword without killing! / I will, Despa!",
+     "shows": "scan p.20 of ch 118 (p.21 a spot): a framed picture in the extras' lighter lettering, young Despa and Ouken at sword practice; placed in no episode here; ch 118's last story page was not read",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64KTH0T2NY3YQ1564AA",
+     "quote": "KAGE, DARLING! / MOM! / IS THAT KAGE'S LATE MOTHER?",
+     "shows": "scan p.1 of ch 122: Kage's mother calling him in the river land, Despa and Bojji watching: Lost in Anime's ep 19 river land and Kage's mother; ch 122 opens inside ep 19",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64KR3RKM2KXZVK46SCW",
+     "quote": "SLTHR SLTHR [described: a framed picture, two great snakes coiled over the fallen Despa and others, no words]",
+     "shows": "scan p.15 of ch 124 (its closing framed picture; p.16 a spot): Bebin's snakes over the fallen, the rescue thread of ep 19 (Bebin on his way, Lost in Anime ep 19)",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64KGGZ7CN1E9CSA81N3",
+     "quote": "LADY MIRANJO! / SHE'S GONE. WHERE IS SHE? / APEAS!",
+     "shows": "scan p.1 of ch 125: Apeas at the throne finding the mirror silent and Miranjo gone, Dorshe calling him; Lost in Anime ep 19 has Miranjo out of the mirror and the Four Kings gathering",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64K68738E026HAMNJVE",
+     "quote": "WHOOSH / WHIRL WHIRL [described: Apeas, Domas, Bebin and Dorshe around Ouken; the caption 'CHAPTER 126']",
+     "shows": "scan p.1 of ch 126: the Four Heavenly Kings fighting Ouken together, the licensor's close of ep 19 and Lost in Anime's 'big four fighting together'",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64KH2ZWF3SCFS1QM4TC",
+     "quote": "I GOT CARE-LESS.",
+     "shows": "scan p.1 of ch 127: Dorshe struck down by Ouken and rising, Apeas and Domas beside him: the Four Kings' fight continues",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64KFH6SDA5PGAYX3QVA",
+     "quote": "DOOOOOM / GLAAAARE [described: a young giant Bosse, arms crossed, and a small woman glaring up at him on the river land's shore; the caption 'CHAPTER 128']",
+     "shows": "scan p.1 of ch 128: Miranjo's past shown on the river land; which episode, 19 or 20, carries it is not shown",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64KBG956V9VW3JDK0W1",
+     "quote": "[described: Miranjo's mother, Despa and Bojji on the river land; below, the child Miranjo crouched by a giant's feet beside a body pierced by spears in blood; the caption 'CHAPTER 129']",
+     "shows": "scan p.1 of ch 129: Miranjo's past by the river; which episode, 19 or 20, carries it is not shown",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64K0D9G1V7W6HZM3EBH",
+     "quote": "[described: the giant Bosse lying awake under a crescent moon, the child Miranjo asleep in tears in his palm; the caption 'CHAPTER 130']",
+     "shows": "scan p.6 of ch 130 (its first story page, after the vol 11 front matter): Bosse taking in the child Miranjo (the vol 11 blurb's 'The adventurer Bosse decides to raise her')",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64K0D9G1V7W6HZM3EBH",
+     "quote": "[described: a framed picture, Bosse cooking with chopsticks, the child Miranjo sulking on a rock, no words]",
+     "shows": "scan p.20 of ch 130 (its closing framed picture; p.21 a spot): Bosse caring for the child Miranjo",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64KDTPETA7VCFYEE6M3",
+     "quote": "SPLSH SPLSH / FLOP [described: Bosse wading ashore with a giant fish on a palm beach, a grown Miranjo cheering; the caption 'CHAPTER 131']",
+     "shows": "scan p.1 of ch 131: Bosse and Miranjo adventuring; Miranjo's past, placed by the licensor in ep 20's river telling as a whole, not by chapter",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
     }
    ],
    "sentence_after": null,
@@ -766,46 +991,121 @@
     },
     {
      "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
-     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KGGZ7CN1E9CSA81N3, chapter 125, p.1; an agent can read this: out of budget",
-     "would_show": "whether Despa, Bojji and Kage wake by the great river (ep 19's opening) or the Four Heavenly Kings reach Mitsumata"
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KM48WD2RBENXF0KGY, chapter 118, pp.7-19; an agent can read this: out of budget",
+     "would_show": "whether Kage swallowing Ouken and Bojji stabbed (ep 19's first beats, Lost in Anime) are in 118, which decides whether ep 19 starts in 118"
     },
     {
      "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
-     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64K0D9G1V7W6HZM3EBH, chapter 130, its first story page (after the vol 11 cover); an agent can read this: out of budget",
-     "would_show": "the first young-Miranjo pages (vol 11's blurb: 'A young Miranjo has lost everything')"
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64K281FAC3CEKQY51KM, chapter 119, p.1; an agent can read this: out of budget",
+     "would_show": "Kage swallowing Ouken, Ouken cutting his way out, or Bojji stabbed (ep 19's first beats)"
     },
     {
      "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
-     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KDTPETA7VCFYEE6M3, chapter 131, p.1; an agent can read this: out of budget",
-     "would_show": "whether adventurer Bosse finds the young Miranjo here"
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KGASTFY0VPT18E3Z8, chapter 120, p.1; an agent can read this: out of budget",
+     "would_show": "whether the three already wake by the river"
     },
     {
      "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
-     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64MK7NBEGY5CC2NQZED, chapter 135, p.1; an agent can read this: out of budget",
-     "would_show": "whether the river telling is still under way or the story has returned to the living world"
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KAM5EMQB1ZDP0ZKYF, chapter 121, p.1; an agent can read this: out of budget",
+     "would_show": "the river land before Kage's mother (122 p.1)"
+    },
+    {
+     "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KH2ZWF3SCFS1QM4TC, chapter 127, its last story page; an agent can read this: out of budget",
+     "would_show": "whether the Four Kings' fight is still under way when 127 ends (ep 19's close) or the story has moved to the river"
+    },
+    {
+     "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KFH6SDA5PGAYX3QVA, chapter 128, its last story page; an agent can read this: out of budget",
+     "would_show": "which part of Miranjo's past 128 tells (the Gyakuza's cruelty and Bosse's revenge are ep 19's by Lost in Anime)"
+    },
+    {
+     "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KBG956V9VW3JDK0W1, chapter 129, its last story page; an agent can read this: out of budget",
+     "would_show": "the same for 129, and whether Bosse's revenge on Gyakuza ends here"
     }
    ],
-   "for_sean": "Read the tankōbon (or the Russian, Vietnamese or Spanish uploads on MangaDex, whose feed has them) at the chapter boundaries named here, against the licensor's synopsis and the review quoted; a per-chapter summary from any second lineage would do the same. For ep 19: chapters 125-136, the river scenes and the first young-Miranjo pages, and the KADOKAWA contents of vols 10-11 for the volume boundary. The pages in could_not_reach are the first to read; an agent can read them on Weeb Central (the numbering is ours: calibrated on ch 8) with a fresh image budget."
+   "for_sean": "Settled by the scan: chs 122-127 are ep 19's (122, 124's close, 125, 126, 127 opened inside it). Open: ep 19's start (118 holds ep 18's Despa beat at its open; 118's middle and 119-121's first pages settle it) and its end (128-131 tell Miranjo's past in the manga's own order; the last story pages of 127-129 against Lost in Anime ep 19 and the licensor's ep 20 settle where ep 19 stops). An agent can read every page named in could_not_reach on Weeb Central with a fresh image budget. The stored 'grafted' words and the batch-15 rearranged note are not borne out by any page read: the young-Miranjo material (130-131) comes after the Four Kings' fight (126-127) in the manga too."
   },
   {
    "episode": 20,
    "sentence": "~131-143",
    "question": "\"~131-143\" is an approximate span: which chapters does ep 20 adapt, given ep 19 grafts fragments of 131-134?",
    "answer": "could_not_settle",
-   "finding": "The licensor's synopsis puts Bojji learning Miranjo's tragic past by the river, his return to the living, and Bosse raising his club over him in ep 20. No readable page gives chapter-level content between ch 14 and ch 156 (the fandom's chapter pages stop at 14 and resume at 156; MangaDex chapters carry no titles), so no chapter can be bound to the episode. The vol 11 blurb places the young-Miranjo material in vol 11 and the vol 12 blurb places the Bosse-Bojji fight ('Will Bojji's \"Strongest Sword\" defeat the \"Invincible\" father') in vol 12, so ep 20 sits across the vol 11/12 zone, but neither its first nor its last chapter is proven. Neither scan pass (2026-12-16) read a page of these chapters: both budgets went to the calibration and to eps 11 and 23.",
+   "finding": "On the scan site's copy of the official English digital edition, ch 136 opens on Bosse stepping in with his club between the bloodied Bojji and Ouken, the licensor's and Lost in Anime's ep 20 beat, while ch 142 opens (p.6, its first story page) on Bojji holding back his vassals ('VASSALS PROTECT THEIR KING!') and ch 143 is the Bojji-Bosse duel from first to last story page, ep 21's beats (licensor, Lost in Anime ep 21): so ep 20 ends before 142 and the stored END 143 is too far. Still open: where ep 20 begins (in 128-131, Miranjo's past by the river, see ep 19), where it ends in 138-141 (138 p.1, Bosse turning his club on Bojji, and 140 p.1, Bojji en garde, are the run-up to the duel; the licensor closes ep 20 on Bosse raising his club over Bojji and opens ep 21 on Bosse beating Ouken, while Lost in Anime puts that beating in ep 20), and ch 134 p.1 (the Four Kings and Ouken's severed head) is a fight both eps 19 and 20 carry. The chapter side rests on the scan alone.",
    "confidence": null,
    "sources": [
     {
      "url": "https://osama-ranking.com/story/?id=ep20",
      "quote": "大きな川のほとりでミランジョの悲劇的な過去を知るボッジ。そして、ミランジョの心が揺れ始める。生の世界へと戻ったボッジ、カゲ、デスパーの前に現れたボッスは、瀕死のボッジに向かい、こん棒を振り上げる・・・",
-     "shows": "events only: the write-up names no chapter; ep 20's content",
-     "lineage": "licensor (osama-ranking.com STORY page)"
+     "shows": "events only: the write-up names no chapter; ep 20's content: Miranjo's past by the river, the return to the living, Bosse raising his club over Bojji",
+     "lineage": "licensor (osama-ranking.com STORY page), a plain fetch on 2026-12-16"
     },
     {
-     "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Volume_12",
-     "quote": "Will Bojji's \"Strongest Sword\" defeat the \"Invincible\" father who stands in his way?",
-     "shows": "the Bosse fight is vol 12's zone",
-     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (volume page, translated publisher copy)"
+     "url": "https://osama-ranking.com/story/?id=ep21",
+     "quote": "不死身のオウケンを圧倒的な力で打ち負かすボッス。最強であることを見せつけるボッスに、ボッジはダイダの体を取り戻すため、決死の覚悟で挑み、王としてその剣をふるう。",
+     "shows": "events only: the write-up names no chapter; ep 21's content: Bosse beating Ouken, Bojji's challenge to Bosse",
+     "lineage": "licensor (osama-ranking.com STORY page), a plain fetch on 2026-12-16"
+    },
+    {
+     "url": "https://lostinanime.com/2022/03/ousama-ranking-20/",
+     "quote": "That’s until Bosse finally decides it’s time to get back in the game.  He roughs everybody up a bit with his Flintstones club, but he also heals them",
+     "shows": "events only: the write-up names no chapter; Bosse's intervention is ep 20's (same review: Miranjo, her mother and Shiina; Bosse's beating of Ouken and its aftermath)",
+     "lineage": "Lost in Anime (Guardian Enzo), a plain fetch on 2026-12-16 (robots: no Anthropic agent named), the lines checked in the raw page text"
+    },
+    {
+     "url": "https://lostinanime.com/2022/03/ousama-ranking-21/",
+     "quote": "But even he chooses Team Bojji.  This is more moral than practical support – as Despa notes, none of them stand any chance in a fight against Bosse",
+     "shows": "events only: the write-up names no chapter; ep 21 has the vassals choosing Bojji's side before the Bojji-Bosse battle",
+     "lineage": "Lost in Anime (Guardian Enzo), a plain fetch on 2026-12-16 (robots: no Anthropic agent named), the lines checked in the raw page text"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64KDTPETA7VCFYEE6M3",
+     "quote": "SPLSH SPLSH / FLOP [described: Bosse wading ashore with a giant fish on a palm beach, a grown Miranjo cheering; the caption 'CHAPTER 131']",
+     "shows": "scan p.1 of ch 131: Bosse and Miranjo adventuring; Miranjo's past, placed by the licensor in ep 20's river telling as a whole, not by chapter",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64MH64HY4D2J448EVR1",
+     "quote": "[described: Dorshe holding Ouken's severed helmeted head, the Four Kings bloodied; the caption 'CHAPTER 134']",
+     "shows": "scan p.1 of ch 134: the Four Kings' fight with Ouken, which Lost in Anime has in eps 19 and 20; not bound to either",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64MR0EC2F2YRPHZWABE",
+     "quote": "KING BOSSE. [described: Bosse in Daida's body, club in hand, between the bloodied Bojji and Ouken; Despa on the ground; the caption 'CHAPTER 136']",
+     "shows": "scan p.1 of ch 136: Bosse stepping in, the licensor's and Lost in Anime's ep 20 beat; ch 136 opens inside ep 20",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64M44CW6829YPYGCGFT",
+     "quote": "BOJJI. / YOU'RE A GENTLE, FORTH-RIGHT BOY. / FWIP",
+     "shows": "scan p.1 of ch 138: Bosse turning to Bojji and swinging up his club; ep 20 closes on Bosse raising his club over Bojji (licensor), ep 21 opens on Bosse beating Ouken (licensor); which episode this page is in is not shown",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64MAAT2VD0KM30WTYV6",
+     "quote": "HE'S SERIOUSLY BAD NEWS. / BOJJI!",
+     "shows": "scan p.1 of ch 140: Bojji en garde, Kage uneasy, Bosse lifting his club: the run-up to the Bojji-Bosse duel; ep 20 or ep 21 not shown",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64M8A84BR20H6NB3R3D",
+     "quote": "YOUR MAJESTY! / VASSALS PROTECT THEIR KING! / AND KINGS PROTECT THEIR VASSALS!",
+     "shows": "scan p.6 of ch 142 (its first story page, after the vol 12 front matter): the Four Kings rushing to Bojji's side and Bojji holding them back, the vassals choosing his side that Lost in Anime puts in ep 21; ch 142 opens on ep 21's side",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64M7AXV0CNR5Z6NVJMM",
+     "quote": "BWAAAH / SHOOM [described: Bosse swinging his club at Bojji, who steps clear; the caption 'CHAPTER 143']",
+     "shows": "scan p.1 of ch 143: the Bojji-Bosse duel, ep 21's (licensor, Lost in Anime ep 21)",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64M7AXV0CNR5Z6NVJMM",
+     "quote": "[described: a framed picture, Bojji leaping sword-first at a startled Bosse, no words]",
+     "shows": "scan p.15 of ch 143 (its closing framed picture; p.16 a spot): the duel, ep 21's: ch 143 is ep 21's from first to last story page",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (23:51 UTC on the 16th to 00:27 UTC on the 17th; fan scan: no group or uploader shown; the pages are the official English digital edition, as calibrated on ch 8 in the first pass); page list read on weebcentral.com, the image from official.lowee.us (both robots files read first and alone: 'User-agent: * / Crawl-delay: 10'), one scripted fetch a list, 30 s between any two requests, a plain client name, viewed and deleted"
     }
    ],
    "sentence_after": null,
@@ -829,26 +1129,36 @@
     },
     {
      "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
-     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64MR0EC2F2YRPHZWABE, chapter 136, p.1; an agent can read this: out of budget",
-     "would_show": "whether Bojji is still by the river hearing Miranjo's past (ep 20) or back in the living world"
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64K23PVPMGVRZD32AX7, chapter 132, p.1; an agent can read this: out of budget",
+     "would_show": "Miranjo's past by the river (the demon's first appearance, the first broken promise: Lost in Anime ep 20-21) or the return to the living"
     },
     {
      "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
-     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64MAAT2VD0KM30WTYV6, chapter 140, p.1; an agent can read this: out of budget",
-     "would_show": "whether Bojji, Kage and Despa are back among the living"
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64M2492TTGXH39ABDS5, chapter 133, p.1; an agent can read this: out of budget",
+     "would_show": "the same for 133: Miranjo's mother and Shiina facing Miranjo (ANN eps 20-21) or the waking"
     },
     {
      "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
-     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64M7AXV0CNR5Z6NVJMM, chapter 143, its last page; an agent can read this: out of budget",
-     "would_show": "whether Bosse raises his club over Bojji (the licensor's close of ep 20)"
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64MK7NBEGY5CC2NQZED, chapter 135, p.1; an agent can read this: out of budget",
+     "would_show": "everyone waking among the living, Ouken striking again, Bojji shielding Kage (Lost in Anime ep 20)"
     },
     {
      "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
-     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64M26B239V3A4J7MYQ8, chapter 145, p.1; an agent can read this: out of budget",
-     "would_show": "whether the Bosse-Bojji fight of ep 21 has begun"
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64M5TMSGQX74KW01SGJ, chapter 137, p.1; an agent can read this: out of budget",
+     "would_show": "Bosse beating Ouken (Lost in Anime ep 20; the licensor's ep 21 lead)"
+    },
+    {
+     "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64M6NPD25DJZ9MEEV2F, chapter 139, p.1 and its last story page; an agent can read this: out of budget",
+     "would_show": "where Bosse raises his club over Bojji (the licensor's close of ep 20)"
+    },
+    {
+     "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64MDSV28DW1RV6RSXA8, chapter 141, p.1 and its last story page; an agent can read this: out of budget",
+     "would_show": "whether 141 is the vassals' choosing of sides (ep 21) or still ep 20"
     }
    ],
-   "for_sean": "Read the tankōbon (or the Russian, Vietnamese or Spanish uploads on MangaDex, whose feed has them) at the chapter boundaries named here, against the licensor's synopsis and the review quoted; a per-chapter summary from any second lineage would do the same. For ep 20: chapters 130-145, where the river telling ends and where Bosse first raises his club. The pages in could_not_reach are the first to read; an agent can read them on Weeb Central (the numbering is ours: calibrated on ch 8) with a fresh image budget."
+   "for_sean": "Settled by the scan: ch 136 opens inside ep 20 and chs 142-143 are ep 21's, so the stored END 143 is too far (it is 141 at most); no new END is proposed because 138-141 are not placed. Open: ep 20's start (128-131, shared with ep 19's open end) and its end (the last story pages of 139 and 141, the first pages of 137 and 139-141, against the licensor's close 'こん棒を振り上げる'). An agent can read every page in could_not_reach on Weeb Central with a fresh image budget."
   },
   {
    "episode": 23,
@@ -1109,10 +1419,16 @@
   "Volume boundary: MangaDex's scanlator tags put vol 10 at 118-129 (+129.5 extra) and vol 11 from 130, while batch 15's notes say vol 10 = 118-130 and vol 11 starts at 131; check KADOKAWA's contents before any anchor leans on it.",
   "process: the animefillerguide.com page body (anime/ousama-ranking/) was fetched in the same command as its robots.txt, before I read that file; the robots file disallows ClaudeBot, anthropic-ai and Claude-Web. Nothing from that page is used: I searched this verdict for what it alone carries (its episode-title list, its ep 23 = 'Chapter 150, 151, 152, 153, 154 and 155' and its 'Volume 13 (collecting chapters 156 to 167)'); the ~150 and 155 in the ep 23 entry are the stored sentence and the stored note's ja-WP handoff, and 142-155 is MangaDex's tags.",
   "Weeb Central's page images for this series come from official.lowee.us, not scans.lastation.us as SCAN-SURVEY.md has it; its robots file (read first and alone) is the same autogenerated 'User-agent: * / Crawl-delay: 10'. The pages are the official English digital edition (vol 6 cover: 'DIGITAL EDITION'), with printed volume page numbers.",
-  "fan scan only: ep 23's settled reading rests for its chapter side on Weeb Central's copy of the official English digital edition alone (medium); ep 11's placements likewise. A second check (the official edition, another scan, or you by hand) is owed before they carry rows.",
   "ep 23: START 150 -> 149 proposed under A10 on an unsized share (at least pp.21-22 of 22); the alternative reading (a scrap of 5 pages or fewer, START stays 150) is yours to call.",
   "ep 23: END 155 (I37) is confirmed by ch 155 p.15, 'PART 1: THE END'; the chapter's last page (p.16) is a Desha teaser for part two that no ep 23 source places, so 155 is a part.",
   "ep 11: the stored START 63 is confirmed (ch 63 p.14 is Daida in the dark, an ep 11 beat); my wave-6 first-pass flag that ep 11 opens on 64 is withdrawn.",
-  "trap for the next reader: in this edition a chapter can close on a wordless spot illustration (about 30-41 KB: skip it by a HEAD request), an unframed gag picture (66, 67, 68 p.15: an extra, not story; the last story page is the one before), or a framed picture that IS the chapter's closing story image (63, 64, 65, 69, 150, 151). Size alone does not tell the gag picture from the framed one."
+  "trap for the next reader: in this edition a chapter can close on a wordless spot illustration (about 30-41 KB: skip it by a HEAD request), an unframed gag picture (66, 67, 68 p.15: an extra, not story; the last story page is the one before), or a framed picture that IS the chapter's closing story image (63, 64, 65, 69, 150, 151). Size alone does not tell the gag picture from the framed one.",
+  "fan scan only: ep 23's settled reading and the placements in eps 11, 18, 19 and 20 rest for their chapter side on Weeb Central's copy of the official English digital edition alone (medium at most). A second check (the official edition, another scan, or you by hand) is owed before any of them carries rows.",
+  "ep 20: the stored END 143 is contradicted: ch 142's first story page and ch 143's first and last story pages are ep 21's beats (the vassals siding with Bojji, the Bojji-Bosse duel). The new END is 141 at most and is not yet shown (138-141 unplaced).",
+  "ep 18: the stored START 106 is contradicted at 106 p.1 (ep 17's Apeas encounter, Lost in Anime ep 17); its replacement lies in 107-112 and is not yet shown.",
+  "eps 18-19: the batch-15 rearranged note ('110-117 + ~131-138 ... interleaved as one flashback block') and ep 19's 'grafted' words are not borne out by any page read: the Houma-Gyakuza telling sits at 112-114 inside ep 18 in the manga's own order, and the young-Miranjo material (128-131) follows the Four Kings' fight (126-127) in the manga too. Whether the anime moves any of it is not established.",
+  "episode sides disagree once: the licensor opens ep 21 on Bosse beating Ouken ('不死身のオウケンを圧倒的な力で打ち負かすボッス'), while Lost in Anime reviews that beating and its aftermath under ep 20 ('indeed, I did for Ouken last week' in its ep 21 review). This is where ep 20's END hangs.",
+  "trap for the next reader (wave 6): framed or unframed pictures in the edition's lighter lowercase lettering at a chapter's end are extras (110 p.15, 117 p.15, 118 p.20), not story; a volume-opening chapter's first story page was file n-15 of n each time here (105 p.4 of 19; 118 p.6 of 21, its p.4 a blank page; 130 p.6 of 21; 142 p.6 of 21).",
+  "process (wave 6): the scripted fetch worked as briefed: one command a list, 30 s between any two requests across both hosts, a plain client name, no Referer, every request answered 200, nothing refused; 38 images in all (ep 18: 14, ep 19: 14, ep 20: 10; 144 and 145 p.1 were fetched for ep 20 but not viewed, since 142-143 already settled that edge), each list's folder deleted before the next."
  ]
 }
