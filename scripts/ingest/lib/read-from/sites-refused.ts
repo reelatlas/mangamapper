@@ -18,6 +18,8 @@ type Door = {
    * episode guide: episode); none where it cannot be said (news, interviews, a wiki's mixed articles). No door is given
    * a word by default: a record's one word decides rows (lib/read-from/from-verdict.ts, rule iii) */
   tells?: Tells[];
+  /** where its pages are of two kinds: what each tells, by its path (ReadFromSite.tellsWhen) */
+  tellsWhen?: ReadFromSite['tellsWhen'];
   standing: Standing;
   day: string;
   serves: string;
@@ -31,6 +33,7 @@ const door = (d: Door): ReadFromSite => ({
   hosts: d.hosts,
   kind: d.kind,
   tells: d.tells ?? [],
+  ...(d.tellsWhen ? { tellsWhen: d.tellsWhen } : {}),
   serves: d.serves,
   standing: d.standing,
   standingReadOn: d.day,
@@ -61,7 +64,7 @@ export const REFUSED_SITES: ReadFromSite[] = [
     homes: [{ path: B26('ajin-demi-human'), mark: '"refused": "https://tankobonbon.com/robots.txt"' }], notes: 'Its robots file bars every agent.' }),
   door({ id: 'tv-tropes', name: 'TV Tropes', hosts: ['tvtropes.org'], kind: 'another_site', standing: 'barred by its robots file', day: '2026-12-16', serves: 'per-chapter recaps and trope examples', language: 'en',
     homes: [{ path: B26('beastars'), mark: '"refused": "https://tvtropes.org/robots.txt"' }], notes: 'Its robots file names ClaudeBot with Disallow: /.' }),
-  door({ id: 'cbr', name: 'CBR', hosts: ['www.cbr.com'], kind: 'episode_writeup', tells: ['episode'], standing: 'barred by its robots file', day: '2026-12-16', serves: 'episode recaps', language: 'en',
+  door({ id: 'cbr', name: 'CBR', hosts: ['www.cbr.com'], kind: 'episode_writeup', tellsWhen: [{ path: '^/[^/]*-episode-\\d+(-review)?(-crunchyroll)?/?$', tells: 'episode' }], standing: 'barred by its robots file', day: '2026-12-16', serves: 'episode recaps', language: 'en',
     homes: [{ path: B26('shadows-house'), mark: '"refused": "https://www.cbr.com/robots.txt"' }], notes: 'Its robots file names anthropic-ai and ClaudeBot with Disallow: /.' }),
   door({ id: 'imdb', name: 'IMDb', hosts: ['www.imdb.com'], kind: 'another_site', tells: ['episode'], standing: 'barred by its robots file', day: '2026-12-17', serves: 'episode plot lines', language: 'en',
     homes: [{ path: B26('relife'), mark: '"refused": "https://www.imdb.com/robots.txt"' }], notes: 'Its robots file bars every agent it does not name.' }),

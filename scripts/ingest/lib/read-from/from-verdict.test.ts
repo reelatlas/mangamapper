@@ -9,7 +9,7 @@ import { READING_READ_FROM_KEYS } from '../episode-chapter-readings';
 import { readFromListFaults } from '../episode-chapters-write';
 import * as fromVerdict from './from-verdict';
 import { ADDRESS_TELLS, AMBIGUOUS_ADDRESS_WORDS, SCAN_READ, hostOf, isArchiveCopy, pageTitleOf, readDayOf, readFromOfVerdict, readerNamed, tellsOf } from './from-verdict';
-import { LINEAGE_KIND_OPENINGS, SITES, kindOfLineage } from './index';
+import { LINEAGE_KIND_OPENINGS, SITES, checkSites, kindOfLineage } from './index';
 
 // vitest runs from the repo root (vite.config.ts)
 const R = join(process.cwd(), 'scripts/ingest/research');
@@ -114,8 +114,7 @@ describe('the address table (rule ii), on real addresses from the verdicts', () 
     expect(lesson('another.fandom.com')).toBeNull();
     // on an ambiguous wiki a title that says what it is still decides, and its other words keep their sense
     expect(tellsOf({ saidKind: null, url: 'https://sailormoon.fandom.com/wiki/Act_1_Usagi_-_Sailor_Moon_(episode)', site: null, shows: null }).tells).toBe('episode');
-    expect(tellsOf({ saidKind: null, url: 'https://tbate.fandom.com/api.php?action=parse&page=Chapter_33&prop=wikitext&format=json', site: null, shows: null }).tells).toBe('chapters');
-    expect(AMBIGUOUS_ADDRESS_WORDS.map((x) => x.host)).toEqual(['great-teacher-onizuka-gto.fandom.com', 'tbate.fandom.com', 'sailormoon.fandom.com', 'berserk.fandom.com']);
+    expect(AMBIGUOUS_ADDRESS_WORDS.map((x) => x.host)).toEqual(['great-teacher-onizuka-gto.fandom.com', 'tbate.fandom.com', 'sailormoon.fandom.com', 'tbate.fandom.com', 'sololeveling.fandom.com', 'berserk.fandom.com']);
     // Berserk's manga chapters are Episodes too: only the title's medium decides there
     const berserk = (page: string) => tellsOf({ saidKind: null, url: `https://berserk.fandom.com/wiki/${page}`, site: null, shows: null }).tells;
     expect([berserk('Episode_40_(Manga)'), berserk('Episode_1_(1997_Anime)'), berserk('Episode_40')]).toEqual(['chapters', 'episode', null]);
@@ -228,8 +227,8 @@ describe("batch 26's objects: the lineage's opening, the read day, one row a pag
     const r = run(list('batch26/out/project-arms.json', 2).sources);
     expect(r.folded).toBe(6);
     expect(r.entries.filter((e) => e.site === 'mangakatana').every((e) => e.kind === 'scan_reader' && e.tells === 'chapters')).toBe(true);
-    // its shows open on the volume: "vol 1 = ch 1-10; …"
-    expect(r.placed.find((p) => p.noRecordHost === 'www.shogakukan.co.jp')!).toMatchObject({ entry: { kind: 'another_site', site: null, tells: 'chapters' }, tellsBy: 'shows' });
+    // its shows name the volume's chapters and the episodes they title ("ch 3 is 共振 (ep 1's title)"): two subjects, nothing said
+    expect(r.placed.find((p) => p.noRecordHost === 'www.shogakukan.co.jp')!).toMatchObject({ entry: { kind: 'another_site', site: null, tells: null }, tellsBy: null });
     expect(r.placed.find((p) => p.noRecordHost === 'shogakukan.tameshiyo.me')!.entry.tells).toBeNull();
     expect(readFromListFaults(r.entries)).toEqual([]);
   });
@@ -376,8 +375,30 @@ describe('the blind read of 2026-12-17: no wrong word in tells', () => {
     expect(tellsOf({ saidKind: null, url: 'https://natalie.mu/comic/news/1', site: site('natalie'), shows: null })).toEqual({ tells: null, by: null });
   });
 
-  it("MyAnimeList's forum threads name the chapters an episode reached: the link, not the episode", () => {
-    expect(site('myanimelist').tells).toEqual(['mapping']);
+  it("MyAnimeList, two kinds of page: its forum threads tell the link, its episode pages the episode, the rest nothing (tellsWhen)", () => {
+    const mal = (url: string) => tellsOf({ saidKind: null, url, site: site('myanimelist'), shows: null });
+    expect(site('myanimelist').tells).toEqual([]);
+    // real addresses: food-wars 17 (batch 16), a forum topic, a stack
+    expect(mal('https://myanimelist.net/anime/28171/Shokugeki_no_Souma/episode/17')).toEqual({ tells: 'episode', by: 'record' });
+    expect(mal('https://myanimelist.net/forum/?topic=1388313')).toEqual({ tells: 'mapping', by: 'record' });
+    expect(mal('https://myanimelist.net/stacks/12345')).toEqual({ tells: null, by: null });
+    const r = run(verdict('batch16/out/food-wars.json').anchors.flatMap((a: { sources: string[] }) => a.sources).filter((u: string) => /myanimelist\.net\/anime\/\d+\/[^/]+\/episode\/\d+$/.test(u)));
+    expect(r.entries.length).toBeGreaterThan(0);
+    expect(r.entries.every((e) => e.tells === 'episode')).toBe(true);
+  });
+
+  it("CBR: an episode review tells the episode by its address; its other articles say nothing", () => {
+    const cbr = (path: string) => tellsOf({ saidKind: null, url: `https://www.cbr.com/${path}`, site: site('cbr'), shows: null }).tells;
+    expect(site('cbr').tells).toEqual([]);
+    expect(cbr('my-hero-academia-season-8-episode-3-review/')).toBe('episode');
+    expect(cbr('solo-leveling-season-2-episode-13-review-crunchyroll/')).toBe('episode');
+    expect([cbr('black-butler-story-arcs-ranked/'), cbr('komi-manga-stories-anime/'), cbr('my-hero-academia-season-8-episode-8-release-date-time/')]).toEqual([null, null, null]);
+  });
+
+  it('checkSites holds a tellsWhen: a path opening ^/ that compiles, a word of the three', () => {
+    const broken = SITES.map((x) => x.id === 'myanimelist' ? { ...x, tellsWhen: [{ path: 'forum', tells: 'mapping' as const }, { path: '^/(', tells: 'mapping' as const }, { path: '^/x', tells: 'link' as never }] } : x);
+    const errors = checkSites(broken);
+    expect(errors).toEqual(expect.arrayContaining([expect.stringContaining("tellsWhen path 'forum' does not open"), expect.stringContaining("tellsWhen path '^/(' is not a pattern"), expect.stringContaining("tellsWhen tells 'link'")]));
   });
 
   it('a scan read needs a reader named and words that its pages were read: an image number on a wiki list is neither', () => {
@@ -392,5 +413,35 @@ describe('the blind read of 2026-12-17: no wrong word in tells', () => {
     const a = { url: 'https://en.wikipedia.org/wiki/Project_ARMS', lineage: 'en-WP' };
     expect(run([{ ...a, shows: 'the article' }, { ...a, shows: 'ep 2 opens on the hostage; events only' }]).placed.map((p) => [p.entry.tells, p.tellsBy])).toEqual([['episode', 'shows']]);
     expect(run([{ ...a, shows: 'ep 2: events only' }, { ...a, shows: 'ch 6: its last page' }]).placed.map((p) => [p.entry.tells, p.tellsBy])).toEqual([[null, null]]);
+  });
+});
+
+describe('the third blind read of 2026-12-17', () => {
+  it("rule (iv): a comparison page whose shows name a chapter and an episode says nothing (ajin-demi-human 13's AllYourAnime pages)", () => {
+    const r = run(list('batch26/out/ajin-demi-human.json', 13).sources).placed.filter((p) => p.entry.url?.includes('allyouranime'));
+    expect(r).toHaveLength(2);
+    for (const p of r) expect(p.entry.tells).toBeNull();
+  });
+
+  it("rule (iv): golden-kamuy 12's OVA 1 page, whose shows name the OVA and chapters, says nothing", () => {
+    const p = run(list('batch26/out/golden-kamuy.json', 12).sources).placed.find((x) => x.entry.url?.includes('OVA_1'))!;
+    expect(p.entry.tells).toBeNull();
+  });
+
+  it('rule (iv): a lineage that names the page "episode page" decides before shows (kamisama-kiss 13, Nanami Becomes A God)', () => {
+    const p = run(list('batch26/out/kamisama-kiss.json', 13).sources).placed.find((x) => x.entry.url?.includes('Nanami_Becomes_A_God'))!;
+    expect([p.entry.tells, p.tellsBy]).toEqual(['episode', 'shows']);
+  });
+
+  it("rule (ii): TBATE's and Solo Leveling's Chapter pages may be the novel's, and say nothing (the-beginning-after-the-end, solo-leveling)", () => {
+    for (const u of ['https://tbate.fandom.com/api.php?action=parse&page=Chapter_33&prop=wikitext&format=json', 'https://sololeveling.fandom.com/api.php?action=parse&page=Chapter_110&prop=wikitext&format=json'])
+      expect(tellsOf({ saidKind: null, url: u, site: site('fandom'), shows: null }), u).toEqual({ tells: null, by: null });
+    const tbate = JSON.stringify(verdict('batch20/out/the-beginning-after-the-end-w4.json'));
+    expect(tbate).toContain('Chapter_33');
+  });
+
+  it('a reader that was down or not reached is not the thing read: no scan is inferred', () => {
+    expect(run(['MangaDex was down; ch 109 page images read on the publisher\'s trial instead']).unplaced[0].reason).toBe('words with no URL that name no page and no kind of reading');
+    expect(run(["MangaDex ch 109 'Sting' pp.5-6 (page images read)"]).entries[0]).toMatchObject({ kind: 'scan_reader', site: 'mangadex' });
   });
 });

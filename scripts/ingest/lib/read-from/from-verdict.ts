@@ -23,7 +23,8 @@
 //             a URL with words after it whole; null for a bare URL
 //   chapter   null: a source of the whole list (no citation ties a chapter today)
 // ONE ROW A PAGE AND A KIND: entries that cite the same URL as the same kind fold into the first (its lineage kept, the
-// latest read day of them all, the one `tells` they agree on, nulls aside, else null; the rest counted in `folded`); one page cited as two kinds (my viewing and the
+// latest read day of them all, the one `tells` they agree on, nulls aside, else null (no word from `shows` where any
+// entry's `shows` names a chapter and an episode both); the rest counted in `folded`); one page cited as two kinds (my viewing and the
 // licensor's synopsis) is two sources. Entries with no URL are one row a distinct lineage and kind. An entry no row can
 // be made of is returned unplaced with its reason, never guessed: neither a URL nor words; a robots file; words that
 // name no page and no kind of reading; a value the table refuses (readFromFaults).
@@ -44,6 +45,8 @@ const TELLS_OF_SAID_KIND: Partial<Record<ReadFromKind, Tells>> = { scan_reader: 
  * 111 images 2-5 (page images read)", "all 25 images read", "read image by image", "the extra chapter's own 5 pages
  * read directly"): with a reader named in them (readerNamed), a scan read. Neither alone: "(ch 111 image 6)" on a
  * Wikipedia character list names no reader and says nothing was read (the blind read of 2026-12-17) */
+/** words that say a reader was not the thing read ("MangaDex was down", "not reached"): no scan read is inferred */
+const NOT_REACHED = /\b(?:was|is|went) down\b|\bnot reached\b|\bcould not (?:reach|be reached|read)\b|\bunreachable\b|\brefused\b|\bnot read\b/i;
 export const SCAN_READ = /\b(?:page images?|images?|pages?)\b[^;.]{0,40}?\bread\b|\bread\b[^;.]{0,20}?\b(?:image by image|page images?)\b/i;
 
 /** a lineage that says the page was the Internet Archive's copy: it opens so, a clause of it does, or it was read
@@ -123,6 +126,10 @@ export const AMBIGUOUS_ADDRESS_WORDS: readonly { host: string; word: RegExp; why
   { host: 'great-teacher-onizuka-gto.fandom.com', word: /^Lesson\b/i, why: "the manga's chapters and the anime's episodes are both Lessons (\"Lesson38 … = Lesson 97 … + Lesson 98\")" },
   { host: 'tbate.fandom.com', word: /^Episode\b/i, why: "a webcomic's chapters are Episodes (the-beginning-after-the-end 12 cites Episode 57, the webcomic's chapter)" },
   { host: 'sailormoon.fandom.com', word: /^Act\b/i, why: "the manga's chapters and Crystal's episodes are both Acts" },
+  // the novel screen (the third blind read, 2026-12-17): a wiki that covers a series' novel and its comic, both in
+  // "Chapter"s (TBATE's "webcomic Episode 64-67 / novel Chapter 33-34"; Solo Leveling's wiki, a web novel and a webtoon)
+  { host: 'tbate.fandom.com', word: /^Chapters?\b/i, why: "the novel's chapters, beside the webcomic's Episodes (\"webcomic Episode 64-67 / novel Chapter 33-34\")" },
+  { host: 'sololeveling.fandom.com', word: /^Chapters?\b/i, why: "the wiki covers Chugong's web novel and the webtoon, both in chapters ({{WB}} and {{NV}} in its adaptedFrom field)" },
   { host: 'berserk.fandom.com', word: /^Episode\b/i, why: "the manga's chapters are Episodes too (\"Episode 40 (Manga)\" beside \"Episode 1 (1997 Anime)\"; the plan's screen of 2026-12-17)" },
 ];
 
@@ -142,7 +149,24 @@ export const SHOWS_TELLS: readonly { says: RegExp; also?: RegExp; tells: Tells }
 export type TellsRule = 'lineage' | 'address' | 'record' | 'shows';
 
 /** what a source tells and which rule said it, or null and null */
-export function tellsOf(o: { saidKind: ReadFromKind | null; url: string | null; site: ReadFromSite | null; shows: string | null }): { tells: Tells | null; by: TellsRule | null } {
+/** a page's path, the inner page's for an archive's copy; null for no address */
+export function pathOf(url: string): string | null {
+  const inner = WAYBACK.exec(url.trim());
+  const u = inner ? (/^[a-z][a-z0-9+.-]*:\/\//i.test(inner[1]) ? inner[1] : `http://${inner[1]}`) : url.trim();
+  try { return new URL(u).pathname; } catch { return null; }
+}
+
+/** the lineage's own words naming the page as one kind ("episode page", "chapter page"): they decide before `shows`
+ * does (rule iv), and `shows` naming the other kind says nothing (the third blind read, 2026-12-17: kamisama-kiss 13's
+ * "Nanami Becomes A God", an "episode page") */
+const LINEAGE_PAGE = { episode: /\bepisode(?:'s)? page\b/i, chapters: /\bchapter(?:'s)? page\b/i } as const;
+/** `shows` that names a chapter and an episode both (a comparison page): it says no one subject */
+const NAMES_A_CHAPTER = /\b(?:ch|chs|chapters?|vol|vols|volumes?)\.?\s*\d/i;
+const NAMES_AN_EPISODE = /\b(?:ep|eps|episodes?|OVA)\.?\s*\d/i;
+/** `shows` names a chapter and an episode both */
+export const namesBoth = (shows: string | null): boolean => NAMES_A_CHAPTER.test(shows ?? '') && NAMES_AN_EPISODE.test(shows ?? '');
+
+export function tellsOf(o: { saidKind: ReadFromKind | null; url: string | null; site: ReadFromSite | null; shows: string | null; lineage?: string | null }): { tells: Tells | null; by: TellsRule | null } {
   const said = o.saidKind ? TELLS_OF_SAID_KIND[o.saidKind] : undefined;
   if (said) return { tells: said, by: 'lineage' };
   const page = o.url ? pageTitleOf(o.url) : null;
@@ -150,8 +174,17 @@ export function tellsOf(o: { saidKind: ReadFromKind | null; url: string | null; 
   // on a wiki where the word is ambiguous only a title that says what it is ("(Episode)", "(Manga)") decides
   if (page && AMBIGUOUS_ADDRESS_WORDS.some((x) => x.host === page.host && x.word.test(page.title)) && !(byAddress && /\((anime |tv )?episode\)$|\((manga|chapter)\)$|\((\d{4} )?(tv )?anime\)$/i.test(page.title))) return { tells: null, by: null };
   if (byAddress) return { tells: byAddress.tells, by: 'address' };
+  // rule (iii): a record's word for the kind of page this is (tellsWhen, by its path), else its one word
+  const path = o.url ? pathOf(o.url) : null;
+  const when = path !== null ? o.site?.tellsWhen?.find((w) => new RegExp(w.path).test(path)) : undefined;
+  if (when) return { tells: when.tells, by: 'record' };
   if (o.site && o.site.tells.length === 1) return { tells: o.site.tells[0], by: 'record' };
+  // rule (iv): the lineage naming the page's kind outright, then `shows` naming its subject (one subject only)
+  const ep = LINEAGE_PAGE.episode.test(o.lineage ?? ''), ch = LINEAGE_PAGE.chapters.test(o.lineage ?? '');
+  if (ep !== ch) return { tells: ep ? 'episode' : 'chapters', by: 'shows' };
+  if (ep && ch) return { tells: null, by: null };
   const shows = (o.shows ?? '').trim();
+  if (namesBoth(shows)) return { tells: null, by: null };
   const byShows = SHOWS_TELLS.find((s) => s.says.test(shows) && (!s.also || s.also.test(shows)));
   if (byShows) return { tells: byShows.tells, by: 'shows' };
   return { tells: null, by: null };
@@ -270,7 +303,7 @@ export function readFromOfVerdict(sources: readonly unknown[], o: { writtenBy: E
   const placed: PlacedSource[] = [], unplaced: Unplaced[] = [];
   const at = new Map<string, PlacedSource>();
   let folded = 0;
-  const said_ = new Map<PlacedSource, { tells: Tells | null; by: TellsRule | null }[]>();
+  const said_ = new Map<PlacedSource, { tells: Tells | null; by: TellsRule | null; both: boolean }[]>();
   sources.forEach((raw, i) => {
     const index = i + 1;
     const got = readEntry(raw);
@@ -283,7 +316,7 @@ export function readFromOfVerdict(sources: readonly unknown[], o: { writtenBy: E
       const text = got.lineage!;
       const address = openingAddress(text);
       if (address) { match = siteOf(address); site = match?.site ?? null; }
-      const reader = !saidKind && SCAN_READ.test(text) ? readerNamed(text) : null;
+      const reader = !saidKind && SCAN_READ.test(text) && !NOT_REACHED.test(text) ? readerNamed(text) : null;
       if (reader) { saidKind = 'scan_reader'; site = site ?? reader; }
       if (!saidKind && !address) { unplaced.push({ index, entry: raw, reason: 'words with no URL that name no page and no kind of reading' }); return; }
     }
@@ -292,7 +325,9 @@ export function readFromOfVerdict(sources: readonly unknown[], o: { writtenBy: E
     if (!isEpisodeChapterSourceKind(kind)) { unplaced.push({ index, entry: raw, reason: `kind '${kind}' is not a word of the vocabulary` }); return; }
     const read_on = readDayOf(got.lineage);
     const key = `${got.url !== null ? `url ${got.url}` : `words ${got.lineage}`}\t${kind}`;
-    const said = tellsOf({ saidKind, url: got.url, site, shows: got.shows });
+    // a lineage that names the page's kind decides before shows, so its shows make no comparison of it
+    const namesPage = LINEAGE_PAGE.episode.test(got.lineage ?? '') !== LINEAGE_PAGE.chapters.test(got.lineage ?? '');
+    const said = { ...tellsOf({ saidKind, url: got.url, site, shows: got.shows, lineage: got.lineage }), both: !namesPage && namesBoth(got.shows) };
     const first = at.get(key);
     if (first) {
       // the same page as the same kind: one source, its first words kept, the latest day any of its entries was read,
@@ -314,7 +349,9 @@ export function readFromOfVerdict(sources: readonly unknown[], o: { writtenBy: E
   });
   // a folded source tells the one thing its entries agree on, nulls aside; where two entries say two things, nothing
   for (const p of placed) {
-    const words = said_.get(p)!.filter((x) => x.tells !== null);
+    // a page whose entries' shows name a chapter and an episode both (a comparison page) takes no word from its shows
+    const group = said_.get(p)!, comparison = group.some((x) => x.both);
+    const words = group.filter((x) => x.tells !== null && !(comparison && x.by === 'shows'));
     const one = new Set(words.map((x) => x.tells)).size === 1 ? words[0] : null;
     p.entry.tells = one?.tells ?? null;
     p.tellsBy = one?.by ?? null;

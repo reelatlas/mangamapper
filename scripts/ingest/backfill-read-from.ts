@@ -390,6 +390,23 @@ async function main() {
   }
   const both = [...wordAt].filter(([, w]) => w.tells.size > 1 && w.byWord).map(([k]) => k);
   line(`    address words planned as two things on one wiki, one of them by the word alone: ${both.length ? both.join(', ') : 'none'}`);
+  // the novel screen (the third blind read, 2026-12-17): a series whose verdict files say its source is a novel (a light
+  // novel, a web novel) or name a novel beside a comic, and the wikis whose `Chapter` pages its plan reads, with what
+  // they are planned as: on such a wiki `Chapter` may be the novel's, and says nothing (AMBIGUOUS_ADDRESS_WORDS)
+  const NOVEL_WORDS = /\b(light[ _-]novel|web[ _-]novel|novel_type|source_type light_novel)\b/i;
+  const novelSeries = new Set(files.filter((f) => f.series && NOVEL_WORDS.test(JSON.stringify(f.json))).map((f) => f.series!));
+  const novelChapters = new Map<string, Map<string, number>>();
+  for (const [k, m] of made) {
+    if (!sentKeys.has(k) || !novelSeries.has(k.split('\t')[0])) continue;
+    for (const x of m.placed) {
+      const pg = x.entry.url ? pageTitleOf(x.entry.url) : null;
+      if (!pg || !/^Chapters?\b/i.test(pg.title)) continue;
+      const at = novelChapters.get(`${k.split('\t')[0]} on ${pg.host}`) ?? new Map<string, number>();
+      at.set(x.entry.tells ?? 'not said', (at.get(x.entry.tells ?? 'not said') ?? 0) + 1);
+      novelChapters.set(`${k.split('\t')[0]} on ${pg.host}`, at);
+    }
+  }
+  line(`    the novel screen: ${novelSeries.size} series whose verdicts name a novel; their wikis' Chapter pages planned: ${[...novelChapters].map(([k, m]) => `${k} (${words([...m].sort())})`).join('; ') || 'none'}`);
   line(`  archived: ${sent.filter((e) => e.archived).length}; with a read day: ${sent.filter((e) => e.read_on !== null).length}; with no URL (words only): ${sent.filter((e) => e.url === null).length}`);
   line(`  by site (top ${TOP_SITES}; "(no record)" is a host the register does not name):`);
   for (const [k, n] of tally(sent.map((e) => e.site ?? '(no record)')).slice(0, TOP_SITES)) line(`    ${k} ${n}`);

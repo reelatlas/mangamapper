@@ -179,7 +179,13 @@ export const WIKI_SITES: ReadFromSite[] = [
     name: "MyAnimeList's pages (myanimelist.net)",
     hosts: ['myanimelist.net'],
     kind: 'another_site',
-    tells: ['mapping'], // its serves: threads where readers name the chapters an episode reached (the link; RM96 piece 3)
+    // two kinds of page (the third blind read, 2026-12-17): its forum threads name the chapters an episode reached (the
+    // link); its episode pages tell the episode; the rest of the site (stacks, a series page) says nothing
+    tells: [],
+    tellsWhen: [
+      { path: '^/forum/', tells: 'mapping' },
+      { path: '^/anime/\\d+/[^/]+/episode(/\\d+)?/?$', tells: 'episode' },
+    ],
     serves: 'forum threads where readers name the chapters an episode reached; user lists',
     standing: 'barred by its robots file',
     standingReadOn: '2026-12-16',

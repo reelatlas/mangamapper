@@ -176,6 +176,11 @@ export function checkSites(sites: ReadFromSite[] = SITES, opts: { read?: (path: 
     if (!has(READ_FROM_KINDS, s.kind)) errors.push(`${id}: kind '${s.kind}' is not one of the ${READ_FROM_KINDS.length}`);
     // an empty `tells` is allowed: a record says what its pages tell only where its `serves` or a home says it (RM96 piece 3)
     if (!Array.isArray(s.tells)) errors.push(`${id}: tells is not a list`);
+    for (const w of s.tellsWhen ?? []) {
+      if (typeof w.path !== 'string' || !w.path.startsWith('^/')) errors.push(`${id}: tellsWhen path '${w.path}' does not open '^/'`);
+      else { try { new RegExp(w.path); } catch { errors.push(`${id}: tellsWhen path '${w.path}' is not a pattern`); } }
+      if (!has(TELLS, w.tells)) errors.push(`${id}: tellsWhen tells '${w.tells}' is not one of ${TELLS.join(', ')}`);
+    }
     for (const t of s.tells ?? []) if (!has(TELLS, t)) errors.push(`${id}: tells '${t}' is not one of ${TELLS.join(', ')}`);
     if (new Set(s.tells).size !== s.tells?.length) errors.push(`${id}: a word in tells is listed twice`);
     if (!has(STANDINGS, s.standing)) errors.push(`${id}: standing '${s.standing}' is not one of the ${STANDINGS.length}`);
