@@ -14,9 +14,12 @@ export type EpisodeChapterExtent = (typeof EPISODE_CHAPTER_EXTENTS)[number];
 export const EPISODE_CHAPTER_WRITERS = ['afg', 'manual', 'wiki', 'mu', 'afg-continua'] as const;
 export type EpisodeChapterWriter = (typeof EPISODE_CHAPTER_WRITERS)[number];
 
-/** where the fact was read: the labels registry's Source values (lib/labels/any-value.ts), with scan_reader added
- * (DESIGN §3: a scan reader is a place a fact was read, never an owner). A row may leave it empty where the place of
- * reading is not stored (a `manual` row today) */
+/** where the fact was read: the labels registry's Read from values (lib/labels/any-value.ts), with scan_reader added
+ * (DESIGN §3: a scan reader is a place a fact was read, never an owner), and since RM96 the five words of my rulings of
+ * 2026-12-17 (calls 76, 77 and 80): licensor, episode_writeup, subtitle_track, my_viewing, stills (an archive's copy is
+ * not a kind: it is `archived` beside the kind, on a read-from row). A row may leave it empty where the place of reading
+ * is not stored (a `manual` row: a researched row's kinds are its read-from rows, never this column). The same list
+ * holds episode_chapters_read_from.kind (20261217100100) */
 export const EPISODE_CHAPTER_SOURCE_KINDS = [
   'anime_filler_list',
   'anime_filler_guide',
@@ -26,6 +29,11 @@ export const EPISODE_CHAPTER_SOURCE_KINDS = [
   'a_fan_wiki',
   'another_site',
   'scan_reader',
+  'licensor',
+  'episode_writeup',
+  'subtitle_track',
+  'my_viewing',
+  'stills',
 ] as const;
 export type EpisodeChapterSourceKind = (typeof EPISODE_CHAPTER_SOURCE_KINDS)[number];
 
@@ -138,3 +146,73 @@ export const WRITER_PROVENANCE: Record<EpisodeChapterWriter, { certainty: Episod
   wiki: { certainty: 'researched', sourceKind: 'a_fan_wiki' },
   manual: { certainty: 'researched', sourceKind: null },
 };
+
+// ---------------------------------------------------------------------------------------------------------------
+// RM96 (my rulings of 2026-12-17, calls 76, 77 and 80): where a researched fact was read, as rows of their own,
+// episode_chapters_read_from (20261217100100): one row a source of one position's list, hung from the position (the
+// key replace_episode_chapters replaces by), not from a chapter row. Held to the migration by episode-chapters.test.ts.
+
+/** what a source tells: `mapping` it states the episode-to-chapter link itself, `chapters` what the pages hold,
+ * `episode` what the episode shows (episode_chapters_read_from_tells_check) */
+export const READ_FROM_TELLS = ['mapping', 'chapters', 'episode'] as const;
+export type ReadFromTells = (typeof READ_FROM_TELLS)[number];
+export const isReadFromTells = (v: unknown): v is ReadFromTells => has(READ_FROM_TELLS, v);
+
+/** the columns of a stored read-from row, in the migration's order: every column but the key (`id`) and the times */
+export const READ_FROM_COLUMNS = [
+  'series_id',
+  'episode',
+  'watch_position',
+  'chapter',
+  'tells',
+  'kind',
+  'site',
+  'url',
+  'archived',
+  'read_on',
+  'lineage',
+  'verdict',
+  'written_by',
+] as const;
+export type ReadFromColumn = (typeof READ_FROM_COLUMNS)[number];
+/** the position's three columns: a list or a call names them once, never an entry */
+export const READ_FROM_POSITION_COLUMNS = ['series_id', 'episode', 'watch_position'] as const;
+/** what one entry of a list's `read_from` names: every column but the position's (the two functions' allowed keys) */
+export const READ_FROM_ENTRY_KEYS = READ_FROM_COLUMNS.filter((c) => !(READ_FROM_POSITION_COLUMNS as readonly string[]).includes(c)) as Exclude<ReadFromColumn, (typeof READ_FROM_POSITION_COLUMNS)[number]>[];
+
+/** one stored read-from row. `chapter` is text, null where the source stands for the whole list; `site` the id of a
+ * record of the register of hosts (lib/read-from/), never checked against it here; `read_on` a day, `YYYY-MM-DD` */
+export type StoredReadFromRow = {
+  series_id: string;
+  episode: number | null;
+  watch_position: number | null;
+  chapter: string | null;
+  tells: ReadFromTells;
+  kind: EpisodeChapterSourceKind;
+  site: string | null;
+  url: string | null;
+  archived: boolean;
+  read_on: string | null;
+  lineage: string | null;
+  verdict: string | null;
+  written_by: EpisodeChapterWriter;
+};
+/** one entry of a list's `read_from`: a stored row less its position */
+export type ReadFromEntry = Omit<StoredReadFromRow, (typeof READ_FROM_POSITION_COLUMNS)[number]>;
+
+/** each column's kind in the migration and whether it may be empty, held to the migration by the test */
+export const READ_FROM_COLUMN_KINDS = {
+  series_id: { kind: 'text', nullable: false },
+  episode: { kind: 'integer', nullable: true },
+  watch_position: { kind: 'numeric', nullable: true },
+  chapter: { kind: 'text', nullable: true },
+  tells: { kind: 'text', nullable: false },
+  kind: { kind: 'text', nullable: false },
+  site: { kind: 'text', nullable: true },
+  url: { kind: 'text', nullable: true },
+  archived: { kind: 'boolean', nullable: false },
+  read_on: { kind: 'date', nullable: true },
+  lineage: { kind: 'text', nullable: true },
+  verdict: { kind: 'text', nullable: true },
+  written_by: { kind: 'text', nullable: false },
+} as const satisfies Record<ReadFromColumn, { kind: 'text' | 'integer' | 'numeric' | 'boolean' | 'date'; nullable: boolean }>;

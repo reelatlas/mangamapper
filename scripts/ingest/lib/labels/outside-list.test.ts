@@ -26,6 +26,11 @@ describe('wordsOutsideList (RM58 wave 4b stage 1)', () => {
     expect(wordsOutsideList('episode_chapters', 'source_kind', ['anime_filler_guide', null])).toEqual([]);
     expect(wordsOutsideList('episode_chapters', 'extent', ['whole', 'sliver'])).toEqual([{ value: 'sliver', rows: 1 }]);
   });
+  it('lists nothing for the words of episode_chapters_read_from, and a kind outside the thirteen (RM96)', () => {
+    expect(wordsOutsideList('episode_chapters_read_from', 'kind', ['licensor', 'stills', 'a_fan_wiki'])).toEqual([]);
+    expect(wordsOutsideList('episode_chapters_read_from', 'written_by', ['manual', 'wiki'])).toEqual([]);
+    expect(wordsOutsideList('episode_chapters_read_from', 'kind', ['licensor', 'archive', 'archive'])).toEqual([{ value: 'archive', rows: 2 }]);
+  });
   it('keeps AniList\'s relation words, joined ones too, and lists one AniList added since', () => {
     expect(wordsOutsideList('watch_order_entries', 'relation', ['SEQUEL', 'ALTERNATIVE/SEQUEL', null])).toEqual([]);
     expect(wordsOutsideList('watch_order_entries', 'relation', ['SAME_UNIVERSE'])).toEqual([{ value: 'SAME_UNIVERSE', rows: 1 }]);

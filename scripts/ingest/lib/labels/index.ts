@@ -22,7 +22,7 @@ export { OUTSIDE };
 
 /** the frozen baseline the records are held to (./baseline/<date>/): labels.test.ts reads it, gen-labels.ts names it.
  * Moved only on Sean's word, by a kept script (scripts/restructure/labels-baseline-<date>.ts) */
-export const LABELS_BASELINE = '2026-12-16-best-estimate'; // a folder's name, never read as a date (RM79)
+export const LABELS_BASELINE = '2026-12-17-rm96'; // a folder's name, never read as a date (RM79)
 
 /** every question, block by block, each block's questions in the order of the baseline */
 export const LABEL_QUESTIONS: LabelQuestion[] = [...EPISODE_AND_WORK, ...EPISODE_PARTS, ...NOT_IN_SOURCE, ...ANY_VALUE, ...CHAPTER_POSITION, ...SERIES];

@@ -19,7 +19,9 @@ export type StoredTable =
   | 'episode_correspondence'
   | 'series_arcs'
   | 'volume_boundaries'
-  | 'episode_chapters';
+  | 'episode_chapters'
+  // RM96: a position's sources, one row a source (20261217100100)
+  | 'episode_chapters_read_from';
 
 /** who moves a stored word onto its label: a rule, a look by a person, or a fix of a wrong value */
 export type Who = 'rule' | 'look' | 'fix';
@@ -49,7 +51,9 @@ export type LabelValue = {
   label: string;
   /** what it means, in Sean's words ('' where the seed gives none) */
   means: string;
-  /** in_use: rows carry a stored word that lands here today; agreed: settled, no row yet; retired */
+  /** in_use: a stored word lands here (labels.test.ts holds in_use to `stored` being non-empty, so a word a table's check
+   * allows is in use from the day it is registered, at no row: Scan reader since RM78, the five of RM96); agreed:
+   * settled, stored in no column yet; retired */
   status: 'in_use' | 'agreed' | 'retired';
   agreedAt: AgreedAt;
   /** every stored word that lands on this value today, by table and column */
