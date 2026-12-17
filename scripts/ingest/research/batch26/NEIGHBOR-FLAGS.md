@@ -70,4 +70,6 @@ The three kinds:
 - **project-arms 44's "190 (p.1-4)"** is an inference from the pages following the fight; no summary names it.
 - **kingdom 16:** chapter 99's p.41-54 (the Six Great Generals exchange), 100's p.60-63 and p.75-78, 48's p.115-121 and p.126-129, 98's p.33-34 and p.36-40 are placed by no source; a subtitle track (the mirror holds one, Japanese and English) would place them.
 - **relife 15's START 129** looks wrong under either END of 14 (`verify/w6-scan-12.md`): the festival is not before report 141.
+- **relife 13's END 108 against reports 109-110** (after call 75): neither is in episode 14's track; en-WP's episode 13 ends on Yoake telling An she takes over next semester, which could be 110. Its last three minutes, or the TV series' track (the mirror holds 46 files for ReLIFE), would settle it.
+- **relife 14's unplaced scenes:** Oga's brother (16:02-19:58; a lead: a chapter near 157-188), Yoake's line at 00:48, the curtains. **relife 15's END 156** is as stored, unchecked; 145 to 156 were not read.
 

@@ -1,0 +1,171 @@
+{
+  "series_id": "relife",
+  "lists": [
+    {
+      "episode": 14,
+      "sentence": "111 (its closing pages: Hishiro calls Yoake out at school), 112 (part: her job-hunting despair and her selection as the first subject, shown at the head of the episode), 113 (part: her school days going wrong, shown at the head of the episode), 116 (part: Yoake deflects her question and hands her to An; her new haircut as her second year began), 117 (part: An introduces herself again), 118 (part: Hishiro presses Yoake for the truth), 124 (part: the test results and Kariu's challenge in the cafeteria, shown before the question to Yoake), 125 (part: the homeroom that chooses the festival officers), 126 (part: Kaizaki and Hishiro named the officers), 128 (part: why she joined the committee, and his fireworks-day words), 130 (part: her finished plans, budget and schedule), 140 (part: the finished maid costumes, shown before the closing scene), 139 (part: the closing scene, Hishiro asleep at her desk and Kaizaki admitting to himself that he loves her)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 111,
+          "extent": "few_pages",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the call-out (slice 22) to the chapter's end (25 at most; 26 is the end card): at most four or five story slices, a scrap at the head of the episode's run (the track's 06:01-06:21); a webtoon has no printed pages, so a share is sized in story slices (one tall strip of one to three panels, about a page's content; title, end and credit slices not counted), and five slices or fewer is a scrap by the size ruling; the rest of 111 (slice 1, her apology for spying) has no line in the track",
+          "read_from": "111 (its closing pages: Hishiro calls Yoake out at school)"
+        },
+        {
+          "chapter": 112,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "slices 19-22 of 25: her night walk, the CV and the selection (the track's 00:05-00:34, before the opening song): four story slices, scene-sized by the size ruling; whether ep 13's stored graft of 112 is the same pages is not established (its en-WP row names the selection)",
+          "read_from": "112 (part: her job-hunting despair and her selection as the first subject, shown at the head of the episode)"
+        },
+        {
+          "chapter": 113,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "slice 12 of 24, her school life going wrong (the wordless 00:34-00:48 by Sean's viewing; the track has no lines there): one slice, scene-sized; Yoake's 'chance' line that follows (00:48-01:07) is placed by no slice read of 113 or 114",
+          "read_from": "113 (part: her school days going wrong, shown at the head of the episode)"
+        },
+        {
+          "chapter": 116,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the latter part (the question, the deflection, 'you have changed', An's handover: the track's 06:21-07:52, matched to the archived wiki's Report 116 plot) and one beat of its first part, her haircut at the start of her second year, which the track plays later as Yoake's memory (11:20-12:12); the winter offer to repeat the year (slices 1 and 7) has no line in the track",
+          "read_from": "116 (part: Yoake deflects her question and hands her to An; her new haircut as her second year began)"
+        },
+        {
+          "chapter": 117,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "An's introduction again and the reasons for the change (the track's 07:52-09:50): placed by the printed title 「改めまして、日代さん」 and by its place between 116's last scene and 118's first; slice 1 (Yoake's half-true story to Kaizaki) has no line in the track",
+          "read_from": "117 (part: An introduces herself again)"
+        },
+        {
+          "chapter": 118,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "slice 1, Hishiro pressing Yoake (the track's 09:55-10:12), through An's challenge and Hishiro's denial (to 11:05), not read past slice 1",
+          "read_from": "118 (part: Hishiro presses Yoake for the truth)"
+        },
+        {
+          "chapter": 124,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "slices 1, 8 and 18 (the August 27th results, Tamarai's plea, the silver pin) are one cafeteria scene, the track's 02:49-05:46, played before the call-out of 111 and 116: more than five slices, so partially_adapted by the size ruling though moved",
+          "read_from": "124 (part: the test results and Kariu's challenge in the cafeteria, shown before the question to Yoake)"
+        },
+        {
+          "chapter": 125,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "slice 12, the homeroom on the officers and Kaizaki's thoughts (the track's 12:24-12:56); slice 1 not placed",
+          "read_from": "125 (part: the homeroom that chooses the festival officers)"
+        },
+        {
+          "chapter": 126,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "slice 10, the two names on the board (the track's 13:47-14:07 captions); slice 1 not placed",
+          "read_from": "126 (part: Kaizaki and Hishiro named the officers)"
+        },
+        {
+          "chapter": 128,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "slices 20-25 (earlier passes), the classroom talk (the track's 14:25-15:30); slices 5 and 12 (the walk home, her hold on his arm) have no line in the track; 129's continuation of the talk (her wish to change, her childhood) has none either, and the track's 15:14-15:25 is wordless",
+          "read_from": "128 (part: why she joined the committee, and his fireworks-day words)"
+        },
+        {
+          "chapter": 130,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "slices 16-21 (earlier passes), her finished plans landing on Kaizaki (the track's 15:41-16:01, told as his boast to Oga, with no conflict); the one-line report at 14:11 that the class chose an English-style cafe sits between 129's vote and 130's stamped application and is no scene of either",
+          "read_from": "130 (part: her finished plans, budget and schedule)"
+        },
+        {
+          "chapter": 140,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "slice 2 (title card 'report140. Fingernails Scratch'): the finished maid outfits, the track's 20:10-20:53 inside the preparation scene (20:02-21:23) that plays before 139's closing scene; how many slices the scene runs is not read, so a moved_scene by the size ruling; the curtains and the fasteners in the same scene are placed by no slice read",
+          "read_from": "140 (part: the finished maid costumes, shown before the closing scene)"
+        },
+        {
+          "chapter": 139,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "slices 14-25 of 26 (the second read): Kaizaki back, Hishiro asleep, his hand over her hair, his avowal: the track's 22:10-23:22 and Sean's viewing, the episode's last scene: twelve story slices, more than a scrap; the first part (Rena's talk to the class, slice 9) has no line in the track",
+          "read_from": "139 (part: the closing scene, Hishiro asleep at her desk and Kaizaki admitting to himself that he loves her)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "mine: the stored '(112-115 omitted/condensed)' is answered: 112 and 113 are scenes at the head of the episode (moved_scene rows by the size ruling); 114 and 115 have no line in the track, which was read whole (no scolding, no collapse at work, no An rallying Yoake, no proposition to repeat the year). The bare '109-111, 116-128' is replaced by the parts the track and the pages place; 109, 110, 119-123 and 127 leave the sentence because no slice read of them is a line of the track (slices 1 of each and a few more; a wordless use or an unread slice is not excluded); 129 leaves it because the track carries only a one-line report of its outcome. Order on screen: 112, 113, opening song, 124, 111, 116, 117, 118, 116's haircut, 125, 126, 128, 130, Oga's talk (unplaced), 140, credits, 139. Size on a webtoon: story slices stand for pages (title, end and credit slices not counted); five or fewer is a scrap. 112 (four slices), 113 (one), 111 (four or five) are scrap-sized, 140's size is not read; 124, 128, 130 and 139 run past five. spanReadings on this sentence (2026-12-17): every chapter part/share, none whole and none never; so the moved_scene and few_pages rows (111, 112, 113, 140) sit under words the walk reads as part, the shape the second read named (walk_touch_offrows) and put to Sean as his choice; the stored sentence read 109-111 whole and 116-128 never. START: 116 (sliverStart 'not-preceding': 111's close is a scrap and 112, 113 and 124 are shown out of order, A10, A12); START 111 is the alternative if a scrap of the run's first chapter is to count. END: 139 (sliverEnd 'next-not-on-end' against 129, 'no-next' without a next anchor). 140 is the largest chapter touched, which A8 says the END is not."
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+ "series_id": "relife",
+ "lists": [
+  {
+   "episode": 15,
+   "sentence": "143 (part: from the festival morning), 144-156",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 143,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "from the 'September 25th, The Aoba festival has begun' slice (13 of 24) on: the gate and Kariu hiding the maid outfit, the track's 00:00-01:09; the eve (its first twelve slices) is in neither episode's track (verify/w6-scan-13.md)",
+     "read_from": "143 (part: from the festival morning)"
+    },
+    {
+     "chapter": 144,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "the cafe and the photo are in the track (03:41, 04:32; verify/w6-scan-13.md); the rest as stored",
+     "read_from": "144-156"
+    },
+    {
+     "chapter": 145,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "as stored, not read",
+     "read_from": "144-156"
+    },
+    {
+     "chapter": 146,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "as stored, not read",
+     "read_from": "144-156"
+    },
+    {
+     "chapter": 147,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "as stored, not read",
+     "read_from": "144-156"
+    },
+    {
+     "chapter": 148,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "as stored, not read",
+     "read_from": "144-156"
+    },
+    {
+     "chapter": 149,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "as stored, not read",
+     "read_from": "144-156"
+    },
+    {
+     "chapter": 150,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "as stored, not read",
+     "read_from": "144-156"
+    },
+    {
+     "chapter": 151,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "as stored, not read",
+     "read_from": "144-156"
+    },
+    {
+     "chapter": 152,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "as stored, not read",
+     "read_from": "144-156"
+    },
+    {
+     "chapter": 153,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "as stored, not read",
+     "read_from": "144-156"
+    },
+    {
+     "chapter": 154,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "as stored, not read",
+     "read_from": "144-156"
+    },
+    {
+     "chapter": 155,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "as stored, not read",
+     "read_from": "144-156"
+    },
+    {
+     "chapter": 156,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "as stored, not read",
+     "read_from": "144-156"
+    }
+   ],
+   "left_out": [],
+   "remark": "a neighbor of a ruled list (rulings-w6-relife.ts, my call 75 of 2026-12-17): rows written by the session from the ruled sentence and the repair's reasons in out/relife.json; 145 to 156 were not read"
+  }
+ ]
+}
