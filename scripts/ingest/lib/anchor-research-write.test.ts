@@ -1,8 +1,12 @@
 // The writer of a researched sentence, START or END (batch 26 wave 1, RM89): the plan's gates, the read value it is held
-// to, and the apply's compare-and-set, over a fake client that runs each UPDATE as one statement. Pure; no DB.
-import { describe, expect, it } from 'vitest';
-import { applyResearchedPlan, planResearchedChanges, researchApplyFlags, type AnchorClient, type ResearchChange, type ResearchInput, type StoredAnchor } from './anchor-research-write';
+// to, and the apply's compare-and-set, over a fake client that runs each UPDATE as one statement. Pure; no DB: lib/db.ts
+// is stood in for (lib/anchors.ts opens it on import), so the back-jump check is the repo's own isRearrangementAnchor.
+import { describe, expect, it, vi } from 'vitest';
+import { applyResearchedPlan, planResearchedChanges, readResearchInput, researchApplyFlags, researchPlanHash, type AnchorClient, type FirstPosition, type ResearchChange, type ResearchInput, type ResearchOptions, type StoredAnchor } from './anchor-research-write';
+import { isRearrangementAnchor, REARRANGEMENT_KINDS } from './anchors';
 import { EPISODE_CHAPTER_DERIVATION_WRITERS, EPISODE_CHAPTER_RESEARCH_WRITERS } from './episode-chapters';
+
+vi.mock('./db', async () => (await import('./fixtures/fake-db')).fakeDbModule(() => { throw new Error('no database in this test'); }));
 
 const row = (o: Partial<StoredAnchor> & { episode: number }): StoredAnchor => ({ series_id: 's', chapter: 6, start_chapter: 5, chapters_adapted: '5-6', volume: 1, source: 'manual', note: null, ...o });
 const input = (anchors: StoredAnchor[], type = 'canon'): ResearchInput => ({
@@ -200,6 +204,16 @@ function fakeClient(tables: Record<string, Record<string, unknown>[]>): AnchorCl
     from: (table) => ({
       update: (set) => filtered(table, (rows) => rows.map((r) => Object.assign(r, set))),
       select: () => filtered(table, (rows) => rows.map((r) => ({ ...r }))),
+      // a plain INSERT under chapter_anchors' key (series_id, episode): a row that stands refuses it, as the database does
+      insert: (row: Record<string, unknown>) => ({
+        select: () => {
+          const t = tables[table];
+          if (t.some((r) => r.series_id === row.series_id && r.episode === row.episode)) return Promise.resolve({ data: null, error: { message: 'duplicate key value violates unique constraint "chapter_anchors_pkey"' } });
+          t.push({ ...row });
+          return Promise.resolve({ data: [{ series_id: row.series_id, episode: row.episode }], error: null });
+        },
+      }),
+      delete: () => filtered(table, (rows) => { for (const r of rows) tables[table].splice(tables[table].indexOf(r), 1); return rows; }),
     }),
   } as unknown as AnchorClient;
 }
@@ -257,5 +271,184 @@ describe('applyResearchedPlan', () => {
     const approved = [{ id: 's', asterisk_review: 'approved' as string | null }];
     await applyResearchedPlan({ client: fakeClient({ chapter_anchors: [{ ...stored }], series: approved }), plan, expectChanges: 1, expectPlan: plan.hash, review: true, log });
     expect(approved[0].asterisk_review).toBe('approved');
+  });
+});
+
+// A FIRST POSITION (the writer's header): a position for an episode that holds none, planned with the changes and the
+// deletions in one plan and one hash, the back-jump read by lib/anchors.ts#isRearrangementAnchor
+describe('first positions', () => {
+  const check: ResearchOptions = { isRearrangement: isRearrangementAnchor };
+  const first = (o: Partial<FirstPosition> = {}): FirstPosition => ({ series_id: 's', episode: 2, sentence: '5-6', start: '5', end: '6', why: 'w', ...o });
+  const typed = (anchors: StoredAnchor[], types: Record<number, string | null>, sid = 's'): ResearchInput => ({
+    ...input(anchors),
+    types: Object.entries(types).map(([n, type]) => ({ series_id: sid, number: Number(n), type })),
+  });
+
+  it('a first position on a canon row with no position plans an insert with the derived volume, the manual tier and the note', () => {
+    const plan = planResearchedChanges(typed([], { 2: 'canon' }), [], { ...check, firsts: [first()], note: 'batch words' });
+    expect(plan.refused).toEqual([]);
+    expect(plan.firsts[0].held).toEqual([]);
+    expect(plan.firsts[0].set).toEqual({ series_id: 's', episode: 2, chapters_adapted: '5-6', start_chapter: 5, chapter: 6, volume: 1, source: 'manual', note: 'batch words' });
+    expect(plan.firsts[0].gates).toContain("volume v1 (the boundary table's for the END)");
+    expect(plan.changes).toBe(1);
+    expect(researchApplyFlags(plan)).toBe(`--apply --expect-changes 1 --expect-plan ${plan.hash}`);
+  });
+  it('a first position on a filler row is held (A1)', () => {
+    const plan = planResearchedChanges(typed([], { 2: 'filler' }), [], { ...check, firsts: [first()] });
+    expect(plan.firsts[0].held).toEqual(['A1: a filler row carries no anchor; held']);
+    expect(researchApplyFlags(plan)).toBeNull();
+  });
+  it('a first position on a row ruled position-less is held (A44)', () => {
+    const plan = planResearchedChanges(typed([], { 74: 'canon' }, 'sailor-moon'), [], { ...check, firsts: [first({ series_id: 'sailor-moon', episode: 74 })] });
+    expect(plan.firsts[0].held).toEqual(['A44: ruled position-less; held']);
+    expect(researchApplyFlags(plan)).toBeNull();
+  });
+  it('a first position on an episode with no row is held', () => {
+    const plan = planResearchedChanges(typed([], {}), [], { ...check, firsts: [first()] });
+    expect(plan.firsts[0].held).toEqual([expect.stringMatching(/^no episode row/)]);
+    expect(researchApplyFlags(plan)).toBeNull();
+  });
+  it('a first position where a position is stored is refused, both named', () => {
+    const plan = planResearchedChanges(typed([row({ episode: 2 })], { 2: 'canon' }), [], { ...check, firsts: [first({ sentence: '5, 6' })] });
+    expect(plan.refused).toEqual(['s ep 2 first position: a position is stored there ("5-6", START 5, END 6); the first position is "5, 6", START 5, END 6. A stored position is changed, stated as changes']);
+    expect(plan.firsts).toEqual([]);
+    expect(researchApplyFlags(plan)).toBeNull();
+  });
+  it('a first position standing at its planned values is reported standing and writes nothing', () => {
+    const plan = planResearchedChanges(typed([row({ episode: 2 })], { 2: 'canon' }), [], { ...check, firsts: [first({ start: '5.0' })] });
+    expect(plan.standing).toEqual(['s ep 2 first position: already stands at "5-6", START 5, END 6']);
+    expect(plan.firsts).toEqual([]);
+    expect(plan.changes).toBe(0);
+  });
+  it.each([[{ start: 'x' }, 'START "x" is not a chapter number'], [{ end: '6 ' }, 'END "6 " is not a chapter number'], [{ start: '7' }, 'START 7 is above END 6'], [{ sentence: ' ' }, 'no sentence']])('a first position %j is refused by name', (o, said) => {
+    const plan = planResearchedChanges(typed([], { 2: 'canon' }), [], { ...check, firsts: [first(o)] });
+    expect(plan.firsts).toEqual([]);
+    expect(plan.refused).toEqual([expect.stringContaining(`s ep 2 first position: ${said}`)]);
+  });
+  it('with no back-jump check handed in, every first position is held', () => {
+    const plan = planResearchedChanges(typed([], { 2: 'canon' }), [], { firsts: [first()] });
+    expect(plan.firsts[0].held).toEqual([expect.stringMatching(/^A41 back-jump unread/)]);
+  });
+  it('a first position that puts a later stored END below it is held on itself (the back-jump it makes)', () => {
+    const stored = [row({ episode: 7, start_chapter: 9, chapter: 9, chapters_adapted: '9' })];
+    const plan = planResearchedChanges(typed(stored, { 6: 'canon', 7: 'canon' }), [], { ...check, firsts: [first({ episode: 6, sentence: '11', start: '11', end: '11' })] });
+    expect(plan.firsts[0].held).toEqual([expect.stringMatching(/^A41 back-jump made: this END 11 puts ep 7's END 9 below it/)]);
+  });
+  it('a first position\'s START is read against the stored ep - 1\'s END, unless the plan deletes that row', () => {
+    const teaser = { ...row({ episode: 2, chapter: 7, chapters_adapted: '5-6, 7 (teaser)', volume: 2 }), continue_chapter: null, continue_kind: null, continue_note: null, continue_source: null };
+    const third = first({ episode: 3, sentence: '7 (rest), 8', start: '7', end: '8' });
+    const read = planResearchedChanges(typed([teaser], { 2: 'canon', 3: 'canon' }), [], { ...check, firsts: [third] });
+    expect(read.firsts[0].held).toEqual([expect.stringMatching(/^A47 would move END 7 -> 6 on ep 2, against this START 7/)]);
+    const gone = planResearchedChanges(typed([teaser], { 2: 'filler', 3: 'canon' }), [], { ...check, firsts: [third], deletions: [{ series_id: 's', episode: 2, rule: 'A1', why: 'w' }] });
+    expect(gone.firsts[0].held).toEqual([]);
+    expect(gone.firsts[0].gates.join()).not.toMatch(/on ep 2/);
+  });
+  it('a plan of changes alone hashes as it did before first positions (a printed apply line holds)', () => {
+    const plan = planResearchedChanges(input([row({ episode: 2 })]), [change({})]);
+    expect(plan.hash).toBe(researchPlanHash(plan.positions));
+  });
+  it('the plan hash changes when a first position\'s value changes', () => {
+    const at = (o: Partial<FirstPosition>) => planResearchedChanges(typed([], { 2: 'canon' }), [], { ...check, firsts: [first(o)] }).hash;
+    expect(new Set([at({}), at({ end: '7', sentence: '5-7' }), at({ sentence: '5, 6' }), at({ start: '6' })]).size).toBe(4);
+  });
+  it('the reader asks for the back-jump\'s legal-makers by the kinds lib/anchors.ts names', async () => {
+    const asked: [string, string, unknown][] = [];
+    const reader = async <T,>(table: string, select: string, filter: (q: any) => any): Promise<T[]> => { // eslint-disable-line @typescript-eslint/no-explicit-any
+      const rec = { in: (c: string, v: unknown) => (asked.push([table, c, v]), rec), order: () => rec };
+      filter(rec);
+      void select;
+      return [];
+    };
+    await readResearchInput(reader, ['s'], async () => []);
+    expect(asked.find(([t, c]) => t === 'episode_annotations' && c === 'kind')?.[2]).toEqual([...REARRANGEMENT_KINDS]);
+    expect(asked.some(([t]) => t === 'chapter_anchors')).toBe(true);
+  });
+
+  // blood-blockade-battlefront season 1, the case in hand: the list stored as one sentence on the filler finale (ep 12),
+  // canon eps 1-10 bare. Ten first positions and A6's deletion of the carrier, one plan; the back-jump at ep 7 (ch 9
+  // after ep 6's 11); chs 3, 7 and 10 never adapted
+  describe('the season case: ten first positions and the filler carrier\'s deletion', () => {
+    const SENTENCE = 'S1 out of order: 1 (+2-3 elem.), 4, 5, 6, 8, 11, 9, 12, 13, 14; 11-12 anime-original';
+    const carrier = (episode = 12) => ({ ...row({ episode, start_chapter: 1, chapter: 14, chapters_adapted: SENTENCE, volume: 3, note: 'august' }), continue_chapter: null, continue_kind: null, continue_note: null, continue_source: null });
+    const lists: [number, string, string, string][] = [[1, '1-2', '1', '2'], [2, '4', '4', '4'], [3, '5', '5', '5'], [4, '6', '6', '6'], [5, '8', '8', '8'], [6, '11', '11', '11'], [7, '9', '9', '9'], [8, '12', '12', '12'], [9, '13', '13', '13'], [10, '14', '14', '14']];
+    const firsts = lists.map(([episode, sentence, start, end]) => first({ episode, sentence, start, end }));
+    const season = (carrierAt = 12, marks: ResearchInput['marks'] = []): ResearchInput => ({
+      anchors: [carrier(carrierAt)],
+      types: [...Array.from({ length: 10 }, (_, i) => ({ series_id: 's', number: i + 1, type: 'canon' })), { series_id: 's', number: 11, type: 'filler' }, { series_id: 's', number: 12, type: 'filler' }],
+      bounds: new Map([['s', [{ volume: 1, chapter_start: 1, chapter_end: 4 }, { volume: 2, chapter_start: 5, chapter_end: 9 }, { volume: 3, chapter_start: 10, chapter_end: 14 }]]]),
+      marks,
+    });
+    const del = (episode = 12) => [{ series_id: 's', episode, rule: 'A1' as const, why: 'the carrier on a filler row (A1, A6)' }];
+    const ruled = { series_id: 's', episode: 7, kind: 'rearranged', chapters: '9', note: 'ch 9 after ch 11' };
+
+    it('orders the plan: the first positions by episode, the deletion apart; one count, one hash', () => {
+      const plan = planResearchedChanges(season(), [], { ...check, firsts, deletions: del() });
+      expect(plan.refused).toEqual([]);
+      expect(plan.firsts.map((f) => f.episode)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
+      expect(plan.deletions.map((d) => d.episode)).toEqual([12]);
+      expect(plan.changes).toBe(11);
+      expect(plan.firsts.map((f) => f.set.volume)).toEqual([1, 1, 2, 2, 2, 3, 2, 3, 3, 3]);
+    });
+    it('reads each END against the next planned START, and ep 10\'s against none: the deleted carrier is absent', () => {
+      const plan = planResearchedChanges(season(), [], { ...check, firsts, deletions: del() });
+      expect(plan.firsts[0].gates).toContain('A47 END 2 holds (tail-not-end; next START 4)');
+      expect(plan.firsts[9].gates).toContain('A47 END 14 holds (sole-segment; next START none)');
+      expect(plan.firsts.flatMap((f) => f.gates).join('\n')).not.toMatch(/against this START/); // every previous is planned (or absent): read on its own row
+      // the carrier at ep 11 instead: deleted in the plan, ep 10 reads no next START; not deleted, it reads its START 1
+      expect(planResearchedChanges(season(11), [], { ...check, firsts, deletions: del(11) }).firsts[9].gates).toContain('A47 END 14 holds (sole-segment; next START none)');
+      expect(planResearchedChanges(season(11), [], { ...check, firsts }).firsts[9].gates).toContain('A47 END 14 holds (sole-segment; next START 1)');
+    });
+    it('holds the back-jump at ep 7 without its legal-maker, and only it', () => {
+      const plan = planResearchedChanges(season(), [], { ...check, firsts, deletions: del() });
+      expect(plan.firsts.filter((f) => f.held.length).map((f) => f.episode)).toEqual([7]);
+      expect(plan.firsts[6].held).toEqual(["A41 back-jump: END 9 falls below ep 6's END 11, and no rearranged or graft annotation on ep 7 names ch 9, stored or stated (isRearrangementAnchor); held"]);
+      expect(researchApplyFlags(plan)).toBeNull();
+      // an annotation that does not name ch 9, or this writer's own auto-graft, is no legal-maker (fail closed)
+      expect(planResearchedChanges(season(12, [{ ...ruled, chapters: '8' }]), [], { ...check, firsts }).firsts[6].held).toHaveLength(1);
+      expect(planResearchedChanges(season(12, [{ ...ruled, kind: 'graft', note: 'AFG chart lists bonus/fractional chapter(s) 9' }]), [], { ...check, firsts }).firsts[6].held).toHaveLength(1);
+    });
+    it('passes the back-jump with its legal-maker stored, or stated as written first by the batch', () => {
+      const stored = planResearchedChanges(season(12, [ruled]), [], { ...check, firsts, deletions: del() });
+      expect(stored.firsts.flatMap((f) => f.held)).toEqual([]);
+      expect(stored.firsts[6].gates).toContain("A41 back-jump ruled: END 9 below ep 6's END 11, by a rearranged or graft annotation on ep 7 naming ch 9");
+      expect(researchApplyFlags(stored)).toMatch(/^--apply --expect-changes 11 /);
+      const stated = planResearchedChanges(season(), [], { ...check, firsts, deletions: del(), annotating: [ruled] });
+      expect(stated.firsts.flatMap((f) => f.held)).toEqual([]);
+      expect(stated.annotating).toEqual([ruled]);
+      expect(stated.hash).not.toBe(stored.hash); // the stated annotation is part of what the apply is held to
+    });
+    it('applies the first positions, then deletes the carrier; a second run plans and writes nothing', async () => {
+      const plan = planResearchedChanges(season(), [], { ...check, firsts, deletions: del(), annotating: [ruled] });
+      const anchors: Record<string, unknown>[] = [{ ...carrier() }];
+      const annotations = [{ ...ruled }];
+      const said: string[] = [];
+      const client = fakeClient({ chapter_anchors: anchors, series: [], episode_annotations: annotations });
+      expect(await applyResearchedPlan({ client, plan, expectChanges: 11, expectPlan: plan.hash, log: (s) => said.push(s) })).toEqual({ positions: 11, changes: 11 });
+      expect(said.map((s) => s.match(/^ {2}(placed|deleted) s ep (\d+)/)!.slice(1).join(' '))).toEqual([...lists.map(([ep]) => `placed ${ep}`), 'deleted 12']);
+      expect(anchors.map((a) => [a.episode, a.chapters_adapted, a.start_chapter, a.chapter, a.source])).toEqual(lists.map(([ep, sentence, start, end]) => [ep, sentence, Number(start), Number(end), 'manual']));
+      const again = planResearchedChanges({ ...season(12, [ruled]), anchors: anchors as unknown as StoredAnchor[] }, [], { ...check, firsts, deletions: del() });
+      expect(again.changes).toBe(0);
+      expect(again.standing).toHaveLength(11);
+      const before = JSON.stringify(anchors);
+      expect(await applyResearchedPlan({ client, plan: again, expectChanges: 0, expectPlan: again.hash, log: () => {} })).toEqual({ positions: 0, changes: 0 });
+      expect(JSON.stringify(anchors)).toBe(before);
+    });
+    it('refuses to write while an annotation the plan was told the batch writes first is not stored', async () => {
+      const plan = planResearchedChanges(season(), [], { ...check, firsts, deletions: del(), annotating: [ruled] });
+      const anchors: Record<string, unknown>[] = [{ ...carrier() }];
+      await expect(applyResearchedPlan({ client: fakeClient({ chapter_anchors: anchors, series: [], episode_annotations: [] }), plan, expectChanges: 11, expectPlan: plan.hash, log: () => {} }))
+        .rejects.toThrow(/s ep 7 rearranged: the plan was told the batch writes it first, chapters "9"; stored no row\. Write it first, then apply\. Nothing written/);
+      expect(anchors).toHaveLength(1);
+    });
+  });
+
+  it('the apply: an insert that meets a row that appeared since the dry run stops, naming both', async () => {
+    const plan = planResearchedChanges(typed([], { 2: 'canon', 3: 'canon' }), [], { ...check, firsts: [first(), first({ episode: 3, sentence: '7', start: '7', end: '7' })] });
+    const appeared = { ...row({ episode: 3, chapters_adapted: '7-8', start_chapter: 7, chapter: 8 }) };
+    const table: Record<string, unknown>[] = [appeared];
+    await expect(applyResearchedPlan({ client: fakeClient({ chapter_anchors: table, series: [] }), plan, expectChanges: 2, expectPlan: plan.hash, log: () => {} }))
+      .rejects.toThrow(/s ep 3: the INSERT was refused \(duplicate key[^)]*\)\. Planned .*"chapters_adapted":"7".*; stored now .*"chapters_adapted":"7-8".*Nothing written there; 1 positions written before it/);
+    expect(table.find((r) => r.episode === 3)).toEqual(appeared); // never written over
+    expect(table.find((r) => r.episode === 2)).toMatchObject({ chapters_adapted: '5-6', source: 'manual' }); // the one before it stays written
   });
 });

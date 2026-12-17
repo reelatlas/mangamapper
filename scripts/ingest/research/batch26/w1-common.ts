@@ -3,8 +3,14 @@
 // not rule, and the dry run / apply of a plain map (applyMap: apply-w1.ts's, apply-w2.ts's). The gates and the write are
 // the lib's (lib/anchor-research-write.ts); nothing here decides a value. The database is the caller's to hand in
 // (MapDeps), so this file loads with no env.
+// A FIRST POSITION (kind 'first_position', RM89 wave 6): a ruled sentence, START and END for an episode that holds no
+// position, planned with the map's changes in one plan and one hash by the lib, which holds it where a gate answers
+// otherwise (no row, A1, A44, A10, A47, an unruled back-jump). Its values are the map entry's, each resting on the
+// verdict file or note the entry names. The back-jump check is lib/anchors.ts#isRearrangementAnchor, imported lazily
+// inside applyMap (anchors.ts opens the database client) unless the deps hand one in; a map's `annotating` names the
+// rearranged or graft annotations the batch writes BEFORE this apply, which the apply reads back first.
 import { readFileSync, readdirSync } from 'node:fs';
-import { applyResearchedPlan, planResearchedChanges, readResearchInput, researchApplyFlags, type AnchorClient, type ResearchChange, type ResearchPlan } from '../../lib/anchor-research-write';
+import { applyResearchedPlan, planResearchedChanges, readResearchInput, researchApplyFlags, type AnchorClient, type FirstPosition, type ResearchChange, type ResearchOptions, type ResearchPlan, type SeriesMark } from '../../lib/anchor-research-write';
 import { OUT, type Ruling, type RuledField } from './rulings-w1';
 
 type Repair = { episode: number; field: RuledField; old: string; new: string };
@@ -47,6 +53,35 @@ export function planLines(plan: ResearchPlan, only?: (sid: string, ep: number) =
     out.push(`    [${p.type ?? 'no row'}] START ${p.expect.start_chapter ?? '·'} -> ${p.set.start_chapter ?? '·'}, END ${p.expect.chapter} -> ${p.set.chapter}`);
     for (const g of p.gates) out.push(`    gate: ${g}`);
     for (const c of p.changes) out.push(`    why (${c.field}): ${c.why}`);
+  }
+  return out;
+}
+
+/** a ruled first position: the sentence, START and END for an episode that holds none, and what it rests on */
+export type FirstPositionRuling = {
+  kind: 'first_position'; series: string; episode: number; sentence: string; start: string; end: string;
+  /** the verdict file under OUT, or the note, the values rest on */
+  source: string;
+  confidence?: 'high' | 'medium';
+  why: string;
+};
+/** an entry of a batch's map: a ruled change of a stored position, or a first position */
+export type MapEntry = Ruling | FirstPositionRuling;
+const isFirst = (r: MapEntry): r is FirstPositionRuling => r.kind === 'first_position';
+
+/** the map's first positions as the lib's */
+export const firstsOf = (entries: readonly MapEntry[]): FirstPosition[] =>
+  entries.filter(isFirst).map((r) => ({ series_id: r.series, episode: r.episode, sentence: r.sentence, start: r.start, end: r.end, why: `${r.why} (rests on ${r.source})` }));
+
+/** the dry run's line for each first position, the recap baseline's one line, stored first, then its gates and why:
+ * `series ep N — stored: {type}, no position → proposed: "<sentence>", START a, END b, vol v (derived)` */
+export function firstLines(plan: ResearchPlan): string[] {
+  const out: string[] = [];
+  for (const f of plan.firsts) {
+    const vol = f.set.volume != null ? `vol ${f.set.volume} (derived)` : 'vol · (no boundary row for the END)';
+    out.push(`  ${f.series_id} ep ${f.episode} — stored: ${f.row ? (f.type ?? 'untyped') : 'no row'}, no position → proposed: ${JSON.stringify(f.set.chapters_adapted)}, START ${f.set.start_chapter}, END ${f.set.chapter}, ${vol}`);
+    for (const g of f.gates) out.push(`    gate: ${g}`);
+    out.push(`    why: ${f.why}`);
   }
   return out;
 }
@@ -97,7 +132,10 @@ export type ApplyMap = {
   mapFile: string;
   /** the script, named in the apply line (`apply-w1.ts`) */
   script: string;
-  rulings: readonly Ruling[];
+  /** the ruled changes, and the first positions (kind 'first_position') */
+  rulings: readonly MapEntry[];
+  /** the rearranged or graft annotations the batch writes before this apply (the lib's header: THE BACK-JUMP) */
+  annotating?: readonly SeriesMark[];
   /** files apart (their own map and apply), and the one line each prints */
   held: readonly string[];
   apart: string;
@@ -105,7 +143,7 @@ export type ApplyMap = {
   others?: readonly OtherMap[];
 };
 /** the database, handed in by the script (lib/db.ts needs the env file) */
-export type MapDeps = { selectAll: Parameters<typeof readResearchInput>[0]; boundsFor: Parameters<typeof readResearchInput>[2]; client: AnchorClient };
+export type MapDeps = { selectAll: Parameters<typeof readResearchInput>[0]; boundsFor: Parameters<typeof readResearchInput>[2]; client: AnchorClient; isRearrangement?: ResearchOptions['isRearrangement'] };
 
 /** the dry run or the apply of a plain map through the one writer: every change, every gate's answer, what is not ruled,
  * the plan hash and the exact apply line; the apply writes only the plan the dry run printed. Nothing goes to the note or
@@ -113,16 +151,25 @@ export type MapDeps = { selectAll: Parameters<typeof readResearchInput>[0]; boun
 export async function applyMap(m: ApplyMap, deps: MapDeps, argv: readonly string[]): Promise<void> {
   const mode = readMode(argv);
   if ('refused' in mode) { console.error(`${m.name} refused: ${mode.refused}`); process.exitCode = 2; return; }
-  const changes = changesOf(m.rulings, m.held);
-  const input = await readResearchInput(deps.selectAll, changes.map((c) => c.series_id), deps.boundsFor);
-  const plan = planResearchedChanges(input, changes, { note: null });
+  const rulings = m.rulings.filter((r): r is Ruling => !isFirst(r));
+  const changes = changesOf(rulings, m.held);
+  const firsts = firstsOf(m.rulings);
+  const input = await readResearchInput(deps.selectAll, [...changes, ...firsts].map((c) => c.series_id), deps.boundsFor);
+  // the back-jump check is the repo's one function; loaded only where a first position needs it (anchors.ts needs the env)
+  const isRearrangement = firsts.length ? (deps.isRearrangement ?? (await import('../../lib/anchors')).isRearrangementAnchor) : undefined;
+  const plan = planResearchedChanges(input, changes, { note: null, firsts, annotating: m.annotating, isRearrangement });
   const positions = new Set(m.rulings.map((r) => `${r.series}#${r.episode}`)).size;
   console.log(`${m.name} ${m.rulings.length} ruled entries on ${positions} positions (${m.mapFile}), values from ${OUT}${mode.mode === 'dry' ? ' — DRY RUN, nothing written' : ''}`);
   for (const l of planLines(plan)) console.log(l);
+  if (plan.firsts.length) {
+    console.log(`\nfirst positions (no position stored today):`);
+    for (const l of firstLines(plan)) console.log(l);
+    for (const a of plan.annotating) console.log(`  written first by the batch, read back before any write: ${a.series_id} ep ${a.episode} ${a.kind} {${a.chapters ?? ''}}`);
+  }
   console.log(`\nproposed by the verdicts, not ruled (reported, not applied):`);
-  for (const l of unruledLines(m.rulings, m.held, m.apart, m.others)) console.log(l);
-  const held = plan.positions.filter((p) => p.held.length);
-  console.log(`\n${m.name} ${plan.changes} changes on ${plan.positions.length} positions; ${plan.standing.length} already standing; ${plan.refused.length} refused; ${held.length} positions a gate answers otherwise`);
+  for (const l of unruledLines(rulings, m.held, m.apart, m.others)) console.log(l);
+  const held = [...plan.positions, ...plan.firsts].filter((p) => p.held.length);
+  console.log(`\n${m.name} ${plan.changes} changes on ${plan.positions.length + plan.firsts.length} positions${plan.firsts.length ? ` (${plan.firsts.length} first positions)` : ''}; ${plan.standing.length} already standing; ${plan.refused.length} refused; ${held.length} positions a gate answers otherwise`);
   for (const s of plan.standing) console.log(`  STANDS ${s}`);
   for (const r of plan.refused) console.log(`  REFUSED ${r}`);
   for (const p of held) console.log(`  GATE ${p.series_id} ep ${p.episode}: ${p.held.join('; ')}`);
