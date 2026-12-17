@@ -125,13 +125,17 @@ export type ApplyMap = {
   apart: string;
   /** maps whose entries this map's dry run names as ruled there */
   others?: readonly OtherMap[];
+  /** the words a FIRST position's row carries as its note (where the position comes from), for a map of first positions:
+   * the writer also appends them to a changed row's note, so a map that holds changes leaves it unset */
+  firstNote?: string;
 };
 /** the database, handed in by the script (lib/db.ts needs the env file) */
 export type MapDeps = { selectAll: Parameters<typeof readResearchInput>[0]; boundsFor: Parameters<typeof readResearchInput>[2]; client: AnchorClient };
 
 /** the dry run or the apply of a plain map through the one writer: every change, every gate's answer, what is not ruled,
  * the plan hash and the exact apply line; the apply writes only the plan the dry run printed. Nothing goes to the note or
- * to asterisk_review (apply-w1.ts's header says why) */
+ * to asterisk_review (apply-w1.ts's header says why), but a map of first positions alone may name its rows' note
+ * (`firstNote`; refused beside a change, whose note it would be appended to) */
 export async function applyMap(m: ApplyMap, deps: MapDeps, argv: readonly string[]): Promise<void> {
   const mode = readMode(argv);
   if ('refused' in mode) { console.error(`${m.name} refused: ${mode.refused}`); process.exitCode = 2; return; }
@@ -139,7 +143,8 @@ export async function applyMap(m: ApplyMap, deps: MapDeps, argv: readonly string
   const changes = changesOf(rulings, m.held);
   const items = positionItemsOf(m.rulings.filter(isPositionEntry));
   const input = await readResearchInput(deps.selectAll, [...changes, ...items.firsts, ...items.deletions, ...items.annotations].map((c) => c.series_id), deps.boundsFor);
-  const plan = planResearchedChanges(input, changes, { note: null, ...items });
+  if (m.firstNote && changes.length) { console.error(`${m.name} refused: firstNote is for a map of first positions alone; this map holds ${changes.length} changes, and the writer would append it to their notes`); process.exitCode = 2; return; }
+  const plan = planResearchedChanges(input, changes, { note: m.firstNote ?? null, ...items });
   const positions = new Set(m.rulings.map((r) => `${r.series}#${r.episode}`)).size;
   console.log(`${m.name} ${m.rulings.length} ruled entries on ${positions} positions (${m.mapFile}), values from ${OUT}${mode.mode === 'dry' ? ' — DRY RUN, nothing written' : ''}`);
   for (const l of planLines(plan)) console.log(l);
