@@ -24,9 +24,8 @@ export const W6_WORDING_APPLIED: ResearchChange[] = [
     old: "47 (p.31-46: Taira's delusion at the tower, relocated), 48 (from p.21: the lock-on and the Homing BIM attack), 49 (to p.43: Taira's death and Ryota's grief; its closing flashback of his son and the thugs is not in the episode), 50 (complete, to its last page)",
     new: "47 (p.31-46: Taira's delusion at the tower, relocated), 48 (from p.21: the lock-on and the Homing BIM attack), 49 (to p.43: Taira's death and Ryota's grief), 50 (complete, to its last page)",
     why: 'the walk reads "not in the episode" as chapter 49 not adapted; the episode adapts it to p.43. What is left out (the closing flashback, p.44-46) stays in the row\'s note',
-  },];
-export const W6_WORDING: ResearchChange[] = [
-  // 2026-12-17, later the same sitting (my call 64 and my word "do whatever it recommends"): my own viewing of the episode
+  },
+  // applied 2026-12-17 (plan 47aafee86512), later the same sitting (my call 64 and my word "do whatever it recommends"): my own viewing of the episode
   // shows chapter 48's approach page (p.20) again before the lock-on, so its share begins at p.20; and "relocated" comes
   // off chapter 47's stretch for the reason "not in" came off 49's: the walk read it as chapter 47 never adapted, where
   // the episode adapts its p.31-46 (the word stays in the row's note)
@@ -35,6 +34,21 @@ export const W6_WORDING: ResearchChange[] = [
     old: "47 (p.31-46: Taira's delusion at the tower, relocated), 48 (from p.21: the lock-on and the Homing BIM attack), 49 (to p.43: Taira's death and Ryota's grief), 50 (complete, to its last page)",
     new: "47 (p.31-46: Taira's delusion at the tower), 48 (from p.20: the Homing BIM's approach and attack), 49 (to p.43: Taira's death and Ryota's grief), 50 (complete, to its last page)",
     why: 'my viewing of 2026-12-17: the episode shows the Homing BIM\'s approach (48 p.20) again before the lock-on (p.21); and the walk read "relocated" as chapter 47 not adapted',
+  },
+];
+export const W6_WORDING: ResearchChange[] = [
+  // 2026-12-17, the eighth sitting: my own viewing of kingdom season 1 episode 16 on Crunchyroll, read against the scan's
+  // pages (out/kingdom.json, list 16). The dinner (chapter 48 p.124-125, at about 3:13) joins the granary work, so 48's
+  // first share takes its pages; Sai Taku's "I will only serve the strong" (chapter 98 p.35, at 14:45) is in the episode;
+  // chapter 100's stretch opens on p.64, where the outburst begins on the page. START 48 and END 48 stand (my call 66).
+  // My answer to the follow-up, the same sitting: at 16:36, still in the hall, Ryo Fui's numb legs, then the faction's
+  // exit down the steps (chapter 99 p.55-58), so a scene of 99 joins the list; the Six Great Generals exchange before
+  // it on the page (p.41-54) stays unplaced.
+  {
+    series_id: 'kingdom', episode: 16, field: 'chapters_adapted',
+    old: "48 (part: Shin's granary work), 96 (part: the news of Ryo Fui's arrival, its last scene), 97 (part: Ryo Fui's entrance with the four pillars), 98 (p.26-32: Ryo Fui's admission, Sei's meek answer), 100 (p.65-74: Sei's outburst and his talk with Shin on the wall), 48 (closing pages: the Wei call-up, p.130-132)",
+    new: "48 (p.122-125: Shin's granary work and the dinner), 96 (part: the news of Ryo Fui's arrival, its last scene), 97 (part: Ryo Fui's entrance with the four pillars), 98 (p.26-32: Ryo Fui's admission, Sei's meek answer), 98 (p.35: Sai Taku's 'I will only serve the strong'), 99 (p.55-58: Ryo Fui's numb legs, his own vassals as the six, the faction's exit down the steps), 100 (p.64-74: Sei's outburst and his talk with Shin on the wall), 48 (closing pages: the Wei call-up, p.130-132)",
+    why: 'my viewing of 2026-12-17: the dinner (48 p.124-125) and Sai Taku\'s line (98 p.35) are in the episode, in the applied order, the notice last; the scan shows the outburst opening on 100 p.64; and at 16:36 Ryo Fui\'s numb legs and the faction\'s exit down the steps (99 p.55-58)',
   },
 ];
 

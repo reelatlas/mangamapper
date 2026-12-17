@@ -1,0 +1,10 @@
+[batch26 apply-w6-wording] 1 typed changes — DRY RUN, nothing written
+  kingdom ep 16 chapters_adapted: "48 (part: Shin's granary work), 96 (part: the news of Ryo Fui's arrival, its last scene), 97 (part: Ryo Fui's entrance with the four pillars), 98 (p.26-32: Ryo Fui's admission, Sei's meek answer), 100 (p.65-74: Sei's outburst and his talk with Shin on the wall), 48 (closing pages: the Wei call-up, p.130-132)" -> "48 (p.122-125: Shin's granary work and the dinner), 96 (part: the news of Ryo Fui's arrival, its last scene), 97 (part: Ryo Fui's entrance with the four pillars), 98 (p.26-32: Ryo Fui's admission, Sei's meek answer), 98 (p.35: Sai Taku's 'I will only serve the strong'), 99 (p.55-58: Ryo Fui's numb legs, his own vassals as the six, the faction's exit down the steps), 100 (p.64-74: Sei's outburst and his talk with Shin on the wall), 48 (closing pages: the Wei call-up, p.130-132)"
+    [canon] START 48 -> 48, END 48 -> 48
+    gate: A10 START 48 holds (lead-is-start)
+    gate: A47 END 48 holds (next-not-on-end; next START 49)
+    gate: tier manual -> manual
+    why (chapters_adapted): my viewing of 2026-12-17: the dinner (48 p.124-125) and Sai Taku's line (98 p.35) are in the episode, in the applied order, the notice last; the scan shows the outburst opening on 100 p.64; and at 16:36 Ryo Fui's numb legs and the faction's exit down the steps (99 p.55-58)
+  plan e0abf61d6515
+
+To write them: npx tsx --env-file=.env.ingest scripts/ingest/research/batch26/apply-w6-wording.ts --apply --expect-changes 1 --expect-plan e0abf61d6515

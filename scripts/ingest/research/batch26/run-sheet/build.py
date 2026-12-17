@@ -198,6 +198,15 @@ def number(sections):
 
 # what I have answered, by question id: the row stays in its place with the answer and takes no buttons
 DONE = {
+    "W1.1": "the dinner is in it, about 3:13 (supper ready, Shin stuffed, Ten 'peaceful'); night practice not seen (my viewing, 2026-12-17)",
+    "W1.2": "not noted by me; Crunchyroll's own description has the 'scarcely veiled threat' (the recaps place it)",
+    "W1.3": "in it, at 14:45: he serves only those of real strength; he does not leave (my viewing, 2026-12-17)",
+    "W1.4": "in part: at 16:36, still in the hall, the legs line and 'my underlings will quietly keep control'; I could not say whether the title is named",
+    "W1.5": "not as the manga has it: the old man and Lü Buwei talk walking down the steps, no carriages; then Lü Buwei alone in a carriage, cut against the rooftop talk",
+    "W1.6": "in it, before the notice (my viewing, 2026-12-17)",
+    "W1.7": "the notice, about 23:00; Shin is the one reading it",
+    "W2.1": "one short scene, about 1.5 minutes: the recruitment and first meeting, people eating at tables, her stuck at her desk; no scolding, no collapse (my viewing on a fan site, 2026-12-17; Crunchyroll's license has expired)",
+    "W2.2": "something else: the two alone in the classroom, she dozes, he nearly touches her hair, 'I think I'm in love with her'; no fireworks wish (report 139's scene, not 128's)",
     "V1.1": "shows the approach on the ladder again, then the lock-on (my screenshots, 2026-12-17)",
     "A1": "later in the fight: Hayato faces Claw and tells Ryo and Katsumi to run (my screenshot, 2026-12-17)",
     "V1.2": "not in it: the flashback I saw is Ryota's own past, a small boy and then an adolescent, before Taira dies (my viewing, 2026-12-17)",

@@ -247,6 +247,26 @@ an archived copy. Everything else in their fetch rule stands.
   - *An agent-readable reader is looked for before a page goes on my run sheet.* A row on the sheet says up front
     whether an account alone opens the page or a paid plan is needed (Sean made four accounts on 2026-12-17 that
     opened nothing by themselves).
+  - *An episode I am asked to watch comes with where it lives.* Every place found is named, a fan streaming site
+    included (the everythingmoe list has them), and I pick where I watch; the list is not held to licensed services
+    (my word, 2026-12-17: "even the metadata alone can be valuable for us"; ReLIFE's finale was not playing on
+    Crunchyroll). An agent may read such a site's pages of words (titles, synopses, lengths) under the rules a
+    reader site is read by; no agent plays a video. The row says in a line what to look for and in which minutes,
+    with who is who for a series I do not know.
+  - *A subtitle track may be a source for the episode side* (my word, 2026-12-17: "yes i think subtitles can be a
+    good veriyfing source"; and the wider rule behind it: "we need to explore every atmosphere available to us …
+    whether image, text, scan, video, audio, sub track anything we can … get creative and build sound strategy
+    around it"). A timed track says what is said and when, so a line is matched to a page and cited by its minute.
+    The order: official captions (a maker's free upload); a paid service only as its own terms allow, read first; a
+    fan site's or an archive's subtitle file where it is served in the clear. The rules a fan scan is read by hold:
+    the site's robots file stands, a challenge or a sign-in is the pause, the file is read and never kept, the
+    source is labeled "subtitles: <official captions, fansub group or uploader>, <site>, <language>, read <date>",
+    and a list resting on a fan track alone is capped at medium. Never: a stream's video fetched, copy protection
+    or a player's obfuscation worked around, a disguised client. A track is calibrated before it is leaned on: two
+    lines of it against a viewing of mine (kingdom season 1 episode 16: Sai Taku's line at 14:45, the legs line at
+    16:36). What a track cannot say (a scene with no words, which cut it was timed to) is said in the finding.
+  - *A new kind of source is surveyed, calibrated and labeled before it is leaned on*, whatever it is: an archive,
+    a one-off database, another language, a message board, a track, a still. No kind is ruled out by habit.
   - *A cap, so a read stays a read.* No more than 40 page images a list, fetched one at a time, each read and then
     removed from the scratch folder before the next list. If a list needs more, the agent stops and says which
     pages would settle it. `wcget.py` counts it. A sweep that serves several lists of one series at once (the first

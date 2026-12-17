@@ -1,4 +1,6 @@
-"""One paced, logged request to Weeb Central or its image hosts, shared by every agent of a wave.
+"""One paced, logged request to a surveyed reader site or its image hosts, shared by every agent of a wave.
+
+Hosts: Weeb Central and its three image hosts; twbzmg.com and its two (SCAN-SURVEY-3.md), added 2026-12-17.
 
 usage:
   python3 -I wcget.py --list <list-name> --out <file> <url>            fetch one URL to a file
@@ -6,11 +8,13 @@ usage:
   python3 -I wcget.py --count <list-name>                              images fetched so far for a list
 
 What it holds for every caller (PROTOCOL.md, "A fan scan may be a source"):
-  - one request at a time across ALL agents, 11 s after the last one to any of these hosts (the site asks 10 s);
+  - one request at a time across ALL agents, 12 s after the last one to any of these hosts (Weeb Central asks 10 s);
   - each host's robots file read first and alone (kept 6 h); a host whose file names an Anthropic agent, disallows
     the path for `*`, or does not answer 200 or 404 is refused (exit 3);
-  - a plain client name, no Referer, no cookies, no retry but one after a 429 (60 s later);
+  - a plain client name, no Referer, no cookies, no retry but one after a 429 (60 s later) or a timeout (120 s later);
   - the first refusal of a host stops that host for every caller (exit 3): report it, do not work past it;
+  - a 404 is not a refusal: the address does not exist (exit 5), the host stays open; two timeouts in a row are
+    "could not reach" and stop the host (exit 3);
   - a cap of page images a list (default 40; --cap N only where the brief gives the number): exit 4 past it.
 Exit 0 on a 200. Everything is logged to <lockdir>/log.tsv.
 
@@ -29,8 +33,9 @@ import urllib.request
 
 LOCKDIR = os.environ.get("WCGET_DIR", "")
 UA = "mangamapper-research/1.0"
-GAP = 11
-HOSTS = ("weebcentral.com", "scans.lastation.us", "official.lowee.us", "hot.planeptune.us")
+GAP = 12
+HOSTS = ("weebcentral.com", "scans.lastation.us", "official.lowee.us", "hot.planeptune.us",
+         "www.twbzmg.com", "s1.bzcdn.net", "s2.bzcdn.net")
 IMG = re.compile(r"\.(png|jpe?g|webp)(\?|$)", re.I)
 ANTHROPIC = ("claudebot", "anthropic-ai", "claude-web", "claude-user", "claude-searchbot", "anthropic")
 
@@ -144,7 +149,18 @@ def get(url, listname, kind):
         log(listname, kind, status, 0, url)
         time.sleep(60)
         status, body = raw_get(url)
+    if status == 0:
+        log(listname, kind, status, 0, url)
+        time.sleep(120)
+        status, body = raw_get(url)
+        if status == 0:
+            log(listname, kind, status, 0, url)
+            with open(stop, "w") as f:
+                f.write(f"could not reach: two timeouts in a row on {url}")
+            die(3, f"HOST STOPPED: {host} could not be reached (two timeouts in a row on {url}). Report it; do not work past it.")
     log(listname, kind, status, len(body), url)
+    if status == 404:
+        die(5, f"NOT FOUND (404): {url}. The address does not exist; this is not a refusal and the host stays open.")
     if status != 200:
         with open(stop, "w") as f:
             f.write(f"answered {status} to {url}")
