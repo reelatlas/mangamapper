@@ -260,7 +260,7 @@
 - `V10` A verdict's volume is the END chapter's volume — aka `volume = END's volume`, `verdict volume`
 - `V11` Anchor volume = the boundary table's volume for its chapter — aka `anchor volume mismatch`, `anchor_volume_mismatch`, `volume vs table`, `wrong chapter space by volume`, `seiya +1 space witness`
 
-**R — Research protocol** (30)
+**R — Research protocol** (31)
 - `R1` Research first — nothing reaches Sean unresearched — aka `invariant 5`, `hard invariant 5`, `research-first rule`, `RESEARCH-FIRST rule`, `Sean's accuracy directive`, `nothing reaches Sean unresearched`
 - `R2` Ties and oddities escalate to research, never to precedence — aka `ties escalate to research`, `no blanket precedence rule`
 - `R3` Two or more independent sources per anchor, with URLs — aka `2+ sources`, `≥2 sources`, `two-source rule`, `2+ independent sources per anchor`
@@ -291,6 +291,7 @@
 - `R29` Reorder regimes rest on verdict-documented jumps — aka `REORDER_REGIMES listing rule`, `regime annotations from real jumps`, `REORDER_REGIMES laundering`
 - `R30` Verdicts cite the rule ids they applied (planned) *(planned)* — aka `rules_applied`, `rules_applied[]`, `verdict cites rule ids`
 - `R31` The PROTOCOL is pinned for an in-flight batch (planned) *(planned)* — aka `PROTOCOL pin`, `protocol pinned`, `pinned protocol`
+- `R32` A researched list names what it was read from — aka `a researched list names what it was read from`, `read-from rows`, `researched fact with no source`, `READ_FROM_REQUIRED_FOR_RESEARCH`, `researched_list_without_read_from`, `read_from_outside_register`, `read_from_off_list`, `read_from_word_unused`, `RM96 call 80`
 
 **P — Process & pipeline** (38)
 - `P1` The data cycle, seven steps run in order — aka `the data cycle`, `data cycle`, `the cycle`
@@ -3936,6 +3937,20 @@ An in-flight batch runs against ONE protocol version, pinned by hash at dispatch
 - aliases: PROTOCOL pin, protocol pinned, pinned protocol
 - see: R30, R21, artifacts are the handoff
 
+### R32 · A researched list names what it was read from
+
+Every list of episode_chapters rows a research writer (`manual`, `wiki`) writes as researched names its sources as rows of episode_chapters_read_from, one row a source, each written by the rows' writer, its chapter (where set) one of theirs, and its site naming its record of the Read-from register (lib/read-from/) where one exists. The research writer refuses a new researched list with no source once READ_FROM_REQUIRED_FOR_RESEARCH is on (switched on in the change that lets the verdict's export supply sources); the lists written before it are a census queue until worked off, never a violation. A citation of a site with no record is written as it is and listed by the census, and the record is added when the list is seen.
+
+*Why:* RM96 step 1 (docs/restructure/2026-12-17-rm96/LIST.md, counted 2026-12-17): 12,601 episode_chapters rows held no source_kind and 12,284 of that table's rows were researched, since the research path had never filled the field; and 24,149 of the verdicts' 25,203 source entries carried no kind; a fact with no source can be neither re-checked nor capped by what it rests on. Batch 26's lists rest on one source of each kind of evidence, which a single column could not hold.
+
+- ruled Sean 2026-12-17 (docs/FINDINGS.md ▸ Tenth pass, calls 77 (a fact's sources are rows of their own) and 80 (a researched fact with no source is listed by the census; a citation of a site with no record is listed), with the session's refinement I was told (a gate at the writer plus a census queue: docs/restructure/2026-12-17-rm96/DESIGN.md). The kit's backend B35 (every fact has its source, and its record says how its reliability is established) is the principle; B60 (a word added for a purpose is counted) is read_from_word_unused)
+- layer **writer**
+- enforced: [lib/episode-chapter-readings.ts#READ_FROM_REQUIRED_FOR_RESEARCH](../scripts/ingest/lib/episode-chapter-readings.ts) · [lib/episode-chapter-readings.ts#READ_FROM_HOW_TO_SUPPLY](../scripts/ingest/lib/episode-chapter-readings.ts) · [lib/episode-chapters-write.ts#sourceFaultsAgainstRows](../scripts/ingest/lib/episode-chapters-write.ts) · [lib/census-checks.ts#researchedListsWithoutReadFrom](../scripts/ingest/lib/census-checks.ts) · [lib/census-checks.ts#readFromOutsideRegister](../scripts/ingest/lib/census-checks.ts) · [lib/census-checks.ts#readFromOffList](../scripts/ingest/lib/census-checks.ts) · [lib/census-checks.ts#readFromWordsUnused](../scripts/ingest/lib/census-checks.ts) · [audit-ui-truth.ts#classes.researched_list_without_read_from](../scripts/ingest/audit-ui-truth.ts) · [lib/read-from/index.ts#checkSites](../scripts/ingest/lib/read-from/index.ts) · [scripts/restructure/system-census.ts#readFromFileChecks](../scripts/restructure/system-census.ts) · [.claude/skills/apply-batch/SKILL.md#Where a list's sources come from](../.claude/skills/apply-batch/SKILL.md)
+- audit: `researched_list_without_read_from`, `read_from_outside_register`, `read_from_off_list`, `read_from_word_unused`
+- witnesses: RM96: a reading says where a list was read (its `sources`) › the switch, both ways (R32), R32: where a researched list was read (RM96 piece 4; my rulings of 2026-12-17, calls 77 and 80)
+- aliases: a researched list names what it was read from, read-from rows, researched fact with no source, READ_FROM_REQUIRED_FOR_RESEARCH, researched_list_without_read_from, read_from_outside_register, read_from_off_list, read_from_word_unused, RM96 call 80
+- see: R3, G50, G57, P8, P5
+
 ## P — Process & pipeline
 
 ### P1 · The data cycle, seven steps run in order
@@ -4465,6 +4480,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - a healer that half-ran → `P42`
 - a licence is not adoption → `T26`
 - a page adopts a series → `I44`
+- a researched list names what it was read from → `R32`
 - a roster run stops at the first failure → `P42`
 - a shorts spin-off is an extra → `I48`
 - a skip is a fact on the row → `C2`
@@ -5399,6 +5415,11 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - re-use is true data → `A31`
 - re-use never anchors → `A31`
 - read it, dry-run it, or do not run it → `P40`
+- read_from_off_list → `R32`
+- read_from_outside_register → `R32`
+- READ_FROM_REQUIRED_FOR_RESEARCH → `R32`
+- read_from_word_unused → `R32`
+- read-from rows → `R32`
 - read, don't skim → `P15`
 - reading chain → `T26`
 - rearranged zones → `A3`
@@ -5450,6 +5471,8 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - research-first rule → `R1`
 - RESEARCH-FIRST rule → `R1`
 - research-logged non-main entries → `N33`
+- researched fact with no source → `R32`
+- researched_list_without_read_from → `R32`
 - resolve debt → `G58`
 - resolved_hash → `G58`
 - restage from raw → `G28`
@@ -5467,6 +5490,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - RM58 call 5b → `A48`
 - RM68 → `A48`
 - RM9 → `P41`
+- RM96 call 80 → `R32`
 - routine deep skips locked → `P25`
 - row presence → `A42`
 - row provenance → `G57`
@@ -5887,6 +5911,6 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 
 ## Scoreboard
 
-- rules: 298 (live 283, planned 7, superseded 8)
+- rules: 299 (live 284, planned 7, superseded 8)
 - live data rules with no audit class (the automation backlog): 80
-- by layer: writer 153 · display 23 · both 35 · process 87
+- by layer: writer 154 · display 23 · both 35 · process 87

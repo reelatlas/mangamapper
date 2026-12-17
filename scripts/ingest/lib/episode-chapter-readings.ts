@@ -286,11 +286,24 @@ export type ReadingRow = {
 export type ReadingReadFrom = Omit<ReadFromEntry, 'written_by' | 'verdict'>;
 /** the fields of a reading's source, in the table's order */
 export const READING_READ_FROM_KEYS: readonly string[] = READ_FROM_ENTRY_KEYS.filter((k) => k !== 'written_by' && k !== 'verdict');
-/** RM96: the switch a later piece flips, when every list a research writer's position answers with rows must say where
- * it was read. Off: a list without `sources` checks and applies as before. checkReading reads it unless told.
+/** RM96 (R32): the switch a later piece flips, when every list a research writer's position answers with rows must say
+ * where it was read; it is switched on in the change that lets the verdict's export supply them, and the tests of both
+ * states stand (episode-chapter-readings.test.ts, "the switch, both ways"). Off: a list without `sources` checks and
+ * applies as before. On: checkReading refuses a research writer's (`manual`, `wiki`) list answered with rows and no
+ * `sources`, saying how to supply them (READ_FROM_HOW_TO_SUPPLY); a derivation writer's list is never asked.
+ * checkReading reads it unless told.
  * For the next piece: while it is off, a research list rewritten without sources loses the old list's sources (the
  * sources of a list that no longer stands do not survive it) and stands with none until it is read again. */
 export const READ_FROM_REQUIRED_FOR_RESEARCH = false;
+/** R32: a case's word on the switch, read by checkReading and passed through by every function that calls it
+ * (checkFolders, rowsFromReading, readingLists, applyReadings). Absent: READ_FROM_REQUIRED_FOR_RESEARCH. The scripts
+ * never pass it; the tests of the reading contract that are not about R32 pass `false`, so the suite stands whichever
+ * way the constant is set */
+export type ReadFromRequirement = { requireReadFrom?: boolean };
+/** R32: what the refusal says of where a list's sources come from (the same words as .claude/skills/apply-batch ▸
+ * "Sequence", where a list's sources come from) */
+export const READ_FROM_HOW_TO_SUPPLY =
+  "copy them from the verdict's sources for this episode, each with its kind and what it tells, and its site the id of its record in scripts/ingest/lib/read-from/ where one exists (a site with no record is written as it is, and the census lists it); a research writer's list is not written without them (R32)";
 
 export type ReadingList = {
   episode: number;
@@ -566,7 +579,7 @@ function listFailures(answer: Record<string, unknown>, list: PacketList, require
       for (const f of [...own, ...tied]) out.push(`the list's ${f.startsWith('sources') ? f : `sources ${f}`}`);
     }
   } else if (requireReadFrom && outcome === 'rows' && isResearchWriter(list.writer)) {
-    out.push(`sources is required: say where the list was read, one source an entry { ${READING_READ_FROM_KEYS.join(', ')} }`);
+    out.push(`sources is required: say where the list was read, one source an entry { ${READING_READ_FROM_KEYS.join(', ')} }: ${READ_FROM_HOW_TO_SUPPLY}`);
   }
   if (outcome === 'needs_research') {
     if (rows.length) out.push('needs_research carries no rows; either answer with rows (outcome rows) or leave rows empty');
@@ -626,7 +639,7 @@ function listFailures(answer: Record<string, unknown>, list: PacketList, require
 /** a reading held to its packet: every list of the packet answered once and no other, each by the contract.
  * `requireReadFrom` (RM96): whether a research writer's list answered with rows must carry `read_from`; by default
  * READ_FROM_REQUIRED_FOR_RESEARCH */
-export function checkReading(packet: Packet, reading: unknown, opts: { requireReadFrom?: boolean } = {}): ReadingCheck {
+export function checkReading(packet: Packet, reading: unknown, opts: ReadFromRequirement = {}): ReadingCheck {
   const requireReadFrom = opts.requireReadFrom ?? READ_FROM_REQUIRED_FOR_RESEARCH;
   const failures: string[] = [];
   const lists: ListCheck[] = packet.lists.map((l) => ({ episode: l.episode, failures: [] }));
@@ -674,7 +687,7 @@ export type ReadingFile = { name: string; path: string; json?: unknown; error?: 
 /** the script's lines: one a list (`ok` or `FAIL`), one a reading-wide failure, then the count; ok only when nothing
  * failed. A reading is matched to the packet file of its name (`<series>` or `<series>.part-<n>`); every packet needs a
  * reading and every reading a packet, within `only` (series ids) when it is given */
-export function checkFolders(packets: readonly PacketFile[], readings: readonly ReadingFile[], only?: ReadonlySet<string>): { lines: string[]; ok: boolean } {
+export function checkFolders(packets: readonly PacketFile[], readings: readonly ReadingFile[], only?: ReadonlySet<string>, opts: ReadFromRequirement = {}): { lines: string[]; ok: boolean } {
   const lines: string[] = [];
   let ok = true, good = 0, bad = 0;
   const inScope = (name: string) => !only || only.has(seriesOfFile(name));
@@ -684,7 +697,7 @@ export function checkFolders(packets: readonly PacketFile[], readings: readonly 
     const r = byName.get(name);
     if (!r) { ok = false; bad += p.lists.length; lines.push(`FAIL ${name}: no reading (${p.lists.length} lists)`); continue; }
     if (r.error !== undefined) { ok = false; bad += p.lists.length; lines.push(`FAIL ${name}: ${r.path} cannot be read: ${r.error}`); continue; }
-    const c = checkReading(p, r.json);
+    const c = checkReading(p, r.json, opts);
     for (const f of c.failures) { ok = false; lines.push(`FAIL ${name}: ${f}`); }
     for (const l of c.lists) {
       const where = `${name} ep ${l.episode ?? '?'}`;
@@ -757,8 +770,8 @@ export function extentsByPages(rows: readonly ReadingRow[]): EpisodeChapterExten
 /** a checked reading and its packet → the stored rows. Refused (thrown) on a reading the check fails, and on a list
  * whose position's writer is not one of the table's words. `verdict` is the reading's file, as the caller names it.
  * The extents are the reading's, with few_pages set by the lib from the pages (extentsByPages) */
-export function rowsFromReading(packet: Packet, reading: Reading, verdict: string): ReadingRows {
-  const c = checkReading(packet, reading);
+export function rowsFromReading(packet: Packet, reading: Reading, verdict: string, opts: ReadFromRequirement = {}): ReadingRows {
+  const c = checkReading(packet, reading, opts);
   if (!c.ok) throw new Error(`the reading of ${packet.series_id} fails its check; run check-episode-chapter-readings.ts and fix it first`);
   if (!text(verdict)) throw new Error('a reading\'s rows name the reading\'s file as their verdict');
   const answers = new Map(reading.lists.map((l) => [l.episode, l]));
@@ -801,7 +814,7 @@ export function verdictFault(folder: string | null): string | null {
 
 /** every reading in scope checked against the packet file of its name, then each list answered with rows turned into
  * its position's list by rowsFromReading (verdict: `<folder>/<file>.json`), each sent to research kept for the session */
-export function readingLists(packets: readonly PacketFile[], readings: readonly ReadingFile[], verdictFolder: string, only?: ReadonlySet<string>): ReadingLists {
+export function readingLists(packets: readonly PacketFile[], readings: readonly ReadingFile[], verdictFolder: string, only?: ReadonlySet<string>, opts: ReadFromRequirement = {}): ReadingLists {
   const fault = verdictFault(verdictFolder);
   if (fault) throw new Error(fault);
   const folder = verdictFolder.replace(/\/+$/, '');
@@ -809,12 +822,12 @@ export function readingLists(packets: readonly PacketFile[], readings: readonly 
   const mine = readings.filter((r) => inScope(r.name));
   const read = new Set(mine.map((r) => r.name));
   const files = packets.filter((p) => inScope(p.name) && read.has(p.name));
-  const checked = checkFolders(files, mine);
+  const checked = checkFolders(files, mine, undefined, opts);
   const out: ReadingLists = { failures: checked.lines.filter((l) => l.startsWith('FAIL')), checked: files.reduce((n, f) => n + f.packet.lists.length, 0), lists: [], research: [], unread: packets.filter((p) => inScope(p.name) && !read.has(p.name)).map((p) => p.name), sentences: new Map() };
   if (out.failures.length) return out;
   for (const f of files) {
     const reading = mine.find((r) => r.name === f.name)!.json as Reading;
-    const got = rowsFromReading(f.packet, reading, `${folder}/${f.name}.json`);
+    const got = rowsFromReading(f.packet, reading, `${folder}/${f.name}.json`, opts);
     const sentence = new Map(f.packet.lists.map((l) => [l.episode, l.sentence]));
     for (const l of got.lists) {
       out.lists.push({ series_id: l.series_id, episode: l.episode, watch_position: null, rows: l.rows, ...(l.read_from !== undefined ? { read_from: l.read_from } : {}) });
@@ -896,13 +909,13 @@ export async function applyReadings(o: {
   client: PositionClient; packets: readonly PacketFile[]; readings: readonly ReadingFile[]; verdict: string; only?: ReadonlySet<string>;
   mode: { mode: 'dry' } | { mode: 'apply'; expectRows: number; expectLists: number; expectPlan: string; replace: boolean };
   readAnchors: () => Promise<AnchorRow[]>; run: RunLog; log: (s: string) => void;
-}): Promise<{ got: ReadingLists; plan: WritePlan | null; written: { lists: number; rows: number } | null }> {
+} & ReadFromRequirement): Promise<{ got: ReadingLists; plan: WritePlan | null; written: { lists: number; rows: number } | null }> {
   if (o.only) {
     const have = new Set(o.packets.map((p) => seriesOfFile(p.name)));
     const none = [...o.only].filter((id) => !have.has(id));
     if (none.length) throw new Error(`--series ${none.join(', ')}: no packet file of ${none.length === 1 ? 'that series' : 'those series'} in the packets folder; refused, nothing read`);
   }
-  const got = readingLists(o.packets, o.readings, o.verdict, o.only);
+  const got = readingLists(o.packets, o.readings, o.verdict, o.only, { requireReadFrom: o.requireReadFrom });
   if (got.failures.length) return { got, plan: null, written: null };
   const stale = staleLists(o.packets, await o.readAnchors(), o.only);
   if (stale.length) throw new Error(`${stale.length} packet lists are not what chapter_anchors holds today; make the packets again and read them again. Nothing planned or written:\n${stale.join('\n')}`);

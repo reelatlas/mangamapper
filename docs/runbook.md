@@ -278,3 +278,11 @@ all (`G50`). Each step names the rule it satisfies:
    deploys no function.
 6. **Docs** — the source is added to the roster in `docs/architecture.md` §1
    with its role, and to the freshness map above.
+7. **Its record in the Read-from register** — a new site should get its
+   record in `scripts/ingest/lib/read-from/` (its kind, what it tells, its
+   standing and the day it was read) before a verdict cites it, so a
+   read-from row names it by its id (`site`) → `R32` a researched list names
+   what it was read from. A citation of a site with no record is still
+   written as it is: the census lists the ones that did not get one
+   (`read_from_outside_register`), and `system:census` the verdicts' hosts
+   with none; the record is added when the list is seen.

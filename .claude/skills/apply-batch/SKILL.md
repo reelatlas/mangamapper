@@ -95,6 +95,31 @@ line after it. Never point Sean at the file for the baseline.**
 9. **Save point** — changelog §12.N entry, `docs/STATE.md` written last,
    commit whose message reads as the ruling record, push.
 
+**Where a list's sources come from (`R32`, my calls 77 and 80 of
+2026-12-17).** A researched list (a `manual` or `wiki` position's rows in
+`episode_chapters`) names what it was read from as rows of
+`episode_chapters_read_from`, one a source. They come from the verdict: each
+of its sources for that episode, with its kind, what it tells (`mapping`,
+`chapters` or `episode`), whether the copy was an archive's, and its site,
+the id of its record in `scripts/ingest/lib/read-from/` where one exists
+(`siteOf` finds it from the URL). A citation of a site with no record is
+written as it is, and the census lists it (`read_from_outside_register`);
+the record is added when the list is seen (`docs/runbook.md` §7). A reading carries them as the
+list's `sources`; the readings' apply writes them with the rows, through the
+one writer.
+
+While `READ_FROM_REQUIRED_FOR_RESEARCH` (`lib/episode-chapter-readings.ts`)
+is off, a list with no sources still applies, and a list rewritten without
+them loses its old ones. Once it is on, `checkReading` refuses a research
+writer's list answered with rows and no `sources` ("sources is required: …
+copy them from the verdict's sources for this episode …"): the refusal means
+the list's sources were not carried over, never that the list is wrong. Put
+them in from the verdict and check again; never switch the constant off to
+get a batch through. A derivation writer's list is never asked. The lists
+written before the switch are the census queue
+`researched_list_without_read_from`, worked off by the back-fill and by
+research, never a reason to hold a batch.
+
 ## When the batch closes
 
 Extract the script's curated maps to `lib/rulings/applied/batch-N.ts`

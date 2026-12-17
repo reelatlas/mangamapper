@@ -10,12 +10,17 @@
 //      docs/rulings.md, docs/labels.md and docs/read-from.md byte-for-byte
 //   7. edge bundles carry the CURRENT lib hash (T2.6 — a lib change without a rebuild is drift)
 //   8. component writers: series_components is written only by chain.ts / resolve.ts, both via planComponents (I39 / P2)
-//   npx tsx scripts/restructure/system-census.ts
+//   9. the Read-from register over the repo's files (R32; read-from-census.ts): the verdicts' hosts with no record, the
+//      first 30, and the closed doors due to look again today, each listed and never a failure; the register's own
+//      check (checkSites), which fails the census
+//   npx tsx scripts/restructure/system-census.ts [--today=YYYY-MM-DD]   (the day the doors are read for; else the machine's own day)
 import { spawnSync } from 'node:child_process';
 import { readdirSync, readFileSync, existsSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROSTERED, LIB_SUPPORT } from '../ingest/rosters';
 import { libHash } from '../ingest/lib-hash';
+import { readFromFileChecks } from './read-from-census';
+import { verdictCoverage } from './verdict-sources';
 
 const ROOT = process.cwd();
 const fails: string[] = [];
@@ -101,6 +106,20 @@ for (const [label, script, out] of [['rules.md', 'scripts/restructure/gen-docs.t
   }
   console.log(`  ${bad.length ? 'FAIL' : 'ok  '} component writers: ${bad.length ? bad.join('; ') : 'only chain.ts + resolve.ts write series_components, both through planComponents (I39/P2)'}`);
   if (bad.length) fails.push('component writers');
+}
+
+// 9. the Read-from register over the repo's files (R32)
+{
+  const given = process.argv.find((a) => a.startsWith('--today='))?.slice('--today='.length);
+  const d = new Date(); // the machine's own day, never toISOString's UTC one (kit K47)
+  const today = given ?? `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  const read = (p: string) => (existsSync(join(ROOT, p)) ? readFileSync(join(ROOT, p), 'utf8') : null);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(today)) { console.log(`  FAIL read-from: --today=${today} is not a day written YYYY-MM-DD`); fails.push('read-from --today'); }
+  else {
+    const r = readFromFileChecks({ today, coverage: verdictCoverage(ROOT), read });
+    for (const line of r.lines) console.log(line);
+    if (r.failed) fails.push('read-from register');
+  }
 }
 
 console.log(fails.length ? `[system-census] ${fails.length} check(s) FAILED: ${fails.join(', ')}` : '[system-census] OK');

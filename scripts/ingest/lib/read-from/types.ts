@@ -11,6 +11,21 @@ import { EPISODE_CHAPTER_SOURCE_KINDS } from '../episode-chapters';
 export const READ_FROM_KINDS = EPISODE_CHAPTER_SOURCE_KINDS;
 export type ReadFromKind = (typeof READ_FROM_KINDS)[number];
 
+/** R32 (RM96 piece 4): the four openings of a verdict source's `lineage` that name its kind, each with the kind it
+ * names, read exactly as written at the start of the trimmed words. The census excuses a read-from row whose kind
+ * differs from its site's record only when its lineage opens with one of these and its kind is the one named
+ * (lib/census-checks.ts#readFromOutsideReason). ONE LIST: the back-fill's function (lib/read-from/from-verdict.ts,
+ * another piece of RM96) must read this same constant, never a copy of it */
+export const LINEAGE_KIND_OPENINGS = [
+  ['fan scan:', 'scan_reader'],
+  ["Sean's viewing", 'my_viewing'],
+  ['subtitles:', 'subtitle_track'],
+  ['stills:', 'stills'],
+] as const satisfies readonly (readonly [string, ReadFromKind])[];
+/** the kind a lineage's opening names (LINEAGE_KIND_OPENINGS), or null */
+export const kindOfLineage = (lineage: string | null): ReadFromKind | null =>
+  lineage === null ? null : LINEAGE_KIND_OPENINGS.find(([open]) => lineage.trim().startsWith(open))?.[1] ?? null;
+
 /** what a site tells: which chapters an episode adapts (mapping), what a chapter holds or how chapters are numbered
  * (chapters), what an episode shows or when it aired (episode). A site may tell more than one */
 export const TELLS = ['mapping', 'chapters', 'episode'] as const;

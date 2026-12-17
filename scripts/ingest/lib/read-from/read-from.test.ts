@@ -1,13 +1,16 @@
 // The Read-from register (RM96): its own check, siteOf on real addresses the verdicts cite and on the forms an address
 // takes, the look-again days, the shared tool's host list, and how many of the verdicts' source entries the records
 // resolve today. No case reads a clock: every day is a record's own or the case's.
-import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { EPISODE_CHAPTER_SOURCE_KINDS } from '../episode-chapters';
 import { READ_FROM_KINDS, SITES, STANDINGS, addDays, checkSites, closedDoors, dueToLookAgain, kindOf, lookAgainOn, siteOf, toolHosts } from './index';
 import type { ReadFromSite } from './index';
+import { NO_HOST, coverageOf, hostOfEntry, sourceEntries } from './coverage';
 import { AS_OF, renderReadFromDoc } from '../../../restructure/read-from-doc';
+import { verdictCoverage } from '../../../restructure/verdict-sources';
+import { readFromFileChecks } from '../../../restructure/read-from-census';
 
 // vitest runs from the repo root (vite.config.ts)
 const ROOT = process.cwd();
@@ -333,53 +336,66 @@ describe('closed doors, the doc and the shared tool', () => {
   });
 });
 
-// docs/restructure/2026-12-17-rm96/verdict_sources.py's reading: every JSON under research/<batch>/out*/, each
-// `sources[]` and `citations[]` entry, a string or an object's `url`; a `sources` value is not walked further
-function sourceEntries(o: unknown, out: string[]): string[] {
-  if (Array.isArray(o)) for (const x of o) sourceEntries(x, out);
-  else if (o && typeof o === 'object') {
-    for (const [k, v] of Object.entries(o as Record<string, unknown>)) {
-      if ((k === 'sources' || k === 'citations') && Array.isArray(v)) {
-        for (const s of v) {
-          if (typeof s === 'string') out.push(s);
-          else if (s && typeof s === 'object' && typeof (s as { url?: unknown }).url === 'string') out.push((s as { url: string }).url);
-        }
-      } else if (k !== 'sources') sourceEntries(v, out);
-    }
-  }
-  return out;
-}
-function verdictFiles(): string[] {
-  const res = join(ROOT, 'scripts/ingest/research');
-  const files: string[] = [];
-  const walk = (d: string) => {
-    for (const f of readdirSync(d)) {
-      if (f.startsWith('.')) continue;
-      const p = join(d, f);
-      if (statSync(p).isDirectory()) walk(p);
-      else if (f.endsWith('.json')) files.push(p);
-    }
-  };
-  for (const batch of readdirSync(res)) {
-    const b = join(res, batch);
-    if (batch.startsWith('.') || !statSync(b).isDirectory()) continue;
-    for (const out of readdirSync(b)) if (out.startsWith('out') && statSync(join(b, out)).isDirectory()) walk(join(b, out));
-  }
-  return files;
-}
-
+// docs/restructure/2026-12-17-rm96/verdict_sources.py's reading, one counter for this test and the system census
+// (RM96 piece 4): lib/read-from/coverage.ts (pure) over scripts/restructure/verdict-sources.ts (the files)
 describe("coverage: the verdicts' source entries the register resolves today", () => {
   // A floor on the share, not a pinned count: a new verdict file moves both numbers, and a session that never touched
   // the register must not fail here for it. The entries left over are the next records to write.
   const FLOOR = 0.85;
   it(`at least ${FLOOR * 100} percent of the entries resolve to a record`, () => {
-    const files = verdictFiles();
-    const entries = files.flatMap((f) => sourceEntries(JSON.parse(readFileSync(f, 'utf8')), []));
-    const resolved = entries.filter((u) => siteOf(u)).length;
-    const archived = entries.filter((u) => siteOf(u)?.archived).length;
-    console.log(`[read-from coverage] ${resolved} of ${entries.length} source entries in ${files.length} verdict files resolve to a record (${((100 * resolved) / entries.length).toFixed(1)} %), ${archived} of them through an archive's copy`);
-    expect(files.length).toBeGreaterThan(0);
-    expect(entries.length).toBeGreaterThan(0);
-    expect(resolved / entries.length).toBeGreaterThanOrEqual(FLOOR);
+    const c = verdictCoverage(ROOT);
+    console.log(`[read-from coverage] ${c.resolved} of ${c.entries} source entries in ${c.files} verdict files resolve to a record (${((100 * c.resolved) / c.entries).toFixed(1)} %), ${c.archived} of them through an archive's copy`);
+    expect(c.files).toBeGreaterThan(0);
+    expect(c.entries).toBeGreaterThan(0);
+    expect(c.resolved / c.entries).toBeGreaterThanOrEqual(FLOOR);
+    expect(c.unresolved.reduce((n, h) => n + h.entries, 0)).toBe(c.entries - c.resolved);
+  });
+});
+
+describe('coverage: the reading of a verdict and the hosts left over (RM96 piece 4)', () => {
+  it('reads sources and citations, a string or an object\'s url, and does not walk inside a sources value', () => {
+    const v = { lists: [{ sources: ['https://a.org/x', { url: 'https://b.org/y', lineage: 'z' }, { quote: 'no url' }] }], citations: ['free words'], sources: { nested: { sources: ['https://c.org'] } } };
+    expect(sourceEntries(v)).toEqual(['https://a.org/x', 'https://b.org/y', 'free words']);
+  });
+  it('an entry no record names is counted by its host; an archive\'s copy by its page\'s host; free text as no host', () => {
+    expect(hostOfEntry('https://Example.ORG:443/x?y')).toBe('example.org');
+    expect(hostOfEntry('https://web.archive.org/web/2020/https://example.org/page')).toBe('example.org (archived)');
+    expect(hostOfEntry("MangaDex ch 109 'Sting' — 20 page images read")).toBe(NO_HOST);
+    const c = coverageOf(['https://example.org/1', 'https://example.org/2', 'https://web.archive.org/web/2020/https://example.org/3', 'free words', 'https://opwiki.org/wiki/Kapitel_1', 'https://web.archive.org/web/2012/http://www.tv-tokyo.co.jp/anime/']);
+    expect([c.entries, c.resolved, c.archived]).toEqual([6, 2, 1]);
+    expect(c.unresolved).toEqual([{ host: 'example.org', entries: 2 }, { host: '(no host: free text)', entries: 1 }, { host: 'example.org (archived)', entries: 1 }]);
+  });
+});
+
+describe('the system census reads the register over the files (RM96 piece 4; R32)', () => {
+  const coverage = { ...coverageOf(['https://example.org/a', 'https://example.org/b', 'https://opwiki.org/wiki/x', 'free words']), files: 2 };
+  it('three lines: the hosts with no record, the doors due on the day handed in, and the register passing its check', () => {
+    const r = readFromFileChecks({ today: '2026-12-17', coverage, read });
+    expect(r.failed).toBe(false);
+    expect(r.lines).toEqual([
+      '  info read-from coverage: 1 of 4 source entries in 2 verdict files resolve to a record (25.0 %); 2 hosts have none, the first 2 by entries: example.org 2, (no host: free text) 1',
+      '  info read-from doors due to look again on 2026-12-17: 1 — dropped-2026-08 (2026-11-20)',
+      `  ok   read-from register: ${SITES.length} records pass checkSites`,
+    ]);
+    expect(readFromFileChecks({ today: '2026-11-19', coverage, read }).lines[1]).toBe('  info read-from doors due to look again on 2026-11-19: 0');
+    expect(readFromFileChecks({ today: '2027-03-14', coverage, read }).lines[1]).toContain('tv-tokyo (2027-03-14)');
+  });
+  it('the coverage shows the first 30 hosts only and never fails; a broken register does', () => {
+    const many = { ...coverageOf(Array.from({ length: 40 }, (_, i) => `https://h${String(i).padStart(2, '0')}.example.org/`)), files: 1 };
+    const line = readFromFileChecks({ today: '2026-12-17', coverage: many, read }).lines[0];
+    expect(line).toContain('40 hosts have none, the first 30 by entries:');
+    expect(line).toContain('h29.example.org 1');
+    expect(line).not.toContain('h30.example.org');
+    const broken = copy();
+    broken.push({ ...broken[0], hosts: [], hostSuffixes: [], urlPrefixes: [] });
+    const r = readFromFileChecks({ today: '2026-12-17', coverage, read, sites: broken });
+    expect(r.failed).toBe(true);
+    expect(r.lines[2]).toMatch(/^ {2}FAIL read-from register: \d+ error\(s\) in checkSites — .*duplicate id/);
+  });
+  it('the system census runs it, with the day handed in or the machine\'s own, never a UTC one', () => {
+    const src = read('scripts/restructure/system-census.ts')!;
+    expect(src).toContain('readFromFileChecks({ today, coverage: verdictCoverage(ROOT), read })');
+    expect(src).toContain("fails.push('read-from register')");
+    expect(src).not.toMatch(/toISOString\(\)\.slice\(0, 10\)/);
   });
 });

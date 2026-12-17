@@ -3,11 +3,14 @@
 // sentences from docs/restructure/2026-12-16-rm78-step3/greedy-held.jsonl where a rule needs one. Cases here
 // (`157 (p.18-20, 158 p.1-3)` among them) rest on what chaptersNamedAnywhere names inside a page list with a comma,
 // as builder N narrowed it (8abc272c).
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import type { StoredEpisodeChapterRow } from './episode-chapters';
 import {
   PACKET_REASONS,
   READING_READ_FROM_KEYS,
+  READ_FROM_HOW_TO_SUPPLY,
   READ_FROM_REQUIRED_FOR_RESEARCH,
   SPAN_LIMIT,
   applyLines,
@@ -94,7 +97,9 @@ const wtReading = (): Reading => ({
 });
 /** the failures of a reading of one list, flattened */
 const upTo = (a: number, b: number) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
-const failuresOf = (p: Packet, r: unknown) => { const c = checkReading(p, r); return [...c.failures, ...c.lists.flatMap((l) => l.failures)]; };
+/** the reading contract's cases, not R32's: the switch is held off here, so they stand whichever way the constant is set */
+const OFF = { requireReadFrom: false } as const;
+const failuresOf = (p: Packet, r: unknown) => { const c = checkReading(p, r, OFF); return [...c.failures, ...c.lists.flatMap((l) => l.failures)]; };
 /** a broken copy of the passing reading: `edit` changes its one list */
 const broken = (edit: (l: ReadingList) => void, p = wtPacket(), r = wtReading()) => { edit(r.lists[0]); return failuresOf(p, r); };
 
@@ -253,9 +258,9 @@ describe('builder Y: the packets (decisions 10 to 12)', () => {
   it('12: a reading is named as its packet file is, and --series covers every part', () => {
     const parts = packetFiles([packet([list(1, '7'), list(2, '8')], 'big')], 1);
     const r = (ep: number, c: number): Reading => ({ series_id: 'big', lists: [answer(ep, String(c), [row(c, String(c))])] });
-    const ok = checkFolders(parts, [{ name: 'big.part-1', path: 'r/big.part-1.json', json: r(1, 7) }, { name: 'big.part-2', path: 'r/big.part-2.json', json: r(2, 8) }], new Set(['big']));
+    const ok = checkFolders(parts, [{ name: 'big.part-1', path: 'r/big.part-1.json', json: r(1, 7) }, { name: 'big.part-2', path: 'r/big.part-2.json', json: r(2, 8) }], new Set(['big']), OFF);
     expect(ok).toEqual({ ok: true, lines: ['ok   big.part-1 ep 1', 'ok   big.part-2 ep 2', '2 lists: 2 ok, 0 failed'] });
-    const wrong = checkFolders(parts, [{ name: 'big', path: 'r/big.json', json: r(1, 7) }]);
+    const wrong = checkFolders(parts, [{ name: 'big', path: 'r/big.json', json: r(1, 7) }], undefined, OFF);
     expect(wrong.lines).toEqual(['FAIL big.part-1: no reading (1 lists)', 'FAIL big.part-2: no reading (1 lists)', 'FAIL big: r/big.json has no packet', '2 lists: 0 ok, 2 failed']);
   });
   it('the folders are read by name, the index, the manifest and plain.json set aside', () => {
@@ -821,7 +826,7 @@ describe('builder Y: five pages or fewer is the lib\'s (decision 9)', () => {
   it('rowsFromReading stores it', () => {
     const s = '12, 13 (p.1-4)';
     const r: Reading = { series_id: 'wt', lists: [answer(9, s, [whole(12), row(13, '13 (p.1-4)', { extent: 'partially_adapted', pages_from: 1, pages_to: 4 })])] };
-    expect(rowsFromReading(packet([list(9, s)]), r, 'v.json').lists[0].rows.map((x) => [x.chapter, x.extent, x.pages_from, x.pages_to])).toEqual([[12, 'whole', null, null], [13, 'few_pages', 1, 4]]);
+    expect(rowsFromReading(packet([list(9, s)]), r, 'v.json', OFF).lists[0].rows.map((x) => [x.chapter, x.extent, x.pages_from, x.pages_to])).toEqual([[12, 'whole', null, null], [13, 'few_pages', 1, 4]]);
   });
 });
 
@@ -830,21 +835,21 @@ describe('the check over two folders', () => {
   const wtFile = () => ({ name: 'wt', packet: wtPacket() });
   const r2: Reading = { series_id: 'two', lists: [answer(1, '7', [row(7, '7')])] };
   it('prints a line a list, and the count', () => {
-    const { lines, ok } = checkFolders([wtFile(), p2], [{ name: 'wt', path: 'r/wt.json', json: wtReading() }, { name: 'two', path: 'r/two.json', json: r2 }]);
+    const { lines, ok } = checkFolders([wtFile(), p2], [{ name: 'wt', path: 'r/wt.json', json: wtReading() }, { name: 'two', path: 'r/two.json', json: r2 }], undefined, OFF);
     expect(ok).toBe(true);
     expect(lines).toEqual(['ok   wt ep 85', 'ok   two ep 1', '2 lists: 2 ok, 0 failed']);
   });
   it('fails a list, a packet with no reading, a reading with no packet, and a file that cannot be read', () => {
     const bad = wtReading(); bad.lists[0].sentence = 'x';
-    const { lines, ok } = checkFolders([wtFile(), p2], [{ name: 'wt', path: 'r/wt.json', json: bad }, { name: 'ghost', path: 'r/ghost.json', json: {} }]);
+    const { lines, ok } = checkFolders([wtFile(), p2], [{ name: 'wt', path: 'r/wt.json', json: bad }, { name: 'ghost', path: 'r/ghost.json', json: {} }], undefined, OFF);
     expect(ok).toBe(false);
     expect(lines[0]).toMatch(/^FAIL wt ep 85: sentence differs/);
     expect(lines.slice(1)).toEqual(['FAIL two: no reading (1 lists)', 'FAIL ghost: r/ghost.json has no packet', '2 lists: 0 ok, 2 failed']);
-    const unreadable = checkFolders([p2], [{ name: 'two', path: 'r/two.json', error: 'Unexpected token' }]);
+    const unreadable = checkFolders([p2], [{ name: 'two', path: 'r/two.json', error: 'Unexpected token' }], undefined, OFF);
     expect(unreadable).toEqual({ ok: false, lines: ['FAIL two: r/two.json cannot be read: Unexpected token', '1 lists: 0 ok, 1 failed'] });
   });
   it('narrows to the named series', () => {
-    const { lines, ok } = checkFolders([wtFile(), p2], [{ name: 'two', path: 'r/two.json', json: r2 }], new Set(['two']));
+    const { lines, ok } = checkFolders([wtFile(), p2], [{ name: 'two', path: 'r/two.json', json: r2 }], new Set(['two']), OFF);
     expect(ok).toBe(true);
     expect(lines).toEqual(['ok   two ep 1', '1 lists: 1 ok, 0 failed']);
   });
@@ -867,7 +872,7 @@ describe('rows from a reading', () => {
   it('a manual position stays manual: researched, its place of reading not stored', () => {
     const p = packet([list(1, '7', { writer: 'manual' }), list(2, '8 (most)', { writer: 'wiki' }), list(3, '9 (?)')]);
     const r: Reading = { series_id: 'wt', lists: [answer(1, '7', [row(7, '7', { note: 'the duel' })]), answer(2, '8 (most)', [row(8, '8 (most)', { extent: 'shortened' })]), answer(3, '9 (?)', [], { outcome: 'needs_research', question: 'Is 9 shown?' })] };
-    const out = rowsFromReading(p, r, 'v.json');
+    const out = rowsFromReading(p, r, 'v.json', OFF);
     expect(out.lists.map((l) => l.rows.map((x) => [x.written_by, x.source_kind, x.certainty, x.note]))).toEqual([[['manual', null, 'researched', 'the duel']], [['wiki', 'a_fan_wiki', 'researched', null]]]);
     expect(out.needsResearch).toEqual([{ episode: 3, question: 'Is 9 shown?' }]);
   });
@@ -900,7 +905,7 @@ describe('builder Y: the readings\' apply (decision 13)', () => {
   let anchorReads = 0;
   const go = (store: ReturnType<typeof fakeStore>, mode: Parameters<typeof applyReadings>[0]['mode'], o: { readings?: ReadingFile[]; verdict?: string; only?: Set<string>; anchors?: AnchorRow[] } = {}) =>
     applyReadings({
-      client: store.client, packets: files(), readings: o.readings ?? readings(), verdict: o.verdict ?? KEPT, only: o.only, mode, log: () => {},
+      client: store.client, packets: files(), readings: o.readings ?? readings(), verdict: o.verdict ?? KEPT, only: o.only, mode, log: () => {}, ...OFF,
       readAnchors: async () => { anchorReads++; return o.anchors ?? anchorsOf(files()); },
       run: { start: async () => 1, finish: async (_i, status, _c, note) => { runs.push(`${status}: ${note}`); } },
     });
@@ -948,7 +953,7 @@ describe('builder Y: the readings\' apply (decision 13)', () => {
     for (const v of ['/private/tmp/r', '../r', 'docs/../r', 'C:/r', 'docs\\r', '']) expect(verdictFault(v), v).not.toBeNull();
     expect(verdictFault(KEPT)).toBeNull();
     await expect(go(fakeStore(), { mode: 'dry' }, { verdict: '/private/tmp/r' })).rejects.toThrow(/not a path inside the repo/);
-    expect(readingLists(files(), readings(), `${KEPT}/`).lists[0].rows[0].verdict).toBe(`${KEPT}/wt.json`);
+    expect(readingLists(files(), readings(), `${KEPT}/`, undefined, OFF).lists[0].rows[0].verdict).toBe(`${KEPT}/wt.json`);
   });
   it('--series narrows the readings and the packets alike', async () => {
     const { got } = await go(fakeStore(), { mode: 'dry' }, { only: new Set(['two']) });
@@ -1043,23 +1048,49 @@ describe('RM96: a reading says where a list was read (its `sources`)', () => {
   ] });
   const failures = (c: ReturnType<typeof checkReading>) => [...c.failures, ...c.lists.flatMap((l) => l.failures)];
 
-  it('the switch that makes it required of a research writer is one constant, off; a reader writes neither the writer nor the verdict', () => {
-    expect(READ_FROM_REQUIRED_FOR_RESEARCH).toBe(false);
+  it('the switch that makes it required of a research writer is one constant; a reader writes neither the writer nor the verdict', () => {
+    expect(typeof READ_FROM_REQUIRED_FOR_RESEARCH).toBe('boolean');
     expect(READING_READ_FROM_KEYS).toEqual(['chapter', 'tells', 'kind', 'site', 'url', 'archived', 'read_on', 'lineage']);
   });
   it('off: a reading without sources checks as before; on: a research writer\'s list answered with rows must carry them', () => {
-    expect(checkReading(manualPacket(), manualReading()).ok).toBe(true);
+    expect(checkReading(manualPacket(), manualReading()).ok).toBe(!READ_FROM_REQUIRED_FOR_RESEARCH);
     expect(checkReading(manualPacket(), manualReading(), { requireReadFrom: false }).ok).toBe(true);
     const on = checkReading(manualPacket(), manualReading(), { requireReadFrom: true });
-    expect(failures(on)).toEqual(['sources is required: say where the list was read, one source an entry { chapter, tells, kind, site, url, archived, read_on, lineage }']);
+    expect(failures(on)).toEqual([`sources is required: say where the list was read, one source an entry { chapter, tells, kind, site, url, archived, read_on, lineage }: ${READ_FROM_HOW_TO_SUPPLY}`]);
     // a derivation writer's list, and a list sent to research, are not asked
     expect(checkReading(wtPacket(), wtReading(), { requireReadFrom: true }).ok).toBe(true);
     expect(checkReading(manualPacket(), manualReading([source('licensor', 'https://a')]), { requireReadFrom: true }).ok).toBe(true);
   });
+  it('the switch, both ways (R32): on, each research writer\'s list with rows and no sources is refused with how to supply them; off, it passes; a derivation writer\'s list is asked neither way', () => {
+    const of = (writer: PacketList['writer']) => packet([list(1, '7 (most)', { writer }), list(2, '8 (?)', { writer })], 'two');
+    for (const writer of ['manual', 'wiki'] as const) {
+      expect(checkReading(of(writer), manualReading(), { requireReadFrom: false }).ok, writer).toBe(true);
+      const on = checkReading(of(writer), manualReading(), { requireReadFrom: true });
+      expect(on.ok, writer).toBe(false);
+      // the refusal is the list's, by its episode, and says where the sources come from and that a site needs its record
+      expect(on.lists.map((l) => l.failures.length), writer).toEqual([1, 0]);
+      expect(on.lists[0].failures[0]).toContain("copy them from the verdict's sources for this episode");
+      expect(on.lists[0].failures[0]).toContain('scripts/ingest/lib/read-from/');
+      expect(checkReading(of(writer), manualReading([source('licensor', 'https://www.b-ch.com/titles/1/001', { site: 'bandai-channel' })]), { requireReadFrom: true }).ok, writer).toBe(true);
+    }
+    for (const writer of ['afg', 'afg-continua', 'mu'] as const) {
+      expect(checkReading(of(writer), manualReading(), { requireReadFrom: true }).ok, writer).toBe(true);
+      expect(checkReading(of(writer), manualReading(), { requireReadFrom: false }).ok, writer).toBe(true);
+    }
+    // every function that calls the check passes the word through: the folders' check and the apply refuse alike
+    const files = [{ name: 'two', packet: of('manual') }], reads = [{ name: 'two', path: 'r/two.json', json: manualReading() }];
+    expect(checkFolders(files, reads, undefined, { requireReadFrom: true }).lines[0]).toMatch(/^FAIL two ep 1: sources is required/);
+    expect(checkFolders(files, reads, undefined, OFF).ok).toBe(true);
+    expect(() => rowsFromReading(of('manual'), manualReading(), 'v.json', { requireReadFrom: true })).toThrow(/fails its check/);
+    // with no word given, the check reads the constant
+    expect(checkReading(of('manual'), manualReading()).ok).toBe(!READ_FROM_REQUIRED_FOR_RESEARCH);
+    // the words the refusal names are the skill's own, so a session that meets it finds the step
+    expect(readFileSync(resolve(process.cwd(), '.claude/skills/apply-batch/SKILL.md'), 'utf8')).toContain('READ_FROM_REQUIRED_FOR_RESEARCH');
+  });
   it('fix 6: the list\'s field is `sources`, never `read_from`, which is a row\'s stretch of its sentence', () => {
     const r = manualReading();
     (r.lists[0] as Record<string, unknown>).read_from = [source('licensor', 'https://a')];
-    expect(failures(checkReading(manualPacket(), r))).toEqual([expect.stringContaining('the field "read_from" is not in the contract')]);
+    expect(failures(checkReading(manualPacket(), r, OFF))).toEqual([expect.stringContaining('the field "read_from" is not in the contract')]);
   });
   it('passes a list\'s sources, and refuses each one by its number, with words an agent can act on', () => {
     expect(checkReading(manualPacket(), manualReading([source('licensor', 'https://a'), source('subtitle_track', null, { tells: 'episode', archived: true, chapter: 7 })])).ok).toBe(true);
@@ -1081,13 +1112,13 @@ describe('RM96: a reading says where a list was read (its `sources`)', () => {
   it('a list sent to research carries no sources', () => {
     const r = manualReading();
     r.lists[1] = { ...r.lists[1], sources: [source('stills')] };
-    expect(failures(checkReading(manualPacket(), r))).toEqual(['needs_research carries no sources; the sources go with a list answered with rows']);
+    expect(failures(checkReading(manualPacket(), r, OFF))).toEqual(['needs_research carries no sources; the sources go with a list answered with rows']);
   });
   it('fix 3: the rows take the sources, each written by the position\'s owner, its verdict the rows\' own; a list without them takes none', () => {
     const out = rowsFromReading(manualPacket(), manualReading([source('licensor', 'https://a'), source('my_viewing', null, { tells: 'episode' })]), 'v.json');
     expect(out.lists[0].read_from).toEqual([{ ...source('licensor', 'https://a'), verdict: 'v.json', written_by: 'manual' }, { ...source('my_viewing', null, { tells: 'episode' }), verdict: 'v.json', written_by: 'manual' }]);
     expect(out.lists[0].read_from![0].verdict).toBe(out.lists[0].rows[0].verdict);
-    expect('read_from' in rowsFromReading(manualPacket(), manualReading(), 'v.json').lists[0]).toBe(false);
+    expect('read_from' in rowsFromReading(manualPacket(), manualReading(), 'v.json', OFF).lists[0]).toBe(false);
     const wiki = packet([list(1, '7 (most)', { writer: 'wiki' }), list(2, '8 (?)', { writer: 'wiki' })], 'two');
     expect(rowsFromReading(wiki, manualReading([source('stills')]), 'v.json').lists[0].read_from![0].written_by).toBe('wiki');
   });
@@ -1098,7 +1129,7 @@ describe('RM96: a reading says where a list was read (its `sources`)', () => {
     const row6 = { series_id: 'two', episode: 1, watch_position: null, seq: 1, work: null, volume: null, chapter: 6, extent: 'whole' as const, pages_from: null, pages_to: null, reshown: false, first_episode: null, note: null, written_by: 'manual' as const, source_kind: null, certainty: 'researched' as const, verdict: null };
     const store = fakeStore([row6], { sources: [held] });
     const { got, plan } = await applyReadings({
-      client: store.client, packets: [{ name: 'two', packet: manualPacket() }], readings: [{ name: 'two', path: 'r/two.json', json: manualReading() }], verdict: KEPT, mode: { mode: 'dry' }, log: () => {},
+      client: store.client, packets: [{ name: 'two', packet: manualPacket() }], readings: [{ name: 'two', path: 'r/two.json', json: manualReading() }], verdict: KEPT, mode: { mode: 'dry' }, log: () => {}, ...OFF,
       readAnchors: async () => anchors, run: { start: async () => 1, finish: async () => {} },
     });
     const report = readingsReport(got, plan!);
@@ -1110,7 +1141,7 @@ describe('RM96: a reading says where a list was read (its `sources`)', () => {
     const files = [{ name: 'two', packet: manualPacket() }];
     const anchors: AnchorRow[] = manualPacket().lists.map((l) => ({ series_id: 'two', episode: l.episode, chapters_adapted: l.sentence, source: l.writer }));
     const run = (store: ReturnType<typeof fakeStore>, sources: unknown, mode: Parameters<typeof applyReadings>[0]['mode'] = { mode: 'dry' }) => applyReadings({
-      client: store.client, packets: files, readings: [{ name: 'two', path: 'r/two.json', json: manualReading(sources) }], verdict: KEPT, mode, log: () => {},
+      client: store.client, packets: files, readings: [{ name: 'two', path: 'r/two.json', json: manualReading(sources) }], verdict: KEPT, mode, log: () => {}, ...OFF,
       readAnchors: async () => anchors, run: { start: async () => 1, finish: async () => {} },
     });
     const none = (await run(fakeStore(), undefined)).plan!;
