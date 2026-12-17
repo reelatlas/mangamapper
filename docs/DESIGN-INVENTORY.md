@@ -73,6 +73,7 @@ Tokens: src/index.css (98 named values).
 | --text-body | 400 var(--text-sm)/var(--text-sm--line-height) var(--font-mono) | src/index.css |
 | --text-heading-3 | 600 18px/1.25 var(--font-mono) | src/index.css |
 | --text-label | 400 var(--text-xs)/var(--text-xs--line-height) var(--font-mono) | src/index.css |
+| .tag | color: hsl(var(--muted-foreground)); font-size: var(--text-label); line-height: var(--text-xs--line-height) | scripts/ingest/research/batch26/run-sheet/run-sheet.html |
 | .text-2xl | Tailwind's default `--text-2xl`; worn 1 time in 1 file | Tailwind's default theme |
 | .text-base | Tailwind's default `--text-base`; worn 4 times in 3 files | Tailwind's default theme |
 | .text-lg | Tailwind's default `--text-lg`; worn 1 time in 1 file | Tailwind's default theme |
@@ -80,4 +81,4 @@ Tokens: src/index.css (98 named values).
 | .text-xl | Tailwind's default `--text-xl`; worn 3 times in 1 file | Tailwind's default theme |
 | .text-xs | Tailwind's default `--text-xs`; worn 130 times in 22 files | Tailwind's default theme |
 
-9 named text styles.
+10 named text styles.
