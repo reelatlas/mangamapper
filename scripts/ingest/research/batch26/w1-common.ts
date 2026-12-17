@@ -3,14 +3,15 @@
 // not rule, and the dry run / apply of a plain map (applyMap: apply-w1.ts's, apply-w2.ts's). The gates and the write are
 // the lib's (lib/anchor-research-write.ts); nothing here decides a value. The database is the caller's to hand in
 // (MapDeps), so this file loads with no env.
-// A FIRST POSITION (kind 'first_position', RM89 wave 6): a ruled sentence, START and END for an episode that holds no
-// position, planned with the map's changes in one plan and one hash by the lib, which holds it where a gate answers
-// otherwise (no row, A1, A44, A10, A47, an unruled back-jump). Its values are the map entry's, each resting on the
-// verdict file or note the entry names. The back-jump check is lib/anchors.ts#isRearrangementAnchor, imported lazily
-// inside applyMap (anchors.ts opens the database client) unless the deps hand one in; a map's `annotating` names the
-// rearranged or graft annotations the batch writes BEFORE this apply, which the apply reads back first.
+// A batch's map may also hold the season shapes (RM89 wave 6): `first_position` (a position for an episode that holds
+// none), `delete_position` (A6's deletion of a position A1 forbids, held to the sentence, START and END the ruling read)
+// and `annotation_new` (a fact written through upsertAnnotation before the positions, and the one statement that rules
+// a first position's back-jump). Their shapes, the plan and the dry run's lines are the lib's
+// (lib/anchor-research-write.ts#positionItemsOf, firstPositionLines, deletionLines, annotationLines, seasonLines); this
+// file prints them. The back-jump check is lib/anchors.ts#isRearrangementAnchor, imported lazily inside applyMap
+// (anchors.ts opens the database client) unless the deps hand one in.
 import { readFileSync, readdirSync } from 'node:fs';
-import { applyResearchedPlan, planResearchedChanges, readResearchInput, researchApplyFlags, type AnchorClient, type FirstPosition, type ResearchChange, type ResearchOptions, type ResearchPlan, type SeriesMark } from '../../lib/anchor-research-write';
+import { annotationLines, applyResearchedPlan, deletionLines, firstPositionLines, isPositionEntry, planResearchedChanges, positionItemsOf, readResearchInput, researchApplyFlags, seasonLines, type AnchorClient, type PositionMapEntry, type ResearchChange, type ResearchOptions, type ResearchPlan } from '../../lib/anchor-research-write';
 import { OUT, type Ruling, type RuledField } from './rulings-w1';
 
 type Repair = { episode: number; field: RuledField; old: string; new: string };
@@ -57,34 +58,8 @@ export function planLines(plan: ResearchPlan, only?: (sid: string, ep: number) =
   return out;
 }
 
-/** a ruled first position: the sentence, START and END for an episode that holds none, and what it rests on */
-export type FirstPositionRuling = {
-  kind: 'first_position'; series: string; episode: number; sentence: string; start: string; end: string;
-  /** the verdict file under OUT, or the note, the values rest on */
-  source: string;
-  confidence?: 'high' | 'medium';
-  why: string;
-};
-/** an entry of a batch's map: a ruled change of a stored position, or a first position */
-export type MapEntry = Ruling | FirstPositionRuling;
-const isFirst = (r: MapEntry): r is FirstPositionRuling => r.kind === 'first_position';
-
-/** the map's first positions as the lib's */
-export const firstsOf = (entries: readonly MapEntry[]): FirstPosition[] =>
-  entries.filter(isFirst).map((r) => ({ series_id: r.series, episode: r.episode, sentence: r.sentence, start: r.start, end: r.end, why: `${r.why} (rests on ${r.source})` }));
-
-/** the dry run's line for each first position, the recap baseline's one line, stored first, then its gates and why:
- * `series ep N — stored: {type}, no position → proposed: "<sentence>", START a, END b, vol v (derived)` */
-export function firstLines(plan: ResearchPlan): string[] {
-  const out: string[] = [];
-  for (const f of plan.firsts) {
-    const vol = f.set.volume != null ? `vol ${f.set.volume} (derived)` : 'vol · (no boundary row for the END)';
-    out.push(`  ${f.series_id} ep ${f.episode} — stored: ${f.row ? (f.type ?? 'untyped') : 'no row'}, no position → proposed: ${JSON.stringify(f.set.chapters_adapted)}, START ${f.set.start_chapter}, END ${f.set.chapter}, ${vol}`);
-    for (const g of f.gates) out.push(`    gate: ${g}`);
-    out.push(`    why: ${f.why}`);
-  }
-  return out;
-}
+/** an entry of a batch's map: a ruled change of a stored position, or one of the lib's season shapes */
+export type MapEntry = Ruling | PositionMapEntry;
 
 /** the two modes, as the readings' apply has them */
 export function readMode(argv: readonly string[]): { mode: 'dry' } | { mode: 'apply'; expectChanges: number; expectPlan: string } | { refused: string } {
@@ -132,10 +107,8 @@ export type ApplyMap = {
   mapFile: string;
   /** the script, named in the apply line (`apply-w1.ts`) */
   script: string;
-  /** the ruled changes, and the first positions (kind 'first_position') */
+  /** the ruled changes, and the season shapes (first_position, delete_position, annotation_new) */
   rulings: readonly MapEntry[];
-  /** the rearranged or graft annotations the batch writes before this apply (the lib's header: THE BACK-JUMP) */
-  annotating?: readonly SeriesMark[];
   /** files apart (their own map and apply), and the one line each prints */
   held: readonly string[];
   apart: string;
@@ -151,25 +124,24 @@ export type MapDeps = { selectAll: Parameters<typeof readResearchInput>[0]; boun
 export async function applyMap(m: ApplyMap, deps: MapDeps, argv: readonly string[]): Promise<void> {
   const mode = readMode(argv);
   if ('refused' in mode) { console.error(`${m.name} refused: ${mode.refused}`); process.exitCode = 2; return; }
-  const rulings = m.rulings.filter((r): r is Ruling => !isFirst(r));
+  const rulings = m.rulings.filter((r): r is Ruling => !isPositionEntry(r));
   const changes = changesOf(rulings, m.held);
-  const firsts = firstsOf(m.rulings);
-  const input = await readResearchInput(deps.selectAll, [...changes, ...firsts].map((c) => c.series_id), deps.boundsFor);
+  const items = positionItemsOf(m.rulings.filter(isPositionEntry));
+  const input = await readResearchInput(deps.selectAll, [...changes, ...items.firsts, ...items.deletions, ...items.annotations].map((c) => c.series_id), deps.boundsFor);
   // the back-jump check is the repo's one function; loaded only where a first position needs it (anchors.ts needs the env)
-  const isRearrangement = firsts.length ? (deps.isRearrangement ?? (await import('../../lib/anchors')).isRearrangementAnchor) : undefined;
-  const plan = planResearchedChanges(input, changes, { note: null, firsts, annotating: m.annotating, isRearrangement });
+  const isRearrangement = items.firsts.length ? (deps.isRearrangement ?? (await import('../../lib/anchors')).isRearrangementAnchor) : undefined;
+  const plan = planResearchedChanges(input, changes, { note: null, ...items, isRearrangement });
   const positions = new Set(m.rulings.map((r) => `${r.series}#${r.episode}`)).size;
   console.log(`${m.name} ${m.rulings.length} ruled entries on ${positions} positions (${m.mapFile}), values from ${OUT}${mode.mode === 'dry' ? ' — DRY RUN, nothing written' : ''}`);
   for (const l of planLines(plan)) console.log(l);
-  if (plan.firsts.length) {
-    console.log(`\nfirst positions (no position stored today):`);
-    for (const l of firstLines(plan)) console.log(l);
-    for (const a of plan.annotating) console.log(`  written first by the batch, read back before any write: ${a.series_id} ep ${a.episode} ${a.kind} {${a.chapters ?? ''}}`);
-  }
+  if (plan.annotations.length) { console.log(`\nnew annotations (written first, through upsertAnnotation):`); for (const l of annotationLines(plan)) console.log(l); }
+  if (plan.firsts.length) { console.log(`\nfirst positions (no position stored today):`); for (const l of firstPositionLines(plan)) console.log(l); }
+  if (plan.deletions.length) { console.log(`\ndeletions (written last):`); for (const l of deletionLines(plan)) console.log(l); }
+  if (plan.firsts.length) { console.log(`\nthe season as the apply leaves it:`); for (const l of seasonLines(input, plan)) console.log(l); }
   console.log(`\nproposed by the verdicts, not ruled (reported, not applied):`);
   for (const l of unruledLines(rulings, m.held, m.apart, m.others)) console.log(l);
   const held = [...plan.positions, ...plan.firsts].filter((p) => p.held.length);
-  console.log(`\n${m.name} ${plan.changes} changes on ${plan.positions.length + plan.firsts.length} positions${plan.firsts.length ? ` (${plan.firsts.length} first positions)` : ''}; ${plan.standing.length} already standing; ${plan.refused.length} refused; ${held.length} positions a gate answers otherwise`);
+  console.log(`\n${m.name} ${plan.changes} changes on ${plan.positions.length + plan.firsts.length} positions${plan.firsts.length || plan.deletions.length || plan.annotations.length ? ` (${plan.firsts.length} first positions, ${plan.deletions.length} deletions, ${plan.annotations.length} new annotations)` : ''}; ${plan.standing.length} already standing; ${plan.refused.length} refused; ${held.length} positions a gate answers otherwise`);
   for (const s of plan.standing) console.log(`  STANDS ${s}`);
   for (const r of plan.refused) console.log(`  REFUSED ${r}`);
   for (const p of held) console.log(`  GATE ${p.series_id} ep ${p.episode}: ${p.held.join('; ')}`);

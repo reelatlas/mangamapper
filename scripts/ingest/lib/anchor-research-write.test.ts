@@ -2,7 +2,8 @@
 // to, and the apply's compare-and-set, over a fake client that runs each UPDATE as one statement. Pure; no DB: lib/db.ts
 // is stood in for (lib/anchors.ts opens it on import), so the back-jump check is the repo's own isRearrangementAnchor.
 import { describe, expect, it, vi } from 'vitest';
-import { applyResearchedPlan, planResearchedChanges, readResearchInput, researchApplyFlags, researchPlanHash, type AnchorClient, type FirstPosition, type ResearchChange, type ResearchInput, type ResearchOptions, type StoredAnchor } from './anchor-research-write';
+import { annotationLines, applyResearchedPlan, deletionLines, firstPositionLines, planResearchedChanges, positionItemsOf, readResearchInput, researchApplyFlags, researchPlanHash, seasonLines, type AnchorClient, type FirstPosition, type NewAnnotation, type PositionMapEntry, type ResearchChange, type ResearchInput, type ResearchOptions, type SeriesMark, type StoredAnchor } from './anchor-research-write';
+import { ENTRIES as STANDING } from './rulings/standing-annotations';
 import { isRearrangementAnchor, REARRANGEMENT_KINDS } from './anchors';
 import { EPISODE_CHAPTER_DERIVATION_WRITERS, EPISODE_CHAPTER_RESEARCH_WRITERS } from './episode-chapters';
 
@@ -351,7 +352,7 @@ describe('first positions', () => {
     const at = (o: Partial<FirstPosition>) => planResearchedChanges(typed([], { 2: 'canon' }), [], { ...check, firsts: [first(o)] }).hash;
     expect(new Set([at({}), at({ end: '7', sentence: '5-7' }), at({ sentence: '5, 6' }), at({ start: '6' })]).size).toBe(4);
   });
-  it('the reader asks for the back-jump\'s legal-makers by the kinds lib/anchors.ts names', async () => {
+  it('the reader reads every annotation of the series (no kind filter): isRearrangementAnchor picks the back-jump\'s kinds', async () => {
     const asked: [string, string, unknown][] = [];
     const reader = async <T,>(table: string, select: string, filter: (q: any) => any): Promise<T[]> => { // eslint-disable-line @typescript-eslint/no-explicit-any
       const rec = { in: (c: string, v: unknown) => (asked.push([table, c, v]), rec), order: () => rec };
@@ -360,26 +361,33 @@ describe('first positions', () => {
       return [];
     };
     await readResearchInput(reader, ['s'], async () => []);
-    expect(asked.find(([t, c]) => t === 'episode_annotations' && c === 'kind')?.[2]).toEqual([...REARRANGEMENT_KINDS]);
-    expect(asked.some(([t]) => t === 'chapter_anchors')).toBe(true);
+    expect(asked.filter(([t]) => t === 'episode_annotations')).toEqual([['episode_annotations', 'series_id', ['s']]]);
+    expect(REARRANGEMENT_KINDS).toEqual(['rearranged', 'graft']); // the kinds the stored rows are read for, by the function
   });
 
   // blood-blockade-battlefront season 1, the case in hand: the list stored as one sentence on the filler finale (ep 12),
-  // canon eps 1-10 bare. Ten first positions and A6's deletion of the carrier, one plan; the back-jump at ep 7 (ch 9
-  // after ep 6's 11); chs 3, 7 and 10 never adapted
-  describe('the season case: ten first positions and the filler carrier\'s deletion', () => {
+  // canon eps 1-10 bare. Ten first positions, the rearranged annotation on the jump row and A6's deletion of the
+  // carrier, one plan; the back-jump at ep 7 (ch 9 after ep 6's 11); chs 3, 7 and 10 never adapted
+  describe('the season case: ten first positions, the jump row\'s annotation and the filler carrier\'s deletion', () => {
     const SENTENCE = 'S1 out of order: 1 (+2-3 elem.), 4, 5, 6, 8, 11, 9, 12, 13, 14; 11-12 anime-original';
-    const carrier = (episode = 12) => ({ ...row({ episode, start_chapter: 1, chapter: 14, chapters_adapted: SENTENCE, volume: 3, note: 'august' }), continue_chapter: null, continue_kind: null, continue_note: null, continue_source: null });
+    const carrier = (episode = 12, continued: number | null = null) => ({ ...row({ episode, start_chapter: 1, chapter: 14, chapters_adapted: SENTENCE, volume: 3, note: 'august' }), continue_chapter: continued, continue_kind: continued == null ? null : 'walk', continue_note: null, continue_source: continued == null ? null : 'healer' });
     const lists: [number, string, string, string][] = [[1, '1-2', '1', '2'], [2, '4', '4', '4'], [3, '5', '5', '5'], [4, '6', '6', '6'], [5, '8', '8', '8'], [6, '11', '11', '11'], [7, '9', '9', '9'], [8, '12', '12', '12'], [9, '13', '13', '13'], [10, '14', '14', '14']];
     const firsts = lists.map(([episode, sentence, start, end]) => first({ episode, sentence, start, end }));
-    const season = (carrierAt = 12, marks: ResearchInput['marks'] = []): ResearchInput => ({
-      anchors: [carrier(carrierAt)],
+    const season = (carrierAt = 12, annotations: ResearchInput['annotations'] = [], continued: number | null = null): ResearchInput => ({
+      anchors: [carrier(carrierAt, continued)],
       types: [...Array.from({ length: 10 }, (_, i) => ({ series_id: 's', number: i + 1, type: 'canon' })), { series_id: 's', number: 11, type: 'filler' }, { series_id: 's', number: 12, type: 'filler' }],
       bounds: new Map([['s', [{ volume: 1, chapter_start: 1, chapter_end: 4 }, { volume: 2, chapter_start: 5, chapter_end: 9 }, { volume: 3, chapter_start: 10, chapter_end: 14 }]]]),
-      marks,
+      annotations,
     });
     const del = (episode = 12) => [{ series_id: 's', episode, rule: 'A1' as const, why: 'the carrier on a filler row (A1, A6)' }];
     const ruled = { series_id: 's', episode: 7, kind: 'rearranged', chapters: '9', note: 'ch 9 after ch 11' };
+    const ruling: NewAnnotation = { ...ruled, kind: 'rearranged', why: 'w' };
+    // the map, as a batch states it: ONE list of entries, applyMap's shape
+    const MAP: PositionMapEntry[] = [
+      ...lists.map(([episode, sentence, start, end]): PositionMapEntry => ({ kind: 'first_position', series: 's', episode, sentence, start, end, source: 'bbb.json', why: 'w' })),
+      { kind: 'annotation_new', series: 's', episode: 7, annotation: 'rearranged', chapters: '9', note: 'ch 9 after ch 11', why: 'w' },
+      { kind: 'delete_position', series: 's', episode: 12, sentence: SENTENCE, start: '1', end: '14', why: 'the carrier on a filler row (A1, A6)' },
+    ];
 
     it('orders the plan: the first positions by episode, the deletion apart; one count, one hash', () => {
       const plan = planResearchedChanges(season(), [], { ...check, firsts, deletions: del() });
@@ -403,45 +411,107 @@ describe('first positions', () => {
       expect(plan.firsts.filter((f) => f.held.length).map((f) => f.episode)).toEqual([7]);
       expect(plan.firsts[6].held).toEqual(["A41 back-jump: END 9 falls below ep 6's END 11, and no rearranged or graft annotation on ep 7 names ch 9, stored or stated (isRearrangementAnchor); held"]);
       expect(researchApplyFlags(plan)).toBeNull();
-      // an annotation that does not name ch 9, or this writer's own auto-graft, is no legal-maker (fail closed)
+      // an annotation that does not name ch 9, or syncAnchors' own auto-graft, is no legal-maker (fail closed)
       expect(planResearchedChanges(season(12, [{ ...ruled, chapters: '8' }]), [], { ...check, firsts }).firsts[6].held).toHaveLength(1);
       expect(planResearchedChanges(season(12, [{ ...ruled, kind: 'graft', note: 'AFG chart lists bonus/fractional chapter(s) 9' }]), [], { ...check, firsts }).firsts[6].held).toHaveLength(1);
     });
-    it('passes the back-jump with its legal-maker stored, or stated as written first by the batch', () => {
+    it('passes the back-jump with its legal-maker stored, or written new by the same plan', () => {
       const stored = planResearchedChanges(season(12, [ruled]), [], { ...check, firsts, deletions: del() });
       expect(stored.firsts.flatMap((f) => f.held)).toEqual([]);
       expect(stored.firsts[6].gates).toContain("A41 back-jump ruled: END 9 below ep 6's END 11, by a rearranged or graft annotation on ep 7 naming ch 9");
       expect(researchApplyFlags(stored)).toMatch(/^--apply --expect-changes 11 /);
-      const stated = planResearchedChanges(season(), [], { ...check, firsts, deletions: del(), annotating: [ruled] });
-      expect(stated.firsts.flatMap((f) => f.held)).toEqual([]);
-      expect(stated.annotating).toEqual([ruled]);
-      expect(stated.hash).not.toBe(stored.hash); // the stated annotation is part of what the apply is held to
+      const fresh = planResearchedChanges(season(), [], { ...check, firsts, deletions: del(), annotations: [ruling] });
+      expect(fresh.firsts.flatMap((f) => f.held)).toEqual([]);
+      expect(fresh.annotations.map((a) => a.set)).toEqual([{ ...ruled, origin: 'research' }]);
+      expect(fresh.changes).toBe(12);
+      expect(fresh.hash).not.toBe(stored.hash); // the new annotation is part of what the apply is held to
+      // a new one that meets a stored one of its kind is refused; the stored one (it names ch 9) still rules the jump
+      const refusedOne = planResearchedChanges(season(12, [{ ...ruled, chapters: '9, 10' }]), [], { ...check, firsts, annotations: [ruling] });
+      expect(refusedOne.firsts[6].held).toHaveLength(0);
+      expect(refusedOne.refused).toEqual([expect.stringMatching(/^s ep 7 new rearranged: one of its kind stands/)]);
     });
-    it('applies the first positions, then deletes the carrier; a second run plans and writes nothing', async () => {
-      const plan = planResearchedChanges(season(), [], { ...check, firsts, deletions: del(), annotating: [ruled] });
+    it('the season as ONE map: the plan, and the dry run\'s three line shapes and the season table, as text', () => {
+      const input = season(12, [], 15);
+      const plan = planResearchedChanges(input, [], { ...check, ...positionItemsOf(MAP) });
+      expect(plan.refused).toEqual([]);
+      expect([...plan.firsts, ...plan.positions].flatMap((p) => p.held)).toEqual([]);
+      expect(plan.changes).toBe(12);
+      expect(researchApplyFlags(plan)).toBe(`--apply --expect-changes 12 --expect-plan ${plan.hash}`);
+      expect(annotationLines(plan)).toEqual(['  s ep 7 — stored: canon → proposed: + rearranged 9: "ch 9 after ch 11"', '    why: w']);
+      expect(firstPositionLines(plan).filter((l) => /^ {2}s ep/.test(l))).toEqual(lists.map(([ep, sentence, start, end], i) => `  s ep ${ep} — stored: canon, no position → proposed: "${sentence}", START ${start}, END ${end}, vol ${[1, 1, 2, 2, 2, 3, 2, 3, 3, 3][i]} (derived)`));
+      expect(firstPositionLines(plan)).toContain('    why: w (rests on bbb.json)');
+      expect(deletionLines(plan)).toEqual([
+        `  s ep 12 — stored: filler, "${SENTENCE}", START 1, END 14, continue 15 → proposed: no position (A1)`,
+        "    said: its continue 15 (healer) goes with the row; the coverage healer derives the season's continue on the rows that stand after the apply (C2)",
+        '    why: the carrier on a filler row (A1, A6)',
+      ]);
+      expect(seasonLines(input, plan).join('\n')).toBe([
+        '  s after the apply, eps 1-12 (stored and planned together):',
+        '    ep 1  canon  "1-2"  START 1  END 2  vol 1  (placed)',
+        '    ep 2  canon  "4"  START 4  END 4  vol 1  (placed)',
+        '    ep 3  canon  "5"  START 5  END 5  vol 2  (placed)',
+        '    ep 4  canon  "6"  START 6  END 6  vol 2  (placed)',
+        '    ep 5  canon  "8"  START 8  END 8  vol 2  (placed)',
+        '    ep 6  canon  "11"  START 11  END 11  vol 3  (placed)',
+        '    ep 7  canon  "9"  START 9  END 9  vol 2  (placed)',
+        '    ep 8  canon  "12"  START 12  END 12  vol 3  (placed)',
+        '    ep 9  canon  "13"  START 13  END 13  vol 3  (placed)',
+        '    ep 10  canon  "14"  START 14  END 14  vol 3  (placed)',
+        '    ep 11  filler  no position',
+        '    ep 12  filler  no position (deleted)',
+      ].join('\n'));
+    });
+    it('an annotation_new meeting a stored one of its kind with other content is refused, both named; the same content stands', () => {
+      const other = planResearchedChanges(season(12, [{ ...ruled, chapters: '9-10', note: 'older words' }]), [], { ...check, firsts, annotations: [ruling] });
+      expect(other.refused).toEqual(['s ep 7 new rearranged: one of its kind stands (chapters "9-10", note "older words"); the new one is chapters "9", note "ch 9 after ch 11", and an upsert of the kind replaces the stored fact. A stored annotation is corrected (lib/annotation-research-write.ts) or retired (A45), never written over']);
+      expect(other.annotations).toEqual([]);
+      expect(researchApplyFlags(other)).toBeNull();
+      const same = planResearchedChanges(season(12, [ruled]), [], { ...check, firsts, annotations: [ruling] });
+      expect(same.standing).toEqual(['s ep 7 new rearranged: already stands (chapters "9", note "ch 9 after ch 11")']);
+      expect(same.annotations).toEqual([]);
+    });
+    it('an annotation_new upsertAnnotation\'s gate refuses, or a standing T26 ruling holds, is refused by name', () => {
+      const unlabelled = planResearchedChanges(season(), [], { ...check, annotations: [{ ...ruling, kind: 'side_source', chapters: '9', note: 'a work' }] });
+      expect(unlabelled.refused).toEqual([expect.stringMatching(/^s ep 7 new side_source: upsertAnnotation's gate refuses it: kind 'side_source' must carry the work label/)]);
+      const e = STANDING.find((x) => x.value.some((y) => ['rearranged', 'partial', 'divergence', 'graft'].includes(y.kind)))!, v = e.value.find((y) => ['rearranged', 'partial', 'divergence', 'graft'].includes(y.kind))!;
+      const held = planResearchedChanges({ ...season(), types: [{ series_id: e.seriesId, number: v.episodes[0], type: 'canon' }] }, [], { ...check, annotations: [{ series_id: e.seriesId, episode: v.episodes[0], kind: v.kind, chapters: null, note: 'n', why: 'w' }] });
+      expect(held.refused).toEqual([expect.stringContaining('a standing T26 ruling holds this key')]);
+    });
+    it('a delete_position whose stored sentence changed since the ruling is refused, both named', () => {
+      const moved = { ...season(), anchors: [{ ...carrier(), chapters_adapted: 'S1 out of order: 1, 4' }] };
+      const plan = planResearchedChanges(moved, [], { ...check, ...positionItemsOf(MAP.filter((e) => e.kind === 'delete_position')) });
+      expect(plan.refused).toEqual([`s ep 12: stored "S1 out of order: 1, 4", START 1, END 14; the deletion was ruled against "${SENTENCE}", START 1, END 14`]);
+      expect(plan.deletions).toEqual([]);
+      expect(researchApplyFlags(plan)).toBeNull();
+    });
+    it('applies the annotation, the first positions, then deletes the carrier; a second run plans and writes nothing', async () => {
+      const plan = planResearchedChanges(season(), [], { ...check, ...positionItemsOf(MAP) });
       const anchors: Record<string, unknown>[] = [{ ...carrier() }];
-      const annotations = [{ ...ruled }];
+      const annotations: Record<string, unknown>[] = [];
+      const upsert = async (a: Record<string, unknown>) => { annotations.push({ ...a }); };
       const said: string[] = [];
       const client = fakeClient({ chapter_anchors: anchors, series: [], episode_annotations: annotations });
-      expect(await applyResearchedPlan({ client, plan, expectChanges: 11, expectPlan: plan.hash, log: (s) => said.push(s) })).toEqual({ positions: 11, changes: 11 });
-      expect(said.map((s) => s.match(/^ {2}(placed|deleted) s ep (\d+)/)!.slice(1).join(' '))).toEqual([...lists.map(([ep]) => `placed ${ep}`), 'deleted 12']);
+      expect(await applyResearchedPlan({ client, plan, expectChanges: 12, expectPlan: plan.hash, upsert, log: (s) => said.push(s) })).toEqual({ positions: 12, changes: 12 });
+      expect(said.map((s) => s.match(/^ {2}(annotated|placed|deleted) s ep (\d+)/)!.slice(1).join(' '))).toEqual(['annotated 7', ...lists.map(([ep]) => `placed ${ep}`), 'deleted 12']);
       expect(anchors.map((a) => [a.episode, a.chapters_adapted, a.start_chapter, a.chapter, a.source])).toEqual(lists.map(([ep, sentence, start, end]) => [ep, sentence, Number(start), Number(end), 'manual']));
-      const again = planResearchedChanges({ ...season(12, [ruled]), anchors: anchors as unknown as StoredAnchor[] }, [], { ...check, firsts, deletions: del() });
+      const again = planResearchedChanges({ ...season(), anchors: anchors as unknown as StoredAnchor[], annotations: annotations as unknown as SeriesMark[] }, [], { ...check, ...positionItemsOf(MAP) });
       expect(again.changes).toBe(0);
-      expect(again.standing).toHaveLength(11);
-      const before = JSON.stringify(anchors);
-      expect(await applyResearchedPlan({ client, plan: again, expectChanges: 0, expectPlan: again.hash, log: () => {} })).toEqual({ positions: 0, changes: 0 });
-      expect(JSON.stringify(anchors)).toBe(before);
+      expect(again.standing).toHaveLength(12);
+      const before = JSON.stringify([anchors, annotations]);
+      expect(await applyResearchedPlan({ client, plan: again, expectChanges: 0, expectPlan: again.hash, upsert, log: () => {} })).toEqual({ positions: 0, changes: 0 });
+      expect(JSON.stringify([anchors, annotations])).toBe(before);
     });
-    it('refuses to write while an annotation the plan was told the batch writes first is not stored', async () => {
-      const plan = planResearchedChanges(season(), [], { ...check, firsts, deletions: del(), annotating: [ruled] });
+    it('an annotation of the kind that appeared since the dry run stops the run before any write, both named', async () => {
+      const plan = planResearchedChanges(season(), [], { ...check, ...positionItemsOf(MAP) });
       const anchors: Record<string, unknown>[] = [{ ...carrier() }];
-      await expect(applyResearchedPlan({ client: fakeClient({ chapter_anchors: anchors, series: [], episode_annotations: [] }), plan, expectChanges: 11, expectPlan: plan.hash, log: () => {} }))
-        .rejects.toThrow(/s ep 7 rearranged: the plan was told the batch writes it first, chapters "9"; stored no row\. Write it first, then apply\. Nothing written/);
+      const annotations: Record<string, unknown>[] = [{ ...ruled, chapters: '9-10' }];
+      const upsert = vi.fn(async () => {});
+      await expect(applyResearchedPlan({ client: fakeClient({ chapter_anchors: anchors, series: [], episode_annotations: annotations }), plan, expectChanges: 12, expectPlan: plan.hash, upsert, log: () => {} }))
+        .rejects.toThrow(/s ep 7 rearranged: a row of the kind appeared since the dry run \(.*"chapters":"9-10".*\); the plan writes .*"chapters":"9".*Nothing written there; 0 written before it/);
+      expect(upsert).not.toHaveBeenCalled();
       expect(anchors).toHaveLength(1);
     });
   });
-
   it('the apply: an insert that meets a row that appeared since the dry run stops, naming both', async () => {
     const plan = planResearchedChanges(typed([], { 2: 'canon', 3: 'canon' }), [], { ...check, firsts: [first(), first({ episode: 3, sentence: '7', start: '7', end: '7' })] });
     const appeared = { ...row({ episode: 3, chapters_adapted: '7-8', start_chapter: 7, chapter: 8 }) };
