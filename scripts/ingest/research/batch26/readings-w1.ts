@@ -1,7 +1,8 @@
 // Batch 26 wave 1 (RM89's first pass): the readings of the ten ruled lists (rulings-w1.ts, my rulings of 2026-12-16), or
 // with --map saint-seiya of Saint Seiya's four (rulings-w1-saint-seiya.ts, a dry run until I rule on it), or with
 // --map w2 of the four lists of waves 2 to 4 (rulings-w2.ts, my call 44 of 2026-12-16), or with --map w5 of the ten
-// lists of wave 5 (rulings-w5.ts, my call 51 of 2026-12-16, a dry run until I rule on it),
+// lists of wave 5 (rulings-w5.ts, my call 51 of 2026-12-16), or with --map w6 of the five lists of wave 6, the
+// fan-scan trial (rulings-w6.ts, a dry run until I rule on it),
 // exported from the verdict files in the reading contract's shape for the one path a reading takes to episode_chapters
 // (apply-episode-chapter-readings.ts). Read-only on the database: it reads files and writes files.
 // A packet file holds every list of its series that waits for a reading, and the check holds a reading to answer each
@@ -11,7 +12,7 @@
 // Each reading file is named as the packet file that holds its lists (<series>.json, or <series>.part-<n>.json).
 // Refused, nothing written: a ruled list the packets do not hold, or one whose packet sentence is not the verdict's
 // sentence_after (the sentence apply has not landed, or the packets are older than it).
-//   --map main|saint-seiya|w2|w5  which map's lists (required): apply-w1.ts's ten, apply-w1-saint-seiya.ts's four,
+//   --map main|saint-seiya|w2|w5|w6  which map's lists (required): apply-w1.ts's ten, apply-w1-saint-seiya.ts's four,
 //                               apply-w2.ts's four, or apply-w5.ts's ten
 //   --packets <folder>          episode-chapter-packets.ts's output, made AFTER that map's apply
 //   --readings <folder>         where the readings go: the kept folder, a repo path (rows name it as their verdict)
@@ -24,7 +25,9 @@
 //      --series ajin-demi-human,inuyasha,reborn,world-trigger in step 1, and the readings in
 //      scripts/ingest/research/batch26/readings-w2; for wave 5: --map w5, --series a-certain-scientific-railgun,beastars,
 //      fairy-tail,gantz,hajime-no-ippo-the-fighting,kingdom,naruto-shippuden,to-love-ru,vampire-knight in step 1, and the
-//      readings in scripts/ingest/research/batch26/readings-w5)
+//      readings in scripts/ingest/research/batch26/readings-w5; for wave 6: --map w6, --series btooom,
+//      fist-of-the-blue-sky-regenesis,heavens-lost-property,orange,we-never-learn-bokuben in step 1, and the readings in
+//      scripts/ingest/research/batch26/readings-w6)
 //   3. npx tsx scripts/ingest/check-episode-chapter-readings.ts --packets <s> --readings scripts/ingest/research/batch26/readings-w1
 //   4. npx tsx --env-file=.env.ingest scripts/ingest/apply-episode-chapter-readings.ts --packets <s> --readings scripts/ingest/research/batch26/readings-w1 --verdict scripts/ingest/research/batch26/readings-w1 --dry-run --out <f> --research-out <g>
 //   5. the apply line step 4 prints (--replace added by hand only where it names positions to replace, after reading them)
@@ -34,10 +37,11 @@ import { OUT, RULED_LISTS } from './rulings-w1';
 import { SS_RULED_LISTS } from './rulings-w1-saint-seiya';
 import { W2_RULED_LISTS } from './rulings-w2';
 import { W5_RULED_LISTS } from './rulings-w5';
+import { W6_RULED_LISTS } from './rulings-w6';
 
 const NAME = '[batch26 readings-w1]';
 /** each --map's ruled lists */
-const MAPS = { main: RULED_LISTS, 'saint-seiya': SS_RULED_LISTS, w2: W2_RULED_LISTS, w5: W5_RULED_LISTS } as const;
+const MAPS = { main: RULED_LISTS, 'saint-seiya': SS_RULED_LISTS, w2: W2_RULED_LISTS, w5: W5_RULED_LISTS, w6: W6_RULED_LISTS } as const;
 const flag = (name: string) => { const i = process.argv.indexOf(name); const v = i < 0 ? null : process.argv[i + 1]; return v && !v.startsWith('--') ? v : null; };
 const refuse = (why: string) => { console.error(`${NAME} refused: ${why}`); process.exitCode = 2; };
 

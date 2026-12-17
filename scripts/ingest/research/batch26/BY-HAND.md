@@ -1,37 +1,87 @@
-# Batch 26: what I can look up by hand
+# Batch 26: my run sheet
 
-My list (2026-12-16; `docs/FINDINGS.md` ▸ Tenth pass, call 48). I do not own these volumes; this is where I could
-still turn something up. Each line says what to look at and the one thing to read for. What I find goes back to the
-session as a page reference or a photo, and it becomes a source like any other, named as mine.
+Redrawn 2026-12-17 from what the fan-scan trial's verdicts could not reach (`out/*.json`, each list's
+`could_not_reach`; `docs/FINDINGS.md` ▸ Tenth pass, calls 48 and 53). These are the pages and episodes only I can
+open: a sign-in, a challenge only a browser passes, a site whose rules bar an agent, or an episode to watch. Each row
+is one thing to open and one thing to look for.
 
-The fan-wiki pages that answered an agent with a challenge are NOT here: they go to an archive pass first (call 40),
-and only what that pass leaves comes back to this list.
+## How I send an answer back
 
-## A sign-in of mine
+- **By its id, in a word or two.** "W1: yes, about two minutes" is enough. Most rows are a yes or a no.
+- **Or a screenshot.** Open the link, press Cmd+Shift+3, go to the next. They land on my Desktop in order; the
+  session reads them there and deletes nothing. Open the rows of one table in order, so the order maps to the ids.
+- **Or the page left open.** For the wiki pages in section 3: I open them in Chrome, say "go", and the session
+  reads what I have open.
+- What I find becomes a source like any other, named as mine and dated.
 
-| list | where | read for |
+## 1. Episodes to watch (these settle lists nothing else can)
+
+Two lists are open only because no page says what the episode itself shows. Any service I have will do; the
+Bandai Channel address is the one the research found.
+
+| id | series, episode | where | what to look for |
+|---|---|---|---|
+| W1 | Kingdom, season 1 episode 16 (stored "48, 96-100") | [Bandai Channel](https://www.b-ch.com/titles/3313/016) (sign-in), or any service that carries season 1 | Which of these seven scenes are in it, in order: (1) Xin and Ten at home three months on: dinner, night practice (chapter 48); (2) after Lü Buwei enters, does he say he was behind an attempt on the king (chapter 98 p.26-32); (3) Cai Ze's "I will only serve the strong" and his exit (98 p.35); (4) Meng Wu's report and the Six Great Generals exchange (98 p.35 to 99 p.58); (5) Lü Buwei and Li Si outside, "What fun is there in certainty?" (chapter 100's opening); (6) Zheng and Xin on the wall: the merchant, the mountain tribes, "the next war" (100 p.65-74); (7) the last scene: Ten reading the Wei call-up, or something else |
+| W2 | ReLIFE, episode 14, the first of the four final episodes (stored "109-111, 116-128 (112-115 omitted/condensed)") | [Bandai Channel](https://www.b-ch.com/titles/6184/001) (sign-in), or any service that carries the final arc | (1) The opening, before the credits: is there a flashback of Hishiro's first year (her first meeting with Yoake, his collapse at work, the winter offer to repeat the year), and about how long; (2) the last scene: Kaizaki and Hishiro in an empty classroom while he recalls her fireworks-day wish, or something else |
+
+Three more, each a check on a list that is already settled at medium. Worth it only if I am watching anyway.
+
+| id | series, episode | what to look for |
 |---|---|---|
-| We Never Learn 15 (stored "54, 56 (heavy skipping)", START 44) | Viz Shonen Jump, chapters 54, 55 and 56 (Viz's chapter ids 16828, 16881, 16847) | Is the Kirisu test-day and lost-key story all of chapter 56, or part of it? Is anything of chapter 55 in the episode? Does chapter 54's title match the episode's? |
-| ReLIFE 14 (stored "109-111, 116-128 (112-115 omitted/condensed)") | Bandai Channel, episode 14 (playback needs a sign-in) | Is Yoake's flashback of his first year with Hishiro in the episode, and for how long? |
+| W3 | BTOOOM!, episode 12 | After the opening delusion scene: does it show the Homing BIM's approach on the ladder again, or pick up at the lock-on? Does it show any flashback of Taira's son facing thugs? |
+| W4 | Orange, episode 13 | Does it show the morning locker greeting before the Home Ec chocolates? Suwa's scene with the friends after Kakeru takes the chocolates? Anything after the time capsule burial? |
+| W5 | Fist of the Blue Sky: Regenesis, episode 9 | Before the grave scene: does it show the ship back to Shanghai and the arrival at the port? |
 
-## Free pages a publisher or a store puts up
+## 2. Project ARMS: 22 pages, free to open (three lists wait on these)
 
-| list | where | read for |
+The scan site the agents read does not carry this series, and MangaDex bars agents from its page images, so
+these are mine to open. No sign-in. Each link opens the exact page.
+
+| id | list (episode) | chapter | page | open | what to look for |
+|---|---|---|---|---|---|
+| A1 | 2 | 3 "Resonance" (vol 1) | last (page 18 of 18) | [open](https://mangadex.org/chapter/c4953ffa-ec91-4099-9f3f-1e6fd81965b9/18) | Does chapter 3 end on Claw seizing Katsumi as a hostage, or later in the fight (Hayato standing up to Claw, police around the building)? |
+| A2 | 2 | 4 "Activation" (vol 1) | first (page 1 of 19) | [open](https://mangadex.org/chapter/84d52a46-e46f-41b4-ba65-ddc0ec675f72/1) | What opens chapter 4: Claw saying Ryo is Hayato's kin, Katsumi breaking free, or a later point of the fight? |
+| A3 | 2 | 4 "Activation" (vol 1) | last (page 19 of 19) | [open](https://mangadex.org/chapter/84d52a46-e46f-41b4-ba65-ddc0ec675f72/19) | Does chapter 4 end on the Jabberwock flinging Claw or the escape from the police, or does it run on to the next-day talk (Hayato's village, Keith)? |
+| A4 | 2 | 5 "Out of Control" (vol 1) | first (page 1 of 19) | [open](https://mangadex.org/chapter/9602da76-5647-460c-9ab6-0092fb155efe/1) | Does chapter 5 open on the next-day talk (Hayato's village, "Keith", nanomachines) or on Takeshi? |
+| A5 | 2 | 6 "The Past" (vol 1) | first (page 1 of 18) | [open](https://mangadex.org/chapter/7ba00fb2-9161-4402-b0a8-086e8fcd136a/1) | Whose past does chapter 6 tell: Hayato's village, or Takeshi's accident with Maya? |
+| A6 | 42 | 139 "Proof" (vol 13) | first (page 1 of 23) | [open](https://mangadex.org/chapter/759f0812-e208-48ac-8ba9-a338c594f622/1) | Does chapter 139 open on the Drakken story, or on Tillinghast starting to tell Alice's story? |
+| A7 | 42 | 140 "Conception" (vol 13) | first (page 1 of 19) | [open](https://mangadex.org/chapter/c7d452f1-5e21-4d0b-8683-c95cb8e079b2/1) | Is chapter 140 already inside Tillinghast's telling (Alice's conception, the Chapel children)? |
+| A8 | 42 | 144 "Goat Song" (vol 14) | last (page 25 of 25) | [open](https://mangadex.org/chapter/3ac50af1-0c73-4a00-a137-3c083feed841/25) | Does chapter 144 end on Alice being shot, or run on into Azazel breaking out? |
+| A9 | 42 | 145 "Fruits" (vol 14) | last (page 17 of 17) | [open](https://mangadex.org/chapter/279dc418-c325-45ee-8de3-59946319467c/17) | Is Azazel's fusion with Alice (the four original ARMS) done by this page? |
+| A10 | 42 | 146 "Three Magic Words" (vol 14) | first (page 1 of 18) | [open](https://mangadex.org/chapter/5b26fc8a-26b1-4cf5-a5a1-3054eafe44aa/1) | Is this still Alice's story, or the present day (Takeshi in Alice's world)? |
+| A11 | 42 | 147 "Nephilim" (vol 14) | first (page 1 of 18) | [open](https://mangadex.org/chapter/56994a21-5457-490d-bbab-244037515806/1) | Is this where the Keith series (White's clones) enters? |
+| A12 | 42 | 150 "Material" (vol 14) | first (page 1 of 18) | [open](https://mangadex.org/chapter/fb37e877-d1a3-45c0-8214-1eb7a4c3e6da/1) | Is Black here, the first clone to take an ARMS, razing the lab? |
+| A13 | 42 | 151 "Edward" (vol 14) | first (page 1 of 18) | [open](https://mangadex.org/chapter/d8f51004-39e0-4ad0-b9b2-b8309cdc51ea/1) | Is this Tillinghast giving the four cores to the boy Edward? |
+| A14 | 42 | 154 "Transcendence" (vol 14) | last (page 25 of 25) | [open](https://mangadex.org/chapter/846154ff-195a-44eb-b97c-bd0bf5fea039/25) | Is the flashback over (present day, Samuel urging Ryo to kill what is left of Alice)? |
+| A15 | 48 | 177 "Breakdown" (vol 17) | last (page 24 of 24) | [open](https://mangadex.org/chapter/8fd897ab-2eaa-4558-aa9d-1f31b1f89717/24) | Does chapter 177 end at the self-destruct and the way down to Alice, or run on into the collapse? |
+| A16 | 48 | 178 "Dead or Alive" (vol 17) | first (page 1 of 19) | [open](https://mangadex.org/chapter/552ecc2b-bdab-4c0d-9cf9-b4c847ae8c46/1) | What opens chapter 178: Huey in the rubble, Dewey's last words, or the group heading down? |
+| A17 | 48 | 178 "Dead or Alive" (vol 17) | last (page 19 of 19) | [open](https://mangadex.org/chapter/552ecc2b-bdab-4c0d-9cf9-b4c847ae8c46/19) | Has Huey died by this page, and has Samuel been wounded shielding Al? |
+| A18 | 48 | 179 "Pulse" (vol 17) | first (page 1 of 19) | [open](https://mangadex.org/chapter/170cf2e6-8de4-4d28-83fa-3cee5ccc3f3a/1) | Is this still the collapse (Samuel, Al, Huey), or already the lead-in to Keith Silver? |
+| A19 | 48 | 183 "Inferno" (vol 17) | last (page 19 of 19) | [open](https://mangadex.org/chapter/4ebe554b-dd64-4dae-82ce-11911554108f/19) | After Silver's defeat: does the tower's collapse begin here? |
+| A20 | 48 | 184 "Prophecy" (vol 17) | first (page 1 of 19) | [open](https://mangadex.org/chapter/44283476-7562-4064-9d0e-7221ab164a20/1) | Is this Black's Pandora's-box line, or Samuel's last scene with Iwao? |
+| A21 | 48 | 184 "Prophecy" (vol 17) | last (page 19 of 19) | [open](https://mangadex.org/chapter/44283476-7562-4064-9d0e-7221ab164a20/19) | Is Samuel dead by this page, with Iwao beside him? |
+| A22 | 48 | 185 "Destiny" (vol 17) | first (page 1 of 18) | [open](https://mangadex.org/chapter/9de88aa7-15bf-4bb5-bb95-c420169e9f95/1) | Does Samuel's end or Black's Pandora line fall here, or has the story moved to Violet? |
+
+## 3. Wiki pages behind a browser check (Heaven's Lost Property 12, a second source)
+
+The live wiki answers an agent with a challenge and the archive holds no copy. I open the three, say "go", and
+the session reads them.
+
+| id | open | what to look for |
 |---|---|---|
-| Project ARMS 2 (stored "3-4 (bulk = 4)") | Shogakukan's サンデーうぇぶり free read, volume 1, chapters 3 to 5 | Where chapter 3 共振 ends (at Claw's hostage-taking, or later in the fight); whether chapter 4 発動 closes on the Jabberwock's activation or runs on to the next-day talk about Hayato's past |
-| Fist of the Blue Sky: Regenesis 9 (stored "≈254 …") | the マンガほっと app's run of 蒼天の拳, chapters 246 to 255 (volume 22) | Which chapter has Erika at Fei Yan's grave, which has Yasaka offering the pistol, which tells the magatama's history |
-| Heaven's Lost Property 12 (stored "14 (+capture-arc setup from 13/15; …)") | BOOK☆WALKER's trial pages for volumes 3, 4 and 5 (chapters 13, 15, 20) | Which chapter holds the zoo double date |
-| Orange 13 (stored "21-22 …") | a store's sample of volume 5, or Seven Seas' Complete Collection 2: LETTER 21 (pages 120 to 157 of the Futabasha volume) | Does the chapter open on the 2/14 letter page and close on Valentine's Day with Suwa's "another dream" line, and does episode 13 show all of it? |
+| H1 | [chapter 20, "Date"](https://soranootoshimono.fandom.com/wiki/Date) | Does its summary carry Sohara left behind and Ikaros's first reactor pang at the amusement park? |
+| H2 | [chapter 15, "Toy"](https://soranootoshimono.fandom.com/wiki/Toy) | Does its summary open on the face-mask wash, before the Harpies' battle? |
+| H3 | [chapter 13, "Multiply"](https://soranootoshimono.fandom.com/wiki/Multiply) | Is any event of episode 12 in its summary (the smile attempts, the date)? |
 
-## Only the printed volume, or the episode itself
+## 4. Second checks behind a sign-in or a purchase (only if I have the account)
 
-Worth a library app or a borrowed copy if one turns up (my session's suggestion, not a lead from a page); otherwise
-these lists stay marked as estimates, which is honest.
+Each list below is settled at medium on a fan scan alone; an official page would be its second source. None blocks
+anything.
 
-| list | volume | read for |
-|---|---|---|
-| BTOOOM! 12 (stored "47 (closing pages ~86-98, relocated), 48 (from ~p 118), 49, 50 …") | Shinchosha volume 8 (ISBN 978-4-10-771665-1); the English volume paginates differently | Where Taira's delusion starts (chapter 46 or 47) and ends in 47; the page of chapter 48 that episode 12 resumes on. Give the volume's own page numbers and say which edition |
-| Project ARMS 42 (stored "139-154") | volumes 13 and 14 | Where Alice's story hands over to the Keith-series origin (around chapters 149 to 154) |
-| Project ARMS 48 (stored "~178-185, 191-192 …") | volume 17, chapters 178 死生 and 184 to 185 予言 / 宿命 | Which chapters hold Huey's death, Samuel's wound and death before Iwao, and Black's Pandora's-box line |
-| Ranking of Kings 11, 18, 19, 20, 23 (stored "~63-68", "~106-117", "118-130, 131-134 …", "~131-143", "~150-155") | the volumes around chapters 60 to 155 | 11: the chapter where Daida meets the young Miranjo in the dark (60 to 75). 18: where Bosse's telling to Bebin begins and the Houma and Gyakuza flashback ends (104 to 118). 19: the river scenes and the first young-Miranjo pages (125 to 136). 20: where the river telling ends and Bosse first raises his club (130 to 145). 23: the chapter where Daida announces the marriage (147 to 155) |
-| Kingdom 16 (stored "48, 96-100") | the episode itself | Does it carry chapter 98's admission and Mou Bu's hearing, chapter 99's Six Great Generals speech, chapter 100's balcony talk? |
+| id | list | open | needs | what to look for |
+|---|---|---|---|---|
+| S1 | We Never Learn 15 | [chapter 56 on Viz](https://www.viz.com/shonenjump/we-never-learn-chapter-56/chapter/16847?action=read) | a Shonen Jump membership | First page: the title over Kirisu's memorization lecture. Last story page: Nariyuki carrying Kirisu to bed, then "the next day" |
+| S2 | We Never Learn 15 | [chapter 55 on Viz](https://www.viz.com/shonenjump/we-never-learn-chapter-55/chapter/16881?action=read) | the same | First page: the "I love you" game at the maid café |
+| S3 | Fist of the Blue Sky 9 | [Zenon's reader, the chapter 桜下の語らい](https://comic-zenon.com/episode/2550912964933788375), then the next chapter, 慈悲深き幼心 | it may ask a purchase | The number Zenon prints on 慈悲深き幼心: 253 or 254 (this settles which count our numbers follow). Its page 10: does the cemetery open there? Its page 19: Erika telling the magatama's history |
+| S4 | Heaven's Lost Property 12 | [BOOK☆WALKER's trial of volume 4](https://bookwalker.jp/de88a1c68c-9fe8-45d2-920d-f3672642fb43/?sample=1&from=1) | nothing, a trial read | The first story page: Tomoki washing the painted-on mask off Ikaros's face, and the next page already the Harpies |
+| S5 | Orange 13 | LETTER 21 (第21話) on Comic Action as a paid chapter, or volume 5 | a purchase | First story page: a locker greeting, directly before the letter page dated 2月14日. Last three story pages: Suwa's scene, closing on 明日 |

@@ -59,10 +59,10 @@
           "lineage": "English Wikipedia editors; read through the MediaWiki API (action=parse, wikitext)"
         }
       ],
-      "sentence_after": "14, 15 (scan p.7 only: the painted-on smile mask washed off Ikaros's face), 20 (complete; its title-page Sohara panel and Ikaros's first reactor pang placed by no summary, none says cut)",
+      "sentence_after": "14, 15 (opening page: the painted-on smile mask washed off Ikaros's face), 20",
       "reading": {
         "episode": 12,
-        "sentence": "14, 15 (scan p.7 only: the painted-on smile mask washed off Ikaros's face), 20 (complete; its title-page Sohara panel and Ikaros's first reactor pang placed by no summary, none says cut)",
+        "sentence": "14, 15 (opening page: the painted-on smile mask washed off Ikaros's face), 20",
         "outcome": "rows",
         "rows": [
           {
@@ -80,14 +80,14 @@
           {
             "chapter": 15,
             "extent": "moved_scene",
-            "pages_from": 7,
-            "pages_to": 7,
+            "pages_from": 1,
+            "pages_to": 1,
             "reshown": false,
             "first_episode": null,
             "work": null,
             "volume": null,
-            "note": "scan p.7 only: p.6 is vol 4's contents page and p.8 is already the Harpies' ambush planning (both read by the second reader); scan page numbers, p.7 shows no folio; the rest of 15 is the Harpies battle",
-            "read_from": "15 (scan p.7 only: the painted-on smile mask washed off Ikaros's face)"
+            "note": "scan p.7 only: p.6 is vol 4's contents page and p.8 is already the Harpies' ambush planning (both read by the second reader); scan page numbers, p.7 shows no folio; the rest of 15 is the Harpies battle | pages 1 to 1 are the chapter's own first story page: scan image 7 (image 6 is volume 4's contents page; image 8 prints folio 6); sentence form before curation: scan p.7 only",
+            "read_from": "15 (opening page: the painted-on smile mask washed off Ikaros's face)"
           },
           {
             "chapter": 20,
@@ -98,13 +98,13 @@
             "first_episode": null,
             "work": null,
             "volume": null,
-            "note": "paged through, all 38 scan images (vol 5 pp.47-86); every scene placed by en-WP's and the fan wiki's ep 12 summaries in their order except p.5 (title page: Sohara left behind) and pp.10-13 (Ikaros's first reactor pang at the amusement park), placed by no summary, none says cut; relocated from vol 5, told before ch 14's last pages",
-            "read_from": "20 (complete; its title-page Sohara panel and Ikaros's first reactor pang placed by no summary, none says cut)"
+            "note": "paged through, all 38 scan images (vol 5 pp.47-86); every scene placed by en-WP's and the fan wiki's ep 12 summaries in their order except p.5 (title page: Sohara left behind) and pp.10-13 (Ikaros's first reactor pang at the amusement park), placed by no summary, none says cut; relocated from vol 5, told before ch 14's last pages | sentence form before curation: complete; its title-page Sohara panel and Ikaros's first reactor pang placed by no summary, none says cut",
+            "read_from": "20"
           }
         ],
         "left_out": [],
         "question": null,
-        "remark": "Mine. 20 is whole on a page-through: its scenes run p.1 to p.38 in the order en-WP gives the episode, and the two passages no summary places (p.5, pp.10-13) are short and said cut by none. 14 is whole as stored; only pp.1, 17 and 33-36 were read, so its middle is not shown. 15 is a moved_scene of one page (scan p.7), bounded by the contents page and the Harpies' ambush planning. In running order the episode tells 14's smile attempts, 15's mask wash, all of 20, then 14's last pages (the beam and the Harpies), so under A8 the END stays 14 and 20 is a block relocated from vol 5; the stored rearranged note's chapters '13-15' no longer match the sentence, and the note repair in flags_for_sean brings them level. My guess at the stored sentence's origin: '13/15' came from 13 setting up the Harpies (its closing Synapse pages) and 15 carrying the battle, which is ep 13's."
+        "remark": "Mine. 20 is whole on a page-through: its scenes run p.1 to p.38 in the order en-WP gives the episode, and the two passages no summary places (p.5, pp.10-13) are short and said cut by none. 14 is whole as stored; only pp.1, 17 and 33-36 were read, so its middle is not shown. 15 is a moved_scene of one page (scan p.7), bounded by the contents page and the Harpies' ambush planning. In running order the episode tells 14's smile attempts, 15's mask wash, all of 20, then 14's last pages (the beam and the Harpies), so under A8 the END stays 14 and 20 is a block relocated from vol 5; the stored rearranged note's chapters '13-15' no longer match the sentence, and the note repair in flags_for_sean brings them level. My guess at the stored sentence's origin: '13/15' came from 13 setting up the Harpies (its closing Synapse pages) and 15 carrying the battle, which is ep 13's. | Sentence shortened at curation (session, 2026-12-17): the stored sentence carries the chapter's own pages and the scene; the edition's volume pages and the audit words moved to the rows' notes."
       },
       "repairs": [],
       "could_not_reach": [

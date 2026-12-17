@@ -233,6 +233,12 @@ an archived copy. Everything else in their fetch rule stands.
     pages would settle it. `wcget.py` counts it. A sweep that serves several lists of one series at once (the first
     story page of every chapter in a stretch, read together against the episodes' beats) is counted across those
     lists and its number is given in the brief: ranking-of-kings 11, 18, 19 and 20 had 80 between the four.
+  - *The site was calibrated on 2026-12-17 (`SCAN-CALIBRATION.md`).* On two lists this catalog holds (attack-on-titan's
+    finale, high; fairy-tail 155 and 156's page-10 split, medium) Weeb Central's chapter numbers and printed titles
+    lined up. Its image numbers do not map to story pages one for one: a chapter that opens or closes a volume carries
+    the volume's cover, contents, logo and copyright pages, and a two-page spread is one image. So a page in a
+    sentence is the chapter's own story page, found from a printed folio on a page read, never the image's number,
+    and the verdict says which folio fixed the count. A list still says how its own chapters were identified.
   - *`whole` on a scan is earned by paging through.* A chapter's two ends and spot pages earn "from … through …"
     at most. Of the four chapters this trial first read at both ends and then read through, two were not whole
     (orange 21: its opening pages are another episode's; btooom 49: its closing flashback is not in the anime) and

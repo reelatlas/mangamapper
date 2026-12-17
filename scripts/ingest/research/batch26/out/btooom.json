@@ -83,10 +83,10 @@
           "lineage": "archive of btooom.fandom.com, captured 2026-02-10 (raw capture read with a plain client name by the first reader; re-fetched and the line confirmed by the second reader); the same lineage as the other fan wiki pages cited here"
         }
       ],
-      "sentence_after": "47 (from p.31 of the chapter = Yen Press English digital vol 8 p.83, the cut to the tower, before the first voice on p.32 = vol 8 p.84, to its last page, p.46 = vol 8 p.98: Taira's delusion at the tower, relocated), 48 (from p.21 of the chapter = Yen Press English digital vol 8 p.119: the lock-on and the Homing BIM attack), 49 (to p.43 of the chapter = Yen Press English digital vol 8 p.189: Taira's death and Ryota's grief; its closing flashback of Taira's son against the Yakuza thugs, p.44-46 = vol 8 pp.190-192, is not in the episode), 50 (complete, to its last page)",
+      "sentence_after": "47 (p.31-46: Taira's delusion at the tower, relocated), 48 (from p.21: the lock-on and the Homing BIM attack), 49 (to p.43: Taira's death and Ryota's grief; its closing flashback of his son and the thugs is not in the episode), 50 (complete, to its last page)",
       "reading": {
         "episode": 12,
-        "sentence": "47 (from p.31 of the chapter = Yen Press English digital vol 8 p.83, the cut to the tower, before the first voice on p.32 = vol 8 p.84, to its last page, p.46 = vol 8 p.98: Taira's delusion at the tower, relocated), 48 (from p.21 of the chapter = Yen Press English digital vol 8 p.119: the lock-on and the Homing BIM attack), 49 (to p.43 of the chapter = Yen Press English digital vol 8 p.189: Taira's death and Ryota's grief; its closing flashback of Taira's son against the Yakuza thugs, p.44-46 = vol 8 pp.190-192, is not in the episode), 50 (complete, to its last page)",
+        "sentence": "47 (p.31-46: Taira's delusion at the tower, relocated), 48 (from p.21: the lock-on and the Homing BIM attack), 49 (to p.43: Taira's death and Ryota's grief; its closing flashback of his son and the thugs is not in the episode), 50 (complete, to its last page)",
         "outcome": "rows",
         "rows": [
           {
@@ -98,8 +98,8 @@
             "first_episode": null,
             "work": null,
             "volume": null,
-            "note": "from the cut to the tower (vol 8 p.83, Yen Press English digital), before the first voice on p.32 (p.84), to the chapter's last page (p.98); Taira's delusion at the tower; relocated",
-            "read_from": "47 (from p.31 of the chapter = Yen Press English digital vol 8 p.83, the cut to the tower, before the first voice on p.32 = vol 8 p.84, to its last page, p.46 = vol 8 p.98: Taira's delusion at the tower, relocated)"
+            "note": "from the cut to the tower (vol 8 p.83, Yen Press English digital), before the first voice on p.32 (p.84), to the chapter's last page (p.98); Taira's delusion at the tower; relocated | sentence form before curation: from p.31 of the chapter = Yen Press English digital vol 8 p.83, the cut to the tower, before the first voice on p.32 = vol 8 p.84, to its last page, p.46 = vol 8 p.98",
+            "read_from": "47 (p.31-46: Taira's delusion at the tower, relocated)"
           },
           {
             "chapter": 48,
@@ -110,8 +110,8 @@
             "first_episode": null,
             "work": null,
             "volume": null,
-            "note": "from the lock-on (vol 8 p.119, Yen Press English digital); p.20 (p.118, the approach) is ep 11's last beat, and whether ep 12 shows it again is not known",
-            "read_from": "48 (from p.21 of the chapter = Yen Press English digital vol 8 p.119: the lock-on and the Homing BIM attack)"
+            "note": "from the lock-on (vol 8 p.119, Yen Press English digital); p.20 (p.118, the approach) is ep 11's last beat, and whether ep 12 shows it again is not known | sentence form before curation: from p.21 of the chapter = Yen Press English digital vol 8 p.119",
+            "read_from": "48 (from p.21: the lock-on and the Homing BIM attack)"
           },
           {
             "chapter": 49,
@@ -122,8 +122,8 @@
             "first_episode": null,
             "work": null,
             "volume": null,
-            "note": "to vol 8 p.189 (Yen Press English digital): Taira's death and Ryota's grief; the closing flashback, pp.44-46 (pp.190-192), Taira's son against the Yakuza, is not in the episode (the fan wiki's differences line and our stored abridged note: one lineage)",
-            "read_from": "49 (to p.43 of the chapter = Yen Press English digital vol 8 p.189: Taira's death and Ryota's grief; its closing flashback of Taira's son against the Yakuza thugs, p.44-46 = vol 8 pp.190-192, is not in the episode)"
+            "note": "to vol 8 p.189 (Yen Press English digital): Taira's death and Ryota's grief; the closing flashback, pp.44-46 (pp.190-192), Taira's son against the Yakuza, is not in the episode (the fan wiki's differences line and our stored abridged note: one lineage) | sentence form before curation: to p.43 of the chapter = Yen Press English digital vol 8 p.189; its closing flashback of Taira's son against the Yakuza thugs is p.44-46 = vol 8 pp.190-192",
+            "read_from": "49 (to p.43: Taira's death and Ryota's grief; its closing flashback of his son and the thugs is not in the episode)"
           },
           {
             "chapter": 50,
@@ -140,7 +140,7 @@
         ],
         "left_out": [],
         "question": null,
-        "remark": "Mine: the page figures are the chapter's own pages (edition-independent, first) and Yen Press's English digital vol 8 folios. In ch 47 and 48 the scan's image k is the chapter's page k; in ch 49 it is not (two spreads), so 49's pages are the printed folio minus 146. Ch 49's extent: the episode's share is pp.1-43, far over five pages, and its last three pages are nowhere, so partially_adapted by the size ruling; that they are not in the episode rests on the fan wiki's one line and our own stored abridged note, which quotes the same line but files it under ch 47. 50 stays as stored, not a reading. Ch 47's wording ('from p.31 (vol 8 p.83), the cut to the tower, before the first voice on p.32 (p.84)') is written with '=' for the volume page, since the sentence is already inside a parenthesis."
+        "remark": "Mine: the page figures are the chapter's own pages (edition-independent, first) and Yen Press's English digital vol 8 folios. In ch 47 and 48 the scan's image k is the chapter's page k; in ch 49 it is not (two spreads), so 49's pages are the printed folio minus 146. Ch 49's extent: the episode's share is pp.1-43, far over five pages, and its last three pages are nowhere, so partially_adapted by the size ruling; that they are not in the episode rests on the fan wiki's one line and our own stored abridged note, which quotes the same line but files it under ch 47. 50 stays as stored, not a reading. Ch 47's wording ('from p.31 (vol 8 p.83), the cut to the tower, before the first voice on p.32 (p.84)') is written with '=' for the volume page, since the sentence is already inside a parenthesis. | Sentence shortened at curation (session, 2026-12-17): the stored sentence carries the chapter's own pages and the scene; the edition's volume pages and the audit words moved to the rows' notes."
       },
       "repairs": [],
       "could_not_reach": [
