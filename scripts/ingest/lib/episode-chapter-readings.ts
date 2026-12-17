@@ -286,11 +286,19 @@ export type ReadingRow = {
 export type ReadingReadFrom = Omit<ReadFromEntry, 'written_by' | 'verdict'>;
 /** the fields of a reading's source, in the table's order */
 export const READING_READ_FROM_KEYS: readonly string[] = READ_FROM_ENTRY_KEYS.filter((k) => k !== 'written_by' && k !== 'verdict');
-/** RM96: the switch a later piece flips, when every list a research writer's position answers with rows must say where
- * it was read. Off: a list without `sources` checks and applies as before. checkReading reads it unless told.
+/** RM96 (R32): the switch a later piece flips, when every list a research writer's position answers with rows must say
+ * where it was read; it is switched on in the change that lets the verdict's export supply them, and the tests of both
+ * states stand (episode-chapter-readings.test.ts, "the switch, both ways"). Off: a list without `sources` checks and
+ * applies as before. On: checkReading refuses a research writer's (`manual`, `wiki`) list answered with rows and no
+ * `sources`, saying how to supply them (READ_FROM_HOW_TO_SUPPLY); a derivation writer's list is never asked.
+ * checkReading reads it unless told.
  * For the next piece: while it is off, a research list rewritten without sources loses the old list's sources (the
  * sources of a list that no longer stands do not survive it) and stands with none until it is read again. */
 export const READ_FROM_REQUIRED_FOR_RESEARCH = false;
+/** R32: what the refusal says of where a list's sources come from (the same words as .claude/skills/apply-batch ▸
+ * "Sequence", where a list's sources come from) */
+export const READ_FROM_HOW_TO_SUPPLY =
+  "copy them from the verdict's sources for this episode, each with its kind and what it tells, and its site the id of its record in scripts/ingest/lib/read-from/ (a site with no record gets one first); a research writer's list is not written without them (R32)";
 
 export type ReadingList = {
   episode: number;
@@ -566,7 +574,7 @@ function listFailures(answer: Record<string, unknown>, list: PacketList, require
       for (const f of [...own, ...tied]) out.push(`the list's ${f.startsWith('sources') ? f : `sources ${f}`}`);
     }
   } else if (requireReadFrom && outcome === 'rows' && isResearchWriter(list.writer)) {
-    out.push(`sources is required: say where the list was read, one source an entry { ${READING_READ_FROM_KEYS.join(', ')} }`);
+    out.push(`sources is required: say where the list was read, one source an entry { ${READING_READ_FROM_KEYS.join(', ')} }: ${READ_FROM_HOW_TO_SUPPLY}`);
   }
   if (outcome === 'needs_research') {
     if (rows.length) out.push('needs_research carries no rows; either answer with rows (outcome rows) or leave rows empty');

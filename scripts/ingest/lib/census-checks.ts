@@ -8,7 +8,10 @@
 import { isSourceClosed } from './rulings/source-kinds';
 import { repeatedSegment } from './note-text';
 import { EXTENT_TOUCH, formatNumbers, rowFacts, SAYS_WHAT_IT_ADAPTS, spanReadings, strongestTouch, walkContinue, type CoverageAnchor, type CoverageAnnotation, type CoverageIndex, type Touch } from './coverage';
-import { isEpisodeChapterExtent } from './episode-chapters';
+import { EPISODE_CHAPTER_SOURCE_KINDS, READ_FROM_TELLS, isEpisodeChapterExtent, isResearchWriter, type EpisodeChapterWriter } from './episode-chapters';
+import { positionKey, sourceFaultsAgainstRows } from './episode-chapters-write';
+import { SITES, siteOf } from './read-from';
+import { hostOfEntry } from './read-from/coverage';
 
 export type BoundaryRow = { manga_anilist_id: number; volume: number; chapter_start: number; chapter_end: number | null; source: string; source_page: string | null };
 export type MangaSeries = { id: string; total_chapters: number | null; manga_status: string | null };
@@ -202,4 +205,129 @@ export function walkTouchOffRows(seriesId: string, sentences: { episode: number;
     }
   }
   return out;
+}
+
+// RM96 piece 4 (R32; my rulings of 2026-12-17, calls 77 and 80): where a researched list was read. The research writer
+// refuses a new researched list with no source once READ_FROM_REQUIRED_FOR_RESEARCH is on (lib/episode-chapter-
+// readings.ts); these four read what stands: the backlog of lists written before (a queue, worked off by the
+// back-fill and by research, never a violation that cannot reach 0), a source the register does not know (a listing),
+// a source a write put around the writer's own checks (a violation), and a word of the vocabularies no row holds yet
+// (a listing, the kit's B60). Each reads rows the census hands it; no database, no clock.
+
+/** a row of episode_chapters as these checks read it: its position, its chapter, who wrote it and how sure */
+export type PositionChapterRow = { series_id: string; episode: number | null; watch_position: number | null; chapter: number | null; written_by: string; certainty: string };
+/** a row of episode_chapters_read_from as these checks read it */
+export type ReadFromCensusRow = {
+  series_id: string;
+  episode: number | null;
+  watch_position: number | null;
+  chapter: number | null;
+  tells: string;
+  kind: string;
+  site: string | null;
+  url: string | null;
+  archived: boolean;
+  lineage: string | null;
+  written_by: string;
+};
+
+const num = (v: unknown): number | null => (v === null || v === undefined ? null : Number(v));
+/** a position as both tables key it, its numbers read as numbers (numeric arrives as a number or a string) */
+const placeOf = (r: { series_id: string; episode: unknown; watch_position: unknown }) => ({ series_id: r.series_id, episode: num(r.episode), watch_position: num(r.watch_position) });
+const atText = (p: { episode: number | null; watch_position: number | null }) => (p.episode !== null ? `ep ${p.episode}` : `watch position ${p.watch_position}`);
+const byPlace = <T extends { series_id: string; episode: unknown; watch_position: unknown }>(rows: readonly T[]): Map<string, T[]> => {
+  const out = new Map<string, T[]>();
+  for (const r of rows) { const k = positionKey(placeOf(r)); out.set(k, [...(out.get(k) ?? []), r]); }
+  return out;
+};
+const placeOrder = (a: { series_id: string; episode: number | null; watch_position: number | null }, b: typeof a) =>
+  a.series_id.localeCompare(b.series_id) || (a.episode ?? Infinity) - (b.episode ?? Infinity) || (a.watch_position ?? Infinity) - (b.watch_position ?? Infinity);
+
+export type ListWithoutReadFrom = { series_id: string; episode: number | null; watch_position: number | null; rows: number; writer: string };
+
+/** researched_list_without_read_from (R32, a queue): every position holding a row a research writer wrote as
+ * `researched` (lib/episode-chapters.ts#isResearchWriter) and no read-from row. A position whose rows are all
+ * `worked_out` (a rule sized them, no research) is not asked; a derivation writer's never is. In position order */
+export function researchedListsWithoutReadFrom(rows: readonly PositionChapterRow[], readFrom: readonly Pick<ReadFromCensusRow, 'series_id' | 'episode' | 'watch_position'>[]): ListWithoutReadFrom[] {
+  const read = new Set(readFrom.map((r) => positionKey(placeOf(r))));
+  const out: ListWithoutReadFrom[] = [];
+  for (const [k, rs] of byPlace(rows)) {
+    const researched = rs.filter((r) => isResearchWriter(r.written_by) && r.certainty === 'researched');
+    if (!researched.length || read.has(k)) continue;
+    out.push({ ...placeOf(rs[0]), rows: rs.length, writer: [...new Set(rs.map((r) => r.written_by))].join(' + ') });
+  }
+  return out.sort(placeOrder);
+}
+export const listWithoutReadFromLine = (l: ListWithoutReadFrom): string => `${l.series_id}: ${atText(l)} — ${l.rows} row(s) by ${l.writer}, researched, and no read-from row (R32: its sources come from its verdict)`;
+/** the queue by series, most positions first, then by id: `id n` */
+export function countBySeries(list: readonly { series_id: string }[]): [string, number][] {
+  const by = new Map<string, number>();
+  for (const l of list) by.set(l.series_id, (by.get(l.series_id) ?? 0) + 1);
+  return [...by].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+}
+
+/** why one read-from row stands outside the register (lib/read-from/), or null: its `url` resolves to no record; its
+ * `site` names no record's id; the two name different records; or its `kind` differs from its record's kind (the
+ * url's record where the url resolves, an archive's copy resolving to its page's; else the site's) with no reason
+ * stored beside it: an archive's copy whose record is the archive's own (a record holding web.archive.org), or words
+ * of the research's own (`lineage`) that say what the source was */
+export function readFromOutsideReason(r: Pick<ReadFromCensusRow, 'kind' | 'site' | 'url' | 'archived' | 'lineage'>, sites = SITES): string | null {
+  const byUrl = r.url !== null ? siteOf(r.url) : null;
+  const bySite = r.site !== null ? sites.find((s) => s.id === r.site) ?? null : null;
+  if (r.url !== null && !byUrl) return 'url resolves to no record';
+  if (r.site !== null && !bySite) return `site '${r.site}' names no record`;
+  if (byUrl && bySite && byUrl.site.id !== bySite.id) return `site '${bySite.id}', url resolves to '${byUrl.site.id}'`;
+  const record = byUrl?.site ?? bySite;
+  if (!record || record.kind === r.kind) return null;
+  const archiveOwn = r.archived && record.hosts.includes('web.archive.org');
+  const said = r.lineage !== null && r.lineage.trim() !== '';
+  return archiveOwn || said ? null : `kind ${r.kind}, its record '${record.id}' ${record.kind}`;
+}
+
+/** read_from_outside_register (R32, a listing): the rows readFromOutsideReason names, one line a host (an archive's
+ * copy by its page's host; a row with no url by its site), most rows first, each reason with its count */
+export function readFromOutsideRegister(readFrom: readonly ReadFromCensusRow[], sites = SITES): string[] {
+  const by = new Map<string, Map<string, number>>();
+  for (const r of readFrom) {
+    const why = readFromOutsideReason(r, sites);
+    if (!why) continue;
+    const host = r.url !== null ? hostOfEntry(r.url) : `(no url) site ${r.site}`;
+    const reasons = by.get(host) ?? new Map<string, number>();
+    reasons.set(why, (reasons.get(why) ?? 0) + 1);
+    by.set(host, reasons);
+  }
+  const total = (m: Map<string, number>) => [...m.values()].reduce((a, b) => a + b, 0);
+  return [...by]
+    .sort((a, b) => total(b[1]) - total(a[1]) || a[0].localeCompare(b[0]))
+    .map(([host, m]) => `${host}: ${total(m)} row(s) — ${[...m].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([w, n]) => `${w} ${n}`).join('; ')}`);
+}
+
+/** read_from_off_list (R32, P5; a violation): a read-from row the writer would have refused beside its position's rows
+ * (lib/episode-chapters-write.ts#sourceFaultsAgainstRows, the writer's own check, read here over what is stored): its
+ * position holds no chapter rows, its chapter is not a chapter of them, or its writer is not theirs. One line a fault */
+export function readFromOffList(rows: readonly PositionChapterRow[], readFrom: readonly ReadFromCensusRow[]): string[] {
+  const chapterRows = byPlace(rows);
+  const out: { place: ReturnType<typeof placeOf>; line: string }[] = [];
+  for (const [k, sources] of byPlace(readFrom)) {
+    const place = placeOf(sources[0]);
+    const here = `${place.series_id}: ${atText(place)}`;
+    const own = chapterRows.get(k) ?? [];
+    if (!own.length) { out.push({ place, line: `${here} — ${sources.length} source(s) and no chapter rows at the position` }); continue; }
+    const faults = sourceFaultsAgainstRows(
+      sources.map((s) => ({ chapter: num(s.chapter), written_by: s.written_by as EpisodeChapterWriter })),
+      own.map((r) => ({ chapter: num(r.chapter), written_by: r.written_by as EpisodeChapterWriter })),
+    );
+    for (const f of faults) out.push({ place, line: `${here} — ${f}` });
+  }
+  return out.sort((a, b) => placeOrder(a.place, b.place)).map((x) => x.line);
+}
+
+/** read_from_word_unused (the kit's B60, a listing): each word of the kind vocabulary (EPISODE_CHAPTER_SOURCE_KINDS)
+ * and of `tells` (READ_FROM_TELLS) that no read-from row holds in that column */
+export function readFromWordsUnused(readFrom: readonly Pick<ReadFromCensusRow, 'kind' | 'tells'>[]): string[] {
+  const kinds = new Set(readFrom.map((r) => r.kind)), tells = new Set(readFrom.map((r) => r.tells));
+  return [
+    ...EPISODE_CHAPTER_SOURCE_KINDS.filter((w) => !kinds.has(w)).map((w) => `kind '${w}': held by no read-from row`),
+    ...READ_FROM_TELLS.filter((w) => !tells.has(w)).map((w) => `tells '${w}': held by no read-from row`),
+  ];
 }

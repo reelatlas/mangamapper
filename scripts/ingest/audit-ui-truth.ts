@@ -12,7 +12,7 @@
 //   npx tsx --env-file=.env.ingest scripts/ingest/audit-ui-truth.ts
 
 import { selectAll } from './lib/db';
-import { anchorNotesRepeated, boundariesBeyondTotal, continueBehindUnmapped, jumpsAcrossUnmapped, lockSourceBlock, openFlagGroups, openFlagLine, positionlessUnexplained, secondShowingsUnexplained, tableVolumeMismatch, walkTouchOffRows, type MangaSeries, type ReadingRow } from './lib/census-checks';
+import { anchorNotesRepeated, boundariesBeyondTotal, continueBehindUnmapped, countBySeries, jumpsAcrossUnmapped, listWithoutReadFromLine, lockSourceBlock, openFlagGroups, openFlagLine, positionlessUnexplained, readFromOffList, readFromOutsideRegister, readFromWordsUnused, researchedListsWithoutReadFrom, secondShowingsUnexplained, tableVolumeMismatch, walkTouchOffRows, type MangaSeries, type PositionChapterRow, type ReadFromCensusRow, type ReadingRow } from './lib/census-checks';
 import { censusKindLines, censusKindMark, censusKindSummary } from './lib/census-kinds';
 import { anchorsOnNoncanonRows, continueSourceWithoutKind, originalWithSourceStatus, seriesWithoutSourceStatus } from './lib/census-map';
 import { columns as labelColumns } from './lib/labels';
@@ -118,6 +118,7 @@ async function main() {
   const classes: Record<string, string[]> = {
     label_outside_list: [],
     positionless_unexplained: [], continue_behind_unmapped: [], jump_across_unmapped: [], second_showing_unexplained: [], walk_touch_offrows: [],
+    researched_list_without_read_from: [], read_from_outside_register: [], read_from_off_list: [], read_from_word_unused: [],
     boundaries_wrong_page: [], boundaries_beyond_total: [],
     integrity_eps_beyond_total: [], integrity_total_beyond_eps: [], integrity_double_claimed: [],
     integrity_degenerate_span: degenerateSpans,
@@ -1299,10 +1300,30 @@ async function main() {
     }
   }
 
+  // R32 (my rulings of 2026-12-17, calls 77 and 80; RM96 piece 4; lib/census-checks.ts): where a researched list was
+  // read. Both tables read whole once; the four classes read the same rows
+  const shown: Record<string, { head: string[]; first: number }> = {};
+  {
+    const chapterRows = await selectAll<PositionChapterRow>('episode_chapters', 'series_id, episode, watch_position, chapter, written_by, certainty');
+    const readFrom = await selectAll<ReadFromCensusRow>('episode_chapters_read_from', 'series_id, episode, watch_position, chapter, tells, kind, site, url, archived, lineage, written_by');
+    const backlog = researchedListsWithoutReadFrom(chapterRows, readFrom);
+    classes.researched_list_without_read_from.push(...backlog.map(listWithoutReadFromLine));
+    const backlogBySeries = countBySeries(backlog);
+    shown.researched_list_without_read_from = {
+      head: [`by series, the first 20 of ${backlogBySeries.length}: ${backlogBySeries.slice(0, 20).map(([sid, n]) => `${sid} ${n}`).join(', ')}`, 'the first 40 positions:'],
+      first: 40,
+    };
+    classes.read_from_outside_register.push(...readFromOutsideRegister(readFrom));
+    classes.read_from_off_list.push(...readFromOffList(chapterRows, readFrom));
+    classes.read_from_word_unused.push(...readFromWordsUnused(readFrom));
+  }
+
   for (const [k, v] of Object.entries(classes)) {
     console.log(`\n${k}: ${v.length}${censusKindMark(k)}`);
-    for (const id of v.slice(0, 60)) console.log('   ' + id);
-    if (v.length > 60) console.log(`   …+${v.length - 60} more`);
+    const first = shown[k]?.first ?? 60;
+    for (const line of shown[k]?.head ?? []) console.log('   ' + line);
+    for (const id of v.slice(0, first)) console.log('   ' + id);
+    if (v.length > first) console.log(`   …+${v.length - first} more`);
   }
   console.log('\nlight_novel-source series:', lightNovel.length, '→', lightNovel.slice(0, 25).join(', '));
   // RM58 fix 6a: the closing lines total each kind; a class with no kind fails the census by name

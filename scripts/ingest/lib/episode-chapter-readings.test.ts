@@ -3,11 +3,14 @@
 // sentences from docs/restructure/2026-12-16-rm78-step3/greedy-held.jsonl where a rule needs one. Cases here
 // (`157 (p.18-20, 158 p.1-3)` among them) rest on what chaptersNamedAnywhere names inside a page list with a comma,
 // as builder N narrowed it (8abc272c).
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import type { StoredEpisodeChapterRow } from './episode-chapters';
 import {
   PACKET_REASONS,
   READING_READ_FROM_KEYS,
+  READ_FROM_HOW_TO_SUPPLY,
   READ_FROM_REQUIRED_FOR_RESEARCH,
   SPAN_LIMIT,
   applyLines,
@@ -1051,10 +1054,31 @@ describe('RM96: a reading says where a list was read (its `sources`)', () => {
     expect(checkReading(manualPacket(), manualReading()).ok).toBe(true);
     expect(checkReading(manualPacket(), manualReading(), { requireReadFrom: false }).ok).toBe(true);
     const on = checkReading(manualPacket(), manualReading(), { requireReadFrom: true });
-    expect(failures(on)).toEqual(['sources is required: say where the list was read, one source an entry { chapter, tells, kind, site, url, archived, read_on, lineage }']);
+    expect(failures(on)).toEqual([`sources is required: say where the list was read, one source an entry { chapter, tells, kind, site, url, archived, read_on, lineage }: ${READ_FROM_HOW_TO_SUPPLY}`]);
     // a derivation writer's list, and a list sent to research, are not asked
     expect(checkReading(wtPacket(), wtReading(), { requireReadFrom: true }).ok).toBe(true);
     expect(checkReading(manualPacket(), manualReading([source('licensor', 'https://a')]), { requireReadFrom: true }).ok).toBe(true);
+  });
+  it('the switch, both ways (R32): on, each research writer\'s list with rows and no sources is refused with how to supply them; off, it passes; a derivation writer\'s list is asked neither way', () => {
+    const of = (writer: PacketList['writer']) => packet([list(1, '7 (most)', { writer }), list(2, '8 (?)', { writer })], 'two');
+    for (const writer of ['manual', 'wiki'] as const) {
+      expect(checkReading(of(writer), manualReading(), { requireReadFrom: false }).ok, writer).toBe(true);
+      const on = checkReading(of(writer), manualReading(), { requireReadFrom: true });
+      expect(on.ok, writer).toBe(false);
+      // the refusal is the list's, by its episode, and says where the sources come from and that a site needs its record
+      expect(on.lists.map((l) => l.failures.length), writer).toEqual([1, 0]);
+      expect(on.lists[0].failures[0]).toContain("copy them from the verdict's sources for this episode");
+      expect(on.lists[0].failures[0]).toContain('scripts/ingest/lib/read-from/');
+      expect(checkReading(of(writer), manualReading([source('licensor', 'https://www.b-ch.com/titles/1/001', { site: 'bandai-channel' })]), { requireReadFrom: true }).ok, writer).toBe(true);
+    }
+    for (const writer of ['afg', 'afg-continua', 'mu'] as const) {
+      expect(checkReading(of(writer), manualReading(), { requireReadFrom: true }).ok, writer).toBe(true);
+      expect(checkReading(of(writer), manualReading(), { requireReadFrom: false }).ok, writer).toBe(true);
+    }
+    // with no word given, the check reads the constant: today off, so a list without sources passes
+    expect(checkReading(of('manual'), manualReading()).ok).toBe(!READ_FROM_REQUIRED_FOR_RESEARCH);
+    // the words the refusal names are the skill's own, so a session that meets it finds the step
+    expect(readFileSync(resolve(process.cwd(), '.claude/skills/apply-batch/SKILL.md'), 'utf8')).toContain('READ_FROM_REQUIRED_FOR_RESEARCH');
   });
   it('fix 6: the list\'s field is `sources`, never `read_from`, which is a row\'s stretch of its sentence', () => {
     const r = manualReading();

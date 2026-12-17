@@ -8,6 +8,8 @@ import { walkTouchOffRows, type ReadingRow } from './census-checks';
 import { anchorNotesRepeated, asteriskPendingTargets, boundariesBeyondTotal, lockSourceBlock, continueBehindUnmapped, jumpsAcrossUnmapped, openFlagGroups, openFlagLine, positionlessUnexplained, secondShowingsUnexplained, tableVolumeMismatch, unmappedStretches, type BoundaryRow, type MangaSeries } from './census-checks';
 import { buildCoverage, type CoverageAnchor } from './coverage';
 import { CENSUS_CLASS_KINDS } from './census-kinds';
+import { countBySeries, listWithoutReadFromLine, readFromOffList, readFromOutsideReason, readFromOutsideRegister, readFromWordsUnused, researchedListsWithoutReadFrom, type PositionChapterRow, type ReadFromCensusRow } from './census-checks';
+import { EPISODE_CHAPTER_SOURCE_KINDS, READ_FROM_TELLS } from './episode-chapters';
 
 const finished = new Map<number, MangaSeries[]>([[7, [{ id: 'dragon-ball', total_chapters: 194, manga_status: 'finished' }]]]);
 const row = (b: Partial<BoundaryRow>): BoundaryRow => ({ manga_anilist_id: 7, volume: 1, chapter_start: 1, chapter_end: 10, source: 'wikipedia', source_page: 'List of Dragon Ball chapters', ...b });
@@ -220,5 +222,104 @@ describe('walk_touch_offrows: the walk\'s reading of a sentence against its read
   });
   it('a fractional chapter is read at its whole number, as the walk reads it', () => {
     expect(walkTouchOffRows('x', [{ episode: 6, chapters_adapted: '10, 10.5' }], [r(6, 10, 'whole'), r(6, 10.5, 'whole')])).toEqual([]);
+  });
+});
+
+describe('R32: where a researched list was read (RM96 piece 4; my rulings of 2026-12-17, calls 77 and 80)', () => {
+  const ch = (series_id: string, episode: number | null, chapter: number | null, written_by: string, certainty: string, watch_position: number | null = null): PositionChapterRow => ({ series_id, episode, watch_position, chapter, written_by, certainty });
+  const src = (o: Partial<ReadFromCensusRow> = {}): ReadFromCensusRow => ({
+    series_id: 's', episode: 1, watch_position: null, chapter: null, tells: 'mapping', kind: 'licensor', site: 'bandai-channel', url: 'https://www.b-ch.com/titles/1/001', archived: false, lineage: null, written_by: 'manual', ...o,
+  });
+
+  it('researched_list_without_read_from: a research writer\'s researched list with no source, never a derivation writer\'s, a worked-out list or a list with one', () => {
+    const rows = [
+      ch('s', 1, 10, 'manual', 'researched'), ch('s', 1, 11, 'manual', 'worked_out'), // researched, and a source below: not listed
+      ch('s', 2, 12, 'manual', 'researched'), ch('s', 2, 13, 'manual', 'worked_out'), // researched, no source: listed (2 rows)
+      ch('s', 3, 14, 'manual', 'worked_out'), // a rule sized it, no research: not asked
+      ch('s', 4, 15, 'afg', 'derived'), // a derivation writer: not asked
+      ch('t', null, 1, 'wiki', 'researched', 1.5), // a film's list, by the other research writer: listed
+      ch('a', 9, 1, 'manual', 'researched'),
+    ];
+    const got = researchedListsWithoutReadFrom(rows, [src({ episode: 1 })]);
+    expect(got).toEqual([
+      { series_id: 'a', episode: 9, watch_position: null, rows: 1, writer: 'manual' },
+      { series_id: 's', episode: 2, watch_position: null, rows: 2, writer: 'manual' },
+      { series_id: 't', episode: null, watch_position: 1.5, rows: 1, writer: 'wiki' },
+    ]);
+    expect(got.map(listWithoutReadFromLine)).toEqual([
+      'a: ep 9 — 1 row(s) by manual, researched, and no read-from row (R32: its sources come from its verdict)',
+      's: ep 2 — 2 row(s) by manual, researched, and no read-from row (R32: its sources come from its verdict)',
+      't: watch position 1.5 — 1 row(s) by wiki, researched, and no read-from row (R32: its sources come from its verdict)',
+    ]);
+    // numeric arrives as a string from some clients: the position is the same
+    expect(researchedListsWithoutReadFrom([ch('t', null, 1, 'wiki', 'researched', 1.5)], [src({ series_id: 't', episode: null, watch_position: '1.5' as unknown as number })])).toEqual([]);
+    expect(countBySeries([...got, ...got.filter((l) => l.series_id === 't')])).toEqual([['t', 2], ['a', 1], ['s', 1]]);
+  });
+
+  it('read_from_outside_register: a url no record resolves, a site no record names, the two apart, a kind not its record\'s with no reason; by host with counts', () => {
+    expect(readFromOutsideReason(src())).toBeNull();
+    expect(readFromOutsideReason(src({ url: 'https://example.org/x', site: null }))).toBe('url resolves to no record');
+    expect(readFromOutsideReason(src({ url: null, site: 'no-such-site' }))).toBe("site 'no-such-site' names no record");
+    expect(readFromOutsideReason(src({ site: 'opwiki' }))).toBe("site 'opwiki', url resolves to 'bandai-channel'");
+    expect(readFromOutsideReason(src({ kind: 'a_fan_wiki' }))).toBe("kind a_fan_wiki, its record 'bandai-channel' licensor");
+    // a reason stored beside it: the research's own words, or an archive's copy whose record is the archive's own
+    expect(readFromOutsideReason(src({ kind: 'a_fan_wiki', lineage: 'a fan wiki mirrored on the licensor\'s host' }))).toBeNull();
+    expect(readFromOutsideReason(src({ kind: 'licensor', site: 'wayback-machine', url: null, archived: true }))).toBeNull();
+    expect(readFromOutsideReason(src({ kind: 'licensor', site: 'wayback-machine', url: null, archived: false }))).toBe("kind licensor, its record 'wayback-machine' another_site");
+    // an archive's copy resolves to its page's record, and its kind is that record's
+    const archived = { site: 'tv-tokyo', url: 'https://web.archive.org/web/2012/http://www.tv-tokyo.co.jp/anime/', archived: true };
+    expect(readFromOutsideReason(src({ ...archived }))).toBeNull();
+    expect(readFromOutsideReason(src({ ...archived, kind: 'episode_writeup' }))).toBe("kind episode_writeup, its record 'tv-tokyo' licensor");
+    // a source with neither a url nor a site names nothing to look up
+    expect(readFromOutsideReason(src({ url: null, site: null, kind: 'stills' }))).toBeNull();
+    expect(readFromOutsideRegister([
+      src(),
+      src({ url: 'https://example.org/1', site: null }), src({ url: 'https://example.org/2', site: null }), src({ url: 'https://example.org/3', site: 'no-such-site' }),
+      src({ url: 'https://web.archive.org/web/2020/https://example.org/4', site: null, archived: true }),
+      src({ url: null, site: 'no-such-site' }),
+    ])).toEqual([
+      'example.org: 3 row(s) — url resolves to no record 3',
+      '(no url) site no-such-site: 1 row(s) — site \'no-such-site\' names no record 1',
+      'example.org (archived): 1 row(s) — url resolves to no record 1',
+    ]);
+  });
+
+  it('read_from_off_list: the writer\'s own check over what is stored: no chapter rows, a chapter not theirs, another writer', () => {
+    const rows = [ch('s', 1, 10, 'manual', 'researched'), ch('s', 1, 10.5, 'manual', 'researched'), ch('s', 2, 20, 'afg', 'derived')];
+    expect(readFromOffList(rows, [src({ chapter: 10 }), src({ chapter: '10.5' as unknown as number }), src({ chapter: null })])).toEqual([]);
+    expect(readFromOffList(rows, [
+      src({ episode: 3 }), src({ episode: 3, url: 'https://www.b-ch.com/titles/1/003' }),
+      src({ chapter: 11 }),
+      src({ episode: 2, written_by: 'manual' }),
+    ])).toEqual([
+      "s: ep 1 — source 1: chapter 11 is not a chapter of the list's rows (10, 10.5)",
+      's: ep 2 — source 1: written by manual, the list\'s rows by afg; a source\'s writer is its rows\' writer (P8)',
+      's: ep 3 — 2 source(s) and no chapter rows at the position',
+    ]);
+  });
+
+  it('read_from_word_unused: each word of the kinds and of tells that no row holds (the kit\'s B60)', () => {
+    const none = readFromWordsUnused([]);
+    expect(none).toHaveLength(EPISODE_CHAPTER_SOURCE_KINDS.length + READ_FROM_TELLS.length);
+    expect(none[0]).toBe("kind 'anime_filler_list': held by no read-from row");
+    expect(none.at(-1)).toBe("tells 'episode': held by no read-from row");
+    const some = readFromWordsUnused([src({ kind: 'licensor', tells: 'episode' }), src({ kind: 'stills', tells: 'mapping' })]);
+    expect(some).not.toContain("kind 'licensor': held by no read-from row");
+    expect(some).not.toContain("kind 'stills': held by no read-from row");
+    expect(some.filter((l) => l.startsWith('tells'))).toEqual(["tells 'chapters': held by no read-from row"]);
+  });
+
+  it('the census prints the four with their kinds, reads both tables, and the queue shows its series and its first 40', () => {
+    expect([
+      CENSUS_CLASS_KINDS.researched_list_without_read_from, CENSUS_CLASS_KINDS.read_from_outside_register,
+      CENSUS_CLASS_KINDS.read_from_off_list, CENSUS_CLASS_KINDS.read_from_word_unused,
+    ]).toEqual(['queue', 'listing', 'violation', 'listing']);
+    for (const c of ['researched_list_without_read_from', 'read_from_outside_register', 'read_from_off_list', 'read_from_word_unused']) {
+      expect(AUDIT).toMatch(new RegExp(`classes\\.${c}\\.push`));
+      expect(AUDIT).toMatch(new RegExp(`${c}: \\[\\]`));
+    }
+    expect(AUDIT).toMatch(/selectAll<ReadFromCensusRow>\('episode_chapters_read_from'/);
+    expect(AUDIT).toMatch(/by series, the first 20 of/);
+    expect(AUDIT).toMatch(/first: 40/);
   });
 });
