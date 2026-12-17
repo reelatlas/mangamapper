@@ -224,7 +224,7 @@
 - `G35` Scope-consumed: research already reached the scope end — aka `D1 scope-consumed`, `scope-consumed`, `scope-consumed refusal`, `refused_scope_consumed`
 - `G36` A1 at the MU writer: no pin on a filler/anime-only row — aka `D1 episode-type refusal`, `A1 at the MU writer`, `refused_episode_type`, `A1 / D1 episode-type refusal`
 - `G37` MU_FRONTIER_SUPPRESSED: declarative per-entry suppression — aka `MU_FRONTIER_SUPPRESSED`, `MU suppression record`
-- `G38` 'mu' anchors are wiped and re-derived every run — aka `mu anchors wiped and rebuilt`, `mu anchors are derivations`, `delete-at-entry`, `coverage floor`, `latest_known floor`, `mu-latest`
+- `G38` 'mu' anchors are re-derived every run — aka `mu anchors wiped and rebuilt`, `mu anchors are derivations`, `delete-at-entry`, `coverage floor`, `latest_known floor`, `mu-latest`
 - `G39` MU targets are universal: every manga-linked series — aka `MU targets: UNIVERSAL`, `MU targets universal`, `universal MU targeting`
 - `G41` Manga-status cross-check flags, never auto-applies — aka `manga-status cross-check`, `cross-check tier`, `taxonomy_conflict (MU status)`
 - `G42` MU change detection hashes only the acted-on fields — aka `muHash`, `hash-only-acted-on-fields`, `MU hash gate`
@@ -3067,9 +3067,9 @@ For an entry whose MU pin is wrong for a reason NO structural gate can derive, a
 - aliases: MU_FRONTIER_SUPPRESSED, MU suppression record
 - see: G32, G26, G38, P20
 
-### G38 · 'mu' anchors are wiped and re-derived every run
+### G38 · 'mu' anchors are re-derived every run
 
-Applying the MU frontier first DELETES the series' existing 'mu' anchor and then re-derives it through the gate stack, on every run of every caller (audit-manga-coverage, mu-backfill, refresh-mu). A rule fix therefore heals every series on the next pass; a suppressed series stops after the delete. The same contract holds for afg-continua anchors. THE COVERAGE FLOOR (Sean 2026-09-04, four-knights): latest_known never sits below a chapter MU's own anime-coverage field names ('Vol 14, Chap 120 Page 12 (S2)' — that chapter exists even when MU's release-derived count lags scanlation at 103), nor below the volume table's last bounded chapter; lib/mu-latest.ts#bestLatestKnown (pure, unit-tested) is the one derivation every writer uses (the coverage healer, mu-backfill, the refresh-mu edge).
+Applying the MU frontier re-derives the series' 'mu' anchor through the gate stack on every run of every caller (audit-manga-coverage, mu-backfill, refresh-mu). AMENDED 2026-12-16 (RM95, C7): the gates run first and read no 'mu' row; a refusal or a skip then DELETES every stored 'mu' row, and a pin REPLACES the stored set (delete, then insert) unless that set is already exactly the one row the pin would write — every column the writer writes equal, START and chapters list empty — in which case nothing is written and the caller counts the series unchanged (applyMuFrontier returns 'unchanged'; the coverage audit's mu_frontier_unchanged). A moved pin is replaced whole, its continue with it, for the coverage healer to derive again; an unchanged pin keeps the healer's continue on its row. A rule fix therefore heals every series on the next pass; a repaired value in any column the writer owns differs and is replaced (invariant 7); a suppressed series loses its pin. The same contract holds for afg-continua anchors. THE COVERAGE FLOOR (Sean 2026-09-04, four-knights): latest_known never sits below a chapter MU's own anime-coverage field names ('Vol 14, Chap 120 Page 12 (S2)' — that chapter exists even when MU's release-derived count lags scanlation at 103), nor below the volume table's last bounded chapter; lib/mu-latest.ts#bestLatestKnown (pure, unit-tested) is the one derivation every writer uses (the coverage healer, mu-backfill, the refresh-mu edge).
 
 *Why:* Derivation-tier rows are wipe-and-rebuild by contract — which is exactly why a repaired value on a mu row does not survive (hikaru ep-75 wipe → invariant 7: repairs live at the manual tier).
 
@@ -3079,6 +3079,7 @@ Applying the MU frontier first DELETES the series' existing 'mu' anchor and then
 - **audit: none — automation backlog**
 - witnesses: the-seven-deadly-sins-four-knights-of-the-apocalypse
 - aliases: mu anchors wiped and rebuilt, mu anchors are derivations, delete-at-entry, coverage floor, latest_known floor, mu-latest
+- retired wording (P38): “Applying the MU frontier first DELETES the series' existing 'mu' anchor” · “'mu' anchors are wiped and re-derived every run”
 - see: G31, G22, G37, invariant 7, hikaru ep-75 wipe
 
 ### G39 · MU targets are universal: every manga-linked series

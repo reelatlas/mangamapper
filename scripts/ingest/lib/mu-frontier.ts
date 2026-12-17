@@ -9,8 +9,10 @@
 // pair. The write is behind five gates — sibling-scope ceiling, chapter-space,
 // airing-pin, scope-consumed, A1 episode-type — plus the pin-episode
 // redundancy skip and curated precedence. 'mu' anchors are derivations —
-// refreshing a series deletes and re-derives its row so rule fixes heal
-// everything.
+// refreshing a series re-derives its row so rule fixes heal everything: a
+// refusal deletes every stored 'mu' row, a pin that differs from the stored set
+// replaces it, and a pin identical to the stored set writes nothing (RM95, C7:
+// the healer's continue on the row stays where it is).
 
 import { db, fileFlagOnce, selectAll } from './db';
 import { MU_FRONTIER_SUPPRESSED } from './rulings/mu-frontier-suppressed';
@@ -38,6 +40,7 @@ export interface FrontierSeries {
 
 export type FrontierResult =
   | 'applied'
+  | 'unchanged' // RM95: the stored 'mu' set is already exactly the pin — nothing written
   | 'skipped_fresh'
   | 'skipped_terminal' // G56: the pin lands on a row that cannot take an anchor, but the honest terminal already reaches MU's chapter
   | 'no_progress'
@@ -51,15 +54,58 @@ export type FrontierResult =
 // Curated MU-frontier suppressions (declarative records, Sean's D1 ruling
 // 2026-08-24): entries whose MU pin is WRONG for a reason NO structural gate
 // can derive from held data. Each entry states its reasoning and the
-// condition that retires it. The delete-at-entry still runs, so a standing
-// bad pin heals on the next pass; the suppression only blocks the rewrite.
+// condition that retires it. A refusal still deletes the stored 'mu' rows, so
+// a standing bad pin heals on the next pass; the suppression only blocks the rewrite.
 export { MU_FRONTIER_SUPPRESSED } from './rulings/mu-frontier-suppressed';
 /** the opening words of the note on a flag that withholds an MU frontier pin landing on a row that cannot take an anchor
  * (A1 / A44); the writer below and the readers (this file's re-file check, the census's G56 outcome check) use it */
 export const MU_PIN_WITHHELD_NOTE = 'MU frontier pin lands on';
 
+/** the one 'mu' row the writer wants for a series: every column it writes */
+export interface MuFrontierRow {
+  series_id: string;
+  episode: number;
+  volume: number | null;
+  chapter: number;
+  source: 'mu';
+  note: string;
+}
+/** the columns a fresh insert of a MuFrontierRow leaves at null: a stored row holding a value in one is not the row
+ * the writer would write. The continue columns (continue_chapter / _kind / _note / _source) are not here: the coverage
+ * healer owns them on this row (C7), and keeping them is why an unchanged pin writes nothing (RM95). */
+const MU_ROW_NULL_ON_INSERT = ['start_chapter', 'chapters_adapted'] as const;
+
+const sameCell = (a: unknown, b: unknown, numeric: boolean) =>
+  a == null || b == null ? a == null && b == null : numeric ? Number(a) === Number(b) : String(a) === String(b);
+
+/** RM95 (C7): true when the series' stored 'mu' rows are already exactly the set the writer would leave — ONE row,
+ * equal in every column it writes and null in every column a fresh insert leaves null. The comparison is of the whole
+ * set: two stored rows, or one at another episode, is a difference, and the write replaces them. Pure. */
+export function muFrontierUnchanged(stored: readonly Record<string, unknown>[], wanted: MuFrontierRow): boolean {
+  if (stored.length !== 1) return false;
+  const [row] = stored;
+  const w = wanted as unknown as Record<string, unknown>;
+  return (
+    sameCell(row.series_id, w.series_id, false) &&
+    sameCell(row.episode, w.episode, true) &&
+    sameCell(row.volume, w.volume, true) &&
+    sameCell(row.chapter, w.chapter, true) &&
+    sameCell(row.source, w.source, false) &&
+    sameCell(row.note, w.note, false) &&
+    MU_ROW_NULL_ON_INSERT.every((c) => row[c] == null)
+  );
+}
+
 // nonMuMaxEp/nonMuMaxCh: the series' anchor maxima EXCLUDING source 'mu'
 // (undefined when the series has no non-MU anchors at all).
+//
+// The gate stack (muFrontierDecision) runs first and reads no 'mu' row (the
+// curated-precedence read lets a 'mu' holder through, and every other read
+// excludes 'mu'), so it answers as it did when the delete ran first. Then:
+// a refusal or skip deletes every stored 'mu' row (a standing bad pin heals);
+// a pin compares the stored set with the one row it wants and writes only
+// where they differ — a moved frontier is replaced whole, its old continue
+// with it, for the healer to derive again (RM95, C7).
 export async function applyMuFrontier(
   runId: number,
   s: FrontierSeries,
@@ -67,7 +113,31 @@ export async function applyMuFrontier(
   nonMuMaxEp: number | undefined,
   nonMuMaxCh: number | undefined,
 ): Promise<FrontierResult> {
+  const decision = await muFrontierDecision(runId, s, muEnd, nonMuMaxEp, nonMuMaxCh);
+  if (typeof decision === 'string') {
+    await db.from('chapter_anchors').delete().eq('series_id', s.id).eq('source', 'mu');
+    return decision;
+  }
+  const { data: stored, error: readError } = await db
+    .from('chapter_anchors')
+    .select('series_id, episode, volume, chapter, source, note, start_chapter, chapters_adapted') // every column muFrontierUnchanged reads
+    .eq('series_id', s.id)
+    .eq('source', 'mu')
+    .limit(2); // two rows already differ from the one wanted (P32: a bound, not a walk)
+  if (!readError && muFrontierUnchanged(stored ?? [], decision)) return 'unchanged';
   await db.from('chapter_anchors').delete().eq('series_id', s.id).eq('source', 'mu');
+  const { error } = await db.from('chapter_anchors').upsert(decision);
+  return error ? 'no_coverage' : 'applied';
+}
+
+// The gates, in order (G32): a refusal or skip as its FrontierResult, or the row a pin would write. Writes only flags.
+async function muFrontierDecision(
+  runId: number,
+  s: FrontierSeries,
+  muEnd: string | null,
+  nonMuMaxEp: number | undefined,
+  nonMuMaxCh: number | undefined,
+): Promise<Exclude<FrontierResult, 'applied' | 'unchanged'> | MuFrontierRow> {
   if (MU_FRONTIER_SUPPRESSED[s.id]) return 'suppressed';
   if (isParallelSeries(s.id)) return 'suppressed'; // A46: an MU frontier is not a position on a parallel telling
 
@@ -279,15 +349,14 @@ export async function applyMuFrontier(
     return 'refused_episode_type';
   }
 
-  const { error } = await db.from('chapter_anchors').upsert({
+  return {
     series_id: s.id,
     episode,
     volume: coverage.volume,
     chapter: coverage.chapter,
     source: 'mu',
     note: `MU curated anime-coverage: "${muEnd}"${converted != null ? ` [count-space ${converted} → chapter-number ${coverage.chapter} per the same-edition band rule]` : ''}`,
-  });
-  return error ? 'no_coverage' : 'applied';
+  };
 }
 
 export { sameEditionLatest, muStatusChapterCount, bestLatestKnown, muCoverageChapterMax } from './mu-latest';
