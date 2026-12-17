@@ -265,6 +265,13 @@ an archived copy. Everything else in their fetch rule stands.
     or a player's obfuscation worked around, a disguised client. A track is calibrated before it is leaned on: two
     lines of it against a viewing of mine (kingdom season 1 episode 16: Sai Taku's line at 14:45, the legs line at
     16:36). What a track cannot say (a scene with no words, which cut it was timed to) is said in the finding.
+    Where they are (`SUB-SURVEY-2.md`, 2026-12-17): subf2m.co (English and others, season packs; a slug is needed,
+    its search is disallowed); `Ajatt-Tools/kitsunekko-mirror` on GitHub (Japanese, some with English; 3,670 TV
+    folders, each with its AniList id), read through api.github.com and raw.githubusercontent.com or a clone;
+    Subtitle Cat (the original-language file only: its other languages are machine translations). A third party's
+    copy of an archive whose own site bars agents is another source, as a wiki's own new home is (my call 73,
+    2026-12-17: yes); the barred site itself is still never reached. The streaming sites of the everythingmoe list
+    give no track a plain script may read (`SUB-SURVEY-1.md`).
   - *Stills of a named window are the last rung* (my word, 2026-12-17, later: "if there is video that, we can
     access … it's to scan and understand it … not to repurpose any of it … if that's more complex, we don't need to
     do it, but if that's easy and saves us time, we should also consider it"). The ladder for the episode side,
