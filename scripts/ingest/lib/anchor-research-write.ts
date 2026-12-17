@@ -36,30 +36,33 @@
 //   chapter_anchors row (blood-blockade-battlefront season 1: the whole list on its filler finale, eps 1-10 bare).
 //   Batch scripts used to insert these rows themselves, the drift P2 names. In the same plan as the changes, one hash:
 //   REFUSED, by name: a position already stored at that series and episode, both named (that is a change, stated as
-//   changes), unless it stands at exactly the planned sentence, START and END, which is STANDING; a START or END not
-//   in CHAPTER_VALUE's form; START above END; an empty sentence; a second first position on one episode.
+//   changes), unless it stands at exactly the planned sentence, START and END, which is STANDING; a position the same
+//   plan deletes (a placement and a deletion of one episode are never one plan); a START or END not in CHAPTER_VALUE's
+//   form; START above END; an empty sentence; a second first position on one episode.
 //   HELD (reported, never forced; --apply refuses until curated, P10): no episode row (A42 lets a row-less anchor land,
 //   but whether it should is a G57 row-lineage call, so it waits for curation here); a row anchorsOnNoncanonRows lists
-//   (A1: filler, or any type but canon and mixed); isAnchorSuppressed (A44); sliverStart (A10); sliverEnd (A47), both
-//   by the neighbor table above (ep - 1 read when it is stored, not planned, not deleted); and an unruled BACK-JUMP.
-//   THE BACK-JUMP (A41: a rearranged or graft annotation settles a reorder): a position whose END falls below an END
-//   stored or placed at an earlier episode is legal only where lib/anchors.ts#isRearrangementAnchor says so (A25's and
-//   A48's reading of a ruled back-jump): a `rearranged` or `graft` annotation on its own episode whose chapters name
-//   the END, not syncAnchors' own auto-graft (isAutoGraftNote). Of the repo's readings it is the strictest: the census's
-//   anchor_nonmonotonic and anchor_start_offtrend and verify-series-display's start check each clear a pair with such
-//   an annotation on either episode, so a position it passes passes them on its END. It reads the END only: a START
-//   that reaches back below the previous END while the END does not fall (a sentence opening on an earlier chapter) is
-//   not read here, and the census's anchor_start_offtrend lists it. The positions it walks are every position of the series as
-//   the plan leaves it (stored, changed, placed, minus the deleted; any tier), since the display and the census read
-//   every one. A first position the check fails is held; so is one that turns a LATER position the plan leaves into an
-//   unruled back-jump that was not one before (named on the first position that raised the maximum). The annotation is
-//   read stored (readResearchInput reads every annotation of the series; isRearrangementAnchor picks the kinds) or is a
-//   NEW ANNOTATION of the same plan (below), one statement that both rules the jump and is written. It is written FIRST,
-//   so the back-jump never stands unruled, and a cron's syncAnchors reading the new position between the two writes
-//   never takes a ruled jump for an ordering limit (planAnchorSync's curated_consistency). This file does not import
-//   lib/anchors.ts (it opens the database client), so the caller hands
-//   the function in (opts.isRearrangement, as readResearchInput takes boundsFor); a plan with first positions and no
-//   function holds every one of them.
+//   (A1: filler, or any type but canon and mixed), and an untyped row (its type decides); isAnchorSuppressed (A44);
+//   sliverStart (A10); sliverEnd (A47), both by the neighbor table above (ep - 1 read when it is stored, not planned,
+//   not deleted); and an unruled BACK-JUMP.
+//   THE BACK-JUMP (A41: a rearranged or graft annotation settles a reorder), read on every END the plan PLACES OR
+//   CHANGES: a position whose END falls below an END at an earlier episode is legal only where
+//   lib/rearrangement.ts#isRearrangementAnchor says so (A25's and A48's reading of a ruled back-jump, re-exported by
+//   lib/anchors.ts; pure, so this file reads it without the database client): a `rearranged` or `graft` annotation on
+//   its own episode whose chapters name the END, not syncAnchors' own auto-graft (isAutoGraftNote). Of the repo's
+//   readings it is the strictest: the census's anchor_nonmonotonic and anchor_start_offtrend and
+//   verify-series-display's start check each clear a pair with such an annotation on either episode, so a position it
+//   passes passes them on its END. It reads the END only: a changed START, or a START that reaches back below the
+//   previous END while the END does not fall (a sentence opening on an earlier chapter), is not read here, and the
+//   census's anchor_start_offtrend lists it. The positions it walks are every position of the series as the plan
+//   leaves it (stored, changed, placed; any tier), since the display and the census read every one; the rows the plan
+//   deletes are left out of the set before the plan and after it alike, so a carrier the plan deletes never hides a
+//   jump. A placed or changed END the check fails is held; so is one that turns a LATER position into an unruled
+//   back-jump that was not one before (named on the mover that raised the maximum). A plan whose ENDs make none hashes
+//   and applies as before. The annotation is read stored (readResearchInput reads every annotation of the series;
+//   isRearrangementAnchor picks the kinds) or is a NEW ANNOTATION of the same plan (below, a held or refused one rules
+//   nothing), one statement that both rules the jump and is written. It is written FIRST, so the back-jump never stands
+//   unruled, and a cron's syncAnchors reading the new position between the two writes never takes a ruled jump for an
+//   ordering limit (planAnchorSync's curated_consistency). A test may hand another function (opts.isRearrangement).
 //   WRITTEN: the volume the boundary table gives the END (volumeForChapter; no table or no row: null), source 'manual'
 //   (P8: research is the manual tier), and the batch's note words as the row's note (a new row has no earlier note).
 // - A DELETION in the same plan (opts.deletions): planAnchorDeletions's, below (A1: a filler row's position only), so a
@@ -74,13 +77,16 @@
 //   stored fact (apply-batch), so the plan refuses one where an annotation of that kind stands on that episode with
 //   other chapters or note, both named, and finds one with the same as standing; it refuses one on a key a standing T26
 //   ruling holds (lib/rulings/standing-annotations.ts: the heal asserts that entry on every run, so the fact changes in
-//   its entry), and a second one of one key. Its chapters and note are in the hash.
+//   its entry; standingAnnotationHolds, the one test research-corrections.ts's retirements read too), and a second one
+//   of one key; it is held where no episode row stands. Its chapters and note are in the hash.
 // - ONE PLAN, ONE HASH: `changes` counts one a changed field, one a first position, one a deletion, one a new
 //   annotation. A plan of changes alone hashes exactly as before the others (a dry run printed earlier keeps its apply
 //   line).
 // - THE MAP (positionItemsOf): a batch map's first_position, delete_position and annotation_new entries as the plan's
 //   items, and the dry run's lines (firstPositionLines, deletionLines, annotationLines, seasonLines: the recap baseline's
-//   one line a row, stored first, and the season as the apply leaves it), so a batch script only reads, prints and calls.
+//   one line a row, stored first, a held or refused entry printed as held or refused with its reason, never as
+//   proposed; and the season as the apply leaves it, or, while anything is held or refused, as it would stand if the
+//   held entries were curated), so a batch script only reads, prints and calls.
 // - THE APPLY (applyResearchedPlan) is a compare-and-set: one UPDATE a position whose WHERE holds every column it
 //   writes to the value the plan read (a NULL by IS), so a row changed since the dry run (a cron's re-derive of an afg
 //   row, another session's repair) matches nothing and the run stops, naming the plan's values and the stored ones. A
@@ -91,23 +97,28 @@
 //   A FIRST POSITION is one plain INSERT, never an upsert: chapter_anchors' key (series_id, episode) refuses a row that
 //   appeared since the dry run, and the run stops naming the plan's values and the stored ones. After it, a read by
 //   every planned column must find exactly one row. A NEW ANNOTATION is read by its key first (a row that appeared since
-//   the dry run stops the run, both named: the upsert would replace it), then written by upsertAnnotation (handed in by
-//   a test), then read back at its chapters and note. THE ORDER: the new annotations, then the first
-//   positions, then the changes, then the deletions LAST, so a stop never leaves a season with less placed than before
-//   (a carrier's sentence is deleted only once the positions that replace it stand). Each step is in plan order, and a
-//   stop leaves what came before it written. A second run of the same plan finds each placed position standing at its
-//   planned values and each deleted row absent, and writes nothing.
+//   the dry run stops the run, both named), then written by upsertAnnotation with ignoreDuplicates (an upsert that
+//   cannot replace: a row of the kind that lands between the read and the write stays as it is; `upsert` is handed in
+//   by a test), then read back: a stored row that is not the planned one stops the run. THE ORDER: the new annotations,
+//   then the first positions, then the changes, then the deletions LAST (a compare-and-set DELETE each, held to every
+//   column as read), so a stop never leaves a season with less placed than before (a carrier's sentence is deleted
+//   only once the positions that replace it stand). Each step is in plan order; a stop leaves what came before it
+//   written and names it: the annotations written, the positions placed, changed and deleted.
+//   AFTER A RUN, OR A STOP: the entries that landed now stand, so the same plan is not made again. An --apply with the
+//   same flags reads a new plan, whose count and hash moved (its landed entries are standing, no longer counted), and
+//   refuses before any write ("Dry-run again. Nothing written"). A new dry run lists the landed entries as standing and
+//   plans only what is left, under a new hash and apply line; after a full run it plans nothing.
 // What a batch adds to a row it writes (the note's words, asterisk_review) is the batch's call, passed in once: `note`
 // appends its words to the stored note after ' | ', never replacing it (a stored note carries earlier rulings' words,
 // and on 71 of saint-seiya's 74 rows N22's 'space migration −1' marker, read 2026-12-16), and `review` sets
 // series.asterisk_review 'pending' where it is null, as batch 24 did.
 import { createHash } from 'node:crypto';
-import type { isRearrangementAnchor, RearrangementMark } from './anchors'; // types only: anchors.ts opens the database client
+import { isRearrangementAnchor, type RearrangementMark } from './rearrangement';
 import { annotationProblem, upsertAnnotation, type AnnotationKind, type AnnotationRow } from './annotations'; // pure on import: the client is loaded inside the upsert
 import { anchorsOnNoncanonRows } from './census-map';
 import { EPISODE_CHAPTER_DERIVATION_WRITERS } from './episode-chapters';
 import { isAnchorSuppressed } from './rulings/anchor-suppressed';
-import { ENTRIES as STANDING_ANNOTATIONS } from './rulings/standing-annotations';
+import { standingAnnotationHolds } from './rulings/standing-annotations';
 import { sliverEnd, sliverStart } from './sliver';
 import { volumeForChapter, type VolumeBound } from './volumes';
 
@@ -123,7 +134,7 @@ export type SeriesMark = RearrangementMark & { series_id: string; origin?: strin
 /** one new annotation a batch writes: through upsertAnnotation, before the positions */
 export type NewAnnotation = { series_id: string; episode: number; kind: AnnotationKind; chapters: string | null; note: string; why: string };
 /** a new annotation's plan: `row` is what the upsert writes */
-export type AnnotationPlan = { series_id: string; episode: number; type: string | null; row: boolean; stored: string[]; why: string; set: AnnotationRow & { chapters: string | null; note: string; origin: 'research' } };
+export type AnnotationPlan = { series_id: string; episode: number; type: string | null; row: boolean; stored: string[]; why: string; held: string[]; set: AnnotationRow & { chapters: string | null; note: string; origin: 'research' } };
 /** the continue columns a deletion holds its row to (readResearchInput reads them) */
 type ContinueColumns = { continue_chapter?: number | null; continue_kind?: string | null; continue_note?: string | null; continue_source?: string | null };
 /** what the plan reads: the stored positions of the changes' series, their episode types, each series' boundary table,
@@ -139,7 +150,7 @@ export type ResearchOptions = {
   deletions?: readonly AnchorDeletion[];
   /** new annotations, written first through upsertAnnotation (the header: A NEW ANNOTATION) */
   annotations?: readonly NewAnnotation[];
-  /** lib/anchors.ts#isRearrangementAnchor, handed in by the caller (this file does not import anchors.ts) */
+  /** the back-jump's reading: lib/rearrangement.ts#isRearrangementAnchor, unless a test hands another */
   isRearrangement?: typeof isRearrangementAnchor;
 };
 
@@ -168,12 +179,16 @@ export type FirstPlan = {
   held: string[];
   set: { series_id: string; episode: number; chapters_adapted: string; start_chapter: number; chapter: number; volume: number | null; source: 'manual'; note: string | null };
 };
+/** a first position the plan refused, as the dry run prints it beside the placed ones */
+export type RefusedFirst = { series_id: string; episode: number; type: string | null; row: boolean; stored: string; asked: string; reason: string };
 export type ResearchPlan = {
   positions: PositionPlan[]; firsts: FirstPlan[]; deletions: DeletionPosition[];
   /** the new annotations, written first */
   annotations: AnnotationPlan[];
+  /** the first positions refused, each with its reason (also in `refused`) */
+  unplaced: RefusedFirst[];
   standing: string[]; refused: string[];
-  /** one a changed field, one a first position, one a deletion */
+  /** one a changed field, one a first position, one a deletion, one a new annotation */
   changes: number; hash: string;
 };
 
@@ -186,8 +201,13 @@ export function planResearchedChanges(input: ResearchInput, changes: readonly Re
   const typeOf = new Map(input.types.map((t) => [key(t.series_id, t.number), t.type]));
   // the deletions, read on the stored rows: what the plan leaves absent (the neighbor table reads the state it leaves)
   const deletion: DeletionPlan = opts.deletions?.length ? planAnchorDeletions({ anchors: input.anchors as DeletableAnchor[], types: input.types }, opts.deletions) : { positions: [], standing: [], refused: [], hash: '' };
-  // a continue goes with its row (apply-batch: a continue on a deleted row lands nothing); said in words on every one
-  for (const d of deletion.positions) if (d.expect.continue_chapter != null) d.said.push(`its continue ${d.expect.continue_chapter} (${d.expect.continue_source ?? 'no source'}) goes with the row; the coverage healer derives the season's continue on the rows that stand after the apply (C2)`);
+  // a continue goes with its row (apply-batch: a continue on a deleted row lands nothing): said once, in words, on every
+  // one, in place of planAnchorDeletions's line for a curated one
+  for (const d of deletion.positions) {
+    if (d.expect.continue_chapter == null) continue;
+    const curated = d.expect.continue_source === 'manual';
+    d.said = [...d.said.filter((x) => !/\(C7\)/.test(x)), `its ${curated ? 'curated ' : ''}continue ${d.expect.continue_chapter} (${curated ? 'C7' : d.expect.continue_source ?? 'no source'}) goes with the row; the coverage healer derives the season's continue on the rows that stand after the apply (C2)`];
+  }
   const deleted = new Set(deletion.positions.map((d) => key(d.series_id, d.episode)));
   /** the stored row at `k` as the plan leaves it: none where the plan deletes it */
   const left = (k: string): StoredAnchor | undefined => (deleted.has(k) ? undefined : stored.get(k));
@@ -229,20 +249,27 @@ export function planResearchedChanges(input: ResearchInput, changes: readonly Re
   // FIRST POSITIONS (the header): refused by name, or standing, before any gate reads them
   const placing: { f: FirstPosition; start: number; end: number }[] = [];
   const placedAt = new Set<string>();
+  const unplaced: RefusedFirst[] = [];
+  const storedWords = (a: StoredAnchor | undefined) => (a ? `${q(a.chapters_adapted)}, START ${a.start_chapter ?? 'null'}, END ${a.chapter}` : 'no position');
   for (const f of [...(opts.firsts ?? [])].sort((a, b) => a.series_id.localeCompare(b.series_id) || a.episode - b.episode)) {
     const at = `${f.series_id} ep ${f.episode} first position`;
     const k = key(f.series_id, f.episode);
-    if (placedAt.has(k)) { refused.push(`${at}: placed twice; one first position an episode`); continue; }
+    const refuse = (reason: string) => {
+      refused.push(`${at}: ${reason}`);
+      unplaced.push({ series_id: f.series_id, episode: f.episode, type: typeOf.get(k) ?? null, row: typeOf.has(k), stored: storedWords(stored.get(k)), asked: `${q(f.sentence)}, START ${f.start}, END ${f.end}`, reason });
+    };
+    if (placedAt.has(k)) { refuse('placed twice; one first position an episode'); continue; }
     placedAt.add(k);
     const start = chapterValue(f.start), end = chapterValue(f.end);
-    if (start === null || end === null) { refused.push(`${at}: ${start === null ? `START ${JSON.stringify(f.start)}` : `END ${JSON.stringify(f.end)}`} is not a chapter number (digits, or digits with a decimal part)`); continue; }
-    if (start > end) { refused.push(`${at}: START ${start} is above END ${end}`); continue; }
-    if (!f.sentence.trim()) { refused.push(`${at}: no sentence; a position is placed with the sentence it rests on`); continue; }
+    if (start === null || end === null) { refuse(`${start === null ? `START ${JSON.stringify(f.start)}` : `END ${JSON.stringify(f.end)}`} is not a chapter number (digits, or digits with a decimal part)`); continue; }
+    if (start > end) { refuse(`START ${start} is above END ${end}`); continue; }
+    if (!f.sentence.trim()) { refuse('no sentence; a position is placed with the sentence it rests on'); continue; }
+    if (deleted.has(k)) { refuse(`the same plan deletes the position stored here (${storedWords(stored.get(k))}); a first position is placed where none stands, and a deletion and a placement of one episode are never one plan`); continue; }
     const a = stored.get(k);
     if (a) {
-      const now = `${q(a.chapters_adapted)}, START ${a.start_chapter ?? 'null'}, END ${a.chapter}`;
+      const now = storedWords(a);
       if (a.chapters_adapted === f.sentence && a.start_chapter != null && Number(a.start_chapter) === start && Number(a.chapter) === end) standing.push(`${at}: already stands at ${now}`);
-      else refused.push(`${at}: a position is stored there (${now}); the first position is ${q(f.sentence)}, START ${start}, END ${end}. A stored position is changed, stated as changes`);
+      else refuse(`a position is stored there (${now}); the first position is ${q(f.sentence)}, START ${start}, END ${end}. A stored position is changed, stated as changes`);
       continue;
     }
     placing.push({ f, start, end });
@@ -258,9 +285,16 @@ export function planResearchedChanges(input: ResearchInput, changes: readonly Re
     if (pe.end !== prev.chapter) held.push(`A47 would move END ${prev.chapter} -> ${pe.end} on ep ${ep - 1}, against this START ${start} (tail ${q(pe.tail.slice(0, 60))}, ${pe.reason})`);
     else gates.push(`A47 ep ${ep - 1}'s END ${prev.chapter} holds against this START (${pe.reason})`);
   };
+  // the new annotations are planned before the back-jump reads them: a refused one rules nothing
+  const annotations = planNewAnnotations(input, opts.annotations ?? [], typeOf, refused, standing);
+  // THE BACK-JUMP (A41), over the movers: every placed END and every changed END
+  const movedEnds = proposed.filter((p) => p.end !== p.a.chapter).map((p) => ({ series_id: p.a.series_id, episode: p.a.episode, chapter: p.end }));
+  const placedEnds = placing.map((x) => ({ series_id: x.f.series_id, episode: x.f.episode, chapter: x.end }));
+  const jumps = backJumps(input, opts.isRearrangement ?? isRearrangementAnchor, annotations.filter((a) => !a.held.length).map((a) => a.set), movedEnds, placedEnds, deleted);
   const positions: PositionPlan[] = proposed.map((p) => {
     const { a } = p, sid = a.series_id, ep = a.episode, type = typeOf.get(key(sid, ep)) ?? null;
     const gates: string[] = [], held: string[] = [];
+    for (const j of jumps.get(key(sid, ep)) ?? []) (j.hold ? held : gates).push(j.line);
     if (p.start != null && p.start > p.end) held.push(`START ${p.start} is above END ${p.end}`);
     if (isAnchorSuppressed(sid, ep)) held.push('A44: ruled position-less; refused');
     const noncanon = anchorsOnNoncanonRows([{ series_id: sid, episode: ep, chapter: p.end, source: 'manual' }], [{ series_id: sid, number: ep, type }]);
@@ -294,9 +328,6 @@ export function planResearchedChanges(input: ResearchInput, changes: readonly Re
     }
     return { series_id: sid, episode: ep, type, changes: p.changes, gates: [...held, ...gates], held, set, expect };
   });
-  // the new annotations are planned before the back-jump reads them: a refused one rules nothing
-  const annotations = planNewAnnotations(input, opts.annotations ?? [], typeOf, refused, standing);
-  const jumps = placing.length ? backJumps(input, opts, annotations.map((a) => a.set), proposed.map((p) => ({ series_id: p.a.series_id, episode: p.a.episode, chapter: p.end })), placing.map((x) => ({ series_id: x.f.series_id, episode: x.f.episode, chapter: x.end })), deleted) : new Map<string, BackJump[]>();
   const firsts: FirstPlan[] = placing.map(({ f, start, end }) => {
     const sid = f.series_id, ep = f.episode, k = key(sid, ep);
     const row = typeOf.has(k), type = typeOf.get(k) ?? null;
@@ -304,7 +335,8 @@ export function planResearchedChanges(input: ResearchInput, changes: readonly Re
     if (!row) held.push('no episode row: a first position is placed on a row that stands (a row-less anchor is A42\'s, its row lineage G57\'s: curate it)');
     const noncanon = anchorsOnNoncanonRows([{ series_id: sid, episode: ep, chapter: end, source: 'manual' }], [{ series_id: sid, number: ep, type }]);
     if (noncanon.length) held.push(`A1: a ${noncanon[0].rowType} row carries no anchor; held`);
-    else if (row) gates.push(`A1: a ${type ?? 'untyped'} row takes a position`);
+    else if (row && type == null) held.push('an untyped row: its type decides whether it takes a position (A1); held until it is typed');
+    else if (row) gates.push(`A1: a ${type} row takes a position`);
     if (isAnchorSuppressed(sid, ep)) held.push('A44: ruled position-less; held');
     const s = sliverStart(f.sentence, start);
     if (s.start !== start) held.push(`A10 would move START ${start} -> ${s.start} (lead ${q(s.lead.slice(0, 60))}, ${s.reason})`);
@@ -326,7 +358,7 @@ export function planResearchedChanges(input: ResearchInput, changes: readonly Re
   const hash = firsts.length || deletion.positions.length || annotations.length
     ? createHash('sha256').update(JSON.stringify([researchPlanHash(positions), firsts.map((f) => f.set), deletion.hash, annotations.map((a) => a.set)])).digest('hex').slice(0, 12)
     : researchPlanHash(positions);
-  return { positions, firsts, deletions: deletion.positions, annotations, standing, refused, changes: count, hash };
+  return { positions, firsts, deletions: deletion.positions, annotations, unplaced, standing, refused, changes: count, hash };
 }
 
 /** the new annotations' plan (the header: A NEW ANNOTATION): refused by name, or standing, or planned */
@@ -343,7 +375,7 @@ function planNewAnnotations(input: ResearchInput, items: readonly NewAnnotation[
     const set = { series_id: n.series_id, episode: n.episode, kind: n.kind, chapters: n.chapters, note: n.note, origin: 'research' as const };
     const problem = annotationProblem(set);
     if (problem) { refused.push(`${at}: upsertAnnotation's gate refuses it: ${problem}`); continue; }
-    if (STANDING_ANNOTATIONS.some((e) => e.seriesId === n.series_id && e.value.some((v) => v.kind === n.kind && v.episodes.includes(n.episode)))) { refused.push(`${at}: a standing T26 ruling holds this key (lib/rulings/standing-annotations.ts, asserted by the heal on every run); the fact changes in that entry`); continue; }
+    if (standingAnnotationHolds(n.series_id, n.episode, n.kind)) { refused.push(`${at}: a standing T26 ruling holds this key (lib/rulings/standing-annotations.ts, asserted by the heal on every run); the fact changes in that entry`); continue; }
     const here = (input.annotations ?? []).filter((a) => a.series_id === n.series_id && a.episode === n.episode);
     const same = here.find((a) => a.kind === n.kind);
     if (same) {
@@ -352,49 +384,48 @@ function planNewAnnotations(input: ResearchInput, items: readonly NewAnnotation[
       continue;
     }
     const kk = key(n.series_id, n.episode);
-    out.push({ series_id: n.series_id, episode: n.episode, type: typeOf.get(kk) ?? null, row: typeOf.has(kk), stored: here.map((a) => a.kind).sort(), why: n.why, set });
+    const held = typeOf.has(kk) ? [] : ['no episode row: a fact is written on a row that stands (its row lineage is G57\'s: curate it); held'];
+    out.push({ series_id: n.series_id, episode: n.episode, type: typeOf.get(kk) ?? null, row: typeOf.has(kk), stored: here.map((a) => a.kind).sort(), why: n.why, held, set });
   }
   return out;
 }
 
-/** THE BACK-JUMP (the header): for each series a first position is placed in, its positions as the plan leaves them
- * (stored, ENDs as changed, placed, minus deleted), each read by lib/anchors.ts#isRearrangementAnchor with the stored and
- * stated marks. Answers, by position key, an `A41 …` line: a hold on a placed position that is an unruled back-jump, or
- * on the placed position that first raised the maximum a LATER position now falls below unruled (it did not before);
- * a gate line, not a hold, where a placed back-jump is ruled. No function handed in: every placed position is held */
+/** THE BACK-JUMP (the header): for each series the plan places or moves an END in, its positions as the plan leaves them
+ * (the stored ones less the rows the plan deletes, ENDs as changed, placed), each read by isRearrangementAnchor with the
+ * stored annotations and the plan's new ones. A MOVER is a placed END or a changed END. Answers, by position key, an
+ * `A41 …` line: a hold on a mover that is an unruled back-jump, or on the mover that first raised the maximum a LATER
+ * position now falls below unruled when it did not before (read on the same set, the deleted rows left out, so a
+ * carrier the plan deletes never hides a jump); a gate line, not a hold, where a mover's back-jump is ruled */
 type BackJump = { line: string; hold: boolean };
-function backJumps(input: ResearchInput, opts: ResearchOptions, planned: readonly SeriesMark[], changed: readonly { series_id: string; episode: number; chapter: number }[], placed: readonly { series_id: string; episode: number; chapter: number }[], deleted: ReadonlySet<string>): Map<string, BackJump[]> {
+type Point = { series_id: string; episode: number; chapter: number };
+function backJumps(input: ResearchInput, isRuled: typeof isRearrangementAnchor, planned: readonly SeriesMark[], moved: readonly Point[], placed: readonly Point[], deleted: ReadonlySet<string>): Map<string, BackJump[]> {
   const out = new Map<string, BackJump[]>();
   const add = (k: string, line: string, hold = true) => out.set(k, [...(out.get(k) ?? []), { line, hold }]);
-  const isRuled = opts.isRearrangement;
-  for (const sid of [...new Set(placed.map((p) => p.series_id))]) {
-    const mine = placed.filter((p) => p.series_id === sid);
-    if (!isRuled) { for (const p of mine) add(key(sid, p.episode), 'A41 back-jump unread: no check handed in (opts.isRearrangement, lib/anchors.ts#isRearrangementAnchor); held'); continue; }
+  for (const sid of [...new Set([...moved, ...placed].map((p) => p.series_id))]) {
     const marks: SeriesMark[] = [...(input.annotations ?? []), ...planned].filter((m) => m.series_id === sid);
-    const before = input.anchors.filter((a) => a.series_id === sid).map((a) => ({ episode: a.episode, chapter: Number(a.chapter) }));
-    const ends = new Map(before.map((b) => [b.episode, b.chapter]));
-    for (const ep of [...ends.keys()]) if (deleted.has(key(sid, ep))) ends.delete(ep);
-    for (const c of changed) if (c.series_id === sid) ends.set(c.episode, c.chapter);
-    for (const p of mine) ends.set(p.episode, p.chapter);
+    // the neighbor set before the plan: the stored positions, less the rows the plan deletes (both readings use it)
+    const base = input.anchors.filter((a) => a.series_id === sid && !deleted.has(key(sid, a.episode))).map((a) => ({ episode: a.episode, chapter: Number(a.chapter) }));
+    const ends = new Map(base.map((b) => [b.episode, b.chapter]));
+    for (const c of [...moved, ...placed]) if (c.series_id === sid) ends.set(c.episode, c.chapter);
     const after = [...ends].map(([episode, chapter]) => ({ episode, chapter })).sort((a, b) => a.episode - b.episode);
-    const placedEps = new Set(mine.map((p) => p.episode));
+    const movers = new Set([...moved, ...placed].filter((p) => p.series_id === sid).map((p) => p.episode));
     /** the earlier positions this one falls below; empty when it is no back-jump */
     const above = (c: { episode: number; chapter: number }, all: readonly { episode: number; chapter: number }[]) => all.filter((o) => o.episode < c.episode && o.chapter > c.chapter);
     for (const c of after) {
       const over = above(c, after);
       if (!over.length) continue;
       const ruled = isRuled(c, marks, after);
-      if (placedEps.has(c.episode)) {
+      if (movers.has(c.episode)) {
         const top = over.reduce((m, o) => (o.chapter > m.chapter ? o : m));
         add(key(sid, c.episode), ruled
           ? `A41 back-jump ruled: END ${c.chapter} below ep ${top.episode}'s END ${top.chapter}, by a rearranged or graft annotation on ep ${c.episode} naming ch ${c.chapter}`
-          : `A41 back-jump: END ${c.chapter} falls below ep ${top.episode}'s END ${top.chapter}, and no rearranged or graft annotation on ep ${c.episode} names ch ${c.chapter}, stored or stated (isRearrangementAnchor); held`, !ruled);
+          : `A41 back-jump: END ${c.chapter} falls below ep ${top.episode}'s END ${top.chapter}, and no rearranged or graft annotation on ep ${c.episode} names ch ${c.chapter}, stored or new (isRearrangementAnchor); held`, !ruled);
         continue;
       }
       if (ruled) continue;
-      const was = before.find((b) => b.episode === c.episode);
-      if (was && !deleted.has(key(sid, c.episode)) && above(was, before).length && !isRuled(was, marks, before)) continue; // an unruled back-jump before the plan: not this plan's
-      const raiser = over.find((o) => placedEps.has(o.episode));
+      const was = base.find((b) => b.episode === c.episode);
+      if (was && above(was, base).length && !isRuled(was, marks, base)) continue; // an unruled back-jump before the plan: not this plan's
+      const raiser = over.find((o) => movers.has(o.episode));
       if (raiser) add(key(sid, raiser.episode), `A41 back-jump made: this END ${raiser.chapter} puts ep ${c.episode}'s END ${c.chapter} below it, and no rearranged or graft annotation on ep ${c.episode} names ch ${c.chapter} (isRearrangementAnchor); held`);
     }
   }
@@ -407,10 +438,10 @@ export const researchPlanHash = (positions: readonly Pick<PositionPlan, 'series_
 
 /** the flags a dry run prints for its apply line; null while anything is refused or held (curate first) */
 export const researchApplyFlags = (plan: ResearchPlan): string | null =>
-  plan.refused.length || plan.positions.some((p) => p.held.length) || plan.firsts.some((f) => f.held.length) ? null : `--apply --expect-changes ${plan.changes} --expect-plan ${plan.hash}`;
+  plan.refused.length || [...plan.positions, ...plan.firsts, ...plan.annotations].some((p) => p.held.length) ? null : `--apply --expect-changes ${plan.changes} --expect-plan ${plan.hash}`;
 
-/** the reads the plan needs (the positions with their continue columns, which a deletion holds its row to; the
- * rearranged and graft annotations), through the caller's reader (lib/db.ts#selectAll in a script) and its boundary reader
+/** the reads the plan needs (the positions with their continue columns, which a deletion holds its row to; every
+ * annotation of the series), through the caller's reader (lib/db.ts#selectAll in a script) and its boundary reader
  * (lib/anchors.ts#boundsFor, which this pure file does not import: anchors.ts opens the database client) */
 export type Reader = <T>(table: string, select: string, filter: (q: any) => any) => Promise<T[]>; // eslint-disable-line @typescript-eslint/no-explicit-any
 export async function readResearchInput(read: Reader, seriesIds: readonly string[], boundsOf: (mangaAnilistId: number | null) => Promise<VolumeBound[]>): Promise<ResearchInput> {
@@ -418,7 +449,6 @@ export async function readResearchInput(read: Reader, seriesIds: readonly string
   const anchors = await read<ResearchInput['anchors'][number]>('chapter_anchors', 'series_id, episode, chapter, start_chapter, chapters_adapted, volume, source, note, continue_chapter, continue_kind, continue_note, continue_source', (x) => x.in('series_id', ids).order('series_id').order('episode'));
   const types = await read<ResearchInput['types'][number]>('episodes', 'series_id, number, type', (x) => x.in('series_id', ids).order('series_id').order('number'));
   const series = await read<{ id: string; manga_anilist_id: number | null }>('series', 'id, manga_anilist_id', (x) => x.in('id', ids).order('id'));
-  // the back-jump's legal-maker (REARRANGEMENT_KINDS, written here: this file does not import anchors.ts)
   // every annotation: the back-jump's legal-maker (isRearrangementAnchor picks its kinds) and what a new one meets
   const annotations = await read<SeriesMark>('episode_annotations', 'series_id, episode, kind, chapters, note, origin', (x) => x.in('series_id', ids).order('series_id').order('episode').order('kind'));
   const bounds = new Map<string, VolumeBound[]>();
@@ -451,30 +481,40 @@ export const casFilters = <T>(f: Filtered<T>, p: Pick<PositionPlan, 'series_id' 
 /** the apply: held to the dry run's count and hash; then the new annotations (upsertAnnotation, `upsert` in a test), the first positions (one plain
  * INSERT each, read back), the changes (one compare-and-set UPDATE a position) and the deletions (one compare-and-set
  * DELETE each), each in plan order; `review` sets asterisk_review 'pending' on the touched series where it is null.
- * Throws on any refusal, held position, mismatch, missing annotation or failed compare */
-export async function applyResearchedPlan(o: { client: AnchorClient; plan: ResearchPlan; expectChanges: number; expectPlan: string; review?: boolean; log: (s: string) => void; upsert?: (a: AnnotationRow) => Promise<void> }): Promise<{ positions: number; changes: number }> {
+ * Throws on any refusal, held entry, moved plan or failed compare; every stop names what is already written */
+export async function applyResearchedPlan(o: { client: AnchorClient; plan: ResearchPlan; expectChanges: number; expectPlan: string; review?: boolean; log: (s: string) => void; upsert?: (a: AnnotationRow, opts?: { ignoreDuplicates?: boolean }) => Promise<void> }): Promise<{ positions: number; changes: number }> {
   const { plan } = o;
-  const heldCount = plan.positions.filter((p) => p.held.length).length + plan.firsts.filter((f) => f.held.length).length;
+  const heldCount = [...plan.positions, ...plan.firsts, ...plan.annotations].filter((p) => p.held.length).length;
   if (plan.refused.length || heldCount) throw new Error(`${plan.refused.length} refused and ${heldCount} held by a gate: curate them and dry-run again. Nothing written`);
   if (plan.changes !== o.expectChanges || plan.hash !== o.expectPlan) throw new Error(`the plan is ${plan.changes} changes, ${plan.hash}; the run expected ${o.expectChanges}, ${o.expectPlan}. Dry-run again. Nothing written`);
-  // the annotations the plan was told the batch writes first: each stands, at its chapters, before anything is written
-  let written = 0;
-  // the new annotations first: each read by its key (an upsert of the kind would replace a row that appeared since the
-  // dry run), written through upsertAnnotation's gate, then read back at its chapters and note
+  // what stands written so far, said in every stop: the annotations, the positions placed, changed and deleted
+  const done = { annotations: [] as string[], placed: [] as Point[], changed: [] as Point[], deleted: [] as Point[] };
+  const eps = (ps: readonly Point[]) => [...new Set(ps.map((p) => p.series_id))].map((sid) => `${sid} ${runs(ps.filter((p) => p.series_id === sid).map((p) => p.episode))}`).join(', ');
+  const written = () => [
+    done.annotations.length ? done.annotations.map((a) => `annotation ${a} written`).join(', ') : 'no annotation written',
+    done.placed.length ? `positions placed: ${eps(done.placed)}` : 'no position placed',
+    ...(plan.positions.length ? [done.changed.length ? `positions changed: ${eps(done.changed)}` : 'no position changed'] : []),
+    done.deleted.length ? `deleted: ${eps(done.deleted)}` : 'nothing deleted',
+  ].join('; ');
+  const stop = (what: string): never => { throw new Error(`${what}. Already written: ${written()}`); };
+  // the new annotations first: each read by its key, written by an upsert that CANNOT replace (ignoreDuplicates: a row of
+  // the kind that lands between the read and the write stays as it is), then read back: the stored row must be the
+  // planned one, or the run stops
   const upsert = o.upsert ?? upsertAnnotation;
   const annotationRow = async (a: AnnotationPlan) => {
     const { data, error } = await o.client.from('episode_annotations').select('series_id, episode, kind, chapters, note').eq('series_id', a.series_id).eq('episode', a.episode).eq('kind', a.set.kind);
-    if (error) throw new Error(`${a.series_id} ep ${a.episode} ${a.set.kind}: ${error.message}; ${written} written before it`);
+    if (error) stop(`${a.series_id} ep ${a.episode} ${a.set.kind}: ${error.message}`);
     return data?.[0] ?? null;
   };
   for (const a of plan.annotations) {
     const at = `${a.series_id} ep ${a.episode} ${a.set.kind}`;
+    const planned = JSON.stringify({ chapters: a.set.chapters, note: a.set.note });
     const before = await annotationRow(a);
-    if (before) throw new Error(`${at}: a row of the kind appeared since the dry run (${JSON.stringify(before)}); the plan writes ${JSON.stringify({ chapters: a.set.chapters, note: a.set.note })}, and an upsert would replace it. Nothing written there; ${written} written before it`);
-    await upsert(a.set);
+    if (before) stop(`${at}: a row of the kind appeared since the dry run (${JSON.stringify(before)}); the plan writes ${planned}, and nothing replaces a stored fact. Nothing written there`);
+    await upsert(a.set, { ignoreDuplicates: true });
     const back = await annotationRow(a);
-    if (!back || (back.chapters ?? null) !== a.set.chapters || back.note !== a.set.note) throw new Error(`${at}: read back after the upsert, ${JSON.stringify(back)}; planned ${JSON.stringify({ chapters: a.set.chapters, note: a.set.note })}. ${written} written before it`);
-    written++;
+    if (!back || (back.chapters ?? null) !== a.set.chapters || back.note !== a.set.note) stop(`${at}: read back after the write, ${JSON.stringify(back)}; planned ${planned}. A row of the kind landed between the read and the write, or none was written: nothing written over it`);
+    done.annotations.push(`${a.set.kind}{${a.set.chapters ?? ''}} on ${a.series_id} ep ${a.episode}`);
     o.log(`  annotated ${at}: ${q(a.set.chapters)}`);
   }
   const cols = 'series_id, episode, chapters_adapted, start_chapter, chapter, volume, source, note';
@@ -483,45 +523,62 @@ export async function applyResearchedPlan(o: { client: AnchorClient; plan: Resea
     const { error } = await o.client.from('chapter_anchors').insert(f.set).select('series_id, episode');
     if (error) {
       const { data: now } = await o.client.from('chapter_anchors').select(cols).eq('series_id', f.series_id).eq('episode', f.episode);
-      throw new Error(`${at}: the INSERT was refused (${error.message}). Planned ${JSON.stringify(f.set)}; stored now ${JSON.stringify(now?.[0] ?? null)}. Nothing written there; ${written} positions written before it`);
+      stop(`${at}: the INSERT was refused (${error.message}). Planned ${JSON.stringify(f.set)}; stored now ${JSON.stringify(now?.[0] ?? null)}. Nothing written there`);
     }
     let read = o.client.from('chapter_anchors').select(cols);
     for (const [c, v] of Object.entries(f.set)) read = v === null ? read.is(c, null) : read.eq(c, v);
     const { data: back, error: readError } = await read;
-    if (readError || !back || back.length !== 1) throw new Error(`${at}: read back after the INSERT, ${back?.length ?? 0} rows hold the planned columns ${JSON.stringify(f.set)}${readError ? ` (${readError.message})` : ''}; one expected. ${written} positions written before it`);
-    written++;
+    done.placed.push({ series_id: f.series_id, episode: f.episode, chapter: f.set.chapter }); // the INSERT landed, whatever the read finds
+    if (readError || !back || back.length !== 1) stop(`${at}: read back after the INSERT, ${back?.length ?? 0} rows hold the planned columns ${JSON.stringify(f.set)}${readError ? ` (${readError.message})` : ''}; one expected`);
     o.log(`  placed ${at}: first position ${q(f.set.chapters_adapted)}, START ${f.set.start_chapter}, END ${f.set.chapter}`);
   }
   for (const p of plan.positions) {
     const { data, error } = await casFilters(o.client.from('chapter_anchors').update(p.set), p).select('series_id, episode');
-    if (error) throw new Error(`${p.series_id} ep ${p.episode}: ${error.message}; ${written} positions written before it`);
+    if (error) stop(`${p.series_id} ep ${p.episode}: ${error.message}`);
     if (!data || data.length !== 1) {
       const changed = Object.keys(p.expect).join(', ');
       const { data: now } = await o.client.from('chapter_anchors').select(changed).eq('series_id', p.series_id).eq('episode', p.episode);
-      throw new Error(`${p.series_id} ep ${p.episode}: the row is not what the plan read. Planned against ${JSON.stringify(p.expect)}; stored now ${JSON.stringify(now?.[0] ?? null)}. Nothing written there; ${written} positions written before it`);
+      stop(`${p.series_id} ep ${p.episode}: the row is not what the plan read. Planned against ${JSON.stringify(p.expect)}; stored now ${JSON.stringify(now?.[0] ?? null)}. Nothing written there`);
     }
-    written++;
+    done.changed.push({ series_id: p.series_id, episode: p.episode, chapter: Number(p.set.chapter) });
     o.log(`  wrote ${p.series_id} ep ${p.episode}: ${p.changes.map((c) => c.field).join(', ')}`);
   }
-  if (plan.deletions.length) {
-    try {
-      written += await applyAnchorDeletions({ client: o.client, plan: { positions: plan.deletions, standing: [], refused: [], hash: '' }, log: o.log });
-    } catch (e) {
-      throw new Error(`${(e as Error).message}; after ${written} positions placed or written`, { cause: e });
-    }
+  // the deletions LAST, each a compare-and-set DELETE held to every column as read (planAnchorDeletions's expect)
+  for (const d of plan.deletions) {
+    const { data, error } = await casFilters(o.client.from('chapter_anchors').delete(), d).select('series_id, episode');
+    if (error) stop(`${d.series_id} ep ${d.episode} delete: ${error.message}`);
+    if (!data || data.length !== 1) stop(`${d.series_id} ep ${d.episode} delete: the row is not what the plan read (planned against ${JSON.stringify(d.expect)}). Nothing deleted there`);
+    done.deleted.push({ series_id: d.series_id, episode: d.episode, chapter: Number(d.expect.chapter) });
+    o.log(`  deleted ${d.series_id} ep ${d.episode} (${d.type})`);
   }
   if (o.review && (plan.positions.length || plan.firsts.length || plan.deletions.length || plan.annotations.length)) {
     const ids = [...new Set([...plan.positions, ...plan.firsts, ...plan.deletions, ...plan.annotations].map((p) => p.series_id))];
     const { error } = await o.client.from('series').update({ asterisk_review: 'pending' }).in('id', ids).is('asterisk_review', null).select('id');
-    if (error) throw new Error(`asterisk_review: ${error.message}`);
+    if (error) stop(`asterisk_review: ${error.message}`);
   }
-  return { positions: written, changes: plan.changes };
+  return { positions: done.annotations.length + done.placed.length + done.changed.length + done.deleted.length, changes: plan.changes };
 }
+
+/** episodes as runs: [1, 2, 3, 5] → '1-3, 5' */
+const runs = (episodes: readonly number[]): string => {
+  const out: string[] = [];
+  const sorted = [...episodes].sort((a, b) => a - b);
+  for (let i = 0; i < sorted.length; i++) {
+    let j = i;
+    while (j + 1 < sorted.length && sorted[j + 1] === sorted[j] + 1) j++;
+    out.push(i === j ? `${sorted[i]}` : `${sorted[i]}-${sorted[j]}`);
+    i = j;
+  }
+  return out.join(', ');
+};
 
 // ---- THE MAP (the header): a batch map's entries for first positions, deletions and new annotations, and the dry run's
 // lines, one a row, stored first (apply-batch's recap baseline), the series named on each
 type EntryBase = { series: string; episode: number; why: string; confidence?: 'high' | 'medium' };
-/** a position for an episode that holds none; `source` the verdict file or note its values rest on */
+/** a position for an episode that holds none. Its sentence, START and END are TYPED in the map, and `source` names the
+ * verdict file or note they rest on: changesOf's checks (a held file refused, a list that is not settled refused, the
+ * value read from the file, never retyped) do not read it, so the session's read of the dry run, against that source,
+ * is the check that the typed values are the source's */
 export type FirstPositionEntry = EntryBase & { kind: 'first_position'; sentence: string; start: string; end: string; source: string };
 /** A6's deletion of a position A1 forbids, held to the sentence, START and END the ruling read */
 export type DeletePositionEntry = EntryBase & { kind: 'delete_position'; sentence: string | null; start: string | null; end: string; source?: string };
@@ -544,15 +601,21 @@ export function positionItemsOf(entries: readonly PositionMapEntry[]): Required<
 }
 
 const storedType = (row: boolean, type: string | null) => (row ? (type ?? 'untyped') : 'no row');
-/** `series ep N — stored: {type}, no position → proposed: "<sentence>", START a, END b, vol v (derived)`, its gates, its why */
+/** each first position, the recap baseline's one line, stored first, then its gates and why:
+ * `series ep N — stored: {type}, no position → proposed: "<sentence>", START a, END b, vol v (derived)`, or `→ held: <why>`
+ * where a gate holds it; each refused one `series ep N — stored: {type}, <stored> → refused: <why>` */
 export function firstPositionLines(plan: ResearchPlan): string[] {
   const out: string[] = [];
-  for (const f of plan.firsts) {
-    const vol = f.set.volume != null ? `vol ${f.set.volume} (derived)` : 'vol · (no boundary row for the END)';
-    out.push(`  ${f.series_id} ep ${f.episode} — stored: ${storedType(f.row, f.type)}, no position → proposed: ${q(f.set.chapters_adapted)}, START ${f.set.start_chapter}, END ${f.set.chapter}, ${vol}`);
-    for (const g of f.gates) out.push(`    gate: ${g}`);
-    out.push(`    why: ${f.why}`);
-  }
+  const lines = [
+    ...plan.firsts.map((f) => ({ ep: f.episode, sid: f.series_id, rows: ((): string[] => {
+      const vol = f.set.volume != null ? `vol ${f.set.volume} (derived)` : 'vol · (no boundary row for the END)';
+      const asked = `${q(f.set.chapters_adapted)}, START ${f.set.start_chapter}, END ${f.set.chapter}, ${vol}`;
+      const head = `  ${f.series_id} ep ${f.episode} — stored: ${storedType(f.row, f.type)}, no position → ${f.held.length ? `held: ${f.held.join('; ')} (would place ${asked})` : `proposed: ${asked}`}`;
+      return [head, ...f.gates.filter((g) => !f.held.includes(g)).map((g) => `    gate: ${g}`), `    why: ${f.why}`];
+    })() })),
+    ...plan.unplaced.map((u) => ({ ep: u.episode, sid: u.series_id, rows: [`  ${u.series_id} ep ${u.episode} — stored: ${storedType(u.row, u.type)}, ${u.stored} → refused: ${u.reason} (asked ${u.asked})`] })),
+  ].sort((a, b) => a.sid.localeCompare(b.sid) || a.ep - b.ep);
+  for (const l of lines) out.push(...l.rows);
   return out;
 }
 /** `series ep N — stored: {type}, "<sentence>", START a, END b[, continue c] → proposed: no position (A1)`, what goes with it, its why */
@@ -566,24 +629,29 @@ export function deletionLines(plan: ResearchPlan): string[] {
   }
   return out;
 }
-/** `series ep N — stored: {type}[, annotations: kinds] → proposed: + {kind} {chapters}: "<note>"`, its why */
+/** `series ep N — stored: {type}[, annotations: kinds] → proposed: + {kind} {chapters}: "<note>"` (`→ held: <why>` where
+ * held), its why */
 export function annotationLines(plan: ResearchPlan): string[] {
   const out: string[] = [];
   for (const a of plan.annotations) {
-    out.push(`  ${a.series_id} ep ${a.episode} — stored: ${storedType(a.row, a.type)}${a.stored.length ? `, annotations: ${a.stored.join(', ')}` : ''} → proposed: + ${a.set.kind}${a.set.chapters != null ? ` ${a.set.chapters}` : ''}: ${JSON.stringify(a.set.note)}`);
+    const fact = `+ ${a.set.kind}${a.set.chapters != null ? ` ${a.set.chapters}` : ''}: ${JSON.stringify(a.set.note)}`;
+    out.push(`  ${a.series_id} ep ${a.episode} — stored: ${storedType(a.row, a.type)}${a.stored.length ? `, annotations: ${a.stored.join(', ')}` : ''} → ${a.held.length ? `held: ${a.held.join('; ')} (would write ${fact})` : `proposed: ${fact}`}`);
     out.push(`    why: ${a.why}`);
   }
   return out;
 }
-/** the season as the apply leaves it, for each series a first position is placed in: every episode from the plan's
- * first to its last in that series, stored and planned rows together, an episode with no position said so */
+/** the season, for each series a first position is placed in: every episode from the plan's first to its last in that
+ * series, stored and planned rows together, an episode with no position said so. Headed "after the apply" only for a plan
+ * that can apply (researchApplyFlags); otherwise "as it would stand if the held entries were curated", each held row
+ * tagged with its hold and each refused first position shown as stored, with its refusal */
 export function seasonLines(input: ResearchInput, plan: ResearchPlan): string[] {
   const out: string[] = [];
   const typeOf = new Map(input.types.map((t) => [key(t.series_id, t.number), t.type]));
+  const applies = researchApplyFlags(plan) != null;
   for (const sid of [...new Set(plan.firsts.map((f) => f.series_id))].sort()) {
-    const eps = [...plan.firsts, ...plan.positions, ...plan.deletions, ...plan.annotations].filter((x) => x.series_id === sid).map((x) => x.episode);
+    const eps = [...plan.firsts, ...plan.positions, ...plan.deletions, ...plan.annotations, ...plan.unplaced].filter((x) => x.series_id === sid).map((x) => x.episode);
     const lo = Math.min(...eps), hi = Math.max(...eps);
-    out.push(`  ${sid} after the apply, eps ${lo}-${hi} (stored and planned together):`);
+    out.push(`  ${sid} ${applies ? 'after the apply' : 'as it would stand if the held entries were curated'}, eps ${lo}-${hi} (stored and planned together):`);
     for (let ep = lo; ep <= hi; ep++) {
       const k = key(sid, ep);
       const type = storedType(typeOf.has(k), typeOf.get(k) ?? null);
@@ -591,10 +659,13 @@ export function seasonLines(input: ResearchInput, plan: ResearchPlan): string[] 
       const p = plan.positions.find((x) => x.series_id === sid && x.episode === ep);
       const a = input.anchors.find((x) => x.series_id === sid && x.episode === ep);
       const gone = plan.deletions.some((x) => x.series_id === sid && x.episode === ep);
-      const at = f ? { v: f.set, tag: 'placed' } : p ? { v: p.set, tag: 'changed' } : a && !gone ? { v: a as unknown as Record<string, unknown>, tag: 'stored' } : null;
+      const no = plan.unplaced.find((x) => x.series_id === sid && x.episode === ep);
+      const tag = (held: string[], ok: string) => (held.length ? `held: ${held.join('; ')}` : ok);
+      const at = f ? { v: f.set, tag: tag(f.held, 'placed') } : p ? { v: p.set, tag: tag(p.held, 'changed') } : a && !gone ? { v: a as unknown as Record<string, unknown>, tag: 'stored' } : null;
+      const refusal = no ? `; first position refused: ${no.reason}` : '';
       out.push(at
-        ? `    ep ${ep}  ${type}  ${q(at.v.chapters_adapted)}  START ${at.v.start_chapter ?? '·'}  END ${at.v.chapter}  vol ${at.v.volume ?? '·'}  (${at.tag})`
-        : `    ep ${ep}  ${type}  no position${gone ? ' (deleted)' : ''}`);
+        ? `    ep ${ep}  ${type}  ${q(at.v.chapters_adapted)}  START ${at.v.start_chapter ?? '·'}  END ${at.v.chapter}  vol ${at.v.volume ?? '·'}  (${at.tag}${refusal})`
+        : `    ep ${ep}  ${type}  no position${gone ? ' (deleted)' : no ? ` (first position refused: ${no.reason})` : ''}`);
     }
   }
   return out;

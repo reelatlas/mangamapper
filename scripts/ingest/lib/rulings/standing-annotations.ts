@@ -24,6 +24,14 @@ export type StandingAnnotation = {
 
 const span = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
 
+/** a standing ruling's key, as a writer reads it (series, and each value's kind and episodes) */
+export type StandingKey = { seriesId: string; value: readonly { episodes: readonly number[]; kind: string }[] };
+/** true when a standing T26 ruling holds the key (series, episode, kind): the heal asserts that entry on every run, so the
+ * fact changes in the entry, never through a writer. One test for every writer that meets the map (the research writer's
+ * new annotations, research-corrections.ts's retirements); `entries` is the map below unless a test hands another */
+export const standingAnnotationHolds = (seriesId: string, episode: number, kind: string, entries: readonly StandingKey[] = ENTRIES): boolean =>
+  entries.some((e) => e.seriesId === seriesId && e.value.some((v) => v.kind === kind && v.episodes.includes(episode)));
+
 export const ENTRIES: RulingEntry<StandingAnnotation[]>[] = [
   {
     seriesId: 'black-clover',

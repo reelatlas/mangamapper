@@ -24,7 +24,7 @@ import { applyAnchorDeletions, applyNoteAppends, planAnchorDeletions, planNoteAp
 import { applyAnnotationCorrections, planAnnotationCorrections, type AnnotationClient, type AnnotationCorrection, type CorrectionPlan, type StoredAnnotation } from './annotation-research-write';
 import type { AnnotationKind } from './annotations';
 import { isAnnotationRetired } from './rulings/retired-annotations';
-import { ENTRIES as STANDING } from './rulings/standing-annotations';
+import { ENTRIES as STANDING, standingAnnotationHolds } from './rulings/standing-annotations';
 
 // ---- a batch's map of corrections: one item an answer
 type ItemBase = { item: string; series: string; episode: number; source: string; why: string };
@@ -87,7 +87,7 @@ export function planCorrections(input: CorrectionInput, items: CorrectionItems):
     if (seen.has(at)) { refused.push(`${at}: retired twice`); continue; }
     seen.add(at);
     if (items.corrections.some((c) => c.series_id === r.series_id && c.episode === r.episode && c.kind === r.kind)) { refused.push(`${at}: both corrected and retired; one answer a row`); continue; }
-    if (input.standing.some((e) => e.seriesId === r.series_id && e.value.some((v) => v.kind === r.kind && v.episodes.includes(r.episode)))) { refused.push(`${at}: a standing T26 ruling holds the kind; update that entry, never retire it (apply-batch's A45 trap)`); continue; }
+    if (standingAnnotationHolds(r.series_id, r.episode, r.kind, input.standing)) { refused.push(`${at}: a standing T26 ruling holds the kind; update that entry, never retire it (apply-batch's A45 trap)`); continue; }
     const row = input.annotations.find((a) => a.series_id === r.series_id && a.episode === r.episode && a.kind === r.kind);
     if (!row) { standing.push(`${at}: no row stands; nothing to retire`); continue; }
     retirements.push({ ...r, row });
