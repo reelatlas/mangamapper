@@ -15,6 +15,9 @@ import {
   JOIN_KEYS,
   LANGUAGES,
   LOOK_AGAIN_DAYS,
+  MARK_MAX,
+  MARK_MIN,
+  NEVER_A_DOOR,
   READ_FROM_KINDS,
   STAGING_TABLES,
   STANDINGS,
@@ -42,8 +45,10 @@ export const addDays = (day: string, n: number): string => {
 };
 
 export const isClosed = (standing: Standing): boolean => CLOSED_STANDINGS.includes(standing);
-/** a closed door's day to look again: its own, or LOOK_AGAIN_DAYS after its standing was read; null for an open site */
-export const lookAgainOn = (site: ReadFromSite): string | null => (isClosed(site.standing) ? site.lookAgainOn ?? addDays(site.standingReadOn, LOOK_AGAIN_DAYS) : null);
+/** a closed door's day to look again: its own, or LOOK_AGAIN_DAYS after its standing was read; null for an open site
+ * and for a kind that is never a door (my viewing) */
+export const lookAgainOn = (site: ReadFromSite): string | null =>
+  isClosed(site.standing) && !NEVER_A_DOOR.includes(site.kind) ? site.lookAgainOn ?? addDays(site.standingReadOn, LOOK_AGAIN_DAYS) : null;
 
 export type SiteMatch = {
   site: ReadFromSite;
@@ -51,18 +56,18 @@ export type SiteMatch = {
   host: string;
   /** the address is the Internet Archive's copy of the page */
   archived: boolean;
-  by: 'prefix' | 'host' | 'suffix';
+  by: 'prefix' | 'host' | 'www' | 'suffix';
 };
 
-const ARCHIVE_COPY = /^https?:\/\/web\.archive\.org\/web\/[^/]+\/(.+)$/i;
-/** host (no port, lower case) and path of a URL, a bare host, or a host with a path; null for free text */
-function parse(urlOrHost: string): { host: string; path: string } | null {
-  const t = urlOrHost.trim();
-  const m = /^(?:[a-z][a-z0-9+.-]*:)?\/\/([^/?#\s]+)([^?#\s]*)/i.exec(t) ?? /^([a-z0-9-]+(?:\.[a-z0-9-]+)+(?::\d+)?)(\/[^?#\s]*)?$/i.exec(t);
+const HOST_OK = /^[a-z0-9-]+(\.[a-z0-9-]+)+$/;
+/** an address as host (lower case; no user, port, trailing dot) and path, the path both as written and lower-cased.
+ * Takes a URL with any scheme, a leading `//`, or none, with or without a query or a fragment; null for free text */
+function parse(urlOrHost: string): { host: string; path: string; rawPath: string } | null {
+  const m = /^(?:[a-z][a-z0-9+.-]*:)?(?:\/\/)?([^/?#\s]+)([^?#\s]*)/i.exec(urlOrHost.trim());
   if (!m) return null;
-  const host = m[1].toLowerCase().replace(/^[^@]*@/, '').replace(/:\d+$/, '').replace(/\.$/, '');
-  if (!/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(host)) return null;
-  return { host, path: (m[2] ?? '').toLowerCase() };
+  const host = m[1].toLowerCase().replace(/^.*@/, '').replace(/:\d*$/, '').replace(/\*+$/, '').replace(/\.+$/, '');
+  if (!HOST_OK.test(host)) return null;
+  return { host, path: m[2].toLowerCase(), rawPath: m[2] };
 }
 
 const BY_HOST = new Map<string, ReadFromSite>();
@@ -76,23 +81,28 @@ for (const s of SITES) {
 SUFFIXES.sort((a, b) => b[0].length - a[0].length);
 PREFIXES.sort((a, b) => b[0].length - a[0].length);
 
-/** the record a URL or a host is read from: a record's path on a shared host first (longest), then the exact host,
- * then the longest host suffix; null when no record names it. The Internet Archive's copy of a page
- * (web.archive.org/web/<stamp>/<url>) is the inner page's site with `archived: true` (null when no record names that
- * site); any other web.archive.org address is the Wayback Machine's own record */
+const WAYBACK = 'web.archive.org';
+/** the record a URL or a host is read from. The address is normalized first (parse); then a record's path on a shared
+ * host (longest first), the exact host, the host with `www.` added or taken off, the longest host suffix; null when
+ * no record names it. The Internet Archive's copy of a page (web.archive.org/web/<stamp>/<url>, the stamp optional,
+ * the wrapper in any of the forms parse takes) is the inner page's site with `archived: true` (null when no record
+ * names that site); any other web.archive.org address is the Wayback Machine's own record */
 export function siteOf(urlOrHost: string): SiteMatch | null {
-  const copy = ARCHIVE_COPY.exec(urlOrHost.trim());
-  if (copy) {
-    const inner = /^[a-z][a-z0-9+.-]*:\/\//i.test(copy[1]) ? copy[1] : `http://${copy[1]}`;
-    const m = siteOf(inner);
-    return m ? { ...m, archived: true } : null;
-  }
   const p = parse(urlOrHost);
   if (!p) return null;
+  if (p.host === WAYBACK) {
+    const web = /^\/web\/(?:\d+[a-z_]*\*?\/)?(.+)$/i.exec(p.rawPath);
+    if (web) {
+      const m = siteOf(web[1]);
+      return m ? { ...m, archived: true } : null;
+    }
+  }
   const at = p.host + p.path;
   for (const [prefix, site] of PREFIXES) if (at === prefix || at.startsWith(prefix + '/')) return { site, host: p.host, archived: false, by: 'prefix' };
   const exact = BY_HOST.get(p.host);
   if (exact) return { site: exact, host: p.host, archived: false, by: 'host' };
+  const folded = BY_HOST.get(p.host.startsWith('www.') ? p.host.slice(4) : `www.${p.host}`);
+  if (folded) return { site: folded, host: p.host, archived: false, by: 'www' };
   for (const [suffix, site] of SUFFIXES) if (p.host.endsWith(suffix)) return { site, host: p.host, archived: false, by: 'suffix' };
   return null;
 }
@@ -105,9 +115,12 @@ export const toolHosts = (sites: ReadFromSite[] = SITES): string[] =>
   sites.filter((s) => s.standing === 'read through the shared tool only').flatMap((s) => s.hosts).sort();
 
 /** the closed doors, by the day each is looked at again, earliest first */
+/** the closed doors whose look-again day is `today` or earlier (a day the caller hands in: no clock is read) */
+export const dueToLookAgain = (today: string, sites: ReadFromSite[] = SITES) => closedDoors(sites).filter((d) => d.lookAgainOn <= today);
+
 export const closedDoors = (sites: ReadFromSite[] = SITES): { site: ReadFromSite; lookAgainOn: string }[] =>
   sites
-    .filter((s) => isClosed(s.standing))
+    .filter((s) => lookAgainOn(s) !== null)
     .map((site) => ({ site, lookAgainOn: lookAgainOn(site)! }))
     .sort((a, b) => a.lookAgainOn.localeCompare(b.lookAgainOn) || a.site.id.localeCompare(b.site.id));
 
@@ -116,11 +129,15 @@ const HOST = /^[a-z0-9-]+(\.[a-z0-9-]+)+$/;
 const RULED_BY = /^(call \d+|RM\d+ call \d+|S\d+|Sean, unnumbered)$/;
 const has = <T extends string>(list: readonly T[], v: unknown): v is T => typeof v === 'string' && (list as readonly string[]).includes(v);
 
+const count = (text: string, mark: string) => text.split(mark).length - 1;
+
 /** the register's own check: every id unique and kebab-case, no host, suffix or path in two records, every closed list
- * respected, every day a real day, a closed door's look-again day after its reading, and (given `exists`) every home's
- * path on disk. Returns the errors; an empty list is a pass */
-export function checkSites(sites: ReadFromSite[] = SITES, opts: { exists?: (path: string) => boolean } = {}): string[] {
+ * respected and every standing word in use, every day a real day, a closed door's look-again day after its reading,
+ * every home's mark 10 to 60 characters and (given `read`, a file's text or null) found exactly once in its file.
+ * A look-again day already past is not an error: the doc lists it as due. Returns the errors; an empty list is a pass */
+export function checkSites(sites: ReadFromSite[] = SITES, opts: { read?: (path: string) => string | null } = {}): string[] {
   const errors: string[] = [];
+  for (const st of STANDINGS) if (!sites.some((s) => s.standing === st)) errors.push(`standing '${st}' is used by no record: take it out of STANDING_MEANS`);
   const seenKind = new Set<string>();
   for (const k of READ_FROM_KINDS) {
     if (seenKind.has(k)) errors.push(`kind '${k}' is listed twice in READ_FROM_KINDS (delete the shim in read-from/types.ts)`);
@@ -163,7 +180,7 @@ export function checkSites(sites: ReadFromSite[] = SITES, opts: { exists?: (path
     if (!isDay(s.standingReadOn)) errors.push(`${id}: standingReadOn '${s.standingReadOn}' is not a day`);
     if (s.lookAgainOn !== undefined) {
       if (!isDay(s.lookAgainOn)) errors.push(`${id}: lookAgainOn '${s.lookAgainOn}' is not a day`);
-      else if (!isClosed(s.standing)) errors.push(`${id}: lookAgainOn on an open standing ('${s.standing}')`);
+      else if (lookAgainOn({ ...s, lookAgainOn: undefined }) === null) errors.push(`${id}: lookAgainOn on a site that is no closed door ('${s.standing}', ${s.kind})`);
       else if (s.lookAgainOn <= s.standingReadOn) errors.push(`${id}: lookAgainOn is not after standingReadOn`);
     }
     if (s.confidenceCap !== null && !has(CONFIDENCE_CAPS, s.confidenceCap)) errors.push(`${id}: confidenceCap '${s.confidenceCap}' is not high, medium or null`);
@@ -177,9 +194,20 @@ export function checkSites(sites: ReadFromSite[] = SITES, opts: { exists?: (path
     if (s.cited && (!Number.isInteger(s.cited.entries) || s.cited.entries < 1)) errors.push(`${id}: cited.entries is not a positive whole number`);
     if (!s.homes?.length) errors.push(`${id}: no home`);
     for (const h of s.homes ?? []) {
-      if (!h.path || h.path.startsWith('/') || h.path.includes('..')) errors.push(`${id}: home '${h.path}' is not a path from the repo's root`);
-      else if (opts.exists && !opts.exists(h.path)) errors.push(`${id}: home '${h.path}' does not exist`);
-      if (h.lines !== undefined && !/^\d+(-\d+)?(, \d+(-\d+)?)*$/.test(h.lines)) errors.push(`${id}: home ${h.path} lines '${h.lines}' is not "N", "N-M" or a list of them`);
+      if (!h.path || h.path.startsWith('/') || h.path.includes('..')) {
+        errors.push(`${id}: home '${h.path}' is not a path from the repo's root`);
+        continue;
+      }
+      if (typeof h.mark !== 'string' || h.mark.length < MARK_MIN || h.mark.length > MARK_MAX || /\n/.test(h.mark))
+        errors.push(`${id}: home ${h.path} mark '${h.mark}' is not one line of ${MARK_MIN} to ${MARK_MAX} characters`);
+      else if (opts.read) {
+        const text = opts.read(h.path);
+        if (text === null) errors.push(`${id}: home '${h.path}' does not exist`);
+        else {
+          const n = count(text, h.mark);
+          if (n !== 1) errors.push(`${id}: home ${h.path} mark '${h.mark}' is found ${n} times, not once`);
+        }
+      }
     }
   }
   return errors;

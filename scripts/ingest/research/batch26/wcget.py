@@ -41,13 +41,17 @@ HOSTS_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."
 
 
 def tool_hosts():
-    """The register's hosts for this tool; none (every host refused) when the file is missing or unreadable."""
+    """The register's hosts for this tool. None (every host refused) when the file is missing or unreadable, or when its
+    `hosts` is anything but a list of strings (null, a number, a mapping, a list holding anything else)."""
     try:
         with open(HOSTS_FILE, encoding="utf-8") as f:
-            hosts = json.load(f).get("hosts", [])
-        return tuple(h for h in hosts if isinstance(h, str))
-    except (OSError, ValueError, AttributeError):
+            data = json.load(f)
+    except (OSError, ValueError):
         return ()
+    hosts = data.get("hosts") if isinstance(data, dict) else None
+    if not isinstance(hosts, list) or not all(isinstance(h, str) for h in hosts):
+        return ()
+    return tuple(hosts)
 
 
 HOSTS = tool_hosts()
@@ -151,7 +155,7 @@ def get(url, listname, kind):
     path = "/" + url.split("/", 3)[3] if url.count("/") >= 3 else "/"
     if host not in HOSTS:
         if not HOSTS:
-            die(2, f"REFUSED by the tool: no host list at {HOSTS_FILE} (run npm run ledger:docs), so every host is refused.")
+            die(2, f"REFUSED by the tool: no list of hosts in {HOSTS_FILE} (run npm run ledger:docs), so every host is refused.")
         die(2, f"REFUSED by the tool: {host} is not one of {HOSTS} (docs/read-from.md). A new image host is reported to the session, not fetched.")
     stop = os.path.join(LOCKDIR, f"stop-{host}")
     if os.path.exists(stop):

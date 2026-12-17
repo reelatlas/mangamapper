@@ -56,9 +56,9 @@ run('one-hop-check', ['scripts/restructure/one-hop-check.ts']);
 }
 
 // 6. generated docs not stale
-for (const [label, script, out] of [['rules.md', 'scripts/restructure/gen-docs.ts', 'docs/rules.md'], ['rulings.md', 'scripts/restructure/gen-rulings.ts', 'docs/rulings.md'], ['labels.md', 'scripts/restructure/gen-labels.ts', 'docs/labels.md'], ['read-from.md', 'scripts/restructure/gen-read-from.ts', 'docs/read-from.md']] as const) {
+for (const [label, script, out] of [['rules.md', 'scripts/restructure/gen-docs.ts', 'docs/rules.md'], ['rulings.md', 'scripts/restructure/gen-rulings.ts', 'docs/rulings.md'], ['labels.md', 'scripts/restructure/gen-labels.ts', 'docs/labels.md'], ['read-from.md', 'scripts/restructure/gen-read-from.ts --keep-day', 'docs/read-from.md']] as const) {
   const before = readFileSync(join(ROOT, out), 'utf8');
-  const r = spawnSync('npx', ['tsx', script], { cwd: ROOT, encoding: 'utf8' });
+  const r = spawnSync('npx', ['tsx', ...script.split(' ')], { cwd: ROOT, encoding: 'utf8' }); // a script's own flags after its path
   const after = readFileSync(join(ROOT, out), 'utf8');
   const stale = before !== after;
   console.log(`  ${stale || r.status !== 0 ? 'FAIL' : 'ok  '} generated ${label}: ${stale ? 'was STALE — regenerated; commit it' : 'current'}${r.status !== 0 ? ' (generator failed)' : ''}`);

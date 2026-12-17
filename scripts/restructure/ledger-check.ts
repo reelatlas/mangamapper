@@ -13,7 +13,7 @@ import { join } from 'node:path';
 import { ALL_RULES, FAMILIES, isRuleId, rule } from '../ingest/lib/ledger';
 import type { Rule } from '../ingest/lib/ledger';
 import { SITES, checkSites } from '../ingest/lib/read-from';
-import { READ_FROM_DOC, TOOL_HOSTS_JSON, renderReadFromDoc, renderToolHosts } from './read-from-doc';
+import { AS_OF, READ_FROM_DOC, TOOL_HOSTS_JSON, renderReadFromDoc, renderToolHosts } from './read-from-doc';
 
 const ROOT = process.cwd();
 const errors: string[] = [];
@@ -137,14 +137,16 @@ function checkRetiredPhrases() {
   }
 }
 
-// RM96 — the Read-from register: its records pass their own check (ids, hosts, closed lists, homes on disk), and
-// its two generated files (docs/read-from.md, tool-hosts.json) are what the records render today.
+// RM96 — the Read-from register: its records pass their own check (ids, hosts, closed lists, every home's mark found
+// once in its file), and its two generated files (docs/read-from.md, tool-hosts.json) are what the records render
+// today. The page is rendered for the day it says it was written for, so a new day alone never fails this check.
 function checkReadFrom() {
-  for (const e of checkSites(SITES, { exists: (p) => existsSync(join(ROOT, p)) })) errors.push(`read-from: ${e}`);
-  for (const [file, text] of [[READ_FROM_DOC, renderReadFromDoc()], [TOOL_HOSTS_JSON, renderToolHosts()]] as const) {
-    const full = join(ROOT, file);
-    if (!existsSync(full) || readFileSync(full, 'utf8') !== text) errors.push(`read-from: ${file} is behind the records — run npm run ledger:docs`);
-  }
+  const read = (p: string) => (existsSync(join(ROOT, p)) ? readFileSync(join(ROOT, p), 'utf8') : null);
+  for (const e of checkSites(SITES, { read })) errors.push(`read-from: ${e}`);
+  const doc = read(READ_FROM_DOC);
+  const day = doc ? AS_OF.exec(doc)?.[1] : undefined;
+  if (!doc || !day || doc !== renderReadFromDoc(day)) errors.push(`read-from: ${READ_FROM_DOC} is behind the records — run npm run ledger:docs`);
+  if (read(TOOL_HOSTS_JSON) !== renderToolHosts()) errors.push(`read-from: ${TOOL_HOSTS_JSON} is behind the records — run npm run ledger:docs`);
 }
 
 function main() {

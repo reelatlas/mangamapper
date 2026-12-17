@@ -664,3 +664,11 @@ Tidied: 2026-12-16 at c478d348, since the last (fixed 36, for Sean 4, logged 2; 
 - What I do now: a host's standing met in a verdict goes into its record in `scripts/ingest/lib/read-from/`, not only into the verdict; a record's change is followed by `npm run ledger:docs` and, at merge, the bundles' rebuild.
 
 **Promoted:** `docs/architecture.md` ▸ "The Read-from register" (the register is a standing's home; held by `ledger-check`; its files are in the lib hash); the AFG record's notes in `scripts/ingest/lib/read-from/sites-pipeline.ts` (rendered in `docs/read-from.md`); kit: nothing, a fact of this repo's homes.
+
+### 2026-12-17: The register's homes cited line numbers, and 48 of 81 records pointed at other text by the same commit
+
+- RM96's first build cited each fact's home as a path and its lines. Adding one pointer line to PROTOCOL.md and research-agent.md in the same commit moved every line below it, so the blind read found 48 of 81 records citing other words than they meant; and the lines were taken from LIST.md, written against an older tree.
+- A home is now a path and a `mark`, a run of 10 to 60 characters found exactly once in its file; `checkSites` fails when a mark is gone or found twice, so a moved line moves with its words and a rewritten one fails the gate.
+- The same read found records more open than their files (an archived Fandom page, MyAnimeList's pages, GitHub's pages, a whole blog platform by suffix) and two more closed (Moegirl, TheTVDB): a record is held to the latest dated reading of that host, and where two files disagree on a door the narrower one stands until I rule.
+
+**Promoted:** `scripts/ingest/lib/read-from/types.ts` ▸ `Home` (the mark) and `STANDING_MEANS` (each standing's meaning); `scripts/ingest/lib/read-from/index.ts` ▸ `checkSites` (the mark found once); kit: nothing, a fact of this repo's register.

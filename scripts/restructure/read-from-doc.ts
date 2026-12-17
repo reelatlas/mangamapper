@@ -2,8 +2,11 @@
 // text, it writes nothing. gen-read-from.ts writes the two files; ledger-check compares them to what is on disk, so a
 // record changed without a regeneration fails the gate.
 import { valueOf } from '../ingest/lib/labels';
-import { LOOK_AGAIN_DAYS, READ_FROM_KINDS, SITES, STANDINGS, closedDoors, isClosed, lookAgainOn, toolHosts } from '../ingest/lib/read-from';
+import { LOOK_AGAIN_DAYS, READ_FROM_KINDS, SITES, STANDINGS, STANDING_MEANS, closedDoors, dueToLookAgain, lookAgainOn, toolHosts } from '../ingest/lib/read-from';
+import { CLOSED_STANDINGS } from '../ingest/lib/read-from';
 import type { ReadFromSite } from '../ingest/lib/read-from';
+
+const closedWords = new Set<string>(CLOSED_STANDINGS);
 
 export const READ_FROM_DOC = 'docs/read-from.md';
 export const TOOL_HOSTS_JSON = 'scripts/ingest/lib/read-from/tool-hosts.json';
@@ -21,12 +24,17 @@ function hostsCell(s: ReadFromSite): string {
 function standingCell(s: ReadFromSite): string {
   const parts = [`${s.standing} (${s.standingReadOn})`];
   if (s.ruledBy) parts.push(`ruled: ${s.ruledBy}, ${s.ruledOn}`);
-  if (isClosed(s.standing)) parts.push(`look again ${lookAgainOn(s)}`);
+  const again = lookAgainOn(s);
+  if (again) parts.push(`look again ${again}`);
   return parts.join('; ');
 }
-const homesCell = (s: ReadFromSite) => s.homes.map((h) => `\`${h.path.split('/').pop()}${h.lines ? `:${h.lines}` : ''}\``).join(', ');
+const homesCell = (s: ReadFromSite) => [...new Set(s.homes.map((h) => `\`${h.path.split('/').pop()}\``))].join(', ');
+/** the doc's own day, the first line under its heading: `As of YYYY-MM-DD` */
+export const AS_OF = /^- as of: (\d{4}-\d{2}-\d{2})/m;
 
-export function renderReadFromDoc(sites: ReadFromSite[] = SITES): string {
+/** the page, as of `today` (a day the caller hands in: the generator takes the machine's local date, the checks the
+ * day the page on disk was written for, so the checks never fail on the calendar alone) */
+export function renderReadFromDoc(today: string, sites: ReadFromSite[] = SITES): string {
   const L: string[] = [];
   const byStanding = STANDINGS.map((st) => [st, sites.filter((s) => s.standing === st).length] as const).filter(([, n]) => n);
   L.push('# Read from: every site and source the research and the pipeline read', '');
@@ -35,13 +43,23 @@ export function renderReadFromDoc(sites: ReadFromSite[] = SITES): string {
     '',
   );
   L.push(
-    `- records: ${sites.length} · kinds: ${READ_FROM_KINDS.length} · closed doors: ${sites.filter((s) => isClosed(s.standing)).length} (each looked at again ${LOOK_AGAIN_DAYS} days after its reading unless its record names a day)`,
+    `- as of: ${today}`,
+    `- records: ${sites.length} · kinds: ${READ_FROM_KINDS.length} · closed doors: ${closedDoors(sites).length} (each looked at again ${LOOK_AGAIN_DAYS} days after its reading unless its record names a day)`,
     `- by standing: ${byStanding.map(([st, n]) => `${st} ${n}`).join(' · ')}`,
     `- the shared fetch tool (\`scripts/ingest/research/batch26/wcget.py\`) reaches only: ${toolHosts(sites).map((h) => `\`${h}\``).join(', ')}`,
     '- an archive\'s copy of a page (`web.archive.org/web/<stamp>/<url>`) is read as the page\'s own site, labeled archived: one lineage with the live page',
-    '- each record\'s homes are the repo files its facts were read from; the record also holds what this page leaves out: `serves`, `tells`, `notes`, `joinKey`, `pipeline` and the verdicts\' citation count',
+    '- each record\'s homes are the repo files its facts were read from, each with a mark (a run of words found once in the file); the record also holds what this page leaves out: `serves`, `tells`, `notes`, `joinKey`, `pipeline` and the verdicts\' citation count',
     '',
   );
+  const due = dueToLookAgain(today, sites);
+  L.push('## Due to look again', '', `Closed doors whose day to look again is ${today} or earlier.`, '');
+  if (due.length) {
+    L.push('| day | site | standing (read) |', '|---|---|---|');
+    for (const d of due) L.push(`| ${d.lookAgainOn} | ${esc(d.site.name)} \`${d.site.id}\` | ${d.site.standing} (${d.site.standingReadOn}) |`);
+  } else L.push('None.');
+  L.push('', '## What each standing means', '', '| standing | means | closed door |', '|---|---|---|');
+  for (const st of STANDINGS) L.push(`| ${st} | ${esc(STANDING_MEANS[st])} | ${closedWords.has(st) ? 'yes' : ''} |`);
+  L.push('');
   for (const kind of READ_FROM_KINDS) {
     const rows = sites.filter((s) => s.kind === kind);
     if (!rows.length) continue;

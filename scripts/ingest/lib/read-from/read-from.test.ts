@@ -1,25 +1,27 @@
-// The Read-from register (RM96): its own check, siteOf on real addresses the verdicts cite, the look-again days, the
-// shared tool's host list, and how many of the verdicts' source entries the records resolve today. No case reads a
-// clock: every day is a record's own or the case's.
+// The Read-from register (RM96): its own check, siteOf on real addresses the verdicts cite and on the forms an address
+// takes, the look-again days, the shared tool's host list, and how many of the verdicts' source entries the records
+// resolve today. No case reads a clock: every day is a record's own or the case's.
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { EPISODE_CHAPTER_SOURCE_KINDS } from '../episode-chapters';
-import { READ_FROM_KINDS, SITES, addDays, checkSites, closedDoors, kindOf, lookAgainOn, siteOf, toolHosts } from './index';
+import { READ_FROM_KINDS, SITES, STANDINGS, addDays, checkSites, closedDoors, dueToLookAgain, kindOf, lookAgainOn, siteOf, toolHosts } from './index';
 import type { ReadFromSite } from './index';
+import { AS_OF, renderReadFromDoc } from '../../../restructure/read-from-doc';
 
 // vitest runs from the repo root (vite.config.ts)
 const ROOT = process.cwd();
-const exists = (p: string) => existsSync(join(ROOT, p));
+const read = (p: string) => (existsSync(join(ROOT, p)) ? readFileSync(join(ROOT, p), 'utf8') : null);
 const byId = (id: string) => SITES.find((s) => s.id === id)!;
 const copy = (): ReadFromSite[] => structuredClone(SITES);
+const idOf = (u: string) => siteOf(u)?.site.id ?? null;
 
 describe('the register passes its own check', () => {
-  it('every record, every home on disk', () => {
-    expect(checkSites(SITES, { exists })).toEqual([]);
+  it('every record, every home a mark found once in its file', () => {
+    expect(checkSites(SITES, { read })).toEqual([]);
   });
 
-  it('thirteen kinds, each once, the first eight the stored column\'s own words', () => {
+  it("thirteen kinds, each once, the first eight the stored column's own words", () => {
     expect(READ_FROM_KINDS).toHaveLength(13);
     expect(new Set(READ_FROM_KINDS).size).toBe(13);
     for (const k of EPISODE_CHAPTER_SOURCE_KINDS) expect(READ_FROM_KINDS).toContain(k);
@@ -29,7 +31,7 @@ describe('the register passes its own check', () => {
 
 describe('a broken copy of the register fails the check', () => {
   const failsWith = (sites: ReadFromSite[], words: string) => {
-    const errors = checkSites(sites, { exists });
+    const errors = checkSites(sites, { read });
     expect(errors.some((e) => e.includes(words)), `expected an error with "${words}", got ${JSON.stringify(errors)}`).toBe(true);
   };
   it('an id used twice', () => {
@@ -65,27 +67,49 @@ describe('a broken copy of the register fails the check', () => {
     s[3].confidenceCap = 'low';
     s[4].language = 'klingon';
     s[5].joinKey = 'tmdb_id';
-    failsWith(s as unknown as ReadFromSite[], "kind 'a_blog'");
-    failsWith(s as unknown as ReadFromSite[], "standing 'readable'");
-    failsWith(s as unknown as ReadFromSite[], "tells 'rumors'");
-    failsWith(s as unknown as ReadFromSite[], "confidenceCap 'low'");
-    failsWith(s as unknown as ReadFromSite[], "language 'klingon'");
-    failsWith(s as unknown as ReadFromSite[], "joinKey 'tmdb_id'");
+    const broken = s as unknown as ReadFromSite[];
+    failsWith(broken, "kind 'a_blog'");
+    failsWith(broken, "standing 'readable'");
+    failsWith(broken, "tells 'rumors'");
+    failsWith(broken, "confidenceCap 'low'");
+    failsWith(broken, "language 'klingon'");
+    failsWith(broken, "joinKey 'tmdb_id'");
+  });
+  it('a standing word no record uses', () => {
+    const s = copy().filter((x) => x.standing !== 'lending only');
+    failsWith(s, "standing 'lending only' is used by no record");
   });
   it('a home that is not on disk', () => {
     const s = copy();
-    s[0].homes = [{ path: 'docs/no-such-file.md' }];
+    s[0].homes = [{ path: 'docs/no-such-file.md', mark: 'a run of words that is nowhere' }];
     failsWith(s, "home 'docs/no-such-file.md' does not exist");
+  });
+  it('a mark that is not in its file, one found twice, one too short and one too long', () => {
+    const gone = copy();
+    gone.find((x) => x.id === 'tv-tokyo')!.homes[0].mark = 'words this file never held';
+    failsWith(gone, 'is found 0 times, not once');
+    const twice = copy();
+    twice.find((x) => x.id === 'tv-tokyo')!.homes[0] = { path: 'docs/architecture.md', mark: 'robots.txt' };
+    failsWith(twice, 'not once');
+    const short = copy();
+    short.find((x) => x.id === 'tv-tokyo')!.homes[0].mark = 'TV Tokyo';
+    failsWith(short, 'is not one line of 10 to 60 characters');
+    const long = copy();
+    long.find((x) => x.id === 'tv-tokyo')!.homes[0].mark = 'x'.repeat(61);
+    failsWith(long, 'is not one line of 10 to 60 characters');
   });
   it('a day that is not a day', () => {
     const s = copy();
     s[0].standingReadOn = '2026-02-30';
     failsWith(s, 'is not a day');
   });
-  it('a look-again day on an open site, or before its reading', () => {
+  it('a look-again day on an open site, on my viewing, or before its reading', () => {
     const open = copy();
     open.find((x) => x.id === 'opwiki')!.lookAgainOn = '2027-01-01';
-    failsWith(open, 'lookAgainOn on an open standing');
+    failsWith(open, 'lookAgainOn on a site that is no closed door');
+    const viewing = copy();
+    viewing.find((x) => x.id === 'my-viewing')!.lookAgainOn = '2027-01-01';
+    failsWith(viewing, 'lookAgainOn on a site that is no closed door');
     const early = copy();
     early.find((x) => x.id === 'tv-tokyo')!.lookAgainOn = '2026-12-01';
     failsWith(early, 'lookAgainOn is not after standingReadOn');
@@ -99,6 +123,61 @@ describe('a broken copy of the register fails the check', () => {
     const s = copy();
     delete s.find((x) => x.id === 'kanzenshuu')!.cited;
     failsWith(s, "'not surveyed' holds only what the verdicts show");
+  });
+});
+
+describe('no record reads more open than the files', () => {
+  it('a Fandom wiki is read through api.php only, and an archived Fandom page waits for my ruling', () => {
+    for (const id of ['fandom', 'kingdom-fandom']) {
+      const s = byId(id);
+      expect(s.standing).toBe('an API or a dump');
+      expect(s.how).toContain('api.php');
+      expect(s.how).not.toMatch(/archive/i);
+      expect(s.notes).toContain('Put to me 2026-12-17; until I rule, no archived Fandom page is read');
+    }
+    expect(byId('wayback-machine').how).toContain('no archived Fandom page until I rule');
+  });
+  it("no record of a site whose robots file names an Anthropic agent says an archive's copy may be read", () => {
+    for (const s of SITES.filter((x) => x.standing === 'barred by its robots file')) expect(s.how, s.id).not.toMatch(/archive's copy (may|is) read/i);
+  });
+  it("MyAnimeList's pages are barred and its API is a record of its own; an archived MAL page is the barred record", () => {
+    expect(byId('myanimelist').standing).toBe('barred by its robots file');
+    expect(idOf('https://api.myanimelist.net/v2/forum/topic/1')).toBe('myanimelist-api');
+    const m = siteOf('https://web.archive.org/web/2020/https://myanimelist.net/forum/?topicid=135325');
+    expect([m?.site.id, m?.archived]).toEqual(['myanimelist', true]);
+  });
+  it("GitHub's pages are a stop; its channels for programs are open", () => {
+    expect([byId('github-pages').standing, byId('github-api').standing]).toEqual(['barred by its robots file', 'an API or a dump']);
+    expect(idOf('https://github.com/Ajatt-Tools/kitsunekko-mirror/tree/main/subtitles')).toBe('github-pages');
+    expect(idOf('https://github.com/AniraTeam/AniFiller')).toBe('github-pages');
+    expect(idOf('https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/x.srt')).toBe('kitsunekko-mirror');
+  });
+  it('a recap blog platform is no record: only hosts a file records as read', () => {
+    expect(SITES.flatMap((s) => s.hostSuffixes ?? [])).toEqual(['.wikipedia.org', '.fandom.com']);
+    expect(idOf('https://video.fc2.com/content/1')).toBeNull();
+    expect(idOf('https://perry-r.hatenablog.com/entry/1')).toBe('jp-recaps-read');
+  });
+  it('the broadcast record is not open to a script until its condition is met', () => {
+    expect(byId('syoboi-calendar').standing).toBe('ruled, not yet run');
+    expect(lookAgainOn(byId('syoboi-calendar'))).not.toBeNull();
+  });
+  it('each streaming record carries the reason the survey gave its hosts', () => {
+    const survey = read('scripts/ingest/research/batch26/SUB-SURVEY-1.md')!;
+    const reason: Record<string, string> = {
+      'streaming-barred': 'barred', 'streaming-behind-player': 'track behind the player', 'streaming-challenge': 'challenge',
+      'streaming-not-carried': 'not carried', 'streaming-unreached': 'could not reach', 'streaming-hard-subbed': 'hard-subbed',
+    };
+    let hosts = 0;
+    for (const line of survey.split('\n').filter((l) => /^\| \d+ \|/.test(l))) {
+      const c = line.split('|').map((x) => x.trim());
+      const host = c[3].replace(/ /g, '');
+      const id = idOf(host);
+      hosts++;
+      if (host === 'www.crunchyroll.com') expect(id).toBe('crunchyroll');
+      else if (host === 'mkissa.to') expect(id).toBe('readers-naming-anthropic');
+      else expect(c[11].startsWith(reason[id!]), `${host}: ${c[11]} in ${id}`).toBe(true);
+    }
+    expect(hosts).toBe(109);
   });
 });
 
@@ -118,48 +197,102 @@ describe('siteOf on addresses the verdicts cite', () => {
     ['batch14/out/dragon-ball-z-kai.json', 'https://www.kanzenshuu.com/episode/kai/eps-001/', 'kanzenshuu', false],
     ['batch22/out/fullmetal-alchemist-w3.json', "https://kitsunekko.net/subtitles/japanese/Fullmetal%20Alchemist/Fullmetal%20Alchemist%20(01-51).zip (file 'Fullmetal Alchemist.S01E13.JA.srt')", 'subtitle-sites-closed', false],
     ['batch18/out/sword-art-online.json', 'https://www.crunchyroll.com/anime-news/2017/08/04-1/sword-art-online-the-movie-ordinal-scale-dvdblu-ray-comes-with-sequel-novel', 'crunchyroll', false],
-    ['batch17/out/emma-a-victorian-romance.json', 'https://spqr.hatenablog.com/entry/20070708/p1', 'japanese-recap-blogs', false],
+    ['batch17/out/emma-a-victorian-romance.json', 'https://spqr.hatenablog.com/entry/20070708/p1', 'jp-recaps-cited-earlier', false],
+    ['batch26/out/reborn.json', 'https://zh.moegirl.org.cn/%E5%AE%B6%E5%BA%AD%E6%95%99%E5%B8%88HITMAN_REBORN!', 'moegirl', false],
+    ['batch26/out/project-arms.json', 'https://www.thetvdb.com/series/project-arms/episodes/84523', 'thetvdb', false],
   ];
   for (const [file, url, id, archived] of cases) {
     it(`${id}${archived ? ', archived' : ''} (${file})`, () => {
-      expect(readFileSync(join(ROOT, 'scripts/ingest/research', file), 'utf8')).toContain(JSON.stringify(url).slice(1, -1).replace(/\\'/g, "'"));
+      expect(read(join('scripts/ingest/research', file))).toContain(JSON.stringify(url).slice(1, -1));
       const m = siteOf(url);
       expect(m?.site.id).toBe(id);
       expect(m?.archived).toBe(archived);
     });
   }
-
-  it('a path of a shared host wins over the host: the kitsunekko mirror on GitHub (SUB-SURVEY-2.md:110-114)', () => {
-    expect(siteOf('https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/x/.kitsuinfo.json')?.site.id).toBe('kitsunekko-mirror');
-    expect(siteOf('https://api.github.com/repos/Ajatt-Tools/kitsunekko-mirror/git/trees/abc')?.site.id).toBe('kitsunekko-mirror');
-    expect(siteOf('https://api.github.com/repos/someone/else')?.site.id).toBe('github');
-    expect(siteOf('https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror-two/x')?.site.id).toBe('github');
-  });
   it('the exact host before the longest suffix, and a bare host', () => {
     expect(siteOf('kingdom.fandom.com')?.by).toBe('host');
     expect(siteOf('onepiece.fandom.com')?.by).toBe('suffix');
     expect(kindOf('https://en.wikipedia.org/wiki/List_of_Naruto_episodes')).toBe('wikipedia');
-  });
-  it('free text, an unknown host, and an archive of an unknown host are null; the archive itself is its own record', () => {
-    expect(siteOf("MangaDex ch 109 'Sting' — 20 page images read")).toBeNull();
-    expect(siteOf('https://example.org/page')).toBeNull();
-    expect(siteOf('https://web.archive.org/web/2020/https://example.org/page')).toBeNull();
-    expect(siteOf('https://web.archive.org/cdx/search/cdx?url=x')?.site.id).toBe('wayback-machine');
+    expect(kindOf('https://www.crunchyroll.com/x')).toBe('licensor');
   });
 });
 
-describe('closed doors and the shared tool', () => {
+describe('siteOf normalizes an address first', () => {
+  // the blind read's cases (rm96-check-2/siteof.ts) that returned null or the wrong record, and their neighbors
+  const cases: [string, string | null, boolean][] = [
+    ['https://web.archive.org:443/web/2012/http://www.tv-tokyo.co.jp/anime/naruto/', 'tv-tokyo', true],
+    ['web.archive.org/web/2012/http://www.tv-tokyo.co.jp/anime/naruto/', 'tv-tokyo', true],
+    ['//web.archive.org/web/2012/http://www.tv-tokyo.co.jp/anime/naruto/', 'tv-tokyo', true],
+    ['https://web.archive.org./web/2012/http://www.tv-tokyo.co.jp/anime/naruto/', 'tv-tokyo', true],
+    ['https://WEB.ARCHIVE.ORG/WEB/2012/HTTP://WWW.TV-TOKYO.CO.JP/ANIME/', 'tv-tokyo', true],
+    ['https://web.archive.org/web/http://www.tv-tokyo.co.jp/anime/naruto/', 'tv-tokyo', true],
+    ['https://web.archive.org/web/2016/www.allyouranime.net/x', 'allyouranime', true],
+    ['https://web.archive.org/web/2020/https://web.archive.org/web/2019/https://myanimelist.net/anime/1', 'myanimelist', true],
+    ['https://web.archive.org/cdx/search/cdx?url=kitsunekko.net', 'wayback-machine', false],
+    ['myanimelist.net/forum/?topicid=135325', 'myanimelist', false],
+    ['mangadex.org.', 'mangadex', false],
+    ['https://mangadex.org./title/x', 'mangadex', false],
+    ['HTTPS://MangaDex.ORG/Title/x', 'mangadex', false],
+    ['https://weebcentral.com:443/series/x', 'weeb-central', false],
+    ['www.b-ch.com/titles/123/001?x=1', 'bandai-channel', false],
+    ['www.b-ch.com/titles/123/001#top', 'bandai-channel', false],
+    ['https://www.kitsunekko.net/', 'subtitle-sites-closed', false],
+    ['https://www.jimaku.cc/', 'subtitle-sites-closed', false],
+    ['https://animetosho.org/', 'animetosho', false],
+    ['https://tv-tokyo.co.jp/', 'tv-tokyo', false],
+    ['https://viz.com/shonenjump', 'official-readers-by-hand', false],
+    ['https://www.weebcentral.com/', 'weeb-central', false],
+    ['https://www.youtube.com/watch?v=1', 'streaming-unreached', false],
+    ['https://cdn-ak-img.shonenjumpplus.com/x', 'gigaviewer', false],
+    ['https://natomanga.com/', 'readers-challenge', false],
+    [' https://subf2m.co/subtitles/kingdom ', 'subf2m', false],
+    ['https://mangadex.org@evil.com/x', null, false],
+    ['https://kingdom.fandom.com.evil.net/', null, false],
+    ['https://evilfandom.com/', null, false],
+    ['https://example.com/?u=https://web.archive.org/web/2020/https://www.tv-tokyo.co.jp/', null, false],
+    ['https://web.archive.org/web/2020/https://example.org/page', null, false],
+    ["MangaDex ch 109 'Sting' — 20 page images read", null, false],
+  ];
+  for (const [url, id, archived] of cases) {
+    it(`${JSON.stringify(url)} → ${id ?? 'null'}${archived ? ', archived' : ''}`, () => {
+      const m = siteOf(url);
+      expect(m?.site.id ?? null).toBe(id);
+      if (id) expect(m?.archived).toBe(archived);
+    });
+  }
+  it("the shared tool's hosts stay exact: no www. folding there", () => {
+    expect(toolHosts()).not.toContain('www.weebcentral.com');
+  });
+});
+
+describe('closed doors, the doc and the shared tool', () => {
   it('a day plus 90 by the calendar, across a month and a year', () => {
     expect(addDays('2026-12-17', 90)).toBe('2027-03-17');
     expect(addDays('2026-08-22', 90)).toBe('2026-11-20');
     expect(addDays('2028-02-28', 1)).toBe('2028-02-29');
   });
-  it('a closed door looks again 90 days after its reading; an open site never', () => {
+  it('a closed door looks again 90 days after its reading; an open site and my viewing never', () => {
     expect(lookAgainOn(byId('tv-tokyo'))).toBe('2027-03-14');
     expect(lookAgainOn(byId('opwiki'))).toBeNull();
+    expect(lookAgainOn(byId('my-viewing'))).toBeNull();
     expect(lookAgainOn({ ...byId('tv-tokyo'), lookAgainOn: '2027-01-02' })).toBe('2027-01-02');
     const days = closedDoors().map((d) => d.lookAgainOn);
     expect(days).toEqual([...days].sort());
+  });
+  it('a day already past is due, not an error, and the doc lists it first as of the day it is handed', () => {
+    expect(dueToLookAgain('2026-12-17').map((d) => d.site.id)).toEqual(['dropped-2026-08']);
+    expect(dueToLookAgain('2027-03-14').map((d) => d.site.id)).toContain('tv-tokyo');
+    const doc = renderReadFromDoc('2026-12-17');
+    expect(AS_OF.exec(doc)?.[1]).toBe('2026-12-17');
+    const due = doc.slice(doc.indexOf('## Due to look again'), doc.indexOf('## What each standing means'));
+    expect(due).toContain('`dropped-2026-08`');
+    expect(due).not.toContain('`tv-tokyo`');
+    expect(doc.indexOf('## Due to look again')).toBeLessThan(doc.indexOf('| site | hosts |'));
+    expect(renderReadFromDoc('2027-03-14')).toContain('| 2027-03-14 | TV Tokyo `tv-tokyo`');
+  });
+  it('every standing word has its meaning on the page', () => {
+    const doc = renderReadFromDoc('2026-12-17');
+    for (const st of STANDINGS) expect(doc).toContain(`| ${st} |`);
   });
   it("the tool's hosts are the records read through it only, and tool-hosts.json says the same", () => {
     expect(toolHosts()).toEqual(['hot.planeptune.us', 'official.lowee.us', 's1.bzcdn.net', 's2.bzcdn.net', 'scans.lastation.us', 'weebcentral.com', 'www.twbzmg.com']);
@@ -204,16 +337,17 @@ function verdictFiles(): string[] {
 }
 
 describe("coverage: the verdicts' source entries the register resolves today", () => {
-  // Held as numbers: a new record moves RESOLVED, and this case is updated with it. The rest are the next records to
-  // write; the session's report lists them by host and count.
-  const ENTRIES = 25203;
-  const RESOLVED = 22664;
-  it(`${RESOLVED} of ${ENTRIES} entries resolve to a record`, () => {
-    const entries = verdictFiles().flatMap((f) => sourceEntries(JSON.parse(readFileSync(f, 'utf8')), []));
+  // A floor on the share, not a pinned count: a new verdict file moves both numbers, and a session that never touched
+  // the register must not fail here for it. The entries left over are the next records to write.
+  const FLOOR = 0.85;
+  it(`at least ${FLOOR * 100} percent of the entries resolve to a record`, () => {
+    const files = verdictFiles();
+    const entries = files.flatMap((f) => sourceEntries(JSON.parse(readFileSync(f, 'utf8')), []));
     const resolved = entries.filter((u) => siteOf(u)).length;
     const archived = entries.filter((u) => siteOf(u)?.archived).length;
-    console.log(`[read-from coverage] ${resolved} of ${entries.length} source entries resolve to a record (${((100 * resolved) / entries.length).toFixed(1)} %), ${archived} of them through an archive's copy`);
-    expect(entries).toHaveLength(ENTRIES);
-    expect(resolved).toBe(RESOLVED);
+    console.log(`[read-from coverage] ${resolved} of ${entries.length} source entries in ${files.length} verdict files resolve to a record (${((100 * resolved) / entries.length).toFixed(1)} %), ${archived} of them through an archive's copy`);
+    expect(files.length).toBeGreaterThan(0);
+    expect(entries.length).toBeGreaterThan(0);
+    expect(resolved / entries.length).toBeGreaterThanOrEqual(FLOOR);
   });
 });

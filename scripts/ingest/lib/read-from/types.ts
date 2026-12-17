@@ -21,43 +21,50 @@ export type ReadFromKind = (typeof READ_FROM_KINDS)[number];
 export const TELLS = ['mapping', 'chapters', 'episode'] as const;
 export type Tells = (typeof TELLS)[number];
 
-/** a site's standing, as last read. Derived from docs/restructure/2026-12-17-rm96/LIST.md section 3, whose homes use
- * these words; `not surveyed` is a cited host with no standing written anywhere */
-export const STANDINGS = [
-  'read by a plain script',
-  'read through the shared tool only',
-  'an API or a dump',
-  'a chapter listing only',
-  'behind a script',
-  'barred by its robots file',
-  'a challenge',
-  'refused',
-  'a sign-in',
-  'paid',
-  'lending only',
-  'not carried',
-  'could not reach',
-  "Sean's, by hand",
-  'dropped',
-  'not judged',
-  'not surveyed',
-] as const;
-export type Standing = (typeof STANDINGS)[number];
+/** a site's standing, as last read, each word with its one line of meaning (the records are held to it). Derived
+ * from docs/restructure/2026-12-17-rm96/LIST.md section 3, whose homes use these words. A word no record uses leaves
+ * the list: checkSites fails on it */
+export const STANDING_MEANS = {
+  'read by a plain script': 'a plain client read its pages and met no wall; the protocol reads its robots file first and alone each time',
+  'read through the shared tool only': 'read, but only through batch26/wcget.py, which paces every agent of a wave on one clock',
+  'an API or a dump': "read through the site's own channel for programs (an API, a feed, a dump), never by crawling its pages",
+  'a chapter listing only': 'its chapter list is read; its pages are not (scripts, a refused image host, or a barred path)',
+  'ruled, not yet run': 'ruled usable, and a step of mine comes before the first request',
+  'behind a script': "what would be read (pages, a track) is built by the site's own script; no address a plain client may read",
+  'hard-subbed or none': 'the video carries its words burned in, or no track at all: nothing to read as text',
+  'barred by its robots file': 'its robots file names an Anthropic agent, or bars every agent from the path that would be read',
+  'a challenge': 'a challenge page answered ("Just a moment...", "Attention Required!", a Turnstile, a captcha, a proof-of-work page)',
+  refused: 'a 403 or a 429 answered with no challenge page',
+  'a sign-in': 'an account or a key is needed, and none is made',
+  'lending only': 'the work is there to borrow under an account, never open',
+  'not carried': 'the site answered and does not hold what was asked',
+  'could not reach': 'no page answered: a timeout, a name that does not resolve, a failed TLS handshake, a 5xx, or every address leading elsewhere',
+  "Sean's, by hand": 'not read by an agent; mine to open in my own browser',
+  dropped: 'ruled out of use on a reading of what it holds, not on a wall',
+  'not judged': 'surveyed or ruled, and its reading not settled',
+  'not surveyed': 'cited by the verdicts, with no standing written anywhere: its robots file is read first and alone before the next read',
+} as const;
+export type Standing = keyof typeof STANDING_MEANS;
+export const STANDINGS = Object.keys(STANDING_MEANS) as Standing[];
 
 /** a closed door: no agent reads the site's pages today. Each carries a day to look again (lookAgainOn) */
 export const CLOSED_STANDINGS: readonly Standing[] = [
+  'ruled, not yet run',
   'behind a script',
+  'hard-subbed or none',
   'barred by its robots file',
   'a challenge',
   'refused',
   'a sign-in',
-  'paid',
   'lending only',
   'not carried',
   'could not reach',
   "Sean's, by hand",
   'dropped',
 ];
+
+/** my viewing is mine by its nature, never a door that closed: it carries no look-again day whatever its standing */
+export const NEVER_A_DOOR: readonly ReadFromKind[] = ['my_viewing'];
 
 /** the days after standingReadOn a closed door is looked at again, unless its record names a day */
 export const LOOK_AGAIN_DAYS = 90;
@@ -85,8 +92,12 @@ export const STAGING_TABLES = [
 ] as const;
 export type StagingTable = (typeof STAGING_TABLES)[number];
 
-/** a file of the repo a record's facts were read from: a path from the repo's root, and the lines where they sit */
-export type Home = { path: string; lines?: string };
+/** a file of the repo a record's facts were read from: a path from the repo's root, and a `mark`, a short exact run
+ * of words (10 to 60 characters) found exactly once in that file, on the line meant. A line number rots at the next
+ * edit above it; a mark moves with its words, and checkSites fails when it is gone or found twice */
+export type Home = { path: string; mark: string };
+export const MARK_MIN = 10;
+export const MARK_MAX = 60;
 
 /** an automated source of the pipeline (LIST.md section 4): the tables it stages in (none named: empty) and the
  * stored words that say a row came from it */
