@@ -317,7 +317,10 @@ describe('RM96: the words of where a fact was read, and episode_chapters_read_fr
     const sql = TELLS_NULLABLE.replace(/--.*$/gm, '');
     expect([...sql.matchAll(/alter table (\S+) alter column (\w+) (.*);/g)].map((m) => [m[1], m[2], m[3]])).toEqual([['public.episode_chapters_read_from', 'tells', 'drop not null']]);
     expect([...sql.matchAll(/drop index (\S+);/g)].map((m) => m[1])).toEqual(newestIndexes('episode_chapters_read_from').map((k) => `public.${k[0]}`));
-    expect(sql).not.toMatch(/^\s*(create table|drop table|drop constraint|add constraint|update|insert|delete|truncate|grant|revoke|create (or replace )?function)\b/im);
+    // the table's statements only; the two functions it makes again are held by episode-chapters-write.test.ts
+    const table = sql.slice(0, sql.indexOf('create or replace function'));
+    expect(table).not.toMatch(/^\s*(create table|drop table|drop constraint|add constraint|update|insert|delete|truncate|grant|revoke)\b/im);
+    expect([...sql.matchAll(/create or replace function public\.(\w+)\(/g)].map((m) => m[1])).toEqual(['replace_episode_chapters', 'replace_episode_chapters_read_from']);
     expect(newestCheck(ALL, 'episode_chapters_read_from', 'episode_chapters_read_from_tells_check', 'tells')).toEqual([...READ_FROM_TELLS]);
     expect(READ_FROM_COLUMN_KINDS.tells).toEqual({ kind: 'text', nullable: true });
   });

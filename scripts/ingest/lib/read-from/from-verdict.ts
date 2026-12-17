@@ -9,8 +9,8 @@
 //   site      the register's record for the URL (siteOf), its id; for words with no URL, the record of the address they
 //             open with, or of the reader they name where they say its page images were read; null where none
 //   archived  the URL is the Internet Archive's copy of a page, or the lineage says the page was one
-//   kind      the lineage's own opening where it names one (LINEAGE_KIND_OPENINGS, ./types.ts), or a scan where words with no URL say page
-//             images were read (SCAN_READ); else the register record's kind (an archive's copy: the inner page's
+//   kind      the lineage's own opening where it names one (LINEAGE_KIND_OPENINGS, ./types.ts), or a scan where words with no URL name a
+//             reader and say its pages were read (SCAN_READ, readerNamed); else the register record's kind (an archive's copy: the inner page's
 //             site's); else another_site
 //   tells     NEVER A GUESS (the blind read of 2026-12-17; P6): set only where it is known, in this order, and else null
 //             ("not said", 20261217100400): (i) the lineage's kind (a scan: chapters; a viewing, a track, stills:
@@ -23,7 +23,7 @@
 //             a URL with words after it whole; null for a bare URL
 //   chapter   null: a source of the whole list (no citation ties a chapter today)
 // ONE ROW A PAGE AND A KIND: entries that cite the same URL as the same kind fold into the first (its lineage kept, the
-// latest read day of them all, the rest counted in `folded`); one page cited as two kinds (my viewing and the
+// latest read day of them all, the one `tells` they agree on, nulls aside, else null; the rest counted in `folded`); one page cited as two kinds (my viewing and the
 // licensor's synopsis) is two sources. Entries with no URL are one row a distinct lineage and kind. An entry no row can
 // be made of is returned unplaced with its reason, never guessed: neither a URL nor words; a robots file; words that
 // name no page and no kind of reading; a value the table refuses (readFromFaults).
@@ -40,9 +40,11 @@ import type { ReadFromKind, ReadFromSite, Tells } from './types';
 /** what a kind named by the verdict's words tells, rule (i) */
 const TELLS_OF_SAID_KIND: Partial<Record<ReadFromKind, Tells>> = { scan_reader: 'chapters', my_viewing: 'episode', subtitle_track: 'episode', stills: 'episode' };
 
-/** words with no URL that say a reader's page images were read ("MangaDex ch 109 'Sting' — 20 page images read",
- * "ch 111 images 2-5", "all 25 images read", "read image by image", "the extra chapter's own 5 pages read directly") */
-export const SCAN_READ = /\bpage images?\b|\ball \d+ (page )?images\b|\bimages? \d+(-\d+)?\b|\bimage by image\b|\bimages read\b|\bpages read directly\b/i;
+/** words with no URL that say pages or page images were read ("MangaDex ch 109 'Sting' — 20 page images read", "ch
+ * 111 images 2-5 (page images read)", "all 25 images read", "read image by image", "the extra chapter's own 5 pages
+ * read directly"): with a reader named in them (readerNamed), a scan read. Neither alone: "(ch 111 image 6)" on a
+ * Wikipedia character list names no reader and says nothing was read (the blind read of 2026-12-17) */
+export const SCAN_READ = /\b(?:page images?|images?|pages?)\b[^;.]{0,40}?\bread\b|\bread\b[^;.]{0,20}?\b(?:image by image|page images?)\b/i;
 
 /** a lineage that says the page was the Internet Archive's copy: it opens so, a clause of it does, or it was read
  * "via web.archive.org" */
@@ -77,9 +79,14 @@ export function pageTitleOf(url: string): { host: string; title: string } | null
 }
 
 const WIKIPEDIA = /(^|\.)wikipedia\.org$/;
+const FAN_WIKI = (h: string) => !WIKIPEDIA.test(h);
+/** a word that is certain on one wiki only: its hosts */
+const ON = (...hosts: string[]) => (h: string) => hosts.includes(h);
 /** rule (ii): what a page tells, read from its address, first match wins; each row counted in the verdicts (all 526
- * files, 2026-12-17) and held by a test on real addresses. A fan wiki is any other host whose address names a page
- * title (`/wiki/<title>`, or its API's `page=`): its chapter pages carry the series' own word for a chapter */
+ * files, 2026-12-17) and held by a test on real addresses. A word names a page's kind only where it cannot mean the
+ * other thing on that wiki: the common words on any fan wiki but those AMBIGUOUS_ADDRESS_WORDS names, a series' own word
+ * for a chapter on its own wiki alone (the blind read of 2026-12-17: GTO's "Lesson 38" is an anime episode,
+ * The Beginning After the End's "Episode 57" the webcomic's chapter) */
 export const ADDRESS_TELLS: readonly { name: string; tells: Tells; test: (host: string, title: string) => boolean }[] = [
   // Wikipedia: 1,050 "List of … episodes", 625 a season's page, 245 a Japanese episode list
   { name: "Wikipedia's list of episodes", tells: 'episode', test: (h, t) => WIKIPEDIA.test(h) && /^List of .+ episodes\b/i.test(t) },
@@ -88,24 +95,46 @@ export const ADDRESS_TELLS: readonly { name: string; tells: Tells; test: (host: 
   // 1,697 "List of … chapters", 259 "List of … volumes"
   { name: "Wikipedia's list of chapters or volumes", tells: 'chapters', test: (h, t) => WIKIPEDIA.test(h) && /^List of .+ (chapters|volumes)\b/i.test(t) },
   // fan wikis: a title that ends by saying what it is wins over its opening word: "(Episode)" 194 (Sailor Moon Crystal's
-  // "Act 1 Usagi - Sailor Moon (episode)" is the anime's, its "Act 2 …" the manga's), "(Manga)" 98
-  { name: "a fan wiki's page titled '… (Episode)'", tells: 'episode', test: (h, t) => !WIKIPEDIA.test(h) && /\((anime |tv )?episode\)$/i.test(t) },
-  { name: "a fan wiki's page titled '… (Manga)'", tells: 'chapters', test: (h, t) => !WIKIPEDIA.test(h) && /\((manga|chapter)\)$/i.test(t) },
+  // "Act 1 Usagi - Sailor Moon (episode)" is the anime's), "(Manga)" 98
+  { name: "a fan wiki's page titled '… (Episode)'", tells: 'episode', test: (h, t) => FAN_WIKI(h) && /\((anime |tv )?episode\)$/i.test(t) },
+  { name: "a fan wiki's page titled '… (Manga)'", tells: 'chapters', test: (h, t) => FAN_WIKI(h) && /\((manga|chapter)\)$/i.test(t) },
+  // Berserk's wiki: "Episode 1 (1997 Anime)" 6 (its manga's chapters are "Episode N (Manga)")
+  { name: "a fan wiki's page titled 'Episode N (… Anime)'", tells: 'episode', test: (h, t) => FAN_WIKI(h) && /^(Episode|Act|Lesson)\b.*\((\d{4} )?(tv )?anime\)$/i.test(t) },
   // "Episode" 3,125, "Episodio" 147, "Episodes" 3
-  { name: "a fan wiki's episode page", tells: 'episode', test: (h, t) => !WIKIPEDIA.test(h) && /^(Episode|Episodes|Episodio|Épisode)\b/i.test(t) },
+  { name: "a fan wiki's episode page", tells: 'episode', test: (h, t) => FAN_WIKI(h) && /^(Episode|Episodes|Episodio|Épisode)\b/i.test(t) },
   // the Toaru wiki's titles name the series first: "Toaru Kagaku no Railgun T Episode 01" (151 with the chapters')
-  { name: "a fan wiki's page titled '<series> Episode NN'", tells: 'episode', test: (h, t) => !WIKIPEDIA.test(h) && /\bEpisode \d+(\.\d+)?$/i.test(t) },
-  { name: "a fan wiki's page titled '<series> Manga Chapter NNN'", tells: 'chapters', test: (h, t) => !WIKIPEDIA.test(h) && /\bManga Chapter \d+(\.\d+)?( special)?$/i.test(t) },
-  // "Chapter" 2,117, "Chapters" 46, "Kapitel" 13, "Capítulo" 3, "Volume" 107, "Volumes" 16; a series' own word for a
-  // chapter: "Act" 233 (Sailor Moon, Rurouni Kenshin), "Scene" 77 (Claymore), "ACT.002" 37 (Skip Beat), "Lesson" 34
-  // (Gintama, GTO), "Report" 10 (ReLIFE)
-  { name: "a fan wiki's chapter or volume page", tells: 'chapters', test: (h, t) => !WIKIPEDIA.test(h) && /^(Chapter|Chapters|Chapitre|Kapitel|Capítulo|Volume|Volumes|Act|Scene|Lesson|Report)\b|^ACT\.\d/i.test(t) },
+  { name: "a fan wiki's page titled '<series> Episode NN'", tells: 'episode', test: (h, t) => FAN_WIKI(h) && /\bEpisode \d+(\.\d+)?$/i.test(t) },
+  { name: "a fan wiki's page titled '<series> Manga Chapter NNN'", tells: 'chapters', test: (h, t) => FAN_WIKI(h) && /\bManga Chapter \d+(\.\d+)?( special)?$/i.test(t) },
+  // "Chapter" 2,117, "Chapters" 46, "Kapitel" 13, "Capítulo" 3, "Volume" 107, "Volumes" 16
+  { name: "a fan wiki's chapter or volume page", tells: 'chapters', test: (h, t) => FAN_WIKI(h) && /^(Chapter|Chapters|Chapitre|Kapitel|Capítulo|Volume|Volumes)\b/i.test(t) },
+  // a series' own word for a chapter, on its own wiki only: "Act" 105 (Rurouni Kenshin), "Scene" 77 (Claymore),
+  // "ACT.002" 37 (Skip Beat), "Lesson" 18 (Gintama), "Report" 10 (ReLIFE)
+  { name: "Rurouni Kenshin's wiki: an Act is a chapter", tells: 'chapters', test: (h, t) => ON('kenshin.fandom.com')(h) && /^Act\b/i.test(t) },
+  { name: "Claymore's wiki: a Scene is a chapter", tells: 'chapters', test: (h, t) => ON('claymorenew.fandom.com', 'claymore.fandom.com')(h) && /^Scene\b/i.test(t) },
+  { name: "Skip Beat's wiki: an ACT is a chapter", tells: 'chapters', test: (h, t) => ON('skip-beat.fandom.com')(h) && /^ACT\.\d/i.test(t) },
+  { name: "Gintama's wiki: a Lesson is a chapter", tells: 'chapters', test: (h, t) => ON('gintama.fandom.com')(h) && /^Lesson\b/i.test(t) },
+  { name: "ReLIFE's wiki: a Report is a chapter", tells: 'chapters', test: (h, t) => ON('relife.fandom.com')(h) && /^Report\b/i.test(t) },
 ];
 
-/** rule (iv): the entry's own `shows`, where it says outright what was read */
-export const SHOWS_TELLS: readonly { says: RegExp; tells: Tells }[] = [
-  { says: /\bevents( and their order)?( in the episode)? only\b/i, tells: 'episode' },
-  { says: /^(chapter-level\b|a chapter-level summary\b)/i, tells: 'chapters' },
+/** the wikis where an address's opening word names an episode on one page and a chapter on another, or the other thing
+ * than it says: an address there says nothing (rule ii stops with null; a title's "(Episode)" or "(Manga)" still
+ * decides, as does "(… Anime)" after an episode word). Each with what showed it */
+export const AMBIGUOUS_ADDRESS_WORDS: readonly { host: string; word: RegExp; why: string }[] = [
+  { host: 'great-teacher-onizuka-gto.fandom.com', word: /^Lesson\b/i, why: "the manga's chapters and the anime's episodes are both Lessons (\"Lesson38 … = Lesson 97 … + Lesson 98\")" },
+  { host: 'tbate.fandom.com', word: /^Episode\b/i, why: "a webcomic's chapters are Episodes (the-beginning-after-the-end 12 cites Episode 57, the webcomic's chapter)" },
+  { host: 'sailormoon.fandom.com', word: /^Act\b/i, why: "the manga's chapters and Crystal's episodes are both Acts" },
+  { host: 'berserk.fandom.com', word: /^Episode\b/i, why: "the manga's chapters are Episodes too (\"Episode 40 (Manga)\" beside \"Episode 1 (1997 Anime)\"; the plan's screen of 2026-12-17)" },
+];
+
+/** rule (iv): the entry's own `shows`, only where it names what was read as its subject: the episode, where it opens on
+ * one ("ep 13 …", "episode 2 …", "S2 ep 4 …", "the episode's …", after a source's tag such as "en-WP" or an "events
+ * only:" lead) and says its events, synopsis or summary; a chapter or a volume, where it opens on one ("ch 29 …",
+ * "chapter 3 …", "vol 14 …", "CHAPTER-LEVEL: …"). "events only" alone names no subject: the Spanish wiki's "ch 29
+ * (original edition): … events only: the chapter's own summary" is a chapter's (the blind read of 2026-12-17) */
+const LEAD = String.raw`^(?:events(?: and their order)?(?: in the episode)? only[,:]?\s*(?:no chapter(?: named)?[,:]?\s*)?)?(?:(?:en|ja|es|fr|it)-?WP\s+|ES\s+|JA\s+)?`;
+export const SHOWS_TELLS: readonly { says: RegExp; also?: RegExp; tells: Tells }[] = [
+  { says: new RegExp(`${LEAD}(?:(?:S\\d+\\s+)?(?:ep|eps|episode)\\.?\\s*\\d+|the episode'?s?\\b)`, 'i'), also: /\bevents?\b|\bsynopsis\b|\bsummary\b/i, tells: 'episode' },
+  { says: new RegExp(`${LEAD}(?:(?:ch|chs|chapter|chapters|vol|vols|volume)\\.?\\s*\\d+|chapter-level\\b|a chapter-level summary\\b)`, 'i'), tells: 'chapters' },
 ];
 
 /** which rule set a row's `tells`: (i) the lineage's kind, (ii) the address, (iii) the record, (iv) the entry's
@@ -118,10 +147,12 @@ export function tellsOf(o: { saidKind: ReadFromKind | null; url: string | null; 
   if (said) return { tells: said, by: 'lineage' };
   const page = o.url ? pageTitleOf(o.url) : null;
   const byAddress = page ? ADDRESS_TELLS.find((p) => p.test(page.host, page.title)) : undefined;
+  // on a wiki where the word is ambiguous only a title that says what it is ("(Episode)", "(Manga)") decides
+  if (page && AMBIGUOUS_ADDRESS_WORDS.some((x) => x.host === page.host && x.word.test(page.title)) && !(byAddress && /\((anime |tv )?episode\)$|\((manga|chapter)\)$|\((\d{4} )?(tv )?anime\)$/i.test(page.title))) return { tells: null, by: null };
   if (byAddress) return { tells: byAddress.tells, by: 'address' };
   if (o.site && o.site.tells.length === 1) return { tells: o.site.tells[0], by: 'record' };
   const shows = (o.shows ?? '').trim();
-  const byShows = SHOWS_TELLS.find((s) => s.says.test(shows));
+  const byShows = SHOWS_TELLS.find((s) => s.says.test(shows) && (!s.also || s.also.test(shows)));
   if (byShows) return { tells: byShows.tells, by: 'shows' };
   return { tells: null, by: null };
 }
@@ -239,6 +270,7 @@ export function readFromOfVerdict(sources: readonly unknown[], o: { writtenBy: E
   const placed: PlacedSource[] = [], unplaced: Unplaced[] = [];
   const at = new Map<string, PlacedSource>();
   let folded = 0;
+  const said_ = new Map<PlacedSource, { tells: Tells | null; by: TellsRule | null }[]>();
   sources.forEach((raw, i) => {
     const index = i + 1;
     const got = readEntry(raw);
@@ -251,7 +283,8 @@ export function readFromOfVerdict(sources: readonly unknown[], o: { writtenBy: E
       const text = got.lineage!;
       const address = openingAddress(text);
       if (address) { match = siteOf(address); site = match?.site ?? null; }
-      if (!saidKind && SCAN_READ.test(text)) { saidKind = 'scan_reader'; site = site ?? readerNamed(text); }
+      const reader = !saidKind && SCAN_READ.test(text) ? readerNamed(text) : null;
+      if (reader) { saidKind = 'scan_reader'; site = site ?? reader; }
       if (!saidKind && !address) { unplaced.push({ index, entry: raw, reason: 'words with no URL that name no page and no kind of reading' }); return; }
     }
     const archived = (got.url !== null && isArchiveCopy(got.url)) || (match?.archived ?? false) || SAYS_ARCHIVE.test(got.lineage ?? '');
@@ -259,21 +292,32 @@ export function readFromOfVerdict(sources: readonly unknown[], o: { writtenBy: E
     if (!isEpisodeChapterSourceKind(kind)) { unplaced.push({ index, entry: raw, reason: `kind '${kind}' is not a word of the vocabulary` }); return; }
     const read_on = readDayOf(got.lineage);
     const key = `${got.url !== null ? `url ${got.url}` : `words ${got.lineage}`}\t${kind}`;
+    const said = tellsOf({ saidKind, url: got.url, site, shows: got.shows });
     const first = at.get(key);
     if (first) {
-      // the same page as the same kind: one source, its first words kept, the latest day any of its entries was read
+      // the same page as the same kind: one source, its first words kept, the latest day any of its entries was read,
+      // and what they tell where they agree (below)
       folded++;
       if (read_on !== null && (first.entry.read_on === null || read_on > first.entry.read_on)) first.entry.read_on = read_on;
+      said_.get(first)!.push(said);
       return;
     }
-    const { tells, by } = tellsOf({ saidKind, url: got.url, site, shows: got.shows });
+    const { tells, by } = said;
     const entry: ReadFromEntry = { chapter: null, tells, kind, site: site?.id ?? null, url: got.url, archived, read_on, lineage: got.lineage, verdict: o.verdict, written_by: o.writtenBy };
     const faults = readFromFaults(entry);
     if (faults.length) { unplaced.push({ index, entry: raw, reason: faults.join('; ') }); return; }
     const noRecordHost = site ? null : got.url !== null ? hostOf(got.url) ?? '(no host)' : hostOf(openingAddress(got.lineage!) ?? '');
     const p: PlacedSource = { entry, index, noRecordHost, tellsBy: by };
     at.set(key, p);
+    said_.set(p, [said]);
     placed.push(p);
   });
+  // a folded source tells the one thing its entries agree on, nulls aside; where two entries say two things, nothing
+  for (const p of placed) {
+    const words = said_.get(p)!.filter((x) => x.tells !== null);
+    const one = new Set(words.map((x) => x.tells)).size === 1 ? words[0] : null;
+    p.entry.tells = one?.tells ?? null;
+    p.tellsBy = one?.by ?? null;
+  }
   return { entries: placed.map((p) => p.entry), placed, folded, unplaced };
 }

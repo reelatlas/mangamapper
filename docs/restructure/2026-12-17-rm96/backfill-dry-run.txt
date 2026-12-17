@@ -1,4 +1,4 @@
-# RM96 piece 3: the back-fill's dry run, read 2026-12-17 after the blind read's fixes and the rebase onto main 7c1759d4 (npx tsx --env-file=.env.ingest scripts/ingest/backfill-read-from.ts --dry-run); the whole output (under 400 lines). Nothing was written.
+# RM96 piece 3: the back-fill's dry run, read 2026-12-17 after the second blind read's fixes, on main 7c1759d4 (npx tsx --env-file=.env.ingest scripts/ingest/backfill-read-from.ts --dry-run); the whole output (under 400 lines). Nothing was written.
 
 [backfill-read-from] 23664 rows of episode_chapters read; 4283 positions hold researched rows (a research writer's), 0 of them hold read-from rows already; 4283 candidates — DRY RUN, nothing written
   read-from rows stored today: 0
@@ -12,10 +12,12 @@ Positions, by where their sources were found
 
 Rows to write: 12925 on 3753 positions (new 3753, the same 0, replacements 0; refused 0)
   by kind: a_fan_wiki 6555 · wikipedia 3377 · another_site 1825 · anime_filler_guide 428 · scan_reader 362 · licensor 192 · episode_writeup 123 · anime_filler_list 31 · mangaupdates 27 · my_viewing 3 · subtitle_track 2
-  by tells: not said (null) 4839 · episode 3935 · chapters 3842 · mapping 309
-    mapping, by the rule that said it: (iii) the record's one word 309
-    chapters, by the rule that said it: (ii) the address 3477 · (iii) the record's one word 241 · (i) the lineage's kind 121 · (iv) the entry's shows 3
-    episode, by the rule that said it: (ii) the address 3354 · (iii) the record's one word 543 · (iv) the entry's shows 33 · (i) the lineage's kind 5
+  by tells: not said (null) 4969 · chapters 3849 · episode 3668 · mapping 439
+    mapping, by the rule that said it: (iii) the record's one word 439
+    chapters, by the rule that said it: (ii) the address 3422 · (iii) the record's one word 266 · (i) the lineage's kind 121 · (iv) the entry's shows 40
+    episode, by the rule that said it: (ii) the address 3353 · (iii) the record's one word 283 · (iv) the entry's shows 27 · (i) the lineage's kind 5
+    rule (iii), the record's one word, by record: programming-cafe (mapping) 260 · mangadex (chapters) 181 · myanimelist (mapping) 121 · toei-animation (episode) 87 · official-readers-unjudged (chapters) 52 · coco13 (mapping) 49 · bandai-channel (episode) 47 · anime-filler-list (episode) 31 · lost-in-anime (episode) 22 · kodansha (chapters) 21 · tv-tokyo (episode) 21 · jp-recaps-cited-earlier (episode) 20 · cbr (episode) 18 · astronerdboy (mapping) 9 · osama-ranking (episode) 9 · in-asian-spaces (episode) 8 · jp-recaps-read (episode) 5 · thetvdb (episode) 5 · gigaviewer (chapters) 4 · nhk (episode) 3 · syoboi-calendar (episode) 3 · wrong-every-time (episode) 3 · official-readers-by-hand (chapters) 2 · shueisha-book-pages (chapters) 2 · shueisha-site (chapters) 2 · mangakatana (chapters) 1 · official-listing-only (chapters) 1 · tmdb (episode) 1
+    address words planned as two things on one wiki, one of them by the word alone: none
   archived: 208; with a read day: 219; with no URL (words only): 21
   by site (top 40; "(no record)" is a host the register does not name):
     fandom 6096
@@ -363,6 +365,6 @@ The series-level option (not planned; mine to rule): every source any verdict fi
   positions it would reach: 465 of 526, in 65 series; rows it would write: 46783 (one a distinct page or line of the series' files)
   what it would claim: that each of those positions' lists rests on every page the series' research cited, its own episode's or not
 
-  plan 232b38c4b591
+  plan 81ea17bfd95b
 
-To write them: npx tsx --env-file=.env.ingest scripts/ingest/backfill-read-from.ts --apply --expect-positions 3753 --expect-rows 12925 --expect-plan 232b38c4b591
+To write them: npx tsx --env-file=.env.ingest scripts/ingest/backfill-read-from.ts --apply --expect-positions 3753 --expect-rows 12925 --expect-plan 81ea17bfd95b

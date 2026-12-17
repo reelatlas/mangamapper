@@ -263,8 +263,11 @@ begin
     jsonb_build_array(t.src('wikipedia', 'https://en.wikipedia.org/wiki/X', '{"tells": null}'), t.src('wikipedia', 'https://en.wikipedia.org/wiki/X', '{"tells": null, "lineage": "again"}')))), 'episode_chapters_read_from_episode_page_key');
   perform t.refused('with its rows: a tells outside the three, beside a null', jsonb_build_array(t.lr('u', 3, held, jsonb_build_array(t.r(3, 'manual')),
     jsonb_build_array(t.src('wikipedia', 'https://a', '{"tells": null}'), t.src('wikipedia', 'https://b', '{"tells": "link"}')))), 'episode_chapters_read_from_tells_check');
-  a := t.alone('u', 3, jsonb_build_array(t.src('stills', null, '{"tells": null, "lineage": "0:40 to 6:40"}'), t.src('a_fan_wiki', 'https://w.example/3') - 'tells'));
-  perform t.say('alone: a null tells and an absent one are taken as not said', a = '{"series_id": "u", "episode": 3, "watch_position": null, "deleted": 2, "inserted": 2}'::jsonb
+  perform t.refused('with its rows: a source that names no tells (an absent key, not a null)', jsonb_build_array(t.lr('u', 3, held, jsonb_build_array(t.r(3, 'manual')),
+    jsonb_build_array(t.src('wikipedia', 'https://a') - 'tells'))), 'list 1 (u episode 3): a read_from row names no tells (null where it says none)');
+  perform t.refused_alone('alone: a source that names no tells (an absent key, not a null)', 'u', 3, null, jsonb_build_array(t.src('stills', null, '{"tells": null}'), t.src('a_fan_wiki', 'https://w.example/3') - 'tells'), t.ids('u', 3), t.srcids('u', 3), '(u episode 3): a row names no tells (null where it says none)');
+  a := t.alone('u', 3, jsonb_build_array(t.src('stills', null, '{"tells": null, "lineage": "0:40 to 6:40"}'), t.src('a_fan_wiki', 'https://w.example/3', '{"tells": null}')));
+  perform t.say('alone: two sources that say nothing are taken as not said', a = '{"series_id": "u", "episode": 3, "watch_position": null, "deleted": 2, "inserted": 2}'::jsonb
     and (select bool_and(tells is null) from public.episode_chapters_read_from where series_id = 'u' and episode = 3));
   perform t.refused_alone('alone: no page, the same words twice, nothing said', 'u', 3, null, jsonb_build_array(t.src('stills', null, '{"tells": null, "lineage": "w"}'), t.src('stills', null, '{"tells": null, "lineage": "w"}')), t.ids('u', 3), t.srcids('u', 3), 'episode_chapters_read_from_episode_words_key');
   perform t.refused_alone('alone: a tells outside the three', 'u', 3, null, jsonb_build_array(t.src('stills', null, '{"tells": "everything"}')), t.ids('u', 3), t.srcids('u', 3), 'episode_chapters_read_from_tells_check');

@@ -152,7 +152,14 @@ function newestDefinition(fn: string): { file: string; sql: string } {
   for (const file of readdirSync(dir).filter((f) => f.endsWith('.sql')).sort().reverse()) {
     const sql = readFileSync(resolve(dir, file), 'utf8');
     const said = sql.replace(/--.*$/gm, ''); // a comment says, never defines
-    if (defines.test(said)) return { file, sql };
+    if (defines.test(said)) {
+      // a file that defines two functions (20261217100400) is read for this one's own statements: from its definition to
+      // the next definition (its revoke and grant included); a file of one function is read whole, as before
+      const starts = [...sql.matchAll(/create (?:or replace )?function public\.\w+\(/g)].map((m) => m.index!);
+      if (starts.length < 2) return { file, sql };
+      const from = sql.search(defines), next = starts.find((i) => i > from);
+      return { file, sql: sql.slice(from, next ?? sql.length) };
+    }
     if (new RegExp(`\\b${fn}\\b`).test(said)) throw new Error(`${file} names ${fn} without defining it, a form the reader cannot read`);
   }
   throw new Error(`no migration defines ${fn}`);
@@ -862,7 +869,7 @@ describe('RM96: the two migrations of the functions (their words; supabase/tests
   const ALONE = newestDefinition('replace_episode_chapters_read_from').sql.replace(/--.*$/gm, '');
   const REPLACE = MIGRATION.replace(/--.*$/gm, '');
   it('replace_episode_chapters keeps its one argument, and takes a list\'s read_from', () => {
-    expect(newestDefinition('replace_episode_chapters').file).toBe('20261217100300_replace_episode_chapters_with_read_from.sql');
+    expect(newestDefinition('replace_episode_chapters').file).toBe('20261217100400_episode_chapters_read_from_tells_nullable.sql');
     expect(REPLACE).toMatch(/l \? 'read_from' and \(jsonb_typeof\(l->'read_from'\) <> 'array' or jsonb_array_length\(l->'read_from'\) = 0\) then\s+raise exception/);
     expect(REPLACE).toMatch(/if l \? 'read_from' then\s+if exists[\s\S]*?with deleted as \(delete from public\.episode_chapters_read_from x where x\.series_id = s and x\.episode = e returning x\.id\)/);
     expect(REPLACE).toMatch(/jsonb_build_object\('read_from_deleted', cardinality\(sources_gone\), 'read_from_inserted', sources_made\) else '\{\}'::jsonb end/);
@@ -885,6 +892,16 @@ describe('RM96: the two migrations of the functions (their words; supabase/tests
     expect(ALONE).toMatch(/if gone <> want then\s+raise exception/);
     expect(ALONE).toMatch(/the position holds no row of episode_chapters/);
     expect(ALONE).toMatch(/jsonb_array_length\(given\) = 0 then\s+raise exception/);
+  });
+  it.each([['replace_episode_chapters', MIGRATION], ['replace_episode_chapters_read_from', newestDefinition('replace_episode_chapters_read_from').sql]])('%s refuses a source that names no tells (20261217100400: null is not said, an absent key a mistake, as readFromFaults has it)', (_fn, sql) => {
+    expect(sql.replace(/--.*$/gm, '')).toMatch(/where not \(r \? 'tells'\)\) then\s+raise exception '[^']*names no tells \(null where it says none\)'/);
+  });
+  it('20261217100400 makes both functions again from the newest, word for word but its one check each', () => {
+    const dir = resolve(process.cwd(), 'supabase/migrations');
+    const strip = (sql: string) => sql.replace(/--.*$/gm, '').replace(/\n\s*if (l \? 'read_from' and )?exists \(select 1 from jsonb_array_elements\((l->'read_from'|given)\) r where not \(r \? 'tells'\)\) then\s+raise exception [^;]*;\s+end if;/g, '').replace(/\s+/g, ' ').trim();
+    const before = (f: string) => { const sql = readFileSync(resolve(dir, f), 'utf8'); return sql.slice(sql.indexOf('create or replace function')); };
+    expect(strip(MIGRATION)).toBe(strip(before('20261217100300_replace_episode_chapters_with_read_from.sql')));
+    expect(strip(newestDefinition('replace_episode_chapters_read_from').sql)).toBe(strip(before('20261217100200_replace_episode_chapters_read_from.sql')));
   });
   it.each([['replace_episode_chapters', MIGRATION], ['replace_episode_chapters_read_from', newestDefinition('replace_episode_chapters_read_from').sql]])("%s lets a source name only the table's own columns but its position, inserts every column, and holds archived, the chapter and the writer to the rows (fixes 4, 5, 7)", (_fn, sql) => {
     const said = sql.replace(/--.*$/gm, '');

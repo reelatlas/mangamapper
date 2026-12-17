@@ -49,7 +49,7 @@ import { db, finishRun, selectAll, startRun } from './lib/db';
 import { EPISODE_CHAPTER_COLUMNS, isResearchWriter, type EpisodeChapterWriter, type ReadFromEntry, type StoredEpisodeChapterRow } from './lib/episode-chapters';
 import { convertSeries, workNotStored, type ConvertPosition } from './lib/episode-chapters-convert';
 import { applyReadFromPlan, listWords, planReadFromWrite, positionKey, positionText, sameRows, type PositionClient, type ReadFromList } from './lib/episode-chapters-write';
-import { readFromOfVerdict, type FromVerdict } from './lib/read-from/from-verdict';
+import { ADDRESS_TELLS, pageTitleOf, readFromOfVerdict, type FromVerdict } from './lib/read-from/from-verdict';
 import { namesOf, seriesOfFile } from './lib/episode-chapter-readings';
 
 const NAME = 'backfill-read-from';
@@ -374,6 +374,22 @@ async function main() {
     const of = sentPlaced.filter((x) => x.entry.tells === t);
     if (of.length) line(`    ${t}, by the rule that said it: ${words(tally(of.map((x) => ({ lineage: "(i) the lineage's kind", address: '(ii) the address', record: "(iii) the record's one word", shows: "(iv) the entry's shows" })[x.tellsBy!])))}`);
   }
+  line(`    rule (iii), the record's one word, by record: ${words(tally(sentPlaced.filter((x) => x.tellsBy === 'record').map((x) => `${x.entry.site} (${x.entry.tells})`)))}`);
+  // the screen of the blind read of 2026-12-17: a wiki where one opening word of an address is planned as two things,
+  // where at least one of them was decided by that word alone (a title's medium in parentheses is certain)
+  const wordAt = new Map<string, { tells: Set<string>; byWord: boolean }>();
+  for (const x of sentPlaced.filter((y) => y.tellsBy === 'address' && y.entry.url)) {
+    const pg = pageTitleOf(x.entry.url!);
+    if (!pg) continue;
+    const rule = ADDRESS_TELLS.find((r) => r.test(pg.host, pg.title))!;
+    const k = `${pg.host} '${pg.title.split(/[\s:(]/)[0]}'`;
+    const w = wordAt.get(k) ?? { tells: new Set<string>(), byWord: false };
+    w.tells.add(x.entry.tells!);
+    if (!/titled|Wikipedia/.test(rule.name)) w.byWord = true;
+    wordAt.set(k, w);
+  }
+  const both = [...wordAt].filter(([, w]) => w.tells.size > 1 && w.byWord).map(([k]) => k);
+  line(`    address words planned as two things on one wiki, one of them by the word alone: ${both.length ? both.join(', ') : 'none'}`);
   line(`  archived: ${sent.filter((e) => e.archived).length}; with a read day: ${sent.filter((e) => e.read_on !== null).length}; with no URL (words only): ${sent.filter((e) => e.url === null).length}`);
   line(`  by site (top ${TOP_SITES}; "(no record)" is a host the register does not name):`);
   for (const [k, n] of tally(sent.map((e) => e.site ?? '(no record)')).slice(0, TOP_SITES)) line(`    ${k} ${n}`);

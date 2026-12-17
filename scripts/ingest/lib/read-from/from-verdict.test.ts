@@ -8,7 +8,7 @@ import { readFromOffList, readFromOutsideRegister, readFromWordsUnused, research
 import { READING_READ_FROM_KEYS } from '../episode-chapter-readings';
 import { readFromListFaults } from '../episode-chapters-write';
 import * as fromVerdict from './from-verdict';
-import { ADDRESS_TELLS, hostOf, isArchiveCopy, pageTitleOf, readDayOf, readFromOfVerdict, readerNamed, tellsOf } from './from-verdict';
+import { ADDRESS_TELLS, AMBIGUOUS_ADDRESS_WORDS, SCAN_READ, hostOf, isArchiveCopy, pageTitleOf, readDayOf, readFromOfVerdict, readerNamed, tellsOf } from './from-verdict';
 import { LINEAGE_KIND_OPENINGS, SITES, kindOfLineage } from './index';
 
 // vitest runs from the repo root (vite.config.ts)
@@ -77,7 +77,6 @@ describe('the address table (rule ii), on real addresses from the verdicts', () 
     ['https://haikyuu.fandom.com/api.php?action=parse&page=The%20Promised%20Land%20(Episode)&prop=wikitext&format=json', 'episode'],
     ['https://sailormoon.fandom.com/wiki/Act_1_Usagi_-_Sailor_Moon_(episode)', 'episode'],
     ['https://toarumajutsunoindex.fandom.com/wiki/Toaru_Kagaku_no_Railgun_T_Episode_01', 'episode'],
-    ['https://sailormoon.fandom.com/wiki/Act_2_Ami_-_Sailor_Mercury', 'chapters'],
     ['https://nanatsu-no-taizai.fandom.com/api.php?action=parse&page=Prisoners%20of%20the%20Sky%20(Manga)&prop=wikitext&format=json', 'chapters'],
     ['https://web.archive.org/web/20251213072354/https://kingdom.fandom.com/wiki/Chapter_48', 'chapters'],
     ['https://kenshin.fandom.com/wiki/Act_165', 'chapters'],
@@ -93,21 +92,42 @@ describe('the address table (rule ii), on real addresses from the verdicts', () 
   });
 
   it.each([
+    // a word that means both on its wiki says nothing (AMBIGUOUS_ADDRESS_WORDS): GTO's Lesson 38 is an anime episode
+    // ("Lesson38 … (2000-07-30) = Lesson 97 … + Lesson 98", batch 19), TBATE's Episode 57 the webcomic's chapter, Sailor
+    // Moon's plain "Act 2" either
+    'https://great-teacher-onizuka-gto.fandom.com/api.php?action=parse&page=Lesson%2038:%20Great%20Treasure%20Onizuka&prop=wikitext&format=json',
+    'https://tbate.fandom.com/api.php?action=parse&page=Episode_57&prop=wikitext&format=json',
+    'https://sailormoon.fandom.com/wiki/Act_2_Ami_-_Sailor_Mercury',
     'https://en.wikipedia.org/wiki/ReLIFE',
     'https://ja.wikipedia.org/wiki/ARMS%E3%81%AE%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9',
     'https://kenshin.fandom.com/wiki/Remembrances_Arc',
     'https://zh.moegirl.org.cn/%E6%9F%90%E7%A7%91%E5%AD%A6%E7%9A%84%E8%B6%85%E7%94%B5%E7%A3%81%E7%82%AE',
     'https://www.animefillerguide.com/anime/bleach/',
   ])('%s says nothing by its address', (url) => {
-    const p = pageTitleOf(url);
-    expect(p === null || !ADDRESS_TELLS.some((x) => x.test(p.host, p.title))).toBe(true);
+    expect(tellsOf({ saidKind: null, url, site: null, shows: null })).toEqual({ tells: null, by: null });
+  });
+
+  it("a series' own word for a chapter is certain on its own wiki only: Gintama's Lesson, not GTO's", () => {
+    const lesson = (host: string) => tellsOf({ saidKind: null, url: `https://${host}/wiki/Lesson_23`, site: null, shows: null }).tells;
+    expect(lesson('gintama.fandom.com')).toBe('chapters');
+    expect(lesson('great-teacher-onizuka-gto.fandom.com')).toBeNull();
+    expect(lesson('another.fandom.com')).toBeNull();
+    // on an ambiguous wiki a title that says what it is still decides, and its other words keep their sense
+    expect(tellsOf({ saidKind: null, url: 'https://sailormoon.fandom.com/wiki/Act_1_Usagi_-_Sailor_Moon_(episode)', site: null, shows: null }).tells).toBe('episode');
+    expect(tellsOf({ saidKind: null, url: 'https://tbate.fandom.com/api.php?action=parse&page=Chapter_33&prop=wikitext&format=json', site: null, shows: null }).tells).toBe('chapters');
+    expect(AMBIGUOUS_ADDRESS_WORDS.map((x) => x.host)).toEqual(['great-teacher-onizuka-gto.fandom.com', 'tbate.fandom.com', 'sailormoon.fandom.com', 'berserk.fandom.com']);
+    // Berserk's manga chapters are Episodes too: only the title's medium decides there
+    const berserk = (page: string) => tellsOf({ saidKind: null, url: `https://berserk.fandom.com/wiki/${page}`, site: null, shows: null }).tells;
+    expect([berserk('Episode_40_(Manga)'), berserk('Episode_1_(1997_Anime)'), berserk('Episode_40')]).toEqual(['chapters', 'episode', null]);
   });
 
   it("the order: (i) the lineage's kind, (ii) the address, (iii) a record's one word, (iv) the entry's shows; else not said", () => {
     expect(tellsOf({ saidKind: 'my_viewing', url: 'https://kingdom.fandom.com/wiki/Chapter_48', site: null, shows: null })).toEqual({ tells: 'episode', by: 'lineage' });
     expect(tellsOf({ saidKind: null, url: 'https://en.wikipedia.org/wiki/List_of_Rurouni_Kenshin_chapters', site: site('wikipedia'), shows: 'events only' })).toEqual({ tells: 'chapters', by: 'address' });
     expect(tellsOf({ saidKind: null, url: 'https://weebcentral.com/chapters/X', site: site('weeb-central'), shows: 'events only' })).toEqual({ tells: 'chapters', by: 'record' });
-    expect(tellsOf({ saidKind: null, url: 'https://en.wikipedia.org/wiki/Project_ARMS', site: site('wikipedia'), shows: 'events only: the page names no chapter' })).toEqual({ tells: 'episode', by: 'shows' });
+    expect(tellsOf({ saidKind: null, url: 'https://en.wikipedia.org/wiki/Project_ARMS', site: site('wikipedia'), shows: 'events only: ep 13 holds the freeing of Kō; names no chapter' })).toEqual({ tells: 'episode', by: 'shows' });
+    // rule (iv) reads the subject: "events only" alone names none
+    expect(tellsOf({ saidKind: null, url: 'https://en.wikipedia.org/wiki/Project_ARMS', site: site('wikipedia'), shows: 'events only: the page names no chapter' })).toEqual({ tells: null, by: null });
     expect(tellsOf({ saidKind: null, url: 'https://en.wikipedia.org/wiki/Project_ARMS', site: site('wikipedia'), shows: 'The wiki names ch 74 for ep 44' })).toEqual({ tells: null, by: null });
     // a licensor is not forced to the episode: a licensor record with more than one word says nothing by itself
     const multi = SITES.find((s) => s.kind === 'licensor' && s.tells.length > 1);
@@ -204,11 +224,13 @@ describe("batch 26's objects: the lineage's opening, the read day, one row a pag
     expect(readFromListFaults(r.entries)).toEqual([]);
   });
 
-  it('project-arms ep 2: fan scans on two readers, a page read in my browser, a publisher with no record saying nothing', () => {
+  it('project-arms ep 2: fan scans on two readers, a page read in my browser, a publisher\'s volume page told by its shows', () => {
     const r = run(list('batch26/out/project-arms.json', 2).sources);
     expect(r.folded).toBe(6);
     expect(r.entries.filter((e) => e.site === 'mangakatana').every((e) => e.kind === 'scan_reader' && e.tells === 'chapters')).toBe(true);
-    expect(r.placed.find((p) => p.noRecordHost === 'www.shogakukan.co.jp')!.entry).toMatchObject({ kind: 'another_site', site: null, tells: null });
+    // its shows open on the volume: "vol 1 = ch 1-10; …"
+    expect(r.placed.find((p) => p.noRecordHost === 'www.shogakukan.co.jp')!).toMatchObject({ entry: { kind: 'another_site', site: null, tells: 'chapters' }, tellsBy: 'shows' });
+    expect(r.placed.find((p) => p.noRecordHost === 'shogakukan.tameshiyo.me')!.entry.tells).toBeNull();
     expect(readFromListFaults(r.entries)).toEqual([]);
   });
 });
@@ -330,5 +352,45 @@ describe("R32's four census classes over sources whose tells is not said (lib/ce
     expect(researchedListsWithoutReadFrom(rows, stored)).toEqual([]);
     expect(readFromOffList(rows, stored)).toEqual([]);
     expect(readFromOutsideRegister(stored).some((l) => l.includes('booklive.jp'))).toBe(true);
+  });
+});
+
+describe('the blind read of 2026-12-17: no wrong word in tells', () => {
+  it("saint-seiya 43, 44, 62, 63: the Spanish wiki's Capítulo pages, whose shows open on the chapter, tell chapters", () => {
+    const v = verdict('batch26/out/saint-seiya-knights-of-the-zodiac.json');
+    for (const ep of [43, 44, 62, 63]) {
+      const capitulo = run(list('batch26/out/saint-seiya-knights-of-the-zodiac.json', ep).sources).placed.filter((p) => p.entry.url?.includes('Cap%C3%ADtulo'));
+      expect(capitulo.length, `ep ${ep}`).toBeGreaterThan(0);
+      for (const p of capitulo) expect([p.entry.tells, p.tellsBy], `ep ${ep}`).toEqual(['chapters', 'shows']);
+    }
+    expect(v.series_id).toBe('saint-seiya-knights-of-the-zodiac');
+  });
+
+  it("a door's record tells only what its serves says: Kodansha's volume pages chapters, news nothing; no door says episode by default", () => {
+    expect(site('kodansha').tells).toEqual(['chapters']);
+    expect(site('shueisha-site').tells).toEqual(['chapters']);
+    expect(site('shueisha-book-pages').tells).toEqual(['chapters']);
+    expect(site('natalie').tells).toEqual([]);
+    expect(site('tv-tropes').tells).toEqual([]);
+    expect(tellsOf({ saidKind: null, url: 'https://www.kodansha.co.jp/comic/products/0000048308', site: site('kodansha'), shows: null })).toEqual({ tells: 'chapters', by: 'record' });
+    expect(tellsOf({ saidKind: null, url: 'https://natalie.mu/comic/news/1', site: site('natalie'), shows: null })).toEqual({ tells: null, by: null });
+  });
+
+  it("MyAnimeList's forum threads name the chapters an episode reached: the link, not the episode", () => {
+    expect(site('myanimelist').tells).toEqual(['mapping']);
+  });
+
+  it('a scan read needs a reader named and words that its pages were read: an image number on a wiki list is neither', () => {
+    const wiki = "ja.wikipedia.org, 'アイシールド21の登場人物' (action=parse wikitext) — 飯清仁 (ch 111 image 6)";
+    expect(run([wiki]).entries[0]).toMatchObject({ kind: 'wikipedia', site: 'wikipedia' });
+    expect(run(['ch 111 images 2-5 read on a scan']).unplaced[0].reason).toBe('words with no URL that name no page and no kind of reading');
+    expect(SCAN_READ.test("MangaDex ch 109 'Sting' pp.5-6 (page images read)")).toBe(true);
+    expect(SCAN_READ.test('(ch 111 image 6)')).toBe(false);
+  });
+
+  it('a folded page tells what its entries agree on, nulls aside; two words, nothing', () => {
+    const a = { url: 'https://en.wikipedia.org/wiki/Project_ARMS', lineage: 'en-WP' };
+    expect(run([{ ...a, shows: 'the article' }, { ...a, shows: 'ep 2 opens on the hostage; events only' }]).placed.map((p) => [p.entry.tells, p.tellsBy])).toEqual([['episode', 'shows']]);
+    expect(run([{ ...a, shows: 'ep 2: events only' }, { ...a, shows: 'ch 6: its last page' }]).placed.map((p) => [p.entry.tells, p.tellsBy])).toEqual([[null, null]]);
   });
 });

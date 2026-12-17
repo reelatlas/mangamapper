@@ -133,6 +133,7 @@ export type ReadFromSite = {
   /** a site that is one path of a shared host (a GitHub repository): host and path, no scheme. Matched before hosts */
   urlPrefixes?: string[];
   kind: ReadFromKind;
+  /** what the site's pages tell, as its `serves` or a home says; empty where neither says it (never a default) */
   tells: Tells[];
   /** what the site serves, in a line */
   serves: string;
