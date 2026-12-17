@@ -34,7 +34,7 @@ practice stands. The form is the kit's, the same in every project
 | a pipeline trap | `.claude/skills/apply-batch/SKILL.md` ▸ "Traps this pipeline has actually hit" |
 | a choice between options, with its reasons | the ledger record's ruled by and on, and its `docs/changelog.md` entry (no `docs/decisions/` here) |
 | a look, a token, a component | the rule in its part of `DESIGN_SYSTEM/` (the index `DESIGN_SYSTEM.md` says which; each part held to 24,000 bytes), how it was reached as a dated entry in `DESIGN_LOG.md`; a value only in `src/index.css`; the list of parts is `docs/DESIGN-INVENTORY.md`, written by the kit's `inventory.py` |
-| a way into an account (Supabase, Vercel, a source's API), what getting in took | `docs/architecture.md` ▸ "5. Where things run" (no "Access" section yet) |
+| a way into an account (Supabase, Vercel, a source's API), what getting in took | `docs/architecture.md` ▸ "Access" |
 | where the work stands, what awaits me | `docs/STATE.md` |
 | this machine: a path, a permission, what breaks | the kit's `docs/MACHINES.md` |
 | true of any project | the kit: `practices/README.md` ▸ "How a lesson gets in" |
@@ -671,7 +671,7 @@ Tidied: 2026-12-16 at c478d348, since the last (fixed 36, for Sean 4, logged 2; 
 - A home is now a path and a `mark`, a run of 10 to 60 characters found exactly once in its file; `checkSites` fails when a mark is gone or found twice, so a moved line moves with its words and a rewritten one fails the gate.
 - The same read found records more open than their files (an archived Fandom page, MyAnimeList's pages, GitHub's pages, a whole blog platform by suffix) and two more closed (Moegirl, TheTVDB): a record is held to the latest dated reading of that host, and where two files disagree on a door the narrower one stands until I rule.
 
-**Promoted:** `scripts/ingest/lib/read-from/types.ts` ▸ `Home` (the mark) and `STANDING_MEANS` (each standing's meaning); `scripts/ingest/lib/read-from/index.ts` ▸ `checkSites` (the mark found once); kit: nothing, a fact of this repo's register.
+**Promoted:** `scripts/ingest/lib/read-from/types.ts` ▸ `Home` (the mark) and `STANDING_MEANS` (each standing's meaning); `scripts/ingest/lib/read-from/index.ts` ▸ `checkSites` (the mark found once); kit:D75 (kit `practices/docs-and-hygiene.md`: a pointer a check holds cites words found once, never a line number).
 
 ### 2026-12-17: Four kinds of source the usual set could not replace, each surveyed, calibrated and labeled before a list leaned on it
 

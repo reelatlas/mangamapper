@@ -90,7 +90,7 @@ see docs/rules.md.
   It is the home of a site's standing: one met in a verdict goes into its
   record. `system:census` step 6 holds the doc current too, as it does the
   other generated docs; its files are in the lib hash, so a record's change
-  asks for the bundles' rebuild (`P3`) though no bundle imports it.
+  asks for the bundles' rebuild (`P3`) though no bundle imports it. A record is held to the latest dated reading of its site; where two files disagree on a door, the narrower one stands until I rule, and the record says the question is put to me.
 - **The standing gate on side-source rows (T26, 2026-09-05).** A licence is
   not adoption: a canon / mixed row whose only source tie is an unadopted
   `side_source` is FILLER by default. One predicate
