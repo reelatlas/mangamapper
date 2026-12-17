@@ -246,3 +246,27 @@ begin
   perform t.say('one replace_episode_chapters stands, of one argument', (select count(*) = 1 and bool_and(pg_get_function_identity_arguments(oid) = 'lists jsonb') from pg_proc where proname = 'replace_episode_chapters'));
   perform t.say('one replace_episode_chapters_read_from stands', (select count(*) = 1 from pg_proc where proname = 'replace_episode_chapters_read_from'));
 end $$;
+
+-- 19. RM96 piece 3 (20261217100400): `tells` may be not said. A null is taken by both functions; a word is still one of
+-- the three; a null is one value in the unique indexes, so the same page twice with nothing said is still refused, and
+-- the same page said and not said are two sources. Series 'u' episode 3 is new here
+do $$
+declare a jsonb; held jsonb;
+begin
+  perform t.say('tells may be empty since 20261217100400', (select not attnotnull from pg_attribute where attrelid = 'public.episode_chapters_read_from'::regclass and attname = 'tells'));
+  a := public.replace_episode_chapters(jsonb_build_array(t.lr('u', 3, '[]', jsonb_build_array(t.r(3, 'manual')),
+    jsonb_build_array(t.src('wikipedia', 'https://en.wikipedia.org/wiki/X', '{"tells": null}'), t.src('wikipedia', 'https://en.wikipedia.org/wiki/X', '{"tells": "episode"}')))));
+  perform t.say('with its rows: a null tells and a word on one page are two sources', (a->0->>'read_from_inserted')::int = 2
+    and (select count(*) filter (where tells is null) = 1 and count(*) = 2 from public.episode_chapters_read_from where series_id = 'u' and episode = 3));
+  held := t.ids('u', 3);
+  perform t.refused('with its rows: the same page twice, nothing said either time', jsonb_build_array(t.lr('u', 3, held, jsonb_build_array(t.r(3, 'manual')),
+    jsonb_build_array(t.src('wikipedia', 'https://en.wikipedia.org/wiki/X', '{"tells": null}'), t.src('wikipedia', 'https://en.wikipedia.org/wiki/X', '{"tells": null, "lineage": "again"}')))), 'episode_chapters_read_from_episode_page_key');
+  perform t.refused('with its rows: a tells outside the three, beside a null', jsonb_build_array(t.lr('u', 3, held, jsonb_build_array(t.r(3, 'manual')),
+    jsonb_build_array(t.src('wikipedia', 'https://a', '{"tells": null}'), t.src('wikipedia', 'https://b', '{"tells": "link"}')))), 'episode_chapters_read_from_tells_check');
+  a := t.alone('u', 3, jsonb_build_array(t.src('stills', null, '{"tells": null, "lineage": "0:40 to 6:40"}'), t.src('a_fan_wiki', 'https://w.example/3') - 'tells'));
+  perform t.say('alone: a null tells and an absent one are taken as not said', a = '{"series_id": "u", "episode": 3, "watch_position": null, "deleted": 2, "inserted": 2}'::jsonb
+    and (select bool_and(tells is null) from public.episode_chapters_read_from where series_id = 'u' and episode = 3));
+  perform t.refused_alone('alone: no page, the same words twice, nothing said', 'u', 3, null, jsonb_build_array(t.src('stills', null, '{"tells": null, "lineage": "w"}'), t.src('stills', null, '{"tells": null, "lineage": "w"}')), t.ids('u', 3), t.srcids('u', 3), 'episode_chapters_read_from_episode_words_key');
+  perform t.refused_alone('alone: a tells outside the three', 'u', 3, null, jsonb_build_array(t.src('stills', null, '{"tells": "everything"}')), t.ids('u', 3), t.srcids('u', 3), 'episode_chapters_read_from_tells_check');
+  perform t.say('alone: no refused call changed a source', (select count(*) = 2 and bool_and(tells is null) from public.episode_chapters_read_from where series_id = 'u' and episode = 3));
+end $$;

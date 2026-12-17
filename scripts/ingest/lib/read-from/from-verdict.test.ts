@@ -1,11 +1,13 @@
 // A verdict's sources to read-from rows (RM96 piece 3): real entries from verdict files of eight folders (batches 14,
-// 17, 20, 22, 25 and 26 in three files, and discovery), read from disk as they are, and a few made-up entries for what
+// 17, 19, 20, 22, 25 and 26 in four files, and discovery), read from disk as they are, and a few made-up entries for what
 // no file holds (a broken entry, a value the table refuses). No case reads a clock: every day is the lineage's own.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { READING_READ_FROM_KEYS } from '../episode-chapter-readings';
 import { readFromListFaults } from '../episode-chapters-write';
-import { hostOf, isArchiveCopy, kindOfLineage, readDayOf, readFromOfVerdict } from './from-verdict';
+import { ADDRESS_TELLS, hostOf, isArchiveCopy, kindOfLineage, pageTitleOf, readDayOf, readFromOfVerdict, readerNamed, tellsOf } from './from-verdict';
+import { SITES } from './index';
 
 // vitest runs from the repo root (vite.config.ts)
 const R = join(process.cwd(), 'scripts/ingest/research');
@@ -13,120 +15,198 @@ const R = join(process.cwd(), 'scripts/ingest/research');
 const verdict = (f: string): any => JSON.parse(readFileSync(join(R, f), 'utf8'));
 const OPTS = { writtenBy: 'manual' as const, verdict: 'scripts/ingest/research/x/out/y.json' };
 const run = (sources: unknown[]) => readFromOfVerdict(sources, OPTS);
-const brief = (e: { kind: string; tells: string; site: string | null; archived: boolean; read_on: string | null }) => [e.kind, e.tells, e.site, e.archived, e.read_on];
+const list = (f: string, episode: number) => verdict(f).lists.find((x: { episode: number }) => x.episode === episode);
+/** a row as [kind, tells, the rule that set it, site, archived, read_on] */
+const brief = (p: { entry: { kind: string; tells: string | null; site: string | null; archived: boolean; read_on: string | null }; tellsBy: string | null }) =>
+  [p.entry.kind, p.entry.tells, p.tellsBy, p.entry.site, p.entry.archived, p.entry.read_on];
+const site = (id: string) => SITES.find((s) => s.id === id)!;
 
-describe('bare URLs (batches 14 to 25): the register gives the kind', () => {
-  it('batch 14, railgun ep 49: fan wiki pages, Moegirl, Japanese Wikipedia; no lineage, no read day', () => {
-    const src = verdict('batch14/out/a-certain-scientific-railgun.json').anchors[0].sources;
-    const r = run(src);
+describe('bare URLs (batches 14 to 25): the register gives the kind; what a page tells is said or left empty', () => {
+  it("batch 14, railgun ep 49: the Toaru wiki's '<series> Episode 01' and 'Manga Chapter 043'; a series page, Moegirl and ja-WP say nothing", () => {
+    const r = run(verdict('batch14/out/a-certain-scientific-railgun.json').anchors[0].sources);
     expect(r.unplaced).toEqual([]);
-    expect(r.folded).toBe(0);
-    expect(r.entries.map(brief)).toEqual([
-      ['a_fan_wiki', 'mapping', 'fandom', false, null],
-      ['a_fan_wiki', 'mapping', 'fandom', false, null],
-      ['a_fan_wiki', 'mapping', 'fandom', false, null],
-      ['a_fan_wiki', 'mapping', 'moegirl', false, null],
-      ['a_fan_wiki', 'mapping', 'fandom', false, null],
-      ['wikipedia', 'mapping', 'wikipedia', false, null],
+    expect(r.placed.map(brief)).toEqual([
+      ['a_fan_wiki', 'episode', 'address', 'fandom', false, null],
+      ['a_fan_wiki', 'chapters', 'address', 'fandom', false, null],
+      ['a_fan_wiki', 'chapters', 'address', 'fandom', false, null],
+      ['a_fan_wiki', null, null, 'moegirl', false, null],
+      ['a_fan_wiki', null, null, 'fandom', false, null],
+      ['wikipedia', null, null, 'wikipedia', false, null],
     ]);
     expect(r.entries.every((e) => e.lineage === null && e.chapter === null && e.written_by === 'manual' && e.verdict === OPTS.verdict)).toBe(true);
-    expect(r.entries.map((e) => e.url)).toEqual(src);
   });
 
-  it("batch 20, bleach ep 190: the archive's copy of TV Tokyo is the licensor's, archived, telling the episode", () => {
+  it("batch 20, bleach ep 190: the wiki's API page of Episode 190 and a season's page tell the episode; TV Tokyo by its record; the guide's chart says nothing", () => {
     const a = verdict('batch20/out/bleach-w11a.json').anchors.find((x: { episode: number }) => x.episode === 190);
-    const r = run(a.sources);
-    expect(r.entries.map(brief)).toEqual([
-      ['a_fan_wiki', 'mapping', 'fandom', false, null],
-      ['anime_filler_guide', 'mapping', 'anime-filler-guide', false, null],
-      ['licensor', 'episode', 'tv-tokyo', true, null],
-      ['wikipedia', 'mapping', 'wikipedia', false, null],
+    expect(run(a.sources).placed.map(brief)).toEqual([
+      ['a_fan_wiki', 'episode', 'address', 'fandom', false, null],
+      ['anime_filler_guide', null, null, 'anime-filler-guide', false, null],
+      ['licensor', 'episode', 'record', 'tv-tokyo', true, null],
+      ['wikipedia', 'episode', 'address', 'wikipedia', false, null],
     ]);
   });
 
   it("batch 25, naruto-shippuden ep 1: an archive's copy with the host's :80 is still TV Tokyo's", () => {
     const a = verdict('batch25/out/naruto-shippuden-w1a.json').anchors.find((x: { episode: number }) => x.episode === 1);
-    const r = run(a.sources);
-    const tv = r.entries.find((e) => e.url?.includes('tv-tokyo'))!;
-    expect(brief(tv)).toEqual(['licensor', 'episode', 'tv-tokyo', true, null]);
-    expect(r.entries).toHaveLength(a.sources.length);
+    const tv = run(a.sources).placed.find((p) => p.entry.url?.includes('tv-tokyo'))!;
+    expect(brief(tv)).toEqual(['licensor', 'episode', 'record', 'tv-tokyo', true, null]);
+  });
+
+  it('a robots file is not a source (batch 26, vampire-knight)', () => {
+    const src = verdict('batch26/out/vampire-knight.json').lists.flatMap((l: { sources?: { url: string }[] }) => l.sources ?? []).filter((s: { url: string }) => s.url.endsWith('robots.txt'));
+    expect(src).toHaveLength(1);
+    const r = run(src);
+    expect(r.entries).toEqual([]);
+    expect(r.unplaced.map((u) => u.reason)).toEqual(['a robots file: what a site allows, not a source']);
   });
 });
 
-describe('a URL with words after it, and words with no URL (batches 17 and 22)', () => {
+describe('the address table (rule ii), on real addresses from the verdicts', () => {
+  it.each([
+    ['https://en.wikipedia.org/wiki/List_of_Rurouni_Kenshin_(1996_TV_series)_episodes', 'episode'],
+    ['https://en.wikipedia.org/wiki/Bleach_season_10', 'episode'],
+    ['https://en.wikipedia.org/wiki/Reborn!_(season_8)', 'episode'],
+    ['https://ja.wikipedia.org/wiki/%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7', 'episode'],
+    ['https://en.wikipedia.org/wiki/List_of_Rurouni_Kenshin_chapters', 'chapters'],
+    ['https://en.wikipedia.org/wiki/List_of_Hajime_no_Ippo_volumes_(21%E2%80%9340)', 'chapters'],
+    ['https://web.archive.org/web/20261208234607/https://kingdom.fandom.com/wiki/Episode_16', 'episode'],
+    ['https://saintseiya.fandom.com/es/wiki/Episodio_001', 'episode'],
+    ['https://bleach.fandom.com/api.php?action=parse&page=Episode_190&prop=wikitext&format=json&redirects=1', 'episode'],
+    ['https://haikyuu.fandom.com/api.php?action=parse&page=The%20Promised%20Land%20(Episode)&prop=wikitext&format=json', 'episode'],
+    ['https://sailormoon.fandom.com/wiki/Act_1_Usagi_-_Sailor_Moon_(episode)', 'episode'],
+    ['https://toarumajutsunoindex.fandom.com/wiki/Toaru_Kagaku_no_Railgun_T_Episode_01', 'episode'],
+    ['https://sailormoon.fandom.com/wiki/Act_2_Ami_-_Sailor_Mercury', 'chapters'],
+    ['https://nanatsu-no-taizai.fandom.com/api.php?action=parse&page=Prisoners%20of%20the%20Sky%20(Manga)&prop=wikitext&format=json', 'chapters'],
+    ['https://web.archive.org/web/20251213072354/https://kingdom.fandom.com/wiki/Chapter_48', 'chapters'],
+    ['https://kenshin.fandom.com/wiki/Act_165', 'chapters'],
+    ['https://claymorenew.fandom.com/wiki/Scene_3', 'chapters'],
+    ['https://gintama.fandom.com/wiki/Lesson_23', 'chapters'],
+    ['https://skip-beat.fandom.com/wiki/ACT.002', 'chapters'],
+    ['https://web.archive.org/web/20260106055619/https://conanwiki.org/wiki/Kapitel_628', 'chapters'],
+    ['https://web.archive.org/web/20221219115406/https://relife.fandom.com/wiki/Report_131', 'chapters'],
+    ['https://toarumajutsunoindex.fandom.com/wiki/Toaru_Kagaku_no_Railgun_Manga_Chapter_043', 'chapters'],
+  ] as const)('%s tells %s', (url, tells) => {
+    const p = pageTitleOf(url)!;
+    expect(ADDRESS_TELLS.find((x) => x.test(p.host, p.title))?.tells).toBe(tells);
+  });
+
+  it.each([
+    'https://en.wikipedia.org/wiki/ReLIFE',
+    'https://ja.wikipedia.org/wiki/ARMS%E3%81%AE%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9',
+    'https://kenshin.fandom.com/wiki/Remembrances_Arc',
+    'https://zh.moegirl.org.cn/%E6%9F%90%E7%A7%91%E5%AD%A6%E7%9A%84%E8%B6%85%E7%94%B5%E7%A3%81%E7%82%AE',
+    'https://www.animefillerguide.com/anime/bleach/',
+  ])('%s says nothing by its address', (url) => {
+    const p = pageTitleOf(url);
+    expect(p === null || !ADDRESS_TELLS.some((x) => x.test(p.host, p.title))).toBe(true);
+  });
+
+  it("the order: (i) the lineage's kind, (ii) the address, (iii) a record's one word, (iv) the entry's shows; else not said", () => {
+    expect(tellsOf({ saidKind: 'my_viewing', url: 'https://kingdom.fandom.com/wiki/Chapter_48', site: null, shows: null })).toEqual({ tells: 'episode', by: 'lineage' });
+    expect(tellsOf({ saidKind: null, url: 'https://en.wikipedia.org/wiki/List_of_Rurouni_Kenshin_chapters', site: site('wikipedia'), shows: 'events only' })).toEqual({ tells: 'chapters', by: 'address' });
+    expect(tellsOf({ saidKind: null, url: 'https://weebcentral.com/chapters/X', site: site('weeb-central'), shows: 'events only' })).toEqual({ tells: 'chapters', by: 'record' });
+    expect(tellsOf({ saidKind: null, url: 'https://en.wikipedia.org/wiki/Project_ARMS', site: site('wikipedia'), shows: 'events only: the page names no chapter' })).toEqual({ tells: 'episode', by: 'shows' });
+    expect(tellsOf({ saidKind: null, url: 'https://en.wikipedia.org/wiki/Project_ARMS', site: site('wikipedia'), shows: 'The wiki names ch 74 for ep 44' })).toEqual({ tells: null, by: null });
+    // a licensor is not forced to the episode: a licensor record with more than one word says nothing by itself
+    const multi = SITES.find((s) => s.kind === 'licensor' && s.tells.length > 1);
+    if (multi) expect(tellsOf({ saidKind: null, url: null, site: multi, shows: null })).toEqual({ tells: null, by: null });
+  });
+});
+
+describe('a URL with words after it, and words with no URL (batches 17, 22 and 23)', () => {
   it('batch 17, rurouni-kenshin-tb: the URL is the first word; the whole line is the lineage', () => {
     const src: string[] = verdict('batch17/out2/rurouni-kenshin-tb.json').citations;
     const r = run(src);
     expect(r.unplaced).toEqual([]);
-    const first = r.entries[0];
-    expect(first.url).toBe('https://kenshin.fandom.com/wiki/Trust_%26_Betrayal');
-    expect(first.lineage).toBe(src[0].trim());
-    expect(brief(first)).toEqual(['a_fan_wiki', 'mapping', 'fandom', false, null]);
-    const afl = r.entries.find((e) => e.site === 'anime-filler-list')!;
-    expect(brief(afl)).toEqual(['anime_filler_list', 'episode', 'anime-filler-list', false, null]);
+    expect(r.entries[0].url).toBe('https://kenshin.fandom.com/wiki/Trust_%26_Betrayal');
+    expect(r.entries[0].lineage).toBe(src[0].trim());
+    expect(r.placed.map(brief)).toEqual([
+      ['a_fan_wiki', null, null, 'fandom', false, null],
+      ['a_fan_wiki', null, null, 'fandom', false, null],
+      ['a_fan_wiki', 'chapters', 'address', 'fandom', false, null],
+      ['a_fan_wiki', 'episode', 'address', 'fandom', false, null],
+      ['wikipedia', 'chapters', 'address', 'wikipedia', false, null],
+      ['wikipedia', 'episode', 'address', 'wikipedia', false, null],
+      ['wikipedia', 'episode', 'address', 'wikipedia', false, null],
+      ['wikipedia', null, null, 'wikipedia', false, null],
+      ['anime_filler_list', 'episode', 'record', 'anime-filler-list', false, null],
+      ['anime_filler_guide', null, null, 'anime-filler-guide', false, null],
+      ['wikipedia', null, null, 'wikipedia', false, null],
+    ]);
   });
 
-  it('batch 22, eyeshield-21 ep 53: free text is one row a distinct lineage, url null; a host it opens with is reported', () => {
+  it("batch 22, eyeshield-21 ep 53: page images read on MangaDex are a scan of the named reader; an address the words open with is that page's", () => {
     const holder = verdict('batch22/out/eyeshield-21-w3.json').annotations.find((a: { sources: string[] }) => a.sources.some((s) => s.startsWith("MangaDex ch 109 'Sting' pp.5-6")));
     const r = run(holder.sources);
     expect(r.unplaced).toEqual([]);
-    expect(r.entries.map((e) => [e.url, e.kind, e.tells, e.site])).toEqual(holder.sources.map(() => [null, 'another_site', 'mapping', null]));
-    expect(r.entries[0].lineage).toBe("MangaDex ch 109 'Sting' pp.5-6 (page images read)");
-    // no record names MangaDex by its name alone (words are not guessed into a site); a host the words open with is said
-    expect(r.placed[0].noRecordHost).toBeNull();
-    expect(r.placed[1].noRecordHost).toBe('itsahanzo.wordpress.com');
+    expect(r.placed.map((p) => [p.entry.url, ...brief(p), p.noRecordHost])).toEqual([
+      [null, 'scan_reader', 'chapters', 'lineage', 'mangadex', false, null, null],
+      [null, 'another_site', null, null, null, false, null, 'itsahanzo.wordpress.com'],
+      [null, 'another_site', null, null, null, false, null, 'watch.plex.tv'],
+    ]);
+  });
+
+  it("batch 23, eyeshield-21: a ledger's words and a repo path name no page and no reading, and are unplaced", () => {
+    const all: string[] = [];
+    const walk = (o: unknown): void => { if (Array.isArray(o)) o.forEach(walk); else if (o && typeof o === 'object') for (const [k, v] of Object.entries(o)) { if (k === 'sources' && Array.isArray(v)) all.push(...v.filter((x): x is string => typeof x === 'string')); else walk(v); } };
+    walk(verdict('batch23/out/eyeshield-21-w1.json'));
+    const ledger = all.filter((s) => s.startsWith('Context ledger row'));
+    expect(ledger.length).toBeGreaterThan(0);
+    expect(run(ledger).unplaced.map((u) => u.reason)).toEqual(ledger.map(() => 'words with no URL that name no page and no kind of reading'));
+    expect(run(['scripts/ingest/research/batch17/out2/dragon-ball-z-a1.json']).unplaced[0].reason).toBe('words with no URL that name no page and no kind of reading');
   });
 
   it('free words that open with a registered host take its record, url still null', () => {
-    const r = run(["en.wikipedia.org, 'List of Eyeshield 21 episodes (1–72)', ep 52 ShortSummary"]);
-    expect(r.entries[0]).toMatchObject({ url: null, site: 'wikipedia', kind: 'wikipedia', tells: 'mapping' });
+    const r = run(["en.wikipedia.org, 'List of Eyeshield 21 episodes (1–72)', ep 52 ShortSummary", 'tv-tokyo.co.jp/contents/eyeshield21/episodes/episodes05/index.html — licensor synopsis']);
+    expect(r.entries.map((e) => [e.url, e.site, e.kind])).toEqual([[null, 'wikipedia', 'wikipedia'], [null, 'tv-tokyo', 'licensor']]);
+  });
+
+  it('readerNamed: the reader a scan read names, by its host; none for words that name none', () => {
+    expect(readerNamed("MangaDex, Eyeshield 21 (manga 30460ee1), ch 111 images 2-5 (page images read)")?.id).toBe('mangadex');
+    expect(readerNamed('the extra chapter read directly')).toBeNull();
   });
 });
 
-describe("batch 26's objects: the lineage's opening, the read day, one row a page", () => {
-  it('kingdom ep 16: recaps, archived fan wiki pages and NHK, fan scans, a ja-WP read day, my viewing', () => {
-    const l = verdict('batch26/out/kingdom.json').lists.find((x: { episode: number }) => x.episode === 16);
-    const r = run(l.sources);
+describe("batch 26's objects: the lineage's opening, the read day, one row a page and a kind", () => {
+  it('kingdom ep 16: recaps, archived fan wiki pages by their titles, NHK, fan scans, a ja-WP read day, my viewing', () => {
+    const r = run(list('batch26/out/kingdom.json', 16).sources);
     expect(r.unplaced).toEqual([]);
     expect(r.folded).toBe(0);
     expect(r.entries).toHaveLength(23);
-    expect(brief(r.entries[0])).toEqual(['episode_writeup', 'episode', 'jp-recaps-read', false, '2026-12-16']);
+    expect(brief(r.placed[0])).toEqual(['episode_writeup', 'episode', 'record', 'jp-recaps-read', false, '2026-12-16']);
     // "archive of kingdom.fandom.com, captured 2026-12-08": archived; a capture day is not a read day
-    expect(brief(r.entries[2])).toEqual(['a_fan_wiki', 'mapping', 'kingdom-fandom', true, null]);
-    expect(brief(r.entries[3])).toEqual(['licensor', 'episode', 'nhk', true, null]);
-    expect(brief(r.entries[5])).toEqual(['scan_reader', 'chapters', 'weeb-central', false, '2026-12-17']);
+    expect(brief(r.placed[2])).toEqual(['a_fan_wiki', 'episode', 'address', 'kingdom-fandom', true, null]);
+    expect(brief(r.placed[4])).toEqual(['a_fan_wiki', 'chapters', 'address', 'kingdom-fandom', true, null]);
+    expect(brief(r.placed[5])).toEqual(['scan_reader', 'chapters', 'lineage', 'weeb-central', false, '2026-12-17']);
+    expect(brief(r.placed[14])).toEqual(['wikipedia', null, null, 'wikipedia', false, '2026-12-16']);
     // "Sean's viewing, 2026-12-17: Crunchyroll …": the opening names the kind over Crunchyroll's record
-    expect(brief(r.entries[22])).toEqual(['my_viewing', 'episode', 'crunchyroll', false, '2026-12-17']);
-    expect(r.entries.every((e) => e.lineage !== null && e.lineage === e.lineage.trim())).toBe(true);
+    expect(brief(r.placed[22])).toEqual(['my_viewing', 'episode', 'lineage', 'crunchyroll', false, '2026-12-17']);
   });
 
-  it('relife ep 14: a subtitle track by its opening; nine entries citing a page already cited fold into the first', () => {
-    const l = verdict('batch26/out/relife.json').lists.find((x: { episode: number }) => x.episode === 14);
+  it('relife ep 14: one page cited as my viewing and as the licensor\'s synopsis is two sources; repeats of one kind fold, the latest read day kept', () => {
+    const l = list('batch26/out/relife.json', 14);
     const r = run(l.sources);
     expect(l.sources).toHaveLength(47);
-    expect(r.folded).toBe(9);
-    expect(r.entries).toHaveLength(38);
-    expect(new Set(r.entries.map((e) => e.url)).size).toBe(38);
-    expect(brief(r.entries[0])).toEqual(['subtitle_track', 'episode', 'subf2m', false, '2026-12-17']);
-    // the first lineage of a folded page is kept
-    const firstUrl = l.sources[0].url;
-    expect(r.entries.find((e) => e.url === firstUrl)!.lineage).toBe(l.sources[0].lineage.trim());
-    // booklive.jp has no record: another_site, its host reported
-    const bl = r.placed.filter((p) => p.noRecordHost === 'booklive.jp');
-    expect(bl.length).toBe(4);
-    expect(bl.every((p) => p.entry.kind === 'another_site' && p.entry.site === null && p.entry.tells === 'mapping')).toBe(true);
-    // the rows pass the writer's own check, no page twice
+    expect(r.folded).toBe(8);
+    expect(r.entries).toHaveLength(39);
+    const bch = r.entries.filter((e) => e.url === 'https://www.b-ch.com/titles/6184/001');
+    expect(bch.map((e) => [e.kind, e.tells])).toEqual([['my_viewing', 'episode'], ['licensor', 'episode']]);
+    expect(brief(r.placed[0])).toEqual(['subtitle_track', 'episode', 'lineage', 'subf2m', false, '2026-12-17']);
+    // TV Guide has no record; its shows say "events only": the episode. "plain fetch after its robots file, read
+    // 2026-12-16" says the day beside a robots file: no read day is taken from it
+    expect(brief(r.placed.find((p) => p.noRecordHost === 'www.tvguide.com')!)).toEqual(['another_site', 'episode', 'shows', null, false, null]);
+    // a folded page keeps the latest day any of its entries was read
+    const byUrl = new Map<string, string[]>();
+    for (const s of l.sources as { url: string; lineage: string }[]) byUrl.set(s.url, [...(byUrl.get(s.url) ?? []), readDayOf(s.lineage) ?? '']);
+    for (const e of r.entries.filter((x) => x.kind === 'scan_reader')) expect(e.read_on ?? '').toBe([...byUrl.get(e.url!)!].sort().at(-1));
     expect(readFromListFaults(r.entries)).toEqual([]);
   });
 
-  it('project-arms ep 2: fan scans on two readers, a page read in my browser, a publisher with no record', () => {
-    const l = verdict('batch26/out/project-arms.json').lists.find((x: { episode: number }) => x.episode === 2);
-    const r = run(l.sources);
+  it('project-arms ep 2: fan scans on two readers, a page read in my browser, a publisher with no record saying nothing', () => {
+    const r = run(list('batch26/out/project-arms.json', 2).sources);
     expect(r.folded).toBe(6);
-    const of = (site: string | null) => r.entries.filter((e) => e.site === site);
-    expect(of('mangakatana').every((e) => e.kind === 'scan_reader' && e.tells === 'chapters')).toBe(true);
-    expect(of('twbzmg').every((e) => e.kind === 'scan_reader' && e.read_on === '2026-12-17')).toBe(true);
-    expect(r.placed.find((p) => p.noRecordHost === 'www.shogakukan.co.jp')!.entry).toMatchObject({ kind: 'another_site', site: null, tells: 'mapping' });
+    expect(r.entries.filter((e) => e.site === 'mangakatana').every((e) => e.kind === 'scan_reader' && e.tells === 'chapters')).toBe(true);
+    expect(r.placed.find((p) => p.noRecordHost === 'www.shogakukan.co.jp')!.entry).toMatchObject({ kind: 'another_site', site: null, tells: null });
     expect(readFromListFaults(r.entries)).toEqual([]);
   });
 });
@@ -137,8 +217,6 @@ describe('discovery: { url, what, tier }', () => {
     const r = run(src);
     expect(r.unplaced).toEqual([]);
     expect(r.entries[0].lineage).toBe(src[0].what.trim());
-    expect(r.entries[0].url).toBe(src[0].url);
-    // "発売日 2017年12月08日" is no read day
     expect(r.entries[0].read_on).toBeNull();
   });
 });
@@ -155,7 +233,7 @@ describe('what no row can be made of is unplaced, with its reason, never guessed
     expect(r.entries).toHaveLength(1);
   });
 
-  it('a value the table refuses (a NUL in the words) is unplaced by the writer\'s own check', () => {
+  it("a value the table refuses (a NUL in the words) is unplaced by the writer's own check", () => {
     const r = run([{ url: 'https://en.wikipedia.org/wiki/X', lineage: 'a\u0000b' }]);
     expect(r.entries).toEqual([]);
     expect(r.unplaced[0].reason).toContain('lineage: holds a NUL character');
@@ -172,14 +250,18 @@ describe('what no row can be made of is unplaced, with its reason, never guessed
 });
 
 describe('the pieces', () => {
-  it('readDayOf: a read verb before the day; a capture, a publication, a calibration or a check is no read', () => {
+  it('readDayOf: a read verb before the day; a capture, a publication, a calibration, a check, a robots file or a refusal is no read', () => {
     expect(readDayOf('fan scan: weebcentral.com (images on official.lowee.us), read 2026-12-16 by the first reader and 2026-12-17 by the second')).toBe('2026-12-17');
-    expect(readDayOf("perry-r.hatenablog.com; robots file read first and alone (…), the page read by a plain fetch (client 'mangamapper-research/1.0'), 2026-12-16")).toBe('2026-12-16');
+    expect(readDayOf("perry-r.hatenablog.com; the page read by a plain fetch (client 'mangamapper-research/1.0'), 2026-12-16")).toBe('2026-12-16');
     expect(readDayOf('archive of kingdom.fandom.com, captured 2026-12-08 (read by a plain fetch of the raw copy)')).toBeNull();
     expect(readDayOf('ホンシェルジュ per-volume summary (published 2017-12-16, before the OVA), plain fetch')).toBeNull();
     expect(readDayOf('the site calibrated on 2026-12-17 (SCAN-CALIBRATION.md, 2026-12-17)')).toBeNull();
     expect(readDayOf('resolver SERVFAIL; checked 2026-12-16')).toBeNull();
     expect(readDayOf('written for the 2012-09-17 airing; article:published_time 2012-09-17T15:00:02Z')).toBeNull();
+    // batch 26's words about a door: the robots file's day and a refusal's are not the page's
+    expect(readDayOf("archive of kingdom.fandom.com, captured 2025-12-06; its robots file, read again alone 2026-12-16")).toBeNull();
+    expect(readDayOf('the live page answered HTTP 403, 2026-12-16')).toBeNull();
+    expect(readDayOf("its robots file, read again alone 2026-12-16; read again by me 2026-12-17 (the archive's copy)")).toBe('2026-12-17');
     expect(readDayOf('read 2026-02-30')).toBeNull();
     expect(readDayOf(null)).toBeNull();
   });
@@ -200,9 +282,17 @@ describe('the pieces', () => {
     expect(hostOf('MangaDex')).toBeNull();
   });
 
-  it("an archive's copy of a host no record names: site null, archived, another_site", () => {
+  it("an archive's copy of a host no record names: site null, archived, another_site, nothing said", () => {
     const r = run(['https://web.archive.org/web/2014/http://www.unregistered-example.jp/story/1.html']);
-    expect(brief(r.entries[0])).toEqual(['another_site', 'mapping', null, true, null]);
+    expect(brief(r.placed[0])).toEqual(['another_site', null, null, null, true, null]);
     expect(r.placed[0].noRecordHost).toBe('www.unregistered-example.jp');
+  });
+});
+
+describe("a tells not said, in the reading contract's sources (lib/episode-chapter-readings.ts, unchanged: it reads the column's kinds)", () => {
+  const source = { chapter: null, tells: null, kind: 'wikipedia', site: 'wikipedia', url: 'https://en.wikipedia.org/wiki/X', archived: false, read_on: null, lineage: null };
+  it('a null tells is taken; a word outside the three is refused, by name', () => {
+    expect(readFromListFaults([source], READING_READ_FROM_KEYS, 'sources')).toEqual([]);
+    expect(readFromListFaults([{ ...source, tells: 'link' }], READING_READ_FROM_KEYS, 'sources')).toEqual(['source 1: tells: "link" is not one of mapping, chapters, episode']);
   });
 });

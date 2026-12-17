@@ -1,7 +1,7 @@
 #!/bin/sh
 # RM78 step 3: the cases of replace_episode_chapters (migration 20261216100000, replaced by 20261217100300 to carry a
 # list's sources, RM96), and of replace_episode_chapters_read_from (20261217100200) and the table it writes
-# (20261217100100; RM96), run BY HAND against a throwaway local
+# (20261217100100, its `tells` nullable since 20261217100400; RM96), run BY HAND against a throwaway local
 # Postgres this script makes in a temporary folder and removes, on a socket of its own with no TCP port. It never
 # reaches a remote database: it reads no env file and takes no URL. It is not in the gate (the gate has no Postgres);
 # run it after any change to the function, and before the migration is applied:
@@ -29,7 +29,8 @@ psql_ -c "create role anon; create role authenticated; create role service_role;
 # every migration of the two tables and their functions, in order: the cases run against the newest function
 psql_ -f "$root/supabase/migrations/20261215100000_episode_chapters.sql" -f "$root/supabase/migrations/20261216100000_replace_episode_chapters.sql" \
   -f "$root/supabase/migrations/20261217100000_episode_chapters_source_kind_thirteen.sql" -f "$root/supabase/migrations/20261217100100_episode_chapters_read_from.sql" \
-  -f "$root/supabase/migrations/20261217100200_replace_episode_chapters_read_from.sql" -f "$root/supabase/migrations/20261217100300_replace_episode_chapters_with_read_from.sql"
+  -f "$root/supabase/migrations/20261217100200_replace_episode_chapters_read_from.sql" -f "$root/supabase/migrations/20261217100300_replace_episode_chapters_with_read_from.sql" \
+  -f "$root/supabase/migrations/20261217100400_episode_chapters_read_from_tells_nullable.sql"
 psql_ -f "$here/replace-episode-chapters.sql" >"$dir/out.txt" 2>&1 || { cat "$dir/out.txt"; exit 1; }
 grep -oE '(held|MISS): .*' "$dir/out.txt"
 held=$(grep -c 'held: ' "$dir/out.txt" || true)

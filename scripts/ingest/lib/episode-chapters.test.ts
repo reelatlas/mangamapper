@@ -44,7 +44,8 @@ function newestCheck(migrations: Migration[], table: string, name: string, colum
   const rx = new RegExp(`constraint ${esc(name)}\\s+check \\(\\s*${esc(column)} in \\(([^)]*)\\)`);
   const touch = new RegExp(`\\b${esc(name)}\\b|\\b(?:alter|drop) column (?:if exists )?${esc(column)}\\b|check \\(\\s*\\(?\\s*${esc(column)}\\b`, 'i');
   for (const m of [...migrations].sort((a, b) => a.file.localeCompare(b.file)).reverse()) {
-    const sql = m.sql.replace(/--.*$/gm, ''); // a comment says, never sets
+    // a comment says, never sets; `alter column <c> drop not null` leaves the column's check as it is (20261217100400)
+    const sql = m.sql.replace(/--.*$/gm, '').replace(new RegExp(`alter column ${esc(column)} drop not null`, 'gi'), '');
     const found = sql.match(rx);
     if (found) return quoted(found[1]);
     if (new RegExp(`\\b${esc(table)}\\b`).test(sql) && touch.test(sql)) throw new Error(`${m.file} touches ${table}.${column} (${name}) in a form the reader cannot read`);
@@ -219,6 +220,18 @@ export const KINDS_MATCH_THE_TYPE: Shape = EPISODE_CHAPTER_COLUMN_KINDS;
 // held to their migrations as the table above is held to its own
 const READ_FROM = ALL.find((m) => m.file === '20261217100100_episode_chapters_read_from.sql')!.sql;
 const THIRTEEN = ALL.find((m) => m.file === '20261217100000_episode_chapters_source_kind_thirteen.sql')!.sql;
+const TELLS_NULLABLE = ALL.find((m) => m.file === '20261217100400_episode_chapters_read_from_tells_nullable.sql')!.sql;
+/** the columns a later migration lets be empty (`alter column <c> drop not null` on the table) */
+const droppedNotNull = (table: string) => new Set(ALL.flatMap((m) => {
+  const sql = m.sql.replace(/--.*$/gm, '');
+  return [...sql.matchAll(new RegExp(`alter table public\\.${esc(table)} alter column (\\w+) drop not null`, 'g'))].map((x) => x[1]);
+}));
+/** each unique index of the table, as the newest migration that creates it writes it */
+const newestIndexes = (table: string) => {
+  const at = new Map<string, string[]>();
+  for (const m of ALL) for (const x of m.sql.replace(/--.*$/gm, '').matchAll(new RegExp(`create unique index (\\w+) on public\\.${esc(table)}\\s+\\(([^;]*)\\) where (\\w+) is not null and url is (not )?null;`, 'g'))) at.set(x[1], [x[1], x[2], x[3], x[4] ? 'page' : 'words']);
+  return [...at.values()];
+};
 
 describe('RM96: the words of where a fact was read, and episode_chapters_read_from', () => {
   it('lists the eight words of before, in their order, then the five of my rulings', () => {
@@ -260,7 +273,9 @@ describe('RM96: the words of where a fact was read, and episode_chapters_read_fr
     });
     const read = columns.filter((m) => !['id', 'created_at', 'updated_at'].includes(m[1]));
     expect(read.map((m) => m[1])).toEqual([...READ_FROM_COLUMNS]);
-    expect(Object.fromEntries(read.map((m) => [m[1], { kind: m[2], nullable: !/not null/.test(m[3]) }]))).toEqual(READ_FROM_COLUMN_KINDS);
+    const dropped = droppedNotNull('episode_chapters_read_from');
+    expect([...dropped]).toEqual(['tells']);
+    expect(Object.fromEntries(read.map((m) => [m[1], { kind: m[2], nullable: !/not null/.test(m[3]) || dropped.has(m[1]) }]))).toEqual(READ_FROM_COLUMN_KINDS);
     expect(READ_FROM_ENTRY_KEYS).toEqual(READ_FROM_COLUMNS.filter((c) => !['series_id', 'episode', 'watch_position'].includes(c)));
   });
 
@@ -279,8 +294,9 @@ describe('RM96: the words of where a fact was read, and episode_chapters_read_fr
   });
 
   it('stops the same source twice on one position, a source one PAGE (the blind read\'s fix 2): with a url its page, with none its words', () => {
-    const keys = [...READ_FROM.matchAll(/create unique index (\w+) on public\.episode_chapters_read_from\s+\(([^;]*)\) where (\w+) is not null and url is (not )?null;/g)].map((m) => [m[1], m[2], m[3], m[4] ? 'page' : 'words']);
-    const head = (p: string) => `series_id, ${p}, coalesce(chapter, 'NaN'), tells, kind, coalesce(site, '')`;
+    // as the newest migration writes each (20261217100400: a tells not said is one value, coalesce(tells, ''))
+    const keys = newestIndexes('episode_chapters_read_from');
+    const head = (p: string) => `series_id, ${p}, coalesce(chapter, 'NaN'), coalesce(tells, ''), kind, coalesce(site, '')`;
     expect(keys).toEqual([
       ['episode_chapters_read_from_episode_page_key', `${head('episode')}, url, archived`, 'episode', 'page'],
       ['episode_chapters_read_from_episode_words_key', `${head('episode')}, archived, coalesce(lineage, '')`, 'episode', 'words'],
@@ -295,6 +311,15 @@ describe('RM96: the words of where a fact was read, and episode_chapters_read_fr
     expect(sql).not.toMatch(/^\s*(drop|update|insert|delete|truncate|comment)\b/im);
     expect([...sql.matchAll(/alter table (\S+)/g)].map((m) => m[1])).toEqual(['public.episode_chapters_read_from']);
     expect(namedTables(sql)).toEqual(['episode_chapters_read_from']);
+  });
+
+  it('lets tells be empty in a migration of its own (20261217100400), its check kept, its four indexes made again, nothing else touched', () => {
+    const sql = TELLS_NULLABLE.replace(/--.*$/gm, '');
+    expect([...sql.matchAll(/alter table (\S+) alter column (\w+) (.*);/g)].map((m) => [m[1], m[2], m[3]])).toEqual([['public.episode_chapters_read_from', 'tells', 'drop not null']]);
+    expect([...sql.matchAll(/drop index (\S+);/g)].map((m) => m[1])).toEqual(newestIndexes('episode_chapters_read_from').map((k) => `public.${k[0]}`));
+    expect(sql).not.toMatch(/^\s*(create table|drop table|drop constraint|add constraint|update|insert|delete|truncate|grant|revoke|create (or replace )?function)\b/im);
+    expect(newestCheck(ALL, 'episode_chapters_read_from', 'episode_chapters_read_from_tells_check', 'tells')).toEqual([...READ_FROM_TELLS]);
+    expect(READ_FROM_COLUMN_KINDS.tells).toEqual({ kind: 'text', nullable: true });
   });
 
   it('has RLS, its policy and its grants exactly as episode_chapters has them (kit B9 to B11)', () => {

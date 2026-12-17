@@ -1,51 +1,54 @@
-# RM96 piece 3: the back-fill's dry run, read 2026-12-17 (npx tsx --env-file=.env.ingest scripts/ingest/backfill-read-from.ts --dry-run); the whole output (under 400 lines). Nothing was written.
+# RM96 piece 3: the back-fill's dry run, read 2026-12-17 after the blind read's fixes (npx tsx --env-file=.env.ingest scripts/ingest/backfill-read-from.ts --dry-run); the whole output (under 400 lines). Nothing was written.
 
 [backfill-read-from] 23664 rows of episode_chapters read; 4283 positions hold researched rows (a research writer's), 0 of them hold read-from rows already; 4283 candidates — DRY RUN, nothing written
   read-from rows stored today: 0
 
 Positions, by where their sources were found
-  b: a verdict states its sentence: 3709
+  b: a verdict states its sentence: 3705
   a: batch 26, its list: 42
   a: batch 26, a neighbor: 6
-  c: left with no source: 526
+  c: left with no source: 530
   (b) positions whose sentence two or more verdict files state (the latest batch's taken): 23
 
-Rows to write: 12939 on 3757 positions (new 3757, the same 0, replacements 0; refused 0)
-  by kind: a_fan_wiki 6561 · wikipedia 3380 · another_site 1830 · anime_filler_guide 428 · scan_reader 360 · licensor 192 · episode_writeup 125 · anime_filler_list 31 · mangaupdates 27 · my_viewing 3 · subtitle_track 2
-  by tells: mapping 12023 · episode 556 · chapters 360
-  archived: 209; with a read day: 232; with no URL (words only): 21
+Rows to write: 12925 on 3753 positions (new 3753, the same 0, replacements 0; refused 0)
+  by kind: a_fan_wiki 6555 · wikipedia 3377 · another_site 1825 · anime_filler_guide 428 · scan_reader 362 · licensor 192 · episode_writeup 123 · anime_filler_list 31 · mangaupdates 27 · my_viewing 3 · subtitle_track 2
+  by tells: not said (null) 4839 · episode 3935 · chapters 3842 · mapping 309
+    mapping, by the rule that said it: (iii) the record's one word 309
+    chapters, by the rule that said it: (ii) the address 3477 · (iii) the record's one word 241 · (i) the lineage's kind 121 · (iv) the entry's shows 3
+    episode, by the rule that said it: (ii) the address 3354 · (iii) the record's one word 543 · (iv) the entry's shows 33 · (i) the lineage's kind 5
+  archived: 208; with a read day: 219; with no URL (words only): 21
   by site (top 40; "(no record)" is a host the register does not name):
-    fandom 6102
-    wikipedia 3380
-    (no record) 1121
+    fandom 6096
+    wikipedia 3377
+    (no record) 1116
     anime-filler-guide 428
     programming-cafe 260
     kingdom-fandom 237
     kanzenshuu 188
-    mangadex 181
+    mangadex 186
     detective-conan-world 141
     myanimelist 121
-    weeb-central 93
+    weeb-central 92
     toei-animation 87
     flyingomelette 64
     official-readers-unjudged 52
     coco13 49
-    bandai-channel 47
+    bandai-channel 48
     opwiki 36
     anime-news-network 32
     anime-filler-list 31
     worldtriggerwiki 30
     mangaupdates 27
-    lost-in-anime 23
+    lost-in-anime 22
     kodansha 21
     tv-tokyo 21
     jp-recaps-cited-earlier 20
     cbr 18
     moegirl 15
-    twbzmg 15
-    mangakatana 12
-    osama-ranking 10
+    twbzmg 14
+    mangakatana 11
     astronerdboy 9
+    osama-ranking 9
     in-asian-spaces 8
     reddit 8
     allyouranime 6
@@ -53,11 +56,13 @@ Rows to write: 12939 on 3757 positions (new 3757, the same 0, replacements 0; re
     thetvdb 5
     tv-tropes 5
     gigaviewer 4
-    wrong-every-time 4
     nhk 3
+    syoboi-calendar 3
 
-Entries folded (a page cited again in the same list): 321
-Entries unplaced: 0
+Entries folded (a page cited again in the same list as the same kind): 310
+Entries unplaced: 1
+  a robots file: what a site allows, not a source: 1
+    scripts/ingest/research/batch26/out/vampire-knight.json list 25, entry 22: {"url":"https://web.archive.org/web/20231115192200/https://vampireknight.fandom.com/robots.txt","quote":"User-agent: GPTBot\nDisallow: /\n\nUser-agent: *\nAllow
 
 Hosts the back-fill meets that no record of the register names: 142 hosts, 1116 rows
   mangakansou.xyz 77
@@ -202,10 +207,10 @@ Hosts the back-fill meets that no record of the register names: 142 hosts, 1116 
   www.tvguide.com 1
   www.tvguide.or.jp 1
   x.com 1
-  and 5 rows of words with no host to name
 
-Positions left with no source: 526, by reason
-  no verdict entry names the episode (the series has verdict files): 402
+Positions left with no source: 530, by reason
+  no verdict entry states a sentence for the episode (looked for: an anchor, a chapters_adapted repair, a batch-26 list or its repair): 402
+    (of them, an entry of another fact names the episode: 8)
     a-certain-scientific-railgun, episode 12: stored "1-16 (Level Upper main story)"; 7 files of the series
     a-certain-scientific-railgun, episode 73: stored "71-96 (Dream Ranker incl. 73.5)"; 7 files of the series
     ajin-demi-human, episode 1: stored "1 (minus torture panels)"; 4 files of the series
@@ -226,7 +231,7 @@ Positions left with no source: 526, by reason
     attack-on-titan, episode 82: stored "125"; 4 files of the series
     attack-on-titan, episode 83: stored "126"; 4 files of the series
     attack-on-titan, episode 84: stored "127"; 4 files of the series
-  a verdict names the episode, none states its stored sentence: 63
+  a verdict states a sentence for the episode, none states the stored one: 63
     ajin-demi-human, episode 15: stored "25 (+ Sakurai's airliner assassination: ch 23's off-page kill dramatised with ch 19-20's hijack material)"; the verdicts: "25 (+ Sakurai's airliner assassination: ch 23's off-page kil
     ajin-demi-human, episode 19: stored "27 (hospital opening scene only), 27.5 (abridged)"; the verdicts: "27, 27.5 (severely abridged)" (batch19/out/ajin-demi-human.json)
     beelzebub, episode 16: stored "21-22"; the verdicts: "21, 22" (batch22/out/beelzebub-w2b.json)
@@ -268,10 +273,69 @@ Positions left with no source: 526, by reason
     oshi-no-ko, episode 14: stored "41 (p.1-3), 46 (p.4-18), 47, 48, 49 (p.1)"
     oshi-no-ko, episode 15: stored "49 (p.2-18), 50-51"
     oshi-no-ko, episode 16: stored "52-55"
+  the stored rows are of an older list than the sentence: 4
+    every one is listed in the block below
+
+----- BEGIN stale rows: 4 positions whose stored rows are of an older list than the sentence (no source planned; their rows wait for a reading or a top-up of the sentence) -----
+project-arms	3	sentence "7"	rows 5, 6, 7	no verdict (the converter's)	today's sentence converts to #1 7 whole [manual · researched]; the rows hold #1 5 whole · #2 6 whole · #3 7 whole [manual · researched]
+ranking-of-kings	3	sentence "8 (part: the will and the demon), 9-10, 13 (tail), 14-17"	rows 9, 10, 13, 14, 15, 16, 17	docs/restructure/2026-12-16-rm78-step3/readings/ranking-of-kings.json	its rows were read from "9-10, 13 (tail), 14-17"
+saint-seiya-knights-of-the-zodiac	41	sentence "28, 29 (part: the arrival in Greece, Ptolemy's ambush and the arrow in Athena)"	rows 28, 29	no verdict (the converter's)	the converter leaves today's sentence waiting for a reading (worded_entry); the rows, #1 28 partially_adapted · #2 29 partially_adapted [manual · worked_out], were converted from an earlier one
+saint-seiya-knights-of-the-zodiac	42	sentence "29 (part: Mu repairs the Cloths at the Aries temple, the Saints reach the Taurus temple)"	rows 29	no verdict (the converter's)	the converter leaves today's sentence waiting for a reading (worded_entry); the rows, #1 29 partially_adapted [manual · worked_out], were converted from an earlier one
+----- END stale rows -----
+
+Follow-up: the stored sentence names the same chapters as a verdict's, in other words or another format (declined): 26
+  ajin-demi-human, episode 15: stored "25 (+ Sakurai's airliner assassination: ch 23's off-page kill dramatised with ch 19-20's hijack material)"; batch19/out/ajin-demi-human.json states "25 (+ Sakurai's airliner assassination: ch 23's off-page kill dramatised with the manga's ch 19-20 Grant Pharmaceutical hijack material)"
+  ajin-demi-human, episode 19: stored "27 (hospital opening scene only), 27.5 (abridged)"; batch19/out/ajin-demi-human.json states "27, 27.5 (severely abridged)"
+  beelzebub, episode 16: stored "21-22"; batch22/out/beelzebub-w2b.json states "21, 22"
+  beelzebub, episode 48: stored "106-110"; batch22/out/beelzebub-w3.json states "106, 107, 108, 109, 110 (part — the chapter straddles the ep 48 / ep 50 boundary)"
+  beelzebub, episode 50: stored "110-113"; batch22/out/beelzebub-w3.json states "110 (the close — the body-swap discovery at Oga's house), 111, 112, 113"
+  beelzebub, episode 51: stored "114-115"; batch22/out/beelzebub-w2b.json states "114, 115 (the Koma-chan origin flashback and the chapter's close; ch 115's opening pages — Kunieda leaving the Red Tail — are eps 46/47's)"
+  bobobo-bo-bo-bobo, episode 3: stored "2-3 (played in reverse inside the episode: ch 3 first, then ch 2)"; batch19/out/bobobo-bo-bo-bobo.json states "2-3 (played in reverse inside the episode: ch 3 first, then ch 2; ch 2's opening Maruhage block-leaders' conference was already used to cold-open ep 1)"
+  cells-at-work-code-black, episode 13: stored "10; 11 (the syringe-and-waking beat only — ch 11 runs on past it, unadapted)"; batch20/out/cells-at-work-code-black.json states "10; 11 (closing pages only — the post-credits transfusion into the second body)"
+  detective-conan, episode 510: stored "624 (conclusion of the 622-624 arson case), 638 (opening of the 638-640 paper-airplane case)"; batch19/out/detective-conan.json states "624 (conclusion of the 622-624 arson case) + 638 (opening of the 638-640 paper-airplane case)"
+  detective-conan, episode 585: stored "708 (conclusion of the 705-708 purse-snatcher case, straddled with ep 584), 712 (opening of the Kirin's Horn case, straddled with ep 586)"; batch19/out/detective-conan.json states "708 (conclusion of the 705-708 purse-snatcher case, straddled with ep 584) + 712 (opening of the Kirin's Horn case, straddled with ep 586)"
+  dragon-quest-the-adventure-of-dai, episode 17: stored "57 (bulk), 58, 59, 60 (the relocated Crocodine-sends-Dai beat — a scrap; ep 18 owns ch 60)"; batch17/out/dragon-quest-the-adventure-of-dai.json states "57 (bulk), 58, 59, 60 (partial)"
+  eyeshield-21, episode 57: stored "111 (pp.6-19), 112 (pp.5-19)"; batch23/out/eyeshield-21-w1.json states "111 (pp.6-19), 112 (pp.2-19)"
+  gantz, episode 21: stored "80 (all but its opening page or two — ch 80 split with ep 20) - 90, heavily compressed: eleven chapters in one episode; ch 90 is carried to its final page (Kurono alone in the Gantz room, 8 pts / 46 total, then leaving)"; batch20/out/gantz.json states "80 (tail; ch 80 split with ep 20) - 90, heavily compressed — eleven chapters in one episode; ch 90 is carried to its final page (Kurono alone in the Gantz room, 8 pts / 46 total, then leaving)"
+  hellsing, episode 10: stored "2 (Order 02 relocated: the succession flashback inside anime-original surgery framing)"; batch17/out/hellsing.json states "2"
+  kinnikuman, episode 44: stored "116-117 (ch 117 only its opening beat)"; batch20/out/kinnikuman-w3.json states "116-117 (117 straddled with ep 45A, which carries the plea and the 天の声)"
+  naruto-shippuden, episode 113: stored "343 (Sasuke thread only: Orochimaru's host body starts rejecting him and he coughs blood, Kabuto leaves to fetch stronger medicine, Sasuke finishes his training and drives a Chidori Sharp Spear through the door into Orochimaru's arms — 343's Konoha thread, Team 7 at Ramen Ichiraku, was animated in ep 90), 344 (through the snake-and-hawk speech: Sasuke's 'you have nothing left to teach me' takedown, the disgust at the human experiments, Orochimaru shedding his body into the giant white snake, the snakes sliced away, Cursed Seal stage two — the chapter's last two pages, the white-snake-at-the-grave memory, pp 16-17, are ep 114's leading share)"; batch21/out/naruto-shippuden-w3.json states "343 (Sasuke thread only: Orochimaru's host body starts rejecting him and he coughs blood, Kabuto leaves to fetch stronger medicine, Sasuke finishes his training and drives a Chidori Sharp Spear through the door into Orochimaru's arms — 343's Konoha thread, Team 7 at Ramen Ichiraku, was animated in ep 90), 344 (Sasuke's 'you have nothing left to teach me' takedown, the disgust at the human experiments, Orochimaru shedding his body into the giant white snake, the snakes sliced away, Cursed Seal stage two and the snake-and-hawk speech; ch 344's closing white-snake-at-the-grave flashback pages open ep 114)"
+  naruto-shippuden, episode 388: stored "656 (opening third: the Big Ball Rasenshuriken lands and Hashirama pins Madara with the Wood Dragon, Sai escorts Naruto, Gaara asks Shukaku for help and the tanuki agrees, the other beasts join to repay Naruto)"; batch20/out/naruto-shippuden-w11b.json states "656 (opening third: the Big Ball Rasenshuriken lands and Hashirama pins Madara with the Wood Dragon and the Gate of the Great God torii, Sai escorts Naruto, Gaara asks Shukaku for help and the tanuki agrees, the other beasts join to repay Naruto)"
+  sailor-moon, episode 166: stored "48-49 (Act 49's OUTCOME — the Nehelenia defeat; the Eternal attainment of 48-49 lands at ep 168)"; batch17/out/sailor-moon.json states "48-49 (heavily altered finale vs Nehelenia)"
+  shugo-chara, episode 77: stored "29-30 (bulk 30)"; batch17/out/shugo-chara.json states "29-30"
+  solo-leveling, episode 25: stored "104-110"; batch20/out/solo-leveling.json states "104-110 (the Adam White / Norma Selner upgrader material inside 108-109 is skipped; ch 109's Monarchs half IS used)"
+  soul-eater, episode 38: stored "38-39 (partial: Joe's arrival at the DWMA and the coffee running gag, Naigus's Uncanny-Sword ban relayed via Tsubaki, and the spire-smash challenge to Kid from ch 38; the Black☆Star vs Kid duel from ch 39; all heavily altered — ch 39's climax, Joe's murder, is never adapted)"; batch17/out/soul-eater.json states "38-39 (partial: Black☆Star vs Kid duel from ch 39; Joe's arrival/mole setup from ch 38; heavily altered)"
+  tokyo-mew-mew, episode 25: stored "14 (the cocoon planting relocated from ch 12-13 — see annotations)"; batch19/out/tokyo-mew-mew.json states "14, plus the cocoon planting relocated from ch 12-13"
+  tokyo-mew-mew, episode 27: stored "16 (the confession only; the first cat transformation restaged from ch 12)"; batch19/out/tokyo-mew-mew.json states "16 (the confession only), plus the first cat transformation restaged from ch 12"
+  tokyo-mew-mew, episode 28: stored "12-13 (Alto's self-introduction pulled back from ch 16)"; batch19/out/tokyo-mew-mew.json states "12-13, plus the grey cat's 'Alto' self-introduction pulled back from ch 16"
+  trigun, episode 16: stored "16 (E.G. Mine confrontation only, re-staged mid-episode), 20 (the Angel Arm / Fifth Moon climax through the chapter's closing 'the news spreads' beat; ch 20's middle — Knives' resurrection, the brothers, Wolfwood's assignment — is never animated)"; batch19/out/trigun.json states "16 (E.G. Mine confrontation only, re-staged), 20 (the Angel Arm / Fifth Moon climax through the chapter's closing 'the news spreads' beat; ch 20's middle is skipped)"
+  zatch-bell, episode 136: stored "206, 207 (207 partial — its opening pages only: the return-device room and the 28-character keypad; finished at ep 137)"; batch20/out/zatch-bell.json states "206, 207 (207 partial - its opening pages only: the return-device room and Arth's explanation of the Demon-World characters; 207 is finished at ep 137)"
+Follow-up: the stored sentence names every chapter one off from a verdict's (declined): 21
+  dragon-quest-the-adventure-of-dai, episode 36: stored "124, 125, 126, 127, 128 (partial)"; batch20/out/dragon-quest-the-adventure-of-dai-w13d.json states "125, 126, 127, 128, 129 (partial)" (one higher)
+  dragon-quest-the-adventure-of-dai, episode 37: stored "128 (from midway), 129, 130, 131"; batch20/out/dragon-quest-the-adventure-of-dai-w13d.json states "129 (from midway), 130, 131, 132" (one higher)
+  dragon-quest-the-adventure-of-dai, episode 38: stored "132, 133, 134 (partial), 135, 136"; batch20/out/dragon-quest-the-adventure-of-dai-w13d.json states "133, 134, 135 (partial), 136, 137" (one higher)
+  dragon-quest-the-adventure-of-dai, episode 39: stored "134 (remainder, rearranged), 137, 138, 139, 140 (partial)"; batch20/out/dragon-quest-the-adventure-of-dai-w13d.json states "135 (remainder, rearranged), 138, 139, 140, 141 (partial)" (one higher)
+  dragon-quest-the-adventure-of-dai, episode 40: stored "140 (bulk), 141, 142, 143, 144"; batch20/out/dragon-quest-the-adventure-of-dai-w13d.json states "141 (bulk), 142, 143, 144, 145" (one higher)
+  dragon-quest-the-adventure-of-dai, episode 41: stored "145, 146, 147, 148, 149 (partial)"; batch20/out/dragon-quest-the-adventure-of-dai-w13d.json states "146, 147, 148, 149, 150 (partial)" (one higher)
+  dragon-quest-the-adventure-of-dai, episode 42: stored "146 (partial, out of running order — the Lankarks smithy), 149 (bulk), 150, 151, 152"; batch20/out/dragon-quest-the-adventure-of-dai-w13e.json states "147 (partial, out of running order — the Lankarks smithy), 150 (bulk), 151, 152, 153" (one higher)
+  dragon-quest-the-adventure-of-dai, episode 43: stored "153, 154, 155, 156 (partial)"; batch20/out/dragon-quest-the-adventure-of-dai-w13e.json states "154, 155, 156, 157 (partial)" (one higher)
+  dragon-quest-the-adventure-of-dai, episode 44: stored "156 (partial), 157, 158, 159"; batch20/out/dragon-quest-the-adventure-of-dai-w13e.json states "157 (partial), 158, 159, 160" (one higher)
+  dragon-quest-the-adventure-of-dai, episode 45: stored "160, 161, 162, 158 (graft — Chiu's nose boast, cut from ep 44), 165 (partial — Zaboera's imprisonment, pulled forward from ep 46's block)"; batch20/out/dragon-quest-the-adventure-of-dai-w13e.json states "161, 162, 163, 159 (graft — Chiu's nose boast, cut from ep 44), 166 (partial — Zaboera's imprisonment, pulled forward from ep 46's block)" (one higher)
+  dragon-quest-the-adventure-of-dai, episode 46: stored "163, 164, 165, 166 (p. 15 only)"; batch20/out/dragon-quest-the-adventure-of-dai-w13e.json states "164, 165, 166, 167 (p. 15 only)" (one higher)
+  dragon-quest-the-adventure-of-dai, episode 47: stored "166, 167, 168, 169 (partial)"; batch20/out/dragon-quest-the-adventure-of-dai-w13e.json states "167, 168, 169, 170 (partial)" (one higher)
+  dragon-quest-the-adventure-of-dai, episode 48: stored "169 (bulk; ep 47 took only its opening), 170, 171, 172"; batch20/out/dragon-quest-the-adventure-of-dai-w13f.json states "170 (bulk; ep 47 took only its opening), 171, 172, 173" (one higher)
+  dragon-quest-the-adventure-of-dai, episode 49: stored "173, 174, 175, 176, 177 (partial)"; batch20/out/dragon-quest-the-adventure-of-dai-w13f.json states "174, 175, 176, 177, 178 (partial)" (one higher)
+  dragon-quest-the-adventure-of-dai, episode 50: stored "177 (completion), 178, 179, 180, 181 (partial)"; batch20/out/dragon-quest-the-adventure-of-dai-w13f.json states "178 (completion), 179, 180, 181, 182 (partial)" (one higher)
+  dragon-quest-the-adventure-of-dai, episode 51: stored "181 (completion), 182, 183, 184 (partial); cold-open graft: 188 (partial)"; batch20/out/dragon-quest-the-adventure-of-dai-w13f.json states "182 (completion), 183, 184, 185 (partial); cold-open graft: 189 (partial)" (one higher)
+  dragon-quest-the-adventure-of-dai, episode 53: stored "187 (completion), 188, 189 (remainder; its Hyunckel scenes ran in ep 52), 190, 191, 192 (partial)"; batch20/out/dragon-quest-the-adventure-of-dai-w13f.json states "188 (completion), 189, 190 (remainder; its Hyunckel scenes ran in ep 52), 191, 192, 193 (partial)" (one higher)
+  dragon-quest-the-adventure-of-dai, episode 54: stored "192 (tail), 193, 194, 195, 196"; batch20/out/dragon-quest-the-adventure-of-dai-w13g.json states "193 (tail), 194, 195, 196, 197" (one higher)
+  dragon-quest-the-adventure-of-dai, episode 55: stored "197, 198, 199, 200"; batch20/out/dragon-quest-the-adventure-of-dai-w13g.json states "198, 199, 200, 201" (one higher)
+  dragon-quest-the-adventure-of-dai, episode 56: stored "201, 202, 203, 204 (partial)"; batch20/out/dragon-quest-the-adventure-of-dai-w13g.json states "202, 203, 204, 205 (partial)" (one higher)
+  shugo-chara, episode 80: stored "31-32 (32 first part)"; batch17/out/shugo-chara.json states "30-31" (one lower)
 
 The verdicts' shapes: where a source sits, what ties it, and the candidates it could serve (served by the plan / left)
   planned from: anchors[] and repairs[] of chapters_adapted (batches 14 to 25), lists[] and lists[].repairs[] (batch 26); every other shape is a source of another fact, never planned
-  batches 14-25 .anchors[].sources (episode): 15002 entries in 288 files; candidates it ties: 3792 (of them left: 63)
+  batches 14-25 .anchors[].sources (episode): 15002 entries in 288 files; candidates it ties: 3792 (of them left: 67)
   batches 14-25 .repairs[].sources (episode): 1857 entries in 211 files; candidates it ties: 183 (of them left: 35)
   batches 14-25 .annotations[].sources (episodes): 1694 entries in 95 files; candidates it ties: 83 (of them left: 15)
   batches 14-25 .type_corrections[].sources (episodes): 1406 entries in 122 files; candidates it ties: 147 (of them left: 18)
@@ -282,7 +346,7 @@ The verdicts' shapes: where a source sits, what ties it, and the candidates it c
   batches 14-25 .standings[].sources (episodes): 547 entries in 32 files; candidates it ties: 7 (of them left: 4)
   discovery .works[].sources (series): 410 entries in 10 files; candidates it ties: 321 (of them left: 37)
   batches 14-25 .correspondence[].sources (episode): 179 entries in 5 files; candidates it ties: 0 (of them left: 0)
-  batch26 .lists[].repairs[].sources (episode): 168 entries in 11 files; candidates it ties: 25 (of them left: 0)
+  batch26 .lists[].repairs[].sources (episode): 168 entries in 11 files; candidates it ties: 25 (of them left: 4)
   discovery .sources (series): 128 entries in 9 files; candidates it ties: 26 (of them left: 26)
   batches 14-25 .confirmations[].sources (episode): 127 entries in 2 files; candidates it ties: 0 (of them left: 0)
   batches 14-25 .zone_level_only[].sources (episode): 59 entries in 7 files; candidates it ties: 2 (of them left: 0)
@@ -295,10 +359,10 @@ The verdicts' shapes: where a source sits, what ties it, and the candidates it c
   batches 14-25 .repairs[].sources (episodes): 9 entries in 2 files; candidates it ties: 0 (of them left: 0)
   batches 14-25 .repairs[].sources (series): 8 entries in 2 files; candidates it ties: 12 (of them left: 6)
 
-The series-level option (not planned; mine to rule): every source any verdict file of the series cites, on each position left
+The series-level option (not planned; mine to rule): every source any verdict file of the series cites, on each position left whose rows are of its sentence
   positions it would reach: 465 of 526, in 65 series; rows it would write: 46783 (one a distinct page or line of the series' files)
   what it would claim: that each of those positions' lists rests on every page the series' research cited, its own episode's or not
 
-  plan ecb3abba9e32
+  plan 232b38c4b591
 
-To write them: npx tsx --env-file=.env.ingest scripts/ingest/backfill-read-from.ts --apply --expect-positions 3757 --expect-rows 12939 --expect-plan ecb3abba9e32
+To write them: npx tsx --env-file=.env.ingest scripts/ingest/backfill-read-from.ts --apply --expect-positions 3753 --expect-rows 12925 --expect-plan 232b38c4b591

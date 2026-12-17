@@ -713,3 +713,11 @@ Audited: 2026-12-17 at 1d902e7b, through "2026-12-17: The field for where a fact
 - What I do now: a builder in a worktree runs `npm ci` before `build-functions.ts`, and reads `git diff --stat supabase/functions` before the commit: a lib change moves one line a bundle unless the change is bundled.
 
 **Promoted:** nothing in this repo yet: its homes, `build-functions.ts`' header and the consolidate skill's "Lib → edges", are outside the piece that met it; kit: pending (a builder in a worktree installs before it builds anything that names its modules' paths).
+
+### 2026-12-17: A back-fill matched a verdict to the stored sentence, and four positions' rows were older than the sentence
+
+- The first back-fill plan credited a verdict's sources to every position whose stored sentence that verdict states. The blind read found rows written from an earlier sentence: project-arms 3 (rows 5, 6, 7 converted on 2026-12-15; the sentence "7" since batch 26, whose scans were cited to take 5 and 6 away), ranking-of-kings 3 (read from "9-10, 13 (tail), 14-17" before "8 (part …)" joined it), saint-seiya 41 and 42 (converted rows of a sentence the converter now leaves waiting). A position's sources are the sources its ROWS were read from: the rows are held to the sentence first, a reading's by its own sentence and a converted list's by what the converter makes of the sentence today, and the rest are declined and listed.
+- The same plan set `tells` to `mapping` by default on 11,678 rows. A word that is a default is a guess in the table; `tells` may now be null (not said), and is set only by a rule that knows it (the lineage's kind, the page's address, the record's one word, the entry's own `shows`).
+- What I do now: a back-fill of provenance tests the thing it annotates against the source it names, not only the source against the stored text; and a column with no honest default is nullable, its rows counted by the rule that filled them.
+
+**Promoted:** `docs/architecture.md` ▸ `episode_chapters_read_from` (`tells` nullable since `20261217100400`; how the back-fill holds the rows to the sentence; how `tells` is set); `scripts/ingest/backfill-read-from.ts` and `scripts/ingest/lib/read-from/from-verdict.ts` (their headers); kit: pending (true of any back-fill of provenance).

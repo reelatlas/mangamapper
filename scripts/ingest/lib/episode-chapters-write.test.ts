@@ -501,7 +501,7 @@ describe('RM96: one source, as a list carries it', () => {
     [{ kind: 'archive' }, 'kind: "archive" is not one of anime_filler_list, anime_filler_guide, anilist, mangaupdates, wikipedia, a_fan_wiki, another_site, scan_reader, licensor, episode_writeup, subtitle_track, my_viewing, stills'],
     [{ tells: 'everything' }, 'tells: "everything" is not one of mapping, chapters, episode'],
     [{ written_by: 'agent' }, 'written_by: "agent" is not one of afg, manual, wiki, mu, afg-continua'],
-    [{ tells: null }, 'tells: empty in a column that is not null'],
+    [{ tells: '' }, 'tells: "" is not one of mapping, chapters, episode'],
     [{ kind: null }, 'kind: empty in a column that is not null'],
     [{ archived: null }, 'archived: empty in a column that is not null'],
     [{ archived: 'yes' }, 'archived: "yes" is not true or false'],
@@ -523,6 +523,14 @@ describe('RM96: one source, as a list carries it', () => {
     [{ verdict: '~/x.json' }, 'verdict: "~/x.json" is not a path inside the repo'],
   ] as const)('%j is refused: %s', (over, words) => {
     expect(readFromFaults({ ...src('licensor'), ...over })).toEqual([expect.stringContaining(words)]);
+  });
+  it('takes a tells not said (null, 20261217100400); an absent tells is still absent, and two sources of one page that say nothing are one', () => {
+    expect(readFromFaults(src('wikipedia', 'https://en.wikipedia.org/wiki/X', { tells: null }))).toEqual([]);
+    const { tells: _t, ...none } = src('wikipedia', 'https://en.wikipedia.org/wiki/X');
+    expect(readFromFaults(none)).toEqual(['tells: absent']);
+    const a = src('wikipedia', 'https://en.wikipedia.org/wiki/X', { tells: null });
+    expect(readFromListFaults([a, { ...a, lineage: 'again' }])).toEqual([expect.stringContaining('tells nothing said')]);
+    expect(readFromListFaults([a, { ...a, tells: 'episode' }])).toEqual([]);
   });
   it('refuses a source that is not an object, and names every absent column', () => {
     expect(readFromFaults('licensor')).toEqual(['is not an object of chapter, tells, kind, site, url, archived, read_on, lineage, verdict, written_by']);

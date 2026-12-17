@@ -153,7 +153,8 @@ export const WRITER_PROVENANCE: Record<EpisodeChapterWriter, { certainty: Episod
 // key replace_episode_chapters replaces by), not from a chapter row. Held to the migration by episode-chapters.test.ts.
 
 /** what a source tells: `mapping` it states the episode-to-chapter link itself, `chapters` what the pages hold,
- * `episode` what the episode shows (episode_chapters_read_from_tells_check) */
+ * `episode` what the episode shows (episode_chapters_read_from_tells_check). Since 20261217100400 a source may say none
+ * of them: null is "not said", never a guess (RM96 piece 3, P6) */
 export const READ_FROM_TELLS = ['mapping', 'chapters', 'episode'] as const;
 export type ReadFromTells = (typeof READ_FROM_TELLS)[number];
 export const isReadFromTells = (v: unknown): v is ReadFromTells => has(READ_FROM_TELLS, v);
@@ -188,7 +189,8 @@ export type StoredReadFromRow = {
   episode: number | null;
   watch_position: number | null;
   chapter: number | null;
-  tells: ReadFromTells;
+  /** null: not said (20261217100400) */
+  tells: ReadFromTells | null;
   kind: EpisodeChapterSourceKind;
   site: string | null;
   url: string | null;
@@ -207,7 +209,7 @@ export const READ_FROM_COLUMN_KINDS = {
   episode: { kind: 'integer', nullable: true },
   watch_position: { kind: 'numeric', nullable: true },
   chapter: { kind: 'numeric', nullable: true },
-  tells: { kind: 'text', nullable: false },
+  tells: { kind: 'text', nullable: true }, // since 20261217100400: null is not said
   kind: { kind: 'text', nullable: false },
   site: { kind: 'text', nullable: true },
   url: { kind: 'text', nullable: true },
