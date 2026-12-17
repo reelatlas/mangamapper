@@ -1,6 +1,6 @@
 # RM96: where a researched fact was read from, and one record a site
 
-Status: in build since 2026-12-17: pieces 1 and 2 live, pieces 3 and 4 out with builders. What stood before any of it: `LIST.md` beside this file.
+Status: pieces 1 to 4 live since 2026-12-17; the back-fill's apply awaits me (call 86); piece 5 (the prose homes point at the register) is a tidy. What stood before any of it: `LIST.md` beside this file.
 
 ## My calls (2026-12-17; `docs/FINDINGS.md` ▸ Tenth pass, calls 76 to 81; my words: "Yes to all")
 
@@ -29,8 +29,8 @@ And on how it is run: "as much as we can run in parallel … let's make sure we 
 |---|---|---|
 | 1 | The five words, the table, the one writer (with the rows, and alone for a back-fill), the reading contract's optional field | LIVE 2026-12-17 (`9cfb3f1e`; migrations and deploy 10:54 UTC; §12.182) |
 | 2 | The register of sites and its generated doc; the fetch tool reads its hosts from it | LIVE 2026-12-17 (`c108d8e0`; deploy 11:04 UTC; §12.182) |
-| 3 | A verdict's sources to read-from rows (one lib function for the exporter and the back-fill); the back-fill's dry run to me | builder out, 2026-12-17 |
-| 4 | The checks: the writer's gate switched on; the census's lists | builder out, 2026-12-17 (the gate is switched on after piece 3) |
+| 3 | A verdict's sources to read-from rows (one lib function for the exporter and the back-fill); the back-fill's dry run to me | LIVE 2026-12-17 (`caf179ea`; migration 12:34, deploy 12:35 UTC; §12.183). THE BACK-FILL IS A DRY RUN AWAITING ME: plan `c257053b37e3` |
+| 4 | The checks: the writer's gate switched on; the census's lists | LIVE 2026-12-17 (`7c1759d4`; R32); the writer's gate ON since `48c9efc9` (deploy 12:44 UTC) |
 | 5 | The prose homes point at the register and lose what it replaces (a tidy) | last |
 
 Each builder works in its own worktree and is read blind before its merge; every stored change reaches me as a dry run first.
@@ -43,3 +43,6 @@ Each builder works in its own worktree and is read blind before its merge; every
 - **A register record never reads more open than its file.** Where files disagree the latest dated reading wins; where the question is mine, the record says so and stays closed (calls 83 and 84).
 - **A home is a path and a mark, never a line number.**
 - **The reading contract's field is `sources`;** a row's older `read_from` keeps its name.
+- **`tells` may be not said.** A source's `tells` is set only where the lineage, the page's address, the site's record or the entry's own words make it certain; a wrong word is worse than none (the reads found 11,678 defaults, then 36, 10 and 1 wrong).
+- **A position's sources are the sources its stored rows were read from.** The back-fill declines a position whose rows are of an older list than its sentence.
+- **The series-level option is not taken.** Attaching a research file's whole pile of citations to every episode of its series would reach 465 more positions with 46,783 rows and claim each list rests on pages about other episodes. Mine to reopen.

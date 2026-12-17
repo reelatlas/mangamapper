@@ -73,3 +73,9 @@ The three kinds:
 - **relife 13's END 108 against reports 109-110** (after call 75): neither is in episode 14's track; en-WP's episode 13 ends on Yoake telling An she takes over next semester, which could be 110. Its last three minutes, or the TV series' track (the mirror holds 46 files for ReLIFE), would settle it.
 - **relife 14's unplaced scenes:** Oga's brother (16:02-19:58; a lead: a chapter near 157-188), Yoake's line at 00:48, the curtains. **relife 15's END 156** is as stored, unchecked; 145 to 156 were not read.
 
+## Added 2026-12-17 by RM96's back-fill reads
+
+- **Stored rows older than their sentence (4):** project-arms 3 (sentence "7", rows 5, 6, 7); ranking-of-kings 3 (the sentence gained "8 (part: the will and the demon)", rows 9, 10, 13 to 17); saint-seiya-knights-of-the-zodiac 41 and 42 (worded shares, rows whole). Each waits for a reading or a top-up; the back-fill gives them no source until then.
+- **26 positions whose sentence names a research file's chapters in other words or another format** and 21 stated one chapter off (dragon-quest-dai 35 to 56, 20 of them; shugo-chara 1): listed at the end of `docs/restructure/2026-12-17-rm96/backfill-dry-run.txt`; each is a question of which wording stands.
+- **`npm run census` exits 0 with a must-be-0 class non-zero:** only an unkinded class fails it today. For the consolidate: `anchor_beyond_display_total` soul-eater-not 2, `anchor_on_noncanon_row` my-dress-up-darling 13, `continue_source_without_kind` 3.
+
