@@ -1,43 +1,55 @@
 {
   "series_id": "btooom",
-  "summary": "The one ask (ep 12's exact pages in ch 47 and ch 48) is still not settled after a widened search. The fan wiki's archived pages (its live host gave a Cloudflare challenge) have no chapter page for ch 46-51; its Kiyoshi Taira page places his family delusion in 'chapters 46-47', the attack at the tower in 'chapters 48-49' and his suicide in 'chapter 49', and its Bonds page shows ep 12 playing them in that order. That is one lineage at two-chapter grain: it fixes no page, does not place the delusion in ch 47 rather than 46, and says nothing of ch 50's content.",
+  "summary": "Settled at medium on a scan site's copy of Yen Press's English vol 8 (weebcentral.com; calibrated on ch 50, whose number, title 'Bonds', contents folio 009 and last page, Iida's apology, all line up): ch 47's closing stretch is Taira's tower delusion, vol 8 pp 83-98 (the chapter's pp 31-46; p 82 is still Ryota's realization), the apparition first drawn on pp 85-86 after a voice on p 84, none on ch 46's last pages; ep 12 resumes ch 48 on the Homing BIM attack that begins on p 118 (the chapter's p 20). Pages 87-97 of ch 47, ch 49's last story page, and whether ep 12 re-shows p 118 or starts at p 119 stay unread.",
   "lists": [
     {
       "episode": 12,
       "sentence": "47 (closing pages ~86-98, relocated), 48 (from ~p 118), 49, 50 (complete, to its last page)",
       "question": "What are the exact pages of ch 47's closing stretch (written ~86-98) and the start page of ch 48 (written ~p 118), given the tildes mark them approximate?",
-      "answer": "could_not_settle",
-      "finding": "Kinds tried: the fan wiki's chapter, character and episode pages (the Internet Archive's copies, since the live host gave a challenge) and its Spanish and Russian editions (no page past ch 6 archived), the publisher's and the English licensor's volume 8 pages (194 and 192 pages, volume blurbs), an e-book store's chapter listing (mechacomic: storefront parts, no scene text), a blog review of volume 8 (the publisher's blurb restated) and web searches for Japanese and English chapter reviews (none found). What answered: the wiki's chapter list titles ch 47 'PRELUDE TO COLLAPSE' and ch 48 'THIN AIR' with no chapter page, its Kiyoshi Taira page cites 'chapters 46-47' for his delusion of his family, 'chapters 48-49' for his attack at the tower and 'chapter 49' (with 'anime episode 12') for his suicide, and its Bonds page and en-WP show ep 12 opening on that delusion, then the attack and the suicide. No page I read numbers a page of ch 47 or ch 48, or splits the delusion between ch 46 and ch 47, so 86, 98 and 118 stay unconfirmed and no scene-named sentence can rest on a quote about ch 47 alone.",
-      "confidence": null,
+      "answer": "settled",
+      "finding": "On the scan of Yen Press's English vol 8 (folios printed on most pages; ch 47 = pp 53-98, ch 48 = pp 99-146 by its contents page), ch 47 p 82 is Ryota's realization about Taira (ep 11's beat in en-WP), p 83 cuts to Taira alone at the tower, and pp 84-86 are the voice saying 'Daddy' and Yuzuhiko's apparition, the chapter ending on p 98 with 'I can go home...'; ch 46's last two pages (51-52) show Taira naming his family but no apparition. In ch 48, p 118 is the ladder and the approaching Homing BIM that end ep 11 in en-WP, and p 119 the lock-on that ep 12's attack continues; ep 12 plays the hallucinations before that attack (en-WP, the fan wiki's Bonds page), so ch 47's Taira strand (pp 83-98) is played after ch 48's opening stretch: relocated. This rests on one scan (pages 87-97 of ch 47 and 120-146 of ch 48 not read), matched against two episode-summary lineages and the fan wiki's chapter-level placements ('chapters 46-47' delusion, 'chapters 48-49' attack); the scan was calibrated on ch 50 and the chapters matched by their printed titles.",
+      "confidence": "medium",
       "sources": [
         {
-          "url": "https://www.shinchosha.co.jp/book/771665/",
-          "quote": "<th>頁数</th> <td>194ページ</td>",
-          "shows": "vol 8 (BUNCH COMICS, ISBN 978-4-10-771665-1) is 194 pages: the frame the stored vol-8 page numbers sit in; it numbers no chapter",
-          "lineage": "Shinchosha (the publisher), the book's own detail page; read by me with a plain fetch (HTTP 200, 2026-12-16; robots file read first, no Anthropic agent named)"
+          "url": "https://weebcentral.com/chapters/01J76XZ23DPXJM04DPZ5R2ZE2K",
+          "quote": "CHAPTER 46 • RESURRECTION 007 / CHAPTER 47 • PRELUDE TO COLLAPSE 053 / CHAPTER 48 • THIN AIR 099 / CHAPTER 49 • PARTING 147",
+          "shows": "scan images 6, 50 and 51 of 'Btooom! 46': image 6 is vol 8's contents page (the folios above, so ch 47 = vol 8 pp 53-98 and ch 48 = pp 99-146, which is exactly their 46 and 48 images); image 50 = printed folio 51, Taira gnawing dry noodles, 'Y... Yuzuhiko... Akiko...' [described]; image 51 = printed folio 52, ch 46's last page, Taira sitting alone by the suitcase, 'I SWEAR I'M COMIN' HOME...' (he names his family; no apparition is drawn on either page)",
+          "lineage": "scan site's copy of the official translation (Yen Press, BTOOOM! vol 8 / vol 9, English digital edition: the cover reads 'ONLY ON YEN PRESS', the copyright page 'First Yen Press Edition: November 2014 ... 978-0-316-33967-4 (ebook)'), weebcentral.com, read 2026-12-16; images on official.lowee.us, each host's robots file read first and alone (no Anthropic agent named, Crawl-delay only), plain client name, 30 s between requests; fan-scan rules apply"
         },
         {
-          "url": "https://www.shinchosha.co.jp/book/771665/",
-          "quote": "重症の平清を治療するために再び彼の元に戻ろうとする。しかし突如飛来して二人を襲うホーミング式BIM。",
-          "shows": "vol 8 holds the return to the wounded Taira and the Homing BIM attack; events only, no chapter or page",
-          "lineage": "Shinchosha (the publisher), the volume blurb; the same plain fetch"
+          "url": "https://weebcentral.com/chapters/01J76XZ23DX7D4C7TFQ50EZNQR",
+          "quote": "p 84: 'DADDY...' / 'MUST BE HEARIN' THINGS... COULDA SWORN I HEARD YUZUHIKO JUST NOW...'; p 98: 'I CAN GO RIGHT HOME... I CAN GO HOME...'",
+          "shows": "scan images 1, 2, 30-34 and 46 of 'Btooom! 47' (image k = vol 8 p 52+k; printed folios seen on 54, 82, 83, 84, 85, 98): image 1 = the title page '47 PRELUDE TO COLLAPSE' (the Taira family at dinner); p 54 = the family flashback (Yuzuhiko crying at 'Taira Real Estate'); p 82 = Ryota in the forest, 'NO WAY!! ... HE'S THE ONLY POSSIBILITY!!' (his realization about Taira); p 83 = cut to the tower, Taira on its balcony, 'THOUGHT I FELT A CHILL. GOTTA BE THE FOG ROLLIN' IN.'; pp 84-86 = the voice 'Daddy', then Yuzuhiko's apparition standing below the tower [described]; p 98 = the chapter's last page, Taira's manic grin. Pages 87-97 were not read",
+          "lineage": "scan site's copy of the official translation (Yen Press, BTOOOM! vol 8 / vol 9, English digital edition: the cover reads 'ONLY ON YEN PRESS', the copyright page 'First Yen Press Edition: November 2014 ... 978-0-316-33967-4 (ebook)'), weebcentral.com, read 2026-12-16; images on official.lowee.us, each host's robots file read first and alone (no Anthropic agent named, Crawl-delay only), plain client name, 30 s between requests; fan-scan rules apply"
         },
         {
-          "url": "https://api.mangadex.org/manga/805c3a24-64c3-410f-9216-c828ab6b60f2/aggregate",
-          "quote": "\"8\":{\"volume\":\"8\",\"count\":24,\"chapters\":{\"49\":{\"chapter\":\"49\"",
-          "shows": "MangaDex files chapters 46, 47, 48 and 49 under vol 8 (and 50 under vol 9); its per-upload page counts (47 to 56, credits included) are scanlation uploads and size no page of the print volume",
-          "lineage": "MangaDex's scanlation index (uploaders' metadata), read through its public API with a plain client name (HTTP 200)"
+          "url": "https://weebcentral.com/chapters/01J76XZ23DX534XBSKTZQDQGGY",
+          "quote": "p 119: 'EH!?' / 'WHAT!?' / 'IT'S LOCKED ONTO ME!?'",
+          "shows": "scan images 1, 2, 20 and 21 of 'Btooom! 48' (image k = vol 8 p 98+k; folio printed on 100): image 1 = the title page '48 THIN AIR'; p 100 = a childhood flashback, young Ryota waking, 'GOOD MORNING, RYOUTA' [described]; image 20 = p 118 (no folio printed on it), Ryota on the ladder turning to a propeller Homing BIM whirring toward him; image 21 = p 119, the BIM locks on. Pages 101-117 and 120-146 were not read",
+          "lineage": "scan site's copy of the official translation (Yen Press, BTOOOM! vol 8 / vol 9, English digital edition: the cover reads 'ONLY ON YEN PRESS', the copyright page 'First Yen Press Edition: November 2014 ... 978-0-316-33967-4 (ebook)'), weebcentral.com, read 2026-12-16; images on official.lowee.us, each host's robots file read first and alone (no Anthropic agent named, Crawl-delay only), plain client name, 30 s between requests; fan-scan rules apply"
+        },
+        {
+          "url": "https://weebcentral.com/chapters/01J76XZ23DS0BBSEM5AQVQ1EV2",
+          "quote": "'BUT THIS FEELING... ...THIS GREAT SENSE OF SECURITY THAT I REMEMBER FROM SOMEWHERE...'",
+          "shows": "scan images 1, 45 and 46 of 'Btooom! 49': image 1 = printed folio 147 (the contents' start of ch 49), wounded Ryota with Himiko braced over him in the fight; image 45 = Yen Press's 'Preview of the next volume' page for vol 9; image 46 = vol 8's copyright page. Ch 49's last story page (image 44 or earlier) was not read",
+          "lineage": "scan site's copy of the official translation (Yen Press, BTOOOM! vol 8 / vol 9, English digital edition: the cover reads 'ONLY ON YEN PRESS', the copyright page 'First Yen Press Edition: November 2014 ... 978-0-316-33967-4 (ebook)'), weebcentral.com, read 2026-12-16; images on official.lowee.us, each host's robots file read first and alone (no Anthropic agent named, Crawl-delay only), plain client name, 30 s between requests; fan-scan rules apply"
+        },
+        {
+          "url": "https://weebcentral.com/chapters/01J76XZ23DME0VTEJ1D8YYJNCR",
+          "quote": "'SORRY, RYOUTA...' / 'THIS IS ALL I CAN DO.' / 'EVENING, DAY FOUR SINCE THE START OF THE GAME—'",
+          "shows": "calibration, 'Btooom! 50': image 1 = Yen Press vol 9's cover; image 6 = vol 9's contents, 'CHAPTER 50 • BONDS 009 / CHAPTER 51 • TEAM 055 / CHAPTER 52 • SCOUT 102 / CHAPTER 53 • SADIST 149' (the folios batch 20 gave for the volume's contents); image 51 = ch 50's last page, Iida in the helicopter apologizing to Ryota: the episode's last beat in en-WP and the fan wiki. Number, title and content line up with the catalog",
+          "lineage": "scan site's copy of the official translation (Yen Press, BTOOOM! vol 8 / vol 9, English digital edition: the cover reads 'ONLY ON YEN PRESS', the copyright page 'First Yen Press Edition: November 2014 ... 978-0-316-33967-4 (ebook)'), weebcentral.com, read 2026-12-16; images on official.lowee.us, each host's robots file read first and alone (no Anthropic agent named, Crawl-delay only), plain client name, 30 s between requests; fan-scan rules apply"
         },
         {
           "url": "https://en.wikipedia.org/wiki/List_of_Btooom!_episodes",
-          "quote": "When Ryōta begins climbing the ladder, he hears a Homing BIM approaching and figures out that Kiyoshi has turned against them.",
-          "shows": "ep 11's last beat: the Homing BIM attack begins; events only, no chapter named",
-          "lineage": "en.wikipedia episode table, read through the MediaWiki API (revisions content) with a plain client name"
+          "quote": "Ryōta realizes that Kiyoshi would be the only one who knew about the three corpses. When Ryōta begins climbing the ladder, he hears a Homing BIM approaching and figures out that Kiyoshi has turned against them.",
+          "shows": "ep 11's last two beats: the realization (on the scan, ch 47 p 82) and the ladder and the approaching Homing BIM (on the scan, ch 48 p 118); events only, no chapter named",
+          "lineage": "en.wikipedia episode table, read through the MediaWiki API (revisions content) with a plain client name, 2026-12-16"
         },
         {
           "url": "https://en.wikipedia.org/wiki/List_of_Btooom!_episodes",
-          "quote": "Kiyoshi, having hallucinations of his son Yuzuhiko Taira and his wife Akiho Taira both waiting for his return, targets Ryōta from the forest with his Homing BIM.",
-          "shows": "ep 12 opens on Kiyoshi's delirium and attack; events only, no chapter or page named",
+          "quote": "Kiyoshi, having hallucinations of his son Yuzuhiko Taira and his wife Akiho Taira both waiting for his return, targets Ryōta from the forest with his Homing BIM. Ryōta dodges the Homing BIM, only to be targeted by another",
+          "shows": "ep 12 opens on Taira's hallucinations (on the scan, ch 47 pp 84-86 and on to p 98) and then the Homing BIM attack (on the scan, from ch 48 p 118): the order that makes ch 47's tail relocated; events only, no chapter named",
           "lineage": "en.wikipedia episode table, the same API read"
         },
         {
@@ -65,8 +77,65 @@
           "lineage": "archive of btooom.fandom.com, captured 2025-10-13; the same lineage"
         }
       ],
-      "sentence_after": null,
-      "reading": null,
+      "sentence_after": "47 (closing pages, p.31-46 of the chapter = vol 8 pp.83-98: Taira's delusion at the tower, relocated), 48 (from p.20 of the chapter = vol 8 p.118: the Homing BIM attack), 49, 50 (complete, to its last page)",
+      "reading": {
+        "episode": 12,
+        "sentence": "47 (closing pages, p.31-46 of the chapter = vol 8 pp.83-98: Taira's delusion at the tower, relocated), 48 (from p.20 of the chapter = vol 8 p.118: the Homing BIM attack), 49, 50 (complete, to its last page)",
+        "outcome": "rows",
+        "rows": [
+          {
+            "chapter": 47,
+            "extent": "partially_adapted",
+            "pages_from": 31,
+            "pages_to": 46,
+            "reshown": false,
+            "first_episode": null,
+            "work": null,
+            "volume": null,
+            "note": "closing pages = vol 8 pp.83-98 (Yen Press English digital edition); Taira's delusion at the tower; relocated",
+            "read_from": "47 (closing pages, p.31-46 of the chapter = vol 8 pp.83-98: Taira's delusion at the tower, relocated)"
+          },
+          {
+            "chapter": 48,
+            "extent": "partially_adapted",
+            "pages_from": 20,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "work": null,
+            "volume": null,
+            "note": "from vol 8 p.118 (Yen Press); the Homing BIM attack",
+            "read_from": "48 (from p.20 of the chapter = vol 8 p.118: the Homing BIM attack)"
+          },
+          {
+            "chapter": 49,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "work": null,
+            "volume": null,
+            "note": null,
+            "read_from": "49"
+          },
+          {
+            "chapter": 50,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "work": null,
+            "volume": null,
+            "note": "complete, to its last page",
+            "read_from": "50 (complete, to its last page)"
+          }
+        ],
+        "left_out": [],
+        "question": null,
+        "remark": "Mine: page figures in the rows are the chapter's own pages (scan image k = chapter page k, the title page being 1); the sentence also gives Yen Press vol 8's folios, the pagination the stored notes use. 47's strand is pages 83-98 read at both ends (83-86 and 98); 87-97 were not read, so an interruption inside them is not ruled out. 48 'from p.118': p 118 is ep 11's last beat (the approach) and ep 12's attack continues it; whether ep 12 re-shows p 118 or picks up at p 119 is not shown by any synopsis. 49 bare stands as stored: its first page (147) is ep 12's fight and ch 50 follows; its last story page was not read, so 'whole' there is an inference from its neighbors, not a reading. note: the stored rearranged note's 'ch 47 pp ~52-81' starts one page early on this edition (p 52 is ch 46's last page)."
+      },
       "repairs": [],
       "could_not_reach": [
         {
@@ -83,13 +152,31 @@
           "before": "web search results for 'Btooom chapter 47 Taira' (a ComicVine volume page among them)",
           "refused": "https://comicvine.gamespot.com/robots.txt: 'User-agent: ClaudeBot Disallow: /' (also anthropic-ai, Claude-Web); no page of the host requested",
           "would_show": "ComicVine's volume 8 page, which lists chapter titles and may carry a volume synopsis"
+        },
+        {
+          "before": "https://weebcentral.com/chapters/01J76XZ23DS0BBSEM5AQVQ1EV2 (images 1, 45, 46 read)",
+          "refused": "none: an agent can read this: out of budget. https://official.lowee.us/manga/Btooom/0049-044.png (ch 49's last story page, vol 8 p ~190; if it is not a story page, 0049-043)",
+          "would_show": "whether ch 49 ends inside ep 12's beats (Taira's death and its aftermath, before ch 50's guilt scene), which would turn the bare '49' from an inference into a reading"
+        },
+        {
+          "before": "https://weebcentral.com/chapters/01J76XZ23DX7D4C7TFQ50EZNQR (images 30-34 and 46 read)",
+          "refused": "none: an agent can read this: out of budget. https://official.lowee.us/manga/Btooom/0047-035.png to 0047-045.png (ch 47, vol 8 pp 87-97)",
+          "would_show": "whether Taira's strand runs unbroken from p 83 to p 98 or cuts back to Ryota and Himiko inside it"
+        },
+        {
+          "before": "https://weebcentral.com/chapters/01J76XZ23DX534XBSKTZQDQGGY (images 20-21 read)",
+          "refused": "needs: Sean's eye on ep 12 itself (any licensed stream), not a page: the first shot after the cold-open delusion",
+          "would_show": "whether ep 12 re-shows the Homing BIM's approach on the ladder (vol 8 p 118) or picks up at the lock-on (p 119): the exact page 'from' names"
         }
       ],
-      "for_sean": "The printed pages settle it: Shinchosha's BTOOOM! vol 8 (194 pp, ISBN 978-4-10-771665-1, or its e-book) read beside eps 11 and 12 gives where Taira's delusion starts (ch 46 or ch 47) and ends in ch 47, and the ch 48 page ep 12 resumes on; give the answer in the volume's own pagination and say so (Yen Press's English vol 8 is 192 pages and paginates differently). The fan wiki has no chapter page to look at for ch 47 or 48. The series' one ruling (R21, 2026-08-28) takes the batch-20 verdict as delivered and does not fix these pages: that verdict itself says 'Exact ep 11 / ep 12 seam inside ch 48 is approximate' and leaves open whether ep 12 also re-plays ch 48's opening Ryota-childhood flashback (vol 8 pp 100-103), which the same look at the book answers."
+      "for_sean": null
     }
   ],
   "flags_for_sean": [
-    "btooom ep 11 and ep 12 (and the stored notes on ep 12): the page figures are in vol 8's own pagination ('vol 8 pp ~54-60', 'ch 48 pp 99-117', '48 (from ~p 118)'), while the reading brief reads 'p.' figures as pages of the chapter (world-trigger's '157 (p.10-19)'); a reader or the five-page scrap script could take p 118 as a page of ch 48, so whichever way the pages are settled, the sentence should state the pagination.",
-    "btooom ep 11 (our own words, not a page): the batch-20 verdict behind R21 gives ep 11's share of ch 48 two ways, 'ch 48 pp 99-117' in the rearranged note stored on ep 12 and 'ch 48 pp 117-119' (with ch 47 'pp 71-81' against the note's 'pp ~52-81') in its summary; the look at vol 8 that settles ep 12's ask settles these too."
+    "btooom ep 12: fan scan only (a scan site's copy of the official Yen Press translation, weebcentral.com, read 2026-12-16): the page figures rest on that one scan; a second check is another scan, Shinchosha's or Yen Press's own pages, or Sean by hand.",
+    "btooom ep 12, edition: the page figures are Yen Press's English vol 8 (ebook ISBN 978-0-316-33967-4, folios printed on the pages); Shinchosha's Japanese vol 8 (194 pp) was not seen. Yen's vol 9 contents (009/055/102/149) match the folios batch 20 read from the vol 9 contents, but batch 20's 'ch 47 starts p 52' does not match Yen's vol 8 (ch 47 at 053; folio 52 is ch 46's last page), so whether the two editions paginate vol 8 alike is open.",
+    "btooom ep 11 (not forced by this ask): stored '44-46', END 46, but en-WP's last two ep 11 beats are on ch 47 p 82 (Ryota's realization) and ch 48 p 118 (the ladder and the approaching Homing BIM) in the scan, so ep 11 adapts parts of 47 and 48 that its sentence does not name; the stored note on ep 12 says the same ('ep 11 had already animated ch 47 pp ~52-81 and ch 48 pp 99-117').",
+    "btooom ch 48's opening pages hold a childhood flashback (vol 8 p 100, young Ryota waking); which episode, if any, shows it is not established by any source read.",
+    "btooom (carried from the last pass): the reading brief reads 'p.' figures as pages of the chapter, while the stored notes use vol 8's pagination; the new sentence gives both."
   ]
 }

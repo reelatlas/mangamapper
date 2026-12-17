@@ -1,80 +1,122 @@
 {
  "series_id": "we-never-learn-bokuben",
- "summary": "Not settled on its first half: how much of ch 56 ep 15 shows is unproved, since the wiki's ch 56 page is an empty stub in its only capture and the chapter on Viz needs sign-in. The second half (START 44 against a sentence that opens on 54) is answered by the series' rulings, not by a change: on a loose series (A40) START is the high-water span since the last anchored episode, ep 12 (END 43), so 44 is not a typo and is not changed; the wiki, read from the Internet Archive, lists ch 54 and 56 for ep 15 and ch 44, 47 and 50 for ep 14, which goes to Sean as a flag.",
+ "summary": "Settled at medium on a fan scan alone (Weeb Central's copy of a LuCaZ digital rip of Viz's vol 7): ch 56 was read through, its 19 story pages (17 by me, pp.6 and 13 by the second reader), and every stretch of it is one the wiki's archived Episode 15 synopsis, en-WP or the licensor places in ep 15 (the matching is mine), so the sentence becomes '54, 56' with 56 whole and 'heavy skipping' dropped as unproved; ch 54 stays whole by the reading brief's default (only pp.1 and 21 read, the image cap leaving one page short of a read-through), and ch 55 is the High Stage 'I love you' game, a story no episode summary tells. Ch 54's check was a numbering check inside this list, not a calibration against a list held at high confidence: the scan's 'Question 54' title page and last story page lined up with en-WP's ch 54 title and the episode's housekeeping story, and the 'Question N' numbers matched en-WP's titles on all three title pages. START 44 is answered by the rulings (A40, loose high-water since ep 12's END 43) and is not changed.",
  "lists": [
   {
    "episode": 15,
    "sentence": "54, 56 (heavy skipping)",
    "question": "Does '56 (heavy skipping)' mean 56 is covered start to end and cut down (shortened) or only part of it is shown (partially_adapted)? And the stored START is 44 while the sentence starts at 54 with no word to explain it: is 44 or 54 a typo?",
-   "answer": "could_not_settle",
-   "finding": "The We Never Learn fandom wiki, read from the Internet Archive, has an 'Adapted From' field (a list of chapters touched, not sized) of 'Question 54 Question 56' on its Episode 15 page and 'Question 44 Question 47 Question 50' on its Episode 14 page, and its ch 44 page reads 'Anime Episode Episode 14'; its ch 56 page, in its only capture, is a stub with no synopsis, and no ch 54 or 55 page was captured, so no page says which scenes ch 56 holds or whether the episode shows all of it, and 'heavy skipping' stays unproved either way. The START question is answered by the context's rulings, not a page: A40 rules the series loose ('anchors are high-water marks, not a monotone map'), A3 pins ep 15 at start_chapter 44 ('loose high-water — MEDIUM'), and the last anchored episode before it is ep 12 (END 43; the context's `before`, and eps 13 and 14 have no anchor row by the session's read of the database), so START 44 is the span since ep 12, not a typo. Tried for a second lineage that names chapters: Kinokuniya's vol 7 page (the publisher's blurb only, volume-level), ANN (no review of this episode found), Japanese chapter-review and title searches (nothing), plus the first pass's list.",
-   "confidence": null,
+   "answer": "settled",
+   "finding": "Ch 56's own pages, read through (scan pp.1-19; a fan scan, the only chapter-side source), run as one story that I matched stretch by stretch to ep 15's events in the wiki's archived synopsis, en-WP and the licensor's synopsis: the memory lecture and Fumino asleep (pp.1-2), the all-nighter with the dead laptop (3-4), the scary mini-test and Kirisu dozing (5-7), the principal's assembly and the sneeze (8-10), the lost key, the vending machine and the hunt (11-13), the key in the USB case with its flashback and her memory lesson (14-17), and her falling asleep in the hall, carried to bed and sure next morning she did it herself (18-19), so 56 is whole and nothing read supports 'heavy skipping'. The only source that names chapters is the wiki's 'Adapted From Question 54 Question 56' field (54 and 56, not 55; one lineage); ch 54 is a bare number, whole by the reading brief's default, with pp.1 and 21 read and its closing 'next day' panel placed in no episode summary, and ch 55's pages (the 'I love you' game, then Kirisu's scolding) tell a story no episode summary tells, which places nothing of it here without proving its absence. START 44 is the series' loose high-water mark (A40), not a typo, and is not changed.",
+   "confidence": "medium",
    "sources": [
     {
+     "url": "https://weebcentral.com/chapters/01J76XYZWPE9ZCAVPXFH9FNVJS",
+     "quote": "Question 56: Sometimes Fate Leads a Predecessor to Wrestle with [X] ... 'Memorization... the key to learning new information...' (p.1); 'I'm sooo looking forward to tomorrow's mini-test. Aren't you, Furuhashi?' (p.2); 'The battery's dead... Now when... did I last save?' (p.4); 'World history mini-test' (p.5); 'Sensei fell asleep just now!' (p.7); 'Sheesh... a school assembly all afternoon...' (p.8); 'Ahhh-choo!!' (p.10); 'I lost... my housekey. Must've dropped it.' (p.12); 'It's a USB memory case.' (p.14); 'Several hours earlier...' (p.16); 'End of flashback...' (p.17); 'At least get into bed, Sensei! You can do it!!' (p.18); 'I can't believe I managed to make it into bed on my own!' (p.19)",
+     "shows": "ch 56 read through on its own pages. The chapter's number and title are printed on scan page 1 ('Question 56: Sometimes Fate Leads a Predecessor to Wrestle with [X]'), folio 89. I read scan pages 1-5, 7-12 and 14-20 (folios seen: 89, 90, 91, 92, 93, 95, 96, 98, 102, 103, 105, 107; pages 9, 11, 12 and 16 show none); pages 6 and 13 were read by the second reader (verify/w6-scan-1.md: folio 94 'I may have pulled an all-nighter, but a teacher has no business falling asleep in class!!'; folio 101 'Well, we didn't find it. / Where could I have dropped it?'). Page by page: 1 lecture on memorization; 2 Fumino asleep, Kirisu's threat; 3 Kirisu writing the mini-test at night; 4 the unplugged laptop dies, next morning at school; 5 the world-history mini-test, Kirisu scarier than usual; 7 Nariyuki saw her doze, the staff room at lunch; 8 the principal's all-afternoon assembly; 9 Kirisu fighting sleep there; 10 the sneeze wakes her, she reaches her door; 11 she wonders if Yuiga did it to save her, rummages her bag at the door; 12 on all fours at a vending machine, 'I lost my housekey'; 14 Nariyuki has her check her bag, the USB memory case; 15 the key is in it; 16 flashback 'several hours earlier', she put the key in the case; 17 end of flashback, her memory lesson, thanks at the door; 18 she falls asleep in the hall; 19 he carries her to bed, next morning she thinks she did it herself; 20 an end-of-chapter sketch, not a story page",
+     "lineage": "fan scan: LuCaZ digital rip of Viz vol 7 (the image's own description), weebcentral.com (images on official.lowee.us), read 2026-12-16; the series page says 'Official Translation: Yes'; read with a plain client name (mangamapper-research/1.0), no Referer, after the robots files of weebcentral.com and official.lowee.us (both 'User-agent: *' 'Crawl-delay: 10', no disallow, no Anthropic agent named), thirty seconds or more between requests (the ten pages of the third pass in one logged command); each image viewed and deleted; the only chapter-side lineage"
+    },
+    {
      "url": "https://web.archive.org/web/20260212101301/https://weneverlearn.fandom.com/wiki/Episode_15",
-     "quote": "Adapted From Question 54 Question 56 ... Because the High Stage is offering housekeeping services to customers, Nariyuki is hired to help oversee Asumi 's work. ... Late that afternoon at her house, Kirisu realizes she's lost the keys to her apartment.",
-     "shows": "the wiki's episode page lists ch 54 and ch 56 as what our ep 15 (aired October 13, 2019) adapts, and not ch 55; its synopsis shows the episode's events (the housekeeping round, then Kirisu's all-nighter, the seminar sneeze and the lost key). It does not say how much of either chapter is shown",
-     "lineage": "archive of weneverlearn.fandom.com, captured 2026-02-12 (the We Never Learn fandom wiki; robots file read from the archive's capture of 2026-01-10, no Anthropic agent named; re-fetched 2026-12-16)"
+     "quote": "Adapted From Question 54 Question 56 ... During Kirisu's class where she gives a brief lecture on long-term memory, Fumino is caught sleeping in it. She's Sequentially reprimanded by Kirisu, whom that night pulls an all-nighter to finish up a series of small quizzes for the class. ... As she struggles to stay awake through the dreadfully boring seminar, Nariyuki sneezes loudly to keep her awake. ... In the end, she realizes it was in her USB case right in her bag. To save herself from an embarrassing situation she uses the situation as an example of the importance of long term memories. Finally in her apartment, Kirisu passes out due to exhaustion and Nariyuki tucks her into bed and cleans her apartment too. He's uncredited for this, however, as Kirisu believes that she did it all herself due to having no recollection of the night before.",
+     "shows": "the episode side, and the only source that names chapters: ep 15 (aired 2019-10-13) 'Adapted From Question 54 Question 56' (54 and 56, not 55). Its synopsis tells, in the chapter's order, the beats I matched to ch 56's pages: the lecture and Fumino caught asleep (pp.1-2), the all-nighter (3-4), 'The next day, Kirisu appears to be absolutely livid... she simply dozed off and the only person that noticed this was Nariyuki' (5-7), 'a seminar given by the Headmaster... Nariyuki sneezes loudly' (8-10), the lost keys and the hours of searching (11-13), 'it was in her USB case right in her bag' and the long-term-memory example (14-17), 'tucks her into bed... Kirisu believes that she did it all herself' (18-19). Its first half is the housekeeping round, ending with Asumi cleaning Nariyuki's home. It names no 'I love you' game",
+     "lineage": "archive of weneverlearn.fandom.com, captured 2026-02-12 (the We Never Learn fandom wiki; the live host answers a Cloudflare challenge; web.archive.org's robots file answered 404, no rules; plain fetch 2026-12-16)"
     },
     {
-     "url": "https://web.archive.org/web/20260214165941/https://weneverlearn.fandom.com/wiki/Episode_14",
-     "quote": "Adapted From Question 44 Question 47 Question 50 ... He and a Genius Each Consider a Decision Pertaining to [X] (天才と彼はその［ｘ］なる判定に銘々慮る ...) is the fourteenth episode of the We Never Learn anime series.",
-     "shows": "ch 44 is listed as adapted by our ep 14 (the wiki's Episode 14, aired October 6, 2019), the episode before ep 15",
-     "lineage": "archive of weneverlearn.fandom.com, captured 2026-02-14 (the We Never Learn fandom wiki: one lineage with the Episode 15 page; re-fetched 2026-12-16)"
+     "url": "https://en.wikipedia.org/wiki/List_of_We_Never_Learn_episodes",
+     "quote": "Fumino accidentally falls asleep in Kirisu's class, earning her wrath. Kirisu later stays up all night working, which leads to her falling asleep in class the next day. Nariyuki ends up helping by sneezing loudly to keep her awake. After going home, Kirisu realizes she lost her door key, requiring a passing Nariyuki's help in finding it. However, she discovers hours later it was in her handbag the whole time. Once inside, she falls asleep in the hall, causing an embarrassed Nariyuki to put her to bed himself.",
+     "shows": "the episode's events only (Season 2 episode 2, aired 2019-10-13; names no chapter): the Kirisu half matches ch 56's pages 2, 3, 10, 18 and 19 as read; the first half is the housekeeping round ('Having done no work all day, Kominami insists on cleaning Nariyuki's house'). It tells no 'I love you' game",
+     "lineage": "en-WP editors, read through the MediaWiki API (action=parse, wikitext), 2026-12-16"
     },
     {
-     "url": "https://web.archive.org/web/20200813015117/https://weneverlearn.fandom.com/wiki/Question_44",
-     "quote": "Question 44 The genius and him each contemplate the evaluation of [X] Japanese 天才と彼はその[x]なる判定に銘々慮る ... Volume 6 Story Arc Summer Vacation Arc Anime Episode Episode 14",
-     "shows": "the CHAPTER page for ch 44 names Episode 14 as its anime episode; its synopsis section is empty",
-     "lineage": "archive of weneverlearn.fandom.com, captured 2020-08-13 (the We Never Learn fandom wiki: same lineage as the episode pages; re-fetched 2026-12-16)"
+     "url": "https://bokuben-anime.com/story/2nd/02.html",
+     "quote": "The maid café where Asumi works is starting a housekeeping service. ... On the day of a test, Mafuyu seems to have a more daunting presence than ever. It's because she stayed up all night creating the test and managed to power through her sleepiness. But then after school, Nariyuki spots Mafuyu suspiciously hunting for something under a vending machine.",
+     "shows": "the episode's events only, from the licensor (names no chapter): the housekeeping story, then Kirisu's all-nighter for the test and the search after school, the story of ch 56 as its pages show it",
+     "lineage": "licensor (Aniplex of America's official English site), plain fetch 2026-12-16; no robots file on the host (404, first pass)"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZWP2Z20WFC9KE2YPAP8",
+     "quote": "Question 54: At Times, an Elder's Pride Is in Direct Opposition to [X]'s Circumstances (p.1); 'For you... I'll do it for free any day.' ... 'The next day...' 'I didn't realize Kominami senpai was working as a maid...' (p.21)",
+     "shows": "ch 54, the numbering check inside this list (not a calibration against a list held at high confidence): its number and title are printed on scan page 1, the title page; scan page 21 (folio 67) is its last story page, Asumi in her maid uniform cleaning Nariyuki's ears, then 'The next day...' the friends asking about her maid job, a closing panel no episode summary places; scan page 22 is an end-of-chapter sketch. Pages 2-20 were not read: reading them through would take this list to 46 images against its cap of 45",
+     "lineage": "fan scan: LuCaZ digital rip of Viz vol 7 (the image's own description), weebcentral.com (images on official.lowee.us), read 2026-12-16; the series page says 'Official Translation: Yes'; the first fetch of page 1 also sent a Referer header naming weebcentral.com, so page 1 was fetched again without it (same 270,893 bytes) and that read is the one cited"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZWPTW0SEY0AK0PX4TDF",
+     "quote": "Question 55: They Express Words of [X] as a Diversion ... 'Kiddo... I love you.' (p.1); 'You mean you're in high school and you don't know the \"I love you\" game?' (p.2); 'A student and teacher... have no business saying those words to each other.' (p.18); 'Well, Yuiga... those are two separate things!' (p.19)",
+     "shows": "ch 55 on its own pages: its number and title are printed at the foot of scan page 1; I read scan pages 1, 2, 18, 19 and 20 (folio 87 on page 19). It is the 'I love you' game at High Stage with Asumi, ending with Kirisu scolding Nariyuki over the game in a school room; page 20 is a sketch. No episode summary tells that story; this shows what ch 55 is, not that nothing of it is in ep 15",
+     "lineage": "fan scan: LuCaZ digital rip of Viz vol 7 (the image's own description), weebcentral.com (images on official.lowee.us), read 2026-12-16; the series page says 'Official Translation: Yes'"
+    },
+    {
+     "url": "https://weebcentral.com/series/01J76XYC2PYYZM89DVZHYWX377/full-chapter-list",
+     "quote": "Question 56 ... Question 55 ... Question 54",
+     "shows": "the scan's numbering: 188 entries, 'Question 1' to 'Question 187' and one 'Question 187.5', no title on any entry and no extra slot before 54, so 'Question N' is the manga's own chapter N; each of the three chapters read was then matched by its title page to en-WP's chapter list (54 'At Times, an Elder's Pride...', 55 'They Express Words of [X] as a Diversion', 56 'Sometimes Fate Leads a Predecessor to Wrestle with [X]', the 3rd, 4th and 5th entries of vol 7 from 52)",
+     "lineage": "weebcentral.com's chapter list (the site's own index), plain fetch 2026-12-16; titles from en-WP's 'List of We Never Learn chapters' read through the MediaWiki API (action=parse, wikitext) the same day"
+    },
+    {
+     "url": "https://api.mangadex.org/manga/6ce4c88e-381e-4c4a-a858-7585fff92f47/feed",
+     "quote": "1 Genius and [X] Are Two Sides of the Same Coin ... 4.5 Special Chapter (externalUrl https://mangaplus.shueisha.co.jp/viewer/...)",
+     "shows": "MangaDex's listing holds six chapters for the series (1-4 and 4.5 in English as MANGA Plus links, one 187.75 in es-la), none of 54-56, so it could not fix the scan's numbering; the title pages did",
+     "lineage": "MangaDex API, chapter listing only (robots: 'Disallow: /at-home/', not touched), plain fetch 2026-12-16"
     },
     {
      "url": "https://web.archive.org/web/20221023121812/https://weneverlearn.fandom.com/wiki/Question_56",
      "quote": "Question 56: Sometimes, Fate Tempts The Predecessor Toward An Unopposable [X] is the 56th chapter of the We Never Learn manga.",
-     "shows": "the chapter page for ch 56 holds only its title and volume (7); its Synopsis, Major Events and Characters sections are empty, so it says nothing of what ch 56 holds or how much of it the episode shows. It is the only capture of the page",
-     "lineage": "archive of weneverlearn.fandom.com, captured 2022-10-23 (the We Never Learn fandom wiki: same lineage)"
-    },
-    {
-     "url": "https://bokuben-anime.com/story/2nd/02.html",
-     "quote": "#02 At Times, an Elder's Pride Is in Direct Opposition to X's Circumstances The maid café where Asumi works is starting a housekeeping service. Nariyuki and Asumi go together to their first clients, who turn out to be people they know, like Mafuyu and Uruka. ... On the day of a test, Mafuyu seems to have a more daunting presence than ever. It's because she stayed up all night creating the test and managed to power through her sleepiness. But then after school, Nariyuki spots Mafuyu suspiciously hunting for something under a vending machine.",
-     "shows": "the episode's events only (two stories: the housekeeping service; Mafuyu's sleepless test day and the search under the vending machine); names no chapter",
-     "lineage": "licensor (Aniplex of America's official English site), plain fetch; no robots file on the host (404)"
-    },
-    {
-     "url": "https://en.wikipedia.org/wiki/List_of_We_Never_Learn_episodes",
-     "quote": "High Stage begins sending maids to customers as housekeepers and pays Nariyuki to watch Kominami while she works. ... Fumino accidentally falls asleep in Kirisu's class, earning her wrath. Kirisu later stays up all night working, which leads to her falling asleep in class the next day. Nariyuki ends up helping by sneezing loudly to keep her awake. After going home, Kirisu realizes she lost her door key, requiring a passing Nariyuki's help in finding it. ... Once inside, she falls asleep in the hall, causing an embarrassed Nariyuki to put her to bed himself.",
-     "shows": "the episode's events only (Season 2 episode 2, aired 2019-10-13); names no chapter",
-     "lineage": "en-WP editors, read through the MediaWiki API (action=parse, wikitext)"
-    },
-    {
-     "url": "https://en.wikipedia.org/wiki/List_of_We_Never_Learn_chapters",
-     "quote": "Volume 7: {{Numbered list|start=52 ... |{{nihongo|\"At Times, an Elder's Pride Is in Direct Opposition to [X]'s Circumstances\"|時には、長老の誇りはXの状況に直接反対|...}} |{{nihongo|\"They Express Words of [X] as a Diversion\"|彼らは戯れに「x」なる言の葉を披瀝する|...}} |{{nihongo|\"Sometimes Fate Leads a Predecessor to Wrestle with [X]\"|運命は時に前任者を抗えめ「x」へといざなう|...}}",
-     "shows": "chapter TITLES only: the episode's English title is the title of ch 54 (third entry from 52); ch 56 is the 'Predecessor' (前任者) chapter. The ch 54 Japanese field is not the episode's ja title (先人の誇りは時に[X]どもの事情と背反す) and reads like a translation of the English, so this entry may have been filled from the episode list: same wiki, one lineage with the source above",
-     "lineage": "en-WP editors, read through the MediaWiki API (action=parse, wikitext)"
-    },
-    {
-     "url": "https://en.wikipedia.org/wiki/List_of_We_Never_Learn_chapters",
-     "quote": "Volume 6: {{Numbered list|start=43 |{{nihongo|\"Sometimes a Genius Travels Down Memory Lane with [X]\"|天才は時に[x]をともに分かち追懐する|...}} |{{nihongo|\"He and a Genius Each Consider a Decision Pertaining to [X]\"|天才と彼はその[x]なる判定に銘々慮る|...}}",
-     "shows": "ch 44's title is the title of Season 2 episode 1 (our ep 14), not of ep 15",
-     "lineage": "en-WP editors, read through the MediaWiki API (action=parse, wikitext)"
-    },
-    {
-     "url": "https://ja.wikipedia.org/wiki/ぼくたちは勉強ができない",
-     "quote": "第2期 ... | Number = 第1話 | Title = 天才と彼はその[X]なる判定に銘々慮る ... | Number = 第2話 | Title = 先人の誇りは時に[X]どもの事情と背反す",
-     "shows": "the Japanese episode titles: S2 ep 1 carries ch 44's Japanese title character for character; S2 ep 2's Japanese title is not the string en-WP prints for ch 54",
-     "lineage": "ja-WP editors, read through the MediaWiki API (action=parse, wikitext); Wikipedia in another language, but the titles agree only where the strings match"
-    },
-    {
-     "url": "https://www.viz.com/read/manga/we-never-learn-volume-7/product/6118",
-     "quote": "Kominami and Yuiga are going house to house as part of a maid housekeeping service, but they keep running into people they know! Who will be the most embarrassed to have Yuiga in her home?",
-     "shows": "the housekeeping story is in volume 7 (chapters 52-60); the blurb names no chapter and says nothing of the Kirisu story",
-     "lineage": "publisher (Viz Media's volume page, meta description), plain fetch after robots.txt"
+     "shows": "the wiki's chapter page for ch 56 has no synopsis in its only capture, which is why the chapter side rests on the scan",
+     "lineage": "archive of weneverlearn.fandom.com, captured 2022-10-23 (same lineage as the Episode 15 page; first pass)"
     }
    ],
-   "sentence_after": null,
-   "reading": null,
+   "sentence_after": "54, 56",
+   "reading": {
+    "episode": 15,
+    "sentence": "54, 56",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 54,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "bare number, whole by the reading brief's default; pages 1 and 21 read; the closing 'next day' panel is not placed in any episode summary",
+      "read_from": "54"
+     },
+     {
+      "chapter": 56,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "read through (scan pp.1-19); every stretch placed in ep 15 by an episode source, the matching mine",
+      "read_from": "56"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "Mine: '56 (heavy skipping)' becomes '56': the pages show no cut inside ch 56 (every stretch of the 19 story pages is one an episode source places in ep 15; the dead laptop on p.4 and the key flashback on p.16 are details inside placed stretches, the all-nighter and the key in the USB case), so a skip inside 56 is unproved, and dropping the phrase is consistent with ruling A40's use of 'heavy skipping' for the series' skipping between chapters (here 44 to 53, and 55). START 44 against a sentence that opens on 54: the series is loose (A40, anchors are high-water marks) and ep 12's END is 43, so 44 is the span since the last anchored episode, not a typo; the wiki lists 44, 47 and 50 for ep 14 (flag). Ch 55 (the 'I love you' game) is in no sentence here."
+   },
    "repairs": [],
    "could_not_reach": [
+    {
+     "before": "https://www.viz.com/shonenjump/chapters/we-never-learn",
+     "refused": "https://www.viz.com/shonenjump/we-never-learn-chapter-56/chapter/16847?action=read",
+     "would_show": "needs: Sean's browser with a Shonen Jump membership (the list marks the chapter 'Join to read'; not only a sign-in). Page: ch 56's first page. Look for: the title 'Sometimes Fate Leads a Predecessor to Wrestle with [X]' over Kirisu's memorization lecture, the second check (an official page) of the fan scan this list rests on"
+    },
+    {
+     "before": "https://www.viz.com/shonenjump/chapters/we-never-learn",
+     "refused": "https://www.viz.com/shonenjump/we-never-learn-chapter-56/chapter/16847?action=read",
+     "would_show": "needs: Sean's browser with a Shonen Jump membership. Page: ch 56's last story page (the 19th). Look for: Nariyuki carrying Kirisu to bed and 'The next day...' she wakes believing she got there on her own, the episode's last beat in the wiki's synopsis"
+    },
+    {
+     "before": "https://www.viz.com/shonenjump/chapters/we-never-learn",
+     "refused": "https://www.viz.com/shonenjump/we-never-learn-chapter-55/chapter/16881?action=read",
+     "would_show": "needs: Sean's browser with a Shonen Jump membership. Page: ch 55's first page. Look for: the 'I love you' game at High Stage, to confirm the scan's ch 55 and that its story is not one ep 15 tells"
+    },
     {
      "before": "a web search (the session's search tool) for \"We Never Learn Wiki\" fandom Nariyuki Yuiga, which named the wiki's host as weneverlearn.fandom.com; the first pass had tried bokuben.fandom.com",
      "refused": "https://weneverlearn.fandom.com/robots.txt",
@@ -89,11 +131,6 @@
      "before": "https://archive.org/wayback/available?url=bokuben.fandom.com/robots.txt",
      "refused": "https://web.archive.org/cdx/search/cdx?url=bokuben.fandom.com&matchType=domain&limit=5",
      "would_show": "the list of captures for bokuben.fandom.com; the archive answered 503 'Internet Archive: Temporarily Offline' twice (a minute apart). The availability endpoint reported no capture of that host at all, and the wiki turned out to be weneverlearn.fandom.com, whose capture list the CDX then served (200)"
-    },
-    {
-     "before": "https://www.viz.com/shonenjump/chapters/we-never-learn",
-     "refused": "https://www.viz.com/shonenjump/we-never-learn-chapter-56/chapter/16847?action=read",
-     "would_show": "needs sign-in (first pass; not fetched this time): the chapter list marks Ch. 54, 55 and 56 'Join to read'; the pages of ch 54 (chapter/16828), 55 (16881) and 56 (16847) would show what each chapter holds and whether ep 15 shows all of ch 56"
     },
     {
      "before": "a web search for We Never Learn chapter 56",
@@ -121,10 +158,11 @@
      "would_show": "AIPT's volume reviews (volume-level events); the host answered 403 on the robots file"
     }
    ],
-   "for_sean": "Not the START: it stands as the loose high-water span (A40), and the wiki's per-episode chapter lists are in flags_for_sean. What is left is ch 56's extent: read ch 56 (Viz Shonen Jump, needs sign-in: chapter/16847; or the Japanese volume 7) and see whether all of it is Kirisu's all-nighter, the class where Nariyuki sneezes and the lost key, ending with him putting her to bed (then 56 is whole, or shortened if scenes are cut), or whether the chapter holds more than the episode shows (then 56 is partially_adapted). The wiki's Question 56 page has no synopsis in any capture."
+   "for_sean": null
   }
  ],
  "flags_for_sean": [
+  "fan scan only: we-never-learn-bokuben ep 15's chapter side (ch 56 read through and whole, ch 54 whole by default, ch 55's story) rests on Weeb Central's copy of a LuCaZ digital rip of Viz's vol 7 alone (the wiki's ch 56 page is an empty stub; Viz needs a Shonen Jump membership); its second check is the three Viz pages in could_not_reach.",
   "we-never-learn-bokuben ep 15, START 44 (not changed): the wiki (archive) lists ep 15 as 'Adapted From Question 54 Question 56' (Episode 15, captured 2026-02-12), ep 14 as 'Adapted From Question 44 Question 47 Question 50' (Episode 14, captured 2026-02-14), and its ch 44 page reads 'Anime Episode Episode 14' (Question 44, captured 2020-08-13); on a loose series (A40) START 44 is the high-water span since ep 12 (END 43), eps 13, 14 and 16 have no anchor row, and a START of 54 would leave 44-53 owned by no row; an anchor for ep 14 (44, 47, 50 per the wiki, one lineage) would be the way to say it, if you want it said.",
   "en-WP's chapter list prints ch 54's Japanese title as '時には、長老の誇りは［ｘ］の状況に直接反対' (back-translated from the English); the fandom wiki's Episode 15 page carries the same string as the episode's Japanese title, while the official title (ja-WP) is 先人の誇りは時に[X]どもの事情と背反す: one copied the other, so that entry is not an independent witness."
  ]

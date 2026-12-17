@@ -1,95 +1,193 @@
 {
   "series_id": "heavens-lost-property",
-  "summary": "The one ask (ep 12) is still not settled after the archive pass. The Internet Archive holds the fan wiki's ep 12 page (events only, no chapter named) and its Manga page (chapter titles, with blue links to per-chapter pages), but no capture of the chapter pages 'Multiply', 'Smile Attack', 'Toy' or 'Date'; the archive then answered 'Temporarily Offline' twice and was not asked again. No second lineage that summarizes chs 13, 15 or 20 was found (publisher blurbs, ja-WP, Lost in Anime's reviews, Japanese, Chinese and English searches).",
+  "summary": "Ep 12 is settled at medium on a fan scan read page by page (Weeb Central, 20 page images, all deleted): ep 12 adapts ch 14 and ch 20 'Date' whole (the TV-drama idea, the zoo with the freed animals, the kiss attempt, Ikaros's reactor pain), plus the opening of ch 15 (the painted-on smile mask washed off). The Harpies' first strike on Nymph is the last page of ch 14, not 13 or 15, and nothing of ch 13 (a spring flower-viewing chapter) is shown in the episode. Calibration lined up: the scan's chapter 14 carries its own title '#14 笑撃!!' (Smile Attack) on its first page and '#14 笑撃!! END' on its last story page (scan p.34), and that page is ep 12's closing beat, the Harpies' arrival, as en-WP and the fan wiki tell it. The scan's numbers match ours by title on all four chapters. No official free page could be read: Kadokawa's volume pages link trial reads only on bookwalker.jp, which bars ClaudeBot.",
   "lists": [
     {
       "episode": 12,
       "sentence": "14 (+capture-arc setup from 13/15; double-date segment possibly ch 20 'Date')",
       "question": "Which chapters does ep 12 adapt besides 14: is the capture-arc setup from 13/15 a piece of ch 13 and of ch 15 or of one of them, and is the double-date segment ch 20 'Date' at all (the sentence says possibly)?",
-      "answer": "could_not_settle",
-      "finding": "The fan wiki's ep 12 page (archive, 2025-08-05) and en-WP show the episode's events: the smile attempts, Nymph's date proposal with Tomoki and Ikaros, Ikaros freeing the zoo animals, the two Angeloids flying off, and Nymph 'suddenly confronted by the Harpies'; neither names a chapter. For the chapters only titles are readable (the wiki's Manga page and en-WP: 13 'Multiply', 14 'Smile Attack', 15 'Toy', 20 'Date') plus Kadokawa's vol-5 blurb of an Ikaros-Nymph love battle; the wiki's per-chapter pages exist as links but the archive holds no capture of them, so no page says what chs 13, 15 or 20 contain and none can be placed in or out of this episode. Kinds tried: the fan wiki's chapter and episode pages (live and archive), the Manga wiki, the publisher's volume pages, ja-WP's article and episode table, an episode-review blog (Lost in Anime has no S1 posts), and searches in Japanese, Chinese and English for chapter summaries or chapter reviews.",
-      "confidence": null,
+      "answer": "settled",
+      "finding": "Weeb Central's fan scan (Hidoi~! Translators for 13-15; no group shown for 20, which MangaDex lists as '4chan'), matched to our numbers by each chapter's own printed title, shows the following. Ch 20 '逢瀬!!' (Date) runs from Nymph watching a daytime drama ('...What's a... date?'), through Ikaros tearing open cages ('Master will... be happy...'), to the kiss attempt and 'Why does my... reactor... hurt...?'; every page read falls inside ep 12's events as the fan wiki and en-WP tell them. Ch 14 '笑撃!!' ends on the Harpies' strike on Nymph ('We are the battle-purpose Angeloids, type Gamma!'), which is the episode's closing beat; ch 15 '玩具!!' opens on Tomoki washing the painted-on smile mask off Ikaros's face (an ep-12 beat on the wiki's summary) before its Harpies battle; and ch 13 '増殖!!' is a spring flower-viewing chapter that closes on the Synapse deciding Nymph's termination, events neither episode summary names, so nothing of 13 is established here. The chapter side rests on a fan scan alone (one lineage, matched by me against two episode summaries), so this is medium.",
+      "confidence": "medium",
       "sources": [
         {
-          "url": "https://web.archive.org/web/20250805075217/https://soranootoshimono.fandom.com/wiki/Chains_of_No_Escape",
-          "quote": "Nymph learns about dating from TV and proposes to go out on a date with Tomoki and Ikaros, or more likely to do something so that Ikaros could smile. ... Ikaros had the animals in the animal park all freed, thinking it would make him happy. ... while Nymph does not know where to go. She is suddenly confronted by the Harpies",
-          "shows": "the episode's events only (the smile attempts, the date with the zoo animals freed, the Harpies confronting Nymph at the close); the page names no chapter",
-          "lineage": "archive of soranootoshimono.fandom.com, captured 2025-08-05; the fan wiki's editors; a plain fetch of the capture's raw (id_) copy"
+          "url": "https://weebcentral.com/chapters/01J76XYSQEEYFTX0DTB5VARSX7",
+          "quote": "#14 笑撃!! ... *BLEEP* [p.1] / GAMMA...!!! ... WE ARE THE BATTLE-PURPOSE ANGELOIDS, TYPE GAMMA! 「Harpy」 ... #14 笑撃!! END [p.34]",
+          "shows": "the calibration chapter, scan pp.1, 34, 35, 36 read (35-36 are the group's credit and recruitment pages). p.1 is the chapter's first page under its title '#14 笑撃!!' (Smile Attack): Ikaros at a mirror in the Sakurai house, bleeping [described]. p.34 is the last story page: Nymph lying hurt as the two Harpies announce themselves, 'TO THE LOCATION OF THE BROKEN QUEEN OF THE SKIES...!! PLEASE LEAD THE WAY', '#14 笑撃!! END'. This is ep 12's closing beat (en-WP: 'Nymph ... is suddenly hit by a powerful beam which marks the arrival of a pair of Angeloids, called Gamma-Class Harpies'). So the Harpies' first strike is in ch 14. The scan's number, title and content line up with ours.",
+          "lineage": "fan scan: Hidoi~! Translators (named on the scan's own credit pages pp.35-36), weebcentral.com (series page: 'Official Translation: No'), read 2026-12-16; page images from scans.lastation.us after both hosts' robots files (no disallows, Crawl-delay 10), one image at a time, 30 s apart, each deleted after reading"
         },
         {
-          "url": "https://web.archive.org/web/20250915120644/https://soranootoshimono.fandom.com/wiki/Manga",
-          "quote": "Chapter 13: Multiply \n Chapter 14: Smile Attack ... Chapter 15: Toy ... Chapter 20: Date",
-          "shows": "the chapter titles and volumes (13-14 in vol 3, 15 in vol 4, 20 in vol 5), each linked to a per-chapter page (<a href=\"/wiki/Date\" title=\"Date\">20</a>); no chapter content",
-          "lineage": "archive of soranootoshimono.fandom.com, captured 2025-09-15; the fan wiki's editors (one lineage with the episode page above); a plain fetch of the capture's raw (id_) copy"
+          "url": "https://weebcentral.com/chapters/01J76XYSQEB8NWDSZ24MF2R519",
+          "quote": "#20 DATE!! ... DAYTIME DRAMA. [p.1] / ...WHAT'S A... ...DATE? [p.2] / MASTER WILL... BE HAPPY... [p.19] / REACTOR FUNCTIONS 100% NORMAL... IT... HURTS... [p.37] / WHY DOES MY... REACTOR... HURT...? ... #20 逢瀬!! END [p.38]",
+          "shows": "ch 20 from its first page to its last: scan pp.1, 2, 19, 37 and 38 read (38 pages, no credit page). p.1 shows Nymph watching a daytime drama ('Madam!! I can't hold myself back anymore'), which is the episode's 'Nymph learns about dating from TV'. p.2 is the date proposal ('Please, Madam! At least let me take you on a date'; Ikaros: '...What's a... date?'). p.19 shows Ikaros tearing the bars of a cage apart while a shirtless Tomoki holds Nymph's hand, which is the episode's freed zoo animals. p.37 shows Nymph leaning in to kiss Tomoki, then Ikaros streaking off and crashing ('It... hurts...'). p.38 is Ikaros in the crater, 'Why does my... reactor... hurt...?', '#20 逢瀬!! END', which is the episode's 'flies away stating that her reactor was in pain'. The middle pages 3-18 and 20-36 were not read.",
+          "lineage": "fan scan: no group shown on weebcentral.com's reader page or on the pages read (MangaDex's listing names '4chan' for its own upload of ch 20), weebcentral.com, read 2026-12-16; images from scans.lastation.us, one at a time, 30 s apart, each deleted after reading"
+        },
+        {
+          "url": "https://weebcentral.com/chapters/01J76XYSQECNRQD7J3N298KPN5",
+          "quote": "TOY [p.4] / #15 TOY [p.5] / THIS FELLA... SHE USED A CHEMICAL PAINT TO FORM A MASK ON HER FACE ... AH-- CRAP, I CAN'T WASH THIS OFF. [p.7] / SAFETY MODE RESET...... CHANGING WING TYPE... NO ALPHA!! YOUR SECRET WILL BE EXPOSED LIKE THIS!! [p.24] / FROM THE GROUND... THE SKY... SEEMS SO ENDLESS... #15 玩具!! END [p.41]",
+          "shows": "ch 15: scan pp.1, 4, 5, 7, 24 and 41 read. p.1 is vol 4's cover spread (ISBN 978-4-04-715164-2), and pp.4-5 are the color title pages, '#15 TOY', showing the Harpies standing over a fallen Nymph. p.7 is the earliest story page read: Sugata walks in on Tomoki scrubbing a painted-on mask off Ikaros's face. That is the fan wiki's ep-12 beat (they 'fix their faces with glue ... Tomoki ... makes the two immediately wash their faces'). p.24 shows Ikaros changing wing type against the Harpies while Nymph pleads, which is the Harpies battle. p.41 is the last story page, '#15 玩具!! END'. Not read: p.6 (between the title spread and p.7), pp.8-23, 25-40 and 42-43. So how long the opening scene runs is not known, and whether p.6 is a story page is not known either.",
+          "lineage": "fan scan: Hidoi~! Translators (MangaDex's listing gives the same group for its ch 15; the credit pages of this upload were not read), weebcentral.com, read 2026-12-16; images from scans.lastation.us, one at a time, 30 s apart, each deleted after reading"
+        },
+        {
+          "url": "https://weebcentral.com/chapters/01J76XYSQEDVV1W4Z8HG4RRG0S",
+          "quote": "IN THE BLINK OF AN EYE, SPRING HAS ALREADY ARRIVED. ... I HAVE PREPARED TO GO FLOWER GAZING WITH EVERYONE TODAY. [p.1] / I HAVE TO HURRY UP AND CAPTURE THIS GUY SOON!! [p.19] / LETTING BETA GO ALONE ... SHE MIGHT END UP LIKE ALPHA [p.36] / HER TERMINATION... HAS ALREADY BEEN DECIDED ... #13 増殖!! END [p.37]",
+          "shows": "ch 13: scan pp.1, 2, 19, 36 and 37 read. p.1 is the first page, with Tomoki preparing to go flower-viewing in spring. p.2 shows Nymph eating chips in front of the TV and the chick grown big. p.19 shows the flower-viewing crowd knocked flat while Nymph thinks of capturing Tomoki. pp.36-37 show the Synapse's Master with the Harpies deciding Nymph's termination, then '#13 増殖!! END' (Multiply). Neither episode summary names any of these events. So the stored 'capture-arc setup from 13' is not confirmed by any page read; what the unread middle pages hold is not established.",
+          "lineage": "fan scan: Hidoi~! Translators per MangaDex's listing of the same chapter (no credit page of this upload read), weebcentral.com, read 2026-12-16; images from scans.lastation.us, one at a time, 30 s apart, each deleted after reading"
+        },
+        {
+          "url": "https://api.mangadex.org/manga/f66c2b61-7eda-4047-a5ff-97945db0589c/feed?translatedLanguage[]=en&limit=500&order[chapter]=asc&includes[]=scanlation_group",
+          "quote": "vol 3 ch 13 'Multiply' 39 ['Hidoi~! Translators'] / vol 3 ch 14 'Smile Attack' 42 ['Hidoi~! Translators'] / vol 4 ch 15 'Toy' 44 ['Hidoi~! Translators'] / vol 5 ch 20 'Date' 38 ['4chan']",
+          "shows": "the numbering match: MangaDex's chapter listing gives the same numbers and English titles as en-WP's chapter list, which our stored rows follow (13 Multiply, 14 Smile Attack, 15 Toy, 20 Date). Weeb Central's list carries numbers only ('# 13', '# 14', '# 15', '# 20'). Its pages print the Japanese titles, '#13 増殖!!' (multiply), '#14 笑撃!!' (smile attack), '玩具!!' / 'TOY', and '#20 DATE!!' / '逢瀬!!'. Those match by title, so the scan numbers as we do. The page counts agree within the credit pages too (39/39, 43/44, 38/38). Weeb Central's extra entries 15.5 and 15.6, and MangaDex's 18.1 and 18.2, are unnumbered extras outside this ask.",
+          "lineage": "MangaDex's API, chapter listing only (numbers, titles, groups; robots file read first and alone: 'Disallow: /at-home/'; no page endpoint touched), read 2026-12-16"
+        },
+        {
+          "url": "https://web.archive.org/web/20250805075217/https://soranootoshimono.fandom.com/wiki/Chains_of_No_Escape",
+          "quote": "Nymph gets the idea, because they also have long could no longer smile, to fix their faces with glue, which works intermittently. Tomoki finds the idea less well and makes the two immediately wash their faces. Nymph learns about dating from TV and proposes to go out on a date with Tomoki and Ikaros ... Ikaros had the animals in the animal park all freed, thinking it would make him happy. ... She is suddenly confronted by the Harpies",
+          "shows": "the episode's events only (no chapter named): the smile attempts, the face-glue washed off, the date idea from TV, the freed zoo animals, the kiss and both Angeloids flying off, and the Harpies confronting Nymph at the close",
+          "lineage": "archive of soranootoshimono.fandom.com, captured 2025-08-05; the fan wiki's editors; a plain fetch of the capture's raw copy (read in an earlier pass of this wave, reread from the saved copy)"
         },
         {
           "url": "https://en.wikipedia.org/wiki/List_of_Heaven%27s_Lost_Property_episodes",
-          "quote": "Tomoki tries to get Ikaros to smile. Their friends offer different suggestions, none of which proved effective. Nymph gets an idea that they should go on a date, and it ends up with Tomoki dating both Angeloids. They try shopping, ponder movie suggestions, and head to an amusement park and zoo. ... Nymph, on the other hand, is suddenly hit by a powerful beam which marks the arrival of a pair of Angeloids, called Gamma-Class Harpies.",
-          "shows": "the episode's events only (the smile attempts, the double date, the Harpies' arrival at the close); it names no chapter",
-          "lineage": "English Wikipedia editors; read through the MediaWiki API (action=parse, wikitext), Episode list row 12"
+          "quote": "Nymph gets an idea that they should go on a date ... head to an amusement park and zoo. ... Thinking that will please Tomoki, Ikaros frees the animals from their cages. ... while Nymph goes ahead to get a kiss from Tomoki, Ikaros, unable to bear the sight of that, flies away stating that her reactor was in pain. ... Nymph, on the other hand, is suddenly hit by a powerful beam which marks the arrival of a pair of Angeloids, called Gamma-Class Harpies.",
+          "shows": "the episode's events only (no chapter named): the date, the freed zoo animals, the kiss and Ikaros's reactor pain, and the Harpies' strike at the close; a different editorship from the fan wiki",
+          "lineage": "English Wikipedia editors; read through the MediaWiki API (action=parse, wikitext), Episode list row 12 (an earlier pass of this wave, reread from the saved copy)"
         },
         {
           "url": "https://en.wikipedia.org/wiki/List_of_Heaven%27s_Lost_Property_chapters",
           "quote": "* Chapter 13: Multiply\n* Chapter 14: Smile Attack ... * Chapter 15: Toy ... * Chapter 20: Date",
-          "shows": "the chapters' titles and volumes (13-14 in vol 3, 15 in vol 4, 20 in vol 5); no chapter content, so a title cannot place a scene",
+          "shows": "our numbering's titles and volumes (13-14 in vol 3, 15 in vol 4, 20 in vol 5), the side the scan's titles were matched to",
           "lineage": "English Wikipedia editors; read through the MediaWiki API (action=parse, wikitext)"
-        },
-        {
-          "url": "https://www.kadokawa.co.jp/product/200804000018/",
-          "quote": "空美町に謎の覆面男現る！その名は「マスク・ド・パンツ」！謎のベールに包まれた彼の正体とは！？さらには智樹を巡りイカロス・ニンフ、二人の恋のバトル勃発！その結末は…？新たなエンジェロイドも登場の第5巻！",
-          "shows": "an Ikaros-Nymph love battle over Tomoki is in volume 5; it names no chapter and says nothing of a date or a zoo",
-          "lineage": "Kadokawa, the publisher's product page for vol 5; a plain fetch"
-        },
-        {
-          "url": "https://www.kadokawa.co.jp/product/200804000009/",
-          "quote": "いつも非道い目に遭わされている仕返しとばかりに、イカロスの力を悪用して女湯に忍び込んだ桜井智樹。",
-          "shows": "the vol-3 blurb (chs 10-14) speaks only of the bathhouse story (ch 11); nothing on chs 13 or 14",
-          "lineage": "Kadokawa, the publisher's product page for vol 3; a plain fetch"
-        },
-        {
-          "url": "https://www.kadokawa.co.jp/product/200804000014/",
-          "quote": "またもやイカロスの力を悪用して、女子更衣室に忍び込んだ桜井智樹。",
-          "shows": "the vol-4 blurb (chs 15-18) speaks only of a changing-room story; nothing on ch 15",
-          "lineage": "Kadokawa, the publisher's product page for vol 4; a plain fetch"
         }
       ],
-      "sentence_after": null,
-      "reading": null,
-      "repairs": [],
+      "sentence_after": "14, 15 (opening: the painted-on smile mask washed off Ikaros's face), 20",
+      "reading": {
+        "episode": 12,
+        "sentence": "14, 15 (opening: the painted-on smile mask washed off Ikaros's face), 20",
+        "outcome": "rows",
+        "rows": [
+          {
+            "chapter": 14,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "work": null,
+            "volume": null,
+            "note": null,
+            "read_from": "14"
+          },
+          {
+            "chapter": 15,
+            "extent": "moved_scene",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "work": null,
+            "volume": null,
+            "note": "the chapter's opening scene only; its size is not known (scan p.6 and pp.8-23 unread); the rest of 15 is the Harpies battle",
+            "read_from": "15 (opening: the painted-on smile mask washed off Ikaros's face)"
+          },
+          {
+            "chapter": 20,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "work": null,
+            "volume": null,
+            "note": null,
+            "read_from": "20"
+          }
+        ],
+        "left_out": [],
+        "question": null,
+        "remark": "Mine. 20 is whole: its first page (the TV drama), its second (the date proposal), a middle page (the cages torn open) and its last two (the kiss, the reactor pain) all fall inside ep 12's events, in the episode's order. 14 is whole on its first page, its title (the smile attempts) and its last story page, which is the episode's closing beat; its middle pages were not read. 15 is a moved_scene because nothing sizes its opening: the size ruling puts a piece of unknown size there. In running order the episode tells 14's smile attempts, 15's mask wash, all of 20, then 14's last page. The sentence now names 20, outside the stored START 14 and END 14; the repair below takes END to 20. My guess at the stored sentence's origin: '13/15' came from 13 setting up the Harpies (its closing Synapse pages) and 15 carrying the battle, which is ep 13's."
+      },
+      "repairs": [
+        {
+          "episode": 12,
+          "field": "end_chapter",
+          "old": "14",
+          "new": "20",
+          "why": "Forced by this ask (ep 12: is the double-date segment ch 20 at all): the scan's pages show ch 20 adapted whole in ep 12, from its first page (Nymph's TV drama) to its last ('Why does my... reactor... hurt...?'), so the episode's furthest mainline chapter is 20 (A4), relocated from vol 5. The series' A18 reorder regime does not hold an END back. Its stored neighbor ep 10, '21 (relocated from vol 5)' with START and END 21, is the same shape. START stays 14.",
+          "sources": [
+            {
+              "url": "https://weebcentral.com/chapters/01J76XYSQEB8NWDSZ24MF2R519",
+              "quote": "#20 DATE!! ... DAYTIME DRAMA. [p.1] / WHY DOES MY... REACTOR... HURT...? ... #20 逢瀬!! END [p.38]",
+              "shows": "ch 20's first and last pages, both inside ep 12's events (scan pp.1, 2, 19, 37, 38 read)",
+              "lineage": "fan scan: no group shown (MangaDex lists '4chan' for its upload), weebcentral.com, read 2026-12-16"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Heaven%27s_Lost_Property_episodes",
+              "quote": "Nymph gets an idea that they should go on a date ... Ikaros, unable to bear the sight of that, flies away stating that her reactor was in pain.",
+              "shows": "the episode's events only, which ch 20's pages match",
+              "lineage": "English Wikipedia editors; read through the MediaWiki API (action=parse, wikitext)"
+            }
+          ]
+        }
+      ],
       "could_not_reach": [
         {
-          "before": "https://web.archive.org/robots.txt",
-          "refused": "https://soranootoshimono.fandom.com/robots.txt",
-          "would_show": "live: HTTP 403 with a Cloudflare challenge ('Just a moment...', 'Enable JavaScript and cookies to continue'). The archive's last capture of the robots file (https://web.archive.org/web/20230531010538/https://soranootoshimono.fandom.com/robots.txt, 2023-05-31; no later capture in the archive's index) names no Anthropic agent, so the wiki's pages were read from the archive"
+          "before": "https://www.kadokawa.co.jp/product/200804000014/",
+          "refused": "https://bookwalker.jp/de88a1c68c-9fe8-45d2-920d-f3672642fb43/?sample=1&from=1",
+          "would_show": "needs: Sean's browser (the publisher's trial reader; bookwalker.jp's robots file names ClaudeBot with 'Disallow: /', per the survey, so it was not requested). Page: vol 4's first story pages, which are ch 15's opening. Look for: Tomoki washing the painted-on smile mask off Ikaros's face as ch 15's opening scene, and how many pages it runs before the Harpies (the official second check of the 15 row, and its size)"
         },
         {
           "before": "https://web.archive.org/web/20250915120644/https://soranootoshimono.fandom.com/wiki/Manga",
-          "refused": "https://archive.org/wayback/available?url=soranootoshimono.fandom.com/wiki/Multiply",
-          "would_show": "not a refusal but no capture: the availability endpoint returned 'archived_snapshots': {} for /wiki/Multiply, /wiki/Smile_Attack, /wiki/Toy and /wiki/Date, and the archive's index of the wiki's /wiki/ pages with status 200 (556 entries) lists none of them. Behind them: the per-chapter plot summaries that would settle the list"
+          "refused": "https://soranootoshimono.fandom.com/wiki/Date",
+          "would_show": "needs: Sean's browser (live page answers a Cloudflare challenge; the archive holds no capture). Page: the chapter page for ch 20 'Date'. Look for: a summary that runs from the TV drama through the zoo and the freed animals to Ikaros flying off with her reactor in pain (a second lineage for 20 whole)"
         },
         {
-          "before": "https://web.archive.org/cdx/search/cdx?url=soranootoshimono.fandom.com/wiki/&matchType=prefix (read once, 556 entries)",
-          "refused": "https://web.archive.org/cdx/search/cdx?url=soranootoshimono.wikia.com/wiki/&matchType=prefix",
-          "would_show": "the archive answered 'Internet Archive: Temporarily Offline ... Internet Archive services are temporarily offline.' on this and the next request (an earlier request had met 'Failed to connect to web.archive.org port 443 ... Couldn't connect to server' and passed on one retry a minute later); per the brief the archive was not asked again. Behind it: any capture under the wiki's older wikia.com host, and the archived character pages (Harpies, Nymph, Melan) that might name a chapter"
+          "before": "https://web.archive.org/web/20250915120644/https://soranootoshimono.fandom.com/wiki/Manga",
+          "refused": "https://soranootoshimono.fandom.com/wiki/Toy",
+          "would_show": "needs: Sean's browser (live page answers a Cloudflare challenge; the archive holds no capture). Page: the chapter page for ch 15 'Toy'. Look for: whether its summary opens on the face-mask wash before the Harpies battle"
         },
         {
-          "before": "https://en.wikipedia.org/wiki/List_of_Heaven%27s_Lost_Property_chapters",
-          "refused": "https://manga.fandom.com/robots.txt",
-          "would_show": "first pass: HTTP 403 with a Cloudflare challenge page; not retried live, and its archive copy was not looked up once the archive went offline. Behind it: the Manga wiki's 'List of Sora no Otoshimono chapters'"
+          "before": "https://web.archive.org/web/20250915120644/https://soranootoshimono.fandom.com/wiki/Manga",
+          "refused": "https://soranootoshimono.fandom.com/wiki/Multiply",
+          "would_show": "needs: Sean's browser (live page answers a Cloudflare challenge; the archive holds no capture). Page: the chapter page for ch 13 'Multiply'. Look for: any event of ep 12 in the summary (the scan's pages read show a spring flower-viewing and the Synapse deciding Nymph's termination, neither named in the episode's summaries)"
+        },
+        {
+          "before": "https://api.mangadex.org/manga/f66c2b61-7eda-4047-a5ff-97945db0589c/feed",
+          "refused": "https://mangadex.org/chapter/f72a0eef-b078-4a4a-9367-48f20efe2189",
+          "would_show": "needs: Sean's browser (MangaDex's page endpoint /at-home/ is disallowed to every agent). Page: ch 15 'Toy' pages 6-8. Look for: the first story page and how long the face-mask wash runs. This is the same group's scan as Weeb Central's (Hidoi~! Translators), so it confirms the reading but is not a second lineage"
+        },
+        {
+          "before": "https://api.mangadex.org/manga/f66c2b61-7eda-4047-a5ff-97945db0589c/feed",
+          "refused": "https://mangadex.org/chapter/c52a7923-f516-47d1-a191-3c957e986dcf",
+          "would_show": "needs: Sean's browser (page endpoint disallowed to agents). Page: ch 20 'Date', a page between 3 and 18. Look for: the shopping, movie and amusement-park stops of the date, which en-WP names in the episode (the same '4chan' upload family, so a confirmation, not a second lineage)"
+        },
+        {
+          "before": "https://api.mangadex.org/manga/f66c2b61-7eda-4047-a5ff-97945db0589c/feed",
+          "refused": "https://mangadex.org/chapter/87d0a4f0-973e-4a5a-97e1-c396b6e1dadd",
+          "would_show": "needs: Sean's browser (page endpoint disallowed to agents). Page: ch 13 'Multiply', a middle page between 3 and 35. Look for: any of ep 12's events (the smile attempts, the date); the pages read show none (same group's scan, a confirmation only)"
+        },
+        {
+          "before": "https://web.archive.org/robots.txt",
+          "refused": "https://soranootoshimono.fandom.com/robots.txt",
+          "would_show": "carried from the first pass: live HTTP 403 with a Cloudflare challenge ('Just a moment...'); the archive's last capture of the robots file (2023-05-31) names no Anthropic agent, so the wiki's episode and Manga pages were read from the archive"
         },
         {
           "before": "https://myanimelist.net/robots.txt",
           "refused": "https://myanimelist.net/forum/?topicid=135325",
-          "would_show": "not requested (first pass): the robots file names ClaudeBot, Claude-Web and anthropic-ai with 'Disallow: /'. Behind it: the ep 12 discussion thread batch 17 cited (a forum, a lead only)"
+          "would_show": "carried from the first pass, not requested: the robots file names ClaudeBot, Claude-Web and anthropic-ai with 'Disallow: /'. Behind it: the ep 12 discussion thread batch 17 cited (a forum, a lead only)"
         },
         {
           "before": "https://randomc.net/robots.txt",
           "refused": "https://randomc.net/",
-          "would_show": "not requested (first pass): the robots file names ClaudeBot ('User-agent: ClaudeBot / Disallow: /'), anthropic-ai and Claude-Web. Behind it: an episode-review blog"
+          "would_show": "carried from the first pass, not requested: the robots file names ClaudeBot, anthropic-ai and Claude-Web. Behind it: an episode-review blog"
         }
       ],
-      "for_sean": "What settles it is a summary of chs 13 'Multiply', 15 'Toy' and 20 'Date' read against ep 12's events; the archive has no copy of those pages. The one thing to look at: soranootoshimono.fandom.com/wiki/Date, /Toy and /Multiply in your browser (live, behind the challenge), and the test is whether ch 20 holds the zoo date with the freed animals, and whether Nymph's flight and the Harpies' first strike are in ch 13, ch 15 or neither. Failing that, the volumes themselves (vol 3 for ch 13, vol 4 for ch 15, vol 5 for ch 20) or BOOK☆WALKER's trial pages; a second lineage beyond the wiki is still needed for 'high'."
+      "for_sean": null
     }
   ],
-  "flags_for_sean": []
+  "flags_for_sean": [
+    "fan scan only: ep 12's chapter side (14, 15's opening, 20) rests on Weeb Central's fan scan alone (Hidoi~! Translators; ch 20 ungrouped, MangaDex lists it as '4chan'); the second check is the run sheet (BOOK☆WALKER vol 4 trial for ch 15's opening, the fan wiki's Date/Toy/Multiply pages in your browser).",
+    "Ep 12's stored note rearranged{13-15} says the capture/Harpies climax is relocated; the pages show ch 20 (vol 5) relocated into ep 12 as well, and nothing of 13 in it. The note is not this ask's to repair.",
+    "Ep 13's stored sentence '15 (+13 elements; ...)': ch 15's opening scene (the face-mask wash) is in ep 12, not ep 13, and its middle and end (the Harpies battle, '#15 玩具!! END') fit ep 13 'Queen of the Sky'. Ep 13 is outside this ask; one line only.",
+    "Whether A18 (reorder regime) makes this series 'loose' for START/END is your reading. I treated it as not holding an END back, and proposed ep 12 END 14 -> 20 on the ep-10 precedent ('21 (relocated from vol 5)', START/END 21)."
+  ]
 }

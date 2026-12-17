@@ -1,6 +1,6 @@
 {
  "series_id": "ranking-of-kings",
- "summary": "Eps 1 and 2 settled at medium: one lineage (the fandom, read through its API) states chapters, and I matched two independent scene-by-scene write-ups to its chapter pages. Ep 1 cuts only Domas's strand of chapters 3 and 4 (both parts here) and grafts a Bebin-Kage exchange from 8 and 11; ep 2 adapts parts of 5, 6, 7, 8, 11, 12 and 13, with ch 8's deathbed in ep 3 (repair to ep 3's sentence and ep 2's START). Eps 11, 18, 19, 20 and 23 could not be settled: no readable source gives chapter content between ch 14 and ch 156.",
+ "summary": "Ep 23 settled at medium on the scan site's copy of the official English digital edition read against the licensor and Lost in Anime: it opens on Daida's marriage announcement in ch 149 (START 150 -> 149 proposed under A10), carries 150-151 whole and 155 to 'PART 1: THE END' (END 155, I37, confirmed), with 152-154 unread and bracketed. Ep 11 is placed at both edges but not settled: START 63 stands (ch 63 ends with Daida in the dark), 64-65 are whole in it, and ch 68's end is ep 12's, but its closing beats were found on no page read; eps 18, 19 and 20 got no page and carry a run sheet an agent can read. Calibration lined up (ch 8 p.1 'CHAPTER 8', Kage's 'That was your win!'; p.14, volume page 135, Bosse's funeral), and the numbering matched ours by volume (69 p.1 is the vol 6 cover, 68 p.14 'VOLUME 5 FIN.', 155 p.15 'PART 1: THE END'), by event, and by the number each page prints.",
  "lists": [
   {
    "episode": 1,
@@ -476,7 +476,7 @@
    "sentence": "~63-68",
    "question": "\"~63-68\" is an approximate span: which chapters does ep 11 adapt?",
    "answer": "could_not_settle",
-   "finding": "The licensor's synopsis and ANN's review put Daida, trapped in his own mind, meeting the young Miranjo and her backstory, his childhood lessons from Hilling and Bebin, and the Desha/criminals set-up in ep 11. No readable page gives chapter-level content between ch 14 and ch 156 (the fandom's chapter pages stop at 14 and resume at 156; MangaDex chapters carry no titles), so no chapter can be bound to the episode. The volume blurbs only bound zones: vol 5 (56-68) closes on Bojji leaving Despa and Miranjo moving on Hilling, while vol 6 (69-80) carries 'Daida's life hangs in the balance', so the blurbs are evidence for a stretch of volumes only, and where ep 11 sits inside them is open.",
+   "finding": "On the scan site's copy of the official English digital edition, ch 63 ends inside ep 11 (p.14: Daida in the black void thinking of his brother, the licensor's beat) after opening outside it (p.1: Dorshe striking Hilling down), chs 64 and 65 are inside ep 11 from first to last page, and ch 66 opens inside it, so the stored START 63 stands; ch 68's last story page and ch 69's first story page are Hilling's soldiers on the march, the licensor's ep 12 opening beat, so ep 11 ends before ch 68's end. What lies between is not placed: ch 66's last story page and ch 67's first and last are Bebin's and Mitsumata's past with Bojji and Apeas waiting outside the castle, which no ep 11 source names, and ep 11's closing beats (Desha arranging Bojji's ride with the king's guard, the criminals freed from the underworld prison, Lost in Anime) and Miranjo's backstory (ANN) were found on no page read. The chapter side rests on the scan alone; the episode side on the licensor, ANN and Lost in Anime.",
    "confidence": null,
    "sources": [
     {
@@ -492,16 +492,130 @@
      "lineage": "Anime News Network (Lynzee Loveridge)"
     },
     {
-     "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Volume_6",
-     "quote": "Meanwhile, [[Daida|Daida's]] life hangs in the balance...",
-     "shows": "vol 6 (chapters 69-80 on the same page) carries Daida's peril; zone only",
-     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (volume page, translated publisher copy)"
+     "url": "https://osama-ranking.com/story/?id=ep12",
+     "quote": "冥府での修行を終え、帰国の途につくボッジたち。一方ヒリングたちは、精鋭を集め、一足先にボッス王国へ差し掛かろうとしていた。その頃ボッス王国では、何者かの手引きにより、凶悪な冥府の罪人たちが城内に引き入れられていたのだった。",
+     "shows": "events only: the write-up names no chapter; ep 12 opens on Bojji's party heading home and has the criminals brought into the castle",
+     "lineage": "licensor (osama-ranking.com STORY page), a plain fetch on 2026-12-16 (its robots.txt: 404)"
     },
     {
-     "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Volume_5",
-     "quote": "Armed with his new weapon, [[Bojji]] has grown quickly! His training now complete, Bojji decides to leave [[Despa]] and return to the [[Bosse Kingdom]].",
-     "shows": "vol 5 (56-68) zone",
-     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (volume page, translated publisher copy)"
+     "url": "https://lostinanime.com/2021/12/ousama-ranking-11/",
+     "quote": "He arranges for Bojji to ride along with the king’s guard (which implies at least a professional courtesy between them) in order to get home more quickly.",
+     "shows": "events only: the write-up names no chapter; ep 11 has Desha arranging Bojji's ride home with the king's guard",
+     "lineage": "Lost in Anime (Guardian Enzo), a plain fetch on 2026-12-16, the lines checked in the raw page text"
+    },
+    {
+     "url": "https://lostinanime.com/2021/12/ousama-ranking-11/",
+     "quote": "Meanwhile, we have someone using a “lost power” to free dangerous criminals (most especially the swordsman Ouken ) from the Underworld’s prison.",
+     "shows": "events only: the write-up names no chapter; the criminals' release from the underworld prison is in ep 11",
+     "lineage": "Lost in Anime (Guardian Enzo), a plain fetch on 2026-12-16, the lines checked in the raw page text"
+    },
+    {
+     "url": "https://lostinanime.com/2021/12/ousama-ranking-10/",
+     "quote": "The final sequence (barring that mysterious rat-eating scene at the very end) surrounding Bojji’s suspicion of Hilling really highlights what these two bring to the table.",
+     "shows": "events only: the write-up names no chapter; ep 10 closes on Bojji's suspicion of Hilling and a rat-eating scene (the beat ep 11 follows)",
+     "lineage": "Lost in Anime (Guardian Enzo), a plain fetch on 2026-12-16, the lines checked in the raw page text"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ4JW9HGMYVQV0VFC7NBE",
+     "quote": "PLEASE FORGIVE ME QUEEN HILING",
+     "shows": "scan p.1 of ch 63 (the caption 'CHAPTER 63'): Dorshe striking Queen Hilling down before the possessed Daida on the throne; no ep 11 beat names it, so ch 63 opens outside what ep 11's sources show",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ4JW9HGMYVQV0VFC7NBE",
+     "quote": "A SPACE WHERE I CAN SEE NOTHING AND HEAR NOTHING / IS THIS HOW THE WORLD MY OLDER BROTHER LIVES IN ALWAYS FEELS LIKE?",
+     "shows": "scan p.14 of ch 63: Daida lying in a black void, thinking of his brother, the licensor's ep 11 beat (in the dark, recalling his past and regretting): ch 63's end is ep 11's",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ4JW9HGMYVQV0VFC7NBE",
+     "quote": "[described: a framed picture, the furred criminal bowed to the floor before the small doll-form Miranjo, no words]",
+     "shows": "scan p.15 of ch 63 (its closing framed picture; p.16 is a wordless spot illustration): a fur-clad criminal kneeling before the doll Miranjo",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ4JWNZG61EFM7RBRRC9M",
+     "quote": "WHEN I WAS SMALL, WE USED TO PLAY TOGETHER / BUT AS I STARTED GROWING UP... / YOUR OLDER BROTHER BOJJI IS PITIABLE, HE CANNOT DO ANYTHING BY HIMSELF",
+     "shows": "scan p.1 of ch 64 (printed volume page 120): Daida's narration of growing up and Hilling calling Bojji pitiable, the licensor's and ANN's ep 11 opening",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ4JWNZG61EFM7RBRRC9M",
+     "quote": "[described: a framed picture of Daida, fists clenched, alone in the dark, no words]",
+     "shows": "scan p.16 of ch 64 (its last page, a framed picture): Daida standing resolute in the black void; with p.1, ch 64 is inside ep 11 from first to last page",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ4JWVHY8MP4EF0N2ZV9Y",
+     "quote": "HEY, YOU... [described: Daida approaches a small hooded figure crouched and sobbing]",
+     "shows": "scan p.1 of ch 65 (printed volume page 136): Daida in the dark reaching a sobbing hooded figure, the meeting ANN and the licensor put in ep 11",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ4JWVHY8MP4EF0N2ZV9Y",
+     "quote": "[described: a framed picture of the child Daida asleep in bed, a tear on his cheek, no words]",
+     "shows": "scan p.15 of ch 65 (its closing framed picture; p.16 is a spot illustration): the child Daida asleep with a tear, his crown on the nightstand, a childhood memory of the kind ANN puts in ep 11",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ4JWANDH2N6B2ZX4B970",
+     "quote": "THEY VANISHED... [described: Daida alone in the black void among fallen figures]",
+     "shows": "scan p.1 of ch 66: Daida still in the dark among fallen figures; ch 66 opens inside ep 11",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ4JWANDH2N6B2ZX4B970",
+     "quote": "LET'S WRAP THINGS UP AROUND HERE FOR TODAY PRINCE BOJJI / MASTER BEBIN",
+     "shows": "scan p.14 of ch 66 (its last story page; p.15 is an unframed gag picture, p.16 a spot): a past scene of the young Bojji playing with Bebin's snakes, Bebin arriving; no ep 11 beat names it",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ4JWTG425920G70VMFE3",
+     "quote": "YOU SEEM TO REALLY HAVE A SOFT SPOT FOR PRINCE BOJJI, HUH MITSUMATA",
+     "shows": "scan p.1 of ch 67: Bebin talking with Mitsumata about Bojji; no ep 11 beat names it",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ4JWTG425920G70VMFE3",
+     "quote": "I HAVE A BAD FEELING ABOUT THIS.... / I WONDER WHAT IS GOING TO HAPPEN THOUGH",
+     "shows": "scan p.14 of ch 67 (its last story page; p.15 is an unframed gag picture): Apeas and a companion outside the castle, uneasy; no ep 11 beat names it",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ4JWSNSR1Q0T9DM6BHYS",
+     "quote": "AND WE'RE SUPPOSED TO JUST WAIT FOR IT? / A SIGN, HUH...",
+     "shows": "scan p.1 of ch 68: Apeas and his companion waiting for a sign; no ep 11 beat names it",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ4JWSNSR1Q0T9DM6BHYS",
+     "quote": "VOLUME 5 FIN. [described: armored soldiers marching, Dorshe among them]",
+     "shows": "scan p.14 of ch 68 (its last story page, 'VOLUME 5 FIN.'; p.15 is an unframed gag picture, p.16 a spot): Hilling's soldiers marching with Dorshe, the licensor's ep 12 opening beat (Hilling's group gathering elite troops): ch 68 ends on ep 12's side",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ63BWVZZ1W1SEJA54G52",
+     "quote": "[described: Dorshe and armored soldiers on the march, a helmeted rider; the caption 'CHAPTER 69']",
+     "shows": "scan p.4 of ch 69 (its first story page, after the vol 6 cover): Dorshe marching with Hilling's soldiers, the licensor's ep 12 opening beat: ch 69 opens on ep 12's side",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ63BWVZZ1W1SEJA54G52",
+     "quote": "[described: a framed picture, Bosse with his club planted, a criminal flung back by a blast, no words]",
+     "shows": "scan p.18 of ch 69 (its closing framed picture; p.19 is a spot): Bosse in Daida's body blasting a horned criminal away; no ep 11 beat names it",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ63BRS6N5JM592AYCK5Q",
+     "quote": "...ARE IN BOJJI'S KINGDOM? / YES. / THAT'S THE PROBLEM!",
+     "shows": "scan p.1 of ch 70: Bojji's party already riding with Desha's knights; not bound to an episode here",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ63BJAPX0F3XYPZ8FNSH",
+     "quote": "I NEVER KNEW SKIPPING OUT OF THE UNDERWORLD COULD BE THIS EASY!",
+     "shows": "scan p.1 of ch 72: the escaped criminals inside a castle; the licensor's ep 12 synopsis has the criminals brought into the castle",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
     }
    ],
    "sentence_after": null,
@@ -517,16 +631,36 @@
      "before": "web search results for 'Ranking of Kings anime episode which manga chapters covered'",
      "refused": "https://www.animefillerguide.com/robots.txt (ClaudeBot, anthropic-ai, Claude-Web: Disallow: /)",
      "would_show": "the guide's episode-to-chapter conversion, as a search result describes it; the page body was fetched in the same command as this robots file, before the refusal was read, and nothing from it is used"
+    },
+    {
+     "before": "https://weebcentral.com/chapters/01J76XZ4JWANDH2N6B2ZX4B970 p.14 (read: Bebin and the young Bojji's snakes)",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ4JWANDH2N6B2ZX4B970, chapter 66, pp.2-13 (its middle); an agent can read this: out of budget",
+     "would_show": "where Miranjo's backstory (scapegoated, her hands cut off: ANN ep 11) and Bebin taking the young Daida to town (ANN, Lost in Anime ep 11) sit, and whether the dark sequence runs to p.13"
+    },
+    {
+     "before": "https://weebcentral.com/chapters/01J76XZ4JWTG425920G70VMFE3 p.14 (read: Apeas outside the castle)",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ4JWTG425920G70VMFE3, chapter 67, pp.2-13 (its middle); an agent can read this: out of budget",
+     "would_show": "whether Desha arranges Bojji's ride with the king's guard or the criminals are freed from the underworld prison here (ep 11's close, Lost in Anime), or whether 67 is all Bebin's past and Hilling's side"
+    },
+    {
+     "before": "https://weebcentral.com/chapters/01J76XZ4JWSNSR1Q0T9DM6BHYS p.14 (read: 'VOLUME 5 FIN.')",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ4JWSNSR1Q0T9DM6BHYS, chapter 68, pp.2-13 (its middle); an agent can read this: out of budget",
+     "would_show": "whether ep 11's closing beats (Desha's arrangement, the criminals' release) sit here before Hilling's march (p.14)"
+    },
+    {
+     "before": "https://weebcentral.com/chapters/01J76XZ4JW9HGMYVQV0VFC7NBE p.14",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ4JW9HGMYVQV0VFC7NBE, chapter 63, pp.2-13; an agent can read this: out of budget",
+     "would_show": "where Daida's fall into the dark begins, which sizes ch 63's share in ep 11 (p.14 is inside, p.1 outside)"
     }
    ],
-   "for_sean": "Read the tankōbon (or the Russian, Vietnamese or Spanish uploads on MangaDex, whose feed has them) at the chapter boundaries named here, against the licensor's synopsis and the review quoted; a per-chapter summary from any second lineage would do the same. For ep 11: chapters 60-75, the scene where Daida meets the young Miranjo in the dark."
+   "for_sean": "Settled by the scan: ch 63's end (Daida in the dark), chs 64 and 65 whole, ch 66's opening are ep 11's, and ch 68's end and ch 69's opening are ep 12's (Hilling's march); the stored START 63 stands. Open: ch 66 p.14 to ch 68 p.13, where ep 11's Miranjo backstory and its closing beats (Desha's arrangement for Bojji's ride, the criminals' release) were not found on the pages read. The middles of chs 66, 67 and 68 (could_not_reach) settle it; an agent can read them on Weeb Central with a fresh image budget."
   },
   {
    "episode": 18,
    "sentence": "~106-117",
    "question": "\"~106-117\" is an approximate span: which chapters does ep 18 adapt?",
    "answer": "could_not_settle",
-   "finding": "The licensor's synopsis puts Bosse, held by the underworld criminals of his own will, telling Bebin of meeting Miranjo and of the Houma and Gyakuza kingdoms in ep 18. No readable page gives chapter-level content between ch 14 and ch 156 (the fandom's chapter pages stop at 14 and resume at 156; MangaDex chapters carry no titles), so no chapter can be bound to the episode. The vol 9 blurb ('The sinful past of Bosse and Miranjo is revealed'; 105-117 on the fandom page and in MangaDex's volume tags) places the material in vol 9 as a zone, not the start or end chapter.",
+   "finding": "The licensor's synopsis puts Bosse, held by the underworld criminals of his own will, telling Bebin of meeting Miranjo and of the Houma and Gyakuza kingdoms in ep 18. No readable page gives chapter-level content between ch 14 and ch 156 (the fandom's chapter pages stop at 14 and resume at 156; MangaDex chapters carry no titles), so no chapter can be bound to the episode. The vol 9 blurb ('The sinful past of Bosse and Miranjo is revealed'; 105-117 on the fandom page and in MangaDex's volume tags) places the material in vol 9 as a zone, not the start or end chapter. Neither scan pass (2026-12-16) read a page of these chapters: both budgets went to the calibration and to eps 11 and 23.",
    "confidence": null,
    "sources": [
     {
@@ -555,16 +689,41 @@
      "before": "web search results for 'Ranking of Kings anime episode which manga chapters covered'",
      "refused": "https://www.animefillerguide.com/robots.txt (ClaudeBot, anthropic-ai, Claude-Web: Disallow: /)",
      "would_show": "the guide's episode-to-chapter conversion, as a search result describes it; the page body was fetched in the same command as this robots file, before the refusal was read, and nothing from it is used"
+    },
+    {
+     "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KJWTT0CE9GB2ARP1W, chapter 105, its first story page (after the vol 9 cover); an agent can read this: out of budget",
+     "would_show": "whether Bosse is already held by the underworld criminals, the start of ep 18 by the licensor"
+    },
+    {
+     "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KMS61S3AA11ZEHZ1R, chapter 106, p.1; an agent can read this: out of budget",
+     "would_show": "whether Bebin comes to Bosse's cell and Bosse begins his telling (ep 18's opening)"
+    },
+    {
+     "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KBQVT9Y9TMYQ0X4MP, chapter 110, p.1; an agent can read this: out of budget",
+     "would_show": "whether the telling has reached Miranjo's first meeting or the Houma and Gyakuza kingdoms"
+    },
+    {
+     "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KF2PHSRY0BCCWV0DF, chapter 117, its last page; an agent can read this: out of budget",
+     "would_show": "whether the Houma and Gyakuza flashback ends here (vol 9 ends at 117 plus the extra 117.5)"
+    },
+    {
+     "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KM48WD2RBENXF0KGY, chapter 118, its first story page (after the vol 10 cover); an agent can read this: out of budget",
+     "would_show": "whether the flashback continues into vol 10 or the story returns to Ouken's fight"
     }
    ],
-   "for_sean": "Read the tankōbon (or the Russian, Vietnamese or Spanish uploads on MangaDex, whose feed has them) at the chapter boundaries named here, against the licensor's synopsis and the review quoted; a per-chapter summary from any second lineage would do the same. For ep 18: chapters 104-118, where Bosse's telling to Bebin begins and where the Houma/Gyakuza flashback ends."
+   "for_sean": "Read the tankōbon (or the Russian, Vietnamese or Spanish uploads on MangaDex, whose feed has them) at the chapter boundaries named here, against the licensor's synopsis and the review quoted; a per-chapter summary from any second lineage would do the same. For ep 18: chapters 104-118, where Bosse's telling to Bebin begins and where the Houma/Gyakuza flashback ends. The pages in could_not_reach are the first to read; an agent can read them on Weeb Central (the numbering is ours: calibrated on ch 8) with a fresh image budget."
   },
   {
    "episode": 19,
    "sentence": "118-130, 131-134 (young-Miranjo/Bosse backstory fragments grafted into the flashback block; sub-bounds approximate)",
    "question": "With 'sub-bounds approximate', where does ep 19's run end and ep 20's begin, and are 131-134 grafted fragments (moved_scene) or chapters adapted here? The note puts them at '~131-134' and ep 20 holds '~131-143'.",
    "answer": "could_not_settle",
-   "finding": "The licensor's synopses put Despa, Bojji and Kage waking by the great river and the Four Heavenly Kings reaching Mitsumata against Ouken in ep 19, and Bojji learning Miranjo's tragic past by the river in ep 20; the ep 19 synopsis names none of the young-Miranjo/Bosse material, which is silence, not proof that ep 19 lacks it. No readable page gives chapter-level content between ch 14 and ch 156 (the fandom's chapter pages stop at 14 and resume at 156; MangaDex chapters carry no titles), so no chapter can be bound to the episode. The vol 11 blurb names that material ('A young Miranjo has lost everything. The adventurer Bosse decides to raise her'), and MangaDex's scanlator volume tags put vol 10 at 118-129 and vol 11 from 130, against our notes' 118-130 and 131: the boundary itself is unproven.",
+   "finding": "The licensor's synopses put Despa, Bojji and Kage waking by the great river and the Four Heavenly Kings reaching Mitsumata against Ouken in ep 19, and Bojji learning Miranjo's tragic past by the river in ep 20; the ep 19 synopsis names none of the young-Miranjo/Bosse material, which is silence, not proof that ep 19 lacks it. No readable page gives chapter-level content between ch 14 and ch 156 (the fandom's chapter pages stop at 14 and resume at 156; MangaDex chapters carry no titles), so no chapter can be bound to the episode. The vol 11 blurb names that material ('A young Miranjo has lost everything. The adventurer Bosse decides to raise her'), and MangaDex's scanlator volume tags put vol 10 at 118-129 and vol 11 from 130, against our notes' 118-130 and 131: the boundary itself is unproven. Neither scan pass (2026-12-16) read a page of these chapters: both budgets went to the calibration and to eps 11 and 23.",
    "confidence": null,
    "sources": [
     {
@@ -604,16 +763,36 @@
      "before": "web search results for 'Ranking of Kings anime episode which manga chapters covered'",
      "refused": "https://www.animefillerguide.com/robots.txt (ClaudeBot, anthropic-ai, Claude-Web: Disallow: /)",
      "would_show": "the guide's episode-to-chapter conversion, as a search result describes it; the page body was fetched in the same command as this robots file, before the refusal was read, and nothing from it is used"
+    },
+    {
+     "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KGGZ7CN1E9CSA81N3, chapter 125, p.1; an agent can read this: out of budget",
+     "would_show": "whether Despa, Bojji and Kage wake by the great river (ep 19's opening) or the Four Heavenly Kings reach Mitsumata"
+    },
+    {
+     "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64K0D9G1V7W6HZM3EBH, chapter 130, its first story page (after the vol 11 cover); an agent can read this: out of budget",
+     "would_show": "the first young-Miranjo pages (vol 11's blurb: 'A young Miranjo has lost everything')"
+    },
+    {
+     "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64KDTPETA7VCFYEE6M3, chapter 131, p.1; an agent can read this: out of budget",
+     "would_show": "whether adventurer Bosse finds the young Miranjo here"
+    },
+    {
+     "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64MK7NBEGY5CC2NQZED, chapter 135, p.1; an agent can read this: out of budget",
+     "would_show": "whether the river telling is still under way or the story has returned to the living world"
     }
    ],
-   "for_sean": "Read the tankōbon (or the Russian, Vietnamese or Spanish uploads on MangaDex, whose feed has them) at the chapter boundaries named here, against the licensor's synopsis and the review quoted; a per-chapter summary from any second lineage would do the same. For ep 19: chapters 125-136, the river scenes and the first young-Miranjo pages, and the KADOKAWA contents of vols 10-11 for the volume boundary."
+   "for_sean": "Read the tankōbon (or the Russian, Vietnamese or Spanish uploads on MangaDex, whose feed has them) at the chapter boundaries named here, against the licensor's synopsis and the review quoted; a per-chapter summary from any second lineage would do the same. For ep 19: chapters 125-136, the river scenes and the first young-Miranjo pages, and the KADOKAWA contents of vols 10-11 for the volume boundary. The pages in could_not_reach are the first to read; an agent can read them on Weeb Central (the numbering is ours: calibrated on ch 8) with a fresh image budget."
   },
   {
    "episode": 20,
    "sentence": "~131-143",
    "question": "\"~131-143\" is an approximate span: which chapters does ep 20 adapt, given ep 19 grafts fragments of 131-134?",
    "answer": "could_not_settle",
-   "finding": "The licensor's synopsis puts Bojji learning Miranjo's tragic past by the river, his return to the living, and Bosse raising his club over him in ep 20. No readable page gives chapter-level content between ch 14 and ch 156 (the fandom's chapter pages stop at 14 and resume at 156; MangaDex chapters carry no titles), so no chapter can be bound to the episode. The vol 11 blurb places the young-Miranjo material in vol 11 and the vol 12 blurb places the Bosse-Bojji fight ('Will Bojji's \"Strongest Sword\" defeat the \"Invincible\" father') in vol 12, so ep 20 sits across the vol 11/12 zone, but neither its first nor its last chapter is proven.",
+   "finding": "The licensor's synopsis puts Bojji learning Miranjo's tragic past by the river, his return to the living, and Bosse raising his club over him in ep 20. No readable page gives chapter-level content between ch 14 and ch 156 (the fandom's chapter pages stop at 14 and resume at 156; MangaDex chapters carry no titles), so no chapter can be bound to the episode. The vol 11 blurb places the young-Miranjo material in vol 11 and the vol 12 blurb places the Bosse-Bojji fight ('Will Bojji's \"Strongest Sword\" defeat the \"Invincible\" father') in vol 12, so ep 20 sits across the vol 11/12 zone, but neither its first nor its last chapter is proven. Neither scan pass (2026-12-16) read a page of these chapters: both budgets went to the calibration and to eps 11 and 23.",
    "confidence": null,
    "sources": [
     {
@@ -647,17 +826,37 @@
      "before": "web search results for 'Ranking of Kings anime episode which manga chapters covered'",
      "refused": "https://www.animefillerguide.com/robots.txt (ClaudeBot, anthropic-ai, Claude-Web: Disallow: /)",
      "would_show": "the guide's episode-to-chapter conversion, as a search result describes it; the page body was fetched in the same command as this robots file, before the refusal was read, and nothing from it is used"
+    },
+    {
+     "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64MR0EC2F2YRPHZWABE, chapter 136, p.1; an agent can read this: out of budget",
+     "would_show": "whether Bojji is still by the river hearing Miranjo's past (ep 20) or back in the living world"
+    },
+    {
+     "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64MAAT2VD0KM30WTYV6, chapter 140, p.1; an agent can read this: out of budget",
+     "would_show": "whether Bojji, Kage and Despa are back among the living"
+    },
+    {
+     "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64M7AXV0CNR5Z6NVJMM, chapter 143, its last page; an agent can read this: out of budget",
+     "would_show": "whether Bosse raises his club over Bojji (the licensor's close of ep 20)"
+    },
+    {
+     "before": "Weeb Central's full chapter list for the series, https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64M26B239V3A4J7MYQ8, chapter 145, p.1; an agent can read this: out of budget",
+     "would_show": "whether the Bosse-Bojji fight of ep 21 has begun"
     }
    ],
-   "for_sean": "Read the tankōbon (or the Russian, Vietnamese or Spanish uploads on MangaDex, whose feed has them) at the chapter boundaries named here, against the licensor's synopsis and the review quoted; a per-chapter summary from any second lineage would do the same. For ep 20: chapters 130-145, where the river telling ends and where Bosse first raises his club."
+   "for_sean": "Read the tankōbon (or the Russian, Vietnamese or Spanish uploads on MangaDex, whose feed has them) at the chapter boundaries named here, against the licensor's synopsis and the review quoted; a per-chapter summary from any second lineage would do the same. For ep 20: chapters 130-145, where the river telling ends and where Bosse first raises his club. The pages in could_not_reach are the first to read; an agent can read them on Weeb Central (the numbering is ours: calibrated on ch 8) with a fresh image budget."
   },
   {
    "episode": 23,
    "sentence": "~150-155",
    "question": "\"~150-155\" is an approximate span: which chapters does ep 23 adapt?",
-   "answer": "could_not_settle",
-   "finding": "The licensor's synopsis puts Daida announcing his marriage to Miranjo and vowing to atone, the Four Heavenly Kings answering him, and the birth of a new king in ep 23; the stored note's handoff (part one ends at ch 155, ja-WP) is about the END, not this question. No readable page gives chapter-level content between ch 14 and ch 156 (the fandom's chapter pages stop at 14 and resume at 156; MangaDex chapters carry no titles), so no chapter can be bound to the episode. So the chapter where the episode starts (stored ~150) is unproven.",
-   "confidence": null,
+   "answer": "settled",
+   "finding": "On the scan site's copy of the official English digital edition, ep 23's opening beat (Daida announcing he will marry Miranjo, licensor) is ch 149 p.21, chs 150 and 151 are inside the episode from first to last page, and ch 155 opens with King Bojji glum on the throne and closes on 'PART 1: THE END' with Daida crowned and Bojji and Kage gone, the end Lost in Anime gives the finale (Bojji handing the throne back to Daida); its last page, a Desha teaser for part two, is placed by no ep 23 source. Chs 152-154 were not opened (out of budget): they are bracketed by 151 and 155, both inside ep 23, an inference from neighbors, not a reading. The chapter side rests on the scan alone (medium); the END 155 is your ruling I37 and the 'PART 1: THE END' page confirms it.",
+   "confidence": "medium",
    "sources": [
     {
      "url": "https://osama-ranking.com/story/?id=ep23",
@@ -666,15 +865,208 @@
      "lineage": "licensor (osama-ranking.com STORY page)"
     },
     {
-     "url": "https://ousamaranking.fandom.com/api.php?action=parse&prop=wikitext&format=json&page=Volume_12",
-     "quote": "[[Bojji]] will define the future with his courage and bonds!",
-     "shows": "vol 12 (142-155 in MangaDex's tags) is the zone",
-     "lineage": "ousamaranking.fandom.com, read by me through the MediaWiki API (action=parse, prop=wikitext) on 2026-12-16; the wikitext is saved in my scratch folder as fw_<page>.txt (Episode 1 as ep1.json); the verifier got a 402 on this host (volume page, translated publisher copy)"
+     "url": "https://osama-ranking.com/story/?id=ep22",
+     "quote": "ボッジの手によって魔法の鏡は割られ、ボッスの魂は天へと昇っていく。そしてボッスからミランジョを託されたダイダは、現れた魔神にある願いを告げる。",
+     "shows": "events only: the write-up names no chapter; ep 22 ends on Daida, entrusted with Miranjo by Bosse, telling the demon his wish",
+     "lineage": "licensor (osama-ranking.com STORY page), a plain fetch on 2026-12-16 (its robots.txt: 404)"
+    },
+    {
+     "url": "https://lostinanime.com/2022/03/ousama-ranking-23-end-and-series-review/",
+     "quote": "The only redeeming element was that Daida didn’t quibble with surrendering the throne to Bojji (interesting that it was Doumas who suggested it).",
+     "shows": "events only: the write-up names no chapter; ep 23 has Daida surrendering the throne to Bojji",
+     "lineage": "Lost in Anime (Guardian Enzo), a plain fetch on 2026-12-16, the lines checked in the raw page text"
+    },
+    {
+     "url": "https://lostinanime.com/2022/03/ousama-ranking-23-end-and-series-review/",
+     "quote": "Now, Bojji deciding to give the throne back to Daida and found his own kingdom?",
+     "shows": "events only: the write-up names no chapter; ep 23 closes on Bojji giving the throne back to Daida to found his own kingdom",
+     "lineage": "Lost in Anime (Guardian Enzo), a plain fetch on 2026-12-16, the lines checked in the raw page text"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64MR9XSG6SBEBPK5Z0R",
+     "quote": "IN THAT CASE... / ...SEE THAT YOU BRING ME PROPER COMPENSATION.",
+     "shows": "scan p.1 of ch 149 (the caption 'CHAPTER 149'): Desha in the castle asking compensation; no ep 22 or ep 23 beat names it",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64MR9XSG6SBEBPK5Z0R",
+     "quote": "SHE DID WHAT?! / OFF WITH HER—",
+     "shows": "scan p.18 of ch 149: Hilling learning what the prostrate Miranjo did and Daida shoving her guard aside, the confrontation that leads into the announcement; no beat names it",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64MR9XSG6SBEBPK5Z0R",
+     "quote": "DAIDA! ENOUGH! / I'M GOING... ...TO MARRY THIS WOMAN. / MOTHER.",
+     "shows": "scan p.21 of ch 149: Daida announcing to Hilling that he will marry Miranjo, the licensor's ep 23 opening beat: ep 23 opens inside ch 149",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64MR9XSG6SBEBPK5Z0R",
+     "quote": "[described: a framed full-page picture of Bosse standing before the throne under his club, no words]",
+     "shows": "scan p.22 of ch 149 (its last page, a framed picture): Bosse before the throne; after the announcement, inside ep 23's span",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64M74S76F24CGDB52R3",
+     "quote": "SHE HAS DONE WRONG. / BUT SHE'S ALREADY SUFFERED ENOUGH. / I'LL SHOULDER HER BURDEN.",
+     "shows": "scan p.1 of ch 150 (the caption 'CHAPTER 150'): Hilling's shock and Daida's answer, inside ep 23",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64M74S76F24CGDB52R3",
+     "quote": "[described: a framed picture of Daida and Miranjo holding hands, the mirror and the child Daida behind them, no words]",
+     "shows": "scan p.15 of ch 150 (its closing framed picture; p.16 is a spot): Daida and Miranjo hand in hand over Daida's memories of the mirror; with p.1, ch 150 is inside ep 23 from first to last page",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64M0AVEZBS453KV135Z",
+     "quote": "I ALREADY PLAN TO.",
+     "shows": "scan p.1 of ch 151 (the caption 'CHAPTER 151'): Daida's resolve as the vassals react, the licensor's ep 23 beat (the vassals surprised, answering him)",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64M0AVEZBS453KV135Z",
+     "quote": "[described: a framed picture, a horned knight pulling a cart with two bandaged men, a tied criminal on a rope, no words]",
+     "shows": "scan p.17 of ch 151 (its closing framed picture; p.18 is a spot): an underworld knight hauling a cart of the wounded and leading a bound criminal, an aftermath inside ep 23's span; with p.1, ch 151 is inside ep 23",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64MG9B402JFNV828K7M",
+     "quote": "KING BOJJI IS STILL SO GLUM.",
+     "shows": "scan p.1 of ch 155 (the caption 'CHAPTER 155'): Bojji already king on the throne and glum, after the coronation and before Bojji gives the throne back (Lost in Anime): inside ep 23's span",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64MG9B402JFNV828K7M",
+     "quote": "THANK YOU! TILL WE MEET AGAIN! / PART 1: THE END",
+     "shows": "scan p.15 of ch 155: the cast portrait closing part one, Daida and Hilling crowned, Bojji and Kage absent, the state ep 23 ends on",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ64MG9B402JFNV828K7M",
+     "quote": "WHAT DID DESHA SEE IN THE TREASURY OF THE GODS?",
+     "shows": "scan p.16 of ch 155 (after 'PART 1: THE END'; p.17 is a spot): a framed teaser of Desha for part two; no ep 23 beat names it, so 155's last page is not placed in ep 23",
+     "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
     }
    ],
-   "sentence_after": null,
-   "reading": null,
-   "repairs": [],
+   "sentence_after": "149 (part: from Daida's marriage announcement), 150-154, 155 (part: to the end of part one)",
+   "reading": {
+    "episode": 23,
+    "sentence": "149 (part: from Daida's marriage announcement), 150-154, 155 (part: to the end of part one)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 149,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "ep 23 opens on the announcement (p.21); how far back before it ep 23 begins is not sized",
+      "read_from": "149 (part: from Daida's marriage announcement)"
+     },
+     {
+      "chapter": 150,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "150-154"
+     },
+     {
+      "chapter": 151,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "150-154"
+     },
+     {
+      "chapter": 152,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "unread: bracketed by 151 and 155, both inside ep 23",
+      "read_from": "150-154"
+     },
+     {
+      "chapter": 153,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "unread: bracketed by 151 and 155, both inside ep 23",
+      "read_from": "150-154"
+     },
+     {
+      "chapter": 154,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "unread: bracketed by 151 and 155, both inside ep 23",
+      "read_from": "150-154"
+     },
+     {
+      "chapter": 155,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "its last page, a Desha teaser for part two, is not placed in ep 23",
+      "read_from": "155 (part: to the end of part one)"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "note: the stored note says the finale has an original epilogue expansion. Mine: START moves to 149 by A10 (a leading partial of unknown size counts; its share runs at least from p.21 to the chapter's end at p.22, possibly from the p.18 confrontation, and no page sizes it at 5 pages or fewer); END 155 stands (I37). 152-154 are unread and written whole only as the bracket between 151 and 155."
+   },
+   "repairs": [
+    {
+     "episode": 23,
+     "field": "start_chapter",
+     "old": "150",
+     "new": "149",
+     "why": "Forced by ep 23's ask (which chapters does ep 23 adapt): ep 23 opens on Daida's marriage announcement, which is ch 149 p.21 (scan) and the licensor's first beat of ep 23. Under A10 a leading partial counts unless it is 5 pages or fewer or worded as a sliver; the share is at least pp.21-22 of 22 and may begin at the p.18 confrontation, and no page sizes it, so the exception is not shown. If you hold that an unsized share this close to the chapter's end is a scrap, START stays 150 and 149 stays a part in the sentence.",
+     "sources": [
+      {
+       "url": "https://osama-ranking.com/story/?id=ep23",
+       "quote": "ミランジョとの結婚を発表し、これまでに犯した過ちを償うことを誓うダイダ。その真摯な姿に四天王たち臣下は驚き、思いに応えようとする。そして、新たな王が誕生する。",
+       "shows": "events only: the write-up names no chapter; ep 23's content",
+       "lineage": "licensor (osama-ranking.com STORY page)"
+      },
+      {
+       "url": "https://weebcentral.com/chapters/01J76XZ64MR9XSG6SBEBPK5Z0R",
+       "quote": "DAIDA! ENOUGH! / I'M GOING... ...TO MARRY THIS WOMAN. / MOTHER.",
+       "shows": "scan p.21 of ch 149: Daida announcing to Hilling that he will marry Miranjo, the licensor's ep 23 opening beat: ep 23 opens inside ch 149",
+       "lineage": "scan site's copy of the official translation, weebcentral.com, read 2026-12-16 (fan scan: no group or uploader shown; the pages are the official English digital edition, 'DIGITAL EDITION' on the vol 6 cover); page list read on weebcentral.com, the image from official.lowee.us (robots: 'User-agent: * / Crawl-delay: 10'), 31 s between requests, one image at a time, viewed and deleted"
+      }
+     ]
+    }
+   ],
    "could_not_reach": [
     {
      "before": "https://ousamaranking.fandom.com/wiki/Episode_11 (no chapter field; batch 15 had cited MyAnimeList episode threads)",
@@ -685,17 +1077,42 @@
      "before": "web search results for 'Ranking of Kings anime episode which manga chapters covered'",
      "refused": "https://www.animefillerguide.com/robots.txt (ClaudeBot, anthropic-ai, Claude-Web: Disallow: /)",
      "would_show": "the guide's episode-to-chapter conversion, as a search result describes it; the page body was fetched in the same command as this robots file, before the refusal was read, and nothing from it is used"
+    },
+    {
+     "before": "https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64MAPMF9DE1TAC0YE1E, chapter 152, p.1 and its last story page; an agent can read this: out of budget",
+     "would_show": "that both are inside ep 23 (between the vassals' answer and the coronation)"
+    },
+    {
+     "before": "https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64MJ6529QPA19YS3V4D, chapter 153, p.1 and its last story page; an agent can read this: out of budget",
+     "would_show": "that both are inside ep 23; where the coronation ('a new king is born') falls"
+    },
+    {
+     "before": "https://weebcentral.com/series/01J76XYF5GPF2TSGYADK5WFFD0/full-chapter-list",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64M6VXH2KT8P0EFEF82, chapter 154, p.1 and its last story page; an agent can read this: out of budget",
+     "would_show": "that both are inside ep 23; Kage's leaving and Bojji's decision (Lost in Anime)"
+    },
+    {
+     "before": "https://weebcentral.com/chapters/01J76XZ64MR9XSG6SBEBPK5Z0R p.18",
+     "refused": "not read: https://weebcentral.com/chapters/01J76XZ64MR9XSG6SBEBPK5Z0R, chapter 149, pp.17-20; an agent can read this: out of budget",
+     "would_show": "where ep 22's closing beat (Daida's wish to the demon) ends and ep 23's opening begins, which sizes 149's share (and so START under A10)"
     }
    ],
-   "for_sean": "Read the tankōbon (or the Russian, Vietnamese or Spanish uploads on MangaDex, whose feed has them) at the chapter boundaries named here, against the licensor's synopsis and the review quoted; a per-chapter summary from any second lineage would do the same. For ep 23: chapters 147-155, the chapter where Daida announces the marriage (ep 23's opening) and ep 22's last beat."
+   "for_sean": null
   }
  ],
  "flags_for_sean": [
   "ep 1: the stored graft note's chapters field reads '8-9 (partial)'; the one page that states chapters for ep 1 (the fandom's episode page) names 8 and 11. Not a repair field in this batch.",
   "ep 3: its stored sentence lacks parts the episode sources show (ch 7's healing and Hilling flashback, ch 11's opening; no ask forces them, so they are not repaired here), and its START is stored 14 while the episode opens on the healing; whether ep 3's Bebin-Kage scene 'near the gates' is ch 8's or a second showing of ep 1's graft is not established.",
-  "ep 11, evidence for a stretch of volumes only: the vol 6 blurb (chapters 69-80 on the same fandom page) reads 'Daida's life hangs in the balance', and the licensor's ep 11 synopsis is about Daida in the dark; the stored ~63-68 is in vol 5. No chapter is established.",
   "Batch 15's ep 3 and ep 19-20 citations (MyAnimeList threads, sportskeeda) sit on sites whose robots.txt disallow Anthropic agents; those rows rest on pages this batch cannot re-read.",
   "Volume boundary: MangaDex's scanlator tags put vol 10 at 118-129 (+129.5 extra) and vol 11 from 130, while batch 15's notes say vol 10 = 118-130 and vol 11 starts at 131; check KADOKAWA's contents before any anchor leans on it.",
-  "process: the animefillerguide.com page body (anime/ousama-ranking/) was fetched in the same command as its robots.txt, before I read that file; the robots file disallows ClaudeBot, anthropic-ai and Claude-Web. Nothing from that page is used: I searched this verdict for what it alone carries (its episode-title list, its ep 23 = 'Chapter 150, 151, 152, 153, 154 and 155' and its 'Volume 13 (collecting chapters 156 to 167)'); the ~150 and 155 in the ep 23 entry are the stored sentence and the stored note's ja-WP handoff, and 142-155 is MangaDex's tags."
+  "process: the animefillerguide.com page body (anime/ousama-ranking/) was fetched in the same command as its robots.txt, before I read that file; the robots file disallows ClaudeBot, anthropic-ai and Claude-Web. Nothing from that page is used: I searched this verdict for what it alone carries (its episode-title list, its ep 23 = 'Chapter 150, 151, 152, 153, 154 and 155' and its 'Volume 13 (collecting chapters 156 to 167)'); the ~150 and 155 in the ep 23 entry are the stored sentence and the stored note's ja-WP handoff, and 142-155 is MangaDex's tags.",
+  "Weeb Central's page images for this series come from official.lowee.us, not scans.lastation.us as SCAN-SURVEY.md has it; its robots file (read first and alone) is the same autogenerated 'User-agent: * / Crawl-delay: 10'. The pages are the official English digital edition (vol 6 cover: 'DIGITAL EDITION'), with printed volume page numbers.",
+  "fan scan only: ep 23's settled reading rests for its chapter side on Weeb Central's copy of the official English digital edition alone (medium); ep 11's placements likewise. A second check (the official edition, another scan, or you by hand) is owed before they carry rows.",
+  "ep 23: START 150 -> 149 proposed under A10 on an unsized share (at least pp.21-22 of 22); the alternative reading (a scrap of 5 pages or fewer, START stays 150) is yours to call.",
+  "ep 23: END 155 (I37) is confirmed by ch 155 p.15, 'PART 1: THE END'; the chapter's last page (p.16) is a Desha teaser for part two that no ep 23 source places, so 155 is a part.",
+  "ep 11: the stored START 63 is confirmed (ch 63 p.14 is Daida in the dark, an ep 11 beat); my wave-6 first-pass flag that ep 11 opens on 64 is withdrawn.",
+  "trap for the next reader: in this edition a chapter can close on a wordless spot illustration (about 30-41 KB: skip it by a HEAD request), an unframed gag picture (66, 67, 68 p.15: an extra, not story; the last story page is the one before), or a framed picture that IS the chapter's closing story image (63, 64, 65, 69, 150, 151). Size alone does not tell the gag picture from the framed one."
  ]
 }
