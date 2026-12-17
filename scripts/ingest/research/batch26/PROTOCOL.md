@@ -234,6 +234,16 @@ an archived copy. Everything else in their fetch rule stands.
     which Weeb Central does not carry. One agent at a time, 8 seconds between requests, no shared tool yet: a second
     list read there gets `wcget.py` taught the host. fanfox, mangahere, mangatown and mangapill carry series but their
     pages are not agent-readable (listing only); kissmanga.in and mangasee123 are barred.
+  - *A reader hunt starts from the list we hold* (Sean, 2026-12-17: "leverage like what we already understand"):
+    `docs/restructure/2026-12-14-rm73-sources/READERS.md`, the 65 reader sites of the everythingmoe index, each with
+    its standing: MangaKatana, mangafreak.me, mangaread.org, readmanga.cc for pages; the raws raw1001.net and
+    mangaraw4u.com; twbzmg.com (Chinese). Only when those lack the series is the web searched for more. Its call 10
+    of 2026-12-14 adopted MangaDex as a reading copy on one page fetched; on 2026-12-16 its API host's robots file
+    was read (`Disallow: /at-home/`) and its pages closed to agents: the later reading stands.
+  - *The episode side has Japanese sources.* Personal recap blogs (あらすじ, 感想, ネタバレ on hatenablog, fc2, livedoor,
+    ameblo) say what an episode shows scene by scene; they are found with quoted Japanese titles and the episode's
+    number. Two that do not copy each other are two lineages. A live-thread digest is a lead. The Japanese search
+    pages (Yahoo, Bing, DuckDuckGo) bar agents; filmarks, anikore and Yahoo Chiebukuro name Anthropic's agents.
   - *An agent-readable reader is looked for before a page goes on my run sheet.* A row on the sheet says up front
     whether an account alone opens the page or a paid plan is needed (Sean made four accounts on 2026-12-17 that
     opened nothing by themselves).

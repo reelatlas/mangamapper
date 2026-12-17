@@ -1,0 +1,35 @@
+[batch26 apply-w6-rok-followups] 3 items (rulings-w6-rok-followups.ts) on 1 series — DRY RUN, nothing written
+
+[rok #1] ranking-of-kings ep 19 · episode_annotations rearranged (origin research) [stored type canon]
+  stored chapters:   "110-117 + ~131-138"
+  stored note:       "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Zone firmed: ep 18's Miranjo/Bosse backstory is its own mainline ~110-117 (v9, 'sinful past revealed': Houma/Gyakuza, Miranjo's mother, the old gods); ep 19 grafts the early-v11 continuation (~131-134: adventurer Bosse finds/raises young Miranjo, they set off adventuring) into the same continuous flashback; the devil-deal beats (~135-138) surface in ep 20, so the interleave block actually tails into ep 20 even though eps 18-19 carry the annotation."
+  proposed chapters: "114, 129-130"
+  proposed note:     "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Zone firmed: ep 18's Miranjo/Bosse backstory is its own mainline ~110-117 (v9, 'sinful past revealed': Houma/Gyakuza, Miranjo's mother, the old gods); ep 19 grafts the early-v11 continuation (~131-134: adventurer Bosse finds/raises young Miranjo, they set off adventuring) into the same continuous flashback; the devil-deal beats (~135-138) surface in ep 20, so the interleave block actually tails into ep 20 even though eps 18-19 carry the annotation. | batch 26 wave 6 follow-up (2026-12-17, Sean ruled, call 65): 110-117 + ~131-138 → 114, 129-130: three memories are cut into ep 19's fight (114 pp.9-13, 129 p.14, 130 p.12); 110 is ep 17's and nothing of 131 to 138 is placed in ep 19"
+  corrects: "110-117 + ~131-138"
+  rests on: ep 19's chapters_adapted "114 (pp.9-13: Bosse's revenge on the Gyakuza and his finding Miranjo at the post), 121-127, 129 (p.14: Bosse's memories of Miranjo begin), 130 (p.12: Bosse and the child set out together)" (held as read: checked on its row just before the update)
+  why: the pages and two episode stills place 114 pp.9-13 and 130 p.12 in ep 19; ch 139, paged through, is ep 20's; the stored numbers named neither (source: out/ranking-of-kings.json lists[19].finding; verify/w6-scan-7.md E19-2)
+  plan: CORRECT (same kind)
+
+[rok #2] ranking-of-kings ep 18 · episode_annotations rearranged (origin research) [stored type canon]
+  stored chapters:   "110-117 + ~131-138"
+  stored note:       "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Zone firmed: ep 18's Miranjo/Bosse backstory is its own mainline ~110-117 (v9, 'sinful past revealed': Houma/Gyakuza, Miranjo's mother, the old gods); ep 19 grafts the early-v11 continuation (~131-134: adventurer Bosse finds/raises young Miranjo, they set off adventuring) into the same continuous flashback; the devil-deal beats (~135-138) surface in ep 20, so the interleave block actually tails into ep 20 even though eps 18-19 carry the annotation."
+  proposed: no rearranged row (A45: the kind no longer stands on ep 18)
+  why: ep 18 adapts 111 to 120 in the manga's order (the fight, Despa's fall, then Hilling's party, as the chapters run); the memories batch 15 placed here are ep 19's, so nothing in ep 18 is rearranged (source: out/ranking-of-kings.json lists[18].finding; verify/w6-scan-6.md episode 18, point 8)
+  the A45 entry, into lib/rulings/retired-annotations.ts on my ruling (NOT in the lib today):
+    { seriesId: 'ranking-of-kings', ruleId: 'A45', value: { episodes: [18], kind: 'rearranged' }, reason: "batch 26 wave 6 follow-up (2026-12-17, Sean ruled, call 65): ep 18 adapts 111 to 120 in the manga's order (the fight, Despa's fall, then Hilling's party, as the chapters run); the memories batch 15 placed here are ep 19's, so nothing in ep 18 is rearranged", ruledBy: 'Sean', ruledOn: '2026-12-17', cite: ['scripts/ingest/research/batch26/out/ranking-of-kings.json', 'scripts/ingest/research/batch26/dry/stale-notes-w1.txt'] },
+  plan: RETIRE (the entry is NOT yet in the lib; the heal removes the row, after this apply: a heal first leaves it standing in no row, and this plan's count and hash move)
+
+[rok #3] ranking-of-kings ep 23 · episode_annotations divergence (origin research) [stored type canon]
+  stored chapters:   "150-155"
+  stored note:       "The finale has an original epilogue expansion. HANDOFF: the manga's part one ends here (vol 12 / ch 155 — ja-WP 「第一部（1巻1話〜12巻155話）」); part two (vol 13 / ch 156 →) is adapted by Ranking of Kings: The Treasure Chest of Courage, whose finale (ep 10) covers 156-161 and continues at 162 (C5 from a proven END — the earlier \"post-TCoC continue = 165\" was a single uncited research note). [scripts/ingest/research/batch20/out/ranking-of-kings-the-treasure-chest-of-courage-scope.json] [batch 20 sidecar (2026-09-04; Sean ruled)]"
+  proposed chapters: "149-155"
+  proposed note:     "The finale has an original epilogue expansion. HANDOFF: the manga's part one ends here (vol 12 / ch 155 — ja-WP 「第一部（1巻1話〜12巻155話）」); part two (vol 13 / ch 156 →) is adapted by Ranking of Kings: The Treasure Chest of Courage, whose finale (ep 10) covers 156-161 and continues at 162 (C5 from a proven END — the earlier \"post-TCoC continue = 165\" was a single uncited research note). [scripts/ingest/research/batch20/out/ranking-of-kings-the-treasure-chest-of-courage-scope.json] [batch 20 sidecar (2026-09-04; Sean ruled)] | batch 26 wave 6 follow-up (2026-12-17, Sean ruled, call 65): 150-155 → 149-155: ep 23 opens on the last pages of ch 149 (Daida's marriage announcement)"
+  corrects: "150-155"
+  rests on: ep 23's start_chapter "149" (held as read: checked on its row just before the update)
+  why: START 150 → 149 was applied with the list (call 65); the annotation named the old range (source: out/ranking-of-kings.json lists[23].finding; verify/w6-scan-3.md)
+  plan: CORRECT (same kind)
+
+[batch26 apply-w6-rok-followups] 3 changes: deletions 0, note appends 0, annotation corrections 2, retirements (A45) 1; 0 already standing; 0 refused; 0 for Sean (open items and flags), not in the plan; derivation-tier rows under a planned append: 0
+  plan 4f81a42b50b6
+
+To write them, on my ruling only (after the A45 entries above, 1, are in lib/rulings/retired-annotations.ts): npx tsx --env-file=.env.ingest scripts/ingest/research/batch26/apply-w6-rok-followups.ts --apply --expect-changes 3 --expect-plan 4f81a42b50b6

@@ -170,6 +170,14 @@ export const ENTRIES: RulingEntry<RetiredAnnotation>[] = [
       "Ep 13 carried the season-wide rearranged {1-30} of batch 11 ('S1 out of manga order'). Batch 26's verdict finds its chapter material is a part of ch 30 (the festival's guests and Nanami's kagura dance; START 1 → 30), ch 1 being ep 1's and ch 26's planning ep 12's, and nothing read says ep 13 itself is out of order. Retired on ep 13; the season's fact stays on eps 1-12.",
     ruledBy: 'Sean', ruledOn: '2026-12-16',
     cite: ['scripts/ingest/research/batch26/out/kamisama-kiss.json', 'scripts/ingest/research/batch26/dry/stale-notes-w1.txt', 'docs/FINDINGS.md (tenth pass, calls 47 and 55)'],
+  },  {
+    seriesId: 'ranking-of-kings',
+    ruleId: 'A45',
+    value: { episodes: [18], kind: 'rearranged' },
+    reason:
+      "Ep 18 carried batch 15's rearranged {110-117 + ~131-138}, set on eps 18 and 19 together. Batch 26's verdict, read twice, finds ep 18 adapts 111 to 120 in the manga's order (the fight, Despa's fall, then Hilling's party, as the chapters run); the memories batch 15 placed here are ep 19's (114 pp.9-13, 129 p.14, 130 p.12). Retired on ep 18; ep 19's row is corrected to {114, 129-130}.",
+    ruledBy: 'Sean', ruledOn: '2026-12-17',
+    cite: ['scripts/ingest/research/batch26/out/ranking-of-kings.json', 'scripts/ingest/research/batch26/verify/w6-scan-6.md', 'scripts/ingest/research/batch26/verify/w6-scan-7.md', 'docs/FINDINGS.md (tenth pass, call 65)'],
   },
 ];
 const key = (seriesId: string, episode: number, kind: string) => `${seriesId}#${episode}#${kind}`;

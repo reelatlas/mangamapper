@@ -2,7 +2,7 @@
 
 > GENERATED from `scripts/ingest/lib/rulings/**` by `scripts/restructure/gen-rulings.ts` — do not edit by hand. A ruling is an INSTANCE of a rule (`docs/rules.md`); the map is the record, this is the index.
 
-- rulings: 2883 across 395 series/keys · by Sean: 1382 · UNRECORDED reasons: 9 · with a retire condition: 133
+- rulings: 2884 across 395 series/keys · by Sean: 1383 · UNRECORDED reasons: 9 · with a retire condition: 133
 
 ## Retire conditions (re-evaluate when…)
 
@@ -3532,10 +3532,11 @@
 | `N3` | {"action":"toOrderOnly","nonSeasonComponents":"episode range → null","seasonRanges":"recomputed contiguously in season_order"} | First Inspector + films = watch-order events; 41 eps (Sean ruling) | Sean 2026-08-24 · scripts/ingest/apply-research-batch.ts |  |
 | `N3` | {"cap":41,"note":"First Inspector + films are watch-order events, not numbered episodes (Sean 2026-08-24)"} | AFL numbers First Inspector as 42-44, but the community treats it and the films as watch-order events, not numbered episodes — 41 episodes. | Sean 2026-08-24 |  |
 
-### ranking-of-kings (14)
+### ranking-of-kings (15)
 
 | rule | value | reason | ruled | retires when |
 |---|---|---|---|---|
+| `A45` | {"episodes":[18],"kind":"rearranged"} | Ep 18 carried batch 15's rearranged {110-117 + ~131-138}, set on eps 18 and 19 together. Batch 26's verdict, read twice, finds ep 18 adapts 111 to 120 in the manga's order (the fight, Despa's fall, then Hilling's party, as the chapters run); the memories batch 15 placed here are ep 19's (114 pp.9-13, 129 p.14, 130 p.12). Retired on ep 18; ep 19's row is corrected to {114, 129-130}. | Sean 2026-12-17 · scripts/ingest/research/batch26/out/ranking-of-kings.json, scripts/ingest/research/batch26/verify/w6-scan-6.md, scripts/ingest/research/batch26/verify/w6-scan-7.md, docs/FINDINGS.md (tenth pass, call 65) |  |
 | `A3` | {"episode":1,"chapter":5,"start_chapter":1,"chapters_adapted":"1-5 (start of 5) + grafted Bebin/Kage from 8-9; Domas 3-4 cut","volume":1,"source":"manual","n… | fandom Episode_1 trivia explicit + Chapter_8 match | session 2026-08-23 · scripts/ingest/apply-research-batch-11.ts, scratchpad batch11/ranking-of-kings.json (session scratchpad, not on disk), docs/changelog.md §12.30 |  |
 | `A3` | {"episode":2,"chapter":13,"start_chapter":6,"chapters_adapted":"~6-13 (Kage backstory 11-13; deathbed ch 8 rearranged)","volume":1,"source":"manual","note":"… | END = vol-1 boundary — MEDIUM. fandom + Volume_1 | session 2026-08-23 · scripts/ingest/apply-research-batch-11.ts, scratchpad batch11/ranking-of-kings.json (session scratchpad, not on disk), docs/changelog.md §12.30 |  |
 | `A3` | {"episode":11,"chapter":68,"start_chapter":63,"chapters_adapted":"~63-68","volume":5,"source":"manual","note":"research-tier batch 11 (2026-08-23, agent-veri… | training complete, coups erupt; ±2 — MEDIUM. Volume_5/6 blurbs + review | session 2026-08-23 · scripts/ingest/apply-research-batch-11.ts, scratchpad batch11/ranking-of-kings.json (session scratchpad, not on disk), docs/changelog.md §12.30 |  |
