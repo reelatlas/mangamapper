@@ -2,6 +2,9 @@
 // that no prose home gives a standing (LIST.md section 2 and section 5: `not surveyed`, with only what the verdicts
 // show).
 import { AGENT, ARCH, B26, FINDINGS, LIST, PROTOCOL, READERS, SOURCES, SUB2, VERIFIER } from './homes';
+
+const CALL_84 = { path: FINDINGS, mark: "84. **Open, found 2026-12-17 by RM96's register: two sites" };
+const CALL_83 = { path: FINDINGS, mark: '83. **Open, found 2026-12-17 by the blind read of RM96' };
 import type { ReadFromSite } from './types';
 
 /** the words every record of a Fandom wiki carries until Sean rules on an archived copy of a Fandom page */
@@ -30,6 +33,7 @@ export const WIKI_SITES: ReadFromSite[] = [
       { path: PROTOCOL, mark: '- **Still a stop:** a robots file that names an Anthropic' },
       { path: PROTOCOL, mark: '- **An archived copy, in one case.**' },
       { path: VERIFIER, mark: 'or archived copy). A fact that rests only on such a page' },
+      CALL_83,
     ],
     ruledBy: 'RM73 call 12',
     ruledOn: '2026-12-14',
@@ -61,18 +65,16 @@ export const WIKI_SITES: ReadFromSite[] = [
     kind: 'a_fan_wiki',
     tells: ['mapping', 'episode'],
     serves: 'per-episode chapter fields for Kingdom',
-    standing: 'an API or a dump',
-    standingReadOn: '2026-12-14',
-    how: '`kingdom.fandom.com/api.php` only, as every Fandom wiki; never its pages',
+    standing: 'a challenge',
+    standingReadOn: '2026-12-17',
+    how: 'not read while its robots address answers a challenge; never its pages',
     confidenceCap: null,
     homes: [
       { path: SUB2, mark: '| 19 | kingdom.fandom.com | fan wiki |' },
       { path: AGENT, mark: "kingdom.fandom's per-episode field DROPS a chapter" },
-      { path: READERS, mark: '**Call 12, ruled 2026-12-14**' },
+      CALL_83,
     ],
-    ruledBy: 'RM73 call 12',
-    ruledOn: '2026-12-14',
-    notes: `${FANDOM_ARCHIVE_OPEN_QUESTION} Its own record for its latest reading: the subtitle survey's request for its robots file (2026-12-17) answered 403 "Just a moment...", a challenge; whether its API still answers was not read then. Its per-episode field drops a chapter about once a sub-block: programming-cafe and the licensor's synopsis restore them.`,
+    notes: `Its own record for its latest reading: its robots address answered 403 "Just a moment..." to the subtitle survey on 2026-12-17 (and to kingdom's verdict). The family's channel for programs, api.php under my call 12 (the fandom record), was not tried on this wiki. ${FANDOM_ARCHIVE_OPEN_QUESTION} Its per-episode field drops a chapter about once a sub-block: programming-cafe and the licensor's synopsis restore them.`,
   },
   {
     id: 'anidb-fandom',
@@ -143,7 +145,7 @@ export const WIKI_SITES: ReadFromSite[] = [
   },
   {
     id: 'wikis-blocked',
-    name: 'Wikis and databases that refused (Nicopedia, Aniwota Wiki, Namu Wiki, Baidu Baike, Nautiljon, AnimeClick, Shikimori)',
+    name: 'Wikis and databases that refused (Nicopedia, Aniwota Wiki, Nautiljon, Shikimori)',
     hosts: [],
     kind: 'a_fan_wiki',
     tells: ['episode', 'chapters'],
@@ -156,7 +158,7 @@ export const WIKI_SITES: ReadFromSite[] = [
       { path: SOURCES, mark: '| Nicopedia, the Pixiv encyclopedia, Aniwota Wiki | Blocked' },
       { path: SOURCES, mark: '| Namu Wiki, Baidu Baike, Nautiljon, AnimeClick, Shikimori' },
     ],
-    notes: 'SOURCES.md: "Blocked"; what getting in takes: my browser. Their hosts are not written in the repo. Moegirl, blocked in the same survey, has its own record since it was read on 2026-12-16.',
+    notes: 'SOURCES.md: "Blocked"; what getting in takes: my browser. Their hosts are not written in the repo. Moegirl, Namu Wiki, Baidu Baike and AnimeClick, in the same survey, have records of their own for their later readings.',
   },
   {
     id: 'pixiv-encyclopedia',
@@ -199,13 +201,13 @@ export const WIKI_SITES: ReadFromSite[] = [
     kind: 'another_site',
     tells: ['episode'],
     serves: 'forum topics, anime and manga data',
-    standing: 'an API or a dump',
-    standingReadOn: '2026-12-14',
-    how: '`api.myanimelist.net/v2/…` with the X-MAL-CLIENT-ID header, my client ID in .env.ingest',
+    standing: 'held for my ruling',
+    standingReadOn: '2026-12-17',
+    how: 'not read until I rule; then `api.myanimelist.net/v2/…` with the X-MAL-CLIENT-ID header, my client ID in .env.ingest',
     confidenceCap: null,
     joinKey: 'mal_id',
-    homes: [{ path: ARCH, mark: "| MyAnimeList's API (forum topics, anime and manga data)" }],
-    notes: 'Worked 2026-12-14 (a forum topic read back). Whether the bar in myanimelist.net\'s robots file (read 2026-12-16) reaches the API is put to me.',
+    homes: [{ path: ARCH, mark: "| MyAnimeList's API (forum topics, anime and manga data)" }, CALL_84],
+    notes: 'Worked 2026-12-14 (a forum topic read back). Whether the bar in myanimelist.net\'s robots file (read 2026-12-16) reaches a program of ours is put to me (call 84): "Nothing changes until I say".',
   },
   {
     id: 'annict',
@@ -298,7 +300,7 @@ export const WIKI_SITES: ReadFromSite[] = [
   },
   {
     id: 'episode-databases-keyed',
-    name: 'Episode databases behind a key or an account (AniDB, TMDB, Kitsu, Trakt, Anime-Planet)',
+    name: 'Episode databases behind a key or an account (AniDB, Kitsu, Trakt, Anime-Planet)',
     hosts: ['anidb.net', 'wiki.anidb.net', 'kitsu.io'],
     kind: 'another_site',
     tells: ['episode'],
@@ -311,7 +313,7 @@ export const WIKI_SITES: ReadFromSite[] = [
       { path: SOURCES, mark: '| AniDB, Annict, TheTVDB, TMDB, MyAnimeList' },
       { path: ARCH, mark: "| `wiki.anidb.net` (AniDB's own documentation)" },
     ],
-    notes: '`wiki.anidb.net` refused, 403, 2026-12-12. AniDB was dropped from the roster on 2026-08-22 (no filler concept).',
+    notes: '`wiki.anidb.net` refused, 403, 2026-12-12. AniDB was dropped from the roster on 2026-08-22 (no filler concept). TMDB and kitsu.app have records of their own for batch 26 readings.',
   },
   {
     id: 'kanzenshuu',

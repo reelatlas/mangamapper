@@ -86,8 +86,7 @@ see docs/rules.md.
   `ledger-check`, rendered to `docs/read-from.md` and to `tool-hosts.json`
   (the hosts `batch26/wcget.py` may reach) by `gen-read-from.ts`.
   `siteOf` resolves a cited URL to its record, an archive's copy to the
-  page's own site. The kind words declare five beyond
-  `EPISODE_CHAPTER_SOURCE_KINDS` in one shim until that list holds them.
+  page's own site. Its kind words are `EPISODE_CHAPTER_SOURCE_KINDS` itself.
   It is the home of a site's standing: one met in a verdict goes into its
   record. `system:census` step 6 holds the doc current too, as it does the
   other generated docs; its files are in the lib hash, so a record's change

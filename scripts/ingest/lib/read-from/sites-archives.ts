@@ -75,7 +75,10 @@ export const ARCHIVE_SITES: ReadFromSite[] = [
     homes: [
       { path: SUB2, mark: "I used api.github.com and raw.githubusercontent.com" },
       { path: LIST, mark: 'pages a stop; `api.github.com` and raw used' },
+      { path: FINDINGS, mark: '73. **Ruled yes 2026-12-17 (my words' },
     ],
-    notes: "The survey's reading, as this repo reads a file that names ClaudeBot (CLAUDE.md, \"Where this project differs\"): it bars crawling the pages, not the site's channel for programs. Put to me as the survey's judgment call 1.",
+    ruledBy: 'call 73',
+    ruledOn: '2026-12-17',
+    notes: "Ruled by my call 73: the kitsunekko mirror is read through GitHub's channels for programs (api.github.com, raw.githubusercontent.com). As this repo reads a file that names ClaudeBot (CLAUDE.md, \"Where this project differs\"), it bars crawling the pages, not the site's channel for programs.",
   },
 ];

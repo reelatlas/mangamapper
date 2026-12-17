@@ -1,7 +1,7 @@
 // Scan readers and publishers' readers (LIST.md section 3, "Scan readers and publishers' readers"). The surveys of
 // 2026-12-16 (SCAN-SURVEY*.md) are the latest reading of each host's robots file; where READERS.md (2026-12-14) said
 // otherwise, the record keeps the later reading and its notes say what the older file said.
-import { AGENT, ARCH, CAL, FINDINGS, LIST, PROTOCOL, READERS, READERS_JSON, SCAN1, SCAN2, SCAN3, SOURCES, WCGET } from './homes';
+import { AGENT, ARCH, B26, CAL, FINDINGS, LIST, PROTOCOL, READERS, READERS_JSON, SCAN1, SCAN2, SCAN3, SOURCES, WCGET } from './homes';
 import type { ReadFromSite } from './types';
 
 const FAN_SCAN_HOW = 'its robots file first and alone; labeled "fan scan: <group or uploader>, <site>, read <date>"; at most 40 page images a list, each read then removed';
@@ -53,23 +53,38 @@ export const READER_SITES: ReadFromSite[] = [
   {
     id: 'mangakatana',
     name: 'MangaKatana',
-    hosts: ['mangakatana.com', 'i1.mangakatana.com'],
+    hosts: ['mangakatana.com'],
     kind: 'scan_reader',
     tells: ['chapters'],
     serves: 'fan scans, numbered by volume (v{vol}c{ch})',
-    standing: 'read by a plain script',
+    standing: 'a chapter listing only',
     standingReadOn: '2026-12-16',
-    how: `one agent at a time, 8 s between requests, not yet through wcget.py (a second list read there teaches the tool the host); ${FAN_SCAN_HOW}; a chapter matched by its title before it is read. Address: mangakatana.com/manga/<slug>.<id>/v{vol}c{ch}`,
+    how: `its chapter list (the survey read 242 chapters); its pages wait on its image host (mangakatana-images). Once that answers: one agent at a time, 8 s between requests; ${FAN_SCAN_HOW}; a chapter matched by its title before it is read. Address: mangakatana.com/manga/<slug>.<id>/v{vol}c{ch}`,
     confidenceCap: 'medium',
     homes: [
       { path: SCAN2, mark: '## mangakatana.com (readable)' },
       { path: PROTOCOL, mark: '*A second reader site, since 2026-12-17' },
       { path: READERS, mark: '7. **Ruled: adopted as reading copies,**' },
+      { path: B26('project-arms'), mark: '(i1.mangakatana.com) stopped answering agents on 2026-12-17' },
     ],
     ruledBy: 'RM73 call 7',
     ruledOn: '2026-12-14',
-    notes: "Robots bars only ia_archiver; the image host's file is empty. The second reader site since 2026-12-17; by design not on wcget.py's list yet.",
+    notes: "The survey (2026-12-16) read it readable, pages and all: its robots file bars only ia_archiver, its image host's file is empty. Since 2026-12-17 its image host has not answered agents, so its pages are not read and two pages of project-arms are on my run sheet. The second reader site since 2026-12-17; by design not on wcget.py's list yet.",
     cited: { entries: 17, files: 2 },
+  },
+  {
+    id: 'mangakatana-images',
+    name: "MangaKatana's image host (i1.mangakatana.com)",
+    hosts: ['i1.mangakatana.com'],
+    kind: 'scan_reader',
+    tells: ['chapters'],
+    serves: "MangaKatana's page images",
+    standing: 'could not reach',
+    standingReadOn: '2026-12-17',
+    how: 'surveyed again before a read: its robots file first and alone',
+    confidenceCap: 'medium',
+    homes: [{ path: B26('project-arms'), mark: '(i1.mangakatana.com) stopped answering agents on 2026-12-17' }],
+    notes: 'Two timeouts in a row on 2026-12-17 at 06:23Z, no refusal. The survey of 2026-12-16 read its robots file empty and one image.',
   },
   {
     id: 'twbzmg',

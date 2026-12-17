@@ -128,14 +128,38 @@ describe('a broken copy of the register fails the check', () => {
 
 describe('no record reads more open than the files', () => {
   it('a Fandom wiki is read through api.php only, and an archived Fandom page waits for my ruling', () => {
+    expect(byId('fandom').standing).toBe('an API or a dump');
+    expect(byId('fandom').how).toContain('api.php');
+    expect(byId('kingdom-fandom').standing).toBe('a challenge');
+    expect(byId('kingdom-fandom').notes).toContain('was not tried on this wiki');
     for (const id of ['fandom', 'kingdom-fandom']) {
-      const s = byId(id);
-      expect(s.standing).toBe('an API or a dump');
-      expect(s.how).toContain('api.php');
-      expect(s.how).not.toMatch(/archive/i);
-      expect(s.notes).toContain('Put to me 2026-12-17; until I rule, no archived Fandom page is read');
+      expect(byId(id).how).not.toMatch(/archive/i);
+      expect(byId(id).notes).toContain('Put to me 2026-12-17; until I rule, no archived Fandom page is read');
     }
     expect(byId('wayback-machine').how).toContain('no archived Fandom page until I rule');
+  });
+  it('a question put to me holds its site closed: MAL\'s API waits on call 84, and AFG\'s scheduled reading goes on unchanged', () => {
+    expect(byId('myanimelist-api').standing).toBe('held for my ruling');
+    expect(lookAgainOn(byId('myanimelist-api'))).not.toBeNull();
+    for (const id of ['myanimelist-api', 'anime-filler-guide']) expect(byId(id).homes.some((h) => h.mark.startsWith('84. **Open'))).toBe(true);
+    expect(byId('anime-filler-guide').notes).toContain('continues unchanged until I rule, and no agent reads its pages');
+  });
+  it("MangaKatana's image host could not be reached on 2026-12-17; the site is its listing", () => {
+    expect([byId('mangakatana-images').standing, lookAgainOn(byId('mangakatana-images'))]).toEqual(['could not reach', '2027-03-17']);
+    expect(byId('mangakatana').standing).toBe('a chapter listing only');
+    expect(idOf('https://i1.mangakatana.com/token/x/0.jpg')).toBe('mangakatana-images');
+  });
+  it('the doors batch 26 met are records, each closed', () => {
+    const met = ['anime.astronerdboy.com', 'anime.eiga.com', 'baike.baidu.com', 'comicvine.gamespot.com', 'j-books.shueisha.co.jp', 'oshirukomoe.jugem.jp', 'randomc.net', 'tankobonbon.com', 'tvtropes.org', 'www.cbr.com', 'www.imdb.com', 'www.kodansha.co.jp', 'www.themoviedb.org', 'www.tvmaze.com', 'kitsu.app', 'namu.wiki', 'natalie.mu', 'www.animeclick.it', 'www.at-s.com', 'www.comics.org', 'www.mycomicshop.com', 'aiptcomics.com', 'books.shueisha.co.jp', 'www.s-manga.net', 'sevenseasentertainment.com', 'www.fandompost.com', 'www9.nhk.or.jp', 'honto.jp', 'www.cmoa.jp', 'www.shueisha.co.jp'];
+    for (const h of met) {
+      const s = siteOf(h)?.site;
+      expect(s, h).toBeTruthy();
+      expect(lookAgainOn(s!), h).not.toBeNull();
+    }
+    expect(idOf('https://www.animenewsnetwork.com/bbs/phpBB2/viewtopic.php?p=5294845')).toBe('anime-news-network-forum');
+    expect(idOf('https://www.animenewsnetwork.com/news/2026-07-31/x')).toBe('anime-news-network');
+    // their only entries repeat word for word, so no mark is found once: left out, said in sites-refused.ts
+    expect([idOf('subculview.com'), idOf('www.sportskeeda.com')]).toEqual([null, null]);
   });
   it("no record of a site whose robots file names an Anthropic agent says an archive's copy may be read", () => {
     for (const s of SITES.filter((x) => x.standing === 'barred by its robots file')) expect(s.how, s.id).not.toMatch(/archive's copy (may|is) read/i);
@@ -148,6 +172,8 @@ describe('no record reads more open than the files', () => {
   });
   it("GitHub's pages are a stop; its channels for programs are open", () => {
     expect([byId('github-pages').standing, byId('github-api').standing]).toEqual(['barred by its robots file', 'an API or a dump']);
+    expect(byId('github-api').ruledBy).toBe('call 73');
+    expect(byId('github-api').notes).not.toMatch(/put to me/i);
     expect(idOf('https://github.com/Ajatt-Tools/kitsunekko-mirror/tree/main/subtitles')).toBe('github-pages');
     expect(idOf('https://github.com/AniraTeam/AniFiller')).toBe('github-pages');
     expect(idOf('https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/x.srt')).toBe('kitsunekko-mirror');
@@ -230,6 +256,9 @@ describe('siteOf normalizes an address first', () => {
     ['https://web.archive.org/web/2020/https://web.archive.org/web/2019/https://myanimelist.net/anime/1', 'myanimelist', true],
     ['https://web.archive.org/cdx/search/cdx?url=kitsunekko.net', 'wayback-machine', false],
     ['myanimelist.net/forum/?topicid=135325', 'myanimelist', false],
+    ['myanimelist.net:443/x', 'myanimelist', false],
+    ['www.tv-tokyo.co.jp:80/x', 'tv-tokyo', false],
+    ['web.archive.org/web/2016/www.tv-tokyo.co.jp:80/x', 'tv-tokyo', true],
     ['mangadex.org.', 'mangadex', false],
     ['https://mangadex.org./title/x', 'mangadex', false],
     ['HTTPS://MangaDex.ORG/Title/x', 'mangadex', false],
@@ -289,6 +318,9 @@ describe('closed doors, the doc and the shared tool', () => {
     expect(due).not.toContain('`tv-tokyo`');
     expect(doc.indexOf('## Due to look again')).toBeLessThan(doc.indexOf('| site | hosts |'));
     expect(renderReadFromDoc('2027-03-14')).toContain('| 2027-03-14 | TV Tokyo `tv-tokyo`');
+  });
+  it("the page says an archive's copy is read only where the site's record and my rulings allow", () => {
+    expect(renderReadFromDoc('2026-12-17')).toContain("resolves to the page's own site, labeled archived, one lineage with the live page, and is read only where that site's record and my rulings allow");
   });
   it('every standing word has its meaning on the page', () => {
     const doc = renderReadFromDoc('2026-12-17');

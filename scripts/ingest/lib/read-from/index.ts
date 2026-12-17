@@ -8,6 +8,7 @@ import { ARCHIVE_SITES } from './sites-archives';
 import { EPISODE_SITES } from './sites-episode';
 import { PIPELINE_SITES } from './sites-pipeline';
 import { READER_SITES } from './sites-readers';
+import { REFUSED_SITES } from './sites-refused';
 import { WIKI_SITES } from './sites-wikis';
 import {
   CLOSED_STANDINGS,
@@ -28,7 +29,7 @@ import type { ReadFromKind, ReadFromSite, Standing } from './types';
 export * from './types';
 
 /** every record, in the order the doc shows them within a kind */
-export const SITES: ReadFromSite[] = [...PIPELINE_SITES, ...WIKI_SITES, ...READER_SITES, ...EPISODE_SITES, ...ARCHIVE_SITES];
+export const SITES: ReadFromSite[] = [...PIPELINE_SITES, ...WIKI_SITES, ...READER_SITES, ...EPISODE_SITES, ...ARCHIVE_SITES, ...REFUSED_SITES];
 
 const DAY = /^(\d{4})-(\d{2})-(\d{2})$/;
 const isDay = (s: string | undefined): boolean => {
@@ -63,7 +64,7 @@ const HOST_OK = /^[a-z0-9-]+(\.[a-z0-9-]+)+$/;
 /** an address as host (lower case; no user, port, trailing dot) and path, the path both as written and lower-cased.
  * Takes a URL with any scheme, a leading `//`, or none, with or without a query or a fragment; null for free text */
 function parse(urlOrHost: string): { host: string; path: string; rawPath: string } | null {
-  const m = /^(?:[a-z][a-z0-9+.-]*:)?(?:\/\/)?([^/?#\s]+)([^?#\s]*)/i.exec(urlOrHost.trim());
+  const m = /^(?:[a-z][a-z0-9+.-]*:\/\/|\/\/)?([^/?#\s]+)([^?#\s]*)/i.exec(urlOrHost.trim()); // a scheme only where `//` follows: `host:443/x` keeps its host
   if (!m) return null;
   const host = m[1].toLowerCase().replace(/^.*@/, '').replace(/:\d*$/, '').replace(/\*+$/, '').replace(/\.+$/, '');
   if (!HOST_OK.test(host)) return null;
@@ -140,7 +141,7 @@ export function checkSites(sites: ReadFromSite[] = SITES, opts: { read?: (path: 
   for (const st of STANDINGS) if (!sites.some((s) => s.standing === st)) errors.push(`standing '${st}' is used by no record: take it out of STANDING_MEANS`);
   const seenKind = new Set<string>();
   for (const k of READ_FROM_KINDS) {
-    if (seenKind.has(k)) errors.push(`kind '${k}' is listed twice in READ_FROM_KINDS (delete the shim in read-from/types.ts)`);
+    if (seenKind.has(k)) errors.push(`kind '${k}' is listed twice in READ_FROM_KINDS`);
     seenKind.add(k);
   }
   const ids = new Set<string>();

@@ -47,7 +47,7 @@ export function renderReadFromDoc(today: string, sites: ReadFromSite[] = SITES):
     `- records: ${sites.length} · kinds: ${READ_FROM_KINDS.length} · closed doors: ${closedDoors(sites).length} (each looked at again ${LOOK_AGAIN_DAYS} days after its reading unless its record names a day)`,
     `- by standing: ${byStanding.map(([st, n]) => `${st} ${n}`).join(' · ')}`,
     `- the shared fetch tool (\`scripts/ingest/research/batch26/wcget.py\`) reaches only: ${toolHosts(sites).map((h) => `\`${h}\``).join(', ')}`,
-    '- an archive\'s copy of a page (`web.archive.org/web/<stamp>/<url>`) is read as the page\'s own site, labeled archived: one lineage with the live page',
+    '- an archive\'s copy of a page (`web.archive.org/web/<stamp>/<url>`) resolves to the page\'s own site, labeled archived, one lineage with the live page, and is read only where that site\'s record and my rulings allow',
     '- each record\'s homes are the repo files its facts were read from, each with a mark (a run of words found once in the file); the record also holds what this page leaves out: `serves`, `tells`, `notes`, `joinKey`, `pipeline` and the verdicts\' citation count',
     '',
   );
