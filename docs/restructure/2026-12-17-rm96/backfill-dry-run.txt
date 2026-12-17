@@ -1,4 +1,4 @@
-# RM96: the back-fill's dry run, read 2026-12-17 after the register's records for the 152 hosts the plan and the census cited with none, and the blind read's fixes to them (on main 7bdba6a3) (npx tsx --env-file=.env.ingest scripts/ingest/backfill-read-from.ts --dry-run); the whole output (under 400 lines). Nothing was written. Before these records: plan c257053b37e3, 1116 rows on 142 hosts with no record; after the first pass of them: plan 2a538c380166.
+# RM96: the back-fill's dry run, read 2026-12-17 after the register's records for the 152 hosts the plan and the census cited with none, and the two blind reads' fixes to them (on main 7bdba6a3) (npx tsx --env-file=.env.ingest scripts/ingest/backfill-read-from.ts --dry-run); the whole output (under 400 lines). Nothing was written. Before these records: plan c257053b37e3, 1116 rows on 142 hosts with no record; after the first pass of them: plan 2a538c380166.
 
 [backfill-read-from] 23664 rows of episode_chapters read; 4283 positions hold researched rows (a research writer's), 0 of them hold read-from rows already; 4283 candidates — DRY RUN, nothing written
   read-from rows stored today: 0

@@ -169,6 +169,8 @@ export const CITED_ON = '2026-12-17';
 /** a site the verdicts cite, recorded from what their own words say of it: `not surveyed` on CITED_ON unless a file
  * of the repo records how the host answered (searched in the whole repo, not only the files that cite it: then that
  * standing, its day and how it was read, no more open than the file), no cap of its own, and its citation count always.
+ * `read by a plain script` needs a file that says a plain client, raw bytes or curl read the host; a verifier's
+ * "fetched" does not say which client, so it is kept as a note with its file as a home and the standing stays.
  * A one-word `tells` holds for every series whose rows it decides, or the record carries none */
 export type CitedSite = Omit<ReadFromSite, 'standing' | 'standingReadOn' | 'how' | 'confidenceCap' | 'cited'> &
   Partial<Pick<ReadFromSite, 'standing' | 'standingReadOn' | 'how'>> & { cited: Cited };
