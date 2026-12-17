@@ -200,6 +200,13 @@ def number(sections):
 DONE = {
     "V1.1": "shows the approach on the ladder again, then the lock-on (my screenshots, 2026-12-17)",
     "A1": "later in the fight: Hayato faces Claw and tells Ryo and Katsumi to run (my screenshot, 2026-12-17)",
+    "V1.2": "not in it: the flashback I saw is Ryota's own past, a small boy and then an adolescent, before Taira dies (my viewing, 2026-12-17)",
+    "S1.1": "no access: Viz asks a paid Shonen Jump subscription (checked in my browser 2026-12-17)",
+    "S1.2": "no access: the same",
+    "S2": "no access: the same",
+    "S3.1": "253 (the reader's chapter list, read in my browser 2026-12-17; the last chapter is 254)",
+    "S3.2": "no access: the chapter asks 40 points",
+    "S3.3": "no access: the same",
     "H1": "read in my browser 2026-12-17: the page has no summary",
     "H2": "read in my browser 2026-12-17: its plot summary is empty",
     "H3": "read in my browser 2026-12-17: three sentences, the spring flower viewing; nothing of episode 12",

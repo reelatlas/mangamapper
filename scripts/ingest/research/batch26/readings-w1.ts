@@ -12,7 +12,7 @@
 // Each reading file is named as the packet file that holds its lists (<series>.json, or <series>.part-<n>.json).
 // Refused, nothing written: a ruled list the packets do not hold, or one whose packet sentence is not the verdict's
 // sentence_after (the sentence apply has not landed, or the packets are older than it).
-//   --map main|saint-seiya|w2|w5|w6  which map's lists (required): apply-w1.ts's ten, apply-w1-saint-seiya.ts's four,
+//   --map main|saint-seiya|w2|w5|w6|w6-rok  which map's lists (required): apply-w1.ts's ten, apply-w1-saint-seiya.ts's four,
 //                               apply-w2.ts's four, or apply-w5.ts's ten
 //   --packets <folder>          episode-chapter-packets.ts's output, made AFTER that map's apply
 //   --readings <folder>         where the readings go: the kept folder, a repo path (rows name it as their verdict)
@@ -38,10 +38,11 @@ import { SS_RULED_LISTS } from './rulings-w1-saint-seiya';
 import { W2_RULED_LISTS } from './rulings-w2';
 import { W5_RULED_LISTS } from './rulings-w5';
 import { W6_RULED_LISTS } from './rulings-w6';
+import { W6_ROK_RULED_LISTS } from './rulings-w6-rok';
 
 const NAME = '[batch26 readings-w1]';
 /** each --map's ruled lists */
-const MAPS = { main: RULED_LISTS, 'saint-seiya': SS_RULED_LISTS, w2: W2_RULED_LISTS, w5: W5_RULED_LISTS, w6: W6_RULED_LISTS } as const;
+const MAPS = { main: RULED_LISTS, 'saint-seiya': SS_RULED_LISTS, w2: W2_RULED_LISTS, w5: W5_RULED_LISTS, w6: W6_RULED_LISTS, 'w6-rok': W6_ROK_RULED_LISTS } as const;
 const flag = (name: string) => { const i = process.argv.indexOf(name); const v = i < 0 ? null : process.argv[i + 1]; return v && !v.startsWith('--') ? v : null; };
 const refuse = (why: string) => { console.error(`${NAME} refused: ${why}`); process.exitCode = 2; };
 

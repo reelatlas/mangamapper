@@ -1,13 +1,13 @@
 {
   "series_id": "btooom",
-  "summary": "Settled at medium on one fan scan (a rip of Yen Press's English digital vol 8, weebcentral.com), read against two episode-summary lineages: ep 12 plays ch 47 from p.31 (vol 8 p.83, the cut to the tower) to its last page, relocated after ch 48's opening; takes ch 48 from p.21 (p.119, the lock-on), p.20 (p.118, the approach) being ep 11's last beat and whether ep 12 shows it again not known; and takes ch 49 to p.43 (p.189), leaving out its closing three-page flashback of Taira's son against the Yakuza (pp.44-46 = pp.190-192), which rests on the fan wiki's one line plus our own stored abridged note. Ch 50 stays as stored, not paged through; ch 47 pp.35-39 and 41-45 and most of ch 49 between its spot pages are unread.",
+  "summary": "Settled at medium on one fan scan (a rip of Yen Press's English digital vols 8 and 9, weebcentral.com), read against two episode-summary lineages and Sean's viewing of episode 12: ep 12 plays ch 47 from p.31 (vol 8 p.83) to its last page, at the episode's head; takes ch 48 from p.20 (p.118, the Homing BIM's approach, ep 11's last beat shown again) through the attack; and takes ch 49 to p.43 (p.189), leaving out its closing three-page flashback. Ch 48 pp.2-19 are now read: they hold Ryota's own childhood (pp.2-7) and adolescent (pp.12-15) flashbacks, but not the striking scene or the line of the flashback Sean saw in ep 12, so which pages that flashback adapts is still open; ch 50 stays as stored, not paged through.",
   "lists": [
     {
       "episode": 12,
       "sentence": "47 (closing pages ~86-98, relocated), 48 (from ~p 118), 49, 50 (complete, to its last page)",
       "question": "What are the exact pages of ch 47's closing stretch (written ~86-98) and the start page of ch 48 (written ~p 118), given the tildes mark them approximate?",
       "answer": "settled",
-      "finding": "On a fan scan of Yen Press's English digital vol 8 (contents: ch 47 = vol pp.53-98, ch 48 = pp.99-146, ch 49 = pp.147-192), ch 47's Taira strand runs from p.31 (vol p.83, the cut to the tower) past the first voice on p.32 (p.84) and the apparitions on pp.33-34 and 40 (pp.85-86, 92) to the chapter's last page, p.46 (p.98), and ep 12 plays it before the Homing BIM attack (en-WP, the fan wiki's Bonds page), so relocated; in ch 48, p.20 (vol p.118, the approach on the ladder) is ep 11's last beat by en-WP and p.21 (p.119) is the lock-on, and whether ep 12 shows p.118 again is not known. Ch 49 is present-time through p.43 (vol p.189, Ryota's cry after Taira's death) and ends on a three-page flashback, pp.44-46 (pp.190-192: young Yuzuhiko at Taira Real Estate as Yakuza harass his mother), which the fan wiki's differences line says the anime did not show; that the episode leaves it out rests on that one lineage plus our own stored abridged note, and no other Taira-family flashback was seen on 13 spot pages of ch 49 (p.7's apparitions of Akiko and Yuzuhiko are the delusion the episode plays) or on 4 spot pages of ch 50. The page figures rest on this one scan (fan scan only); ch 50 stands as stored, its cover, contents and last page read and its pages not paged through.",
+      "finding": "On a fan scan of Yen Press's English digital vol 8 (ch 47 = vol pp.53-98, ch 48 = pp.99-146, ch 49 = pp.147-192), ep 12 plays ch 47's Taira strand from p.31 (p.83) to its last page first, then ch 48 from p.20 (p.118, the BIM's approach on the ladder, which Sean saw again in ep 12 before 'It's locked on me', p.21) through the attack, and ch 49 to p.43 (p.189, Ryota's cry), its closing flashback pp.44-46 left out on the fan wiki's one line. Ch 48 pp.2-19, paged through on 2026-12-17, hold two flashbacks of Ryota's own past, as a small boy ignored by his father (pp.2-7, the alarm clock, breakfast, the beach and the sandcastle) and as an adolescent at his parents' divorce and with his stepfather (pp.12-15), between present pages (pp.7-11, 16-19: the shore, the walk back through the fog, the ladder); none shows him striking anyone, and no line in the sense of 'they're satisfied with pretending to care about me' is on them, so the flashback Sean saw in ep 12 (a small boy, then an adolescent fighting at home, with that line), which the fan wiki's Bonds page also places in ep 12 ('Reflecting back on his past, he thought adults were selfish'), is not matched to pages and the sentence does not claim pp.2-15. Every page figure rests on this one scan (fan scan only).",
       "confidence": "medium",
       "sources": [
         {
@@ -25,8 +25,14 @@
         {
           "url": "https://weebcentral.com/chapters/01J76XZ23DX534XBSKTZQDQGGY",
           "quote": "p.21 (vol 8 p.119): 'EH!?' / 'WHAT!?' / 'IT'S LOCKED ONTO ME!?'",
-          "shows": "scan images of 'Btooom! 48' (48 images for its 48 pages, image k = chapter p.k = vol 8 p.98+k; a folio printed on 100 only, so p.118 and p.119 are arithmetic from image 1 = p.99). First reader: image 1, the title page '48 THIN AIR'; p.2 (vol p.100), a childhood flashback, young Ryota waking, 'GOOD MORNING, RYOUTA'; images 20 and 21. Second reader: images 1, 20 and 21 again. Image 20 = p.20 (vol p.118), Ryota on the ladder turning to a propeller Homing BIM whirring toward him (the approach, ep 11's last beat in en-WP); image 21 = p.21 (p.119), the lock-on. Pages 3-19 and 22-48 were not read",
+          "shows": "scan images of 'Btooom! 48' (48 images for its 48 pages, image k = chapter p.k = vol 8 p.98+k; a folio printed on 100 only, so p.118 and p.119 are arithmetic from image 1 = p.99). First reader: image 1, the title page '48 THIN AIR'; p.2 (vol p.100), a childhood flashback, young Ryota waking, 'GOOD MORNING, RYOUTA'; images 20 and 21. Second reader: images 1, 20 and 21 again. Image 20 = p.20 (vol p.118), Ryota on the ladder turning to a propeller Homing BIM whirring toward him (the approach, ep 11's last beat in en-WP); image 21 = p.21 (p.119), the lock-on. Pages 3-19 were read 2026-12-17 (the next source); pages 22-48 were not read",
           "lineage": "fan scan: uploader not shown (a rip of Yen Press's English digital volume 8), weebcentral.com (images on official.lowee.us), read 2026-12-16 by the first reader and 2026-12-17 by the second reader; each host's robots file read first and alone (no Anthropic agent named, Crawl-delay only), plain client name"
+        },
+        {
+          "url": "https://weebcentral.com/chapters/01J76XZ23DX534XBSKTZQDQGGY",
+          "quote": "p.2 (vol 8 p.100): 'GOOD MORNING, RYOUTA.'; p.4 (p.102): '...WAS PROBABLY JUST AS TRANSPARENT AS THIN AIR.'; p.12 (p.110): 'FINALLY, MY PARENTS GOT DIVORCED...'; p.15 (p.113): 'MY MOM'S SECOND HUSBAND WANTED TO FORM SOME KIND OF FRIENDSHIP WITH ME, BUT...'",
+          "shows": "'Btooom! 48', images 2 to 19 (chapter pp.2-19), read 2026-12-17 by this reader, image k = chapter p.k = vol 8 p.98+k, fixed by the printed folios 100 (image 2), 101-108, 109-116 (images 3-18); image 19 has no folio. What each shows: p.2 (100) small Ryota waking at 7:30, his father shaving, his mother at breakfast; p.3 (101) the father on the phone at the table, 'EVER SINCE I WAS LITTLE... I NEVER ONCE ENGAGED FACE-TO-FACE WITH MY DAD'; p.4 (102) the father leaving by taxi, the mother asking him to make time for Ryota; p.5 (103) the father agrees to the beach, Ryota alone on the beach among families; p.6 (104) the father on the phone under an umbrella, Ryota stomping two children's sandcastle, the father apologizing, then dunking him, 'YOU IDIOT!!'; p.7 (105) Ryota on his knees in the surf, then the present: Ryota sitting by the sea; p.8 (106) Himiko joins him on the shore rocks, 'DO YOU REALLY THINK TAIRA-SAN... HAS BEEN COLLECTING CHIPS IN SECRET'; p.9 (107) the walk back, 'LET'S GO ASK HIM IN PERSON FIRST'; p.10 (108) mountains in fog, monitor lizards hissing; p.11 (109) 'IT SURE IS FOGGY... LET'S HURRY BACK BEFORE THE LIZARDS WAKE UP'; p.12 (110) Ryota sweating in the fog, then the flashback: his mother 'YOU'RE JUST TOO SELFISH!!', the divorce papers, adolescent Ryota with earphones on the sofa; p.13 (111) the father signing, Ryota and his mother leaving with a suitcase, '...FAMILY WAS NOTHING MORE THAN THIN AIR'; p.14 (112) adolescent Ryota gaming with headphones, his stepfather, 'NICE TO MEET YOU... RYOUTA-KUN'; p.15 (113) 'I WISHED HE'D JUST LEAVE ME ALONE', the stepfather at his desk, then the present: Ryota panting in the fog; p.16 (114) the abandoned building, 'WE MANAGED TO GET HERE WITHOUT RUNNING INTO ANY LIZARDS', Ryota climbs the ladder; p.17 (115) Ryota on the ladder, 'I GOTTA FEEL OUT TAIRA-SAN IN A CASUAL WAY', looking at the trees; p.18 (116) Himiko below, 'WHAT'S THE MATTER...?', 'JUST NOW... I COULD'VE SWORN...'; p.19 (117) Ryota on the ladder, Himiko below, a whirring sound approaching. So the small-boy flashback is pp.2-7 (to the top of p.7) and the adolescent one pp.12-15 (from the top of p.12 to the top of p.15); neither shows Ryota striking anyone, and the sense of 'they're satisfied with pretending to care about me' is on none of pp.2-19. The chapter was identified by the reader's chapter list ('Btooom! 48') and its title page '48 THIN AIR' (image 1, read by the first and second readers), and the folio 100 on image 2",
+          "lineage": "fan scan: uploader not shown (a rip of Yen Press's English digital volume 8), weebcentral.com (images on official.lowee.us), read 2026-12-17 through the wave's paced tool (wcget.py, list btooom-12-flashback, 18 images), each host's robots file read by the tool, plain client name"
         },
         {
           "url": "https://weebcentral.com/chapters/01J76XZ23DS0BBSEM5AQVQ1EV2",
@@ -42,9 +48,9 @@
         },
         {
           "url": "https://en.wikipedia.org/wiki/List_of_Btooom!_episodes",
-          "quote": "Ryōta realizes that Kiyoshi would be the only one who knew about the three corpses. When Ryōta begins climbing the ladder, he hears a Homing BIM approaching and figures out that Kiyoshi has turned against them.",
-          "shows": "ep 11's last two beats: the realization (on the scan, ch 47 p.30 = vol 8 p.82) and the ladder and the approaching Homing BIM (on the scan, ch 48 p.20 = vol 8 p.118); events only, no chapter named",
-          "lineage": "en.wikipedia episode table, read through the MediaWiki API (revisions content) with a plain client name, 2026-12-16"
+          "quote": "As the two head back to their place, Ryōta realizes that Kiyoshi would be the only one who knew about the three corpses. When Ryōta begins climbing the ladder, he hears a Homing BIM approaching and figures out that Kiyoshi has turned against them.",
+          "shows": "ep 11's last beats, read again 2026-12-17 (revision 1379441031, 2026-10-10): the walk back (on the scan, ch 48 pp.9-11 and 16, the walk through the fog to the building), the realization (ch 47 p.30 by the first reader; ch 48 p.8 holds the same suspicion talked over), and the ladder and the approaching Homing BIM (ch 48 pp.16-20). It names no flashback of Ryota's: ch 48's flashback pages (pp.2-7, 12-15) are placed by no ep 11 source read, and none says they are cut. Events only, no chapter named",
+          "lineage": "en.wikipedia episode table, read through the MediaWiki API (revisions content) with a plain client name, 2026-12-16 and again 2026-12-17"
         },
         {
           "url": "https://en.wikipedia.org/wiki/List_of_Btooom!_episodes",
@@ -83,16 +89,22 @@
           "lineage": "archive of btooom.fandom.com, captured 2026-02-10 (raw capture read with a plain client name by the first reader; re-fetched and the line confirmed by the second reader); the same lineage as the other fan wiki pages cited here"
         },
         {
+          "url": "https://web.archive.org/web/20260210062310/https://btooom.fandom.com/wiki/Bonds",
+          "quote": "He thinks it's his fault for abandoning Taira and for doing the same thing like his father. Reflecting back on his past, he thought adults were selfish, but he regrets it. Oda's illusion appears and agrees that it's Ryōta's fault for running away from reality.",
+          "shows": "ep 12 holds a reflection on Ryota's past during the Homing BIM attack, before Taira's death (its cast list also has 'Ryōta Sakamoto (flashback)'): the same beat Sean saw; events only, no chapter or page named, so it does not place the flashback on ch 48's pages",
+          "lineage": "archive of btooom.fandom.com, captured 2026-02-10 (the first reader's saved copy, read again 2026-12-17); the same lineage as the other fan wiki pages cited here"
+        },
+        {
           "url": "https://www.youtube.com/watch?v=V0v3tNDXtQg",
           "quote": "A homing type? ... It's locked on me.",
-          "shows": "episode 12 itself, about four minutes in (3:55:02 to 3:55:27 of a 12-episode compilation running 4:11:54): Ryota climbing the ladder with Himiko below, seen through a targeting view; the propeller Homing BIM in the air ('A homing type?'); then Ryota's face, 'It's locked on me.' So episode 12 shows the BIM's approach on the ladder (chapter 48 p.20, episode 11's last beat) again before the lock-on (p.21). Screenshots at 3:58:30 and after show a flashback of Ryota's own past (a young man striking out, blood; 'They're satisfied with pretending to care about me'), not Taira's son: which pages it adapts is not established here",
+          "shows": "episode 12 itself, about four minutes in (3:55:02 to 3:55:27 of a 12-episode compilation running 4:11:54): Ryota climbing the ladder with Himiko below, seen through a targeting view; the propeller Homing BIM in the air ('A homing type?'); then Ryota's face, 'It's locked on me.' So episode 12 shows the BIM's approach on the ladder (chapter 48 p.20, episode 11's last beat) again before the lock-on (p.21). About three minutes later, before Taira's death, a flashback of Ryota's own past: first as a very small boy, then as an adolescent fighting or striking people at home, with the line 'They're satisfied with pretending to care about me' (screenshots at 3:58:30 and after); later a hallucination in which he talks to a version of himself, a kiss, and the close, his promise to date her officially. He saw no scene of Taira's small son facing the gangsters (ch 49 pp.44-46). Ch 48 pp.2-15 hold a small-boy and an adolescent flashback, but neither the striking nor the line: which pages the episode's flashback adapts is not established",
           "lineage": "Sean's viewing, 2026-12-17: the episode itself, watched on YouTube (an unofficial compilation upload of episodes 1 to 12 by 'animeUP'), his eight screenshots read by the session; one lineage, the episode"
         }
       ],
-      "sentence_after": "47 (p.31-46: Taira's delusion at the tower, relocated), 48 (from p.21: the lock-on and the Homing BIM attack), 49 (to p.43: Taira's death and Ryota's grief), 50 (complete, to its last page)",
+      "sentence_after": "47 (p.31-46: Taira's delusion at the tower), 48 (from p.20: the Homing BIM's approach and attack), 49 (to p.43: Taira's death and Ryota's grief), 50 (complete, to its last page)",
       "reading": {
         "episode": 12,
-        "sentence": "47 (p.31-46: Taira's delusion at the tower, relocated), 48 (from p.21: the lock-on and the Homing BIM attack), 49 (to p.43: Taira's death and Ryota's grief), 50 (complete, to its last page)",
+        "sentence": "47 (p.31-46: Taira's delusion at the tower), 48 (from p.20: the Homing BIM's approach and attack), 49 (to p.43: Taira's death and Ryota's grief), 50 (complete, to its last page)",
         "outcome": "rows",
         "rows": [
           {
@@ -104,20 +116,20 @@
             "first_episode": null,
             "work": null,
             "volume": null,
-            "note": "from the cut to the tower (vol 8 p.83, Yen Press English digital), before the first voice on p.32 (p.84), to the chapter's last page (p.98); Taira's delusion at the tower; relocated | sentence form before curation: from p.31 of the chapter = Yen Press English digital vol 8 p.83, the cut to the tower, before the first voice on p.32 = vol 8 p.84, to its last page, p.46 = vol 8 p.98",
-            "read_from": "47 (p.31-46: Taira's delusion at the tower, relocated)"
+            "note": "from the cut to the tower (vol 8 p.83, Yen Press English digital), before the first voice on p.32 (p.84), to the chapter's last page (p.98); Taira's delusion at the tower; relocated: the episode plays it at its head, before ch 48 p.20 (en-WP, the fan wiki's Bonds page) | sentence form before curation: from p.31 of the chapter = Yen Press English digital vol 8 p.83, the cut to the tower, before the first voice on p.32 = vol 8 p.84, to its last page, p.46 = vol 8 p.98 | 2026-12-17, the fourth read: the word 'relocated' left the sentence for this note, since the coverage walk reads it as the chapter not adapted (lib/coverage.ts SCRAP; spanReadings printed 47:never with it, 47:part/share without)",
+            "read_from": "47 (p.31-46: Taira's delusion at the tower)"
           },
           {
             "chapter": 48,
             "extent": "partially_adapted",
-            "pages_from": 21,
+            "pages_from": 20,
             "pages_to": null,
             "reshown": false,
             "first_episode": null,
             "work": null,
             "volume": null,
-            "note": "from the lock-on (vol 8 p.119, Yen Press English digital); p.20 (p.118, the approach) is ep 11's last beat, and whether ep 12 shows it again is not known | sentence form before curation: from p.21 of the chapter = Yen Press English digital vol 8 p.119",
-            "read_from": "48 (from p.21: the lock-on and the Homing BIM attack)"
+            "note": "from the Homing BIM's approach on the ladder (p.20 = vol 8 p.118, Yen Press English digital) and the lock-on (p.21 = p.119) through the attack; p.20 is shown at the end of episode 11 (en-WP's ep 11) and again here, before 'It's locked on me' (Sean's viewing, 2026-12-17; his ruling 'from p.20'); p.19 (p.117: Ryota on the ladder, Himiko below, the whirring sound) is the same approach beat and whether ep 12 shows it again is not known | pp.2-7 (pp.100-105) and 12-15 (pp.110-113) are Ryota's own small-boy and adolescent flashbacks; ep 12 shows a flashback of his past before Taira's death (Sean's viewing; the fan wiki's Bonds page), but its striking scene and its line ('they're satisfied with pretending to care about me') are on none of pp.2-19, so which pages it adapts is not established and the sentence does not claim pp.2-15; pp.22-48 not read | sentence form applied 2026-12-17: 48 (from p.21: the lock-on and the Homing BIM attack)",
+            "read_from": "48 (from p.20: the Homing BIM's approach and attack)"
           },
           {
             "chapter": 49,
@@ -146,7 +158,7 @@
         ],
         "left_out": [],
         "question": null,
-        "remark": "Mine: the page figures are the chapter's own pages (edition-independent, first) and Yen Press's English digital vol 8 folios. In ch 47 and 48 the scan's image k is the chapter's page k; in ch 49 it is not (two spreads), so 49's pages are the printed folio minus 146. Ch 49's extent: the episode's share is pp.1-43, far over five pages, and its last three pages are nowhere, so partially_adapted by the size ruling; that they are not in the episode rests on the fan wiki's one line and our own stored abridged note, which quotes the same line but files it under ch 47. 50 stays as stored, not a reading. Ch 47's wording ('from p.31 (vol 8 p.83), the cut to the tower, before the first voice on p.32 (p.84)') is written with '=' for the volume page, since the sentence is already inside a parenthesis. | Sentence shortened at curation (session, 2026-12-17): the stored sentence carries the chapter's own pages and the scene; the edition's volume pages and the audit words moved to the rows' notes. | 2026-12-17, after the apply: chapter 49's clause on the flashback left the sentence for the row's note (apply-w6-wording.ts)."
+        "remark": "Mine: the page figures are the chapter's own pages (edition-independent, first) and Yen Press's English digital vol 8 folios. In ch 47 and 48 the scan's image k is the chapter's page k; in ch 49 it is not (two spreads), so 49's pages are the printed folio minus 146. Ch 49's extent: the episode's share is pp.1-43, far over five pages, and its last three pages are nowhere, so partially_adapted by the size ruling; that they are not in the episode rests on the fan wiki's one line and our own stored abridged note, which quotes the same line but files it under ch 47. 50 stays as stored, not a reading. Ch 47's wording ('from p.31 (vol 8 p.83), the cut to the tower, before the first voice on p.32 (p.84)') is written with '=' for the volume page, since the sentence is already inside a parenthesis. | Sentence shortened at curation (session, 2026-12-17): the stored sentence carries the chapter's own pages and the scene; the edition's volume pages and the audit words moved to the rows' notes. | 2026-12-17, after the apply: chapter 49's clause on the flashback left the sentence for the row's note (apply-w6-wording.ts). | 2026-12-17, the fourth read (ch 48 pp.2-19 paged through): ch 48 from p.20 on Sean's ruling after his viewing; ch 47's 'relocated' moved to the row's note because spanReadings read 47 as never with it; ch 49 and 50 unchanged. Mine: the episode's flashback may adapt ch 48's own reflection later in the chapter (pp.22-48, unread), which 'from p.20' already covers, or recombine pp.2-15 with anime-made shots; neither is shown."
       },
       "repairs": [],
       "could_not_reach": [
@@ -166,9 +178,9 @@
           "would_show": "ComicVine's volume 8 page, which lists chapter titles and may carry a volume synopsis"
         },
         {
-          "before": "https://weebcentral.com/chapters/01J76XZ23DX534XBSKTZQDQGGY (images 20-21 read)",
+          "before": "https://weebcentral.com/chapters/01J76XZ23DX534XBSKTZQDQGGY (images 1-21 read)",
           "refused": "needs: Sean's eye on ep 12 itself (any licensed stream), not a page: the first shot after the cold-open delusion",
-          "would_show": "still open after Sean's viewing of 2026-12-17 (which settled that ep 12 shows the approach of ch 48 p.20 again): whether ep 12 shows any of ch 49's closing flashback (pp.44-46: Taira's small son Yuzuhiko holding a heavy object against Yakuza men, 'Don't you dare bully my mom'); look in the minutes after Taira's death, late in the episode"
+          "would_show": "still open after Sean's viewing of 2026-12-17: (1) in ep 12's flashback of Ryota's past (about three minutes after the lock-on, before Taira's death), whether any shot matches ch 48's pages: the alarm clock at 7:30 and breakfast with his father on the phone (p.2-3), the father leaving by taxi (p.4), the beach and the stomped sandcastle, the father dunking him (pp.5-7), the divorce papers (p.12-13), the stepfather at his gaming desk, 'Nice to meet you, Ryouta-kun' (p.14-15); (2) whether the re-shown approach includes Ryota already on the ladder with Himiko below as the whirring starts (p.19) or only his turn to the BIM (p.20)"
         },
         {
           "before": "https://weebcentral.com/chapters/01J76XZ23DX7D4C7TFQ50EZNQR (images 1, 2, 30-34, 40 and 46 read)",
@@ -179,6 +191,11 @@
           "before": "https://weebcentral.com/chapters/01J76XZ23DS0BBSEM5AQVQ1EV2 (images 1, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 40-46 read)",
           "refused": "none: not read yet, an agent can read them through wcget.py: https://official.lowee.us/manga/Btooom/0049-002.png, 004-005, 007-008, 010-011, 013-014, 016-017, 019-020, 022-023, 025-026, 028-029, 031-032, 034-035, 037-039 (ch 49's story images between the spot pages)",
           "would_show": "whether any other flashback of Taira's family sits inside ch 49 before its closing one"
+        },
+        {
+          "before": "https://weebcentral.com/chapters/01J76XZ23DX534XBSKTZQDQGGY (images 1-21 read)",
+          "refused": "none: not read yet, an agent can read them through wcget.py: https://official.lowee.us/manga/Btooom/0048-022.png to 0048-048.png (ch 48 pp.22-48 = vol 8 pp.120-146)",
+          "would_show": "whether ch 48's attack pages hold Ryota's reflection on his past (his father, 'adults were selfish') with a flashback of him striking people at home and the sense of 'they're satisfied with pretending to care about me': if so, ep 12's flashback is inside 'from p.20' and the sentence stands"
         }
       ],
       "for_sean": null
@@ -189,7 +206,7 @@
     "btooom ep 12, ch 49: 'its closing flashback is not in the episode' rests on the fan wiki's one differences line (btooom.fandom's Bonds page, read from an archive) and our own stored abridged note, which quotes the same line and files it under ch 47; whether ep 12 shows any of ch 49 pp.44-46 needs Sean's eye on the episode.",
     "btooom ep 12, edition: the volume page numbers are Yen Press's English digital vol 8 (ebook ISBN 978-0-316-33967-4); the chapter's own pages come first in the sentence and are the edition-independent figure. Shinchosha's Japanese vol 8 was not seen; batch 20's 'ch 47 starts p 52' does not match Yen's vol 8 (ch 47 at 053; folio 52 is ch 46's last page), so whether the two editions paginate vol 8 alike is open.",
     "btooom ep 11 (not forced by this ask): stored '44-46', END 46, but en-WP's last two ep 11 beats are on ch 47 p.30 (vol 8 p.82, Ryota's realization) and ch 48 p.20 (p.118, the ladder and the approaching Homing BIM) in the scan, so ep 11's sentence leaves out the pages of 47 and 48 it ends on; the stored rearranged note on ep 12 says the same ('ep 11 had already animated ch 47 pp ~52-81 and ch 48 pp 99-117').",
-    "btooom ch 48's opening pages hold a childhood flashback (vol 8 p.100, young Ryota waking); which episode, if any, shows it is not established by any source read.",
-    "btooom ep 12, from Sean's viewing (2026-12-17): the episode shows the Homing BIM's approach on the ladder (ch 48 p.20) again before the lock-on, so its share of ch 48 begins at p.20, not p.21: a change to the applied sentence, put to Sean. It also shows, about seven minutes in, a flashback of Ryota's own past ('They're satisfied with pretending to care about me'); ch 48's opening pages hold a Ryota flashback (vol 8 p.100), so the applied 'from p.21' may leave out pages the episode shows out of order: pages an agent can read (ch 48 pp.1-19), a question for the next wave."
+    "btooom ep 12, ch 48 pp.2-19 paged through (2026-12-17): Ryota's small-boy flashback is pp.2-7 and his adolescent one pp.12-15 (vol 8 pp.100-105, 110-113), but neither shows him striking anyone and neither carries the sense of 'they're satisfied with pretending to care about me', the flashback Sean saw in ep 12; the sentence keeps 'from p.20' (his ruling) and does not claim pp.2-15. To close it: Sean's eye on the flashback's shots (the run sheet names the beats) or an agent's read of ch 48 pp.22-48. No ep 11 source places pp.2-7 or 12-15 either: they are placed by no summary read, and none says cut.",
+    "btooom ep 12, ch 47 wording: the applied sentence's '47 (p.31-46: Taira's delusion at the tower, relocated)' reads through spanReadings as 47:never (the coverage walk's SCRAP words include 'relocat'), the same defect as ch 49's 'not in' corrected on 2026-12-17; this revision moves 'relocated' to the row's note (47:part/share). The task said ch 47's stretch stays unless a page contradicts it: this is a wording change, not a page change, put to you."
   ]
 }

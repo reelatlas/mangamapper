@@ -228,6 +228,15 @@ an archived copy. Everything else in their fetch rule stands.
     agent: their image hosts answer the robots check with "access denied", which Sean ruled a refusal, so their pages
     are his to open. So are MANGA Plus, Viz, K MANGA, ComicWalker and every site that asked a sign-in or a challenge.
     A site not in the survey is surveyed the same way (its robots file first and alone) before a page of it is read.
+  - *A second reader site, since 2026-12-17 (`SCAN-SURVEY-2.md`).* **mangakatana.com** (images on i1.mangakatana.com) is
+    readable by the same test: its robots file bars only `ia_archiver`, its image host's is empty. It numbers chapters
+    by volume (`v{vol}c{ch}`), so a chapter is matched by its title before it is read. It was found for project-arms,
+    which Weeb Central does not carry. One agent at a time, 8 seconds between requests, no shared tool yet: a second
+    list read there gets `wcget.py` taught the host. fanfox, mangahere, mangatown and mangapill carry series but their
+    pages are not agent-readable (listing only); kissmanga.in and mangasee123 are barred.
+  - *An agent-readable reader is looked for before a page goes on my run sheet.* A row on the sheet says up front
+    whether an account alone opens the page or a paid plan is needed (Sean made four accounts on 2026-12-17 that
+    opened nothing by themselves).
   - *A cap, so a read stays a read.* No more than 40 page images a list, fetched one at a time, each read and then
     removed from the scratch folder before the next list. If a list needs more, the agent stops and says which
     pages would settle it. `wcget.py` counts it. A sweep that serves several lists of one series at once (the first

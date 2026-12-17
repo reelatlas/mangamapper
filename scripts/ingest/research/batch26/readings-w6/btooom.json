@@ -3,7 +3,7 @@
   "lists": [
     {
       "episode": 12,
-      "sentence": "47 (p.31-46: Taira's delusion at the tower, relocated), 48 (from p.21: the lock-on and the Homing BIM attack), 49 (to p.43: Taira's death and Ryota's grief), 50 (complete, to its last page)",
+      "sentence": "47 (p.31-46: Taira's delusion at the tower), 48 (from p.20: the Homing BIM's approach and attack), 49 (to p.43: Taira's death and Ryota's grief), 50 (complete, to its last page)",
       "outcome": "rows",
       "rows": [
         {
@@ -15,20 +15,20 @@
           "first_episode": null,
           "work": null,
           "volume": null,
-          "note": "from the cut to the tower (vol 8 p.83, Yen Press English digital), before the first voice on p.32 (p.84), to the chapter's last page (p.98); Taira's delusion at the tower; relocated | sentence form before curation: from p.31 of the chapter = Yen Press English digital vol 8 p.83, the cut to the tower, before the first voice on p.32 = vol 8 p.84, to its last page, p.46 = vol 8 p.98",
-          "read_from": "47 (p.31-46: Taira's delusion at the tower, relocated)"
+          "note": "from the cut to the tower (vol 8 p.83, Yen Press English digital), before the first voice on p.32 (p.84), to the chapter's last page (p.98); Taira's delusion at the tower; relocated: the episode plays it at its head, before ch 48 p.20 (en-WP, the fan wiki's Bonds page) | sentence form before curation: from p.31 of the chapter = Yen Press English digital vol 8 p.83, the cut to the tower, before the first voice on p.32 = vol 8 p.84, to its last page, p.46 = vol 8 p.98 | 2026-12-17, the fourth read: the word 'relocated' left the sentence for this note, since the coverage walk reads it as the chapter not adapted (lib/coverage.ts SCRAP; spanReadings printed 47:never with it, 47:part/share without)",
+          "read_from": "47 (p.31-46: Taira's delusion at the tower)"
         },
         {
           "chapter": 48,
           "extent": "partially_adapted",
-          "pages_from": 21,
+          "pages_from": 20,
           "pages_to": null,
           "reshown": false,
           "first_episode": null,
           "work": null,
           "volume": null,
-          "note": "from the lock-on (vol 8 p.119, Yen Press English digital); p.20 (p.118, the approach) is ep 11's last beat, and whether ep 12 shows it again is not known | sentence form before curation: from p.21 of the chapter = Yen Press English digital vol 8 p.119",
-          "read_from": "48 (from p.21: the lock-on and the Homing BIM attack)"
+          "note": "from the Homing BIM's approach on the ladder (p.20 = vol 8 p.118, Yen Press English digital) and the lock-on (p.21 = p.119) through the attack; p.20 is shown at the end of episode 11 (en-WP's ep 11) and again here, before 'It's locked on me' (Sean's viewing, 2026-12-17; his ruling 'from p.20'); p.19 (p.117: Ryota on the ladder, Himiko below, the whirring sound) is the same approach beat and whether ep 12 shows it again is not known | pp.2-7 (pp.100-105) and 12-15 (pp.110-113) are Ryota's own small-boy and adolescent flashbacks; ep 12 shows a flashback of his past before Taira's death (Sean's viewing; the fan wiki's Bonds page), but its striking scene and its line ('they're satisfied with pretending to care about me') are on none of pp.2-19, so which pages it adapts is not established and the sentence does not claim pp.2-15; pp.22-48 not read | sentence form applied 2026-12-17: 48 (from p.21: the lock-on and the Homing BIM attack)",
+          "read_from": "48 (from p.20: the Homing BIM's approach and attack)"
         },
         {
           "chapter": 49,
@@ -57,7 +57,7 @@
       ],
       "left_out": [],
       "question": null,
-      "remark": "Mine: the page figures are the chapter's own pages (edition-independent, first) and Yen Press's English digital vol 8 folios. In ch 47 and 48 the scan's image k is the chapter's page k; in ch 49 it is not (two spreads), so 49's pages are the printed folio minus 146. Ch 49's extent: the episode's share is pp.1-43, far over five pages, and its last three pages are nowhere, so partially_adapted by the size ruling; that they are not in the episode rests on the fan wiki's one line and our own stored abridged note, which quotes the same line but files it under ch 47. 50 stays as stored, not a reading. Ch 47's wording ('from p.31 (vol 8 p.83), the cut to the tower, before the first voice on p.32 (p.84)') is written with '=' for the volume page, since the sentence is already inside a parenthesis. | Sentence shortened at curation (session, 2026-12-17): the stored sentence carries the chapter's own pages and the scene; the edition's volume pages and the audit words moved to the rows' notes. | 2026-12-17, after the apply: chapter 49's clause on the flashback left the sentence for the row's note (apply-w6-wording.ts)."
+      "remark": "Mine: the page figures are the chapter's own pages (edition-independent, first) and Yen Press's English digital vol 8 folios. In ch 47 and 48 the scan's image k is the chapter's page k; in ch 49 it is not (two spreads), so 49's pages are the printed folio minus 146. Ch 49's extent: the episode's share is pp.1-43, far over five pages, and its last three pages are nowhere, so partially_adapted by the size ruling; that they are not in the episode rests on the fan wiki's one line and our own stored abridged note, which quotes the same line but files it under ch 47. 50 stays as stored, not a reading. Ch 47's wording ('from p.31 (vol 8 p.83), the cut to the tower, before the first voice on p.32 (p.84)') is written with '=' for the volume page, since the sentence is already inside a parenthesis. | Sentence shortened at curation (session, 2026-12-17): the stored sentence carries the chapter's own pages and the scene; the edition's volume pages and the audit words moved to the rows' notes. | 2026-12-17, after the apply: chapter 49's clause on the flashback left the sentence for the row's note (apply-w6-wording.ts). | 2026-12-17, the fourth read (ch 48 pp.2-19 paged through): ch 48 from p.20 on Sean's ruling after his viewing; ch 47's 'relocated' moved to the row's note because spanReadings read 47 as never with it; ch 49 and 50 unchanged. Mine: the episode's flashback may adapt ch 48's own reflection later in the chapter (pp.22-48, unread), which 'from p.20' already covers, or recombine pp.2-15 with anime-made shots; neither is shown."
     }
   ]
 }
