@@ -6,7 +6,8 @@
 //   3. one-hop-check               (the success test, mechanical layer)
 //   4. rosters: every scripts/ingest/*.ts is on a roster, lib-support, or in history/; nothing in history/ is rostered
 //   5. rulings index: every file under lib/rulings/ (except index/types) is imported by index.ts
-//   6. generated docs are not stale: gen-docs + gen-rulings reproduce docs/rules.md and docs/rulings.md byte-for-byte
+//   6. generated docs are not stale: gen-docs, gen-rulings, gen-labels and gen-read-from reproduce docs/rules.md,
+//      docs/rulings.md, docs/labels.md and docs/read-from.md byte-for-byte
 //   7. edge bundles carry the CURRENT lib hash (T2.6 — a lib change without a rebuild is drift)
 //   8. component writers: series_components is written only by chain.ts / resolve.ts, both via planComponents (I39 / P2)
 //   npx tsx scripts/restructure/system-census.ts
@@ -55,7 +56,7 @@ run('one-hop-check', ['scripts/restructure/one-hop-check.ts']);
 }
 
 // 6. generated docs not stale
-for (const [label, script, out] of [['rules.md', 'scripts/restructure/gen-docs.ts', 'docs/rules.md'], ['rulings.md', 'scripts/restructure/gen-rulings.ts', 'docs/rulings.md'], ['labels.md', 'scripts/restructure/gen-labels.ts', 'docs/labels.md']] as const) {
+for (const [label, script, out] of [['rules.md', 'scripts/restructure/gen-docs.ts', 'docs/rules.md'], ['rulings.md', 'scripts/restructure/gen-rulings.ts', 'docs/rulings.md'], ['labels.md', 'scripts/restructure/gen-labels.ts', 'docs/labels.md'], ['read-from.md', 'scripts/restructure/gen-read-from.ts', 'docs/read-from.md']] as const) {
   const before = readFileSync(join(ROOT, out), 'utf8');
   const r = spawnSync('npx', ['tsx', script], { cwd: ROOT, encoding: 'utf8' });
   const after = readFileSync(join(ROOT, out), 'utf8');

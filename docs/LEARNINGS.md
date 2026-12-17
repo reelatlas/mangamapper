@@ -655,3 +655,12 @@ Tidied: 2026-12-16 at c478d348, since the last (fixed 36, for Sean 4, logged 2; 
 - What I do now: a new word for a checked column is `in_use` with its stored entry; `agreed` is for a value no column may hold yet (Confidence, Differs from its source).
 
 **Promoted:** `scripts/ingest/lib/labels/types.ts` ▸ `LabelValue.status` (the comment says what `labels.test.ts` holds).
+
+### 2026-12-17: Building the register of where research reads found a robots bar no prose home held, and a lib file no bundle imports still moves the bundles' hash
+
+- Batch 26's verdicts (2026-12-16) record animefillerguide.com's robots file naming `ClaudeBot`, `anthropic-ai` and `Claude-Web` with `Disallow: /`, ten times, in `could_not_reach`; none of the fifteen prose homes of a host's standing says so, and the roster still names it the anchors' source, read on the pipeline's schedule. A standing written only in a verdict is found again only by a session that reads every verdict. The register's record holds it now, and whether that file binds the scheduled refresh (no Anthropic agent) is put to me, not settled.
+- Every `.ts` file under `scripts/ingest/lib/` is in `libHash` (only `ledger/`, `fixtures/` and test files are left out), so the register's records move every bundle's hash and `system:census` asks for the `P3` rebuild, though no bundle imports `lib/read-from/`.
+- A generated doc is held current by `system:census` step 6, which is not in the gate; `docs/read-from.md` is also held by `ledger:check`, which is.
+- What I do now: a host's standing met in a verdict goes into its record in `scripts/ingest/lib/read-from/`, not only into the verdict; a record's change is followed by `npm run ledger:docs` and, at merge, the bundles' rebuild.
+
+**Promoted:** `docs/architecture.md` ▸ "The Read-from register" (the register is a standing's home; held by `ledger-check`; its files are in the lib hash); the AFG record's notes in `scripts/ingest/lib/read-from/sites-pipeline.ts` (rendered in `docs/read-from.md`); kit: nothing, a fact of this repo's homes.

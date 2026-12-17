@@ -78,6 +78,20 @@ see docs/rules.md.
   `docs/labels.md` by `gen-labels.ts`. The census's `label_outside_list`
   class reads it, and `lib/episode-chapters.ts`'s test holds its lists to it;
   the app does not read it yet (stage 2 switches the readers).
+- **The Read-from register** (`scripts/ingest/lib/read-from/`, RM96, my call 78
+  of 2026-12-17): one typed record a site or kind of source the research and
+  the pipeline read from (its kind, what it tells, its standing and the day
+  that was read, how it is read, its confidence cap, its join key, and a
+  closed door's day to look again), checked by `checkSites` inside
+  `ledger-check`, rendered to `docs/read-from.md` and to `tool-hosts.json`
+  (the hosts `batch26/wcget.py` may reach) by `gen-read-from.ts`.
+  `siteOf` resolves a cited URL to its record, an archive's copy to the
+  page's own site. The kind words declare five beyond
+  `EPISODE_CHAPTER_SOURCE_KINDS` in one shim until that list holds them.
+  It is the home of a site's standing: one met in a verdict goes into its
+  record. `system:census` step 6 holds the doc current too, as it does the
+  other generated docs; its files are in the lib hash, so a record's change
+  asks for the bundles' rebuild (`P3`) though no bundle imports it.
 - **The standing gate on side-source rows (T26, 2026-09-05).** A licence is
   not adoption: a canon / mixed row whose only source tie is an unadopted
   `side_source` is FILLER by default. One predicate

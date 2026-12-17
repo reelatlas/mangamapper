@@ -1,0 +1,12 @@
+{
+  "generated": "by scripts/restructure/gen-read-from.ts from scripts/ingest/lib/read-from (RM96): the hosts whose record says they are read through the shared tool only. Do not edit by hand.",
+  "hosts": [
+    "hot.planeptune.us",
+    "official.lowee.us",
+    "s1.bzcdn.net",
+    "s2.bzcdn.net",
+    "scans.lastation.us",
+    "weebcentral.com",
+    "www.twbzmg.com"
+  ]
+}

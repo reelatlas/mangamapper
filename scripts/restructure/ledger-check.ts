@@ -12,6 +12,8 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { ALL_RULES, FAMILIES, isRuleId, rule } from '../ingest/lib/ledger';
 import type { Rule } from '../ingest/lib/ledger';
+import { SITES, checkSites } from '../ingest/lib/read-from';
+import { READ_FROM_DOC, TOOL_HOSTS_JSON, renderReadFromDoc, renderToolHosts } from './read-from-doc';
 
 const ROOT = process.cwd();
 const errors: string[] = [];
@@ -135,9 +137,20 @@ function checkRetiredPhrases() {
   }
 }
 
+// RM96 — the Read-from register: its records pass their own check (ids, hosts, closed lists, homes on disk), and
+// its two generated files (docs/read-from.md, tool-hosts.json) are what the records render today.
+function checkReadFrom() {
+  for (const e of checkSites(SITES, { exists: (p) => existsSync(join(ROOT, p)) })) errors.push(`read-from: ${e}`);
+  for (const [file, text] of [[READ_FROM_DOC, renderReadFromDoc()], [TOOL_HOSTS_JSON, renderToolHosts()]] as const) {
+    const full = join(ROOT, file);
+    if (!existsSync(full) || readFileSync(full, 'utf8') !== text) errors.push(`read-from: ${file} is behind the records — run npm run ledger:docs`);
+  }
+}
+
 function main() {
   const { ids } = checkRules();
   checkRetiredPhrases();
+  checkReadFrom();
   if (process.argv.includes('--citations')) checkCitations(ids);
   const perFamily: Record<string, { n: number; noAudit: number; planned: number; superseded: number }> = {};
   for (const r of ALL_RULES) {
@@ -151,6 +164,7 @@ function main() {
     console.log(`  ${k}  ${name.padEnd(36)} ${String(f.n).padStart(3)} rules · ${f.noAudit} live data rules without audit class · ${f.planned} planned · ${f.superseded} superseded`);
   }
   console.log(`  total ${ALL_RULES.length} rules`);
+  console.log(`  read-from: ${SITES.length} records (docs/read-from.md)`);
   for (const w of warns) console.log(`  warn: ${w}`);
   for (const e of errors) console.log(`  ERROR: ${e}`);
   console.log(errors.length ? `[ledger-check] ${errors.length} error(s)` : '[ledger-check] OK');

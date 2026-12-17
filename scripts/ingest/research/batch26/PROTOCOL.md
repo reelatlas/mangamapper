@@ -144,6 +144,8 @@ Three verifiers on a second model read wave 1's seven verdicts and sent 29 point
 
 ## Where you may read when a page refuses (Sean, 2026-12-16; `docs/FINDINGS.md` call 40)
 
+**The home of a site's standing since 2026-12-17 is `docs/read-from.md`** (RM96): one record a site, with what it serves, whether an agent may read it and how, the day that was read, its cap, and a closed door's day to look again.
+
 **In force again on Sean's yes by name, 2026-12-16 16:00 UTC (call 40); the kit's check carries it since his merge at about 17:50 UTC (kit `b6655d0`).** The third
 bullet below (the Internet Archive's copy of a page whose live host refused) was suspended at 12:20 UTC the same day,
 when the kit's check on a brief refused the route against his standing rule S57. He ruled it open: S57 now has that one
