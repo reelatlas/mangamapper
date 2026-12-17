@@ -1,4 +1,4 @@
-# RM96 piece 3: the back-fill's dry run, read 2026-12-17 after the fourth blind read's fixes, on main 7c1759d4 (npx tsx --env-file=.env.ingest scripts/ingest/backfill-read-from.ts --dry-run); the whole output (under 400 lines). Nothing was written.
+# RM96: the back-fill's dry run, read 2026-12-17 after the register's records for the 152 hosts the plan and the census cited with none, and the two blind reads' fixes to them (on main 7bdba6a3) (npx tsx --env-file=.env.ingest scripts/ingest/backfill-read-from.ts --dry-run); the whole output (under 400 lines). Nothing was written. Before these records: plan c257053b37e3, 1116 rows on 142 hosts with no record; after the first pass of them: plan 2a538c380166.
 
 [backfill-read-from] 23664 rows of episode_chapters read; 4283 positions hold researched rows (a research writer's), 0 of them hold read-from rows already; 4283 candidates — DRY RUN, nothing written
   read-from rows stored today: 0
@@ -11,19 +11,18 @@ Positions, by where their sources were found
   (b) positions whose sentence two or more verdict files state (the latest batch's taken): 23
 
 Rows to write: 12925 on 3753 positions (new 3753, the same 0, replacements 0; refused 0)
-  by kind: a_fan_wiki 6555 · wikipedia 3377 · another_site 1825 · anime_filler_guide 428 · scan_reader 362 · licensor 192 · episode_writeup 123 · anime_filler_list 31 · mangaupdates 27 · my_viewing 3 · subtitle_track 2
-  by tells: not said (null) 5004 · chapters 3824 · episode 3662 · mapping 435
-    mapping, by the rule that said it: (iii) the record's one word 435
-    chapters, by the rule that said it: (ii) the address 3419 · (iii) the record's one word 266 · (i) the lineage's kind 121 · (iv) the entry's shows 18
-    episode, by the rule that said it: (ii) the address 3353 · (iii) the record's one word 280 · (iv) the entry's shows 24 · (i) the lineage's kind 5
-    rule (iii), the record's one word, by record: programming-cafe (mapping) 260 · mangadex (chapters) 181 · myanimelist (mapping) 117 · toei-animation (episode) 87 · official-readers-unjudged (chapters) 52 · coco13 (mapping) 49 · bandai-channel (episode) 47 · anime-filler-list (episode) 31 · lost-in-anime (episode) 22 · kodansha (chapters) 21 · tv-tokyo (episode) 21 · jp-recaps-cited-earlier (episode) 20 · cbr (episode) 11 · astronerdboy (mapping) 9 · osama-ranking (episode) 9 · in-asian-spaces (episode) 8 · jp-recaps-read (episode) 5 · thetvdb (episode) 5 · gigaviewer (chapters) 4 · myanimelist (episode) 4 · nhk (episode) 3 · syoboi-calendar (episode) 3 · wrong-every-time (episode) 3 · official-readers-by-hand (chapters) 2 · shueisha-book-pages (chapters) 2 · shueisha-site (chapters) 2 · mangakatana (chapters) 1 · official-listing-only (chapters) 1 · tmdb (episode) 1
+  by kind: a_fan_wiki 6627 · wikipedia 3377 · another_site 1263 · licensor 437 · anime_filler_guide 428 · episode_writeup 366 · scan_reader 364 · anime_filler_list 31 · mangaupdates 27 · my_viewing 3 · subtitle_track 2
+  by tells: not said (null) 4282 · chapters 4110 · episode 3928 · mapping 605
+    mapping, by the rule that said it: (iii) the record's one word 605
+    chapters, by the rule that said it: (ii) the address 3419 · (iii) the record's one word 554 · (i) the lineage's kind 121 · (iv) the entry's shows 16
+    episode, by the rule that said it: (ii) the address 3353 · (iii) the record's one word 550 · (iv) the entry's shows 20 · (i) the lineage's kind 5
+    rule (iii), the record's one word, by record: programming-cafe (mapping) 260 · mangadex (chapters) 181 · myanimelist (mapping) 117 · toei-animation (episode) 87 · mangakansou (chapters) 77 · ytv (episode) 53 · official-readers-unjudged (chapters) 52 · kinokuniya (chapters) 50 · coco13 (mapping) 49 · bandai-channel (episode) 47 · where-does-the-anime-leave-off (mapping) 39 · anime-story-guide (mapping) 38 · anime-filler-list (episode) 31 · jajanken (chapters) 31 · dark-horse (chapters) 30 · kingdom-anime (episode) 29 · seven-sins-four-knights-anime (episode) 23 · anime-rants (episode) 22 · lost-in-anime (episode) 22 · kodansha (chapters) 21 · tv-tokyo (episode) 21 · jp-recaps-cited-earlier (episode) 20 · ghost-in-the-shell-2026-anime (episode) 16 · diaace (episode) 15 · kodansha-comics (chapters) 15 · caprico-log (chapters) 14 · saint-seiya-pedia (chapters) 13 · the-state-of-happiness (episode) 13 · completed-manga-review (chapters) 12 · listfist (mapping) 12 · yanaginaya (episode) 12 · cbr (episode) 11 · dai-morisan3rd (chapters) 11 · thetv (episode) 11 · everything-begins-with-your-heart (mapping) 10 · tym-animemanganovel (mapping) 10 · astronerdboy (mapping) 9 · kodansha-usa (chapters) 9 · osama-ranking (episode) 9 · in-asian-spaces (episode) 8 · mangashed (mapping) 8 · rory-muses (episode) 7 · shogakukan (chapters) 7 · subculview (mapping) 7 · vongola101 (mapping) 7 · booklive (chapters) 6 · neverland-anime (episode) 6 · tbate-anime (episode) 6 · anime-stackexchange (mapping) 5 · jp-recaps-read (episode) 5 · thetvdb (episode) 5 · blackjack-rants (episode) 4 · gigaviewer (chapters) 4 · hiptoro (mapping) 4 · hokutosite (mapping) 4 · inquisitr (mapping) 4 · kamuy-anime (episode) 4 · myanimelist (episode) 4 · tvmaze-api (episode) 4 · epicstream (mapping) 3 · itsahanzo (episode) 3 · nhk (episode) 3 · syoboi-calendar (episode) 3 · wrong-every-time (episode) 3 · anime-explained (mapping) 2 · big-comics (chapters) 2 · black-lagoon-anime (episode) 2 · dualshockers (mapping) 2 · familiar-diversions (chapters) 2 · film-fugitives (episode) 2 · fuji-tv (episode) 2 · goodreads (chapters) 2 · nbcuni-drifters (episode) 2 · official-readers-by-hand (chapters) 2 · orange-anime (episode) 2 · orient-anime (episode) 2 · project-magi (episode) 2 · sacred-beasts-anime (episode) 2 · shueisha-book-pages (chapters) 2 · shueisha-site (chapters) 2 · akita-shoten (chapters) 1 · angry-anime-bitches (episode) 1 · ani-vista (mapping) 1 · bam-smack-pow (episode) 1 · bn-pictures (episode) 1 · bontoku (chapters) 1 · burning-lizard-studios (episode) 1 · chikorita157 (episode) 1 · coolbee1 (mapping) 1 · d-anime-store (episode) 1 · darwins-game-anime (episode) 1 · den-of-geek (episode) 1 · dexerto (mapping) 1 · dokusyo-jump (episode) 1 · erased-anime (episode) 1 · finn-clark (mapping) 1 · furinkan (episode) 1 · girls-last-tour-miraheze (mapping) 1 · hanas-blog (episode) 1 · honcierge (chapters) 1 · kadokawa (chapters) 1 · kunyanblog (mapping) 1 · made-in-abyss-anime (episode) 1 · manga-bang (mapping) 1 · mangakatana (chapters) 1 · masamune-kun-anime (episode) 1 · mf-ghost-anime (episode) 1 · msn (episode) 1 · nippon-tv (episode) 1 · official-listing-only (chapters) 1 · originalworks (mapping) 1 · penginkotsu (mapping) 1 · pinkvilla (mapping) 1 · pluto-anime (episode) 1 · putirafa (mapping) 1 · rabiralife (mapping) 1 · rakeruma (mapping) 1 · shadow-scans (mapping) 1 · shaman-king-anime (episode) 1 · shogakukan-e-comics (chapters) 1 · shogakukan-trial-reader (chapters) 1 · soap-central (mapping) 1 · souten-regenesis (episode) 1 · the-cinemaholic (episode) 1 · the-review-monster (episode) 1 · tmdb (episode) 1 · tsugumomo-anime (episode) 1 · tv-guide-com (episode) 1 · tvguide-or-jp (episode) 1 · uq-holder-anime (episode) 1 · web-comic-gamma (chapters) 1
     address words planned as two things on one wiki, one of them by the word alone: none
     the novel screen: 25 series whose verdicts name a novel; their wikis' Chapter pages planned: beelzebub on beelzebub.fandom.com (chapters 4); black-clover on blackclover.fandom.com (chapters 4); d-gray-man on dgrayman.fandom.com (chapters 178); one-piece on onepiece.fandom.com (chapters 17); solo-leveling on sololeveling.fandom.com (not said 1); the-beginning-after-the-end on tbate.fandom.com (not said 2); the-seven-deadly-sins on nanatsu-no-taizai.fandom.com (chapters 22)
   archived: 208; with a read day: 219; with no URL (words only): 21
   by site (top 40; "(no record)" is a host the register does not name):
     fandom 6096
     wikipedia 3377
-    (no record) 1116
     anime-filler-guide 428
     programming-cafe 260
     kingdom-fandom 237
@@ -33,183 +32,42 @@ Rows to write: 12925 on 3753 positions (new 3753, the same 0, replacements 0; re
     myanimelist 121
     weeb-central 92
     toei-animation 87
+    mangakansou 77
+    hokutosite 72
     flyingomelette 64
+    sportskeeda 63
+    ytv 53
     official-readers-unjudged 52
+    kinokuniya 50
     coco13 49
     bandai-channel 48
+    where-does-the-anime-leave-off 39
+    anime-story-guide 38
     opwiki 36
     anime-news-network 32
     anime-filler-list 31
+    jajanken 31
+    dark-horse 30
+    kvasir369 30
     worldtriggerwiki 30
+    kingdom-anime 29
     mangaupdates 27
+    saint-seiya-pedia 27
+    anib-productions 26
+    kuroshitsuji-wiki-gg 25
+    xebec 25
+    seven-sins-four-knights-anime 23
+    under-taker 23
+    anime-rants 22
     lost-in-anime 22
-    kodansha 21
-    tv-tokyo 21
-    jp-recaps-cited-earlier 20
-    cbr 18
-    moegirl 15
-    twbzmg 14
-    mangakatana 11
-    astronerdboy 9
-    osama-ranking 9
-    in-asian-spaces 8
-    reddit 8
-    allyouranime 6
-    jp-recaps-read 5
-    thetvdb 5
-    tv-tropes 5
-    gigaviewer 4
-    nhk 3
-    syoboi-calendar 3
+    anitubu 21
 
 Entries folded (a page cited again in the same list as the same kind): 310
 Entries unplaced: 1
   a robots file: what a site allows, not a source: 1
     scripts/ingest/research/batch26/out/vampire-knight.json list 25, entry 22: {"url":"https://web.archive.org/web/20231115192200/https://vampireknight.fandom.com/robots.txt","quote":"User-agent: GPTBot\nDisallow: /\n\nUser-agent: *\nAllow
 
-Hosts the back-fill meets that no record of the register names: 142 hosts, 1116 rows
-  mangakansou.xyz 77
-  www.sportskeeda.com 58
-  hokutosite.sakura.ne.jp 54
-  www.ytv.co.jp 53
-  www.kinokuniya.co.jp 50
-  wheredoestheanimeleaveoff.com 39
-  www.animestoryguide.com 38
-  www.jajanken.net 31
-  kvasir369.wordpress.com 30
-  www.darkhorse.com 30
-  kingdom-anime.com 29
-  www.saintseiyapedia.com 27
-  anibproductions.wordpress.com 26
-  kuroshitsuji.wiki.gg 25
-  www.xebec-inc.co.jp 25
-  7sins-4knights.net 23
-  www.under-taker.com 23
-  animerants.net 22
-  anitubu.com 21
-  hokutosite.com 18
-  diaace.com 15
-  kc.kodansha.co.jp 15
-  caprico-log.com 14
-  note.com 13
-  thestateofhappiness.wordpress.com 13
-  completed-manga-review.blog 12
-  conanwiki.org 12
-  listfist.com 12
-  yanaginaya.com 12
-  dai.morisan3rd.site 11
-  thetv.jp 11
-  everythingbeginswithyourheart.blogspot.com 10
-  tym-animemanganovel.com 10
-  kodansha.us 9
-  www.theghostintheshell-anime.jp 9
-  mangashed.com 8
-  animenian.com 7
-  rorymuses.wordpress.com 7
-  subculview.com 7
-  theghostintheshell.jp 7
-  vongola101.wordpress.com 7
-  www.animatetimes.com 7
-  www.shogakukan.co.jp 7
-  booklive.jp 6
-  neverland-anime.com 6
-  saikyo2dome-tbate.com 6
-  somanystars.net 6
-  trigunwiki.com 6
-  anime.stackexchange.com 5
-  furinkan.com 5
-  screenrant.com 5
-  sportskeeda.com 5
-  api.tvmaze.com 4
-  blackjackrants.blogspot.com 4
-  kamuy-anime.com 4
-  www.hiptoro.com 4
-  www.inquisitr.com 4
-  yenpress.com 4
-  doublesama.com 3
-  epicstream.com 3
-  fandomwire.com 3
-  itsahanzo.wordpress.com 3
-  animeanime.jp 2
-  bigcomics.jp 2
-  comicbook.com 2
-  familiardiversions.blogspot.com 2
-  fugitives.com 2
-  katsu-kami.com 2
-  mantan-web.jp 2
-  orange-anime.com 2
-  orient-anime.jp 2
-  www.animeexplained.com 2
-  www.blacklagoon.jp 2
-  www.dualshockers.com 2
-  www.fujitv.co.jp 2
-  www.goodreads.com 2
-  www.nbcuni.co.jp 2
-  www.project-magi.com 2
-  ani-vista.com 1
-  animestore.docomo.ne.jp 1
-  app.thestorygraph.com 1
-  bamsmackpow.com 1
-  bokumachi-anime.com 1
-  bontoku.com 1
-  burninglizardstudios.com 1
-  chikorita157.com 1
-  community.wanikani.com 1
-  coolbee1.com 1
-  csbs.shogakukan.co.jp 1
-  darwins-game.com 1
-  finnclark.thiswaydown.org 1
-  girlslasttour.miraheze.org 1
-  hanasblog.beverlyclaire.com 1
-  honcierge.jp 1
-  kunyanblog.com 1
-  manga-bang.com 1
-  masamune-tv.com 1
-  mfg-anime.com 1
-  miabyss.com 1
-  mycomics.jp 1
-  mystiqora.com 1
-  newstisiki.com 1
-  osama-ranking-treasurechest.com 1
-  penginkotsu.com 1
-  plaza.rakuten.co.jp 1
-  pluto-anime.com 1
-  putirafa.com 1
-  rabiralife.com 1
-  rakeruma.com 1
-  realsound.jp 1
-  shadowscans.tumblr.com 1
-  shamanking-project.com 1
-  shogakukan.tameshiyo.me 1
-  shy-anime.com 1
-  souten-regenesis.com 1
-  theanimangaeffect.blogspot.com 1
-  thecinemaholic.com 1
-  thereviewmonster.blog 1
-  times.abema.tv 1
-  tsugumomo.com 1
-  uqholder.jp 1
-  webcomicgamma.takeshobo.co.jp 1
-  wikimoon.org 1
-  www.absoluteanime.com 1
-  www.akitashoten.co.jp 1
-  www.angryanimebitches.com 1
-  www.bn-pictures.co.jp 1
-  www.denofgeek.com 1
-  www.dexerto.com 1
-  www.kadokawa.co.jp 1
-  www.looper.com 1
-  www.msn.com 1
-  www.nagatorosan.jp 1
-  www.ntv.co.jp 1
-  www.originalworks.jp 1
-  www.pinkvilla.com 1
-  www.resetera.com 1
-  www.soapcentral.com 1
-  www.tbs.co.jp 1
-  www.tvguide.com 1
-  www.tvguide.or.jp 1
-  x.com 1
+Hosts the back-fill meets that no record of the register names: 0 hosts, 0 rows
 
 Positions left with no source: 530, by reason
   no verdict entry states a sentence for the episode (looked for: an anchor, a chapters_adapted repair, a batch-26 list or its repair): 402
@@ -366,8 +224,8 @@ The series-level option (not planned; mine to rule): every source any verdict fi
   positions it would reach: 465 of 526, in 65 series; rows it would write: 46783 (one a distinct page or line of the series' files)
   what it would claim: that each of those positions' lists rests on every page the series' research cited, its own episode's or not
 
-  plan c257053b37e3
+  plan 1bc951aba107
 
-To write them: npx tsx --env-file=.env.ingest scripts/ingest/backfill-read-from.ts --apply --expect-positions 3753 --expect-rows 12925 --expect-plan c257053b37e3
+To write them: npx tsx --env-file=.env.ingest scripts/ingest/backfill-read-from.ts --apply --expect-positions 3753 --expect-rows 12925 --expect-plan 1bc951aba107
 
-In one line: 3753 positions planned and 530 left (4 of them with rows older than their sentence); 12925 rows: tells not said 5004, chapters 3824, episode 3662, mapping 435; plan c257053b37e3
+In one line: 3753 positions planned and 530 left (4 of them with rows older than their sentence); 12925 rows: tells not said 4282, chapters 4110, episode 3928, mapping 605; plan 1bc951aba107
