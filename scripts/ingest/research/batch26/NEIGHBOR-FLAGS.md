@@ -61,3 +61,13 @@ The three kinds:
   wave 5 applied the new sentence.
 - golden-kamuy 25's note ("Confirms the existing ep24 anchor (end 139, continue 140)") was held out of the
   follow-ups as a flag for me; it rides with the research row on episode 25 above.
+
+## Added 2026-12-17, the eighth sitting (after calls 67 to 70 applied)
+
+- **project-arms 3: stored rows the sentence no longer names.** Its sentence is "7" since call 68; `episode_chapters` still holds chapters 5 and 6 `whole` for it (written at RM78 step 3). A plain list is not in the packets, so the readings path cannot replace it, and the converter's top-up writes only lists not held yet. Needs: a path that replaces a held plain list (RM78 step 4), or a ruling.
+- **project-arms 3's "7"** rests on a chapter title, unread (chapter 7's first page is an interrogation in neither episode's synopsis); chapter 7 and 8's pages on twbzmg.com would settle it.
+- **project-arms 146-151, 153's p.4-13, 180-185, 190's p.5-17, 192's p.16-18** are in no sentence; episode 46 holds no position. en-WP gives 192's last pages to episode 49.
+- **project-arms 44's "190 (p.1-4)"** is an inference from the pages following the fight; no summary names it.
+- **kingdom 16:** chapter 99's p.41-54 (the Six Great Generals exchange), 100's p.60-63 and p.75-78, 48's p.115-121 and p.126-129, 98's p.33-34 and p.36-40 are placed by no source; a subtitle track (the mirror holds one, Japanese and English) would place them.
+- **relife 15's START 129** looks wrong under either END of 14 (`verify/w6-scan-12.md`): the festival is not before report 141.
+

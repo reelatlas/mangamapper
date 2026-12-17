@@ -1,0 +1,45 @@
+[batch26 apply-w6-continues] 2 rulings (rulings-w6-continues.ts) on 1 series — DRY RUN, nothing written
+  no screen reads a stored continue today: src/data/catalog/supabaseSource.ts selects episode, volume, chapter, start_chapter;
+  src/data/catalog/assemble.ts derives a series' continue as its latest known chapter + 1; docs/labels.md: "no screen reads them yet";
+  outside scripts/ only refresh-afg's bundle (lib/anchors.ts, C7) carries the four columns over a rebuild; no view or RPC reads them
+
+[1] project-arms ep 44 · RELEASE to the walk [stored type canon]
+  stored sentence:  "186-189, 190 (p.1-4: Violet, beaten, sends them on to Alice)", START 186, END 190
+  stored continue:  191 [walk] source manual
+  stored note:      "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 191 — the anime jumps back: ep 45 opens at ch 162 | was 162 [parity]: C2/C3 parity with the anime: ep 44 ends at ch 190 but that block was pulled forward out of order — the chronological next-unseen chapter is 162 要塞 Fortress, ep 45's stored START. END+1 (191) would skip ~28 chapters the anime is about to adapt in eps 45-48. C3: when the reader reaches ch 186 on the way through eps 45-48, chs 186-190 have already been seen and can be skipped (ep 48's stored span omits them)."
+  ruled:            190 (was 191)
+  the apply writes: continue_source "manual" -> "healer" (value, kind and note as read)
+  held to:          chapters_adapted, start_chapter, chapter, continue_chapter, continue_kind, continue_note, continue_source as read
+  after the apply:  191 [walk] source healer, note "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 191 — the anime jumps back: ep 45 opens at ch 162 | was 162 [parity]: C2/C3 parity with the anime: ep 44 ends at ch 190 but that block was pulled forward out of order — the chronological next-unseen chapter is 162 要塞 Fortress, ep 45's stored START. END+1 (191) would skip ~28 chapters the anime is about to adapt in eps 45-48. C3: when the reader reaches ch 186 on the way through eps 45-48, chs 186-190 have already been seen and can be skipped (ep 48's stored span omits them)."
+  listed between:   continue_offwalk_healer (healer continue 191 [walk]; the walk says 190 [open]): until the healer's next run
+  the hash binds:   the walk's value, kind, stored, note as planned
+  the next heal:    writes 190 [open] source healer, note "Skips ch 162-185: 162-178 not adapted until ep 45, 47, 48; 179 partly adapted in ep 48; 180-185 not adapted in later ep · Ch 190 partially adapted"
+  listed after it:  by no continue class
+  the walk today:   190 [open], note "Skips ch 162-185: 162-178 not adapted until ep 45, 47, 48; 179 partly adapted in ep 48; 180-185 not adapted in later ep · Ch 190 partially adapted"
+  not (b):          kept curated it would store 190 [open] source manual, a curated value that restates the walk (C5: the apply writes a curated continue only for page-level facts the walk cannot see)
+  why: put to me 2026-12-17 (call 74): the sentence now holds "186-189, 190 (p.1-4: …)" and ep 48 holds 190's last page: chapter 190 is still open after ep 44, so the book opens at 190 (C1), not 191
+  plan: RELEASE
+
+[2] project-arms ep 47 · RELEASE to the walk [stored type canon]
+  stored sentence:  "167-176, 177 (p.1-10: Ryo's win over Huey, Johan's stand, Tillinghast shooting Dewey's screen, the self-destruct)", START 167, END 177
+  stored continue:  178 [walk] source manual
+  stored note:      "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 178 | was 190 [parity]: C5 (Sean 2026-09-04, back-jump exit): chs 186-190 already adapted by earlier episodes (ep 44) — not a skip; chs 178-185 are adapted later (ep 48) — parity: skip on arrival."
+  ruled:            177 (was 178)
+  the apply writes: continue_source "manual" -> "healer" (value, kind and note as read)
+  held to:          chapters_adapted, start_chapter, chapter, continue_chapter, continue_kind, continue_note, continue_source as read
+  after the apply:  178 [walk] source healer, note "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 178 | was 190 [parity]: C5 (Sean 2026-09-04, back-jump exit): chs 186-190 already adapted by earlier episodes (ep 44) — not a skip; chs 178-185 are adapted later (ep 48) — parity: skip on arrival."
+  listed between:   continue_offwalk_healer (healer continue 178 [walk]; the walk says 177 [open]): until the healer's next run
+  the hash binds:   the walk's value, kind, stored, note as planned
+  the next heal:    writes 177 [open] source healer, note "Ch 177 partially adapted"
+  listed after it:  by no continue class
+  the walk today:   177 [open], note "Ch 177 partially adapted"
+  not (b):          kept curated it would store 177 [open] source manual, a curated value that restates the walk (C5: the apply writes a curated continue only for page-level facts the walk cannot see)
+  why: put to me 2026-12-17 (call 74): the sentence now holds "167-176, 177 (p.1-10: …)" and ep 48 opens on 177's p.11: chapter 177 is still open after ep 47, so the book opens at 177 (C1), not 178
+  plan: RELEASE
+
+[batch26 apply-w6-continues] 2 changes: releases 2, curated continues 0; 0 already standing; 0 refused
+  plan 5e4b6fdc6373
+  continue_offwalk_curated over the catalog: 9 today, 7 after the apply, 7 after the heal
+    after the heal: hajime-no-ippo-the-fighting 127, naruto-shippuden 120, naruto-shippuden 199, naruto-shippuden 211, naruto-shippuden 213, naruto-shippuden 243, naruto-shippuden 302
+
+To write them, on my ruling only, then the heal (npm run heal): npx tsx --env-file=.env.ingest scripts/ingest/research/batch26/apply-w6-continues.ts --apply --expect-changes 2 --expect-plan 5e4b6fdc6373

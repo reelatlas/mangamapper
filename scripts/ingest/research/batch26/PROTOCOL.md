@@ -265,6 +265,16 @@ an archived copy. Everything else in their fetch rule stands.
     or a player's obfuscation worked around, a disguised client. A track is calibrated before it is leaned on: two
     lines of it against a viewing of mine (kingdom season 1 episode 16: Sai Taku's line at 14:45, the legs line at
     16:36). What a track cannot say (a scene with no words, which cut it was timed to) is said in the finding.
+  - *Stills of a named window are the last rung* (my word, 2026-12-17, later: "if there is video that, we can
+    access … it's to scan and understand it … not to repurpose any of it … if that's more complex, we don't need to
+    do it, but if that's easy and saves us time, we should also consider it"). The ladder for the episode side,
+    cheapest first: written sources; a subtitle track; my own viewing of a named window; stills. Stills are read
+    only where a fan site serves the video's address in the clear and its host's robots file allows the path: a
+    window the ask names (minutes, not an episode), at most 6 minutes and 60 stills a list, cut at low size, each
+    read and deleted with the pieces they came from, labeled "stills: <site>, <minutes>, read <date>", capped at
+    medium. This narrows the line above: what is never done is a whole episode fetched, a paid service's stream
+    touched, copy protection or a player's obfuscation worked around, a disguised client. Not tried yet: the
+    streaming survey records which sites would allow it.
   - *A new kind of source is surveyed, calibrated and labeled before it is leaned on*, whatever it is: an archive,
     a one-off database, another language, a message board, a track, a still. No kind is ruled out by habit.
   - *A cap, so a read stays a read.* No more than 40 page images a list, fetched one at a time, each read and then

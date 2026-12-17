@@ -3,20 +3,20 @@
   "lists": [
     {
       "episode": 16,
-      "sentence": "48 (part: Shin's granary work), 96 (part: the news of Ryo Fui's arrival, its last scene), 97 (part: Ryo Fui's entrance with the four pillars), 98 (p.26-32: Ryo Fui's admission, Sei's meek answer), 100 (p.65-74: Sei's outburst and his talk with Shin on the wall), 48 (closing pages: the Wei call-up, p.130-132)",
+      "sentence": "48 (p.122-125: Shin's granary work and the dinner), 96 (part: the news of Ryo Fui's arrival, its last scene), 97 (part: Ryo Fui's entrance with the four pillars), 98 (p.26-32: Ryo Fui's admission, Sei's meek answer), 98 (p.35: Sai Taku's 'I will only serve the strong'), 99 (p.55-58: Ryo Fui's numb legs, his own vassals as the six, the faction's exit down the steps), 100 (p.64-74: Sei's outburst and his talk with Shin on the wall), 48 (closing pages: the Wei call-up, p.130-132)",
       "outcome": "rows",
       "rows": [
         {
           "chapter": 48,
           "extent": "partially_adapted",
-          "pages_from": null,
-          "pages_to": null,
+          "pages_from": 122,
+          "pages_to": 125,
           "reshown": false,
           "first_episode": null,
           "work": null,
           "volume": null,
-          "note": "Shin's granary work (dancing-shigeko alone: 信が米俵を運ぶ仕事; perry-r says only 'shortly after the rebellion'); the scene lies between the prologue's end, p.120, and his homecoming, p.124, on pages not read; the prologue (pp.115-120), the dinner (p.124) and the night practice (p.128) are placed by no episode source read",
-          "read_from": "48 (part: Shin's granary work)"
+          "note": "the granary work (pp.122-123: dancing-shigeko alone, 信が米俵を運ぶ仕事) and the dinner (pp.124-125: Sean's viewing at about 3:13, 'supper is just ready now', Shin 'stuffed', Ten 'peaceful'); the prologue (pp.115-121), the after-dinner talk (p.126) and the night practice (pp.127-129) are placed by no episode source, none says cut",
+          "read_from": "48 (p.122-125: Shin's granary work and the dinner)"
         },
         {
           "chapter": 96,
@@ -27,7 +27,7 @@
           "first_episode": null,
           "work": null,
           "volume": null,
-          "note": "the news of Ryo Fui's arrival: both recaps give Ryo Fui's arrival (perry-r '王宮では…帰還した事に騒然', dancing-shigeko '呂不韋の一団が訪れる'); placed in ch 96 by the wiki's Chapter 96 page; unsized; the rest of ch 96 is named by ep 23's stored sentence ('per fandom'), not checked",
+          "note": "the news of Ryo Fui's arrival: both recaps give Ryo Fui's arrival (perry-r '王宮では…帰還した事に騒然', dancing-shigeko '呂不韋の一団が訪れる'); placed in ch 96 by the wiki's Chapter 96 page; unsized; the rest of ch 96 is named by ep 23's stored sentence ('per fandom'), not checked; Sean's viewing does not mention it",
           "read_from": "96 (part: the news of Ryo Fui's arrival, its last scene)"
         },
         {
@@ -39,7 +39,7 @@
           "first_episode": null,
           "work": null,
           "volume": null,
-          "note": "Ryo Fui's entrance with the four pillars, Shin overwhelmed (both recaps, and NHK's synopsis); unsized: the chapter's pages were not read",
+          "note": "Ryo Fui's entrance with the four pillars, Shin overwhelmed (both recaps, NHK's synopsis, and Crunchyroll's description as Sean pasted it); unsized: the chapter's pages were not read",
           "read_from": "97 (part: Ryo Fui's entrance with the four pillars)"
         },
         {
@@ -51,20 +51,44 @@
           "first_episode": null,
           "work": null,
           "volume": null,
-          "note": "the admission (p.26) to Changwen restraining Shin (p.32): dancing-shigeko alone names the declaration and Sei's meek answer (大王の命を狙っていることを堂々と宣言…大人しく対応); perry-r gives an audience left unanswered without naming the admission, which could equally be ch 97; Cai Ze's exit and Meng Wu's report (p.35 on) are placed by no episode source read",
+          "note": "the admission (p.26) to Changwen restraining Shin (p.32): dancing-shigeko alone names the declaration and Sei's meek answer (大王の命を狙っていることを堂々と宣言…大人しく対応); Crunchyroll's description has the 'scarcely veiled threat of violence'; pp.33-34 (Sai Taku's 'are we finished with the charades?' to Ryo Fui and his greeting to the king) are placed by no episode source, none says cut",
           "read_from": "98 (p.26-32: Ryo Fui's admission, Sei's meek answer)"
+        },
+        {
+          "chapter": 98,
+          "extent": "moved_scene",
+          "pages_from": 35,
+          "pages_to": 35,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "Sai Taku to Sei on the throne steps, '...will only serve the strong' (Sean's viewing at 14:45: 'he serves only those of real strength'); one page, so scene-sized; Mou Bu's report and his request to reinstate the Six Great Generals (pp.36-40) are placed by no episode source: Sean could not say whether the request is in the episode",
+          "read_from": "98 (p.35: Sai Taku's 'I will only serve the strong')"
+        },
+        {
+          "chapter": 99,
+          "extent": "moved_scene",
+          "pages_from": 55,
+          "pages_to": 58,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "Sean's viewing: at 16:36, everyone still in the hall, Ryo Fui rubbing his legs, 'thanks to you, I most rudely need to stretch my legs' (p.55: 'My feet have fallen asleep', 'all this talking has gone on too long', his apology to the king for his vassals' rudeness); then 'my underlings will quietly keep control over Quinn', matched by sense, not words, to p.57 (he would choose the six generals from his own sworn vassals); then Sai Taku and Ryo Fui talking as they go down the steps outside, no carriages (p.58: the faction descends the steps, Sai Taku led by the hand at Ryo Fui's side, 'We shall take our leave!'; the page gives Ryo Fui one line there, the episode a talk between the two whose words Sean did not report). Four pages, so scene-sized. The exchange before the legs line (pp.41-54: what the Six Great Generals were, Sai Taku questioning Mou Bu, Mou Bu asking for the title of Great General on p.53, Ryo Fui's 'That's enough from you' on p.54) is placed by no episode source: the legs line comes after it on the page, not inside it, and Sean could not say whether the title is named; p.56 (Ryo Fui's reply to the proposal) is placed by no source, none says cut",
+          "read_from": "99 (p.55-58: Ryo Fui's numb legs, his own vassals as the six, the faction's exit down the steps)"
         },
         {
           "chapter": 100,
           "extent": "partially_adapted",
-          "pages_from": 65,
+          "pages_from": 64,
           "pages_to": 74,
           "reshown": false,
           "first_episode": null,
           "work": null,
           "volume": null,
-          "note": "this stretch joins two single-blog beats, never one blog for both: the outburst in the throne hall is perry-r's alone ('ドチクショー！'… 蹴り飛ばしていた, p.65 by sequence; pp.63-64 not read), the wall talk to 'The next war' is dancing-shigeko's alone (屋上で話し合い…魏との戦いが始まる, p.74); the opening outside the palace (pp.60-62) and the close in the hall (pp.75-78) are placed by no episode source read",
-          "read_from": "100 (p.65-74: Sei's outburst and his talk with Shin on the wall)"
+          "note": "the outburst in the throne hall (perry-r alone: 'ドチクショー！'… 蹴り飛ばしていた; the scan shows it begins on p.64, where Sei rises and strikes the throne) and the talk on the wall to 'The next war' (p.74: dancing-shigeko '屋上で話し合い', and Sean's viewing, 'Shen and the king are talking on the rooftop before the conscription', cut with Ryo Fui sitting silent and alone in a horse-drawn carriage, the anime's staging of the wall's talk about him); one stretch, p.64-74. The opening outside the palace (pp.60-63: Ri Shi questioning Ryo Fui, Sai Taku on horseback explaining him to Ri Shi, the carriages, 'Let's return to the estate') is placed by no episode source: the episode's talk outside is between Sai Taku and Ryo Fui on the steps with no carriages (ch 99 p.58's setting), and Sean did not report its words; the close in the hall (pp.75-78) is placed by no episode source, none says cut",
+          "read_from": "100 (p.64-74: Sei's outburst and his talk with Shin on the wall)"
         },
         {
           "chapter": 48,
@@ -75,13 +99,13 @@
           "first_episode": null,
           "work": null,
           "volume": null,
-          "note": "the Wei call-up: perry-r makes it explicitly the last beat (やがて信の村に…兵士募集の知らせが届く); dancing-shigeko's 新たな戦 paragraph puts the notice after the roof talk (掲示板を立てて兵を集める), a thematic paragraph, not a timeline; perry-r has Ten glum where p.132 has her cheering Shin on",
+          "note": "the Wei call-up, the episode's last scene: Sean's viewing ('I'm 23 minutes. Shin is reading some notice about his battle … it's the last scene') and perry-r (やがて信の村に…兵士募集の知らせが届く, last in its synopsis); on p.130-131 it is Ten who reads the notice aloud",
           "read_from": "48 (closing pages: the Wei call-up, p.130-132)"
         }
       ],
       "left_out": [],
       "question": null,
-      "remark": "Mine. The sentence is in the episode's running order: ch 48 in two pieces around the court scenes (its granary work first, its last pages last), with 96, 97, 98 and 100 between them, the order the stored rearranged note names ('Ryo Fui-faction intro (96-100, manga-later) grafted onto ch 48 aftermath ahead of the campaign arc (49-73); mainline resumes at 49 in ep17'); 99 drops out of the sentence because no episode source places any of it. Extents by the size ruling: 96 and 97 are scene-sized or unsized pieces taken from later in the source, so moved_scene (the sentence reader reads them part; both say the viewer has not seen the chapter); 98 (7 pages) and 100 (10 pages) are partially_adapted with their pages; ch 48's two rows are partially_adapted, the second with pages, the first unsized, so neither is few_pages and the chapter is not whole (the prologue, the dinner and the practice are placed by no source; the chapter was read at both ends and spot pages, not paged through). Ch 48 closes here: its last pages are the episode's last beat, and ep 17 opens on ch 49. START 48 stands as stored; END is a fork for Sean (A8's running-order clause gives 48, its first-time out-of-order clause supports the stored 100): the repair proposes 48 and for_sean states both sides. Ten's trip to the palace for her pay, which carries Shin to the court, is in both recaps and is placed in no chapter by any source read."
+      "remark": "Mine. The sentence is in the episode's running order, which Sean's viewing now gives first-hand at six points (the dinner at about 3:13, Sai Taku's line at 14:45, the legs line at 16:36, the steps, the carriage cut against the rooftop talk, the notice last at about 23 minutes) and which matches the order applied on 2026-12-17. Changes against the applied sentence, all from pages read: ch 48's first piece is now its pages, 122-125, with the dinner joined to the granary work; ch 98 gains p.35, Sai Taku's line, as a piece of its own, because pp.33-34 between it and p.32 are placed by no source; ch 99 joins with pp.55-58, the close of the hall scene and the exit down the steps; ch 100's stretch opens on p.64, where the scan shows the outburst begins, and stays one piece to p.74. The applied verdict called p.35 'Cai Ze's exit'; the pages show he stays in the hall and speaks through ch 99, so the word is dropped. The steps: on the page (ch 99 p.58) the faction leaves down the steps with Sai Taku at Ryo Fui's side, and the talk outside comes after it in ch 100 pp.61-63 with Ri Shi asking and Sai Taku answering him by the carriages; the episode, as Sean saw it, gives the two of them a talk on the steps and no carriages, so the row places the steps in ch 99 and leaves pp.60-63 unplaced rather than guess which of their lines the talk carries. START 48 and END 48 stand under A8: the episode opens on ch 48 (the granary work and the dinner) and its last mainline chapter in running order is ch 48 (the call-up, the last scene); the pieces of 96-100 are pulled forward from much later, and ep 17 opens on 49. Ten's trip to the palace for her pay, which carries Shin to the court, is in both recaps and is placed in no chapter by any source read."
     }
   ]
 }
