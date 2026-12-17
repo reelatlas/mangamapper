@@ -874,7 +874,7 @@ An episode carrying a rearranged or graft annotation is a settled reorder: the n
 
 - ruled session 2026-08-23 (audit-ui-truth anchor_nonmonotonic comment ("settled, stop asking"); §12.42 REORDER_REGIMES)
 - layer **both**
-- enforced: [audit-ui-truth.ts#classes.anchor_nonmonotonic](../scripts/ingest/audit-ui-truth.ts) · [verify-series-display.ts#verifySeries](../scripts/ingest/verify-series-display.ts) · [history/apply-research-batch-17.ts#REORDER_REGIMES](../scripts/ingest/history/apply-research-batch-17.ts)
+- enforced: [audit-ui-truth.ts#classes.anchor_nonmonotonic](../scripts/ingest/audit-ui-truth.ts) · [verify-series-display.ts#verifySeries](../scripts/ingest/verify-series-display.ts) · [history/apply-research-batch-17.ts#REORDER_REGIMES](../scripts/ingest/history/apply-research-batch-17.ts) · [lib/anchor-research-write.ts#planResearchedChanges](../scripts/ingest/lib/anchor-research-write.ts)
 - audit: `anchor_nonmonotonic`, `anchor_start_offtrend`, `verify:regression`
 - witnesses: my-hero-academia, sket-dance, zatch-bell, ranma-1-2
 - aliases: ruled reorder exemption, rearranged/graft exemption, settled reorders

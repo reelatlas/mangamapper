@@ -832,6 +832,7 @@ export const RULES: Rule[] = [
       { path: 'scripts/ingest/audit-ui-truth.ts', symbol: 'classes.anchor_nonmonotonic' },
       { path: 'scripts/ingest/verify-series-display.ts', symbol: 'verifySeries' },
       { path: 'scripts/ingest/history/apply-research-batch-17.ts', symbol: 'REORDER_REGIMES' },
+      { path: 'scripts/ingest/lib/anchor-research-write.ts', symbol: 'planResearchedChanges' },
     ],
     layer: 'both',
     auditClass: ['anchor_nonmonotonic', 'anchor_start_offtrend', 'verify:regression'],

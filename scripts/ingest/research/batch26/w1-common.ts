@@ -3,8 +3,16 @@
 // not rule, and the dry run / apply of a plain map (applyMap: apply-w1.ts's, apply-w2.ts's). The gates and the write are
 // the lib's (lib/anchor-research-write.ts); nothing here decides a value. The database is the caller's to hand in
 // (MapDeps), so this file loads with no env.
+// A batch's map may also hold the season shapes (RM89 wave 6): `first_position` (a position for an episode that holds
+// none), `delete_position` (A6's deletion of a position A1 forbids, held to the sentence, START and END the ruling read)
+// and `annotation_new` (a fact written through upsertAnnotation before the positions, and the one statement that rules
+// a first position's back-jump). Their shapes, the plan and the dry run's lines are the lib's
+// (lib/anchor-research-write.ts#positionItemsOf, firstPositionLines, deletionLines, annotationLines, seasonLines); this
+// file prints them. A first_position entry's sentence, START and END are TYPED in the map and its `source` names the
+// file they rest on: changesOf's held-file and settled checks do not read it, so the session's read of the dry run,
+// against that source, is that check. The back-jump check is the lib's own (lib/rearrangement.ts).
 import { readFileSync, readdirSync } from 'node:fs';
-import { applyResearchedPlan, planResearchedChanges, readResearchInput, researchApplyFlags, type AnchorClient, type ResearchChange, type ResearchPlan } from '../../lib/anchor-research-write';
+import { annotationLines, applyResearchedPlan, deletionLines, firstPositionLines, isPositionEntry, planResearchedChanges, positionItemsOf, readResearchInput, researchApplyFlags, seasonLines, type AnchorClient, type PositionMapEntry, type ResearchChange, type ResearchPlan } from '../../lib/anchor-research-write';
 import { OUT, type Ruling, type RuledField } from './rulings-w1';
 
 type Repair = { episode: number; field: RuledField; old: string; new: string };
@@ -51,6 +59,9 @@ export function planLines(plan: ResearchPlan, only?: (sid: string, ep: number) =
   return out;
 }
 
+/** an entry of a batch's map: a ruled change of a stored position, or one of the lib's season shapes */
+export type MapEntry = Ruling | PositionMapEntry;
+
 /** the two modes, as the readings' apply has them */
 export function readMode(argv: readonly string[]): { mode: 'dry' } | { mode: 'apply'; expectChanges: number; expectPlan: string } | { refused: string } {
   const dry = argv.includes('--dry-run'), apply = argv.includes('--apply');
@@ -66,8 +77,9 @@ export function readMode(argv: readonly string[]): { mode: 'dry' } | { mode: 'ap
 export type OtherMap = { file: string; rulings: readonly Ruling[] };
 
 /** what the verdicts propose that no entry of `rulings` rules: reported, never applied (P10). A held file is one line
- * (`apart`); a proposal another map rules is named with that map, never as not ruled */
-export function unruledLines(rulings: readonly Ruling[], held: readonly string[], apart: string, others: readonly OtherMap[] = []): string[] {
+ * (`apart`); a proposal another map rules is named with that map, never as not ruled; a list the map PLACES by a
+ * first_position entry (`placing`) is said to be placed there, on the entry's own source, never as not ruled */
+export function unruledLines(rulings: readonly Ruling[], held: readonly string[], apart: string, others: readonly OtherMap[] = [], placing: readonly PositionMapEntry[] = []): string[] {
   const out: string[] = [];
   const has = (rs: readonly Ruling[], sid: string, ep: number, field: string, kind: string) => rs.some((r) => r.series === sid && r.episode === ep && r.field === field && r.kind === kind);
   const elsewhere = (sid: string, ep: number, field: string, kind: string) => others.find((m) => has(m.rulings, sid, ep, field, kind))?.file;
@@ -80,6 +92,15 @@ export function unruledLines(rulings: readonly Ruling[], held: readonly string[]
     if (held.includes(file)) { out.push(`  ${file}: ${apart}`); continue; }
     const v = readVerdict(file);
     for (const l of v.lists) {
+      // the series' own position entries rule it, not this list: said once a list, never "not ruled" beside them
+      const own = placing.filter((p) => p.series === v.series_id);
+      const firsts = own.filter((p) => p.kind === 'first_position');
+      if (firsts.length && (l.answer !== 'settled' || firsts.some((p) => p.episode === l.episode))) {
+        const sources = [...new Set(firsts.map((p) => (p.kind === 'first_position' ? p.source : '')))].join(', ');
+        const deleting = own.filter((p) => p.kind === 'delete_position').map((p) => p.episode);
+        out.push(`  ${v.series_id} ep ${l.episode}: ${l.answer} in the verdict; the map places the series by first_position on eps ${firsts.map((p) => p.episode).join(', ')}${deleting.length ? ` and deletes ep ${deleting.join(', ')}` : ''}, its values typed in the map and resting on their own source (${sources}), which this check does not read`);
+        continue;
+      }
       if (l.answer !== 'settled') { out.push(`  ${v.series_id} ep ${l.episode}: ${l.answer}, not ruled`); continue; }
       if (l.sentence_after !== l.sentence && !has(rulings, v.series_id, l.episode, 'chapters_adapted', 'sentence')) out.push(said(`${v.series_id} ep ${l.episode}`, 'sentence_after ', v.series_id, l.episode, 'chapters_adapted', 'sentence'));
       for (const x of l.repairs ?? []) if (!has(rulings, v.series_id, x.episode, x.field, 'repair')) out.push(said(`${v.series_id} ep ${x.episode} ${x.field} (repair of list ${l.episode})`, '', v.series_id, x.episode, x.field, 'repair'));
@@ -97,7 +118,8 @@ export type ApplyMap = {
   mapFile: string;
   /** the script, named in the apply line (`apply-w1.ts`) */
   script: string;
-  rulings: readonly Ruling[];
+  /** the ruled changes, and the season shapes (first_position, delete_position, annotation_new) */
+  rulings: readonly MapEntry[];
   /** files apart (their own map and apply), and the one line each prints */
   held: readonly string[];
   apart: string;
@@ -113,16 +135,22 @@ export type MapDeps = { selectAll: Parameters<typeof readResearchInput>[0]; boun
 export async function applyMap(m: ApplyMap, deps: MapDeps, argv: readonly string[]): Promise<void> {
   const mode = readMode(argv);
   if ('refused' in mode) { console.error(`${m.name} refused: ${mode.refused}`); process.exitCode = 2; return; }
-  const changes = changesOf(m.rulings, m.held);
-  const input = await readResearchInput(deps.selectAll, changes.map((c) => c.series_id), deps.boundsFor);
-  const plan = planResearchedChanges(input, changes, { note: null });
+  const rulings = m.rulings.filter((r): r is Ruling => !isPositionEntry(r));
+  const changes = changesOf(rulings, m.held);
+  const items = positionItemsOf(m.rulings.filter(isPositionEntry));
+  const input = await readResearchInput(deps.selectAll, [...changes, ...items.firsts, ...items.deletions, ...items.annotations].map((c) => c.series_id), deps.boundsFor);
+  const plan = planResearchedChanges(input, changes, { note: null, ...items });
   const positions = new Set(m.rulings.map((r) => `${r.series}#${r.episode}`)).size;
   console.log(`${m.name} ${m.rulings.length} ruled entries on ${positions} positions (${m.mapFile}), values from ${OUT}${mode.mode === 'dry' ? ' — DRY RUN, nothing written' : ''}`);
   for (const l of planLines(plan)) console.log(l);
+  if (plan.annotations.length) { console.log(`\nnew annotations (written first, through upsertAnnotation):`); for (const l of annotationLines(plan)) console.log(l); }
+  if (plan.firsts.length) { console.log(`\nfirst positions (no position stored today):`); for (const l of firstPositionLines(plan)) console.log(l); }
+  if (plan.deletions.length) { console.log(`\ndeletions (written last):`); for (const l of deletionLines(plan)) console.log(l); }
+  if (plan.firsts.length) { console.log(`\nthe season as the apply leaves it:`); for (const l of seasonLines(input, plan)) console.log(l); }
   console.log(`\nproposed by the verdicts, not ruled (reported, not applied):`);
-  for (const l of unruledLines(m.rulings, m.held, m.apart, m.others)) console.log(l);
-  const held = plan.positions.filter((p) => p.held.length);
-  console.log(`\n${m.name} ${plan.changes} changes on ${plan.positions.length} positions; ${plan.standing.length} already standing; ${plan.refused.length} refused; ${held.length} positions a gate answers otherwise`);
+  for (const l of unruledLines(rulings, m.held, m.apart, m.others, m.rulings.filter(isPositionEntry))) console.log(l);
+  const held = [...plan.positions, ...plan.firsts].filter((p) => p.held.length);
+  console.log(`\n${m.name} ${plan.changes} changes on ${plan.positions.length + plan.firsts.length} positions${plan.firsts.length || plan.deletions.length || plan.annotations.length ? ` (${plan.firsts.length} first positions, ${plan.deletions.length} deletions, ${plan.annotations.length} new annotations)` : ''}; ${plan.standing.length} already standing; ${plan.refused.length} refused; ${held.length} positions a gate answers otherwise`);
   for (const s of plan.standing) console.log(`  STANDS ${s}`);
   for (const r of plan.refused) console.log(`  REFUSED ${r}`);
   for (const p of held) console.log(`  GATE ${p.series_id} ep ${p.episode}: ${p.held.join('; ')}`);
