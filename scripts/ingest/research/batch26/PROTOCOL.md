@@ -219,8 +219,10 @@ an archived copy. Everything else in their fetch rule stands.
   - *No copy is kept* unless Sean says so for a page that is the only proof of a fact; then it is kept outside the
     repo, and the verdict says where.
   - *Which sites, from the survey of 2026-12-16 (`SCAN-SURVEY.md`) and Sean's word on it the same night.* An agent
-    reads pages on **Weeb Central** (weebcentral.com, images on scans.lastation.us; its robots file asks a crawl delay
-    of 10 seconds, kept between every two requests to either host) and on **Gangan Online**. MangaDex's chapter
+    reads pages on **Weeb Central** (weebcentral.com, images on scans.lastation.us or official.lowee.us; each host's
+    robots file asks a crawl delay of 10 seconds, kept between every two requests to any of the three by every agent
+    of a wave together: the wave shares one clock, `wcget.py` in this folder, and reaches those hosts through it
+    alone, since 2026-12-17) and on **Gangan Online**. MangaDex's chapter
     listing is read (titles, numbers, groups), never its pages. The publishers' readers on the GigaViewer platform
     (Shonen Jump+, Comic Days, Sunday Webry, Comic Action, Tonari no Young Jump, Comic Zenon) are NOT read by an
     agent: their image hosts answer the robots check with "access denied", which Sean ruled a refusal, so their pages
@@ -228,7 +230,13 @@ an archived copy. Everything else in their fetch rule stands.
     A site not in the survey is surveyed the same way (its robots file first and alone) before a page of it is read.
   - *A cap, so a read stays a read.* No more than 40 page images a list, fetched one at a time, each read and then
     removed from the scratch folder before the next list. If a list needs more, the agent stops and says which
-    pages would settle it.
+    pages would settle it. `wcget.py` counts it. A sweep that serves several lists of one series at once (the first
+    story page of every chapter in a stretch, read together against the episodes' beats) is counted across those
+    lists and its number is given in the brief: ranking-of-kings 11, 18, 19 and 20 had 80 between the four.
+  - *A sweep before a hunt.* Where two or more neighboring lists of one series are open and no source gives a
+    chapter's content, the first story page of every chapter in the stretch is read in one paced run and each
+    chapter placed against the episodes' beats, before any single boundary is hunted page by page: three passes
+    of page hunting on ranking-of-kings settled none of four lists (2026-12-16).
   - *The run sheet.* Every page an agent could not read and that would settle an ask goes into the list's
     `could_not_reach` as one entry a page: the address, "needs: Sean's browser", which page of the chapter (first,
     last, or the scene named), and the one thing to look for there. The session gathers those into `BY-HAND.md`.
