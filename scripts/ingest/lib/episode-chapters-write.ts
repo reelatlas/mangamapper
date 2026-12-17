@@ -262,12 +262,12 @@ export function readFromFaults(entry: unknown, keys: readonly string[] = READ_FR
 /** one source as the table's unique indexes see it (the blind read's fix 2, 2026-12-17): a source is one PAGE. With a
  * `url`: its chapter, what it tells, its kind, its site, the page and whether the copy was an archive's. With none
  * (stills, a track, a viewing): its chapter, what it tells, its kind, its site, whether archived, and its words
- * (`lineage`). An empty chapter, site or lineage is one value. Both modes and the reading's check read this one rule */
+ * (`lineage`). An empty chapter, site or lineage is one value, and so is a `tells` not said (null, 20261217100400). Both modes and the reading's check read this one rule */
 export const readFromIdentity = (e: Pick<ReadFromEntry, 'chapter' | 'tells' | 'kind' | 'site' | 'url' | 'archived' | 'lineage'>): string =>
   e.url !== null
-    ? JSON.stringify(['page', e.chapter ?? null, e.tells, e.kind, e.site ?? '', e.url, e.archived])
-    : JSON.stringify(['words', e.chapter ?? null, e.tells, e.kind, e.site ?? '', e.archived, e.lineage ?? '']);
-const sourceWords = (e: ReadFromEntry) => `${e.kind}${e.url !== null ? ` ${e.url}` : e.site !== null ? ` ${e.site}` : ''}${e.archived ? ' (archived)' : ''}, tells ${e.tells}${e.chapter !== null ? `, chapter ${e.chapter}` : ''}${e.url === null && e.lineage !== null ? `, "${e.lineage}"` : ''}`;
+    ? JSON.stringify(['page', e.chapter ?? null, e.tells ?? '', e.kind, e.site ?? '', e.url, e.archived])
+    : JSON.stringify(['words', e.chapter ?? null, e.tells ?? '', e.kind, e.site ?? '', e.archived, e.lineage ?? '']);
+const sourceWords = (e: ReadFromEntry) => `${e.kind}${e.url !== null ? ` ${e.url}` : e.site !== null ? ` ${e.site}` : ''}${e.archived ? ' (archived)' : ''}, tells ${e.tells ?? 'nothing said'}${e.chapter !== null ? `, chapter ${e.chapter}` : ''}${e.url === null && e.lineage !== null ? `, "${e.lineage}"` : ''}`;
 
 /** a list's sources (RM96): an array of at least one source (this writer never empties a position's sources), each
  * with no fault of readFromFaults, and no source twice (readFromIdentity); each fault named `source N`. `name` is the

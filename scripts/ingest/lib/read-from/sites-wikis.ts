@@ -179,7 +179,14 @@ export const WIKI_SITES: ReadFromSite[] = [
     name: "MyAnimeList's pages (myanimelist.net)",
     hosts: ['myanimelist.net'],
     kind: 'another_site',
-    tells: ['episode'],
+    // two kinds of page (the third blind read, 2026-12-17): its forum threads name the chapters an episode reached (the
+    // link); its episode pages tell the episode; the rest of the site (stacks, a series page) says nothing
+    tells: [],
+    tellsWhen: [
+      // the thread address the plan holds (144 cited, 4 more with &show=)
+      { path: '^/forum/\\?topicid=\\d+', tells: 'mapping', example: 'https://myanimelist.net/forum/?topicid=637237' },
+      { path: '^/anime/\\d+/[^/]+/episode(/\\d+)?/?$', tells: 'episode', example: 'https://myanimelist.net/anime/28171/Shokugeki_no_Souma/episode/17' },
+    ],
     serves: 'forum threads where readers name the chapters an episode reached; user lists',
     standing: 'barred by its robots file',
     standingReadOn: '2026-12-16',
@@ -367,7 +374,7 @@ export const WIKI_SITES: ReadFromSite[] = [
     name: 'rq87.flyingomelette.com',
     hosts: ['rq87.flyingomelette.com'],
     kind: 'another_site',
-    tells: ['episode'],
+    tells: [], // its serves says nothing of what its pages tell (RM96 piece 3: no word by default)
     serves: 'not stated by the verdicts (bare URLs)',
     standing: 'not surveyed',
     standingReadOn: '2026-12-17',

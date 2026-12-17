@@ -31,8 +31,13 @@
 //   3. npx tsx scripts/ingest/check-episode-chapter-readings.ts --packets <s> --readings scripts/ingest/research/batch26/readings-w1
 //   4. npx tsx --env-file=.env.ingest scripts/ingest/apply-episode-chapter-readings.ts --packets <s> --readings scripts/ingest/research/batch26/readings-w1 --verdict scripts/ingest/research/batch26/readings-w1 --dry-run --out <f> --research-out <g>
 //   5. the apply line step 4 prints (--replace added by hand only where it names positions to replace, after reading them)
+// RM96 piece 3 (my ruling of 2026-12-17, call 79): each reading list carries `sources`, the verdict list's own sources
+// as read-from entries (lib/read-from/from-verdict.ts#readFromOfVerdict, the back-fill's same rule), less `written_by`
+// and `verdict`, which the apply sets as it sets its rows'. A list whose verdict has no sources exports none, and an
+// entry no row can be made of is left out; this script says both. Nothing else it exports changes.
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
-import { readPacketFolder, type Packet, type PacketFile } from '../../lib/episode-chapter-readings';
+import { readPacketFolder, type Packet, type PacketFile, type ReadingReadFrom } from '../../lib/episode-chapter-readings';
+import { readFromOfVerdict } from '../../lib/read-from/from-verdict';
 import { OUT, RULED_LISTS } from './rulings-w1';
 import { SS_RULED_LISTS } from './rulings-w1-saint-seiya';
 import { W2_RULED_LISTS } from './rulings-w2';
@@ -49,7 +54,18 @@ const MAPS = { main: RULED_LISTS, 'saint-seiya': SS_RULED_LISTS, w2: W2_RULED_LI
 const flag = (name: string) => { const i = process.argv.indexOf(name); const v = i < 0 ? null : process.argv[i + 1]; return v && !v.startsWith('--') ? v : null; };
 const refuse = (why: string) => { console.error(`${NAME} refused: ${why}`); process.exitCode = 2; };
 
-type VerdictList = { episode: number; answer: string; sentence_after: string | null; reading: { episode: number; sentence: string } | null };
+type VerdictList = { episode: number; answer: string; sentence_after: string | null; reading: { episode: number; sentence: string } | null; sources?: unknown[] };
+
+/** a verdict list's sources as a reading's `sources` (RM96): the rows readFromOfVerdict makes, less the two columns the
+ * apply sets (written_by, verdict); with what it said of them */
+function readingSources(l: VerdictList, here: string, say: (s: string) => void): ReadingReadFrom[] | undefined {
+  if (!l.sources?.length) { say(`  ${here}: the verdict's list has no sources; the reading carries none`); return undefined; }
+  const r = readFromOfVerdict(l.sources, { writtenBy: 'manual', verdict: null });
+  for (const u of r.unplaced) say(`  ${here}: source ${u.index} left out: ${u.reason}`);
+  if (r.folded) say(`  ${here}: ${r.folded} of ${l.sources.length} source entries cite a page already cited, folded into it`);
+  if (!r.entries.length) { say(`  ${here}: no source could be made a row; the reading carries none`); return undefined; }
+  return r.entries.map(({ written_by: _w, verdict: _v, ...rest }) => rest);
+}
 
 function main() {
   const map = flag('--map');
@@ -62,7 +78,7 @@ function main() {
     if (existsSync(v) && readdirSync(v).length) return refuse(`${k} ${v} already holds files; give an empty or new folder`);
   }
   const files: PacketFile[] = readPacketFolder({ files: (d) => readdirSync(d), text: (p) => readFileSync(p, 'utf8') }, packets);
-  const faults: string[] = [];
+  const faults: string[] = [], said: string[] = [];
   // by packet file: its scoped packet and its reading
   const out = new Map<string, { packet: Packet; reading: { series_id: string; lists: unknown[] } }>();
   for (const r of lists) {
@@ -75,7 +91,8 @@ function main() {
     if (pl.sentence !== l.sentence_after) { faults.push(`${r.series} ep ${r.episode}: the packet holds ${JSON.stringify(pl.sentence)}, the verdict's sentence_after is ${JSON.stringify(l.sentence_after)}; apply the sentences, then make the packets again`); continue; }
     const got = out.get(f.name) ?? { packet: { ...f.packet, lists: [] }, reading: { series_id: f.packet.series_id, lists: [] } };
     got.packet.lists.push(pl);
-    got.reading.lists.push(l.reading);
+    const sources = readingSources(l, `${r.series} ep ${r.episode}`, (x) => said.push(x));
+    got.reading.lists.push(sources ? { ...l.reading, sources } : l.reading);
     out.set(f.name, got);
   }
   if (faults.length) { for (const x of faults) console.error(`  ${x}`); return refuse(`${faults.length} ruled lists cannot be exported; nothing written`); }
@@ -85,5 +102,6 @@ function main() {
     writeFileSync(`${readings}/${name}.json`, `${JSON.stringify(reading, null, 2)}\n`);
   }
   console.log(`${NAME} ${lists.length} lists in ${out.size} files: readings to ${readings}, scoped packets to ${scoped}`);
+  for (const x of said) console.log(x);
 }
 main();

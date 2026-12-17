@@ -173,7 +173,7 @@ export const EPISODE_SITES: ReadFromSite[] = [
     name: 'Anime News Network',
     hosts: ['www.animenewsnetwork.com', 'cdn.animenewsnetwork.com'],
     kind: 'episode_writeup',
-    tells: ['episode'],
+    tells: [], // its serves is reviews and news: two things, so no one word (RM96 piece 3)
     serves: 'as the verdicts use it: episode reviews and news (cited 30 times under the write-up lineage)',
     standing: 'not surveyed',
     standingReadOn: '2026-12-17',
@@ -330,7 +330,7 @@ export const EPISODE_SITES: ReadFromSite[] = [
     name: 'Japanese search pages and review sites that bar agents',
     hosts: ['search.yahoo.co.jp', 'www.bing.com', 'duckduckgo.com', 'filmarks.com', 'www.anikore.jp', 'detail.chiebukuro.yahoo.co.jp', 'sakuhindb.com', 'bibi-star.jp'],
     kind: 'another_site',
-    tells: ['episode'],
+    tells: [], // its serves is search results beside reviews: no one word (RM96 piece 3)
     serves: 'search results; per-episode reviews and questions',
     standing: 'barred by its robots file',
     standingReadOn: '2026-12-16',
