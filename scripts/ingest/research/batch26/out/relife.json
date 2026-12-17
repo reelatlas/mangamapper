@@ -1,13 +1,13 @@
 {
  "series_id": "relife",
- "summary": "Not settled, second pass. Read from the Internet Archive, the fan wiki's chapter pages give 112, 114 and 115 as Yoake's flashback of Hishiro's failed first year (113 has no capture), but its Episode 14 page is a stub with no chapters field, and no episode-side page I could read describes or excludes that flashback. The one lead, an Italian episode guide said by a search summary to open ep 14 on a flashback of Hishiro joining the project, refused live and has no capture.",
+ "summary": "Not settled, third pass. A fan scan (Weeb Central) now carries the chapter side: its numbers match our reports, 112 opens on the fireworks night and 116 opens inside Yoake's flashback before the present-day question and An's handover that ep 14 is known to show. The episode side is still one line: TV Guide's overview says ep 14 opens on Hishiro remembering 'that day when it all started for her', with nothing on its content or length, so how much of 112-115 the episode shows, and where it ends, needs the episode watched.",
  "lists": [
   {
    "episode": 14,
    "sentence": "109-111, 116-128 (112-115 omitted/condensed)",
    "question": "Are chapters 112-115 omitted in ep 14, or condensed into it (and so seen by the viewer)?",
    "answer": "could_not_settle",
-   "finding": "Chapter side: the wiki's chapter pages, read this time from the Internet Archive (112, 114, 115; 113 has no capture), give 112 as Yoake's flashbacks of Hishiro's experiment back to their first meeting, 114 as her failed first year and his collapse, 115 as An rallying him and his asking Hishiro to repeat the year; none carries an anime or episode field. Episode side: the wiki's own Episode 14 page (only capture 2022-06-17) and its anime page are a three-sentence stub with no chapters field, and Bandai Channel, en-WP, TheTVDB and Lost in Anime show the second term, Hishiro's question to Yoake, An as her supervisor and the festival committee, none of them naming a chapter or describing Yoake's past. So whether 112-115's flashback appears in ep 14 condensed or not at all is still not established; kinds tried: the fan wiki (archive), the licensor's synopsis, en-WP, an episode database, a split-edition storefront, a per-volume summary, review blogs, and an Italian episode guide (refused live, no archive capture).",
+   "finding": "Chapter side: Weeb Central's integer chapters matched our reports where I read them (112 opens on the fireworks night as the archived wiki's Report 112 says; 111's end card is its title's 'straightforward ball'), and 116 opens inside Yoake's flashback (still there at slice 7 of 27) before, per the archived Report 116, the present-day question, his warning and An's introduction as her new support, which en-WP, Bandai Channel and TheTVDB all put in ep 14. Episode side: only TV Guide's one-line overview says ep 14 opens on Hishiro remembering 'that day when it all started for her'; no page I could read gives that memory's content or length, and en-WP's TV ep 7 summary shows the TV series had already told Yoake's side of his first subject (scolded by the higher-ups, the subject deemed a failure), events the wiki puts in 114-115. So how much of 112-115 ep 14 shows, and whether its last scene is 128's, is still not established: the scan places chapters but cannot say what the episode shows; kinds tried this pass: a fan scan, an archived wiki chapter page, Japanese and English review blogs, an English and an Italian episode database, a Chinese wiki, a broadcaster-style listing, ANN's disc review.",
    "confidence": null,
    "sources": [
     {
@@ -81,6 +81,66 @@
      "quote": "Chizuru approaches Ryo about whether or not Arata is a participant in the ReLIFE experiment only to learn that she'll now be under the care of An; Arata gets put in charge of the cultural festival.",
      "shows": "ep 14's (Seed) events from the English overview; names no chapter and does not mention Yoake's past",
      "lineage": "TheTVDB contributors' overview, plain fetch (robots allows)"
+    },
+    {
+     "url": "https://web.archive.org/web/20250808061459/https://relife.fandom.com/wiki/Report_116",
+     "quote": "Chizuru resolves to attempt ReLIFE a second time. Fast forward half a year, Ryo deflects Chizuru's query as to whether Arata is also a ReLIFE test subject. … he will no longer be her support starting from the second term. … The first part of this chapter took place sometime in the first two months of 2013.  The latter part of this chapter took place on August 19th, 2013, right where Report 111 left off.",
+     "shows": "chapter 116 is in two parts: the flashback's close (Hishiro decides to repeat the year), then the present-day question to Yoake, his warning, and An introduced as her new support; no anime or episode field",
+     "lineage": "archive of relife.fandom.com, captured 2025-08-08 (plain fetch of the capture; the live host answers a Cloudflare challenge; same wiki as Report_112: one lineage)"
+    },
+    {
+     "url": "https://www.tvguide.com/tvshows/relife/episodes/1030566723/",
+     "quote": "Final Arc: Part 1 - Seed … Hishiro reminds that day when it all started for her, and it continues with the meeting with arota for plans of upcoming culturer festival of school.",
+     "shows": "ep 14 opens on Hishiro remembering the day her experiment began, then the festival committee; events only, names no chapter and gives no length",
+     "lineage": "TV Guide's episode list (the overview's provider is not named on the page), plain fetch after its robots file, which bars none of our agents"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/ReLIFE",
+     "quote": "Test Subject 001 → 002 … While logging his report on how Arata has progressed in the ReLIFE Experiment, Ryō recalls when he was assigned to supervise his first test subject. In the past, Ryō had to remain neutral after being scolded by the higher-ups for being too involved with the first test subject. … Ryō was discouraged when the first test subject was deemed a failure, having made no progress after a year had passed.",
+     "shows": "TV ep 7 already told Yoake's side of his first test subject; events only, names no chapter (the wiki's Report_114 and Report_115 summaries carry like events)",
+     "lineage": "en-WP editors, read through the MediaWiki API (action=parse, wikitext), the Episode list row EpisodeNumber 7; the same page as the ep 14 row above"
+    },
+    {
+     "url": "https://weebcentral.com/series/01J76XYB9M778KYV180G6J2HEX/full-chapter-list",
+     "quote": "Chapter 109 … Chapter 116 … Chapter 222 … Chapter 222.5",
+     "shows": "the site carries ReLIFE as 'Re-L-I-F-E': 237 entries, integer Chapter 1 to 222 plus 15 decimal entries (19.5, 52.5, 68.5, 83.5, 100.5, 222.5, 223.1-223.9); the integers matched our report numbers wherever I read a page (109, 111, 112, 115, 116, 128), by events against the wiki or by title against BookLive",
+     "lineage": "fan scan: uploader not shown, weebcentral.com, read 2026-12-17 through the wave's shared tool (the chapter list page, no images)"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYXB7396JJDTXA8PRPGSJ",
+     "quote": "SO IN THE END, THERE WAS NO PROBLEM AND I STARTED GOING OUT WITH KARIU.",
+     "shows": "the scan's Chapter 109, slice 1 of 25: in class 3-3, Oga tells Kaizaki he is going out with Kariu (after the fireworks confession); no printed report number on the slice, matched by events",
+     "lineage": "fan scan: uploader not shown, weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYXB79R74DN90HHR1G4JA",
+     "quote": "See you next report. … YOU BETTER CATCH THIS STRAIGHTFORWARD BALL",
+     "shows": "the scan's Chapter 111, slice 26 of 26 (the end card: Hishiro winding up a pitch); matches BookLive's title for 第111話, 「report111.　会心のドストレート」 (bl vol_no 117)",
+     "lineage": "fan scan: uploader not shown, weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYXB7NSR1FW67A1QFDNF3",
+     "quote": "RYO … COULD YOU ACCOMPANY ME HOME?",
+     "shows": "the scan's Chapter 112, slice 1 of 25: the fireworks night, Hishiro in a yukata asks Yoake to walk her home, the start of the wiki's reverse-order flashback ('from the night of the fireworks festival'); the numbering lines up with the wiki's Report 112",
+     "lineage": "fan scan: uploader not shown, weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYXB7488H1MN3RYWKT6J6",
+     "quote": "See you next report. … BONUS … Introducing the second pack of ReLIFE themed stickers for LINE!",
+     "shows": "the scan's Chapter 115, slices 26 and 27 of 27: an end card (An and Yoake omake) and an advertisement; the chapter's story ends before slice 26 (I did not read its last story slice)",
+     "lineage": "fan scan: uploader not shown, weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYXB8REWGV2B6V7PMHHHP",
+     "quote": "NORMALLY, THE EXPERIMENT IS SUPPOSED TO END AFTER ONE YEAR. … SO YOU THOUGHT ABOUT WHAT WE SPOKE ABOUT...",
+     "shows": "the scan's Chapter 116, slices 1 and 7 of 27: both inside the flashback (winter uniforms, Yoake offering to press for an extension, then Hishiro's answer on a walkway), as the wiki's Report 116 places its first part; where the present begins was not read",
+     "lineage": "fan scan: uploader not shown, weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYXB8FAGH72C5HMJ9QC9J",
+     "quote": "ON THE DAY OF THE FIREWORKS DISPLAY. … TO MAKE PLENTY OF ENJOYABLE MEMORIES. … THAT'S WHAT YOU SAID.",
+     "shows": "the scan's Chapter 128, slices 24 to 26 of 26: its last story pages are Kaizaki and Hishiro seated in a classroom, he recalling her fireworks-day wish (friends, a romance, memories); slice 26 is the end card (a cultural-festival omake). Not matched to en-WP's last ep 14 beat (Kaizaki's inner confession as Hishiro dozes): the two pages neither show nor exclude it",
+     "lineage": "fan scan: uploader not shown, weebcentral.com (images on scans.lastation.us), read 2026-12-17 through the wave's shared tool"
     }
    ],
    "sentence_after": null,
@@ -116,10 +176,43 @@
      "before": "https://web.archive.org/web/20221219115406/https://relife.fandom.com/wiki/Report_114",
      "refused": "https://web.archive.org/web/20221219115406/https://relife.fandom.com/wiki/Report_115 and https://web.archive.org/web/20251212111824/https://relife.fandom.com/wiki/ReLIFE_(Anime)",
      "would_show": "transient archive failures, not refusals: each first request dropped the connection with no HTTP status, and each answered 200 on one retry after a wait; after the CDX 503 above, no further requests went to the archive"
+    },
+    {
+     "before": "https://www.tvguide.com/tvshows/relife/episodes/1030566723/",
+     "refused": "https://www.tvmaze.com/robots.txt",
+     "would_show": "robots names ClaudeBot, anthropic-ai and Claude-Web in a group with Disallow: /; TVmaze's ep 14 summary (https://www.tvmaze.com/shows/90265) was not read"
+    },
+    {
+     "before": "https://www.tvmaze.com/robots.txt",
+     "refused": "https://anime.eiga.com/robots.txt",
+     "would_show": "robots has 'User-agent: ClaudeBot / Disallow: /' (line 74). The program page https://anime.eiga.com/program/106674/ was requested before I had read that far down the file; it answered 301 with no body read, and nothing from it is used"
+    },
+    {
+     "before": "https://www.tvguide.com/tvshows/relife/episodes/1030566723/",
+     "refused": "https://www.imdb.com/robots.txt",
+     "would_show": "'User-agent: * / Disallow: /' for every agent not named; IMDb's ep 14 page (https://www.imdb.com/title/tt8188864/), which a search summary says carries the same 'revisits the start of Hishiro's story' plot line, was not read"
+    },
+    {
+     "before": "https://www.animenewsnetwork.com/review/relife-final-arc/bd-dvd/.146342",
+     "refused": "https://anidb.net/robots.txt",
+     "would_show": "robots names ClaudeBot, anthropic-ai and Claude-Web with Disallow: /; AniDB's episode page was not read"
+    },
+    {
+     "before": "https://zh.moegirl.org.cn/ReLIFE",
+     "refused": "https://baike.baidu.com/robots.txt",
+     "would_show": "'User-agent: * / Disallow: /'; Baidu Baike's 分集剧情 (per-episode plots), if it has one for the OVA, was not read"
+    },
+    {
+     "before": "https://www.b-ch.com/titles/6184/001 (the synopsis, read)",
+     "refused": "https://www.b-ch.com/titles/6184/001 (playback: needs sign-in)",
+     "would_show": "needs: Sean's browser. Ep 14 itself. Look at the opening, before the opening credits: is there a flashback of Hishiro's first year (her first meeting with Yoake, Yoake in an Aoba uniform, the higher-ups, his collapse at work, the winter offer to repeat the year), and how many minutes; then the last scene: Kaizaki and Hishiro seated in an empty classroom while he recalls her fireworks-day wish (friends, a romance, memories), which is report 128's last story page, or something else. No source gives a minute"
     }
    ],
-   "for_sean": "What settles it: whether ep 14 shows Yoake's flashback of Hishiro's first year (chapters 112-115: their first meeting, her failed year, his collapse, An rallying him, his asking her to repeat the year), and how much. The wiki, now read from the archive, cannot answer: its Episode 14 page is a stub with no chapters field. The one page to look at is AnimeClick's guide, https://www.animeclick.it/public/app.php/episodio/406669/seed (a Cloudflare challenge here, no archive capture), which a search summary says opens on a flashback to Hishiro joining the project; you may be able to open it. The surer check is watching ep 14 (Bandai Channel 第14話, needs sign-in for playback) for that flashback: present and how long, or absent."
+   "for_sean": "What settles it is ep 14 itself (Bandai Channel 第14話, https://www.b-ch.com/titles/6184/001, needs your sign-in for playback). 1) The opening: TV Guide's overview says the episode starts with Hishiro remembering 'that day when it all started for her'. Note whether it is one scene (her first meeting with Yoake, the end of report 112) or runs on through her failed first year, Yoake's collapse at work and his winter offer to repeat the year (113-115, and the first part of 116), and its length in minutes. 2) The end: whether the last scene is Kaizaki and Hishiro in an empty classroom with him recalling her fireworks-day wish (report 128's last story page, read on the scan), which would confirm END 128. AnimeClick's guide (https://www.animeclick.it/public/app.php/episodio/406669/seed, a Cloudflare challenge here) may describe the opening in words, if you can open it. Weeb Central is readable for any chapter you want matched afterwards (10 of the list's 40 page images used)."
   }
  ],
- "flags_for_sean": []
+ "flags_for_sean": [
+  "Lead, not a finding: en-WP's TV ep 7 (被験者001→002) row shows Yoake recalling his first test subject (scolded by the higher-ups; the subject deemed a failure after a year), events the archived wiki's Report 114 and 115 summaries carry; ep 7 has no stored sentence in this context, and which report ep 7 took them from is not established. If it is 113-115, the viewer saw Yoake's side of the flashback in ep 7, not ep 14.",
+  "Fan scan only: the chapter-side readings this pass (Weeb Central chapters 109, 111, 112, 115, 116, 128; 10 page images) rest on one uploader-unnamed scan, matched to our numbers by the archived wiki (112, 116) and BookLive's titles (111); no list was settled on them. Not calibrated against a high-confidence list of this catalog: I read no chapter of an already-settled ReLIFE list."
+ ]
 }

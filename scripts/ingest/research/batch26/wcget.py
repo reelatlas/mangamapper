@@ -30,7 +30,7 @@ import urllib.request
 LOCKDIR = os.environ.get("WCGET_DIR", "")
 UA = "mangamapper-research/1.0"
 GAP = 11
-HOSTS = ("weebcentral.com", "scans.lastation.us", "official.lowee.us")
+HOSTS = ("weebcentral.com", "scans.lastation.us", "official.lowee.us", "hot.planeptune.us")
 IMG = re.compile(r"\.(png|jpe?g|webp)(\?|$)", re.I)
 ANTHROPIC = ("claudebot", "anthropic-ai", "claude-web", "claude-user", "claude-searchbot", "anthropic")
 

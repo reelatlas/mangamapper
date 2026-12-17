@@ -219,8 +219,8 @@ an archived copy. Everything else in their fetch rule stands.
   - *No copy is kept* unless Sean says so for a page that is the only proof of a fact; then it is kept outside the
     repo, and the verdict says where.
   - *Which sites, from the survey of 2026-12-16 (`SCAN-SURVEY.md`) and Sean's word on it the same night.* An agent
-    reads pages on **Weeb Central** (weebcentral.com, images on scans.lastation.us or official.lowee.us; each host's
-    robots file asks a crawl delay of 10 seconds, kept between every two requests to any of the three by every agent
+    reads pages on **Weeb Central** (weebcentral.com, images on scans.lastation.us, official.lowee.us or hot.planeptune.us, the last surveyed 2026-12-17 when Kingdom's pages pointed at it; each host's
+    robots file asks a crawl delay of 10 seconds, kept between every two requests to any of them by every agent
     of a wave together: the wave shares one clock, `wcget.py` in this folder, and reaches those hosts through it
     alone, since 2026-12-17) and on **Gangan Online**. MangaDex's chapter
     listing is read (titles, numbers, groups), never its pages. The publishers' readers on the GigaViewer platform
