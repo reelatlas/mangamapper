@@ -264,15 +264,20 @@ describe('siteOf on addresses the verdicts cite', () => {
     expect(idOf('https://www.tvmaze.com/shows/1')).toBe('tvmaze');
     expect(idOf('https://api.tvmaze.com/shows/43426/episodes')).toBe('tvmaze-api');
     expect(byId('kodansha').standing).toBe('barred by its robots file');
-    expect(byId('kodansha-comics').standing).toBe('not surveyed');
+    expect(byId('kodansha-comics').standing).toBe('could not reach');
   });
   it('a record of a host a verdict read takes the standing and the day that file records, never more open', () => {
     expect([byId('sportskeeda').standing, byId('sportskeeda').standingReadOn]).toEqual(['barred by its robots file', '2026-12-16']);
     expect([byId('subculview').standing, byId('subculview').standingReadOn]).toEqual(['could not reach', '2026-12-17']);
     expect([byId('wikimoon').standing, byId('wikimoon').standingReadOn]).toEqual(['refused', '2026-09-07']);
     expect([byId('furinkan').standing, byId('furinkan').standingReadOn]).toEqual(['read by a plain script', '2026-12-16']);
-    // a host read only through the archive's copies stays not surveyed for the live site
-    for (const id of ['nippon-tv', 'conanwiki', 'xebec', 'dai-morisan3rd']) expect(byId(id).standing).toBe('not surveyed');
+    // a reading outside the verdicts counts: a survey's report, a verifier's notes (the blind read of 2026-12-17)
+    expect([byId('conanwiki').standing, byId('conanwiki').standingReadOn]).toEqual(['a challenge', '2026-12-14']);
+    expect([byId('kodansha-usa').standing, byId('kodansha-usa').standingReadOn]).toEqual(['refused', '2026-12-15']);
+    // a host read only through the archive's copies, with no reading of the live site, stays not surveyed
+    for (const id of ['nippon-tv', 'xebec', 'web-comic-gamma']) expect(byId(id).standing).toBe('not surveyed');
+    // `how` says no more than the file: a lineage that says only "plain fetch" names no robots reading
+    for (const id of ['honcierge', 'orange-anime', 'shogakukan']) expect(byId(id).how).not.toMatch(/robots file first/);
   });
   it('the exact host before the longest suffix, and a bare host', () => {
     expect(siteOf('kingdom.fandom.com')?.by).toBe('host');
@@ -348,8 +353,9 @@ describe('closed doors, the doc and the shared tool', () => {
     expect(days).toEqual([...days].sort());
   });
   it('a day already past is due, not an error, and the doc lists it first as of the day it is handed', () => {
-    // wikimoon: refused 2026-09-07 (batch 23), so due since 2026-12-06
-    expect(dueToLookAgain('2026-12-17').map((d) => d.site.id)).toEqual(['dropped-2026-08', 'wikimoon']);
+    // the back-fill's records whose readings are older than 90 days (2026-12-17): could not reach on 2026-09-03 and
+    // 2026-09-05, refused on 2026-09-07
+    expect(dueToLookAgain('2026-12-17').map((d) => d.site.id)).toEqual(['dropped-2026-08', 'dai-morisan3rd', 'kodansha-comics', 'x-com', 'wikimoon']);
     expect(dueToLookAgain('2027-03-14').map((d) => d.site.id)).toContain('tv-tokyo');
     const doc = renderReadFromDoc('2026-12-17');
     expect(AS_OF.exec(doc)?.[1]).toBe('2026-12-17');
@@ -411,7 +417,7 @@ describe('the system census reads the register over the files (RM96 piece 4; R32
     expect(r.failed).toBe(false);
     expect(r.lines).toEqual([
       '  info read-from coverage: 1 of 4 source entries in 2 verdict files resolve to a record (25.0 %); 2 hosts have none, the first 2 by entries: example.org 2, (no host: free text) 1',
-      '  info read-from doors due to look again on 2026-12-17: 2 — dropped-2026-08 (2026-11-20), wikimoon (2026-12-06)',
+      '  info read-from doors due to look again on 2026-12-17: 5 — dropped-2026-08 (2026-11-20), dai-morisan3rd (2026-12-02), kodansha-comics (2026-12-04), x-com (2026-12-04), wikimoon (2026-12-06)',
       `  ok   read-from register: ${SITES.length} records pass checkSites`,
     ]);
     expect(readFromFileChecks({ today: '2026-11-19', coverage, read }).lines[1]).toBe('  info read-from doors due to look again on 2026-11-19: 0');
