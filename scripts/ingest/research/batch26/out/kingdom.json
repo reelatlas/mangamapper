@@ -1,20 +1,50 @@
 {
  "series_id": "kingdom",
- "summary": "Ep 44 settled at medium: it carries one scene of ch 74 (Ei Sei spending time with Kou), not the chapter, on the archived wiki's episode and chapter pages; 184-185 stand as its chapters, but no page shows either whole here: the wiki also names 184 for ep 43 and 185 for ep 48, whose synopsis has ch 185's closing scenes, and no page sizes ep 44's shares, so both read partially_adapted. Ep 16 stays open after the fan-scan pass: chapters 48 and 98-100 are read and mapped page by page on Weeb Central, and episode 17 opens on ch 49, but no source shows which of those chapters' scenes the episode keeps or how it ends; only the episode itself can settle it.",
+ "summary": "Ep 44 settled at medium: it carries one scene of ch 74 (Ei Sei spending time with Kou), not the chapter, on the archived wiki's episode and chapter pages; 184-185 stand as its chapters, but no page shows either whole here: the wiki also names 184 for ep 43 and 185 for ep 48, whose synopsis has ch 185's closing scenes, and no page sizes ep 44's shares, so both read partially_adapted. Ep 16 settled at medium from two independent episode recaps read against the fan-scan page map: ch 48's granary work, ch 96's last scene, ch 97's entrance, ch 98 pp.26-32, ch 100 pp.65-74 and ch 48's call-up (pp.130-132) last; ch 99 and the rest of 98 and 100 are placed by no episode source read, and END is a fork for Sean (A8's running order gives 48, its first-time out-of-order clause the stored 100; recommended 48).",
  "lists": [
   {
    "episode": 16,
    "sentence": "48, 96-100",
    "question": "Are chapters 96-100 adapted whole in ep 16, or only the Ryo Fui-faction intro taken from them? The note says 'Ryo Fui-faction intro (96-100, manga-later) grafted onto ch 48 aftermath' ('intro' may be a piece word or the chapters' role), and ep 23 also names 96 in '94-96 (per fandom)'; no other episode names 97-100.",
-   "answer": "could_not_settle",
-   "finding": "The chapter side is now read (fan scan only, 31 page images, chapters identified by their printed titles: 'Chapter 48: Recruitment', 'Chapter 98: A Report to the Throne', 'Chapter 99: The Six Great Generals', 'Chapter 100: The Two'): ch 48 (printed pp.115-132) is Xin's life with Ten three months on (dinner, night practice) closing on the Wei call-up; ch 98 (pp.23-40) is Lü Buwei's admission ('...me, Lü Buwei!', p.26) through Changwen's 'endure' (about seven pages), Cai Ze's exit (p.35) and Meng Wu's report; ch 99 (pp.41-58) is the Six Great Generals exchange ending 'We shall take our leave!'; ch 100 (pp.60-78) is the faction's exit, Zheng and Xin on the wall (Lü Buwei the merchant who backed Zheng's father, 'The next war', p.74) and a closing narration. The head and the tail are bounded: the wiki's Episode 15 page ends on ch 47's 'first castle', and episode 17 opens on ch 49 (programming-cafe gives ch 49 to S1 ep 17; NHK's and the wiki's ep 17 synopses open on the Wei campaign, the Keiyou front, Wei's three armies and 150,000 men, which the wiki's Chapter 49 page has as that chapter's opening), but the wiki's Episode 17 page carries no chapters field, and its cast has Ten between Xin and Zheng though ch 49 has no Ten, so where ch 48's call-up airs is not shown. No episode page I found shows which of the court scenes after the entrance ep 16 keeps (the admission, which presupposes an attempt the anime had not yet shown; Cai Ze; Meng Wu's speech; the wall talk) or how it closes, so no share of 48 or 98-100 can be worded and the list stays open.",
-   "confidence": null,
+   "answer": "settled",
+   "finding": "Two independent recaps of the episode (perry-r.hatenablog.com, written for the 2012 airing; dancing-shigeko.com, a 2026 rewatch) give: Shin's settled life after the rebellion (dancing-shigeko alone names ch 48's granary work), Ryo Fui's arrival (both; placed in ch 96's last scene by the wiki's Chapter 96 page) and his entrance with the four pillars (both: ch 97), his open declaration against the king and Sei's meek answer (dancing-shigeko alone: ch 98 pp.26-32; perry-r's unanswered audience could be ch 97 or 98), Sei's outburst after it (perry-r alone) and his talk with Shin on the roof, a war with Wei coming (dancing-shigeko alone: ch 100 pp.65-74), and the Wei call-up reaching the village (ch 48 pp.130-132), explicitly last in perry-r and after the roof talk in dancing-shigeko's themed paragraph, with both recaps opening episode 17 on the march to Wei. Placed by no episode source read: ch 48's prologue (pp.115-120), dinner and night practice; ch 96 before its last scene; ch 98 from Cai Ze's exit (p.35) to its end; all of ch 99 (the Six Great Generals exchange); ch 100's opening outside the palace (pp.60-62) and its close (pp.75-78); the live-thread digest's viewer lines, a lead and never a source, suggest an Ou Ki passage was dropped and the order changed. The page map rests on a fan scan alone (chapters identified by their printed titles, pages by printed folios on p.26, p.35, p.74, p.115 and p.132) and the episode side on two personal recaps, so the list is medium; the episode itself, on Sean's run sheet for Crunchyroll, would settle the unplaced chapters.",
+   "confidence": "medium",
    "sources": [
+    {
+     "url": "https://perry-r.hatenablog.com/entry/20120918/p3",
+     "quote": "第１６話「呂不韋」(2012年9月17日放送) … 成キョウの反乱が鎮圧されてから少し後。河了貂は遅ればせながら、政に約束の金をもらうため王宮に出かけ、信もそれについて行った。丁度王宮では、丞相・呂不韋の軍が遠征から帰還した事に騒然となっていた。信は呂不韋とその側近「四柱」たちを目の前にして、その迫力に圧倒される。呂不韋たちは王の危機に帰還しなかったことに全く悪びれる事無く不遜な態度で臨み、政はそれに何も言う事が出来なかった。　やがて信の村に政府からの兵士募集の知らせが届く。隣国・ギとの戦いのため歩兵を求めているという。信は出世の階段の第一歩と喜ぶが、河了貂は浮かない顔だった。 … 政が呂不韋との会見の後「ドチクショー！」とばかりそこらのものを蹴り飛ばしていた",
+     "shows": "Episode 16's events in its own order: shortly after the rebellion Ten goes to the palace for her promised pay and Shin goes along; the palace in an uproar at Ryo Fui's return (an arrival the wiki's Chapter 96 page places as ch 96's last scene); Shin overwhelmed by Ryo Fui and his 'four pillars' (ch 97's entrance); Ryo Fui unapologetic and insolent, Sei unable to answer (consistent with ch 98 p.26-32, but it never names the admission, and 'could say nothing' could equally be ch 97); then ('やがて') the call for infantry for the war with Wei reaching Shin's village, Shin glad, Ten glum (ch 48 pp.130-132), explicitly the last beat of its synopsis; and in the comment, Sei kicking things about after the audience (ch 100's throne-hall outburst, file 6 = p.65 by sequence). Names no chapter; it does not name the granary, Cai Ze, Meng Wu, the Six Great Generals or the wall.",
+     "lineage": "perry-r.hatenablog.com 'セントラル・ステーション分室' (a personal episode-by-episode recap blog, written for the 2012-09-17 NHK BS Premium airing; article:published_time 2012-09-17T15:00:02Z); robots file read first and alone (User-agent: * disallows only /api/, /draft/, /preview, /iframe/…), the page read by a plain fetch (client 'mangamapper-research/1.0'), 2026-12-16"
+    },
+    {
+     "url": "https://www.dancing-shigeko.com/post/アニメ『キングダム』第16話-感想-束の間の平穏を描く回",
+     "quote": "#16 呂不韋　信は仕事を始めて、少しずつ安泰の生活を送っていた。河了貂は嬴政からお金をもらっていないことを思い出して王宮に行くことにする。　王宮を訪問したその日に、呂不韋の一団が訪れる。大王の命を狙っていることを堂々と宣言する呂不韋。しかし嬴政は実力差を考え、その場は大人しく対応するのだった。 … 信が米俵を運ぶ仕事をしている。 … そんな生活に、河了貂が物足りなく感じている。 … 呂不韋と彼の側近四柱の実力は、信が手を出せないと直感でわかるほどの実力者。 … 嬴政と信が屋上で話し合い、そして新たな戦いが始まる。魏との戦いが始まると言う。戦いに向けて招聘がかかっている。掲示板を立てて兵を集めると言うのだから、時代を感じる。",
+     "shows": "Episode 16's events: Shin hauling rice bales in a settled life and Ten finding it lacking (ch 48's granary work, the wiki's Chapter 48: 'Shin is working at Kei village's granary'); Ten remembering her unpaid fee and going to the palace; Ryo Fui's party arriving that day (ch 96's last scene, ch 97) and his four pillars too strong for Shin to touch; Ryo Fui openly declaring he is after the king's life and Sei, weighing the gap, answering meekly (ch 98 p.26 the admission to p.32); Sei and Shin talking on the roof, a war with Wei coming (ch 100's wall talk, to p.74 'The next war'); then soldiers raised by a posted notice (ch 48 pp.130-132). Its 内容 summary stops at the audience; the rest is three themed headings (平穏な生活 / 圧倒的実力？ / 新たな戦), not a timeline, and only the 新たな戦 paragraph puts the notice after the roof talk; names no chapter; does not name Cai Ze, Meng Wu, the Six Great Generals, the dinner or the night practice.",
+     "lineage": "dancing-shigeko.com 'Dancing Shigeko's room' (a personal rewatch recap blog, datePublished 2026-02-14; independent of the perry-r recap); robots file read first and alone (User-agent: * Allow: /, no Anthropic agent named), the post found through its blog-posts sitemap and read by a plain fetch (client 'mangamapper-research/1.0'), 2026-12-16"
+    },
     {
      "url": "https://web.archive.org/web/20261208234607/https://kingdom.fandom.com/wiki/Episode_16",
      "quote": "Adapted From Chapter 48 , Chapter 96 to Chapter 100 … The recalcitrant and powerful Ryo Fui finally makes his appearance, accompanied by his more-than-formidable \"Four Pillars.\"",
      "shows": "The wiki names chs 48 and 96-100 for ep 16 (a field that lists chapters touched, not their extent); its cast list adds 'Characters Introduced: Shou Hei Kun, Mou Bu, Sai Taku, Ri Shi' and 'Ketsu Shi mentioned', 'Sou Jou mentioned'.",
      "lineage": "archive of kingdom.fandom.com, captured 2026-12-08 (Kingdom Wiki editors; read by a plain fetch of the Wayback Machine's raw copy, because the live host answers a Cloudflare challenge)"
+    },
+    {
+     "url": "https://web.archive.org/web/20121116201452/http://www9.nhk.or.jp/anime/kingdom/archive/16.html",
+     "quote": "秦国の丞相・呂不韋（りょふい）が遠征から戻ってくるというのだ。…それにも関わらず飄々と戻ってくる呂不韋に怒りを隠せない信（しん）。だが、いざ姿を現すとその存在感に呑まれ言葉を失ってしまう。",
+     "shows": "Ep 16's events (Ryo Fui's return announced; Shin angry, then silenced by his presence); names no chapter.",
+     "lineage": "archive of www9.nhk.or.jp, captured 2012-11-16 (NHK's own synopsis; the live host answers 403)"
+    },
+    {
+     "url": "https://web.archive.org/web/20251213072354/https://kingdom.fandom.com/wiki/Chapter_48",
+     "quote": "Three months have passed since Sei Kyou's Rebellion, Shin is working at Kei village's granary. … Ten is preparing dinner. … therefore they are recruiting people for infantry. Shin is all fired up for his first Campaign.",
+     "shows": "Ch 48 ('Recruitment', 募集) is three months after the rebellion: Shin at the granary, dinner with Ten, his training, and the next day's call-up for the Wei campaign, which closes the chapter. It does not show which of these scenes ep 16 carries.",
+     "lineage": "archive of kingdom.fandom.com, captured 2025-12-13 (Kingdom Wiki editors, the same lineage as the wiki's Episode 16 page; read by a plain fetch of the Wayback Machine's raw copy, because the live host answers a Cloudflare challenge)"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYTQFVDXNQESJ8TDECPBD",
+     "quote": "Chapter 48: Recruitment … 'it says we're gonna attack the State of Wei, so they're recruiting foot soldiers' … 'You're finally getting your first campaign.' 'Hell yeah!!'",
+     "shows": "Ch 48 by its printed title (matching the wiki's 'Recruitment' and programming-cafe's 第48話 募集), printed pp.115-132. Read: files 1, 2, 5, 9, 13, 15, 16, 17 of 17 (p.115 title and a dragon prologue; a two-page battle spread; a column of conscripts, 'And Xin was riding on that wind'; Xin home, Ten 'I just finished cooking dinner'; night practice, 'after three months', his shoulder healed from the fight with Zuo Ci (Sa Ji); the notice board; Ten reads the call-up; p.132 the last page). Both ends and spot checks: 'from … through' wording at most. Folios: p.115 (file 1) and p.132 (file 17) printed; file 2 is a two-page spread, so file n from 3 on is p.(115+n): the notice board p.130 (file 15), Ten reading the call-up p.131 (file 16), 'Hell yeah!!' p.132. The prologue ends p.120 (file 5) and Shin comes home p.124 (file 9); the granary scene lies between, on pages not read.",
+     "lineage": "fan scan: uploader not shown (the site badges chapters 1-141 as an official translation; the pages use the English edition's names, Xin, Zheng, Lü Buwei), weebcentral.com (images on hot.planeptune.us), read 2026-12-17 through the wave's shared tool"
     },
     {
      "url": "https://web.archive.org/web/20260102010157/https://kingdom.fandom.com/wiki/Chapter_96",
@@ -31,20 +61,32 @@
     {
      "url": "https://web.archive.org/web/20260207025544/https://kingdom.fandom.com/wiki/Chapter_98",
      "quote": "Ryo Fui tells everyone that the one behind the assassination attempt last night was him. … He wants to revive the Six Great Generals of Qin system.",
-     "shows": "Ch 98's scenes (the admission, Sai Taku, Mou Bu's royal hearing); no episode page I read shows them in ep 16.",
+     "shows": "Ch 98's scenes (the admission, Sai Taku, Mou Bu's royal hearing): the admission is the scene dancing-shigeko's ep 16 recap names ('大王の命を狙っていることを堂々と宣言する呂不韋'); neither recap names Sai Taku or Mou Bu.",
      "lineage": "archive of kingdom.fandom.com, captured 2026-02-07 (Kingdom Wiki editors; read by a plain fetch of the Wayback Machine's raw copy, because the live host answers a Cloudflare challenge)"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYTQGYVCTDEZG4F9C249Y",
+     "quote": "Chapter 98: A Report to the Throne … '...me, Lü Buwei!' … 'Zheng... is that how great the gap is between you two?' … 'For now, endure.' … '...will only serve the strong.' … 'Wait.'",
+     "shows": "Ch 98 by its printed title (上奏), printed pp.23-40. Read: files 1, 2, 4, 7, 10, 13, 15, 17 of 17: p.26 the admission; p.29 Zheng waves it off and Xin sees the gap; p.32 Changwen restrains Xin; p.35 Cai Ze ('Please hurry and mature, High King') leaves and Meng Wu says 'Wait'; p.37 Li Si named ('Keeper of Laws') and Zheng lets Meng Wu speak; p.40 the last page, 'The six... great generals?' and 'it would destroy the kingdom'. The admission runs from p.26 to Xin restrained on p.32, more than five pages. Folios: p.26 (file 4) and p.35 (file 13) printed; p.32 (file 10) by sequence between them.",
+     "lineage": "fan scan: uploader not shown (the site badges chapters 1-141 as an official translation; the pages use the English edition's names, Xin, Zheng, Lü Buwei), weebcentral.com (images on hot.planeptune.us), read 2026-12-17 through the wave's shared tool"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYTQGPMJGGTK7YGYYCYSY",
+     "quote": "Chapter 99: The Six Great Generals … 'Without King Zhao and the six general system, Qin has clearly lost that military might.' … '...because right over there is a man stronger than you.' … 'We shall take our leave!'",
+     "shows": "Ch 99 by its printed title (六大将軍), printed pp.41-58 (file 19 is a blank 'KINGDOM' page). Read: files 1, 2, 6, 11, 16, 18, 19: p.41 opens on 'The six... great generals?'; p.46 Meng Wu's case; Cai Ze names Changping and Wang Qi as stronger; Lü Buwei's answer; p.58 the faction leaves.",
+     "lineage": "fan scan: uploader not shown (the site badges chapters 1-141 as an official translation; the pages use the English edition's names, Xin, Zheng, Lü Buwei), weebcentral.com (images on hot.planeptune.us), read 2026-12-17 through the wave's shared tool"
     },
     {
      "url": "https://web.archive.org/web/20251215051819/https://kingdom.fandom.com/wiki/Chapter_100",
      "quote": "Shin then has a talk with Ei Sei on a balcony to calm him down. … He invested a large sum of his fortune into Sou Jou , Ei Sei's father",
-     "shows": "Ch 100's balcony talk, where Sou Jou is named; ep 16's cast has 'Sou Jou mentioned', a mention only, not the scene.",
+     "shows": "Ch 100's balcony talk, where Sou Jou is named; ep 16's cast has 'Sou Jou mentioned', and dancing-shigeko's recap has the talk on the roof ('嬴政と信が屋上で話し合い').",
      "lineage": "archive of kingdom.fandom.com, captured 2025-12-15 (Kingdom Wiki editors; read by a plain fetch of the Wayback Machine's raw copy, because the live host answers a Cloudflare challenge)"
     },
     {
-     "url": "https://web.archive.org/web/20121116201452/http://www9.nhk.or.jp/anime/kingdom/archive/16.html",
-     "quote": "秦国の丞相・呂不韋（りょふい）が遠征から戻ってくるというのだ。…それにも関わらず飄々と戻ってくる呂不韋に怒りを隠せない信（しん）。だが、いざ姿を現すとその存在感に呑まれ言葉を失ってしまう。",
-     "shows": "Ep 16's events (Ryo Fui's return announced; Shin angry, then silenced by his presence); names no chapter.",
-     "lineage": "archive of www9.nhk.or.jp, captured 2012-11-16 (NHK's own synopsis; the live host answers 403)"
+     "url": "https://weebcentral.com/chapters/01J76XYTQGZ6YC9JE2MXKMCG4D",
+     "quote": "Chapter 100: The Two … 'What fun is there in certainty?' … 'Let's go get some fresh air.' … 'Until 12 or 13 years ago, Lü Buwei was a mere merchant from another kingdom.' … 'The next war.'",
+     "shows": "Ch 100 by its printed title (二人), printed pp.60-78. Read: files 1, 3, 6, 9, 12, 15, 17, 19 of 19: Lü Buwei and Li Si outside, Cai Ze on 'the Minister of the Right's nature'; Zheng stamping on the throne and Xin taking him out; on the wall, Lü Buwei the merchant who made Zheng's father king; the mountain tribes; p.74 'The next war'; Changwen rallying the officials ('the four pillars'); p.78 narration on the gap between the factions. The talk of the two runs from about p.65 to p.74, more than five pages. Folios: p.74 printed (file 15), p.78 the last page (file 19), so file n is p.(59+n): Zheng stamping on the throne and 'Let's go get some fresh air' p.65 (file 6), the wall pp.68-74 (files 9-15); pp.63-64 (files 4-5) not read.",
+     "lineage": "fan scan: uploader not shown (the site badges chapters 1-141 as an official translation; the pages use the English edition's names, Xin, Zheng, Lü Buwei), weebcentral.com (images on hot.planeptune.us), read 2026-12-17 through the wave's shared tool"
     },
     {
      "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/",
@@ -59,40 +101,28 @@
      "lineage": "ja.wikipedia.org, article キングダム (アニメ), section ストーリー / 第1シリーズ (Wikipedia editors; read through the MediaWiki API, action=parse, 2026-12-16)"
     },
     {
-     "url": "https://web.archive.org/web/20251213072354/https://kingdom.fandom.com/wiki/Chapter_48",
-     "quote": "Three months have passed since Sei Kyou's Rebellion, Shin is working at Kei village's granary. … Ten is preparing dinner. … therefore they are recruiting people for infantry. Shin is all fired up for his first Campaign.",
-     "shows": "Ch 48 ('Recruitment', 募集) is three months after the rebellion: Shin at the granary, dinner with Ten, his training, and the next day's call-up for the Wei campaign, which closes the chapter. It does not show which of these scenes ep 16 carries.",
-     "lineage": "archive of kingdom.fandom.com, captured 2025-12-13 (Kingdom Wiki editors, the same lineage as the wiki's Episode 16 page; read by a plain fetch of the Wayback Machine's raw copy, because the live host answers a Cloudflare challenge)"
-    },
-    {
-     "url": "https://weebcentral.com/chapters/01J76XYTQFVDXNQESJ8TDECPBD",
-     "quote": "Chapter 48: Recruitment … 'it says we're gonna attack the State of Wei, so they're recruiting foot soldiers' … 'You're finally getting your first campaign.' 'Hell yeah!!'",
-     "shows": "Ch 48 by its printed title (matching the wiki's 'Recruitment' and programming-cafe's 第48話 募集), printed pp.115-132. Read: files 1, 2, 5, 9, 13, 15, 16, 17 of 17 (p.115 title and a dragon prologue; a two-page battle spread; a column of conscripts, 'And Xin was riding on that wind'; Xin home, Ten 'I just finished cooking dinner'; night practice, 'after three months', his shoulder healed from the fight with Zuo Ci (Sa Ji); the notice board; Ten reads the call-up; p.132 the last page). Both ends and spot checks: 'from … through' wording at most.",
-     "lineage": "fan scan: uploader not shown (the site badges chapters 1-141 as an official translation; the pages use the English edition's names, Xin, Zheng, Lü Buwei), weebcentral.com (images on hot.planeptune.us), read 2026-12-17 through the wave's shared tool"
-    },
-    {
-     "url": "https://weebcentral.com/chapters/01J76XYTQGYVCTDEZG4F9C249Y",
-     "quote": "Chapter 98: A Report to the Throne … '...me, Lü Buwei!' … 'Zheng... is that how great the gap is between you two?' … 'For now, endure.' … '...will only serve the strong.' … 'Wait.'",
-     "shows": "Ch 98 by its printed title (上奏), printed pp.23-40. Read: files 1, 2, 4, 7, 10, 13, 15, 17 of 17: p.26 the admission; p.29 Zheng waves it off and Xin sees the gap; p.32 Changwen restrains Xin; p.35 Cai Ze ('Please hurry and mature, High King') leaves and Meng Wu says 'Wait'; p.37 Li Si named ('Keeper of Laws') and Zheng lets Meng Wu speak; p.40 the last page, 'The six... great generals?' and 'it would destroy the kingdom'. The admission runs from p.26 to Xin restrained on p.32, more than five pages.",
-     "lineage": "fan scan: uploader not shown (the site badges chapters 1-141 as an official translation; the pages use the English edition's names, Xin, Zheng, Lü Buwei), weebcentral.com (images on hot.planeptune.us), read 2026-12-17 through the wave's shared tool"
-    },
-    {
-     "url": "https://weebcentral.com/chapters/01J76XYTQGPMJGGTK7YGYYCYSY",
-     "quote": "Chapter 99: The Six Great Generals … 'Without King Zhao and the six general system, Qin has clearly lost that military might.' … '...because right over there is a man stronger than you.' … 'We shall take our leave!'",
-     "shows": "Ch 99 by its printed title (六大将軍), printed pp.41-58 (file 19 is a blank 'KINGDOM' page). Read: files 1, 2, 6, 11, 16, 18, 19: p.41 opens on 'The six... great generals?'; p.46 Meng Wu's case; Cai Ze names Changping and Wang Qi as stronger; Lü Buwei's answer; p.58 the faction leaves.",
-     "lineage": "fan scan: uploader not shown (the site badges chapters 1-141 as an official translation; the pages use the English edition's names, Xin, Zheng, Lü Buwei), weebcentral.com (images on hot.planeptune.us), read 2026-12-17 through the wave's shared tool"
-    },
-    {
-     "url": "https://weebcentral.com/chapters/01J76XYTQGZ6YC9JE2MXKMCG4D",
-     "quote": "Chapter 100: The Two … 'What fun is there in certainty?' … 'Let's go get some fresh air.' … 'Until 12 or 13 years ago, Lü Buwei was a mere merchant from another kingdom.' … 'The next war.'",
-     "shows": "Ch 100 by its printed title (二人), printed pp.60-78. Read: files 1, 3, 6, 9, 12, 15, 17, 19 of 19: Lü Buwei and Li Si outside, Cai Ze on 'the Minister of the Right's nature'; Zheng stamping on the throne and Xin taking him out; on the wall, Lü Buwei the merchant who made Zheng's father king; the mountain tribes; p.74 'The next war'; Changwen rallying the officials ('the four pillars'); p.78 narration on the gap between the factions. The talk of the two runs from about p.65 to p.74, more than five pages.",
-     "lineage": "fan scan: uploader not shown (the site badges chapters 1-141 as an official translation; the pages use the English edition's names, Xin, Zheng, Lü Buwei), weebcentral.com (images on hot.planeptune.us), read 2026-12-17 through the wave's shared tool"
+     "url": "https://perry-r.hatenablog.com/entry/20120910/p2",
+     "quote": "第１５話　王の資格 … 貂は信のもらった家、もとい小屋のあまりのボロさを嘆くが、信は自分の城が出来た事に満足していた｡",
+     "shows": "Episode 15 ends on ch 47's last beat (the shack, Shin's 'castle'), so ep 16's ch 48 material begins after it; a second lineage beside the wiki's Episode 15 page (shigeko's 第15話 post agrees: 'そして信は家を渡され、初めて自らの土地と建物を持つことができた。').",
+     "lineage": "perry-r.hatenablog.com (the same personal recap blog as its ep 16 post); read by a plain fetch, 2026-12-16"
     },
     {
      "url": "https://web.archive.org/web/20261208172115/https://kingdom.fandom.com/wiki/Episode_15",
      "quote": "Adapted From Chapter 44 to Chapter 47 … Ka Ryo Ten is depressed when she discovers Shin's house, which is only a shed. … this is his first castle!",
      "shows": "Episode 15 closes on ch 47's last beat (the house, 'first castle'), so ep 16's ch 48 material begins after it.",
      "lineage": "archive of kingdom.fandom.com, captured 2026-12-08 (Kingdom Wiki editors, the same lineage as the wiki's Episode 16 page; read by a plain fetch of the Wayback Machine's raw copy, because the live host answers a Cloudflare challenge)"
+    },
+    {
+     "url": "https://perry-r.hatenablog.com/entry/20120924/p5",
+     "quote": "第１７話　初陣 … 秦は隣国・魏との国境紛争のため軍を投入する事になり、信も歩兵として参加することになった。",
+     "shows": "Episode 17 opens on Qin's army sent to the Wei border war with Shin among the infantry (ch 49's opening); with shigeko's 第17話 post ('信は魏に向かって、他の村人兵たちと進んでいた。'), two recaps open ep 17 on the march, after ep 16's call-up.",
+     "lineage": "perry-r.hatenablog.com (the same personal recap blog); read by a plain fetch, 2026-12-16"
+    },
+    {
+     "url": "https://www.dancing-shigeko.com/post/アニメ『キングダム』第17話-感想-戦地到着を描く1話",
+     "quote": "#17 初陣　信は魏に向かって、他の村人兵たちと進んでいた。",
+     "shows": "Episode 17 opens with Shin already marching toward Wei with the village soldiers.",
+     "lineage": "dancing-shigeko.com (the same personal rewatch blog, datePublished 2026-02-17); read by a plain fetch, 2026-12-16"
     },
     {
      "url": "https://web.archive.org/web/20160706233200/http://www9.nhk.or.jp:80/anime/kingdom/archive/17.html",
@@ -113,9 +143,118 @@
      "lineage": "archive of kingdom.fandom.com, captured 2025-12-15 (Kingdom Wiki editors, the same lineage as the wiki's Episode 16 page; read by a plain fetch of the Wayback Machine's raw copy, because the live host answers a Cloudflare challenge)"
     }
    ],
-   "sentence_after": null,
-   "reading": null,
-   "repairs": [],
+   "sentence_after": "48 (part: Shin's granary work), 96 (part: the news of Ryo Fui's arrival, its last scene), 97 (part: Ryo Fui's entrance with the four pillars), 98 (p.26-32: Ryo Fui's admission, Sei's meek answer), 100 (p.65-74: Sei's outburst and his talk with Shin on the wall), 48 (closing pages: the Wei call-up, p.130-132)",
+   "reading": {
+    "episode": 16,
+    "sentence": "48 (part: Shin's granary work), 96 (part: the news of Ryo Fui's arrival, its last scene), 97 (part: Ryo Fui's entrance with the four pillars), 98 (p.26-32: Ryo Fui's admission, Sei's meek answer), 100 (p.65-74: Sei's outburst and his talk with Shin on the wall), 48 (closing pages: the Wei call-up, p.130-132)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 48,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "Shin's granary work (dancing-shigeko alone: 信が米俵を運ぶ仕事; perry-r says only 'shortly after the rebellion'); the scene lies between the prologue's end, p.120, and his homecoming, p.124, on pages not read; the prologue (pp.115-120), the dinner (p.124) and the night practice (p.128) are placed by no episode source read",
+      "read_from": "48 (part: Shin's granary work)"
+     },
+     {
+      "chapter": 96,
+      "extent": "moved_scene",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "the news of Ryo Fui's arrival: both recaps give Ryo Fui's arrival (perry-r '王宮では…帰還した事に騒然', dancing-shigeko '呂不韋の一団が訪れる'); placed in ch 96 by the wiki's Chapter 96 page; unsized; the rest of ch 96 is named by ep 23's stored sentence ('per fandom'), not checked",
+      "read_from": "96 (part: the news of Ryo Fui's arrival, its last scene)"
+     },
+     {
+      "chapter": 97,
+      "extent": "moved_scene",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "Ryo Fui's entrance with the four pillars, Shin overwhelmed (both recaps, and NHK's synopsis); unsized: the chapter's pages were not read",
+      "read_from": "97 (part: Ryo Fui's entrance with the four pillars)"
+     },
+     {
+      "chapter": 98,
+      "extent": "partially_adapted",
+      "pages_from": 26,
+      "pages_to": 32,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "the admission (p.26) to Changwen restraining Shin (p.32): dancing-shigeko alone names the declaration and Sei's meek answer (大王の命を狙っていることを堂々と宣言…大人しく対応); perry-r gives an audience left unanswered without naming the admission, which could equally be ch 97; Cai Ze's exit and Meng Wu's report (p.35 on) are placed by no episode source read",
+      "read_from": "98 (p.26-32: Ryo Fui's admission, Sei's meek answer)"
+     },
+     {
+      "chapter": 100,
+      "extent": "partially_adapted",
+      "pages_from": 65,
+      "pages_to": 74,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "this stretch joins two single-blog beats, never one blog for both: the outburst in the throne hall is perry-r's alone ('ドチクショー！'… 蹴り飛ばしていた, p.65 by sequence; pp.63-64 not read), the wall talk to 'The next war' is dancing-shigeko's alone (屋上で話し合い…魏との戦いが始まる, p.74); the opening outside the palace (pp.60-62) and the close in the hall (pp.75-78) are placed by no episode source read",
+      "read_from": "100 (p.65-74: Sei's outburst and his talk with Shin on the wall)"
+     },
+     {
+      "chapter": 48,
+      "extent": "partially_adapted",
+      "pages_from": 130,
+      "pages_to": 132,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "the Wei call-up: perry-r makes it explicitly the last beat (やがて信の村に…兵士募集の知らせが届く); dancing-shigeko's 新たな戦 paragraph puts the notice after the roof talk (掲示板を立てて兵を集める), a thematic paragraph, not a timeline; perry-r has Ten glum where p.132 has her cheering Shin on",
+      "read_from": "48 (closing pages: the Wei call-up, p.130-132)"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "Mine. The sentence is in the episode's running order: ch 48 in two pieces around the court scenes (its granary work first, its last pages last), with 96, 97, 98 and 100 between them, the order the stored rearranged note names ('Ryo Fui-faction intro (96-100, manga-later) grafted onto ch 48 aftermath ahead of the campaign arc (49-73); mainline resumes at 49 in ep17'); 99 drops out of the sentence because no episode source places any of it. Extents by the size ruling: 96 and 97 are scene-sized or unsized pieces taken from later in the source, so moved_scene (the sentence reader reads them part; both say the viewer has not seen the chapter); 98 (7 pages) and 100 (10 pages) are partially_adapted with their pages; ch 48's two rows are partially_adapted, the second with pages, the first unsized, so neither is few_pages and the chapter is not whole (the prologue, the dinner and the practice are placed by no source; the chapter was read at both ends and spot pages, not paged through). Ch 48 closes here: its last pages are the episode's last beat, and ep 17 opens on ch 49. START 48 stands as stored; END is a fork for Sean (A8's running-order clause gives 48, its first-time out-of-order clause supports the stored 100): the repair proposes 48 and for_sean states both sides. Ten's trip to the palace for her pay, which carries Shin to the court, is in both recaps and is placed in no chapter by any source read."
+   },
+   "repairs": [
+    {
+     "episode": 16,
+     "field": "end_chapter",
+     "old": "100",
+     "new": "48",
+     "why": "An A8 reading, a fork for Sean's call (raised by this ask, ep 16's list; no source contradicts the stored 100). A8's running-order clause gives 48: the recaps end the episode on the Wei call-up (ch 48 pp.130-132, explicitly last in perry-r), ep 17 opens on ch 49, and ch 100 is only touched (pp.65-74). A8's other clause (a first-time out-of-order adaptation anchors at what it adapts, with the reorder annotated) supports the stored 100: no other episode's sentence names 97-100. START 48 is unchanged. Both sides are in for_sean.",
+     "sources": [
+      {
+       "url": "https://perry-r.hatenablog.com/entry/20120918/p3",
+       "quote": "第１６話「呂不韋」(2012年9月17日放送) … 成キョウの反乱が鎮圧されてから少し後。河了貂は遅ればせながら、政に約束の金をもらうため王宮に出かけ、信もそれについて行った。丁度王宮では、丞相・呂不韋の軍が遠征から帰還した事に騒然となっていた。信は呂不韋とその側近「四柱」たちを目の前にして、その迫力に圧倒される。呂不韋たちは王の危機に帰還しなかったことに全く悪びれる事無く不遜な態度で臨み、政はそれに何も言う事が出来なかった。　やがて信の村に政府からの兵士募集の知らせが届く。隣国・ギとの戦いのため歩兵を求めているという。信は出世の階段の第一歩と喜ぶが、河了貂は浮かない顔だった。 … 政が呂不韋との会見の後「ドチクショー！」とばかりそこらのものを蹴り飛ばしていた",
+       "shows": "Episode 16's events in its own order: shortly after the rebellion Ten goes to the palace for her promised pay and Shin goes along; the palace in an uproar at Ryo Fui's return (an arrival the wiki's Chapter 96 page places as ch 96's last scene); Shin overwhelmed by Ryo Fui and his 'four pillars' (ch 97's entrance); Ryo Fui unapologetic and insolent, Sei unable to answer (consistent with ch 98 p.26-32, but it never names the admission, and 'could say nothing' could equally be ch 97); then ('やがて') the call for infantry for the war with Wei reaching Shin's village, Shin glad, Ten glum (ch 48 pp.130-132), explicitly the last beat of its synopsis; and in the comment, Sei kicking things about after the audience (ch 100's throne-hall outburst, file 6 = p.65 by sequence). Names no chapter; it does not name the granary, Cai Ze, Meng Wu, the Six Great Generals or the wall.",
+       "lineage": "perry-r.hatenablog.com 'セントラル・ステーション分室' (a personal episode-by-episode recap blog, written for the 2012-09-17 NHK BS Premium airing; article:published_time 2012-09-17T15:00:02Z); robots file read first and alone (User-agent: * disallows only /api/, /draft/, /preview, /iframe/…), the page read by a plain fetch (client 'mangamapper-research/1.0'), 2026-12-16"
+      },
+      {
+       "url": "https://www.dancing-shigeko.com/post/アニメ『キングダム』第16話-感想-束の間の平穏を描く回",
+       "quote": "#16 呂不韋　信は仕事を始めて、少しずつ安泰の生活を送っていた。河了貂は嬴政からお金をもらっていないことを思い出して王宮に行くことにする。　王宮を訪問したその日に、呂不韋の一団が訪れる。大王の命を狙っていることを堂々と宣言する呂不韋。しかし嬴政は実力差を考え、その場は大人しく対応するのだった。 … 信が米俵を運ぶ仕事をしている。 … そんな生活に、河了貂が物足りなく感じている。 … 呂不韋と彼の側近四柱の実力は、信が手を出せないと直感でわかるほどの実力者。 … 嬴政と信が屋上で話し合い、そして新たな戦いが始まる。魏との戦いが始まると言う。戦いに向けて招聘がかかっている。掲示板を立てて兵を集めると言うのだから、時代を感じる。",
+       "shows": "Episode 16's events: Shin hauling rice bales in a settled life and Ten finding it lacking (ch 48's granary work, the wiki's Chapter 48: 'Shin is working at Kei village's granary'); Ten remembering her unpaid fee and going to the palace; Ryo Fui's party arriving that day (ch 96's last scene, ch 97) and his four pillars too strong for Shin to touch; Ryo Fui openly declaring he is after the king's life and Sei, weighing the gap, answering meekly (ch 98 p.26 the admission to p.32); Sei and Shin talking on the roof, a war with Wei coming (ch 100's wall talk, to p.74 'The next war'); then soldiers raised by a posted notice (ch 48 pp.130-132). Its 内容 summary stops at the audience; the rest is three themed headings (平穏な生活 / 圧倒的実力？ / 新たな戦), not a timeline, and only the 新たな戦 paragraph puts the notice after the roof talk; names no chapter; does not name Cai Ze, Meng Wu, the Six Great Generals, the dinner or the night practice.",
+       "lineage": "dancing-shigeko.com 'Dancing Shigeko's room' (a personal rewatch recap blog, datePublished 2026-02-14; independent of the perry-r recap); robots file read first and alone (User-agent: * Allow: /, no Anthropic agent named), the post found through its blog-posts sitemap and read by a plain fetch (client 'mangamapper-research/1.0'), 2026-12-16"
+      },
+      {
+       "url": "https://weebcentral.com/chapters/01J76XYTQFVDXNQESJ8TDECPBD",
+       "quote": "Chapter 48: Recruitment … 'it says we're gonna attack the State of Wei, so they're recruiting foot soldiers' … 'You're finally getting your first campaign.' 'Hell yeah!!'",
+       "shows": "Ch 48 by its printed title (matching the wiki's 'Recruitment' and programming-cafe's 第48話 募集), printed pp.115-132. Read: files 1, 2, 5, 9, 13, 15, 16, 17 of 17 (p.115 title and a dragon prologue; a two-page battle spread; a column of conscripts, 'And Xin was riding on that wind'; Xin home, Ten 'I just finished cooking dinner'; night practice, 'after three months', his shoulder healed from the fight with Zuo Ci (Sa Ji); the notice board; Ten reads the call-up; p.132 the last page). Both ends and spot checks: 'from … through' wording at most.",
+       "lineage": "fan scan: uploader not shown (the site badges chapters 1-141 as an official translation; the pages use the English edition's names, Xin, Zheng, Lü Buwei), weebcentral.com (images on hot.planeptune.us), read 2026-12-17 through the wave's shared tool"
+      }
+     ]
+    }
+   ],
    "could_not_reach": [
     {
      "before": "(the first request of this run; no page before it)",
@@ -155,10 +294,10 @@
     {
      "before": "https://www.b-ch.com/titles/3313/016",
      "refused": "https://www.b-ch.com/titles/3313/016 (playback)",
-     "would_show": "needs: Sean's browser, needs sign-in (Bandai Channel: 'この動画を購入／視聴するにはログインが必要です'; or Hulu, U-NEXT, ABEMA). The episode itself, start to end, against the pages: (1) Xin and Ten's home three months on (ch 48: dinner, night practice); (2) after Lü Buwei's entrance (ch 97), does he say he was behind an attempt on the king (ch 98 pp.26-32)? (3) Cai Ze's 'I will only serve the strong' and exit (ch 98 p.35); (4) Meng Wu's report and the Six Great Generals exchange, Cai Ze naming Changping and Wang Qi (ch 98 p.35 to ch 99 p.58); (5) Lü Buwei and Li Si outside, 'What fun is there in certainty?' (ch 100 opening); (6) Zheng and Xin on the wall: Lü Buwei the merchant, the mountain tribes, 'The next war' (ch 100 pp.65-74); (7) the closing scene: Ten reading the Wei call-up and 'Hell yeah' (ch 48 pp.130-132), or something else."
+     "would_show": "needs: Sean's browser, on Crunchyroll (Kingdom season 1, episode 16 'Ryo Fui'; an account Sean holds; whether this episode needs a paid plan there is not checked). Bandai Channel's player asks a sign-in ('この動画を購入／視聴するにはログインが必要です') and plays only in Japan. In the episode, look for: (1) Cai Ze's 'I will only serve the strong' and his exit after the entrance (ch 98 p.35); (2) Meng Wu's report and the Six Great Generals exchange, Cai Ze naming Changping and Wang Qi, ending on the faction's 'We shall take our leave!' (ch 98 p.35 to ch 99 p.58); (3) Lu Buwei and Li Si outside the palace, 'What fun is there in certainty?' (ch 100 pp.60-62); (4) Changwen rallying the officials after the wall talk (ch 100 pp.75-78); (5) the dinner and the night practice at the shack (ch 48 pp.124-129); (6) the order: whether the whole court block comes before the Wei call-up (ch 48 pp.130-132) and the outburst before the wall talk (ch 100 p.65 then pp.68-74), and whether the granary scene (ch 48, before p.124) is in the episode."
     }
    ],
-   "for_sean": "Settled: ep 16 carries ch 96's closing Ryo Fui scene and ch 97's entrance; the chapter pages of 48 and 98-100 are now read and mapped (sources). The single missing fact is the episode's own scene list after Lü Buwei's entrance and its closing scene: whether it keeps the admission (ch 98 pp.26-32), Meng Wu's report and speech (ch 98 p.35 to ch 99), the wall talk (ch 100 pp.65-74), and whether it ends on Ten reading the Wei call-up (ch 48's last pages). Watch S1 ep 16 「呂不韋」 (Bandai Channel b-ch.com/titles/3313/016 with a sign-in, or Hulu, U-NEXT, ABEMA) with the seven scenes in the run sheet. A lead, not a source: the 2ch live-thread digest of the 2013 rebroadcast (aniban.ldblog.jp/archives/31120283.html) has viewers' lines about 'strongest in China', a 'yokai' old man, the four pillars, 奇貨居くべし and 初陣 near the end."
+   "for_sean": "END 48 (A8: the last mainline chapter in running order; the episode closes on chapter 48's call-up, episode 17 opens on 49, and the scenes of 96 to 100 are pulled forward from much later) or END 100 (A8's other clause: a first-time out-of-order adaptation anchors at what it adapts, with the reorder annotated; no other episode's sentence names 97 to 100, and the stored batch-17 shape is this one). Recommended: 48, because a viewer after episode 16 has seen four scenes of 96 to 100, not those chapters, and episode 17 continues at 49. Unplaced by any episode source read: all of chapter 99 (the Six Great Generals exchange), chapter 98 from p.35 (Cai Ze's exit, Meng Wu's report), chapter 100's opening outside the palace (pp.60-62) and its close (pp.75-78), and chapter 48's prologue (pp.115-120), dinner and night practice; the episode itself, on Crunchyroll, would settle them (the run-sheet entry in could_not_reach numbers what to look for)."
   },
   {
    "episode": 44,
@@ -306,6 +445,7 @@
   "kingdom ep 44 (184-185): the wiki's Episode 43 page says it 'covers the 182nd to 184th chapters' and its Episode 48 page names 'Chapter 185 to Chapter 187' (its synopsis has ch 185's closing scenes), so 184 and 185 are shared with eps 43 and 48; whether ep 44 holds either whole is not shown, and no page sizes the shares, so the reading writes both partially_adapted on the stored span.",
   "kingdom ep 44 (74): the stored batch-14 graft note quotes subculview 'Sei's Past 7巻74話〜8巻81話 -> S2 eps 7-9' (our 45-47), which would not put ch 74 in ep 44, while the same note says '74 in ep44 (intro)'; the wiki's Episode 44 page names ch 74 for ep 44, programming-cafe names no episode for ch 74 and gives ch 75 to S2 ep 7 (our 45); subculview could not be reached.",
   "kingdom ruling A18 ('ep 22 skips 74-81 (adapted later in S2)'): a scene of ch 74 in ep 44 (S2 ep 6) fits 'adapted later in S2'; what the pages show of ch 74 in S2 is that scene, so whether the whole chapter is ever adapted is not established. For the rest, the wiki's Episode 45 page names 75-76; 77-81 sit in eps 46-47 in our stored sentences (those pages not read in this list).",
-  "kingdom ep 16: the page map of chapters 48 and 98-100 (scene pages and sizes) rests on a fan scan only (Weeb Central, images on hot.planeptune.us, 31 page images, read 2026-12-17); it needs its second check (another scan, an official page, or Sean by hand) before any share worded from it is applied."
+  "fan scan only: kingdom ep 16: the page map of chapters 48 and 98-100 (scene pages and sizes) rests on a fan scan only (Weeb Central, images on hot.planeptune.us, 31 page images, read 2026-12-17), and the sentence now carries its pages (98 p.26-32, 100 p.65-74, 48 p.130-132); it needs its second check (another scan, an official page, or Sean by hand) before any share worded from it is applied.",
+  "kingdom ep 16: the stored rearranged note (chapters '48, 96-100': 'Ryo Fui-faction intro (96-100, manga-later) grafted onto ch 48 aftermath ahead of the campaign arc (49-73); mainline resumes at 49 in ep17') names ch 99, which no episode source read places. Suggested rewording, as the reader suggests: \"96 (part), 97 (part), 98 (p.26-32), 100 (p.65-74) are moved in; 99 placed by no episode source read; mainline resumes at 49 in ep 17\". The note stays as the record of the graft whichever END is ruled (48 or 100)."
  ]
 }
