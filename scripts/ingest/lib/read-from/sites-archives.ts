@@ -18,7 +18,7 @@ export const ARCHIVE_SITES: ReadFromSite[] = [
     confidenceCap: null,
     homes: [
       { path: PROTOCOL, mark: '- **An archived copy, in one case.**' },
-      { path: PROTOCOL, mark: '- **Still a stop:** a robots file that names an Anthropic' },
+      { path: PROTOCOL, mark: '- **Still a stop:** a robots file that bars every agent' },
       { path: FINDINGS, mark: '40. Where research may read when a page refuses' },
       { path: AGENT, mark: 'another way (another client name, a mirror, a cached' },
       { path: VERIFIER, mark: 'or archived copy). A fact that rests only on such a page' },

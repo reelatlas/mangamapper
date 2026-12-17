@@ -83,7 +83,7 @@ export const PIPELINE_SITES: ReadFromSite[] = [
       { path: B26('world-trigger'), mark: '"refused": "https://www.animefillerguide.com/robots.txt"' },
       { path: B26('fairy-tail'), mark: '"refused": "https://www.animefillerguide.com/robots.txt"' },
       { path: LIST, mark: '| AFG (`animefillerguide.com`) | chapter anchors' },
-      { path: FINDINGS, mark: "84. **Open, found 2026-12-17 by RM96's register: two sites" },
+      { path: FINDINGS, mark: "84. **RULED 2026-12-17, evening: a scheduled script of ours" },
     ],
     notes:
       "Batch 26's agents read its robots file on 2026-12-16: `ClaudeBot`, `anthropic-ai` and `Claude-Web` with `Disallow: /` (10 refusals recorded). No prose home says so; the roster (2026-08-22) names it the anchors' source and the pipeline still reads it on its schedule. Whether that file binds the scheduled refresh, which is no Anthropic agent, is put to me (call 84); \"Nothing changes until I say\": the scheduled pipeline's reading continues unchanged until I rule, and no agent reads its pages.",

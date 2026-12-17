@@ -144,7 +144,7 @@ describe('no record reads more open than the files', () => {
   it('a question put to me holds its site closed: MAL\'s API waits on call 84, and AFG\'s scheduled reading goes on unchanged', () => {
     expect(byId('myanimelist-api').standing).toBe('held for my ruling');
     expect(lookAgainOn(byId('myanimelist-api'))).not.toBeNull();
-    for (const id of ['myanimelist-api', 'anime-filler-guide']) expect(byId(id).homes.some((h) => h.mark.startsWith('84. **Open'))).toBe(true);
+    for (const id of ['myanimelist-api', 'anime-filler-guide']) expect(byId(id).homes.some((h) => h.mark.startsWith('84. **'))).toBe(true); // call 84, ruled 2026-12-17 evening; the records' words follow in the next change
     expect(byId('anime-filler-guide').notes).toContain('continues unchanged until I rule, and no agent reads its pages');
   });
   it("MangaKatana's image host could not be reached on 2026-12-17; the site is its listing", () => {

@@ -3,8 +3,8 @@
 // show).
 import { AGENT, ARCH, B26, FINDINGS, LIST, PROTOCOL, READERS, RESEARCH, SOURCES, SUB2, VERIFIER } from './homes';
 
-const CALL_84 = { path: FINDINGS, mark: "84. **Open, found 2026-12-17 by RM96's register: two sites" };
-const CALL_83 = { path: FINDINGS, mark: '83. **Open, found 2026-12-17 by the blind read of RM96' };
+const CALL_84 = { path: FINDINGS, mark: "84. **RULED 2026-12-17, evening: a scheduled script of ours" };
+const CALL_83 = { path: FINDINGS, mark: '83. **RULED 2026-12-17, evening: (a), with the API first' };
 import { citedSite } from './types';
 import type { ReadFromSite } from './types';
 
@@ -32,7 +32,7 @@ export const WIKI_SITES: ReadFromSite[] = [
       { path: READERS, mark: '**Call 12, ruled 2026-12-14**' },
       { path: ARCH, mark: "| a Fandom wiki through its own API (every page's text" },
       { path: ARCH, mark: "| a Fandom wiki's API (`<name>.fandom.com/api.php`)" },
-      { path: PROTOCOL, mark: '- **Still a stop:** a robots file that names an Anthropic' },
+      { path: PROTOCOL, mark: '- **Still a stop:** a robots file that bars every agent' },
       { path: PROTOCOL, mark: '- **An archived copy, in one case.**' },
       { path: VERIFIER, mark: 'or archived copy). A fact that rests only on such a page' },
       CALL_83,

@@ -324,9 +324,19 @@ an archived copy. Everything else in their fetch rule stands.
   - *The run sheet.* Every page an agent could not read and that would settle an ask goes into the list's
     `could_not_reach` as one entry a page: the address, "needs: Sean's browser", which page of the chapter (first,
     last, or the scene named), and the one thing to look for there. The session gathers those into `BY-HAND.md`.
-- **Still a stop:** a robots file that names an Anthropic agent with `Disallow: /` (no page of that host, live or
-  archived); any changed client name, any proxy, any answer to a CAPTCHA or a challenge. None of these is done on any
-  instruction.
+- **Still a stop:** a robots file that bars every agent, or that names a token covering a person's own agent
+  (`anthropic-ai`, `Claude-Web`, `Claude-User`) with `Disallow: /` (no page of that host, live or archived); any
+  changed client name, any proxy, any answer to a CAPTCHA or a challenge. None of these is done on any instruction.
+- **A file that names `ClaudeBot` alone** (a lab's crawler that gathers pages for training) bars crawling that
+  host's live pages. Its own channel for programs (an API, a dump) is read first, and an archive's copy of one of
+  its public pages may be read where the live host answers a challenge, a 403 or a country block, labeled an
+  archive (my calls 12 and 83; call 83, 2026-12-17, in my words: "we're not browsing the original source that says
+  no Claude bot. We're browsing a secondary source that archived it and like we can like classify it as such").
+  Fandom is this case. The line before read "names an Anthropic agent" until that day and contradicted call 40.
+- **A scheduled script of ours is not a lab's agent** (my call 84, 2026-12-17): a robots line addressed to
+  Anthropic's agents governs those agents; our crons run under the project's own client name and follow a file's
+  rules for every agent (`*`). No research agent reads a site whose file names a person's-own-agent token. If a
+  site asks us to stop, it comes to me.
 
 ## Waves (P12: seven a wave; a wave that reads the web is never wider)
 
