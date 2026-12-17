@@ -1,6 +1,6 @@
 # RM96: where a researched fact was read from, and one record a site
 
-Status: in build since 2026-12-17 (wave 1 out: two builders). What stood before any of it: `LIST.md` beside this file.
+Status: in build since 2026-12-17: pieces 1 and 2 live, pieces 3 and 4 out with builders. What stood before any of it: `LIST.md` beside this file.
 
 ## My calls (2026-12-17; `docs/FINDINGS.md` ▸ Tenth pass, calls 76 to 81; my words: "Yes to all")
 
@@ -27,10 +27,19 @@ And on how it is run: "as much as we can run in parallel … let's make sure we 
 
 | piece | what | state |
 |---|---|---|
-| 1 | The five words, the table, the one writer (with the rows, and alone for a back-fill), the reading contract's optional field | builder out, 2026-12-17 |
-| 2 | The register of sites and its generated doc; the fetch tool reads its hosts from it | builder out, 2026-12-17 |
-| 3 | A verdict's sources to read-from rows (one lib function for the exporter and the back-fill); the back-fill's dry run to me | after 1 and 2 |
-| 4 | The checks: the writer's gate switched on; the census's two lists | after 1 and 2 |
+| 1 | The five words, the table, the one writer (with the rows, and alone for a back-fill), the reading contract's optional field | LIVE 2026-12-17 (`9cfb3f1e`; migrations and deploy 10:54 UTC; §12.182) |
+| 2 | The register of sites and its generated doc; the fetch tool reads its hosts from it | LIVE 2026-12-17 (`c108d8e0`; deploy 11:04 UTC; §12.182) |
+| 3 | A verdict's sources to read-from rows (one lib function for the exporter and the back-fill); the back-fill's dry run to me | builder out, 2026-12-17 |
+| 4 | The checks: the writer's gate switched on; the census's lists | builder out, 2026-12-17 (the gate is switched on after piece 3) |
 | 5 | The prose homes point at the register and lose what it replaces (a tidy) | last |
 
 Each builder works in its own worktree and is read blind before its merge; every stored change reaches me as a dry run first.
+
+## Decided at the blind reads (2026-12-17)
+
+- **"The same source" is one page.** A verdict may cite one page many times; a position holds it once. A source with no page (a viewing, a track, stills) is one row a distinct wording.
+- **A replaced list's sources go with it.** A list rewritten without sources removes the old list's sources in the same call, and the dry run shows the count.
+- **A source's chapter and writer are its rows'.** A source tied to a chapter not on the list, or written by another writer than the rows', is refused, and the census holds it (`read_from_off_list`).
+- **A register record never reads more open than its file.** Where files disagree the latest dated reading wins; where the question is mine, the record says so and stays closed (calls 83 and 84).
+- **A home is a path and a mark, never a line number.**
+- **The reading contract's field is `sources`;** a row's older `read_from` keeps its name.

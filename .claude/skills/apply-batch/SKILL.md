@@ -169,6 +169,10 @@ ruled), add it to `lib/rulings/index.ts`, move the script to
 - **Derive every anchor's VOLUME from the boundary table in the apply** (waves 10-11): agents copy the START's volume or a neighbour's; the derivation caught four wrong volumes on FotNS and two on kingdom. Print "(volume derived: agent said vN)" beside each move.
 - **Merge a block's sub-block files into one episode-sorted list per series before A47** (waves 10-11): the normalizer needs the NEXT anchored row's START across seams, and a fence-row repair delivered by one sub-block must ride as an overlay on the stored manual row, never as a second anchor write.
 
+- **A new sentence is read through the walk before its dry run** (batch 26 wave 6, 2026-12-17): the words "not in", "relocated", "flashback", "omitted", "condensed" and "pulled forward" inside a sentence make `lib/coverage.ts#spanReadings` read the chapter as never adapted (btooom 12, ruled and applied, was corrected the same hour). A sentence says what the episode adapts; what it leaves out is the row's note.
+- **A list's apply is followed, the same sitting, by rows for every position whose sentence the plan changed, the neighbors too** (project-arms, 2026-12-17: six neighbors' stored rows still said the old lists; census +8). A neighbor's rows are written from its ruled sentence into a readings folder of their own and held by `check-episode-chapter-readings.ts`. A neighbor whose list became plain has no replacing path yet (`NEIGHBOR-FLAGS.md`).
+- **zsh does not split an unquoted variable**: an apply line kept in `$L` reaches the script as one argument and is refused. Type the flags out, or pass `${=L}`.
+
 ## The standing goal (`P30`)
 
 Every rule applied here should end up enforced by a writer gate and
