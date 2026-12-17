@@ -27,6 +27,7 @@ import {
   readFromListFaults,
   readFromListsFaults,
   readFromPlanHash,
+  sourceFaultsAgainstRows,
   readListFlags,
   readStored,
   readStoredReadFrom,
@@ -492,7 +493,7 @@ describe('RM96: one source, as a list carries it', () => {
   it('passes a source of every column, a null where it has no value', () => {
     expect(readFromFaults(src('licensor', 'https://example.jp/ep1'))).toEqual([]);
     expect(readFromFaults(src('my_viewing', null, { tells: 'episode', read_on: null, verdict: null, lineage: "Sean's viewing" }))).toEqual([]);
-    expect(readFromFaults(src('a_fan_wiki', 'https://w.example/x', { archived: true, chapter: '12.5', site: 'fandom', tells: 'chapters' }))).toEqual([]);
+    expect(readFromFaults(src('a_fan_wiki', 'https://w.example/x', { archived: true, chapter: 12.5, site: 'fandom', tells: 'chapters' }))).toEqual([]);
   });
   it.each([
     [{ host: 'x' }, 'the field "host" is not a column of a source (chapter, tells, kind, site, url, archived, read_on, lineage, verdict, written_by)'],
@@ -504,8 +505,10 @@ describe('RM96: one source, as a list carries it', () => {
     [{ kind: null }, 'kind: empty in a column that is not null'],
     [{ archived: null }, 'archived: empty in a column that is not null'],
     [{ archived: 'yes' }, 'archived: "yes" is not true or false'],
-    [{ chapter: 12 }, 'chapter: 12 is not words'],
-    [{ chapter: '' }, 'chapter: empty words (null, or words)'],
+    [{ chapter: '12' }, 'chapter: "12" is not a finite number'],
+    [{ chapter: Number.NaN }, 'chapter: NaN is not a finite number'],
+    [{ lineage: '' }, 'lineage: empty words (null, or words)'],
+    [{ url: '' }, 'url: empty words (null, or words)'],
     [{ url: ' ' }, 'url: empty words (null, or words)'],
     [{ site: '' }, 'site: empty words (null, or words)'],
     [{ lineage: 'a\u0000b' }, 'lineage: holds a NUL character'],
@@ -532,21 +535,31 @@ describe('RM96: one source, as a list carries it', () => {
     expect(repoPathFault('scripts/ingest/research/batch26/out/relife.json')).toBeNull();
     for (const v of ['C:/v.json', 'docs\\v.json', '../v.json']) expect(repoPathFault(v), v).not.toBeNull();
   });
-  it("a list's read_from: at least one source, each held, no source twice; a page live and archived, or telling two things, is two", () => {
+  it("a list's read_from: at least one source, each held, no PAGE twice (fix 2); a page live and archived, or telling two things, is two", () => {
     expect(readFromListFaults([])).toEqual(["read_from, where given, is a list of at least one source (this writer never empties a position's sources)"]);
     expect(readFromListFaults(null)).toHaveLength(1);
     expect(readFromListFaults(src('licensor'))).toHaveLength(1);
     expect(readFromListFaults([src('licensor', 'https://a'), src('stills', null, { kind: 'nope' as never })])).toEqual([expect.stringMatching(/^source 2: kind: "nope" is not one of/)]);
     expect(readFromListFaults([src('licensor', 'https://a'), src('licensor', 'https://a', { lineage: 'the same page, other words', read_on: null })])).toEqual(['sources 1 and 2 are the same source (licensor https://a, tells mapping): one row a source']);
-    expect(readFromListFaults([src('licensor', 'https://a'), src('licensor', 'https://a', { archived: true }), src('licensor', 'https://a', { tells: 'episode' }), src('licensor', 'https://a', { chapter: '3' })])).toEqual([]);
-    // an empty chapter, site and page are one value, as the table's unique index reads them
-    expect(readFromListFaults([src('my_viewing'), src('my_viewing', null, { lineage: 'again' })])).toEqual(['sources 1 and 2 are the same source (my_viewing, tells mapping): one row a source']);
+    expect(readFromListFaults([src('licensor', 'https://a'), src('licensor', 'https://a', { archived: true }), src('licensor', 'https://a', { tells: 'episode' }), src('licensor', 'https://a', { chapter: 3 })])).toEqual([]);
+    // with no page, a source is its words: two windows differ by them, the same words twice are one source
+    expect(readFromListFaults([src('my_viewing'), src('my_viewing', null, { lineage: 'again' })])).toEqual([]);
+    expect(readFromListFaults([src('stills', null, { lineage: '0:40 to 6:40' }), src('stills', null, { lineage: '0:40 to 6:40', read_on: null })])).toEqual(['sources 1 and 2 are the same source (stills, tells mapping, "0:40 to 6:40"): one row a source']);
+    expect(readFromListFaults([src('my_viewing'), src('my_viewing', null, { read_on: null })])).toEqual(['sources 1 and 2 are the same source (my_viewing, tells mapping): one row a source']);
   });
-  it('the reading contract leaves out written_by: a key list may be given', () => {
-    const { written_by: _w, ...reading } = src('stills');
-    const keys = READ_FROM_ENTRY_KEYS.filter((k) => k !== 'written_by');
+  it('the reading contract leaves out written_by and verdict: a key list may be given', () => {
+    const { written_by: _w, verdict: _v, ...reading } = src('stills');
+    const keys = READ_FROM_ENTRY_KEYS.filter((k) => k !== 'written_by' && k !== 'verdict');
     expect(readFromFaults(reading, keys)).toEqual([]);
-    expect(readFromFaults(src('stills'), keys)).toEqual([expect.stringContaining('the field "written_by" is not a column of a source')]);
+    expect(readFromFaults(src('stills'), keys)).toEqual([expect.stringContaining('the field "verdict" is not a column of a source'), expect.stringContaining('the field "written_by" is not a column of a source')]);
+  });
+  it('fix 4 and 5: a source is of its list\'s rows: a chapter of them as they hold it, written by their one writer (P8)', () => {
+    const rows = at('s', 1, [12, 12.5], manual);
+    expect(sourceFaultsAgainstRows([src('stills', null, { chapter: 12.5 }), src('licensor')], rows)).toEqual([]);
+    expect(sourceFaultsAgainstRows([src('stills', null, { chapter: 13 })], rows)).toEqual(["source 1: chapter 13 is not a chapter of the list's rows (12, 12.5)"]);
+    expect(sourceFaultsAgainstRows([src('stills', null, { written_by: 'afg' })], rows)).toEqual(["source 1: written by afg, the list's rows by manual; a source's writer is its rows' writer (P8)"]);
+    expect(sourceFaultsAgainstRows([src('stills')], [...rows, ...at('s', 1, [13], { written_by: 'wiki' })])).toEqual(["the list's rows have 2 writers (manual, wiki); a list with sources has one, and its sources are written by it (P8)"]);
+    expect(sourceFaultsAgainstRows([src('stills', null, { written_by: 'afg', chapter: 12 })], rows, false)).toEqual([]);
   });
 });
 
@@ -558,6 +571,16 @@ describe('RM96: sources with a list of rows', () => {
     expect(listFaults([withSources(l, [])])).toEqual(["s, episode 1: read_from, where given, is a list of at least one source (this writer never empties a position's sources)"]);
     await expect(planWrite(store.client, [withSources(l, [src('stills', null, { tells: 'all' as never })])])).rejects.toThrow('the lists are refused, nothing read or written: s, episode 1: source 1: tells: "all" is not one of mapping, chapters, episode');
     expect([store.reads, store.sourceReads]).toEqual([[], []]);
+    // fix 4 and 5: a source not of the list's rows, refused before any read
+    await expect(planWrite(store.client, [withSources(listsOf(at('s', 1, [1], manual))[0], [src('stills', null, { chapter: 2 })])])).rejects.toThrow("s, episode 1: source 1: chapter 2 is not a chapter of the list's rows (1)");
+    await expect(planWrite(store.client, [withSources(listsOf(at('s', 1, [1]))[0], [src('stills')])])).rejects.toThrow("s, episode 1: source 1: written by manual, the list's rows by afg; a source's writer is its rows' writer (P8)");
+    expect(store.reads).toEqual([]);
+  });
+  it('fix 5: P8 holds for sources: a derivation writer\'s sources never replace a research writer\'s', () => {
+    const rows = at('s', 1, [1]);
+    const held = rows.map((r) => ({ ...r, id: 7 }));
+    const plan = planLists([withSources(listsOf(at('s', 1, [1]))[0], [src('stills', null, { written_by: 'afg' })])], held, [{ ...storedSrc('s', 1, src('licensor', 'https://a')), id: 50 }]);
+    expect([plan.lists[0].kind, plan.refusedByP8.length]).toEqual(['replacement', 1]);
   });
   it('reads the sources table only when some list carries read_from, for the series of the lists', async () => {
     const store = fakeStore();
@@ -605,13 +628,14 @@ describe('RM96: sources with a list of rows', () => {
   });
   it('writes the rows and the sources in one call, each source with every column but its position; a list without read_from sends none', async () => {
     const store = fakeStore(at('s', 1, [1], manual), { sources: [storedSrc('s', 1, src('stills'))] });
-    const lists = [withSources(listsOf(at('s', 1, [1], manual))[0], [src('licensor', 'https://a'), src('my_viewing', null, { tells: 'episode' })]), ...listsOf(at('t', 1, [5]))];
+    const lists = [withSources(listsOf(at('s', 1, [1], manual))[0], [src('licensor', 'https://a'), src('my_viewing', null, { tells: 'episode', chapter: 1 })]), ...listsOf(at('t', 1, [5]))];
     const plan = await planWrite(store.client, lists);
     expect(plan.lists.map((p) => p.kind)).toEqual(['replacement', 'new']);
     expect(await apply(store, plan, { replace: true }).go()).toEqual({ lists: 2, rows: 2 });
     const sent = store.calls[0].lists;
     expect(Object.keys(sent[0].read_from![0])).toEqual([...READ_FROM_ENTRY_KEYS]);
-    expect('read_from' in sent[1]).toBe(false);
+    expect(sent[0].read_from_replaces).toEqual([5001]);
+    expect('read_from' in sent[1] || 'read_from_replaces' in sent[1]).toBe(false);
     expect(store.sources().map((r) => [r.series_id, r.episode, r.kind, r.url, r.tells])).toEqual([['s', 1, 'licensor', 'https://a', 'mapping'], ['s', 1, 'my_viewing', null, 'episode']]);
     expect((await planWrite(store.client, lists)).counts).toEqual({ new: 0, same: 2, replacement: 0 });
   });
@@ -621,6 +645,13 @@ describe('RM96: sources with a list of rows', () => {
     expect(plan.counts).toEqual({ new: 0, same: 0, replacement: 1 });
     await expect(apply(store, plan).go()).rejects.toThrow('1 lists would replace stored rows and --replace was not given');
     expect(await apply(store, plan, { replace: true }).go()).toEqual({ lists: 1, rows: 1 });
+  });
+  it('fix 1: the call carries the stored sources it planned against; a source written since refuses it, and nothing changes', async () => {
+    const store = fakeStore(at('s', 1, [1], manual), { sources: [storedSrc('s', 1, src('stills'))] });
+    const plan = await planWrite(store.client, [withSources(listsOf(at('s', 1, [1], manual))[0], [src('licensor', 'https://a')])]);
+    store.sources().push({ ...storedSrc('s', 1, src('my_viewing')), id: 9999 }); // a source written between the plan and the call
+    await expect(apply(store, plan, { replace: true }).go()).rejects.toThrow('the sources stored were ids 5001,9999, the caller planned against ids 5001');
+    expect(store.sources().map((r) => r.kind)).toEqual(['stills', 'my_viewing']);
   });
   it('refuses an answer that miscounts the sources, or counts sources none were sent for, and a read-back of other sources', async () => {
     const lists = [withSources(listsOf(at('s', 1, [1], manual))[0], [src('stills')])];
@@ -659,7 +690,7 @@ describe('RM96: a position\'s sources alone (the back-fill\'s path)', () => {
     expect([store.reads, store.sourceReads]).toEqual([[], []]);
   });
   it('plans each position new, the same (in any order) or a replacement, and names a position that holds no row', () => {
-    const rows = [...at('s', 1, [1], manual), ...at('s', 2, [2], manual), ...at('s', null, [9], manual, 0.5)];
+    const rows = [...at('s', 1, [1], manual), ...at('s', 2, [2], manual), ...at('s', null, [9], manual, 0.5)].map((r, i) => ({ ...r, id: 100 + i }));
     const stored: HeldReadFrom[] = [storedSrc('s', 1, src('stills')), storedSrc('s', 1, src('licensor', 'https://a')), storedSrc('s', 2, src('stills'))].map((r, i) => ({ ...r, id: 50 + i }));
     const plan = planReadFromLists([
       alone('s', 1, [src('licensor', 'https://a'), src('stills')]),
@@ -667,17 +698,17 @@ describe('RM96: a position\'s sources alone (the back-fill\'s path)', () => {
       alone('s', null, [src('my_viewing')], 0.5),
       alone('s', 3, [src('stills')]),
     ], stored, rows);
-    expect(plan.lists.map((p) => [positionText(p.list), p.kind, p.rows, p.stored.map((r) => r.id)])).toEqual([
-      ['s, episode 1', 'same', 1, [50, 51]], ['s, episode 2', 'replacement', 1, [52]], ['s, watch position 0.5', 'new', 1, []], ['s, episode 3', 'new', 0, []],
+    expect(plan.lists.map((p) => [positionText(p.list), p.kind, p.rows.map((r) => r.id), p.stored.map((r) => r.id)])).toEqual([
+      ['s, episode 1', 'same', [100], [50, 51]], ['s, episode 2', 'replacement', [101], [52]], ['s, watch position 0.5', 'new', [102], []], ['s, episode 3', 'new', [], []],
     ]);
     expect(plan.counts).toEqual({ new: 2, same: 1, replacement: 1 });
     expect(plan.toWrite).toEqual({ lists: 3, rows: 3, replaced: 1 });
-    expect(plan.unheld.map((p) => positionText(p.list))).toEqual(['s, episode 3']);
+    expect(plan.refused.map((p) => [positionText(p.list), p.refused])).toEqual([['s, episode 3', ['it holds no row of episode_chapters, and a source is a source of a list']]]);
     expect(readFromApplyFlags(plan)).toBe(`--apply --expect-rows 3 --expect-lists 3 --expect-plan ${plan.hash} --replace`);
   });
-  it('fingerprints the plan: by position in any order, its sources in any order; a changed source or a stored id changes it; apart from a rows plan', () => {
+  it('fingerprints the plan: by position in any order, its sources in any order; a changed source, a stored source id or a row id changes it; apart from a rows plan', () => {
     const stored = (id: number): HeldReadFrom[] => [{ ...storedSrc('s', 1, src('stills')), id }];
-    const rows = [...at('s', 1, [1], manual), ...at('s', 2, [1], manual)];
+    const rows = [...at('s', 1, [1], manual), ...at('s', 2, [1], manual)].map((r, i) => ({ ...r, id: 100 + i }));
     const lists = [alone('s', 1, [src('licensor', 'https://a'), src('my_viewing')]), alone('s', 2, [src('stills')])];
     const base = planReadFromLists(lists, stored(50), rows).hash;
     expect(base).toMatch(/^[0-9a-f]{12}$/);
@@ -685,28 +716,29 @@ describe('RM96: a position\'s sources alone (the back-fill\'s path)', () => {
     expect(planReadFromLists([alone('s', 1, [src('my_viewing'), src('licensor', 'https://a')]), lists[1]], stored(50), rows).hash).toBe(base);
     expect(planReadFromLists([alone('s', 1, [src('licensor', 'https://a', { archived: true }), src('my_viewing')]), lists[1]], stored(50), rows).hash).not.toBe(base);
     expect(planReadFromLists(lists, stored(51), rows).hash).not.toBe(base);
+    expect(planReadFromLists(lists, stored(50), rows.map((r) => (r.episode === 1 ? { ...r, id: 900 } : r))).hash).not.toBe(base);
     expect(readFromPlanHash([])).not.toBe(planLists([], []).hash);
   });
   it('writes one call a position with its sources, the rows untouched, the run closed ok; a second plan finds each the same', async () => {
     const store = fakeStore([...at('s', 1, [1, 2], manual), ...at('s', null, [9], manual, 0.5)], { sources: [storedSrc('s', 1, src('stills'))] });
     const before = store.table().map((r) => r.id);
-    const lists = [alone('s', 1, [src('licensor', 'https://a'), src('stills', null, { chapter: '2', tells: 'chapters' })]), alone('s', null, [src('my_viewing', null, { tells: 'episode' })], 0.5)];
+    const lists = [alone('s', 1, [src('licensor', 'https://a'), src('stills', null, { chapter: 2, tells: 'chapters' })]), alone('s', null, [src('my_viewing', null, { tells: 'episode' })], 0.5)];
     const plan = await planReadFromWrite(store.client, lists);
     expect(store.sourceReads).toEqual([['s']]);
     const h = applyAlone(store, plan, { replace: true });
     expect(await h.go()).toEqual({ lists: 2, rows: 3 });
-    expect(store.aloneCalls.map((c) => [c.series, c.episode, c.watch_position, c.rows.length])).toEqual([['s', 1, null, 2], ['s', null, 0.5, 1]]);
+    expect(store.aloneCalls.map((c) => [c.series, c.episode, c.watch_position, c.rows.length, c.chapter_rows, c.replaces])).toEqual([['s', 1, null, 2, [1001, 1002], [5001]], ['s', null, 0.5, 1, [1003], []]]);
     expect(Object.keys(store.aloneCalls[0].rows[0])).toEqual([...READ_FROM_ENTRY_KEYS]);
     expect(store.calls).toEqual([]);
     expect(store.table().map((r) => r.id)).toEqual(before);
-    expect(store.sources().map((r) => [r.episode, r.watch_position, r.kind, r.chapter])).toEqual([[1, null, 'licensor', null], [1, null, 'stills', '2'], [null, 0.5, 'my_viewing', null]]);
+    expect(store.sources().map((r) => [r.episode, r.watch_position, r.kind, r.chapter])).toEqual([[1, null, 'licensor', null], [1, null, 'stills', 2], [null, 0.5, 'my_viewing', null]]);
     expect(h.runs).toEqual([{ status: 'ok', changed: 3, note: 'ok note' }]);
     expect((await planReadFromWrite(store.client, lists)).counts).toEqual({ new: 0, same: 2, replacement: 0 });
   });
   it('refuses before any call or run: a position with no rows, a replacement without --replace, counts or a hash not the dry run\'s', async () => {
     const store = fakeStore(at('s', 1, [1], manual), { sources: [storedSrc('s', 1, src('stills'))] });
     const unheld = await planReadFromWrite(store.client, [alone('s', 1, [src('stills')]), alone('s', 4, [src('stills')])]);
-    await expect(applyAlone(store, unheld).go()).rejects.toThrow('1 positions hold no row of episode_chapters, and a source is a source of a list: refused, nothing written: s, episode 4');
+    await expect(applyAlone(store, unheld).go()).rejects.toThrow('1 positions are refused, nothing written: s, episode 4: it holds no row of episode_chapters, and a source is a source of a list');
     const plan = await planReadFromWrite(store.client, [alone('s', 1, [src('licensor', 'https://a')])]);
     for (const [over, words] of [
       [{}, '1 positions would replace stored sources and --replace was not given: refused, nothing written: s, episode 1'],
@@ -746,31 +778,76 @@ describe('RM96: a position\'s sources alone (the back-fill\'s path)', () => {
   });
 });
 
+describe("RM96, the blind read's fixes: the alone mode holds the list its sources are of (fix 1) and its writer (fix 5)", () => {
+  const alone = (series_id: string, episode: number | null, read_from: ReadFromEntry[]): ReadFromList => ({ series_id, episode, watch_position: null, read_from });
+  const go = (store: ReturnType<typeof fakeStore>, plan: ReadFromPlan, replace = true) => applyReadFromPlan({
+    client: store.client, plan, expectRows: plan.toWrite.rows, expectLists: plan.toWrite.lists, expectPlan: plan.hash, replace, fetched: 1, note: 'ok', name: 'fix',
+    log: () => {}, run: { start: async () => 1, finish: async () => {} },
+  });
+  it('fix 1: a source tied to chapter 2, the list rewritten as 50 and 51 after the dry run: planned again the hash moves, and the stale call is refused in the function', async () => {
+    const store = fakeStore(at('s', 1, [1, 2], manual));
+    const lists = [alone('s', 1, [src('stills', null, { chapter: 2 })])];
+    const dry = await planReadFromWrite(store.client, lists);
+    // the list rewritten between the dry run and the apply
+    store.table().splice(0, store.table().length, ...at('s', 1, [50, 51], manual).map((r, i) => ({ ...r, id: 2000 + i })));
+    const again = planReadFromLists(lists, [], store.table());
+    expect(again.hash).not.toBe(dry.hash);
+    expect(again.refused.map((p) => p.refused)).toEqual([["source 1: chapter 2 is not a chapter of the list's rows (50, 51)"]]);
+    // the dry run's own plan, sent as it was read: the function refuses it by the rows' ids
+    await expect(go(store, dry)).rejects.toThrow('the rows stored were ids 2000,2001, the caller planned against ids 1001,1002');
+    expect(store.sources()).toEqual([]);
+  });
+  it("fix 5: an afg list replacing a stored manual source is refused, with or without --replace", async () => {
+    const store = fakeStore(at('s', 1, [1], manual), { sources: [storedSrc('s', 1, src('licensor', 'https://a'))] });
+    const plan = await planReadFromWrite(store.client, [alone('s', 1, [src('stills', null, { written_by: 'afg' })])]);
+    expect(plan.refused[0].refused).toEqual(["source 1: written by afg, the list's rows by manual; a source's writer is its rows' writer (P8)", "P8: a derivation writer's sources would replace a research writer's"]);
+    for (const replace of [true, false]) await expect(go(store, plan, replace)).rejects.toThrow("1 positions are refused, nothing written: s, episode 1: source 1: written by afg");
+    expect(store.aloneCalls).toEqual([]);
+    // in the function too: the call that slips past the lib is refused there
+    const direct = await store.client.rpc('replace_episode_chapters_read_from', { series: 's', episode: 1, watch_position: null, rows: [src('stills', null, { written_by: 'afg' })], chapter_rows: [1001], replaces: [5001] });
+    expect(direct.error?.message).toMatch(/a source's writer is not the writer of the position's rows \(P8\)/);
+  });
+  it('fix 1: a source written since the dry run refuses the call by the sources\' ids', async () => {
+    const store = fakeStore(at('s', 1, [1], manual));
+    const plan = await planReadFromWrite(store.client, [alone('s', 1, [src('stills')])]);
+    store.sources().push({ ...storedSrc('s', 1, src('my_viewing')), id: 7777 });
+    await expect(go(store, plan)).rejects.toThrow('the sources stored were ids 7777, the caller planned against ids');
+  });
+});
+
 describe('RM96: the two migrations of the functions (their words; supabase/tests/replace-episode-chapters.sh runs them)', () => {
   const ALONE = newestDefinition('replace_episode_chapters_read_from').sql.replace(/--.*$/gm, '');
   const REPLACE = MIGRATION.replace(/--.*$/gm, '');
   it('replace_episode_chapters keeps its one argument, and takes a list\'s read_from', () => {
     expect(newestDefinition('replace_episode_chapters').file).toBe('20261217100300_replace_episode_chapters_with_read_from.sql');
     expect(REPLACE).toMatch(/l \? 'read_from' and \(jsonb_typeof\(l->'read_from'\) <> 'array' or jsonb_array_length\(l->'read_from'\) = 0\) then\s+raise exception/);
-    expect(REPLACE).toMatch(/if l \? 'read_from' then\s+if e is not null then\s+delete from public\.episode_chapters_read_from/);
-    expect(REPLACE).toMatch(/jsonb_build_object\('read_from_deleted', sources_gone, 'read_from_inserted', sources_made\) else '\{\}'::jsonb end/);
+    expect(REPLACE).toMatch(/if l \? 'read_from' then\s+if exists[\s\S]*?with deleted as \(delete from public\.episode_chapters_read_from x where x\.series_id = s and x\.episode = e returning x\.id\)/);
+    expect(REPLACE).toMatch(/jsonb_build_object\('read_from_deleted', cardinality\(sources_gone\), 'read_from_inserted', sources_made\) else '\{\}'::jsonb end/);
+    expect(REPLACE).toMatch(/if sources_gone <> sources_want then\s+raise exception/);
     // the read_from shape is read with every list's shape, before the duplicate check casts a position
     expect(REPLACE.indexOf('read_from, where given')).toBeLessThan(REPLACE.indexOf('a position is given twice'));
   });
   it('the alone function takes a position and its sources, and only the service role may call it', () => {
     expect(ALONE.match(/create or replace function/g)).toHaveLength(1);
-    expect(ALONE).toMatch(/create or replace function public\.replace_episode_chapters_read_from\(series text, episode integer, watch_position numeric, rows jsonb\)\s+returns jsonb/);
+    expect(ALONE).toMatch(/create or replace function public\.replace_episode_chapters_read_from\(series text, episode integer, watch_position numeric, rows jsonb, chapter_rows jsonb, replaces jsonb\)\s+returns jsonb/);
     expect(ALONE).not.toMatch(/\b(create|alter|drop) (table|index|policy|view)\b/i);
     expect(ALONE).toMatch(/security invoker/);
     expect(ALONE).not.toMatch(/security definer/);
     expect(ALONE).toMatch(/set search_path = ''/);
-    expect(ALONE).toMatch(/revoke all on function public\.replace_episode_chapters_read_from\(text, integer, numeric, jsonb\) from public, anon, authenticated;/);
-    expect([...ALONE.matchAll(/grant execute on function public\.replace_episode_chapters_read_from\(text, integer, numeric, jsonb\) to ([\w, ]+);/g)].map((m) => m[1])).toEqual(['service_role']);
+    expect(ALONE).toMatch(/revoke all on function public\.replace_episode_chapters_read_from\(text, integer, numeric, jsonb, jsonb, jsonb\) from public, anon, authenticated;/);
+    expect([...ALONE.matchAll(/grant execute on function public\.replace_episode_chapters_read_from\(text, integer, numeric, jsonb, jsonb, jsonb\) to ([\w, ]+);/g)].map((m) => m[1])).toEqual(['service_role']);
+    // fix 1: the rows read and locked, held to the ids planned against; the sources deleted held to theirs
+    expect(ALONE).toMatch(/for share\s+\) x;/);
+    expect(ALONE).toMatch(/if have_rows <> want_rows then\s+raise exception/);
+    expect(ALONE).toMatch(/if gone <> want then\s+raise exception/);
     expect(ALONE).toMatch(/the position holds no row of episode_chapters/);
     expect(ALONE).toMatch(/jsonb_array_length\(given\) = 0 then\s+raise exception/);
   });
-  it.each([['replace_episode_chapters', MIGRATION], ['replace_episode_chapters_read_from', newestDefinition('replace_episode_chapters_read_from').sql]])("%s lets a source name only the table's own columns but its position, and inserts every column", (_fn, sql) => {
+  it.each([['replace_episode_chapters', MIGRATION], ['replace_episode_chapters_read_from', newestDefinition('replace_episode_chapters_read_from').sql]])("%s lets a source name only the table's own columns but its position, inserts every column, and holds archived, the chapter and the writer to the rows (fixes 4, 5, 7)", (_fn, sql) => {
     const said = sql.replace(/--.*$/gm, '');
+    expect(said).toMatch(/jsonb_typeof\(r->'archived'\) is distinct from 'boolean'/);
+    expect(said).toMatch(/c\.chapter = \(r->>'chapter'\)::numeric/);
+    expect(said).toMatch(/c\.written_by is distinct from r->>'written_by'/);
     expect(quotedIn(said.match(/where f not in \(([^)]*)\)/)![1])).toEqual([...READ_FROM_ENTRY_KEYS]);
     expect(said.match(/insert into public\.episode_chapters_read_from \(([^)]*)\)/)![1].split(', ')).toEqual([...READ_FROM_COLUMNS]);
   });

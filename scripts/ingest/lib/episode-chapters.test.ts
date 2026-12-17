@@ -269,14 +269,23 @@ describe('RM96: the words of where a fact was read, and episode_chapters_read_fr
     expect(READ_FROM).toMatch(/constraint episode_chapters_read_from_position_check check \(\(episode is null\) <> \(watch_position is null\)\)/);
     expect(READ_FROM.replace(/--.*$/gm, '')).not.toMatch(/references public\.episode_chapters\b/);
     expect(READ_FROM).toMatch(/^\s*archived boolean not null default false,/m);
-    expect(READ_FROM).toMatch(/constraint episode_chapters_read_from_words_check check \(\(chapter is null or chapter <> ''\) and \(site is null or site <> ''\) and \(url is null or url <> ''\)\)/);
+    // the blind read's fixes 4 and 7: chapter of episode_chapters.chapter's own type; null, never empty words, is the
+    // empty value; a verdict a path inside the repo, as lib/episode-chapters-write.ts#repoPathFault reads one
+    expect(READ_FROM).toMatch(/^\s*chapter numeric,/m);
+    expect(TABLE).toMatch(/^\s*chapter numeric,/m);
+    expect(READ_FROM).toMatch(/constraint episode_chapters_read_from_chapter_check check \(chapter is null or chapter <> 'NaN'\)/);
+    expect(READ_FROM).toMatch(/constraint episode_chapters_read_from_words_check check \(\(site is null or site ~ '\\S'\) and \(url is null or url ~ '\\S'\) and \(lineage is null or lineage ~ '\\S'\) and \(verdict is null or verdict ~ '\\S'\)\)/);
+    expect(READ_FROM).toMatch(/constraint episode_chapters_read_from_verdict_check check \(verdict is null or \(verdict !~ '\^\(\/\|\[A-Za-z\]:\)' and verdict !~ '\(\^\|\/\)\\\.\\\.\(\/\|\$\)' and strpos\(verdict, chr\(92\)\) = 0\)\)/);
   });
 
-  it('stops the same source twice on one position: one unique index a kind of position, over the same six values', () => {
-    const keys = [...READ_FROM.matchAll(/create unique index (\w+) on public\.episode_chapters_read_from\s+\(([^;]*)\) where (\w+) is not null;/g)].map((m) => [m[1], m[2], m[3]]);
+  it('stops the same source twice on one position, a source one PAGE (the blind read\'s fix 2): with a url its page, with none its words', () => {
+    const keys = [...READ_FROM.matchAll(/create unique index (\w+) on public\.episode_chapters_read_from\s+\(([^;]*)\) where (\w+) is not null and url is (not )?null;/g)].map((m) => [m[1], m[2], m[3], m[4] ? 'page' : 'words']);
+    const head = (p: string) => `series_id, ${p}, coalesce(chapter, 'NaN'), tells, kind, coalesce(site, '')`;
     expect(keys).toEqual([
-      ['episode_chapters_read_from_episode_key', "series_id, episode, coalesce(chapter, ''), tells, kind, coalesce(site, ''), coalesce(url, ''), archived", 'episode'],
-      ['episode_chapters_read_from_watch_key', "series_id, watch_position, coalesce(chapter, ''), tells, kind, coalesce(site, ''), coalesce(url, ''), archived", 'watch_position'],
+      ['episode_chapters_read_from_episode_page_key', `${head('episode')}, url, archived`, 'episode', 'page'],
+      ['episode_chapters_read_from_episode_words_key', `${head('episode')}, archived, coalesce(lineage, '')`, 'episode', 'words'],
+      ['episode_chapters_read_from_watch_page_key', `${head('watch_position')}, url, archived`, 'watch_position', 'page'],
+      ['episode_chapters_read_from_watch_words_key', `${head('watch_position')}, archived, coalesce(lineage, '')`, 'watch_position', 'words'],
     ]);
   });
 

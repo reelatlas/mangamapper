@@ -180,13 +180,14 @@ export const READ_FROM_POSITION_COLUMNS = ['series_id', 'episode', 'watch_positi
 /** what one entry of a list's `read_from` names: every column but the position's (the two functions' allowed keys) */
 export const READ_FROM_ENTRY_KEYS = READ_FROM_COLUMNS.filter((c) => !(READ_FROM_POSITION_COLUMNS as readonly string[]).includes(c)) as Exclude<ReadFromColumn, (typeof READ_FROM_POSITION_COLUMNS)[number]>[];
 
-/** one stored read-from row. `chapter` is text, null where the source stands for the whole list; `site` the id of a
- * record of the register of hosts (lib/read-from/), never checked against it here; `read_on` a day, `YYYY-MM-DD` */
+/** one stored read-from row. `chapter` is a chapter of the position's rows, of their own type (numeric), null where the
+ * source stands for the whole list; `site` the id of a record of the register of hosts (lib/read-from/), never checked
+ * against it here; `read_on` a day, `YYYY-MM-DD`; `written_by` the position's rows' writer (P8) */
 export type StoredReadFromRow = {
   series_id: string;
   episode: number | null;
   watch_position: number | null;
-  chapter: string | null;
+  chapter: number | null;
   tells: ReadFromTells;
   kind: EpisodeChapterSourceKind;
   site: string | null;
@@ -205,7 +206,7 @@ export const READ_FROM_COLUMN_KINDS = {
   series_id: { kind: 'text', nullable: false },
   episode: { kind: 'integer', nullable: true },
   watch_position: { kind: 'numeric', nullable: true },
-  chapter: { kind: 'text', nullable: true },
+  chapter: { kind: 'numeric', nullable: true },
   tells: { kind: 'text', nullable: false },
   kind: { kind: 'text', nullable: false },
   site: { kind: 'text', nullable: true },

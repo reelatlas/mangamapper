@@ -1032,53 +1032,61 @@ describe('builder Y: the readings\' apply (decision 13)', () => {
 
 // ————————————————————————————————— RM96: where a list was read (my rulings of 2026-12-17, calls 76, 77 and 80)
 
-describe('RM96: a reading says where a list was read', () => {
+describe('RM96: a reading says where a list was read (its `sources`)', () => {
   const source = (kind: ReadingReadFrom['kind'], url: string | null = null, o: Partial<ReadingReadFrom> = {}): ReadingReadFrom => ({
-    chapter: null, tells: 'mapping', kind, site: null, url, archived: false, read_on: '2026-12-17', lineage: null, verdict: null, ...o,
+    chapter: null, tells: 'mapping', kind, site: null, url, archived: false, read_on: '2026-12-17', lineage: null, ...o,
   });
   const manualPacket = () => packet([list(1, '7 (most)', { writer: 'manual' }), list(2, '8 (?)', { writer: 'manual' })], 'two');
-  const manualReading = (read_from?: unknown, o: Partial<ReadingList> = {}): Reading => ({ series_id: 'two', lists: [
-    { ...answer(1, '7 (most)', [row(7, '7 (most)', { extent: 'shortened' })]), ...(read_from !== undefined ? { read_from: read_from as ReadingReadFrom[] } : {}), ...o },
+  const manualReading = (sources?: unknown, o: Partial<ReadingList> = {}): Reading => ({ series_id: 'two', lists: [
+    { ...answer(1, '7 (most)', [row(7, '7 (most)', { extent: 'shortened' })]), ...(sources !== undefined ? { sources: sources as ReadingReadFrom[] } : {}), ...o },
     answer(2, '8 (?)', [], { outcome: 'needs_research', question: 'Is 8 shown?' }),
   ] });
   const failures = (c: ReturnType<typeof checkReading>) => [...c.failures, ...c.lists.flatMap((l) => l.failures)];
 
-  it('the switch that makes it required of a research writer is one constant, off', () => {
+  it('the switch that makes it required of a research writer is one constant, off; a reader writes neither the writer nor the verdict', () => {
     expect(READ_FROM_REQUIRED_FOR_RESEARCH).toBe(false);
-    expect(READING_READ_FROM_KEYS).toEqual(['chapter', 'tells', 'kind', 'site', 'url', 'archived', 'read_on', 'lineage', 'verdict']);
+    expect(READING_READ_FROM_KEYS).toEqual(['chapter', 'tells', 'kind', 'site', 'url', 'archived', 'read_on', 'lineage']);
   });
-  it('off: a reading without read_from checks as before; on: a research writer\'s list answered with rows must carry it', () => {
+  it('off: a reading without sources checks as before; on: a research writer\'s list answered with rows must carry them', () => {
     expect(checkReading(manualPacket(), manualReading()).ok).toBe(true);
     expect(checkReading(manualPacket(), manualReading(), { requireReadFrom: false }).ok).toBe(true);
     const on = checkReading(manualPacket(), manualReading(), { requireReadFrom: true });
-    expect(failures(on)).toEqual(['read_from is required: say where the list was read, one source an entry { chapter, tells, kind, site, url, archived, read_on, lineage, verdict }']);
+    expect(failures(on)).toEqual(['sources is required: say where the list was read, one source an entry { chapter, tells, kind, site, url, archived, read_on, lineage }']);
     // a derivation writer's list, and a list sent to research, are not asked
     expect(checkReading(wtPacket(), wtReading(), { requireReadFrom: true }).ok).toBe(true);
     expect(checkReading(manualPacket(), manualReading([source('licensor', 'https://a')]), { requireReadFrom: true }).ok).toBe(true);
   });
+  it('fix 6: the list\'s field is `sources`, never `read_from`, which is a row\'s stretch of its sentence', () => {
+    const r = manualReading();
+    (r.lists[0] as Record<string, unknown>).read_from = [source('licensor', 'https://a')];
+    expect(failures(checkReading(manualPacket(), r))).toEqual([expect.stringContaining('the field "read_from" is not in the contract')]);
+  });
   it('passes a list\'s sources, and refuses each one by its number, with words an agent can act on', () => {
-    expect(checkReading(manualPacket(), manualReading([source('licensor', 'https://a'), source('subtitle_track', null, { tells: 'episode', archived: true })])).ok).toBe(true);
-    for (const [read_from, words] of [
-      [[], "the list's read_from, where given, is a list of at least one source (this writer never empties a position's sources)"],
-      [null, "the list's read_from, where given, is a list of at least one source"],
-      [[{ ...source('stills'), written_by: 'manual' }], "the list's read_from source 1: the field \"written_by\" is not a column of a source (chapter, tells, kind, site, url, archived, read_on, lineage, verdict)"],
-      [[source('licensor'), source('archive' as never)], "the list's read_from source 2: kind: \"archive\" is not one of"],
-      [[source('stills', null, { read_on: 'yesterday' })], "the list's read_from source 1: read_on: \"yesterday\" is not a day written YYYY-MM-DD"],
-      [[source('licensor', 'https://a'), source('licensor', 'https://a')], "the list's read_from sources 1 and 2 are the same source (licensor https://a, tells mapping): one row a source"],
+    expect(checkReading(manualPacket(), manualReading([source('licensor', 'https://a'), source('subtitle_track', null, { tells: 'episode', archived: true, chapter: 7 })])).ok).toBe(true);
+    for (const [sources, words] of [
+      [[], "the list's sources, where given, is a list of at least one source (this writer never empties a position's sources)"],
+      [null, "the list's sources, where given, is a list of at least one source"],
+      [[{ ...source('stills'), written_by: 'manual' }], "the list's sources source 1: the field \"written_by\" is not a column of a source (chapter, tells, kind, site, url, archived, read_on, lineage)"],
+      [[{ ...source('stills'), verdict: 'docs/v.json' }], "the list's sources source 1: the field \"verdict\" is not a column of a source"],
+      [[source('licensor'), source('archive' as never)], "the list's sources source 2: kind: \"archive\" is not one of"],
+      [[source('stills', null, { read_on: 'yesterday' })], "the list's sources source 1: read_on: \"yesterday\" is not a day written YYYY-MM-DD"],
+      [[source('licensor', 'https://a'), source('licensor', 'https://a', { lineage: 'again' })], "the list's sources 1 and 2 are the same source (licensor https://a, tells mapping): one row a source"],
+      [[source('stills', null, { chapter: 8 })], "the list's sources source 1: chapter 8 is not a chapter of the list's rows (7)"],
     ] as const) {
-      const c = checkReading(manualPacket(), manualReading(read_from));
-      expect(c.ok, JSON.stringify(read_from)).toBe(false);
-      expect(failures(c), JSON.stringify(read_from)).toEqual([expect.stringContaining(words)]);
+      const c = checkReading(manualPacket(), manualReading(sources));
+      expect(c.ok, JSON.stringify(sources)).toBe(false);
+      expect(failures(c), JSON.stringify(sources)).toEqual([expect.stringContaining(words)]);
     }
   });
-  it('a list sent to research carries no read_from', () => {
+  it('a list sent to research carries no sources', () => {
     const r = manualReading();
-    r.lists[1] = { ...r.lists[1], read_from: [source('stills')] };
-    expect(failures(checkReading(manualPacket(), r))).toEqual(['needs_research carries no read_from; the sources go with a list answered with rows']);
+    r.lists[1] = { ...r.lists[1], sources: [source('stills')] };
+    expect(failures(checkReading(manualPacket(), r))).toEqual(['needs_research carries no sources; the sources go with a list answered with rows']);
   });
-  it('the rows take the sources, each written by the position\'s owner; a list without them takes none', () => {
+  it('fix 3: the rows take the sources, each written by the position\'s owner, its verdict the rows\' own; a list without them takes none', () => {
     const out = rowsFromReading(manualPacket(), manualReading([source('licensor', 'https://a'), source('my_viewing', null, { tells: 'episode' })]), 'v.json');
-    expect(out.lists[0].read_from).toEqual([{ ...source('licensor', 'https://a'), written_by: 'manual' }, { ...source('my_viewing', null, { tells: 'episode' }), written_by: 'manual' }]);
+    expect(out.lists[0].read_from).toEqual([{ ...source('licensor', 'https://a'), verdict: 'v.json', written_by: 'manual' }, { ...source('my_viewing', null, { tells: 'episode' }), verdict: 'v.json', written_by: 'manual' }]);
+    expect(out.lists[0].read_from![0].verdict).toBe(out.lists[0].rows[0].verdict);
     expect('read_from' in rowsFromReading(manualPacket(), manualReading(), 'v.json').lists[0]).toBe(false);
     const wiki = packet([list(1, '7 (most)', { writer: 'wiki' }), list(2, '8 (?)', { writer: 'wiki' })], 'two');
     expect(rowsFromReading(wiki, manualReading([source('stills')]), 'v.json').lists[0].read_from![0].written_by).toBe('wiki');
@@ -1087,14 +1095,14 @@ describe('RM96: a reading says where a list was read', () => {
     const KEPT = 'docs/restructure/2026-12-17-rm96/readings';
     const files = [{ name: 'two', packet: manualPacket() }];
     const anchors: AnchorRow[] = manualPacket().lists.map((l) => ({ series_id: 'two', episode: l.episode, chapters_adapted: l.sentence, source: l.writer }));
-    const run = (store: ReturnType<typeof fakeStore>, read_from: unknown, mode: Parameters<typeof applyReadings>[0]['mode'] = { mode: 'dry' }) => applyReadings({
-      client: store.client, packets: files, readings: [{ name: 'two', path: 'r/two.json', json: manualReading(read_from) }], verdict: KEPT, mode, log: () => {},
+    const run = (store: ReturnType<typeof fakeStore>, sources: unknown, mode: Parameters<typeof applyReadings>[0]['mode'] = { mode: 'dry' }) => applyReadings({
+      client: store.client, packets: files, readings: [{ name: 'two', path: 'r/two.json', json: manualReading(sources) }], verdict: KEPT, mode, log: () => {},
       readAnchors: async () => anchors, run: { start: async () => 1, finish: async () => {} },
     });
     const none = (await run(fakeStore(), undefined)).plan!;
     const one = await run(fakeStore(), [source('licensor', 'https://a')]);
     const other = (await run(fakeStore(), [source('licensor', 'https://b')])).plan!;
-    expect(one.got.lists[0].read_from).toEqual([{ ...source('licensor', 'https://a'), written_by: 'manual' }]);
+    expect(one.got.lists[0].read_from).toEqual([{ ...source('licensor', 'https://a'), verdict: `${KEPT}/two.json`, written_by: 'manual' }]);
     expect(new Set([none.hash, one.plan!.hash, other.hash]).size).toBe(3);
     expect([none.toWrite, one.plan!.toWrite]).toEqual([{ lists: 1, rows: 1, replaced: 0 }, { lists: 1, rows: 1, replaced: 0 }]);
     expect(readingsReport(one.got, one.plan!).lines).toContain('  sources: 1 on 1 lists; by kind: licensor 1');
@@ -1102,7 +1110,7 @@ describe('RM96: a reading says where a list was read', () => {
     const store = fakeStore();
     const p = one.plan!;
     expect((await run(store, [source('licensor', 'https://a')], { mode: 'apply', expectRows: p.toWrite.rows, expectLists: p.toWrite.lists, expectPlan: p.hash, replace: false })).written).toEqual({ lists: 1, rows: 1 });
-    expect(store.sources().map((r) => [r.series_id, r.episode, r.kind, r.url, r.written_by])).toEqual([['two', 1, 'licensor', 'https://a', 'manual']]);
+    expect(store.sources().map((r) => [r.series_id, r.episode, r.kind, r.url, r.written_by, r.verdict])).toEqual([['two', 1, 'licensor', 'https://a', 'manual', `${KEPT}/two.json`]]);
     await expect(run(fakeStore(), [source('licensor', 'https://b')], { mode: 'apply', expectRows: p.toWrite.rows, expectLists: p.toWrite.lists, expectPlan: p.hash, replace: false })).rejects.toThrow(`the plan hashes ${other.hash}, the dry run read said ${p.hash}`);
   });
 });
