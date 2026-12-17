@@ -1,8 +1,8 @@
 # Labels — the words that classify an episode, a series and a related work
 
-> GENERATED from `scripts/ingest/lib/labels/*.ts` by `scripts/restructure/gen-labels.ts` — do not edit by hand. A word is added, renamed or retired in its record; `labels.test.ts` holds the records to the baseline of 2026-12-16-best-estimate (RM58).
+> GENERATED from `scripts/ingest/lib/labels/*.ts` by `scripts/restructure/gen-labels.ts` — do not edit by hand. A word is added, renamed or retired in its record; `labels.test.ts` holds the records to the baseline of 2026-12-17-rm96 (RM58).
 
-- questions: 29 · values: 130 (in use 85 · agreed 41 · retired 4) · stored words on a value: 134 · stored words on no value: 16
+- questions: 29 · values: 135 (in use 90 · agreed 41 · retired 4) · stored words on a value: 157 · stored words on no value: 16
 
 ## An episode, and a related work
 
@@ -182,14 +182,19 @@ Where was it read? · `read_from` · One or several
 
 | label | stored key | what it means | status | stored today as |
 |---|---|---|---|---|
-| Anime Filler List | `anime_filler_list` | animefillerlist.com: a fan-kept list of each episode's type | in use (labels page) | `episodes.minted_by` `afl`; `episodes.minted_by` `stitch` (Two sources on one row: Anime Filler List for the type, AniList for the seasons its one page was joined from); `episode_chapters.source_kind` `anime_filler_list` |
-| Anime Filler Guide | `anime_filler_guide` | animefillerguide.com: a fan-kept chart of each episode's type and chapters | in use (labels page) | `chapter_anchors.source` `afg` (Certainty: Derived); `chapter_anchors.source` `afg-continua` (One name on screen, two stored: each table is re-derived on its own); `episodes.minted_by` `afg`; `episode_chapters.written_by` `afg`; `episode_chapters.written_by` `afg-continua`; `episode_chapters.source_kind` `anime_filler_guide` |
-| AniList | `anilist` | anilist.co: the catalog we read titles, formats, dates and relations from | in use (labels page) | `episodes.minted_by` `anilist`; `watch_order_entries.origin` `halo` (The row is read from AniList; its Type carries its own Certainty. A value, not a row, says where it came from); `episode_chapters.source_kind` `anilist` |
-| MangaUpdates | `mangaupdates` | mangaupdates.com: the catalog we read a source's latest chapter from | in use (labels page) | `chapter_anchors.source` `mu` (Certainty: Derived); `episode_chapters.written_by` `mu`; `episode_chapters.source_kind` `mangaupdates` |
-| Wikipedia | `wikipedia` | One site, spelled two ways today | in use (labels page) | `episodes.minted_by` `wiki`; `watch_order_entries.origin` `wiki` (Its source is read from the entry's own record, not assumed); `volume_boundaries.source` `wikipedia`; `episode_chapters.source_kind` `wikipedia` |
-| A fan wiki | `a_fan_wiki` | Named: the One Piece Wiki, Narutopedia | in use (labels page) | `chapter_anchors.source` `wiki` (Researched by hand from the Berserk fan wiki. Certainty: Researched); `episode_chapters.written_by` `wiki`; `episode_chapters.source_kind` `a_fan_wiki` |
-| Another site | `another_site` | Kept by its address, with its class in the source register | in use (labels page) | `episode_chapters.source_kind` `another_site` |
-| Scan reader | `scan_reader` | A scanned copy of the source, read to check a page | in use (RM78) | `episode_chapters.source_kind` `scan_reader` |
+| Anime Filler List | `anime_filler_list` | animefillerlist.com: a fan-kept list of each episode's type | in use (labels page) | `episodes.minted_by` `afl`; `episodes.minted_by` `stitch` (Two sources on one row: Anime Filler List for the type, AniList for the seasons its one page was joined from); `episode_chapters.source_kind` `anime_filler_list`; `episode_chapters_read_from.kind` `anime_filler_list` |
+| Anime Filler Guide | `anime_filler_guide` | animefillerguide.com: a fan-kept chart of each episode's type and chapters | in use (labels page) | `chapter_anchors.source` `afg` (Certainty: Derived); `chapter_anchors.source` `afg-continua` (One name on screen, two stored: each table is re-derived on its own); `episodes.minted_by` `afg`; `episode_chapters.written_by` `afg`; `episode_chapters_read_from.written_by` `afg`; `episode_chapters.written_by` `afg-continua`; `episode_chapters_read_from.written_by` `afg-continua`; `episode_chapters.source_kind` `anime_filler_guide`; `episode_chapters_read_from.kind` `anime_filler_guide` |
+| AniList | `anilist` | anilist.co: the catalog we read titles, formats, dates and relations from | in use (labels page) | `episodes.minted_by` `anilist`; `watch_order_entries.origin` `halo` (The row is read from AniList; its Type carries its own Certainty. A value, not a row, says where it came from); `episode_chapters.source_kind` `anilist`; `episode_chapters_read_from.kind` `anilist` |
+| MangaUpdates | `mangaupdates` | mangaupdates.com: the catalog we read a source's latest chapter from | in use (labels page) | `chapter_anchors.source` `mu` (Certainty: Derived); `episode_chapters.written_by` `mu`; `episode_chapters_read_from.written_by` `mu`; `episode_chapters.source_kind` `mangaupdates`; `episode_chapters_read_from.kind` `mangaupdates` |
+| Wikipedia | `wikipedia` | One site, spelled two ways today | in use (labels page) | `episodes.minted_by` `wiki`; `watch_order_entries.origin` `wiki` (Its source is read from the entry's own record, not assumed); `volume_boundaries.source` `wikipedia`; `episode_chapters.source_kind` `wikipedia`; `episode_chapters_read_from.kind` `wikipedia` |
+| A fan wiki | `a_fan_wiki` | Named: the One Piece Wiki, Narutopedia | in use (labels page) | `chapter_anchors.source` `wiki` (Researched by hand from the Berserk fan wiki. Certainty: Researched); `episode_chapters.written_by` `wiki`; `episode_chapters_read_from.written_by` `wiki`; `episode_chapters.source_kind` `a_fan_wiki`; `episode_chapters_read_from.kind` `a_fan_wiki` |
+| Another site | `another_site` | Kept by its address, with its class in the source register | in use (labels page) | `episode_chapters.source_kind` `another_site`; `episode_chapters_read_from.kind` `another_site` |
+| Scan reader | `scan_reader` | A scanned copy of the source, read to check a page | in use (RM78) | `episode_chapters.source_kind` `scan_reader`; `episode_chapters_read_from.kind` `scan_reader` |
+| Licensor | `licensor` | The maker's, a broadcaster's, a publisher's or a streaming service's own page | in use (RM96) | `episode_chapters.source_kind` `licensor`; `episode_chapters_read_from.kind` `licensor` |
+| Episode writeup | `episode_writeup` | A review or a recap of an episode | in use (RM96) | `episode_chapters.source_kind` `episode_writeup`; `episode_chapters_read_from.kind` `episode_writeup` |
+| Subtitle track | `subtitle_track` | A timed subtitle track | in use (RM96) | `episode_chapters.source_kind` `subtitle_track`; `episode_chapters_read_from.kind` `subtitle_track` |
+| My viewing | `my_viewing` | My own viewing of the episode | in use (RM96) | `episode_chapters.source_kind` `my_viewing`; `episode_chapters_read_from.kind` `my_viewing` |
+| Stills | `stills` | Stills of a named window of an episode | in use (RM96) | `episode_chapters.source_kind` `stills`; `episode_chapters_read_from.kind` `stills` |
 
 ### Certainty
 
@@ -201,7 +206,7 @@ How settled is it? · `certainty` · One
 |---|---|---|---|---|
 | Derived | `derived` | Read straight from a source by a script | in use (labels page) | `episode_chapters.certainty` `derived` |
 | Best estimate | `best_estimate` | Inferred by our own rule from what is stored; no source says it. Replaced when research reaches it | in use (W5) | `chapter_anchors.continue_source` `healer`; `episode_chapters.certainty` `worked_out` |
-| Researched | `researched` | Settled by reading several sources | in use (labels page) | `chapter_anchors.source` `manual` (Researched, all of them. Ruled is written from here on); `episode_annotations.origin` `research`; `chapter_anchors.continue_source` `manual` (Hand-set and frozen: no healer may overwrite it); `volume_boundaries.source` `research`; `episode_chapters.written_by` `manual`; `episode_chapters.certainty` `researched` |
+| Researched | `researched` | Settled by reading several sources | in use (labels page) | `chapter_anchors.source` `manual` (Researched, all of them. Ruled is written from here on); `episode_annotations.origin` `research`; `chapter_anchors.continue_source` `manual` (Hand-set and frozen: no healer may overwrite it); `volume_boundaries.source` `research`; `episode_chapters.written_by` `manual`; `episode_chapters_read_from.written_by` `manual`; `episode_chapters.certainty` `researched` |
 | Ruled | `ruled` | Decided by me | in use (labels page) | `episodes.minted_by` `manual` (Certainty: Ruled, with the source the ruling cites); `episode_annotations.origin` `ruling`; `chapter_anchors.continue_source` `manual` (Hand-set and frozen: no healer may overwrite it); `episode_chapters.certainty` `ruled` |
 
 ### Confidence

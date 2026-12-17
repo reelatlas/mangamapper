@@ -648,3 +648,10 @@ Tidied: 2026-12-16 at c478d348, since the last (fixed 36, for Sean 4, logged 2; 
 - What I do now: a curated continue ruled to the walk's value is released through `planContinueRulings`; one ruled off the walk stays curated with a note that says what the walk cannot see, and is recorded in `lib/rulings/curated-continues.ts` (naruto-shippuden 154, until RM78 step 4).
 
 **Promoted:** `.claude/skills/apply-batch/SKILL.md` ▸ "Sequence" step 2 (a curated continue ruled wrong); `docs/architecture.md` ▸ `chapter_anchors` (the writer, the healer's test); ledger `C2` and `C7` (enforcement).
+
+### 2026-12-17: A word a table's check allows is "in use" in the labels registry from the day it is registered, at no row
+
+- RM96's five new words for Read from (`licensor`, `episode_writeup`, `subtitle_track`, `my_viewing`, `stills`) were briefed as status `agreed` "until a row holds one". Two tests of the gate rule that out together: `labels.test.ts` holds a value `in_use` exactly when its `stored` list is not empty, and also requires every word `lib/episode-chapters.ts` allows for `episode_chapters.source_kind` to land on a value, which takes a stored entry. So a word a check allows is `in_use` at no row, as Scan reader has been since RM78. The type's own comment said "rows carry a stored word", which the test never held; it now says what the test holds.
+- What I do now: a new word for a checked column is `in_use` with its stored entry; `agreed` is for a value no column may hold yet (Confidence, Differs from its source).
+
+**Promoted:** `scripts/ingest/lib/labels/types.ts` ▸ `LabelValue.status` (the comment says what `labels.test.ts` holds).

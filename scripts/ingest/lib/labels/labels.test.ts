@@ -16,7 +16,7 @@ type MapLine = { word: string; stored: string | null; n: number; targets: MapTar
 const SEED: Seed = JSON.parse(readFileSync(resolve(BASE, 'structure.json'), 'utf8'));
 const MAP: MapLine[] = readFileSync(resolve(BASE, 'map.jsonl'), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l));
 
-const TABLES: Record<string, string> = { episodes: 'episodes', annotations: 'episode_annotations', anchors: 'chapter_anchors', series: 'series', components: 'series_components', works: 'watch_order_entries', relations: 'series_relations', correspondence: 'episode_correspondence', arcs: 'series_arcs', boundaries: 'volume_boundaries', episode_chapters: 'episode_chapters' };
+const TABLES: Record<string, string> = { episodes: 'episodes', annotations: 'episode_annotations', anchors: 'chapter_anchors', series: 'series', components: 'series_components', works: 'watch_order_entries', relations: 'series_relations', correspondence: 'episode_correspondence', arcs: 'series_arcs', boundaries: 'volume_boundaries', episode_chapters: 'episode_chapters', episode_chapters_read_from: 'episode_chapters_read_from' };
 const snake = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
 const SAMPLE_JOINED = 'SIDE_STORY/SEQUEL';
 const where = (line: MapLine) => {
@@ -281,6 +281,29 @@ describe('resolveStored', () => {
     expect(resolveStored('episode_chapters', 'certainty', 'derived')).toEqual({ kind: 'lands', targets: [{ question: 'certainty', value: 'derived' }], who: 'rule' });
     expect(isKnown('episode_chapters', 'extent', 'sliver')).toBe(false);
     expect(isKnown('episode_chapters', 'certainty', null)).toBe(false);
+  });
+
+  // RM96 (my rulings of 2026-12-17, calls 76, 77 and 80): five more places a fact is read, and the table of a position's
+  // sources, one move of the baseline to 2026-12-17-rm96
+  it('has the five values of RM96 after Scan reader, each stored as the word I ruled', () => {
+    expect(question('read_from')!.values.slice(-6).map((v) => [v.key, v.label, v.means, v.agreedAt])).toEqual([
+      ['scan_reader', 'Scan reader', 'A scanned copy of the source, read to check a page', 'RM78'],
+      ['licensor', 'Licensor', "The maker's, a broadcaster's, a publisher's or a streaming service's own page", 'RM96'],
+      ['episode_writeup', 'Episode writeup', 'A review or a recap of an episode', 'RM96'],
+      ['subtitle_track', 'Subtitle track', 'A timed subtitle track', 'RM96'],
+      ['my_viewing', 'My viewing', 'My own viewing of the episode', 'RM96'],
+      ['stills', 'Stills', 'Stills of a named window of an episode', 'RM96'],
+    ]);
+    for (const w of ['licensor', 'episode_writeup', 'subtitle_track', 'my_viewing', 'stills']) expect(resolveStored('episode_chapters', 'source_kind', w), w).toEqual({ kind: 'lands', targets: [{ question: 'read_from', value: w }], who: 'rule' });
+    expect(isKnown('episode_chapters', 'source_kind', 'archive')).toBe(false); // an archive's copy is not a kind
+  });
+
+  it("knows episode_chapters_read_from's kind and writer where episode_chapters lands the same words; tells and archived land on no question yet", () => {
+    for (const w of EPISODE_CHAPTER_SOURCE_KINDS) expect(resolveStored('episode_chapters_read_from', 'kind', w), w).toEqual(resolveStored('episode_chapters', 'source_kind', w));
+    for (const w of EPISODE_CHAPTER_WRITERS) expect(resolveStored('episode_chapters_read_from', 'written_by', w), w).toEqual(resolveStored('episode_chapters', 'written_by', w));
+    expect(resolveStored('episode_chapters_read_from', 'kind', null)).toEqual({ kind: 'unknown' }); // not null in the table
+    expect(columns().filter((c) => c.startsWith('episode_chapters_read_from.'))).toEqual(['episode_chapters_read_from.kind', 'episode_chapters_read_from.written_by']);
+    expect(isKnown('episode_chapters_read_from', 'tells', 'mapping')).toBe(false);
   });
 
   it('question and valueOf return nothing for a name no record has', () => {

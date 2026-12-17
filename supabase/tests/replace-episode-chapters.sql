@@ -95,3 +95,154 @@ begin
   perform t.say('public holds no execute', not exists (select 1 from pg_proc p, aclexplode(p.proacl) x where p.proname = 'replace_episode_chapters' and x.grantee = 0));
   perform t.say('it runs with the caller''s rights and an empty search path', (select not prosecdef and proconfig = array['search_path=""'] from pg_proc where proname = 'replace_episode_chapters'));
 end $$;
+
+-- RM96 (my rulings of 2026-12-17, calls 76, 77 and 80): a position's sources, episode_chapters_read_from. Series 'u'
+-- is new to these cases. A source as the lib sends it: every key, null where it has no value
+create function t.src(kind text, url text default null, extra jsonb default '{}') returns jsonb language sql as $$
+  select jsonb_build_object('chapter', null, 'tells', 'mapping', 'kind', kind, 'site', null, 'url', url, 'archived', false,
+    'read_on', '2026-12-17', 'lineage', null, 'verdict', 'scripts/ingest/research/batch26/out/u.json', 'written_by', 'manual') || extra $$;
+-- the ids of a position's stored sources, as a plan reads them
+create function t.srcids(s text, e integer) returns jsonb language sql as $$
+  select coalesce(jsonb_agg(id order by id), '[]') from public.episode_chapters_read_from where series_id = s and episode = e $$;
+create function t.lr(s text, e integer, replaces jsonb, rows jsonb, sources jsonb) returns jsonb language sql as $$
+  select t.l(s, e, replaces, rows) || jsonb_build_object('read_from', sources, 'read_from_replaces', t.srcids(s, e)) $$;
+create function t.sources(s text, e integer) returns text language sql as $$
+  select string_agg(kind || ':' || coalesce(url, '-') || case when archived then ':archived' else '' end, ',' order by id) from public.episode_chapters_read_from where series_id = s and episode = e $$;
+-- the alone function, held to what is stored now (as a plan just read it)
+create function t.alone(s text, e integer, rows jsonb) returns jsonb language sql as $$
+  select public.replace_episode_chapters_read_from(s, e, null, rows, t.ids(s, e), t.srcids(s, e)) $$;
+-- the alone function refused, with these words in its message
+create function t.refused_alone(name text, s text, e integer, w numeric, rows jsonb, held jsonb, repl jsonb, words text) returns void language plpgsql as $$
+begin
+  begin
+    perform public.replace_episode_chapters_read_from(s, e, w, rows, held, repl);
+  exception when others then
+    perform t.say(name || case when sqlerrm like '%' || words || '%' then '' else ' (it said: ' || sqlerrm || ')' end, sqlerrm like '%' || words || '%');
+    return;
+  end;
+  perform t.say(name || ' (it was not refused)', false);
+end $$;
+
+do $$
+declare a jsonb; held jsonb; hs jsonb; m text := t.r(1, 'manual');
+begin
+  -- 10. the table: the thirteen words on episode_chapters.source_kind, RLS and its grants
+  perform t.say('source_kind takes licensor since 20261217100000', (select pg_get_constraintdef(oid) like '%''licensor''%''stills''%' from pg_constraint where conname = 'episode_chapters_source_kind_check'));
+  perform t.say('the read-from table has RLS on', (select relrowsecurity from pg_class where relname = 'episode_chapters_read_from'));
+  perform t.say('the read-from table has its one policy, a public read', (select array_agg(polname::text) = array['public read episode_chapters_read_from'] and bool_and(polcmd = 'r') from pg_policy where polrelid = 'public.episode_chapters_read_from'::regclass));
+  perform t.say('anon and authenticated read it and write nothing', has_table_privilege('anon', 'public.episode_chapters_read_from', 'select') and has_table_privilege('authenticated', 'public.episode_chapters_read_from', 'select')
+    and not has_table_privilege('anon', 'public.episode_chapters_read_from', 'insert') and not has_table_privilege('authenticated', 'public.episode_chapters_read_from', 'delete'));
+  perform t.say('service_role writes it', has_table_privilege('service_role', 'public.episode_chapters_read_from', 'insert'));
+  perform t.say('chapter is the type episode_chapters.chapter is', (select format_type(atttypid, atttypmod) from pg_attribute where attrelid = 'public.episode_chapters_read_from'::regclass and attname = 'chapter')
+    = (select format_type(atttypid, atttypmod) from pg_attribute where attrelid = 'public.episode_chapters'::regclass and attname = 'chapter'));
+
+  -- 11. a list written with its sources: one call, the answer counts both
+  a := public.replace_episode_chapters(jsonb_build_array(t.lr('u', 1, '[]', jsonb_build_array(t.r(1, 'manual'), t.r(2, 'manual')),
+    jsonb_build_array(t.src('licensor', 'https://example.jp/1'), t.src('a_fan_wiki', 'https://w.example/1', '{"tells": "chapters", "archived": true, "chapter": 2}')))));
+  perform t.say('a list with sources answers read_from_deleted 0, read_from_inserted 2', a = '[{"series_id": "u", "episode": 1, "watch_position": null, "deleted": 0, "inserted": 2, "read_from_deleted": 0, "read_from_inserted": 2}]'::jsonb);
+  perform t.say('its sources stand in the order given', t.sources('u', 1) = 'licensor:https://example.jp/1,a_fan_wiki:https://w.example/1:archived');
+  perform t.say('archived, read_on and the chapter are stored as given', (select bool_or(archived) and bool_and(read_on = date '2026-12-17') and max(chapter) = 2 from public.episode_chapters_read_from where series_id = 'u'));
+
+  -- 12. the second blind read's case: a list of 2 and 3 with a source tied to chapter 2, rewritten as 50 and 51 with
+  -- no read_from. The sources of a list that no longer stands do not survive it: they go in the same call, counted
+  a := public.replace_episode_chapters(jsonb_build_array(t.lr('u', 2, '[]', jsonb_build_array(t.r(2, 'manual'), t.r(3, 'manual')), jsonb_build_array(t.src('stills', null, '{"chapter": 2}')))));
+  perform t.refused('a list rewritten without read_from, its stored sources unread, is refused', jsonb_build_array(t.l('u', 2, t.ids('u', 2), jsonb_build_array(t.r(50, 'manual'), t.r(51, 'manual')))), 'list 1 (u episode 2): the sources stored were ids');
+  a := public.replace_episode_chapters(jsonb_build_array(t.l('u', 2, t.ids('u', 2), jsonb_build_array(t.r(50, 'manual'), t.r(51, 'manual'))) || jsonb_build_object('read_from_replaces', t.srcids('u', 2))));
+  perform t.say('a list rewritten without read_from takes its stored sources with it: read_from_deleted 1, inserted 0', a = '[{"series_id": "u", "episode": 2, "watch_position": null, "deleted": 2, "inserted": 2, "read_from_deleted": 1, "read_from_inserted": 0}]'::jsonb);
+  perform t.say('and no chapter-2 source stands on the list of 50 and 51', t.sources('u', 2) is null);
+  -- a position with no stored sources, its list giving neither key, is written and answered as before RM96
+  a := public.replace_episode_chapters(jsonb_build_array(t.l('u', 2, t.ids('u', 2), jsonb_build_array(t.r(50, 'manual')))));
+  perform t.say('with no stored sources, a list without read_from answers as before', a = '[{"series_id": "u", "episode": 2, "watch_position": null, "deleted": 2, "inserted": 1}]'::jsonb);
+  perform t.refused('read_from_replaces not an array', jsonb_build_array(t.l('u', 2, t.ids('u', 2), jsonb_build_array(t.r(50, 'manual'))) || '{"read_from_replaces": 3}'), 'read_from_replaces not as an array of whole numbers');
+
+  -- 13. given again, they are replaced whole, held to the ids the caller read
+  a := public.replace_episode_chapters(jsonb_build_array(t.lr('u', 1, t.ids('u', 1), jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('subtitle_track', null, '{"tells": "episode"}')))));
+  perform t.say('given again, the sources are replaced whole: deleted 2, inserted 1', (a->0->>'read_from_deleted')::int = 2 and (a->0->>'read_from_inserted')::int = 1 and t.sources('u', 1) = 'subtitle_track:-');
+
+  -- 14. what is refused in a list's read_from, and that nothing of the call is written
+  held := t.ids('u', 1);
+  perform t.refused('read_from an empty array', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), '[]')), 'read_from, where given, is a json array of at least one source');
+  perform t.refused('read_from an object', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), t.src('stills'))), 'read_from, where given, is a json array');
+  perform t.refused('read_from a json null', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), 'null')), 'read_from, where given, is a json array');
+  perform t.refused('read_from without read_from_replaces', jsonb_build_array(t.l('u', 1, held, jsonb_build_array(t.r(1, 'manual'))) || jsonb_build_object('read_from', jsonb_build_array(t.src('stills')))), 'gives read_from without the ids of the stored sources it replaces');
+  perform t.refused('a stale read_from_replaces', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills'))) || '{"read_from_replaces": []}'), 'list 1 (u episode 1): the sources stored were ids');
+  perform t.refused('a source naming its position', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"episode": 1}')))), 'list 1 (u episode 1): a read_from row is not an object of the read-from table''s own columns but its position');
+  perform t.refused('a source naming a key the table lacks', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"host": "x"}')))), 'a read_from row is not an object');
+  perform t.refused('a source that is not an object', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), '["licensor"]')), 'a read_from row is not an object');
+  perform t.refused('a kind outside the thirteen', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('archive')))), 'list 1 (u episode 1): new row for relation "episode_chapters_read_from" violates check constraint "episode_chapters_read_from_kind_check"');
+  perform t.refused('a tells outside the three', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"tells": "everything"}')))), 'episode_chapters_read_from_tells_check');
+  perform t.refused('a writer outside the five', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"written_by": "agent"}')))), 'a source''s writer is not the writer of the list''s rows');
+  perform t.refused('a source whose writer is not the rows'' writer (P8)', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"written_by": "afg"}')))), 'list 1 (u episode 1): a source''s writer is not the writer of the list''s rows (P8)');
+  perform t.refused('a chapter that is not a chapter of the list''s rows', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"chapter": 99}')))), 'a source''s chapter is not a chapter of the list''s rows');
+  perform t.refused('a chapter written as words', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"chapter": "1"}')))), 'a source''s chapter is not a number');
+  perform t.refused('archived as a string', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"archived": "true"}')))), 'a source''s archived is not true or false');
+  perform t.refused('archived absent', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills') - 'archived'))), 'a source''s archived is not true or false');
+  perform t.refused('empty words in lineage', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"lineage": " "}')))), 'episode_chapters_read_from_words_check');
+  perform t.refused('an empty url', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', '')))), 'episode_chapters_read_from_words_check');
+  perform t.refused('a verdict from the root', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"verdict": "/private/tmp/v.json"}')))), 'episode_chapters_read_from_verdict_check');
+  perform t.refused('a verdict that is a web address', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"verdict": "https://evil.example/x.json"}')))), 'episode_chapters_read_from_verdict_check');
+  perform t.refused('a verdict that is a file address', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"verdict": "file:///etc/passwd"}')))), 'episode_chapters_read_from_verdict_check');
+  perform t.refused('a verdict in a home folder', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"verdict": "~/x.json"}')))), 'episode_chapters_read_from_verdict_check');
+  perform t.refused('a verdict that climbs out', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"verdict": "docs/../v.json"}')))), 'episode_chapters_read_from_verdict_check');
+  perform t.refused('a day that is no day', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"read_on": "2026-02-30"}')))), 'list 1 (u episode 1)');
+  perform t.refused('the same page twice, in other words', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('licensor', 'https://example.jp/1'), t.src('licensor', 'https://example.jp/1', '{"lineage": "again"}')))), 'episode_chapters_read_from_episode_page_key');
+  perform t.refused('no page, the same words twice', jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')), jsonb_build_array(t.src('stills', null, '{"lineage": "0:40 to 6:40"}'), t.src('stills', null, '{"lineage": "0:40 to 6:40", "read_on": null}')))), 'episode_chapters_read_from_episode_words_key');
+  perform t.say('no refused call wrote a row or a source', t.ids('u', 1) = held and t.sources('u', 1) = 'subtitle_track:-');
+  -- one page live and archived, telling two things, tied to a chapter; and with no page, two windows told apart by their words
+  a := public.replace_episode_chapters(jsonb_build_array(t.lr('u', 1, held, jsonb_build_array(t.r(1, 'manual')),
+    jsonb_build_array(t.src('licensor', 'https://example.jp/1'), t.src('licensor', 'https://example.jp/1', '{"archived": true}'), t.src('licensor', 'https://example.jp/1', '{"tells": "episode"}'), t.src('licensor', 'https://example.jp/1', '{"chapter": 1}'),
+      t.src('stills', null, '{"lineage": "0:40 to 6:40"}'), t.src('stills', null, '{"lineage": "12:00 to 18:00"}')))));
+  perform t.say('a page live and archived, telling two things, tied to a chapter, and two windows by their words are six sources', (a->0->>'read_from_inserted')::int = 6);
+
+  -- 15. the watch-position branch carries its own sources, apart from an episode's
+  a := public.replace_episode_chapters(jsonb_build_array(t.w('u', 0.5, '[]', jsonb_build_array(t.r(9, 'manual'))) || jsonb_build_object('read_from', jsonb_build_array(t.src('my_viewing', null, '{"chapter": 9}')), 'read_from_replaces', '[]'::jsonb)));
+  perform t.say('a watch position''s sources stand on it, the episode''s untouched', (a->0->>'read_from_inserted')::int = 1
+    and (select count(*) from public.episode_chapters_read_from where series_id = 'u' and watch_position = 0.5) = 1
+    and (select count(*) from public.episode_chapters_read_from where series_id = 'u' and episode = 1) = 6);
+
+  -- 16. the alone function: a position's sources replaced whole, its chapter rows untouched
+  held := t.ids('u', 1);
+  a := t.alone('u', 1, jsonb_build_array(t.src('episode_writeup', 'https://blog.example/1', '{"tells": "episode"}'), t.src('stills', null, '{"tells": "episode", "chapter": 1}')));
+  perform t.say('alone: it answers the position, deleted 6, inserted 2', a = '{"series_id": "u", "episode": 1, "watch_position": null, "deleted": 6, "inserted": 2}'::jsonb);
+  perform t.say('alone: the sources are the new ones, the chapter rows the same ids', t.sources('u', 1) = 'episode_writeup:https://blog.example/1,stills:-' and t.ids('u', 1) = held);
+  a := public.replace_episode_chapters_read_from('u', null, 0.5, jsonb_build_array(t.src('stills', null, '{"tells": "episode"}')), t.wids('u', 0.5),
+    (select jsonb_agg(id) from public.episode_chapters_read_from where series_id = 'u' and watch_position = 0.5));
+  perform t.say('alone: a watch position, deleted 1, inserted 1, the episode untouched', a = '{"series_id": "u", "episode": null, "watch_position": 0.5, "deleted": 1, "inserted": 1}'::jsonb and t.sources('u', 1) = 'episode_writeup:https://blog.example/1,stills:-');
+
+  -- 17. what the alone function refuses, and that nothing is written
+  hs := t.srcids('u', 1);
+  perform t.refused_alone('alone: a position with no chapter rows', 'u', 7, null, jsonb_build_array(t.src('stills')), '[]', '[]', 'replace_episode_chapters_read_from (u episode 7): the position holds no row of episode_chapters');
+  perform t.refused_alone('alone: a watch position with no chapter rows', 'u', null, 9.5, jsonb_build_array(t.src('stills')), '[]', '[]', '(u watch position 9.5): the position holds no row of episode_chapters');
+  perform t.refused_alone('alone: an empty array', 'u', 1, null, '[]', held, hs, 'rows must be a json array of at least one source');
+  perform t.refused_alone('alone: an object for the rows', 'u', 1, null, t.src('stills'), held, hs, 'rows must be a json array');
+  perform t.refused_alone('alone: no rows', 'u', 1, null, null, held, hs, 'rows must be a json array');
+  perform t.refused_alone('alone: both positions', 'u', 1, 0.5, jsonb_build_array(t.src('stills')), held, hs, 'sets both or neither');
+  perform t.refused_alone('alone: neither position', 'u', null, null, jsonb_build_array(t.src('stills')), held, hs, 'sets both or neither');
+  perform t.refused_alone('alone: no series', null, 1, null, jsonb_build_array(t.src('stills')), held, hs, 'no series');
+  perform t.refused_alone('alone: no chapter_rows', 'u', 1, null, jsonb_build_array(t.src('stills')), null, hs, 'chapter_rows does not give the ids');
+  perform t.refused_alone('alone: no replaces', 'u', 1, null, jsonb_build_array(t.src('stills')), held, '0', 'replaces does not give the ids');
+  perform t.refused_alone('alone: a row naming its position', 'u', 1, null, jsonb_build_array(t.src('stills', null, '{"series_id": "u"}')), held, hs, '(u episode 1): a row is not an object of the table''s own columns but its position');
+  perform t.refused_alone('alone: a row naming the key', 'u', 1, null, jsonb_build_array(t.src('stills', null, '{"id": 1}')), held, hs, 'a row is not an object');
+  perform t.refused_alone('alone: a kind outside the thirteen', 'u', 1, null, jsonb_build_array(t.src('stills'), t.src('archive')), held, hs, 'replace_episode_chapters_read_from (u episode 1): new row for relation "episode_chapters_read_from" violates check constraint "episode_chapters_read_from_kind_check"');
+  perform t.refused_alone('alone: the same page twice', 'u', 1, null, jsonb_build_array(t.src('licensor', 'https://a'), t.src('licensor', 'https://a', '{"lineage": "x"}')), held, hs, 'episode_chapters_read_from_episode_page_key');
+  perform t.refused_alone('alone: a chapter that is not a chapter of the rows', 'u', 1, null, jsonb_build_array(t.src('stills', null, '{"chapter": 2}')), held, hs, '(u episode 1): a source''s chapter is not a chapter of the position''s rows');
+  perform t.refused_alone('alone: archived as a number', 'u', 1, null, jsonb_build_array(t.src('stills', null, '{"archived": 1}')), held, hs, 'a source''s archived is not true or false');
+  perform t.refused_alone('alone: an afg source over manual rows and a manual source (P8)', 'u', 1, null, jsonb_build_array(t.src('stills', null, '{"written_by": "afg"}')), held, hs, 'a source''s writer is not the writer of the position''s rows (P8)');
+  perform t.refused_alone('alone: stale stored sources', 'u', 1, null, jsonb_build_array(t.src('stills')), held, '[]', '(u episode 1): the sources stored were ids');
+  perform t.say('alone: no refused call changed a source or a row', t.sources('u', 1) = 'episode_writeup:https://blog.example/1,stills:-' and t.ids('u', 1) = held);
+  -- the blind read's case: a dry run read the list (chapter 1) and its sources; the list is then rewritten as chapters
+  -- 50 and 51; the call planned against the old rows is refused, and no chapter-1 source stands on the new list
+  hs := t.srcids('u', 1);
+  perform public.replace_episode_chapters(jsonb_build_array(t.l('u', 1, held, jsonb_build_array(t.r(50, 'manual'), t.r(51, 'manual'))) || jsonb_build_object('read_from_replaces', hs)));
+  perform t.refused_alone('alone: a list rewritten since the plan read it', 'u', 1, null, jsonb_build_array(t.src('stills', null, '{"chapter": 1}')), held, hs, '(u episode 1): the rows stored were ids');
+  perform t.say('alone: after it the rewritten list holds no source', t.sources('u', 1) is null);
+
+  -- 18. who may call the alone function, and with what rights
+  perform t.say('alone: anon cannot execute it', not has_function_privilege('anon', 'public.replace_episode_chapters_read_from(text, integer, numeric, jsonb, jsonb, jsonb)', 'execute'));
+  perform t.say('alone: authenticated cannot execute it', not has_function_privilege('authenticated', 'public.replace_episode_chapters_read_from(text, integer, numeric, jsonb, jsonb, jsonb)', 'execute'));
+  perform t.say('alone: service_role can execute it', has_function_privilege('service_role', 'public.replace_episode_chapters_read_from(text, integer, numeric, jsonb, jsonb, jsonb)', 'execute'));
+  perform t.say('alone: public holds no execute', not exists (select 1 from pg_proc p, aclexplode(p.proacl) x where p.proname = 'replace_episode_chapters_read_from' and x.grantee = 0));
+  perform t.say('alone: it runs with the caller''s rights and an empty search path', (select not prosecdef and proconfig = array['search_path=""'] from pg_proc where proname = 'replace_episode_chapters_read_from'));
+  perform t.say('one replace_episode_chapters stands, of one argument', (select count(*) = 1 and bool_and(pg_get_function_identity_arguments(oid) = 'lists jsonb') from pg_proc where proname = 'replace_episode_chapters'));
+  perform t.say('one replace_episode_chapters_read_from stands', (select count(*) = 1 from pg_proc where proname = 'replace_episode_chapters_read_from'));
+end $$;

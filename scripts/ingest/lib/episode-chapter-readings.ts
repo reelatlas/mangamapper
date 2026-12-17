@@ -15,6 +15,14 @@
 // the check over two folders; scripts/ingest/apply-episode-chapter-readings.ts turns checked readings into rows and
 // writes them through lib/episode-chapters-write.ts (planWrite, applyPlan), the one writer: THE APPLY below is handed
 // the client, never opens one.
+// RM96 (my rulings of 2026-12-17, calls 76, 77 and 80): a list answered with rows may carry `sources`, where it was
+// read (episode_chapters_read_from's columns less the position, the writer and the verdict, which a source takes as
+// its rows take theirs: the position's owner, the reading's file); the check holds each by the writer's own rule
+// (readFromListFaults, and a source's chapter a chapter of the list's rows), the rows take them to the writer, and the
+// plan's hash covers them. A list without it checks and applies as before, until READ_FROM_REQUIRED_FOR_RESEARCH is
+// switched on. ONE WORD, ONE SENSE: in a reading the list's field is `sources` (the verdict files' own key), since a
+// row's `read_from` is already the stretch of the sentence it was read from; the table, the functions' list key and
+// the writer's types keep the name `read_from`.
 import {
   MARKER_WORDS,
   NO_SENTENCE,
@@ -30,15 +38,18 @@ import {
 } from './episode-chapters-convert';
 import {
   EPISODE_CHAPTER_EXTENTS,
+  READ_FROM_ENTRY_KEYS,
   WRITER_PROVENANCE,
   isEpisodeChapterExtent,
   isEpisodeChapterWriter,
+  isResearchWriter,
   type EpisodeChapterCertainty,
   type EpisodeChapterExtent,
   type EpisodeChapterSourceKind,
   type EpisodeChapterWriter,
+  type ReadFromEntry,
 } from './episode-chapters';
-import { applyPlan, listWords, planLists, planWrite, positionText, type PositionClient, type PositionList, type RunLog, type WritePlan } from './episode-chapters-write';
+import { applyPlan, listWords, planLists, planWrite, positionText, readFromListFaults, sourceFaultsAgainstRows, type PositionClient, type PositionList, type RunLog, type WritePlan } from './episode-chapters-write';
 
 // ————————————————————————————————— the packet
 
@@ -269,6 +280,18 @@ export type ReadingRow = {
   /** the exact stretch of the sentence the row was read from: it holds the row's chapter (or its volume) as written */
   read_from: string;
 };
+/** RM96: one source of a list as a reading writes it (the list's `sources`): every column of a read-from row but the
+ * position's, `written_by` and `verdict`, which a source takes as the list's rows take theirs: the position's owner
+ * (decision 2) and the reading's file (rowsFromReading's `verdict`) */
+export type ReadingReadFrom = Omit<ReadFromEntry, 'written_by' | 'verdict'>;
+/** the fields of a reading's source, in the table's order */
+export const READING_READ_FROM_KEYS: readonly string[] = READ_FROM_ENTRY_KEYS.filter((k) => k !== 'written_by' && k !== 'verdict');
+/** RM96: the switch a later piece flips, when every list a research writer's position answers with rows must say where
+ * it was read. Off: a list without `sources` checks and applies as before. checkReading reads it unless told.
+ * For the next piece: while it is off, a research list rewritten without sources loses the old list's sources (the
+ * sources of a list that no longer stands do not survive it) and stands with none until it is read again. */
+export const READ_FROM_REQUIRED_FOR_RESEARCH = false;
+
 export type ReadingList = {
   episode: number;
   /** the packet's sentence, character for character */
@@ -283,12 +306,15 @@ export type ReadingList = {
   left_out: ({ chapter: number; why: string; work?: string | null } | { chapter: null; work: string; why: string })[];
   question: string | null;
   remark: string | null;
+  /** RM96: where the list was read, on a list answered with rows; absent where it does not say (stored as the
+   * position's `read_from` rows: the reading's name differs from a row's `read_from`, the stretch of its sentence) */
+  sources?: ReadingReadFrom[];
 };
 export type Reading = { series_id: string; lists: ReadingList[] };
 
 /** the fields of the contract, at each level: any other field fails the reading, by name */
 const READING_FIELDS = ['series_id', 'lists'];
-const LIST_FIELDS = ['episode', 'sentence', 'outcome', 'rows', 'left_out', 'question', 'remark'];
+const LIST_FIELDS = ['episode', 'sentence', 'outcome', 'rows', 'left_out', 'question', 'remark', 'sources'];
 const ROW_FIELDS = ['chapter', 'extent', 'pages_from', 'pages_to', 'reshown', 'first_episode', 'work', 'volume', 'note', 'read_from'];
 const LEFT_OUT_FIELDS = ['chapter', 'why', 'work'];
 
@@ -519,8 +545,10 @@ function rowFailures(row: unknown, n: number, list: PacketList, names: SentenceN
   return { failures: out, at: found };
 }
 
-/** one list of the reading, against the packet's list */
-function listFailures(answer: Record<string, unknown>, list: PacketList): string[] {
+/** one list of the reading, against the packet's list. RM96: `sources`, where given, only on a list answered with
+ * rows, each source held by the writer's rule and to the list's rows (a chapter of them); required of a research
+ * writer's list answered with rows when `requireReadFrom` */
+function listFailures(answer: Record<string, unknown>, list: PacketList, requireReadFrom: boolean): string[] {
   const out: string[] = extraFields(answer, LIST_FIELDS, 'the list');
   if (answer.sentence !== list.sentence) out.push(`sentence differs from the packet's; copy it character for character: ${JSON.stringify(list.sentence)}`);
   const outcome = answer.outcome;
@@ -530,6 +558,16 @@ function listFailures(answer: Record<string, unknown>, list: PacketList): string
   if (!nullOr(answer.remark, (x) => typeof x === 'string')) out.push('remark must be words or null');
   const rows: unknown[] = Array.isArray(answer.rows) ? answer.rows : [];
   const leftOut: unknown[] = Array.isArray(answer.left_out) ? answer.left_out : [];
+  if (answer.sources !== undefined) {
+    if (outcome === 'needs_research') out.push('needs_research carries no sources; the sources go with a list answered with rows');
+    else {
+      const own = readFromListFaults(answer.sources, READING_READ_FROM_KEYS, 'sources');
+      const tied = own.length ? [] : sourceFaultsAgainstRows((answer.sources as ReadingReadFrom[]).map((e) => ({ chapter: e.chapter, written_by: list.writer as EpisodeChapterWriter })), rows.filter(isObj).map((r) => ({ chapter: isNum(r.chapter) ? r.chapter : null, written_by: list.writer as EpisodeChapterWriter })), false);
+      for (const f of [...own, ...tied]) out.push(`the list's ${f.startsWith('sources') ? f : `sources ${f}`}`);
+    }
+  } else if (requireReadFrom && outcome === 'rows' && isResearchWriter(list.writer)) {
+    out.push(`sources is required: say where the list was read, one source an entry { ${READING_READ_FROM_KEYS.join(', ')} }`);
+  }
   if (outcome === 'needs_research') {
     if (rows.length) out.push('needs_research carries no rows; either answer with rows (outcome rows) or leave rows empty');
     if (!text(answer.question)) out.push('needs_research needs a question: what the words do not settle');
@@ -585,8 +623,11 @@ function listFailures(answer: Record<string, unknown>, list: PacketList): string
   return out;
 }
 
-/** a reading held to its packet: every list of the packet answered once and no other, each by the contract */
-export function checkReading(packet: Packet, reading: unknown): ReadingCheck {
+/** a reading held to its packet: every list of the packet answered once and no other, each by the contract.
+ * `requireReadFrom` (RM96): whether a research writer's list answered with rows must carry `read_from`; by default
+ * READ_FROM_REQUIRED_FOR_RESEARCH */
+export function checkReading(packet: Packet, reading: unknown, opts: { requireReadFrom?: boolean } = {}): ReadingCheck {
+  const requireReadFrom = opts.requireReadFrom ?? READ_FROM_REQUIRED_FOR_RESEARCH;
   const failures: string[] = [];
   const lists: ListCheck[] = packet.lists.map((l) => ({ episode: l.episode, failures: [] }));
   const of = new Map(packet.lists.map((l, k) => [l.episode, k]));
@@ -604,7 +645,7 @@ export function checkReading(packet: Packet, reading: unknown): ReadingCheck {
     if (i === undefined) { lists.push({ episode: ep, failures: [`episode ${ep} is not a list of the packet; answer only the packet's lists`] }); return; }
     if (answered.has(ep)) { lists[i].failures.push(`episode ${ep} is answered twice; answer each list once`); return; }
     answered.add(ep);
-    lists[i].failures.push(...listFailures(a, packet.lists[i]));
+    lists[i].failures.push(...listFailures(a, packet.lists[i], requireReadFrom));
   });
   packet.lists.forEach((l, i) => { if (!answered.has(l.episode)) lists[i].failures.push(`episode ${l.episode} is not answered; every list of the packet is answered once`); });
   return done();
@@ -680,8 +721,9 @@ export type ReadingStoredRow = {
   verdict: string;
 };
 export type ReadingRows = {
-  /** one a list answered with rows, in the packet's order: a position's rows, written whole */
-  lists: { series_id: string; episode: number; rows: ReadingStoredRow[] }[];
+  /** one a list answered with rows, in the packet's order: a position's rows, written whole; RM96: and its sources,
+   * where the reading gives them, each written by the position's owner with the rows' verdict */
+  lists: { series_id: string; episode: number; rows: ReadingStoredRow[]; read_from?: ReadFromEntry[] }[];
   needsResearch: { episode: number; question: string }[];
 };
 
@@ -736,6 +778,7 @@ export function rowsFromReading(packet: Packet, reading: Reading, verdict: strin
         reshown: r.reshown, first_episode: r.first_episode, note: r.note,
         written_by: list.writer as EpisodeChapterWriter, source_kind: own.sourceKind, certainty: own.certainty, verdict,
       })),
+      ...(a.sources !== undefined ? { read_from: a.sources.map((e) => ({ ...e, verdict, written_by: list.writer as EpisodeChapterWriter })) } : {}),
     });
   }
   return out;
@@ -774,7 +817,7 @@ export function readingLists(packets: readonly PacketFile[], readings: readonly 
     const got = rowsFromReading(f.packet, reading, `${folder}/${f.name}.json`);
     const sentence = new Map(f.packet.lists.map((l) => [l.episode, l.sentence]));
     for (const l of got.lists) {
-      out.lists.push({ series_id: l.series_id, episode: l.episode, watch_position: null, rows: l.rows });
+      out.lists.push({ series_id: l.series_id, episode: l.episode, watch_position: null, rows: l.rows, ...(l.read_from !== undefined ? { read_from: l.read_from } : {}) });
       out.sentences.set(positionText({ series_id: l.series_id, episode: l.episode, watch_position: null }), { file: f.name, sentence: sentence.get(l.episode)! });
     }
     const remark = new Map(reading.lists.map((l) => [l.episode, l.remark]));
@@ -804,12 +847,17 @@ export function readingsReport(got: ReadingLists, plan: WritePlan): { lines: str
     `  rows by series: ${tallyBy(rows.map((r) => r.series_id))}`,
     `  lists sent to research, by series: ${tallyBy(got.research.map((r) => r.series_id))}`,
   ];
+  // RM96: the sources a write sends with its lists, said only where a reading gave some (the plan's hash holds them)
+  if (plan.readFrom.lists) lines.push(`  sources: ${plan.readFrom.rows} on ${plan.readFrom.lists} lists${plan.readFrom.replaced ? `, replacing ${plan.readFrom.replaced} stored sources` : ''}; by kind: ${tallyBy(sent.flatMap((p) => (p.list.read_from ?? []).map((e) => e.kind)))}`);
+  if (plan.readFrom.removed) lines.push(`  sources removed: ${plan.readFrom.removed} stored sources of lists replaced without sources`);
   if (plan.refusedByP8.length) lines.push(`  P8: ${plan.refusedByP8.length} lists of a derivation writer would replace a researched position's rows; --apply refuses the run: ${plan.refusedByP8.map((p) => positionText(p.list)).join('; ')}`);
   const said = (p: WritePlan['lists'][number]) => got.sentences.get(positionText(p.list));
   const out = plan.lists.map((p) => {
     const at = said(p);
     const head = `${positionText(p.list)} [${p.kind}] (${at?.file ?? '?'}.json): ${at?.sentence ?? '?'}`;
-    return p.kind === 'replacement' ? `${head}\n  stored: ${listWords(p.stored)}\n  read:   ${listWords(p.list.rows)}` : `${head}\n  → ${listWords(p.list.rows)}`;
+    // RM96: a list sent without sources over stored ones says, before the write, how many it removes
+    const removes = p.kind !== 'same' && p.list.read_from === undefined && p.storedReadFrom.length ? `\n  removes ${p.storedReadFrom.length} stored sources (the list they were read for no longer stands)` : '';
+    return p.kind === 'replacement' ? `${head}\n  stored: ${listWords(p.stored)}\n  read:   ${listWords(p.list.rows)}${removes}` : `${head}\n  → ${listWords(p.list.rows)}${removes}`;
   }).join('\n');
   const researchOut = got.research.map((r) => `${r.series_id}, episode ${r.episode} (${r.file}.json): ${r.sentence}\n  question: ${r.question}${r.remark ? `\n  remark: ${r.remark}` : ''}`).join('\n');
   return { lines, out: out ? `${out}\n` : '', researchOut: researchOut ? `${researchOut}\n` : '' };
