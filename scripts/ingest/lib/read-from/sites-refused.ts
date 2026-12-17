@@ -64,7 +64,7 @@ export const REFUSED_SITES: ReadFromSite[] = [
     homes: [{ path: B26('ajin-demi-human'), mark: '"refused": "https://tankobonbon.com/robots.txt"' }], notes: 'Its robots file bars every agent.' }),
   door({ id: 'tv-tropes', name: 'TV Tropes', hosts: ['tvtropes.org'], kind: 'another_site', standing: 'barred by its robots file', day: '2026-12-16', serves: 'per-chapter recaps and trope examples', language: 'en',
     homes: [{ path: B26('beastars'), mark: '"refused": "https://tvtropes.org/robots.txt"' }], notes: 'Its robots file names ClaudeBot with Disallow: /.' }),
-  door({ id: 'cbr', name: 'CBR', hosts: ['www.cbr.com'], kind: 'episode_writeup', tellsWhen: [{ path: '^/[^/]*-episode-\\d+(-review)?(-crunchyroll)?/?$', tells: 'episode' }], standing: 'barred by its robots file', day: '2026-12-16', serves: 'episode recaps', language: 'en',
+  door({ id: 'cbr', name: 'CBR', hosts: ['www.cbr.com'], kind: 'episode_writeup', tellsWhen: [{ path: '^/(?![^/]*(chapter|-vs-))[^/]*-episode-\\d+(-review)?(-crunchyroll)?/?$', tells: 'episode', example: 'https://www.cbr.com/my-hero-academia-season-8-episode-3-review/' }], standing: 'barred by its robots file', day: '2026-12-16', serves: 'episode recaps', language: 'en',
     homes: [{ path: B26('shadows-house'), mark: '"refused": "https://www.cbr.com/robots.txt"' }], notes: 'Its robots file names anthropic-ai and ClaudeBot with Disallow: /.' }),
   door({ id: 'imdb', name: 'IMDb', hosts: ['www.imdb.com'], kind: 'another_site', tells: ['episode'], standing: 'barred by its robots file', day: '2026-12-17', serves: 'episode plot lines', language: 'en',
     homes: [{ path: B26('relife'), mark: '"refused": "https://www.imdb.com/robots.txt"' }], notes: 'Its robots file bars every agent it does not name.' }),

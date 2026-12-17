@@ -183,8 +183,9 @@ export const WIKI_SITES: ReadFromSite[] = [
     // link); its episode pages tell the episode; the rest of the site (stacks, a series page) says nothing
     tells: [],
     tellsWhen: [
-      { path: '^/forum/', tells: 'mapping' },
-      { path: '^/anime/\\d+/[^/]+/episode(/\\d+)?/?$', tells: 'episode' },
+      // the thread address the plan holds (144 cited, 4 more with &show=)
+      { path: '^/forum/\\?topicid=\\d+', tells: 'mapping', example: 'https://myanimelist.net/forum/?topicid=637237' },
+      { path: '^/anime/\\d+/[^/]+/episode(/\\d+)?/?$', tells: 'episode', example: 'https://myanimelist.net/anime/28171/Shokugeki_no_Souma/episode/17' },
     ],
     serves: 'forum threads where readers name the chapters an episode reached; user lists',
     standing: 'barred by its robots file',

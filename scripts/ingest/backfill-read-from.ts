@@ -469,6 +469,9 @@ async function main() {
   if (plan.refused.length) throw new Error(`${plan.refused.length} positions are refused by the alone writer; nothing written`);
   if (DRY) {
     line(`\nTo write them: npx tsx --env-file=.env.ingest scripts/ingest/${NAME}.ts --apply --expect-positions ${plan.toWrite.lists} --expect-rows ${plan.toWrite.rows} --expect-plan ${plan.hash}`);
+    // the one line the session quotes to me
+    const by = (t: string) => sent.filter((e) => e.tells === t).length;
+    line(`\nIn one line: ${plan.toWrite.lists} positions planned and ${left.size} left (${stale.length} of them with rows older than their sentence); ${plan.toWrite.rows} rows: tells not said ${sent.filter((e) => e.tells === null).length}, chapters ${by('chapters')}, episode ${by('episode')}, mapping ${by('mapping')}; plan ${plan.hash}`);
     return;
   }
   const note = `${NAME}: ${plan.toWrite.rows} sources back-filled on ${plan.toWrite.lists} researched positions from their verdict files (RM96 piece 3, call 79); ${left.size} positions left with none (${stale.length} of them with rows older than their sentence)`;

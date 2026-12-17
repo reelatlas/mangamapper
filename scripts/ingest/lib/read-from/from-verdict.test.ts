@@ -8,7 +8,7 @@ import { readFromOffList, readFromOutsideRegister, readFromWordsUnused, research
 import { READING_READ_FROM_KEYS } from '../episode-chapter-readings';
 import { readFromListFaults } from '../episode-chapters-write';
 import * as fromVerdict from './from-verdict';
-import { ADDRESS_TELLS, AMBIGUOUS_ADDRESS_WORDS, SCAN_READ, hostOf, isArchiveCopy, pageTitleOf, readDayOf, readFromOfVerdict, readerNamed, tellsOf } from './from-verdict';
+import { ADDRESS_TELLS, AMBIGUOUS_ADDRESS_WORDS, SCAN_READ, hostOf, ownPageKind, isArchiveCopy, pageTitleOf, readDayOf, readFromOfVerdict, readerNamed, tellsOf } from './from-verdict';
 import { LINEAGE_KIND_OPENINGS, SITES, checkSites, kindOfLineage } from './index';
 
 // vitest runs from the repo root (vite.config.ts)
@@ -380,7 +380,7 @@ describe('the blind read of 2026-12-17: no wrong word in tells', () => {
     expect(site('myanimelist').tells).toEqual([]);
     // real addresses: food-wars 17 (batch 16), a forum topic, a stack
     expect(mal('https://myanimelist.net/anime/28171/Shokugeki_no_Souma/episode/17')).toEqual({ tells: 'episode', by: 'record' });
-    expect(mal('https://myanimelist.net/forum/?topic=1388313')).toEqual({ tells: 'mapping', by: 'record' });
+    expect(mal('https://myanimelist.net/forum/?topicid=637237')).toEqual({ tells: 'mapping', by: 'record' });
     expect(mal('https://myanimelist.net/stacks/12345')).toEqual({ tells: null, by: null });
     const r = run(verdict('batch16/out/food-wars.json').anchors.flatMap((a: { sources: string[] }) => a.sources).filter((u: string) => /myanimelist\.net\/anime\/\d+\/[^/]+\/episode\/\d+$/.test(u)));
     expect(r.entries.length).toBeGreaterThan(0);
@@ -395,10 +395,33 @@ describe('the blind read of 2026-12-17: no wrong word in tells', () => {
     expect([cbr('black-butler-story-arcs-ranked/'), cbr('komi-manga-stories-anime/'), cbr('my-hero-academia-season-8-episode-8-release-date-time/')]).toEqual([null, null, null]);
   });
 
-  it('checkSites holds a tellsWhen: a path opening ^/ that compiles, a word of the three', () => {
-    const broken = SITES.map((x) => x.id === 'myanimelist' ? { ...x, tellsWhen: [{ path: 'forum', tells: 'mapping' as const }, { path: '^/(', tells: 'mapping' as const }, { path: '^/x', tells: 'link' as never }] } : x);
-    const errors = checkSites(broken);
-    expect(errors).toEqual(expect.arrayContaining([expect.stringContaining("tellsWhen path 'forum' does not open"), expect.stringContaining("tellsWhen path '^/(' is not a pattern"), expect.stringContaining("tellsWhen tells 'link'")]));
+  it('checkSites holds a tellsWhen: a path opening ^/ that compiles, a word of the three, an example of its own', () => {
+    const ex = 'https://myanimelist.net/forum/?topicid=637237';
+    const broken = SITES.map((x) => x.id === 'myanimelist' ? { ...x, tellsWhen: [{ path: 'forum', tells: 'mapping' as const, example: ex }, { path: '^/(', tells: 'mapping' as const, example: ex }, { path: '^/forum/', tells: 'link' as never, example: ex }, { path: '^/forum/', tells: 'mapping' as const, example: 'https://www.cbr.com/x/' }] } : x);
+    expect(checkSites(broken)).toEqual(expect.arrayContaining([expect.stringContaining("tellsWhen path 'forum' does not open"), expect.stringContaining("tellsWhen path '^/(' is not a pattern"), expect.stringContaining("tellsWhen tells 'link'"), expect.stringContaining("tellsWhen 4's example 'https://www.cbr.com/x/' is not an address of this record")]));
+  });
+
+  it("checkSites fails a pattern that swallows a later one, and a path listed twice with two words, by the later entry's example", () => {
+    const mal = SITES.find((x) => x.id === 'myanimelist')!;
+    const swallow = { ...mal, tellsWhen: [{ path: '^/', tells: 'mapping' as const, example: 'https://myanimelist.net/forum/?topicid=637237' }, ...mal.tellsWhen!] };
+    expect(checkSites(SITES.map((x) => (x.id === 'myanimelist' ? swallow : x)))).toEqual(expect.arrayContaining([expect.stringContaining("myanimelist: tellsWhen 3's example 'https://myanimelist.net/anime/28171/Shokugeki_no_Souma/episode/17' is taken first by tellsWhen 1")]));
+    const twice = { ...mal, tellsWhen: [...mal.tellsWhen!, { ...mal.tellsWhen![0], tells: 'episode' as const }] };
+    expect(checkSites(SITES.map((x) => (x.id === 'myanimelist' ? twice : x)))).toEqual(expect.arrayContaining([expect.stringContaining('myanimelist: tellsWhen 3') && expect.stringContaining('is taken first by tellsWhen 1')]));
+    // the register as it stands passes (examples matched, none taken first)
+    expect(checkSites(SITES).filter((e) => e.includes('tellsWhen'))).toEqual([]);
+  });
+
+  it("MyAnimeList's forum word is its thread address only (/forum/?topicid=), and archived copies read the inner page", () => {
+    const mal = (url: string) => tellsOf({ saidKind: null, url, site: site('myanimelist'), shows: null }).tells;
+    expect(mal('https://myanimelist.net/forum/?topicid=637237&show=50')).toBe('mapping');
+    expect(mal('https://web.archive.org/web/2020/https://myanimelist.net/forum/?topicid=637237')).toBe('mapping');
+    expect([mal('https://myanimelist.net/forum/?board=1'), mal('https://myanimelist.net/forum/')]).toEqual([null, null]);
+  });
+
+  it("CBR: a chapter-against-episode comparison's address says nothing", () => {
+    const cbr = (path: string) => tellsOf({ saidKind: null, url: `https://www.cbr.com/${path}`, site: site('cbr'), shows: null }).tells;
+    expect([cbr('one-piece-chapter-1000-anime-episode-1000/'), cbr('jujutsu-kaisen-manga-vs-anime-episode-12/')]).toEqual([null, null]);
+    expect(cbr('bleach-tybw-part-3-episode-7-review/')).toBe('episode');
   });
 
   it('a scan read needs a reader named and words that its pages were read: an image number on a wiki list is neither', () => {
@@ -443,5 +466,19 @@ describe('the third blind read of 2026-12-17', () => {
   it('a reader that was down or not reached is not the thing read: no scan is inferred', () => {
     expect(run(['MangaDex was down; ch 109 page images read on the publisher\'s trial instead']).unplaced[0].reason).toBe('words with no URL that name no page and no kind of reading');
     expect(run(["MangaDex ch 109 'Sting' pp.5-6 (page images read)"]).entries[0]).toMatchObject({ kind: 'scan_reader', site: 'mangadex' });
+  });
+});
+
+describe('the fourth blind read of 2026-12-17: the lineage states the kind of its OWN page', () => {
+  it("world-trigger 73: 'the same wiki as the episode page' names another page; chapter 122's page says nothing by it", () => {
+    const p = run(list('batch26/out/world-trigger.json', 73).sources).placed.find((x) => x.entry.url?.includes('Ai_Kitora_5'))!;
+    expect(p.entry.tells).not.toBe('episode');
+    expect(ownPageKind(p.entry.lineage)).toBeNull();
+  });
+  it("kamisama-kiss: '…fandom (en), episode page.' and 'lagooncompany.fandom.com (Black Lagoon Wiki), chapter page' name their own", () => {
+    expect(ownPageKind('kamisamahajimemashita.fandom (en), episode page. Read through the MediaWiki API')).toBe('episode');
+    expect(ownPageKind('lagooncompany.fandom.com (Black Lagoon Wiki), chapter page')).toBe('chapters');
+    expect(ownPageKind('worldtriggerwiki.com (… one lineage), its /wiki/ page read … (the same wiki as the episode page: one lineage)')).toBeNull();
+    expect(ownPageKind('fandom fwd (episode page) + reverse (chapter pages) agree')).toBeNull();
   });
 });

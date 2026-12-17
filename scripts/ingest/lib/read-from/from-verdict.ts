@@ -31,7 +31,7 @@
 // Pure: no database, no file read, no clock (P2).
 import { isEpisodeChapterSourceKind, type EpisodeChapterWriter, type ReadFromEntry } from '../episode-chapters';
 import { readFromFaults } from '../episode-chapters-write';
-import { SITES, kindOfLineage, siteOf } from './index';
+import { SITES, kindOfLineage, pagePathOf, siteOf } from './index';
 import type { ReadFromKind, ReadFromSite, Tells } from './types';
 
 // A lineage's own opening that names its kind (the verdict's words win over the host's record: a fan scan on a host
@@ -148,18 +148,18 @@ export const SHOWS_TELLS: readonly { says: RegExp; also?: RegExp; tells: Tells }
  * `shows`; null where none did and the row says nothing */
 export type TellsRule = 'lineage' | 'address' | 'record' | 'shows';
 
-/** what a source tells and which rule said it, or null and null */
-/** a page's path, the inner page's for an archive's copy; null for no address */
-export function pathOf(url: string): string | null {
-  const inner = WAYBACK.exec(url.trim());
-  const u = inner ? (/^[a-z][a-z0-9+.-]*:\/\//i.test(inner[1]) ? inner[1] : `http://${inner[1]}`) : url.trim();
-  try { return new URL(u).pathname; } catch { return null; }
+/** the kind the lineage states of ITS OWN page, or null: "<the site or the page's name>, episode page" (or chapter
+ * page), the kind directly after the name, in the lineage's first clause and outside any parenthesis. A mention of
+ * another page is not it: world-trigger 73's "(the same wiki as the episode page: one lineage)" is chapter 122's page
+ * (the fourth blind read, 2026-12-17). It decides before `shows` does (rule iv); kamisama-kiss 13's "Nanami Becomes A
+ * God" is "kamisamahajimemashita.fandom (en), episode page" */
+export function ownPageKind(lineage: string | null): Tells | null {
+  let t = lineage ?? '';
+  for (let prev = ''; prev !== t;) { prev = t; t = t.replace(/\([^()]*\)/g, ''); }
+  // the name: anything up to the first comma but a sentence's end (". ") or a ";" (a host's own dots are kept)
+  const m = /^(?:(?!\.\s)[^,;])+,\s*(episode|chapter)(?:'s)? pages?\b/i.exec(t.trim());
+  return m ? (m[1].toLowerCase() === 'episode' ? 'episode' : 'chapters') : null;
 }
-
-/** the lineage's own words naming the page as one kind ("episode page", "chapter page"): they decide before `shows`
- * does (rule iv), and `shows` naming the other kind says nothing (the third blind read, 2026-12-17: kamisama-kiss 13's
- * "Nanami Becomes A God", an "episode page") */
-const LINEAGE_PAGE = { episode: /\bepisode(?:'s)? page\b/i, chapters: /\bchapter(?:'s)? page\b/i } as const;
 /** `shows` that names a chapter and an episode both (a comparison page): it says no one subject */
 const NAMES_A_CHAPTER = /\b(?:ch|chs|chapters?|vol|vols|volumes?)\.?\s*\d/i;
 const NAMES_AN_EPISODE = /\b(?:ep|eps|episodes?|OVA)\.?\s*\d/i;
@@ -174,15 +174,14 @@ export function tellsOf(o: { saidKind: ReadFromKind | null; url: string | null; 
   // on a wiki where the word is ambiguous only a title that says what it is ("(Episode)", "(Manga)") decides
   if (page && AMBIGUOUS_ADDRESS_WORDS.some((x) => x.host === page.host && x.word.test(page.title)) && !(byAddress && /\((anime |tv )?episode\)$|\((manga|chapter)\)$|\((\d{4} )?(tv )?anime\)$/i.test(page.title))) return { tells: null, by: null };
   if (byAddress) return { tells: byAddress.tells, by: 'address' };
-  // rule (iii): a record's word for the kind of page this is (tellsWhen, by its path), else its one word
-  const path = o.url ? pathOf(o.url) : null;
+  // rule (iii): a record's word for the kind of page this is (tellsWhen, by its path and query), else its one word
+  const path = o.url ? pagePathOf(o.url) : null;
   const when = path !== null ? o.site?.tellsWhen?.find((w) => new RegExp(w.path).test(path)) : undefined;
   if (when) return { tells: when.tells, by: 'record' };
   if (o.site && o.site.tells.length === 1) return { tells: o.site.tells[0], by: 'record' };
   // rule (iv): the lineage naming the page's kind outright, then `shows` naming its subject (one subject only)
-  const ep = LINEAGE_PAGE.episode.test(o.lineage ?? ''), ch = LINEAGE_PAGE.chapters.test(o.lineage ?? '');
-  if (ep !== ch) return { tells: ep ? 'episode' : 'chapters', by: 'shows' };
-  if (ep && ch) return { tells: null, by: null };
+  const own = ownPageKind(o.lineage ?? null);
+  if (own) return { tells: own, by: 'shows' };
   const shows = (o.shows ?? '').trim();
   if (namesBoth(shows)) return { tells: null, by: null };
   const byShows = SHOWS_TELLS.find((s) => s.says.test(shows) && (!s.also || s.also.test(shows)));
@@ -326,7 +325,7 @@ export function readFromOfVerdict(sources: readonly unknown[], o: { writtenBy: E
     const read_on = readDayOf(got.lineage);
     const key = `${got.url !== null ? `url ${got.url}` : `words ${got.lineage}`}\t${kind}`;
     // a lineage that names the page's kind decides before shows, so its shows make no comparison of it
-    const namesPage = LINEAGE_PAGE.episode.test(got.lineage ?? '') !== LINEAGE_PAGE.chapters.test(got.lineage ?? '');
+    const namesPage = ownPageKind(got.lineage) !== null;
     const said = { ...tellsOf({ saidKind, url: got.url, site, shows: got.shows, lineage: got.lineage }), both: !namesPage && namesBoth(got.shows) };
     const first = at.get(key);
     if (first) {

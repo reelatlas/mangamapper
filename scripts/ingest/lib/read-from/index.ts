@@ -108,6 +108,16 @@ export function siteOf(urlOrHost: string): SiteMatch | null {
   return null;
 }
 
+/** a page's path and query (`/forum/?topicid=637237`), the inner page's for an archive's copy; null for words. What a
+ * record's tellsWhen patterns are tested on */
+export function pagePathOf(url: string): string | null {
+  const t = url.trim();
+  if (!parse(t)) return null;
+  const web = /^(?:[a-z][a-z0-9+.-]*:\/\/|\/\/)?web\.archive\.org(?::\d+)?\/web\/(?:\d+[a-z_]*\*?\/)?(.+)$/i.exec(t);
+  if (web) return pagePathOf(web[1]);
+  try { const u = new URL(/^[a-z][a-z0-9+.-]*:\/\//i.test(t) ? t : `http://${t}`); return u.pathname + u.search; } catch { return null; }
+}
+
 /** the kind of source a URL or a host is read from, or null */
 export const kindOf = (urlOrHost: string): ReadFromKind | null => siteOf(urlOrHost)?.site.kind ?? null;
 
@@ -176,11 +186,23 @@ export function checkSites(sites: ReadFromSite[] = SITES, opts: { read?: (path: 
     if (!has(READ_FROM_KINDS, s.kind)) errors.push(`${id}: kind '${s.kind}' is not one of the ${READ_FROM_KINDS.length}`);
     // an empty `tells` is allowed: a record says what its pages tell only where its `serves` or a home says it (RM96 piece 3)
     if (!Array.isArray(s.tells)) errors.push(`${id}: tells is not a list`);
-    for (const w of s.tellsWhen ?? []) {
+    // each kind of page with one real address from the verdicts: it must match its own pattern and no earlier one, so a
+    // pattern that swallows a later one, or one path listed twice with two words, fails here
+    const earlier: RegExp[] = [];
+    (s.tellsWhen ?? []).forEach((w, i) => {
+      let rx: RegExp | null = null;
       if (typeof w.path !== 'string' || !w.path.startsWith('^/')) errors.push(`${id}: tellsWhen path '${w.path}' does not open '^/'`);
-      else { try { new RegExp(w.path); } catch { errors.push(`${id}: tellsWhen path '${w.path}' is not a pattern`); } }
+      else { try { rx = new RegExp(w.path); } catch { errors.push(`${id}: tellsWhen path '${w.path}' is not a pattern`); } }
       if (!has(TELLS, w.tells)) errors.push(`${id}: tellsWhen tells '${w.tells}' is not one of ${TELLS.join(', ')}`);
-    }
+      const at = typeof w.example === 'string' ? pagePathOf(w.example) : null;
+      if (at === null || siteOf(w.example)?.site.id !== id) errors.push(`${id}: tellsWhen ${i + 1}'s example '${w.example}' is not an address of this record`);
+      else {
+        if (rx && !rx.test(at)) errors.push(`${id}: tellsWhen ${i + 1}'s example '${w.example}' does not match its own path '${w.path}'`);
+        const first = earlier.findIndex((e) => e.test(at));
+        if (first >= 0) errors.push(`${id}: tellsWhen ${i + 1}'s example '${w.example}' is taken first by tellsWhen ${first + 1}`);
+      }
+      if (rx) earlier.push(rx);
+    });
     for (const t of s.tells ?? []) if (!has(TELLS, t)) errors.push(`${id}: tells '${t}' is not one of ${TELLS.join(', ')}`);
     if (new Set(s.tells).size !== s.tells?.length) errors.push(`${id}: a word in tells is listed twice`);
     if (!has(STANDINGS, s.standing)) errors.push(`${id}: standing '${s.standing}' is not one of the ${STANDINGS.length}`);

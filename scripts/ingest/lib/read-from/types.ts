@@ -30,8 +30,10 @@ export const kindOfLineage = (lineage: string | null): ReadFromKind | null =>
  * (chapters), what an episode shows or when it aired (episode). A site may tell more than one */
 export const TELLS = ['mapping', 'chapters', 'episode'] as const;
 export type Tells = (typeof TELLS)[number];
-/** one kind of page of a site and what it tells: `path` a RegExp source tested on the page's path, opening `^/` */
-export type TellsWhen = { path: string; tells: Tells };
+/** one kind of page of a site and what it tells: `path` a RegExp source tested on the page's path and query, opening
+ * `^/`; `example` one real address of that kind from the verdict files, which checkSites holds to match it and no
+ * earlier entry of the record */
+export type TellsWhen = { path: string; tells: Tells; example: string };
 
 /** a site's standing, as last read, each word with its one line of meaning (the records are held to it). Derived
  * from docs/restructure/2026-12-17-rm96/LIST.md section 3, whose homes use these words. A word no record uses leaves
