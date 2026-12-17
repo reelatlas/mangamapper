@@ -1,14 +1,14 @@
 {
  "series_id": "project-arms",
- "summary": "None of the three asks settles in this third pass, and no fan-scan page was read: Weeb Central does not carry Minagawa's ARMS (its search for 'ARMS' returns three other titles and for 'Project Arms' none), so the calibration on chapter 1 could not run and 0 of the 60 page images were used. The numbering is fixed: MangaDex's chapter listing (Viz's English edition, uploaded as 'Viz Media (Ex-Licenses)') numbers 1-242 straight through, and its titles match Shogakukan's per-volume contents chapter for chapter (3 Resonance = 共振, 4 Activation = 発動, 141 Birth = 誕生～バース～, 153 Icon = 肖像～イコン～, 180 Silver Light = 銀光～シルバー～, 188 Mistilteinn = 神槍), with volume breaks matching our V6 table (vol 1 = 1-10, vol 14 = 144-154, vol 17 = 177-187). New since the second pass: Shogakukan's vol-17 synopsis puts the self-destruct (Tillinghast shoots Dewey after Huey is beaten) in ch 177, ep 47's close; every page that would settle the lists is on the run sheet, one entry a page. A short fourth pass read the publisher's own trial reader (shogakukan.tameshiyo.me): the vol-1 trial is reader pages 0-30 and stops on ch 1's page 27 (volume p. 29), the vol-17 trial is reader pages 0-10 and stops on ch 177's page 7 (volume p. 11), so neither reaches a page that decides any list; two page images were read, both deleted.",
+ "summary": "Ep 2 settles at medium on a fan scan (mangakatana.com, Viz's English edition, calibrated on ch 3's last page against Sean's screenshot and on the scan's own vol-1 contents): ep 2 is ch 3's last five pages, ch 4 (paged through), ch 5 and ch 6 to its last page, so START 3 -> 4, END 4 -> 6, with ep 1 '1-3' -> '1-2, 3 (p.1-13 ...)' and ep 3 '5-7' -> '7'. Ep 42 and ep 48 settle at medium on a second fan scan, twbzmg.com's Traditional Chinese edition (Hong Kong, 天下出版, licensed by Shogakukan), whose folios and scenes match the English scan's on every page both read. Ep 42 is ch 139's last three pages, ch 140-145 (Alice's story to the cores formed) and ch 153's last three pages (Takeshi meets Alice): START 139 -> 140, END 154 -> 145, with ch 139's p.1-15 to ep 41 and ch 152, parts of 153 and ch 154 to ep 43 (START 155 -> 152); ch 146-151 are placed by no summary. Ep 48 is ch 177 from p.11, 178 and 179's p.4-15 (each paged through), then 191-192 as stored: START 178 -> 177, ep 47's 177 ends at p.10; ch 180-185 hold no ep 48 beat. 66 page images read on twbzmg.com (30 for ep 42, 36 for ep 48), all deleted; the site's reader host was stopped on my own request for a part that does not exist (404), so vol 18 went unread.",
  "lists": [
   {
    "episode": 2,
    "sentence": "3-4 (bulk = 4)",
    "question": "In '3-4 (bulk = 4)', is 'bulk' said of ch 4 (only the bulk of 4 is here, 4 partially_adapted) or of the episode (most of the episode is ch 4, so ch 3 here is a small share, a scrap or a part of the chapter ep 1's '1-3' also holds)?",
-   "answer": "could_not_settle",
-   "finding": "Shogakukan's vol-1 contents name ch 3 共振, ch 4 発動, ch 5 暴走 and ch 6 過去, and ep 1 and ep 2 carry the titles of ch 3 and ch 4; en-WP's synopses run ep 1 to Claw taking Katsumi hostage and ep 2 from the Claw fight through the Jabberwock's first activation to a next-day talk about Hayato's past. No page I could read says where ch 3 ends or whether ep 2's closing talk is the end of ch 4 or the opening of ch 5 (MangaDex's listing gives only the sizes: ch 3 is 18 pages, ch 4 19, in Viz's edition), so neither ch 3's share in ep 2 nor whether ch 4 is whole can be sized. Weeb Central, the one scan site this pass could read, does not carry the series; Comic Vine (Viz's monthly issues) bars ClaudeBot; the Internet Archive's search inside Viz's vol 1 answered 'Item not available'. The publisher's vol-1 trial stops on ch 1's page 27, before any page that decides this.",
-   "confidence": null,
+   "answer": "settled",
+   "finding": "Read against en-WP's episode synopses, the scan (Viz's English edition; its vol-1 contents page lists 3 Resonance p.61, 4 Activation p.79, 5 Out of Control p.97, 6 The Past p.115, 7 Groveling p.133) shows ch 3 holding Claw's seizure of Katsumi (p.12-13, printed 72-73, ep 1's last beat) and then, on p.14-18 (printed 74-78), Claw naming Ryo a fellow ARMS, Katsumi breaking free and Hayato facing Claw, ep 2's opening beats; ch 4, paged through (printed 79-96), is the Claw fight to the Jabberwock's first activation, all ep 2 beats. Ch 5 (14 of its 18 pages read: printed 97-108, 111, 114) runs from the Jabberwock's rampage through Hayato's 'Well, your ARMS finally activated!' to the escape from the armed men, and ch 6 (pages read: printed 115, 121, 128, 130, 132) holds the next-day talk about Hayato's murdered village and the 'nano-technology', closing on its last page with Ryo's 'Partners? Let's go find those other ARMS guys together!!', en-WP's last beat of ep 2 (Ryo 'declares that Hayato is his comrade in arms'). So 'bulk = 4' is wrong both ways: ep 2 takes ch 3's last five pages, ch 4 whole and ch 5 and 6 to ch 6's last page; ch 5 and 6 are worded 'from … through' because they were not paged through, and this rests on a fan scan alone for the chapter side (medium).",
+   "confidence": "medium",
    "sources": [
     {
      "url": "https://www.shogakukan.co.jp/books/09124881",
@@ -51,11 +51,234 @@
      "quote": "It's my fault that the two of you got involved in all this. So now I'm going to get you out of it... I'll take care of this guy. Hurry up and get out of here! ... What are you waiting for!? Run!!",
      "shows": "chapter 3 'Resonance', its last page (18 of 18, printed page 78): Hayato faces Claw and tells Ryo, who holds Katsumi, to run. Katsumi is already out of Claw's hands on this page, so the hostage-taking en-WP gives as episode 1's last beat falls before the chapter's end, and chapter 3 closes later in the fight, on Hayato standing up to Claw",
      "lineage": "read in Sean's browser (his screenshot of the page he opened), mangadex.org, the upload 'Viz Media (Ex-Licenses)' by Lymus (Viz's English edition), 2026-12-17"
+    },
+    {
+     "url": "https://mangakatana.com/manga/project-arms.19022/v1c3",
+     "quote": "It's my fault that the two of you got involved in all of this. ... I'll take care of this guy. ... What are you waiting for!? Run!!",
+     "shows": "calibration: ch 3 (the site's label 'Vol.01 Chapter 3 : Resonance', matched by title to Shogakukan's 第３話／共振 and MangaDex's 'Resonance'; 17 images, one a two-page spread, then a 350x350 trailing image), its last story page (image 16, printed page 78) is the page in Sean's screenshot: same scene, same words. One page read; what comes before it in ch 3 was not read",
+     "lineage": "fan scan: uploader not shown (English print-edition lettering: Viz Media's, per the scan's own vol-1 credits page, '© 2003 VIZ, LLC', and vol-14 cover), mangakatana.com (images on i1.mangakatana.com), read 2026-12-17"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+     "quote": "Claw reveals that Ryo is the same kin as Hayato. As Katsumi frees herself from Claw's clutches, Hayato stands up to Claw",
+     "shows": "ep 2 opens on Claw's reveal and Katsumi's escape from his grip (events only, no chapter named)",
+     "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+     "quote": "As Ryo desires to find the two other teens with ARMS technology, he declares that Hayato is his comrade in arms.",
+     "shows": "ep 2's last beat (events only)",
+     "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+     "quote": "Both Ryo and Hayato sense that there might be another teen with ARMS technology at the school. Ryo, Hayato and Katsumi hear about another transfer student named Takeshi Tomoe.",
+     "shows": "ep 3 opens on Takeshi (events only)",
+     "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+    },
+    {
+     "url": "https://mangakatana.com/manga/project-arms.19022/v1c1",
+     "quote": "CONTENTS 1. Encounter....3 2. Disappearance....39 3. Resonance....61 4. Activation....79 5. Out of Control....97 6. The Past....115 7. Groveling....133",
+     "shows": "the scan's own vol-1 contents and credits page (image 2 of the site's ch 1; 'This graphic novel contains Project Arms monthly comics #1 through #5', '© 2003 VIZ, LLC'): the chapters' printed page ranges, ch 3 = pp.61-78, ch 4 = 79-96, ch 5 = 97-114, ch 6 = 115-132; ch 1's first story page is printed p.3, as the publisher's trial puts it (its last page, vol p.29, is ch 1's 27th)",
+     "lineage": "fan scan: uploader not shown (English print-edition lettering: Viz Media's, per the scan's own vol-1 credits page, '© 2003 VIZ, LLC', and vol-14 cover), mangakatana.com (images on i1.mangakatana.com), read 2026-12-17"
+    },
+    {
+     "url": "https://mangakatana.com/manga/project-arms.19022/v1c3",
+     "quote": "Hayato Shingu and Ryo Takatsuki... (p.72) / It would have been a shame if I had taken her hostage for nothing! ... Now I go by Claw. (p.73) / Both of you are ARMS -- kids with ARMS that transform into super-weapons. (p.74) / I've had enough of this crap!! ... Time to die! (p.75)",
+     "shows": "ch 3 (site label 'Resonance'), story pages read: printed 61 (survey), 65, 67, 69, 71-78 (chapter p.1, 5, 7, 9, 11-18). Claw appears holding Katsumi on p.12 (printed 72) and names himself on p.13; p.14-18 (printed 74-78) are Claw calling Ryo a fellow ARMS, Katsumi breaking free, Claw lunging, Hayato taking the blow (a two-page spread, 76-77) and Hayato telling them to run (78)",
+     "lineage": "fan scan: uploader not shown (English print-edition lettering: Viz Media's, per the scan's own vol-1 credits page, '© 2003 VIZ, LLC', and vol-14 cover), mangakatana.com (images on i1.mangakatana.com), read 2026-12-17"
+    },
+    {
+     "url": "https://mangakatana.com/manga/project-arms.19022/v1c4",
+     "quote": "No.4 ACTIVATION (p.80) / ...POWER... DO YOU WANT POWER!? (p.94) / THEN YOU SHALL HAVE POWER!! (p.95)",
+     "shows": "ch 4 paged through, all 18 story pages (printed 79-96, 18 images, no spread): Hayato tells Ryo and Katsumi to get out (79), armed men surround the building (82), Claw beats Hayato (84-86), Ryo's spear and traps (86-91), Claw knocks Katsumi out (92-93), the voice and the arm's activation (94-96); every beat is in en-WP's ep 2",
+     "lineage": "fan scan: uploader not shown (English print-edition lettering: Viz Media's, per the scan's own vol-1 credits page, '© 2003 VIZ, LLC', and vol-14 cover), mangakatana.com (images on i1.mangakatana.com), read 2026-12-17"
+    },
+    {
+     "url": "https://mangakatana.com/manga/project-arms.19022/v1c5",
+     "quote": "No. 5 OUT OF CONTROL (p.98) / Well, your ARMS finally activated! (p.106) / ...we managed to escape... (p.114)",
+     "shows": "ch 5, 14 of 18 story pages read (printed 97-108, 111, 114; unread 109, 110, 112, 113): the arm's rampage on Claw (99-104), Katsumi and Hayato after it (105-108), the armed men closing in (111), the escape (114)",
+     "lineage": "fan scan: uploader not shown (English print-edition lettering: Viz Media's, per the scan's own vol-1 credits page, '© 2003 VIZ, LLC', and vol-14 cover), mangakatana.com (images on i1.mangakatana.com), read 2026-12-17"
+    },
+    {
+     "url": "https://mangakatana.com/manga/project-arms.19022/v1c6",
+     "quote": "Were your family and friends really murdered?! (p.121) / The news said that a forest fire had destroyed my village. (p.128) / Grandfather called it \"nano-technology\"... (p.130) / How 'bout it? Partners? Let's go find those other ARMS guys together!! (p.132)",
+     "shows": "ch 6, story pages read: printed 115 (its first: Katsumi at her family's door with a man in a coat, a scene no summary I read places), 121, 128, 130, 132 (its last); 121-132 is the school talk ep 2 closes on. Pages 116-120, 122-127, 129 and 131 unread",
+     "lineage": "fan scan: uploader not shown (English print-edition lettering: Viz Media's, per the scan's own vol-1 credits page, '© 2003 VIZ, LLC', and vol-14 cover), mangakatana.com (images on i1.mangakatana.com), read 2026-12-17"
     }
    ],
-   "sentence_after": null,
-   "reading": null,
-   "repairs": [],
+   "sentence_after": "3 (p.14-18: Claw names Ryo a fellow ARMS, Katsumi breaks free, Hayato faces Claw), 4, 5 (from p.1 through p.18: the Jabberwock's rampage, Hayato's welcome, the escape), 6 (from p.7 through p.18: the next-day talk about Hayato's village and nanotechnology, to Ryo's 'partners')",
+   "reading": {
+    "episode": 2,
+    "sentence": "3 (p.14-18: Claw names Ryo a fellow ARMS, Katsumi breaks free, Hayato faces Claw), 4, 5 (from p.1 through p.18: the Jabberwock's rampage, Hayato's welcome, the escape), 6 (from p.7 through p.18: the next-day talk about Hayato's village and nanotechnology, to Ryo's 'partners')",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 3,
+      "extent": "partially_adapted",
+      "pages_from": 14,
+      "pages_to": 18,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "Claw names Ryo a fellow ARMS, Katsumi breaks free, Hayato faces Claw (printed pp.74-78, Viz vol 1); p.1-13 are ep 1's, to Claw taking Katsumi hostage",
+      "read_from": "3 (p.14-18: Claw names Ryo a fellow ARMS, Katsumi breaks free, Hayato faces Claw)"
+     },
+     {
+      "chapter": 4,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "paged through, printed pp.79-96",
+      "read_from": "4"
+     },
+     {
+      "chapter": 5,
+      "extent": "partially_adapted",
+      "pages_from": 1,
+      "pages_to": 18,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "from its first page through its last (printed 97-114); 14 of 18 pages read, not paged through (109, 110, 112, 113 unread)",
+      "read_from": "5 (from p.1 through p.18: the Jabberwock's rampage, Hayato's welcome, the escape)"
+     },
+     {
+      "chapter": 6,
+      "extent": "partially_adapted",
+      "pages_from": 7,
+      "pages_to": 18,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "the school talk, printed 121-132, to the chapter's last page; p.1 (printed 115: Katsumi at her family's door) is placed by no summary I read, p.2-6 unread",
+      "read_from": "6 (from p.7 through p.18: the next-day talk about Hayato's village and nanotechnology, to Ryo's 'partners')"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "Mine: 'bulk = 4' undercounted the episode. START moves to 4 by A10 (ch 3's share is five pages at the episode's head) and END to 6 (the episode closes on ch 6's last page); ep 1's '1-3' and ep 3's '5-7' are corrected in repairs. Ch 5 and 6 read as parts only because they were not paged through; their unread pages are on the run sheet."
+   },
+   "repairs": [
+    {
+     "episode": 2,
+     "field": "start_chapter",
+     "old": "3",
+     "new": "4",
+     "why": "Ep 2's ask: ep 2's share of ch 3 is its last five pages (p.14-18, printed 74-78: from Claw's 'Both of you are ARMS' to Hayato's 'Run!!'); a leading partial of five pages or fewer does not set START (A10), so START is ch 4, whose first page (printed 79) continues straight from it.",
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+       "quote": "Claw reveals that Ryo is the same kin as Hayato. As Katsumi frees herself from Claw's clutches, Hayato stands up to Claw",
+       "shows": "ep 2's opening beats (events only)",
+       "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+      },
+      {
+       "url": "https://mangakatana.com/manga/project-arms.19022/v1c3",
+       "quote": "Both of you are ARMS -- kids with ARMS that transform into super-weapons. (p.74)",
+       "shows": "the reveal is ch 3's p.14 of 18; Claw's seizure of Katsumi is p.12-13 (printed 72-73)",
+       "lineage": "fan scan: uploader not shown (English print-edition lettering: Viz Media's, per the scan's own vol-1 credits page, '© 2003 VIZ, LLC', and vol-14 cover), mangakatana.com (images on i1.mangakatana.com), read 2026-12-17"
+      }
+     ]
+    },
+    {
+     "episode": 2,
+     "field": "end_chapter",
+     "old": "4",
+     "new": "6",
+     "why": "Ep 2's ask: ch 4 ends on the Jabberwock's arm striking Claw (printed p.96); ch 5 (the rampage, Hayato's welcome, the escape) and ch 6 (the next-day talk, closing on 'Partners?') hold the rest of en-WP's ep 2, which ends on that line, so the furthest chapter ep 2 adapts is 6 (A4).",
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+       "quote": "The next day, Ryo and Katsumi learn that Hayato's village friends and family were killed by the Egrigori ten years ago ... he declares that Hayato is his comrade in arms.",
+       "shows": "ep 2 carries the next-day talk and the 'comrade in arms' close (events only)",
+       "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+      },
+      {
+       "url": "https://mangakatana.com/manga/project-arms.19022/v1c6",
+       "quote": "How 'bout it? Partners? Let's go find those other ARMS guys together!! (p.132)",
+       "shows": "ch 6's last page is ep 2's last beat",
+       "lineage": "fan scan: uploader not shown (English print-edition lettering: Viz Media's, per the scan's own vol-1 credits page, '© 2003 VIZ, LLC', and vol-14 cover), mangakatana.com (images on i1.mangakatana.com), read 2026-12-17"
+      }
+     ]
+    },
+    {
+     "episode": 1,
+     "field": "chapters_adapted",
+     "old": "1-3",
+     "new": "1-2, 3 (p.1-13: to Claw taking Katsumi hostage)",
+     "why": "Ep 2's ask (is ch 3 a part ep 1 also holds): ch 3's p.14-18 are ep 2's opening beats, so ep 1 holds ch 3 only to p.13, where Claw has seized Katsumi and named himself (printed 72-73), en-WP's last beat of ep 1. Ch 1-2 as stored, not read. Ep 1's START 1 and END 3 stand.",
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+       "quote": "Katsumi is soon taken hostage by a member of the Egrigori named Claw.",
+       "shows": "ep 1's last beat (events only)",
+       "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+      },
+      {
+       "url": "https://mangakatana.com/manga/project-arms.19022/v1c3",
+       "quote": "It would have been a shame if I had taken her hostage for nothing! ... Now I go by Claw. (p.73)",
+       "shows": "the hostage-taking is ch 3's p.12-13 (printed 72-73); pages read for ep 1's share: printed 61 (survey), 65, 67, 69, 71-73",
+       "lineage": "fan scan: uploader not shown (English print-edition lettering: Viz Media's, per the scan's own vol-1 credits page, '© 2003 VIZ, LLC', and vol-14 cover), mangakatana.com (images on i1.mangakatana.com), read 2026-12-17"
+      }
+     ]
+    },
+    {
+     "episode": 3,
+     "field": "chapters_adapted",
+     "old": "5-7",
+     "new": "7",
+     "why": "Ep 2's ask: ch 5's and ch 6's events (the rampage and escape; the next-day talk to 'Partners?') are ep 2's, ending on ch 6's last page; en-WP's ep 3 opens on Takeshi at school. '7' is the stored value, not read.",
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+       "quote": "The next day, Ryo and Katsumi learn that Hayato's village friends and family were killed by the Egrigori ten years ago ... he declares that Hayato is his comrade in arms.",
+       "shows": "ep 2 carries the next-day talk and the 'comrade in arms' close (events only)",
+       "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+      },
+      {
+       "url": "https://mangakatana.com/manga/project-arms.19022/v1c6",
+       "quote": "How 'bout it? Partners? Let's go find those other ARMS guys together!! (p.132)",
+       "shows": "ch 6's last page is ep 2's last beat",
+       "lineage": "fan scan: uploader not shown (English print-edition lettering: Viz Media's, per the scan's own vol-1 credits page, '© 2003 VIZ, LLC', and vol-14 cover), mangakatana.com (images on i1.mangakatana.com), read 2026-12-17"
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+       "quote": "Both Ryo and Hayato sense that there might be another teen with ARMS technology at the school.",
+       "shows": "ep 3's opening beat (events only)",
+       "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+      }
+     ]
+    },
+    {
+     "episode": 3,
+     "field": "start_chapter",
+     "old": "5",
+     "new": "7",
+     "why": "Ep 2's ask: follows from ep 3's sentence (ch 5 and 6 are ep 2's); ch 7 'Groveling' starts printed p.133 by the scan's vol-1 contents.",
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+       "quote": "The next day, Ryo and Katsumi learn that Hayato's village friends and family were killed by the Egrigori ten years ago ... he declares that Hayato is his comrade in arms.",
+       "shows": "ep 2 carries the next-day talk and the 'comrade in arms' close (events only)",
+       "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+      },
+      {
+       "url": "https://mangakatana.com/manga/project-arms.19022/v1c6",
+       "quote": "How 'bout it? Partners? Let's go find those other ARMS guys together!! (p.132)",
+       "shows": "ch 6's last page is ep 2's last beat",
+       "lineage": "fan scan: uploader not shown (English print-edition lettering: Viz Media's, per the scan's own vol-1 credits page, '© 2003 VIZ, LLC', and vol-14 cover), mangakatana.com (images on i1.mangakatana.com), read 2026-12-17"
+      }
+     ]
+    }
+   ],
    "could_not_reach": [
     {
      "before": "web search results for ARMS vol 1 chapter summaries",
@@ -88,36 +311,50 @@
      "would_show": "where Viz's chapter-title page 'Activation' falls in the volume (search inside the book's text)"
     },
     {
-     "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
-     "refused": "https://mangadex.org/chapter/84d52a46-e46f-41b4-ba65-ddc0ec675f72 (Viz's ch 4 'Activation') - needs: Sean's browser (not read by an agent: Weeb Central does not carry the series; MangaDex's page endpoint /at-home/ is disallowed by its robots file)",
-     "would_show": "chapter 4 発動, first page: which beat opens ch 4: Claw saying Ryo is Hayato's kin, Katsumi breaking free, or a later point of the fight"
-    },
-    {
-     "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
-     "refused": "https://mangadex.org/chapter/84d52a46-e46f-41b4-ba65-ddc0ec675f72 (Viz's ch 4 'Activation') - needs: Sean's browser (not read by an agent: Weeb Central does not carry the series; MangaDex's page endpoint /at-home/ is disallowed by its robots file)",
-     "would_show": "chapter 4 発動, last page: does ch 4 close on the Jabberwock flinging Claw or the escape from the police, or run on to the next-day talk about Hayato's village and Keith"
-    },
-    {
-     "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
-     "refused": "https://mangadex.org/chapter/9602da76-5647-460c-9ab6-0092fb155efe (Viz's ch 5 'Out of Control') - needs: Sean's browser (not read by an agent: Weeb Central does not carry the series; MangaDex's page endpoint /at-home/ is disallowed by its robots file)",
-     "would_show": "chapter 5 暴走, first page: does ch 5 open on the next-day talk (Hayato's village, 'Keith', nanomachines, 'comrade in arms') or on Takeshi, who is ep 3's"
-    },
-    {
-     "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
-     "refused": "https://mangadex.org/chapter/7ba00fb2-9161-4402-b0a8-086e8fcd136a (Viz's ch 6 'The Past') - needs: Sean's browser (not read by an agent: Weeb Central does not carry the series; MangaDex's page endpoint /at-home/ is disallowed by its robots file)",
-     "would_show": "chapter 6 過去, first page: whose past ch 6 tells: Hayato's village (then ep 2's closing talk may be ch 5-6) or Takeshi's accident with Maya (ep 3's)"
+     "before": "https://mangakatana.com/manga/project-arms.19022/v1c5",
+     "refused": "https://mangakatana.com/manga/project-arms.19022/v1c5 and https://mangakatana.com/manga/project-arms.19022/v1c6 - needs: Sean's browser (free, no account), or an agent if the host answers again; not read: this list's 50-image cap was reached, then the image host stopped answering",
+     "would_show": "ch 5's unread pages, printed 109, 110, 112, 113, and ch 6's, printed 116-120, 122-127, 129, 131: whether either chapter holds anything en-WP's ep 2 lacks (so 5 and 6 can be worded whole), and where ch 6's opening scene at Katsumi's home ends"
     }
-   ],
-   "for_sean": "Five pages settle it, all on the run sheet: ch 3's last page, ch 4's first and last, ch 5's first and ch 6's first. Weeb Central does not carry the series, so no agent can read them under this pass's rules; MangaDex holds Viz's English chapters (addresses above) and the Internet Archive lends Viz's vol 1 (sign-in). The titles alone decide nothing: 暴走 and 過去 fit ep 2's close (the Jabberwock acting on its own, Hayato's past) as well as ep 3 (Ryo and Takeshi losing control, Takeshi's accident ten years ago), which our stored ep 3 '5-7' assumes. BY-HAND.md names a Sunday Webry free read for this; I found no page showing ARMS on Sunday Webry; the publisher's own trial reader (https://shogakukan.tameshiyo.me/4091248810) was read and stops on ch 1's page 27, so it answers none of these."
+   ]
   },
   {
    "episode": 42,
    "sentence": "139-154",
    "question": "Is 139-154 ep 42's own run? The abridged note on 121-154 says the chapters 'are compressed into three episodes and partly re-ordered' and 'Interior chapter boundaries in this stretch are not individually attestable', so START 139 is an approximate sub-bound; if it holds, each chapter is shortened.",
-   "answer": "could_not_settle",
-   "finding": "Ep 42 is the Alice-backstory episode: Shogakukan's vol-14 blurb puts Alice's escape attempt and the shooting in vol 14's first chapter (ch 144), a beat en-WP's ep-42 synopsis carries, so ep 42 reaches at least ch 144; its title 誕生 is ch 141's (誕生～バース～, vol 13), which places nothing by itself. En-WP opens ep 43 on Black becoming the first successful ARMS clone and razing the lab, and has Samuel recall handing the cores to Blue only in ep 48 (vol 14's ch 151 is titled 少年～エドワウ～), so the stored END 154 is doubtful; but no page I could read gives the content of ch 139-140 or ch 145-154, so neither the START nor the hand-over chapter can be pinned. No scan was read: Weeb Central does not carry the series.",
-   "confidence": null,
+   "answer": "settled",
+   "finding": "On a Traditional Chinese edition (Hong Kong, 天下出版, licensed by Shogakukan) whose folios and scenes match the English scan's on every page both read (ch 139's printed 131, 133, 136; ch 140's 137 and 154; ch 145's 42), en-WP's ep 42 beats sit in ch 139's last three pages (Tillinghast among his roses, a 'Chat Alice' page, '...my daughter'), in ch 140 to 145 (both ends of each read but 144's last page: the fall into the past, Egrigori's founding, ch 142 opening on the reveal that Tillinghast made the three and Alice, Alice's wish for the blue sky, the escape and the shooting, the cores formed) and in ch 153's last three pages (the rabbit revealed as Alice's memory, sending Takeshi back), while ch 139's first fifteen pages are ep 41's Johan fight, and ch 152 (Black's successful implant to Keith White's death in the burning lab), ch 153's p.1-3 and 14-15 (Tillinghast's plea to kill Alice) and ch 154 (the mansion in the rain) hold en-WP's ep 43 beats. Ch 146-151 (Keith White's clones, a beast in the lab, Black taking his name, a failed implant, a boy with an hourglass) and ch 153's p.4-13 (Black's rule, Program Jabberwock) are placed by no episode summary I read, and none says cut. So START 139 becomes 140 (A10: ch 139's share is three pages) and END 154 becomes 145 (ch 153's scene is three pages out of order); the chapter side rests on a fan scan alone, medium.",
+   "confidence": "medium",
    "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+     "quote": "Alice was the creator of the first successful blue rosebushes. Al informs Hayato that the online chatroom is notifying that the White Rabbit is here. Samuel reveals to the others that Alice was his daughter, while Keith White was the progenitor of the Keith Series.",
+     "shows": "ep 42's opening beats (events only)",
+     "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+     "quote": "Alice ran into the gunfire and was left unconscious, then Azazel angrily broke out of the chamber and wreaked havoc. Azazel fused with Alice, becoming the four parts of the original ARMS technology that were later implanted in the ARMS teens. In the present, Takeshi is still in a coma as he meets Alice for the first time.",
+     "shows": "ep 42 runs through the fusion and closes on Takeshi meeting Alice (events only)",
+     "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+    },
+    {
+     "url": "https://www.thetvdb.com/series/project-arms/episodes/84523",
+     "quote": "ドクター・ティリングハーストがついにARMS誕生の秘密を語りだした。 トクターは、当時のエグリゴリの最高幹部キース・ホワイトと出会い、アリスという少女を誕生させたのだ。",
+     "shows": "ep 42 (S02E16, 誕生, 2001-08-26) is Tillinghast's telling: meeting Keith White and Alice's birth (events only; its title 誕生 is also ch 141's)",
+     "lineage": "TheTVDB (user-edited episode guide), Japanese overview, read with a plain fetch (robots file read first: disallows /api/, edit and sign-in paths only)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+     "quote": "When Black became the first successful clone to be implanted with ARMS technology, he set out to destroy the research laboratory and carry out Alice's will, much to Samuel's shock. In the present, Samuel urges Ryo to kill what is left of Alice",
+     "shows": "ep 43 opens on Black's implant and the razing of the lab, then Samuel's plea (events only)",
+     "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+     "quote": "Ryo later confronts Johan in a warehouse, trying not to release the Jabberwock in the process. After a good talk, Johan finally agrees to work with the Blue Men and the ARMS teens.",
+     "shows": "ep 41 closes on Johan agreeing to join (events only)",
+     "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+    },
     {
      "url": "https://www.shogakukan.co.jp/books/09124893",
      "quote": "▼第７話／証明～プルーフ～▼第８話／始源～オリジネーター～▼第９話／誕生～バース～▼第10話／成長～グローイング・アップ～▼第11話／青花～ブルーウィッシュ～ ... ティリングハースト博士。過去と現在、現実と非現実の世界…",
@@ -131,96 +368,442 @@
      "lineage": "Shogakukan (publisher), vol 14 blurb and contents (read with a plain fetch; Shogakukan's book pages carry the contents inside the page's data-page JSON, the 'promo_contents' field of props.book)"
     },
     {
-     "url": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed?translatedLanguage[]=en&order[chapter]=asc",
-     "quote": "139 'Proof', 140 'Conception', 141 'Birth', 142 'Growing Up', 143 'Blue Wishes' (vol 13); 144 'Goat Song' ... 151 'Edward', 152 'Golden Bough', 153 'Icon', 154 'Transcendence' (vol 14)",
-     "shows": "the scan listing numbers ch 139-154 as our rows and Shogakukan's contents do (matched by title); listing only, no content",
-     "lineage": "MangaDex chapter listing (fan uploads of Viz's English edition, group label 'Viz Media (Ex-Licenses)'), read via its API, listing only, never a page"
+     "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_12_2.html",
+     "quote": "這次我就跟你們ARMS一起參加藍人的總體戰! (printed p.129) / 你們要阻止我啊! (p.131) / 你只是個膽小鬼! (p.133) / 愛麗絲…我的女兒… (p.136)",
+     "shows": "ch 139, matched by its folios to the English scan's No.7 PROOF (printed 115-136) and by its events; read printed 128-136 (vol 13 images 65-69; small page marks 14 and 15 on 128-129): p.14-15 Ryo and Johan after their fistfight, Johan agreeing to join the Blue Men's war (en-WP's ep 41 close); p.16-17 Ryo back, Kei setting Katsumi's rescue as the goal, Ryo's 'stop me'; p.18-19 Al calling Tillinghast a coward in a car; p.20-22 Tillinghast among his roses, a laptop showing a 'Chat Alice' page, 'did you arrange for me to meet those children and draw the White Rabbit into you? Alice... my daughter' (en-WP's ep 42 opening: the roses, the chatroom and the White Rabbit, the daughter)",
+     "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s1.bzcdn.net), read 2026-12-17"
     },
     {
-     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
-     "quote": "Alice ran into the gunfire and was left unconscious, then Azazel angrily broke out of the chamber and wreaked havoc. Azazel fused with Alice, becoming the four parts of the original ARMS technology",
-     "shows": "ep 42 carries ch 144's shooting and runs on into Azazel's fusion with Alice (events only)",
-     "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+     "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_12_2.html",
+     "quote": "No.8 原始 … 你必須知道過去跟現在發生什麼事…為了未來的選擇… (p.137) / 我跟惡魔交易，把靈魂賣給了他… 只是一齣悲劇的開始而已! (p.154)",
+     "shows": "ch 140 (No.8 原始 = 始源, the English 'Conception'), printed 137-154; read its first and last pages (vol 13 images 69, 78): Takeshi and the rabbit falling into the past; Tillinghast before Kei, Ryo and Hayato. Same folios and scenes as the English scan's p.137 and p.154",
+     "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s1.bzcdn.net), read 2026-12-17"
     },
     {
-     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
-     "quote": "When Black became the first successful clone to be implanted with ARMS technology, he set out to destroy the research laboratory and carry out Alice's will",
-     "shows": "the Keith-series origin that closes the flashback opens ep 43, not ep 42 (events only)",
-     "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+     "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_12_2.html",
+     "quote": "No.9 誕生 … 我在此宣布，本組織馬上就要正式展開活動! (p.155) / 不用再擔心了，山繆爸爸! (p.172)",
+     "shows": "ch 141 (No.9 誕生 = 誕生～バース～), printed 155-172; read its first and last pages (images 78, 87): a young blond man declares the organization's founding over the alien life form; the young Alice at a console with Tillinghast",
+     "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s1.bzcdn.net), read 2026-12-17"
     },
     {
-     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
-     "quote": "Samuel recalls when he first entrusted the four parts of the ARMS technology to Blue long ago.",
-     "shows": "the hand-over of the cores to Blue is told in ep 48 (events only)",
-     "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+     "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_12_2.html",
+     "quote": "No.10 成長 … 我們教堂之子的父母，竟然就是你! 連愛麗絲也是你… (p.173) / 你是基斯與山繆博士挑戰上帝製造出來的未來人類的雛形 (p.192)",
+     "shows": "ch 142 (No.10 成長 = 成長～グローイング・アップ～), printed 173-192 (20 pages, page marks 18 and 19 on 190-191); read p.1 and p.18-20 (images 87, 96, 97): it opens in the present on Hayato and Kei learning that Tillinghast made them and Alice and that it was Keith White's plan (en-WP's 'Samuel reveals to the others that Alice was his daughter, while Keith White was the progenitor'), and ends in the past on Alice and Azazel",
+     "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s1.bzcdn.net), read 2026-12-17"
     },
     {
-     "url": "https://ja.wikipedia.org/wiki/ARMSの登場人物",
-     "quote": "高槻巌がエグリゴリの研究所に侵入した際、ティリングハーストの裏切りにより4つのオリジナルARMSコアとコアへの適合者の情報と共に巌に託された",
-     "shows": "in the manga the boy Edwau (Keith Blue) is the one given the cores, the subject of ch 151's title",
-     "lineage": "ja.wikipedia character article"
+     "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_12_3.html",
+     "quote": "No.11 藍色薔薇 … 天空是什麼顏色呢? … 海也是藍色的吧?好想看那一大片藍色 (p.193) / 開始…也是結束的時間… (its last page, page mark 20, 'ARMS13・完')",
+     "shows": "ch 143 (No.11 藍色薔薇 = 青花～ブルーウィッシュ～), printed 193-212; read its first page (image 97) and its last (image 107, a single page): Alice wishing to see the blue sky and sea with a sick boy; Alice leading the experimental children out at 1 a.m. (en-WP: 'Alice wished to free the experimental children so they could see the blue sea and sky')",
+     "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s1.bzcdn.net), read 2026-12-17"
+    },
+    {
+     "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_13.html",
+     "quote": "CONTENTS No.1 悲劇 5 / No.2 果實 25 / No.3 咒縛 43 / No.4 巨人 61 / No.5 碎片 79 / No.6 叛意 97 / No.7 素材 115 / No.8 少年 133 / No.9 金枝 151 / No.10 肖像 169 / No.11 超絕 187",
+     "shows": "vol 14's contents page (image 2): ch 144-154 at the same printed pages as the English scan (ch 145 = 25-42); and ch 144's p.1-3 (printed 5-7, images 2-3): Alice asking Azazel the way out, Azazel's 96.2% and 'so you mean to escape', Takeshi and the rabbit watching",
+     "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s2.bzcdn.net, the host vol 14's reader pages named; its robots file read first and alone: 404, no rules), read 2026-12-17"
+    },
+    {
+     "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_13.html",
+     "quote": "四個蘊藏著愛麗絲的情感…被稱為ARMS的核心誕生了… (p.42) / No.3 咒縛 … 金屬生命體阿撒謝爾和實驗體少女愛麗絲融合之後… (p.43)",
+     "shows": "image 21: ch 145's last page (printed 42, the cores formed; the same folio and scene as the English scan's p.42) and ch 146's first (printed 43, the aftermath of the fusion, still the past)",
+     "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s2.bzcdn.net, the host vol 14's reader pages named; its robots file read first and alone: 404, no rules), read 2026-12-17"
+    },
+    {
+     "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_13.html",
+     "quote": "嘿嘿嘿…是我的分身 (p.60) / 渣巴伏古…來到…了… (p.78) / 那個叫愛麗絲的女孩，可能會成為我們最大的敵人啊 (p.96) / 我要得到基使·布勒克這個名字!! (p.115) / 素材71號並沒有適應ARMS的能力 (p.133) / 是基使他們…還有我們的歷史… (p.150)",
+     "shows": "the first and last pages of ch 146-151 (images 21, 30, 39, 48, 57, 66, 75): 146 the fusion's aftermath to a young man with child clones meeting Tillinghast in the snow; 147 the Book of Enoch and 'Egrigori', to a beast bursting out in the lab; 148 'save me, papa' on Azazel's screen, to the present (Hayato, Kei, Tillinghast: Alice may be their greatest enemy); 149 the present (Alice as Egrigori's supercomputer), to a clone vowing to kill his brothers; 150 the clone taking the name Keith Black, to a boy hearing Alice call; 151 a failed implant (subject 71), to a boy with an hourglass",
+     "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s2.bzcdn.net, the host vol 14's reader pages named; its robots file read first and alone: 404, no rules), read 2026-12-17"
+    },
+    {
+     "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_13_2.html",
+     "quote": "No.9 金枝 … 你是第一個成功移植ARMS的移植者!! (p.151) / 你犧牲了那麼多人得來的王座…只不過是過眼雲煙罷了 (p.168)",
+     "shows": "ch 152 (No.9 金枝 = 金枝～ゴールデン・バウ～), printed 151-168; read its first and last pages (images 75, 84): the first successful ARMS implant (subject 83), and the boy killing Keith White in the burning lab (en-WP's ep 43 opening)",
+     "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s2.bzcdn.net, the host vol 14's reader pages named; its robots file read first and alone: 404, no rules), read 2026-12-17"
+    },
+    {
+     "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_13_2.html",
+     "quote": "基使·韋德死了… (p.169) / 所以…我請求大家…將愛麗絲…將我最愛的女兒…殺死吧!! (p.183) / 我是…愛麗絲殘餘的記憶碎片 (p.185) / 去吧…回去大家身邊吧… (p.186)",
+     "shows": "ch 153 (No.10 肖像 = 肖像～イコン～), printed 169-186, paged through (images 84-93, every page read): p.1-3 the lab in flames, Black walking out ('no one could oppose him'); p.4-7 Black's rule, Silver and Violet as his aides, 1979; p.8-13 the present: Alice runs Egrigori, the three stages of Program Jabberwock; p.14-15 Tillinghast asking them to kill Alice (en-WP's ep 43: 'Samuel urges Ryo to kill what is left of Alice'); p.16-18 Takeshi and the rabbit in a corridor, the rabbit revealed as Alice's memory, Alice entrusting him with a key and sending him back (en-WP's ep 42 close: 'meets Alice for the first time')",
+     "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s2.bzcdn.net, the host vol 14's reader pages named; its robots file read first and alone: 404, no rules), read 2026-12-17"
+    },
+    {
+     "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_13_3.html",
+     "quote": "No.11 超絕 (p.187, the mansion in the rain) / 你的布勒克哥哥不是叫你將赤木勝美帶去愛麗絲那裡嗎!? (its last page, 'ARMS14・完')",
+     "shows": "ch 154 (No.11 超絕 = 超絶～トランセンデンス～), printed 187-204; read its first and last pages (images 93, 102): the present, the mansion in a downpour with Katsumi at a desk; Silver stopping Green and telling him to take Katsumi to Alice as Black ordered (en-WP's ep 43 mansion scene, with Black there in the anime)",
+     "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s2.bzcdn.net, the host vol 14's reader pages named; its robots file read first and alone: 404, no rules), read 2026-12-17"
+    },
+    {
+     "url": "https://mangakatana.com/manga/project-arms.19022/v13c7",
+     "quote": "No. 7 PROOF ... What's your business with Draken, Takatsuki?! (p.115) / Is that what you want, Alice... ...my daughter? (p.136)",
+     "shows": "ch 139 (site label 'Proof' = Shogakukan's 証明), 22 story pages, printed 115-136; read 115, 122, 129 (the Draken strand), 131 (Ryo: 'You guys have to stop me!!'), 133 (Al to Tillinghast: 'You're a coward!'), 136 (its last: Tillinghast before Alice's image)",
+     "lineage": "fan scan: uploader not shown (English print-edition lettering: Viz Media's, per the scan's own vol-1 credits page, '© 2003 VIZ, LLC', and vol-14 cover), mangakatana.com (images on i1.mangakatana.com), read 2026-12-17"
+    },
+    {
+     "url": "https://mangakatana.com/manga/project-arms.19022/v13c8",
+     "quote": "No. 8 CONCEPTION ... The things you're about to see must be revealed to you... (p.137) / This is undoubtedly an extraterrestrial life form!! (p.146) / I had sold my soul to the devil. ... That was the beginning... ...of tragedy. (p.154)",
+     "shows": "ch 140 (site label 'Conception' = 始源), printed 137-154; read 137, 146, 154: Takeshi led by the rabbit, the discovery in the lab, Tillinghast telling Kei, Ryo and Hayato",
+     "lineage": "fan scan: uploader not shown (English print-edition lettering: Viz Media's, per the scan's own vol-1 credits page, '© 2003 VIZ, LLC', and vol-14 cover), mangakatana.com (images on i1.mangakatana.com), read 2026-12-17"
+    },
+    {
+     "url": "https://mangakatana.com/manga/project-arms.19022/v14c2",
+     "quote": "No. 2 FRUITS ... DO YOU WANT POWER!? (p.25) / Alice's thoughts and ideas solidified... ...as the cores of the original ARMS. (p.42)",
+     "shows": "ch 145 (site label 'Fruits' = 果実), printed 25-42 in vol 14; read its first and last pages: Azazel's voice over Alice among roses, then the cores formed = ep 42's 'Azazel fused with Alice, becoming the four parts of the original ARMS technology'",
+     "lineage": "fan scan: uploader not shown (English print-edition lettering: Viz Media's, per the scan's own vol-1 credits page, '© 2003 VIZ, LLC', and vol-14 cover), mangakatana.com (images on i1.mangakatana.com), read 2026-12-17"
     }
    ],
-   "sentence_after": null,
-   "reading": null,
-   "repairs": [],
+   "sentence_after": "139 (p.20-22: Tillinghast among his roses, the Alice chat page, his '...my daughter'), 140 (from p.1 through p.18: Takeshi and the rabbit fall into the past, the life form found, Tillinghast's 'sold my soul'), 141 (from p.1 through p.18: Egrigori founded, the young Alice with Tillinghast), 142 (from p.1 through p.20: the three learn Tillinghast made them and Alice; Alice and Azazel), 143 (from p.1 through p.20: Alice's wish for the blue sky and sea, to her leading the children out), 144 (from p.1: Alice asks Azazel the way out; the escape and the shooting, by the publisher's summary), 145 (from p.1 through p.18: Azazel's voice to Alice, to the cores formed), 153 (p.16-18: the rabbit as Alice's memory, Alice sending Takeshi back)",
+   "reading": {
+    "episode": 42,
+    "sentence": "139 (p.20-22: Tillinghast among his roses, the Alice chat page, his '...my daughter'), 140 (from p.1 through p.18: Takeshi and the rabbit fall into the past, the life form found, Tillinghast's 'sold my soul'), 141 (from p.1 through p.18: Egrigori founded, the young Alice with Tillinghast), 142 (from p.1 through p.20: the three learn Tillinghast made them and Alice; Alice and Azazel), 143 (from p.1 through p.20: Alice's wish for the blue sky and sea, to her leading the children out), 144 (from p.1: Alice asks Azazel the way out; the escape and the shooting, by the publisher's summary), 145 (from p.1 through p.18: Azazel's voice to Alice, to the cores formed), 153 (p.16-18: the rabbit as Alice's memory, Alice sending Takeshi back)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 139,
+      "extent": "partially_adapted",
+      "pages_from": 20,
+      "pages_to": 22,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "printed 134-136: the roses, a 'Chat Alice' page, '...my daughter' (en-WP's ep 42 opening); p.1-15 are ep 41's Johan fight; p.16-19 (Ryo's 'stop me', Al calling Tillinghast a coward) placed by no summary",
+      "read_from": "139 (p.20-22: Tillinghast among his roses, the Alice chat page, his '...my daughter')"
+     },
+     {
+      "chapter": 140,
+      "extent": "partially_adapted",
+      "pages_from": 1,
+      "pages_to": 18,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "printed 137-154; first and last pages read here, p.10 in the English scan; not paged through",
+      "read_from": "140 (from p.1 through p.18: Takeshi and the rabbit fall into the past, the life form found, Tillinghast's 'sold my soul')"
+     },
+     {
+      "chapter": 141,
+      "extent": "partially_adapted",
+      "pages_from": 1,
+      "pages_to": 18,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "printed 155-172; first and last pages read; not paged through",
+      "read_from": "141 (from p.1 through p.18: Egrigori founded, the young Alice with Tillinghast)"
+     },
+     {
+      "chapter": 142,
+      "extent": "partially_adapted",
+      "pages_from": 1,
+      "pages_to": 20,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "printed 173-192; p.1 and p.18-20 read; not paged through",
+      "read_from": "142 (from p.1 through p.20: the three learn Tillinghast made them and Alice; Alice and Azazel)"
+     },
+     {
+      "chapter": 143,
+      "extent": "partially_adapted",
+      "pages_from": 1,
+      "pages_to": 20,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "printed 193-212; first and last pages read; not paged through",
+      "read_from": "143 (from p.1 through p.20: Alice's wish for the blue sky and sea, to her leading the children out)"
+     },
+     {
+      "chapter": 144,
+      "extent": "partially_adapted",
+      "pages_from": 1,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "printed 5-24 in vol 14; p.1-3 read; the escape and the shooting are ch 144 by Shogakukan's vol-14 summary, and ch 145's p.1 follows in the episode",
+      "read_from": "144 (from p.1: Alice asks Azazel the way out; the escape and the shooting, by the publisher's summary)"
+     },
+     {
+      "chapter": 145,
+      "extent": "partially_adapted",
+      "pages_from": 1,
+      "pages_to": 18,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "printed 25-42; p.1 read in the English scan, p.18 in both; not paged through",
+      "read_from": "145 (from p.1 through p.18: Azazel's voice to Alice, to the cores formed)"
+     },
+     {
+      "chapter": 153,
+      "extent": "moved_scene",
+      "pages_from": 16,
+      "pages_to": 18,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "printed 184-186, a three-page scene of a chapter far from the run (ch 153 paged through); p.1-3 and 14-15 hold en-WP's ep 43 beats, p.4-13 are placed by no summary",
+      "read_from": "153 (p.16-18: the rabbit as Alice's memory, Alice sending Takeshi back)"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "Mine: the stored '139-154' ran the whole of vol 13's tail and vol 14 through ep 42; the pages put ch 152, ch 153's p.1-3 and 14-15, and ch 154 in ep 43 (repairs below, with ep 43's START 155 to 152, a back-jump the anime makes by closing ep 42 on ch 153's last scene), and ch 139's p.1-15 in ep 41. Ch 146-151 and ch 153's p.4-13 are left out of every sentence until an episode source places them (the run sheet). Rows 140-145 read as parts only because they were not paged through. Every page number is the chapter's own story page, counted from its title page and checked against the printed folios."
+   },
+   "repairs": [
+    {
+     "episode": 42,
+     "field": "start_chapter",
+     "old": "139",
+     "new": "140",
+     "why": "Ep 42's ask: ep 42's share of ch 139 is its last three pages (p.20-22, printed 134-136); a leading share of five pages or fewer does not set START (A10), and ch 140's first page (printed 137, Takeshi and the rabbit falling into the past) follows straight on.",
+     "sources": [
+      {
+       "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_12_2.html",
+       "quote": "這次我就跟你們ARMS一起參加藍人的總體戰! (printed p.129) / 你們要阻止我啊! (p.131) / 你只是個膽小鬼! (p.133) / 愛麗絲…我的女兒… (p.136)",
+       "shows": "ch 139, matched by its folios to the English scan's No.7 PROOF (printed 115-136) and by its events; read printed 128-136 (vol 13 images 65-69; small page marks 14 and 15 on 128-129): p.14-15 Ryo and Johan after their fistfight, Johan agreeing to join the Blue Men's war (en-WP's ep 41 close); p.16-17 Ryo back, Kei setting Katsumi's rescue as the goal, Ryo's 'stop me'; p.18-19 Al calling Tillinghast a coward in a car; p.20-22 Tillinghast among his roses, a laptop showing a 'Chat Alice' page, 'did you arrange for me to meet those children and draw the White Rabbit into you? Alice... my daughter' (en-WP's ep 42 opening: the roses, the chatroom and the White Rabbit, the daughter)",
+       "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s1.bzcdn.net), read 2026-12-17"
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+       "quote": "Alice was the creator of the first successful blue rosebushes. Al informs Hayato that the online chatroom is notifying that the White Rabbit is here. Samuel reveals to the others that Alice was his daughter, while Keith White was the progenitor of the Keith Series.",
+       "shows": "ep 42's opening beats (events only)",
+       "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+      },
+      {
+       "url": "https://mangakatana.com/manga/project-arms.19022/v13c8",
+       "quote": "No. 8 CONCEPTION ... The things you're about to see must be revealed to you... (p.137) / This is undoubtedly an extraterrestrial life form!! (p.146) / I had sold my soul to the devil. ... That was the beginning... ...of tragedy. (p.154)",
+       "shows": "ch 140 (site label 'Conception' = 始源), printed 137-154; read 137, 146, 154: Takeshi led by the rabbit, the discovery in the lab, Tillinghast telling Kei, Ryo and Hayato",
+       "lineage": "fan scan: uploader not shown (English print-edition lettering: Viz Media's, per the scan's own vol-1 credits page, '© 2003 VIZ, LLC', and vol-14 cover), mangakatana.com (images on i1.mangakatana.com), read 2026-12-17"
+      }
+     ]
+    },
+    {
+     "episode": 42,
+     "field": "end_chapter",
+     "old": "154",
+     "new": "145",
+     "why": "Ep 42's ask: ep 42's run ends on ch 145's last page (printed 42, the cores formed, en-WP's fusion beat); its only later material is ch 153's last three pages (Takeshi meets Alice), a scene placed out of order, which does not move END (A4, running order; the sliver clause). Ch 152 and 154 hold en-WP's ep 43 beats. The fork (END 153) is in for_sean.",
+     "sources": [
+      {
+       "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_13.html",
+       "quote": "四個蘊藏著愛麗絲的情感…被稱為ARMS的核心誕生了… (p.42) / No.3 咒縛 … 金屬生命體阿撒謝爾和實驗體少女愛麗絲融合之後… (p.43)",
+       "shows": "image 21: ch 145's last page (printed 42, the cores formed; the same folio and scene as the English scan's p.42) and ch 146's first (printed 43, the aftermath of the fusion, still the past)",
+       "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s2.bzcdn.net, the host vol 14's reader pages named; its robots file read first and alone: 404, no rules), read 2026-12-17"
+      },
+      {
+       "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_13_2.html",
+       "quote": "基使·韋德死了… (p.169) / 所以…我請求大家…將愛麗絲…將我最愛的女兒…殺死吧!! (p.183) / 我是…愛麗絲殘餘的記憶碎片 (p.185) / 去吧…回去大家身邊吧… (p.186)",
+       "shows": "ch 153 (No.10 肖像 = 肖像～イコン～), printed 169-186, paged through (images 84-93, every page read): p.1-3 the lab in flames, Black walking out ('no one could oppose him'); p.4-7 Black's rule, Silver and Violet as his aides, 1979; p.8-13 the present: Alice runs Egrigori, the three stages of Program Jabberwock; p.14-15 Tillinghast asking them to kill Alice (en-WP's ep 43: 'Samuel urges Ryo to kill what is left of Alice'); p.16-18 Takeshi and the rabbit in a corridor, the rabbit revealed as Alice's memory, Alice entrusting him with a key and sending him back (en-WP's ep 42 close: 'meets Alice for the first time')",
+       "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s2.bzcdn.net, the host vol 14's reader pages named; its robots file read first and alone: 404, no rules), read 2026-12-17"
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+       "quote": "Alice ran into the gunfire and was left unconscious, then Azazel angrily broke out of the chamber and wreaked havoc. Azazel fused with Alice, becoming the four parts of the original ARMS technology that were later implanted in the ARMS teens. In the present, Takeshi is still in a coma as he meets Alice for the first time.",
+       "shows": "ep 42 runs through the fusion and closes on Takeshi meeting Alice (events only)",
+       "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+       "quote": "When Black became the first successful clone to be implanted with ARMS technology, he set out to destroy the research laboratory and carry out Alice's will, much to Samuel's shock. In the present, Samuel urges Ryo to kill what is left of Alice",
+       "shows": "ep 43 opens on Black's implant and the razing of the lab, then Samuel's plea (events only)",
+       "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+      }
+     ]
+    },
+    {
+     "episode": 41,
+     "field": "chapters_adapted",
+     "old": "128-138",
+     "new": "128-138, 139 (from p.1 through p.15: Ryo at the Draken warehouse, the fistfight with Johan, Johan agreeing to join)",
+     "why": "Ep 42's ask (is START 139 ep 42's own): ch 139's p.1 (printed 115, 'What's your business with Draken, Takatsuki?!' in the English scan) through p.15 (printed 129, Johan agreeing to join the Blue Men's war) is en-WP's ep 41 close. 128-138 as stored, not read. Ch 139's p.16-19 are placed by no summary.",
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+       "quote": "Ryo later confronts Johan in a warehouse, trying not to release the Jabberwock in the process. After a good talk, Johan finally agrees to work with the Blue Men and the ARMS teens.",
+       "shows": "ep 41 closes on Johan agreeing to join (events only)",
+       "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+      },
+      {
+       "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_12_2.html",
+       "quote": "這次我就跟你們ARMS一起參加藍人的總體戰! (printed p.129) / 你們要阻止我啊! (p.131) / 你只是個膽小鬼! (p.133) / 愛麗絲…我的女兒… (p.136)",
+       "shows": "ch 139, matched by its folios to the English scan's No.7 PROOF (printed 115-136) and by its events; read printed 128-136 (vol 13 images 65-69; small page marks 14 and 15 on 128-129): p.14-15 Ryo and Johan after their fistfight, Johan agreeing to join the Blue Men's war (en-WP's ep 41 close); p.16-17 Ryo back, Kei setting Katsumi's rescue as the goal, Ryo's 'stop me'; p.18-19 Al calling Tillinghast a coward in a car; p.20-22 Tillinghast among his roses, a laptop showing a 'Chat Alice' page, 'did you arrange for me to meet those children and draw the White Rabbit into you? Alice... my daughter' (en-WP's ep 42 opening: the roses, the chatroom and the White Rabbit, the daughter)",
+       "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s1.bzcdn.net), read 2026-12-17"
+      },
+      {
+       "url": "https://mangakatana.com/manga/project-arms.19022/v13c7",
+       "quote": "No. 7 PROOF ... What's your business with Draken, Takatsuki?! (p.115) / Is that what you want, Alice... ...my daughter? (p.136)",
+       "shows": "ch 139 (site label 'Proof' = Shogakukan's 証明), 22 story pages, printed 115-136; read 115, 122, 129 (the Draken strand), 131 (Ryo: 'You guys have to stop me!!'), 133 (Al to Tillinghast: 'You're a coward!'), 136 (its last: Tillinghast before Alice's image)",
+       "lineage": "fan scan: uploader not shown (English print-edition lettering: Viz Media's, per the scan's own vol-1 credits page, '© 2003 VIZ, LLC', and vol-14 cover), mangakatana.com (images on i1.mangakatana.com), read 2026-12-17"
+      }
+     ]
+    },
+    {
+     "episode": 41,
+     "field": "end_chapter",
+     "old": "138",
+     "new": "139",
+     "why": "Ep 42's ask: follows from ep 41's sentence; ep 41's share of ch 139 is fifteen pages, and ep 42 starts on 140 (A4).",
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+       "quote": "Ryo later confronts Johan in a warehouse, trying not to release the Jabberwock in the process. After a good talk, Johan finally agrees to work with the Blue Men and the ARMS teens.",
+       "shows": "ep 41 closes on Johan agreeing to join (events only)",
+       "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+      },
+      {
+       "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_12_2.html",
+       "quote": "這次我就跟你們ARMS一起參加藍人的總體戰! (printed p.129) / 你們要阻止我啊! (p.131) / 你只是個膽小鬼! (p.133) / 愛麗絲…我的女兒… (p.136)",
+       "shows": "ch 139, matched by its folios to the English scan's No.7 PROOF (printed 115-136) and by its events; read printed 128-136 (vol 13 images 65-69; small page marks 14 and 15 on 128-129): p.14-15 Ryo and Johan after their fistfight, Johan agreeing to join the Blue Men's war (en-WP's ep 41 close); p.16-17 Ryo back, Kei setting Katsumi's rescue as the goal, Ryo's 'stop me'; p.18-19 Al calling Tillinghast a coward in a car; p.20-22 Tillinghast among his roses, a laptop showing a 'Chat Alice' page, 'did you arrange for me to meet those children and draw the White Rabbit into you? Alice... my daughter' (en-WP's ep 42 opening: the roses, the chatroom and the White Rabbit, the daughter)",
+       "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s1.bzcdn.net), read 2026-12-17"
+      }
+     ]
+    },
+    {
+     "episode": 43,
+     "field": "chapters_adapted",
+     "old": "155-161 (by closure between ep 42's 154 and ep 45's 162; en-WP synopsis)",
+     "new": "152 (from p.1 through p.18: Black, the first successful implant, to Keith White's death in the burning lab), 153 (p.1-3: Black in the burning lab), 153 (p.14-15: Tillinghast asks them to kill Alice), 154 (from p.1 through p.18: the mansion in the rain, to Silver stopping Green), 155-161",
+     "why": "Ep 42's ask: ep 43's stored words rest on 'closure' after ep 42's END 154, which the pages move to 145; en-WP's ep 43 opens on Black's successful implant and the razing of the lab (ch 152's first and last pages, ch 153's p.1-3), then Samuel's plea to kill Alice (ch 153's p.14-15) and Green at the mansion in a downpour (ch 154's first and last pages). 155-161 as stored, not read.",
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+       "quote": "When Black became the first successful clone to be implanted with ARMS technology, he set out to destroy the research laboratory and carry out Alice's will, much to Samuel's shock. In the present, Samuel urges Ryo to kill what is left of Alice",
+       "shows": "ep 43 opens on Black's implant and the razing of the lab, then Samuel's plea (events only)",
+       "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+       "quote": "During a downpour, Green returns to the mansion, where he begs Katsumi to run away with him",
+       "shows": "ep 43's mansion scene (events only)",
+       "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+      },
+      {
+       "url": "https://www.thetvdb.com/series/project-arms/allseasons/official",
+       "quote": "エグリゴリの中枢でもあるカリヨンフォートレスに向かうことを決めた涼たち。 そしてプログラムジャバウォックの全貌を知ったキース・グリーンはカツミを連れて脱出しようとする。",
+       "shows": "ep 43 (S02E17, 転回): the decision to go to the Karion Fortress and Green trying to escape with Katsumi (events only)",
+       "lineage": "TheTVDB (user-edited episode guide), Japanese overview, read with a plain fetch (robots file read first: disallows /api/, edit and sign-in paths only)"
+      },
+      {
+       "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_13_2.html",
+       "quote": "No.9 金枝 … 你是第一個成功移植ARMS的移植者!! (p.151) / 你犧牲了那麼多人得來的王座…只不過是過眼雲煙罷了 (p.168)",
+       "shows": "ch 152 (No.9 金枝 = 金枝～ゴールデン・バウ～), printed 151-168; read its first and last pages (images 75, 84): the first successful ARMS implant (subject 83), and the boy killing Keith White in the burning lab (en-WP's ep 43 opening)",
+       "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s2.bzcdn.net, the host vol 14's reader pages named; its robots file read first and alone: 404, no rules), read 2026-12-17"
+      },
+      {
+       "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_13_2.html",
+       "quote": "基使·韋德死了… (p.169) / 所以…我請求大家…將愛麗絲…將我最愛的女兒…殺死吧!! (p.183) / 我是…愛麗絲殘餘的記憶碎片 (p.185) / 去吧…回去大家身邊吧… (p.186)",
+       "shows": "ch 153 (No.10 肖像 = 肖像～イコン～), printed 169-186, paged through (images 84-93, every page read): p.1-3 the lab in flames, Black walking out ('no one could oppose him'); p.4-7 Black's rule, Silver and Violet as his aides, 1979; p.8-13 the present: Alice runs Egrigori, the three stages of Program Jabberwock; p.14-15 Tillinghast asking them to kill Alice (en-WP's ep 43: 'Samuel urges Ryo to kill what is left of Alice'); p.16-18 Takeshi and the rabbit in a corridor, the rabbit revealed as Alice's memory, Alice entrusting him with a key and sending him back (en-WP's ep 42 close: 'meets Alice for the first time')",
+       "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s2.bzcdn.net, the host vol 14's reader pages named; its robots file read first and alone: 404, no rules), read 2026-12-17"
+      },
+      {
+       "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_13_3.html",
+       "quote": "No.11 超絕 (p.187, the mansion in the rain) / 你的布勒克哥哥不是叫你將赤木勝美帶去愛麗絲那裡嗎!? (its last page, 'ARMS14・完')",
+       "shows": "ch 154 (No.11 超絕 = 超絶～トランセンデンス～), printed 187-204; read its first and last pages (images 93, 102): the present, the mansion in a downpour with Katsumi at a desk; Silver stopping Green and telling him to take Katsumi to Alice as Black ordered (en-WP's ep 43 mansion scene, with Black there in the anime)",
+       "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s2.bzcdn.net, the host vol 14's reader pages named; its robots file read first and alone: 404, no rules), read 2026-12-17"
+      }
+     ]
+    },
+    {
+     "episode": 43,
+     "field": "start_chapter",
+     "old": "155",
+     "new": "152",
+     "why": "Ep 42's ask: follows from ep 43's sentence; its first beat is ch 152's p.1 (printed 151, 'you are the first to take an ARMS implant'), an 18-page chapter it opens on (A13).",
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+       "quote": "When Black became the first successful clone to be implanted with ARMS technology, he set out to destroy the research laboratory and carry out Alice's will, much to Samuel's shock. In the present, Samuel urges Ryo to kill what is left of Alice",
+       "shows": "ep 43 opens on Black's implant and the razing of the lab, then Samuel's plea (events only)",
+       "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+      },
+      {
+       "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_13_2.html",
+       "quote": "No.9 金枝 … 你是第一個成功移植ARMS的移植者!! (p.151) / 你犧牲了那麼多人得來的王座…只不過是過眼雲煙罷了 (p.168)",
+       "shows": "ch 152 (No.9 金枝 = 金枝～ゴールデン・バウ～), printed 151-168; read its first and last pages (images 75, 84): the first successful ARMS implant (subject 83), and the boy killing Keith White in the burning lab (en-WP's ep 43 opening)",
+       "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s2.bzcdn.net, the host vol 14's reader pages named; its robots file read first and alone: 404, no rules), read 2026-12-17"
+      }
+     ]
+    }
+   ],
    "could_not_reach": [
     {
-     "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
-     "refused": "https://mangadex.org/chapter/759f0812-e208-48ac-8ba9-a338c594f622 (Viz's ch 139 'Proof') - needs: Sean's browser (not read by an agent: Weeb Central does not carry the series; MangaDex's page endpoint /at-home/ is disallowed by its robots file)",
-     "would_show": "chapter 139 証明, first page: does ch 139 open on the Drakken story (ep 41's) or on Tillinghast beginning to tell Alice's story (ep 42's opening)"
+     "before": "https://i1.mangakatana.com/token/1a99bcd08010724779.8q102r%3A%3A21%3A171tp40c1n0w83%3A61s%3Arq03289s1-6/16.jpg (ch 145 'Fruits', its last page, printed p.42: answered 200 at 06:17:47Z)",
+     "refused": "https://i1.mangakatana.com/token/bc68343f8010724779r08%3At%3A222.026r15-0c1o0w%3A5%3A6qn%3A4q202891900/0.jpg (ch 146 'Three Magic Words', image 0): no answer within 90 seconds at 06:19:34Z and again at 06:23:05Z after two minutes and a fresh reader page (https://mangakatana.com/manga/project-arms.19022/v14c3): two timeouts in a row, so the image host is could-not-reach for good (the coordinator's rule 3). the first image request to i1.mangakatana.com that timed out (ch 1 image 1, 05:26:26Z) answered 200 on its one retry five minutes later at the SAME address (05:33:40Z), so a fresh token was not what fixed it; later reader pages re-fetched before each group gave identical image addresses, and of four further single timeouts (05:37:53Z, 05:47:38Z, 06:01:49Z, 06:08:18Z) the first three answered on the retry after two minutes and the fourth was not retried, ep 2's 50-request cap being reached",
+     "would_show": "ch 146's first page, then the first pages of 147-151 and the last of 154: where the present-day scene of Takeshi meeting Alice (ep 42's close) and Black razing the lab (ep 43's opening) fall"
     },
     {
-     "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
-     "refused": "https://mangadex.org/chapter/c7d452f1-5e21-4d0b-8683-c95cb8e079b2 (Viz's ch 140 'Conception') - needs: Sean's browser (not read by an agent: Weeb Central does not carry the series; MangaDex's page endpoint /at-home/ is disallowed by its robots file)",
-     "would_show": "chapter 140 始源, first page: is ch 140 already inside Tillinghast's telling (Alice's conception, the Chapel children program)"
+     "before": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_13_3.html (vol 14 part 3, read 2026-12-17)",
+     "refused": "https://mangakatana.com/manga/project-arms.19022/v14c10 (Viz's ch 153 'Icon'), last three pages - needs: Sean's browser (free, no account; its image host stopped answering agents)",
+     "would_show": "the second check of the Chinese reading on the English edition: ch 153's last three pages are the rabbit revealed as Alice's memory and Alice sending Takeshi back"
     },
     {
-     "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
-     "refused": "https://mangadex.org/chapter/3ac50af1-0c73-4a00-a137-3c083feed841 (Viz's ch 144 'Goat Song') (or the borrowable Viz vol 14 at https://archive.org/details/projectarmsfourt0000mina, needs sign-in) - needs: Sean's browser (not read by an agent: Weeb Central does not carry the series; MangaDex's page endpoint /at-home/ is disallowed by its robots file)",
-     "would_show": "chapter 144 悲劇, last page: does ch 144 close on the shooting, or run on into Azazel breaking out"
-    },
-    {
-     "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
-     "refused": "https://mangadex.org/chapter/279dc418-c325-45ee-8de3-59946319467c (Viz's ch 145 'Fruits') (or the borrowable Viz vol 14 at https://archive.org/details/projectarmsfourt0000mina, needs sign-in) - needs: Sean's browser (not read by an agent: Weeb Central does not carry the series; MangaDex's page endpoint /at-home/ is disallowed by its robots file)",
-     "would_show": "chapter 145 果実, last page: is Azazel's fusion with Alice (the four original ARMS) done by here"
-    },
-    {
-     "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
-     "refused": "https://mangadex.org/chapter/5b26fc8a-26b1-4cf5-a5a1-3054eafe44aa (Viz's ch 146 'Three Magic Words') (or the borrowable Viz vol 14 at https://archive.org/details/projectarmsfourt0000mina, needs sign-in) - needs: Sean's browser (not read by an agent: Weeb Central does not carry the series; MangaDex's page endpoint /at-home/ is disallowed by its robots file)",
-     "would_show": "chapter 146 呪縛, first page: is this still Alice's story, or the present day (Takeshi in Alice's world)"
-    },
-    {
-     "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
-     "refused": "https://mangadex.org/chapter/56994a21-5457-490d-bbab-244037515806 (Viz's ch 147 'Nephilim') (or the borrowable Viz vol 14 at https://archive.org/details/projectarmsfourt0000mina, needs sign-in) - needs: Sean's browser (not read by an agent: Weeb Central does not carry the series; MangaDex's page endpoint /at-home/ is disallowed by its robots file)",
-     "would_show": "chapter 147 巨人, first page: is this where the Keith series (White's clones) enters"
-    },
-    {
-     "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
-     "refused": "https://mangadex.org/chapter/fb37e877-d1a3-45c0-8214-1eb7a4c3e6da (Viz's ch 150 'Material') (or the borrowable Viz vol 14 at https://archive.org/details/projectarmsfourt0000mina, needs sign-in) - needs: Sean's browser (not read by an agent: Weeb Central does not carry the series; MangaDex's page endpoint /at-home/ is disallowed by its robots file)",
-     "would_show": "chapter 150 素体, first page: is Black (the first clone to take an ARMS) here, razing the lab: the beat that opens ep 43"
-    },
-    {
-     "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
-     "refused": "https://mangadex.org/chapter/d8f51004-39e0-4ad0-b9b2-b8309cdc51ea (Viz's ch 151 'Edward') (or the borrowable Viz vol 14 at https://archive.org/details/projectarmsfourt0000mina, needs sign-in) - needs: Sean's browser (not read by an agent: Weeb Central does not carry the series; MangaDex's page endpoint /at-home/ is disallowed by its robots file)",
-     "would_show": "chapter 151 少年～エドワウ～, first page: is this Tillinghast giving the four cores to the boy Edwau (the flashback ep 48 recalls)"
-    },
-    {
-     "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
-     "refused": "https://mangadex.org/chapter/846154ff-195a-44eb-b97c-bd0bf5fea039 (Viz's ch 154 'Transcendence') (or the borrowable Viz vol 14 at https://archive.org/details/projectarmsfourt0000mina, needs sign-in) - needs: Sean's browser (not read by an agent: Weeb Central does not carry the series; MangaDex's page endpoint /at-home/ is disallowed by its robots file)",
-     "would_show": "chapter 154 超絶, last page: is the flashback over (present day, Samuel urging Ryo to kill what is left of Alice: ep 43's)"
+     "before": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_12_2.html (vol 13 part 2, read 2026-12-17)",
+     "refused": "https://mangakatana.com/manga/project-arms.19022/v13c7 (Viz's ch 139 'Proof'), pages printed 134-135 - needs: Sean's browser (free, no account; its image host stopped answering agents)",
+     "would_show": "the second check on the English edition: Tillinghast among his roses and the 'Chat Alice' laptop (ch 139's p.20-21)"
     }
    ],
-   "for_sean": "Nine pages settle it (the run sheet): ch 139's and 140's first pages for the START; ch 144's and 145's last pages for where ep 42's Alice story ends; ch 146, 147, 150 and 151's first pages for where the Keith-series origin (ep 43's opening) and the cores' hand-over to Edwau (ep 48's recall) begin; ch 154's last page for where the flashback closes. MangaDex holds Viz's English chapters (addresses above); the Internet Archive lends Viz's vol 14 (sign-in), not vol 13. Until then ep 42's END 154 is likely too far and ep 43's START 155 too late, but I propose no repair because no source names the chapter."
+   "for_sean": "Settled at medium; two calls. (1) END: 145 (recommended: the run's last chapter in order, A4; ch 153's three-page close is a scene out of order, which the sliver clause keeps from setting a position) or 153 (ep 42's furthest chapter). (2) Ch 146-151 and ch 153's p.4-13 (Keith White's clones, a beast in the lab, Black's naming and the failed implants, Black's rule and Program Jabberwock) are in no episode summary I read: watching ep 42 and ep 43 (TV Tokyo, 2001-08-26 and 08-29) would place them; until then no sentence carries them. Ch 139's p.16-19 likewise (ep 41's end or ep 42's start)."
   },
   {
    "episode": 48,
    "sentence": "~178-185, 191-192 (186-190 relocated to ep 44)",
    "question": "What are the chapters of \"~178-185\" (approximate span), and does ep 48 take 178-185 whole before 191-192?",
-   "answer": "could_not_settle",
-   "finding": "No: ep 48 does not take 178-185 whole. Shogakukan's vol-17 contents and blurb put the Keith Silver fight (ch 180 銀光～シルバー～, ch 181 戦鬼～マッドハッター～ on) inside the Karion Tower, but the anime's Silver is already dead by ep 35 (en-WP: 'Violet takes over command of Epsilon after the death of Silver'), and ep 48 has no Silver; and the vol-17 synopsis puts the self-destruct in ch 177 ('Huey beaten, Tillinghast shoots Dewey'), a beat en-WP gives to ep 47. 191-192 stand: vol 18's blurb (Green falls to Humpty Dumpty, then teleports Ryo to Black and Katsumi) and its titles 神卵/転移 match ep 48's close. What else ep 48 holds is the tower's collapse (Huey's death, Samuel's wound shielding Al and his end before Iwao, Black's Pandora's-box line), and no page I could read gives the chapter of any of those beats; no scan was read, since Weeb Central does not carry the series. The publisher's vol-17 trial stops on ch 177's page 7, before any page that decides this.",
-   "confidence": null,
+   "answer": "settled",
+   "finding": "On the same Chinese edition (vol 17's contents: 177 倒塌 p.5 to 187 死王 p.185, 18 pages each), ch 177, paged through, is ep 47's close to p.10 (Johan's stand against Huey, Tillinghast shooting Dewey's screen, the self-destruct) and ep 48's opening from p.11 (Dewey's last words to Huey, Huey under the rubble, Black's hologram); ch 178, paged through, holds the Pandora line (p.5), Tillinghast shielding Al at the last gate (p.12-15) and the tower's fall (p.18); ch 179, paged through, holds Tillinghast left behind wounded (p.4-5), Iwao at his side recalling the four cores and his death (p.6-9), Silver freeing Green (p.10-13; Violet does it in the anime) and Violet's evacuation order (p.14-15), every one an en-WP ep 48 beat. The pages read of 180-185 show the Silver fight (180's first page, 182's last, 183's first three and last), the US President's 'AA' missile (184's first three) and Iwao against a man who calls him brother (184's last, 185's first three and last), none of them a beat en-WP gives ep 48, and 186 opens on Kei's group at Violet's door; 191-192 stand on Shogakukan's vol-18 blurb as before, their pages unread. So START 178 becomes 177 and ep 47's '167-177' ends at ch 177's p.10; the chapter side rests on a fan scan alone, medium.",
+   "confidence": "medium",
    "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+     "quote": "After rescuing Green from containment and declaring that their fates are not sealed, Violet orders all surviving Egrigori troops to evacuate from the Karion Fortress. Huey is crushed under the rubble after hearing Dewey's last words of apology",
+     "shows": "ep 48's first beats (events only)",
+     "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+     "quote": "A hologram of Black briefly tells Samuel that hope is the cruelest misfortune according to the legend of Pandora's box. Upon reaching the final barrier of the underground tunnel, Samuel shields Al from an incoming explosion.",
+     "shows": "ep 48's middle beats (events only)",
+     "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+     "quote": "but Samuel is critically wounded and left behind. When Iwao passes by, Samuel recalls when he first entrusted the four parts of the ARMS technology to Blue long ago.",
+     "shows": "ep 48 leaves Samuel behind and brings Iwao to him (events only)",
+     "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+     "quote": "Green is stabbed by Black right in front of Katsumi",
+     "shows": "ep 48 closes on ch 191-192's beats (events only)",
+     "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+     "quote": "Johan and the Drakken Corps arrive to handle Huey and the Next",
+     "shows": "ep 47 carries Johan's stand against Huey (events only)",
+     "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+     "quote": "Kei, Al, Yugo and Samuel find the central processing unit, where Samuel personally destroys it after seeing a hologram of Dewey one last time. The Karion Fortress will self-destruct in ten minutes",
+     "shows": "ep 47 closes on the self-destruct (events only)",
+     "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+     "quote": "Violet takes over command of Epsilon after the death of Silver.",
+     "shows": "the anime's Silver is dead by ep 35, so the anime's Karion Tower has no Silver (events only)",
+     "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+    },
     {
      "url": "https://www.shogakukan.co.jp/books/09124897",
      "quote": "▼第４話／銀光～シルバー～▼第５話／戦鬼～マッドハッター～▼第６話／溶融～メルトダウン～▼第７話／炎熱～バーニング～▼第８話／予言～プロフェシー～▼第９話／宿命～ディスティニー～ … ●本巻の特徴／涼と隼人は、キース・シルバーと対決。戦えば戦うほど、無限にその力を進化させるシルバーを、涼は死闘の末に倒す。カリヨンタワーは崩壊するが、",
@@ -234,111 +817,197 @@
      "lineage": "Shogakukan (publisher), vol 17 blurb (read with a plain fetch; Shogakukan's book pages carry the contents inside the page's data-page JSON, the 'promo_contents' field of props.book)"
     },
     {
-     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
-     "quote": "Kei, Al, Yugo and Samuel find the central processing unit, where Samuel personally destroys it after seeing a hologram of Dewey one last time. The Karion Fortress will self-destruct in ten minutes",
-     "shows": "ep 47 closes on the self-destruct, ch 177's synopsis beat (events only)",
-     "lineage": "en.wikipedia episode table, read via the MediaWiki API"
-    },
-    {
-     "url": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed?translatedLanguage[]=en&order[chapter]=asc",
-     "quote": "177 'Breakdown', 178 'Dead or Alive', 179 'Pulse', 180 'Silver Light', 181 'Mad Hatter', 182 'Meltdown', 183 'Inferno', 184 'Prophecy', 185 'Destiny' (vol 17); 191 'Humpty Dumpty', 192 'Teleportation' (vol 18)",
-     "shows": "the scan listing numbers ch 177-192 as our rows and Shogakukan's contents do (matched by title); listing only, no content",
-     "lineage": "MangaDex chapter listing (fan uploads of Viz's English edition, group label 'Viz Media (Ex-Licenses)'), read via its API, listing only, never a page"
-    },
-    {
-     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
-     "quote": "Violet takes over command of Epsilon after the death of Silver.",
-     "shows": "the anime's Silver dies at Gallows Bell (ep 34; stated in ep 35), so the Karion Silver fight is not in ep 48",
-     "lineage": "en.wikipedia episode table, read via the MediaWiki API"
-    },
-    {
-     "url": "https://ja.wikipedia.org/wiki/ARMSの登場人物",
-     "quote": "カリヨンタワー内での戦闘において部下を皆殺しにした後に涼との最終決戦に挑む",
-     "shows": "in the manga Silver's last fight is inside the Karion Tower",
-     "lineage": "ja.wikipedia character article"
-    },
-    {
      "url": "https://www.shogakukan.co.jp/books/09124898",
      "quote": "一方、グリーンはブラックに反発。プログラム・ジャバウォックを止めようとするが、ブラックのARMS「ハンプティ・ダンプティ」の餌食となってしまった。涼の前に現れたグリーンは最後の力をふりしぼって、涼をブラックと、捕らわれているカツミの元へ空間転移させる。",
      "shows": "Green's fall to Humpty Dumpty and his teleport of Ryo are vol 18 material (ch 191 神卵～ハンプティ・ダンプティ～, ch 192 転移～テレポーテーション～ by the vol-18 contents on Kinokuniya)",
      "lineage": "Shogakukan (publisher), vol 18 blurb (read with a plain fetch; Shogakukan's book pages carry the contents inside the page's data-page JSON, the 'promo_contents' field of props.book)"
     },
     {
-     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
-     "quote": "Green is stabbed by Black right in front of Katsumi",
-     "shows": "ep 48 closes on ch 191-192's beats",
-     "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+     "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_16.html",
+     "quote": "CONTENTS No.1 倒塌 5 / No.2 生死 23 / No.3 鼓動 41 / No.4 銀光 59 / No.5 戰鬼 77 / No.6 溶化 95 / No.7 灼熱 113 / No.8 預言 131 / No.9 宿命 149 / No.10 幻境 167 / No.11 死王 185",
+     "shows": "vol 17's contents page (image 2): ch 177-187, 18 pages each; matched to Shogakukan's vol-17 contents by title (倒塌/崩壊 … 銀光/銀光 … 預言/予言, 宿命/宿命)",
+     "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s1.bzcdn.net), read 2026-12-17"
     },
     {
-     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
-     "quote": "Huey is crushed under the rubble",
-     "shows": "ep 48 carries Huey's end in the collapse; ja-WP has the manga's Huey die with the tower's collapse (最後まで戦うことを選択してカリヨンタワーの崩壊と共に死亡), chapter not given",
-     "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+     "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_16.html",
+     "quote": "你們需要同時將我的左右腦破壞 (p.12) / 加里昂大樓的自我毀滅程式已經啟動了… (p.14) / 這是你們愚蠢的父親杜爾·格拉威給你們的最後遺言… 我一定要鄭重的向你們道歉… (p.15) / 爸…爸…… (p.21)",
+     "shows": "ch 177 (No.1 倒塌), printed 5-22, paged through (images 2-11, every page read): p.1-5 Ryo's win over Huey and Johan's stand against him; p.6-10 Dewey on a screen, Tillinghast shooting it, the self-destruct started (en-WP's ep 47 close); p.11-17 Dewey's last words of apology to Huey and the NEXT, Huey under the falling rubble (en-WP's ep 48: 'Huey is crushed under the rubble after hearing Dewey's last words of apology'); p.18 Black's hologram appearing to Kei's group",
+     "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s1.bzcdn.net), read 2026-12-17"
     },
     {
-     "url": "https://ja.wikipedia.org/wiki/ARMSの登場人物",
-     "quote": "建物の爆発からアルを庇って致命傷を負い",
-     "shows": "Samuel's fatal wound shielding Al is manga material ep 48 carries; no source names its chapter",
-     "lineage": "ja.wikipedia character article"
+     "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_16.html",
+     "quote": "希臘神話中為世界帶來災難的潘朵拉之箱，裡面竟然也放著希望… 希望就是最可怕的災難啊… (p.27) / 阿魯!!快伏下來啊!! (p.35) / 加里昂大樓…倒塌了…… (p.40)",
+     "shows": "ch 178 (No.2 生死), printed 23-40, paged through (images 11-20, every page read): p.1-5 Black's hologram and the Pandora line to Tillinghast; p.6-9 Ryo and Hayato drop down a shaft, Kei's group runs; p.10-11 the revived beasts hold the passage; p.12-15 the last gate, the blast, Tillinghast shielding Al; p.16-17 the troops outside in confusion; p.18 the tower falling",
+     "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s1.bzcdn.net), read 2026-12-17"
     },
     {
-     "url": "https://shogakukan.tameshiyo.me/091248970000d0000000",
-     "quote": "[described] Samuel, Al, Kei and a fourth figure stand before a great machine column among large animals; no words (reader page 10, the trial's last; volume p. 11, chapter page 7)",
-     "shows": "the vol-17 trial ('maxPageNum' 10: reader pages 0-10) ends on ch 177's 7th page of 24; it reaches neither ch 177's last page nor ch 178",
-     "lineage": "publisher's trial reader, shogakukan.tameshiyo.me, read 2026-12-16 (robots file read first and alone: 'User-agent: * / Disallow:'; plain client; pages served as base64 JPEG to a plain request)"
+     "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_16.html",
+     "quote": "我不去了…年紀大…跑不動了 (p.44) / 那個時候…你把四個核心交給我們… (p.47) / 愛麗絲…妳來了嗎… (p.48) / 要怎樣生存、怎樣死亡，下決定的始終是自己!! (p.53) / 全體馬上撤離加里昂大樓及鄰近區域!! (p.54)",
+     "shows": "ch 179 (No.3 鼓動), printed 41-58, paged through (images 20-29, every page read): p.1-3 the ruins, Li regrouping the Blue Men, Kei's group going back in; p.4-5 Tillinghast staying behind wounded, his research to Al; p.6-9 Iwao finds him, the four cores 'you gave us' recalled, his death in a vision of Alice; p.10-13 Silver freeing Green from a capsule ('how to live and how to die is ours to decide'; Violet frees Green in the anime); p.14-15 Violet's evacuation order; p.16-17 Black weeping; p.18 Ryo and Hayato underground, heading for Alice's door",
+     "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s1.bzcdn.net), read 2026-12-17"
+    },
+    {
+     "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_16_2.html",
+     "quote": "No.4 銀光 … 從剛才開始，我就覺得全身發麻… (p.59) / 現在只有博一博了!! (p.112) / No.8 預言 … 是anti-Alice?抑或anti-ARMS? (p.133) / 10年沒見面，這次再會真叫人感動呢!!哥哥… (p.149) / 人類…是不會被ARMS打敗的! (p.166)",
+     "shows": "pages read of ch 180-185 (images 29, 55, 56, 64, 65, 73, 74, 82, 83; image 56 is printed 114-115, so from there an image holds pages 2k+2 and 2k+3): 180 p.1 Ryo and Hayato in a vast passage; 182's last and 183's p.1-3 the Silver fight (Silver's heat, the blast); 183's last Ryo after the fight, a bird leaving his hand; 184 p.1-3 the US President and the 'AA' missile; 184's last, 185 p.1-3 and 185's last Iwao facing a man who calls him brother; 186 p.1-3 Kei's group at Violet's door. None of these is a beat en-WP gives ep 48",
+     "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s1.bzcdn.net), read 2026-12-17"
     }
    ],
-   "sentence_after": null,
-   "reading": null,
-   "repairs": [],
+   "sentence_after": "177 (p.11-18: Dewey's last words to Huey, Huey under the rubble, Black's hologram), 178 (from p.1 through p.18: the Pandora line, Tillinghast shielding Al at the last gate, the tower's fall), 179 (p.4-15: Tillinghast left behind and his death before Iwao, Silver freeing Green, Violet's evacuation order), 191-192",
+   "reading": {
+    "episode": 48,
+    "sentence": "177 (p.11-18: Dewey's last words to Huey, Huey under the rubble, Black's hologram), 178 (from p.1 through p.18: the Pandora line, Tillinghast shielding Al at the last gate, the tower's fall), 179 (p.4-15: Tillinghast left behind and his death before Iwao, Silver freeing Green, Violet's evacuation order), 191-192",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 177,
+      "extent": "partially_adapted",
+      "pages_from": 11,
+      "pages_to": 18,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "printed 15-22, paged through; p.1-10 (Johan's stand against Huey, Dewey's screen shot, the self-destruct) are ep 47's close",
+      "read_from": "177 (p.11-18: Dewey's last words to Huey, Huey under the rubble, Black's hologram)"
+     },
+     {
+      "chapter": 178,
+      "extent": "partially_adapted",
+      "pages_from": 1,
+      "pages_to": 18,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "printed 23-40, paged through: every page read; p.6-11 (the shaft, the beasts) placed by no summary, none says cut",
+      "read_from": "178 (from p.1 through p.18: the Pandora line, Tillinghast shielding Al at the last gate, the tower's fall)"
+     },
+     {
+      "chapter": 179,
+      "extent": "partially_adapted",
+      "pages_from": 4,
+      "pages_to": 15,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "printed 44-55, paged through; p.1-3 (the Blue Men regroup) and p.16-18 (Black weeping; Ryo and Hayato underground) placed by no summary; Silver frees Green here, Violet in the anime",
+      "read_from": "179 (p.4-15: Tillinghast left behind and his death before Iwao, Silver freeing Green, Violet's evacuation order)"
+     },
+     {
+      "chapter": 191,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "as stored; no page read (the reader's vol-18 page was not reached); Shogakukan's vol-18 blurb gives Green's fall to Humpty Dumpty",
+      "read_from": "191-192"
+     },
+     {
+      "chapter": 192,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "as stored; no page read; Shogakukan's vol-18 blurb gives Green's teleport of Ryo to Black and Katsumi",
+      "read_from": "191-192"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "Mine: '~178-185' was a span estimate; ep 48 is ch 177 from p.11, 178 and 179's p.4-15, then the leap to 191-192 (186-190 are ep 44's, as ep 44's sentence has them). Ch 180-185 are in no sentence: the Silver fight has no place in an anime whose Silver died by ep 35, and 184-185 (the President's missile, Iwao and his brother) are placed by no summary I read (a neighbor's question, in flags). Ch 178 and 179 were paged through; 178 reads as a part only because en-WP does not name its p.6-11. en-WP's 'Kei, Al, Yugo and Samuel cross paths with Huey' and 'Ryo and Hayato reunite with' them are on no page I read."
+   },
+   "repairs": [
+    {
+     "episode": 48,
+     "field": "start_chapter",
+     "old": "178",
+     "new": "177",
+     "why": "Ep 48's ask: ep 48 opens on ch 177's p.11 (printed 15, Dewey's last words to Huey), eight pages that run to the chapter's end, more than five, so ch 177 is ep 48's START (A10).",
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+       "quote": "After rescuing Green from containment and declaring that their fates are not sealed, Violet orders all surviving Egrigori troops to evacuate from the Karion Fortress. Huey is crushed under the rubble after hearing Dewey's last words of apology",
+       "shows": "ep 48's first beats (events only)",
+       "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+      },
+      {
+       "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_16.html",
+       "quote": "你們需要同時將我的左右腦破壞 (p.12) / 加里昂大樓的自我毀滅程式已經啟動了… (p.14) / 這是你們愚蠢的父親杜爾·格拉威給你們的最後遺言… 我一定要鄭重的向你們道歉… (p.15) / 爸…爸…… (p.21)",
+       "shows": "ch 177 (No.1 倒塌), printed 5-22, paged through (images 2-11, every page read): p.1-5 Ryo's win over Huey and Johan's stand against him; p.6-10 Dewey on a screen, Tillinghast shooting it, the self-destruct started (en-WP's ep 47 close); p.11-17 Dewey's last words of apology to Huey and the NEXT, Huey under the falling rubble (en-WP's ep 48: 'Huey is crushed under the rubble after hearing Dewey's last words of apology'); p.18 Black's hologram appearing to Kei's group",
+       "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s1.bzcdn.net), read 2026-12-17"
+      }
+     ]
+    },
+    {
+     "episode": 47,
+     "field": "chapters_adapted",
+     "old": "167-177",
+     "new": "167-176, 177 (p.1-10: Ryo's win over Huey, Johan's stand, Tillinghast shooting Dewey's screen, the self-destruct)",
+     "why": "Ep 48's ask (which chapters open ep 48): ch 177's p.1-10 are en-WP's ep 47 close and its p.11-18 ep 48's opening, so ch 177 is split between the two. 167-176 as stored, not read; ep 47's END 177 stands.",
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+       "quote": "Johan and the Drakken Corps arrive to handle Huey and the Next",
+       "shows": "ep 47 carries Johan's stand against Huey (events only)",
+       "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+       "quote": "Kei, Al, Yugo and Samuel find the central processing unit, where Samuel personally destroys it after seeing a hologram of Dewey one last time. The Karion Fortress will self-destruct in ten minutes",
+       "shows": "ep 47 closes on the self-destruct (events only)",
+       "lineage": "en.wikipedia episode table, read via the MediaWiki API"
+      },
+      {
+       "url": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_16.html",
+       "quote": "你們需要同時將我的左右腦破壞 (p.12) / 加里昂大樓的自我毀滅程式已經啟動了… (p.14) / 這是你們愚蠢的父親杜爾·格拉威給你們的最後遺言… 我一定要鄭重的向你們道歉… (p.15) / 爸…爸…… (p.21)",
+       "shows": "ch 177 (No.1 倒塌), printed 5-22, paged through (images 2-11, every page read): p.1-5 Ryo's win over Huey and Johan's stand against him; p.6-10 Dewey on a screen, Tillinghast shooting it, the self-destruct started (en-WP's ep 47 close); p.11-17 Dewey's last words of apology to Huey and the NEXT, Huey under the falling rubble (en-WP's ep 48: 'Huey is crushed under the rubble after hearing Dewey's last words of apology'); p.18 Black's hologram appearing to Kei's group",
+       "lineage": "fan scan: uploader not shown (a Traditional Chinese edition, 'DM5.com' watermark; vol 14's colophon: 天下出版有限公司, Hong Kong, 日本小學館正式授權香港中文版, first printed 2000-11-28), twbzmg.com (images on s1.bzcdn.net), read 2026-12-17"
+      },
+      {
+       "url": "https://www.shogakukan.co.jp/books/09124897",
+       "quote": "ヒューイを倒した涼たちは、いよいよカリヨンタワーの心臓部へと向かう。そこでティリングハースト博士は、ドクター・デューイ・グラハムを撃ち、それによって、カリヨンタワーの自壊機構が動き始めた。開かれた地下のアリスへの道を、涼たちは急ぐ（第１話）。",
+       "shows": "ch 177 (vol 17's first chapter): Huey already beaten, Tillinghast shoots Dewey, the tower's self-destruct starts; en-WP has ep 47 end on Samuel destroying the CPU after a hologram of Dewey and the ten-minute self-destruct, so this beat is ep 47's",
+       "lineage": "Shogakukan (publisher), vol 17 blurb (read with a plain fetch; Shogakukan's book pages carry the contents inside the page's data-page JSON, the 'promo_contents' field of props.book)"
+      }
+     ]
+    }
+   ],
    "could_not_reach": [
     {
-     "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
-     "refused": "https://mangadex.org/chapter/8fd897ab-2eaa-4558-aa9d-1f31b1f89717 (Viz's ch 177 'Breakdown') - needs: Sean's browser (not read by an agent: Weeb Central does not carry the series; MangaDex's page endpoint /at-home/ is disallowed by its robots file)",
-     "would_show": "chapter 177 崩壊, last page: does ch 177 end at the self-destruct and the way down to Alice (ep 47's close), or run on into the collapse"
+     "before": "https://i1.mangakatana.com/token/1a99bcd08010724779.8q102r%3A%3A21%3A171tp40c1n0w83%3A61s%3Arq03289s1-6/16.jpg (ch 145 'Fruits', its last page, printed p.42: answered 200 at 06:17:47Z)",
+     "refused": "https://i1.mangakatana.com/token/bc68343f8010724779r08%3At%3A222.026r15-0c1o0w%3A5%3A6qn%3A4q202891900/0.jpg (ch 146 'Three Magic Words', image 0): no answer within 90 seconds at 06:19:34Z and again at 06:23:05Z after two minutes and a fresh reader page (https://mangakatana.com/manga/project-arms.19022/v14c3): two timeouts in a row, so the image host is could-not-reach for good (the coordinator's rule 3). the first image request to i1.mangakatana.com that timed out (ch 1 image 1, 05:26:26Z) answered 200 on its one retry five minutes later at the SAME address (05:33:40Z), so a fresh token was not what fixed it; later reader pages re-fetched before each group gave identical image addresses, and of four further single timeouts (05:37:53Z, 05:47:38Z, 06:01:49Z, 06:08:18Z) the first three answered on the retry after two minutes and the fourth was not retried, ep 2's 50-request cap being reached",
+     "would_show": "the first and last pages of ch 177-179 and 183-185 (where Huey's death, Samuel's wound and death before Iwao, and Black's Pandora's-box line fall), and what of the Silver fight (180-183) is on them"
     },
     {
-     "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
-     "refused": "https://mangadex.org/chapter/552ecc2b-bdab-4c0d-9cf9-b4c847ae8c46 (Viz's ch 178 'Dead or Alive') - needs: Sean's browser (not read by an agent: Weeb Central does not carry the series; MangaDex's page endpoint /at-home/ is disallowed by its robots file)",
-     "would_show": "chapter 178 死生, first page: what opens ch 178: Huey in the rubble, Dewey's last words, or the group heading down"
+     "before": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_16_2.html (vol 17 part 2 of 2, 200 at 2026-12-17T06:44Z)",
+     "refused": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_16_3.html: 404, a part that does not exist (vol 17 has two parts; my own loop asked for a third). By the task's rule (any answer but 200 stops the host) www.twbzmg.com was stopped for good, so vol 18's reader page (https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_17.html, which carries ch 191-192's image addresses) was not read",
+     "would_show": "ch 191's first page (Green's fall to Humpty Dumpty) and ch 192's first page (Green's teleport of Ryo): the pages of ep 48's close"
     },
     {
-     "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
-     "refused": "https://mangadex.org/chapter/552ecc2b-bdab-4c0d-9cf9-b4c847ae8c46 (Viz's ch 178 'Dead or Alive') - needs: Sean's browser (not read by an agent: Weeb Central does not carry the series; MangaDex's page endpoint /at-home/ is disallowed by its robots file)",
-     "would_show": "chapter 178 死生, last page: has Huey died here, and has Samuel been wounded shielding Al"
-    },
-    {
-     "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
-     "refused": "https://mangadex.org/chapter/170cf2e6-8de4-4d28-83fa-3cee5ccc3f3a (Viz's ch 179 'Pulse') - needs: Sean's browser (not read by an agent: Weeb Central does not carry the series; MangaDex's page endpoint /at-home/ is disallowed by its robots file)",
-     "would_show": "chapter 179 脈動, first page: is this still the collapse strand (Samuel, Al, Huey) or already the lead-in to Silver"
-    },
-    {
-     "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
-     "refused": "https://mangadex.org/chapter/4ebe554b-dd64-4dae-82ce-11911554108f (Viz's ch 183 'Inferno') - needs: Sean's browser (not read by an agent: Weeb Central does not carry the series; MangaDex's page endpoint /at-home/ is disallowed by its robots file)",
-     "would_show": "chapter 183 炎熱, last page: after Silver's defeat: does the tower's collapse (Huey's death, per ja-WP 'カリヨンタワーの崩壊と共に死亡') begin here"
-    },
-    {
-     "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
-     "refused": "https://mangadex.org/chapter/44283476-7562-4064-9d0e-7221ab164a20 (Viz's ch 184 'Prophecy') - needs: Sean's browser (not read by an agent: Weeb Central does not carry the series; MangaDex's page endpoint /at-home/ is disallowed by its robots file)",
-     "would_show": "chapter 184 予言, first page: Black's Pandora's-box line ('希望こそ…ヒトにとって最も恐ろしい災厄'), or Samuel's last scene with Iwao"
-    },
-    {
-     "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
-     "refused": "https://mangadex.org/chapter/44283476-7562-4064-9d0e-7221ab164a20 (Viz's ch 184 'Prophecy') - needs: Sean's browser (not read by an agent: Weeb Central does not carry the series; MangaDex's page endpoint /at-home/ is disallowed by its robots file)",
-     "would_show": "chapter 184 予言, last page: is Samuel dead by here, with Iwao beside him"
-    },
-    {
-     "before": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/feed (chapter listing, read 2026-12-16)",
-     "refused": "https://mangadex.org/chapter/9de88aa7-15bf-4bb5-bb95-c420169e9f95 (Viz's ch 185 'Destiny') - needs: Sean's browser (not read by an agent: Weeb Central does not carry the series; MangaDex's page endpoint /at-home/ is disallowed by its robots file)",
-     "would_show": "chapter 185 宿命, first page: does Samuel's end or Black's Pandora line fall in ch 185 instead, or has the story moved to Violet (ch 186-188, ep 44's and vol 18's)"
+     "before": "https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_16_2.html (vol 17 part 2, read 2026-12-17)",
+     "refused": "https://mangakatana.com/manga/project-arms.19022/v18c4 (Viz's ch 191 'Humpty Dumpty') and .../v18c5 (ch 192 'Teleportation'), first pages - needs: Sean's browser (free, no account; its image host stopped answering agents)",
+     "would_show": "Green stabbed by Black before Katsumi (191) and Green teleporting Ryo to Black and Katsumi (192)"
     }
    ],
-   "for_sean": "What is proven: 191-192 stand and 186-190 stay relocated to ep 44; 180-183 (the Silver fight) are not in ep 48; ch 177's self-destruct beat is ep 47's. What is not: which of 177-179 and 183-185 hold the collapse beats ep 48 carries (Huey's death, Samuel's fatal wound and death before Iwao, Black's Pandora's-box line). Eight pages settle it (the run sheet): ch 177's last page, ch 178's first and last, ch 179's first, ch 183's last, ch 184's first and last, ch 185's first. MangaDex holds Viz's English chapters; the Internet Archive lends Viz's vols 14 and 16 but not 17. Ep 48 also tells Samuel's hand-over of the cores to Blue, a vol-14 flashback (see ep 42, ch 151's run-sheet entry). The publisher's vol-17 trial (https://shogakukan.tameshiyo.me/4091248977) was read and stops on ch 177's page 7."
+   "for_sean": "Settled at medium. Still owed: the pages of 191-192 (vol 18 on twbzmg.com, stopped on my own 404; or mangakatana in a browser), and where ch 180-185 sit, a question for the neighbors' lists (ep 45, 46 and 49), not this one."
   }
  ],
  "flags_for_sean": [
-  "Weeb Central does not carry Project ARMS (search 'ARMS': Kiba no Tabishounin - The Arms Peddler, Safe & Sound in the Arms of an Elite Knight, Mecha-Ude only; 'Project Arms': no results; its author filter returned nothing even for a control), so this pass read no scan and ran no calibration; no list rests on a fan scan.",
+  "Fan scan only: project-arms ep 2 rests on mangakatana.com's scan of Viz's English edition alone for the chapter side (medium); a second check (another scan, Viz's book, or Sean by hand) is owed. The site's image host (i1.mangakatana.com) is could-not-reach for good since 2026-12-17 06:23Z: two timeouts in a row on ch 146's first page; ep 42's END and all of ep 48 wait on its pages, free with no account in a browser.",
   "BY-HAND.md lists 'Shogakukan's サンデーうぇぶり free read, volume 1' for ARMS 2: no page I read shows ARMS on Sunday Webry. The publisher's own trial reader (shogakukan.tameshiyo.me/<ISBN-10>, robots 'User-agent: * / Disallow:') was read: vol 1's trial stops on ch 1 p. 27 and vol 17's on ch 177 p. 7, so neither serves this list or ep 48; that BY-HAND line can go.",
-  "The Internet Archive lends Viz's English Project Arms vol 1 (probably: projectarms0000mina), vol 8, vol 14 (projectarmsfourt0000mina) and vol 16 behind a sign-in; its public search-inside answered 'Item not available' for vol 1."
+  "The Internet Archive lends Viz's English Project Arms vol 1 (probably: projectarms0000mina), vol 8, vol 14 (projectarmsfourt0000mina) and vol 16 behind a sign-in; its public search-inside answered 'Item not available' for vol 1.",
+  "An agent fault, mine: my fetch loop treated a 'host stopped' line as a first timeout and would have retried the stopped host after two minutes; I killed it before it sent any request (the log's last request to i1.mangakatana.com is the second timeout, 06:23:05Z), and fixed the loop.",
+  "Fan scan only: project-arms ep 42 and ep 48 rest on twbzmg.com's Traditional Chinese scan (uploader not shown, 'DM5.com' watermark; Hong Kong 天下出版 edition) for the chapter side (medium). It lined up with the English scan (mangakatana.com) on every page both read (ch 139 printed 131, 133, 136; ch 140 137 and 154; ch 145 42), but that English reading is itself fan-scan-only and medium: the site was not calibrated on a list held at high confidence. The second check owed is on the run sheet (mangakatana pages in Sean's browser).",
+  "project-arms ep 42's END: 145 (recommended, A4 and the sliver clause) or 153 (ch 153's last three pages close the episode, out of order). And ch 146-151 plus ch 153's p.4-13 are in no episode summary read: watching ep 42-43 would place them.",
+  "project-arms ch 180-185: the pages show the Silver fight (180-183), the US President's 'AA' missile (184) and Iwao against a man who calls him brother (184-185); none is a beat en-WP gives ep 48, and en-WP has the President approach Iwao in ep 45. Where 184-185 sit is ep 45's, 46's or 49's question.",
+  "twbzmg.com was stopped for good at 2026-12-17T06:44Z on a 404 for vol 17's reader part 3 (https://www.twbzmg.com/comic/chapter/shenbi-jiechuanlianger/0_16_3.html), a page that does not exist: my own loop asked for a third part where vol 17 has two. The rule I was given stops a host on any answer but 200; whether a 404 of the agent's own making counts is your call, and reopening it reads vol 18 (0_17.html) for ep 48's ch 191-192. Vol 14's reader pages named s2.bzcdn.net, not s1; its robots file was read first and alone (404, no rules) before any image."
  ]
 }

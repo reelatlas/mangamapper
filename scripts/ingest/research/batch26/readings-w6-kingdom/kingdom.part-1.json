@@ -1,0 +1,87 @@
+{
+  "series_id": "kingdom",
+  "lists": [
+    {
+      "episode": 16,
+      "sentence": "48 (part: Shin's granary work), 96 (part: the news of Ryo Fui's arrival, its last scene), 97 (part: Ryo Fui's entrance with the four pillars), 98 (p.26-32: Ryo Fui's admission, Sei's meek answer), 100 (p.65-74: Sei's outburst and his talk with Shin on the wall), 48 (closing pages: the Wei call-up, p.130-132)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 48,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "Shin's granary work (dancing-shigeko alone: 信が米俵を運ぶ仕事; perry-r says only 'shortly after the rebellion'); the scene lies between the prologue's end, p.120, and his homecoming, p.124, on pages not read; the prologue (pp.115-120), the dinner (p.124) and the night practice (p.128) are placed by no episode source read",
+          "read_from": "48 (part: Shin's granary work)"
+        },
+        {
+          "chapter": 96,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the news of Ryo Fui's arrival: both recaps give Ryo Fui's arrival (perry-r '王宮では…帰還した事に騒然', dancing-shigeko '呂不韋の一団が訪れる'); placed in ch 96 by the wiki's Chapter 96 page; unsized; the rest of ch 96 is named by ep 23's stored sentence ('per fandom'), not checked",
+          "read_from": "96 (part: the news of Ryo Fui's arrival, its last scene)"
+        },
+        {
+          "chapter": 97,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "Ryo Fui's entrance with the four pillars, Shin overwhelmed (both recaps, and NHK's synopsis); unsized: the chapter's pages were not read",
+          "read_from": "97 (part: Ryo Fui's entrance with the four pillars)"
+        },
+        {
+          "chapter": 98,
+          "extent": "partially_adapted",
+          "pages_from": 26,
+          "pages_to": 32,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the admission (p.26) to Changwen restraining Shin (p.32): dancing-shigeko alone names the declaration and Sei's meek answer (大王の命を狙っていることを堂々と宣言…大人しく対応); perry-r gives an audience left unanswered without naming the admission, which could equally be ch 97; Cai Ze's exit and Meng Wu's report (p.35 on) are placed by no episode source read",
+          "read_from": "98 (p.26-32: Ryo Fui's admission, Sei's meek answer)"
+        },
+        {
+          "chapter": 100,
+          "extent": "partially_adapted",
+          "pages_from": 65,
+          "pages_to": 74,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "this stretch joins two single-blog beats, never one blog for both: the outburst in the throne hall is perry-r's alone ('ドチクショー！'… 蹴り飛ばしていた, p.65 by sequence; pp.63-64 not read), the wall talk to 'The next war' is dancing-shigeko's alone (屋上で話し合い…魏との戦いが始まる, p.74); the opening outside the palace (pp.60-62) and the close in the hall (pp.75-78) are placed by no episode source read",
+          "read_from": "100 (p.65-74: Sei's outburst and his talk with Shin on the wall)"
+        },
+        {
+          "chapter": 48,
+          "extent": "partially_adapted",
+          "pages_from": 130,
+          "pages_to": 132,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the Wei call-up: perry-r makes it explicitly the last beat (やがて信の村に…兵士募集の知らせが届く); dancing-shigeko's 新たな戦 paragraph puts the notice after the roof talk (掲示板を立てて兵を集める), a thematic paragraph, not a timeline; perry-r has Ten glum where p.132 has her cheering Shin on",
+          "read_from": "48 (closing pages: the Wei call-up, p.130-132)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Mine. The sentence is in the episode's running order: ch 48 in two pieces around the court scenes (its granary work first, its last pages last), with 96, 97, 98 and 100 between them, the order the stored rearranged note names ('Ryo Fui-faction intro (96-100, manga-later) grafted onto ch 48 aftermath ahead of the campaign arc (49-73); mainline resumes at 49 in ep17'); 99 drops out of the sentence because no episode source places any of it. Extents by the size ruling: 96 and 97 are scene-sized or unsized pieces taken from later in the source, so moved_scene (the sentence reader reads them part; both say the viewer has not seen the chapter); 98 (7 pages) and 100 (10 pages) are partially_adapted with their pages; ch 48's two rows are partially_adapted, the second with pages, the first unsized, so neither is few_pages and the chapter is not whole (the prologue, the dinner and the practice are placed by no source; the chapter was read at both ends and spot pages, not paged through). Ch 48 closes here: its last pages are the episode's last beat, and ep 17 opens on ch 49. START 48 stands as stored; END is a fork for Sean (A8's running-order clause gives 48, its first-time out-of-order clause supports the stored 100): the repair proposes 48 and for_sean states both sides. Ten's trip to the palace for her pay, which carries Shin to the court, is in both recaps and is placed in no chapter by any source read."
+    }
+  ]
+}
