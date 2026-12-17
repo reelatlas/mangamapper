@@ -1,0 +1,304 @@
+# RM96 piece 3: the back-fill's dry run, read 2026-12-17 (npx tsx --env-file=.env.ingest scripts/ingest/backfill-read-from.ts --dry-run); the whole output (under 400 lines). Nothing was written.
+
+[backfill-read-from] 23664 rows of episode_chapters read; 4283 positions hold researched rows (a research writer's), 0 of them hold read-from rows already; 4283 candidates — DRY RUN, nothing written
+  read-from rows stored today: 0
+
+Positions, by where their sources were found
+  b: a verdict states its sentence: 3709
+  a: batch 26, its list: 42
+  a: batch 26, a neighbor: 6
+  c: left with no source: 526
+  (b) positions whose sentence two or more verdict files state (the latest batch's taken): 23
+
+Rows to write: 12939 on 3757 positions (new 3757, the same 0, replacements 0; refused 0)
+  by kind: a_fan_wiki 6561 · wikipedia 3380 · another_site 1830 · anime_filler_guide 428 · scan_reader 360 · licensor 192 · episode_writeup 125 · anime_filler_list 31 · mangaupdates 27 · my_viewing 3 · subtitle_track 2
+  by tells: mapping 12023 · episode 556 · chapters 360
+  archived: 209; with a read day: 232; with no URL (words only): 21
+  by site (top 40; "(no record)" is a host the register does not name):
+    fandom 6102
+    wikipedia 3380
+    (no record) 1121
+    anime-filler-guide 428
+    programming-cafe 260
+    kingdom-fandom 237
+    kanzenshuu 188
+    mangadex 181
+    detective-conan-world 141
+    myanimelist 121
+    weeb-central 93
+    toei-animation 87
+    flyingomelette 64
+    official-readers-unjudged 52
+    coco13 49
+    bandai-channel 47
+    opwiki 36
+    anime-news-network 32
+    anime-filler-list 31
+    worldtriggerwiki 30
+    mangaupdates 27
+    lost-in-anime 23
+    kodansha 21
+    tv-tokyo 21
+    jp-recaps-cited-earlier 20
+    cbr 18
+    moegirl 15
+    twbzmg 15
+    mangakatana 12
+    osama-ranking 10
+    astronerdboy 9
+    in-asian-spaces 8
+    reddit 8
+    allyouranime 6
+    jp-recaps-read 5
+    thetvdb 5
+    tv-tropes 5
+    gigaviewer 4
+    wrong-every-time 4
+    nhk 3
+
+Entries folded (a page cited again in the same list): 321
+Entries unplaced: 0
+
+Hosts the back-fill meets that no record of the register names: 142 hosts, 1116 rows
+  mangakansou.xyz 77
+  www.sportskeeda.com 58
+  hokutosite.sakura.ne.jp 54
+  www.ytv.co.jp 53
+  www.kinokuniya.co.jp 50
+  wheredoestheanimeleaveoff.com 39
+  www.animestoryguide.com 38
+  www.jajanken.net 31
+  kvasir369.wordpress.com 30
+  www.darkhorse.com 30
+  kingdom-anime.com 29
+  www.saintseiyapedia.com 27
+  anibproductions.wordpress.com 26
+  kuroshitsuji.wiki.gg 25
+  www.xebec-inc.co.jp 25
+  7sins-4knights.net 23
+  www.under-taker.com 23
+  animerants.net 22
+  anitubu.com 21
+  hokutosite.com 18
+  diaace.com 15
+  kc.kodansha.co.jp 15
+  caprico-log.com 14
+  note.com 13
+  thestateofhappiness.wordpress.com 13
+  completed-manga-review.blog 12
+  conanwiki.org 12
+  listfist.com 12
+  yanaginaya.com 12
+  dai.morisan3rd.site 11
+  thetv.jp 11
+  everythingbeginswithyourheart.blogspot.com 10
+  tym-animemanganovel.com 10
+  kodansha.us 9
+  www.theghostintheshell-anime.jp 9
+  mangashed.com 8
+  animenian.com 7
+  rorymuses.wordpress.com 7
+  subculview.com 7
+  theghostintheshell.jp 7
+  vongola101.wordpress.com 7
+  www.animatetimes.com 7
+  www.shogakukan.co.jp 7
+  booklive.jp 6
+  neverland-anime.com 6
+  saikyo2dome-tbate.com 6
+  somanystars.net 6
+  trigunwiki.com 6
+  anime.stackexchange.com 5
+  furinkan.com 5
+  screenrant.com 5
+  sportskeeda.com 5
+  api.tvmaze.com 4
+  blackjackrants.blogspot.com 4
+  kamuy-anime.com 4
+  www.hiptoro.com 4
+  www.inquisitr.com 4
+  yenpress.com 4
+  doublesama.com 3
+  epicstream.com 3
+  fandomwire.com 3
+  itsahanzo.wordpress.com 3
+  animeanime.jp 2
+  bigcomics.jp 2
+  comicbook.com 2
+  familiardiversions.blogspot.com 2
+  fugitives.com 2
+  katsu-kami.com 2
+  mantan-web.jp 2
+  orange-anime.com 2
+  orient-anime.jp 2
+  www.animeexplained.com 2
+  www.blacklagoon.jp 2
+  www.dualshockers.com 2
+  www.fujitv.co.jp 2
+  www.goodreads.com 2
+  www.nbcuni.co.jp 2
+  www.project-magi.com 2
+  ani-vista.com 1
+  animestore.docomo.ne.jp 1
+  app.thestorygraph.com 1
+  bamsmackpow.com 1
+  bokumachi-anime.com 1
+  bontoku.com 1
+  burninglizardstudios.com 1
+  chikorita157.com 1
+  community.wanikani.com 1
+  coolbee1.com 1
+  csbs.shogakukan.co.jp 1
+  darwins-game.com 1
+  finnclark.thiswaydown.org 1
+  girlslasttour.miraheze.org 1
+  hanasblog.beverlyclaire.com 1
+  honcierge.jp 1
+  kunyanblog.com 1
+  manga-bang.com 1
+  masamune-tv.com 1
+  mfg-anime.com 1
+  miabyss.com 1
+  mycomics.jp 1
+  mystiqora.com 1
+  newstisiki.com 1
+  osama-ranking-treasurechest.com 1
+  penginkotsu.com 1
+  plaza.rakuten.co.jp 1
+  pluto-anime.com 1
+  putirafa.com 1
+  rabiralife.com 1
+  rakeruma.com 1
+  realsound.jp 1
+  shadowscans.tumblr.com 1
+  shamanking-project.com 1
+  shogakukan.tameshiyo.me 1
+  shy-anime.com 1
+  souten-regenesis.com 1
+  theanimangaeffect.blogspot.com 1
+  thecinemaholic.com 1
+  thereviewmonster.blog 1
+  times.abema.tv 1
+  tsugumomo.com 1
+  uqholder.jp 1
+  webcomicgamma.takeshobo.co.jp 1
+  wikimoon.org 1
+  www.absoluteanime.com 1
+  www.akitashoten.co.jp 1
+  www.angryanimebitches.com 1
+  www.bn-pictures.co.jp 1
+  www.denofgeek.com 1
+  www.dexerto.com 1
+  www.kadokawa.co.jp 1
+  www.looper.com 1
+  www.msn.com 1
+  www.nagatorosan.jp 1
+  www.ntv.co.jp 1
+  www.originalworks.jp 1
+  www.pinkvilla.com 1
+  www.resetera.com 1
+  www.soapcentral.com 1
+  www.tbs.co.jp 1
+  www.tvguide.com 1
+  www.tvguide.or.jp 1
+  x.com 1
+  and 5 rows of words with no host to name
+
+Positions left with no source: 526, by reason
+  no verdict entry names the episode (the series has verdict files): 402
+    a-certain-scientific-railgun, episode 12: stored "1-16 (Level Upper main story)"; 7 files of the series
+    a-certain-scientific-railgun, episode 73: stored "71-96 (Dream Ranker incl. 73.5)"; 7 files of the series
+    ajin-demi-human, episode 1: stored "1 (minus torture panels)"; 4 files of the series
+    ajin-demi-human, episode 3: stored "3, 4 (most) + minor ch-5 pulls"; 4 files of the series
+    ajin-demi-human, episode 5: stored "6 (final scenes), 7, 8 (one scene), 9"; 4 files of the series
+    ajin-demi-human, episode 6: stored "10-12 + partial 14 pulled forward"; 4 files of the series
+    attack-on-titan, episode 64: stored "99-100"; 4 files of the series
+    attack-on-titan, episode 67: stored "105"; 4 files of the series
+    attack-on-titan, episode 68: stored "106"; 4 files of the series
+    attack-on-titan, episode 73: stored "112 (half), 113"; 4 files of the series
+    attack-on-titan, episode 74: stored "114"; 4 files of the series
+    attack-on-titan, episode 76: stored "115 (paths flashback), 117-118"; 4 files of the series
+    attack-on-titan, episode 77: stored "117 (tail sliver), 118, 119 (part)"; 4 files of the series
+    attack-on-titan, episode 78: stored "119, 120 (first half), 115 (fragment)"; 4 files of the series
+    attack-on-titan, episode 79: stored "120 (second half), 121 (most)"; 4 files of the series
+    attack-on-titan, episode 80: stored "121 (end), 122, 123 (second half), 124 (opening)"; 4 files of the series
+    attack-on-titan, episode 81: stored "124"; 4 files of the series
+    attack-on-titan, episode 82: stored "125"; 4 files of the series
+    attack-on-titan, episode 83: stored "126"; 4 files of the series
+    attack-on-titan, episode 84: stored "127"; 4 files of the series
+  a verdict names the episode, none states its stored sentence: 63
+    ajin-demi-human, episode 15: stored "25 (+ Sakurai's airliner assassination: ch 23's off-page kill dramatised with ch 19-20's hijack material)"; the verdicts: "25 (+ Sakurai's airliner assassination: ch 23's off-page kil
+    ajin-demi-human, episode 19: stored "27 (hospital opening scene only), 27.5 (abridged)"; the verdicts: "27, 27.5 (severely abridged)" (batch19/out/ajin-demi-human.json)
+    beelzebub, episode 16: stored "21-22"; the verdicts: "21, 22" (batch22/out/beelzebub-w2b.json)
+    beelzebub, episode 48: stored "106-110"; the verdicts: "106, 107, 108, 109, 110 (part — the chapter straddles the ep 48 / ep 50 boundary)" (batch22/out/beelzebub-w3.json)
+    beelzebub, episode 50: stored "110-113"; the verdicts: "110 (the close — the body-swap discovery at Oga's house), 111, 112, 113" (batch22/out/beelzebub-w3.json)
+    beelzebub, episode 51: stored "114-115"; the verdicts: "114, 115 (the Koma-chan origin flashback and the chapter's close; ch 115's opening pages — Kunieda leaving the Red Tail — are eps 46/47's)" (batch22/out/beelzebub-w
+    beelzebub, episode 58: stored "116-118, 123 (graft)"; the verdicts: "116, 117, 118, 123 (a forward graft — the Akumano Academy homeroom roster scene; chs 119-122 are NOT adapted here, so the END stays 118)" (batch22/out/
+    bobobo-bo-bo-bobo, episode 3: stored "2-3 (played in reverse inside the episode: ch 3 first, then ch 2)"; the verdicts: "2-3 (played in reverse inside the episode: ch 3 first, then ch 2; ch 2's opening Maruhage block-lea
+    cells-at-work-code-black, episode 13: stored "10; 11 (the syringe-and-waking beat only — ch 11 runs on past it, unadapted)"; the verdicts: "10; 11 (closing pages only — the post-credits transfusion into the second body)"
+    detective-conan, episode 510: stored "624 (conclusion of the 622-624 arson case), 638 (opening of the 638-640 paper-airplane case)"; the verdicts: "624 (conclusion of the 622-624 arson case) + 638 (opening of the 638-640
+    detective-conan, episode 524: stored "654 (closing pages, grafted cold open — A12: neither START nor END), 635-636"; the verdicts: "654 (closing pages, grafted cold open) + 635-637" (batch19/out/detective-conan.json)
+    detective-conan, episode 585: stored "708 (conclusion of the 705-708 purse-snatcher case, straddled with ep 584), 712 (opening of the Kirin's Horn case, straddled with ep 586)"; the verdicts: "708 (conclusion of the 705-
+    dragon-quest-the-adventure-of-dai, episode 17: stored "57 (bulk), 58, 59, 60 (the relocated Crocodine-sends-Dai beat — a scrap; ep 18 owns ch 60)"; the verdicts: "57 (bulk), 58, 59, 60 (partial)" (batch17/out/dragon-ques
+    dragon-quest-the-adventure-of-dai, episode 35: stored "121, 122, 123, 124 (partial)"; the verdicts: "121, 123, 124, 125 (partial)" (batch20/out/dragon-quest-the-adventure-of-dai-w13c.json)
+    dragon-quest-the-adventure-of-dai, episode 36: stored "124, 125, 126, 127, 128 (partial)"; the verdicts: "125, 126, 127, 128, 129 (partial)" (batch20/out/dragon-quest-the-adventure-of-dai-w13d.json)
+    dragon-quest-the-adventure-of-dai, episode 37: stored "128 (from midway), 129, 130, 131"; the verdicts: "129 (from midway), 130, 131, 132" (batch20/out/dragon-quest-the-adventure-of-dai-w13d.json)
+    dragon-quest-the-adventure-of-dai, episode 38: stored "132, 133, 134 (partial), 135, 136"; the verdicts: "133, 134, 135 (partial), 136, 137" (batch20/out/dragon-quest-the-adventure-of-dai-w13d.json)
+    dragon-quest-the-adventure-of-dai, episode 39: stored "134 (remainder, rearranged), 137, 138, 139, 140 (partial)"; the verdicts: "135 (remainder, rearranged), 138, 139, 140, 141 (partial)" (batch20/out/dragon-quest-the-a
+    dragon-quest-the-adventure-of-dai, episode 40: stored "140 (bulk), 141, 142, 143, 144"; the verdicts: "141 (bulk), 142, 143, 144, 145" (batch20/out/dragon-quest-the-adventure-of-dai-w13d.json)
+    dragon-quest-the-adventure-of-dai, episode 41: stored "145, 146, 147, 148, 149 (partial)"; the verdicts: "146, 147, 148, 149, 150 (partial)" (batch20/out/dragon-quest-the-adventure-of-dai-w13d.json)
+  no verdict file of the series: 61
+    assassination-classroom, episode 3: stored "4, 5, 6"
+    assassination-classroom, episode 4: stored "8, 9, 10"
+    assassination-classroom, episode 5: stored "7, 11"
+    assassination-classroom, episode 6: stored "12, 13, 14"
+    assassination-classroom, episode 8: stored "18, 19"
+    assassination-classroom, episode 11: stored "29, 30, 31, 32"
+    assassination-classroom, episode 16: stored "53, 54, 55"
+    assassination-classroom, episode 19: stored "61 (majority), 62, 63, 64"
+    hells-paradise, episode 25: stored "86-89 (plus a 3-page relocated sliver of ch 71 and a 4-page peek at ch 94 — see annotations)"
+    kimi-ni-todoke-from-me-to-you, episode 25: stored "27 (26 + front of 27 in ep 24)"
+    kimi-ni-todoke-from-me-to-you, episode 38: stored "42 (tail), 43, 46 — 44-45 skipped"
+    kimi-ni-todoke-from-me-to-you, episode 39: stored "46 (reprise), 47-49, 52, 53 — 50-51 skipped"
+    kimi-ni-todoke-from-me-to-you, episode 41: stored "60-64"
+    kimi-ni-todoke-from-me-to-you, episode 42: stored "65-70"
+    kimi-ni-todoke-from-me-to-you, episode 43: stored "71-75"
+    oshi-no-ko, episode 12: stored "41 (p.1, 6-8), 42 (p.5-18), 43 (p.1-15), 44 (p.4-18)"
+    oshi-no-ko, episode 13: stored "41 (p.8-18), 42 (p.1-4), 43 (p.16-18), 44 (p.1-3, 15-18), 45, 46 (p.1-4)"
+    oshi-no-ko, episode 14: stored "41 (p.1-3), 46 (p.4-18), 47, 48, 49 (p.1)"
+    oshi-no-ko, episode 15: stored "49 (p.2-18), 50-51"
+    oshi-no-ko, episode 16: stored "52-55"
+
+The verdicts' shapes: where a source sits, what ties it, and the candidates it could serve (served by the plan / left)
+  planned from: anchors[] and repairs[] of chapters_adapted (batches 14 to 25), lists[] and lists[].repairs[] (batch 26); every other shape is a source of another fact, never planned
+  batches 14-25 .anchors[].sources (episode): 15002 entries in 288 files; candidates it ties: 3792 (of them left: 63)
+  batches 14-25 .repairs[].sources (episode): 1857 entries in 211 files; candidates it ties: 183 (of them left: 35)
+  batches 14-25 .annotations[].sources (episodes): 1694 entries in 95 files; candidates it ties: 83 (of them left: 15)
+  batches 14-25 .type_corrections[].sources (episodes): 1406 entries in 122 files; candidates it ties: 147 (of them left: 18)
+  discovery .sources (position): 991 entries in 48 files; candidates it ties: 0 (of them left: 0)
+  batches 14-25 .continue_points[].sources (episode): 871 entries in 131 files; candidates it ties: 298 (of them left: 47)
+  batches 14-25 .anchor_hostile[].sources (episode): 773 entries in 70 files; candidates it ties: 3 (of them left: 3)
+  batch26 .lists[].sources (episode): 758 entries in 28 files; candidates it ties: 42 (of them left: 0)
+  batches 14-25 .standings[].sources (episodes): 547 entries in 32 files; candidates it ties: 7 (of them left: 4)
+  discovery .works[].sources (series): 410 entries in 10 files; candidates it ties: 321 (of them left: 37)
+  batches 14-25 .correspondence[].sources (episode): 179 entries in 5 files; candidates it ties: 0 (of them left: 0)
+  batch26 .lists[].repairs[].sources (episode): 168 entries in 11 files; candidates it ties: 25 (of them left: 0)
+  discovery .sources (series): 128 entries in 9 files; candidates it ties: 26 (of them left: 26)
+  batches 14-25 .confirmations[].sources (episode): 127 entries in 2 files; candidates it ties: 0 (of them left: 0)
+  batches 14-25 .zone_level_only[].sources (episode): 59 entries in 7 files; candidates it ties: 2 (of them left: 0)
+  batches 14-25 .structure.order_only[].sources (position): 59 entries in 2 files; candidates it ties: 0 (of them left: 0)
+  batches 14-25 .clear_card.anchors[].sources (episode): 56 entries in 1 files; candidates it ties: 0 (of them left: 0)
+  batches 14-25 .structure.sources (series): 34 entries in 2 files; candidates it ties: 35 (of them left: 5)
+  batches 14-25 .structure[].sources (series): 29 entries in 2 files; candidates it ties: 15 (of them left: 0)
+  batches 14-25 .structure.order_only[].sources (series): 21 entries in 2 files; candidates it ties: 34 (of them left: 5)
+  batches 14-25 .citations (series): 17 entries in 2 files; candidates it ties: 107 (of them left: 0)
+  batches 14-25 .repairs[].sources (episodes): 9 entries in 2 files; candidates it ties: 0 (of them left: 0)
+  batches 14-25 .repairs[].sources (series): 8 entries in 2 files; candidates it ties: 12 (of them left: 6)
+
+The series-level option (not planned; mine to rule): every source any verdict file of the series cites, on each position left
+  positions it would reach: 465 of 526, in 65 series; rows it would write: 46783 (one a distinct page or line of the series' files)
+  what it would claim: that each of those positions' lists rests on every page the series' research cited, its own episode's or not
+
+  plan ecb3abba9e32
+
+To write them: npx tsx --env-file=.env.ingest scripts/ingest/backfill-read-from.ts --apply --expect-positions 3757 --expect-rows 12939 --expect-plan ecb3abba9e32
