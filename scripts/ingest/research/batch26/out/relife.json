@@ -525,8 +525,8 @@
      "episode": 15,
      "field": "start_chapter",
      "old": "129",
-     "new": "NOT EARNED: the festival day's first chapter, 141 at the earliest",
-     "why": "forced by this ask: once episode 14 holds 128, 130, 139 and 140's costumes and its END is 139, a START of 129 is a false back-jump, and episode 15's track (read whole) opens on the festival day with no beat of 129-138; the chapter it opens on is not read: 141's first slice is the eve (the second read), the archived wiki puts 148 on September 25th, and no page of 141-147 was read. The new value is not earned and this row cannot be applied as written; it must be set by the read named in for_sean and land in the same apply as episode 14's END",
+     "new": "143",
+     "why": "Forced by this ask, and earned by the second read (verify/w6-scan-13.md): episode 15's track opens on the festival day, which is report 143 from its 'September 25th, The Aoba festival has begun' slice (slice 13 of 24: the gate, then Kariu hiding the maid outfit under a jacket, the track's 00:00-01:09); about ten story slices, over A10's line, so START is 143. The eve (141's last slices, all of 142, 143's first twelve slices) is in neither track. With episode 14's END 139 it is a forward step, no back-jump (A41). It lands in one apply with episode 14's END.",
      "sources": [
       {
        "url": "https://subf2m.co/subtitles/relife-kanketsu-hen/english/2930735",
@@ -546,8 +546,8 @@
      "episode": 15,
      "field": "chapters_adapted",
      "old": "129-156",
-     "new": "NOT EARNED: <the festival day's first chapter>-156",
-     "why": "forced by this ask: episode 15's track, read whole, holds no beat of 129-138 (the plan decided alone, the quarrel, the collapse, the illness, the missing money, the apology) and none of 139; 139's close and 140's costumes are episode 14's; '129-156' tells a viewer of episode 15 they have seen 129-138. Its first chapter is unread, as above; 156 is kept as stored and was not checked. Must land in the same apply",
+     "new": "143 (part: from the festival morning), 144-156",
+     "why": "Forced by this ask, and earned at its head by the second read (verify/w6-scan-13.md): episode 15's track, read whole by two models, holds no beat of 129-138 and none of 139 to 142; it opens inside report 143 at the festival morning, and 144's cafe and photo scenes follow (the track's 03:41 and 04:32). '144-156' is kept as stored: 145 to 147 were opened at a slice each and not placed, and 156 is unchecked. It lands in one apply with episode 14's END.",
      "sources": [
       {
        "url": "https://subf2m.co/subtitles/relife-kanketsu-hen/english/2930735",
@@ -656,7 +656,7 @@
      "would_show": "not a refusal: a search returned this post (a Taiwanese anime blog) for an ep-14 flashback query; the address now redirects to an unrelated gambling site (anettestudio.cz) and the Internet Archive holds no capture of it (availability endpoint empty), so what it said is unknown"
     }
    ],
-   "for_sean": "Decided by the tracks: episode 14 ends on 139 (A8), and 131-138 are in neither episode 14 nor episode 15. Open: episode 15's first chapter, which the two repairs of episode 15 need before they can be applied. 1. Recommended: before the apply, one paced read of Weeb Central's chapter 141 (its last story slices, about 20-23) and 142 (its first): find the festival morning (Hishiro straightening Kaizaki's tie; Kariu in a sweatshirt over her maid outfit; the gates opening at 10); that chapter is episode 15's START and its sentence becomes '<that>-156'. 2. If that read cannot come first, hold episode 14's END at 128 too, so END 139 beside START 129 (a false back-jump of ten) never ships. Also open, none of it moving the END: Oga's talk about his brother (16:02-19:58, about four minutes) is placed by no page read (124-128, 132, 134, 135, 137, 139, 140 slices read); the C3 ruling's words 'OVA jumped 157-188 (Oga/Kariu arc etc.)' are a lead to the 157-188 stretch. Yoake's 'chance' line at 00:48-01:07 (your 'try a little harder') is on no slice read of 113 (5, 7, 9, 12, 13, 14) or 114 (6): 113's slices 10-11 and 15-19 are where to look. The third line of flags_for_sean ('no ask forces a repair of ep 15') is superseded by this list's repairs."
+   "for_sean": "Decided by the tracks and read twice (verify/w6-scan-12.md, w6-scan-13.md): episode 14 ends on 139 (A8) and starts its run at 116; episode 15 opens on the festival day, report 143. Reports 109, 110, 119-123, 127, 129, 131-138, 141 and 142 are in neither episode's track. One apply lands episode 14's sentence, START and END, episode 15's sentence and START, and a rearranged annotation on episode 14 (112, 113 and 124 are shown out of order, 140 before 139). Open, none of it moving a START or an END: whether episode 13 holds anything of 109-110 (en-WP's episode 13 ends on Yoake telling An she will take over, which could be 110; episode 13's last three minutes or its track would settle it); Oga's talk about his brother (16:02-19:58), placed by no page read (a lead: a chapter near 157-188 shown early); Yoake's 'chance' line at 00:48; the curtains in the preparation scene; episode 15's last chapter (156 as stored, unchecked)."
   }
  ],
  "flags_for_sean": [

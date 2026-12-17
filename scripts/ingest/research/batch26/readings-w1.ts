@@ -41,10 +41,11 @@ import { W6_RULED_LISTS } from './rulings-w6';
 import { W6_ROK_RULED_LISTS } from './rulings-w6-rok';
 import { W6_KINGDOM_RULED_LISTS } from './rulings-w6-kingdom';
 import { W6_ARMS_RULED_LISTS } from './rulings-w6-arms';
+import { W6_RELIFE_RULED_LISTS } from './rulings-w6-relife';
 
 const NAME = '[batch26 readings-w1]';
 /** each --map's ruled lists */
-const MAPS = { main: RULED_LISTS, 'saint-seiya': SS_RULED_LISTS, w2: W2_RULED_LISTS, w5: W5_RULED_LISTS, w6: W6_RULED_LISTS, 'w6-rok': W6_ROK_RULED_LISTS, 'w6-kingdom': W6_KINGDOM_RULED_LISTS, 'w6-arms': W6_ARMS_RULED_LISTS } as const;
+const MAPS = { main: RULED_LISTS, 'saint-seiya': SS_RULED_LISTS, w2: W2_RULED_LISTS, w5: W5_RULED_LISTS, w6: W6_RULED_LISTS, 'w6-rok': W6_ROK_RULED_LISTS, 'w6-kingdom': W6_KINGDOM_RULED_LISTS, 'w6-arms': W6_ARMS_RULED_LISTS, 'w6-relife': W6_RELIFE_RULED_LISTS } as const;
 const flag = (name: string) => { const i = process.argv.indexOf(name); const v = i < 0 ? null : process.argv[i + 1]; return v && !v.startsWith('--') ? v : null; };
 const refuse = (why: string) => { console.error(`${NAME} refused: ${why}`); process.exitCode = 2; };
 
