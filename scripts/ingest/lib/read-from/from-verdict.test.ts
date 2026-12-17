@@ -162,7 +162,8 @@ describe('a URL with words after it, and words with no URL (batches 17, 22 and 2
     expect(r.unplaced).toEqual([]);
     expect(r.placed.map((p) => [p.entry.url, ...brief(p), p.noRecordHost])).toEqual([
       [null, 'scan_reader', 'chapters', 'lineage', 'mangadex', false, null, null],
-      [null, 'another_site', null, null, null, false, null, 'itsahanzo.wordpress.com'],
+      // itsahanzo has a record since 2026-12-17 (a watch-along's beats: the episode)
+      [null, 'episode_writeup', 'episode', 'record', 'itsahanzo', false, null, null],
       [null, 'another_site', null, null, null, false, null, 'watch.plex.tv'],
     ]);
   });
@@ -213,9 +214,9 @@ describe("batch 26's objects: the lineage's opening, the read day, one row a pag
     const bch = r.entries.filter((e) => e.url === 'https://www.b-ch.com/titles/6184/001');
     expect(bch.map((e) => [e.kind, e.tells])).toEqual([['my_viewing', 'episode'], ['licensor', 'episode']]);
     expect(brief(r.placed[0])).toEqual(['subtitle_track', 'episode', 'lineage', 'subf2m', false, '2026-12-17']);
-    // TV Guide has no record; its shows say "events only": the episode. "plain fetch after its robots file, read
+    // TV Guide's record (2026-12-17) says its pages tell the episode. "plain fetch after its robots file, read
     // 2026-12-16" says the day beside a robots file: no read day is taken from it
-    expect(brief(r.placed.find((p) => p.noRecordHost === 'www.tvguide.com')!)).toEqual(['another_site', 'episode', 'shows', null, false, null]);
+    expect(brief(r.placed.find((p) => p.entry.site === 'tv-guide-com')!)).toEqual(['another_site', 'episode', 'record', 'tv-guide-com', false, null]);
     // a folded page keeps the latest day any of its entries was read
     const byUrl = new Map<string, string[]>();
     for (const s of l.sources as { url: string; lineage: string }[]) byUrl.set(s.url, [...(byUrl.get(s.url) ?? []), readDayOf(s.lineage) ?? '']);
@@ -227,9 +228,10 @@ describe("batch 26's objects: the lineage's opening, the read day, one row a pag
     const r = run(list('batch26/out/project-arms.json', 2).sources);
     expect(r.folded).toBe(6);
     expect(r.entries.filter((e) => e.site === 'mangakatana').every((e) => e.kind === 'scan_reader' && e.tells === 'chapters')).toBe(true);
-    // its shows name the volume's chapters and the episodes they title ("ch 3 is 共振 (ep 1's title)"): two subjects, nothing said
-    expect(r.placed.find((p) => p.noRecordHost === 'www.shogakukan.co.jp')!).toMatchObject({ entry: { kind: 'another_site', site: null, tells: null }, tellsBy: null });
-    expect(r.placed.find((p) => p.noRecordHost === 'shogakukan.tameshiyo.me')!.entry.tells).toBeNull();
+    // its shows name the volume's chapters and the episodes they title ("ch 3 is 共振 (ep 1's title)"): two subjects, so
+    // the shows say nothing; the publisher's record (2026-12-17) says its book pages tell the chapters, and it decides first
+    expect(r.placed.find((p) => p.entry.site === 'shogakukan')!).toMatchObject({ entry: { kind: 'licensor', tells: 'chapters' }, tellsBy: 'record' });
+    expect(r.placed.find((p) => p.entry.site === 'shogakukan-trial-reader')!.entry).toMatchObject({ kind: 'scan_reader', tells: 'chapters' });
     expect(readFromListFaults(r.entries)).toEqual([]);
   });
 });
@@ -350,7 +352,10 @@ describe("R32's four census classes over sources whose tells is not said (lib/ce
   it('the other three read the rows whole: the position is no backlog, nothing off its list, hosts with no record listed', () => {
     expect(researchedListsWithoutReadFrom(rows, stored)).toEqual([]);
     expect(readFromOffList(rows, stored)).toEqual([]);
-    expect(readFromOutsideRegister(stored).some((l) => l.includes('booklive.jp'))).toBe(true);
+    // every host relife 14 cites has a record since 2026-12-17 (booklive.jp among them); a host no record names is listed
+    expect(readFromOutsideRegister(stored).some((l) => l.includes('booklive.jp'))).toBe(false);
+    const elsewhere = { ...stored[0], site: null, kind: 'another_site', tells: null, url: 'https://example.org/relife-14', lineage: null };
+    expect(readFromOutsideRegister([...stored, elsewhere]).some((l) => l.includes('example.org'))).toBe(true);
   });
 });
 

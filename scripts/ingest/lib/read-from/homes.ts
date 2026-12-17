@@ -20,3 +20,5 @@ export const RUNBOOK = 'docs/runbook.md';
 export const FINDINGS = 'docs/FINDINGS.md';
 /** batch 26's verdicts, where a refusal is recorded with the robots file's own words */
 export const B26 = (series: string) => `scripts/ingest/research/batch26/out/${series}.json`;
+/** any verdict file, by its path under scripts/ingest/research (`batch20/out/pluto.json`) */
+export const RESEARCH = (path: string) => `scripts/ingest/research/${path}`;

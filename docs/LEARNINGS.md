@@ -721,3 +721,11 @@ Audited: 2026-12-17 at 1d902e7b, through "2026-12-17: The field for where a fact
 - What I do now: a back-fill of provenance tests the thing it annotates against the source it names, not only the source against the stored text; and a column with no honest default is nullable, its rows counted by the rule that filled them.
 
 **Promoted:** `docs/architecture.md` ▸ `episode_chapters_read_from` (`tells` nullable since `20261217100400`; how the back-fill holds the rows to the sentence; how `tells` is set); `scripts/ingest/backfill-read-from.ts` and `scripts/ingest/lib/read-from/from-verdict.ts` (their headers); kit: pending (true of any back-fill of provenance).
+
+### 2026-12-17: Records for the 152 hosts the back-fill cited with none: a path keeps its case, and a test that names a real host as unrecorded breaks the day it gets a record
+
+- A `tellsWhen` path is tested on the page's path as written (`pagePathOf` keeps case), while `siteOf` matches a host and a `urlPrefixes` path lower-cased. SaintSeiyaPedia's chapter pages are `/wiki/StS_Chapitre_049`: a lower-cased pattern found no example and the check said so.
+- Six tests used real hosts as the case of "no record" (itsahanzo, TV Guide, Shogakukan's two hosts, BookLive, subculview, Sportskeeda). Each broke when the host got its record. Their cases now hold what the records say, and the one case that needs a host with no record uses `example.org`, which no record can name.
+- What I do now: a pattern on a page's path is written in the page's own case, held by its example; a case about a missing record names a host the register will never hold.
+
+**Promoted:** `scripts/ingest/lib/read-from/types.ts` ▸ `TellsWhen` (the path is matched as written); `scripts/ingest/lib/read-from/from-verdict.test.ts` (R32's census case on `example.org`); kit: nothing, facts of this repo's register.

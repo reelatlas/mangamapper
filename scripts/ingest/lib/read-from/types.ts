@@ -30,8 +30,8 @@ export const kindOfLineage = (lineage: string | null): ReadFromKind | null =>
  * (chapters), what an episode shows or when it aired (episode). A site may tell more than one */
 export const TELLS = ['mapping', 'chapters', 'episode'] as const;
 export type Tells = (typeof TELLS)[number];
-/** one kind of page of a site and what it tells: `path` a RegExp source tested on the page's path and query, opening
- * `^/`; `example` one real address of that kind from the verdict files, which checkSites holds to match it and no
+/** one kind of page of a site and what it tells: `path` a RegExp source tested on the page's path and query as
+ * written (its case kept: `^/wiki/StS_Chapitre_`, while a host and a urlPrefix are matched lower-cased), opening `^/`; `example` one real address of that kind from the verdict files, which checkSites holds to match it and no
  * earlier entry of the record */
 export type TellsWhen = { path: string; tells: Tells; example: string };
 
@@ -161,3 +161,14 @@ export type ReadFromSite = {
   ruledOn?: string;
   cited?: Cited;
 };
+
+/** the words of `how` for a site no file gives a reading of */
+export const NOT_SURVEYED_HOW = 'not surveyed: its robots file first and alone before the next read';
+/** the day the back-fill's hosts with no record were recorded from the verdicts (RM96, 2026-12-17) */
+export const CITED_ON = '2026-12-17';
+/** a site the verdicts cite, recorded from what their own words say of it: `not surveyed` on CITED_ON unless a
+ * verdict file records how the host answered (then that standing, its day and how it is read), no cap of its own, and
+ * its citation count always */
+export type CitedSite = Omit<ReadFromSite, 'standing' | 'standingReadOn' | 'how' | 'confidenceCap' | 'cited'> &
+  Partial<Pick<ReadFromSite, 'standing' | 'standingReadOn' | 'how'>> & { cited: Cited };
+export const citedSite = (c: CitedSite): ReadFromSite => ({ standing: 'not surveyed', standingReadOn: CITED_ON, how: NOT_SURVEYED_HOW, confidenceCap: null, ...c });

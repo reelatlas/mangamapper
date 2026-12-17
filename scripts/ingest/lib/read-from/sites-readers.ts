@@ -1,7 +1,8 @@
 // Scan readers and publishers' readers (LIST.md section 3, "Scan readers and publishers' readers"). The surveys of
 // 2026-12-16 (SCAN-SURVEY*.md) are the latest reading of each host's robots file; where READERS.md (2026-12-14) said
 // otherwise, the record keeps the later reading and its notes say what the older file said.
-import { AGENT, ARCH, B26, CAL, FINDINGS, LIST, PROTOCOL, READERS, READERS_JSON, SCAN1, SCAN2, SCAN3, SOURCES, WCGET } from './homes';
+import { AGENT, ARCH, B26, CAL, FINDINGS, LIST, PROTOCOL, READERS, READERS_JSON, RESEARCH, SCAN1, SCAN2, SCAN3, SOURCES, WCGET } from './homes';
+import { citedSite } from './types';
 import type { ReadFromSite } from './types';
 
 const FAN_SCAN_HOW = 'its robots file first and alone; labeled "fan scan: <group or uploader>, <site>, read <date>"; at most 40 page images a list, each read then removed';
@@ -462,4 +463,13 @@ export const READER_SITES: ReadFromSite[] = [
       { path: SCAN1, mark: '| comics.inkr.com | official' },
     ],
   },
+  // ---- the back-fill's hosts with no record (2026-12-17): publishers' own readers (types.ts#citedSite)
+  citedSite({ id: 'shogakukan-trial-reader', name: "Shogakukan's trial reader (shogakukan.tameshiyo.me)", hosts: ['shogakukan.tameshiyo.me'], kind: 'scan_reader', tells: ['chapters'], serves: "the publisher's trial read of a volume's first pages", standing: 'read by a plain script', standingReadOn: '2026-12-16', how: "its robots file first and alone; a volume's trial by its ISBN-10 (shogakukan.tameshiyo.me/<ISBN-10>), its pages served as base64 JPEG to a plain request", language: 'ja',
+    homes: [{ path: RESEARCH('batch26/out/project-arms.json'), mark: 'shogakukan.tameshiyo.me/091248810000d0000000' }],
+    cited: { entries: 1, files: 1 },
+    notes: "Batch 26 (project-arms): \"read 2026-12-16 (robots file read first and alone: 'User-agent: * / Disallow:'; plain client)\". A trial stops early in a volume. Cited 1 entry in 1 file." }),
+  citedSite({ id: 'web-comic-gamma', name: "Takeshobo's WEBコミックガンマ viewer (webcomicgamma.takeshobo.co.jp)", hosts: ['webcomicgamma.takeshobo.co.jp'], kind: 'scan_reader', tells: ['chapters'], serves: "the publisher's own viewer: a chapter's pages", language: 'ja',
+    homes: [{ path: RESEARCH('batch20/out/made-in-abyss.json'), mark: 'webcomicgamma.takeshobo.co.jp/_files/madeinabyss/026/",' }],
+    cited: { entries: 2, files: 1 },
+    notes: "Cited only through the archive's copies (\"Takeshobo's own WEBコミックガンマ viewer (archived)\"); the live site is not surveyed. Cited 2 entries in 1 file, every one an archive's copy." }),
 ];

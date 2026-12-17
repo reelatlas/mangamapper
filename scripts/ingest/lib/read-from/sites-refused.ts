@@ -1,8 +1,9 @@
 // The doors batch 26's verdicts met and recorded in `could_not_reach` (listed by scripts/restructure/refused-hosts.ts),
 // for hosts no other record holds. One record a host, or a family where the reason is one: a robots bar, a challenge,
 // a 403 with no challenge, or no answer. Each home is the verdict that met the door; the day is that file's last commit.
-// Left out: a page that no longer exists, a run-sheet row with no address, and a host whose only entries repeat word
-// for word (no mark can be found once): subculview.com and www.sportskeeda.com.
+// Left out: a page that no longer exists and a run-sheet row with no address. subculview.com and www.sportskeeda.com,
+// whose batch-26 entries repeat word for word, are records of their own since 2026-12-17 (sites-wikis.ts,
+// sites-episode.ts), each home a mark found once.
 import { B26 } from './homes';
 import type { ReadFromKind, ReadFromSite, Standing, Tells } from './types';
 
