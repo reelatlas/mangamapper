@@ -1,7 +1,7 @@
 // MU_FRONTIER_SUPPRESSED — curated MU-frontier suppressions (G37, Sean's D1
 // ruling 2026-08-24): entries whose MU pin is WRONG for a reason NO
-// structural gate can derive from held data. The delete-at-entry still runs
-// in applyMuFrontier, so a standing bad pin heals on the next pass; the
+// structural gate can derive from held data. applyMuFrontier still deletes
+// the stored 'mu' rows on a suppression, so a standing bad pin heals on the next pass; the
 // suppression only blocks the rewrite. Surfaces as the mu_suppressed census
 // class. Each entry states its reasoning and the condition that retires it.
 //

@@ -558,7 +558,7 @@ export const RULES: Rule[] = [
       { path: 'scripts/ingest/lib/mu-frontier.ts', symbol: 'applyMuFrontier' },
     ],
     layer: 'both',
-    auditClass: ['active_anchored', 'stale_anchor_no_frontier', 'mu_frontier_applied'],
+    auditClass: ['active_anchored', 'stale_anchor_no_frontier', 'mu_frontier_applied', 'mu_frontier_unchanged'],
     witnesses: ['soul-eater', 'my-hero-academia', 'naruto'],
     status: 'live',
     see: ['A26', 'A38', 'A37', 'MU-frontier rule'],

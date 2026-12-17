@@ -127,9 +127,13 @@ describe('bestLatestKnown — the coverage floor (G38, four-knights 2026-09-04)'
   });
 });
 
-import { vi } from 'vitest';
-import { muStatusConflict } from './mu-frontier';
-vi.mock('./db', async () => { const m = await import('./fixtures/fake-db'); const fake = new m.FakeDb(); return m.fakeDbModule(() => fake); }); // lib/db needs credentials; nothing here reads it
+import { beforeEach, vi } from 'vitest';
+import { applyMuFrontier, muFrontierUnchanged, muStatusConflict, MU_FRONTIER_SUPPRESSED, MU_ROW_SELECT, type FrontierSeries } from './mu-frontier';
+import { isParallelSeries } from './rulings/source-relations';
+import { FakeDb } from './fixtures/fake-db';
+// lib/db needs credentials: every case here runs on the in-memory stand-in; the RM95 cases below seed their own world
+const h = vi.hoisted(() => ({ fake: null as unknown as FakeDb }));
+vi.mock('./db', async () => (await import('./fixtures/fake-db')).fakeDbModule(() => h.fake));
 describe('muStatusConflict — the MU cross-check of the source status (RM79, T32)', () => {
   const ongoing = { status: '3 Volumes (Ongoing)', completed: false };
   const complete = { status: '3 Volumes (Complete)', completed: true };
@@ -152,5 +156,178 @@ describe('muStatusConflict — the MU cross-check of the source status (RM79, T3
     expect(muStatusConflict('made-up-cancelled', 'discontinued', ongoing, {})).toMatchObject({ ourMangaStatus: 'discontinued', muMapped: 'publishing' });
     expect(muStatusConflict('made-up-cancelled', 'discontinued', complete, {})).toBeNull();
     expect(muStatusConflict('made-up-cancelled', 'discontinued', { status: '12 Chapters (Hiatus)' }, {})).toBeNull();
+  });
+});
+
+// RM95 (C7): an MU frontier that has not changed writes nothing, so the coverage healer's continue on the row is never
+// dropped and restored between two steps of a heal. A moved frontier is replaced whole, and a refusal still deletes.
+describe('applyMuFrontier — an unchanged frontier writes nothing (RM95, C7)', () => {
+  const SID = 'made-up-frontier';
+  const S: FrontierSeries = { id: SID, aired_episodes: 24, total_chapters: 200, manga_start_chapter: 1, status: 'finished' };
+  const MU = 'Vol 10, Chap 90';
+  const pin = (over: Record<string, unknown> = {}) => ({ series_id: SID, episode: 24, volume: 10, chapter: 90, source: 'mu', note: `MU curated anime-coverage: "${MU}"`, ...over });
+  const continued = { continue_chapter: 91, continue_kind: 'post_series', continue_note: 'the story goes on in ch 91', continue_source: 'healer', created_at: '2026-12-01T00:00:00Z', start_chapter: null, chapters_adapted: null };
+  const research = { series_id: SID, episode: 12, volume: 5, chapter: 45, source: 'manual', note: 'researched' };
+  type More = { manga?: number | null; siblings?: Record<string, unknown>[]; types?: Record<number, string>; bounds?: Record<string, unknown>[] };
+  const world = (anchors: Record<string, unknown>[] = [], latest = 200, more: More = {}) =>
+    new FakeDb({
+      series: [{ id: SID, latest_known_chapters: latest, manga_anilist_id: more.manga ?? null }, ...(more.siblings ?? [])],
+      episodes: Array.from({ length: 24 }, (_, i) => ({ series_id: SID, number: i + 1, type: more.types?.[i + 1] ?? 'canon' })),
+      series_components: [],
+      chapter_anchors: anchors,
+      ingest_flags: [],
+      volume_boundaries: more.bounds ?? [],
+    });
+  const muRows = () => h.fake.rows('chapter_anchors').filter((r) => r.source === 'mu');
+  const anchorWrites = () => h.fake.writes.filter((w) => w.endsWith(':chapter_anchors'));
+  beforeEach(() => { h.fake = world(); });
+
+  it('1. a second call with the same inputs deletes nothing, inserts nothing, and reports unchanged', async () => {
+    expect(await applyMuFrontier(1, S, MU, undefined, undefined)).toBe('applied');
+    expect(muRows()).toEqual([pin()]);
+    h.fake.writes = [];
+    expect(await applyMuFrontier(2, S, MU, undefined, undefined)).toBe('unchanged');
+    expect(h.fake.writes).toEqual([]);
+  });
+
+  it('2. a row carrying a continue whose frontier is unchanged keeps it, byte for byte', async () => {
+    h.fake = world([pin(continued), research]);
+    const before = JSON.stringify(h.fake.tables.chapter_anchors);
+    expect(await applyMuFrontier(1, S, MU, 12, 45)).toBe('unchanged');
+    expect(JSON.stringify(h.fake.tables.chapter_anchors)).toBe(before);
+    expect(h.fake.writes).toEqual([]);
+  });
+
+  it('3. a changed frontier (a new chapter) still deletes and inserts, reports applied, and carries no continue across', async () => {
+    h.fake = world([pin({ ...continued, chapter: 85, volume: 9 }), research]);
+    expect(await applyMuFrontier(1, S, MU, 12, 45)).toBe('applied');
+    expect(anchorWrites()).toEqual(['delete:chapter_anchors', 'upsert:chapter_anchors']);
+    expect(muRows()).toEqual([pin()]);
+    expect(h.fake.rows('chapter_anchors').find((r) => r.source === 'manual')).toEqual(research);
+  });
+
+  it('3b. a stored row equal in the written columns but holding a START or a chapters list is not the row a fresh insert makes: replaced', async () => {
+    h.fake = world([pin({ ...continued, start_chapter: 88 })]);
+    expect(await applyMuFrontier(1, S, MU, undefined, undefined)).toBe('applied');
+    expect(muRows()).toEqual([pin()]);
+    h.fake = world([pin({ chapters_adapted: '88-90' })]);
+    expect(await applyMuFrontier(1, S, MU, undefined, undefined)).toBe('applied');
+    expect(muRows()).toEqual([pin()]);
+  });
+
+  it('4. two stored mu rows, or one at another episode, are reduced to the one wanted row', async () => {
+    h.fake = world([pin(continued), pin({ episode: 20, chapter: 80, volume: 9 }), research]);
+    expect(await applyMuFrontier(1, S, MU, 12, 45)).toBe('applied');
+    expect(muRows()).toEqual([pin()]);
+    h.fake = world([pin({ ...continued, episode: 20 }), research]);
+    expect(await applyMuFrontier(1, S, MU, 12, 45)).toBe('applied');
+    expect(muRows()).toEqual([pin()]);
+    expect(h.fake.rows('chapter_anchors')).toHaveLength(2);
+  });
+
+  it('5. every refusal and skip answers the same with and without a stored mu row, and leaves none', async () => {
+    const suppressedId = Object.keys(MU_FRONTIER_SUPPRESSED)[0];
+    const parallelId = 'dragon-ball-super';
+    expect(isParallelSeries(parallelId)).toBe(true);
+    const unbounded = { ...S, total_chapters: null }; // the chapter-space gate reads latest_known (60 below) where no total bounds the scope
+    const filler24 = { types: { 24: 'filler' } };
+    const cases: [string, FrontierSeries, string | null, number | undefined, number | undefined, Record<string, unknown>[], number?, More?][] = [
+      ['suppressed', { ...S, id: suppressedId }, MU, undefined, undefined, [pin({ series_id: suppressedId })]],
+      ['suppressed', { ...S, id: parallelId }, MU, undefined, undefined, [pin({ series_id: parallelId })]], // A46: a parallel series
+      ['refused_sibling_scope', S, MU, undefined, undefined, [pin(continued)], 200, { manga: 7001, siblings: [{ id: 'made-up-sequel', manga_anilist_id: 7001, manga_start_chapter: 50 }] }],
+      ['out_of_space', unbounded, MU, undefined, undefined, [pin(continued)], 60],
+      ['no_coverage', { ...S, status: 'airing' }, MU, undefined, undefined, [pin(continued)]],
+      ['no_coverage', S, null, undefined, undefined, [pin(continued)]],
+      ['skipped_fresh', S, MU, 24, 95, [pin(continued)]],
+      ['skipped_fresh', S, MU, 20, 45, [pin({ ...continued, episode: 22 }), { ...research, episode: 24 }]], // a curated holder at the pin episode
+      ['no_progress', S, MU, 20, 95, [pin(continued)]],
+      ['refused_scope_consumed', S, 'Vol 20, Chap 200', 20, 200, [pin(continued)]],
+      ['refused_episode_type', S, MU, undefined, undefined, [pin(continued)], 200, filler24], // A1: the pin lands on a filler row
+      ['skipped_terminal', S, MU, 23, 90, [pin(continued), { ...research, episode: 23, chapter: 90 }], 200, filler24], // G56: research holds the terminal
+      // G56: a stored mu row at an earlier canon episode is not the terminal — the refusal stands
+      ['refused_episode_type', S, MU, undefined, undefined, [pin({ ...continued, episode: 23 })], 200, filler24],
+    ];
+    for (const [want, series, muEnd, ep, ch, anchors, latest, more] of cases) {
+      for (const stored of [anchors, anchors.filter((a) => a.source !== 'mu')]) {
+        h.fake = world(stored, latest, more);
+        const label = `${want} (${stored.length === anchors.length ? 'with' : 'without'} a stored mu row)`;
+        expect([label, await applyMuFrontier(1, series, muEnd, ep, ch)]).toEqual([label, want]);
+        expect([label, muRows()]).toEqual([label, []]);
+      }
+    }
+    // the ones that file a flag still file it
+    const notes = () => h.fake.rows('ingest_flags').map((f) => String(f.detail.note));
+    h.fake = world([pin(continued)], 60);
+    await applyMuFrontier(1, unbounded, MU, undefined, undefined);
+    expect(notes()).toEqual([expect.stringContaining('exceeds this entry')]);
+    h.fake = world([pin(continued)]);
+    await applyMuFrontier(1, S, 'Vol 20, Chap 200', 20, 200);
+    expect(notes()).toEqual([expect.stringContaining('D1 scope-consumed')]);
+    h.fake = world([pin(continued)], 200, { manga: 7001, siblings: [{ id: 'made-up-sequel', manga_anilist_id: 7001, manga_start_chapter: 50 }] });
+    await applyMuFrontier(1, S, MU, undefined, undefined);
+    expect(notes()).toEqual([expect.stringContaining('D1 sibling-scope ceiling')]);
+    h.fake = world([pin(continued)], 200, filler24);
+    await applyMuFrontier(1, S, MU, undefined, undefined);
+    expect(notes()).toEqual([expect.stringContaining('D1 episode-type refusal')]);
+  });
+
+  it('6. the volume at write is the boundary table\'s (V11), so a pin the volume healer re-volumed stays unchanged', async () => {
+    const bounds = (manga: number) => [
+      { manga_anilist_id: manga, volume: 11, chapter_start: 80, chapter_end: 87 },
+      { manga_anilist_id: manga, volume: 12, chapter_start: 88, chapter_end: 95 },
+    ];
+    // MU names Vol 10; the table puts ch 90 in Vol 12, and the stored row holds 12 with a continue: unchanged, kept
+    h.fake = world([pin({ ...continued, volume: 12 })], 200, { manga: 7101, bounds: bounds(7101) });
+    const before = JSON.stringify(h.fake.tables.chapter_anchors);
+    expect(await applyMuFrontier(1, S, MU, undefined, undefined)).toBe('unchanged');
+    expect(JSON.stringify(h.fake.tables.chapter_anchors)).toBe(before);
+    // a stored row with MU's own volume where the table gives another is rewritten to the table's
+    h.fake = world([pin(continued)], 200, { manga: 7102, bounds: bounds(7102) });
+    expect(await applyMuFrontier(1, S, MU, undefined, undefined)).toBe('applied');
+    expect(muRows()).toEqual([pin({ volume: 12 })]);
+    // a table that does not reach the chapter: MU's volume
+    h.fake = world([], 200, { manga: 7103, bounds: [{ manga_anilist_id: 7103, volume: 1, chapter_start: 1, chapter_end: 8 }] });
+    expect(await applyMuFrontier(1, S, MU, undefined, undefined)).toBe('applied');
+    expect(muRows()).toEqual([pin()]);
+  });
+
+  it('7. the comparison: a numeric stored as text or as a decimal is equal; only the note differing is a change', async () => {
+    h.fake = world([pin({ ...continued, chapter: '90', volume: '10', episode: '24' })]);
+    expect(await applyMuFrontier(1, S, MU, undefined, undefined)).toBe('unchanged');
+    // MU's text holds whole chapters; a decimal reaches the row only through a ruled chapter space (N35), so it is held on the comparison itself
+    const wanted = { series_id: SID, episode: 24, volume: 60, chapter: 545.5, source: 'mu' as const, note: 'n' };
+    expect(muFrontierUnchanged([{ ...wanted, chapter: 545.5 }], wanted)).toBe(true);
+    expect(muFrontierUnchanged([{ ...wanted, chapter: '545.5' }], wanted)).toBe(true);
+    expect(muFrontierUnchanged([{ ...wanted, chapter: 545 }], wanted)).toBe(false);
+    h.fake = world([pin({ ...continued, note: 'MU curated anime-coverage: "Vol 10, Chap 90 (S1)"' })]);
+    expect(await applyMuFrontier(1, S, MU, undefined, undefined)).toBe('applied');
+    expect(muRows()).toEqual([pin()]);
+    // the read selects every column the comparison reads, and nothing else
+    expect(MU_ROW_SELECT.split(', ').sort()).toEqual(['chapter', 'chapters_adapted', 'episode', 'note', 'series_id', 'source', 'start_chapter', 'volume']);
+  });
+
+  it('8. a curated continue (continue_source manual) on an unchanged pin is kept', async () => {
+    h.fake = world([pin({ ...continued, continue_source: 'manual', continue_chapter: 92, continue_note: 'ruled' })]);
+    const before = JSON.stringify(h.fake.tables.chapter_anchors);
+    expect(await applyMuFrontier(1, S, MU, undefined, undefined)).toBe('unchanged');
+    expect(JSON.stringify(h.fake.tables.chapter_anchors)).toBe(before);
+  });
+
+  it('9. a count-space-converted pin run twice is unchanged the second time', async () => {
+    // AniList counts 200, MU's last number is 180 (inside the 80% band): MU's ch 190 is count space and becomes 180
+    h.fake = world([], 180);
+    expect(await applyMuFrontier(1, S, 'Vol 19, Chap 190', undefined, undefined)).toBe('applied');
+    expect(muRows()).toEqual([expect.objectContaining({ chapter: 180, note: expect.stringContaining('[count-space 190 → chapter-number 180') })]);
+    h.fake.writes = [];
+    expect(await applyMuFrontier(2, S, 'Vol 19, Chap 190', undefined, undefined)).toBe('unchanged');
+    expect(h.fake.writes).toEqual([]);
+  });
+
+  it('10. an insert that fails reports no_coverage and leaves no mu row', async () => {
+    h.fake = world([pin({ ...continued, chapter: 85 }), research]);
+    h.fake.failOn = (op, table) => op === 'upsert' && table === 'chapter_anchors';
+    expect(await applyMuFrontier(1, S, MU, 12, 45)).toBe('no_coverage');
+    expect(muRows()).toEqual([]);
+    expect(h.fake.rows('chapter_anchors')).toEqual([research]);
   });
 });

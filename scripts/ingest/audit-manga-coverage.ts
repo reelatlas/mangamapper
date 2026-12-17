@@ -25,6 +25,8 @@ async function main() {
     active_anchored: [],
     active_synthesized: [],
     mu_frontier_applied: [],
+    // RM95: the stored MU pin is already exactly the one the writer wants — nothing written (C7: its continue kept)
+    mu_frontier_unchanged: [],
     // D1 refusals (Sean 2026-08-24): the gate already filed the flag inside
     // the lib — surfaced as their own classes so a refused frontier never
     // masquerades as "no MU coverage, needs research"
@@ -138,6 +140,10 @@ async function main() {
         classes.mu_frontier_applied.push(s.id);
         continue;
       }
+      if (result === 'unchanged') {
+        classes.mu_frontier_unchanged.push(s.id);
+        continue;
+      }
       if (result === 'skipped_fresh') {
         classes.active_anchored.push(s.id);
         continue;
@@ -180,7 +186,7 @@ async function main() {
     await finishRun(
       runId,
       'ok',
-      { fetched: 0, unchanged: 0, changed: classes.mu_frontier_applied.length, flagged: classes.pending_finished_unknown_coverage.length + classes.data_hole_no_manga_link.length },
+      { fetched: 0, unchanged: classes.mu_frontier_unchanged.length, changed: classes.mu_frontier_applied.length, flagged: classes.pending_finished_unknown_coverage.length + classes.data_hole_no_manga_link.length },
       'manga coverage audit',
     );
     console.log('=== MANGA COVERAGE AUDIT ===');
