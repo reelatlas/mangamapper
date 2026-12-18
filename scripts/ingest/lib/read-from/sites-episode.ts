@@ -548,7 +548,7 @@ export const EPISODE_SITES: ReadFromSite[] = [
     ],
     ruledBy: 'call 87',
     ruledOn: '2026-12-17',
-    notes: "Sat with the subtitle sites barred by their robots files until my call 87. Read 2026-12-17: it bars every agent from its dashboard, radar and account paths, not from a blog's post. A blog on its own subdomain (shadowscans.tumblr.com) is its own host with its own file, not read.",
+    notes: "Sat with the subtitle sites barred by their robots files until my call 87. Read 2026-12-17: it bars every agent from its dashboard, radar and account paths, not from a blog's post. It also bars `YouBot`, another lab's assistant, with `Disallow: /`; it does not name `Claude-User`, so under my call 87 that is no stop. A blog on its own subdomain (shadowscans.tumblr.com) is its own host with its own file, not read.",
   },
   {
     id: 'subtitle-sites-challenge',

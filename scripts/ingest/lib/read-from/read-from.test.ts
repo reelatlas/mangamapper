@@ -236,7 +236,7 @@ describe('no record reads more open than the files', () => {
       const id = idOf(host);
       hosts++;
       if (host === 'www.crunchyroll.com') expect(id).toBe('crunchyroll');
-      else if (host === 'mkissa.to') expect(id).toBe('readers-robots-closes-nothing'); // a reader site, its file read again under my call 87
+      else if (host === 'mkissa.to') expect(id).toBe('readers-script-walls'); // a reader site, its file read again under my call 87
       else expect(c[11].startsWith(reason[id!]), `${host}: ${c[11]} in ${id}`).toBe(true);
     }
     expect(hosts).toBe(109);
@@ -320,6 +320,14 @@ describe("my call 87: each record level with ROBOTS.md's reading of its host's r
     expect(byId('readers-refused').how).toContain('its terms forbid scraping');
     expect([idOf('onisaga.com'), byId('readers-challenge').standing]).toEqual(['readers-challenge', 'a challenge']);
     expect([idOf('weloma.art'), byId('readers-nothing-of-ours').standing]).toEqual(['readers-nothing-of-ours', 'not carried']);
+    // the walls the survey met past the door, the cautious reading: a script shell, a list behind a page-issued nonce
+    expect([idOf('mkissa.to'), idOf('mangataro.org'), byId('readers-script-walls').standing]).toEqual(['readers-script-walls', 'readers-script-walls', 'behind a script']);
+    expect(byId('readers-script-walls').how).toMatch(/mkissa\.to's .*shell/);
+    expect(byId('readers-script-walls').how).toMatch(/mangataro\.org's .*nonce the page issues/);
+    expect(byId('readers-script-walls').how).not.toContain('signed token');
+    expect(idOf('rawfree.me')).toBe('readers-robots-closes-nothing');
+    expect(byId('readers-robots-closes-nothing').notes).toContain('rawfree.guru, a host whose robots file is read first and alone');
+    expect(byId('tumblr-transcripts').notes).toContain('`YouBot`');
   });
   it("tvtropes.org is a stop: its `Claude*` sits with the assistants' agents and covers `Claude-User`", () => {
     const s = byId('tv-tropes');

@@ -65,7 +65,7 @@ bookwalker hosts were not opened. The raw files are not kept; the reading is thi
 | readers-robots-closes-nothing | comico.moe | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
 | readers-naming-anthropic | mangadot.net | stop: names `Claude-User`, the whole site |
 | readers-refused | mangak.io | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
-| readers-robots-closes-nothing | mangataro.org | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-script-walls | mangataro.org | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
 | readers-robots-closes-nothing | nihonkuni.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
 | readers-robots-closes-nothing | rawfree.me | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
 | readers-naming-anthropic | reimanga.net | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
@@ -75,7 +75,7 @@ bookwalker hosts were not opened. The raw files are not kept; the reading is thi
 | readers-robots-closes-nothing | hachirumi.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
 | readers-naming-anthropic | justmanga.cc | no file read (301) |
 | readers-closed-by-design | klto9.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
-| readers-robots-closes-nothing | mkissa.to | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-script-walls | mkissa.to | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
 | readers-challenge | onisaga.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
 | readers-naming-anthropic | toonkotsu.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
 | readers-refused | toonz.to | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
