@@ -16,6 +16,10 @@ export const WCGET = 'scripts/ingest/research/batch26/wcget.py';
 export const AGENT = '.claude/agents/research-agent.md';
 export const VERIFIER = '.claude/agents/verdict-verifier.md';
 export const ARCH = 'docs/architecture.md';
+/** the reader and source workers' reports of 2026-12-14 (RM73), by file name */
+export const RM73_REPORT = (name: string) => `docs/restructure/2026-12-14-rm73-sources/reports/${name}.md`;
+/** the reader survey's worker folders of 2026-12-14 (RM73), by worker number */
+export const RM73_WORKER = (n: number) => `docs/restructure/2026-12-14-rm73-sources/readers/${n}/findings.md`;
 export const RUNBOOK = 'docs/runbook.md';
 export const FINDINGS = 'docs/FINDINGS.md';
 /** what three robots files say for every program, read 2026-12-17 */

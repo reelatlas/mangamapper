@@ -150,7 +150,6 @@ On purpose; each stays as it is (kit:W26).
 |---|---|---|
 | frontend F35: a class list two files build is a recipe, written once | shared class lists are `@utility` blocks in `src/index.css`, not a TS recipes module | Tailwind 4's own mechanism |
 | frontend F16: no one-off values inside components | `GoogleIcon`'s four hex fills | a brand mark's own colors |
-| orchestrate's briefs: a robots file naming an Anthropic agent is a refusal | a file naming only training crawlers (`ClaudeBot`, `anthropic-ai`, `Claude-Web`) leaves a research agent the pages one question needs, the site's API first, never a walk of the site; a file that bars every agent or names `Claude-User` is a refusal as in the kit | my calls 12, 83 and 87 (`docs/FINDINGS.md`), kept to this project |
 | S57: after a refusal, no second route, a cached copy among them | a third party's published copy of an archive whose own site bars agents is another source (the kitsunekko mirror on GitHub); the barred site is never reached | my call 73, kept to this project (2026-12-17) |
 | backend B30: env files are ignored by glob | `.env.production` is tracked, holding the two public browser values | a fresh worktree builds and runs the browser suite with no file copied in (Sean, 2026-12-15) |
 

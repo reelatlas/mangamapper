@@ -46,7 +46,7 @@ export const STANDING_MEANS = {
   'ruled, not yet run': 'ruled usable, and a step of mine comes before the first request',
   'behind a script': "what would be read (pages, a track) is built by the site's own script; no address a plain client may read",
   'hard-subbed or none': 'the video carries its words burned in, or no track at all: nothing to read as text',
-  'barred by its robots file': "its robots file bars every agent from the path that would be read, or names `Claude-User`, or says in its own words that it bars assistants (my call 87: a file that names only training crawlers closes nothing; the records read before that call are listed with their files' words in docs/restructure/2026-12-17-rm96/ROBOTS.md and brought level from it)",
+  'barred by its robots file': "its robots file bars every agent from the path that would be read, or names `Claude-User`, or says in its own words that it bars assistants (my call 87: a file that names only training crawlers closes nothing)",
   'a challenge': 'a challenge page answered ("Just a moment...", "Attention Required!", a Turnstile, a captcha, a proof-of-work page)',
   refused: 'a 403 or a 429 answered with no challenge page',
   'a sign-in': 'an account or a key is needed, and none is made',
@@ -162,6 +162,15 @@ export type ReadFromSite = {
 
 /** the words of `how` for a site no file gives a reading of */
 export const NOT_SURVEYED_HOW = 'not surveyed: its robots file first and alone before the next read';
+/** the words of `how` for a host whose robots file, read 2026-12-17, no longer closes it (my call 87): what the file
+ * says (`names only training crawlers`, `names no Anthropic agent`), what a plain client has read of its pages (by
+ * default nothing), and that the next read is where a challenge, a sign-in or a script would show. Its standing says
+ * nothing more */
+export const NOT_READ_BY_A_PLAIN_CLIENT = 'Its pages have not been read by a plain client';
+export const call87OpenHow = (file: string, read: string = NOT_READ_BY_A_PLAIN_CLIENT): string =>
+  `its robots file ${file}, read 2026-12-17, which closes nothing since my call 87; the site's own channel for programs first where it has one, then the pages one question needs, never a walk of the site. ${read}. The next read says whether a challenge, a sign-in or a script stands in the way, and each of those is still the pause`;
+/** the words a reader site's `how` adds: the robots door is not the fan-scan test (PROTOCOL.md) */
+export const READER_NOT_YET_USABLE = "a reader site is surveyed and calibrated under PROTOCOL.md's fan-scan rules, and added to the shared tool, before any list leans on it: opening the robots door does not make a reader usable";
 /** the day the back-fill's hosts with no record were recorded from the verdicts (RM96, 2026-12-17) */
 export const CITED_ON = '2026-12-17';
 /** a site the verdicts cite, recorded from what their own words say of it: `not surveyed` on CITED_ON unless a file
