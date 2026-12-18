@@ -5,7 +5,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { EPISODE_CHAPTER_SOURCE_KINDS } from '../episode-chapters';
-import { READ_FROM_KINDS, SITES, STANDINGS, addDays, checkSites, closedDoors, dueToLookAgain, kindOf, lookAgainOn, siteOf, toolHosts } from './index';
+import { READ_FROM_KINDS, SITES, STANDINGS, STANDING_MEANS, addDays, checkSites, closedDoors, dueToLookAgain, isClosed, kindOf, lookAgainOn, siteOf, toolHosts } from './index';
 import type { ReadFromSite } from './index';
 import { NO_HOST, coverageOf, hostOfEntry, sourceEntries } from './coverage';
 import { AS_OF, renderReadFromDoc } from '../../../restructure/read-from-doc';
@@ -18,6 +18,8 @@ const read = (p: string) => (existsSync(join(ROOT, p)) ? readFileSync(join(ROOT,
 const byId = (id: string) => SITES.find((s) => s.id === id)!;
 const copy = (): ReadFromSite[] => structuredClone(SITES);
 const idOf = (u: string) => siteOf(u)?.site.id ?? null;
+/** the shared tool's hosts: my call 87 opened no host to it (a reader still passes the fan-scan test first) */
+const TOOL_HOSTS = ['animefillerguide.com', 'hot.planeptune.us', 'official.lowee.us', 's1.bzcdn.net', 's2.bzcdn.net', 'scans.lastation.us', 'weebcentral.com', 'www.animefillerguide.com', 'www.twbzmg.com'];
 
 describe('the register passes its own check', () => {
   it('every record, every home a mark found once in its file', () => {
@@ -89,16 +91,16 @@ describe('a broken copy of the register fails the check', () => {
   });
   it('a mark that is not in its file, one found twice, one too short and one too long', () => {
     const gone = copy();
-    gone.find((x) => x.id === 'tv-tokyo')!.homes[0].mark = 'words this file never held';
+    gone.find((x) => x.id === 'reddit')!.homes[0].mark = 'words this file never held';
     failsWith(gone, 'is found 0 times, not once');
     const twice = copy();
-    twice.find((x) => x.id === 'tv-tokyo')!.homes[0] = { path: 'docs/architecture.md', mark: 'robots.txt' };
+    twice.find((x) => x.id === 'reddit')!.homes[0] = { path: 'docs/architecture.md', mark: 'robots.txt' };
     failsWith(twice, 'not once');
     const short = copy();
-    short.find((x) => x.id === 'tv-tokyo')!.homes[0].mark = 'TV Tokyo';
+    short.find((x) => x.id === 'reddit')!.homes[0].mark = 'Reddit';
     failsWith(short, 'is not one line of 10 to 60 characters');
     const long = copy();
-    long.find((x) => x.id === 'tv-tokyo')!.homes[0].mark = 'x'.repeat(61);
+    long.find((x) => x.id === 'reddit')!.homes[0].mark = 'x'.repeat(61);
     failsWith(long, 'is not one line of 10 to 60 characters');
   });
   it('a day that is not a day', () => {
@@ -114,7 +116,7 @@ describe('a broken copy of the register fails the check', () => {
     viewing.find((x) => x.id === 'my-viewing')!.lookAgainOn = '2027-01-01';
     failsWith(viewing, 'lookAgainOn on a site that is no closed door');
     const early = copy();
-    early.find((x) => x.id === 'tv-tokyo')!.lookAgainOn = '2026-12-01';
+    early.find((x) => x.id === 'reddit')!.lookAgainOn = '2026-12-01';
     failsWith(early, 'lookAgainOn is not after standingReadOn');
   });
   it('a ruling with no day', () => {
@@ -177,8 +179,13 @@ describe('no record reads more open than the files', () => {
     expect(byId('mangakatana').standing).toBe('a chapter listing only');
     expect(idOf('https://i1.mangakatana.com/token/x/0.jpg')).toBe('mangakatana-images');
   });
-  it('the doors batch 26 met are records, each closed', () => {
-    const met = ['anime.astronerdboy.com', 'anime.eiga.com', 'baike.baidu.com', 'comicvine.gamespot.com', 'j-books.shueisha.co.jp', 'oshirukomoe.jugem.jp', 'randomc.net', 'tankobonbon.com', 'tvtropes.org', 'www.cbr.com', 'www.imdb.com', 'www.kodansha.co.jp', 'www.themoviedb.org', 'www.tvmaze.com', 'kitsu.app', 'namu.wiki', 'natalie.mu', 'www.animeclick.it', 'www.at-s.com', 'www.comics.org', 'www.mycomicshop.com', 'aiptcomics.com', 'books.shueisha.co.jp', 'www.s-manga.net', 'sevenseasentertainment.com', 'www.fandompost.com', 'www9.nhk.or.jp', 'honto.jp', 'www.cmoa.jp', 'www.shueisha.co.jp'];
+  it('the doors batch 26 met are records, each closed, but for the ones my call 87 opened, which no one has read yet', () => {
+    // their files name only training crawlers (ROBOTS.md, read 2026-12-17): not judged, never read
+    for (const h of ['anime.astronerdboy.com', 'anime.eiga.com', 'comicvine.gamespot.com', 'randomc.net', 'tvtropes.org', 'www.kodansha.co.jp', 'www.tvmaze.com']) {
+      const s = siteOf(h)?.site;
+      expect([s?.standing, s?.ruledBy], h).toEqual(['not judged', 'call 87']);
+    }
+    const met = ['baike.baidu.com', 'j-books.shueisha.co.jp', 'oshirukomoe.jugem.jp', 'tankobonbon.com', 'www.cbr.com', 'www.imdb.com', 'www.themoviedb.org', 'kitsu.app', 'namu.wiki', 'natalie.mu', 'www.animeclick.it', 'www.at-s.com', 'www.comics.org', 'www.mycomicshop.com', 'aiptcomics.com', 'books.shueisha.co.jp', 'www.s-manga.net', 'sevenseasentertainment.com', 'www.fandompost.com', 'www9.nhk.or.jp', 'honto.jp', 'www.cmoa.jp', 'www.shueisha.co.jp'];
     for (const h of met) {
       const s = siteOf(h)?.site;
       expect(s, h).toBeTruthy();
@@ -229,10 +236,87 @@ describe('no record reads more open than the files', () => {
       const id = idOf(host);
       hosts++;
       if (host === 'www.crunchyroll.com') expect(id).toBe('crunchyroll');
-      else if (host === 'mkissa.to') expect(id).toBe('readers-naming-anthropic');
+      else if (host === 'mkissa.to') expect(id).toBe('readers-robots-closes-nothing'); // a reader site, its file read again under my call 87
       else expect(c[11].startsWith(reason[id!]), `${host}: ${c[11]} in ${id}`).toBe(true);
     }
     expect(hosts).toBe(109);
+  });
+});
+
+// ROBOTS.md's last table: every host of the records that stood at "barred by its robots file", read again 2026-12-17
+// after my call 87. Parsed from the file, never retyped: record | host | what its file says
+describe("my call 87: each record level with ROBOTS.md's reading of its host's robots file", () => {
+  const ROBOTS_MD = 'docs/restructure/2026-12-17-rm96/ROBOTS.md';
+  const rows = (() => {
+    const text = read(ROBOTS_MD)!;
+    const table = text.slice(text.indexOf('## The closed records, read again after call 87'));
+    return table
+      .split('\n')
+      .filter((l) => /^\| [a-z0-9-]+ \| [a-z0-9.-]+ \| /.test(l))
+      .map((l) => {
+        const [record, host, says] = l.split('|').slice(1, 4).map((c) => c.trim());
+        return { record, host, says };
+      })
+      .filter((r) => r.record !== 'record'); // the table's own header
+  })();
+  const opened = (says: string) => says.startsWith('training crawlers only') || says.startsWith('names no Anthropic agent');
+
+  it('the table holds 69 hosts, each once, and every one resolves to the record its first column names', () => {
+    expect(rows).toHaveLength(69);
+    expect(new Set(rows.map((r) => r.host)).size).toBe(69);
+    for (const r of rows) {
+      const m = siteOf(r.host);
+      expect(m?.by, r.host).toBe('host');
+      expect(m?.site.id, r.host).toBe(r.record);
+    }
+  });
+  it('a host whose file is a stop, or that gave no file, sits in a closed record', () => {
+    const closed = rows.filter((r) => r.says.startsWith('stop') || r.says.startsWith('no file read'));
+    expect(closed.length).toBe(26);
+    for (const r of closed) expect(isClosed(siteOf(r.host)!.site.standing), `${r.host}: ${r.says}`).toBe(true);
+  });
+  it('a host whose file names only training crawlers, or no Anthropic agent, is not barred by it unless its record names another wall for that host', () => {
+    const open = rows.filter((r) => opened(r.says));
+    expect(open.length).toBe(43);
+    for (const r of open) {
+      const s = siteOf(r.host)!.site;
+      // kept closed only where `how` names this host and what else closes it (a path barred to every agent, a site's
+      // own words): never on the training-crawler names alone
+      if (s.standing === 'barred by its robots file') expect(s.how, r.host).toContain(r.host);
+    }
+  });
+  it('a record my call 87 opened says no one has read its pages, and keeps the pause for a challenge, a sign-in or a script', () => {
+    const records = new Set(rows.filter((r) => opened(r.says)).map((r) => siteOf(r.host)!.site));
+    for (const s of records) {
+      if (['anime-filler-guide', 'myanimelist'].includes(s.id) || isClosed(s.standing)) continue;
+      expect(s.standing, s.id).toBe('not judged');
+      expect(s.how, s.id).toContain('have not been read by a plain client');
+      expect(s.how, s.id).toMatch(/a challenge, a sign-in or a script/);
+      if (s.kind === 'scan_reader') expect(s.how, s.id).toContain("fan-scan rules, and added to the shared tool");
+    }
+  });
+  it('each record the table names carries my call 87, its day and a mark into the table', () => {
+    for (const id of new Set(rows.map((r) => r.record))) {
+      const s = byId(id);
+      expect([s.ruledBy, s.ruledOn], id).toEqual(['call 87', '2026-12-17']);
+      expect(s.homes.some((h) => h.mark.startsWith('87. **')), id).toBe(true);
+      if (id !== 'myanimelist') expect(s.homes.some((h) => h.path === ROBOTS_MD), id).toBe(true); // MAL's record was level before this table, its home the verdicts' own words
+    }
+  });
+  it('the special cases: CBR and IMDb stop, Yahoo and GitHub stop on their paths, TV Tokyo opens and I may still paste a page', () => {
+    expect(byId('cbr').how).toMatch(/its own words bar/);
+    expect(byId('imdb').how).toMatch(/bars every agent/);
+    expect(byId('japanese-search-and-review').how).toContain('`/search?`');
+    expect(byId('github-pages').how).toContain('`/*/tree/`');
+    expect(byId('github-pages').how).toContain('github-api');
+    expect(byId('tv-tokyo').standing).toBe('not judged');
+    expect(byId('tv-tokyo').how).toContain('I may still read a page and paste it');
+    expect(byId('readers-barred').hosts).toEqual(expect.arrayContaining(['bookwalker.jp', 'global.bookwalker.jp']));
+    expect(byId('readers-barred').standing).toBe('barred by its robots file');
+  });
+  it("the shared tool's hosts did not move, and the standing's meaning is the three kinds of stop alone", () => {
+    expect(toolHosts()).toEqual(TOOL_HOSTS);
+    expect(STANDING_MEANS['barred by its robots file']).not.toMatch(/brought level|read before that call/);
   });
 });
 
@@ -288,11 +372,11 @@ describe('siteOf on addresses the verdicts cite', () => {
     expect(idOf('https://plaza.rakuten.co.jp/anotherblog/diary/1/')).toBeNull();
     expect(idOf('https://www.tvmaze.com/shows/1')).toBe('tvmaze');
     expect(idOf('https://api.tvmaze.com/shows/43426/episodes')).toBe('tvmaze-api');
-    expect(byId('kodansha').standing).toBe('barred by its robots file');
+    expect(byId('kodansha').standing).toBe('not judged'); // my call 87: its file names only training crawlers
     expect(byId('kodansha-comics').standing).toBe('could not reach');
   });
   it('a record of a host a verdict read takes the standing and the day that file records, never more open', () => {
-    expect([byId('sportskeeda').standing, byId('sportskeeda').standingReadOn]).toEqual(['barred by its robots file', '2026-12-16']);
+    expect([byId('sportskeeda').standing, byId('sportskeeda').standingReadOn]).toEqual(['barred by its robots file', '2026-12-17']); // read again under my call 87: it names Claude-User
     expect([byId('subculview').standing, byId('subculview').standingReadOn]).toEqual(['could not reach', '2026-12-17']);
     expect([byId('wikimoon').standing, byId('wikimoon').standingReadOn]).toEqual(['refused', '2026-09-07']);
     expect([byId('furinkan').standing, byId('furinkan').standingReadOn]).toEqual(['read by a plain script', '2026-12-16']);
@@ -370,10 +454,11 @@ describe('closed doors, the doc and the shared tool', () => {
     expect(addDays('2028-02-28', 1)).toBe('2028-02-29');
   });
   it('a closed door looks again 90 days after its reading; an open site and my viewing never', () => {
-    expect(lookAgainOn(byId('tv-tokyo'))).toBe('2027-03-14');
+    expect(lookAgainOn(byId('reddit'))).toBe('2027-03-14');
+    expect(lookAgainOn(byId('tv-tokyo'))).toBeNull(); // not judged since my call 87: no door
     expect(lookAgainOn(byId('opwiki'))).toBeNull();
     expect(lookAgainOn(byId('my-viewing'))).toBeNull();
-    expect(lookAgainOn({ ...byId('tv-tokyo'), lookAgainOn: '2027-01-02' })).toBe('2027-01-02');
+    expect(lookAgainOn({ ...byId('reddit'), lookAgainOn: '2027-01-02' })).toBe('2027-01-02');
     const days = closedDoors().map((d) => d.lookAgainOn);
     expect(days).toEqual([...days].sort());
   });
@@ -381,14 +466,14 @@ describe('closed doors, the doc and the shared tool', () => {
     // the back-fill's records whose readings are older than 90 days (2026-12-17): could not reach on 2026-09-03 and
     // 2026-09-05, refused on 2026-09-07
     expect(dueToLookAgain('2026-12-17').map((d) => d.site.id)).toEqual(['dropped-2026-08', 'dai-morisan3rd', 'kodansha-comics', 'x-com', 'wikimoon']);
-    expect(dueToLookAgain('2027-03-14').map((d) => d.site.id)).toContain('tv-tokyo');
+    expect(dueToLookAgain('2027-03-14').map((d) => d.site.id)).toContain('reddit');
     const doc = renderReadFromDoc('2026-12-17');
     expect(AS_OF.exec(doc)?.[1]).toBe('2026-12-17');
     const due = doc.slice(doc.indexOf('## Due to look again'), doc.indexOf('## What each standing means'));
     expect(due).toContain('`dropped-2026-08`');
-    expect(due).not.toContain('`tv-tokyo`');
+    expect(due).not.toContain('`reddit`');
     expect(doc.indexOf('## Due to look again')).toBeLessThan(doc.indexOf('| site | hosts |'));
-    expect(renderReadFromDoc('2027-03-14')).toContain('| 2027-03-14 | TV Tokyo `tv-tokyo`');
+    expect(renderReadFromDoc('2027-03-14')).toContain('| 2027-03-14 | Reddit `reddit`');
   });
   it("the page says an archive's copy is read only where the site's record and my rulings allow", () => {
     expect(renderReadFromDoc('2026-12-17')).toContain("resolves to the page's own site, labeled archived, one lineage with the live page, and is read only where that site's record and my rulings allow");
@@ -398,7 +483,7 @@ describe('closed doors, the doc and the shared tool', () => {
     for (const st of STANDINGS) expect(doc).toContain(`| ${st} |`);
   });
   it("the tool's hosts are the records read through it only, and tool-hosts.json says the same", () => {
-    expect(toolHosts()).toEqual(['animefillerguide.com', 'hot.planeptune.us', 'official.lowee.us', 's1.bzcdn.net', 's2.bzcdn.net', 'scans.lastation.us', 'weebcentral.com', 'www.animefillerguide.com', 'www.twbzmg.com']);
+    expect(toolHosts()).toEqual(TOOL_HOSTS);
     const file = JSON.parse(readFileSync(resolve(ROOT, 'scripts/ingest/lib/read-from/tool-hosts.json'), 'utf8'));
     expect(file.hosts).toEqual(toolHosts());
   });
@@ -446,7 +531,7 @@ describe('the system census reads the register over the files (RM96 piece 4; R32
       `  ok   read-from register: ${SITES.length} records pass checkSites`,
     ]);
     expect(readFromFileChecks({ today: '2026-11-19', coverage, read }).lines[1]).toBe('  info read-from doors due to look again on 2026-11-19: 0');
-    expect(readFromFileChecks({ today: '2027-03-14', coverage, read }).lines[1]).toContain('tv-tokyo (2027-03-14)');
+    expect(readFromFileChecks({ today: '2027-03-14', coverage, read }).lines[1]).toContain('reddit (2027-03-14)');
   });
   it('the coverage shows the first 30 hosts only and never fails; a broken register does', () => {
     const many = { ...coverageOf(Array.from({ length: 40 }, (_, i) => `https://h${String(i).padStart(2, '0')}.example.org/`)), files: 1 };

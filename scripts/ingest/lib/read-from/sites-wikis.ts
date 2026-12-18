@@ -563,7 +563,7 @@ export const WIKI_SITES: ReadFromSite[] = [
   citedSite({ id: 'shadow-scans', name: 'shadowscans.tumblr.com', hosts: ['shadowscans.tumblr.com'], kind: 'another_site', tells: ['mapping'], serves: "a scan group's page on the anime against the manga (/animevsmanga)", language: 'en',
     homes: [{ path: RESEARCH('batch17/out/shadows-house.json'), mark: 'shadowscans confirms ep1 starts at ch1' }],
     cited: { entries: 1, files: 1 },
-    notes: "Its own host: www.tumblr.com, barred by its robots file, sits with the subtitle sites; this blog's file is not read. Cited 1 entry in 1 file." }),
+    notes: "Its own host: www.tumblr.com, whose robots file names only training crawlers (read 2026-12-17), is the tumblr-transcripts record; this blog's file is not read. Cited 1 entry in 1 file." }),
   citedSite({ id: 'anime-stackexchange', name: 'Anime & Manga Stack Exchange (anime.stackexchange.com)', hosts: ['anime.stackexchange.com'], kind: 'another_site', tells: ['mapping'], serves: 'questions and answers: which chapters an anime covered', language: 'en',
     homes: [{ path: RESEARCH('batch14/out/silver-spoon.json'), mark: 'anime.stackexchange.com/questions/8895/which-silver-spoon-ch' }],
     cited: { entries: 5, files: 2 },

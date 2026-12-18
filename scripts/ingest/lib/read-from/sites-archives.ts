@@ -1,7 +1,7 @@
 // The Internet Archive and the shared hosts a site can sit on (LIST.md section 3, "The Internet Archive and fetching
 // rules"). An archive's copy of a page resolves to the page's own site, labeled archived (index.ts#siteOf): it is the
 // same lineage as the live page, never a second one, and it is never more open than that site's own record.
-import { AGENT, CALL_83, FINDINGS, LIST, PROTOCOL, SCAN2, SUB2, VERIFIER } from './homes';
+import { AGENT, CALL_83, CALL_87, FINDINGS, LIST, PROTOCOL, ROBOTS, SCAN2, SUB2, VERIFIER } from './homes';
 import type { ReadFromSite } from './types';
 
 export const ARCHIVE_SITES: ReadFromSite[] = [
@@ -57,10 +57,12 @@ export const ARCHIVE_SITES: ReadFromSite[] = [
     serves: 'repositories as web pages',
     standing: 'barred by its robots file',
     standingReadOn: '2026-12-17',
-    how: "not read; a repository is read through GitHub's channels for programs (the github-api record)",
+    how: "not read; a repository is read through GitHub's channels for programs (the github-api record). Read 2026-12-17: its robots file names `Claude-User` in a group that bars, among others, a repository's folder listings (`/*/tree/`), its raw files (`/*/raw/`), its blame and commit pages, its archives and `/search`, the pages a repository would be read on",
     confidenceCap: null,
-    homes: [{ path: SUB2, mark: "1. **GitHub.** github.com's robots names ClaudeBot" }],
-    notes: "Its robots file names ClaudeBot, Claude-User and Claude-SearchBot in a group with Disallows on paths only; the survey read that as a stop for github.com's pages (its judgment call 1, put to me).",
+    homes: [{ path: SUB2, mark: "1. **GitHub.** github.com's robots names ClaudeBot" }, CALL_87, { path: ROBOTS, mark: '| github-pages | github.com |' }],
+    ruledBy: 'call 87',
+    ruledOn: '2026-12-17',
+    notes: "Its robots file names ClaudeBot, Claude-User and Claude-SearchBot in one group with Disallows on paths only; the survey read that as a stop for github.com's pages (its judgment call 1, put to me), and my call 87 settles it: a file that names `Claude-User` with a bar is a stop on the paths it bars. A file's own page (`/blob/`) is not on its list; the API stays the route, as my call 73 has it.",
   },
   {
     id: 'github-api',
