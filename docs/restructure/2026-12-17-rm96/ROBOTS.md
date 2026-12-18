@@ -49,7 +49,7 @@ Read 2026-12-17, 23:54 to 23:58 UTC, a plain request for each robots address, tw
 `streaming-barred` were left for their look-again day (they hold no track an agent can read), and the two
 bookwalker hosts were not opened. The raw files are not kept; the reading is this table.
 
-- **69 hosts read.** 36 name only training crawlers, 22 are a stop, 7 name no Anthropic agent, 4 gave no file.
+- **69 hosts read.** 35 name only training crawlers, 23 are a stop, 7 name no Anthropic agent, 4 gave no file. One stop, tvtropes.org, was first read as training crawlers only: its `Claude*` covers `Claude-User`.
 - **A stop** is a file that bars every agent, names `Claude-User`, or bars automated tools in its own words.
 - **"Training crawlers only" opens nothing by itself:** the site's own API comes first, a reader site still passes the fan-scan test, and a challenge or a sign-in is still the pause.
 - **The records were brought level in the same change that set column 1 to the record each host sits in now:** a stop stays "barred by its robots file"; a host whose file names only training crawlers or no Anthropic agent is "not judged" until its pages are first read, unless another wall its record names keeps it closed.
@@ -64,7 +64,7 @@ bookwalker hosts were not opened. The raw files are not kept; the reading is thi
 | readers-naming-anthropic | webnex.cc | stop: names `Claude-User`, the whole site |
 | readers-robots-closes-nothing | comico.moe | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
 | readers-naming-anthropic | mangadot.net | stop: names `Claude-User`, the whole site |
-| readers-robots-closes-nothing | mangak.io | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-refused | mangak.io | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
 | readers-robots-closes-nothing | mangataro.org | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
 | readers-robots-closes-nothing | nihonkuni.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
 | readers-robots-closes-nothing | rawfree.me | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
@@ -76,10 +76,10 @@ bookwalker hosts were not opened. The raw files are not kept; the reading is thi
 | readers-naming-anthropic | justmanga.cc | no file read (301) |
 | readers-closed-by-design | klto9.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
 | readers-robots-closes-nothing | mkissa.to | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
-| readers-robots-closes-nothing | onisaga.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-challenge | onisaga.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
 | readers-naming-anthropic | toonkotsu.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
-| readers-robots-closes-nothing | toonz.to | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
-| readers-robots-closes-nothing | weloma.art | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-refused | toonz.to | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-nothing-of-ours | weloma.art | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
 | readers-barred | comic.pixiv.net | names no Anthropic agent |
 | readers-robots-closes-nothing | tcbonepiecechapters.com | names no Anthropic agent |
 | readers-barred | cdn.onepiecechapters.com | no file read (521) |
@@ -118,7 +118,7 @@ bookwalker hosts were not opened. The raw files are not kept; the reading is thi
 | oshirukomoe-jugem | oshirukomoe.jugem.jp | stop: bars every agent |
 | random-curiosity | randomc.net | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
 | tankobonbon | tankobonbon.com | stop: bars every agent |
-| tv-tropes | tvtropes.org | training crawlers only (`anthropic-ai`, `claudebot`) |
+| tv-tropes | tvtropes.org | stop: names `Claude*` with the assistants' agents (`ChatGPT-User`, `PerplexityBot`), the whole site |
 | cbr | www.cbr.com | stop: its own words bar any automated tool, retrieval for an AI among them |
 | imdb | www.imdb.com | stop: bars every agent |
 | kodansha | www.kodansha.co.jp | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |

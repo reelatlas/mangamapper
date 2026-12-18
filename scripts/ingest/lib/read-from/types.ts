@@ -163,10 +163,12 @@ export type ReadFromSite = {
 /** the words of `how` for a site no file gives a reading of */
 export const NOT_SURVEYED_HOW = 'not surveyed: its robots file first and alone before the next read';
 /** the words of `how` for a host whose robots file, read 2026-12-17, no longer closes it (my call 87): what the file
- * says (`names only training crawlers`, `names no Anthropic agent`), that no plain client has read its pages, and that
- * the first read is where a challenge, a sign-in or a script would show. Its standing says nothing was read */
-export const call87OpenHow = (file: string): string =>
-  `its robots file ${file}, read 2026-12-17, which closes nothing since my call 87; the site's own channel for programs first where it has one, then the pages one question needs, never a walk of the site. Its pages have not been read by a plain client: the first read says whether a challenge, a sign-in or a script stands in the way, and each of those is still the pause`;
+ * says (`names only training crawlers`, `names no Anthropic agent`), what a plain client has read of its pages (by
+ * default nothing), and that the next read is where a challenge, a sign-in or a script would show. Its standing says
+ * nothing more */
+export const NOT_READ_BY_A_PLAIN_CLIENT = 'Its pages have not been read by a plain client';
+export const call87OpenHow = (file: string, read: string = NOT_READ_BY_A_PLAIN_CLIENT): string =>
+  `its robots file ${file}, read 2026-12-17, which closes nothing since my call 87; the site's own channel for programs first where it has one, then the pages one question needs, never a walk of the site. ${read}. The next read says whether a challenge, a sign-in or a script stands in the way, and each of those is still the pause`;
 /** the words a reader site's `how` adds: the robots door is not the fan-scan test (PROTOCOL.md) */
 export const READER_NOT_YET_USABLE = "a reader site is surveyed and calibrated under PROTOCOL.md's fan-scan rules, and added to the shared tool, before any list leans on it: opening the robots door does not make a reader usable";
 /** the day the back-fill's hosts with no record were recorded from the verdicts (RM96, 2026-12-17) */

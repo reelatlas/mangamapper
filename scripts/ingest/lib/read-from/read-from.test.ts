@@ -181,11 +181,11 @@ describe('no record reads more open than the files', () => {
   });
   it('the doors batch 26 met are records, each closed, but for the ones my call 87 opened, which no one has read yet', () => {
     // their files name only training crawlers (ROBOTS.md, read 2026-12-17): not judged, never read
-    for (const h of ['anime.astronerdboy.com', 'anime.eiga.com', 'comicvine.gamespot.com', 'randomc.net', 'tvtropes.org', 'www.kodansha.co.jp', 'www.tvmaze.com']) {
+    for (const h of ['anime.astronerdboy.com', 'anime.eiga.com', 'comicvine.gamespot.com', 'randomc.net', 'www.kodansha.co.jp', 'www.tvmaze.com']) {
       const s = siteOf(h)?.site;
       expect([s?.standing, s?.ruledBy], h).toEqual(['not judged', 'call 87']);
     }
-    const met = ['baike.baidu.com', 'j-books.shueisha.co.jp', 'oshirukomoe.jugem.jp', 'tankobonbon.com', 'www.cbr.com', 'www.imdb.com', 'www.themoviedb.org', 'kitsu.app', 'namu.wiki', 'natalie.mu', 'www.animeclick.it', 'www.at-s.com', 'www.comics.org', 'www.mycomicshop.com', 'aiptcomics.com', 'books.shueisha.co.jp', 'www.s-manga.net', 'sevenseasentertainment.com', 'www.fandompost.com', 'www9.nhk.or.jp', 'honto.jp', 'www.cmoa.jp', 'www.shueisha.co.jp'];
+    const met = ['tvtropes.org', 'baike.baidu.com', 'j-books.shueisha.co.jp', 'oshirukomoe.jugem.jp', 'tankobonbon.com', 'www.cbr.com', 'www.imdb.com', 'www.themoviedb.org', 'kitsu.app', 'namu.wiki', 'natalie.mu', 'www.animeclick.it', 'www.at-s.com', 'www.comics.org', 'www.mycomicshop.com', 'aiptcomics.com', 'books.shueisha.co.jp', 'www.s-manga.net', 'sevenseasentertainment.com', 'www.fandompost.com', 'www9.nhk.or.jp', 'honto.jp', 'www.cmoa.jp', 'www.shueisha.co.jp'];
     for (const h of met) {
       const s = siteOf(h)?.site;
       expect(s, h).toBeTruthy();
@@ -272,28 +272,66 @@ describe("my call 87: each record level with ROBOTS.md's reading of its host's r
   });
   it('a host whose file is a stop, or that gave no file, sits in a closed record', () => {
     const closed = rows.filter((r) => r.says.startsWith('stop') || r.says.startsWith('no file read'));
-    expect(closed.length).toBe(26);
+    expect(closed.length).toBe(27);
     for (const r of closed) expect(isClosed(siteOf(r.host)!.site.standing), `${r.host}: ${r.says}`).toBe(true);
   });
-  it('a host whose file names only training crawlers, or no Anthropic agent, is not barred by it unless its record names another wall for that host', () => {
+  // the hosts whose file names no Anthropic agent we use, kept closed because the same file bars every agent from the
+  // path that would be read: the claim pinned is the path, word for word as the record's `how` gives it
+  const BARRED_PATH: Record<string, string> = {
+    'atsu.moe': '`/read/`', 'toonkotsu.com': '`/read/`', 'reimanga.net': '`/manga/*/`', 'comic.pixiv.net': '`/images/page/`',
+    'www.bing.com': '`/search`', 'duckduckgo.com': '`/html`', 'www.opensubtitles.org': '`/*/download/`', 'subdl.com': '`/*.zip$`',
+    'animetosho.org': '`/storage`', 'kitsu.app': '`/api/`',
+  };
+  it('a host whose file names only training crawlers, or no Anthropic agent, is barred by it only where the same file bars every agent from the path that would be read', () => {
     const open = rows.filter((r) => opened(r.says));
-    expect(open.length).toBe(43);
-    for (const r of open) {
-      const s = siteOf(r.host)!.site;
-      // kept closed only where `how` names this host and what else closes it (a path barred to every agent, a site's
-      // own words): never on the training-crawler names alone
-      if (s.standing === 'barred by its robots file') expect(s.how, r.host).toContain(r.host);
+    expect(open.length).toBe(42);
+    const barred = open.filter((r) => siteOf(r.host)!.site.standing === 'barred by its robots file').map((r) => r.host);
+    expect(barred.sort()).toEqual(Object.keys(BARRED_PATH).sort());
+    for (const h of barred) {
+      const how = siteOf(h)!.site.how;
+      expect(how, h).toContain(h);
+      expect(how, h).toContain(BARRED_PATH[h]);
+      expect(how, h).toMatch(/every agent/);
     }
   });
-  it('a record my call 87 opened says no one has read its pages, and keeps the pause for a challenge, a sign-in or a script', () => {
+  it('a record my call 87 opened says what a plain client has read of its pages, and keeps the pause for a challenge, a sign-in or a script', () => {
     const records = new Set(rows.filter((r) => opened(r.says)).map((r) => siteOf(r.host)!.site));
+    let visited = 0;
     for (const s of records) {
       if (['anime-filler-guide', 'myanimelist'].includes(s.id) || isClosed(s.standing)) continue;
+      visited++;
       expect(s.standing, s.id).toBe('not judged');
-      expect(s.how, s.id).toContain('have not been read by a plain client');
+      expect(s.how, s.id).toMatch(/have not been read by a plain client|were read by a plain client on 2026-12-1[46]/);
       expect(s.how, s.id).toMatch(/a challenge, a sign-in or a script/);
-      if (s.kind === 'scan_reader') expect(s.how, s.id).toContain("fan-scan rules, and added to the shared tool");
+      if (s.kind === 'scan_reader') expect(s.how, s.id).toContain('fan-scan rules, and added to the shared tool');
     }
+    // readers-robots-closes-nothing, japanese-reviews-robots-closes-nothing, tumblr-transcripts, tv-tokyo, and six doors
+    expect(visited).toBe(10);
+  });
+  it('no host the reader survey refused (readers.json) is left not judged, and its walls stand in the record', () => {
+    const survey = JSON.parse(read('docs/restructure/2026-12-14-rm73-sources/readers/readers.json')!) as { site: string; refusal: unknown }[];
+    const refused = survey.filter((x) => x.refusal).map((x) => x.site);
+    expect(refused.length).toBeGreaterThan(10);
+    for (const h of refused) {
+      const s = siteOf(h)?.site;
+      if (s) expect(s.standing, h).not.toBe('not judged');
+    }
+    expect([byId('readers-refused').standing, idOf('toonz.to'), idOf('mangak.io')]).toEqual(['refused', 'readers-refused', 'readers-refused']);
+    expect(byId('readers-refused').how).toContain('its terms forbid scraping');
+    expect([idOf('onisaga.com'), byId('readers-challenge').standing]).toEqual(['readers-challenge', 'a challenge']);
+    expect([idOf('weloma.art'), byId('readers-nothing-of-ours').standing]).toEqual(['readers-nothing-of-ours', 'not carried']);
+  });
+  it("tvtropes.org is a stop: its `Claude*` sits with the assistants' agents and covers `Claude-User`", () => {
+    const s = byId('tv-tropes');
+    expect(s.standing).toBe('barred by its robots file');
+    expect(s.how).toContain('`Claude*`');
+    expect(s.how).toContain('`Claude-User`');
+    expect(s.how).toContain('the whole site');
+    expect(rows.find((r) => r.host === 'tvtropes.org')!.says).toMatch(/^stop: names `Claude\*`/);
+  });
+  it("eiga.com's record says which of its paths its file bars to every agent", () => {
+    expect(byId('eiga-com').how).toContain('`/movie/*/news/`');
+    expect(byId('eiga-com').notes).toContain('a program\'s own page (`/movie/<id>/`) and the news list are not barred');
   });
   it('each record the table names carries my call 87, its day and a mark into the table', () => {
     for (const id of new Set(rows.map((r) => r.record))) {
