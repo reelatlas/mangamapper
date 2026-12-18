@@ -294,6 +294,41 @@ describe("my call 87: each record level with ROBOTS.md's reading of its host's r
       expect(how, h).toMatch(/every agent/);
     }
   });
+  // what each opened record says has been read of its pages, word for word: the claim pinned, a record at a time
+  const READ_SO_FAR: Record<string, string> = {
+    'readers-robots-closes-nothing': "asuracomic.net's pages have not been read by a plain client. The others' were read by a plain client on 2026-12-14",
+    'japanese-reviews-robots-closes-nothing': 'Its pages have not been read by a plain client',
+    'tumblr-transcripts': 'Its pages have not been read by a plain client',
+    'tv-tokyo': 'Its pages were read by agents, live and from archived copies, in batches 20 to 25, before its robots file was read on 2026-12-14',
+    astronerdboy: 'Its pages have not been read by a plain client',
+    'eiga-com': 'Its pages have not been read by a plain client',
+    'comic-vine': 'Its pages have not been read by a plain client',
+    'random-curiosity': 'Its pages have not been read by a plain client',
+    kodansha: 'Its pages have not been read by a plain client',
+    tvmaze: 'Its pages have not been read by a plain client',
+  };
+  // what each host of readers-robots-closes-nothing met, in the record's notes: one claim a host
+  const READER_MET: Record<string, string> = {
+    'mangastash.org': 'mangastash.org lists four of seven in plain pages, its images a 43-byte GIF',
+    'comico.moe': 'comico.moe a server-rendered search, a reader page with no images',
+    'nihonkuni.com': 'nihonkuni.com One Piece 999 to 1201, images load',
+    'rawfree.me': 'rawfree.me redirects to rawfree.guru, a host whose robots file is read first and alone',
+    'xcomic.me': 'xcomic.me partial lists, the full list not in the source',
+    'demonicscans.org': 'which says "not located", not "absent"',
+    'hachirumi.com': 'hachirumi.com holds none of the seven test series',
+    'asuracomic.net': 'asuracomic.net: "not fetched: robots"',
+    'tcbonepiecechapters.com': 'TCB (SCAN-SURVEY.md, 2026-12-16): its pages answered',
+  };
+  it('each host of the opened reader record has its own reading in the notes, and MangaBuddy, which answered a 502, is a door that could not be reached', () => {
+    const r = byId('readers-robots-closes-nothing');
+    expect([...r.hosts].sort()).toEqual(Object.keys(READER_MET).sort());
+    for (const [h, words] of Object.entries(READER_MET)) expect(r.notes, h).toContain(words);
+    expect(r.notes).not.toMatch(/demonicscans\.org and hachirumi\.com hold none/);
+    const mb = byId('readers-server-error');
+    expect([idOf('mangabuddy.com'), idOf('todaymanga.com'), mb.standing, lookAgainOn(mb)]).toEqual(['readers-server-error', 'readers-server-error', 'could not reach', '2027-03-14']);
+    expect(mb.how).toContain('a 502 of 16 bytes');
+    expect(mb.homes.some((h) => h.mark === '`https://mangabuddy.com/` returned 502')).toBe(true);
+  });
   it('a record my call 87 opened says what a plain client has read of its pages, and keeps the pause for a challenge, a sign-in or a script', () => {
     const records = new Set(rows.filter((r) => opened(r.says)).map((r) => siteOf(r.host)!.site));
     let visited = 0;
@@ -301,7 +336,7 @@ describe("my call 87: each record level with ROBOTS.md's reading of its host's r
       if (['anime-filler-guide', 'myanimelist'].includes(s.id) || isClosed(s.standing)) continue;
       visited++;
       expect(s.standing, s.id).toBe('not judged');
-      expect(s.how, s.id).toMatch(/have not been read by a plain client|were read by a plain client on 2026-12-1[46]/);
+      expect(s.how, s.id).toContain(READ_SO_FAR[s.id]);
       expect(s.how, s.id).toMatch(/a challenge, a sign-in or a script/);
       if (s.kind === 'scan_reader') expect(s.how, s.id).toContain('fan-scan rules, and added to the shared tool');
     }
@@ -314,9 +349,10 @@ describe("my call 87: each record level with ROBOTS.md's reading of its host's r
     expect(refused.length).toBeGreaterThan(10);
     for (const h of refused) {
       const s = siteOf(h)?.site;
-      if (s) expect(s.standing, h).not.toBe('not judged');
+      expect(s, `${h}: refused in the survey, and no record holds it`).toBeTruthy();
+      expect(s!.standing, h).not.toBe('not judged');
     }
-    expect([byId('readers-refused').standing, idOf('toonz.to'), idOf('mangak.io')]).toEqual(['refused', 'readers-refused', 'readers-refused']);
+    expect([byId('readers-refused').standing, idOf('toonz.to'), idOf('mangak.io'), idOf('mangakawaii.fr')]).toEqual(['refused', 'readers-refused', 'readers-refused', 'readers-refused']);
     expect(byId('readers-refused').how).toContain('its terms forbid scraping');
     expect([idOf('onisaga.com'), byId('readers-challenge').standing]).toEqual(['readers-challenge', 'a challenge']);
     expect([idOf('weloma.art'), byId('readers-nothing-of-ours').standing]).toEqual(['readers-nothing-of-ours', 'not carried']);

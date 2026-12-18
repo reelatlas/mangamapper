@@ -1,7 +1,7 @@
 // Scan readers and publishers' readers (LIST.md section 3, "Scan readers and publishers' readers"). The surveys of
 // 2026-12-16 (SCAN-SURVEY*.md) are the latest reading of each host's robots file; where READERS.md (2026-12-14) said
 // otherwise, the record keeps the later reading and its notes say what the older file said.
-import { AGENT, ARCH, B26, CAL, CALL_87, FINDINGS, LIST, PROTOCOL, READERS, READERS_JSON, RESEARCH, ROBOTS, SCAN1, SCAN2, SCAN3, SOURCES, WCGET } from './homes';
+import { AGENT, ARCH, B26, CAL, CALL_87, FINDINGS, LIST, PROTOCOL, READERS, READERS_JSON, RESEARCH, RM73_REPORT, RM73_WORKER, ROBOTS, SCAN1, SCAN2, SCAN3, SOURCES, WCGET } from './homes';
 import { READER_NOT_YET_USABLE, call87OpenHow, citedSite } from './types';
 import type { ReadFromSite } from './types';
 
@@ -277,14 +277,14 @@ export const READER_SITES: ReadFromSite[] = [
     name: 'Reader sites whose robots files close nothing to an agent (my call 87)',
     hosts: [
       'mangastash.org', 'comico.moe', 'nihonkuni.com', 'rawfree.me', 'xcomic.me', 'demonicscans.org', 'hachirumi.com',
-      'mangabuddy.com', 'asuracomic.net', 'tcbonepiecechapters.com',
+      'asuracomic.net', 'tcbonepiecechapters.com',
     ],
     kind: 'scan_reader',
     tells: ['chapters'],
     serves: 'fan scans',
     standing: 'not judged',
     standingReadOn: '2026-12-17',
-    how: `${call87OpenHow('names only training crawlers (tcbonepiecechapters.com names no Anthropic agent)', "mangabuddy.com's and asuracomic.net's pages have not been read by a plain client. The others' were read by a plain client on 2026-12-14 (READERS.md, readers.json; tcbonepiecechapters.com on 2026-12-16, SCAN-SURVEY.md), before my call 87, with no refusal at the door; what each met past it is in the notes")}. And ${READER_NOT_YET_USABLE}`,
+    how: `${call87OpenHow('names only training crawlers (tcbonepiecechapters.com names no Anthropic agent)', "asuracomic.net's pages have not been read by a plain client. The others' were read by a plain client on 2026-12-14 (READERS.md, readers.json; tcbonepiecechapters.com on 2026-12-16, SCAN-SURVEY.md), before my call 87, with no refusal at the door; what each met past it is in the notes")}. And ${READER_NOT_YET_USABLE}`,
     confidenceCap: null,
     homes: [
       CALL_87,
@@ -295,11 +295,34 @@ export const READER_SITES: ReadFromSite[] = [
       { path: READERS, mark: "**21 of the 65 name Anthropic's agents" },
       { path: READERS_JSON, mark: '"site": "mangastash.org"' },
       { path: SCAN1, mark: '| tcbonepiecechapters.com (+ cdn' },
-      { path: SCAN1, mark: '| mangabuddy.com | fan scan' },
+      { path: SCAN1, mark: '| asuracomic.net | fan scan' },
+      { path: RM73_WORKER(14), mark: 'the "found false" rows for demonicscans' },
     ],
     ruledBy: 'call 87',
     ruledOn: '2026-12-17',
-    notes: "Read 2026-12-17: seven of the 21 reader sites of my RM73 call 6, and mangabuddy.com, asuracomic.net and tcbonepiecechapters.com from readers-barred. Their files bar every agent from no page a reader would read; nihonkuni.com bars its account and admin paths, mangastash.org any address with a query, hachirumi.com its `/proxy/` and chapter-download API. What a plain client met (readers.json, 2026-12-14): mangastash.org lists four of seven in plain pages, its images a 43-byte GIF; comico.moe a server-rendered search, a reader page with no images; nihonkuni.com One Piece 999 to 1201, images load; rawfree.me redirects to rawfree.guru, a host whose robots file is read first and alone before any page of it, its images behind a POST with a nonce; xcomic.me partial lists, the full list not in the source; demonicscans.org and hachirumi.com hold none of the seven test series. mkissa.to and mangataro.org, whose lists a plain client could not read, are readers-script-walls. TCB (SCAN-SURVEY.md, 2026-12-16): its pages answered, its image host cdn.onepiecechapters.com gave no file (521) and stays in readers-barred. mangabuddy.com and asuracomic.net: \"not fetched: robots\" (SCAN-SURVEY.md). mangastash.org names `ClaudeBot` only and has no known channel for programs.",
+    notes: "Read 2026-12-17: seven of the 21 reader sites of my RM73 call 6, and asuracomic.net and tcbonepiecechapters.com from readers-barred. Their files bar every agent from no page a reader would read; nihonkuni.com bars its account and admin paths, mangastash.org any address with a query, hachirumi.com its `/proxy/` and chapter-download API. What a plain client met (readers.json, 2026-12-14): mangastash.org lists four of seven in plain pages, its images a 43-byte GIF; comico.moe a server-rendered search, a reader page with no images; nihonkuni.com One Piece 999 to 1201, images load; rawfree.me redirects to rawfree.guru, a host whose robots file is read first and alone before any page of it, its images behind a POST with a nonce; xcomic.me partial lists, the full list not in the source; hachirumi.com holds none of the seven test series; demonicscans.org's chapter pages and images loaded plain, and none of the seven was located in its new and advanced lists, which says \"not located\", not \"absent\": its search is a POST form, and none was sent (readers/14/findings.md). mkissa.to and mangataro.org, whose lists a plain client could not read, are readers-script-walls. TCB (SCAN-SURVEY.md, 2026-12-16): its pages answered, its image host cdn.onepiecechapters.com gave no file (521) and stays in readers-barred. asuracomic.net: \"not fetched: robots\" (SCAN-SURVEY.md). mangabuddy.com, which answered a 502, is in readers-server-error. mangastash.org names `ClaudeBot` only and has no known channel for programs.",
+  },
+  {
+    id: 'readers-server-error',
+    name: 'Reader sites whose home page answered a server error on 2026-12-14 (MangaBuddy, TodayManga)',
+    hosts: ['mangabuddy.com', 'todaymanga.com'],
+    kind: 'scan_reader',
+    tells: ['chapters'],
+    serves: 'fan scans',
+    standing: 'could not reach',
+    standingReadOn: '2026-12-14',
+    how: "not read: mangabuddy.com's home page answered a plain client a 502 of 16 bytes, and todaymanga.com's a 520 (an origin error, not a challenge page), both on 2026-12-14; no page of either has been fetched since. mangabuddy.com's robots file answered on 2026-12-16 and 2026-12-17 and names only training crawlers, which closes nothing since my call 87; todaymanga.com's (read 2026-12-14) named no Anthropic agent. The next read is of one page, and a reader site is still surveyed and calibrated before any list leans on it",
+    confidenceCap: null,
+    homes: [
+      { path: RM73_REPORT('04-scan-readers'), mark: '`https://mangabuddy.com/` returned 502' },
+      { path: SCAN1, mark: '| mangabuddy.com | fan scan' },
+      { path: READERS_JSON, mark: "body 'error code: 520' (16 bytes)" },
+      CALL_87,
+      { path: ROBOTS, mark: '| readers-server-error | mangabuddy.com |' },
+    ],
+    ruledBy: 'call 87',
+    ruledOn: '2026-12-17',
+    notes: 'The scan-reader report of 2026-12-14 lists it under "Turned away or gone", verdict "unstable, skip". SCAN-SURVEY.md (2026-12-16) read its robots file and fetched no page ("not fetched: robots"). It sat in readers-barred, then readers-robots-closes-nothing, until this reading. todaymanga.com had no record until each of the survey\'s refusals was held to a record (readers.json: "not retried; no series or chapter page reached").',
   },
   {
     id: 'readers-script-walls',
@@ -325,18 +348,19 @@ export const READER_SITES: ReadFromSite[] = [
   },
   {
     id: 'readers-refused',
-    name: 'Reader sites that answered a plain client with a 403 (toonz.to, mangak.io)',
-    hosts: ['toonz.to', 'mangak.io'],
+    name: 'Reader sites that answered a plain client with a 403 (toonz.to, mangak.io, mangakawaii.fr)',
+    hosts: ['toonz.to', 'mangak.io', 'mangakawaii.fr'],
     kind: 'scan_reader',
     tells: ['chapters'],
     serves: 'fan scans',
     standing: 'refused',
     standingReadOn: '2026-12-14',
-    how: "not read again. toonz.to's home page answered a plain client 403 Forbidden (nginx), no challenge page; mangak.io's title pages answered, but its image host answered 403, and its terms forbid scraping (READERS.md). Their robots files name only training crawlers (read 2026-12-17), which closes nothing since my call 87: the 403 and mangak.io's terms close them",
+    how: "not read again. toonz.to's home page answered a plain client 403 Forbidden (nginx), no challenge page; mangak.io's title pages answered, but its image host answered 403, and its terms forbid scraping (READERS.md). mangakawaii.fr's chapter page answered 403 Forbidden (nginx, a Cloudflare script in the body), and its full chapter list sits at `/chapitres`, which its robots file disallows and a script loads. toonz.to's and mangak.io's robots files name only training crawlers (read 2026-12-17), which closes nothing since my call 87: the 403 and mangak.io's terms close them; mangakawaii.fr's file was not read again",
     confidenceCap: null,
     homes: [
       { path: READERS_JSON, mark: "'403 Forbidden', nginx/1.28.3" },
       { path: READERS_JSON, mark: 'image CDN host, no Referer sent' },
+      { path: READERS_JSON, mark: '403 Forbidden (nginx, Cloudflare script in body)' },
       { path: READERS, mark: '**Its terms forbid scraping:** oriyami.com' },
       CALL_87,
       { path: ROBOTS, mark: '| readers-refused | toonz.to |' },
@@ -474,7 +498,7 @@ export const READER_SITES: ReadFromSite[] = [
     ],
     ruledBy: 'call 87',
     ruledOn: '2026-12-17',
-    notes: "Its day stays 2026-12-16, the BookWalker hosts' reading (they name Anthropic's agents, and were not opened on 2026-12-17); every other host was read again 2026-12-17. tcbonepiecechapters.com, mangabuddy.com and asuracomic.net moved to readers-robots-closes-nothing that day.",
+    notes: "Its day stays 2026-12-16, the BookWalker hosts' reading (they name Anthropic's agents, and were not opened on 2026-12-17); every other host was read again 2026-12-17. tcbonepiecechapters.com and asuracomic.net moved to readers-robots-closes-nothing that day, and mangabuddy.com to readers-server-error (could not reach).",
   },
   {
     id: 'readers-closed-by-design',

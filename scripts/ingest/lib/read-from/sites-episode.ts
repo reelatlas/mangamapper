@@ -1,6 +1,6 @@
 // The episode side (LIST.md section 3, "The episode side"): licensors and broadcasters, episode write-ups, the
 // broadcast record, subtitle tracks, the streaming sites, my viewing and stills.
-import { AGENT, ARCH, B26, CALL_87, FINDINGS, LIST, PROTOCOL, READERS, ROBOTS, SOURCES, RESEARCH, SUB1, SUB2, SUB3 } from './homes';
+import { AGENT, ARCH, B26, CALL_87, FINDINGS, LIST, PROTOCOL, READERS, RM73_REPORT, ROBOTS, SOURCES, RESEARCH, SUB1, SUB2, SUB3 } from './homes';
 import { NOT_SURVEYED_HOW, call87OpenHow, citedSite } from './types';
 import type { ReadFromSite } from './types';
 
@@ -102,7 +102,7 @@ export const EPISODE_SITES: ReadFromSite[] = [
     serves: 'synopses for Naruto Shippuden, Kenichi, Sket Dance, Bleach',
     standing: 'not judged',
     standingReadOn: '2026-12-17',
-    how: `${call87OpenHow('names only `anthropic-ai`')}. I may still read a page and paste it`,
+    how: `${call87OpenHow('names only `anthropic-ai` of ours (and `ChatGPT-User`, another lab\'s)', 'Its pages were read by agents, live and from archived copies, in batches 20 to 25, before its robots file was read on 2026-12-14 (docs/architecture.md; the official-synopses report); which client read them, the files do not say, and none has read them since')}. I may still read a page and paste it`,
     confidenceCap: null,
     language: 'ja',
     homes: [
@@ -112,11 +112,13 @@ export const EPISODE_SITES: ReadFromSite[] = [
       { path: LIST, mark: 'TV Tokyo: SOURCES call 1 and ARCH:428' },
       CALL_87,
       { path: ROBOTS, mark: '| tv-tokyo | www.tv-tokyo.co.jp |' },
+      { path: ARCH, mark: 'Agents read it live and from archived copies in batch 25' },
+      { path: RM73_REPORT('07-official-synopses'), mark: '**What I read before stopping:**' },
     ],
     ruledBy: 'call 87',
     ruledOn: '2026-12-17',
     notes:
-      "Read 2026-12-17: its robots file names `anthropic-ai` (a training crawler) with `Disallow: /` and no other Anthropic agent; since my call 87 that closes nothing. It also bars `ChatGPT-User`, which is not ours. Until then (my RM73 call 1, 2026-12-14) no agent read it, live or archived, and my browser did not carry the session there either. Archived copies read before the wall was known stay (call 1): the verdicts cite it 247 times in 24 files, 147 of them archived, across batches 20 to 25 and discovery, where SOURCES.md says \"in batch 25\". thetv.jp, KADOKAWA's guide, prints the same kind of synopsis and allows every agent: not tested.",
+      "Read 2026-12-17: its robots file names `anthropic-ai` (a training crawler) with `Disallow: /` and no other Anthropic agent; since my call 87 that closes nothing. It also bars `ChatGPT-User`, which is not ours. Agents read its pages live and from archived copies in batches 20 to 25; from my RM73 call 1 (2026-12-14) until my call 87 no agent read it, live or archived, and my browser did not carry the session there either. Archived copies read before the wall was known stay (call 1): the verdicts cite it 247 times in 24 files, 147 of them archived, across batches 20 to 25 and discovery, where SOURCES.md says \"in batch 25\". thetv.jp, KADOKAWA's guide, prints the same kind of synopsis and allows every agent: not tested.",
     cited: { entries: 247, files: 24 },
   },
   {
@@ -539,12 +541,13 @@ export const EPISODE_SITES: ReadFromSite[] = [
     serves: 'fan transcripts of episodes',
     standing: 'not judged',
     standingReadOn: '2026-12-17',
-    how: `${call87OpenHow('names only training crawlers (`anthropic-ai` and `ClaudeBot`)')}. A transcript is calibrated on two lines against a viewing of mine before it is leaned on`,
+    how: `${call87OpenHow('names only training crawlers (`anthropic-ai` and `ClaudeBot`)')}. A transcript is a track under PROTOCOL.md: calibrated on two of its lines against a viewing of mine before it is leaned on`,
     confidenceCap: null,
     homes: [
       { path: SUB2, mark: '| 20 | Tumblr "Transcribed Anime Scripts"' },
       CALL_87,
       { path: ROBOTS, mark: '| tumblr-transcripts | www.tumblr.com |' },
+      { path: PROTOCOL, mark: 'A track is calibrated before it is leaned on: two' },
     ],
     ruledBy: 'call 87',
     ruledOn: '2026-12-17',

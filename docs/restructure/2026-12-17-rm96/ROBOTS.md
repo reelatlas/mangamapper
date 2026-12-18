@@ -83,7 +83,7 @@ bookwalker hosts were not opened. The raw files are not kept; the reading is thi
 | readers-barred | comic.pixiv.net | names no Anthropic agent |
 | readers-robots-closes-nothing | tcbonepiecechapters.com | names no Anthropic agent |
 | readers-barred | cdn.onepiecechapters.com | no file read (521) |
-| readers-robots-closes-nothing | mangabuddy.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-server-error | mangabuddy.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
 | readers-robots-closes-nothing | asuracomic.net | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
 | readers-barred | kissmanga.in | stop: names `Claude-User`, the whole site |
 | readers-barred | mangasee123.com | stop: bars every agent |
