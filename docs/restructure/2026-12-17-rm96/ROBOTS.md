@@ -40,4 +40,88 @@ Read the same day: support.claude.com, "Does Anthropic crawl data from the web, 
 ## What this does and does not settle
 
 - **Settled:** all three files allow an ordinary program, so my call 84 (the pipeline goes on) is inside each file as written, not only inside my ruling.
-- **Not settled here:** whether a research agent may read a page of a site whose file names only training crawlers. That is my call 87 (`docs/FINDINGS.md`).
+- **Settled the same night, my call 87 (`docs/FINDINGS.md`):** a file that names only training crawlers does not stop a research agent; one that bars every agent, or names `Claude-User`, does.
+
+## The closed records, read again after call 87
+
+Read 2026-12-17, 23:54 to 23:58 UTC, a plain request for each robots address, two seconds apart: every host of the
+27 records that stood at "barred by its robots file", but for two kinds. The 55 streaming hosts of
+`streaming-barred` were left for their look-again day (they hold no track an agent can read), and the two
+bookwalker hosts were not opened. The raw files are not kept; the reading is this table.
+
+- **69 hosts read.** 36 name only training crawlers, 22 are a stop, 7 name no Anthropic agent, 4 gave no file.
+- **A stop** is a file that bars every agent, names `Claude-User`, or bars automated tools in its own words.
+- **"Training crawlers only" opens nothing by itself:** the site's own API comes first, a reader site still passes the fan-scan test, and a challenge or a sign-in is still the pause.
+- **The records are brought level in a piece of their own,** read blind before it lands; until then a record's standing may still say "barred".
+
+| record | host | what its file says |
+|---|---|---|
+| anime-filler-guide | www.animefillerguide.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| anime-filler-guide | animefillerguide.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| myanimelist | myanimelist.net | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-naming-anthropic | atsu.moe | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-naming-anthropic | mangastash.org | training crawlers only (`claudebot`) |
+| readers-naming-anthropic | webnex.cc | stop: names `Claude-User`, the whole site |
+| readers-naming-anthropic | comico.moe | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-naming-anthropic | mangadot.net | stop: names `Claude-User`, the whole site |
+| readers-naming-anthropic | mangak.io | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-naming-anthropic | mangataro.org | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-naming-anthropic | nihonkuni.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-naming-anthropic | rawfree.me | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-naming-anthropic | reimanga.net | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-naming-anthropic | xcomic.me | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-naming-anthropic | comix.ws | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-naming-anthropic | demonicscans.org | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-naming-anthropic | hachirumi.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-naming-anthropic | justmanga.cc | no file read (301) |
+| readers-naming-anthropic | klto9.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-naming-anthropic | mkissa.to | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-naming-anthropic | onisaga.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-naming-anthropic | toonkotsu.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-naming-anthropic | toonz.to | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-naming-anthropic | weloma.art | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-barred | comic.pixiv.net | names no Anthropic agent |
+| readers-barred | tcbonepiecechapters.com | names no Anthropic agent |
+| readers-barred | cdn.onepiecechapters.com | no file read (521) |
+| readers-barred | mangabuddy.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-barred | asuracomic.net | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| readers-barred | kissmanga.in | stop: names `Claude-User`, the whole site |
+| readers-barred | mangasee123.com | stop: bars every agent |
+| readers-barred | mangacloud.org | stop: bars every agent |
+| readers-barred | mangaraw.org | stop: bars every agent |
+| tv-tokyo | www.tv-tokyo.co.jp | training crawlers only (`anthropic-ai`) |
+| japanese-search-and-review | search.yahoo.co.jp | stop on the paths it lists for `Claude-User` |
+| japanese-search-and-review | www.bing.com | names no Anthropic agent |
+| japanese-search-and-review | duckduckgo.com | names no Anthropic agent |
+| japanese-search-and-review | filmarks.com | training crawlers only (`claudebot`) |
+| japanese-search-and-review | www.anikore.jp | stop: names `Claude-User`, the whole site |
+| japanese-search-and-review | detail.chiebukuro.yahoo.co.jp | training crawlers only (`claudebot`) |
+| japanese-search-and-review | sakuhindb.com | stop: bars every agent |
+| japanese-search-and-review | bibi-star.jp | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| subtitle-sites-barred | www.opensubtitles.org | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| subtitle-sites-barred | api.opensubtitles.com | no file read (403) |
+| subtitle-sites-barred | subdl.com | names no Anthropic agent |
+| subtitle-sites-barred | dl.subdl.com | stop: bars every agent |
+| subtitle-sites-barred | api.subdl.com | stop: bars every agent |
+| subtitle-sites-barred | www.tumblr.com | training crawlers only (`anthropic-ai`, `claudebot`) |
+| subtitle-sites-closed | kitsunekko.net | stop: bars every agent |
+| subtitle-sites-closed | jimaku.cc | stop: bars every agent |
+| animetosho | animetosho.org | names no Anthropic agent |
+| sportskeeda | www.sportskeeda.com | stop: names `Claude-User`, the whole site |
+| sportskeeda | sportskeeda.com | no file read (301) |
+| github-pages | github.com | stop on the paths it lists for `Claude-User` |
+| astronerdboy | anime.astronerdboy.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| eiga-com | anime.eiga.com | training crawlers only (`claudebot`) |
+| baidu-baike | baike.baidu.com | stop: bars every agent |
+| comic-vine | comicvine.gamespot.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| jump-j-books | j-books.shueisha.co.jp | stop: bars every agent |
+| oshirukomoe-jugem | oshirukomoe.jugem.jp | stop: bars every agent |
+| random-curiosity | randomc.net | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| tankobonbon | tankobonbon.com | stop: bars every agent |
+| tv-tropes | tvtropes.org | training crawlers only (`anthropic-ai`, `claudebot`) |
+| cbr | www.cbr.com | stop: its own words bar any automated tool, retrieval for an AI among them |
+| imdb | www.imdb.com | stop: bars every agent |
+| kodansha | www.kodansha.co.jp | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| tmdb | www.themoviedb.org | stop: names `Claude-User`, the whole site |
+| tvmaze | www.tvmaze.com | training crawlers only (`anthropic-ai`, `claude-web`, `claudebot`) |
+| kitsu-app | kitsu.app | names no Anthropic agent |

@@ -49,8 +49,10 @@ web, and where the brief says `needs_research` you answer `could_not_settle`.
 - Where only one lineage exists, the answer is `settled` at `confidence: medium` only if you matched the
   episode's events to the chapters' events yourself from two different kinds of page (an episode summary and a
   chapter summary); say so in `finding`. Otherwise `could_not_settle`.
-- A robots file that names an Anthropic agent (`ClaudeBot`, `anthropic-ai`, `Claude-Web`) with `Disallow: /`
-  is a refusal for that site, recorded in `could_not_reach` and never read past. A 429 is a wait of a minute and
+- A robots file that closes a site to you (which files do, and what stays open beside them, is the bullets
+  "Still a stop" and "A file that names only training crawlers" below; this line named every Anthropic agent until
+  the tidy of 2026-12-17 and contradicted them) is a refusal for that site, recorded in `could_not_reach` and
+  never read past. A 429 is a wait of a minute and
   the same request once more, the same way; a second one is "could not reach". A page that refuses is not tried
   another way.
 
@@ -194,8 +196,8 @@ an archived copy. Everything else in their fetch rule stands.
     open, or to confirm what they say.
   - *The site's own rules stand.* Its robots file is read first and alone. A path it disallows is not read: MangaDex
     disallows its page endpoint (`/at-home/`) for every agent, so its pages are not read, though its chapter listing
-    is. A robots file that names an Anthropic agent, a sign-in, a CAPTCHA or a challenge, a changed client name and a
-    proxy are stops as everywhere in this protocol.
+    is. A robots file that closes the site ("Still a stop", below), a sign-in, a CAPTCHA or a challenge, a changed
+    client name and a proxy are stops as everywhere in this protocol.
   - *Labeled.* The source's `lineage` begins "fan scan: <group or uploader>, <site>, read <date>", and its `shows`
     says which pages were read (the scan's own page numbers, never passed off as the printed volume's). A list
     that rests on a fan scan alone says so in `finding`, is `medium` at most, and carries a line in
@@ -228,7 +230,7 @@ an archived copy. Everything else in their fetch rule stands.
     repo, and the verdict says where.
   - *Which sites, from the survey of 2026-12-16 (`SCAN-SURVEY.md`) and Sean's word on it the same night.* An agent
     reads pages on **Weeb Central** (weebcentral.com, images on scans.lastation.us, official.lowee.us or hot.planeptune.us, the last surveyed 2026-12-17 when Kingdom's pages pointed at it; each host's
-    robots file asks a crawl delay of 10 seconds, kept between every two requests to any of them by every agent
+    robots file asks a crawl delay of 10 seconds, and 12 are kept between every two requests to any of them by every agent
     of a wave together: the wave shares one clock, `wcget.py` in this folder, and reaches those hosts through it
     alone, since 2026-12-17) and on **Gangan Online**. MangaDex's chapter
     listing is read (titles, numbers, groups), never its pages. The publishers' readers on the GigaViewer platform
@@ -241,7 +243,7 @@ an archived copy. Everything else in their fetch rule stands.
     by volume (`v{vol}c{ch}`), so a chapter is matched by its title before it is read. It was found for project-arms,
     which Weeb Central does not carry. One agent at a time, 8 seconds between requests, no shared tool yet: a second
     list read there gets `wcget.py` taught the host. fanfox, mangahere, mangatown and mangapill carry series but their
-    pages are not agent-readable (listing only); kissmanga.in and mangasee123 are barred.
+    pages are not agent-readable (listing only); kissmanga.in and mangasee123 are barred. Since the evening of 2026-12-17 mangakatana's image host has not answered: its record in `docs/read-from.md` reads "a chapter listing only" until it does, and the record is the word that stands.
   - *A reader hunt starts from the list we hold* (Sean, 2026-12-17: "leverage like what we already understand"):
     `docs/restructure/2026-12-14-rm73-sources/READERS.md`, the 65 reader sites of the everythingmoe index, each with
     its standing: MangaKatana, mangafreak.me, mangaread.org, readmanga.cc for pages; the raws raw1001.net and
@@ -324,19 +326,27 @@ an archived copy. Everything else in their fetch rule stands.
   - *The run sheet.* Every page an agent could not read and that would settle an ask goes into the list's
     `could_not_reach` as one entry a page: the address, "needs: Sean's browser", which page of the chapter (first,
     last, or the scene named), and the one thing to look for there. The session gathers those into `BY-HAND.md`.
-- **Still a stop:** a robots file that bars every agent, or that names a token covering a person's own agent
-  (`anthropic-ai`, `Claude-Web`, `Claude-User`) with `Disallow: /` (no page of that host, live or archived); any
-  changed client name, any proxy, any answer to a CAPTCHA or a challenge. None of these is done on any instruction.
-- **A file that names `ClaudeBot` alone** (a lab's crawler that gathers pages for training) bars crawling that
-  host's live pages. Its own channel for programs (an API, a dump) is read first, and an archive's copy of one of
-  its public pages may be read where the live host answers a challenge, a 403 or a country block, labeled an
-  archive (my calls 12 and 83; call 83, 2026-12-17, in my words: "we're not browsing the original source that says
-  no Claude bot. We're browsing a secondary source that archived it and like we can like classify it as such").
-  Fandom is this case. The line before read "names an Anthropic agent" until that day and contradicted call 40.
+- **Still a stop:** a robots file that bars every agent (`*`) from the page, or that names `Claude-User` (the
+  name your requests carry, read back 2026-12-17) with a bar on it, or that says in its own words it bars
+  assistants acting for a person (no page of that host, live or archived); any changed client name, any proxy,
+  any answer to a CAPTCHA or a challenge. None of these is done on any instruction.
+- **A file that names only training crawlers** (`ClaudeBot`, and the older `anthropic-ai` and `Claude-Web`, which
+  Anthropic's own page no longer lists) bars gathering pages for training, which research is not (my call 87,
+  2026-12-17, in my words: "we're just kind of looking for if they explicitly ban all robots, or … they don't
+  want, you know, Claude user or whatever, you know, that makes sense to me"). The site's own channel for
+  programs (an API, a dump) is read first. After it, you may read the pages one question needs, under your own
+  name, at the pace the host's record gives (through the shared tool where the record says so); you never walk
+  the site. A site whose own agreement sends programs to its API keeps its pages closed (MyAnimeList). Where its
+  live host answers a challenge, a 403 or a country block, an archive's copy of the page may be read, labeled an
+  archive (my calls 12 and 83; call 83, 2026-12-17, in my words: "we're not browsing the original source that
+  says no Claude bot. We're browsing a secondary source that archived it and like we can like classify it as
+  such"). Fandom is that case: its live pages answer a challenge. What three such files say, read whole:
+  `docs/restructure/2026-12-17-rm96/ROBOTS.md`. The stop line read "names an Anthropic agent" until 2026-12-17,
+  then "a token covering a person's own agent (`anthropic-ai`, `Claude-Web`, `Claude-User`)" until call 87 the
+  same night.
 - **A scheduled script of ours is not a lab's agent** (my call 84, 2026-12-17): a robots line addressed to
   Anthropic's agents governs those agents; our crons run under the project's own client name and follow a file's
-  rules for every agent (`*`). No research agent reads a site whose file names a person's-own-agent token. If a
-  site asks us to stop, it comes to me.
+  rules for every agent (`*`). If a site asks us to stop, it comes to me.
 
 ## Waves (P12: seven a wave; a wave that reads the web is never wider)
 

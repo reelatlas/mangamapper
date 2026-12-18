@@ -108,9 +108,8 @@ the record is added when the list is seen (`docs/runbook.md` §7). A reading car
 list's `sources`; the readings' apply writes them with the rows, through the
 one writer.
 
-While `READ_FROM_REQUIRED_FOR_RESEARCH` (`lib/episode-chapter-readings.ts`)
-is off, a list with no sources still applies, and a list rewritten without
-them loses its old ones. Once it is on, `checkReading` refuses a research
+`READ_FROM_REQUIRED_FOR_RESEARCH` (`lib/episode-chapter-readings.ts`) has
+been on since 2026-12-17 (`48c9efc9`): `checkReading` refuses a research
 writer's list answered with rows and no `sources` ("sources is required: …
 copy them from the verdict's sources for this episode …"): the refusal means
 the list's sources were not carried over, never that the list is wrong. Put

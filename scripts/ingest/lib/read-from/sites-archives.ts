@@ -22,13 +22,13 @@ export const ARCHIVE_SITES: ReadFromSite[] = [
       { path: FINDINGS, mark: '40. Where research may read when a page refuses' },
       CALL_83,
       { path: AGENT, mark: 'another way (another client name, a mirror, a cached' },
-      { path: VERIFIER, mark: 'or archived copy). A fact that rests only on such a page' },
+      { path: VERIFIER, mark: "the Internet Archive's copy of a public page, labeled" },
       { path: LIST, mark: 'An archived copy: barred by AGENT:24-27' },
     ],
     ruledBy: 'call 40',
     ruledOn: '2026-12-16',
     notes:
-      'My call 40 (2026-12-16, 16:00 UTC) and my standing rule S57 since kit b6655d0: the one open route. Older and stale: research-agent.md and verdict-verifier.md say a refused page is never read from "a mirror, a cached or archived copy"; PROTOCOL.md replaced that for batch 26, and the later word stands. My call 83 (2026-12-17, evening) settled the Fandom case: its file names `ClaudeBot` alone, and the copy the archive holds of one of its pages is read, labeled. The verdicts cite it 614 times in 95 files; 123 batch-26 entries rest on one, 120 of them a Fandom page.',
+      'My call 40 (2026-12-16, 16:00 UTC) and my standing rule S57 since kit b6655d0: the one open route. research-agent.md and verdict-verifier.md said until the tidy of 2026-12-17 that a refused page is never read from an archived copy; both now name this route. My call 83 (2026-12-17, evening) settled the Fandom case: its file names `ClaudeBot` alone, and the copy the archive holds of one of its pages is read, labeled. The verdicts cite it 614 times in 95 files; 123 batch-26 entries rest on one, 120 of them a Fandom page.',
     cited: { entries: 614, files: 95 },
   },
   {

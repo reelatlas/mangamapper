@@ -1,7 +1,7 @@
 // The pipeline's automated sources (LIST.md section 4; docs/architecture.md §1, the roster of 2026-08-22, and
 // docs/runbook.md §1). Each stages its raw pull in the table its `pipeline` names. LIST.md's row "the research path"
 // has no record: it is how a value was settled, not a place it was read from.
-import { ARCH, B26, CALL_84, LIST, ROBOTS, RUNBOOK } from './homes';
+import { ARCH, B26, CALL_84, CALL_87, LIST, ROBOTS, RUNBOOK } from './homes';
 import type { ReadFromSite } from './types';
 
 export const PIPELINE_SITES: ReadFromSite[] = [
@@ -73,9 +73,9 @@ export const PIPELINE_SITES: ReadFromSite[] = [
     kind: 'anime_filler_guide',
     tells: ['mapping', 'episode'],
     serves: "each episode's type and the manga chapters its arc covers; continua frontiers and volume boundaries",
-    standing: 'barred by its robots file',
-    standingReadOn: '2026-12-16',
-    how: "for an agent: not read, live or archived. The pipeline reads it: refresh-afg daily 09:20 UTC, the 25 stalest pages, a 13-day window, under the project's own client name, raw HTML kept",
+    standing: 'read through the shared tool only',
+    standingReadOn: '2026-12-17',
+    how: "an agent: our stored rows of its chart first; then the pages one question needs, through batch26/wcget.py alone (one clock for a wave, 12 s between requests, where the site asks 10 of nobody), never a walk of the site. The pipeline: refresh-afg daily 09:20 UTC, the 25 stalest pages, a 13-day window, under the project's own client name, raw HTML kept",
     confidenceCap: null,
     pipeline: { stagesIn: ['ingest_afg_pages'], storedAs: ['afg', 'afg-continua', 'anime_filler_guide'] },
     language: 'en',
@@ -85,12 +85,13 @@ export const PIPELINE_SITES: ReadFromSite[] = [
       { path: B26('fairy-tail'), mark: '"refused": "https://www.animefillerguide.com/robots.txt"' },
       { path: LIST, mark: '| AFG (`animefillerguide.com`) | chapter anchors' },
       CALL_84,
+      CALL_87,
       { path: ROBOTS, mark: '**Under its heading "# Training crawlers"** it bars 32 names' },
     ],
-    ruledBy: 'call 84',
+    ruledBy: 'call 87',
     ruledOn: '2026-12-17',
     notes:
-      "Its robots file, read whole 2026-12-17: every program (`*`) is allowed (`Allow: /`, its content signal `search=yes,ai-train=no,use=reference`; a second group bars `/wp-admin/` only), and under \"# Training crawlers\" it bars `ClaudeBot`, `anthropic-ai` and `Claude-Web` with `Disallow: /` (batch 26's agents recorded 10 refusals on 2026-12-16). My call 84 (2026-12-17, evening): a scheduled script of ours is not a lab's agent; refresh-afg goes on under the project's own client name, inside the file's rule for every program. No research agent reads its pages. If the site asks us to stop, it comes to me.",
+      "Its robots file, read whole 2026-12-17: every program (`*`) is allowed (`Allow: /`, its content signal `search=yes,ai-train=no,use=reference`; a second group bars `/wp-admin/` only), and under \"# Training crawlers\" it bars `ClaudeBot`, `anthropic-ai` and `Claude-Web` with `Disallow: /` (batch 26's agents recorded 10 refusals on 2026-12-16). My call 84 (2026-12-17, evening): a scheduled script of ours is not a lab's agent; refresh-afg goes on under the project's own client name, inside the file's rule for every program. My call 87 (the same night): a file that names only training crawlers does not stop a research agent, so the ten refusals of 2026-12-16 would be reads today. If the site asks us to stop, it comes to me.",
     cited: { entries: 817, files: 109 },
   },
   {

@@ -1,5 +1,5 @@
 // Batch 26 wave 1, the follow-ups (RM89): my rulings of 2026-12-16 (call 47), the items in rulings-w1-followups.ts (P10),
-// ruled to a DRY RUN; the 21 changes approved to apply on 2026-12-16 (call 56) once round 3 is in. What decides is the lib's, where a test reaches it
+// ruled to a dry run; 22 changes applied 2026-12-16 on my call 56, plan 91a30543dfef (docs/changelog.md §12.172). What decides is the lib's, where a test reaches it
 // (lib/research-corrections.ts: the plan of every part, the A45 hold, the T26 collision, the count and the hash, the
 // order of the writes); this script reads the rows, hands the map's items over and prints the recap:
 //   an anchor's note or continue_note   lib/anchor-research-write.ts#planNoteAppends (appended after ' | ', never

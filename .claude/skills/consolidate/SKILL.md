@@ -125,6 +125,10 @@ series (stale-zone healing).
   unexplained and never auto-deleted.
 - `anchor_beyond_display_total`: count-space value in a number-space
   instrument (`N22`/`N23`) — convert, never leave standing.
+- `read_from_off_list` MUST be 0 (`R32`: a stored source names a kind or a word outside its list).
+  `researched_list_without_read_from` is a queue (lists written before the writer's gate of 2026-12-17; the
+  back-fill and each apply work it off); `read_from_outside_register` lists a cited site with no record (add
+  the record, `docs/runbook.md` §7); `read_from_word_unused` lists a registered kind no row holds.
 - `continue_offwalk_healer` MUST be 0 (the coverage healer has not run);
   `continue_offwalk_curated` is Sean's queue — a curated continue the walk
   disagrees with (`C2` amended 2026-09-07), listed with the proposed value.

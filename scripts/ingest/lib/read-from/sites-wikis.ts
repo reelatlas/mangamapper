@@ -1,7 +1,7 @@
 // Wikis, catalogs and databases (LIST.md section 3, "Wikis and catalogs"), and the fan sites the verdicts cite most
 // that no prose home gives a standing (LIST.md section 2 and section 5: `not surveyed`, with only what the verdicts
 // show).
-import { AGENT, ARCH, B26, CALL_83, CALL_84, FINDINGS, LIST, PROTOCOL, READERS, RESEARCH, ROBOTS, SOURCES, SUB2, VERIFIER } from './homes';
+import { AGENT, ARCH, B26, CALL_83, CALL_84, CALL_87, FINDINGS, LIST, PROTOCOL, READERS, RESEARCH, ROBOTS, SOURCES, SUB2, VERIFIER } from './homes';
 
 import { citedSite } from './types';
 import type { ReadFromSite } from './types';
@@ -32,7 +32,7 @@ export const WIKI_SITES: ReadFromSite[] = [
       { path: ARCH, mark: "| a Fandom wiki's API (`<name>.fandom.com/api.php`)" },
       { path: PROTOCOL, mark: '- **Still a stop:** a robots file that bars every agent' },
       { path: PROTOCOL, mark: '- **An archived copy, in one case.**' },
-      { path: VERIFIER, mark: 'or archived copy). A fact that rests only on such a page' },
+      { path: VERIFIER, mark: "the Internet Archive's copy of a public page, labeled" },
       CALL_83,
     ],
     ruledBy: 'RM73 call 12',
@@ -188,17 +188,20 @@ export const WIKI_SITES: ReadFromSite[] = [
       { path: '^/anime/\\d+/[^/]+/episode(/\\d+)?/?$', tells: 'episode', example: 'https://myanimelist.net/anime/28171/Shokugeki_no_Souma/episode/17' },
     ],
     serves: 'forum threads where readers name the chapters an episode reached; user lists',
-    standing: 'barred by its robots file',
-    standingReadOn: '2026-12-16',
-    how: 'not read, live or archived; its API has its own record',
+    standing: 'an API or a dump',
+    standingReadOn: '2026-12-17',
+    how: 'its pages are not read, live or archived: its agreement allows its content through its API only, which has its own record (myanimelist-api)',
     confidenceCap: null,
     joinKey: 'mal_id',
     homes: [
       { path: B26('kingdom'), mark: "its robots file names anthropic-ai, ClaudeBot and Claude-Web" },
       { path: SOURCES, mark: "MyAnimeList's agreement allows its content only" },
       { path: LIST, mark: 'MyAnimeList: "Dropped" (ARCH roster) and "works"' },
+      CALL_87,
     ],
-    notes: "Its robots file names anthropic-ai, ClaudeBot and Claude-Web under `Disallow: /` (batch 26, 2026-12-16: 10 refusals); its agreement allows its content through the API only. A forum is a lead, never a source (PROTOCOL.md). Older: ARCH's roster (2026-08-22) \"Jikan/MAL … Dropped\".",
+    ruledBy: 'call 87',
+    ruledOn: '2026-12-17',
+    notes: "Its robots file names anthropic-ai, ClaudeBot and Claude-Web under `Disallow: /`, in a group headed as training crawlers (batch 26, 2026-12-16: 10 refusals; read whole 2026-12-17). Since my call 87 that file closes nothing to a research agent; what closes its pages is its agreement, which allows its content through the API only. A forum is a lead, never a source (PROTOCOL.md). Older: ARCH's roster (2026-08-22) \"Jikan/MAL … Dropped\".",
     cited: { entries: 196, files: 40 },
   },
   {

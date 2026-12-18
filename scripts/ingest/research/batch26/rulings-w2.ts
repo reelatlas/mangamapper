@@ -1,5 +1,5 @@
 // Batch 26 waves 2 to 4 (RM89): my rulings of 2026-12-16 on four settled lists ("yes to 2, 3, 4, 5", call 44 in
-// docs/FINDINGS.md): ruled as proposed, to a DRY RUN; the apply waits for my ruling on that dry run.
+// docs/FINDINGS.md): ruled as proposed, to a dry run; applied 2026-12-16 on my yes to that dry run (docs/changelog.md §12.172).
 // The curated map (P10), in rulings-w1.ts's shape: every ruled change is one entry, with the verdict file it comes from
 // and its reason. The values are never typed here: apply-w2.ts reads `old` from the verdict and `new` from the list's
 // sentence_after, and readings-w1.ts --map w2 reads the four lists' readings from the same files.

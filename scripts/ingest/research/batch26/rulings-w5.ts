@@ -1,7 +1,7 @@
 // Batch 26 wave 5 (RM89): my rulings of 2026-12-16 on ten lists, each read twice (verify/w5-*.md) and revised ("in
 // general, I agree with your recommendations … whatever things we need to verify or run other dry runs on, let's make
-// sure we do that", call 51 in docs/FINDINGS.md): ruled as proposed, to a DRY RUN; the apply waits for my ruling on that
-// dry run. The curated map (P10), in rulings-w2.ts's shape: every ruled change is one entry, with the verdict file it
+// sure we do that", call 51 in docs/FINDINGS.md): ruled as proposed, to a dry run; applied 2026-12-16 on my yes to that dry
+// run (docs/changelog.md §12.173). The curated map (P10), in rulings-w2.ts's shape: every ruled change is one entry, with the verdict file it
 // comes from and its reason. The values are never typed here: apply-w5.ts reads `old` from the verdict and `new` from the
 // list's sentence_after (or the repair's new), and readings-w1.ts --map w5 reads the ten lists' readings from the same
 // files. Four lists carry a repair of their own START, ruled with the list.

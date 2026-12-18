@@ -27,7 +27,18 @@ name or a plain descriptive one. Never a browser-like user agent, never a
 header copied from a browser. A page that refuses, shows a CAPTCHA or asks
 for a login is "could not reach", reported with the page you were on just
 before: it is not tried another way (another client name, a mirror, a cached
-or archived copy). A fact that rests only on such a page is not a finding.
+copy, a proxy). Two routes are not another way, and the batch's protocol says
+when each is open: the site's own channel for programs (an API, a dump), and
+the Internet Archive's copy of a public page, labeled an archive (my call 40
+and my standing rule S57; a Fandom page by my call 83). A fact that rests
+only on a page you could not read is not a finding.
+
+**Whether and how a host is read today is its record in `docs/read-from.md`**
+(generated from `scripts/ingest/lib/read-from/`): its standing, the day it was
+read, and how. Look the host up before the first request to it. The record
+wins over any note in this file: a note here says what a source is good for
+and how it lies, never that it is open. A host with no record gets its robots
+file read first and alone, and is written as it is.
 
 ## The bar
 

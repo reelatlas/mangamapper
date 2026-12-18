@@ -1,5 +1,5 @@
 // Batch 26 wave 6, the continues (RM89): two hand-set continue points on project-arms that the lists applied on
-// 2026-12-17 (rulings-w6-arms.ts, my calls 68 to 70) left behind, to a DRY RUN I read before anything is written.
+// 2026-12-17 (rulings-w6-arms.ts, my calls 68 to 70) left behind, to a dry run I read first; applied 2026-12-17 on my call 74, plan 5e4b6fdc6373 (docs/changelog.md §12.180).
 // continue_offwalk_curated listed both after that apply's heal (7 -> 9). In rulings-w5-continues.ts's shape (P10):
 // each is a RELEASE: the value put to me is the walk's own today, so the row stops being curated and the coverage
 // healer derives it from here on (C5, C7). Neither note carries a page fact the walk cannot see.

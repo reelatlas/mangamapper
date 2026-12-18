@@ -148,18 +148,26 @@ describe('no record reads more open than the files', () => {
     expect(byId('wayback-machine').how).toContain("names a token for a person's own agent");
     expect(byId('wayback-machine').homes.some((h) => h.mark.startsWith('83. **'))).toBe(true);
   });
-  it("my call 84: MAL's API is read by a script of ours, AFG's scheduled reading goes on, and no agent reads either site's pages", () => {
+  it("my calls 84 and 87: MAL's API is read by a script of ours, its pages stay closed by its agreement, and the filler guide opens to an agent through the shared tool", () => {
     expect(byId('myanimelist-api').standing).toBe('an API or a dump');
     expect(byId('myanimelist-api').how).toContain('which no agent reads');
     expect(byId('myanimelist-api').how).toContain("never an agent's fetch");
+    expect([byId('myanimelist-api').ruledBy, byId('myanimelist-api').ruledOn]).toEqual(['call 84', '2026-12-17']);
     for (const id of ['myanimelist-api', 'anime-filler-guide']) {
       expect(byId(id).homes.some((h) => h.mark.startsWith('84. **')), id).toBe(true);
-      expect([byId(id).ruledBy, byId(id).ruledOn], id).toEqual(['call 84', '2026-12-17']);
       expect(byId(id).notes, id).not.toMatch(/until I rule|put to me/i);
     }
-    for (const id of ['anime-filler-guide', 'myanimelist']) expect(byId(id).standing, id).toBe('barred by its robots file');
-    expect(byId('anime-filler-guide').notes).toContain('No research agent reads its pages');
-    expect(byId('anime-filler-guide').how).toMatch(/^for an agent: not read, live or archived/);
+    // call 87: a file that names only training crawlers closes nothing to a research agent
+    for (const id of ['myanimelist', 'anime-filler-guide']) {
+      expect(byId(id).homes.some((h) => h.mark.startsWith('87. **')), id).toBe(true);
+      expect([byId(id).ruledBy, byId(id).ruledOn], id).toEqual(['call 87', '2026-12-17']);
+    }
+    expect(byId('anime-filler-guide').standing).toBe('read through the shared tool only');
+    expect(byId('anime-filler-guide').how).toMatch(/never a walk of the site/);
+    expect(toolHosts()).toContain('www.animefillerguide.com');
+    // MAL's pages: closed by its agreement, never by the robots file, and no archive's copy either
+    expect(byId('myanimelist').standing).toBe('an API or a dump');
+    expect(byId('myanimelist').how).toMatch(/^its pages are not read, live or archived/);
   });
   it('no standing waits on a ruling of mine: the word left the list with its last record', () => {
     expect((STANDINGS as string[]).includes('held for my ruling')).toBe(false);
@@ -185,8 +193,8 @@ describe('no record reads more open than the files', () => {
   it("no record of a site whose robots file names an Anthropic agent says an archive's copy may be read", () => {
     for (const s of SITES.filter((x) => x.standing === 'barred by its robots file')) expect(s.how, s.id).not.toMatch(/archive's copy (may|is) read/i);
   });
-  it("MyAnimeList's pages are barred and its API is a record of its own; an archived MAL page is the barred record", () => {
-    expect(byId('myanimelist').standing).toBe('barred by its robots file');
+  it("MyAnimeList's pages are closed by its agreement and its API is a record of its own; an archived MAL page is the pages' record", () => {
+    expect(byId('myanimelist').standing).toBe('an API or a dump');
     expect(idOf('https://api.myanimelist.net/v2/forum/topic/1')).toBe('myanimelist-api');
     const m = siteOf('https://web.archive.org/web/2020/https://myanimelist.net/forum/?topicid=135325');
     expect([m?.site.id, m?.archived]).toEqual(['myanimelist', true]);
@@ -390,7 +398,7 @@ describe('closed doors, the doc and the shared tool', () => {
     for (const st of STANDINGS) expect(doc).toContain(`| ${st} |`);
   });
   it("the tool's hosts are the records read through it only, and tool-hosts.json says the same", () => {
-    expect(toolHosts()).toEqual(['hot.planeptune.us', 'official.lowee.us', 's1.bzcdn.net', 's2.bzcdn.net', 'scans.lastation.us', 'weebcentral.com', 'www.twbzmg.com']);
+    expect(toolHosts()).toEqual(['animefillerguide.com', 'hot.planeptune.us', 'official.lowee.us', 's1.bzcdn.net', 's2.bzcdn.net', 'scans.lastation.us', 'weebcentral.com', 'www.animefillerguide.com', 'www.twbzmg.com']);
     const file = JSON.parse(readFileSync(resolve(ROOT, 'scripts/ingest/lib/read-from/tool-hosts.json'), 'utf8'));
     expect(file.hosts).toEqual(toolHosts());
   });

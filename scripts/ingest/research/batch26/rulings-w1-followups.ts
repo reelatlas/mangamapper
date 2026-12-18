@@ -1,5 +1,5 @@
 // Batch 26 wave 1, the follow-ups (RM89): my rulings of 2026-12-16 (call 47 in docs/FINDINGS.md, tenth pass), each to
-// a DRY RUN I read before anything is written. My standing word with them: my early rulings rest on older logic and
+// a dry run I read first; applied 2026-12-16 on my call 56 (docs/changelog.md §12.172). My standing word with them: my early rulings rest on older logic and
 // data, and where a rule of the ledger says clearly how a thing is put, the rule decides.
 //   A. ajin-demi-human: the A43 graft's chapters '22-24 + later-manga material' become '22-23 + later-manga material'
 //      (ch 24 is ep 14's: out/ajin-demi-human.json, flags_for_sean; batch 15's R12 already reads ep 13 as 22, 22.5 and

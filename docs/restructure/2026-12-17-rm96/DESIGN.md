@@ -1,6 +1,6 @@
 # RM96: where a researched fact was read from, and one record a site
 
-Status: pieces 1 to 4 live since 2026-12-17; the back-fill's apply awaits me (call 86); piece 5 (the prose homes point at the register) is a tidy. What stood before any of it: `LIST.md` beside this file.
+Status: pieces 1 to 4 live since 2026-12-17; the back-fill applied 2026-12-17, about 23:25 UTC (my yes to call 86; plan `1bc951aba107`, 12,925 sources on 3,753 lists; §12.185); piece 5 (the prose homes point at the register) is the tidy of 2026-12-17. What stood before any of it: `LIST.md` beside this file.
 
 ## My calls (2026-12-17; `docs/FINDINGS.md` ▸ Tenth pass, calls 76 to 81; my words: "Yes to all")
 
@@ -29,7 +29,7 @@ And on how it is run: "as much as we can run in parallel … let's make sure we 
 |---|---|---|
 | 1 | The five words, the table, the one writer (with the rows, and alone for a back-fill), the reading contract's optional field | LIVE 2026-12-17 (`9cfb3f1e`; migrations and deploy 10:54 UTC; §12.182) |
 | 2 | The register of sites and its generated doc; the fetch tool reads its hosts from it | LIVE 2026-12-17 (`c108d8e0`; deploy 11:04 UTC; §12.182) |
-| 3 | A verdict's sources to read-from rows (one lib function for the exporter and the back-fill); the back-fill's dry run to me | LIVE 2026-12-17 (`caf179ea`; migration 12:34, deploy 12:35 UTC; §12.183). THE BACK-FILL IS A DRY RUN AWAITING ME: plan `1bc951aba107` (since `6394ac94`: 147 more site records, every row with its site) |
+| 3 | A verdict's sources to read-from rows (one lib function for the exporter and the back-fill); the back-fill's dry run to me | LIVE 2026-12-17 (`caf179ea`; migration 12:34, deploy 12:35 UTC; §12.183). The back-fill was applied the same night on my yes to call 86: plan `1bc951aba107` (since `6394ac94`: 147 more site records, every row with its site), read back; §12.185 |
 | 4 | The checks: the writer's gate switched on; the census's lists | LIVE 2026-12-17 (`7c1759d4`; R32); the writer's gate ON since `48c9efc9` (deploy 12:44 UTC) |
 | 5 | The prose homes point at the register and lose what it replaces (a tidy) | last |
 

@@ -51,6 +51,10 @@ Write them to the session scratchpad, never the repo.
 
 ## 3. Dispatch a wave — 6 to 8 agents, no more (`P12`)
 
+Where an agent may read is not restated in a brief: each host's standing and how it is read is its record in
+`docs/read-from.md` (`scripts/ingest/lib/read-from/`, `R32`), and the batch's protocol holds the rules for a
+page that refuses. A brief names both.
+
 Use the `research-agent` definition (it carries its own model and the
 traps). One agent per target. Every prompt states:
 

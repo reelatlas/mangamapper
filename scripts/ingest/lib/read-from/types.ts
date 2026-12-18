@@ -5,7 +5,7 @@
 // repo for the work an anime adapts (RM80 row 6); the question a value's origin answers is "Read from".
 //
 // Pure: no database import, no file read, no clock (P2). The records are in ./sites-*.ts; ./index.ts reads them.
-import { EPISODE_CHAPTER_SOURCE_KINDS } from '../episode-chapters';
+import { EPISODE_CHAPTER_SOURCE_KINDS, READ_FROM_TELLS } from '../episode-chapters';
 
 // The thirteen kinds are the stored column's own vocabulary (lib/episode-chapters.ts), one list for both (S29).
 export const READ_FROM_KINDS = EPISODE_CHAPTER_SOURCE_KINDS;
@@ -28,7 +28,7 @@ export const kindOfLineage = (lineage: string | null): ReadFromKind | null =>
 
 /** what a site tells: which chapters an episode adapts (mapping), what a chapter holds or how chapters are numbered
  * (chapters), what an episode shows or when it aired (episode). A site may tell more than one */
-export const TELLS = ['mapping', 'chapters', 'episode'] as const;
+export const TELLS = READ_FROM_TELLS;
 export type Tells = (typeof TELLS)[number];
 /** one kind of page of a site and what it tells: `path` a RegExp source tested on the page's path and query as
  * written (its case kept: `^/wiki/StS_Chapitre_`, while a host and a urlPrefix are matched lower-cased), opening `^/`; `example` one real address of that kind from the verdict files, which checkSites holds to match it and no
@@ -46,7 +46,7 @@ export const STANDING_MEANS = {
   'ruled, not yet run': 'ruled usable, and a step of mine comes before the first request',
   'behind a script': "what would be read (pages, a track) is built by the site's own script; no address a plain client may read",
   'hard-subbed or none': 'the video carries its words burned in, or no track at all: nothing to read as text',
-  'barred by its robots file': 'its robots file names an Anthropic agent, or bars every agent from the path that would be read',
+  'barred by its robots file': "its robots file bars every agent from the path that would be read, or names `Claude-User`, or says in its own words that it bars assistants (my call 87: a file that names only training crawlers closes nothing; the records read before that call are listed with their files' words in docs/restructure/2026-12-17-rm96/ROBOTS.md and brought level from it)",
   'a challenge': 'a challenge page answered ("Just a moment...", "Attention Required!", a Turnstile, a captcha, a proof-of-work page)',
   refused: 'a 403 or a 429 answered with no challenge page',
   'a sign-in': 'an account or a key is needed, and none is made',

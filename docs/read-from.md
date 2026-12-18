@@ -3,9 +3,9 @@
 > GENERATED from `scripts/ingest/lib/read-from/*.ts` by `scripts/restructure/gen-read-from.ts` (`npm run ledger:docs`) — do not edit by hand. A site is added, or its standing moved, in its record; `npm run ledger:check` fails while this page or `tool-hosts.json` is behind the records (RM96, my call 78 of 2026-12-17).
 
 - as of: 2026-12-17
-- records: 273 · kinds: 13 · closed doors: 73 (each looked at again 90 days after its reading unless its record names a day)
-- by standing: read by a plain script 42 · read through the shared tool only 2 · an API or a dump 12 · a chapter listing only 7 · ruled, not yet run 1 · behind a script 2 · hard-subbed or none 1 · barred by its robots file 27 · a challenge 12 · refused 12 · a sign-in 1 · lending only 1 · not carried 2 · could not reach 9 · Sean's, by hand 5 · dropped 1 · not judged 3 · not surveyed 133
-- the shared fetch tool (`scripts/ingest/research/batch26/wcget.py`) reaches only: `hot.planeptune.us`, `official.lowee.us`, `s1.bzcdn.net`, `s2.bzcdn.net`, `scans.lastation.us`, `weebcentral.com`, `www.twbzmg.com`
+- records: 273 · kinds: 13 · closed doors: 71 (each looked at again 90 days after its reading unless its record names a day)
+- by standing: read by a plain script 42 · read through the shared tool only 3 · an API or a dump 13 · a chapter listing only 7 · ruled, not yet run 1 · behind a script 2 · hard-subbed or none 1 · barred by its robots file 25 · a challenge 12 · refused 12 · a sign-in 1 · lending only 1 · not carried 2 · could not reach 9 · Sean's, by hand 5 · dropped 1 · not judged 3 · not surveyed 133
+- the shared fetch tool (`scripts/ingest/research/batch26/wcget.py`) reaches only: `animefillerguide.com`, `hot.planeptune.us`, `official.lowee.us`, `s1.bzcdn.net`, `s2.bzcdn.net`, `scans.lastation.us`, `weebcentral.com`, `www.animefillerguide.com`, `www.twbzmg.com`
 - an archive's copy of a page (`web.archive.org/web/<stamp>/<url>`) resolves to the page's own site, labeled archived, one lineage with the live page, and is read only where that site's record and my rulings allow
 - each record's homes are the repo files its facts were read from, each with a mark (a run of words found once in the file); the record also holds what this page leaves out: `serves`, `tells`, `notes`, `joinKey`, `pipeline` and the verdicts' citation count
 
@@ -32,7 +32,7 @@ Closed doors whose day to look again is 2026-12-17 or earlier.
 | ruled, not yet run | ruled usable, and a step of mine comes before the first request | yes |
 | behind a script | what would be read (pages, a track) is built by the site's own script; no address a plain client may read | yes |
 | hard-subbed or none | the video carries its words burned in, or no track at all: nothing to read as text | yes |
-| barred by its robots file | its robots file names an Anthropic agent, or bars every agent from the path that would be read | yes |
+| barred by its robots file | its robots file bars every agent from the path that would be read, or names `Claude-User`, or says in its own words that it bars assistants (my call 87: a file that names only training crawlers closes nothing; the records read before that call are listed with their files' words in docs/restructure/2026-12-17-rm96/ROBOTS.md and brought level from it) | yes |
 | a challenge | a challenge page answered ("Just a moment...", "Attention Required!", a Turnstile, a captcha, a proof-of-work page) | yes |
 | refused | a 403 or a 429 answered with no challenge page | yes |
 | a sign-in | an account or a key is needed, and none is made | yes |
@@ -54,7 +54,7 @@ Closed doors whose day to look again is 2026-12-17 or earlier.
 
 | site | hosts | standing | how it is read | cap | homes |
 |---|---|---|---|---|---|
-| Anime Filler Guide `anime-filler-guide` | `www.animefillerguide.com`, `animefillerguide.com` | barred by its robots file (2026-12-16); ruled: call 84, 2026-12-17; look again 2027-03-16 | for an agent: not read, live or archived. The pipeline reads it: refresh-afg daily 09:20 UTC, the 25 stalest pages, a 13-day window, under the project's own client name, raw HTML kept |  | `architecture.md`, `world-trigger.json`, `fairy-tail.json`, `LIST.md`, `FINDINGS.md`, `ROBOTS.md` |
+| Anime Filler Guide `anime-filler-guide` | `www.animefillerguide.com`, `animefillerguide.com` | read through the shared tool only (2026-12-17); ruled: call 87, 2026-12-17 | an agent: our stored rows of its chart first; then the pages one question needs, through batch26/wcget.py alone (one clock for a wave, 12 s between requests, where the site asks 10 of nobody), never a walk of the site. The pipeline: refresh-afg daily 09:20 UTC, the 25 stalest pages, a 13-day window, under the project's own client name, raw HTML kept |  | `architecture.md`, `world-trigger.json`, `fairy-tail.json`, `LIST.md`, `FINDINGS.md`, `ROBOTS.md` |
 
 ## AniList (`anilist`)
 
@@ -104,7 +104,7 @@ Closed doors whose day to look again is 2026-12-17 or earlier.
 | ID-mapping utilities (the AOD snapshot, animeapi.my.id, arm.haglund.dev) `id-mapping-utilities` | `animeapi.my.id`, `arm.haglund.dev` | not surveyed (2026-08-22) | by the pipeline when a join is needed; AniList's own idMal beside it |  | `architecture.md`, `LIST.md` |
 | AniraTeam/AniFiller `anifiller-seed` | a kind, no host | not surveyed (2026-08-22) | read once as a seed; never shipped (no license) |  | `architecture.md`, `LIST.md` |
 | Dropped from the roster: Jikan, Simkl, the SEO clones `dropped-2026-08` | `skipthefiller.com`, `animefillerlist.tv` | dropped (2026-08-22); look again 2026-11-20 | not read |  | `architecture.md`, `LIST.md` |
-| MyAnimeList's pages (myanimelist.net) `myanimelist` | `myanimelist.net` | barred by its robots file (2026-12-16); look again 2027-03-16 | not read, live or archived; its API has its own record |  | `kingdom.json`, `SOURCES.md`, `LIST.md` |
+| MyAnimeList's pages (myanimelist.net) `myanimelist` | `myanimelist.net` | an API or a dump (2026-12-17); ruled: call 87, 2026-12-17 | its pages are not read, live or archived: its agreement allows its content through its API only, which has its own record (myanimelist-api) |  | `kingdom.json`, `SOURCES.md`, `LIST.md`, `FINDINGS.md` |
 | MyAnimeList's API (api.myanimelist.net) `myanimelist-api` | `api.myanimelist.net` | an API or a dump (2026-12-14); ruled: call 84, 2026-12-17 | a script of ours under the project's own client name, run by hand (none is scheduled today), never an agent's fetch: `api.myanimelist.net/v2/…` with the X-MAL-CLIENT-ID header, my client ID in .env.ingest, which no agent reads |  | `architecture.md`, `FINDINGS.md`, `ROBOTS.md` |
 | Annict `annict` | `api.annict.com` | an API or a dump (2026-12-14) | `api.annict.com/v1/…` with a Bearer token on my account (ANNICT_TOKEN in .env.ingest) |  | `architecture.md` |
 | Notify.moe `notify-moe` | `notify.moe` | an API or a dump (2026-12-14); ruled: RM73 call 8, 2026-12-14 | `notify.moe/api/anime/<id>` and `/api/episode/<id>`, no key; its terms ask for the API, not its pages |  | `READERS.md`, `architecture.md` |
@@ -402,7 +402,6 @@ Closed doors whose day to look again is 2026-12-17 or earlier.
 | 2027-03-14 | Wikis and databases that refused (Nicopedia, Aniwota Wiki, Nautiljon, Shikimori) `wikis-blocked` | Sean's, by hand (2026-12-14) |
 | 2027-03-15 | Kodansha USA (kodansha.us) `kodansha-usa` | refused (2026-12-15) |
 | 2027-03-16 | AIPT `aipt` | refused (2026-12-16) |
-| 2027-03-16 | Anime Filler Guide `anime-filler-guide` | barred by its robots file (2026-12-16) |
 | 2027-03-16 | Anime News Network's forum `anime-news-network-forum` | refused (2026-12-16) |
 | 2027-03-16 | AstroNerdBoy's anime blog `astronerdboy` | barred by its robots file (2026-12-16) |
 | 2027-03-16 | at-s.com (Shizuoka Shimbun) `at-s` | a challenge (2026-12-16) |
@@ -413,7 +412,6 @@ Closed doors whose day to look again is 2026-12-17 or earlier.
 | 2027-03-16 | Japanese search pages and review sites that bar agents `japanese-search-and-review` | barred by its robots file (2026-12-16) |
 | 2027-03-16 | Shueisha's JUMP j BOOKS `jump-j-books` | barred by its robots file (2026-12-16) |
 | 2027-03-16 | Kodansha's site `kodansha` | barred by its robots file (2026-12-16) |
-| 2027-03-16 | MyAnimeList's pages (myanimelist.net) `myanimelist` | barred by its robots file (2026-12-16) |
 | 2027-03-16 | Natalie (natalie.mu) `natalie` | a challenge (2026-12-16) |
 | 2027-03-16 | MANGA Plus, Viz, K MANGA, ComicWalker `official-readers-by-hand` | Sean's, by hand (2026-12-16) |
 | 2027-03-16 | oshirukomoe.jugem.jp `oshirukomoe-jugem` | barred by its robots file (2026-12-16) |
