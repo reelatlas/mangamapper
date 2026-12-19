@@ -2,9 +2,9 @@
 
 > GENERATED from `scripts/ingest/lib/rulings/**` by `scripts/restructure/gen-rulings.ts` — do not edit by hand. A ruling is an INSTANCE of a rule (`docs/rules.md`); the map is the record, this is the index.
 
-- rulings: 2887 across 396 series/keys · by Sean: 1386 · UNRECORDED reasons: 9 · with a retire condition: 174
+- rulings: 2892 across 401 series/keys · by Sean: 1387 · UNRECORDED reasons: 9 · with a retire condition: 174
 
-- a ruling's tier is worked out from its day (`scripts/ingest/lib/rulings/tier.ts`, RM81), printed beside it: `revalidate` before 2026-12-01 (2832) · `reliable` from 2026-12-01 (51) · `more_reliable` from 2026-12-19 (4)
+- a ruling's tier is worked out from its day (`scripts/ingest/lib/rulings/tier.ts`, RM81), printed beside it: `revalidate` before 2026-12-01 (2837) · `reliable` from 2026-12-01 (51) · `more_reliable` from 2026-12-19 (4)
 
 ## Retire conditions (re-evaluate when…)
 
@@ -2863,11 +2863,41 @@
 | `I38` | {"relation":"adaptation","mangaAnilistId":30119} | C2 (2026-09-07, the seed dry run): AniList links the 2026 series to the CLAMP manga (30119 — the 1994 series' own ADAPTATION instrument) with an ALTERNATIVE label, not ADAPTATION, so the I38 pick found no manga and the plan read 'manga none'. The edge-label trap on a re-adaptation: the tag routes, the edge is the fact (I47); a manual override, never a wider filter (I38). | Sean 2026-09-07 (`revalidate`) · scripts/ingest/seed.ts --dry-run (2026-09-07), https://anilist.co/anime/178868, https://anilist.co/manga/30119, docs/changelog.md §12.148 |  |
 | `I43` | {"franchise":"magic-knight-rayearth"} | C2 (2026-09-07, the second airing sitting; Sean with Cursor: 'C2 as proposed, with four flips'): Magic Knight Rayearth (2026) minted as a series alternative to the base — the membership is ruled with the seed so the row lands in the franchise at creation. | Sean 2026-09-07 (`revalidate`) · scripts/ingest/lib/rulings/discovery.ts (anilist:178868) |  |
 
+### manga:129117 (1)
+
+| rule | value | reason | ruled | retires when |
+|---|---|---|---|---|
+| `V6` | {"volumes":[{"volume":1,"start":1,"end":5},{"volume":2,"start":6,"end":14},{"volume":3,"start":15,"end":23},{"volume":4,"start":24,"end":32},{"volume":5,"sta… | Moved into the map 2026-12-19 from the rows as written (2026-09-03), unchanged (RM99 item 3: one writer for every research row of volume_boundaries). The rows' own record: scripts/ingest/research/batch20/out/the-seven-deadly-sins-four-knights-of-the-apocalypse-w12a.json structure.notes (agrees with -w12b, -w12c; fandom Volume pages + programming-cafe 単行本 + Kodansha) | session 2026-09-03 (`revalidate`) · scripts/ingest/research/batch20/out/the-seven-deadly-sins-four-knights-of-the-apocalypse-w12a.json structure.notes (agrees with -w12b, -w12c; fandom Volume pages + programming-cafe 単行本 + Kodansha) |  |
+
+### manga:30041 (1)
+
+| rule | value | reason | ruled | retires when |
+|---|---|---|---|---|
+| `V6` | {"volumes":[{"volume":1,"start":1,"end":7},{"volume":2,"start":8,"end":17},{"volume":3,"start":18,"end":26},{"volume":4,"start":27,"end":36},{"volume":5,"sta… | Moved into the map 2026-12-19 from the rows as written (2026-08-25), unchanged (RM99 item 3: one writer for every research row of volume_boundaries). The rows' own record: batch 17: no boundaries stored; 83-unit space (chs 1-79 WSJ + Finale 80 + Period 81 + Embalming one-shot 82 + After 83) per MangaDex aggregate + en-WP + fandom (verifier-confirmed; flag #699). v10 starts at 81 (80.5 is a bonus, boundaries stay integer) | session 2026-08-25 (`revalidate`) · batch 17: no boundaries stored; 83-unit space (chs 1-79 WSJ + Finale 80 + Period 81 + Embalming one-shot 82 + After 83) per MangaDex aggregate + en-WP + fandom (verifier-confirmed; flag #699). v10 starts at 81 (80.5 is a bonus, boundaries stay integer) |  |
+
+### manga:30119 (1)
+
+| rule | value | reason | ruled | retires when |
+|---|---|---|---|---|
+| `V6` | {"volumes":[{"volume":1,"start":1,"end":5},{"volume":2,"start":6,"end":10},{"volume":3,"start":11,"end":15}]} | Moved into the map 2026-12-19 from the rows as written (2026-08-25), unchanged (RM99 item 3: one writer for every research row of volume_boundaries). The rows' own record: batch 17: Sean's 15-ruling (2026-08-25, verifier-corrected): MKR I serialization numbering 1-15 over 3 volumes (Nakayoshi record + tankōbon; the storefront re-cut's 5b/14 labels rejected) | Sean 2026-08-25 (`revalidate`) · batch 17: Sean's 15-ruling (2026-08-25, verifier-corrected): MKR I serialization numbering 1-15 over 3 volumes (Nakayoshi record + tankōbon; the storefront re-cut's 5b/14 labels rejected) |  |
+
+### manga:31503 (1)
+
+| rule | value | reason | ruled | retires when |
+|---|---|---|---|---|
+| `V6` | {"volumes":[{"volume":1,"start":1,"end":10},{"volume":2,"start":11,"end":21},{"volume":3,"start":22,"end":32},{"volume":4,"start":33,"end":43},{"volume":5,"s… | Moved into the map 2026-12-19 from the rows as written (2026-08-25), unchanged (RM99 item 3: one writer for every research row of volume_boundaries). The rows' own record: batch 17: stored table was EMPTY; rebuilt from Shogakukan per-volume TOCs (Kinokuniya 出版社内容情報) for 19/22 volumes + MangaDex chapter feed for all 22, zero mismatches (verifier-confirmed; v7=12 chapters is the load-bearing count) | session 2026-08-25 (`revalidate`) · batch 17: stored table was EMPTY; rebuilt from Shogakukan per-volume TOCs (Kinokuniya 出版社内容情報) for 19/22 volumes + MangaDex chapter feed for all 22, zero mismatches (verifier-confirmed; v7=12 chapters is the load-bearing count) |  |
+
 ### manga:53661 (1)
 
 | rule | value | reason | ruled | retires when |
 |---|---|---|---|---|
 | `V6` | {"volumes":[{"volume":1,"start":1,"end":6},{"volume":2,"start":7,"end":15},{"volume":3,"start":16,"end":20},{"volume":4,"start":21,"end":25},{"volume":5,"sta… | Soul Eater Not!, ruled by Sean 2026-12-19 (RM99 call 6): the volumes' own numbering, in N35's 31-chapter space. Yen Press's contents for all five volumes (the verdict's F2): vol 1 Chapters 1-6, vol 2 7-15, vol 3 16-20, vol 4 21-25, vol 5 26-30 and the final chapter printed with no number, 31 (N36). The ten 'Soul Eater JOT!' extras of vols 3 and 4 carry no number and are not chapters. No Wikipedia chapter list exists for the manga, so no table stood. | Sean 2026-12-19 (`more_reliable`) · docs/restructure/2026-12-19-rm99/verdicts/soul-eater-not.json, docs/restructure/2026-12-19-rm99/verdicts/soul-eater-not-jp.json |  |
+
+### manga:86399 (1)
+
+| rule | value | reason | ruled | retires when |
+|---|---|---|---|---|
+| `V6` | {"volumes":[{"volume":1,"start":1,"end":6},{"volume":2,"start":7,"end":11},{"volume":3,"start":12,"end":17},{"volume":4,"start":18,"end":22},{"volume":5,"sta… | Moved into the map 2026-12-19 from the rows as written (2026-08-24), unchanged (RM99 item 3: one writer for every research row of volume_boundaries). The rows' own record: batch 14 Slime verdict — Wikipedia volume list + fandom Chapters index (the previous rows were scraped from Cells at Work!'s page) | session 2026-08-24 (`revalidate`) · batch 14 Slime verdict — Wikipedia volume list + fandom Chapters index (the previous rows were scraped from Cells at Work!'s page) |  |
 
 ### masamune-kun-s-revenge (2)
 
