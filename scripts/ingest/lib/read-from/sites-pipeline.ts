@@ -178,13 +178,13 @@ export const PIPELINE_SITES: ReadFromSite[] = [
     tells: ['episode'],
     serves: "Jikan (MAL's taxonomy, boolean only), Simkl (filler on its website only), derivative rewrites of AFL",
     standing: 'dropped',
-    standingReadOn: '2026-08-22',
+    standingReadOn: '2026-12-19',
     how: 'not read',
     confidenceCap: null,
     homes: [
       { path: ARCH, mark: '| Jikan/MAL, Simkl, AniDB, SEO clones | **Dropped**' },
       { path: LIST, mark: '| Jikan/MAL, Simkl, AniDB, SEO clones | dropped' },
     ],
-    notes: "Jikan: a proven AFL copy with chronic 504s; Simkl's filler is website-only; the clones rewrite AFL. AniDB, dropped in the same row, sits with the episode databases behind a key; MyAnimeList's API has its own record.",
+    notes: "Jikan: a proven AFL copy with chronic 504s; Simkl's filler is website-only; the clones rewrite AFL. AniDB, dropped in the same row, sits with the episode databases behind a key; MyAnimeList's API has its own record. Looked again 2026-12-19, the drop's reason read against today: Jikan's API timed out (robots file and episodes, 20 and 25 s); Simkl's robots file bars ClaudeBot and anthropic-ai and leaves its pages to other agents; skipthefiller.com answers with its guides and says they are \"collated from multiple community sources including fan wikis and discussion forums\"; animefillerlist.tv answers with AFL's labels and names no source. Nothing read undoes the drop; whether the two copy their lists from AFL was not compared.",
   },
 ];

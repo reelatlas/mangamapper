@@ -4,7 +4,7 @@
 
 - as of: 2026-12-19
 - records: 280 · kinds: 13 · closed doors: 68 (each looked at again 90 days after its reading unless its record names a day)
-- by standing: read by a plain script 42 · read through the shared tool only 3 · an API or a dump 13 · a chapter listing only 7 · ruled, not yet run 1 · behind a script 3 · hard-subbed or none 1 · barred by its robots file 18 · a challenge 12 · refused 13 · a sign-in 1 · lending only 1 · not carried 3 · could not reach 10 · Sean's, by hand 5 · dropped 1 · not judged 13 · not surveyed 133
+- by standing: read by a plain script 42 · read through the shared tool only 3 · an API or a dump 13 · a chapter listing only 7 · ruled, not yet run 1 · behind a script 3 · hard-subbed or none 1 · barred by its robots file 20 · a challenge 13 · refused 12 · a sign-in 1 · lending only 1 · not carried 3 · could not reach 8 · Sean's, by hand 5 · dropped 1 · not judged 13 · not surveyed 133
 - the shared fetch tool (`scripts/ingest/research/batch26/wcget.py`) reaches only: `animefillerguide.com`, `hot.planeptune.us`, `official.lowee.us`, `s1.bzcdn.net`, `s2.bzcdn.net`, `scans.lastation.us`, `weebcentral.com`, `www.animefillerguide.com`, `www.twbzmg.com`
 - an archive's copy of a page (`web.archive.org/web/<stamp>/<url>`) resolves to the page's own site, labeled archived, one lineage with the live page, and is read only where that site's record and my rulings allow
 - each record's homes are the repo files its facts were read from, each with a mark (a run of words found once in the file); the record also holds what this page leaves out: `serves`, `tells`, `notes`, `joinKey`, `pipeline` and the verdicts' citation count
@@ -13,13 +13,7 @@
 
 Closed doors whose day to look again is 2026-12-19 or earlier.
 
-| day | site | standing (read) |
-|---|---|---|
-| 2026-11-20 | Dropped from the roster: Jikan, Simkl, the SEO clones `dropped-2026-08` | dropped (2026-08-22) |
-| 2026-12-02 | dai.morisan3rd.site `dai-morisan3rd` | could not reach (2026-09-03) |
-| 2026-12-04 | Kodansha's comics site (kc.kodansha.co.jp) `kodansha-comics` | could not reach (2026-09-05) |
-| 2026-12-04 | X (x.com) `x-com` | could not reach (2026-09-05) |
-| 2026-12-06 | WikiMoon (wikimoon.org) `wikimoon` | refused (2026-09-07) |
+None.
 
 ## What each standing means
 
@@ -93,7 +87,7 @@ Closed doors whose day to look again is 2026-12-19 or earlier.
 | The Black Butler wiki on wiki.gg (kuroshitsuji.wiki.gg) `kuroshitsuji-wiki-gg` | `kuroshitsuji.wiki.gg` | not surveyed (2026-12-17) | not surveyed: its robots file first and alone before the next read |  | `black-butler.json` |
 | ConanWiki.org (the German Detective Conan wiki) `conanwiki` | `conanwiki.org` | a challenge (2026-12-14); look again 2027-03-14 | not read live; a challenge is a stop |  | `detective-conan-513-584.json`, `10-other-languages.md` |
 | trigunwiki.com `trigun-wiki` | `trigunwiki.com` | not surveyed (2026-12-17) | not surveyed: its robots file first and alone before the next read |  | `trigun.json` |
-| WikiMoon (wikimoon.org) `wikimoon` | `wikimoon.org` | refused (2026-09-07); look again 2026-12-06 | not read, live or archived |  | `sailor-moon-w1.json`, `sailor-moon-w3.json` |
+| WikiMoon (wikimoon.org) `wikimoon` | `wikimoon.org` | a challenge (2026-12-19); look again 2027-03-19 | not read, live or archived |  | `sailor-moon-w1.json`, `sailor-moon-w3.json` |
 | The Girls' Last Tour wiki on Miraheze `girls-last-tour-miraheze` | `girlslasttour.miraheze.org` | not surveyed (2026-12-17) | not surveyed: its robots file first and alone before the next read |  | `girls-last-tour.json` |
 | Namu Wiki `namu-wiki` | `namu.wiki` | a challenge (2026-12-17); look again 2027-03-17 | not read, live or archived |  | `kingdom.json` |
 
@@ -103,7 +97,7 @@ Closed doors whose day to look again is 2026-12-19 or earlier.
 |---|---|---|---|---|---|
 | ID-mapping utilities (the AOD snapshot, animeapi.my.id, arm.haglund.dev) `id-mapping-utilities` | `animeapi.my.id`, `arm.haglund.dev` | not surveyed (2026-08-22) | by the pipeline when a join is needed; AniList's own idMal beside it |  | `architecture.md`, `LIST.md` |
 | AniraTeam/AniFiller `anifiller-seed` | a kind, no host | not surveyed (2026-08-22) | read once as a seed; never shipped (no license) |  | `architecture.md`, `LIST.md` |
-| Dropped from the roster: Jikan, Simkl, the SEO clones `dropped-2026-08` | `skipthefiller.com`, `animefillerlist.tv` | dropped (2026-08-22); look again 2026-11-20 | not read |  | `architecture.md`, `LIST.md` |
+| Dropped from the roster: Jikan, Simkl, the SEO clones `dropped-2026-08` | `skipthefiller.com`, `animefillerlist.tv` | dropped (2026-12-19); look again 2027-03-19 | not read |  | `architecture.md`, `LIST.md` |
 | MyAnimeList's pages (myanimelist.net) `myanimelist` | `myanimelist.net` | an API or a dump (2026-12-17); ruled: call 87, 2026-12-17 | its pages are not read, live or archived: its agreement allows its content through its API only, which has its own record (myanimelist-api) |  | `kingdom.json`, `SOURCES.md`, `LIST.md`, `FINDINGS.md` |
 | MyAnimeList's API (api.myanimelist.net) `myanimelist-api` | `api.myanimelist.net` | an API or a dump (2026-12-14); ruled: call 84, 2026-12-17 | a script of ours under the project's own client name, run by hand (none is scheduled today), never an agent's fetch: `api.myanimelist.net/v2/…` with the X-MAL-CLIENT-ID header, my client ID in .env.ingest, which no agent reads |  | `architecture.md`, `FINDINGS.md`, `ROBOTS.md` |
 | Annict `annict` | `api.annict.com` | an API or a dump (2026-12-14) | `api.annict.com/v1/…` with a Bearer token on my account (ANNICT_TOKEN in .env.ingest) |  | `architecture.md` |
@@ -119,7 +113,7 @@ Closed doors whose day to look again is 2026-12-19 or earlier.
 | completed-manga-review.blog `completed-manga-review` | `completed-manga-review.blog` | not surveyed (2026-12-17) | not surveyed: its robots file first and alone before the next read |  | `kamisama-kiss.json` |
 | familiardiversions.blogspot.com `familiar-diversions` | `familiardiversions.blogspot.com` | not surveyed (2026-12-17) | not surveyed: its robots file first and alone before the next read |  | `emma-a-victorian-romance.json` |
 | lanobare.com `lanobare` | `lanobare.com` | not surveyed (2026-12-17) | not surveyed: its robots file first and alone before the next read |  | `re-zero-starting-life-in-another-world-w1b.json` |
-| dai.morisan3rd.site `dai-morisan3rd` | `dai.morisan3rd.site` | could not reach (2026-09-03); look again 2026-12-02 | surveyed again before a read: its robots file first and alone |  | `dragon-quest-the-adventure-of-dai-w14e.json` |
+| dai.morisan3rd.site `dai-morisan3rd` | `dai.morisan3rd.site` | barred by its robots file (2026-12-19); look again 2027-03-19 | not read live: its robots file bars every agent; the archive's copies as before |  | `dragon-quest-the-adventure-of-dai-w14e.json` |
 | hokutosite (hokutosite.com, hokutosite.sakura.ne.jp) `hokutosite` | `hokutosite.com`, `hokutosite.sakura.ne.jp` | read by a plain script (2026-08-28) | its pages fetched by a plain client, as the home that records it says; no reading of its robots file is written |  | `fist-of-the-north-star-w10f.json`, `fist-of-the-north-star-dates.md` |
 | Rumic World (furinkan.com): the InuYasha Companion and Ranma pages `furinkan` | `furinkan.com` | read by a plain script (2026-12-16) | its robots file first and alone, then its pages by a plain fetch |  | `inuyasha.json` |
 | caprico-log.com `caprico-log` | `caprico-log.com` | not surveyed (2026-12-17) | not surveyed: its robots file first and alone before the next read |  | `dagashi-kashi.json` |
@@ -176,7 +170,7 @@ Closed doors whose day to look again is 2026-12-19 or earlier.
 | Shōsetsuka ni Narō (ncode.syosetu.com) `syosetu` | `ncode.syosetu.com` | not surveyed (2026-12-17) | not surveyed: its robots file first and alone before the next read |  | `re-zero-starting-life-in-another-world-w2b.json` |
 | The WaniKani community forum (community.wanikani.com) `wanikani-community` | `community.wanikani.com` | read by a plain script (2026-12-16) | its robots file first and alone; a topic read through Discourse's topic JSON (/t/<id>.json) |  | `orange.json` |
 | ResetEra (www.resetera.com) `resetera` | `www.resetera.com` | not surveyed (2026-12-17) | not surveyed: its robots file first and alone before the next read |  | `my-hero-academia-a.json` |
-| X (x.com) `x-com` | `x.com` | could not reach (2026-09-05); look again 2026-12-04 | surveyed again before a read: its robots file first and alone |  | `the-prince-of-tennis__995.json`, `the-prince-of-tennis__995.md` |
+| X (x.com) `x-com` | `x.com` | barred by its robots file (2026-12-19); look again 2027-03-19 | not read: its robots file bars every agent but two search engines |  | `the-prince-of-tennis__995.json`, `the-prince-of-tennis__995.md` |
 | anitubu.com `anitubu` | `anitubu.com` | not surveyed (2026-12-17) | not surveyed: its robots file first and alone before the next read |  | `kingdom.json` |
 | animenian.com `animenian` | `animenian.com` | not surveyed (2026-12-17) | not surveyed: its robots file first and alone before the next read |  | `the-beginning-after-the-end-w4.json`, `the-beginning-after-the-end-w4.md` |
 | osama-ranking-treasurechest.com `osama-ranking-treasure-chest` | `osama-ranking-treasurechest.com` | not surveyed (2026-12-17) | not surveyed: its robots file first and alone before the next read |  | `ranking-of-kings-the-treasure-chest-of-courage.json` |
@@ -296,7 +290,7 @@ Closed doors whose day to look again is 2026-12-19 or earlier.
 | mfg-anime.com (MF Ghost, the licensor) `mf-ghost-anime` | `mfg-anime.com` | not surveyed (2026-12-17) | not surveyed: its robots file first and alone before the next read |  | `mf-ghost.json` |
 | dアニメストア (animestore.docomo.ne.jp) `d-anime-store` | `animestore.docomo.ne.jp` | not surveyed (2026-12-17) | not surveyed: its robots file first and alone before the next read |  | `grid__the-prince-of-tennis-national-tournament.json` |
 | Kodansha USA (kodansha.us) `kodansha-usa` | `kodansha.us` | refused (2026-12-15); look again 2027-03-15 | not read live; a 403 is a stop |  | `the-heroic-legend-of-arslan.json`, `shugo-chara-total.json`, `BRIEF.md`, `cells-at-work-code-black.md` |
-| Kodansha's comics site (kc.kodansha.co.jp) `kodansha-comics` | `kc.kodansha.co.jp` | could not reach (2026-09-05); look again 2026-12-04 | surveyed again before a read: its robots file first and alone |  | `noragami__20494.json`, `attack-on-titan__18397.md`, `the-seven-deadly-sins-four-knights-of-the-apocalypse-w12d.json` |
+| Kodansha's comics site (kc.kodansha.co.jp) `kodansha-comics` | `kc.kodansha.co.jp` | could not reach (2026-12-19); look again 2027-03-19 | surveyed again before a read: its robots file first and alone |  | `noragami__20494.json`, `attack-on-titan__18397.md`, `the-seven-deadly-sins-four-knights-of-the-apocalypse-w12d.json` |
 | KADOKAWA's site (www.kadokawa.co.jp) `kadokawa` | `www.kadokawa.co.jp` | read by a plain script (2026-12-16) | its robots file has no Claude entry, read by batch 26's verifier (2026-12-16); its product page by a plain fetch |  | `a-certain-scientific-railgun.json`, `w5-railgun-beastars.md` |
 | Shogakukan's book pages (www.shogakukan.co.jp) `shogakukan` | `www.shogakukan.co.jp` | read by a plain script (2026-12-17) | its pages by a plain fetch, as batch 26's lineage says; no reading of its robots file is written |  | `project-arms.json` |
 | Shogakukan's e-comics pages (csbs.shogakukan.co.jp) `shogakukan-e-comics` | `csbs.shogakukan.co.jp` | not surveyed (2026-12-17) | not surveyed: its robots file first and alone before the next read |  | `project-arms.json` |
@@ -393,11 +387,6 @@ Closed doors whose day to look again is 2026-12-19 or earlier.
 
 | look again | site | standing (read) |
 |---|---|---|
-| 2026-11-20 | Dropped from the roster: Jikan, Simkl, the SEO clones `dropped-2026-08` | dropped (2026-08-22) |
-| 2026-12-02 | dai.morisan3rd.site `dai-morisan3rd` | could not reach (2026-09-03) |
-| 2026-12-04 | Kodansha's comics site (kc.kodansha.co.jp) `kodansha-comics` | could not reach (2026-09-05) |
-| 2026-12-04 | X (x.com) `x-com` | could not reach (2026-09-05) |
-| 2026-12-06 | WikiMoon (wikimoon.org) `wikimoon` | refused (2026-09-07) |
 | 2027-03-12 | The AniDB fan wiki (anidb.fandom.com) `anidb-fandom` | Sean's, by hand (2026-12-12) |
 | 2027-03-14 | ConanWiki.org (the German Detective Conan wiki) `conanwiki` | a challenge (2026-12-14) |
 | 2027-03-14 | Episode databases behind a key or an account (AniDB, Kitsu, Trakt, Anime-Planet) `episode-databases-keyed` | a sign-in (2026-12-14) |
@@ -461,3 +450,8 @@ Closed doors whose day to look again is 2026-12-19 or earlier.
 | 2027-03-17 | tankobonbon.com `tankobonbon` | barred by its robots file (2026-12-17) |
 | 2027-03-17 | TMDB `tmdb` | barred by its robots file (2026-12-17) |
 | 2027-03-17 | TV Tropes `tv-tropes` | barred by its robots file (2026-12-17) |
+| 2027-03-19 | dai.morisan3rd.site `dai-morisan3rd` | barred by its robots file (2026-12-19) |
+| 2027-03-19 | Dropped from the roster: Jikan, Simkl, the SEO clones `dropped-2026-08` | dropped (2026-12-19) |
+| 2027-03-19 | Kodansha's comics site (kc.kodansha.co.jp) `kodansha-comics` | could not reach (2026-12-19) |
+| 2027-03-19 | WikiMoon (wikimoon.org) `wikimoon` | a challenge (2026-12-19) |
+| 2027-03-19 | X (x.com) `x-com` | barred by its robots file (2026-12-19) |
