@@ -176,3 +176,17 @@ gate for the rule is built before I answer.
   `orchestrate` skill and found another session committing in the kit's tree six minutes earlier (`18d6182`); it took
   its one-line edit back out and left the tree as that session had it. Its earlier kit commit of the hour (`05f71ad`,
   the depth log's card) was made before that was seen.
+- **The tenth sitting (2026-12-19, about 10:25 to 11:30 UTC; my go "do what you can" while I slept; §12.193).** The three
+  applies built to one dry run each on the branch `rm99-applies` (`4b53f193`): Soul Eater Not `7ce5babcaa02`, My
+  Dress-Up Darling `8ea819b33bd1`, Ouran 26 `6034ee0297d4` (`dry/`). The writer that empties a position: a builder
+  (158k tokens, 36 tool calls), a blind read (132k, 30: sound with fixes, the proof thin), one fix round (34k, 14);
+  146 SQL cases held. RM81's first step by a second builder in parallel (134k and 22k, 56 tool calls), merged to
+  `main` (`8b1e72d8`) and deployed. The kit's lesson on a branch of its own (`09b3847`), the kit's tree being
+  another session's. Both builders' worktrees removed after their merges, on my standing go.
+- **Two lessons for the check-in.** (1) A package that several writers carry (a position, its rows, its annotation,
+  its continue, a map entry) is planned by one script that calls each writer's own planner and hashes the plans as
+  one, so a single `--expect-plan` holds them all and a type a later step writes is planned as ruled and refused at
+  apply until it stands (the three scripts of `scripts/ingest/research/rm99/`). (2) Another session's gate on the
+  same machine took the load to 226 and turned every gate here red by timeouts, the kit's own gate included; the
+  slots queued gates but not the other session's background work: a red gate is read beside `uptime` before it is
+  read as a fault (kit H36), and a brief says so.
