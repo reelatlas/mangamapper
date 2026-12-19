@@ -16,6 +16,7 @@ const PK: Record<string, string[]> = {
   series: ['id'],
   episodes: ['series_id', 'number'],
   series_external_ids: ['source', 'external_id'],
+  ingest_resolve_holds: ['afl_slug'], // RM99: one hold a slug
 };
 const same = (a: unknown, b: unknown) => a != null && b != null && String(a) === String(b);
 

@@ -1,5 +1,7 @@
 // RM58 fix 6a / 6b (2026-12-12): the UI-truth census reads its kinds map. Every class it declares has a kind; the
 // closing totals count each kind. Pure; reads the census's source text, never runs it (it reads the database).
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { AUDIT } from './fixtures/audit-source';
 import { CENSUS_CLASS_KINDS, censusKindLines, censusKindMark, censusKindSummary } from './census-kinds';
@@ -59,6 +61,19 @@ describe('censusKindSummary', () => {
     const lines = censusKindLines(censusKindSummary({ ruling_violation: 0 }));
     expect(lines).toHaveLength(3);
     expect(lines[0]).toBe('violation: 0 of 1 classes non-zero, 0 rows (must be 0)');
+  });
+});
+
+describe('the resolve holds (G58, RM99)', () => {
+  // the discovery census's own source text, read, never run (it reads the database); vitest runs from the repo root
+  const DISCOVERY = readFileSync(resolve(process.cwd(), 'scripts/ingest/audit-discovery.ts'), 'utf8');
+  it('anilist_resolve_held is a listing the discovery census prints; anilist_resolve_debt stays a violation', () => {
+    expect(CENSUS_CLASS_KINDS.anilist_resolve_held).toBe('listing');
+    expect(CENSUS_CLASS_KINDS.anilist_resolve_debt).toBe('violation');
+    expect(DISCOVERY).toMatch(/anilist_resolve_held: resolveHeldLines,/);
+    expect(DISCOVERY).toMatch(/'ingest_resolve_holds', 'afl_slug, reason, held_at, first_held_at'/);
+    expect(DISCOVERY).toMatch(/holdsCensus\(/);
+    expect(DISCOVERY).toMatch(/if \(heldOut\.has\(inp\.seriesId\)\) continue;/);
   });
 });
 

@@ -12,6 +12,8 @@ export const CENSUS_CLASS_KINDS: Record<string, CensusClassKind> = {
   seed_candidate: 'queue',
   // G58 (amended 2026-09-06, the airing writer fix): the AniList refresh's outcome and the airing work-lists
   anilist_resolve_debt: 'violation', halo_airing: 'queue', seed_airing: 'queue',
+  // G58 (amended 2026-12-19, RM99): a hold the resolver recorded by the slug it was asked for (ingest_resolve_holds), one line a hold row — inventory; the series it leaves out of debt are holdsCensus's
+  anilist_resolve_held: 'listing',
   // P24 (the 2026-09-06 consolidate): a ruling with no row is dead weight
   related_work_ruling_orphan: 'listing',
   // I45 — the related-works buckets (AniList's CLAIM, a bucket census — not a work-list)
