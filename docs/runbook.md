@@ -286,3 +286,6 @@ all (`G50`). Each step names the rule it satisfies:
    written as it is: the census lists the ones that did not get one
    (`read_from_outside_register`), and `system:census` the verdicts' hosts
    with none; the record is added when the list is seen.
+   A host moved from one record to another later leaves stored rows naming
+   the old one; the event `resite-read-from.ts` re-points them (`--dry-run`,
+   then `--apply --expect-rows N --expect-plan H`), changing only `site`.
