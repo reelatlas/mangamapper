@@ -1,0 +1,226 @@
+{
+  "series_id": "my-dress-up-darling",
+  "summary": "Both stored-filler rows adapt the manga for nearly their whole length. Episode 13 (the season 2 premiere) adapts chapters 44 to 47, the bunny-girl / Halloween arc, aired out of order before 40 to 43, and no source finds anime-original material in it. Episode 24 adapts chapters 82 to 86 (ch 86 only in part) and ends on an anime-original walk home of about three and a half minutes, which restages ch 86's failed confession; both rows are canon under T28. Chapters 40 to 43 are adapted in episodes 14 and 15, with ch 41 split between them. Page splits rest on the fan wiki alone; chapter sets rest on two lineages, and every scene was matched to the Japanese broadcast captions.",
+  "facts": [
+    {
+      "fact": "F1",
+      "answer": "settled",
+      "value": "Episode 13 adapts ch 44 (pp. 1-17 per the fan wiki), 45, 46 and 47, in that order, all for the first time. Nothing in it is identified as being in no chapter.",
+      "finding": "The fan wiki's adaptation field and programming-cafe's table (a separately edited Japanese table) both give ch 44-47 for episode 13. I matched the broadcast captions scene by scene against the wiki's chapter summaries: the Tsukiyono Company show-within-a-show and the bunny-suit talk (ch 44, 00:00-08:30), the corset problem and Usami's boning advice at the fabric store (ch 45, 08:38-14:10), the studio shoot with the skin-colored tights (ch 46, 15:13-19:20) and the Halloween karaoke where Kensei asks why a boy can do makeup and Gojo remembers Nobara (ch 47, 19:28-23:44). programming-cafe marks episode 24 「アニメオリジナル」 but leaves episode 13 unmarked, and no source names any original material in 13. The wiki's 'pp. 1-17' for ch 44 rests on that one lineage. The last scene in ch 44's own summary (Nowa comes for Marin about the Halloween party) is in the captions at 08:00, so what pp. 18-20 hold, and whether they were cut, is not settled.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://sono-bisque-doll-wa-koi-wo-suru.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Episode_13",
+          "quote": "|adaptation    = [[Chapter 44]] (p. 1-17)<br>[[Chapter 45]]<br>[[Chapter 46]]<br>[[Chapter 47]]",
+          "shows": "the per-episode chapter field, with ch 44's page split (revision of 2025-09-13)",
+          "lineage": "Sono Bisque Doll wa Koi wo suru Wiki (Fandom), via api.php; en-WP's episode summary is a near-verbatim copy of this wiki's, so it is the same lineage",
+          "read_on": "2026-12-19"
+        },
+        {
+          "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kisekoi-list/",
+          "quote": "第2期 第1話 五条新菜 15歳 思春期 第6巻 44～47 … 44 バニーガール編 第44話 (皆バニーが大好きだから) 2-1 … 47 第47話 (なんで化粧出来んの？)★ 2-1",
+          "shows": "episode-to-chapter and chapter-to-episode tables: S2 ep 1 (= our ep 13) is ch 44-47, and each of 44-47 is assigned to 2-1. The page was published 2023-09-10 and modified 2025-09-24.",
+          "lineage": "programming-cafe.com (ProG-Cafe), its own table",
+          "read_on": "2026-12-19"
+        },
+        {
+          "url": "https://sono-bisque-doll-wa-koi-wo-suru.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Chapter_44|Chapter_45|Chapter_46|Chapter_47",
+          "quote": "Ch 45: \"At the fabric store, Wakana runs into Usami … He draws on Wakana's sketch and illustrates the use of \"bones\"\"; Ch 47: \"Wakana's mood changes when Kensei asks why he does Marin's makeup when he's a guy. This statement immediately makes Wakana remember Nobara\"",
+          "shows": "the chapter summaries I matched the captions against; page counts 20 / 24 / 20 / 20",
+          "lineage": "the same Fandom wiki (one lineage with its episode field); used as the chapter-side page of the match",
+          "read_on": "2026-12-19"
+        },
+        {
+          "url": "https://github.com/Ajatt-Tools/kitsunekko-mirror/blob/main/subtitles/anime_tv/Sono%20Bisque%20Doll%20wa%20Koi%20wo%20Suru%20Season%202/%5BNanakoRaws%5D%20Sono%20Bisque%20Doll%20wa%20Koi%20wo%20Suru%20S2%20-%2001v2%20(AT-X%201920x1080%20x265%20AAC).srt",
+          "quote": "00:12:36 コルセットのように / ボーンを入れるんですよ。 … 00:22:01 なんで化粧できんの？　男なのに。 … 00:23:16 のんちゃんにしか➡️ / 気持ち悪いって / 言われてないような…",
+          "shows": "the episode's spoken lines with timings: the boning advice (ch 45), Kensei's makeup question (ch 47) and Gojo's Nobara memory (ch 47) close the episode",
+          "lineage": "subtitles: NanakoRaws (AT-X broadcast captions), kitsunekko mirror on GitHub (shallow clone, commit 11d741ab, folder anilist_id 154768), Japanese, read 2026-12-19. Not calibrated against a viewing of mine; read only as the episode-side match",
+          "read_on": "2026-12-19"
+        },
+        {
+          "url": "https://bisquedoll-anime.com/story/?id=13",
+          "quote": "次に海夢の好きなアニメ『こちカン』に登場する殺し屋・十六夜ありさのバニーガール衣装を作ることに。衣装作りに慣れてきたという新菜だったが……。",
+          "shows": "the licensor's synopsis: the episode's subject is the Arisa Izayoi bunny-girl costume, the ch 44-47 arc",
+          "lineage": "the official anime site (Aniplex), the licensor",
+          "read_on": "2026-12-19"
+        }
+      ],
+      "could_not_reach": [],
+      "for_sean": null
+    },
+    {
+      "fact": "F2",
+      "answer": "settled",
+      "value": "Episode 24 adapts ch 82, 83, 84, 85 and 86, each in part per the fan wiki (82 pp. 1-5, 7-11, 15-16, 18-20; 83 whole; 84 pp. 1-9, 11-20; 85 pp. 1-9, 11, 13-15, 18-24; 86 pp. 1-3, 7-8). It ends on an anime-original walk home that runs about 19:41-23:13 on the broadcast captions: the farewells, the train to Omiya, Gojo carrying Marin's bags home, the sunset, Gojo's 'I had so much fun making props', and Marin's attempted confession that turns into a two-shot selfie. Not adapted: ch 86's Comiket plans, Haniel / Mandate of Heaven, Gojo leaving for the bookstore, and the manga's own failed confession.",
+      "finding": "The fan wiki's field and programming-cafe both give ch 82-86 for episode 24, and programming-cafe adds 「アニメオリジナル」 in the same cell. The captions match the chapters in order: ch 82 (the studio is pitch black, 03:51; Amane changing in front of the others, 04:50), ch 83 (the dining scene with fake blood, Juju remembering her mother's soup, 07:25-08:59), ch 84 (loosening the sarashi, Juju admitting she hates horror, the eyedrops, 10:40-12:43), ch 85 (Akira's 'princess' flashback, her outburst, the two-shot, 13:30-18:35) and ch 86's opening apologies (18:39-19:38). Then comes a stretch the wiki's own ch 86 summary does not contain. In the manga, Gojo skips the afterparty for a bookstore and Marin's try at a confession goes unheard. The anime instead has the two ride home together, and Marin's confession ends as a request for a two-shot (22:29-23:13). Gojo's line about enjoying prop-making is ch 86's 'Wakana tells Marin that he's been having so much fun making cosplay props', moved into that scene, which fits the wiki's pp. 7-8.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://sono-bisque-doll-wa-koi-wo-suru.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Episode_24",
+          "quote": "|adaptation    = [[Chapter 82]] (p. 1-5, 7-11, 15-16, 18-20)<br>[[Chapter 83]]<br>[[Chapter 84]] (p. 1-9, 11-20)<br>[[Chapter 85]] (p. 1-9, 11, 13-15, 18-24)<br>[[Chapter 86]] (p. 1-3, 7-8)",
+          "shows": "the per-episode chapter field with page splits (revision of 2025-10-17); its summary ends 'Marin and Gojo returning to Marin's apartment together and Marin taking a selfie in front of the door'",
+          "lineage": "Sono Bisque Doll wa Koi wo suru Wiki (Fandom), via api.php; en-WP's summary is a near-verbatim copy",
+          "read_on": "2026-12-19"
+        },
+        {
+          "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kisekoi-list/",
+          "quote": "<p><strong>第12話</strong></p> <p>Dear My Dress-Up Darling</p> … <p>82～86</p> <p>アニメオリジナル</p>",
+          "shows": "S2 ep 12 (= our ep 24) is ch 82-86 plus anime-original material. The same page puts ch 82-86 on 2-12, prints 「↓ここから先はアニメ未放送」 under ch 86 and lists 「第3期 … 第11巻 86話～」, so it places the next adaptation inside ch 86",
+          "lineage": "programming-cafe.com (ProG-Cafe), its own table",
+          "read_on": "2026-12-19"
+        },
+        {
+          "url": "https://sono-bisque-doll-wa-koi-wo-suru.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Chapter_86",
+          "quote": "He tells everyone that he won't be joining the afterparty because he plans on going to a nearby bookstore to buy all the books and start reading right away. Marin panics because she had already planned on confessing to Wakana right after their meetup. She tries to stop him, stating that there was something she needed to tell him. However, Wakana doesn't seem to hear her",
+          "shows": "how the manga's ch 86 ends (20 pages): no walk home, and the confession beat goes unheard. The anime's ending replaces this setting",
+          "lineage": "the same Fandom wiki (one lineage with its episode field); used as the chapter-side page of the match",
+          "read_on": "2026-12-19"
+        },
+        {
+          "url": "https://github.com/Ajatt-Tools/kitsunekko-mirror/blob/main/subtitles/anime_tv/Sono%20Bisque%20Doll%20wa%20Koi%20wo%20Suru%20Season%202/%5BNanakoRaws%5D%20Sono%20Bisque%20Doll%20wa%20Koi%20wo%20Suru%20S2%20-%2012%20END%20(AT-X%201920x1080%20x265%20AAC).srt",
+          "quote": "00:18:39 （都）本当にすみませんでした。 … 00:20:18 🔊大宮～　大宮～。 … 00:21:39 俺　今回　造形やって / すごく楽しかったんです。 … 00:22:38 アタシと　ツーショ撮って！ … 00:23:10 わっ　ちょっ…　わ～っ！",
+          "shows": "the order and timing: ch 86's opening apology at 18:39, the farewells at 19:41-20:00, then the original walk home (Omiya station, Gojo's prop-making line, the two-shot) to the track's last line at 23:13",
+          "lineage": "subtitles: NanakoRaws (AT-X broadcast captions), kitsunekko mirror on GitHub (shallow clone, commit 11d741ab, folder anilist_id 154768), Japanese, read 2026-12-19. Not calibrated against a viewing of mine. The minutes are spoken lines only: a silent stretch cannot be placed from it",
+          "read_on": "2026-12-19"
+        },
+        {
+          "url": "https://bisquedoll-anime.com/story/?id=24",
+          "quote": "『棺』合わせが始まった。撮影は順調に進んでいくが、旭の海夢に対する態度は硬いまま。そんな中、旭と海夢がツーショットを撮ることになり……。そして、海夢がずっと決めていたこと。合わせが終わったら新菜に告白する。",
+          "shows": "the licensor's synopsis: the Coffin shoot (ch 82-85), Akira and Marin's two-shot (ch 85), and Marin's decision to confess after the shoot",
+          "lineage": "the official anime site (Aniplex), the licensor",
+          "read_on": "2026-12-19"
+        }
+      ],
+      "could_not_reach": [],
+      "for_sean": null
+    },
+    {
+      "fact": "F3",
+      "answer": "settled",
+      "value": "Ch 40 to 43 are adapted after episode 13: ch 40 and part of ch 41 (pp. 1-2, 11-20) in episode 14, after ch 48-49; the rest of ch 41 (pp. 3-10), 42 and 43 in episode 15, before ch 50. Episode 13 jumps over 40-43, and episodes 14-15 interleave them with 48-50.",
+      "finding": "The fan wiki's fields (ep 14: 40, 41 pp. 1-2 and 11-20, 48, 49; ep 15: 41 pp. 3-10, 42, 43, 50) and programming-cafe's tables (ep 2: 48-49 then 40-41; ep 3: 42-43 then 50; chapter rows 40 and 41 → 2-2, 42 and 43 → 2-3) agree on the chapter sets. The order is consistent with ep 14's summary (the dating question and the cold, then the aquarium event where Amane is revealed to be a man) and ep 15's (Amane's cosplay shop and backstory, then the winter-issue shoot and Shizuku's birthday). The ch 41 split rests on the wiki alone, since programming-cafe gives each chapter to one episode. Our stored chapter rows have no row at all for episode 15, and they give episode 14 the whole of ch 41.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://sono-bisque-doll-wa-koi-wo-suru.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Episode_14|Episode_15",
+          "quote": "Episode 14: [[Chapter 40]]<br>[[Chapter 41]] (p. 1-2, 11-20)<br>[[Chapter 48]]<br>[[Chapter 49]]; Episode 15: [[Chapter 41]] (p. 3-10)<br>[[Chapter 42]]<br>[[Chapter 43]]<br>[[Chapter 50]]",
+          "shows": "where 40-43 are adapted, with ch 41's page split",
+          "lineage": "Sono Bisque Doll wa Koi wo suru Wiki (Fandom), via api.php",
+          "read_on": "2026-12-19"
+        },
+        {
+          "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kisekoi-list/",
+          "quote": "第2話 おっぱいは装備できるから 第7巻 48～49 第6巻 40～41 第3話 日常パートめっちゃすこ〰〰〰〰♡♡♡ 42～43 第7巻 50 … 40 初瀬川昴編 第40話 (僕 男なので) 姫野あまね登場 2-2 … 43 第43話 (そんな事 絶対言いません！) 2-3",
+          "shows": "the same chapter sets in both directions",
+          "lineage": "programming-cafe.com (ProG-Cafe), its own table",
+          "read_on": "2026-12-19"
+        }
+      ],
+      "could_not_reach": [],
+      "for_sean": null
+    },
+    {
+      "fact": "F4",
+      "answer": "settled",
+      "value": "Episode 13: canon. Episode 24: canon, with a divergence annotation for the anime-original ending (about 19:41-23:13) and a partial annotation for ch 86 (pp. 1-3, 7-8).",
+      "finding": "Episode 13's job is the bunny-girl arc, ch 44-47, adapted for the first time and the only time, across the whole episode. No original material was found, so it is canon, and the stored filler type is the error. Its anchor (44-47) stands, with 'rearranged' because it jumps over 40-43. Episode 24's job is the close of the Coffin shoot, ch 82-86, about 17 of its 21 spoken minutes, all adapted for the first time and the only time. The original walk home is about 3.5 minutes: a coda that restages the source's own beat (Marin means to confess after the shoot and does not get it said, ch 86's last pages) in a new setting, with ch 86 pp. 7-8 moved into it. Under T28's faithfulness clause that is a divergence, not a story-carrying original share, so the row is canon. Its END is 86, a finale tail that stands (C1), and the continue stays in 86 because pp. 4-6 and 9-20 (Comiket, Haniel, the bookstore) are not adapted. The other reading, mixed, would treat the replaced confession scene as a story-carrying original plot. It is listed in flags_for_sean.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kisekoi-list/",
+          "quote": "第12話 … 82～86 アニメオリジナル (episode 24's cell) beside 第1話 五条新菜 15歳 思春期 第6巻 44～47 (episode 13's cell, no marker)",
+          "shows": "the table marks original material on 24 and not on 13, a control for 13",
+          "lineage": "programming-cafe.com (ProG-Cafe)",
+          "read_on": "2026-12-19"
+        },
+        {
+          "url": "https://sono-bisque-doll-wa-koi-wo-suru.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Episode_13|Episode_24",
+          "quote": "Episode 13: |adaptation = [[Chapter 44]] (p. 1-17)<br>[[Chapter 45]]<br>[[Chapter 46]]<br>[[Chapter 47]]; Episode 24: … [[Chapter 86]] (p. 1-3, 7-8)",
+          "shows": "both rows carry first-time chapter content",
+          "lineage": "Sono Bisque Doll wa Koi wo suru Wiki (Fandom)",
+          "read_on": "2026-12-19"
+        },
+        {
+          "url": "https://github.com/Ajatt-Tools/kitsunekko-mirror/tree/main/subtitles/anime_tv/Sono%20Bisque%20Doll%20wa%20Koi%20wo%20Suru%20Season%202",
+          "quote": "S2 - 12 END: last line 00:23:10,389 --> 00:23:13,092; original stretch from 00:19:41 (♬～ / ありがとね　またね。)",
+          "shows": "how big the original ending is against the whole spoken run (02:17-23:13)",
+          "lineage": "subtitles: NanakoRaws (AT-X broadcast captions), kitsunekko mirror on GitHub, Japanese, read 2026-12-19; not calibrated",
+          "read_on": "2026-12-19"
+        }
+      ],
+      "could_not_reach": [],
+      "for_sean": null
+    }
+  ],
+  "rulings_checked": [
+    {
+      "rule": "N35",
+      "stored": "{\"chapters\":115}",
+      "holds": "holds",
+      "why": "Outside the four facts, but programming-cafe's chapter table (a lineage the ruling did not cite) runs through 第115話 (一緒に観よ！) in vol 15 and then lists only 番外編 / エピローグ / スターゲイザー, which agrees with 115 as the last mainline chapter."
+    }
+  ],
+  "proposals": [
+    {
+      "episode": 13,
+      "field": "type",
+      "old": "filler",
+      "new": "canon",
+      "why": "Adapts ch 44-47 (the bunny-girl / Halloween arc) across the whole episode, for the first time and the only time. No original material was found, and programming-cafe marks none (it marks ep 24). The AFG anchor already stored on the row (44-47) becomes valid under A1.",
+      "rests_on": ["F1", "F4"]
+    },
+    {
+      "episode": 13,
+      "field": "annotations",
+      "old": "[]",
+      "new": "rearranged{44-47}: aired before ch 40-43, which follow in eps 14-15 (ch 40 and 41 pp. 1-2, 11-20 in ep 14; 41 pp. 3-10, 42 and 43 in ep 15). Note: the wiki gives ch 44 as pp. 1-17; the chapter's last summarized scene (Nowa comes for Marin about the Halloween party) is in the captions at 08:00, so what pp. 18-20 hold is unplaced, and no source says they were cut. The stored extent 'whole' is kept.",
+      "why": "The anchor sits ahead of chapters adapted later, so the jump is a rearrangement, not a skip of never-adapted chapters.",
+      "rests_on": ["F1", "F3"]
+    },
+    {
+      "episode": 24,
+      "field": "type",
+      "old": "filler",
+      "new": "canon",
+      "why": "About 17 of 21 spoken minutes adapt ch 82-86 for the first time and the only time. The 3.5-minute anime-original walk home is a coda that restages ch 86's failed-confession beat, so under T28's faithfulness clause it is a divergence.",
+      "rests_on": ["F2", "F4"]
+    },
+    {
+      "episode": 24,
+      "field": "anchor (new: start_chapter / end_chapter / chapters_adapted)",
+      "old": "none (the AFG continua anchor, end 86, is refused on every heal under A1 because the row is filler)",
+      "new": "start_chapter 82, end_chapter 86, chapters_adapted \"82 (pp. 1-5, 7-11, 15-16, 18-20), 83, 84 (pp. 1-9, 11-20), 85 (pp. 1-9, 11, 13-15, 18-24), 86 (pp. 1-3, 7-8)\"",
+      "why": "Once the row is canon, its END is the furthest mainline chapter it adapts (A4), and a finale's tail stands (C1). The page splits come from the wiki alone (medium); the chapter set rests on two lineages. The healer derives the continue: it stays open in ch 86 (C1), since pp. 4-6 and 9-20 are not adapted, which matches programming-cafe's 「第3期 … 第11巻 86話～」 and the stored series continue_from_chapter of 86.",
+      "rests_on": ["F2", "F4"]
+    },
+    {
+      "episode": 24,
+      "field": "annotations",
+      "old": "[]",
+      "new": "divergence: anime-original ending, about 19:41-23:13 by the broadcast captions (the farewells, the train to Omiya, the walk to Marin's home, the sunset, and Marin's attempted confession turned into a two-shot selfie). It replaces ch 86's close, where Gojo leaves for the bookstore and Marin's confession goes unheard. partial{86}: pp. 1-3 (the apologies to Marin) and pp. 7-8 (Gojo's enjoyment of prop-making, moved into the original ending) are adapted. pp. 4-6 and 9-20 (Comiket plans, Haniel and Mandate of Heaven, the bookstore, the manga's confession attempt) are not.",
+      "why": "Makes the original share and the unadapted part of ch 86 visible. Weight of the original ending: a sliver against the type, because it restages a source beat and is a coda, not the episode's plot.",
+      "rests_on": ["F2"]
+    },
+    {
+      "episode": 14,
+      "field": "episode_chapter_rows (ch 41 extent)",
+      "old": "41: whole",
+      "new": "41: partially_adapted (pp. 1-2, 11-20)",
+      "why": "The wiki splits ch 41 between eps 14 and 15. That is one lineage at page level; programming-cafe's single assignment to ep 14 is a convention, not a dissent. Medium.",
+      "rests_on": ["F3"]
+    },
+    {
+      "episode": 15,
+      "field": "episode_chapter_rows",
+      "old": "no rows (the stored anchor reads chapters_adapted '41-43, 50', start 50, end 50)",
+      "new": "41 partially_adapted (pp. 3-10); 42 whole; 43 whole; 50 whole",
+      "why": "Ep 15 adapts these on both lineages, but the stored chapter rows skip the episode entirely. The coverage walk should see 42 and 43 as finished in ep 15.",
+      "rests_on": ["F3"]
+    }
+  ],
+  "flags_for_sean": [
+    "Ep 24 standing fork: I read the 3.5-minute anime-original walk home (19:41-23:13) as a divergence on a canon row, because it restages ch 86's own failed-confession beat in a new setting. The other reading is mixed, if the replaced confession scene counts as a story-carrying original plot. The minutes come from an uncalibrated fan copy of the AT-X captions, and a silent stretch cannot be placed from it; a viewing of 19:30-23:15 would settle the size.",
+    "Page splits for chs 41, 44, 82, 84, 85 and 86 rest on the fan wiki alone (one editor's fields, written within days of broadcast). The chapter sets have two lineages; the splits are medium. No scan was read: no stored row needed a page-level fact to type, and the budget went to the episode side.",
+    "Why AFL calls 13 and 24 anime-canon is not known, and was not looked into. AFL's label is no witness either way."
+  ]
+}

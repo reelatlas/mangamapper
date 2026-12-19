@@ -1,6 +1,6 @@
 # RM99: what the consolidate of 2026-12-19 left, as one run (2026-12-19)
 
-Status: WAVE 1 IS OUT since 2026-12-19, 08:52 UTC, on my go ("Go as carded", by the question dialog): three research agents and two builders, all five at once. A session that picks this up reads the disk before it sends anything again: a verdict that has landed is a file in `verdicts/`; a builder's piece is a branch in a worktree (`git worktree list`, `git branch --list 'worktree-agent-*'`), finished when its tip is a commit after `09134a54`. Only what is missing is sent again, from the same brief. The roadmap item: `docs/PLAN.md` RM99. What found it:
+Status: WAVE 1 IS OUT since 2026-12-19, about 08:50 UTC, on my go ("Go as carded", by the question dialog): three research agents and two builders, all five at once. A session that picks this up reads the disk before it sends anything again: a verdict that has landed is a file in `verdicts/`; a builder's piece is a branch in a worktree (`git worktree list`, `git branch --list 'worktree-agent-*'`), finished when its tip is a commit after `09134a54`. Only what is missing is sent again, from the same brief. The roadmap item: `docs/PLAN.md` RM99. What found it:
 `docs/changelog.md` §12.189. My calls: `docs/FINDINGS.md` ▸ Tenth pass, calls 90 to 94, and my words of 2026-12-19
 under "Eleventh pass".
 
@@ -64,9 +64,9 @@ new script. If the merge finds them in one hunk, the session writes both.
 
 | piece | estimate (tokens) | actual |
 |---|---|---|
-| research, 3 | 660k | |
+| research, 3 | 660k | 507k (183k, 146k, 179k), 113 tool calls of 125, about 8 minutes each |
 | verifiers, up to 3 | 600k | |
-| lane A whole (build, one fix round, blind read) | 400k | |
+| lane A whole (build, one fix round, blind read) | 400k | the build 102k, 49 tool calls of 110, its gate green on the first run; the blind read out |
 | lane C | 250k | |
 | the session | 20 % of its context | |
 
@@ -74,9 +74,28 @@ The week's figure when the card was written: 21 % used; Fable 28 % of the week (
 
 ## As it ran
 
-- **Wave 1 launched (08:52 UTC).** The card's row in the kit's depth log is `2026-12-19-1`. `depth.py card`, run from the kit's folder, named the kit folder's last session, not this one: corrected by hand in the row, and a lesson for the kit (the tool needs `--session` when the run's session is in another repo).
+- **Wave 1 launched (about 08:50 UTC).** The card's row in the kit's depth log is `2026-12-19-1`. `depth.py card`, run from the kit's folder, named the kit folder's last session, not this one: corrected by hand in the row, and a lesson for the kit (the tool needs `--session` when the run's session is in another repo).
 
 - **Lane B, the session's (2026-12-19, about 08:20 to 08:50 UTC).** `healerLeftoverOffWalk` in `lib/coverage.ts`,
   four cases. The audit listed the two rows under `continue_offwalk_healer` before the apply (0 to 2, the new check
   seen to fail), the healer cleared exactly those two, its dry run after read 0, and one class of 100 moved:
   `continue_source_without_kind` 3 to 1.
+- **Wave 1's research landed (by 09:00 UTC), nothing refused any of the three.** Each verdict parses, holds every fact
+  of its brief, and its proposals agree with its own facts (read by the session). None is applied.
+  - `verdicts/my-dress-up-darling.json`: episodes 13 and 24, stored filler, each adapts chapters for almost its whole
+    length (44 to 47; 82 to 86 with an anime-original ending of about three and a half minutes); chapters 40 to 43 are
+    in episodes 14 and 15; my `N35` of 115 holds. Seven proposals.
+  - `verdicts/soul-eater-not.json`: the publisher's numbering is 31 (Yen Press's contents pages for all five volumes,
+    the Japanese Wikipedia's 全31話); my ruled 42 is the fan wiki's count of magazine installments; what the magazine
+    itself printed could not be settled. Four proposals, the anchor's among them if the series moves to the publisher's
+    numbers.
+  - `verdicts/ouran-high-school-host-club.json`: episode 26 adapts no chapter; the stored 34 to 36 are episodes 22
+    and 23's; the hand-set 37 traces to two content-farm pages and a misread MangaUpdates line; which chapters the
+    anime never adapted is not settled. Seven proposals; four of my rulings do not hold.
+- **Lane A landed (09:00 UTC):** `d9d628fe` on `worktree-agent-af8099755f54d43b4`, ten files, the gate green on its
+  first run. The builder's own findings against the brief: a hold is stamped on `source_map`'s AniList id while the
+  queue and the audit read the series row's (the same id on all eighteen today, read from the database by the
+  session); a hold on a series whose AniList media is not staged writes nothing; a fifth exit ("AniList not staged")
+  still throws; `types.ts` already lacked the two resolve columns.
+- **Wave 2 out (from 09:02 UTC):** a verifier a verdict, on another model than its author (`briefs/verify-<series>.md`),
+  and the blind read of lane A (`briefs/blind-read-holds.md`). Lane C is still building.
