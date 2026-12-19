@@ -176,7 +176,9 @@ series (stale-zone healing).
 - Episode-level display reads only the hydrated series (`P37`); incomplete
   data degrades gracefully (`P6`), never NaN.
 - The Profile's `gate:` line (`CLAUDE.md`), every step (`P27`). Regenerate
-  `src/integrations/supabase/types.ts` after any migration.
+  `src/integrations/supabase/types.ts` after any migration: `supabase gen types --remote --schema public >
+  src/integrations/supabase/types.ts`, then `npx tsc -b --noEmit` (the tidy of 2026-12-19 found it last made 2026-12-10,
+  six migrations behind).
 
 ## 8. Save point — write STATE last
 

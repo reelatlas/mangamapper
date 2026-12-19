@@ -191,8 +191,8 @@ the neighbor pairs a rule wrote across a canon, mixed or unknown episode with no
 sentence between, and every list it converts with its rows, each row a rule
 sized marked `[rule 27, ep 35]`, and the one-sided count (a written list holding a rule 27 or 28 row whose partner list waits, 42 on the dumps, with five examples and each partner's reason; counted, never held). The checks hold each rule a second way, and every first-round list's rows row for row against the first round, which the script runs too. A check also holds who wrote each row and how sure it is, by hand (decision I). Three of the second round's checks are redundant on purpose, and say so in their labels: its rows count (held also by its order check), and its two whole-row checks (held also by rule 27, 28 and 29 by hand, the stray, outside and words-or-filler checks).
 
-The writer's database function has cases of its own that the gate never runs:
-`sh supabase/tests/replace-episode-chapters.sh`, by hand, against a throwaway
+The writer's database functions (`replace_episode_chapters`, `replace_episode_chapters_read_from`, `empty_episode_chapters`) have cases of their own that the gate never runs:
+`sh supabase/tests/replace-episode-chapters.sh` (the emptying's cases in `empty-episode-chapters.sql`, run after the others), by hand, against a throwaway
 local Postgres it makes and removes (never a remote; `PG_BIN` names Homebrew's
 `postgresql@18/bin` on sean-m1). Run it after any change to the function and
 before its migration is applied.

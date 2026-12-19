@@ -11,7 +11,7 @@
 import { createHash } from 'node:crypto';
 import { readFromOutsideReason } from '../census-checks';
 import { READ_FROM_ENTRY_KEYS, type ReadFromEntry } from '../episode-chapters';
-import { positionKey, positionText, readFromFaults, readFromListFaults, sameRows, type HeldReadFrom, type HeldRow, type Position, type ReadFromList } from '../episode-chapters-write';
+import { byPosition, positionKey, positionText, readFromFaults, readFromListFaults, sameRows, type HeldReadFrom, type HeldRow, type Position, type ReadFromList } from '../episode-chapters-write';
 import { siteOf } from './index';
 
 /** one stored source the plan re-points: the row as stored and the record its address resolves to today */
@@ -33,8 +33,8 @@ export type ResitePlan = {
 };
 
 const num = (v: unknown): number | null => (v === null || v === undefined ? null : Number(v));
-/** a stored source with its numbers read as numbers (numeric arrives as a number or a string) */
-const asRead = (r: HeldReadFrom): HeldReadFrom => ({ ...r, episode: num(r.episode), watch_position: num(r.watch_position), chapter: num(r.chapter), id: Number(r.id) });
+/** a stored row or source with its numbers read as numbers (numeric arrives as a number or a string) */
+const asRead = <T extends HeldReadFrom | HeldRow>(r: T): T => ({ ...r, episode: num(r.episode), watch_position: num(r.watch_position), chapter: num(r.chapter), id: Number(r.id) });
 /** a stored source as an entry of a list's `read_from`: every column but the position's, as stored */
 export const entryOf = (r: HeldReadFrom): ReadFromEntry => Object.fromEntries(READ_FROM_ENTRY_KEYS.map((k) => [k, r[k]])) as ReadFromEntry;
 const values = (e: ReadFromEntry) => READ_FROM_ENTRY_KEYS.map((k) => e[k] ?? null);
@@ -74,8 +74,7 @@ export function planResite(stored: readonly HeldReadFrom[]): ResitePlan {
     if ('to' in j) repoints.push({ row, to: j.to });
     else apart.push({ row, reason: j.apart });
   }
-  const at = new Map<string, HeldReadFrom[]>();
-  for (const r of rows) at.set(positionKey(r), [...(at.get(positionKey(r)) ?? []), r]);
+  const at = byPosition(rows);
   const touched = new Map<string, Repoint[]>();
   for (const p of repoints) touched.set(positionKey(p.row), [...(touched.get(positionKey(p.row)) ?? []), p]);
 
@@ -118,10 +117,8 @@ export function byRecords(plan: Pick<ResitePlan, 'repoints'>): [string, number][
 export function resiteReadBack(plan: Pick<ResitePlan, 'lists'>, sourcesAfter: readonly HeldReadFrom[], rowsBefore: readonly HeldRow[], rowsAfter: readonly HeldRow[]): string[] {
   const out: string[] = [];
   const key = (e: ReadFromEntry) => JSON.stringify(values(e));
-  const group = <T extends Position>(xs: readonly T[]) => { const m = new Map<string, T[]>(); for (const x of xs) m.set(positionKey(x), [...(m.get(positionKey(x)) ?? []), x]); return m; };
-  const sourcesAt = group(sourcesAfter.map(asRead));
-  const norm = (r: HeldRow): HeldRow => ({ ...r, episode: num(r.episode), watch_position: num(r.watch_position), chapter: num(r.chapter), id: Number(r.id) });
-  const before = group(rowsBefore.map(norm)), after = group(rowsAfter.map(norm));
+  const sourcesAt = byPosition(sourcesAfter.map(asRead));
+  const before = byPosition(rowsBefore.map(asRead)), after = byPosition(rowsAfter.map(asRead));
   for (const l of plan.lists) {
     const k = positionKey(l), here = positionText(l);
     const held = (sourcesAt.get(k) ?? []).map((r) => key(entryOf(r)));

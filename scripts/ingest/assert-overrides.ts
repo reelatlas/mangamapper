@@ -101,7 +101,7 @@ async function assertStandings() {
   console.log(`[assert-overrides] standings (T27): ${rows.length} anime-only-canon rows → source-kind standing${DRY ? ' — DRY RUN' : ''}`);
 }
 
-// T26 (2026-09-05, the adoption sitting): a licence is not adoption — a canon /
+// T26 (2026-09-05, the adoption sitting): a license is not adoption — a canon /
 // mixed row whose only source tie is an unadopted side_source is asserted
 // FILLER over standing rows (lib/side-source.ts, the writer's default). A row
 // a T6 pin holds canon / mixed is left to the pin and LISTED: the pin is the

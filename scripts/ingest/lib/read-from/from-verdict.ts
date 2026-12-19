@@ -254,7 +254,8 @@ export type FromVerdict = {
 };
 
 const words = (v: unknown): string | null => (typeof v === 'string' && v.trim() !== '' ? v.trim() : null);
-const SCHEME = /^(https?:)?\/\//i;
+/** an address with a scheme, or a protocol-relative one (`//host`) */
+export const SCHEME = /^(https?:)?\/\//i;
 /** the address free words open with (`tv-tokyo.co.jp/contents/…`, `en.wikipedia.org, '…'`), or null */
 const openingAddress = (w: string): string | null => {
   const token = w.split(/[\s,]/)[0];

@@ -162,11 +162,12 @@ export type ReadFromSite = {
 
 /** the words of `how` for a site no file gives a reading of */
 export const NOT_SURVEYED_HOW = 'not surveyed: its robots file first and alone before the next read';
+/** the default reading of `call87OpenHow`: nothing of the pages read yet */
+export const NOT_READ_BY_A_PLAIN_CLIENT = 'Its pages have not been read by a plain client';
 /** the words of `how` for a host whose robots file, read 2026-12-17, no longer closes it (my call 87): what the file
  * says (`names only training crawlers`, `names no Anthropic agent`), what a plain client has read of its pages (by
  * default nothing), and that the next read is where a challenge, a sign-in or a script would show. Its standing says
  * nothing more */
-export const NOT_READ_BY_A_PLAIN_CLIENT = 'Its pages have not been read by a plain client';
 export const call87OpenHow = (file: string, read: string = NOT_READ_BY_A_PLAIN_CLIENT): string =>
   `its robots file ${file}, read 2026-12-17, which closes nothing since my call 87; the site's own channel for programs first where it has one, then the pages one question needs, never a walk of the site. ${read}. The next read says whether a challenge, a sign-in or a script stands in the way, and each of those is still the pause`;
 /** the words a reader site's `how` adds: the robots door is not the fan-scan test (PROTOCOL.md) */
