@@ -1613,6 +1613,17 @@ export const ENTRIES: RulingEntry<EpisodeTypes>[] = [
     cite: ['scripts/ingest/research/batch24/out/ace-of-the-diamond-act-ii-w1.json', 'scripts/ingest/research/batch24/verify/w1-ace.md', 'https://diaace.com/story/13/'],
     supersedes: 'nothing — the wiki mint default (type_default_unclassified), now typed',
   },
+  {
+    seriesId: 'my-dress-up-darling',
+    ruleId: 'T6',
+    value: { 13: 'canon', 24: 'mixed' },
+    reason:
+      "RM99 call 95, Sean ruled 2026-12-19: episode 13 (the season 2 premiere) CANON: it adapts chapters 44 to 47, the bunny-girl and Halloween arc, for its whole length, aired before 40 to 43 (the fan wiki's episode and chapter pages; programming-cafe.com's table; every scene matched to the AT-X captions), and no source finds original material in it. Episode 24 (the finale) MIXED: chapters 82 to 86 for about 17 minutes, then 3 min 18 s of newly drawn scenes in no chapter (the train, the walk home, Marin's 好き unheard, the two-shot selfie) that replace chapter 86's close and carry the episode's confession beat, so a story-carrying original sequence of real length (T28); chapter 86 read page by page on one fan scan, the caption track calibrated on Sean's own viewing. AFL's anime-canon label for both is no witness either way; the stored filler was the default, not a reading.",
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-19',
+    cite: ['docs/restructure/2026-12-19-rm99/verdicts/my-dress-up-darling.json', 'docs/restructure/2026-12-19-rm99/verdicts/my-dress-up-darling-ending.json', 'docs/restructure/2026-12-19-rm99/verify/my-dress-up-darling.md'],
+    supersedes: 'the stored filler on both rows (the AFL refresh default)',
+  },
 ];
 
 export const EPISODE_TYPE_OVERRIDES: Record<string, EpisodeTypes> = ENTRIES.reduce<Record<string, EpisodeTypes>>((acc, e) => {

@@ -39,12 +39,12 @@ export const ENTRIES: RulingEntry<ChapterSpace>[] = [
   {
     seriesId: 'soul-eater-not',
     ruleId: 'N35',
-    value: { chapters: 42 },
+    value: { chapters: 31 },
     reason:
-      "The manga's last magazine chapter is 42 (souleater.fandom chapter pages; MangaDex lastChapter 42; the finale adapts 40-42); the stored 41 is AniList's unsourced total that no per-chapter source reproduces. The JP tankobon / Yen Press numbering is a THIRD space (31, via the 35+36 merge) — our instrument stays the magazine numbering the anchors use. Batch 20 wave 7.",
+      "RM99 call 96, Sean ruled 2026-12-19: the publisher's numbering by default (another numbering may be ruled later, once the data is in, on what the data, the community or plain logic supports). The five volumes number Chapter 1 to Chapter 30 and print the last chapter with no number, so 31 (N36): Yen Press's contents pages for all five volumes, Square Enix's own reader Manga UP! (第1話 to 第30話, then 最終話), ja-WP 全31話; two publisher lineages agree, so no misprint is in question. THE FAN WIKI'S NUMBERING IS A CONVERSION TABLE, never the catalog's: souleater.fandom numbers 42 magazine installments plus a '9.5' (MangaDex's lastChapter 42 copies it), ten of them the unnumbered 'Soul Eater JOT!' / ソウルイーターチョット extras the volumes interleave in vols 3 and 4, 9 + 9.5 and 35 + 36 each merged into one volume chapter; wiki 40, 41, 42 = 29, 30, 31; the whole table is F3 of the verdict. AniList's 41 counts the volumes' 31 chapters and 10 JOT entries (an inference). The JOT extras carry no number: an episode that adapts one names it as a side_story, never a number. What the magazine itself printed is unread (its own site calls the last installment 最終回 and prints no number). OVERTAKES the batch 20 wave 7 ruling of 2026-08-28 (42, 'our instrument stays the magazine numbering'), a ruling from before the current methods.",
     ruledBy: 'Sean',
-    ruledOn: '2026-08-28',
-    cite: ['scripts/ingest/research/batch20/out/soul-eater-not.json'],
+    ruledOn: '2026-12-19',
+    cite: ['docs/restructure/2026-12-19-rm99/verdicts/soul-eater-not.json', 'docs/restructure/2026-12-19-rm99/verdicts/soul-eater-not-jp.json', 'docs/restructure/2026-12-19-rm99/verify/soul-eater-not.md', 'scripts/ingest/research/batch20/out/soul-eater-not.json'],
   },
   {
     seriesId: 'orange',
