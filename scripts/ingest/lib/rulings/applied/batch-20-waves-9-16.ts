@@ -176,7 +176,7 @@ const W10_CONVENTIONS: RulingEntry<UpperFence>[] = [
 
 // CONTINUE_OVERRIDE — seam / C1 corrections from the verifiers
 const W10_CONTINUE_OVERRIDE: RulingEntry<ContinueOverride>[] = [
-  { seriesId: FN, ruleId: 'C2', value: { episode: 114, continue_chapter: 145, delivered: 146 }, reason: "C2 parity = ep 115's START (B read the seam on Falco's {1st} cast entry: ch 145; the verifier agreed) — the delivered 146 was A's guess at the handoff", ruledBy: 'session', ruledOn: D2, cite: [`${VER}/${FN}-w10ab.md`, S10, '§12.100'] },
+  { seriesId: FN, ruleId: 'C2', value: { episode: 114, continue_chapter: 145, delivered: 146 }, reason: "C2 parity = ep 115's START (B read the seam on Falco's {1st} cast entry: ch 145; the verifier agreed) — the delivered 146 was A's guess at the handoff", ruledBy: 'session', ruledOn: D2, cite: [`${VER}/${FN}-w10ab.md`, S10, '§12.100'], retiresWhen: "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored 150 [walk] manual on END 149" },
   { seriesId: FN, ruleId: 'C2', value: { episode: 144, continue_chapter: 195, delivered: 196 }, reason: "C2 parity = ep 145's START 195: F's 196 would skip ch 195's remaining fight pages that ep 145 shows (the f+g verifier: the no-skip choice)", ruledBy: 'session', ruledOn: D2, cite: [`${VER}/${FN}-w10fg.md`, S10, '§12.100'] },
   { seriesId: FN, ruleId: 'C1', value: { episode: 131, continue_chapter: 179, delivered: 180 }, reason: 'C1: ep 131 ends MID-ch 179 (the Hyoh debut) and ep 133 finishes the chapter (the Jūkei revelation) — parity with 133\'s START; the delivered 180 contradicted the ch-179 cast (verifier F1)', ruledBy: 'session', ruledOn: D2, cite: [`${VER}/${FN}-w10de.md`, S10, '§12.100'] },
 ];
