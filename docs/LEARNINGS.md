@@ -778,3 +778,5 @@ Audited: 2026-12-19 at e054d1df, through "2026-12-19: Three rulings each through
 - What I do now: the minute is read in the same command as the deploy, and the deploy is refused there between :37 and :44.
 
 **Promoted:** `.claude/skills/consolidate/SKILL.md` §2 (the minute read in the deploy's own command line). A script that deploys and refuses the minute itself would be the gate (`P30`), offered, not built.
+
+Tidied: 2026-12-19 at a5956b09, since the last (fixed 37, for Sean 0, logged 1; two read-only readers on Opus over the 48 commits since 4acbc481, the code and the docs and skills: the roster, six duplicates and a dead export, architecture and the runbook brought to the tree, US spelling, the app's database types made again, three register cases held to a dated copy; the deploy guard's first real deploy and its read-back; RM100)
