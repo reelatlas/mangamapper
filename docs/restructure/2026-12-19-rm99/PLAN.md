@@ -1,6 +1,6 @@
 # RM99: what the consolidate of 2026-12-19 left, as one run (2026-12-19)
 
-Status: wave 0 written; wave 1 waits for my go on the card. The roadmap item: `docs/PLAN.md` RM99. What found it:
+Status: WAVE 1 IS OUT since 2026-12-19, 08:52 UTC, on my go ("Go as carded", by the question dialog): three research agents and two builders, all five at once. A session that picks this up reads the disk before it sends anything again: a verdict that has landed is a file in `verdicts/`; a builder's piece is a branch in a worktree (`git worktree list`, `git branch --list 'worktree-agent-*'`), finished when its tip is a commit after `09134a54`. Only what is missing is sent again, from the same brief. The roadmap item: `docs/PLAN.md` RM99. What found it:
 `docs/changelog.md` §12.189. My calls: `docs/FINDINGS.md` ▸ Tenth pass, calls 90 to 94, and my words of 2026-12-19
 under "Eleventh pass".
 
@@ -73,6 +73,8 @@ new script. If the merge finds them in one hunk, the session writes both.
 The week's figure when the card was written: 21 % used; Fable 28 % of the week (read 2026-12-19, about 08:30 UTC).
 
 ## As it ran
+
+- **Wave 1 launched (08:52 UTC).** The card's row in the kit's depth log is `2026-12-19-1`. `depth.py card`, run from the kit's folder, named the kit folder's last session, not this one: corrected by hand in the row, and a lesson for the kit (the tool needs `--session` when the run's session is in another repo).
 
 - **Lane B, the session's (2026-12-19, about 08:20 to 08:50 UTC).** `healerLeftoverOffWalk` in `lib/coverage.ts`,
   four cases. The audit listed the two rows under `continue_offwalk_healer` before the apply (0 to 2, the new check
