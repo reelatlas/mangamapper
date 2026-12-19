@@ -160,7 +160,7 @@ gate for the rule is built before I answer.
 - **The follow-up on Soul Eater Not's Japanese labels landed (09:36 UTC):** `verdicts/soul-eater-not-jp.json`, 136k
   tokens, 30 tool calls of 30, nothing refused: 31 by Square Enix's own reader.
 - **My viewing of My Dress-Up Darling 24 (09:35 UTC), and the ask it opened:** `briefs/research-my-dress-up-darling-ending.md`.
-- **The builders' worktrees, to be listed to me and then removed:** `.claude/worktrees/agent-ad6080cd8b01fbda4`
+- **The builders' worktrees, REMOVED 2026-12-19 on my yes** (both branches merged, both trees clean, git's safe delete took both): `.claude/worktrees/agent-ad6080cd8b01fbda4`
   (lane C, merged `a621b528`) and `.claude/worktrees/agent-af8099755f54d43b4` (lane A, merged `2d7fe2f1`), with their
   branches `worktree-agent-ad6080cd8b01fbda4` and `worktree-agent-af8099755f54d43b4`.
 - **The ending of My Dress-Up Darling 24 read against chapter 86 (10:05 UTC):** `verdicts/my-dress-up-darling-ending.json`,
@@ -168,3 +168,11 @@ gate for the rule is built before I answer.
   on chapter 85's last page against the captions; my times and the track agree 23 seconds apart at all three points.
   It reverses the first verdict's canon for episode 24 to mixed, at medium, on one fan scan. The page was brought
   level with it and seen again at both widths.
+- **My rulings of the evening (10:30 UTC):** call 95, episode 24 mixed; call 96, the publisher's 31 by default; the
+  rest as recommended. Three applies are owed, each to a dry run first: Soul Eater Not's package, My Dress-Up
+  Darling's rows and types, Ouran 26 (which needs the chapter-rows writer to empty a position first).
+- **A lesson for the kit, waiting for the lessons check-in:** my standing go that a merged builder's worktree is
+  removed without asking, git's own refusals being the check. The session went to write it into the kit's
+  `orchestrate` skill and found another session committing in the kit's tree six minutes earlier (`18d6182`); it took
+  its one-line edit back out and left the tree as that session had it. Its earlier kit commit of the hour (`05f71ad`,
+  the depth log's card) was made before that was seen.
