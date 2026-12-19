@@ -2,9 +2,9 @@
 
 > GENERATED from `scripts/ingest/lib/rulings/**` by `scripts/restructure/gen-rulings.ts` — do not edit by hand. A ruling is an INSTANCE of a rule (`docs/rules.md`); the map is the record, this is the index.
 
-- rulings: 2886 across 395 series/keys · by Sean: 1385 · UNRECORDED reasons: 9 · with a retire condition: 136
+- rulings: 2887 across 396 series/keys · by Sean: 1386 · UNRECORDED reasons: 9 · with a retire condition: 136
 
-- a ruling's tier is worked out from its day (`scripts/ingest/lib/rulings/tier.ts`, RM81), printed beside it: `revalidate` before 2026-12-01 (2832) · `reliable` from 2026-12-01 (51) · `more_reliable` from 2026-12-19 (3)
+- a ruling's tier is worked out from its day (`scripts/ingest/lib/rulings/tier.ts`, RM81), printed beside it: `revalidate` before 2026-12-01 (2832) · `reliable` from 2026-12-01 (51) · `more_reliable` from 2026-12-19 (4)
 
 ## Retire conditions (re-evaluate when…)
 
@@ -2832,6 +2832,12 @@
 |---|---|---|---|---|
 | `I38` | {"relation":"adaptation","mangaAnilistId":30119} | C2 (2026-09-07, the seed dry run): AniList links the 2026 series to the CLAMP manga (30119 — the 1994 series' own ADAPTATION instrument) with an ALTERNATIVE label, not ADAPTATION, so the I38 pick found no manga and the plan read 'manga none'. The edge-label trap on a re-adaptation: the tag routes, the edge is the fact (I47); a manual override, never a wider filter (I38). | Sean 2026-09-07 (`revalidate`) · scripts/ingest/seed.ts --dry-run (2026-09-07), https://anilist.co/anime/178868, https://anilist.co/manga/30119, docs/changelog.md §12.148 |  |
 | `I43` | {"franchise":"magic-knight-rayearth"} | C2 (2026-09-07, the second airing sitting; Sean with Cursor: 'C2 as proposed, with four flips'): Magic Knight Rayearth (2026) minted as a series alternative to the base — the membership is ruled with the seed so the row lands in the franchise at creation. | Sean 2026-09-07 (`revalidate`) · scripts/ingest/lib/rulings/discovery.ts (anilist:178868) |  |
+
+### manga:53661 (1)
+
+| rule | value | reason | ruled | retires when |
+|---|---|---|---|---|
+| `V6` | {"volumes":[{"volume":1,"start":1,"end":6},{"volume":2,"start":7,"end":15},{"volume":3,"start":16,"end":20},{"volume":4,"start":21,"end":25},{"volume":5,"sta… | Soul Eater Not!, ruled by Sean 2026-12-19 (RM99 call 6): the volumes' own numbering, in N35's 31-chapter space. Yen Press's contents for all five volumes (the verdict's F2): vol 1 Chapters 1-6, vol 2 7-15, vol 3 16-20, vol 4 21-25, vol 5 26-30 and the final chapter printed with no number, 31 (N36). The ten 'Soul Eater JOT!' extras of vols 3 and 4 carry no number and are not chapters. No Wikipedia chapter list exists for the manga, so no table stood. | Sean 2026-12-19 (`more_reliable`) · docs/restructure/2026-12-19-rm99/verdicts/soul-eater-not.json, docs/restructure/2026-12-19-rm99/verdicts/soul-eater-not-jp.json |  |
 
 ### masamune-kun-s-revenge (2)
 

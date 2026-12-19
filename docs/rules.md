@@ -3449,17 +3449,17 @@ A manga's Wikipedia boundary rows must come from a page that names THAT manga: t
 
 ### V6 · Boundaries stay inside the manga's numbering space
 
-For a FINISHED manga with a known total, Wikipedia boundary rows past the total are TRIMMED and the last kept row closes at the total; a table with fewer than 2 volumes, or whose last start exceeds total + 50, flags instead of standing (the exceed-totals flag). Research-tier rows may carry volumes a page cannot and close the last wiki row at their first chapter − 1.
+For a FINISHED manga with a known total, Wikipedia boundary rows past the total are TRIMMED and the last kept row closes at the total; a table with fewer than 2 volumes, or whose last start exceeds total + 50, flags instead of standing (the exceed-totals flag). Research-tier rows may carry volumes a page cannot and close the last wiki row at their first chapter − 1. A researched table is ruled in lib/rulings/volume-tables.ts and written by one writer, lib/volume-research-write.ts: the table is checked before it is planned (V1's rising starts, V9's ends, a closed manga's last volume at its N35 total), a manga that holds Wikipedia rows, or a row of another source, is refused (a ruled table does not replace a page's table), a stored research row that differs is replaced held to its stored values, and the apply writes exactly the dry run's plan, compare-and-set, under one run.
 
-*Why:* Shared pages list sequels: Cardcaptor + Clear Card, Rosario Season II and Tokyo Ghoul :re ran past their manga's end; Dragon Ball's research rows (v17-42) carry what the Z list restarts.
+*Why:* Shared pages list sequels: Cardcaptor + Clear Card, Rosario Season II and Tokyo Ghoul :re ran past their manga's end; Dragon Ball's research rows (v17-42) carry what the Z list restarts. Amended 2026-12-19 (RM99 call 6, Sean's yes): volumes came only from Wikipedia's chapter lists, so a manga with no list had no table and its positions lost their volume (Soul Eater Not!'s episode 12 lost its "vol 5" in §12.194); the research rows stood by batch scripts' own inserts, their maps in the scripts (P2, P10).
 
 - ruled session 2026-08-23 (data-pipeline §10 'Volume-boundary identity + numbering space (2026-08-23 s2)' (numbering-space clauses))
 - layer **writer**
-- enforced: [volumes-backfill.ts#main](../scripts/ingest/volumes-backfill.ts)
+- enforced: [volumes-backfill.ts#main](../scripts/ingest/volumes-backfill.ts) · [lib/volume-research-write.ts#planVolumeTables](../scripts/ingest/lib/volume-research-write.ts) · [lib/volume-research-write.ts#volumeTableProblems](../scripts/ingest/lib/volume-research-write.ts) · [lib/volume-research-write.ts#applyVolumeTablePlan](../scripts/ingest/lib/volume-research-write.ts) · [lib/rulings/volume-tables.ts#VOLUME_TABLES](../scripts/ingest/lib/rulings/volume-tables.ts)
 - audit: `boundaries_beyond_total`
-- witnesses: cardcaptor-sakura, cardcaptor-sakura-clear-card, rosario-vampire, tokyo-ghoul, dragon-ball
+- witnesses: cardcaptor-sakura, cardcaptor-sakura-clear-card, rosario-vampire, tokyo-ghoul, dragon-ball, soul-eater-not
 - aliases: boundary numbering space, exceed-totals flag, finished-total trim
-- see: V1, V5, V7, N22
+- see: V1, V5, V7, V9, N22, N35
 
 ### V7 · Continua boundaries write absent-only
 
