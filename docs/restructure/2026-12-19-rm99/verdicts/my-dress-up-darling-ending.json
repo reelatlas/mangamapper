@@ -1,0 +1,222 @@
+{
+  "series_id": "my-dress-up-darling",
+  "summary": "I read chapter 86 page by page. It has 20 story pages, and it ends with Gojo leaving for a bookstore to read Heaven's Will, Marin's 'But I had something to tell y—' cut off, and the Comiket / Haniel plan. Episode 24 adapts only pp. 1-3 of it, plus p. 8's line about prop-making, which is moved to a new scene. From 19:41 to 23:13 on the caption track (19:18 to 22:50 on Sean's clock, the track running 23 s later on all three of his points), the episode is a newly animated ending in no chapter page I read: the farewells, the train, Omiya, the walk home, Marin's 好き, mostly in her head, the sunset, and the two-shot selfie. That ending carries the episode's advertised confession beat but changes what happens, not only how it is staged. Under T28's boundary clause the row is mixed at medium, which reverses the earlier verdict's canon and is put to Sean.",
+  "facts": [
+    {
+      "fact": "E1",
+      "answer": "settled",
+      "value": "Ch 86, 20 story pages (scan images 1-20; image 21 is a black page and image 22 the series logo). p1: the title 'CHAPTER 86'; Suzuka and Miyako apologize, and Marin says there is no need. p2: Akira sobs over 'the princess'; the two explain that sending Aki-chan home would have looked odd and that they 'used' Marin; Gojo says it was a coincidence, since he invited her. p3: Marin says she had been worrying over something else and that it is important to say things; 'Lemme go thank her again' / 'Please don't'; 'avoid surprising people'; the last panel is Marin asking Juju whether being someone's fave makes her happy. p4: Sajuna on hiding her dislike of horror from Shinju. p5: Chitose's 'eventful, but that was fun… great last cosplay of the year'; Suzuka asks about Winter Comiket. p6: Comiket explained (Tokyo Big Sight), cold-weather talk. p7: Juju says no; Marin and Gojo will go; Miyako says 'make your own props!'; the last panel is 'Kitagawa-san!'. p8: Gojo: 'Learning from Akira-san and making props for this… was so, so… much fun! I want to make more! I'd like to model something!'. p9: 'Would any of the characters you like need modeled props?!'. p10: Marin: 'Haniel!'; Akira: 'From Tokio Shiba's Heaven's Will?!'. p11: Heaven's Will synopsis; Marin's middle-school bookstore memory. p12: the vol 13 cover splash. p13-14: love at first sight, Gojo searching on his phone. p15: 'Heaven's Will 13 back cover', sixty million copies. p16: no movie or anime, 'and never will be'. p17: Akira's costume advice; Gojo: 'I'll make it.' p18: Gojo: 'I'll sit this one out… I'll go buy the series and head home… I want to read it right away'; Marin: 'Wait… you're going home now?! But I had something to tell y—'; Gojo: 'Kitagawa-san.' p19: 'Let's go… to the Comic Market with this costume.' p20: a full-page Haniel. The chapter ends with Marin's confession interrupted and unheard, and the Comiket / Haniel plan set.",
+      "finding": "I read every image of the chapter on Weeb Central and placed each scene on its page. The page count was fixed by the title page (image 1) and the two non-story images at the end, since no printed folio shows. The wiki's own summary, a second lineage of another kind, gives the same scenes in the same order and gives the chapter 20 pages. Calibration: ch 85's last image ('Marine-chan, stop!! You'll just make her cry harder!!' / 'Kitagawa-san, please step away from Akira-san!!') lines up with the caption track's 18:32-18:35, the end of ch 85 in this catalog's high-confidence ch 82-86 set, and image 1 of the next chapter is titled 'CHAPTER 86'.",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://weebcentral.com/chapters/01J76XZ8EF8QP7WC73SJPBATQS",
+          "quote": "CHAPTER 86 … I'LL GO BUY THE SERIES AND HEAD HOME. … BUT I HAD SOMETHING TO TELL Y— … LET'S GO… …TO THE COMIC MARKET WITH THIS COSTUME.",
+          "shows": "Images 1-22 read (images on official.lowee.us, 0086-001 to 0086-022): story pp. 1-20 are images 1-20, image 21 is black and image 22 is the series logo. The scan's image numbers, not printed folios: none is printed. The quotes are p1's title and the closing lines of pp. 18-19.",
+          "lineage": "fan scan: uploader not named (English lettering in the style of the licensed edition), weebcentral.com, read 2026-12-19",
+          "read_on": "2026-12-19"
+        },
+        {
+          "url": "https://weebcentral.com/chapters/01J76XZ8EF98XJAF5TDGYP74W5",
+          "quote": "MARINE-CHAN, STOP!! YOU'LL JUST MAKE HER CRY HARDER!! … KITAGAWA-SAN, PLEASE STEP AWAY FROM AKIRA-SAN!!",
+          "shows": "Calibration: image 24 of 24, the last page of ch 85, matches the caption track's 18:32 「まりんちゃんやめて！　あきちゃん　もっと泣いちゃうから！」 and 18:35 「喜多川さん！　アキラさんから離れてください！」, so the site's chapter numbers are ours",
+          "lineage": "fan scan: uploader not named, weebcentral.com, read 2026-12-19",
+          "read_on": "2026-12-19"
+        },
+        {
+          "url": "https://sono-bisque-doll-wa-koi-wo-suru.fandom.com/api.php?action=query&prop=revisions&rvprop=content|timestamp|user&rvslots=main&format=json&titles=Chapter_86",
+          "quote": "|pages=20 … He tells everyone that he won't be joining the afterparty because he plans on going to a nearby bookstore to buy all the books and start reading right away. Marin panics because she had already planned on confessing to Wakana right after their meetup. She tries to stop him, stating that there was something she needed to tell him. However, Wakana doesn't seem to hear her",
+          "shows": "the chapter's scenes in the same order and its page count (revision of 2025-09-20 by Martheus)",
+          "lineage": "Sono Bisque Doll wa Koi wo suru Wiki (Fandom), via api.php",
+          "read_on": "2026-12-19"
+        }
+      ],
+      "could_not_reach": [],
+      "for_sean": null
+    },
+    {
+      "fact": "E2",
+      "answer": "settled",
+      "value": "Track times, then Sean's clock (track minus 23 s). 19:38 the last ch 86 line (「返す言葉もございやせん。」; 19:15). 19:41 music; 19:50-19:57 the farewells, 「ありがとね　またね。」 … 「また会いましょう。」 (19:27-19:34, Sean's 'everyone says goodbye at about 19:27'). 20:04-20:15 the train: Marin's inner 《あっという間に２人になっちゃった…》, Gojo saying the same aloud, her inner 《大丈夫…。好きって言うだけ　好きって言うだけ。好きって言うだけ》 (19:41-19:52). 20:18 「大宮～　大宮～。」, her inner 《もう着いちゃった…》, Gojo: 「荷物もあるので　家まで送りますよ。」, her 「じゃあ　お願いしちゃおう…　かな。」 under ⸨好きって言う…⸩ (19:55-20:13). 20:42 music, the walk; 20:54 《海夢：好き。ごじょーくんが好き》 in her head; 21:00 「好き…。」 unbracketed, so voiced; 21:04 《大好き》 in her head (20:31-20:41). 21:07 Gojo: 「荷物　ここで大丈夫ですか？」; 21:14 「喜多川さん？」 / 「何でもない…！」 (20:44-20:51). 21:18-21:22 the sunset from her home. 21:31-21:53 Gojo: 「誘ってくれて　ありがとうございました。楽しかったです。」 and 「俺　今回　造形やって　すごく楽しかったんです。… もっと　やってみたいんです。」 (21:08-21:30). 21:55-22:21 music, no words (21:32-21:58). 22:21 「俺　帰ります。　また学校で。」 22:29-22:38 「ごじょーくんっ！… アタシと　ツーショ撮って！」 (22:06-22:15, Sean's selfie ask at about 22:15). 22:44-23:13 he agrees, she clings to him, the shutter at 23:01, 「ごじょーくん　ありがとう。」, the last line at 23:10-23:13 (22:47-22:50, Sean's title logo and credits at about 22:50).",
+      "finding": "The track matches Sean's viewing on all three of his points with one offset (track = his clock + 23 s): the goodbyes, the selfie ask and the end of the scene before the logo. That calibrates it for this window. On the 好き the two agree: the track marks 「好き。ごじょーくんが好き」 and 「大好き」 as inner voice and one soft 「好き…。」 as spoken, and Gojo's next lines are about the luggage and 'Kitagawa-san?', with no sign that he heard. Sean's 'maybe very slightly audibly says it but he doesn't seem to hear' is the same reading. They differ on nothing. The track cannot say how long the wordless walk shots run inside 20:42-20:54 and 21:55-22:21; it does show they fall inside the window.",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Sono%20Bisque%20Doll%20wa%20Koi%20wo%20Suru%20Season%202/%5BNanakoRaws%5D%20Sono%20Bisque%20Doll%20wa%20Koi%20wo%20Suru%20S2%20-%2012%20END%20(AT-X%201920x1080%20x265%20AAC).srt",
+          "quote": "00:19:50,489 ありがとね　またね。 … 00:20:13,846 好きって言うだけ / 好きって言うだけ。 … 00:20:54,553 《海夢：好き。 … 00:21:00,059 好き…。 … 00:21:04,563 《大好き》 … 00:22:38,524 アタシと　ツーショ撮って！ … 00:23:10,389 わっ　ちょっ…　わ～っ！",
+          "shows": "every line of the window with its time; 《》 marks inner voice",
+          "lineage": "subtitles: NanakoRaws (AT-X broadcast captions), kitsunekko mirror on GitHub via raw.githubusercontent.com, Japanese, read 2026-12-19; calibrated on three points against Sean's viewing (offset 23 s)",
+          "read_on": "2026-12-19"
+        },
+        {
+          "url": "docs/restructure/2026-12-19-rm99/briefs/research-my-dress-up-darling-ending.md",
+          "quote": "The shoot ends and everyone says goodbye at about 19:27. … At about 22:15 she asks for a selfie with him. At about 22:50 the title logo shows in Japanese and the credits go.",
+          "shows": "a viewing of the licensed stream: the three calibration points, and the 好き 'in her head, but maybe very slightly audibly'",
+          "lineage": "Sean's own viewing, licensed stream, 2026-12-19",
+          "read_on": "2026-12-19"
+        },
+        {
+          "url": "https://sono-bisque-doll-wa-koi-wo-suru.fandom.com/api.php?action=query&prop=revisions&rvprop=content|timestamp&rvslots=main&format=json&titles=Episode_24",
+          "quote": "Afterwards, everybody goes home with Marin and Gojo returning to Marin's apartment together and Marin taking a selfie in front of the door.",
+          "shows": "the same ending from the episode summary (revision of 2025-10-17)",
+          "lineage": "Sono Bisque Doll wa Koi wo suru Wiki (Fandom), via api.php",
+          "read_on": "2026-12-19"
+        }
+      ],
+      "could_not_reach": [],
+      "for_sean": null
+    },
+    {
+      "fact": "E3",
+      "answer": "settled",
+      "value": "On a page: only Gojo's prop-making line (21:39-21:53) = ch 86 p8, moved from the group conversation to Marin's doorstep; the 'Kitagawa-san' that opens it (21:31) may echo p7's last panel. On no page read (ch 86 pp. 1-20, ch 85 p24, ch 87.5 images 1-4): the farewells (19:50); the train and Marin's 'just say I like you' (20:04-20:15); Omiya and the offer to carry her bags (20:18-20:36); the 好き, in her head and once softly aloud (20:54-21:04); the luggage at her door and 'Nothing!' (21:07-21:14); the sunset (21:18-21:22); Gojo's 'thank you for inviting me, it was fun' (21:31-21:37; in ch 86 p5 'eventful, but that was fun' is Chitose's, to the group); 'I'll head home, see you at school' (22:21); the two-shot ask and the selfie (22:29-23:13).",
+      "finding": "Chapter 86 has no farewell, train, walk, doorstep or selfie: its group is still at the venue when Gojo leaves for the bookstore (p18). Ch 87.5 on the reader is volume 11's back matter (a 4-koma, the afterword, translation notes, a printed folio 184), not story. I did not read ch 87 or 88 as pages. The wiki's summaries of them (87: Gojo binge-reads Heaven's Will and calls Akira; 88: at school Marin decides 'it isn't the right time' and plans Christmas Eve) name no walk home or selfie. That is silence, not proof. The Coffin Arc page's train scene ('she asked Wakana to walk her to the station. On the train, Marin thought of Wakana and started to cry') is a different, earlier event, before the shoot.",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://weebcentral.com/chapters/01J76XZ8EF8QP7WC73SJPBATQS",
+          "quote": "LEARNING FROM AKIRA-SAN AND MAKING PROPS FOR THIS… …WAS SO, SO… …MUCH FUN! I WANT TO MAKE MORE! … I'D LIKE TO MODEL SOMETHING!",
+          "shows": "p8 (image 8): the line the episode moves to 21:39 「俺　今回　造形やって　すごく楽しかったんです。」; pp. 1-20 read whole, and no farewell, train, walk or selfie on any of them",
+          "lineage": "fan scan: uploader not named, weebcentral.com, read 2026-12-19",
+          "read_on": "2026-12-19"
+        },
+        {
+          "url": "https://weebcentral.com/chapters/01J76XZ8EFS685BF7S7VXCMZPB",
+          "quote": "AFTERWORD … SPECIAL THANKS … 03/2023 FUKUDA … Page 182 Wakana's closing line of \"She's a bisque doll\"",
+          "shows": "images 1-4 of 13 of the reader's 'Chapter 87.5': volume 11's back matter, not story",
+          "lineage": "fan scan: uploader not named, weebcentral.com, read 2026-12-19",
+          "read_on": "2026-12-19"
+        },
+        {
+          "url": "https://sono-bisque-doll-wa-koi-wo-suru.fandom.com/api.php?action=query&prop=revisions&rvprop=content|timestamp|user&rvslots=main&format=json&titles=Chapter_87|Chapter_88",
+          "quote": "Ch 87: \"Wakana finishes binge reading all of Mandate of Heaven. He's very tired while he is on the phone with Akira.\"; Ch 88: \"She realizes that isn't the right time for her to confess her feelings for him. … She figures that Christmas Eve would be the right time for her to confess\"",
+          "shows": "what follows ch 86 in the manga: no walk home or selfie in either summary (summaries, not pages)",
+          "lineage": "Sono Bisque Doll wa Koi wo suru Wiki (Fandom), via api.php",
+          "read_on": "2026-12-19"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Sono%20Bisque%20Doll%20wa%20Koi%20wo%20Suru%20Season%202/%5BNanakoRaws%5D%20Sono%20Bisque%20Doll%20wa%20Koi%20wo%20Suru%20S2%20-%2012%20END%20(AT-X%201920x1080%20x265%20AAC).srt",
+          "quote": "00:21:39,031 俺　今回　造形やって / すごく楽しかったんです。 … 00:21:48,040 もっと自分でも / 作りたいと思いました。",
+          "shows": "the episode side of the one page tie",
+          "lineage": "subtitles: NanakoRaws (AT-X broadcast captions), kitsunekko mirror, Japanese, read 2026-12-19; calibrated",
+          "read_on": "2026-12-19"
+        }
+      ],
+      "could_not_reach": [],
+      "for_sean": null
+    },
+    {
+      "fact": "E4",
+      "answer": "settled",
+      "value": "Not shown: p3's last panel (Juju), p4 (Sajuna and horror), pp. 5-7 (Chitose's wrap-up, the Winter Comiket invitation, 'make your own props'), and pp. 9-20 (what to model, Haniel, Heaven's Will, Marin's bookstore memory, 'I'll make it', Gojo leaving for the bookstore, the interrupted confession, 'to the Comic Market with this costume'). Episode 24 is the last episode we hold, so no stored episode can show them. They set up the next arc: in ch 87 Gojo binge-reads Heaven's Will, and in ch 88 he designs the Haniel costume. A later season would have to open inside ch 86, which is programming-cafe's 「第3期 … 第11巻 86話～」. The confession is the same story beat told another way. In both, Marin means to confess after the shoot, does not get it across, and nothing changes between them. In the manga she tries aloud ('But I had something to tell y—'), Gojo talks over her because he is absorbed in Haniel and leaves for the bookstore, she never says 好き, and the Comiket / Haniel plan follows (ch 88 puts the confession off to Christmas Eve). In the anime she says 好き mostly in her head and once softly aloud on a walk home that has no Haniel in it, he does not hear, she turns the confession into a two-shot request, and the episode ends warmly on the selfie.",
+      "finding": "The unshown pages are read on the scan (E1), and the track holds none of their words: no コミケ, ハニエル, 天命 or 本屋 in the window. Both tellings keep the outcome: the confession fails and goes unheard. What differs is the events: why it fails (his Haniel obsession against her own nerve), where (the venue against the train, the walk and her door) and what follows (the bookstore and the Comiket plan against a selfie). The real confession comes much later (ch 107 on the wiki: 'Wakana then confesses to Marin that he loves her'), and neither telling here touches it.",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://weebcentral.com/chapters/01J76XZ8EF8QP7WC73SJPBATQS",
+          "quote": "WAIT… YOU'RE GOING HOME NOW?! … BUT I HAD SOMETHING TO TELL Y— … KITAGAWA-SAN.",
+          "shows": "p18: the manga's confession attempt, spoken and cut off",
+          "lineage": "fan scan: uploader not named, weebcentral.com, read 2026-12-19",
+          "read_on": "2026-12-19"
+        },
+        {
+          "url": "https://sono-bisque-doll-wa-koi-wo-suru.fandom.com/api.php?action=query&prop=revisions&rvprop=content|timestamp&rvslots=main&format=json&titles=Mandate_of_Heaven_Arc|Chapter_107",
+          "quote": "Marin tried to stop him since she was planning on confessing her feelings for him right after, however, Wakana was determined to start on the costume right away. … Wakana then confesses to Marin that he loves her",
+          "shows": "the arc page's account of ch 86's close, and where the real confession lands (ch 107)",
+          "lineage": "Sono Bisque Doll wa Koi wo suru Wiki (Fandom), via api.php",
+          "read_on": "2026-12-19"
+        },
+        {
+          "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kisekoi-list/",
+          "quote": "第3期 … 第11巻 86話～",
+          "shows": "a second lineage placing the next adaptation's start inside ch 86 (quoted by the earlier verdict and its second read; not fetched again today)",
+          "lineage": "programming-cafe.com (ProG-Cafe)",
+          "read_on": "2026-12-19"
+        }
+      ],
+      "could_not_reach": [],
+      "for_sean": null
+    },
+    {
+      "fact": "E5",
+      "answer": "settled",
+      "value": "Mixed, at medium. In no chapter: about 3 min 18 s, 19:41-23:13 on the track less p8's 14-second line. That is about 16% of the story run (02:17-23:13, about 21 minutes). The change is to what happens, not only to the staging.",
+      "finding": "The episode's job is the close of the Coffin shoot, and ch 82-86 carry about 17 minutes. The ending is a newly animated sequence of scenes the source lacks: the train, Omiya, the walk, her door, the sunset and the selfie. The licensor's synopsis names the confession as the episode's climax (「合わせが終わったら新菜に告白する。」), so that sequence is story-carrying, which is T28's boundary clause (a new-drawn sequence with source-less scenes, plus a real canon share, is mixed). The faithfulness clause does not cover it, because the source's own events at that point (the bookstore exit, Haniel) are replaced rather than altered; the only tie that survives is a shared outcome, which by the erased precedent is not a page tie, plus one 14-second relocated line. The other reading, canon with a divergence (the earlier verdict's), rests on the ending being a 3.5-minute coda on the source's own failed-confession beat; that is Sean's fork.",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://bisquedoll-anime.com/story/?id=24",
+          "quote": "そして、海夢がずっと決めていたこと。合わせが終わったら新菜に告白する。",
+          "shows": "the licensor frames the confession after the shoot as the episode's culminating beat (quoted by the earlier verdict; its second read found the quote in the fetched bytes; not fetched again today)",
+          "lineage": "the official anime site (Aniplex), the licensor",
+          "read_on": "2026-12-19"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Sono%20Bisque%20Doll%20wa%20Koi%20wo%20Suru%20Season%202/%5BNanakoRaws%5D%20Sono%20Bisque%20Doll%20wa%20Koi%20wo%20Suru%20S2%20-%2012%20END%20(AT-X%201920x1080%20x265%20AAC).srt",
+          "quote": "00:19:38,811 返す言葉もございやせん。 / 00:19:41,981 ♬～ … 00:23:10,389 わっ　ちょっ…　わ～っ！",
+          "shows": "the window's edges: the last ch 86 line, then the original sequence to the last line before the credits",
+          "lineage": "subtitles: NanakoRaws (AT-X broadcast captions), kitsunekko mirror, Japanese, read 2026-12-19; calibrated",
+          "read_on": "2026-12-19"
+        },
+        {
+          "url": "https://weebcentral.com/chapters/01J76XZ8EF8QP7WC73SJPBATQS",
+          "quote": "I'LL GO BUY THE SERIES AND HEAD HOME.",
+          "shows": "the source event the ending replaces (p18)",
+          "lineage": "fan scan: uploader not named, weebcentral.com, read 2026-12-19",
+          "read_on": "2026-12-19"
+        }
+      ],
+      "could_not_reach": [],
+      "for_sean": null
+    }
+  ],
+  "rulings_checked": [
+    {
+      "rule": "N35",
+      "stored": "{\"chapters\":115}",
+      "holds": "cannot_tell",
+      "why": "Not in this ask. Nothing read today bears on it, beyond Weeb Central listing extras as x.5 / 115.6 numbers, which are not chapters (N36)."
+    }
+  ],
+  "proposals": [
+    {
+      "episode": 24,
+      "field": "type",
+      "old": "filler",
+      "new": "mixed",
+      "why": "Ch 82-86 are adapted for the first time over about 17 minutes, which is the canon share. The last 3 min 18 s are a newly drawn, story-carrying original sequence (E2, E3, E5). This replaces the earlier verdict's 'canon' for this row. Whichever way Sean rules, it lands as an EPISODE_TYPE_OVERRIDES entry (T6), or the AFL refresh undoes it.",
+      "rests_on": [
+        "E2",
+        "E3",
+        "E5"
+      ]
+    },
+    {
+      "episode": 24,
+      "field": "anchor (start_chapter / end_chapter / chapters_adapted)",
+      "old": "none (the AFG continua anchor, end 86, is refused on every heal under A1)",
+      "new": "start_chapter 82, end_chapter 86, chapters_adapted \"82-85, 86 (pp. 1-3, 8)\"",
+      "why": "A mixed row takes an anchor. END 86 is a finale's tail, which stands (C1). Ch 86 is read on its pages: pp. 1-3 and p. 8 are in the episode, so the wiki's 'p. 1-3, 7-8' holds except that p7 gives at most its last panel. Writing '82-85' whole follows the second read's finding 1; I did not re-read their trims. Run through lib/coverage.ts#spanReadings today: 82, 83, 84 and 85 read 'whole' and 86 reads 'part' (not closing). The healer should derive the continue as open in ch 86.",
+      "rests_on": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "episode": 24,
+      "field": "annotations",
+      "old": "[]",
+      "new": "partial{86}: pp. 1-3 (the apologies, 'it was a coincidence', 'important to say this stuff'; p3's last panel, Juju's fave question, is placed by no line) and p8 (Gojo's 'making props … so much fun, I want to make more', moved into the original ending at 21:39). pp. 4-7 (horror, the Winter Comiket plan, 'make your own props') and 9-20 (Haniel, Heaven's Will, the bookstore exit, the interrupted confession) are not adapted. divergence: an anime-original ending, track 19:41-23:13 (Sean's clock 19:18-22:50): the farewells, the train, Omiya, the walk home, Marin's 好き in her head and once softly aloud, unheard, the sunset, and the two-shot selfie. It replaces ch 86's close and keeps only its outcome (the confession does not land). Weight: significant, because it carries the episode's advertised confession beat.",
+      "why": "Makes the unadapted part of ch 86 and the original share visible, both page-read.",
+      "rests_on": [
+        "E1",
+        "E3",
+        "E4"
+      ]
+    }
+  ],
+  "flags_for_sean": [
+    "Ep 24 is canon or mixed, and that is yours to rule. The facts are page-read now: 3 min 18 s of newly drawn scenes in no chapter (train, walk home, 好き, selfie) replace ch 86 pp. 9-20's events. They keep only the outcome (an unheard confession) and one 14-second relocated line. My reading is mixed (T28's boundary clause, since the ending carries the episode's advertised climax). Canon with a divergence (the earlier verdict) reads it as a coda on the source's own beat.",
+    "fan scan only: ch 86's page placement rests on one scan (Weeb Central, uploader not named). The wiki's summary agrees on scenes and order but not page by page. A second check (another scan, or the licensed volume 11) is due under the protocol."
+  ]
+}

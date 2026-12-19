@@ -66,7 +66,7 @@ new script. If the merge finds them in one hunk, the session writes both.
 |---|---|---|
 | research, 3 | 660k | 507k (183k, 146k, 179k), 113 tool calls of 125, about 8 minutes each |
 | verifiers, up to 3 | 600k | 543k (174k, 186k, 183k), 122 tool calls of 120 |
-| lane A whole (build, one fix round, blind read) | 400k | the build 102k, 49 tool calls of 110, its gate green on the first run; the blind read out |
+| lane A whole (build, one fix round, blind read) | 400k | 731k: the build 102k, two fix rounds 167k and 190k, two blind reads 124k and 148k |
 | lane C | 250k | 154k, 41 tool calls of 100, its gate green on the first run |
 | the session | 20 % of its context | |
 
@@ -151,3 +151,15 @@ point until its episodes are mapped. rosario-vampire is loose and holds thirteen
 to 13, kinds `walk` and `post_series`), which I ruled on 2026-08-27 from research of that day. Episode 26's point is
 cleared by this apply either way; whether the rule also clears those thirteen is put to me with the list, and no
 gate for the rule is built before I answer.
+
+- **Lane A merged, deployed and proven (09:31 to 09:50 UTC; §12.192).** Fix round 2 `116e83a3` (190k tokens): the
+  second read's seven mutants each fail a case. No third read: its faults were each a line or two with a proven case
+  (kit:W3). The session read the migration and the resolver's change before the merge. `anilist_resolve_debt` 18 to
+  0. The session's own fault at the merge: a command chain read `grep`'s exit status in place of the system census's,
+  and the merge was committed with one check red; fixed in `db08e367`.
+- **The follow-up on Soul Eater Not's Japanese labels landed (09:36 UTC):** `verdicts/soul-eater-not-jp.json`, 136k
+  tokens, 30 tool calls of 30, nothing refused: 31 by Square Enix's own reader.
+- **My viewing of My Dress-Up Darling 24 (09:35 UTC), and the ask it opened:** `briefs/research-my-dress-up-darling-ending.md`.
+- **The builders' worktrees, to be listed to me and then removed:** `.claude/worktrees/agent-ad6080cd8b01fbda4`
+  (lane C, merged `a621b528`) and `.claude/worktrees/agent-af8099755f54d43b4` (lane A, merged `2d7fe2f1`), with their
+  branches `worktree-agent-ad6080cd8b01fbda4` and `worktree-agent-af8099755f54d43b4`.

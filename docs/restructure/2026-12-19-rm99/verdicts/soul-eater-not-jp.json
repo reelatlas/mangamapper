@@ -1,8 +1,82 @@
 {
   "series_id": "soul-eater-not",
-  "summary": "DRAFT, written as I go. Square Enix's own reader, Manga UP! (title 172), lists the collected edition's chapters as 第1話 to 第30話 and then 最終話, with the ten JOT extras as ソウルイーターチョット 1-10 carrying no chapter label.",
-  "facts": [],
-  "rulings_checked": [],
-  "proposals": [],
-  "flags_for_sean": []
+  "summary": "Square Enix's own reader, Manga UP! (title 172), labels the series 第1話 to 第30話 and then 最終話 (「殺伐だけど、ウキウキライフ♪」). The ten JOT extras appear there as ソウルイーターチョット 1-10 with an empty chapter label. The entries group into five image sets that match Yen Press's five contents pages entry for entry, so the Japanese side confirms 31 (30 numbered plus an unnumbered final, N36). The magazine's own site, read in Internet Archive copies from 2014, calls the December 2014 installment 最終回 and 最終話 and prints no installment number on any page I read, so whether the magazine numbered installments to 42 is still not settled. I spent no call on readers' blogs (J4).",
+  "facts": [
+    {
+      "fact": "J1",
+      "answer": "settled",
+      "value": "第1話 to 第30話, then 最終話 (unnumbered): 31 story chapters. Volume 5 = 第26話 床闇, 第27話-第30話 しぶさい！ その1-その4, 最終話 殺伐だけど、ウキウキライフ♪. The last numbered label is 第30話 (しぶさい！ その4).",
+      "finding": "Manga UP!, Square Enix's own reader, lists 54 entries on its title-172 page. The first is 第1話 入学！ and the last is 最終話 殺伐だけど、ウキウキライフ♪; 31 distinct chapter labels appear (第1話-第30話 and 最終話), with several chapters split into parts (- ①, - ②). Each entry's thumbnail sits under a content id 116300501 to 116300505. My own reading is that these are the five volumes: their groups match Yen Press's contents for vols 1-5 entry for entry (6, 9, 11, 9 and 6 entries; vol 3's last is ソウルイーターチョット 6, vol 4's last is 第25話 じゅんび！). The printed 目次 page of a Japanese volume itself is still unread.",
+      "confidence": "medium",
+      "sources": [
+        { "url": "https://www.manga-up.com/titles/172", "quote": "<title>ソウルイーターノット！（大久保篤）を無料で読むならマンガＵＰ！ SQUARE ENIX … {\"id\":19979,\"name\":\"しぶさい！ その4  \",\"subName\":\"第30話\", … {\"id\":19982,\"name\":\"殺伐だけど、ウキウキライフ♪ - ①\",\"subName\":\"最終話\", … \"urlThumbnail\":\"https://ja-img.manga-up.com/secure/1637217488/chapter/116300505_a.webp …\"}, … {\"id\":19985,\"name\":\"殺伐だけど、ウキウキライフ♪ - ②\",\"subName\":\"最終話\"", "shows": "Square Enix's own labels: the last numbered chapter is 第30話, and the final chapter is labeled 最終話 with no number. The full list (54 entries; 第1話 入学！ - ① to 最終話 - ②) is in my scratch file mu_172_chapters.txt", "lineage": "Square Enix (the Japanese publisher), its Manga UP! reader; the page's served HTML, a plain fetch after its robots file (User-Agent: * / Allow: /), read alone", "read_on": "2026-12-19" },
+        { "url": "https://yenpress.com/titles/9780316305020-soul-eater-not-vol-5", "quote": "Chapter 26: Eternal Darkness Chapter 27: Death Fest! (Part 1) Chapter 28: Death Fest! (Part 2) Chapter 29: Death Fest! (Part 3) Chapter 30: Death Fest! (Part 4) Iit’s A Savage But Super-Fun Life", "shows": "The licensee's translation of vol 5 has the same structure: 26-30, then an unnumbered final (床闇 = Eternal Darkness, しぶさい！ = Death Fest!, 殺伐だけど、ウキウキライフ♪ = A Savage But Super-Fun Life). Quoted from the first verdict, which the second read re-read verbatim; I did not fetch it again", "lineage": "Yen Press (the English licensee), its look-inside contents, read in the first verdict", "read_on": "2026-12-19" },
+        { "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=ソウルイーターノット!&prop=wikitext&format=json&formatversion=2", "quote": "|巻数= 全5巻 |話数= 全31話", "shows": "The Japanese wiki's count agrees: 31 (no reference beside it). Read in the first verdict, not fetched again", "lineage": "ja.wikipedia editors", "read_on": "2026-12-19" }
+      ],
+      "could_not_reach": [
+        { "before": "https://web.archive.org/web/20151230231742id_/http://gangan.square-enix.co.jp:80/introduction/souleater_not/books/index.html", "refused": "nothing refused; no page I found prints a Japanese volume's 目次 (Square Enix's archived books page lists vols 1-5 and 4.5 OFFICIAL FANBOOK with no contents)", "would_show": "The printed volume labels, to confirm that the reader's labels are the volumes' own" }
+      ]
+    },
+    {
+      "fact": "J2",
+      "answer": "settled",
+      "value": "In Japanese the JOT extras are 「ソウルイーターチョット 1」 to 「ソウルイーターチョット 10」, with an empty chapter label. They are not among the 第N話 chapters: six sit in the vol 3 group (after 第17話, 第18話, 第19話 and 第20話), four in the vol 4 group (after 第21話 to 第24話).",
+      "finding": "On Manga UP! every JOT entry has subName \"\" while every story entry carries 第N話 or 最終話, and the numbering runs on across them (第17話, then チョット 1 and 2, then 第18話). Yen Press's vol 3 and 4 contents print 'Soul Eater JOT! 1-10' with no chapter numbers, in the same places. The Japanese title チョット comes from Manga UP! alone; that they sit outside the count rests on both.",
+      "confidence": "medium",
+      "sources": [
+        { "url": "https://www.manga-up.com/titles/172", "quote": "{\"id\":19895,\"name\":\"ソウルイーターチョット 1  \",\"subName\":\"\", … {\"id\":19901,\"name\":\"委員会活動！  \",\"subName\":\"第18話\", … {\"id\":19946,\"name\":\"ソウルイーターチョット 10  \",\"subName\":\"\", … {\"id\":19949,\"name\":\"じゅんび！ - ①\",\"subName\":\"第25話\"", "shows": "The JOT extras have no chapter label, and the chapter numbers skip over them", "lineage": "Square Enix, Manga UP! (plain fetch)", "read_on": "2026-12-19" },
+        { "url": "https://yenpress.com/titles/9780316376662-soul-eater-not-vol-3", "quote": "16: NOT! of the Dead! 17: Coming Home! Soul Eater JOT! 1 Soul Eater JOT! 2 18: Committee Work! Soul Eater JOT! 3 Soul Eater JOT! 4 19: Three-Man Baseball! Soul Eater JOT! 5 20: Amnesia! Soul Eater JOT! 6", "shows": "The same placement and the same lack of numbers in the English volumes (quoted from the first verdict)", "lineage": "Yen Press, read in the first verdict", "read_on": "2026-12-19" }
+      ]
+    },
+    {
+      "fact": "J3",
+      "answer": "could_not_settle",
+      "value": null,
+      "finding": "Monthly Shonen Gangan's own site (gangan.square-enix.co.jp, now gone; read in Internet Archive copies) calls the 2014年12月号 installment 最終回, and its editor's blog of 2014-11-12 calls it 最終回 and 最終話. On the pages I read, the site prints installment numbers for other series (「助太刀０９」 も第２話), but none for Soul Eater Not!. Those pages show the final installment's name, not whether the magazine printed 第N話 numbers on the others, so the 1-42 magazine numbering is neither confirmed nor refuted.",
+      "confidence": null,
+      "sources": [
+        { "url": "https://web.archive.org/web/20141205141914id_/http://gangan.square-enix.co.jp:80/new/", "quote": "12月号にて最終回を迎えた「ソウルイーターノット！」 へのメッセージを募集中！ 最終回の感想や大久保先生への メッセージ投稿、お待ちしております！", "shows": "The magazine's 最新号 page names the December 2014 installment the 最終回. No number", "lineage": "archive of gangan.square-enix.co.jp, captured 2014-12-05, page gone (Square Enix's magazine site; the archive's robots file answered 404)", "read_on": "2026-12-19" },
+        { "url": "https://web.archive.org/web/20141128id_/http://gangan.square-enix.co.jp/special/tsubuyaki/index.html", "quote": "2014/11/12 written by ナツオ 笑顔でバイバイヾ(*´▽｀)ﾂ ソウルノット最終回！！ … さて、少年ガンガン１２月号は本日発売♪ 堂々最終回！ … 最終話のアーニャがあまりに可愛すぎたので", "shows": "The Gangan editorial staff's blog calls the last installment 最終回 and 最終話, with no number", "lineage": "archive of gangan.square-enix.co.jp, page gone (the same publisher lineage as the page above)", "read_on": "2026-12-19" },
+        { "url": "https://web.archive.org/web/20141013165645id_/http://gangan.square-enix.co.jp:80/", "quote": "次号、感動の最終回!! 最終回記念特別サイトはバナーをクリック！", "shows": "The November 2014 issue's top page announces the final installment for the next issue", "lineage": "archive of gangan.square-enix.co.jp, captured 2014-10-13, page gone", "read_on": "2026-12-19" }
+      ],
+      "could_not_reach": [
+        { "before": "https://web.archive.org/web/20141205141914id_/http://gangan.square-enix.co.jp:80/new/", "refused": "nothing refused; no table of contents or chapter heading of a 2011-2014 Monthly Shonen Gangan issue was found in any page I read", "would_show": "Whether the magazine printed 第N話 on the installments, and which numbers (for example 第38話 for しぶさい！ その1)" }
+      ],
+      "for_sean": "One page of a late issue would settle it: the chapter heading of the Soul Eater Not! installment in 月刊少年ガンガン 2014年7月号 to 11月号 (しぶさい！ その1-その4), or the issue's table of contents. A library back issue or a used copy would do (the National Diet Library holds the magazine)."
+    },
+    {
+      "fact": "J4",
+      "answer": "could_not_settle",
+      "value": null,
+      "finding": "I read no Japanese reader's page: the budget went to the publisher's two sites, which carry stronger evidence. The editor's blog quoted under J3 is the publisher's own page, not a reader's.",
+      "confidence": null,
+      "sources": [],
+      "could_not_reach": [],
+      "for_sean": "Not needed for J5. If wanted, a Japanese volume-5 review on a reader's blog would be one lead (never a source), read against the Manga UP! list."
+    },
+    {
+      "fact": "J5",
+      "answer": "settled",
+      "value": "31 holds as the publisher's main-story count in Japanese: 第1話 to 第30話 plus an unnumbered 最終話, which takes 31 under N36. The ten ソウルイーターチョット extras are not counted.",
+      "finding": "The Japanese publisher's own labels (Manga UP!, J1) and the English licensee's contents (Yen Press) end the same way: 30 numbered chapters and a final chapter with no number. ja-WP's 全31話 agrees. The magazine's site names the last installment 最終回 and shows no number (J3), so it does not bring up a 42 numbering that any publisher prints.",
+      "confidence": "high",
+      "sources": [
+        { "url": "https://www.manga-up.com/titles/172", "quote": "\"name\":\"しぶさい！ その4  \",\"subName\":\"第30話\" … \"name\":\"殺伐だけど、ウキウキライフ♪ - ①\",\"subName\":\"最終話\"", "shows": "Square Enix: last numbered chapter 30, then an unnumbered final", "lineage": "Square Enix, Manga UP!", "read_on": "2026-12-19" },
+        { "url": "https://yenpress.com/titles/9780316305020-soul-eater-not-vol-5", "quote": "Chapter 30: Death Fest! (Part 4) Iit’s A Savage But Super-Fun Life", "shows": "Yen Press: the same ending (from the first verdict)", "lineage": "Yen Press", "read_on": "2026-12-19" },
+        { "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=ソウルイーターノット!&prop=wikitext&format=json&formatversion=2", "quote": "|話数= 全31話", "shows": "The count 31 (uncited; from the first verdict)", "lineage": "ja.wikipedia editors", "read_on": "2026-12-19" }
+      ]
+    }
+  ],
+  "rulings_checked": [
+    { "rule": "N35", "stored": "{\"chapters\":42}: the manga's last magazine chapter is 42; the JP tankobon / Yen Press numbering is a third space (31, via the 35+36 merge); our instrument stays the magazine numbering the anchors use", "holds": "does_not_hold", "why": "J1 and J5: the Japanese publisher's own numbering is 第1話-第30話 plus 最終話, so 31. The magazine clause is cannot_tell (J3): the magazine's own site calls the last installment 最終回 and shows no number, so I found no publisher page that prints a 42." }
+  ],
+  "proposals": [
+    { "episode": null, "field": "total_chapters", "old": "42", "new": "31", "why": "N36: the total is the publisher's main-story numbering. In Japanese that is 第1話-第30話 plus an unnumbered 最終話 (Square Enix's Manga UP!), which matches Yen Press's contents. Lands only as an edit of the N35 map entry (chapter-spaces.ts), together with the rest of the ep-12 package the second read listed (its finding 1).", "rests_on": ["J1", "J5"] }
+  ],
+  "flags_for_sean": [
+    "The move to 31 is a package, not one value: the second read's finding 1 lists the nine ep-12 values in the 42-space (start 40, end 42, chapters_adapted, continue 43, continue_note, the anchor note, three chapter rows, the divergence annotation's 40-42) and the N35 map edit. Under the Japanese labels: 40 → 第29話 しぶさい！ その3, 41 → 第30話 しぶさい！ その4, 42 → 最終話 (31).",
+    "The JOT extras now have a Japanese name for the unnumbered-extra path (N35 side_story, A44): 「ソウルイーターチョット 1-10」, unlabeled on Square Enix's reader. The second read found JOT material adapted in eps 4, 7 and 9.",
+    "A lead for J3: Square Enix's books page lists 「ソウルイーターノット！ 4.5 OFFICIAL FANBOOK」. What it reprints is unread, and it is not a source for the count.",
+    "latest_known_chapters 41 (AniList) equals the 54 Manga UP! entries counted as 31 chapters plus 10 チョット (41 units). Same arithmetic as the first verdict's F6, now on the Japanese side; the reason AniList holds 41 is still inferred."
+  ]
 }
