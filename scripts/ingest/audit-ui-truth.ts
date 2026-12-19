@@ -30,7 +30,7 @@ import { STANDING_ANNOTATIONS } from './lib/rulings/standing-annotations';
 import { AIR_DATE_OVERRIDES } from './lib/rulings/air-dates';
 import { EPISODE_TITLE_OVERRIDES } from './lib/rulings/episode-titles';
 import { continueUnprovenanced, curatedOverwritten, displayTotal, isCuratedContinue } from './lib/continues';
-import { buildCoverage, curatedListedOffWalk, healerRowSettled, walkContinue, type CoverageAnchor, type CoverageAnnotation } from './lib/coverage';
+import { buildCoverage, curatedListedOffWalk, healerLeftoverOffWalk, healerRowSettled, walkContinue, type CoverageAnchor, type CoverageAnnotation } from './lib/coverage';
 import { sourceKindOf } from './lib/rulings/source-kinds';
 import { isDerivationWriter } from './lib/episode-chapters';
 import { MU_PIN_WITHHELD_NOTE } from './lib/mu-frontier';
@@ -764,7 +764,11 @@ async function main() {
       for (const r of readingRows) readingsBy.set(r.series_id, [...(readingsBy.get(r.series_id) ?? []), r]);
       for (const [sid, rs] of [...readingsBy].sort(([x], [y]) => x.localeCompare(y))) classes.walk_touch_offrows.push(...walkTouchOffRows(sid, bySeries.get(sid) ?? [], rs));
       for (const [sid, list] of bySeries) {
-        if (looseIds.has(sid)) continue;
+        if (looseIds.has(sid)) {
+          // C7 where no walk is made (lib/coverage.ts#healerLeftoverOffWalk): a healer value left on a loose series is the healer's to clear
+          for (const row of list as CoverageAnchor[]) if (healerLeftoverOffWalk(row)) classes.continue_offwalk_healer.push(`${sid}: ep ${row.episode}→ch${row.chapter} healer continue ${row.continue_chapter ?? '(none)'} [${row.continue_kind ?? 'no kind'}] on a loose series, which is not walked — run heal-coverage-continues`);
+          continue;
+        }
         const index = buildCoverage(list as CoverageAnchor[], annBy.get(sid) ?? [], (n) => tOf.get(`${sid}#${n}`), { suppressed: ANCHOR_SUPPRESSED[sid] ?? [] });
         // RM58 wave 4b (2026-12-13; lib/census-checks.ts): what the continue rules cannot settle from the rows we hold
         classes.continue_behind_unmapped.push(...continueBehindUnmapped(sid, index));

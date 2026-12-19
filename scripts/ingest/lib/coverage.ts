@@ -585,6 +585,14 @@ export const continueAgrees = (row: CoverageAnchor, w: WalkResult): boolean =>
 export const healerRowSettled = (row: CoverageAnchor, w: WalkResult): boolean =>
   w.stored ? continueAgrees(row, w) && (row.continue_note ?? '') === w.note : row.continue_chapter == null;
 
+/** C7 on a series the healer does not walk (a loose series, A40; one with no instrument, T25): "a healer value stands only
+ * where the walk derives it today", and no walk is made there, so a row that is not curated and holds any continue field
+ * holds the healer's leftover: the healer clears it whole and continue_offwalk_healer lists it until then. A curated row
+ * (manual or source) is never this test's (C7). Before 2026-12-19 the healer skipped such a series whole, so two values the
+ * retired parity healer wrote stood for months with no kind and nothing behind them (to-love-ru 32, we-never-learn-bokuben 26). */
+export const healerLeftoverOffWalk = (row: Pick<CoverageAnchor, 'continue_chapter' | 'continue_kind' | 'continue_note' | 'continue_source'>): boolean =>
+  row.continue_source !== 'manual' && row.continue_source !== 'source' && (row.continue_chapter != null || row.continue_kind != null || row.continue_note != null || row.continue_source != null);
+
 /** C2 / C7: a CURATED row (continue_source manual or source) continue_offwalk_curated lists: its value is not the walk's,
  * and no ruling holds it (curatedStandsByRuling) — the one test the audit and an apply's plan read */
 export const curatedListedOffWalk = (row: CoverageAnchor, w: WalkResult, index: CoverageIndex | null, ruled?: { chapter: number } | undefined): boolean =>

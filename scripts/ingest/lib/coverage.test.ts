@@ -1,7 +1,7 @@
 // C2 (amended 2026-09-07, then 2026-12-13: the point flows forward) — the coverage walk, proven on the rows that ruled it
 // (batch 23 wave 1 + the consolidate), and on the rows Sean ruled on by hand on 2026-12-13 (at the foot).
 import { describe, expect, it } from 'vitest';
-import { annotationChapters, buildCoverage, continueAgrees, continueNote, curatedStandsByRuling, formatNumbers, rowFacts, spanContributions, spanReadings, walkContinue, type CoverageAnchor, type CoverageIndex } from './coverage';
+import { annotationChapters, buildCoverage, healerLeftoverOffWalk, continueAgrees, continueNote, curatedStandsByRuling, formatNumbers, rowFacts, spanContributions, spanReadings, walkContinue, type CoverageAnchor, type CoverageIndex } from './coverage';
 
 const canon = () => 'canon';
 const row = (episode: number, chapter: number, start: number | null, span: string | null, extra: Partial<CoverageAnchor> = {}): CoverageAnchor => ({ episode, chapter, start_chapter: start, chapters_adapted: span, ...extra });
@@ -735,5 +735,27 @@ describe('round 4 (2026-12-16): the cases the re-read of 8354fd9a found uncovere
     // tokyo-mew-mew 41's "21 (the Tokyo-harbour red-tide half of the chapter …)", both partially_adapted rows, whole
     expect(rd("557 (the Second Mizukage sealed; Mū's split half; Kabuto's trump card)", 557)).toBe('part');
     expect(rd('408 (Taka half: the Kumo interrogation of Kiyoi Yotsuki)', 408)).toBe('part');
+  });
+});
+
+describe('healerLeftoverOffWalk (C7 on a series the healer does not walk: a loose series, A40; no instrument, T25)', () => {
+  const blank = { continue_chapter: null, continue_kind: null, continue_note: null, continue_source: null };
+  it("the witnesses: the retired healer's values, no kind, are leftovers (to-love-ru 32, we-never-learn-bokuben 26)", () => {
+    expect(healerLeftoverOffWalk({ continue_chapter: 44, continue_kind: null, continue_note: 'C3 (Sean 2026-08-25): this episode also covered ch 121, 142, 143 ahead of the continue point — skip on arrival unless re-reading.', continue_source: 'healer' })).toBe(true);
+    expect(healerLeftoverOffWalk({ continue_chapter: 69, continue_kind: null, continue_note: null, continue_source: 'healer' })).toBe(true);
+  });
+  it('a healer value with a kind is a leftover too: the kind had a walk behind it once, and none is made here', () => {
+    expect(healerLeftoverOffWalk({ ...blank, continue_chapter: 12, continue_kind: 'walk', continue_source: 'healer' })).toBe(true);
+  });
+  it('a curated row is never the healer\'s, with a kind or without (ouran-high-school-host-club 26; rosario-vampire 13)', () => {
+    expect(healerLeftoverOffWalk({ ...blank, continue_chapter: 37, continue_source: 'manual' })).toBe(false);
+    expect(healerLeftoverOffWalk({ ...blank, continue_chapter: 20, continue_kind: 'post_series', continue_note: 'C5 post-series', continue_source: 'manual' })).toBe(false);
+    expect(healerLeftoverOffWalk({ ...blank, continue_chapter: 86, continue_source: 'source' })).toBe(false);
+  });
+  it('a row with nothing stored is no leftover; a value, a kind or a note nobody claimed is one', () => {
+    expect(healerLeftoverOffWalk(blank)).toBe(false);
+    expect(healerLeftoverOffWalk({ ...blank, continue_chapter: 5 })).toBe(true);
+    expect(healerLeftoverOffWalk({ ...blank, continue_kind: 'walk' })).toBe(true);
+    expect(healerLeftoverOffWalk({ ...blank, continue_note: 'Skips ch 4' })).toBe(true);
   });
 });

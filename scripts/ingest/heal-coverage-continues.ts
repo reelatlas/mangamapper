@@ -10,13 +10,15 @@
 //   - a CURATED row (continue_source 'manual' — an apply / ruling — or 'source') is never overwritten (C7): the audit
 //     lists a disagreement (continue_offwalk_curated) for Sean; the healer only migrates a stale KIND vocabulary
 //     ('parity' / 'unseen' / 'hole', or none) where the VALUE already agrees with the walk.
-//   - loose series (borrow-maps) and series without an instrument are skipped (A40 / T25).
+//   - loose series (borrow-maps) and series without an instrument are not walked (A40 / T25). A healer value left on
+//     one is CLEARED (C7: no walk stands behind it; lib/coverage.ts#healerLeftoverOffWalk); a curated row there is
+//     never touched.
 // Re-runnable; converges in one pass. --dry-run prints every change, the stored value first, without writing.
 //   npx tsx --env-file=.env.ingest scripts/ingest/heal-coverage-continues.ts [--dry-run] [seriesId ...]
 import { db, selectAll, DRY_RUN } from './lib/db';
 import { seriesHasInstrument, sourceKindOf } from './lib/rulings/source-kinds';
 import { ANCHOR_SUPPRESSED } from './lib/rulings/anchor-suppressed';
-import { buildCoverage, continueValueAgrees, healerRowSettled, kindFor, walkContinue, type CoverageAnchor, type CoverageAnnotation } from './lib/coverage';
+import { buildCoverage, continueValueAgrees, healerLeftoverOffWalk, healerRowSettled, kindFor, walkContinue, type CoverageAnchor, type CoverageAnnotation } from './lib/coverage';
 import { isCuratedContinue, UNWRITTEN_CONTINUE_KINDS } from './lib/continues'; // the kinds a curated row may carry that the healer brings to the walk's own where the value agrees (C6)
 
 const DRY = DRY_RUN;
@@ -30,7 +32,25 @@ async function main() {
     (q) => q.neq('mapping_mode', 'loose'),
   );
   const targets = seriesRows.filter((s) => (ONLY.length ? ONLY.includes(s.id) : true)).filter((s) => seriesHasInstrument(s.source_type)); // T25
-  let written = 0, cleared = 0, restamped = 0, curatedOff = 0, rowsWalked = 0;
+  let written = 0, cleared = 0, restamped = 0, curatedOff = 0, rowsWalked = 0, clearedOffWalk = 0;
+  // C7 where no walk is made: a loose series (A40) or one with no instrument (T25) keeps no healer value
+  const offWalk = (await selectAll<{ id: string; mapping_mode: string | null; source_type: string | null }>('series', 'id, mapping_mode, source_type'))
+    .filter((s) => (ONLY.length ? ONLY.includes(s.id) : true))
+    .filter((s) => s.mapping_mode === 'loose' || !seriesHasInstrument(s.source_type));
+  for (const s of offWalk) {
+    const rows = await selectAll<{ episode: number; continue_chapter: number | null; continue_kind: string | null; continue_note: string | null; continue_source: string | null }>('chapter_anchors', 'episode, continue_chapter, continue_kind, continue_note, continue_source', (q) => q.eq('series_id', s.id).order('episode'));
+    const lines: string[] = [];
+    for (const row of rows) {
+      if (!healerLeftoverOffWalk(row)) continue;
+      lines.push(`  ep${row.episode}: healer continue ${row.continue_chapter ?? '(none)'} [${row.continue_kind ?? 'no kind'}] ${quote(row.continue_note)} CLEARED — the series is not walked (${s.mapping_mode === 'loose' ? 'loose, A40' : 'no instrument, T25'}), so no healer value stands (C7)`);
+      if (!DRY) {
+        const { error } = await db.from('chapter_anchors').update({ continue_chapter: null, continue_kind: null, continue_note: null, continue_source: null }).eq('series_id', s.id).eq('episode', row.episode);
+        if (error) throw new Error(`${s.id} ep${row.episode}: ${error.message}`);
+      }
+      clearedOffWalk++;
+    }
+    if (lines.length) console.log(`== ${s.id}\n${lines.join('\n')}`);
+  }
   for (const s of targets) {
     const anchors = await selectAll<CoverageAnchor & { series_id: string }>('chapter_anchors', 'series_id, episode, chapter, start_chapter, chapters_adapted, continue_chapter, continue_kind, continue_note, continue_source, source', (q) => q.eq('series_id', s.id).order('episode'));
     if (!anchors.length) continue;
@@ -75,6 +95,6 @@ async function main() {
     }
     if (lines.length) console.log(`== ${s.id}\n${lines.join('\n')}`);
   }
-  console.log(`\n[coverage] ${targets.length} series, ${rowsWalked} rows walked: written ${written}, cleared ${cleared}, kinds restamped ${restamped}; curated rows off the walk (listed by the census, never touched) ${curatedOff}${DRY ? ' — DRY RUN, nothing written' : ''}`);
+  console.log(`\n[coverage] ${targets.length} series, ${rowsWalked} rows walked: written ${written}, cleared ${cleared}, kinds restamped ${restamped}; healer values cleared on series not walked ${clearedOffWalk}; curated rows off the walk (listed by the census, never touched) ${curatedOff}${DRY ? ' — DRY RUN, nothing written' : ''}`);
 }
 main().then(() => process.exit(0)).catch((e) => { console.error(e); process.exit(1); });
