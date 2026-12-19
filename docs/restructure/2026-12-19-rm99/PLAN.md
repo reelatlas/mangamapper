@@ -1,0 +1,80 @@
+# RM99: what the consolidate of 2026-12-19 left, as one run (2026-12-19)
+
+Status: wave 0 written; wave 1 waits for my go on the card. The roadmap item: `docs/PLAN.md` RM99. What found it:
+`docs/changelog.md` §12.189. My calls: `docs/FINDINGS.md` ▸ Tenth pass, calls 90 to 94, and my words of 2026-12-19
+under "Eleventh pass".
+
+## My words that set this run's shape (2026-12-19)
+
+"Anything I wrote on previously, if we don't have like current research to support it, then yeah, definitely let's not hold to anything, because that's all based in, you know, older logic when we're just signing, and we might have better ways to verify and validate now. So anything that we're uncertain, we probably should make sure we research and make sure it's accurate, because we have a lot better systems in place than when we first put a lot of these concepts together. Yeah, in terms of whatever else you recommend, I mean, I think all of that's good, but just, yeah, keep in mind that, like, if I made a decision or ruling, it was, you know, with incomplete information and much worse research methods in place. So, you know, I think it's probably safer that we, if we're trying to get the best quality, that, you know, we make sure we validate with our stronger methods and more recent methods. And like I said, we might need to go through most series to do that again at some point, but yeah, we're trying to get the best quality at the highest efficiency, so whatever it takes to do that, that's what we should do. And I'm not sure if you tried using multiple bots to like work in parallel, but if we're ever able to do that, you know, we should, because we're still trying to learn lessons that we can share back to the main kit. And yeah, let me know if like there's questions or need clarifications, or if you want to push back or you have better ideas or strategies, because always open to that too."
+
+How the session read them, mine to change:
+
+- A ruling of mine made before the current methods is a claim to check, never a source. Where a new decision would
+  lean on one, the fact is researched first. This is what RM81, RM77 (3) and RM97 (e) already say; today's words move
+  it up the order.
+- So two recommendations of the session's changed after my yes. Call 90: the two values the retired healer wrote are
+  cleared by the mechanism, and neither is kept on August's research; Ouran's hand-set point is researched before it
+  is given a kind. Call 92: Soul Eater Not's total is researched before the total shown is moved to my ruled 42.
+- Agents in parallel wherever the pieces are independent, and what the run teaches goes back to the kit.
+
+## The card
+
+- **Depth:** standard. Two builds, one on code the crons run; three research asks that carry a retype, a chapter
+  space and a reading point.
+- **Lineup, wave 1 (5 at once)**
+  - research agent, Opus, high: My Dress-Up Darling 13 and 24
+  - research agent, Opus, high: Soul Eater Not's chapter numbering and total
+  - research agent, Opus, high: Ouran 26 and the chapters the anime skipped
+  - builder, Opus: lane A, the resolver's holds (`G58`)
+  - builder, Opus: lane C, the event that re-points a source row (`R32`)
+- **Lineup, wave 2 (as wave 1 lands, in halves)**
+  - verdict verifier, another model than the author: one a verdict that proposes a change (up to 3)
+  - checker, the session's model: a blind read of lane A against its brief and `G58`
+- **The session's own:** lane B (done: the coverage healer clears its leftover, §12.190); the merges, the migration,
+  the rebuild and the deploy; the dry runs; the recap to me.
+- **Order:** wave 1 → verifiers and the blind read → merge A and C through the gate → migration, rebuild, deploy →
+  the re-point's dry run → heal → census → my rulings.
+- **Estimate:** 120 min · 20 % of the session's context · 2.0M agent tokens
+- **Mine:** the types of My Dress-Up Darling 13 and 24; Soul Eater Not's total; Ouran's reading point; the two
+  silver-spoon rows after their dry run.
+- **Could not reach:** none known. Each research brief names the Internet Archive route for a refused public page.
+- **Would move it:** a verdict that settles nothing (no verifier for it, down 200k); the blind read finding a wrong
+  answer in lane A (one fix round and a second read, up 250k); a builder past three fix rounds (a fresh builder with
+  the record, up 250k); a site refusing a whole research ask (that ask stops and is reported, down 200k).
+
+## Lanes and their files (read against the files each piece touches)
+
+| lane | who | files |
+|---|---|---|
+| A | builder | `supabase/migrations/20261219100000_anilist_resolve_held.sql`, `scripts/ingest/lib/resolve.ts`, `lib/anilist-refresh.ts` and its test, `audit-discovery.ts`, `lib/census-kinds.ts` and its test, `lib/ledger/g.ts`, `refresh-anilist.ts`, `supabase/functions/_src/refresh-anilist.ts`, `src/integrations/supabase/types.ts`, `docs/architecture.md` (the refresh loop's row) |
+| B | the session, done | `scripts/ingest/lib/coverage.ts` and its test, `heal-coverage-continues.ts`, `audit-ui-truth.ts` |
+| C | builder | `scripts/ingest/resite-read-from.ts`, `lib/read-from/resite.ts` and its test, `rosters.ts`, `lib/ledger/r.ts`, `docs/runbook.md` §7, `docs/architecture.md` (the scripts' row) |
+| the session, at the merge | | the generated docs, the built bundles, the changelog, the state, the skills |
+
+`docs/architecture.md` is in two lanes, in different tables: lane A's sentence on the refresh loop, lane C's row for a
+new script. If the merge finds them in one hunk, the session writes both.
+
+## Briefs (each a file, read by `brief-check.py`: no finding)
+
+- `briefs/research-my-dress-up-darling.md`, `briefs/research-soul-eater-not.md`, `briefs/research-ouran-high-school-host-club.md`: under `PROTOCOL.md` in this folder; contexts made today by a read-only script into the session's scratch folder; verdicts to `verdicts/<series>.json`.
+- `briefs/builder-holds.md` (lane A), `briefs/builder-resite.md` (lane C).
+
+## Budget
+
+| piece | estimate (tokens) | actual |
+|---|---|---|
+| research, 3 | 660k | |
+| verifiers, up to 3 | 600k | |
+| lane A whole (build, one fix round, blind read) | 400k | |
+| lane C | 250k | |
+| the session | 20 % of its context | |
+
+The week's figure when the card was written: 21 % used; Fable 28 % of the week (read 2026-12-19, about 08:30 UTC).
+
+## As it ran
+
+- **Lane B, the session's (2026-12-19, about 08:20 to 08:50 UTC).** `healerLeftoverOffWalk` in `lib/coverage.ts`,
+  four cases. The audit listed the two rows under `continue_offwalk_healer` before the apply (0 to 2, the new check
+  seen to fail), the healer cleared exactly those two, its dry run after read 0, and one class of 100 moved:
+  `continue_source_without_kind` 3 to 1.
