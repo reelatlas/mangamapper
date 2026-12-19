@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { READ_FROM_KINDS } from '../read-from/types';
 import type { RulingEntry } from './types';
-import { KIND_STRENGTH, NO_KIND, countsOf, inReach, kindsOf, ordered, readCite, rowOf, subtitleSurvey, type Look } from './worklist';
+import { KIND_STRENGTH, NO_KIND, countsOf, historyByName, inReach, kindsOf, movedTo, ordered, readCite, renamesOf, rowOf, subtitleSurvey, type Look, type MoveRecord } from './worklist';
 
 const WIKI = 'https://en.wikipedia.org/wiki/List_of_Bleach_episodes';
 const FILES: Record<string, Look> = {
@@ -94,5 +94,51 @@ describe('the order and the counts (RM81)', () => {
     for (const o of [c.byTier, c.byMap, c.byStrongest, c.byInReach]) expect(sum(o)).toBe(4);
     expect(Object.values(c.byTierAndStrongest).reduce((a, o) => a + sum(o), 0)).toBe(4);
     expect(c.byTierAndStrongest.revalidate).toEqual({ wikipedia: 1, [NO_KIND]: 1 });
+  });
+});
+
+describe('a cited file that has moved (RM81)', () => {
+  // git's renames as `git log --diff-filter=R --name-status --format=` prints them, newest first
+  const LOG = [
+    'R100\tscripts/ingest/research/b1/mid.json\tscripts/ingest/research/b2/out/bleach.json',
+    '',
+    'R099\tscripts/ingest/apply-old.ts\tscripts/ingest/history/apply-old-renamed.ts',
+    'R095\tscripts/ingest/research/b1/old.json\tscripts/ingest/research/b1/mid.json',
+    'R090\tscripts/ingest/apply-old.ts\tscripts/ingest/apply-older-guess.ts',
+    'M\tscripts/ingest/other.ts',
+  ].join('\n');
+  const HERE: Record<string, Look> = {
+    'scripts/ingest/research/b2/out/bleach.json': { file: JSON.stringify({ sources: [WIKI] }) },
+    'scripts/ingest/history/apply-old-renamed.ts': { file: 'export {}' },
+    'scripts/ingest/history/apply-batch-7.ts': { file: 'export {}' },
+    'scripts/ingest/history/a/twice.ts': { file: '' },
+    'scripts/ingest/history/b/twice.ts': { file: '' },
+  };
+  const here = (p: string): Look => HERE[p] ?? null;
+  const moves: MoveRecord = { renames: renamesOf(LOG), history: historyByName(Object.keys(HERE).filter((p) => p.startsWith('scripts/ingest/history/'))) };
+
+  it("git's renames are chained to the path they reached, the newest rename winning", () => {
+    const r = renamesOf(LOG);
+    expect(r.get('scripts/ingest/research/b1/old.json')).toBe('scripts/ingest/research/b2/out/bleach.json');
+    expect(r.get('scripts/ingest/apply-old.ts')).toBe('scripts/ingest/history/apply-old-renamed.ts');
+    expect(r.has('scripts/ingest/other.ts')).toBe(false);
+  });
+  it("git's record finds a moved verdict, and its kinds are read where it is now", () => {
+    expect(movedTo('scripts/ingest/research/b1/old.json', here, moves)).toEqual({ now: 'scripts/ingest/research/b2/out/bleach.json', by: 'git' });
+    const r = readCite('scripts/ingest/research/b1/old.json §2', here, moves);
+    expect(r).toMatchObject({ as: 'moved', path: 'scripts/ingest/research/b1/old.json', now: 'scripts/ingest/research/b2/out/bleach.json', by: 'git', kinds: ['wikipedia'] });
+    expect(rowOf('m', entry({ cite: ['scripts/ingest/research/b1/old.json'] }), here, none, moves)).toMatchObject({
+      citeKinds: ['moved: scripts/ingest/research/b2/out/bleach.json (wikipedia)'], strongest: 'wikipedia',
+      moved: [{ from: 'scripts/ingest/research/b1/old.json', now: 'scripts/ingest/research/b2/out/bleach.json', by: 'git' }],
+    });
+  });
+  it('failing git, the one file of the same name under the history folder', () => {
+    expect(readCite('scripts/ingest/apply-batch-7.ts#CURATED', here, moves)).toMatchObject({ as: 'moved', now: 'scripts/ingest/history/apply-batch-7.ts', by: 'history', kinds: [] });
+    expect(readCite('scripts/ingest/apply-old.ts', here, moves)).toMatchObject({ as: 'moved', now: 'scripts/ingest/history/apply-old-renamed.ts', by: 'git' });
+  });
+  it('a cite neither finds stays a missing file, and two of one name are no answer', () => {
+    expect(readCite('scripts/ingest/research/b9/gone.json', here, moves)).toMatchObject({ as: 'missing file', path: 'scripts/ingest/research/b9/gone.json' });
+    expect(readCite('scripts/ingest/twice.ts', here, moves).as).toBe('missing file');
+    expect(readCite('scripts/ingest/apply-batch-7.ts', here).as).toBe('missing file');
   });
 });

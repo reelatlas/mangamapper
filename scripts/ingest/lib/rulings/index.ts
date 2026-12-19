@@ -6,6 +6,10 @@
 // scripts/restructure/gen-rulings.ts → docs/rulings.md.
 import type { RulingEntry } from './types';
 export * from './types';
+// not maps: a ruling's tier from its day, and RM81's worklist over the maps (re-exported so the census's
+// index check, which names every file here, holds them too)
+export * from './tier';
+export * from './worklist';
 import { ENTRIES as EAIR } from './air-dates';
 import { ENTRIES as ETIT } from './episode-titles';
 import { ENTRIES as EORD } from './air-date-order';

@@ -5,12 +5,13 @@
 // fetch, no change to any ruling.
 //   npx tsx scripts/restructure/rulings-worklist.ts           write WORKLIST.md and WORKLIST.json
 //   npx tsx scripts/restructure/rulings-worklist.ts --check   exit 1 when either file is behind the maps
+import { spawnSync } from 'node:child_process';
 import { existsSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { ALL_RULINGS, type RulingEntry } from '../ingest/lib/rulings';
 import { TIERS } from '../ingest/lib/rulings/tier';
-import { NO_KIND, STRONGEST_ORDER, countsOf, ordered, rowOf, subtitleSurvey, type Look, type WorklistRow } from '../ingest/lib/rulings/worklist';
+import { HISTORY_DIR, NO_KIND, STRONGEST_ORDER, countsOf, historyByName, ordered, renamesOf, rowOf, subtitleSurvey, type Look, type MoveRecord, type WorklistRow } from '../ingest/lib/rulings/worklist';
 
 const ROOT = process.cwd();
 const OUT = 'docs/restructure/2026-12-19-rm81';
@@ -24,6 +25,16 @@ const look = (p: string): Look => {
   if (!full.startsWith(ROOT + '/') || !existsSync(full)) return null;
   return statSync(full).isDirectory() ? { dir: true } : { file: readFileSync(full, 'utf8') };
 };
+
+/** where cited files have moved: git's renames, read once for the repo, and the history folder's files by name */
+function movesOf(): MoveRecord {
+  const git = spawnSync('git', ['log', '--diff-filter=R', '--name-status', '--format=', '-M'], { cwd: ROOT, encoding: 'utf8', shell: false, maxBuffer: 64 << 20 });
+  if (git.status !== 0) throw new Error(`rulings-worklist: git log of renames failed: ${git.stderr}`);
+  const files: string[] = [];
+  const walk = (dir: string) => { for (const f of readdirSync(join(ROOT, dir))) { const p = `${dir}/${f}`; if (statSync(join(ROOT, p)).isDirectory()) walk(p); else files.push(p); } };
+  walk(HISTORY_DIR);
+  return { renames: renamesOf(git.stdout), history: historyByName(files) };
+}
 
 /** each entry's map file: every module under lib/rulings/ is imported and its exported entry lists are matched to
  * ALL_RULINGS by identity. An entry found in no file, or in two, stops the script */
@@ -50,10 +61,27 @@ async function mapsOf(): Promise<Map<RulingEntry, string>> {
   return owner;
 }
 
+/** how the cites were read, by the words the list gives them (a URL's record folded to "a URL with a record"), and
+ * the moved files by the route that found them */
+function citeCounts(rows: WorklistRow[]): { reading: [string, number][]; movedBy: [string, number][] } {
+  const reading = new Map<string, number>();
+  const movedBy = new Map<string, number>();
+  for (const r of rows) {
+    for (const w of r.citeKinds) {
+      const k = w.startsWith('moved: ') ? 'moved' : w.startsWith('verdict: no URL') ? 'verdict, no URL a record names' : w.startsWith('verdict: ') ? 'verdict, with kinds' : / \(/.test(w) ? 'a URL with a record' : w;
+      reading.set(k, (reading.get(k) ?? 0) + 1);
+    }
+    for (const m of r.moved) movedBy.set(m.by, (movedBy.get(m.by) ?? 0) + 1);
+  }
+  const sorted = (m: Map<string, number>) => [...m].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  return { reading: sorted(reading), movedBy: sorted(movedBy) };
+}
+
 const esc = (s: string) => s.replace(/\|/g, '\\|').replace(/\n+/g, ' ');
 
 function markdown(rows: WorklistRow[], survey: { noFolder: number; emptyFolder: number }, catalog: number): string {
   const c = countsOf(rows);
+  const cc = citeCounts(rows);
   const L: string[] = [];
   L.push(
     "# RM81's worklist: every ruling, its day's tier, and what it rests on",
@@ -66,12 +94,18 @@ function markdown(rows: WorklistRow[], survey: { noFolder: number; emptyFolder: 
     '- "Most-read" (RM81: "the weakest-sourced and most-read first") needs the database and is left out of this order.',
     `- A tier is worked out from \`ruledOn\` (\`scripts/ingest/lib/rulings/tier.ts\`): ${TIERS.map((t, i) => `\`${t.tier}\` from ${i === 0 ? 'the first day' : t.from}`).join(', ')}.`,
     `- The kinds, strongest first (\`KIND_STRENGTH\`, the session's reading, mine to reorder): ${STRONGEST_ORDER.map((k) => `\`${k}\``).join(', ')}; \`${NO_KIND}\` is a ruling whose cites name no URL a register record knows.`,
-    '- A cite is read as: a URL, by its register record and kind (or "no record"); a changelog §, "record"; a JSON or markdown file in the repo, "verdict" with the kinds of the URLs inside it; another repo file or a folder, "repo file"; a path with nothing there, "missing file"; anything else, "free text".',
+    '- A cite is read as: a URL, by its register record and kind (or "no record"); a changelog §, "record"; a JSON or markdown file in the repo, "verdict" with the kinds of the URLs inside it; another repo file or a folder, "repo file"; a path with nothing there that has moved, "moved: <path now>" with the kinds of the file where it is now (git\'s own record of the rename first, then the one file of that name under `scripts/ingest/history/`); a path neither finds, "missing file"; anything else, "free text".',
     `- In reach: "subtitle track" where the series is one of the ${catalog} ids in \`${CATALOG}\`, \`${SURVEY}\` does not list it among its ${survey.noFolder} with no folder or its ${survey.emptyFolder} named empty folders, and the ruling rests on nothing at least as strong as a track; else "none known". The survey counts 95 empty folders and names only those ${survey.emptyFolder}, so a "subtitle track" here can still be an empty folder.`,
     '',
     '## Counts',
     '',
     `- rows: ${c.rows}`,
+    '',
+    '| a cite read as | cites |', '|---|---|',
+    ...cc.reading.map(([k, n]) => `| ${k} | ${n} |`),
+    '',
+    '| a moved file found by | cites |', '|---|---|',
+    ...cc.movedBy.map(([k, n]) => `| ${k === 'git' ? "git's record of the rename" : 'the same name under the history folder'} | ${n} |`),
     '',
     '| tier | rows |', '|---|---|',
     ...Object.entries(c.byTier).map(([k, n]) => `| \`${k}\` | ${n} |`),
@@ -103,7 +137,8 @@ async function main() {
   if (outside.length) throw new Error(`rulings-worklist: SUB-SURVEY-3 names series the catalog snapshot does not hold: ${outside.join(', ')}`);
   const owner = await mapsOf();
   const reach = { catalog, noFolder: survey.noFolder, emptyFolder: survey.emptyFolder };
-  const rows = ordered(ALL_RULINGS.map((r) => rowOf(owner.get(r)!, r, look, reach)));
+  const moves = movesOf();
+  const rows = ordered(ALL_RULINGS.map((r) => rowOf(owner.get(r)!, r, look, reach, moves)));
   const md = markdown(rows, { noFolder: survey.noFolder.size, emptyFolder: survey.emptyFolder.size }, catalog.size);
   const json = JSON.stringify({ generatedBy: 'scripts/restructure/rulings-worklist.ts', tiers: TIERS, strongestOrder: STRONGEST_ORDER, counts: countsOf(rows), rows }, null, 1) + '\n';
   const files: [string, string][] = [[join(OUT, 'WORKLIST.md'), md], [join(OUT, 'WORKLIST.json'), json]];
@@ -118,5 +153,6 @@ async function main() {
   console.log(`  by tier: ${JSON.stringify(c.byTier)}`);
   console.log(`  by strongest: ${JSON.stringify(c.byStrongest)}`);
   console.log(`  in reach: ${JSON.stringify(c.byInReach)}`);
+  console.log(`  cites: ${JSON.stringify(Object.fromEntries(citeCounts(rows).reading))} · moved by: ${JSON.stringify(Object.fromEntries(citeCounts(rows).movedBy))}`);
 }
 main().catch((e: unknown) => { console.error(e instanceof Error ? e.message : e); process.exit(1); });

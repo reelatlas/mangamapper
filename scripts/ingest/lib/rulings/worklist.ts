@@ -41,6 +41,7 @@ export type CiteReading =
   | { cite: string; as: 'record' }
   | { cite: string; as: 'verdict'; path: string; kinds: ReadFromKind[]; urls: number; noRecord: number }
   | { cite: string; as: 'repo file'; path: string }
+  | { cite: string; as: 'moved'; path: string; now: string; by: MovedBy; kinds: ReadFromKind[]; urls: number; noRecord: number }
   | { cite: string; as: 'missing file'; path: string }
   | { cite: string; as: 'free text' };
 
@@ -67,14 +68,75 @@ export function urlsIn(path: string, text: string): string[] {
   return [...out];
 }
 
+/** how a moved file was found: git's own record of the rename, or the same file name under the history folder */
+export type MovedBy = 'git' | 'history';
+/** where the files cited have moved: git's renames, old path to the path it ended at, and the files under
+ * scripts/ingest/history/ by their file name */
+export type MoveRecord = { renames: ReadonlyMap<string, string>; history: ReadonlyMap<string, readonly string[]> };
+export const NO_MOVES: MoveRecord = { renames: new Map(), history: new Map() };
+export const HISTORY_DIR = 'scripts/ingest/history';
+
+/** git's renames, read once for the repo (`git log --diff-filter=R --name-status --format=`, newest first): each old
+ * path to the last path its chain of renames reached. Where one old path was renamed twice, the newest rename wins */
+export function renamesOf(nameStatus: string): Map<string, string> {
+  const step = new Map<string, string>();
+  for (const line of nameStatus.split('\n')) {
+    const m = /^R\d*\t([^\t]+)\t([^\t]+)$/.exec(line.trim());
+    if (m && !step.has(m[1])) step.set(m[1], m[2]);
+  }
+  const out = new Map<string, string>();
+  for (const from of step.keys()) {
+    let at = from;
+    const seen = new Set<string>([at]);
+    while (step.has(at) && !seen.has(step.get(at)!)) { at = step.get(at)!; seen.add(at); }
+    out.set(from, at);
+  }
+  return out;
+}
+
+/** the files under the history folder by their file name, from a listing of paths */
+export function historyByName(paths: readonly string[]): Map<string, string[]> {
+  const out = new Map<string, string[]>();
+  for (const p of paths) {
+    const name = p.split('/').pop()!;
+    out.set(name, [...(out.get(name) ?? []), p].sort());
+  }
+  return out;
+}
+
+/** where a cited path that is not there now is: git's rename first, where the file it reached is there; else the one
+ * file of that name under the history folder (two of one name is no answer); else null */
+export function movedTo(path: string, look: (path: string) => Look, moves: MoveRecord): { now: string; by: MovedBy } | null {
+  const isFile = (p: string) => { const l = look(p); return !!l && 'file' in l; };
+  const git = moves.renames.get(path);
+  if (git && git !== path && isFile(git)) return { now: git, by: 'git' };
+  const named = (moves.history.get(path.split('/').pop()!) ?? []).filter(isFile);
+  return named.length === 1 ? { now: named[0], by: 'history' } : null;
+}
+
+/** what a file of the repo gives: for a JSON or markdown file, the kinds of the URLs inside it */
+function kindsInFile(path: string, text: string): { kinds: ReadFromKind[]; urls: number; noRecord: number } {
+  if (!/\.(?:json|md)$/i.test(path)) return { kinds: [], urls: 0, noRecord: 0 };
+  const urls = urlsIn(path, text);
+  const kinds: ReadFromKind[] = [];
+  let noRecord = 0;
+  for (const u of urls) {
+    const m = siteOf(u);
+    if (m) kinds.push(m.site.kind);
+    else noRecord++;
+  }
+  return { kinds: byStrength(kinds), urls: urls.length, noRecord };
+}
+
 /** a kind list, strongest first, each once */
 export const byStrength = (kinds: Iterable<ReadFromKind>): ReadFromKind[] => [...new Set(kinds)].sort((a, b) => strengthOf(b) - strengthOf(a));
 
 /** how one cite is read. A URL (a scheme, `//`, or a host the register knows): its record and kind, or no record; a
  * changelog §: a record; a repo path: a verdict when it is a JSON or markdown file in the repo (with the kinds of the
- * URLs inside it), a repo file when it is another file or a folder, a missing file when nothing is there; else free
- * text. `look` reads the repo: the caller's, so this stays pure */
-export function readCite(cite: string, look: (path: string) => Look): CiteReading {
+ * URLs inside it), a repo file when it is another file or a folder; a path with nothing there that has moved
+ * (movedTo), the file where it is now, read the same way; a missing file when neither finds it; else free text.
+ * `look` reads the repo and `moves` is the record of moves: the caller's, so this stays pure */
+export function readCite(cite: string, look: (path: string) => Look, moves: MoveRecord = NO_MOVES): CiteReading {
   const t = cite.trim();
   if (CHANGELOG_SECTION.test(t)) return { cite, as: 'record' };
   const first = pathOf(t);
@@ -82,18 +144,15 @@ export function readCite(cite: string, look: (path: string) => Look): CiteReadin
   if (seen && 'dir' in seen) return { cite, as: 'repo file', path: first };
   if (seen && 'file' in seen) {
     if (!/\.(?:json|md)$/i.test(first)) return { cite, as: 'repo file', path: first };
-    const urls = urlsIn(first, seen.file);
-    const kinds: ReadFromKind[] = [];
-    let noRecord = 0;
-    for (const u of urls) {
-      const m = siteOf(u);
-      if (m) kinds.push(m.site.kind);
-      else noRecord++;
-    }
-    return { cite, as: 'verdict', path: first, kinds: byStrength(kinds), urls: urls.length, noRecord };
+    return { cite, as: 'verdict', path: first, ...kindsInFile(first, seen.file) };
   }
-  if (REPO_ROOT.test(first) || (FILE_EXT.test(first) && !SCHEME.test(first) && !siteOf(first)))
-    return first === 'docs/changelog.md' ? { cite, as: 'record' } : { cite, as: 'missing file', path: first };
+  if (REPO_ROOT.test(first) || (FILE_EXT.test(first) && !SCHEME.test(first) && !siteOf(first))) {
+    if (first === 'docs/changelog.md') return { cite, as: 'record' };
+    const moved = movedTo(first, look, moves);
+    const there = moved ? look(moved.now) : null;
+    if (moved && there && 'file' in there) return { cite, as: 'moved', path: first, ...moved, ...kindsInFile(moved.now, there.file) };
+    return { cite, as: 'missing file', path: first };
+  }
   const url = SCHEME.test(first) || siteOf(first) ? first : (t.match(URL_IN_TEXT)?.[0]?.replace(TRAILING, '') ?? null);
   if (url) {
     const m = siteOf(url);
@@ -107,13 +166,14 @@ export function citeWords(r: CiteReading): string {
   switch (r.as) {
     case 'url': return r.site ? `${r.site} (${r.kind}${r.archived ? ', archived' : ''})` : 'no record';
     case 'verdict': return `verdict: ${r.kinds.length ? r.kinds.join(', ') : 'no URL a record names'}`;
+    case 'moved': return `moved: ${r.now}${r.kinds.length ? ` (${r.kinds.join(', ')})` : ''}`;
     default: return r.as;
   }
 }
 
 /** the register kinds a ruling's cites rest on, directly or inside a verdict, strongest first */
 export const kindsOf = (readings: readonly CiteReading[]): ReadFromKind[] =>
-  byStrength(readings.flatMap((r) => (r.as === 'url' && r.kind ? [r.kind] : r.as === 'verdict' ? r.kinds : [])));
+  byStrength(readings.flatMap((r) => (r.as === 'url' && r.kind ? [r.kind] : r.as === 'verdict' || r.as === 'moved' ? r.kinds : [])));
 
 /** SUB-SURVEY-3's two lists of series, read from its text: those with no folder in the mirror, and those it names as
  * having a folder with no file. Throws when the survey's words have moved, never reads an empty list as "all" */
@@ -142,12 +202,14 @@ export type WorklistRow = {
   tier: Tier;
   cites: string[];
   citeKinds: string[];
+  /** each cite whose file has moved: the path as cited, where it is now, and which route found it */
+  moved: { from: string; now: string; by: MovedBy }[];
   strongest: Strongest;
   inReach: InReach;
 };
 
-export function rowOf(map: string, r: RulingEntry, look: (path: string) => Look, reach: Parameters<typeof inReach>[2]): WorklistRow {
-  const readings = (r.cite ?? []).map((c) => readCite(c, look));
+export function rowOf(map: string, r: RulingEntry, look: (path: string) => Look, reach: Parameters<typeof inReach>[2], moves: MoveRecord = NO_MOVES): WorklistRow {
+  const readings = (r.cite ?? []).map((c) => readCite(c, look, moves));
   const strongest: Strongest = kindsOf(readings)[0] ?? NO_KIND;
   return {
     map,
@@ -157,6 +219,7 @@ export function rowOf(map: string, r: RulingEntry, look: (path: string) => Look,
     tier: tierOf(r.ruledOn),
     cites: r.cite ?? [],
     citeKinds: readings.map(citeWords),
+    moved: readings.flatMap((x) => (x.as === 'moved' ? [{ from: x.path, now: x.now, by: x.by }] : [])),
     strongest,
     inReach: inReach(r.seriesId, strongest, reach),
   };
