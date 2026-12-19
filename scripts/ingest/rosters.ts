@@ -11,6 +11,8 @@
 // `npm run census` / `npm run pull`; `when: 'event'` runs only on its named
 // trigger, by hand, and is listed so it cannot be forgotten.
 
+import { existsSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
 import { DRY_RUN_ENV } from './lib/dry-run';
 
 // RM67 / RM58 fix 4: every STANDARD entry says whether it has a dry run.
@@ -118,3 +120,16 @@ export const CENSUS: RosterEntry[] = [
 export const LIB_SUPPORT: string[] = ['build-functions.ts', 'deploy-functions.ts', 'parser-check.ts', 'rosters.ts', 'run-roster.ts', 'lib-hash.ts'];
 
 export const ROSTERED = new Set([...PULL, ...HEAL, ...CENSUS].map((e) => e.file));
+
+/** every scripts/ingest/*.ts on a roster or LIB_SUPPORT, nothing in history/ still rostered, no rostered file missing.
+ * The system census prints it and a unit test holds it in the gate (the tidy of 2026-12-19: a new script on no roster
+ * reached `main`, and only the census, run later, would have said so) */
+export function rosterCheck(dir: string): { ok: boolean; msg: string } {
+  const files = readdirSync(dir).filter((f) => f.endsWith('.ts') && !f.endsWith('.test.ts'));
+  const unlisted = files.filter((f) => !ROSTERED.has(f) && !LIB_SUPPORT.includes(f));
+  const hist = existsSync(join(dir, 'history')) ? readdirSync(join(dir, 'history')).filter((f) => f.endsWith('.ts')) : [];
+  const rosteredHistory = hist.filter((f) => ROSTERED.has(f));
+  const missing = [...ROSTERED].filter((f) => !existsSync(join(dir, f)));
+  const msg = `${files.length} scripts, ${unlisted.length} unlisted${unlisted.length ? ` (${unlisted.join(', ')})` : ''}, ${rosteredHistory.length} history files still rostered, ${missing.length} rostered files missing${missing.length ? ` (${missing.join(', ')})` : ''}`;
+  return { ok: !unlisted.length && !rosteredHistory.length && !missing.length, msg };
+}
