@@ -349,7 +349,8 @@ const sourcesInOrder = (es: readonly ReadFromEntry[]): unknown[][] => es.map(sou
 /** two sets of sources equal column for column, in any order */
 export const sameSources = (a: readonly ReadFromEntry[], b: readonly ReadFromEntry[]): boolean =>
   a.length === b.length && JSON.stringify(sourcesInOrder(a)) === JSON.stringify(sourcesInOrder(b));
-const byPosition = <T extends Position>(xs: readonly T[]): Map<string, T[]> => {
+/** rows grouped by their position (positionKey), each group in the order given */
+export const byPosition = <T extends Position>(xs: readonly T[]): Map<string, T[]> => {
   const at = new Map<string, T[]>();
   for (const x of xs) at.set(positionKey(x), [...(at.get(positionKey(x)) ?? []), x]);
   return at;

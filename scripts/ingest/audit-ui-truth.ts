@@ -193,7 +193,7 @@ async function main() {
     }
     if (weakOnly.length) classes.type_source_disagreement.push(`(weak only, parked — AFL mixed vs AFG canon-with-chapters, granularity not contradiction): ${weakOnly.join(', ')}`);
   }
-  // T26 (2026-09-05, the adoption sitting — a licence is not adoption): a canon /
+  // T26 (2026-09-05, the adoption sitting — a license is not adoption): a canon /
   // mixed row whose only source tie is an unadopted side_source (no adopted{basis},
   // no weight-bearing tie — anchor / chain_source / side_story / unverified;
   // slivers weigh nothing, T28) holds a standing the writer defaults away
@@ -209,7 +209,7 @@ async function main() {
       const [sid, ep] = k.split('#'); bySeries.set(sid, [...(bySeries.get(sid) ?? []), Number(ep)]);
     }
     for (const [sid, eps] of bySeries) {
-      const line = `${sid}: ${eps.length} canon / mixed row(s) tied only to a work OUTSIDE the chain with no adopted{basis} and no weight-bearing source tie (T26: a licence is not adoption — the standing is filler) — eps ${eps.sort((a, b) => a - b).slice(0, 8).join(', ')}${eps.length > 8 ? '…' : ''}; run assert-overrides, or rule adoption / a chain work / a side_story`;
+      const line = `${sid}: ${eps.length} canon / mixed row(s) tied only to a work OUTSIDE the chain with no adopted{basis} and no weight-bearing source tie (T26: a license is not adoption — the standing is filler) — eps ${eps.sort((a, b) => a - b).slice(0, 8).join(', ')}${eps.length > 8 ? '…' : ''}; run assert-overrides, or rule adoption / a chain work / a side_story`;
       classes.side_source_unadopted.push(line);
       classes.ruling_violation.push(line);
     }

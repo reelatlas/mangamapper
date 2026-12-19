@@ -199,7 +199,7 @@ export const filterEpisodeRows = <T extends { number: number; type?: string; air
   // which then win row by row. No sourceType → filler (fail closed).
   const standing = aflAnimeCanonStanding(opts?.sourceType);
   const aflStood = capped.map((r) => ('type' in r && r.type === 'anime-only-canon' ? { ...r, type: standing } : r));
-  // T26 (2026-09-05, the adoption sitting): a licence is not adoption — a canon /
+  // T26 (2026-09-05, the adoption sitting): a license is not adoption — a canon /
   // mixed row whose only source tie is an unadopted side_source defaults to
   // FILLER at every write (lib/side-source.ts), BEFORE the T6 pins so a pin still
   // wins row by row. Callers pass the row ties (loadEpisodeTies); a writer that
@@ -578,10 +578,6 @@ export async function stampResolved(ids: number[]): Promise<void> {
     if (error) throw new Error(`stampResolved (${r.anilist_id}): ${error.message}`);
   }
 }
-
-// G58 (amended 2026-12-19, RM99): why resolveSeries held a series by rule. Declared in the pure lib/anilist-refresh.ts
-// (its note counts them in this order and it loads no DB client) and exported here beside its one writer.
-export { RESOLVE_HOLDS, type ResolveHold } from './anilist-refresh';
 
 /**
  * G58 (amended 2026-12-19, RM99): the one writer of a HOLD. A hold is a fact about one call of resolveSeries(slug), so

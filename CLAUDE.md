@@ -1,6 +1,6 @@
 # mangaMapper
 
-Anime↔manga chapter-mapping catalog. ~375 series. Read-only comparison first;
+Anime↔manga chapter-mapping catalog. Read-only comparison first;
 library/reader management later. The product promise is that a position shown
 to a user is TRUE — an honest gap beats a plausible guess, always.
 
@@ -121,7 +121,7 @@ forever; a learning with no durable home is re-learned at full price.
 - `/research-batch` — fan out research under the batch protocol.
 - `/apply-batch` — curate verdicts, apply, verify, commit.
 - `/add-rule` — gate → edges → audit class → heal → census deltas → ledger
-  record (proven T3.1).
+  record.
 - `/discover` — the discovery sitting (`I42`): stage the halo, the generated
   recap in chat, Sean rules, maps, the dry-run recap, then the mint — the ONLY
   path that creates a series or a component from a discovery ruling.
@@ -162,7 +162,7 @@ github.com/reelatlas/claude-kit): `orchestrate`, `tidy`, `ship`, `save`,
 
 ```
 gate: npx tsc -b --noEmit && npm run lint && npm test && npm run build && npm run ledger:check && npm run palette:check && npm run fields:check && npm run e2e && node scripts/kit-shape.mjs
-deploy: push main deploys the site (Vercel); the edge functions deploy by command at ship, before the push: migrations (`supabase db push --remote --yes`), then `npm run deploy:functions` (all five, refused inside a cron run's window, read from `cron.job`), read back by a real run (RM43); every bundle rebuilt after any lib change (P3)
+deploy: push main deploys the site (Vercel); the edge functions deploy by command at ship, before the push: migrations (`supabase db push --remote --yes`), then `npm run deploy:functions` (all five; consolidate ▸ "2. Lib → edges"), read back by a real run (RM43); every bundle rebuilt after any lib change (P3)
 branch: main, no PRs
 commits: conventional prefix (feat, fix, docs, chore, test, data), subject under 72 characters, ledger ids cited
 practices: docs-and-hygiene, testing-gates-and-shipping, frontend-and-design-system, backend-and-data, driving-apps

@@ -1,4 +1,4 @@
-// T26 — a licence is not adoption: the standing predicate, pure. The shapes are
+// T26 — a license is not adoption: the standing predicate, pure. The shapes are
 // the rows of the 2026-09-05 adoption sitting (research/batch22/T26-SITTING.md).
 import { describe, expect, it } from 'vitest';
 import { WEIGHT_BEARING_KINDS, sideSourceStanding, sideSourceStandingProblem, weightBearingTie } from './side-source';
@@ -11,7 +11,7 @@ describe('sideSourceStandingProblem (T26, the adoption sitting)', () => {
     for (const k of ['graft', 'partial', 'loose_parallel', 'divergence', 'abridged', 'rearranged', 'recap']) expect(weightBearingTie(ties([k]))).toBe(false);
   });
   it('G1 — a canon row whose only tie is a licensed novel fires (shippuden 484: side_source alone)', () => {
-    expect(sideSourceStandingProblem('canon', ties(['side_source']))).toMatch(/licence is not adoption/);
+    expect(sideSourceStandingProblem('canon', ties(['side_source']))).toMatch(/license is not adoption/);
     expect(sideSourceStanding('canon', ties(['side_source']))).toBe('filler');
   });
   it('WEIGHT, NOT KIND — the Itachi rows carry graft + side_source and still fire (a sliver weighs nothing)', () => {

@@ -16,8 +16,8 @@
 //               and reads back before that row is closed that each planned row holds its new record, every other source
 //               of each touched position stands as it was, and the positions' chapter rows are as they were. Refused
 //               with both flags, with neither, without both expects, or when the plan it computes is not N rows
-//               hashing H. Only `site` changes: kind, tells, url, archived, lineage, chapter and written_by are sent as
-//               stored.
+//               hashing H. Only `site` changes: kind, tells, url, archived, read_on, lineage, verdict, chapter and
+//               written_by are sent as stored.
 //   npx tsx --env-file=.env.ingest scripts/ingest/resite-read-from.ts --dry-run
 // With no row to re-point it says so and exits 0.
 import { db, finishRun, selectAll, startRun } from './lib/db';

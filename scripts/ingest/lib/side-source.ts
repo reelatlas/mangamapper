@@ -1,4 +1,4 @@
-// T26 — A LICENCE IS NOT ADOPTION (Sean ruled 2026-09-05, the adoption sitting;
+// T26 — A LICENSE IS NOT ADOPTION (Sean ruled 2026-09-05, the adoption sitting;
 // scripts/ingest/research/batch22/T26-SITTING.md). episodes.type measures the
 // row against the series' IDENTIFIED source (T25 / T27). A `side_source`
 // annotation records that the episode adapts a work OUTSIDE the reading chain
@@ -58,7 +58,7 @@ export const weightBearingTie = (t: RowTies): boolean => {
 /**
  * The T26 standing problem for one row, or null when the standing is allowed.
  * A canon / mixed row whose only source tie is an unadopted `side_source`
- * cannot hold that standing — the licence is not adoption.
+ * cannot hold that standing — the license is not adoption.
  */
 export const sideSourceStandingProblem = (type: string | null | undefined, t: RowTies): string | null => {
   if (type !== 'canon' && type !== 'mixed') return null;
@@ -66,7 +66,7 @@ export const sideSourceStandingProblem = (type: string | null | undefined, t: Ro
   if (!kinds.has('side_source')) return null;
   if (kinds.has('adopted')) return null;
   if (weightBearingTie(t)) return null;
-  return `${type} row tied only to a work outside the chain (side_source) with no adopted{basis} and no weight-bearing source tie (anchor / chain_source / side_story / unverified) — a licence is not adoption (T26); the standing is filler`;
+  return `${type} row tied only to a work outside the chain (side_source) with no adopted{basis} and no weight-bearing source tie (anchor / chain_source / side_story / unverified) — a license is not adoption (T26); the standing is filler`;
 };
 
 /** the writer default: the standing the row may hold given its ties (T6 pins are applied AFTER this and win) */

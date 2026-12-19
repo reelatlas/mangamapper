@@ -24,6 +24,7 @@ import {
   STANDINGS,
   TELLS,
 } from './types';
+import { isRulingDay } from '../rulings/tier';
 import type { ReadFromKind, ReadFromSite, Standing } from './types';
 
 export * from './types';
@@ -32,12 +33,8 @@ export * from './types';
 export const SITES: ReadFromSite[] = [...PIPELINE_SITES, ...WIKI_SITES, ...READER_SITES, ...EPISODE_SITES, ...ARCHIVE_SITES, ...REFUSED_SITES];
 
 const DAY = /^(\d{4})-(\d{2})-(\d{2})$/;
-const isDay = (s: string | undefined): boolean => {
-  const m = s ? DAY.exec(s) : null;
-  if (!m) return false;
-  const d = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3]));
-  return d.getUTCFullYear() === +m[1] && d.getUTCMonth() === +m[2] - 1 && d.getUTCDate() === +m[3];
-};
+/** a real calendar day written YYYY-MM-DD: the rulings' one check (kit:K196, a year under 100 read as itself) */
+const isDay = (s: string | undefined): boolean => isRulingDay(s);
 /** a day (YYYY-MM-DD) plus n days, by the calendar: no clock is read */
 export const addDays = (day: string, n: number): string => {
   const m = DAY.exec(day);

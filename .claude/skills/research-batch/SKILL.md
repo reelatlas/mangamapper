@@ -66,7 +66,7 @@ traps). One agent per target. Every prompt states:
 - **the session's effort level** — agents inherit it; a low-effort wave is a
   legitimate tradeoff only when chosen.
 
-**Quote the census line verbatim in the ask — never translate our parsed label into a page colour or a column state** (batch 21 wave 3, 2026-09-04): the asks said "AFG prints FILLER (red, no chapter)"; Beelzebub's page was the old format printing chapters with `* Filler` in the title cell, Boruto's rows were blue `* Anime Canon` that lib/afg.ts maps to filler. Both agents had to refute the premise before working (R3). The class reports OUR label; say so.
+**Quote the census line verbatim in the ask — never translate our parsed label into a page color or a column state** (batch 21 wave 3, 2026-09-04): the asks said "AFG prints FILLER (red, no chapter)"; Beelzebub's page was the old format printing chapters with `* Filler` in the title cell, Boruto's rows were blue `* Anime Canon` that lib/afg.ts maps to filler. Both agents had to refute the premise before working (R3). The class reports OUR label; say so.
 
 **An ask names the fact wanted, never one REMEMBERED either** (batch 24 wave 2): 'ep 26 is a double-length premiere' was asserted from memory and false (syobocal: 30-minute slots) — a broadcast fact is cal.syoboi.jp's to state, an ask only points the agent at it.
 

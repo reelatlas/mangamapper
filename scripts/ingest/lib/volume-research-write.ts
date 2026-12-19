@@ -181,8 +181,9 @@ export interface BoundaryClient {
     select(columns: string): BoundaryQuery;
   };
 }
-/** the run row (lib/db.ts#startRun and #finishRun in a script) */
-export type RunLog = { start(): Promise<number>; finish(id: number, status: 'ok' | 'error', counters: { fetched: number; unchanged: number; changed: number; flagged: number }, note: string): Promise<void> };
+/** the run row (lib/db.ts#startRun and #finishRun in a script): the one type the chapter-rows writer declares */
+import type { RunLog } from './episode-chapters-write';
+export type { RunLog };
 
 const COLUMNS = 'manga_anilist_id, volume, chapter_start, chapter_end, source, source_page';
 

@@ -155,7 +155,7 @@ ruled), add it to `lib/rulings/index.ts`, move the script to
 - **A missed edge deploy ships silent drift** (`P3`): any `lib/` change in
   the apply → rebuild + deploy every bundle; `npm run system:census` proves the
   bundles are current.
-- **Deploy edges OFF the cron minutes** (2026-09-07): the §12.155 deploy landed at :40, the hourly refresh-afl's minute, and killed that invocation mid-run (run_stuck; heal-stuck-runs marks it). `npm run deploy:functions` reads the schedule from `cron.job` and refuses inside a run's window (2026-12-19); never the bare CLI command around it.
+- **Deploy edges OFF the cron minutes** (2026-09-07): the §12.155 deploy landed at :40, the hourly refresh-afl's minute, and killed that invocation mid-run (run_stuck; heal-stuck-runs marks it). The deploy is `npm run deploy:functions`, which refuses inside a run's window: consolidate skill ▸ "2. Lib → edges" ▸ "The command".
 - **A one-shot migration must be keyed PER ROW, never on a sentinel value** (`N22`, batch 20 wave 2): the saint-seiya −1 migration was guarded on v8's end, so rows applied afterwards in the old space (batch 17's 43-72) were never touched and nothing tripped for two days. Stamp a marker on every migrated row and select on its ABSENCE; prove the outcome with a census class (`anchor_volume_mismatch`: stored volume vs the boundary table's volume for the chapter).
 - **File-driven apply + a curated overlay beats hand-copied maps at scale** (117 anchors in wave 2): the verdict JSON is the record set, the overlay (`ANCHOR_OVERRIDE` / `CONTINUE_OVERRIDE` / `*_REJECT` / `*_DROP`) is the ruling — every deviation from the file is a keyed entry with its reason, and the dry run prints "(overlay)" beside each one.
 - **Per-episode ruling maps must MERGE entries for the same series** (`toMergedRecord`, 2026-08-27): `toRecord` was last-wins, so a batch-20 golden-kamuy title entry silently lost to batch 19's 45/46 — the tell was the healer's count ("17 ruled rows checked" where 37 were ruled). Read the assert counts as the outcome check after every map edit.
@@ -190,7 +190,7 @@ ruled), add it to `lib/rulings/index.ts`, move the script to
 - **A back-jump anchor's continue is the walk's** (shippuden 112, 2026-09-03; superseded 2026-09-07 by `C2` amended): land the anchor + `rearranged` and let heal-coverage-continues derive the continue (the first chapter not finished so far, the already-adapted stretch named in the generated note); a curated continue is for page-level facts only.
 - **A retyped position-less row past the last anchor needs its A44 entry in the same apply** (erased ep 12 → mixed): `frontier_tail_null` lists a canon/mixed row past the terminal that renders null; the ruling that makes it honest is `ANCHOR_SUPPRESSED` (A44), not an anchor.
 
-- **Derive every anchor's VOLUME from the boundary table in the apply** (waves 10-11): agents copy the START's volume or a neighbour's; the derivation caught four wrong volumes on FotNS and two on kingdom. Print "(volume derived: agent said vN)" beside each move.
+- **Derive every anchor's VOLUME from the boundary table in the apply** (waves 10-11): agents copy the START's volume or a neighbor's; the derivation caught four wrong volumes on FotNS and two on kingdom. Print "(volume derived: agent said vN)" beside each move.
 - **Merge a block's sub-block files into one episode-sorted list per series before A47** (waves 10-11): the normalizer needs the NEXT anchored row's START across seams, and a fence-row repair delivered by one sub-block must ride as an overlay on the stored manual row, never as a second anchor write.
 
 - **A new sentence is read through the walk before its dry run** (batch 26 wave 6, 2026-12-17): the words "not in", "relocated", "flashback", "omitted", "condensed" and "pulled forward" inside a sentence make `lib/coverage.ts#spanReadings` read the chapter as never adapted (btooom 12, ruled and applied, was corrected the same hour). A sentence says what the episode adapts; what it leaves out is the row's note.
@@ -211,7 +211,7 @@ direction of travel: judgment → gate → audit.
 
 After the save point, report and ASK:
 
-- Did this batch change a RULE's enforcement site (a gate, a lib behaviour)?
+- Did this batch change a RULE's enforcement site (a gate, a lib behavior)?
   → **`/consolidate deep`** is required (`P21`), not offered.
 - Otherwise → **`/consolidate`**.
 - Then **capture** (`P29`): name every learning and where it was routed —

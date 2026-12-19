@@ -4,6 +4,7 @@
 // which reads the files and hands their text here. No database, no clock, no fetch (P2): a cite's kind is read from
 // the register and from the repo's own files, never from the web.
 import { sourceEntries } from '../read-from/coverage';
+import { SCHEME } from '../read-from/from-verdict';
 import { siteOf } from '../read-from/index';
 import type { ReadFromKind } from '../read-from/types';
 import type { RulingEntry } from './types';
@@ -45,7 +46,6 @@ export type CiteReading =
   | { cite: string; as: 'missing file'; path: string }
   | { cite: string; as: 'free text' };
 
-const SCHEME = /^(?:https?:)?\/\//i;
 const URL_IN_TEXT = /(?:https?:)?\/\/[^\s"'<>`|\])]+|\bweb\.archive\.org\/web\/[^\s"'<>`|\])]+/gi;
 const REPO_ROOT = /^(?:scripts|docs|src|supabase|e2e|public|\.claude|\.agents)\//;
 const FILE_EXT = /\.(?:json|jsonl|md|ts|tsx|mjs|js|py|sql|txt|html|csv)$/i;
