@@ -28,7 +28,7 @@
 import { candidateLine, discoveryClasses, haloCandidates, isShortForm, loadDiscoveryInput } from './lib/discovery';
 import { lastSitting, SITTINGS } from './lib/rulings/discovery';
 import { loadLatestRankings, seedCandidates, seedLine, type Seed } from './lib/rankings';
-import { resolveDebt, resolveInputsOf } from './lib/anilist-refresh';
+import { resolveDebt, resolveHeld, resolveInputsOf } from './lib/anilist-refresh';
 import { ENTRIES as RELATED_WORK_ENTRIES } from './lib/rulings/related-works';
 import { selectAll } from './lib/db';
 import { clusterDisorder, deriveWatchPosition, type ExtraBucket, pickAdoption, isoDate, ledgerBaseProblems, ledgerWorthy, matchRelatedTitle, relatedWorkStanding, extraKind } from './lib/related-works';
@@ -146,13 +146,16 @@ async function main() {
   // G58 (amended 2026-09-06) — the resolve debt: a resolve input whose staged structure is not what its series was last resolved from, older than the daily run's reach
   const debtSeries = await selectAll<{ id: string; afl_slug: string | null; anilist_id: number | null }>('series', 'id, afl_slug, anilist_id');
   const debtComps = await selectAll<{ series_id: string; anilist_id: number; episode_start: number | null }>('series_components', 'series_id, anilist_id, episode_start');
-  const debtStaged = new Map((await selectAll<{ anilist_id: number; content_hash: string | null; resolved_hash: string | null; resolved_at: string | null; changed_at: string | null }>('ingest_anilist_media', 'anilist_id, content_hash, resolved_hash, resolved_at, changed_at')).map((r) => [r.anilist_id, r]));
+  const debtStaged = new Map((await selectAll<{ anilist_id: number; content_hash: string | null; resolved_hash: string | null; resolved_at: string | null; changed_at: string | null; held_reason: string | null; held_hash: string | null }>('ingest_anilist_media', 'anilist_id, content_hash, resolved_hash, resolved_at, changed_at, held_reason, held_hash')).map((r) => [r.anilist_id, r]));
   const debtCompsBy = new Map<string, { anilistId: number; ranged: boolean }[]>();
   for (const c of debtComps) debtCompsBy.set(c.series_id, [...(debtCompsBy.get(c.series_id) ?? []), { anilistId: c.anilist_id, ranged: c.episode_start != null }]);
+  // RM99 (2026-12-19): a resolve the resolver HELD by rule on the content staged now is not debt — the audit reads the hold the resolver recorded (lib/resolve.ts#stampHeld), never works one out
   const resolveDebtLines: string[] = [];
+  const resolveHeldLines: string[] = [];
   for (const s of debtSeries) {
     const inp = resolveInputsOf({ id: s.id, aflSlug: s.afl_slug, headId: s.anilist_id, comps: debtCompsBy.get(s.id) ?? [] });
-    const rows = inp.inputs.map((id) => { const st = debtStaged.get(id); return { anilistId: id, contentHash: st?.content_hash ?? null, resolvedHash: st?.resolved_hash ?? null, changedAt: st?.changed_at ?? null }; });
+    const rows = inp.inputs.map((id) => { const st = debtStaged.get(id); return { anilistId: id, contentHash: st?.content_hash ?? null, resolvedHash: st?.resolved_hash ?? null, changedAt: st?.changed_at ?? null, heldReason: st?.held_reason ?? null, heldHash: st?.held_hash ?? null }; });
+    for (const r of resolveHeld(rows)) resolveHeldLines.push(`${s.id}: anilist ${r.anilistId} held: ${r.heldReason} — the resolver retries it daily (G58)`);
     for (const r of resolveDebt(rows, new Date())) resolveDebtLines.push(`${s.id}: anilist ${r.anilistId} staged ${String(r.changedAt ?? '?').slice(0, 10)} is not what the row was resolved from (resolved ${String(debtStaged.get(r.anilistId)?.resolved_at ?? 'never').slice(0, 10)}) — run refresh-anilist.ts (G58)`);
   }
   // the airing work-lists (2026-09-06): the halo's airing / announced TV-shaped candidates, airing first then popularity; the seed lists' airing / upcoming rows in list order
@@ -189,6 +192,7 @@ async function main() {
     discovery_ruling_stale: classes.discovery_ruling_stale.map((r) => `anilist ${r.anilistId}: ${r.why} (P24 — re-rule or retire the entry)`),
     seed_candidate: seeds.map(seedLine),
     anilist_resolve_debt: resolveDebtLines,
+    anilist_resolve_held: resolveHeldLines,
     related_work_ruling_orphan: rulingOrphans,
     halo_airing: haloAiring.map(candidateLine),
     seed_airing: seedAiring.map(seedLine),

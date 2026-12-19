@@ -13,5 +13,5 @@ const b = process.argv.indexOf('--budget');
 const BUDGET = b > 0 ? Number(process.argv[b + 1]) : undefined;
 
 refreshAniList({ dryRun: DRY, all: ALL, resolveBudget: BUDGET, log: console.log })
-  .then((r) => { console.log(`[refresh-anilist] fetched ${r.fetched} · staged ${r.changed} changed / ${r.unchanged} unchanged · queued ${r.queued} (${r.airing} airing) · resolved ${r.resolved} · deferred ${r.deferred.length} · errors ${r.errors.length} · ${Math.round(r.ms / 1000)} s`); process.exit(0); })
+  .then((r) => { console.log(`[refresh-anilist] fetched ${r.fetched} · staged ${r.changed} changed / ${r.unchanged} unchanged · queued ${r.queued} (${r.airing} airing) · resolved ${r.resolved} · held ${r.held.length} · deferred ${r.deferred.length} · errors ${r.errors.length} · ${Math.round(r.ms / 1000)} s`); process.exit(0); })
   .catch((e) => { console.error(e); process.exit(1); });
