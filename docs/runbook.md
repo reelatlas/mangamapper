@@ -272,8 +272,8 @@ all (`G50`). Each step names the rule it satisfies:
    `G49` inline upkeep · `G47` freshness map (one scheduled path, or an
    event trigger under `G29`).
 5. **Edges** — any `lib/` change is rebuilt into every edge bundle →
-   `P3`, and the bundles go out by `supabase functions deploy --remote --yes`
-   for all five at ship, after the migrations and before the push
+   `P3`, and the bundles go out by `npm run deploy:functions` (all five,
+   refused inside a cron run's window) at ship, after the migrations and before the push
    (`docs/architecture.md` §5 "How a bundle reaches production"); a push
    deploys no function.
 6. **Docs** — the source is added to the roster in `docs/architecture.md` §1

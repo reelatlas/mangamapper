@@ -29,7 +29,7 @@ export default defineConfig({
     environment: "jsdom",
     globals: true,
     setupFiles: ["./src/test/setup.ts"],
-    include: ["src/**/*.{test,spec}.{ts,tsx}", "scripts/ingest/lib/**/*.test.ts"],
+    include: ["src/**/*.{test,spec}.{ts,tsx}", "scripts/ingest/lib/**/*.test.ts", "scripts/ingest/deploy/**/*.test.ts"],
     css: false,
     // a unit test never reaches the database: the client is built on placeholder values, so the suite runs in a
     // tree with no .env (a builder's worktree). The browser suite sets its own (e2e/fixtures/postgrest.ts).

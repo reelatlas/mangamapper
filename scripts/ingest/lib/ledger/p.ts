@@ -73,6 +73,7 @@ export const RULES: Rule[] = [
       { path: 'scripts/ingest/build-functions.ts' },
       { path: '.claude/skills/consolidate/SKILL.md', symbol: 'Lib → edges' },
       { path: '.claude/skills/apply-batch/SKILL.md', symbol: 'A missed edge deploy ships silent drift' },
+      { path: 'scripts/ingest/deploy-functions.ts' },
     ],
     layer: 'process',
     retiredPhrases: ['all four, never a subset'],

@@ -15,6 +15,7 @@
     "test:watch": "vitest",
     "preview": "vite preview",
     "heal": "tsx --env-file=.env.ingest scripts/ingest/run-roster.ts heal",
+    "deploy:functions": "tsx scripts/ingest/deploy-functions.ts",
     "census": "tsx --env-file=.env.ingest scripts/ingest/run-roster.ts census",
     "pull": "tsx --env-file=.env.ingest scripts/ingest/run-roster.ts pull",
     "ledger:check": "tsx scripts/restructure/ledger-check.ts --citations",
