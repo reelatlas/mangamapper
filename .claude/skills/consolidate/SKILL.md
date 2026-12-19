@@ -78,7 +78,9 @@ they are DEPLOYED is read, never assumed.
   `supabase functions deploy --remote --yes refresh-afl refresh-afg refresh-anilist refresh-mu refresh-discovery`.
   A change to the hosted project needs `--yes`; without it the CLI answers with a consent error and does nothing.
   Off the cron minutes (:40 every hour; 08:10, 09:20, 09:50 UTC; Sunday 10:30): a deploy landing in a run's minute
-  kills the run (§12.155).
+  kills the run (§12.155). The minute is read in the same command as the deploy, never from an earlier one:
+  `[ "$(date -u +%M)" -lt 37 ] || [ "$(date -u +%M)" -gt 44 ] && supabase functions deploy …` (2026-12-19: a deploy read
+  the clock thirty minutes before and landed at 20:40; the AFL run of that minute survived by luck, run 4608).
 - **Before a deploy that tightens what a function requires, read that the deployed project holds it** (`P41`,
   2026-12-08): a function with no `CRON_SECRET` refuses EVERY call, and a refused call writes no `ingest_runs` row,
   so a stopped refresh is silent there. `supabase secrets list --remote=ysjnqbnbtftjdepovpkt` must name
