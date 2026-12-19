@@ -128,6 +128,157 @@ function kindsInFile(path: string, text: string): { kinds: ReadFromKind[]; urls:
   return { kinds: byStrength(kinds), urls: urls.length, noRecord };
 }
 
+/** a span of a script's text as scriptSpans reads it: a comment, a plain string (a quoted string, or a template with
+ * no `${}`), a template with a substitution, or a regex literal */
+export type ScriptSpan = { as: 'comment' | 'string' | 'template' | 'regex'; text: string };
+/** the words after which a `/` opens a regex literal, not a division */
+const REGEX_AFTER_WORD = new Set(['return', 'typeof', 'case', 'do', 'else', 'in', 'of', 'new', 'delete', 'void', 'throw', 'instanceof', 'yield', 'await']);
+const WORD_CHAR = /[A-Za-z0-9_$]/;
+
+/** a script's comments, strings, templates and regex literals, in the order they open. A JavaScript lexer of its
+ * own, no compiler, since the rulings index re-exports this file; a `/` opens a regex where the token before it
+ * cannot end an expression (an operator, an opening bracket, a keyword such as `return`), else it is a division.
+ * Held against TypeScript's own parser over every script under scripts/ingest/history/ by its test */
+export function scriptSpans(src: string): ScriptSpan[] {
+  const spans: ScriptSpan[] = [];
+  let i = 0;
+  const regex = () => {
+    const start = i++;
+    let inClass = false;
+    while (i < src.length && src[i] !== '\n') {
+      const c = src[i];
+      if (c === '\\') { i += 2; continue; }
+      if (c === '[') inClass = true;
+      else if (c === ']') inClass = false;
+      else if (c === '/' && !inClass) break;
+      i++;
+    }
+    i++;
+    while (i < src.length && /[a-z]/i.test(src[i])) i++;
+    spans.push({ as: 'regex', text: src.slice(start, i) });
+  };
+  const template = () => {
+    const start = ++i;
+    let subs = false;
+    while (i < src.length && src[i] !== '`') {
+      if (src[i] === '\\') i += 2;
+      else if (src[i] === '$' && src[i + 1] === '{') { subs = true; i += 2; code(true); i++; }
+      else i++;
+    }
+    spans.push({ as: subs ? 'template' : 'string', text: src.slice(start, i) });
+    i++;
+  };
+  /** code up to the end, or, inside a template's `${`, up to its closing `}` */
+  const code = (inSub: boolean) => {
+    let depth = 0;
+    let regexOk = true;
+    while (i < src.length) {
+      const c = src[i];
+      const n = src[i + 1];
+      if (c === '/' && n === '/') {
+        const e = src.indexOf('\n', i);
+        const end = e < 0 ? src.length : e;
+        spans.push({ as: 'comment', text: src.slice(i + 2, end) });
+        i = end;
+      } else if (c === '/' && n === '*') {
+        const e = src.indexOf('*/', i + 2);
+        spans.push({ as: 'comment', text: src.slice(i + 2, e < 0 ? src.length : e) });
+        i = e < 0 ? src.length : e + 2;
+      } else if (c === "'" || c === '"') {
+        const start = ++i;
+        while (i < src.length && src[i] !== c && src[i] !== '\n') i += src[i] === '\\' ? 2 : 1;
+        spans.push({ as: 'string', text: src.slice(start, i) });
+        i++;
+        regexOk = false;
+      } else if (c === '`') {
+        template();
+        regexOk = false;
+      } else if (c === '/') {
+        if (regexOk) { regex(); regexOk = false; } else { i++; regexOk = true; }
+      } else if (WORD_CHAR.test(c)) {
+        const start = i;
+        while (i < src.length && WORD_CHAR.test(src[i])) i++;
+        regexOk = REGEX_AFTER_WORD.has(src.slice(start, i));
+      } else if (/\s/.test(c)) {
+        i++;
+      } else {
+        if (inSub && c === '{') depth++;
+        if (inSub && c === '}') { if (depth === 0) return; depth--; }
+        regexOk = c !== ')' && c !== ']';
+        i++;
+      }
+    }
+  };
+  code(false);
+  return spans;
+}
+
+/** a bare address in words (`animefillerguide.com/anime/claymore`): counted only where the register knows its host,
+ * since a bare word with dots is as often a file name */
+const BARE_HOST = /(?<![\w@./:-])(?:[a-z0-9-]+\.)+[a-z]{2,}(?:\/[^\s"'<>`|\])]*)?/gi;
+/** the URLs in a span's words: every address with a scheme or an archive's copy, then every bare address whose host
+ * the register knows */
+export function urlsInWords(text: string): string[] {
+  const out: string[] = [];
+  const rest = text.replace(URL_IN_TEXT, (m) => { out.push(m.replace(TRAILING, '')); return ' '; });
+  for (const m of rest.match(BARE_HOST) ?? []) { const u = m.replace(TRAILING, ''); if (siteOf(u)) out.push(u); }
+  return out;
+}
+
+/** the URLs a script names, once each: those in its comments and its strings are read (someone once read that page);
+ * a URL that is itself code is skipped: any in a regex literal (a pattern to match), and in a template one whose own
+ * text holds a `${}` (an address built to fetch). A template's other URLs are words around a substitution (a note
+ * that names the page it was read from) and are read */
+export type ScriptUrls = { read: string[]; skipped: { url: string; in: 'template' | 'regex' }[] };
+const SCRIPT_MEMO = new Map<string, ScriptUrls>();
+export function scriptUrls(text: string): ScriptUrls {
+  const memo = SCRIPT_MEMO.get(text);
+  if (memo) return memo;
+  const read = new Set<string>();
+  const skipped = new Map<string, 'template' | 'regex'>();
+  for (const s of scriptSpans(text))
+    for (const u of urlsInWords(s.text)) {
+      if (s.as === 'comment' || s.as === 'string' || (s.as === 'template' && !u.includes('${'))) read.add(u);
+      else if (!skipped.has(u)) skipped.set(u, s.as === 'regex' ? 'regex' : 'template');
+    }
+  const out: ScriptUrls = { read: [...read], skipped: [...skipped].filter(([u]) => !read.has(u)).map(([url, k]) => ({ url, in: k })) };
+  SCRIPT_MEMO.set(text, out);
+  return out;
+}
+
+/** the kind a URL named in a script gives: its register record's kind, or this for a host with no record */
+export const NO_RECORD = 'no record';
+export type NamedKind = ReadFromKind | typeof NO_RECORD;
+/** the cited files a ruling's named-in-a-script kinds are read from: a `.ts` file in the repo, where it is cited or
+ * where it has moved */
+const SCRIPT_FILE = /\.ts$/i;
+export const scriptPathOf = (r: CiteReading): string | null =>
+  r.as === 'repo file' && SCRIPT_FILE.test(r.path) ? r.path : r.as === 'moved' && SCRIPT_FILE.test(r.now) ? r.now : null;
+/** the kinds of the URLs a ruling's cited scripts name (scriptUrls' read ones), strongest first, "no record" last,
+ * each once. Kept apart from the verdicts' kinds: it never enters `strongest` */
+export function namedInScriptOf(readings: readonly CiteReading[], look: (path: string) => Look): NamedKind[] {
+  const kinds: ReadFromKind[] = [];
+  let noRecord = false;
+  for (const r of readings) {
+    const p = scriptPathOf(r);
+    const there = p ? look(p) : null;
+    if (!there || !('file' in there)) continue;
+    for (const u of scriptUrls(there.file).read) {
+      const m = siteOf(u);
+      if (m) kinds.push(m.site.kind);
+      else noRecord = true;
+    }
+  }
+  return [...byStrength(kinds), ...(noRecord ? [NO_RECORD] as const : [])];
+}
+
+/** what a ruling's kinds come from, for the counts: a kind from its own cites (a URL or a verdict), only kinds named
+ * in a script, or neither */
+export const SOURCE_CLASSES = ['verdict kinds', 'script only', 'none'] as const;
+export type SourceClass = (typeof SOURCE_CLASSES)[number];
+export const sourceClassOf = (r: Pick<WorklistRow, 'strongest' | 'named_in_script'>): SourceClass =>
+  r.strongest !== NO_KIND ? 'verdict kinds' : r.named_in_script.length ? 'script only' : 'none';
+
 /** a kind list, strongest first, each once */
 export const byStrength = (kinds: Iterable<ReadFromKind>): ReadFromKind[] => [...new Set(kinds)].sort((a, b) => strengthOf(b) - strengthOf(a));
 
@@ -205,6 +356,8 @@ export type WorklistRow = {
   /** each cite whose file has moved: the path as cited, where it is now, and which route found it */
   moved: { from: string; now: string; by: MovedBy }[];
   strongest: Strongest;
+  /** the kinds of the URLs named in its cited `.ts` files (namedInScriptOf): counted, never in `strongest` */
+  named_in_script: NamedKind[];
   inReach: InReach;
 };
 
@@ -221,12 +374,14 @@ export function rowOf(map: string, r: RulingEntry, look: (path: string) => Look,
     citeKinds: readings.map(citeWords),
     moved: readings.flatMap((x) => (x.as === 'moved' ? [{ from: x.path, now: x.now, by: x.by }] : [])),
     strongest,
+    named_in_script: namedInScriptOf(readings, look),
     inReach: inReach(r.seriesId, strongest, reach),
   };
 }
 
-/** the order research works the list in: tier (the oldest first), then the weakest strongest kind first, then the
- * map, the series and the rule; ties keep the maps' own order */
+/** the order research works the list in: tier (the oldest first), then the weakest strongest kind first (a ruling
+ * whose only kinds are named in a script sorts as none), then the map, the series and the rule; ties keep the maps'
+ * own order */
 export const ordered = (rows: readonly WorklistRow[]): WorklistRow[] =>
   rows
     .map((row, i) => ({ row, i }))
@@ -246,6 +401,10 @@ export type Counts = {
   byStrongest: Record<string, number>;
   byTierAndStrongest: Record<string, Record<string, number>>;
   byInReach: Record<string, number>;
+  /** rulings with any kind named in a script, and those with them and no kind of their own */
+  withNamedInScript: number;
+  scriptOnly: number;
+  byTierAndSource: Record<string, Record<string, number>>;
 };
 
 const tally = (rows: readonly WorklistRow[], key: (r: WorklistRow) => string, order?: readonly string[]): Record<string, number> => {
@@ -267,7 +426,12 @@ export function countsOf(rows: readonly WorklistRow[]): Counts {
   const byTierAndStrongest: Record<string, Record<string, number>> = {};
   for (const t of Object.keys(byTier)) byTierAndStrongest[t] = tally(rows.filter((r) => r.tier === t), (r) => r.strongest, STRONGEST_ORDER);
   const cells = Object.values(byTierAndStrongest).reduce((a, o) => a + sum(o), 0);
-  for (const [name, n] of [['byTier', sum(byTier)], ['byMap', sum(byMap)], ['byStrongest', sum(byStrongest)], ['byInReach', sum(byInReach)], ['byTierAndStrongest', cells]] as const)
+  const byTierAndSource: Record<string, Record<string, number>> = {};
+  for (const t of Object.keys(byTier)) byTierAndSource[t] = Object.fromEntries(SOURCE_CLASSES.map((k) => [k, rows.filter((r) => r.tier === t && sourceClassOf(r) === k).length]));
+  const sourceCells = Object.values(byTierAndSource).reduce((a, o) => a + sum(o), 0);
+  for (const [name, n] of [['byTier', sum(byTier)], ['byMap', sum(byMap)], ['byStrongest', sum(byStrongest)], ['byInReach', sum(byInReach)], ['byTierAndStrongest', cells], ['byTierAndSource', sourceCells]] as const)
     if (n !== rows.length) throw new Error(`countsOf: ${name} sums to ${n}, not the ${rows.length} rows`);
-  return { rows: rows.length, byTier, byMap, byStrongest, byTierAndStrongest, byInReach };
+  const withNamedInScript = rows.filter((r) => r.named_in_script.length).length;
+  const scriptOnly = rows.filter((r) => sourceClassOf(r) === 'script only').length;
+  return { rows: rows.length, byTier, byMap, byStrongest, byTierAndStrongest, byInReach, withNamedInScript, scriptOnly, byTierAndSource };
 }

@@ -1,6 +1,7 @@
 // rulings-worklist — RM81's first step: the list research works my rulings in, made by a script, no agent. Every
 // ruling in the maps (lib/rulings/), its day and tier (lib/rulings/tier.ts), what it cites, the kinds of source those
-// cites rest on (the Read-from register), the strongest, and whether a stronger kind is in reach (SUB-SURVEY-3). The
+// cites rest on (the Read-from register), the strongest, the kinds named in the scripts it cites (kept apart, RM81
+// call 5), and whether a stronger kind is in reach (SUB-SURVEY-3). The
 // logic is lib/rulings/worklist.ts; this file reads the disk and writes the two files. Read-only: no database, no
 // fetch, no change to any ruling.
 //   npx tsx scripts/restructure/rulings-worklist.ts           write WORKLIST.md and WORKLIST.json
@@ -11,7 +12,7 @@ import { join, relative } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { ALL_RULINGS, type RulingEntry } from '../ingest/lib/rulings';
 import { TIERS } from '../ingest/lib/rulings/tier';
-import { HISTORY_DIR, NO_KIND, STRONGEST_ORDER, countsOf, historyByName, ordered, renamesOf, rowOf, subtitleSurvey, type Look, type MoveRecord, type WorklistRow } from '../ingest/lib/rulings/worklist';
+import { HISTORY_DIR, NO_KIND, NO_RECORD, SOURCE_CLASSES, STRONGEST_ORDER, countsOf, historyByName, ordered, renamesOf, rowOf, subtitleSurvey, type Look, type MoveRecord, type WorklistRow } from '../ingest/lib/rulings/worklist';
 
 const ROOT = process.cwd();
 const OUT = 'docs/restructure/2026-12-19-rm81';
@@ -95,6 +96,7 @@ function markdown(rows: WorklistRow[], survey: { noFolder: number; emptyFolder: 
     `- A tier is worked out from \`ruledOn\` (\`scripts/ingest/lib/rulings/tier.ts\`): ${TIERS.map((t, i) => `\`${t.tier}\` from ${i === 0 ? 'the first day' : t.from}`).join(', ')}.`,
     `- The kinds, strongest first (\`KIND_STRENGTH\`, the session's reading, mine to reorder): ${STRONGEST_ORDER.map((k) => `\`${k}\``).join(', ')}; \`${NO_KIND}\` is a ruling whose cites name no URL a register record knows.`,
     '- A cite is read as: a URL, by its register record and kind (or "no record"); a changelog §, "record"; a JSON or markdown file in the repo, "verdict" with the kinds of the URLs inside it; another repo file or a folder, "repo file"; a path with nothing there that has moved, "moved: <path now>" with the kinds of the file where it is now (git\'s own record of the rename first, then the one file of that name under `scripts/ingest/history/`); a path neither finds, "missing file"; anything else, "free text".',
+    `- Named in a script: the kinds of the URLs inside the \`.ts\` files a ruling cites, where they are cited or where they have moved, each once (by the register's \`siteOf\`, "${NO_RECORD}" for a host with none). A URL in a comment or a string is read; a URL that is itself code is skipped: any in a regex literal (a pattern to match), and in a template one whose own text holds a \`\${}\` (an address built to fetch); a template's other URLs are the words of a note around a substitution, and are read. A bare address with no scheme is read only where the register knows its host. These kinds are counted apart and never enter the strongest kind: a ruling whose only kinds are named in a script sorts with \`${NO_KIND}\`.`,
     `- In reach: "subtitle track" where the series is one of the ${catalog} ids in \`${CATALOG}\`, \`${SURVEY}\` does not list it among its ${survey.noFolder} with no folder or its ${survey.emptyFolder} named empty folders, and the ruling rests on nothing at least as strong as a track; else "none known". The survey counts 95 empty folders and names only those ${survey.emptyFolder}, so a "subtitle track" here can still be an empty folder.`,
     '',
     '## Counts',
@@ -106,6 +108,11 @@ function markdown(rows: WorklistRow[], survey: { noFolder: number; emptyFolder: 
     '',
     '| a moved file found by | cites |', '|---|---|',
     ...cc.movedBy.map(([k, n]) => `| ${k === 'git' ? "git's record of the rename" : 'the same name under the history folder'} | ${n} |`),
+    '',
+    `- rulings with a kind named in a script: ${c.withNamedInScript}; with those and no kind of their own (script only): ${c.scriptOnly}`,
+    '',
+    `| tier | ${SOURCE_CLASSES.join(' | ')} |`, `|---|${SOURCE_CLASSES.map(() => '---').join('|')}|`,
+    ...Object.entries(c.byTierAndSource).map(([t, o]) => `| \`${t}\` | ${SOURCE_CLASSES.map((k) => o[k]).join(' | ')} |`),
     '',
     '| tier | rows |', '|---|---|',
     ...Object.entries(c.byTier).map(([k, n]) => `| \`${k}\` | ${n} |`),
@@ -122,9 +129,9 @@ function markdown(rows: WorklistRow[], survey: { noFolder: number; emptyFolder: 
   L.push(`| strongest kind | ${tiers.map((t) => `\`${t}\``).join(' | ')} |`, `|---|${tiers.map(() => '---').join('|')}|`);
   for (const k of kinds) L.push(`| \`${k}\` | ${tiers.map((t) => c.byTierAndStrongest[t][k] ?? 0).join(' | ')} |`);
   L.push('', '| map | rows |', '|---|---|', ...Object.entries(c.byMap).map(([k, n]) => `| \`${k}\` | ${n} |`), '');
-  L.push('## The list', '', '| # | map | series | rule | ruled | tier | cites | each cite read as | strongest | in reach |', '|---|---|---|---|---|---|---|---|---|---|');
+  L.push('## The list', '', '| # | map | series | rule | ruled | tier | cites | each cite read as | strongest | named in a script | in reach |', '|---|---|---|---|---|---|---|---|---|---|---|');
   rows.forEach((r, i) =>
-    L.push(`| ${i + 1} | \`${r.map}\` | ${esc(r.seriesId)} | \`${esc(r.ruleId)}\` | ${r.ruledOn} | \`${r.tier}\` | ${r.cites.map(esc).join('<br>')} | ${r.citeKinds.map(esc).join('<br>')} | \`${r.strongest}\` | ${r.inReach} |`));
+    L.push(`| ${i + 1} | \`${r.map}\` | ${esc(r.seriesId)} | \`${esc(r.ruleId)}\` | ${r.ruledOn} | \`${r.tier}\` | ${r.cites.map(esc).join('<br>')} | ${r.citeKinds.map(esc).join('<br>')} | \`${r.strongest}\` | ${r.named_in_script.join(', ')} | ${r.inReach} |`));
   L.push('');
   return L.join('\n');
 }
@@ -152,6 +159,7 @@ async function main() {
   console.log(`[rulings-worklist] ${rows.length} rulings → ${files.map(([p]) => relative(ROOT, join(ROOT, p))).join(', ')}`);
   console.log(`  by tier: ${JSON.stringify(c.byTier)}`);
   console.log(`  by strongest: ${JSON.stringify(c.byStrongest)}`);
+  console.log(`  named in a script: ${c.withNamedInScript} rulings, ${c.scriptOnly} script only · by tier and source: ${JSON.stringify(c.byTierAndSource)}`);
   console.log(`  in reach: ${JSON.stringify(c.byInReach)}`);
   console.log(`  cites: ${JSON.stringify(Object.fromEntries(citeCounts(rows).reading))} · moved by: ${JSON.stringify(Object.fromEntries(citeCounts(rows).movedBy))}`);
 }
