@@ -11,8 +11,11 @@ usage:
 
 What it holds for every caller (PROTOCOL.md, "A fan scan may be a source"):
   - one request at a time across ALL agents, 12 s after the last one to any of these hosts (Weeb Central asks 10 s);
-  - each host's robots file read first and alone (kept 6 h); a host whose file names an Anthropic agent, disallows
-    the path for `*`, or does not answer 200 or 404 is refused (exit 3);
+  - each host's robots file read first and alone (kept 6 h); a host whose file disallows the path for `*` or for
+    `Claude-User`, or does not answer 200 or 404, is refused (exit 3). A file that names only training crawlers
+    (ClaudeBot, anthropic-ai, Claude-Web) closes nothing (my call 87, 2026-12-17; until RM81 wave 1 of 2026-12-19
+    this tool refused on any Anthropic name and stopped animefillerguide.com for the wave). A file that says in its
+    own words, in a comment, that it bars assistants is the agent's to read: the tool reads no comment;
   - a plain client name, no Referer, no cookies, no retry but one after a 429 (60 s later) or a timeout (120 s later);
   - the first refusal of a host stops that host for every caller (exit 3): report it, do not work past it;
   - a 404 is not a refusal: the address does not exist (exit 5), the host stays open; two timeouts in a row are
@@ -56,7 +59,9 @@ def tool_hosts():
 
 HOSTS = tool_hosts()
 IMG = re.compile(r"\.(png|jpe?g|webp)(\?|$)", re.I)
-ANTHROPIC = ("claudebot", "anthropic-ai", "claude-web", "claude-user", "claude-searchbot", "anthropic")
+# the agent this tool fetches for: a group that names it closes the path as `*` does (my call 87); the training
+# crawlers (claudebot, anthropic-ai, claude-web) are not it, and a file that names only them closes nothing
+CLOSES = ("claude-user",)
 
 
 def die(code, msg):
@@ -136,7 +141,7 @@ def robots_ok(host, path, listname):
             if groups:
                 groups[-1][1].append((k, v))
     for ags, rules in groups:
-        named = [a for a in ags if any(x in a for x in ANTHROPIC)]
+        named = [a for a in ags if any(x in a for x in CLOSES)]
         star = "*" in ags
         for k, v in rules:
             if k != "disallow" or not v:
