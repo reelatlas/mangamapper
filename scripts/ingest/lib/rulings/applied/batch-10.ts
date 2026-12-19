@@ -239,6 +239,10 @@ const ANNOTATIONS: AnnotationRow[] = [
 ];
 
 // ---- entry builders (the ruleId is the rule each instance APPLIES)
+// a position (its anchor and its continue) a later ruling overtook, keyed sid#episode → the retire line, marked in place
+const POSITIONS_OVERTAKEN: Record<string, string> = {
+  'ouran-high-school-host-club#26': "OVERTAKEN 2026-12-19 (RM99 call 97, Sean ruled; research/rm99/rulings-ouran.ts, written by apply-ouran.ts) — episode 26 is filler and adapts no chapter (verdicts/ouran-high-school-host-club.json F1): its position, its rows 34-36 (episodes 22 and 23's) and the hand-set reading point of 37 (F2: two content-farm pages and a misread MangaUpdates line) are removed; a loose series keeps no stored reading point until its episodes are mapped",
+};
 const anchorEntry = ([sid, ep, ch, start, adapted, vol, note]: AnchorRow): RulingEntry => {
   const repair = note.startsWith('REPAIR');
   const e: RulingEntry = {
@@ -255,6 +259,8 @@ const anchorEntry = ([sid, ep, ch, start, adapted, vol, note]: AnchorRow): Rulin
   // The seven black-lagoon rows were arc-BLOCK anchors (A22 deprecated shape); pass 3 replaced them
   // all with the per-episode map after anchor_start_offtrend caught them coexisting (§12.32).
   if (sid === 'black-lagoon') e.retiresWhen = 'OVERTAKEN — replaced by the black-lagoon pass-3 per-episode map (§12.32; batch-10 arc-block anchors were stale)';
+  const later = POSITIONS_OVERTAKEN[`${sid}#${ep}`];
+  if (later) e.retiresWhen = later;
   return e;
 };
 
@@ -264,12 +270,15 @@ const continueEntry = ([sid, ep, cont, why]: ContinueRow): RulingEntry => {
   // mid-chapter straddle (continue = END) → C1; a continue BELOW covered chapters (a skip note) → C3;
   // otherwise the parity/next-unseen point → C2.
   const ruleId = end != null && cont === end ? 'C1' : end != null && cont < end ? 'C3' : 'C2';
-  return {
+  const e: RulingEntry = {
     seriesId: sid, ruleId,
     value: { episode: ep, continue_chapter: cont },
     reason: why,
     ruledBy: 'session', ruledOn: RULED_ON, cite: cite(sid),
   };
+  const later = POSITIONS_OVERTAKEN[`${sid}#${ep}`];
+  if (later) e.retiresWhen = later;
+  return e;
 };
 
 // annotation entries a later ruling overtook, keyed sid#kind#episodes → the retire line, marked in place (batch 12's
@@ -334,6 +343,7 @@ export const ENTRIES: RulingEntry[] = [
     seriesId: 'ouran-high-school-host-club', ruleId: 'A40',
     value: { table: 'series', mapping_mode: 'loose' },
     reason: 'pervasive volume-jumping from ep 10 + anime-original finale → loose (sgt-frog class); the MU pin (ch 37) becomes the continue point, not an end anchor. Research-ruled.',
+    retiresWhen: 'PARTLY OVERTAKEN 2026-12-19 (RM99 call 97, Sean ruled): its clause that the MU pin (ch 37) is the continue point; 37 is adapted by episode 20 and the point is removed. Loose itself stands until the episodes are mapped (Sean, 2026-12-19: a loose series keeps no stored reading point until then)',
     ruledBy: 'session', ruledOn: RULED_ON, cite: cite('ouran-high-school-host-club'),
   },
 

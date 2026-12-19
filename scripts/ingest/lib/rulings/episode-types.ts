@@ -1624,6 +1624,17 @@ export const ENTRIES: RulingEntry<EpisodeTypes>[] = [
     cite: ['docs/restructure/2026-12-19-rm99/verdicts/my-dress-up-darling.json', 'docs/restructure/2026-12-19-rm99/verdicts/my-dress-up-darling-ending.json', 'docs/restructure/2026-12-19-rm99/verify/my-dress-up-darling.md'],
     supersedes: 'the stored filler on both rows (the AFL refresh default)',
   },
+  {
+    seriesId: 'ouran-high-school-host-club',
+    ruleId: 'T6',
+    value: { 26: 'filler' },
+    reason:
+      "RM99 call 97, Sean ruled 2026-12-19: episode 26, the finale, FILLER: it adapts no chapter. Its plot is the anime-only Éclair engagement, the airport chase, Kyoya's takeover of Ootori Medical and the closing ball; its one tie is a loose parallel to the vol-6 festival chapters that episode 25 already carries (T27, T28). The stored canon was the wiki mint's default, and its 34-36 are the Kasanoda chapters episodes 22 and 23 adapt.",
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-19',
+    cite: ['docs/restructure/2026-12-19-rm99/verdicts/ouran-high-school-host-club.json', 'docs/restructure/2026-12-19-rm99/verify/ouran-high-school-host-club.md'],
+    supersedes: 'the wiki mint default (canon) on episode 26',
+  },
 ];
 
 export const EPISODE_TYPE_OVERRIDES: Record<string, EpisodeTypes> = ENTRIES.reduce<Record<string, EpisodeTypes>>((acc, e) => {
