@@ -574,7 +574,7 @@ export async function stampResolved(ids: number[]): Promise<void> {
   const rows = await selectAll<{ anilist_id: number; content_hash: string | null }>('ingest_anilist_media', 'anilist_id, content_hash', (q) => q.in('anilist_id', ids).order('anilist_id')); // P32: a paged walk is ordered
   const now = new Date().toISOString();
   for (const r of rows) {
-    const { error } = await db.from('ingest_anilist_media').update({ resolved_hash: r.content_hash, resolved_at: now, held_reason: null, held_hash: null }).eq('anilist_id', r.anilist_id); // a resolve ends a hold (RM99)
+    const { error } = await db.from('ingest_anilist_media').update({ resolved_hash: r.content_hash, resolved_at: now }).eq('anilist_id', r.anilist_id);
     if (error) throw new Error(`stampResolved (${r.anilist_id}): ${error.message}`);
   }
 }
@@ -584,19 +584,28 @@ export async function stampResolved(ids: number[]): Promise<void> {
 export { RESOLVE_HOLDS, type ResolveHold } from './anilist-refresh';
 
 /**
- * G58 (amended 2026-12-19, RM99): the one writer of a HOLD — resolveSeries looked at these media as staged now and held
- * its series by rule. Stamps the reason and the content it saw (held_hash = content_hash) and leaves resolved_hash /
- * resolved_at as they are, so the series stays queued and is retried every day; anilist_resolve_debt passes over a row
- * held on its present content and anilist_resolve_held lists it (lib/anilist-refresh.ts#resolveHeld). stampResolved
- * ends the hold.
+ * G58 (amended 2026-12-19, RM99): the one writer of a HOLD. A hold is a fact about one call of resolveSeries(slug), so
+ * it is recorded by that slug in a table of its own (ingest_resolve_holds), never on the shared media row: another
+ * series' resolve cannot erase it, and it exempts from anilist_resolve_debt only the series carrying that slug, while
+ * held_at stays within two days (lib/anilist-refresh.ts#holdStands). Every held resolve renews it.
  */
-export async function stampHeld(ids: number[], reason: ResolveHold): Promise<void> {
-  if (!ids.length) return;
-  const rows = await selectAll<{ anilist_id: number; content_hash: string | null }>('ingest_anilist_media', 'anilist_id, content_hash', (q) => q.in('anilist_id', ids).order('anilist_id')); // P32: a paged walk is ordered
-  for (const r of rows) {
-    const { error } = await db.from('ingest_anilist_media').update({ held_reason: reason, held_hash: r.content_hash }).eq('anilist_id', r.anilist_id);
-    if (error) throw new Error(`stampHeld (${r.anilist_id}): ${error.message}`);
-  }
+export async function stampHeld(slug: string, reason: ResolveHold): Promise<void> {
+  const { error } = await db.from('ingest_resolve_holds').upsert({ afl_slug: slug, reason, held_at: new Date().toISOString() }, { onConflict: 'afl_slug' });
+  if (error) throw new Error(`stampHeld (${slug}): ${error.message}`);
+}
+
+/** G58 (RM99): a resolve of this slug ran to its end — its hold, if any, ends. Only resolveSeries calls this. */
+export async function clearHeld(slug: string): Promise<void> {
+  const { error } = await db.from('ingest_resolve_holds').delete().eq('afl_slug', slug);
+  if (error) throw new Error(`clearHeld (${slug}): ${error.message}`);
+}
+
+/** G58 (RM99): the AFL refresh has on file why this slug's page is not staged — an OPEN afl parse_integrity flag whose
+ * detail names the page the site serves at that address instead (lib/resolve.ts#stageAfl files it) */
+async function aliasServedOnFile(slug: string): Promise<boolean> {
+  const { data, error } = await db.from('ingest_flags').select('detail').eq('series_key', slug).eq('source', 'afl').eq('kind', 'parse_integrity').eq('status', 'open');
+  if (error) throw new Error(`resolve read flags (${slug}): ${error.message}`);
+  return (data ?? []).some((f: { detail: Record<string, unknown> | null }) => f.detail?.aliasServes != null);
 }
 
 export const STATUS_MAP: Record<string, string> = {
@@ -647,11 +656,13 @@ export async function resolveSeries(runId: number, slug: string): Promise<{ epis
   ]);
   if (e1 || e2) throw new Error(`resolve read (${slug}): ${(e1 ?? e2)!.message}`);
   if (!map?.anilist_id) throw new Error(`resolve (${slug}): no source_map row`);
-  // G58 (RM99): a mapping with no staged AFL page is a HOLD, not an error — the slug serves another show's page on the
-  // site, so the pipeline rightly stages none (cells-work-code-black, ranking-kings); retried daily, listed as held
+  // G58 (RM99): no staged page is a HOLD only where the AFL refresh has on file that the site serves another show's
+  // page at this address (stageAfl rightly stages none: cells-work-code-black, ranking-kings); a staging row lost any
+  // other way stays an error, every day, as before
   if (!afl) {
-    await stampHeld([map.anilist_id], 'page_not_staged');
-    return { episodes: 0, flagged: true, held: 'page_not_staged' };
+    if (!(await aliasServedOnFile(slug))) throw new Error(`resolve (${slug}): no staged AFL page`);
+    await stampHeld(slug, 'page_alias');
+    return { episodes: 0, flagged: true, held: 'page_alias' };
   }
 
   const { data: alRow, error: e3 } = await db
@@ -669,7 +680,7 @@ export async function resolveSeries(runId: number, slug: string): Promise<{ epis
   // than publish an empty instrument.
   if (page.episodes.length === 0) {
     await fileFlagOnce(runId, slug, 'resolve', 'parse_integrity', { empty: true });
-    await stampHeld([map.anilist_id], 'empty_page'); // G58 (RM99): a hold, recorded
+    await stampHeld(slug, 'empty_page'); // G58 (RM99): a hold, recorded
     return { episodes: 0, flagged: true, held: 'empty_page' };
   }
 
@@ -680,7 +691,7 @@ export async function resolveSeries(runId: number, slug: string): Promise<{ epis
   // lookup below minted a second series and registerIds threw ID COLLISION.
   const adoption = await adoptByIdentity(runId, slug, map.anilist_id, page.episodes.reduce((m, e) => Math.max(m, e.number), 0));
   if (adoption === 'held') {
-    await stampHeld([map.anilist_id], 'adoption_held'); // G58 (RM99): a hold, recorded
+    await stampHeld(slug, 'adoption_held'); // G58 (RM99): a hold, recorded
     return { episodes: 0, flagged: true, held: 'adoption_held' };
   }
 
@@ -740,6 +751,7 @@ export async function resolveSeries(runId: number, slug: string): Promise<{ epis
         .eq('id', existing.id);
       if (eu) throw new Error(`series update (${slug}): ${eu.message}`);
       await stampResolved([map.anilist_id]); // G58: the rows were derived from the head as staged now
+      await clearHeld(slug); // RM99: the resolve ran to its end
       return { episodes: stitchedRows.length, flagged: false };
     }
   }
@@ -790,7 +802,7 @@ export async function resolveSeries(runId: number, slug: string): Promise<{ epis
       aflClassified: page.episodes.length,
       anilistTotal: media.episodes,
     });
-    await stampHeld([map.anilist_id], 'sparse_classification'); // G58 (RM99): a hold, recorded
+    await stampHeld(slug, 'sparse_classification'); // G58 (RM99): a hold, recorded
     return { episodes: 0, flagged: true, held: 'sparse_classification' };
   }
 
@@ -912,5 +924,6 @@ export async function resolveSeries(runId: number, slug: string): Promise<{ epis
   if (e7) throw new Error(`component (${slug}): ${e7.message}`);
 
   await stampResolved([map.anilist_id]); // G58: the row was derived from the head as staged now
+  await clearHeld(slug); // RM99: the resolve ran to its end
   return { episodes: rows.length, flagged };
 }

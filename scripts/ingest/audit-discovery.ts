@@ -28,7 +28,7 @@
 import { candidateLine, discoveryClasses, haloCandidates, isShortForm, loadDiscoveryInput } from './lib/discovery';
 import { lastSitting, SITTINGS } from './lib/rulings/discovery';
 import { loadLatestRankings, seedCandidates, seedLine, type Seed } from './lib/rankings';
-import { resolveDebt, resolveHeld, resolveInputsOf } from './lib/anilist-refresh';
+import { holdStands, resolveDebt, resolveInputsOf, type ResolveHoldRow } from './lib/anilist-refresh';
 import { ENTRIES as RELATED_WORK_ENTRIES } from './lib/rulings/related-works';
 import { selectAll } from './lib/db';
 import { clusterDisorder, deriveWatchPosition, type ExtraBucket, pickAdoption, isoDate, ledgerBaseProblems, ledgerWorthy, matchRelatedTitle, relatedWorkStanding, extraKind } from './lib/related-works';
@@ -146,17 +146,21 @@ async function main() {
   // G58 (amended 2026-09-06) — the resolve debt: a resolve input whose staged structure is not what its series was last resolved from, older than the daily run's reach
   const debtSeries = await selectAll<{ id: string; afl_slug: string | null; anilist_id: number | null }>('series', 'id, afl_slug, anilist_id');
   const debtComps = await selectAll<{ series_id: string; anilist_id: number; episode_start: number | null }>('series_components', 'series_id, anilist_id, episode_start');
-  const debtStaged = new Map((await selectAll<{ anilist_id: number; content_hash: string | null; resolved_hash: string | null; resolved_at: string | null; changed_at: string | null; held_reason: string | null; held_hash: string | null }>('ingest_anilist_media', 'anilist_id, content_hash, resolved_hash, resolved_at, changed_at, held_reason, held_hash')).map((r) => [r.anilist_id, r]));
+  const debtStaged = new Map((await selectAll<{ anilist_id: number; content_hash: string | null; resolved_hash: string | null; resolved_at: string | null; changed_at: string | null }>('ingest_anilist_media', 'anilist_id, content_hash, resolved_hash, resolved_at, changed_at')).map((r) => [r.anilist_id, r]));
   const debtCompsBy = new Map<string, { anilistId: number; ranged: boolean }[]>();
   for (const c of debtComps) debtCompsBy.set(c.series_id, [...(debtCompsBy.get(c.series_id) ?? []), { anilistId: c.anilist_id, ranged: c.episode_start != null }]);
-  // RM99 (2026-12-19): a resolve the resolver HELD by rule on the content staged now is not debt — the audit reads the hold the resolver recorded (lib/resolve.ts#stampHeld), never works one out
+  // RM99 (2026-12-19): a resolve the resolver HOLDS by rule is recorded by the slug it was asked for (lib/resolve.ts#stampHeld);
+  // the audit reads what it recorded, never works a hold out. Only an afl-mode series whose own slug's hold stands is exempt.
+  const auditNow = new Date();
+  const holds = new Map((await selectAll<{ afl_slug: string; reason: string; held_at: string }>('ingest_resolve_holds', 'afl_slug, reason, held_at', (q) => q.order('afl_slug'))).map((r): [string, ResolveHoldRow] => [r.afl_slug, { aflSlug: r.afl_slug, reason: r.reason, heldAt: r.held_at }]));
+  const slugSeries = new Map(debtSeries.filter((s) => s.afl_slug).map((s) => [s.afl_slug!, s.id]));
+  const resolveHeldLines = [...holds.values()].map((h) => `${slugSeries.get(h.aflSlug) ?? 'no series'} (${h.aflSlug}): held: ${h.reason} since ${h.heldAt.slice(0, 10)} — ${holdStands(h, auditNow) ? 'the resolver retries it daily (G58)' : 'NOT renewed in two days: its series is listed as debt'}`);
   const resolveDebtLines: string[] = [];
-  const resolveHeldLines: string[] = [];
   for (const s of debtSeries) {
     const inp = resolveInputsOf({ id: s.id, aflSlug: s.afl_slug, headId: s.anilist_id, comps: debtCompsBy.get(s.id) ?? [] });
-    const rows = inp.inputs.map((id) => { const st = debtStaged.get(id); return { anilistId: id, contentHash: st?.content_hash ?? null, resolvedHash: st?.resolved_hash ?? null, changedAt: st?.changed_at ?? null, heldReason: st?.held_reason ?? null, heldHash: st?.held_hash ?? null }; });
-    for (const r of resolveHeld(rows)) resolveHeldLines.push(`${s.id}: anilist ${r.anilistId} held: ${r.heldReason} — the resolver retries it daily (G58)`);
-    for (const r of resolveDebt(rows, new Date())) resolveDebtLines.push(`${s.id}: anilist ${r.anilistId} staged ${String(r.changedAt ?? '?').slice(0, 10)} is not what the row was resolved from (resolved ${String(debtStaged.get(r.anilistId)?.resolved_at ?? 'never').slice(0, 10)}) — run refresh-anilist.ts (G58)`);
+    if (inp.mode === 'afl' && holdStands(holds.get(inp.aflSlug!), auditNow)) continue; // held by rule, renewed: not debt
+    const rows = inp.inputs.map((id) => { const st = debtStaged.get(id); return { anilistId: id, contentHash: st?.content_hash ?? null, resolvedHash: st?.resolved_hash ?? null, changedAt: st?.changed_at ?? null }; });
+    for (const r of resolveDebt(rows, auditNow)) resolveDebtLines.push(`${s.id}: anilist ${r.anilistId} staged ${String(r.changedAt ?? '?').slice(0, 10)} is not what the row was resolved from (resolved ${String(debtStaged.get(r.anilistId)?.resolved_at ?? 'never').slice(0, 10)}) — run refresh-anilist.ts (G58)`);
   }
   // the airing work-lists (2026-09-06): the halo's airing / announced TV-shaped candidates, airing first then popularity; the seed lists' airing / upcoming rows in list order
   const isLive = (st: string | null | undefined) => st === 'RELEASING' || st === 'NOT_YET_RELEASED';

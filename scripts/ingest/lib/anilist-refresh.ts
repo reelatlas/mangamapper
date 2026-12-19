@@ -14,9 +14,10 @@
 // The queue is AIRING / UPCOMING first, then the oldest resolve first (resolved_at —
 // never series.updated_at, which the healers bump every day, so airing series sorted
 // as fresh and went last).
-// A series the resolver HOLDS by rule (RM99, 2026-12-19: no staged page, an empty page, a held adoption, a page under
-// 60 % classified) stays queued and is retried daily, but the hold is stamped on the content it saw
-// (lib/resolve.ts#stampHeld): it is not debt, anilist_resolve_held lists it, and the note counts it apart.
+// A series the resolver HOLDS by rule (RM99, 2026-12-19: a page the site serves under another show's address, an empty
+// page, a held adoption, a page under 60 % classified) stays queued and is retried daily; the resolver records the hold
+// by the slug it was asked for (ingest_resolve_holds; lib/resolve.ts#stampHeld). While the hold stands (renewed in the
+// last two days: holdStands) its series is not debt, anilist_resolve_held lists it, and the note counts it apart.
 import type { AniListMedia } from './anilist';
 // db / anilist / resolve are imported lazily inside refreshAniList: the predicates above the loop are pure and unit-tested without a DB (the side-source.ts pattern)
 
@@ -42,21 +43,24 @@ export const resolveOrder = (items: QueueItem[]): QueueItem[] =>
   [...items].sort((a, b) => Number(b.airing) - Number(a.airing) || (a.resolvedAt ?? '').localeCompare(b.resolvedAt ?? '') || a.seriesId.localeCompare(b.seriesId));
 
 /** G58 (amended 2026-12-19, RM99): why resolveSeries held a series by rule (lib/resolve.ts#stampHeld writes one), in the order the run's note counts them */
-export const RESOLVE_HOLDS = ['page_not_staged', 'empty_page', 'adoption_held', 'sparse_classification'] as const;
+export const RESOLVE_HOLDS = ['page_alias', 'empty_page', 'adoption_held', 'sparse_classification'] as const;
 export type ResolveHold = (typeof RESOLVE_HOLDS)[number];
+/** one row of ingest_resolve_holds: the slug resolveSeries was called with, why it held, when it last held */
+export type ResolveHoldRow = { aflSlug: string; reason: string; heldAt: string };
+/** a hold the daily run has not renewed in two days says the resolver has not looked: its series is debt again */
+export const HOLD_FRESH_MS = 2 * 24 * 3600 * 1000;
+/** G58 (RM99): the hold exists and was renewed within HOLD_FRESH_MS of `now` (the case's, never the clock's) */
+export const holdStands = (hold: ResolveHoldRow | null | undefined, now: Date): boolean =>
+  hold != null && now.getTime() - new Date(hold.heldAt).getTime() <= HOLD_FRESH_MS;
 
-export type DebtRow = { anilistId: number; contentHash: string | null; resolvedHash: string | null; changedAt: string | null; heldReason: string | null; heldHash: string | null };
+export type DebtRow = { anilistId: number; contentHash: string | null; resolvedHash: string | null; changedAt: string | null };
 export const DEBT_GRACE_MS = 24 * 3600 * 1000;
 /** G58: a run still 'running' this long after it started was killed mid-invocation; no edge or script run legitimately
  * lasts 6 h (heal-stuck-runs marks it, the census's run_stuck class lists it) */
 export const STUCK_AFTER_MS = 6 * 60 * 60 * 1000;
-/** the resolver looked at this very content and held its series by rule (RM99): a hold stamped on older content is not a hold of what is staged now */
-const heldNow = (r: DebtRow): boolean => r.heldReason != null && r.heldHash != null && r.heldHash === r.contentHash;
-/** a resolve input whose staged structure is not what its series was last resolved from, older than the daily run's reach (one day) — the census's violation; a hold of the staged content is not debt (RM99) */
+/** a resolve input whose staged structure is not what its series was last resolved from, older than the daily run's reach (one day) — the census's violation */
 export const resolveDebt = (rows: DebtRow[], now: Date, graceMs = DEBT_GRACE_MS): DebtRow[] =>
-  rows.filter((r) => r.contentHash !== r.resolvedHash && !(r.heldHash != null && r.heldHash === r.contentHash) && (r.changedAt == null || now.getTime() - new Date(r.changedAt).getTime() > graceMs));
-/** G58 (RM99): the resolve inputs the resolver held by rule on the content staged now — the census's listing anilist_resolve_held */
-export const resolveHeld = (rows: DebtRow[]): DebtRow[] => rows.filter(heldNow);
+  rows.filter((r) => r.contentHash !== r.resolvedHash && (r.changedAt == null || now.getTime() - new Date(r.changedAt).getTime() > graceMs));
 
 /** one resolve's outcome (RM99): a held series is pushed to `held` as `<series>: <reason>` and counts 0 resolved; any other counts 1 */
 export function tallyResolve(held: string[], seriesId: string, r: { held?: ResolveHold } | undefined): 0 | 1 {
@@ -65,10 +69,11 @@ export function tallyResolve(held: string[], seriesId: string, r: { held?: Resol
 }
 
 export type RefreshCounts = { dryRun: boolean; resolved: number; held: string[]; queued: number; airing: number; deferred: number; resolveBudget?: number; timeBudgetMs?: number; errors: string[] };
-/** the run's note (G58, RM99): what was re-resolved, held by rule (counted by reason in RESOLVE_HOLDS' order), queued, deferred, and the errors */
+/** the run's note (G58, RM99): what was re-resolved, held by rule (counted by reason in RESOLVE_HOLDS' order), queued, deferred, and the errors;
+ * a dry run resolves nothing, so it cannot know a hold and its note carries no "held by rule" clause */
 export function refreshNote(c: RefreshCounts): string {
   const byReason = RESOLVE_HOLDS.map((h) => [h, c.held.filter((x) => x.endsWith(`: ${h}`)).length] as const).filter(([, n]) => n > 0);
-  return `${c.dryRun ? 'dry run' : 'anilist refresh'} (G58): ${c.resolved} series re-resolved, ${c.held.length} held by rule, of ${c.queued} queued (${c.airing} airing first)${c.held.length ? `; held: ${byReason.map(([h, n]) => `${h} ×${n}`).join(', ')}` : ''}${c.deferred ? `; ${c.deferred} DEFERRED to the next run (budget ${c.resolveBudget ?? '∞'} / ${c.timeBudgetMs ?? '∞'} ms)` : ''}${c.errors.length ? `; ${c.errors.length} error(s): ${c.errors.slice(0, 3).join(' | ')}` : ''}`;
+  return `${c.dryRun ? 'dry run' : 'anilist refresh'} (G58): ${c.resolved} series re-resolved${c.dryRun ? '' : `, ${c.held.length} held by rule,`} of ${c.queued} queued (${c.airing} airing first)${c.held.length ? `; held: ${byReason.map(([h, n]) => `${h} ×${n}`).join(', ')}` : ''}${c.deferred ? `; ${c.deferred} DEFERRED to the next run (budget ${c.resolveBudget ?? '∞'} / ${c.timeBudgetMs ?? '∞'} ms)` : ''}${c.errors.length ? `; ${c.errors.length} error(s): ${c.errors.slice(0, 3).join(' | ')}` : ''}`;
 }
 
 export type RefreshOpts = {
@@ -122,7 +127,8 @@ export async function refreshAniList(opts: RefreshOpts = {}): Promise<RefreshRes
     // 3. stage every fetched payload (raw + hash refresh for readers of staging; the decision above never read it)
     if (!opts.dryRun) for (const m of media) { const o = await stageAniList(m); if (o === 'changed') counters.changed++; else counters.unchanged++; }
     // 4. resolve in order under the budgets; a deferred series stays in debt and leads the next run
-    // a series the resolver HOLDS by rule (RM99) is tried every day and counted apart: never "re-resolved", never an error
+    // a series the resolver HOLDS by rule (RM99) is tried every day and counted apart: never "re-resolved", never an error;
+    // a hold takes one of the budget's slots, as it did when it was counted resolved (the resolve ran, up to its hold)
     const deferred: string[] = []; const errors: string[] = []; const held: string[] = []; let resolved = 0;
     for (const q of queue) {
       if ((opts.resolveBudget != null && resolved + held.length >= opts.resolveBudget) || (opts.timeBudgetMs != null && Date.now() - t0 > opts.timeBudgetMs)) { deferred.push(q.seriesId); continue; }

@@ -64,9 +64,11 @@ async function main() {
       relinked++;
       console.log(`  ${s.id}: manga link ${s.manga_anilist_id} ≠ ruled ${ruledLink} → re-resolve${s.afl_slug ? '' : ' (no afl_slug — cannot)'}`);
       if (!DRY && s.afl_slug) {
-        await resolveSeries(runId, s.afl_slug);
+        const r = await resolveSeries(runId, s.afl_slug);
         const { data: after } = await db.from('series').select('manga_anilist_id').eq('id', s.id).maybeSingle();
-        if (after?.manga_anilist_id !== ruledLink) console.log(`  ${s.id}: still ${after?.manga_anilist_id} after re-resolve — stitched? the stitcher owns the aggregate (ruling_violation until it runs)`);
+        // RM99: a resolve the resolver held by rule wrote nothing — say so and why, never "stitched?"
+        if (r.held) console.log(`  ${s.id}: still ${after?.manga_anilist_id} — the resolver holds it by rule (${r.held}); it relinks when the hold ends (G58)`);
+        else if (after?.manga_anilist_id !== ruledLink) console.log(`  ${s.id}: still ${after?.manga_anilist_id} after re-resolve — stitched? the stitcher owns the aggregate (ruling_violation until it runs)`);
       }
     }
   }

@@ -71,7 +71,7 @@ describe('the resolve holds (G58, RM99)', () => {
     expect(CENSUS_CLASS_KINDS.anilist_resolve_held).toBe('listing');
     expect(CENSUS_CLASS_KINDS.anilist_resolve_debt).toBe('violation');
     expect(DISCOVERY).toMatch(/anilist_resolve_held: resolveHeldLines,/);
-    expect(DISCOVERY).toMatch(/held_reason, held_hash'\)/);
+    expect(DISCOVERY).toMatch(/'ingest_resolve_holds', 'afl_slug, reason, held_at'/);
   });
 });
 
