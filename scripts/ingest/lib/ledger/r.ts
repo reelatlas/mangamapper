@@ -608,6 +608,8 @@ export const RULES: Rule[] = [
       { path: 'scripts/ingest/lib/census-checks.ts', symbol: 'readFromOutsideRegister' },
       { path: 'scripts/ingest/lib/census-checks.ts', symbol: 'readFromOffList' },
       { path: 'scripts/ingest/lib/census-checks.ts', symbol: 'readFromWordsUnused' },
+      { path: 'scripts/ingest/lib/read-from/resite.ts', symbol: 'planResite' },
+      { path: 'scripts/ingest/resite-read-from.ts', symbol: 'resiteReadBack' },
       { path: 'scripts/ingest/audit-ui-truth.ts', symbol: 'classes.researched_list_without_read_from' },
       { path: 'scripts/ingest/lib/read-from/index.ts', symbol: 'checkSites' },
       { path: 'scripts/restructure/system-census.ts', symbol: 'readFromFileChecks' },
