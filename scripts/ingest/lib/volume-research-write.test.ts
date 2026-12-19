@@ -228,7 +228,8 @@ describe("Soul Eater Not!'s table (manga:53661, Sean 2026-12-19)", () => {
     for (const e of ENTRIES) expect(mangaIdOfKey(e.seriesId)).not.toBeNull();
   });
   it('plans five NEW rows on a manga with no table, its last volume closing at the N35 total 31 (the stored 41 is AniList\'s)', () => {
-    const plan = planVolumeTables(input([], [SEN]), ENTRIES);
+    // the fixture holds Soul Eater Not!'s series alone, so its entry alone is planned (the map holds others since 2026-12-19)
+    const plan = planVolumeTables(input([], [SEN]), ENTRIES.filter((e) => e.seriesId === 'manga:53661'));
     expect(plan.refused).toEqual([]);
     expect(plan.rows.map((r) => [r.volume, r.action, r.set.chapter_start, r.set.chapter_end, r.set.source_page])).toEqual([1, 2, 3, 4, 5].map((v, i) => [v, 'new', [1, 7, 16, 21, 26][i], [6, 15, 20, 25, 31][i], 'docs/restructure/2026-12-19-rm99/verdicts/soul-eater-not.json']));
     expect(volumeTableLines(plan)).toEqual([
