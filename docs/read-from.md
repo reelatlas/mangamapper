@@ -2,7 +2,7 @@
 
 > GENERATED from `scripts/ingest/lib/read-from/*.ts` by `scripts/restructure/gen-read-from.ts` (`npm run ledger:docs`) — do not edit by hand. A site is added, or its standing moved, in its record; `npm run ledger:check` fails while this page or `tool-hosts.json` is behind the records (RM96, my call 78 of 2026-12-17).
 
-- as of: 2026-12-18
+- as of: 2026-12-19
 - records: 280 · kinds: 13 · closed doors: 68 (each looked at again 90 days after its reading unless its record names a day)
 - by standing: read by a plain script 42 · read through the shared tool only 3 · an API or a dump 13 · a chapter listing only 7 · ruled, not yet run 1 · behind a script 3 · hard-subbed or none 1 · barred by its robots file 18 · a challenge 12 · refused 13 · a sign-in 1 · lending only 1 · not carried 3 · could not reach 10 · Sean's, by hand 5 · dropped 1 · not judged 13 · not surveyed 133
 - the shared fetch tool (`scripts/ingest/research/batch26/wcget.py`) reaches only: `animefillerguide.com`, `hot.planeptune.us`, `official.lowee.us`, `s1.bzcdn.net`, `s2.bzcdn.net`, `scans.lastation.us`, `weebcentral.com`, `www.animefillerguide.com`, `www.twbzmg.com`
@@ -11,7 +11,7 @@
 
 ## Due to look again
 
-Closed doors whose day to look again is 2026-12-18 or earlier.
+Closed doors whose day to look again is 2026-12-19 or earlier.
 
 | day | site | standing (read) |
 |---|---|---|
