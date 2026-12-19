@@ -1,0 +1,144 @@
+// RM81's worklist, pure: how a cite is read, the strongest kind, what is in reach, the order and the counts. Every
+// file the cases read is the case's own (a stub `look`); no clock is read.
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { describe, expect, it } from 'vitest';
+import { READ_FROM_KINDS } from '../read-from/types';
+import type { RulingEntry } from './types';
+import { KIND_STRENGTH, NO_KIND, countsOf, historyByName, inReach, kindsOf, movedTo, ordered, readCite, renamesOf, rowOf, subtitleSurvey, type Look, type MoveRecord } from './worklist';
+
+const WIKI = 'https://en.wikipedia.org/wiki/List_of_Bleach_episodes';
+const FILES: Record<string, Look> = {
+  'scripts/ingest/research/b1/out/bleach.json': { file: JSON.stringify({ sources: [WIKI, { url: 'en.wikipedia.org/wiki/Bleach_(manga)' }], note: 'see https://nowhere.invalid-host.example/x' }) },
+  'scripts/ingest/research/b1/verify/bleach.md': { file: 'No address here, only words.' },
+  'scripts/ingest/apply-x.ts': { file: 'export {}' },
+  'scripts/ingest/research/b1': { dir: true },
+};
+const look = (p: string): Look => FILES[p] ?? null;
+
+const entry = (o: Partial<RulingEntry>): RulingEntry => ({ seriesId: 'bleach', ruleId: 'A1', value: null, reason: 'r', ruledBy: 'Sean', ruledOn: '2026-08-24', ...o });
+const none = { catalog: new Set<string>(), noFolder: new Set<string>(), emptyFolder: new Set<string>() };
+
+describe('readCite (RM81)', () => {
+  it('a URL to a known record, an archived copy, an unknown host', () => {
+    expect(readCite(WIKI, look)).toMatchObject({ as: 'url', kind: 'wikipedia', archived: false });
+    expect(readCite(`https://web.archive.org/web/20200101000000/${WIKI}`, look)).toMatchObject({ as: 'url', kind: 'wikipedia', archived: true });
+    expect(readCite('https://nowhere.invalid-host.example/page', look)).toMatchObject({ as: 'url', site: null, kind: null });
+  });
+  it('a verdict path whose file holds URLs gives their kinds, once each; a verdict with none says so', () => {
+    const r = readCite('scripts/ingest/research/b1/out/bleach.json', look);
+    expect(r).toMatchObject({ as: 'verdict', kinds: ['wikipedia'], noRecord: 1 });
+    expect(r.as === 'verdict' && r.urls).toBe(3);
+    expect(readCite('scripts/ingest/research/b1/verify/bleach.md', look)).toMatchObject({ as: 'verdict', kinds: [], urls: 0 });
+  });
+  it('a path with nothing there is a missing file, never skipped', () => {
+    expect(readCite('scripts/ingest/research/b1/out/gone.json', look)).toMatchObject({ as: 'missing file', path: 'scripts/ingest/research/b1/out/gone.json' });
+    expect(readCite('scripts/ingest/apply-research-batch-12.ts#CURATED', look)).toMatchObject({ as: 'missing file' });
+  });
+  it('a changelog §, another repo file, a folder, free text', () => {
+    expect(readCite('docs/changelog.md §12.66', look).as).toBe('record');
+    expect(readCite('§12.42', look).as).toBe('record');
+    expect(readCite('scripts/ingest/apply-x.ts#HEAL', look)).toMatchObject({ as: 'repo file', path: 'scripts/ingest/apply-x.ts' });
+    expect(readCite('scripts/ingest/research/b1', look).as).toBe('repo file');
+    expect(readCite('GamesRadar Final Chapters guide', look).as).toBe('free text');
+    expect(readCite('dualshockers/comicbook/epicdope vol-34 coverage', look).as).toBe('free text');
+  });
+});
+
+describe('the strongest kind and what is in reach (RM81)', () => {
+  it('KIND_STRENGTH holds the register kinds, each once', () => {
+    expect([...KIND_STRENGTH].sort()).toEqual([...READ_FROM_KINDS].sort());
+  });
+  it('the strongest kind is read across URLs and verdicts; none when no record is named', () => {
+    const readings = ['https://nowhere.invalid-host.example/', 'scripts/ingest/research/b1/out/bleach.json', 'docs/changelog.md §1'].map((c) => readCite(c, look));
+    expect(kindsOf(readings)).toEqual(['wikipedia']);
+    expect(rowOf('m', entry({ cite: ['§12.1', 'free words'] }), look, none).strongest).toBe(NO_KIND);
+    expect(rowOf('m', entry({}), look, none)).toMatchObject({ strongest: NO_KIND, cites: [], citeKinds: [] });
+  });
+  it('a subtitle track is in reach only for a series of ours with a folder, not named empty, resting on less than a track', () => {
+    const o = { catalog: new Set(['bleach', 'btooom', 'x']), noFolder: new Set(['x']), emptyFolder: new Set(['btooom']) };
+    expect(inReach('bleach', 'wikipedia', o)).toBe('subtitle track');
+    expect(inReach('bleach', NO_KIND, o)).toBe('subtitle track');
+    expect(inReach('bleach', 'subtitle_track', o)).toBe('none known');
+    expect(inReach('bleach', 'my_viewing', o)).toBe('none known');
+    expect(inReach('x', 'wikipedia', o)).toBe('none known');
+    expect(inReach('btooom', 'wikipedia', o)).toBe('none known');
+    expect(inReach('anilist:43', 'wikipedia', o)).toBe('none known');
+  });
+  it("SUB-SURVEY-3's lists are read from its words, and a moved line is refused", () => {
+    const s = subtitleSurvey(readFileSync(join(process.cwd(), 'scripts/ingest/research/batch26/SUB-SURVEY-3.md'), 'utf8'));
+    expect(s.noFolder.size).toBe(45);
+    expect([...s.emptyFolder]).toEqual(['btooom', 'heavens-lost-property', 'naruto-shippuden']);
+    expect(s.noFolder.has('yu-no-a-girl-who-chants-love-at-the-bound-of-this-world')).toBe(true);
+    expect(() => subtitleSurvey('# nothing here')).toThrow('not where SUB-SURVEY-3 had it');
+  });
+});
+
+describe('the order and the counts (RM81)', () => {
+  const rows = [
+    rowOf('b', entry({ seriesId: 's1', ruledOn: '2026-12-16', cite: [WIKI] }), look, none),
+    rowOf('a', entry({ seriesId: 's2', ruledOn: '2026-08-24', cite: [WIKI] }), look, none),
+    rowOf('a', entry({ seriesId: 's3', ruledOn: '2026-09-01', cite: ['§12.1'] }), look, none),
+    rowOf('c', entry({ seriesId: 's4', ruledOn: '2026-12-19', cite: ['free words'] }), look, none), // the weakest kind, in the newest tier
+  ];
+  it('by tier, the oldest first, then the weakest strongest kind first', () => {
+    expect(ordered(rows).map((r) => r.seriesId)).toEqual(['s3', 's2', 's1', 's4']);
+  });
+  it('every count is from the rows and sums to the row count', () => {
+    const c = countsOf(rows);
+    const sum = (o: Record<string, number>) => Object.values(o).reduce((a, b) => a + b, 0);
+    expect(c.rows).toBe(4);
+    expect(c.byTier).toEqual({ revalidate: 2, reliable: 1, more_reliable: 1 });
+    expect(c.byStrongest).toEqual({ wikipedia: 2, [NO_KIND]: 2 });
+    expect(c.byMap).toEqual({ a: 2, b: 1, c: 1 });
+    for (const o of [c.byTier, c.byMap, c.byStrongest, c.byInReach]) expect(sum(o)).toBe(4);
+    expect(Object.values(c.byTierAndStrongest).reduce((a, o) => a + sum(o), 0)).toBe(4);
+    expect(c.byTierAndStrongest.revalidate).toEqual({ wikipedia: 1, [NO_KIND]: 1 });
+  });
+});
+
+describe('a cited file that has moved (RM81)', () => {
+  // git's renames as `git log --diff-filter=R --name-status --format=` prints them, newest first
+  const LOG = [
+    'R100\tscripts/ingest/research/b1/mid.json\tscripts/ingest/research/b2/out/bleach.json',
+    '',
+    'R099\tscripts/ingest/apply-old.ts\tscripts/ingest/history/apply-old-renamed.ts',
+    'R095\tscripts/ingest/research/b1/old.json\tscripts/ingest/research/b1/mid.json',
+    'R090\tscripts/ingest/apply-old.ts\tscripts/ingest/apply-older-guess.ts',
+    'M\tscripts/ingest/other.ts',
+  ].join('\n');
+  const HERE: Record<string, Look> = {
+    'scripts/ingest/research/b2/out/bleach.json': { file: JSON.stringify({ sources: [WIKI] }) },
+    'scripts/ingest/history/apply-old-renamed.ts': { file: 'export {}' },
+    'scripts/ingest/history/apply-batch-7.ts': { file: 'export {}' },
+    'scripts/ingest/history/a/twice.ts': { file: '' },
+    'scripts/ingest/history/b/twice.ts': { file: '' },
+  };
+  const here = (p: string): Look => HERE[p] ?? null;
+  const moves: MoveRecord = { renames: renamesOf(LOG), history: historyByName(Object.keys(HERE).filter((p) => p.startsWith('scripts/ingest/history/'))) };
+
+  it("git's renames are chained to the path they reached, the newest rename winning", () => {
+    const r = renamesOf(LOG);
+    expect(r.get('scripts/ingest/research/b1/old.json')).toBe('scripts/ingest/research/b2/out/bleach.json');
+    expect(r.get('scripts/ingest/apply-old.ts')).toBe('scripts/ingest/history/apply-old-renamed.ts');
+    expect(r.has('scripts/ingest/other.ts')).toBe(false);
+  });
+  it("git's record finds a moved verdict, and its kinds are read where it is now", () => {
+    expect(movedTo('scripts/ingest/research/b1/old.json', here, moves)).toEqual({ now: 'scripts/ingest/research/b2/out/bleach.json', by: 'git' });
+    const r = readCite('scripts/ingest/research/b1/old.json §2', here, moves);
+    expect(r).toMatchObject({ as: 'moved', path: 'scripts/ingest/research/b1/old.json', now: 'scripts/ingest/research/b2/out/bleach.json', by: 'git', kinds: ['wikipedia'] });
+    expect(rowOf('m', entry({ cite: ['scripts/ingest/research/b1/old.json'] }), here, none, moves)).toMatchObject({
+      citeKinds: ['moved: scripts/ingest/research/b2/out/bleach.json (wikipedia)'], strongest: 'wikipedia',
+      moved: [{ from: 'scripts/ingest/research/b1/old.json', now: 'scripts/ingest/research/b2/out/bleach.json', by: 'git' }],
+    });
+  });
+  it('failing git, the one file of the same name under the history folder', () => {
+    expect(readCite('scripts/ingest/apply-batch-7.ts#CURATED', here, moves)).toMatchObject({ as: 'moved', now: 'scripts/ingest/history/apply-batch-7.ts', by: 'history', kinds: [] });
+    expect(readCite('scripts/ingest/apply-old.ts', here, moves)).toMatchObject({ as: 'moved', now: 'scripts/ingest/history/apply-old-renamed.ts', by: 'git' });
+  });
+  it('a cite neither finds stays a missing file, and two of one name are no answer', () => {
+    expect(readCite('scripts/ingest/research/b9/gone.json', here, moves)).toMatchObject({ as: 'missing file', path: 'scripts/ingest/research/b9/gone.json' });
+    expect(readCite('scripts/ingest/twice.ts', here, moves).as).toBe('missing file');
+    expect(readCite('scripts/ingest/apply-batch-7.ts', here).as).toBe('missing file');
+  });
+});
