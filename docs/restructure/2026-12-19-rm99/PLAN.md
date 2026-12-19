@@ -65,9 +65,9 @@ new script. If the merge finds them in one hunk, the session writes both.
 | piece | estimate (tokens) | actual |
 |---|---|---|
 | research, 3 | 660k | 507k (183k, 146k, 179k), 113 tool calls of 125, about 8 minutes each |
-| verifiers, up to 3 | 600k | |
+| verifiers, up to 3 | 600k | 543k (174k, 186k, 183k), 122 tool calls of 120 |
 | lane A whole (build, one fix round, blind read) | 400k | the build 102k, 49 tool calls of 110, its gate green on the first run; the blind read out |
-| lane C | 250k | |
+| lane C | 250k | 154k, 41 tool calls of 100, its gate green on the first run |
 | the session | 20 % of its context | |
 
 The week's figure when the card was written: 21 % used; Fable 28 % of the week (read 2026-12-19, about 08:30 UTC).
@@ -99,3 +99,14 @@ The week's figure when the card was written: 21 % used; Fable 28 % of the week (
   still throws; `types.ts` already lacked the two resolve columns.
 - **Wave 2 out (from 09:02 UTC):** a verifier a verdict, on another model than its author (`briefs/verify-<series>.md`),
   and the blind read of lane A (`briefs/blind-read-holds.md`). Lane C is still building.
+- **Lane C landed and merged (09:00 to 09:04 UTC):** `18e5b36b`, six files, its gate green; read whole by the session
+  before the merge (`a621b528`). The builder's findings against the brief: the census gives its reason as words, so the
+  planner matches those words and takes the record from the same reader; the writer never checks a site against a
+  record, so the re-pointed row is run through the census's reason again; the writer counts every source of a touched
+  position, so the event holds my N and H itself. 154k tokens, 41 tool calls of 100. Applied the same hour (§12.191).
+- **The blind read of lane A (09:06 UTC): sound with fixes, eleven findings, the part replaced** (`verify/blind-read-holds-1.md`).
+  124k tokens. Fix round 1 out to the same builder (`briefs/builder-holds-fix1.md`).
+- **The three second reads (09:10 to 09:16 UTC): each sound with fixes** (`verify/<series>.md`, the replies whole). 174k,
+  186k and 183k tokens. What each changed in what is put to me is in my calls 95 to 97.
+- **A tool of the run:** `keep.py` in the session's scratch folder writes an agent's final reply to a file without the
+  session retyping it; a verifier writes no file, and its report is kept whole that way.
