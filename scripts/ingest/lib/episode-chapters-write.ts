@@ -470,7 +470,7 @@ export interface PositionClient {
 }
 
 /** the reads alone: what readStored and readStoredReadFrom use of a client (the emptying's client has them too) */
-export type TableReader = Pick<PositionClient, 'from'>;
+export type RowsTableClient = Pick<PositionClient, 'from'>;
 
 const SERIES_A_READ = 40, PAGE = 1000;
 /** every stored row of a table for these series (or the whole table), with its id, paged against the server's exact
@@ -497,7 +497,7 @@ async function readPaged<T>(read: (from: number, some: string[] | null) => Answe
 }
 /** every stored row of these series (or of the whole table), with its id, paged against the server's exact count,
  * refused when it read fewer (P32) */
-export async function readStored(client: TableReader, seriesIds: readonly string[] | 'all'): Promise<HeldRow[]> {
+export async function readStored(client: RowsTableClient, seriesIds: readonly string[] | 'all'): Promise<HeldRow[]> {
   return readPaged((from, some) => {
     let q = client.from('episode_chapters').select(`${EPISODE_CHAPTER_COLUMNS.join(', ')}, id`, from === 0 ? { count: 'exact' } : undefined);
     if (some) q = q.in('series_id', some);
@@ -505,7 +505,7 @@ export async function readStored(client: TableReader, seriesIds: readonly string
   }, 'episode_chapters', seriesIds);
 }
 /** every stored source of these series (RM96), with its id, read as readStored reads the rows */
-export async function readStoredReadFrom(client: TableReader, seriesIds: readonly string[]): Promise<HeldReadFrom[]> {
+export async function readStoredReadFrom(client: RowsTableClient, seriesIds: readonly string[]): Promise<HeldReadFrom[]> {
   return readPaged((from, some) => {
     let q = client.from(READ_FROM_TABLE).select(`${READ_FROM_COLUMNS.join(', ')}, id`, from === 0 ? { count: 'exact' } : undefined);
     if (some) q = q.in('series_id', some);
@@ -857,7 +857,7 @@ export function planEmptyings(stored: { rows: readonly HeldRow[]; readFrom: read
     if (typeof x.why !== 'string' || !x.why.trim() || typeof x.ruling !== 'string' || !x.ruling.trim()) { refused.push(`${here}: an emptying carries its why and its ruling (the file and entry that say the position has no chapters)`); continue; }
     if (x.episode === null) { refused.push(`${here}: a watch position has no episode type and no chapter_anchors position; this path empties an episode`); continue; }
     const k = anchorKey(x.series_id, x.episode), type = typeOf.get(k) ?? null;
-    if (type !== 'filler' && !opts.deleting.has(k)) { refused.push(`${here}: the episode is ${type ? `typed ${type}` : 'untyped'} and the same apply does not delete its chapter_anchors position; a position is emptied only where it has no chapters (A1, A6)`); continue; }
+    if (type !== 'filler' && !opts.deleting.has(k)) { refused.push(`${here}: the episode is ${type ? `typed ${type}` : 'untyped'} and the same apply does not delete its chapter_anchors position; a position is emptied only where its episode is typed filler or the same apply deletes its chapter_anchors position (A1, A6), with a why and a ruling`); continue; }
     const rows = [...(rowsAt.get(positionKey(x)) ?? [])].sort((a, b) => a.seq - b.seq);
     const sources = [...(sourcesAt.get(positionKey(x)) ?? [])].sort((a, b) => a.id - b.id);
     if (rows.length === 0 && sources.length === 0) { standing.push(`${here}: holds no row and no source; nothing to empty`); continue; }
@@ -894,7 +894,7 @@ export function readEmptyingFlags(argv: readonly string[]): EmptyingMode {
 export const emptyingApplyFlags = (plan: EmptyingPlan): string => `--apply --expect-rows ${plan.toEmpty.rows} --expect-plan ${plan.hash}`;
 
 /** the part of a Supabase client the emptying uses: the two tables it reads, the one function it calls */
-export interface EmptyingClient extends TableReader {
+export interface EmptyingClient extends RowsTableClient {
   rpc(fn: typeof EMPTY_FN, args: { positions: unknown }): Answered<unknown>;
 }
 
@@ -939,11 +939,15 @@ export async function applyEmptyings(o: {
   const off = heldFaults(plan, await readStored(client, series), await readStoredReadFrom(client, series));
   if (off.length) throw new Error(`the stored rows are not what the plan read: refused, nothing written: ${refusedWords(off)}`);
   const runId = await o.run.start();
+  // once the call has answered without an error its transaction has committed, and it is held to remove exactly the
+  // rows and sources the plan read: what it removed is counted from then on, as applyPlan counts what it wrote
+  let removed: { rows: number; sources: number } | null = null;
   try {
     const { data, error } = await client.rpc(EMPTY_FN, {
       positions: plan.positions.map((p) => ({ series_id: p.position.series_id, episode: p.position.episode, rows: p.rows.map(heldRowPayload), read_from: p.sources.map(heldSourcePayload) })),
     });
     if (error) throw new Error(`${EMPTY_FN}: ${errorWords(error)} (that call wrote nothing)`);
+    removed = { rows: plan.toEmpty.rows, sources: plan.toEmpty.sources };
     const said = Array.isArray(data) ? data as Partial<{ series_id: string; episode: number; deleted: number; read_from_deleted: number }>[] : null;
     const wrong = !said || said.length !== plan.positions.length ? [`the answer holds ${said ? said.length : 'no'} positions, ${plan.positions.length} were sent`] : plan.positions.flatMap((p, i) => {
       const a = said[i];
@@ -955,10 +959,12 @@ export async function applyEmptyings(o: {
     const left = plan.positions.filter((p) => rows.some((r) => positionKey(r) === positionKey(p.position)) || readFrom.some((r) => positionKey(r) === positionKey(p.position)));
     if (left.length) throw new Error(`read back, ${left.length} positions still hold a row or a source: ${named(left.map((p) => ({ list: p.position })))}`);
   } catch (e) {
-    const words = `${(e as Error).message}; the call is one transaction: a dry run now says what stands`;
+    const words = removed
+      ? `${(e as Error).message}; the call had committed: it removed ${removed.rows} rows and ${removed.sources} sources of ${plan.positions.length} positions, the rows it was held to; a dry run now says what stands`
+      : `${(e as Error).message}; the call is one transaction and removed nothing: a dry run now says what stands`;
     o.log(`[${o.name}] ${words}`);
     try {
-      await o.run.finish(runId, 'error', { fetched: o.fetched, unchanged: plan.standing.length, changed: 0, flagged: 0 }, `${o.name}: ${words}`);
+      await o.run.finish(runId, 'error', { fetched: o.fetched, unchanged: plan.standing.length, changed: removed?.rows ?? 0, flagged: 0 }, `${o.name}: ${words}`);
     } catch (err) {
       o.log(`[${o.name}] the run row was not closed: ${(err as Error).message}`);
     }

@@ -3,7 +3,7 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { EPISODE_CHAPTER_COLUMNS, READ_FROM_COLUMNS, READ_FROM_ENTRY_KEYS, type ReadFromEntry, type StoredEpisodeChapterRow } from './episode-chapters';
+import { EPISODE_CHAPTER_COLUMNS, EPISODE_CHAPTER_DERIVATION_WRITERS, READ_FROM_COLUMNS, READ_FROM_ENTRY_KEYS, type ReadFromEntry, type StoredEpisodeChapterRow } from './episode-chapters';
 import type { EpisodeChapterRow } from './episode-chapters-convert';
 import {
   applyEmptyings,
@@ -930,7 +930,7 @@ describe('RM96: the two migrations of the functions (their words; supabase/tests
 
 /** fakeStore's reads, and a fake of empty_episode_chapters over the same tables. `beforeRpc` changes them between the
  * apply's own read and the call; `answer` rewrites the answer; `keep` leaves the rows of a position standing */
-function emptyingStore(rows: StoredEpisodeChapterRow[], o: { sources?: Omit<HeldReadFrom, 'id'>[]; beforeRpc?: (t: ReturnType<typeof fakeStore>) => void; answer?: (a: unknown[]) => unknown; keep?: boolean } = {}) {
+function emptyingStore(rows: StoredEpisodeChapterRow[], o: { sources?: Omit<HeldReadFrom, 'id'>[]; beforeRpc?: (t: ReturnType<typeof fakeStore>) => void; answer?: (a: unknown[]) => unknown; keep?: boolean; keepSources?: boolean } = {}) {
   const store = fakeStore(rows, { sources: o.sources });
   const calls: { positions: { series_id: string; episode: number; rows: Record<string, unknown>[]; read_from: Record<string, unknown>[] }[] }[] = [];
   const client: EmptyingClient = {
@@ -948,6 +948,8 @@ function emptyingStore(rows: StoredEpisodeChapterRow[], o: { sources?: Omit<Held
         if (JSON.stringify(t.map((r) => r.id).sort()) !== JSON.stringify(p.rows.map((r) => r.id).sort())) return refuse(`position ${n + 1}: the rows stored were ids ${t.map((r) => r.id)}`);
         if (JSON.stringify(f.map((r) => r.id).sort()) !== JSON.stringify(p.read_from.map((r) => r.id).sort())) return refuse(`position ${n + 1}: the sources stored were ids ${f.map((r) => r.id)}`);
         if (p.rows.some((h) => { const r = t.find((x) => x.id === h.id)!; return Object.keys(h).some((k) => r[k as keyof typeof r] !== h[k]); })) return refuse(`position ${n + 1}: a row stored is not the row the caller read`);
+        // every column of every source, as the function compares them
+        if (p.read_from.some((h) => { const r = f.find((x) => x.id === h.id)!; return Object.keys(h).some((k) => r[k as keyof typeof r] !== h[k]); })) return refuse(`position ${n + 1}: a source stored is not the source the caller read`);
         if ([...t, ...f].some((r) => ['afg', 'afg-continua', 'mu'].includes(r.written_by))) return refuse(`position ${n + 1}: a derivation writer's (P8)`);
         if (new Set([...t, ...f].map((r) => r.written_by)).size > 1) return refuse(`position ${n + 1}: more than one writer`);
         t.forEach((r) => gone.rows.add(r.id));
@@ -958,8 +960,10 @@ function emptyingStore(rows: StoredEpisodeChapterRow[], o: { sources?: Omit<Held
         const kept = store.table().filter((r) => !gone.rows.has(r.id));
         store.table().splice(0, store.table().length, ...kept);
       }
-      const keptSources = store.sources().filter((r) => !gone.sources.has(r.id));
-      store.sources().splice(0, store.sources().length, ...keptSources);
+      if (!o.keepSources) {
+        const keptSources = store.sources().filter((r) => !gone.sources.has(r.id));
+        store.sources().splice(0, store.sources().length, ...keptSources);
+      }
       return Promise.resolve({ data: o.answer ? o.answer(answer) : answer, error: null });
     },
   };
@@ -1007,8 +1011,8 @@ describe('RM99: a position emptied, planned (planEmptyings)', () => {
     // in the order of the positions' keys: a watch position's sorts first
     expect(plan.refused).toEqual([
       's, watch position 1.5: a watch position has no episode type and no chapter_anchors position; this path empties an episode',
-      's, episode 4: the episode is typed canon and the same apply does not delete its chapter_anchors position; a position is emptied only where it has no chapters (A1, A6)',
-      's, episode 5: the episode is untyped and the same apply does not delete its chapter_anchors position; a position is emptied only where it has no chapters (A1, A6)',
+      's, episode 4: the episode is typed canon and the same apply does not delete its chapter_anchors position; a position is emptied only where its episode is typed filler or the same apply deletes its chapter_anchors position (A1, A6), with a why and a ruling',
+      's, episode 5: the episode is untyped and the same apply does not delete its chapter_anchors position; a position is emptied only where its episode is typed filler or the same apply deletes its chapter_anchors position (A1, A6), with a why and a ruling',
       's, episode 6: an emptying carries its why and its ruling (the file and entry that say the position has no chapters)',
     ]);
   });
@@ -1169,5 +1173,50 @@ describe('RM99: the migration of empty_episode_chapters (its words; read before 
     expect(SQL).toMatch(/jsonb_array_length\(p->'rows'\) = 0 and jsonb_array_length\(p->'read_from'\) = 0 then\s+raise exception/);
     expect(SQL).toMatch(/a position is given twice in one call, refused/);
     expect(SQL).toMatch(/exception when others then[\s\S]*raise exception 'empty_episode_chapters: position % \(% episode %\): %', at, s, e, m/);
+  });
+});
+
+describe('RM99, fix round 1: the guards the blind read broke', () => {
+  it("M1: a position of a derivation writer's sources alone, no rows, is refused by P8", async () => {
+    const h = emptyingStore([], { sources: [storedSrc('s', 4, src('anime_filler_guide', 'https://afg', { written_by: 'afg' }))] });
+    const plan = await emptyPlan(h, [ruled('s', 4)], { deleting: none, types: filler('s', 4) });
+    expect([plan.positions, plan.refused]).toEqual([[], ["s, episode 4: written by afg; a derivation writer's rows (afg, afg-continua, mu) are its source's to re-derive, never emptied by research (P8)"]]);
+  });
+  it('M12: an empty why is refused, as an empty ruling is', async () => {
+    const h = emptyingStore(at('s', 4, [7], manual));
+    const plan = await emptyPlan(h, [{ ...ruled('s', 4), why: ' ' }], { deleting: none, types: filler('s', 4) });
+    expect(plan.refused).toEqual(['s, episode 4: an emptying carries its why and its ruling (the file and entry that say the position has no chapters)']);
+  });
+  it('M2: the why is in the hash', async () => {
+    const h = emptyingStore(at('s', 4, [7], manual));
+    const opts = { deleting: none, types: filler('s', 4) };
+    expect((await emptyPlan(h, [{ ...ruled('s', 4), why: 'other words' }], opts)).hash).not.toBe((await emptyPlan(h, [ruled('s', 4)], opts)).hash);
+  });
+  it('M3: an answer for another position is refused; the call had committed, so the run counts the rows it removed', async () => {
+    const h = emptyingStore(at('s', 4, [7, 8], manual), { answer: (a) => a.map((x) => ({ ...(x as object), episode: 5 })) });
+    const e = empty(h, await emptyPlan(h, [ruled('s', 4)], { deleting: none, types: filler('s', 4) }));
+    await expect(e.go()).rejects.toThrow('empty_episode_chapters answered otherwise than sent: answer 1 is not s, episode 4; the call had committed: it removed 2 rows and 0 sources of 1 positions, the rows it was held to; a dry run now says what stands');
+    expect(e.runs.map((r) => [r.status, r.changed])).toEqual([['error', 2]]);
+  });
+  it('M4: a source left at the read-back is refused, the run counting what the call removed', async () => {
+    const h = emptyingStore(at('s', 4, [7], manual), { sources: [storedSrc('s', 4, src('wikipedia', 'https://w'))], keepSources: true });
+    const e = empty(h, await emptyPlan(h, [ruled('s', 4)], { deleting: none, types: filler('s', 4) }));
+    await expect(e.go()).rejects.toThrow('read back, 1 positions still hold a row or a source: s, episode 4; the call had committed: it removed 1 rows and 1 sources');
+    expect([h.store.table().length, h.store.sources().length, e.runs.map((r) => [r.status, r.changed])]).toEqual([0, 1, [['error', 1]]]);
+  });
+  it('a refused call removed nothing, and says so', async () => {
+    const h = emptyingStore(at('s', 4, [7], manual), { beforeRpc: (s) => { s.table()[0].note = 'a late word'; } });
+    const e = empty(h, await emptyPlan(h, [ruled('s', 4)], { deleting: none, types: filler('s', 4) }));
+    await expect(e.go()).rejects.toThrow('(that call wrote nothing); the call is one transaction and removed nothing: a dry run now says what stands');
+    expect(e.runs.map((r) => [r.status, r.changed])).toEqual([['error', 0]]);
+  });
+  it("the fake holds a source by every column: a source changed between the apply's read and the call is refused", async () => {
+    const h = emptyingStore(at('s', 4, [7], manual), { sources: [storedSrc('s', 4, src('wikipedia', 'https://w'))], beforeRpc: (s) => { s.sources()[0].url = 'https://x'; } });
+    await expect(empty(h, await emptyPlan(h, [ruled('s', 4)], { deleting: none, types: filler('s', 4) })).go()).rejects.toThrow('a source stored is not the source the caller read');
+  });
+  it("fix 4: the function's derivation writers are EPISODE_CHAPTER_DERIVATION_WRITERS, in both of its reads (P2)", () => {
+    const sql = readFileSync(resolve(process.cwd(), 'supabase/migrations/20261219200000_empty_episode_chapters.sql'), 'utf8').replace(/--.*$/gm, '');
+    const lists = [...sql.matchAll(/written_by in \(([^)]*)\)/g)].map((m) => quotedIn(m[1]).sort());
+    expect(lists).toEqual([[...EPISODE_CHAPTER_DERIVATION_WRITERS].sort(), [...EPISODE_CHAPTER_DERIVATION_WRITERS].sort()]);
   });
 });
