@@ -17,6 +17,17 @@ const ROOT = process.cwd();
 const read = (p: string) => (existsSync(join(ROOT, p)) ? readFileSync(join(ROOT, p), 'utf8') : null);
 const byId = (id: string) => SITES.find((s) => s.id === id)!;
 const copy = (): ReadFromSite[] => structuredClone(SITES);
+/** the register as the back-fill of 2026-12-17 left it: the five doors due on their day, before their look-again of
+ * 2026-12-19 wrote a newer reading. The cases of the due list are held to this copy, never to the live records, so a
+ * look-again moves no case (the tidy of 2026-12-19) */
+const AS_OF_1217: Record<string, Pick<ReadFromSite, 'standing' | 'standingReadOn'>> = {
+  'dropped-2026-08': { standing: 'dropped', standingReadOn: '2026-08-22' },
+  'dai-morisan3rd': { standing: 'could not reach', standingReadOn: '2026-09-03' },
+  'kodansha-comics': { standing: 'could not reach', standingReadOn: '2026-09-05' },
+  'x-com': { standing: 'could not reach', standingReadOn: '2026-09-05' },
+  wikimoon: { standing: 'refused', standingReadOn: '2026-09-07' },
+};
+const asOf1217 = (): ReadFromSite[] => copy().map((s) => (AS_OF_1217[s.id] ? { ...s, ...AS_OF_1217[s.id], lookAgainOn: undefined } : s));
 const idOf = (u: string) => siteOf(u)?.site.id ?? null;
 /** the shared tool's hosts: my call 87 opened no host to it (a reader still passes the fan-scan test first) */
 const TOOL_HOSTS = ['animefillerguide.com', 'hot.planeptune.us', 'official.lowee.us', 's1.bzcdn.net', 's2.bzcdn.net', 'scans.lastation.us', 'weebcentral.com', 'www.animefillerguide.com', 'www.twbzmg.com'];
@@ -460,7 +471,7 @@ describe('siteOf on addresses the verdicts cite', () => {
   it('a record of a host a verdict read takes the standing and the day that file records, never more open', () => {
     expect([byId('sportskeeda').standing, byId('sportskeeda').standingReadOn]).toEqual(['barred by its robots file', '2026-12-17']); // read again under my call 87: it names Claude-User
     expect([byId('subculview').standing, byId('subculview').standingReadOn]).toEqual(['could not reach', '2026-12-17']);
-    expect([byId('wikimoon').standing, byId('wikimoon').standingReadOn]).toEqual(['refused', '2026-09-07']);
+    expect([byId('wikimoon').standing, byId('wikimoon').standingReadOn]).toEqual(['a challenge', '2026-12-19']); // its look-again: a challenge page now named
     expect([byId('furinkan').standing, byId('furinkan').standingReadOn]).toEqual(['read by a plain script', '2026-12-16']);
     // a reading outside the verdicts counts: a survey's report, a verifier's notes (the blind read of 2026-12-17)
     expect([byId('conanwiki').standing, byId('conanwiki').standingReadOn]).toEqual(['a challenge', '2026-12-14']);
@@ -547,9 +558,9 @@ describe('closed doors, the doc and the shared tool', () => {
   it('a day already past is due, not an error, and the doc lists it first as of the day it is handed', () => {
     // the back-fill's records whose readings are older than 90 days (2026-12-17): could not reach on 2026-09-03 and
     // 2026-09-05, refused on 2026-09-07
-    expect(dueToLookAgain('2026-12-17').map((d) => d.site.id)).toEqual(['dropped-2026-08', 'dai-morisan3rd', 'kodansha-comics', 'x-com', 'wikimoon']);
+    expect(dueToLookAgain('2026-12-17', asOf1217()).map((d) => d.site.id)).toEqual(['dropped-2026-08', 'dai-morisan3rd', 'kodansha-comics', 'x-com', 'wikimoon']);
     expect(dueToLookAgain('2027-03-14').map((d) => d.site.id)).toContain('reddit');
-    const doc = renderReadFromDoc('2026-12-17');
+    const doc = renderReadFromDoc('2026-12-17', asOf1217());
     expect(AS_OF.exec(doc)?.[1]).toBe('2026-12-17');
     const due = doc.slice(doc.indexOf('## Due to look again'), doc.indexOf('## What each standing means'));
     expect(due).toContain('`dropped-2026-08`');
@@ -605,14 +616,14 @@ describe('coverage: the reading of a verdict and the hosts left over (RM96 piece
 describe('the system census reads the register over the files (RM96 piece 4; R32)', () => {
   const coverage = { ...coverageOf(['https://example.org/a', 'https://example.org/b', 'https://opwiki.org/wiki/x', 'free words']), files: 2 };
   it('three lines: the hosts with no record, the doors due on the day handed in, and the register passing its check', () => {
-    const r = readFromFileChecks({ today: '2026-12-17', coverage, read });
+    const r = readFromFileChecks({ today: '2026-12-17', coverage, read, sites: asOf1217() });
     expect(r.failed).toBe(false);
     expect(r.lines).toEqual([
       '  info read-from coverage: 1 of 4 source entries in 2 verdict files resolve to a record (25.0 %); 2 hosts have none, the first 2 by entries: example.org 2, (no host: free text) 1',
       '  info read-from doors due to look again on 2026-12-17: 5 — dropped-2026-08 (2026-11-20), dai-morisan3rd (2026-12-02), kodansha-comics (2026-12-04), x-com (2026-12-04), wikimoon (2026-12-06)',
       `  ok   read-from register: ${SITES.length} records pass checkSites`,
     ]);
-    expect(readFromFileChecks({ today: '2026-11-19', coverage, read }).lines[1]).toBe('  info read-from doors due to look again on 2026-11-19: 0');
+    expect(readFromFileChecks({ today: '2026-11-19', coverage, read, sites: asOf1217() }).lines[1]).toBe('  info read-from doors due to look again on 2026-11-19: 0');
     expect(readFromFileChecks({ today: '2027-03-14', coverage, read }).lines[1]).toContain('reddit (2027-03-14)');
   });
   it('the coverage shows the first 30 hosts only and never fails; a broken register does', () => {
