@@ -8,9 +8,20 @@ const ON = '2026-08-23';
 const SCRIPT = 'scripts/ingest/apply-continue-points.ts';
 const RETIRES = 'RETIRED 2026-08-27 (batch 19 wave 2 deep) — the parity healer (heal-parity-continues, C2/C3 with the C1 guard) re-derives every continue catalog-wide on each pass; the batch-17 values were converted 2026-08-24/26 and nothing stands outside the mechanism';
 
+// continue entries the data moved past, keyed sid#episode → the retire line, marked in place (the deep consolidate
+// of 2026-12-19, P23/P24: each read against its row of chapter_anchors that day, under C2 as amended 2026-12-13): the
+// entry stays as the record of what this batch applied
+const CONTINUES_OVERTAKEN: Record<string, string> = {
+  "the-case-study-of-vanitas#5": "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored 11 [walk] manual on END 10",
+};
+// the RETIRED line stands; a mark the data later moved past is added to it
+const retires = (seriesId: string, episode: number): string => {
+  const moved = CONTINUES_OVERTAKEN[`${seriesId}#${episode}`];
+  return moved ? `${RETIRES} · ${moved}` : RETIRES;
+};
 const cont = (seriesId: string, episode: number, continue_chapter: number, reason: string, batch: 8 | 9, ruleId: 'C9' | 'C1' = 'C9'): RulingEntry => ({
   seriesId, ruleId, value: { episode, continue_chapter }, reason, ruledBy: 'Sean', ruledOn: ON,
-  cite: [SCRIPT, 'docs/changelog.md §12.27', `batch ${batch} verdict (${seriesId})`], retiresWhen: RETIRES, ...(ruleId === 'C9' ? { supersedes: 'C9 end+1 default → C2 anime parity' } : {}),
+  cite: [SCRIPT, 'docs/changelog.md §12.27', `batch ${batch} verdict (${seriesId})`], retiresWhen: retires(seriesId, episode), ...(ruleId === 'C9' ? { supersedes: 'C9 end+1 default → C2 anime parity' } : {}),
 });
 
 export const ENTRIES: RulingEntry[] = [

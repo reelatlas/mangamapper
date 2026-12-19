@@ -250,7 +250,7 @@ const IRUMA = 'welcome-to-demon-school-iruma-kun';
 const LAUNDERED = `CAVEAT (§12.45 / DRIFT-LIST): this row was marked 'as-stored' — confirmation-laundering: the verifier found the ep-12→14 ch-17 graft claim factually false; an inherited stored value was blessed with an invented rationale. Not researched data.`;
 const AS_STORED_SWEEP: Record<string, { reason: string; retiresWhen: string }> = {
   [`${RAILGUN}#14`]: { reason: LAUNDERED, retiresWhen: 'OVERTAKEN — refuted §12.45; the ep-12 continue was re-derived in batch 19 wave 1 (17 → 18 parity against ep 26; ch 17 was animated at ep 2) — cleanup DONE 2026-08-26 (§12.69)' },
-  [`${ROSARIO}#11`]: { reason: "CAVEAT (§12.45 as-stored sweep): REPAIRED 9→8/v2 — the wiki is off-by-one from ep 11 (new source trap); the 'as-stored' 9 was a laundered inherited value.", retiresWhen: 'repaired §12.45 (rosario ep 11 9→8)' },
+  [`${ROSARIO}#11`]: { reason: "CAVEAT (§12.45 as-stored sweep): REPAIRED 9→8/v2 — the wiki is off-by-one from ep 11 (new source trap); the 'as-stored' 9 was a laundered inherited value.", retiresWhen: 'OVERTAKEN (the deep consolidate of 2026-12-19): met — ep 11 was repaired 9 → 8/v2 in the §12.45 as-stored sweep, docs/changelog.md:5362' },
   [`${ROSARIO}#3`]: { reason: 'as-stored row re-checked in the §12.45 sweep: CONFIRMED.', retiresWhen: '' },
   [`${ROSARIO}#5`]: { reason: 'as-stored row re-checked in the §12.45 sweep: CONFIRMED.', retiresWhen: '' },
   [`${ROSARIO}#7`]: { reason: 'as-stored row re-checked in the §12.45 sweep: CONFIRMED.', retiresWhen: '' },
@@ -282,6 +282,21 @@ const anchorEntry = ([sid, ep, ch, start, adapted, vol, note]: AnchorRow): Rulin
   return e;
 };
 
+// continue entries the data moved past, keyed sid#episode → the retire line, marked in place (the deep consolidate
+// of 2026-12-19, P23/P24: each read against its row of chapter_anchors that day, under C2 as amended 2026-12-13): the
+// entry stays as the record of what this batch applied
+const CONTINUES_OVERTAKEN: Record<string, string> = {
+  "my-hero-academia#61": "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored null [-] - on END 120",
+  "welcome-to-demon-school-iruma-kun#62": "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored null [-] - on END 140",
+  "golden-kamuy#24": "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored 139 [open] manual on END 139",
+  "naruto-shippuden#426": "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored 677 [open] healer on END 677",
+  "naruto-shippuden#478": "OVERTAKEN (the deep consolidate of 2026-12-19): the position no longer stands",
+  "we-never-learn-bokuben#26": "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored null [-] - on END 69",
+  "hunter-x-hunter#44": "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored 63 [open] healer on END 63",
+  "ajin-demi-human#13": "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored 23 [walk] manual on END 22.5",
+  "platinum-end#17": "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored 33 [open] manual on END 33",
+  "hajime-no-ippo-the-fighting#102": "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored 420 [open] healer on END 420",
+};
 const continueEntry = ([sid, ep, cont, why]: ContinueRow): RulingEntry => {
   const anchor = ANCHORS.find((a) => a[0] === sid && a[1] === ep);
   const end = anchor?.[2] ?? null;
@@ -293,6 +308,8 @@ const continueEntry = ([sid, ep, cont, why]: ContinueRow): RulingEntry => {
     e.cite = cite(sid, SWEEP);
     e.retiresWhen = 'RETIRED 2026-08-26 — re-reasoned in batch 19 wave 1 (§12.69): ep 12 continue 17 → 18 parity (ch 17 was animated at ep 2; parity against ep 26, the next row with a KNOWN start)';
   }
+  const moved = CONTINUES_OVERTAKEN[`${sid}#${ep}`];
+  if (moved) e.retiresWhen = moved;
   return e;
 };
 
