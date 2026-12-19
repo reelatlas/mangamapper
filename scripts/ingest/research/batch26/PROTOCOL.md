@@ -330,6 +330,9 @@ an archived copy. Everything else in their fetch rule stands.
   name your requests carry, read back 2026-12-17) with a bar on it, or that says in its own words it bars
   assistants acting for a person (no page of that host, live or archived); any changed client name, any proxy,
   any answer to a CAPTCHA or a challenge. None of these is done on any instruction.
+- **Before a host is opened on its robots file, every other reading of it is searched for by host name across the
+  whole repo** (the surveys, verdicts, research notes, briefs): a challenge, a 403, a 502 or a script wall found there
+  keeps it closed, and a wildcard (`Claude*`) names `Claude-User` too (seven hosts, 2026-12-17).
 - **A file that names only training crawlers** (`ClaudeBot`, and the older `anthropic-ai` and `Claude-Web`, which
   Anthropic's own page no longer lists) bars gathering pages for training, which research is not (my call 87,
   2026-12-17, in my words: "we're just kind of looking for if they explicitly ban all robots, or … they don't

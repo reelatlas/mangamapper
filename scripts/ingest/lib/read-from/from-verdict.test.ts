@@ -354,6 +354,8 @@ describe("R32's four census classes over sources whose tells is not said (lib/ce
     expect(readFromOffList(rows, stored)).toEqual([]);
     // every host relife 14 cites has a record since 2026-12-17 (booklive.jp among them); a host no record names is listed
     expect(readFromOutsideRegister(stored).some((l) => l.includes('booklive.jp'))).toBe(false);
+    // a host with no record is example.org, which no record can name: a real host here breaks the day it gets one
+    // (six such tests broke on 2026-12-17)
     const elsewhere = { ...stored[0], site: null, kind: 'another_site', tells: null, url: 'https://example.org/relife-14', lineage: null };
     expect(readFromOutsideRegister([...stored, elsewhere]).some((l) => l.includes('example.org'))).toBe(true);
   });

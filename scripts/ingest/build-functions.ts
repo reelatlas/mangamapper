@@ -2,6 +2,9 @@
 // scripts/ingest/lib stays the single source of truth; the artifacts under
 // supabase/functions/<name>/index.ts are GENERATED — never edit them.
 //   npx tsx scripts/ingest/build-functions.ts
+// In a worktree, `npm ci` there first: without its own install Node resolves packages from the main checkout and
+// esbuild names every module by another path (702 lines changed, 2026-12-17; kit:K183). Read `git diff --stat
+// supabase/functions` before the commit: a lib change moves about one line a bundle (the lib hash) unless it is bundled.
 
 import { build } from 'esbuild';
 import { readdirSync } from 'node:fs';

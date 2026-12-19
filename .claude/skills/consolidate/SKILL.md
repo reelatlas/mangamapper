@@ -59,6 +59,9 @@ If step 0's edge-hash line was red or any `scripts/ingest/lib/` file
 changed: `npx tsx scripts/ingest/build-functions.ts`, deploy EVERY bundle
 (refresh-afl/afg/anilist/mu/discovery — every file under `_src`). The hash proves the bundles are current; that
 they are DEPLOYED is read, never assumed.
+- **In a worktree, `npm ci` first** (kit:K183): without it the rebuild names every module by another path (702
+  lines on 2026-12-17). `git diff --stat supabase/functions` before the commit: a lib change moves about one line a
+  bundle, its lib hash, unless its code is bundled; that one line still means every function is deployed.
 
 - **The bundles are rebuilt last, after every edit under `scripts/ingest/lib/`, its tests included** (2026-12-13):
   the lib's hash reads the test files too, so one line fixed in a test after a build made the system census
@@ -150,7 +153,9 @@ series (stale-zone healing).
   `episode_date_off_window` stood at 1 for three days — fist-of-the-blue-sky's
   end date was the 1984 Fist of the North Star's — because the grep only
   covered the classes a wave was expected to move). A standing non-zero class
-  is a finding until it is explained or queued by name.
+  is a finding until it is explained or queued by name. An explanation carried from an earlier pass is not one:
+  a must-be-zero class above zero for more than one pass is read to its rows and their writer before it is carried
+  again (`anilist_resolve_debt` stood at 17 to 18 for a week as "read at RM19", and none of it was debt, 2026-12-19).
 - Review-queue classes (`special_numbered_unreviewed`, `fractional_unmodeled`,
   `asterisk_unreviewed`, `mu_pin_unverified`) are Sean's: list them,
   RESEARCH each item first (`R1`, `R3`), present verdicts with context.
