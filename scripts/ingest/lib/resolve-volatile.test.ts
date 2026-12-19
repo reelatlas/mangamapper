@@ -81,8 +81,8 @@ describe('stagedTotals and the listing: each total judged on its own, as the ful
     expect(stagedTotals('made-up-series', MANGA, h1, null)).toEqual({ total_chapters: 100, total_volumes: 10 });
     expect(stagedTotals('made-up-series', MANGA, h1, { end_chapter: 60, end_volume: null })).toEqual({ total_chapters: 60, total_volumes: 10 });
     expect(stagedTotals('made-up-series', MANGA, h1, { end_volume: 4 })).toEqual({ total_chapters: 100, total_volumes: 4 });
-    // a ruling with no volumes (soul-eater-not: 42 chapters, N35) still takes the manga's volumes
-    expect(stagedTotals('soul-eater-not', MANGA, h1, null)).toEqual({ total_chapters: 42, total_volumes: 10 });
+    // a ruling with no volumes (soul-eater-not: 31 chapters, N35) still takes the manga's volumes
+    expect(stagedTotals('soul-eater-not', MANGA, h1, null)).toEqual({ total_chapters: 31, total_volumes: 10 });
   });
   it('stores a 0 the node holds: 0 is a number the node holds, and the full path stores it too (manga?.chapters ?? null)', () => {
     const zero = media(1, { manga: 'FINISHED', chapters: 0, volumes: 0 });
@@ -91,16 +91,16 @@ describe('stagedTotals and the listing: each total judged on its own, as the ful
   });
 
   it('takes a ruled chapter space with volumes whole, and one without volumes for its chapters only', () => {
-    // re-zero (N35: 45 / 45) and soul-eater-not (N35: 42, no volumes), from the live map
+    // re-zero (N35: 45 / 45) and soul-eater-not (N35: 31, no volumes), from the live map
     expect(stagedTotals('re-zero-starting-life-in-another-world', MANGA, h1, null)).toEqual({ total_chapters: 45, total_volumes: 45 });
-    expect(stagedTotals('soul-eater-not', MANGA, h1, null)).toEqual({ total_chapters: 42, total_volumes: 10 });
+    expect(stagedTotals('soul-eater-not', MANGA, h1, null)).toEqual({ total_chapters: 31, total_volumes: 10 });
   });
 
   it('puts a ruled chapter space over a scope end on the same series, as the full resolve composes them', () => {
     // no live series holds both (the 13 scoped ids and the 14 ruled ids do not overlap, read 2026-12-15); this pins the
     // new writer: scopeFields first, then ruledChapterSpace, as resolveSeries' full path does. stitch.ts composes the
     // other way (aggregate's ruledChapterSpace, then applyScope), a difference recorded for its own piece
-    expect(stagedTotals('soul-eater-not', MANGA, h1, { end_chapter: 60, end_volume: 4 })).toEqual({ total_chapters: 42, total_volumes: 4 });
+    expect(stagedTotals('soul-eater-not', MANGA, h1, { end_chapter: 60, end_volume: 4 })).toEqual({ total_chapters: 31, total_volumes: 4 });
     expect(stagedTotals('re-zero-starting-life-in-another-world', MANGA, h1, { end_chapter: 60, end_volume: 4 })).toEqual({ total_chapters: 45, total_volumes: 45 });
   });
 
@@ -111,7 +111,7 @@ describe('stagedTotals and the listing: each total judged on its own, as the ful
   it('lists exactly the fields the patch would change, per field, and nothing it cannot tell', () => {
     const rows = [
       { id: 'made-up-empty', anilist_id: 1, manga_anilist_id: MANGA, total_chapters: null, total_volumes: null },
-      { id: 'soul-eater-not', anilist_id: 1, manga_anilist_id: MANGA, total_chapters: 42, total_volumes: null },
+      { id: 'soul-eater-not', anilist_id: 1, manga_anilist_id: MANGA, total_chapters: 31, total_volumes: null },
       { id: 'made-up-scoped', anilist_id: 1, manga_anilist_id: MANGA, total_chapters: null, total_volumes: 4 },
       { id: 'made-up-full', anilist_id: 1, manga_anilist_id: MANGA, total_chapters: 100, total_volumes: 10 },
       { id: 'made-up-stale', anilist_id: 1, manga_anilist_id: MANGA, total_chapters: 90, total_volumes: 10 },

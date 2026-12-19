@@ -1,0 +1,47 @@
+[rm99 apply-my-dress-up-darling] DRY RUN, nothing written
+
+0. the types (T6, lib/rulings/episode-types.ts; written by assert-overrides)
+  ep 13 — stored: filler → proposed: canon (the row takes it at assert-overrides)
+  ep 24 — stored: filler → proposed: mixed (the row takes it at assert-overrides)
+
+1. the positions and annotations (lib/anchor-research-write.ts#planResearchedChanges, on the ruled types)
+  my-dress-up-darling ep 13 — stored: canon → proposed: + rearranged 44-47: "RM99 call 95 (2026-12-19): the season 2 premiere adapts chapters 44 to 47 (the bunny-girl and Halloween arc) before 40 to 43, which follow in episodes 14 and 15 (two lineages, F1, F3)"
+    why: ep 13 sits ahead of chapters adapted later: a rearrangement, not a skip (A41)
+  my-dress-up-darling ep 24 — stored: mixed → proposed: + divergence 86: "RM99 call 95 (2026-12-19): an anime-original ending, caption track 19:41 to 23:13 (Sean's clock 19:18 to 22:50): the farewells, the train, Omiya, the walk home, Marin's 好き in her head and once softly aloud, unheard, the sunset and the two-shot selfie. It replaces chapter 86's close and keeps only its outcome (the confession does not land). Weight: significant, it carries the episode's confession beat, so the row is mixed (T28)"
+    why: the original share of a mixed row, on the track and my viewing (E2, E5)
+  my-dress-up-darling ep 24 — stored: mixed → proposed: + partial 86: "RM99 call 95 (2026-12-19): chapter 86's pages 1 to 3 (the apologies) and page 8 (Gojo's line on making props, moved into the original ending) are adapted; pages 4 to 7 and 9 to 20 (the Comiket plan, Haniel and Heaven's Will, the bookstore, the interrupted confession) are not; read page by page on one fan scan (E1)"
+    why: the unadapted part of the last chapter, page-read
+  my-dress-up-darling ep 24 — stored: mixed, no position → proposed: "82-85, 86 (pp. 1-3, 8)", START 82, END 86, vol 11 (derived)
+    gate: A1: a mixed row takes a position
+    gate: A10 START 82 holds (lead-is-start)
+    gate: A47 END 86 holds (no-next; next START none)
+    gate: A47 ep 23's END 81 holds against this START (tail-not-end)
+    gate: volume v11 (the boundary table's for the END)
+    gate: tier manual (P8)
+    why: RM99 call 95 (2026-12-19): mixed, so the row takes its position (A1); chapters 82 to 86 for the first time over about 17 minutes (two lineages, F2), chapter 86's pages 1 to 3 and 8 read on the scan (E1, E3); the wiki's page trims of 82, 84 and 85 are in the rows as shortened (the second read's finding 1)
+  ep 14 — stored: canon → no type change
+    chapters_adapted: "40-41, 48-49" -> "40, 41 (pp. 1-2, 11-20), 48-49"
+    source: "afg" -> "manual"
+    gates: A10 START 48 holds (not-preceding); A47 END 49 holds (tail-not-end; next START 50); tier afg -> manual (P8)
+  ep 15 — stored: canon → no type change
+    chapters_adapted: "41-43, 50" -> "41 (pp. 3-10), 42-43, 50"
+    source: "afg" -> "manual"
+    gates: A10 START 50 holds (not-preceding); A47 END 50 holds (next-not-on-end; next START 51); tier afg -> manual (P8)
+
+2. the chapter rows (lib/episode-chapters-write.ts#planWrite)
+  ep 14: replacement
+    stored: #1 40 whole [afg] · #2 41 whole [afg] · #3 48 whole [afg] · #4 49 whole [afg]
+    ruled:  #1 40 whole · #2 41 partially_adapted "pp. 1-2 and 11-20 (the fan wiki); pp. 3-10 open episode 15" · #3 48 whole · #4 49 whole [manual]
+    sources: 0 stored -> 2 (fandom, programming-cafe)
+  ep 15: new
+    stored: no rows
+    ruled:  #1 41 partially_adapted "pp. 3-10 (the fan wiki; the licensor's synopsis names the makeup tips)" · #2 42 whole · #3 43 whole · #4 50 whole [manual]
+    sources: 0 stored -> 2 (fandom, programming-cafe)
+  ep 24: new
+    stored: no rows
+    ruled:  #1 82 shortened "pp. 1-5, 7-11, 15-16, 18-20 (the fan wiki alone)" · #2 83 whole · #3 84 shortened "pp. 1-9, 11-20 (the fan wiki alone)" · #4 85 shortened "pp. 1-9, 11, 13-15, 18-24 (the fan wiki alone)" · #5 86 partially_adapted "pp. 1-3 and 8, read on the scan; pp. 4-7 and 9-20 are not adapted" [manual]
+    sources: 0 stored -> 6 (fandom, programming-cafe, weeb-central, kitsunekko-mirror, licensor, no record, my_viewing, no record)
+
+[rm99 apply-my-dress-up-darling] plans: positions 6 (c414b9a4fc14; 1 first, 3 annotations), rows 13 in 3 lists (b2ffec921254); 0 refused or held; package 8ea819b33bd1
+
+On my ruling only: commit the map, run assert-overrides, then npx tsx --env-file=.env.ingest scripts/ingest/research/rm99/apply-my-dress-up-darling.ts --apply --expect-plan 8ea819b33bd1

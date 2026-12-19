@@ -413,7 +413,7 @@ Every anchor_on_noncanon_row hit is exactly one of: a junk anchor (deleted via a
 
 - ruled Sean 2026-08-24 (data-pipeline §10 "A1 outcome verification"; §12.42 DELETIONS_APPROVED; CLAUDE.md cycle step 4)
 - layer **process**
-- enforced: [audit-ui-truth.ts#classes.anchor_on_noncanon_row](../scripts/ingest/audit-ui-truth.ts) · [history/apply-research-batch-17.ts#DELETIONS_APPROVED](../scripts/ingest/history/apply-research-batch-17.ts) · [.claude/skills/apply-batch/SKILL.md](../.claude/skills/apply-batch/SKILL.md)
+- enforced: [audit-ui-truth.ts#classes.anchor_on_noncanon_row](../scripts/ingest/audit-ui-truth.ts) · [history/apply-research-batch-17.ts#DELETIONS_APPROVED](../scripts/ingest/history/apply-research-batch-17.ts) · [.claude/skills/apply-batch/SKILL.md](../.claude/skills/apply-batch/SKILL.md) · [lib/episode-chapters-write.ts#planEmptyings](../scripts/ingest/lib/episode-chapters-write.ts)
 - audit: `anchor_on_noncanon_row`
 - witnesses: toriko, my-hero-academia, cardcaptor-sakura
 - aliases: A1 triage, Toriko deletion, Toriko deletion precedent, A1 outcome verification

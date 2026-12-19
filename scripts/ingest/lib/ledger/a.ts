@@ -72,6 +72,7 @@ export const RULES: Rule[] = [
       { path: 'scripts/ingest/audit-ui-truth.ts', symbol: 'classes.anchor_on_noncanon_row' },
       { path: 'scripts/ingest/history/apply-research-batch-17.ts', symbol: 'DELETIONS_APPROVED' },
       { path: '.claude/skills/apply-batch/SKILL.md' },
+      { path: 'scripts/ingest/lib/episode-chapters-write.ts', symbol: 'planEmptyings' }, // RM99: a deleted filler position's chapter rows emptied with it
     ],
     layer: 'process',
     auditClass: ['anchor_on_noncanon_row'],

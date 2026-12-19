@@ -1,0 +1,33 @@
+[rm99 apply-soul-eater-not] DRY RUN, nothing written
+
+1. the continue (lib/continues.ts#planContinueRulings)
+  ep 12 stored: 43 [post_series] source manual
+  stored note:  "C5: the anime reaches the manga's last chapter, so there is nothing after ep 12 - Soul Eater Not! ends at ch 42 (= Yen Press / JP tankoubon ch 31, vol 5). Two reasons a reader may still open the book: (a) the manga's own telling of the climax differs - Death, Death the Kid and the eight Death Scythes arrive for Shaula's death, Akane and Clay assist the trio, Tsugumi has no flying-halberd form, Meme's healing comes from an apology not the song, Tom and Tsugumi's third meister Ao Hoshino exist only on the page; (b) nine installments were never animated at all: ch 19, 20, 25, 26, 28, 29, 32, 33, "
+  the walk today: 43 [post_series]
+  -> RELEASE: continue_source "manual" -> "healer"; the next heal: 43 [post_series] (on the walk as it stands then)
+
+2. the position (lib/anchor-research-write.ts#planResearchedChanges)
+  ep 12 — stored: canon → proposed: no type change
+  chapters_adapted: "40-42 (ch 40 from the Anya-vs-Meme fight onward; ep 11 already carried ch 40's opening arrival at the bell tower)" -> "29 (from the Anya-vs-Meme fight onward; ep 11 already carried its opening arrival at the bell tower), 30, 31 (the final chapter, printed with no number)"
+  start_chapter: "40" -> "29"
+  chapter: "42" -> "31"
+  volume: "5" -> null
+  note: "A4 END = 42, the manga's FINAL chapter: souleater.fandom's Chapter 40/41/42 pages each name Episode 12 as their anime correspondent, the Death Fest Arc page maps ch 38-42 to eps 11-12, and ep 12's own 'Manga and Anime Differences' section compares the episode beat-for-beat with Chapter 42; en-WP's independent episode synopsis carries the same beats (antidote kiss = ch 40, 'both are my partners' = ch 41, triple resonance kills Shaula + spring epilogue = ch 42). A10 START = 40: ep 11 ends where ch 40 opens (Anya lands atop the tower and demands Meme back), so ep 12 opens INSIDE ch 40 with the Me" -> "A4 END = 42, the manga's FINAL chapter: souleater.fandom's Chapter 40/41/42 pages each name Episode 12 as their anime correspondent, the Death Fest Arc page maps ch 38-42 to eps 11-12, and ep 12's own 'Manga and Anime Differences' section compares the episode beat-for-beat with Chapter 42; en-WP's independent episode synopsis carries the same beats (antidote kiss = ch 40, 'both are my partners' = ch 41, triple resonance kills Shaula + spring epilogue = ch 42). A10 START = 40: ep 11 ends where ch 40 opens (Anya lands atop the tower and demands Meme back), so ep 12 opens INSIDE ch 40 with the Me | RM99 call 96 (2026-12-19): the publisher's numbering (N35, N36): START 40 and END 42 above are the fan wiki's installment numbers; in the volumes' numbering they are 29 and the unnumbered final chapter, 31 (conversion table: docs/restructure/2026-12-19-rm99/verdicts/soul-eater-not.json F3)"
+  gates: A10 START 29 holds (lead-is-start); A47 END 31 holds (no-next; next START none); volume v5 -> v· (no boundary row for the new END); tier manual -> manual
+  (stored note length 600)
+
+3. the annotation (lib/annotation-research-write.ts#planAnnotationCorrections)
+  ep 12 divergence: chapters "40-42" -> "29-31"; note gains ' | RM99 call 96 (2026-12-19): the publisher's numbering: chapters re-based from the fan wiki's installments 40-42 to the volumes' 29-31 (N35)'
+
+4. the chapter rows (lib/episode-chapters-write.ts#planWrite)
+  stored: #1 40 partially_adapted "from the Anya-vs-Meme fight onward" · #2 41 whole · #3 42 whole
+  ruled:  #1 29 partially_adapted "from the Anya-vs-Meme fight onward" · #2 30 whole · #3 31 whole
+  sources: 2 stored (fandom, wikipedia) -> 4 (+ yen-press, official-listing-only)
+  plan: replacement
+
+5. the ruled total (N35, lib/rulings/chapter-spaces.ts)
+  series.total_chapters stored 42, latest_known_chapters 41; the map holds 31; ruled 31 (the map is edited)
+
+[rm99 apply-soul-eater-not] plans: continue 1 (beeb644d0616), position 3 (d425ba43b74c), annotation 1 (ba6a2fd39d3b), rows 3 in 1 list (05b14df0a38e); 0 refused or held; package 7ce5babcaa02
+
+To write it, on my ruling only: npx tsx --env-file=.env.ingest scripts/ingest/research/rm99/apply-soul-eater-not.ts --apply --expect-plan 7ce5babcaa02
