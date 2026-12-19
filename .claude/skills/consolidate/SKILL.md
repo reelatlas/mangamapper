@@ -94,6 +94,11 @@ event healer named in `scripts/ingest/rosters.ts` (`afg-restage.ts` — no
 refetch) so staging never holds output a current parse wouldn't produce
 (`G44`).
 
+**A run that ends `ok` is read by its note, not its status** (2026-12-19, `G58`): refresh-anilist ended ok every day
+with the same three errors in its note and the same fifteen series "re-resolved", none of them ever stamped: holds
+the resolver makes by rule, counted as work done. Read the last ten notes of each cron side by side; a number or a
+name that repeats every day is a state nobody named.
+
 **A cron that reports ok every hour with CONSTANT counters is a rotation stuck
 on one batch** (2026-09-07, `G9` amended): refresh-afl logged fetched 20 /
 unchanged 17 / flagged 3 / changed 0 every hour for ten days while 306 of 327
@@ -105,6 +110,13 @@ oldest-first puller: check `changed_at` vs `fetched_at` by day when a source
 "never changes".
 
 ## 4. Healers — `npm run heal`
+
+- **A healer whose real run writes what its dry run did not, run after run, is two writers of one row** (2026-12-19,
+  `I45`): `sync-related-works` read 1 updated on every real heal for a week and 0 on every dry run, because
+  `sync-watch-order`, which runs before it and writes nothing on a dry run, rewrote one adopted row from its fractional
+  and the second writer put the ruling back. Compare each healer's dry-run line with its real line, and read its note
+  over its last runs (`select note from ingest_runs where note like '<healer>%' order by started_at desc`); the fix is
+  one derivation both writers read (`P2`), proven by the row's hash before, between and after the two.
 
 - **An EVENT roster script runs only on its trigger, after you have READ it, `--dry-run` first** (`P40`): the full trap is in the apply-batch skill ▸ "Traps this pipeline has actually hit".
 
