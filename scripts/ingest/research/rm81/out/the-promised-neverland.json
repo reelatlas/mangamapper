@@ -1,0 +1,407 @@
+{
+ "series_id": "the-promised-neverland",
+ "asks_answered": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "summary": "Three kept (ep 12 → 37; ep 23 mixed; 20 filler / 21-22 mixed), three changed: ep 15's anchor is 55 [50] v7, not 50; the batch-5 zone divergence narrows to rows 16-19 with its prose chapters nulled; and the ep-22 graft{171} skip is withdrawn. The strongest finding is ask 6: the verifier's 'no chip in ch 168-171' was a misreading, since the fan wiki's Chapter 171 page has carried the heart-chip beat since 2020 and the episode's own track speaks it.",
+ "rulings": [
+  {
+   "ask": 1,
+   "rule": "A3",
+   "map": "applied/batch-5",
+   "value_stored": "{\"episode\":12,\"chapter\":37,\"volume\":null,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Season 1's finale ends on chapter 37: the fan wiki's Episode 12 field reads Chapters 35, 36, 37 and its Chapter 37 page says 'It is adapted into Episode 12', while English Wikipedia says the first season 'covers the story up to chapter 37' (citing IGN). The episode's own track carries chapter 37's closing beats in order (Isabella's past with Leslie, Ray humming her song, her 'I lost', telling Phil they escaped, putting the little ones to bed) and ends on the first sunrise, and the wiki's Chapter 38 page opens on the aftermath that episode 13 opens on. Volume 5 (35-43) agrees with the stored volume table.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2012",
+     "quote": "|adaptation_of     = [[Chapter 35]]<br />[[Chapter 36]]<br />[[Chapter 37]]",
+     "shows": "the wiki places chapters 35-37 in episode 12",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com), its api.php, plain request, read 2026-12-19"
+    },
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2037",
+     "quote": "is the thirty-seventh chapter of The Promised Neverland. It is adapted into Episode 12 of the anime. ... She briefly informs Phil that they all made it out safely before gathering the other kids and singing them to sleep.",
+     "shows": "chapter 37's content and its last beat; the same wiki lineage as its episode field",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com), its api.php, plain request, read 2026-12-19"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Promised_Neverland_(TV_series)",
+     "quote": "The first season of the anime series substantially follows the manga and covers the story up to chapter 37, where the Jailbreak Arc ended.",
+     "shows": "a second lineage stating the chapter (it cites IGN, 2019-04-06)",
+     "lineage": "English Wikipedia, 'The Promised Neverland (TV series)' (revision of 2026-12-08), MediaWiki API, read 2026-12-19; its season pages now redirect here"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Yakusoku%20no%20Neverland/%5BCrunchyroll%20Retime%5D%20The%20Promised%20Neverland%20S01E12.srt",
+     "quote": "[18:2x] （レイ）ねえ ママ / どうして俺を産んだの？ ... [19] 私の負けよ ... [20] （イザベラ）安心なさい / 無事 逃げていったわ ... [21] （エマ）最初の朝だ",
+     "shows": "the episode's own words: the Ray-is-her-son scene, Isabella's defeat, Phil told they escaped, the first morning; events only, matched by me to chapter 37's plot",
+     "lineage": "subtitles: [Crunchyroll Retime] Japanese track, kitsunekko mirror on GitHub (folder anilist_id 101759 per its .kitsuinfo.json), Japanese, read 2026-12-19; read through raw.githubusercontent.com, not kept; not yet calibrated against a viewing of Sean's, so capped at medium; quotes are cue texts joined by ' / ', the minute (mm or mm:ss) in brackets is mine"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-5.ts",
+     "today": "not a page (a repo file): it moved to scripts/ingest/history/apply-research-batch-5.ts, which holds the ruled line verbatim; the line names no URL"
+    }
+   ],
+   "value_after": "{\"episode\":12,\"chapter\":37,\"volume\":null,\"source\":\"manual\"}",
+   "reason_after": "S1 finale ends on ch 37 'Escape' (v5): the fan wiki's Episode 12 field (35-37) and en-WP's 'covers the story up to chapter 37' agree, and the episode's track ends on ch 37's last beats (Isabella tells Phil they escaped; the first sunrise); ep 13 opens on ch 38.",
+   "could_not_reach": [
+    {
+     "before": "https://en.wikipedia.org/wiki/The_Promised_Neverland_(TV_series) (its footnote to IGN, 2019-04-06)",
+     "refused": "https://www.ign.com/robots.txt (names Claude-User among the barred agents, and its own words bar any robot or crawler)",
+     "would_show": "IGN's 'Here's Where to Start The Promised Neverland Manga After Finishing Season 1', the page en-WP rests on; not needed, the fan wiki is a second lineage"
+    }
+   ],
+   "for_sean": ""
+  },
+  {
+   "ask": 2,
+   "rule": "A3",
+   "map": "applied/batch-5",
+   "value_stored": "{\"episode\":15,\"chapter\":50,\"volume\":null,\"source\":\"manual\"}",
+   "verdict": "change",
+   "finding": "Episode 15 adapts well past chapter 50: its track and en-WP's summary run through chapter 51 (leaving the forest, Mujika's amulet, Sonju's wish to eat the children's wild descendants), chapter 52 (Sonju killing the pursuers, the empty B06-32, the pen's HISTORY map and the hidden entrance) and chapter 55 (the first hot bath, the meal, Ray's account of the shelter's water and power, Nat at the piano), with chapter 54's HELP room (Yvette shows Anna) near the end; the man of chapters 53-54 is not in the episode. Its last 30 seconds (a Pen-coded door, the phone ringing, 'This is William Minerva') are chapters 71-72 moved forward, which the wiki's differences page states, and episode 16 opens on chapter 72's recorded message itself, so under A47 they do not move the END. The fan wiki's own Episode 15 field lists 50-55 and 71-72; the END is 55 (v7), the START 50.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2015",
+     "quote": "|adaptation_of = [[Chapter 50]]<br />[[Chapter 51]]<br />[[Chapter 52]]<br/>[[Chapter 53]]<br/>[[Chapter 54]]<br/>[[Chapter  55]]<br/>[[Chapter 71]]<br/>[[Chapter 72]] ... *The half of the episode is adopted from the manga, While the half episode is anime original.",
+     "shows": "the wiki's chapter set for the episode (a touch list, not a sizing)",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com), its api.php, plain request, read 2026-12-19"
+    },
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2051",
+     "quote": "Mujika the approaches Emma and as she holds her hands, gives her an amulet, saying that it is a good-luck charm ... Mujika retorts, saying that he did not just help the children out of pure curiosity, and asks what his true motives are.",
+     "shows": "chapter 51 holds the farewell, the amulet and Sonju's motive",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com), its api.php, plain request, read 2026-12-19"
+    },
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2052",
+     "quote": "the hologram shows the message \"WELCOME UNLOCKED\" and the ground begins to shift, revealing a wheel lock with a ladder. ... The children enter the shelter ... revealing a man with dark hair sitting with tea and biscuits",
+     "shows": "chapter 52 holds the map and the way in, and ends on the man the anime leaves out",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com), its api.php, plain request, read 2026-12-19"
+    },
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2054",
+     "quote": "Yvette looks into one of the rooms, and asks Anna to take a look ... there are names on the walls, scratch marks and \"HELP\" written all over the bottom of the wall, several times.",
+     "shows": "the HELP-room scene is chapter 54's closing scene",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com), its api.php, plain request, read 2026-12-19"
+    },
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2055",
+     "quote": "In addition, the water is drawn from a large underground reserve, and geothermal energy and organic waste matter to generate electricity, and if those are not enough, there is also an auxiliary generator to run on a different fuel.",
+     "shows": "chapter 55's shelter account, which the episode speaks almost word for word at 17:00",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com), its api.php, plain request, read 2026-12-19"
+    },
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Anime%20and%20Manga%20Differences",
+     "quote": "In the anime, Emma and the other children discover the Secret Room right after arriving in the Shelter and immediately receive a call on the Telephone from William Minerva which does not happen until much later in the manga.",
+     "shows": "the closing call is a moved scene (chapters 71-72), not progression",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com), its api.php, plain request, read 2026-12-19 (a different page kind: prose, not a field)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Yakusoku%20no%20Neverland%202/%5BCrunchyroll%20Retime%5D%20The%20Promised%20Neverland%20S02E03.srt",
+     "quote": "[06] これは お守り ... [07] 天然物なら 俺は食うぜ ... [10] “ＨＩＳＴＯＲＹ” ... [17] 水は地下水を引いて確保 / 地下熱を回しながら 有機廃棄物を使って発電 / 不足分は別燃料で動かせる 補助発電機で補ってる ... [21] （電話の着信音） / （ウィリアム･ミネルヴァ） ウィリアム･ミネルヴァです",
+     "shows": "the episode's own words, in order: the amulet, Sonju's motive, the pen's HISTORY map, chapter 55's shelter account, and the call as the last beat; events, matched by me to the chapter pages",
+     "lineage": "subtitles: [Crunchyroll Retime] Japanese track, kitsunekko mirror on GitHub (folder anilist_id 108725 per its .kitsuinfo.json), Japanese, read 2026-12-19; read through raw.githubusercontent.com, not kept; not yet calibrated against a viewing of Sean's, so capped at medium; quotes are cue texts joined by ' / ', the minute (mm or mm:ss) in brackets is mine"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Yakusoku%20no%20Neverland%202/%5BCrunchyroll%20Retime%5D%20The%20Promised%20Neverland%20S02E04.srt",
+     "quote": "[01] （ミネルヴァ）この電話を取った君は 脱走者だと信じて… / ... （レイ）録音だ / （ミネルヴァ） 私の本名は ジェームズ･ラートリー",
+     "shows": "episode 16 opens on chapter 72's recorded message, so chapter 72 is episode 16's",
+     "lineage": "subtitles: [Crunchyroll Retime] Japanese track, kitsunekko mirror on GitHub (folder anilist_id 108725 per its .kitsuinfo.json), Japanese, read 2026-12-19; read through raw.githubusercontent.com, not kept; not yet calibrated against a viewing of Sean's, so capped at medium; quotes are cue texts joined by ' / ', the minute (mm or mm:ss) in brackets is mine"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Promised_Neverland_(TV_series)",
+     "quote": "The children arrive at the coordinates, but see nothing. Ray uses Minerva's pen to locate an underground complex equipped with food, accommodation, and running water. ... In one room they find a telephone, and when it rings, Emma answers the call and hears Minerva at the other end of the line.",
+     "shows": "an independent episode summary; events only, no chapters",
+     "lineage": "English Wikipedia, 'The Promised Neverland (TV series)' (revision of 2026-12-08), MediaWiki API, read 2026-12-19; its season pages now redirect here"
+    },
+    {
+     "url": "https://neverland-anime.com/story/?id=ep3",
+     "quote": "しかし、ペンに新たにパスワードを入力すると、現在地周辺の地図が表示され地下シェルターへと続く入り口が現れた。シェルター内には充実した設備があり、子どもたちは、久しぶりの安息を得るが、生活していく中で、いくつか不思議な点に遭遇する。",
+     "shows": "the licensor's synopsis: the pen's map, the shelter, life there; events only",
+     "lineage": "the licensor's official site (Aniplex, neverland-anime.com), plain fetch after its robots file (404, no rules), read 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-5.ts",
+     "today": "not a page (a repo file): it moved to scripts/ingest/history/apply-research-batch-5.ts, which holds the ruled line verbatim; the line names no URL; its 'ep 3 ≈ ch 50 (low-moderate confidence)' is contradicted by every source read today"
+    }
+   ],
+   "value_after": "{\"episode\":15,\"chapter\":55,\"volume\":7,\"source\":\"manual\",\"start_chapter\":50,\"chapters_adapted\":\"50, 51, 52 (to the way into the shelter), 54 (the HELP room), 55\"}",
+   "reason_after": "S2 ep 3 runs from ch 50 to ch 55 (v7) without the man of 53-54: the fan wiki's Episode 15 field (50-55, 71-72) and chapter pages, matched to the episode's track and en-WP's summary. Its closing call is chs 71-72 moved forward (the wiki's differences page) and ep 16 opens on ch 72's message, so the END stays 55 (A4, A47).",
+   "could_not_reach": [],
+   "for_sean": ""
+  },
+  {
+   "ask": 3,
+   "rule": "A43",
+   "map": "applied/batch-5",
+   "value_stored": "{\"episodes\":[16,17,18,19,20,21,22,23],\"kind\":\"divergence\",\"chapters\":\"compresses ch 53-181\",\"asterisk_review\":\"pending (if unset)\"}",
+   "verdict": "change",
+   "finding": "The note's broad claim holds at arc level: en-WP calls season 2 'an abbreviated version of events which take place between chapters 38 and 181' with 'the omission of several arcs and characters', and the fan wiki's differences page says it 'completely skips' the Goldy Pond and Seven Walls arcs and 'largely skips' Cuvitidala, King of Paradise and the Imperial Capital. As stored, though, the ruling is wrong in three places: rows 20-23 no longer carry it (each now carries its own per-row divergence, landed by batch 17 for 23 and batch 21 for 20-22), 'ep 4+ anime-original' contradicts the stored types and anchors of 16-19 (ep 18 is canon at 119-126), and 'compresses ch 53-181' is prose, not a chapter list, with a start that matches no source (episode 15 adapts chapters 54-55). What stands is a zone divergence on rows 16-19, with its chapters field null under the rule that prose there is nulled.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Promised_Neverland_(TV_series)",
+     "quote": "The second season is an abbreviated version of events which take place between chapters 38 and 181. ... There are also changes to the plot, the major ones being the omission of several arcs and characters.",
+     "shows": "the season-level shape, and that the compression starts at 38, not 53 (it cites CBR, whose record in docs/read-from.md is closed, so CBR itself was not read)",
+     "lineage": "English Wikipedia, 'The Promised Neverland (TV series)' (revision of 2026-12-08), MediaWiki API, read 2026-12-19; its season pages now redirect here"
+    },
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Anime%20and%20Manga%20Differences",
+     "quote": "=== Goldy Pond Battle Arc ===\n* The anime completely skips over this arc. ... === Cuvitidala Arc ===\n* The anime largely skips over this arc. ... === King of Paradise Arc ===\n* The anime largely skips over this arc. ... === Seven Walls Arc ===\n* The anime completely skips over this arc.",
+     "shows": "the arcs skipped or largely skipped between rows 16 and 20, arc by arc (page revision 2024-07-31)",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com), its api.php, plain request, read 2026-12-19 (prose page, revision 2024-07-31)"
+    },
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2016%7CEpisode%2017%7CEpisode%2018%7CEpisode%2019",
+     "quote": "Episode 16 |adaptation_of=[[Chapter 73]]<br />[[Chapter 104]] ... [[Chapter 109]]; Episode 17 |adaptation_of = [[Chapter 118]]; Episode 18 |adaptation_of = [[Chapter 119]] ... [[Chapter 126]]; Episode 19 |adaptation_of = [[Chapter 127]] ... [[Chapter 130]]",
+     "shows": "rows 16-19 adapt numbered chapters (the source of their stored afg-tier anchors), so 'anime-original' is not their standing",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com), its api.php, plain request, read 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-5.ts",
+     "today": "not a page (a repo file): it moved to scripts/ingest/history/apply-research-batch-5.ts, which holds the ruled line verbatim; the line names no URL; its 'wikipedia + screenrant + denofgeek' names no URL (screenrant and denofgeek are not surveyed in docs/read-from.md, so they were not read)"
+    }
+   ],
+   "value_after": "{\"episodes\":[16,17,18,19],\"kind\":\"divergence\",\"chapters\":null,\"asterisk_review\":\"pending (if unset)\"}",
+   "reason_after": "S2 from ep 16 is an abbreviated telling: en-WP ('an abbreviated version of events which take place between chapters 38 and 181 ... the omission of several arcs and characters') and the fan wiki's Anime and Manga Differences page (Goldy Pond and Seven Walls 'completely' skipped; Cuvitidala and King of Paradise 'largely' skipped). Rows 16-19 still adapt numbered chapters (73-130 by the wiki's fields); rows 20-23 carry their own per-row divergences (batches 17 and 21); prose chapters nulled.",
+   "could_not_reach": [],
+   "for_sean": ""
+  },
+  {
+   "ask": 4,
+   "rule": "T6",
+   "map": "episode-types",
+   "value_stored": "{\"23\":\"mixed\"}",
+   "verdict": "keep",
+   "finding": "Mixed holds under T28, with two story-carrying shares in one episode: its first half (track minutes 1-10) is chapters 172-174 (Emma urging Peter to be free, Peter's past with James, his suicide, Emma and Ray persuading Isabella and the Mamas), which the fan wiki's chapter pages carry beat for beat. Its second half is anime-original: Isabella lives and stays in charge in the human world, Emma, Norman, Ray, Mujika and the Lambda children stay behind to remake the promise, and the human-world arc becomes a slideshow, which the licensor's synopsis, en-WP and the wiki's differences page all describe. 'Beat-for-beat' in the stored reason overstates 175-178, which appear only rearranged or replaced (Mujika's crowning in the montage, the crossing without Emma).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%20173%7CChapter%20174",
+     "quote": "Chapter 173: Peter's past with James is revealed ... Towards the end, Peter decides to commit suicide ... Chapter 174: Peter Ratri commits suicide ... the children, specifically Emma and Ray, convince Isabella, the Mamas, and the Sisters to follow them to the human world.",
+     "shows": "the source share's chapters",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com), its api.php, plain request, read 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Yakusoku%20no%20Neverland%202/%5BCrunchyroll%20Retime%5D%20The%20Promised%20Neverland%20S02E11.srt",
+     "quote": "[02] 自由になろう ... [06] 僕はここで死ぬ / ラートリーとして ... [08] 悔いがあるなら生きて 人間の世界で晴らせよ ... [12] （エマ）私たちは ここに残る ... [13] 約束を結び直して この世界を変えたい",
+     "shows": "the episode's own words: chapters 172-174 in the first ten minutes, then Emma staying behind to remake the promise (not in the manga); events, matched by me",
+     "lineage": "subtitles: [Crunchyroll Retime] Japanese track, kitsunekko mirror on GitHub (folder anilist_id 108725 per its .kitsuinfo.json), Japanese, read 2026-12-19; read through raw.githubusercontent.com, not kept; not yet calibrated against a viewing of Sean's, so capped at medium; quotes are cue texts joined by ' / ', the minute (mm or mm:ss) in brackets is mine"
+    },
+    {
+     "url": "https://neverland-anime.com/story/?id=ep11",
+     "quote": "自分の運命を悟ったピーターは、「自由になろう」と彼に手を差し伸べるエマに穏やかな表情を向け、自ら命を絶った。... しかし、エマ、ノーマン、レイ、シスロ、バーバラ、ザジは鬼の世界に残り、全食用児の救出を目指すのであった。",
+     "shows": "the licensor's synopsis: Peter's suicide (source) and Emma's group staying in the demon world (anime-original); events only",
+     "lineage": "the licensor's official site (Aniplex, neverland-anime.com), plain fetch after its robots file (404, no rules), read 2026-12-19"
+    },
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Anime%20and%20Manga%20Differences",
+     "quote": "=== Return to Grace Field Arc ===\n* The anime depicts an abridged version of this arc and the central event, the Return to Grace Field, is very different from how it was in the manga. ... === Human World Arc ===\n* This arc only appears in a slideshow at the end of the final episode and it is completely different from the manga.",
+     "shows": "the original share, stated as such",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com), its api.php, plain request, read 2026-12-19 (prose page)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Promised_Neverland_(TV_series)",
+     "quote": "Emma forgives Isabella and the moms and invites them to cross into the human world with the children. ... However, Emma plans to remain behind to remake the \"promise\" between demons and humans",
+     "shows": "an independent episode summary; events only",
+     "lineage": "English Wikipedia, 'The Promised Neverland (TV series)' (revision of 2026-12-08), MediaWiki API, read 2026-12-19; its season pages now redirect here"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/batch17/out2/the-promised-neverland-a1.json",
+     "today": "not a page (a repo file); its three URLs open and show it: Episode 23's field reads Chapters 172-178, Chapter 172 'Free' and Chapter 178 'To the Human World' carry the beats it names"
+    }
+   ],
+   "value_after": "{\"23\":\"mixed\"}",
+   "reason_after": "Ep 23 adapts chs 172-174 closely (Peter's past and suicide, the Mamas persuaded: the fan wiki's chapter pages against the episode's track) beside a story-carrying anime-original second half (Isabella lives, Emma's group stays behind to remake the promise, the human-world slideshow: the licensor's EP11 synopsis, en-WP, the wiki's differences page); 175-178 appear only rearranged or replaced → mixed (T28).",
+   "could_not_reach": [],
+   "for_sean": ""
+  },
+  {
+   "ask": 5,
+   "rule": "T6",
+   "map": "episode-types",
+   "value_stored": "{\"20\":\"filler\",\"21\":\"mixed\",\"22\":\"mixed\"}",
+   "verdict": "keep",
+   "finding": "All three stand on today's reading. Episode 20 adapts none of chapters 145-152: it is a newly animated Lambda flashback whose substance (Smee's death, Norman's escape) the manga only narrates in chapter 119, which episode 18 already covered, plus a massacre in a demon village the wiki calls very different from the manga, among anime-original characters; its one source beat (the licensor's 'the claim that Norman was not experimented on at Lambda was a lie', from chapter 154) is a sliver. Episode 21's minutes 2-4 are chapter 153 (Emma: she will not let Norman go alone, he looks like a frightened child; Ray: 'you choose suffering alone again?'), and its 9:33 line is chapter 154's opening, beside the anime-original Vylk, pen cap and radio bait. Episode 22's spine is chapters 166-170 (the licensor's elevator, Isabella and the armed Sisters, Isabella's 'you all have full scores' and her betrayal), beside the anime-original balloon decoy and the civilian uprising.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://neverland-anime.com/story/?id=ep8",
+     "quote": "発作により血を吐くノーマン。ノーマンがラムダで実験をされていないというのは嘘だった。... 一方で、エマ、レイ、ドン、ギルダの4人は、ムジカとソンジュと再会を果たし、二人に助けを求めるが、突如爆発音が聞こえる。ノーマンの作戦が実行されたと考えたエマ達は、集落へ急ぐ。",
+     "shows": "episode 20's events: one chapter-154 reveal, the rest the anime's own search and village; events only",
+     "lineage": "the licensor's official site (Aniplex, neverland-anime.com), plain fetch after its robots file (404, no rules), read 2026-12-19"
+    },
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Smee",
+     "quote": "According to Norman, Smee was killed in a purge orchestrated by [[Peter Ratri]].<ref>... [[Chapter 119]], pages 15-16</ref>",
+     "shows": "the Lambda story is narrated in chapter 119 (episode 18's), so episode 20's flashback retells already-adapted backstory with new scenes",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com), its api.php, plain request, read 2026-12-19"
+    },
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Anime%20and%20Manga%20Differences",
+     "quote": "=== Imperial Capital Battle Arc ===\n* The anime largely skips over this arc. While Norman's Massacre of the Demons occurs in the anime, it is very different from how it went in the manga. ... Vylk is an anime original character and does not appear in the manga.",
+     "shows": "episode 20's massacre and episode 21-22's Vylk are anime-original",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com), its api.php, plain request, read 2026-12-19 (prose page)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Yakusoku%20no%20Neverland%202/%5BCrunchyroll%20Retime%5D%20The%20Promised%20Neverland%20S02E09.srt",
+     "quote": "[03:07] （エマ）私には今のノーマン 怖くて震えてる小さな子どもに見える ... [04:02] （レイ）人には諦めるなって言っておいて / お前は また １人で苦しむ未来を選ぶのかよ ... [09:33] 俺ら ボスに ずっと全部 背負わせてたんだよ",
+     "shows": "episode 21 carries chapter 153's scene and chapter 154's opening; events, matched by me to the wiki's chapter pages",
+     "lineage": "subtitles: [Crunchyroll Retime] Japanese track, kitsunekko mirror on GitHub (folder anilist_id 108725 per its .kitsuinfo.json), Japanese, read 2026-12-19; read through raw.githubusercontent.com, not kept; not yet calibrated against a viewing of Sean's, so capped at medium; quotes are cue texts joined by ' / ', the minute (mm or mm:ss) in brackets is mine"
+    },
+    {
+     "url": "https://neverland-anime.com/story/?id=ep10",
+     "quote": "ハウスの子どもたちと合流し、みんなで人間の世界へ通ずるエレベータに乗り込むが、グランマとなったイザベラ率いる武装した大勢のシスターとピーターに行く手を阻まれる。",
+     "shows": "episode 22's spine (chapters 166-169); events only",
+     "lineage": "the licensor's official site (Aniplex, neverland-anime.com), plain fetch after its robots file (404, no rules), read 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Yakusoku%20no%20Neverland%202/%5BCrunchyroll%20Retime%5D%20The%20Promised%20Neverland%20S02E10.srt",
+     "quote": "[16] あなたたち 全員 フルスコアよ ... [18] （民衆鬼）もう農園の支配は受けないぞ！",
+     "shows": "episode 22's Isabella turning on Peter (chapter 169 'Perfect Scores'/170) and the anime-original civilian uprising",
+     "lineage": "subtitles: [Crunchyroll Retime] Japanese track, kitsunekko mirror on GitHub (folder anilist_id 108725 per its .kitsuinfo.json), Japanese, read 2026-12-19; read through raw.githubusercontent.com, not kept; not yet calibrated against a viewing of Sean's, so capped at medium; quotes are cue texts joined by ' / ', the minute (mm or mm:ss) in brackets is mine"
+    },
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%20169%7CChapter%20170",
+     "quote": "Chapter 169: Peter resorts to using his trump card; summoning all the Mamas, including Isabella ... Chapter 170: It is revealed that Isabella plotted her betrayal to Peter together with the other Mamas and Sister even before Emma and the others infiltrated the farm.",
+     "shows": "the chapter side of episode 22's spine",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com), its api.php, plain request, read 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/batch21/WAVE2-RECOVERY.md",
+     "today": "not a page (a repo file); its rows match the ruling"
+    },
+    {
+     "cite": "scripts/ingest/research/batch21/verify/w2-flips.md",
+     "today": "not a page (a repo file); its type findings hold on today's sources; its claim that no 'chip' appears in the chapter 168-171 summaries is wrong (see ask 6)"
+    },
+    {
+     "cite": "scripts/ingest/research/batch21/out/the-promised-neverland-w2.json",
+     "today": "not a page (a repo file); its URLs open: neverland-anime.com EP8-EP10 show it; en.wikipedia.org/wiki/The_Promised_Neverland_season_2 now redirects to 'The Promised Neverland (TV series)#Season 2', whose summaries show it; the fan wiki pages show it"
+    }
+   ],
+   "value_after": "{\"20\":\"filler\",\"21\":\"mixed\",\"22\":\"mixed\"}",
+   "reason_after": "Read again 2026-12-19 on the licensor's EP8-EP10 synopses, en-WP's season-2 summaries, the episodes' own tracks and the fan wiki's chapter and differences pages: 20 adapts none of 145-152 (a retold Lambda flashback of ch 119, already ep 18's, and an original village massacre; one ch-154 sliver) → filler; 21 = ch 153 + 154's opening beside Vylk's pen cap and the radio bait → mixed; 22 = chs 166-170 beside the balloon decoy and the civilian uprising → mixed (T28).",
+   "could_not_reach": [],
+   "for_sean": ""
+  },
+  {
+   "ask": 6,
+   "rule": "T26",
+   "map": "applied/batch-21",
+   "value_stored": "{\"episode\":22,\"skippedKinds\":[\"graft\"]}",
+   "verdict": "change",
+   "finding": "The skip rests on a misreading: the verifier wrote that no 'chip' appears in the chapter 168-171 summaries, but the fan wiki's Chapter 171 page, unchanged since 2020-11-10, reads 'He figures to trigger their heart chips all at once, consequently killing them. But the system is still down.' The episode carries the same beat moved into the standoff (track 16:5x: Peter starts 'Learn your—', a gunshot, Isabella: 'too bad, the chips in our chests were nullified during the system jack'), and en-WP's summary says so too. So graft{171} is a placed, proven tie, a scene-sized sliver (the rest of 171, the Royal Capital and Leuvis, is not in the episode), and it should land; END stays 170.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%20171",
+     "quote": "He runs into a few of the Mamas. He figures to trigger their heart chips all at once, consequently killing them. But the system is still down.",
+     "shows": "the heart-chip beat is chapter 171's (page last revised 2020-11-10 by Zuleika B, per its revision history)",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com), its api.php, plain request, read 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Yakusoku%20no%20Neverland%202/%5BCrunchyroll%20Retime%5D%20The%20Promised%20Neverland%20S02E10.srt",
+     "quote": "[16:5x] 思い知るがい… / （銃声） / （イザベラ）おあいにくさま / 私たちの胸のチップなら システムジャックに乗じて無効化済みよ",
+     "shows": "the episode's own words: Peter's failed use of the Mamas' chest chips, one scene, moved into the betrayal; events, matched by me to the chapter page",
+     "lineage": "subtitles: [Crunchyroll Retime] Japanese track, kitsunekko mirror on GitHub (folder anilist_id 108725 per its .kitsuinfo.json), Japanese, read 2026-12-19; read through raw.githubusercontent.com, not kept; not yet calibrated against a viewing of Sean's, so capped at medium; quotes are cue texts joined by ' / ', the minute (mm or mm:ss) in brackets is mine"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Promised_Neverland_(TV_series)",
+     "quote": "Surprisingly, Isabella betrays Ratri and the moms follow after she reveals that the deadly chips in their chests having been hacked and nullified.",
+     "shows": "an independent episode summary of the same beat; events only",
+     "lineage": "English Wikipedia, 'The Promised Neverland (TV series)' (revision of 2026-12-08), MediaWiki API, read 2026-12-19; its season pages now redirect here"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/history/batch21-apply-wave2.ts",
+     "today": "not a page (a repo file); it holds ANNOTATION_SKIP 'the-promised-neverland#22#graft' with the verifier's reason"
+    },
+    {
+     "cite": "scripts/ingest/research/batch21/verify/w2-flips.md",
+     "today": "not a page (a repo file); its 'no \"chip\" appears in the ch 168-171 summaries at all' opens and shows otherwise on the fan wiki's Chapter 171 page, whose last revision predates the verifier's reading by almost six years"
+    }
+   ],
+   "value_after": "{\"episode\":22,\"skippedKinds\":[]}",
+   "reason_after": "The skip is withdrawn: the fan wiki's Chapter 171 page places the heart-chip beat in ch 171 ('He figures to trigger their heart chips ... But the system is still down'), and the episode's track (16:5x) and en-WP's summary carry it, moved into the standoff. graft{171} lands as a sliver; END stays 170.",
+   "could_not_reach": [],
+   "for_sean": "A fan scan of ch 171 (its Mamas-and-chips page) would raise this to high; none was read in this wave."
+  }
+ ],
+ "repairs": [
+  {
+   "episode": 16,
+   "field": "start_chapter",
+   "old": "73",
+   "new": "72",
+   "why": "Forced by ask 2: episode 16 opens on chapter 72's recorded message from Minerva (James Ratri), the bulk of chapter 72, so chapter 72 is episode 16's and episode 15's END stays 55 under A47. The stored row is afg-tier (the fan wiki's field, which drops 72), so the repair lands at the manual tier (P8), with chapters_adapted '73, 104-109' becoming '72, 73, 104-109'.",
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Yakusoku%20no%20Neverland%202/%5BCrunchyroll%20Retime%5D%20The%20Promised%20Neverland%20S02E04.srt",
+     "quote": "[01] （レイ）録音だ / （ミネルヴァ） 私の本名は ジェームズ･ラートリー / [02] かつて農園の関係者だった者です",
+     "shows": "the episode opens on the recording",
+     "lineage": "subtitles: [Crunchyroll Retime] Japanese track, kitsunekko mirror on GitHub (folder anilist_id 108725 per its .kitsuinfo.json), Japanese, read 2026-12-19; read through raw.githubusercontent.com, not kept; not yet calibrated against a viewing of Sean's, so capped at medium; quotes are cue texts joined by ' / ', the minute (mm or mm:ss) in brackets is mine"
+    },
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2072",
+     "quote": "Once answered, it's revealed to be William Minerva. ... he is an ascendant of the Ratri clan, the same ones who made the promise.",
+     "shows": "the recording is chapter 72's content",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com), its api.php, plain request, read 2026-12-19"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Promised_Neverland_(TV_series)",
+     "quote": "When Emma answers the telephone in the underground complex, she hears a recording left by William Minerva saying his real name is James Ratri and that he was associated with the farms.",
+     "shows": "an independent episode summary of the same opening",
+     "lineage": "English Wikipedia, 'The Promised Neverland (TV series)' (revision of 2026-12-08), MediaWiki API, read 2026-12-19; its season pages now redirect here"
+    }
+   ]
+  },
+  {
+   "episode": 22,
+   "field": "annotation graft",
+   "old": "none (skipped at apply by T26 applied/batch-21)",
+   "new": "graft{171} — weight: SLIVER, because it is one scene moved into the standoff: Peter tries to set off the Mamas' heart chips and they were already nullified (ch 171: 'He figures to trigger their heart chips all at once ... But the system is still down'); the rest of ch 171 (the Royal Capital, Leuvis and Palvus) is not in the episode; END stays 170.",
+   "why": "Forced by ask 6: the skip rested on a misreading of the chapter page.",
+   "sources": [
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%20171",
+     "quote": "He figures to trigger their heart chips all at once, consequently killing them. But the system is still down.",
+     "shows": "the beat's chapter",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com), its api.php, plain request, read 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Yakusoku%20no%20Neverland%202/%5BCrunchyroll%20Retime%5D%20The%20Promised%20Neverland%20S02E10.srt",
+     "quote": "私たちの胸のチップなら システムジャックに乗じて無効化済みよ",
+     "shows": "the beat in the episode",
+     "lineage": "subtitles: [Crunchyroll Retime] Japanese track, kitsunekko mirror on GitHub (folder anilist_id 108725 per its .kitsuinfo.json), Japanese, read 2026-12-19; read through raw.githubusercontent.com, not kept; not yet calibrated against a viewing of Sean's, so capped at medium; quotes are cue texts joined by ' / ', the minute (mm or mm:ss) in brackets is mine"
+    }
+   ]
+  }
+ ],
+ "flags_for_sean": [
+  "Annotations lost to the (episode, kind) key: batch 21 delivered two records of one kind on three rows and only the later one is stored. Ep 20 keeps loose_parallel{151, 152} but lost loose_parallel{143, 144}; ep 21 keeps divergence{154, 161} but lost divergence{153, 154}; ep 22 keeps divergence{165} but lost divergence{166, 167}. The same key is how ask 3's batch-5 divergence left rows 20-23. Worth a check catalog-wide.",
+  "Ep 15's moved scenes deserve annotations once ask 2 lands: rearranged{71, 72} (sliver: the Pen-coded door and the ringing phone moved into the shelter, per the wiki's differences page; ch 72's body is ep 16's), and divergence{53, 54} (the man of the shelter is absent; the HELP room replaces the manga's 'Poachers' wall).",
+  "Ep 23's stored END 178 rests on the crossing beat, but in the episode Emma's group does not cross (track 12:00: 「私たちは ここに残る」), and ch 175's crowning of Mujika is only in the wordless montage; the END is not an ask here, but it is worth a narrow look beside open flag #767 (continua 174 vs MU 181).",
+  "The fan wiki's per-episode field drops a chapter at a split (Episode 16 omits 72, which it opens on): the kingdom pattern, seen on this wiki too.",
+  "Subtitle tracks used here (Crunchyroll Retime, Japanese, kitsunekko mirror) are not yet calibrated against a viewing of Sean's; the asks that lean on them are held at medium."
+ ]
+}

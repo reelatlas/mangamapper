@@ -1,0 +1,409 @@
+{
+  "series_id": "demon-slayer-kimetsu-no-yaiba",
+  "asks_answered": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "summary": "Six kept, one changed, none retired or left open. The strongest finding is ask 2: ep 33's manual END 69 is wrong, and the episode ends on ch 66 (START 64, '64 (pp. 3-18), 65, 66', vol 8) per the Kimetsu wiki's page-split field, programming-cafe's table and the episode's own Netflix captions, while 67-69 are ep 34's. The Entertainment District (97), Swordsmith (127) and film rulings (54 p. 5 to 66; 140 to 157 pp. 1-6) and ep 27's filler + loose_parallel each hold on two editorships, with wording fixes offered.",
+  "rulings": [
+    {
+      "ask": 1,
+      "rule": "T26",
+      "map": "standing-annotations",
+      "value_stored": "[{\"episodes\":[27],\"kind\":\"loose_parallel\",\"chapters\":\"53-54\",\"note\":\"Reading-position tie only (T28: record the tie, do not let it colour the typing): the episode is placed inside manga ch 53 by the fandom's own Anime Notes, and its final scene - Fuku watching Inosuke headbutt the locomotive while Zenitsu scolds him - is an original-vantage restaging of the trio's arrival at the station, the beat the manga uses to open ch 54 (adapted properly in ep 28). No manga pages are adapted.\"}]",
+      "verdict": "keep",
+      "finding": "The episode's Netflix captions show an all-original plot (the soba stall, Fuku, the Slasher, Tomi) closing on a 20-second restaging (22:21-22:40) of the trio at the train, the ch 54 pp. 1-4 beat that ep 26 already adapted; the wiki places the episode at ch 53 and calls it entirely anime-original. The tie is a sliver (weight: sliver, because it is a duplicate restaging of pages ep 26 shows, never a first-time page), so loose_parallel{53-54} is the right kind. One wording slip in the note: the ch 54 arrival is adapted in ep 26 (pp. 1-4), not ep 28, which starts at p. 5.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_27",
+          "quote": "* Episode 27 is entirely anime-original. In the manga, it appears to take place during the events of [[Chapter 53]].",
+          "shows": "The wiki states ep 27 adapts no manga pages and sits at ch 53's reading position; its infobox carries no chapters field (Episode 26 and 28 do).",
+          "lineage": "kimetsu-no-yaiba.fandom.com wiki editors; read through the wiki's api.php (action=query, revisions), plain client name, 2026-12-19"
+        },
+        {
+          "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&redirects=1&titles=%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83%20%28%E3%82%A2%E3%83%8B%E3%83%A1%29",
+          "quote": "第1話では煉獄杏寿郎が無限列車へと向かう道中の任務を描いたアニメオリジナルエピソードを描く",
+          "shows": "ja-WP (citing AV Watch 2021-09-25) calls TV Mugen Train ep 1 (our row 27) an anime-original episode of Rengoku's mission on the way to the train; the same article: 「オリジナルエピソードの第1話「炎柱・煉󠄁獄杏寿郎」」.",
+          "lineage": "ja.wikipedia editors; MediaWiki API wikitext, 2026-12-19"
+        },
+        {
+          "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
+          "quote": "第1話は、煉󠄁獄杏寿郎が鬼殺隊本部を旅立ち無限列車へと向かう道中の任務を描いた完全新作エピソード。第2～7話は、無限列車での任務を、約70カットの新作追加映像と新規追加BGM、完全新作予告編、新主題歌映像と共に描きます。",
+          "shows": "The broadcast announcement (credited (C)吾峠呼世晴／集英社・アニプレックス・ufotable, reproduced on the page): ep 1 is a completely new episode of Rengoku's road to the train; eps 2-7 are the train mission with about 70 new cuts. Events only; names no chapter.",
+          "lineage": "the licensor's announcement text as reproduced on programming-cafe.com (plain fetch, 2026-12-19); not read on the licensor's own page"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kimetsu%20no%20Yaiba.%20Mugen%20Ressha-hen%20%28TV%29/%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83.S02E01.%E7%82%8E%E6%9F%B1%E3%83%BB%E7%85%89%F3%A0%84%81%E7%8D%84%E6%9D%8F%E5%AF%BF%E9%83%8E.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "00:04:50 おばあちゃんが切り裂き魔に 襲われたら どうするの！ / 00:19:03 それは きっと俺の父でしょう / 00:22:21 なんだ この生き物は！ / 00:22:34 （善逸(ぜんいつ)） やめろ 恥ずかしい！",
+          "shows": "The episode's own words: the soba stall, Fuku and the 'Slasher' demon, Tomi recognizing Rengoku's father (all anime-only cast), then about 20 seconds (22:21-22:40) restaging the trio's arrival at the train, which ch 54 opens with (fandom Chapter 54: Inosuke calls the train the 'Lord of the Land', head-butts it, Zenitsu is annoyed) and which ep 26 already adapted (fandom Episode 26: '[[Chapter 54|54]] (p. 1-4)').",
+          "lineage": "subtitles: Netflix Japanese closed captions (ja[cc]), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder matched on .kitsuinfo.json anilist_id), Japanese, read 2026-12-19; raw.githubusercontent.com (no robots file served, 404); not calibrated against a viewing of Sean's for this series, used as corroboration only"
+        },
+        {
+          "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_54",
+          "quote": "|anime episode = [[Episode 26|26]], [[Episode 28|28]]",
+          "shows": "The wiki's chapter page files ch 54 under eps 26 and 28, not 27: the restaged station beat is a duplicate of ep 26's pages.",
+          "lineage": "kimetsu-no-yaiba.fandom.com wiki editors; read through the wiki's api.php (action=query, revisions), plain client name, 2026-12-19 (same lineage as the Episode pages)"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "scripts/ingest/research/batch18/out/demon-slayer-kimetsu-no-yaiba.json",
+          "today": "not a page (a repo file); it exists. Inside it: the fandom Episode_27 / Episode_28 api.php pages open and show it; ja-WP's main article 鬼滅の刃 was not reopened (the same statement was read today in 鬼滅の刃 (アニメ)); demonslayer-anime.com/mugentrainarc/story/?id=ep1 and animefillerlist.com were not reopened (AFL's 'anime canon' bucket is not a type witness)"
+        }
+      ],
+      "value_after": "[{\"episodes\":[27],\"kind\":\"loose_parallel\",\"chapters\":\"53-54\",\"note\":\"Reading-position tie only (T28: record the tie, do not let it colour the typing): the episode is placed inside manga ch 53 by the fandom's own Anime Notes, and its final scene - Fuku watching Inosuke headbutt the locomotive while Zenitsu scolds him - is an original-vantage restaging of the trio's arrival at the station, the beat the manga uses to open ch 54 (adapted properly in ep 28). No manga pages are adapted.\"}]",
+      "reason_after": "Filler + loose_parallel{53-54} (T28 sliver): fandom Episode 27 ('entirely anime-original … during the events of Chapter 53') and ja-WP 鬼滅の刃 (アニメ) ('アニメオリジナルエピソード'), with the episode's Netflix captions showing its only source tie is a 20-second restaging of ch 54 pp. 1-4, which ep 26 adapts (fandom Episode 26). The note's '(adapted properly in ep 28)' should read 'adapted in ep 26 (pp. 1-4); ep 28 starts at p. 5'.",
+      "could_not_reach": [],
+      "for_sean": "Note wording only: '(adapted properly in ep 28)' should be '(adapted in ep 26, pp. 1-4)', per fandom Episode 26's field and Chapter 54's 'anime episode = 26, 28'."
+    },
+    {
+      "ask": 2,
+      "rule": "A3",
+      "map": "applied/batch-5",
+      "value_stored": "{\"episode\":33,\"chapter\":69,\"volume\":null,\"source\":\"manual\"}",
+      "verdict": "change",
+      "finding": "Ep 33 'Set Your Heart Ablaze' ends on ch 66: the wiki's field is 64 (pp. 3-18), 65, 66 and ep 34's is 67-70; programming-cafe gives ep 33 as 65-66, ep 34 as 67-70 and the Mugen Train arc as 7巻(54話)～8巻(66話). The episode's captions close on Inosuke's speech, the Hashira hearing the news and Kagaya's '200人の乗客は 一人として死ななかったか', which is ch 66's last scene in the wiki's ch 66 summary, while ch 67 opens on Muzan's child disguise, which ep 34 shows at 06:27. The stored 69 counts ep 34's chapters 67-69 into ep 33, so the display paints a false back-jump at ep 34 (stored START 67).",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_33",
+          "quote": "|chapters = [[Chapter 64|64]] (p. 3-18), [[Chapter 65|65]], [[Chapter 66|66]]",
+          "shows": "Ep 33 adapts ch 64 from p. 3 through ch 66; START 64, END 66.",
+          "lineage": "kimetsu-no-yaiba.fandom.com wiki editors; read through the wiki's api.php (action=query, revisions), plain client name, 2026-12-19"
+        },
+        {
+          "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_34",
+          "quote": "|chapters = [[Chapter 67|67]], [[Chapter 68|68]], [[Chapter 69|69]], [[Chapter 70|70]]",
+          "shows": "Chapters 67-69 belong to ep 34, not ep 33.",
+          "lineage": "kimetsu-no-yaiba.fandom.com wiki editors; read through the wiki's api.php (action=query, revisions), plain client name, 2026-12-19"
+        },
+        {
+          "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_66",
+          "quote": "Kagaya, upon learning that not one of the passengers had died, praises Kyojuro as a valiant, incredible young man.",
+          "shows": "The last scene of ch 66 (the Hashira told, Kagaya's words), matched against the caption at 21:20 of ep 33. The page's 'anime episode = 33, 34' reflects ep 34's cold-open recap of the fight (captions 00:00-04:21), which re-shows ch 64-66.",
+          "lineage": "kimetsu-no-yaiba.fandom.com wiki editors; read through the wiki's api.php (action=query, revisions), plain client name, 2026-12-19 (chapter summary; same lineage as the Episode fields)"
+        },
+        {
+          "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
+          "quote": "第七話 / 心を燃やせ / 65〜66 (table cells); 遊郭編 第一話 / 音柱・宇髄天元 / 67〜70; 無限列車編 原作 7巻(54話)～8巻(66話)",
+          "shows": "A second editorship puts ep 33 at 65-66, ep 34 at 67-70, and the Mugen Train arc's end at ch 66 (vol 8).",
+          "lineage": "programming-cafe.com (a Japanese anime-to-manga table, one editor); robots file read first and alone, then the list page by a plain fetch, 2026-12-19"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kimetsu%20no%20Yaiba.%20Mugen%20Ressha-hen%20%28TV%29/%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83.S02E07.%E5%BF%83%E3%82%92%E7%87%83%E3%82%84%E3%81%9B.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "00:21:20 （産屋敷(うぶやしき)）200人の乗客は 一人として死ななかったか / 00:21:25 杏寿郎は頑張ったんだね すごい子だ",
+          "shows": "The episode's last story lines are ch 66's closing scene; nothing from ch 67 follows before the end credits (22:11).",
+          "lineage": "subtitles: Netflix Japanese closed captions (ja[cc]), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder matched on .kitsuinfo.json anilist_id), Japanese, read 2026-12-19; raw.githubusercontent.com (no robots file served, 404); not calibrated against a viewing of Sean's for this series, used as corroboration only"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kimetsu%20no%20Yaiba.%20Yuukaku-hen/%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83.S03E01.%E9%9F%B3%E6%9F%B1%E3%83%BB%E5%AE%87%E9%AB%84%E5%A4%A9%E5%85%83.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "00:06:27 （客人） まあ 本当に利発そうな子ですわね",
+          "shows": "Ep 34 opens its new story on Muzan's child disguise, the opening of ch 67 (fandom Chapter 67: 'A group of adults discuss a special child'), after a 4-minute recap of the fight.",
+          "lineage": "subtitles: Netflix Japanese closed captions (ja[cc]), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder matched on .kitsuinfo.json anilist_id), Japanese, read 2026-12-19; raw.githubusercontent.com (no robots file served, 404); not calibrated against a viewing of Sean's for this series, used as corroboration only"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "scripts/ingest/apply-research-batch-5.ts",
+          "today": "does not open at that path (moved to scripts/ingest/history/apply-research-batch-5.ts); not a page (a repo file). It names its sources only as 'fandom arc pages + animecorner + comicbook + forevergeek', no URL; the fandom pages read today contradict the 69"
+        }
+      ],
+      "value_after": {
+        "episode": 33,
+        "chapter": 66,
+        "volume": 8,
+        "source": "manual",
+        "start": 64,
+        "chapters_adapted": "64 (pp. 3-18), 65, 66"
+      },
+      "reason_after": "Mugen Train TV arc end: ep 33 adapts ch 64 (pp. 3-18), 65 and 66 (fandom Episode 33; programming-cafe ep 7 = 65〜66, arc = 54-66); ch 67-70 are ep 34's (fandom Episode 34; programming-cafe 67〜70). Ch 66 is in vol 8 (fandom Chapter 66). Ep 27 is the anime-original prologue.",
+      "could_not_reach": []
+    },
+    {
+      "ask": 3,
+      "rule": "A3",
+      "map": "applied/batch-5",
+      "value_stored": "{\"episode\":44,\"chapter\":97,\"volume\":null,\"source\":\"manual\"}",
+      "verdict": "keep",
+      "finding": "Ep 44 adapts ch 95-97 (wiki field; programming-cafe 95〜97; MangaUpdates' S2 segment ends 'Vol 11, Chap 97 (S2)'), and ep 45 opens on ch 98. Its captions run through Iguro and Uzui, Kagaya's '100年…', and Akaza at the Infinity Castle ('上弦が鬼狩りに殺られた'), which are all ch 97's closing scenes in the wiki's ch 97 summary, before an anime-added reunion of Uzui's wives and the trio. The value holds; its volume is empty and would be 11 (fandom Chapter 97, programming-cafe 11巻(97話)); the old reason's 'S3E1' means the Swordsmith Village premiere (our ep 45).",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_44",
+          "quote": "|chapters =[[Chapter 95|95]], [[Chapter 96|96]], [[Chapter 97|97]]",
+          "shows": "Ep 44 = ch 95-97.",
+          "lineage": "kimetsu-no-yaiba.fandom.com wiki editors; read through the wiki's api.php (action=query, revisions), plain client name, 2026-12-19"
+        },
+        {
+          "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_97",
+          "quote": "At the Infinity Castle, Akaza ponders how his summoning must mean a member of the Upper Ranks has been defeated.",
+          "shows": "The Akaza line at the episode's end (captions 28:32-28:42) is ch 97's last beat, not a ch 98 teaser; ch 98's page files itself under ep 45 ('anime episode = [[Episode 45|45]]').",
+          "lineage": "kimetsu-no-yaiba.fandom.com wiki editors; read through the wiki's api.php (action=query, revisions), plain client name, 2026-12-19 (chapter summary)"
+        },
+        {
+          "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
+          "quote": "第十一話 / 何度生まれ変わっても / 95〜97 (table cells); 遊郭編 原作 8巻(67話)～11巻(97話)",
+          "shows": "A second editorship ends ep 44 and the arc at ch 97, vol 11.",
+          "lineage": "programming-cafe.com (a Japanese anime-to-manga table, one editor); robots file read first and alone, then the list page by a plain fetch, 2026-12-19"
+        },
+        {
+          "url": "https://api.mangaupdates.com/v1/series/36271319846",
+          "quote": "Vol 11, Chap 97 (S2)",
+          "shows": "MU's S2 segment (its S2 = the Mugen Train and Entertainment District arcs) ends at ch 97; its S3 starts 'Vol 12, Chap 98 (S3)'.",
+          "lineage": "MangaUpdates staff/users' anime coverage string; its public read API, 2026-12-19"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kimetsu%20no%20Yaiba.%20Yuukaku-hen/%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83.S03E11.%E4%BD%95%E5%BA%A6%E7%94%9F%E3%81%BE%E3%82%8C%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%A6%E3%82%82.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "00:28:32 （猗窩座(あかざ)）異空間 無限城(むげんじょう) / 00:28:42 上弦が鬼狩りに殺(や)られた",
+          "shows": "The episode's last source lines are ch 97's; the rest to the credits (28:50-29:36) is the wives' and trio's reunion.",
+          "lineage": "subtitles: Netflix Japanese closed captions (ja[cc]), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder matched on .kitsuinfo.json anilist_id), Japanese, read 2026-12-19; raw.githubusercontent.com (no robots file served, 404); not calibrated against a viewing of Sean's for this series, used as corroboration only"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "scripts/ingest/apply-research-batch-5.ts",
+          "today": "does not open at that path (moved to scripts/ingest/history/apply-research-batch-5.ts); not a page (a repo file), no URL named"
+        }
+      ],
+      "value_after": "{\"episode\":44,\"chapter\":97,\"volume\":null,\"source\":\"manual\"}",
+      "reason_after": "Entertainment District end: ep 44 adapts ch 95-97 (fandom Episode 44; programming-cafe 95〜97; MU 'Vol 11, Chap 97 (S2)'); ep 45, the Swordsmith Village premiere, opens on ch 98. Ch 97 is in vol 11.",
+      "could_not_reach": []
+    },
+    {
+      "ask": 4,
+      "rule": "A3",
+      "map": "applied/batch-5",
+      "value_stored": "{\"episode\":55,\"chapter\":127,\"volume\":null,\"source\":\"manual\"}",
+      "verdict": "keep",
+      "finding": "Ep 55 adapts ch 125 (pp. 3-21), 126 and 127 (wiki field; programming-cafe 125〜127; MU's S3 segment ends 'Vol 15, Chap 127 (S3)'), and the Hashira Training premiere opens on ch 128. Its captions carry ch 127's Tamayo letter and Muzan's past ('青い彼岸花を探す必要もない', the doctor), then close on the village farewell, which the wiki's notes call anime-only. The value holds; its volume is empty and would be 15 (fandom Chapter 127; programming-cafe 15巻(127話)).",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_55",
+          "quote": "|chapters=[[Chapter 125|125]] (p. 3-21), [[Chapter 126|126]], [[Chapter 127|127]]",
+          "shows": "Ep 55 = ch 125 p. 3 to ch 127; its notes: 'The closing scenes in the Swordsmith Village … does not appear in the manga.'",
+          "lineage": "kimetsu-no-yaiba.fandom.com wiki editors; read through the wiki's api.php (action=query, revisions), plain client name, 2026-12-19"
+        },
+        {
+          "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_128",
+          "quote": "|anime episode =[[Episode 56|56]]",
+          "shows": "Ch 128 is ep 56's; its opening (the village relocated, Tanjiro with Goto at the Butterfly Mansion) is not ep 55's farewell.",
+          "lineage": "kimetsu-no-yaiba.fandom.com wiki editors; read through the wiki's api.php (action=query, revisions), plain client name, 2026-12-19 (chapter page)"
+        },
+        {
+          "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
+          "quote": "第十一話 / 繋いだ絆　彼は誰時　朝ぼらけ / 第15巻 / 125〜127 (table cells); 刀鍛冶の里編 原作 12巻(98話)～15巻(127話)",
+          "shows": "A second editorship ends ep 55 and the arc at ch 127, vol 15.",
+          "lineage": "programming-cafe.com (a Japanese anime-to-manga table, one editor); robots file read first and alone, then the list page by a plain fetch, 2026-12-19"
+        },
+        {
+          "url": "https://api.mangaupdates.com/v1/series/36271319846",
+          "quote": "Vol 15, Chap 127 (S3)",
+          "shows": "MU's S3 (Swordsmith Village) ends at ch 127; S4 starts 'Vol 15, Chap 128 (S4)'.",
+          "lineage": "MangaUpdates staff/users' anime coverage string; its public read API, 2026-12-19"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kimetsu%20no%20Yaiba.%20Katanakaji%20no%20Sato-hen/%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83.S04E11.%E7%B9%8B%E3%81%84%E3%81%A0%E7%B5%86.%E5%BD%BC%E3%81%AF%E8%AA%B0%E6%99%82.%E6%9C%9D%E3%81%BC%E3%82%89%E3%81%91.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "00:31:18 （鬼舞辻）これで もう 青い彼岸花を探す必要もない / 00:42:26 禰豆子さんは近いうちに 太陽を克服すると思います",
+          "shows": "Ch 127's Muzan and Tamayo-letter scenes are in the episode; the lines after 42:41 are the swordsmiths' farewell (anime-original per the wiki).",
+          "lineage": "subtitles: Netflix Japanese closed captions (ja[cc]), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder matched on .kitsuinfo.json anilist_id), Japanese, read 2026-12-19; raw.githubusercontent.com (no robots file served, 404); not calibrated against a viewing of Sean's for this series, used as corroboration only"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "scripts/ingest/apply-research-batch-5.ts",
+          "today": "does not open at that path (moved to scripts/ingest/history/apply-research-batch-5.ts); not a page (a repo file), no URL named"
+        }
+      ],
+      "value_after": "{\"episode\":55,\"chapter\":127,\"volume\":null,\"source\":\"manual\"}",
+      "reason_after": "Swordsmith Village end: ep 55 adapts ch 125 (pp. 3-21), 126, 127 (fandom Episode 55; programming-cafe 125〜127; MU 'Vol 15, Chap 127 (S3)'), closing on an anime-original farewell; ep 56 opens on ch 128. Ch 127 is in vol 15.",
+      "could_not_reach": []
+    },
+    {
+      "ask": 5,
+      "rule": "T6",
+      "map": "episode-types",
+      "value_stored": "{\"27\":\"filler\"}",
+      "verdict": "keep",
+      "finding": "Ep 27 has zero standing in the manga: the wiki calls it entirely anime-original and ja-WP an anime-original episode (アニメオリジナルエピソード), and its captions show an original plot whose only source tie is a 20-second restaging of ch 54 pp. 1-4, which ep 26 already adapts. Under T28 that restaging is a duplicate sliver, so it neither makes the row mixed nor passes the sole-adaptation exception: the pages are not sole, because ep 26 has them, and they are not a major plot point. No adoption act is cited: the official copy calls it 完全新作 (newly made), which is a production fact, not authorship. programming-cafe dissents with '54〜55' on this row, but its next row (深い眠り, 55) leaves ch 54 p. 5 onward without a home, and the captions show no ch 55 content; it reads as a reading-position assignment.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_27",
+          "quote": "* Episode 27 is entirely anime-original. In the manga, it appears to take place during the events of [[Chapter 53]].",
+          "shows": "The wiki states ep 27 adapts no manga pages and sits at ch 53's reading position; its infobox carries no chapters field (Episode 26 and 28 do).",
+          "lineage": "kimetsu-no-yaiba.fandom.com wiki editors; read through the wiki's api.php (action=query, revisions), plain client name, 2026-12-19"
+        },
+        {
+          "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&redirects=1&titles=%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83%20%28%E3%82%A2%E3%83%8B%E3%83%A1%29",
+          "quote": "第1話では煉獄杏寿郎が無限列車へと向かう道中の任務を描いたアニメオリジナルエピソードを描く",
+          "shows": "ja-WP (citing AV Watch 2021-09-25) calls TV Mugen Train ep 1 (our row 27) an anime-original episode of Rengoku's mission on the way to the train; the same article: 「オリジナルエピソードの第1話「炎柱・煉󠄁獄杏寿郎」」.",
+          "lineage": "ja.wikipedia editors; MediaWiki API wikitext, 2026-12-19"
+        },
+        {
+          "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
+          "quote": "第1話は、煉󠄁獄杏寿郎が鬼殺隊本部を旅立ち無限列車へと向かう道中の任務を描いた完全新作エピソード。第2～7話は、無限列車での任務を、約70カットの新作追加映像と新規追加BGM、完全新作予告編、新主題歌映像と共に描きます。",
+          "shows": "The broadcast announcement (credited (C)吾峠呼世晴／集英社・アニプレックス・ufotable, reproduced on the page): ep 1 is a completely new episode of Rengoku's road to the train; eps 2-7 are the train mission with about 70 new cuts. Events only; names no chapter.",
+          "lineage": "the licensor's announcement text as reproduced on programming-cafe.com (plain fetch, 2026-12-19); not read on the licensor's own page"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kimetsu%20no%20Yaiba.%20Mugen%20Ressha-hen%20%28TV%29/%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83.S02E01.%E7%82%8E%E6%9F%B1%E3%83%BB%E7%85%89%F3%A0%84%81%E7%8D%84%E6%9D%8F%E5%AF%BF%E9%83%8E.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "00:04:50 おばあちゃんが切り裂き魔に 襲われたら どうするの！ / 00:19:03 それは きっと俺の父でしょう / 00:22:21 なんだ この生き物は！ / 00:22:34 （善逸(ぜんいつ)） やめろ 恥ずかしい！",
+          "shows": "The episode's own words: the soba stall, Fuku and the 'Slasher' demon, Tomi recognizing Rengoku's father (all anime-only cast), then about 20 seconds (22:21-22:40) restaging the trio's arrival at the train, which ch 54 opens with (fandom Chapter 54: Inosuke calls the train the 'Lord of the Land', head-butts it, Zenitsu is annoyed) and which ep 26 already adapted (fandom Episode 26: '[[Chapter 54|54]] (p. 1-4)').",
+          "lineage": "subtitles: Netflix Japanese closed captions (ja[cc]), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder matched on .kitsuinfo.json anilist_id), Japanese, read 2026-12-19; raw.githubusercontent.com (no robots file served, 404); not calibrated against a viewing of Sean's for this series, used as corroboration only"
+        },
+        {
+          "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_54",
+          "quote": "|anime episode = [[Episode 26|26]], [[Episode 28|28]]",
+          "shows": "The wiki's chapter page files ch 54 under eps 26 and 28, not 27: the restaged station beat is a duplicate of ep 26's pages.",
+          "lineage": "kimetsu-no-yaiba.fandom.com wiki editors; read through the wiki's api.php (action=query, revisions), plain client name, 2026-12-19 (same lineage as the Episode pages)"
+        },
+        {
+          "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
+          "quote": "第一話 / 炎柱・煉󠄁獄杏寿郎 / 54〜55 (table cells)",
+          "shows": "The dissent: programming-cafe gives ep 27 chapters 54-55 with no アニメオリジナル mark (it marks Hashira Training ep 1 'アニメオリジナル'). Events in the captions do not match ch 55 (fandom Episode 28 files ch 55 under ep 28).",
+          "lineage": "programming-cafe.com (a Japanese anime-to-manga table, one editor); robots file read first and alone, then the list page by a plain fetch, 2026-12-19"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "scripts/ingest/research/batch18/out/demon-slayer-kimetsu-no-yaiba.json",
+          "today": "not a page (a repo file); it exists. Inside it: the fandom Episode_27 / Episode_28 api.php pages open and show it; ja-WP's main article 鬼滅の刃 was not reopened (the same statement was read today in 鬼滅の刃 (アニメ)); demonslayer-anime.com/mugentrainarc/story/?id=ep1 and animefillerlist.com were not reopened (AFL's 'anime canon' bucket is not a type witness)"
+        }
+      ],
+      "value_after": "{\"27\":\"filler\"}",
+      "reason_after": "Filler (T27): an anime-original prologue of Rengoku's mission before the train. fandom Episode 27 says 'entirely anime-original' and ja-WP 鬼滅の刃 (アニメ) says 'アニメオリジナルエピソード'; the Netflix captions show its only source tie is a duplicate restaging of ch 54 pp. 1-4 (ep 26's), carried as loose_parallel{53-54}. programming-cafe's '54〜55' on this row is a noted dissent.",
+      "could_not_reach": []
+    },
+    {
+      "ask": 6,
+      "rule": "I45",
+      "map": "related-works",
+      "value_stored": "{\"anilistId\":112151,\"standing\":\"canon\",\"chapter\":66,\"volume\":8,\"chaptersAdapted\":\"54 (from p. 5 — pp. 1-4 are ep 26's) to 66, vols 7-8\",\"note\":\"This work IS our rows 28-33: the theatrical feature split into six TV episodes (about 70 new cuts); row 27 is an anime-original prologue. A viewer takes one path or the other. The grave-visit prologue and the studio beats inside adapted chapters are faithfulness-clause slivers (T28). Position 26.5 on the page split: ep 26 ends at ch 54 p. 4.\"}",
+      "verdict": "keep",
+      "finding": "AniList 112151 is the 2020-10-16 MOVIE 鬼滅の刃 無限列車編. Its span is the TV re-cut's (rows 28-33): the wiki's fields run from ch 54 p. 5 (ep 28) to ch 66 (ep 33), MangaUpdates puts the seam at 'Vol 7, Chap 54 Page 4 (S1)' / 'Vol 7, Chap 54 Page 5 (S2)', and ja-WP's film article says vols 7-8. programming-cafe's arc line reads 7巻(54話)～8巻(66話), and the broadcast announcement it reproduces says eps 2-7 carry about 70 new cuts and ep 1 is a new episode. The wiki's film plot ends on the Corps being told of Kyojuro's death, ch 66's closing scene, so END 66 in vol 8 holds. The note's grave-visit prologue was not re-read today: it rests on the earlier verdict's ja-WP quote, and nothing turns on it.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_28",
+          "quote": "|chapters = [[Chapter 54|54]] (p. 5-19), [[Chapter 55|55]] (p. 1-4, 14-19)",
+          "shows": "The re-cut's first source page is ch 54 p. 5; Episode 26's field ends '[[Chapter 54|54]] (p. 1-4)'.",
+          "lineage": "kimetsu-no-yaiba.fandom.com wiki editors; read through the wiki's api.php (action=query, revisions), plain client name, 2026-12-19"
+        },
+        {
+          "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_33",
+          "quote": "|chapters = [[Chapter 64|64]] (p. 3-18), [[Chapter 65|65]], [[Chapter 66|66]]",
+          "shows": "The re-cut's last episode ends on ch 66.",
+          "lineage": "kimetsu-no-yaiba.fandom.com wiki editors; read through the wiki's api.php (action=query, revisions), plain client name, 2026-12-19"
+        },
+        {
+          "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Demon_Slayer:_Kimetsu_no_Yaiba_%E2%80%93_The_Movie:_Mugen_Train",
+          "quote": "Kyojuro encourages Tanjiro and his friends, and dies. The Hashira and the entire Demon Slayer Corps are informed of his death, while Tanjiro and the others mourn his sacrifice.",
+          "shows": "The film itself ends on ch 66's closing scene (fandom Chapter 66: the news reaching the Hashira and Kagaya).",
+          "lineage": "kimetsu-no-yaiba.fandom.com wiki editors; read through the wiki's api.php (action=query, revisions), plain client name, 2026-12-19 (film page Plot)"
+        },
+        {
+          "url": "https://api.mangaupdates.com/v1/series/36271319846",
+          "quote": "Vol 7, Chap 54 Page 4 (S1) … Vol 7, Chap 54 Page 5 (S2)",
+          "shows": "The S1/S2 seam at ch 54's page break, an independent statement of the p. 4 / p. 5 split that places the film at 26.5.",
+          "lineage": "MangaUpdates staff/users' anime coverage string; its public read API, 2026-12-19"
+        },
+        {
+          "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&redirects=1&titles=%E5%8A%87%E5%A0%B4%E7%89%88%E3%80%8C%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83%E3%80%8D%E7%84%A1%E9%99%90%E5%88%97%E8%BB%8A%E7%B7%A8",
+          "quote": "原作コミックスの第7巻および第8巻に収録されている無限列車での戦いを描く",
+          "shows": "The film adapts the Mugen Train battle in vols 7-8.",
+          "lineage": "ja.wikipedia editors; MediaWiki API wikitext, 2026-12-19"
+        },
+        {
+          "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
+          "quote": "原作 7巻(54話)～8巻(66話)",
+          "shows": "A second editorship: the Mugen Train arc runs ch 54 to 66 (vols 7-8); the same page's announcement: '約70カットの新作追加映像'.",
+          "lineage": "programming-cafe.com (a Japanese anime-to-manga table, one editor); robots file read first and alone, then the list page by a plain fetch, 2026-12-19"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "scripts/ingest/research/discovery/out/demon-slayer-kimetsu-no-yaiba__112151.json",
+          "today": "not a page (a repo file); it exists, and its fandom, MU and ja-WP claims were read again today and hold"
+        },
+        {
+          "cite": "scripts/ingest/research/discovery/verify/demon-slayer-kimetsu-no-yaiba__112151.md",
+          "today": "not a page (a repo file); it exists"
+        }
+      ],
+      "value_after": "{\"anilistId\":112151,\"standing\":\"canon\",\"chapter\":66,\"volume\":8,\"chaptersAdapted\":\"54 (from p. 5 — pp. 1-4 are ep 26's) to 66, vols 7-8\",\"note\":\"This work IS our rows 28-33: the theatrical feature split into six TV episodes (about 70 new cuts); row 27 is an anime-original prologue. A viewer takes one path or the other. The grave-visit prologue and the studio beats inside adapted chapters are faithfulness-clause slivers (T28). Position 26.5 on the page split: ep 26 ends at ch 54 p. 4.\"}",
+      "reason_after": "Canon, ch 54 p. 5 to 66 (vols 7-8), seat 26.5: fandom Episode 28 / Episode 33 fields and its film Plot; MU's 'Chap 54 Page 4 (S1)' / 'Page 5 (S2)' seam; ja-WP's film article (第7巻および第8巻); programming-cafe 7巻(54話)～8巻(66話) with the announcement's 約70カット.",
+      "could_not_reach": []
+    },
+    {
+      "ask": 7,
+      "rule": "I45",
+      "map": "related-works",
+      "value_stored": "{\"anilistId\":178788,\"standing\":\"canon\",\"chapter\":157,\"volume\":18,\"chaptersAdapted\":\"140-157 (157 pp. 1-6, partial); the ch 139 opening is re-shown from ep 63, position-less\",\"note\":\"Part 1 of the Infinity Castle trilogy (第一章 猗窩座再来; AniList's title is the trilogy name — a display-label question for the surfacing pass, never a second row). Parts 2 and 3 are separate ids, undated, unpositioned. Position 63.5: ep 63 ends at ch 139, the film starts at 140.\"}",
+      "verdict": "keep",
+      "finding": "AniList 178788 is the 2025-07-18 MOVIE 劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来, with a SEQUEL edge to 195200 (Movie 2, undated). Its span is stated by two editorships: the wiki's film infobox gives '140-157 (p. 1-6)', and programming-cafe gives 第140話から18巻の第157話冒頭 with the next reading at 157. MangaUpdates' segment, 'Vol 16, Chap 140' to 'Vol 18, Chap 156 (Infinity Castle Movie 1)', names the last chapter adapted in full. Ep 63 = 137-139 (wiki; MU 'Vol 16, Chap 139 (S4)'), so 63.5 holds. The film's opening (wiki Plot ¶1: Gyomei and Kagaya, 'merely beheading him may not be enough') is ch 139 material ep 63 already adapted, so it is position-less either way; but no page read says whether that footage is re-shown from ep 63 or newly drawn, so the stored word 're-shown' is unproven.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Demon_Slayer:_Kimetsu_no_Yaiba_%E2%80%93_Infinity_Castle",
+          "quote": "|episodes = [[Chapter 140|140]]-[[Chapter 157|157]] (p. 1-6)",
+          "shows": "Part 1 adapts ch 140 through ch 157 p. 6.",
+          "lineage": "kimetsu-no-yaiba.fandom.com wiki editors; read through the wiki's api.php (action=query, revisions), plain client name, 2026-12-19 (film page infobox)"
+        },
+        {
+          "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Demon_Slayer:_Kimetsu_no_Yaiba_%E2%80%93_Infinity_Castle",
+          "quote": "Days before Muzan’s arrival, Gyomei meets with Kagaya, who is close to death. He warns Gyomei that Muzan may be so powerful that merely beheading him may not be enough to kill him.",
+          "shows": "The film opens on ch 139's Gyomei/Kagaya pages (fandom Chapter 139: 'Kagaya predicts that Muzan will come within five days'), which ep 63 adapts (fandom Episode 63: 'chapters=137, 138, 139'). The page does not say whether the footage is re-shown or new.",
+          "lineage": "kimetsu-no-yaiba.fandom.com wiki editors; read through the wiki's api.php (action=query, revisions), plain client name, 2026-12-19 (film page Plot)"
+        },
+        {
+          "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
+          "quote": "劇場版は第16巻の第140話から18巻の第157話冒頭です。 … 劇場版の続きは第18巻の第157話から。",
+          "shows": "A second editorship: the film runs from ch 140 (vol 16) to the opening of ch 157 (vol 18), and reading continues in 157.",
+          "lineage": "programming-cafe.com (a Japanese anime-to-manga table, one editor); robots file read first and alone, then the list page by a plain fetch, 2026-12-19"
+        },
+        {
+          "url": "https://api.mangaupdates.com/v1/series/36271319846",
+          "quote": "Vol 16, Chap 140  (Infinity Castle Movie 1) … Vol 18, Chap 156 (Infinity Castle Movie 1)",
+          "shows": "MU's segment for this film: 140 to 156 adapted in full (MU names the last chapter adapted whole); its S4 segment ends 'Vol 16, Chap 139 (S4)'.",
+          "lineage": "MangaUpdates staff/users' anime coverage string; its public read API, 2026-12-19"
+        },
+        {
+          "url": "https://graphql.anilist.co",
+          "quote": "\"romaji\": \"Kimetsu no Yaiba: Mugenjou-hen Movie 1 - Akaza Sairai\", \"native\": \"劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来\", \"english\": \"Demon Slayer: Kimetsu no Yaiba Infinity Castle\"",
+          "shows": "The id is Part 1 (its English title is the trilogy name); SEQUEL edge to 195200 'Kimetsu no Yaiba: Mugenjou-hen Movie 2', start date null.",
+          "lineage": "AniList GraphQL API, query Media(id:178788), 2026-12-19"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "scripts/ingest/research/discovery/out/demon-slayer-kimetsu-no-yaiba__178788.json",
+          "today": "not a page (a repo file); it exists, and its fandom and MU claims were read again today and hold"
+        },
+        {
+          "cite": "scripts/ingest/research/discovery/verify/demon-slayer-kimetsu-no-yaiba__178788.md",
+          "today": "not a page (a repo file); it exists. It calls the ch 139 opening a 'restaging' and a 'plain retelling', not re-shown footage"
+        }
+      ],
+      "value_after": "{\"anilistId\":178788,\"standing\":\"canon\",\"chapter\":157,\"volume\":18,\"chaptersAdapted\":\"140-157 (157 pp. 1-6, partial); the ch 139 opening is re-shown from ep 63, position-less\",\"note\":\"Part 1 of the Infinity Castle trilogy (第一章 猗窩座再来; AniList's title is the trilogy name — a display-label question for the surfacing pass, never a second row). Parts 2 and 3 are separate ids, undated, unpositioned. Position 63.5: ep 63 ends at ch 139, the film starts at 140.\"}",
+      "reason_after": "Canon, ch 140 to 157 pp. 1-6 (vols 16-18), seat 63.5: fandom film infobox '140-157 (p. 1-6)'; programming-cafe 第140話から18巻の第157話冒頭; MU 'Vol 16, Chap 140' to 'Vol 18, Chap 156' (last whole chapter); ep 63 = 137-139 (fandom Episode 63; MU S4). Its ch 139 opening duplicates ep 63's pages; whether it is re-shown footage or newly drawn is not established.",
+      "could_not_reach": [],
+      "for_sean": "Wording only: 'the ch 139 opening is re-shown from ep 63' would be safer as 'restages ch 139 pages ep 63 adapts': no page read says whether the footage is ep 63's or newly drawn. Position and standing are unaffected."
+    }
+  ],
+  "repairs": [],
+  "flags_for_sean": [
+    "ep 32 (A47, no ask forces it): stored END 64 [62] {62-64}; the wiki gives '62 (p. 3-19), 63, 64 (p.1-2)', and ep 33 STARTs on ch 64 p. 3, so END would be 63 with ch 64 (pp. 1-2) kept as a partial (fandom Episode 32 / 33 api.php).",
+    "ep 26 (A47 and A10, no ask forces it): stored END 54 [53] {51-54}; the wiki gives '51 (p. 12-19), 52, 53 (p. 5-21), 54 (p. 1-4)', and ep 28 (the next anchored row) STARTs at ch 54 p. 5 (MU's seam agrees). So END would be 53 with 54 (pp. 1-4) as a partial, and START would be 51, an 8-page lead that counts under A10. The 2026-09 film verdict raised the same A47 hold as conditional on rows 28-33 being anchored, and they now are.",
+    "Open flag #759 (count_mismatch, mu 156 vs continua 139 at ep 63): MU's segment for the TV run is 'Vol 16, Chap 139 (S4)', which agrees with the continua 139; the 156 is MU's '(Infinity Castle Movie 1)' segment, so the flag compares another work's segment (the G32 gate-0 question).",
+    "Asks 3 and 4 carry volume null: ch 97 is vol 11 and ch 127 is vol 15 (fandom chapter infoboxes; programming-cafe 11巻(97話), 15巻(127話)). Filling them is a value change I did not make under keep.",
+    "programming-cafe's anicomi-kimetsu-list is a usable second lineage for this series (arc ranges and per-episode rows); it dissents on ep 27 (54〜55) and has typos (ep 18 '5〜37', Yuukaku ep 6 '78'), so it is a chapter-set witness, never a page-split witness.",
+    "The Netflix Japanese caption tracks in the kitsunekko mirror (folders 129874, 142329, 145139 by .kitsuinfo.json) were used as corroboration; they were not calibrated against a viewing of yours for this series."
+  ]
+}
