@@ -199,8 +199,9 @@ Three lanes carry airing shows, all on the crons (`docs/runbook.md`):
   Vault side) and `supabase secrets set` (the function side) — never in
   the repo.
 - **How a bundle reaches production**: since 2026-12-13, one route, ours:
-  `supabase functions deploy --remote --yes` for all five, at ship, after
-  the migrations and before the push, off the cron minutes, read back by
+  `npm run deploy:functions` (`scripts/ingest/deploy-functions.ts`: all five,
+  refused while a `cron.job` run fires near), at ship, after
+  the migrations and before the push, read back by
   one real run (`docs/restructure/2026-12-12-rm58/wave4.md` ▸ "The deploy").
   A push deploys no function: I disconnected Lovable from the project's
   Supabase and GitHub and revoked it on the Supabase organization, and the

@@ -3987,7 +3987,7 @@ If anything under scripts/ingest/lib/ changed since the last deploy, run build-f
 
 - ruled Sean 2026-08-23 (CLAUDE.md Hard invariants #2; consolidate skill §2 (2026-08-23))
 - layer **process**
-- enforced: [build-functions.ts](../scripts/ingest/build-functions.ts) · [.claude/skills/consolidate/SKILL.md#Lib → edges](../.claude/skills/consolidate/SKILL.md) · [.claude/skills/apply-batch/SKILL.md#A missed edge deploy ships silent drift](../.claude/skills/apply-batch/SKILL.md)
+- enforced: [build-functions.ts](../scripts/ingest/build-functions.ts) · [.claude/skills/consolidate/SKILL.md#Lib → edges](../.claude/skills/consolidate/SKILL.md) · [.claude/skills/apply-batch/SKILL.md#A missed edge deploy ships silent drift](../.claude/skills/apply-batch/SKILL.md) · [deploy-functions.ts](../scripts/ingest/deploy-functions.ts)
 - **audit: none — automation backlog**
 - aliases: invariant 2, hard invariant 2, lib → four edges, lib → edges, missed edge deploy, every bundle, lib → five edges, all four edges
 - retired wording (P38): “all four, never a subset”
