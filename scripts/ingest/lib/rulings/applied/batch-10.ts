@@ -264,6 +264,20 @@ const anchorEntry = ([sid, ep, ch, start, adapted, vol, note]: AnchorRow): Rulin
   return e;
 };
 
+// continue entries the data moved past, keyed sid#episode → the retire line, marked in place (the deep consolidate
+// of 2026-12-19, P23/P24: each read against its row of chapter_anchors that day, under C2 as amended 2026-12-13): the
+// entry stays as the record of what this batch applied
+const CONTINUES_OVERTAKEN: Record<string, string> = {
+  "naruto-shippuden#199": "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored 458 [walk] manual on END 457",
+  "naruto-shippuden#211": "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored 482 [walk] manual on END 481",
+  "naruto-shippuden#243": "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored 494 [walk] manual on END 493",
+  "the-seven-deadly-sins#90": "OVERTAKEN (the deep consolidate of 2026-12-19): the position no longer stands",
+  "bleach#143": "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored 242 [walk] manual on END 241",
+  "to-your-eternity#27": "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored 76 [walk] manual on END 75",
+  "black-butler#46": "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored null [-] - on END 36",
+  "beastars#24": "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored null [-] - on END 99",
+  "the-ancient-magus-bride#24": "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored null [-] - on END 45",
+};
 const continueEntry = ([sid, ep, cont, why]: ContinueRow): RulingEntry => {
   const anchor = ANCHORS.find((a) => a[0] === sid && a[1] === ep);
   const end = anchor?.[2] ?? null;
@@ -278,6 +292,8 @@ const continueEntry = ([sid, ep, cont, why]: ContinueRow): RulingEntry => {
   };
   const later = POSITIONS_OVERTAKEN[`${sid}#${ep}`];
   if (later) e.retiresWhen = later;
+  const moved = CONTINUES_OVERTAKEN[`${sid}#${ep}`];
+  if (moved) e.retiresWhen = moved;
   return e;
 };
 

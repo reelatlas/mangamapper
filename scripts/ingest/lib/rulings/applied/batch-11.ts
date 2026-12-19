@@ -238,6 +238,16 @@ const anchorEntry = ([sid, ep, ch, start, adapted, vol, note]: AnchorRow): Rulin
   return e;
 };
 
+// continue entries the data moved past, keyed sid#episode → the retire line, marked in place (the deep consolidate
+// of 2026-12-19, P23/P24: each read against its row of chapter_anchors that day, under C2 as amended 2026-12-13): the
+// entry stays as the record of what this batch applied
+const CONTINUES_OVERTAKEN: Record<string, string> = {
+  "bleach#365": "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored 477 [walk] manual on END 476",
+  "my-hero-academia#100": "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored 219 [open] manual on END 219",
+  "my-hero-academia#112": "OVERTAKEN (the deep consolidate of 2026-12-19): the position no longer stands",
+  "summer-time-rendering#5": "OVERTAKEN (the deep consolidate of 2026-12-19): the position no longer stands",
+  "berserk#25": "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored 87 [post_series] manual on END 87",
+};
 const continueEntry = ([sid, ep, cont, why]: ContinueRow): RulingEntry => {
   const anchor = ANCHORS.find((a) => a[0] === sid && a[1] === ep);
   const end = anchor?.[2] ?? null;
@@ -245,6 +255,8 @@ const continueEntry = ([sid, ep, cont, why]: ContinueRow): RulingEntry => {
   const ruleId = end != null && cont === end ? 'C1' : end != null && cont < end ? 'C3' : 'C2';
   const e: RulingEntry = { seriesId: sid, ruleId, value: { episode: ep, continue_chapter: cont }, reason: why, ruledBy: 'session', ruledOn: RULED_ON, cite: cite(sid) };
   if (sid === 'blood-blockade-battlefront' && ep === 12) e.retiresWhen = "OVERTAKEN 2026-12-17 (batch 26 wave 6, Sean ruled call 59; research/batch26/rulings-w6-bbb.ts) — the continue went with ep 12's position (A1); ep 10 is ch 14 by its pages (both ends read), so the season's continue is its END + 1, derived, never stored on a loose series (A40)";
+  const moved = CONTINUES_OVERTAKEN[`${sid}#${ep}`];
+  if (moved) e.retiresWhen = moved;
   return e;
 };
 
