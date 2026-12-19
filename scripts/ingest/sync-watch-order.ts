@@ -12,6 +12,8 @@
 import { db, selectAll, startRun, finishRun, DRY_RUN } from './lib/db';
 import { loadRelatedWorkRegistry, lookupRelatedWork, wikiKey } from './lib/related-work-ids';
 import { RULED_LABELS, RULED_RECORDS } from './lib/rulings/watch-order-labels';
+import { adoptedRulingFacts } from './lib/related-works';
+import { relatedWorkRuling } from './lib/rulings/related-works';
 
 // RULED_LABELS (series_id → position → surfaced label; AUTHORITATIVE both
 // ways — absent = display_label null, not rendered) and RULED_RECORDS
@@ -70,6 +72,10 @@ async function main() {
         const holder = heldBy.get(`${f.series_id}#${known.anilist_id}`);
         if (holder == null || holder === Number(f.position)) { row.anilist_id = known.anilist_id; identities++; }
       }
+      // I45 on an adopted row: a ruling's facts of the work land here as sync-related-works would write them, so the two
+      // writers of this row agree and neither undoes the other (lib/related-works.ts#adoptedRulingFacts, P2)
+      const ruling = row.anilist_id != null ? relatedWorkRuling(f.series_id, Number(row.anilist_id)) : null;
+      if (ruling) Object.assign(row, adoptedRulingFacts(ruling));
       n++;
       if (DRY_RUN) continue; // RM58 fix 4: the count is what a run would upsert
       const { error } = await db.from('watch_order_entries').upsert(row, { onConflict: 'series_id,position' });

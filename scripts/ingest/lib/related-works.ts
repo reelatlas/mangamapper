@@ -227,6 +227,40 @@ export const ledgerWorthy = (bucket: ExtraBucket | 'unstaged'): boolean => bucke
 /** the standing the ledger writes: a RULING (lib/rulings/related-works.ts — researched, Sean-signed) beats the rule; null = still pending the sitting */
 export const relatedWorkStanding = (bucket: ExtraBucket | 'unstaged', ruling: { standing?: Standing | null } | null | undefined): Standing | null => ruling?.standing ?? extraStanding(bucket);
 
+/** the columns of a watch_order_entries row that a ruling's facts land in */
+export type RulingFactColumns = { standing?: Standing; chapter?: number | null; volume?: number | null; chapters_adapted?: string | null; note?: string; title?: string; air_date?: string | null; kind?: string };
+/** the fields of a related-work ruling that are FACTS of the work (lib/rulings/related-works.ts#RelatedWorkRuling, read structurally so this file stays pure) */
+export type RulingFacts = { standing?: Standing; chapter?: number | null; volume?: number | null; chaptersAdapted?: string | null; note?: string; title?: string; airDate?: string | null; kind?: string };
+
+/**
+ * I45 ON AN ADOPTED ROW: the ruled facts of a work as the columns they land in, on a wiki / ruled row that models the
+ * work (standing, chapters, the ruling note, the repairs; never the position, which is the fractional's own ruling).
+ * ONE derivation for the two writers of that row (P2): sync-watch-order builds its row from the fractional and lays
+ * these on top, sync-related-works patches whatever still differs (adoptedRulingPatch), so the second finds nothing.
+ * Before 2026-12-19 only the second read the ruling: every heal the first wrote the fractional's note back over the
+ * ruled one and the second restored it ("1 updated" on each real run, 0 on each dry run; bungo-stray-dogs 24.5).
+ * A field the ruling leaves out is not a fact: the row's own value stands.
+ */
+export function adoptedRulingFacts(ruling: RulingFacts): RulingFactColumns {
+  const facts: RulingFactColumns = {};
+  if (ruling.standing !== undefined) facts.standing = ruling.standing;
+  if (ruling.chapter !== undefined) facts.chapter = ruling.chapter;
+  if (ruling.volume !== undefined) facts.volume = ruling.volume;
+  if (ruling.chaptersAdapted !== undefined) facts.chapters_adapted = ruling.chaptersAdapted;
+  if (ruling.note) facts.note = ruling.note;
+  if (ruling.title) facts.title = ruling.title;
+  if (ruling.airDate !== undefined) facts.air_date = ruling.airDate;
+  if (ruling.kind) facts.kind = ruling.kind;
+  return facts;
+}
+
+/** the facts a stored row does not hold yet: what sync-related-works writes on an adopted row, empty when the row is level */
+export function adoptedRulingPatch(cur: Partial<Record<keyof RulingFactColumns, unknown>>, ruling: RulingFacts): RulingFactColumns { // a stored row's columns as read: any string, or null
+  const patch: Record<string, unknown> = {};
+  for (const [column, value] of Object.entries(adoptedRulingFacts(ruling))) if ((cur[column as keyof RulingFactColumns] ?? null) !== (value ?? null)) patch[column] = value;
+  return patch as RulingFactColumns;
+}
+
 /** one ruled move of a ledger row: identity (series, anilist_id) from its stored position to its ruled one */
 export type RuledMove = { seriesId: string; anilistId: number; from: number; to: number };
 

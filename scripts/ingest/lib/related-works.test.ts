@@ -1,6 +1,7 @@
 // I45 — the related-works derivation, pure
 import { describe, expect, it } from 'vitest';
-import { adaptedNodes, clusterDisorder, retiredByOwnership, deriveWatchPosition, ledgerBaseProblems, planRuledMoves, PROMO, extraBucket, extraKind, extraStanding, freePosition, ledgerWorthy, matchRelatedTitle, ownerInstrumentIds, pickAdoption, relatedWorkOwners, relatedWorkStanding, titleMatch, type ExtraMedia } from './related-works';
+import { relatedWorkRuling } from './rulings/related-works';
+import { adaptedNodes, adoptedRulingFacts, adoptedRulingPatch, clusterDisorder, retiredByOwnership, deriveWatchPosition, ledgerBaseProblems, planRuledMoves, PROMO, extraBucket, extraKind, extraStanding, freePosition, ledgerWorthy, matchRelatedTitle, ownerInstrumentIds, pickAdoption, relatedWorkOwners, relatedWorkStanding, titleMatch, type ExtraMedia } from './related-works';
 
 const media = (o: Partial<ExtraMedia> & { id: number }): ExtraMedia => ({ title: { romaji: 'x', english: null }, format: 'MOVIE', status: 'FINISHED', source: 'MANGA', relations: { edges: [] }, ...o });
 const manga = (id: number) => ({ relationType: 'ADAPTATION', node: { id, type: 'MANGA', format: 'MANGA', popularity: 100, title: { romaji: `m${id}` } } });
@@ -240,5 +241,33 @@ describe('retiredByOwnership (E9 — a component mint retires the row; a series 
   });
   it('a wiki row (no identity) is never retired by ownership', () => {
     expect(retiredByOwnership(rows.filter((r) => r.origin === 'wiki'), ownerOf)).toEqual([]);
+  });
+});
+
+describe('adoptedRulingFacts / adoptedRulingPatch (I45 on an adopted row: one derivation for its two writers, P2)', () => {
+  it('names only the fields the ruling holds, in the columns they land in; a field left out is not a fact', () => {
+    expect(adoptedRulingFacts({ standing: 'canon', chapter: 40, volume: 10, chaptersAdapted: '40 (vol 10)', note: 'CANON' })).toEqual({ standing: 'canon', chapter: 40, volume: 10, chapters_adapted: '40 (vol 10)', note: 'CANON' });
+    expect(adoptedRulingFacts({})).toEqual({});
+    expect(adoptedRulingFacts({ note: '', title: '' })).toEqual({}); // an empty note or title is no repair
+  });
+  it('a ruled null is a fact (the ruling says the row holds none); an absent field is not', () => {
+    expect(adoptedRulingFacts({ chapter: null, airDate: null })).toEqual({ chapter: null, air_date: null });
+    expect(adoptedRulingPatch({ chapter: 12, air_date: '2017-08-04' }, { chapter: null, airDate: null })).toEqual({ chapter: null, air_date: null });
+    expect(adoptedRulingPatch({ chapter: null }, { chapter: null })).toEqual({});
+  });
+  it('the patch is what the stored row lacks, and empty on a level row', () => {
+    const ruling = { standing: 'canon' as const, chapter: 40, volume: 10, note: 'CANON' };
+    expect(adoptedRulingPatch({ standing: null, chapter: null, volume: 10, note: 'old' }, ruling)).toEqual({ standing: 'canon', chapter: 40, note: 'CANON' });
+    expect(adoptedRulingPatch({ standing: 'canon', chapter: 40, volume: 10, note: 'CANON' }, ruling)).toEqual({});
+  });
+  it("the witness: bungo-stray-dogs 24.5 (AniList 21791): the wiki writer's row with the facts on top leaves the second writer nothing", () => {
+    const ruling = relatedWorkRuling('bungo-stray-dogs', 21791)!;
+    expect(ruling).toBeTruthy();
+    // the row sync-watch-order builds from the fractional: its own note, no chapters
+    const fromFractional = { title: 'Hitori Ayumu (Walking Alone)', air_date: null, note: 'OVA aired 2017-08-04 between S2 and S3; adapts ~ch 40 side material', kind: 'ova', chapter: null, volume: null, chapters_adapted: null };
+    expect(Object.keys(adoptedRulingPatch(fromFractional, ruling)).sort()).toEqual(['chapter', 'chapters_adapted', 'note', 'standing', 'volume']); // before the fix: rewritten every heal
+    const written = { ...fromFractional, ...adoptedRulingFacts(ruling) };
+    expect(adoptedRulingPatch(written, ruling)).toEqual({});
+    expect(written.title).toBe('Hitori Ayumu (Walking Alone)'); // the ruling repairs no title: the row's own stands
   });
 });

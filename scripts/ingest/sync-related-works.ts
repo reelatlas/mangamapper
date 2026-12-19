@@ -18,7 +18,7 @@
 //   npx tsx --env-file=.env.ingest scripts/ingest/sync-related-works.ts [--dry-run]
 import { db, finishRun, selectAll, startRun } from './lib/db';
 import { haloCandidates, loadDiscoveryInput } from './lib/discovery';
-import { adaptedNodes, deriveWatchPosition, ledgerWorthy, ownerInstrumentSet, planRuledMoves, retiredByOwnership, extraKind, freePosition, isoDate, pickAdoption, relatedWorkStanding, type ExtraBucket } from './lib/related-works';
+import { adaptedNodes, adoptedRulingPatch, deriveWatchPosition, ledgerWorthy, ownerInstrumentSet, planRuledMoves, retiredByOwnership, extraKind, freePosition, isoDate, pickAdoption, relatedWorkStanding, type ExtraBucket } from './lib/related-works';
 import { relatedWorkRuling } from './lib/rulings/related-works';
 import { RULED_POSITION_BY_ANILIST } from './lib/rulings/watch-order-labels';
 import { loadRelatedWorkRegistry, lookupRelatedWork, registerRelatedWorkIds, sharedMalIds, wikiKey } from './lib/related-work-ids';
@@ -176,15 +176,7 @@ async function main() {
           // is an identity-tier ruling of its own) and the census lists the disagreement (related_work_violation).
           const adoptedRuling = relatedWorkRuling(sid, c.anilistId);
           if (!adoptedRuling) { counters.unchanged++; continue; }
-          const patch: Record<string, unknown> = {};
-          if (adoptedRuling.standing !== undefined && cur.standing !== adoptedRuling.standing) patch.standing = adoptedRuling.standing;
-          if (adoptedRuling.chapter !== undefined && (cur.chapter ?? null) !== adoptedRuling.chapter) patch.chapter = adoptedRuling.chapter;
-          if (adoptedRuling.volume !== undefined && (cur.volume ?? null) !== adoptedRuling.volume) patch.volume = adoptedRuling.volume;
-          if (adoptedRuling.chaptersAdapted !== undefined && (cur.chapters_adapted ?? null) !== adoptedRuling.chaptersAdapted) patch.chapters_adapted = adoptedRuling.chaptersAdapted;
-          if (adoptedRuling.note && cur.note !== adoptedRuling.note) patch.note = adoptedRuling.note;
-          if (adoptedRuling.title && cur.title !== adoptedRuling.title) patch.title = adoptedRuling.title;
-          if (adoptedRuling.airDate !== undefined && (cur.air_date ?? null) !== adoptedRuling.airDate) patch.air_date = adoptedRuling.airDate;
-          if (adoptedRuling.kind && cur.kind !== adoptedRuling.kind) patch.kind = adoptedRuling.kind;
+          const patch = adoptedRulingPatch(cur, adoptedRuling); // the one derivation sync-watch-order writes from too (lib/related-works.ts, P2)
           if (DRY && adoptedRuling.position != null && Number(cur.position) !== adoptedRuling.position) console.log(`  adopted ${sid} @${cur.position} ${c.title}: the ruled position ${adoptedRuling.position} is REFUSED on a ${cur.origin} row (its position is the fractional's own ruling) — listed by the census`);
           if (!Object.keys(patch).length) { counters.unchanged++; continue; }
           updated++;

@@ -981,6 +981,8 @@ export const RULES: Rule[] = [
       { path: 'scripts/ingest/lib/related-works.ts', symbol: 'planRuledMoves' },
       { path: 'scripts/ingest/lib/related-works.ts', symbol: 'extraStanding' },
       { path: 'scripts/ingest/lib/related-works.ts', symbol: 'relatedWorkStanding' },
+      { path: 'scripts/ingest/lib/related-works.ts', symbol: 'adoptedRulingFacts' },
+      { path: 'scripts/ingest/lib/related-works.ts', symbol: 'adoptedRulingPatch' },
       { path: 'scripts/ingest/lib/related-works.ts', symbol: 'adaptedNodes' },
       { path: 'scripts/ingest/lib/related-works.ts', symbol: 'ownerInstrumentIds' },
       { path: 'scripts/ingest/lib/related-works.ts', symbol: 'PROMO' },
