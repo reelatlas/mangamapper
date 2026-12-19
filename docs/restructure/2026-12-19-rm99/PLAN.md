@@ -163,3 +163,8 @@ gate for the rule is built before I answer.
 - **The builders' worktrees, to be listed to me and then removed:** `.claude/worktrees/agent-ad6080cd8b01fbda4`
   (lane C, merged `a621b528`) and `.claude/worktrees/agent-af8099755f54d43b4` (lane A, merged `2d7fe2f1`), with their
   branches `worktree-agent-ad6080cd8b01fbda4` and `worktree-agent-af8099755f54d43b4`.
+- **The ending of My Dress-Up Darling 24 read against chapter 86 (10:05 UTC):** `verdicts/my-dress-up-darling-ending.json`,
+  189k tokens, 45 tool calls of 40, 27 page images of 30, every image deleted after reading. The reader was calibrated
+  on chapter 85's last page against the captions; my times and the track agree 23 seconds apart at all three points.
+  It reverses the first verdict's canon for episode 24 to mixed, at medium, on one fan scan. The page was brought
+  level with it and seen again at both widths.

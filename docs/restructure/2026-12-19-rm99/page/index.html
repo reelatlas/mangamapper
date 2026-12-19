@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My calls, 2026-12-19</title>
-<meta name="claude:search" content="A working page for three open calls on an anime-to-manga chapter catalog: one episode to watch with questions answered by buttons, one choice of chapter numbering, and one ruling already made. Answers are kept in the browser and copied out as text. A plain checklist page in light or dark.">
+<meta name="claude:search" content="A working page for three open calls on an anime-to-manga chapter catalog: how one episode's ending compares with its manga chapter, one choice of chapter numbering, and one ruling already made. Short tables and bullet lists, stored value first. A plain summary page in light or dark.">
 <style data-from="page-kit" data-hash="c5d028577321">
 /* from page-kit: put here by claude-kit tooling/page-kit.py, never edited in the page */
 /* The page kit's foundations (claude-kit R29; kit frontend F14, F15, F4, F109): every value a working page
@@ -482,20 +482,11 @@ button.chip[aria-pressed="true"] .chip-n { color: inherit; }
 </style>
 <style>
   .stack { display: grid; gap: var(--spacing-gap-part); }
-  .q { display: grid; gap: var(--spacing-gap-tight); padding-block: var(--spacing-gap-row); border-top: 1px solid var(--line); }
-  .q:first-of-type { border-top: 0; }
-  .q-text { margin: 0; font-weight: var(--font-weight-semibold); }
-  .q-when { font-variant-numeric: tabular-nums; }
-  .answers { display: flex; flex-wrap: wrap; gap: var(--spacing-gap-tight); }
-  .q-note { flex: 1 1 14rem; min-width: 0; }
-  .actions { display: flex; flex-wrap: wrap; gap: var(--spacing-gap-tight); align-items: center; }
   .plain { margin: 0; padding-left: 1.2em; display: grid; gap: var(--spacing-gap-tight); }
-  .copy-out { width: 100%; min-height: 9rem; font: inherit; }
   .cmp { display: grid; }
   .cmp-row { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) minmax(0, 1fr); gap: var(--spacing-gap-tight); padding-block: var(--spacing-gap-tight); border-top: 1px solid var(--line); }
   .cmp-head { border-top: 0; color: color-mix(in oklab, currentColor 70%, transparent); }
   .cmp-row [role="rowheader"] { font-weight: var(--font-weight-semibold); }
-  [hidden] { display: none !important; }
 </style>
 </head>
 <body>
@@ -503,7 +494,7 @@ button.chip[aria-pressed="true"] .chip-n { color: inherit; }
   <header class="head">
     <div class="head-text">
       <h1>My calls, 2026-12-19</h1>
-      <p class="sub">One episode to watch, one numbering to choose, one ruling made.</p>
+      <p class="sub">One type to decide, one numbering to confirm, one ruling made.</p>
     </div>
     <div class="switch" role="radiogroup" aria-label="Theme">
       <label><input type="radio" name="theme" value="system" checked>System</label>
@@ -514,21 +505,26 @@ button.chip[aria-pressed="true"] .chip-n { color: inherit; }
 
   <section class="panel stack" aria-labelledby="h-watch">
     <div class="head-text">
-      <h2 id="h-watch">Watch: My Dress-Up Darling, season 2 episode 12</h2>
-      <p class="sub">Our episode 24, "Dear My Dress-Up Darling"</p>
-      <p class="note">From 19:30 to the end, about four minutes. Times come from a broadcast caption track, so the stream may run some seconds off.</p>
+      <h2 id="h-watch">Decide: My Dress-Up Darling, episode 24</h2>
+      <p class="sub">Canon with a major divergence, or mixed</p>
+      <p class="note">Chapter 86 was read page by page against the captions and my viewing. My times and the captions agree, 23 seconds apart throughout.</p>
     </div>
-    <div class="actions">
-      <a class="button accent" href="https://www.crunchyroll.com/watch/G0DUMX477/dear-my-dress-up-darling">Open on Crunchyroll</a>
-      <span class="note">What it settles: canon with a note, or mixed.</span>
+    <div class="cmp" role="table">
+      <div class="cmp-row cmp-head" role="row"><span role="columnheader">The episode, from 19:27 on my clock</span><span role="columnheader">In the manga</span><span role="columnheader">Where</span></div>
+      <div class="cmp-row" role="row"><span role="rowheader">Everyone says goodbye</span><span role="cell">no</span><span role="cell">no page read</span></div>
+      <div class="cmp-row" role="row"><span role="rowheader">The train, and the walk home</span><span role="cell">no</span><span role="cell">no page read</span></div>
+      <div class="cmp-row" role="row"><span role="rowheader">Her 「好き」, not heard</span><span role="cell">no</span><span role="cell">no page read</span></div>
+      <div class="cmp-row" role="row"><span role="rowheader">His line about making props</span><span role="cell">yes</span><span role="cell">chapter 86, page 8, moved</span></div>
+      <div class="cmp-row" role="row"><span role="rowheader">The selfie</span><span role="cell">no</span><span role="cell">no page read</span></div>
     </div>
-    <div id="qs"></div>
-    <div class="actions">
-      <button type="button" class="button accent" id="copy">Copy my answers</button>
-      <button type="button" class="button" id="clear">Clear my answers</button>
-      <span class="note" id="said" role="status"></span>
-    </div>
-    <textarea class="input copy-out" id="out" aria-label="My answers as text" readonly hidden></textarea>
+    <ul class="plain">
+      <li>The episode adapts chapters 82 to 85 whole, then pages 1 to 3 of chapter 86.</li>
+      <li>The last 3 minutes 18 seconds are the anime's own: about 16% of the story.</li>
+      <li>Chapter 86 ends another way: he leaves for a bookstore, and her confession is cut off.</li>
+      <li>Both end with the confession not landing. The cause, the place and what follows all differ.</li>
+      <li>Not shown at all: the convention plan and the next costume, which open the next arc.</li>
+    </ul>
+    <p class="note">The session's pick: mixed. Either way the chapters are 82 to 86 and the reading point stays in chapter 86.</p>
   </section>
 
   <section class="panel stack" aria-labelledby="h-rule">
@@ -547,9 +543,9 @@ button.chip[aria-pressed="true"] .chip-n { color: inherit; }
 
   <section class="panel stack" aria-labelledby="h-sen">
     <div class="head-text">
-      <h2 id="h-sen">Choose: Soul Eater Not! numbering</h2>
+      <h2 id="h-sen">Confirm: Soul Eater Not! numbering</h2>
       <p class="sub">The publisher's books run to 31; our stored 42 is a fan wiki's count</p>
-      <p class="note">My pick so far: the publisher's. A check of the Japanese volumes' own labels is running.</p>
+      <p class="note">Confirmed in Japanese: the publisher's own reader lists chapters 1 to 30 and a last chapter with no number.</p>
     </div>
     <div class="cmp" role="table">
       <div class="cmp-row cmp-head" role="row"><span role="columnheader">Value</span><span role="columnheader">Stored</span><span role="columnheader">Publisher's</span></div>
@@ -561,7 +557,8 @@ button.chip[aria-pressed="true"] .chip-n { color: inherit; }
     <ul class="plain">
       <li>Chapters 1 to 30, then a last chapter printed with no number.</li>
       <li>Ten short "JOT" extras are printed with no number; four are adapted, in episodes 4, 7 and 9.</li>
-      <li>What the magazine itself printed is not settled.</li>
+      <li>What the magazine itself printed is still unread: its site calls the last installment only "the final chapter".</li>
+      <li>Next: one package of nine values, its dry run shown to me first.</li>
     </ul>
   </section>
 
@@ -578,69 +575,10 @@ button.chip[aria-pressed="true"] .chip-n { color: inherit; }
     </div>
     <ul class="plain">
       <li>A loose series keeps no stored reading point until its episodes are mapped.</li>
-      <li>Next: one research pass over all 26 episodes.</li>
+      <li>Its dry run needs one small build first: nothing can yet remove an episode's chapter rows.</li>
+      <li>Then one research pass over all 26 episodes.</li>
     </ul>
   </section>
 </main>
-<script>
-const KEY = 'mm-calls-2026-12-19';
-const QS = [
-  { id: 'w1', when: 'about 19:40', q: 'The shoot is over and everyone says goodbye', opts: ['about 19:40', 'earlier', 'later'] },
-  { id: 'w2', when: '19:40 on', q: 'Gojo and Marin head home together', opts: ['in it', 'not in it'] },
-  { id: 'w3', when: 'about 21:00', q: 'Marin says 「好き」', opts: ['aloud, he hears', 'aloud, he does not hear', 'only in her head', 'not there'] },
-  { id: 'w4', when: 'about 22:40', q: 'She asks for a photo of the two of them', opts: ['in it', 'not in it'] },
-  { id: 'w5', when: 'any time', q: 'Comiket, the Haniel cosplay or a bookstore', opts: ['none shown', 'some shown'] },
-  { id: 'w6', when: '19:40 to the end', q: 'The ending credits', opts: ['roll over it', 'come after it', 'none'] },
-  { id: 'w7', when: 'my read', q: 'The ending, against chapter 86', opts: ['a small change', 'a major change', 'a new scene of its own', 'not sure'] },
-];
-let state = { a: {}, note: {} };
-try { const s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s && s.a && s.note) state = s; } catch { /* a fresh page */ }
-const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* answers live until the page closes */ } };
-const el = (tag, attrs = {}, ...kids) => { const n = document.createElement(tag); for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v); n.append(...kids); return n; };
-
-function draw() {
-  const host = document.getElementById('qs');
-  host.replaceChildren(...QS.map((q) => {
-    const group = el('div', { class: 'switch', role: 'group', 'aria-label': q.q });
-    for (const o of q.opts) {
-      const b = el('button', { type: 'button', 'aria-pressed': String(state.a[q.id] === o) }, o);
-      b.addEventListener('click', () => { state.a[q.id] = state.a[q.id] === o ? undefined : o; save(); draw(); });
-      group.append(b);
-    }
-    const note = el('input', { type: 'text', class: 'input q-note', id: `note-${q.id}`, placeholder: 'A time or a note', 'aria-label': `Note on: ${q.q}` });
-    note.value = state.note[q.id] || '';
-    note.addEventListener('input', () => { state.note[q.id] = note.value; save(); });
-    return el('div', { class: 'q' },
-      el('p', { class: 'q-text' }, q.q),
-      el('span', { class: 'note q-when' }, q.when),
-      el('div', { class: 'answers' }, group, note));
-  }));
-}
-
-function asText() {
-  const lines = ['My Dress-Up Darling, season 2 episode 12 (our 24), my viewing:'];
-  for (const q of QS) {
-    const a = state.a[q.id], n = (state.note[q.id] || '').trim();
-    lines.push(`${q.id} ${q.q} (${q.when}): ${a || 'not answered'}${n ? ` — ${n}` : ''}`);
-  }
-  return lines.join('\n');
-}
-
-document.getElementById('copy').addEventListener('click', async () => {
-  const text = asText(), said = document.getElementById('said'), out = document.getElementById('out');
-  try { await navigator.clipboard.writeText(text); said.textContent = 'Answers copied: paste them in the chat'; out.hidden = true; }
-  catch { out.value = text; out.hidden = false; out.focus(); out.select(); said.textContent = 'Select the text below and copy it'; }
-});
-document.getElementById('clear').addEventListener('click', () => {
-  const said = document.getElementById('said');
-  if (document.getElementById('clear').dataset.armed !== '1') { document.getElementById('clear').dataset.armed = '1'; document.getElementById('clear').textContent = 'Press again to clear'; said.textContent = ''; return; }
-  state = { a: {}, note: {} }; save(); draw();
-  document.getElementById('clear').dataset.armed = ''; document.getElementById('clear').textContent = 'Clear my answers'; said.textContent = 'Answers cleared';
-});
-
-const boot = (kept) => { if (kept && kept.a && kept.note) state = kept; draw(); };
-if (window.claude?.hot?.snapshot) window.claude.hot.snapshot(() => state);
-if (window.claude?.hot?.ready) window.claude.hot.ready(boot); else boot(window.claude?.hot?.data);
-</script>
 </body>
 </html>
