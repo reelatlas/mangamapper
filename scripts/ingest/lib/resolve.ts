@@ -590,7 +590,7 @@ export { RESOLVE_HOLDS, type ResolveHold } from './anilist-refresh';
  * held_at stays within two days (lib/anilist-refresh.ts#holdStands). Every held resolve renews it.
  */
 export async function stampHeld(slug: string, reason: ResolveHold): Promise<void> {
-  const { error } = await db.from('ingest_resolve_holds').upsert({ afl_slug: slug, reason, held_at: new Date().toISOString() }, { onConflict: 'afl_slug' });
+  const { error } = await db.from('ingest_resolve_holds').upsert({ afl_slug: slug, reason, held_at: new Date().toISOString() }, { onConflict: 'afl_slug' }); // first_held_at is never written: a new row takes its default, a renewal keeps it
   if (error) throw new Error(`stampHeld (${slug}): ${error.message}`);
 }
 

@@ -1036,6 +1036,7 @@ export const RULES: Rule[] = [
       { path: 'scripts/ingest/lib/anilist-refresh.ts', symbol: 'resolveOrder' },
       { path: 'scripts/ingest/lib/anilist-refresh.ts', symbol: 'resolveDebt' },
       { path: 'scripts/ingest/lib/anilist-refresh.ts', symbol: 'holdStands' },
+      { path: 'scripts/ingest/lib/anilist-refresh.ts', symbol: 'holdsCensus' },
       { path: 'supabase/functions/_src/refresh-anilist.ts' },
       { path: 'scripts/ingest/refresh-anilist.ts' },
       { path: 'scripts/ingest/anilist-restage.ts' },

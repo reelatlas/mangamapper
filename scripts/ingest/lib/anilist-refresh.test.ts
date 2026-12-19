@@ -4,7 +4,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import type { AniListMedia } from './anilist';
 import { FakeDb } from './fixtures/fake-db';
-import { HOLD_FRESH_MS, RESOLVE_HOLDS, holdStands, refreshAniList, refreshNote, resolveDebt, resolveInputsOf, resolveOrder, tallyResolve } from './anilist-refresh';
+import { HOLD_FRESH_MS, RESOLVE_HOLDS, holdStands, holdsCensus, refreshAniList, refreshNote, resolveDebt, resolveInputsOf, resolveOrder, tallyResolve } from './anilist-refresh';
 
 const h = vi.hoisted(() => ({ fake: null as unknown as FakeDb, media: [] as unknown[], outcomes: {} as Record<string, { held?: string } | Error>, calls: [] as string[] }));
 // the loop's walks name no order (the live selectAll pages them by range); the stand-in's guard is for the writers' walks
@@ -64,7 +64,7 @@ describe('resolveDebt (G58 — content_hash ≠ resolved_hash past a day)', () =
 
 describe('holdStands (G58 amended 2026-12-19, RM99 — a hold not renewed in two days is debt again)', () => {
   const now = new Date('2026-12-19T08:10:00.000Z');
-  const at = (ms: number) => ({ aflSlug: 'made-up-show', reason: 'page_alias', heldAt: new Date(now.getTime() - ms).toISOString() });
+  const at = (ms: number) => ({ aflSlug: 'made-up-show', reason: 'page_alias', heldAt: new Date(now.getTime() - ms).toISOString(), firstHeldAt: '2026-12-01T08:10:00.000Z' });
   it('stands at the limit, exactly two days old', () => {
     expect(holdStands(at(HOLD_FRESH_MS), now)).toBe(true);
   });
@@ -131,5 +131,35 @@ describe('refreshAniList: the loop counts a hold apart and spends the budget on 
     seed({ 'b-slug': new Error('resolve (b-slug): no staged AFL page') });
     const r = await refreshAniList({});
     expect([r.resolved, r.held.length, r.errors.length]).toEqual([2, 0, 1]);
+  });
+});
+
+describe('holdsCensus: which series a hold leaves out of debt, and its line, by what was done (RM99)', () => {
+  const now = new Date('2026-12-19T08:10:00.000Z');
+  const hold = (heldAt: string) => ({ aflSlug: 'made-up-show', reason: 'sparse_classification', heldAt, firstHeldAt: '2026-12-01T08:10:00.000Z' });
+  const STANDING = '2026-12-18T08:10:00.000Z'; // one day before the case's now
+  const LAPSED = '2026-12-16T08:10:00.000Z'; // three days before
+  const afl = { id: 'made-up-series', aflSlug: 'made-up-show', mode: 'afl' as const };
+  it('an afl-mode series carrying the slug, its hold standing: left out of debt, retried daily', () => {
+    const r = holdsCensus([{ hold: hold(STANDING), series: afl }], now);
+    expect([...r.exempt]).toEqual(['made-up-series']);
+    expect(r.lines).toEqual(['made-up-series (made-up-show): held: sparse_classification since 2026-12-01, last looked at 2026-12-18 — the resolver retries it daily (G58)']);
+  });
+  it('an afl-mode series carrying the slug, its hold lapsed: debt again', () => {
+    const r = holdsCensus([{ hold: hold(LAPSED), series: afl }], now);
+    expect(r.exempt.size).toBe(0);
+    expect(r.lines).toEqual(['made-up-series (made-up-show): held: sparse_classification since 2026-12-01, last looked at 2026-12-16 — NOT renewed in two days: its series is debt again']);
+  });
+  it('a stitched series carrying the slug, its hold standing: exempts nothing', () => {
+    const r = holdsCensus([{ hold: hold(STANDING), series: { ...afl, mode: 'volatile' } }], now);
+    expect(r.exempt.size).toBe(0);
+    expect(r.lines).toEqual(['made-up-series (made-up-show): held: sparse_classification since 2026-12-01, last looked at 2026-12-18 — its series is not resolved by this slug, so this hold exempts nothing']);
+  });
+  it('a hold on a slug no series carries: exempts nothing', () => {
+    for (const series of [null, { ...afl, aflSlug: 'another-show' }]) {
+      const r = holdsCensus([{ hold: hold(STANDING), series }], now);
+      expect(r.exempt.size).toBe(0);
+      expect(r.lines).toEqual(['no series (made-up-show): held: sparse_classification since 2026-12-01, last looked at 2026-12-18 — no series carries this slug, so nothing retries it and it exempts nothing']);
+    }
   });
 });

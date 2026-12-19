@@ -45,13 +45,34 @@ export const resolveOrder = (items: QueueItem[]): QueueItem[] =>
 /** G58 (amended 2026-12-19, RM99): why resolveSeries held a series by rule (lib/resolve.ts#stampHeld writes one), in the order the run's note counts them */
 export const RESOLVE_HOLDS = ['page_alias', 'empty_page', 'adoption_held', 'sparse_classification'] as const;
 export type ResolveHold = (typeof RESOLVE_HOLDS)[number];
-/** one row of ingest_resolve_holds: the slug resolveSeries was called with, why it held, when it last held */
-export type ResolveHoldRow = { aflSlug: string; reason: string; heldAt: string };
+/** one row of ingest_resolve_holds: the slug resolveSeries was called with, why it held, when it last held, when the hold began */
+export type ResolveHoldRow = { aflSlug: string; reason: string; heldAt: string; firstHeldAt: string };
 /** a hold the daily run has not renewed in two days says the resolver has not looked: its series is debt again */
 export const HOLD_FRESH_MS = 2 * 24 * 3600 * 1000;
 /** G58 (RM99): the hold exists and was renewed within HOLD_FRESH_MS of `now` (the case's, never the clock's) */
 export const holdStands = (hold: ResolveHoldRow | null | undefined, now: Date): boolean =>
   hold != null && now.getTime() - new Date(hold.heldAt).getTime() <= HOLD_FRESH_MS;
+
+/** a hold row and the series that carries its slug, if any (its id, its afl_slug, and its mode from resolveInputsOf) */
+export type HoldInput = { hold: ResolveHoldRow; series: { id: string; aflSlug: string | null; mode: ResolveInput['mode'] } | null };
+/**
+ * G58 (RM99): the census's one decision about holds (P2, P5): which series a hold leaves out of anilist_resolve_debt, and
+ * the anilist_resolve_held line of each hold, its closing clause chosen by what was done with that series. A series is
+ * left out only when it is in afl mode (resolveSeries reads its slug), carries that exact slug, and its hold stands.
+ */
+export function holdsCensus(inputs: HoldInput[], now: Date): { exempt: Set<string>; lines: string[] } {
+  const exempt = new Set<string>();
+  const lines = inputs.map(({ hold, series }) => {
+    let clause: string;
+    if (!series || series.aflSlug !== hold.aflSlug) clause = ' — no series carries this slug, so nothing retries it and it exempts nothing';
+    else if (series.mode !== 'afl') clause = ' — its series is not resolved by this slug, so this hold exempts nothing';
+    else if (holdStands(hold, now)) { exempt.add(series.id); clause = ' — the resolver retries it daily (G58)'; }
+    else clause = ' — NOT renewed in two days: its series is debt again';
+    const carrier = series && series.aflSlug === hold.aflSlug ? series.id : 'no series';
+    return `${carrier} (${hold.aflSlug}): held: ${hold.reason} since ${hold.firstHeldAt.slice(0, 10)}, last looked at ${hold.heldAt.slice(0, 10)}${clause}`;
+  });
+  return { exempt, lines };
+}
 
 export type DebtRow = { anilistId: number; contentHash: string | null; resolvedHash: string | null; changedAt: string | null };
 export const DEBT_GRACE_MS = 24 * 3600 * 1000;

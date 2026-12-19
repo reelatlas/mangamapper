@@ -21,6 +21,9 @@ const media = (id: number, episodes = 12): AniListMedia =>
     id, status: 'FINISHED', episodes, nextAiringEpisode: null, popularity: 10, averageScore: 80, trending: 1, source: 'MANGA',
     title: { english: `Made Up ${id}`, romaji: null }, startDate: { year: 2024, month: 1, day: 1 }, endDate: { year: 2024, month: 3, day: 1 },
     relations: { edges: [] },
+    // what the plain path's series write reads (the plain resolve's end case)
+    idMal: null, format: 'TV', season: 'WINTER', seasonYear: 2024, description: null, duration: 24, isAdult: false, meanScore: 80, favourites: 1, genres: [], tags: [], synonyms: [],
+    coverImage: { extraLarge: null, large: null, medium: null, color: null }, bannerImage: null, studios: { nodes: [] }, externalLinks: [], countryOfOrigin: 'JP',
   }) as unknown as AniListMedia;
 const staged = (m: AniListMedia) => ({ anilist_id: m.id, raw: m, content_hash: `h${m.id}`, resolved_hash: null });
 const page = (n: number) => ({ title: 'Made Up', episodes: Array.from({ length: n }, (_, i) => ({ number: i + 1, title: `ep ${i + 1}`, type: 'canon', airDate: '2024-01-01' })) });
@@ -65,6 +68,15 @@ describe('resolveSeries records each hold by its slug (RM99)', () => {
     await expect(resolveSeries(1, 'made-up-show')).resolves.toMatchObject({ held: 'sparse_classification' });
     expect(holds()).toEqual([['another-show', 'sparse_classification'], ['made-up-show', 'sparse_classification']]);
   });
+  it('a renewal changes held_at and leaves first_held_at as it was', async () => {
+    seed({ pageEps: 0 });
+    h.fake.rows('ingest_resolve_holds').push({ afl_slug: 'made-up-show', reason: 'empty_page', held_at: '2026-01-01T00:00:00.000Z', first_held_at: '2025-12-01T00:00:00.000Z' });
+    await resolveSeries(1, 'made-up-show');
+    const row = h.fake.rows('ingest_resolve_holds').find((r) => r.afl_slug === 'made-up-show')!;
+    expect(row.held_at).not.toBe('2026-01-01T00:00:00.000Z');
+    expect(row.first_held_at).toBe('2025-12-01T00:00:00.000Z');
+    expect(Object.keys(row).sort()).toEqual(['afl_slug', 'first_held_at', 'held_at', 'reason']);
+  });
   it('a renewed hold is one row for its slug, not two', async () => {
     seed({ pageEps: 0 });
     await resolveSeries(1, 'made-up-show');
@@ -84,6 +96,16 @@ describe('no staged page is a hold only on the AFL refresh\'s word (RM99, findin
     await expect(resolveSeries(1, 'made-up-show')).rejects.toThrow('no staged AFL page');
     expect(holds()).toEqual([['another-show', 'sparse_classification']]);
   });
+  it('an open alias flag on ANOTHER slug does not make a hold', async () => {
+    seed({ pageEps: null, flags: [{ ...aliasFlag('open'), series_key: 'another-show' }] });
+    await expect(resolveSeries(1, 'made-up-show')).rejects.toThrow('no staged AFL page');
+    expect(holds()).toEqual([['another-show', 'sparse_classification']]);
+  });
+  it('an open flag of source resolve carrying aliasServes does not make a hold', async () => {
+    seed({ pageEps: null, flags: [{ ...aliasFlag('open'), source: 'resolve' }] });
+    await expect(resolveSeries(1, 'made-up-show')).rejects.toThrow('no staged AFL page');
+    expect(holds()).toEqual([['another-show', 'sparse_classification']]);
+  });
   it('an open afl parse_integrity flag that names no served page does not make a hold', async () => {
     seed({ pageEps: null, flags: [{ ...aliasFlag('open'), detail: { empty: true } }] });
     await expect(resolveSeries(1, 'made-up-show')).rejects.toThrow('no staged AFL page');
@@ -96,6 +118,13 @@ describe('only a resolve of the slug that runs to its end clears its hold (RM99,
     seed({ pageEps: 12, stitched: true });
     h.fake.rows('ingest_resolve_holds').push({ afl_slug: 'made-up-show', reason: 'empty_page', held_at: '2026-12-18T08:10:00.000Z' });
     await expect(resolveSeries(1, 'made-up-show')).resolves.toMatchObject({ flagged: false });
+    expect(holds()).toEqual([['another-show', 'sparse_classification']]);
+  });
+  it("the plain resolve's end deletes the slug's row and no other's", async () => {
+    seed({ pageEps: 12 }); // no series yet: the plain path mints one from the page
+    h.fake.rows('ingest_resolve_holds').push({ afl_slug: 'made-up-show', reason: 'sparse_classification', held_at: '2026-12-18T08:10:00.000Z', first_held_at: '2026-12-01T08:10:00.000Z' });
+    await expect(resolveSeries(1, 'made-up-show')).resolves.toMatchObject({ episodes: 12 });
+    expect(h.fake.rows('series').map((r) => r.afl_slug)).toEqual(['made-up-show']);
     expect(holds()).toEqual([['another-show', 'sparse_classification']]);
   });
   it("refreshStitchedVolatile on a series whose component is another slug's mapped media leaves that slug's hold untouched", async () => {
