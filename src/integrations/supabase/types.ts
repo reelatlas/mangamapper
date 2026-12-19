@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.5"
+    PostgrestVersion: "14.15"
   }
   public: {
     Tables: {
@@ -26,6 +26,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           anime_id: string
           id?: string
@@ -66,6 +67,7 @@ export type Database = {
           start_chapter: number | null
           volume: number | null
         }
+        ComputedFields: never
         Insert: {
           chapter: number
           chapters_adapted?: string | null
@@ -117,6 +119,7 @@ export type Database = {
           origin: string
           series_id: string
         }
+        ComputedFields: never
         Insert: {
           basis?: string | null
           chapters?: string | null
@@ -147,6 +150,150 @@ export type Database = {
           },
         ]
       }
+      episode_chapters: {
+        Row: {
+          certainty: string
+          chapter: number | null
+          created_at: string
+          episode: number | null
+          extent: string
+          first_episode: number | null
+          id: number
+          note: string | null
+          pages_from: number | null
+          pages_to: number | null
+          reshown: boolean
+          seq: number
+          series_id: string
+          source_kind: string | null
+          updated_at: string
+          verdict: string | null
+          volume: number | null
+          watch_position: number | null
+          work: string | null
+          written_by: string
+        }
+        ComputedFields: never
+        Insert: {
+          certainty: string
+          chapter?: number | null
+          created_at?: string
+          episode?: number | null
+          extent: string
+          first_episode?: number | null
+          id?: never
+          note?: string | null
+          pages_from?: number | null
+          pages_to?: number | null
+          reshown?: boolean
+          seq: number
+          series_id: string
+          source_kind?: string | null
+          updated_at?: string
+          verdict?: string | null
+          volume?: number | null
+          watch_position?: number | null
+          work?: string | null
+          written_by: string
+        }
+        Update: {
+          certainty?: string
+          chapter?: number | null
+          created_at?: string
+          episode?: number | null
+          extent?: string
+          first_episode?: number | null
+          id?: never
+          note?: string | null
+          pages_from?: number | null
+          pages_to?: number | null
+          reshown?: boolean
+          seq?: number
+          series_id?: string
+          source_kind?: string | null
+          updated_at?: string
+          verdict?: string | null
+          volume?: number | null
+          watch_position?: number | null
+          work?: string | null
+          written_by?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "episode_chapters_series_id_fkey"
+            columns: ["series_id"]
+            isOneToOne: false
+            referencedRelation: "series"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      episode_chapters_read_from: {
+        Row: {
+          archived: boolean
+          chapter: number | null
+          created_at: string
+          episode: number | null
+          id: number
+          kind: string
+          lineage: string | null
+          read_on: string | null
+          series_id: string
+          site: string | null
+          tells: string | null
+          updated_at: string
+          url: string | null
+          verdict: string | null
+          watch_position: number | null
+          written_by: string
+        }
+        ComputedFields: never
+        Insert: {
+          archived?: boolean
+          chapter?: number | null
+          created_at?: string
+          episode?: number | null
+          id?: never
+          kind: string
+          lineage?: string | null
+          read_on?: string | null
+          series_id: string
+          site?: string | null
+          tells?: string | null
+          updated_at?: string
+          url?: string | null
+          verdict?: string | null
+          watch_position?: number | null
+          written_by: string
+        }
+        Update: {
+          archived?: boolean
+          chapter?: number | null
+          created_at?: string
+          episode?: number | null
+          id?: never
+          kind?: string
+          lineage?: string | null
+          read_on?: string | null
+          series_id?: string
+          site?: string | null
+          tells?: string | null
+          updated_at?: string
+          url?: string | null
+          verdict?: string | null
+          watch_position?: number | null
+          written_by?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "episode_chapters_read_from_series_id_fkey"
+            columns: ["series_id"]
+            isOneToOne: false
+            referencedRelation: "series"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       episode_correspondence: {
         Row: {
           alignment: string
@@ -159,6 +306,7 @@ export type Database = {
           origin: string
           series_id: string
         }
+        ComputedFields: never
         Insert: {
           alignment: string
           ch_end?: number | null
@@ -201,6 +349,7 @@ export type Database = {
           title: string
           type: string
         }
+        ComputedFields: never
         Insert: {
           air_date?: string | null
           format?: string | null
@@ -238,6 +387,7 @@ export type Database = {
           title: string
           title_native: string | null
         }
+        ComputedFields: never
         Insert: {
           base_series_id?: string | null
           created_at?: string
@@ -271,17 +421,18 @@ export type Database = {
           etag: string | null
           fetched_at: string
           last_modified: string | null
-          raw: Json
+          raw: NonNullable<Json>
           raw_html: string | null
           slug: string
         }
+        ComputedFields: never
         Insert: {
           changed_at?: string
           content_hash: string
           etag?: string | null
           fetched_at?: string
           last_modified?: string | null
-          raw: Json
+          raw: NonNullable<Json>
           raw_html?: string | null
           slug: string
         }
@@ -291,7 +442,7 @@ export type Database = {
           etag?: string | null
           fetched_at?: string
           last_modified?: string | null
-          raw?: Json
+          raw?: NonNullable<Json>
           raw_html?: string | null
           slug?: string
         }
@@ -304,16 +455,17 @@ export type Database = {
           etag: string | null
           fetched_at: string
           last_modified: string | null
-          raw: Json
+          raw: NonNullable<Json>
           slug: string
         }
+        ComputedFields: never
         Insert: {
           changed_at?: string
           content_hash: string
           etag?: string | null
           fetched_at?: string
           last_modified?: string | null
-          raw: Json
+          raw: NonNullable<Json>
           slug: string
         }
         Update: {
@@ -322,7 +474,7 @@ export type Database = {
           etag?: string | null
           fetched_at?: string
           last_modified?: string | null
-          raw?: Json
+          raw?: NonNullable<Json>
           slug?: string
         }
         Relationships: []
@@ -333,21 +485,28 @@ export type Database = {
           changed_at: string
           content_hash: string
           fetched_at: string
-          raw: Json
+          raw: NonNullable<Json>
+          resolved_at: string | null
+          resolved_hash: string | null
         }
+        ComputedFields: never
         Insert: {
           anilist_id: number
           changed_at?: string
           content_hash: string
           fetched_at?: string
-          raw: Json
+          raw: NonNullable<Json>
+          resolved_at?: string | null
+          resolved_hash?: string | null
         }
         Update: {
           anilist_id?: number
           changed_at?: string
           content_hash?: string
           fetched_at?: string
-          raw?: Json
+          raw?: NonNullable<Json>
+          resolved_at?: string | null
+          resolved_hash?: string | null
         }
         Relationships: []
       }
@@ -357,15 +516,16 @@ export type Database = {
           fetched_at: string
           list: string
           rank: number
-          raw: Json
+          raw: NonNullable<Json>
           snapshot: string
         }
+        ComputedFields: never
         Insert: {
           anilist_id: number
           fetched_at?: string
           list: string
           rank: number
-          raw: Json
+          raw: NonNullable<Json>
           snapshot: string
         }
         Update: {
@@ -373,7 +533,7 @@ export type Database = {
           fetched_at?: string
           list?: string
           rank?: number
-          raw?: Json
+          raw?: NonNullable<Json>
           snapshot?: string
         }
         Relationships: []
@@ -381,7 +541,7 @@ export type Database = {
       ingest_flags: {
         Row: {
           created_at: string
-          detail: Json
+          detail: NonNullable<Json>
           id: number
           kind: string
           resolved_at: string | null
@@ -390,9 +550,10 @@ export type Database = {
           source: string
           status: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
-          detail?: Json
+          detail?: NonNullable<Json>
           id?: never
           kind: string
           resolved_at?: string | null
@@ -403,7 +564,7 @@ export type Database = {
         }
         Update: {
           created_at?: string
-          detail?: Json
+          detail?: NonNullable<Json>
           id?: never
           kind?: string
           resolved_at?: string | null
@@ -433,6 +594,7 @@ export type Database = {
           source: string
           title: string | null
         }
+        ComputedFields: never
         Insert: {
           air_date?: string | null
           disposition?: string | null
@@ -472,8 +634,9 @@ export type Database = {
           mangadex_uuid: string | null
           mu_series_id: number
           mu_slug: string | null
-          raw: Json
+          raw: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           changed_at?: string
           content_hash: string
@@ -482,7 +645,7 @@ export type Database = {
           mangadex_uuid?: string | null
           mu_series_id: number
           mu_slug?: string | null
-          raw: Json
+          raw: NonNullable<Json>
         }
         Update: {
           changed_at?: string
@@ -492,7 +655,29 @@ export type Database = {
           mangadex_uuid?: string | null
           mu_series_id?: number
           mu_slug?: string | null
-          raw?: Json
+          raw?: NonNullable<Json>
+        }
+        Relationships: []
+      }
+      ingest_resolve_holds: {
+        Row: {
+          afl_slug: string
+          first_held_at: string
+          held_at: string
+          reason: string
+        }
+        ComputedFields: never
+        Insert: {
+          afl_slug: string
+          first_held_at?: string
+          held_at?: string
+          reason: string
+        }
+        Update: {
+          afl_slug?: string
+          first_held_at?: string
+          held_at?: string
+          reason?: string
         }
         Relationships: []
       }
@@ -509,6 +694,7 @@ export type Database = {
           status: string
           unchanged: number
         }
+        ComputedFields: never
         Insert: {
           changed?: number
           fetched?: number
@@ -544,6 +730,7 @@ export type Database = {
           page_title: string
           raw_wikitext: string
         }
+        ComputedFields: never
         Insert: {
           changed_at?: string
           content_hash: string
@@ -574,6 +761,7 @@ export type Database = {
           url: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           anime_id?: string | null
           created_at?: string
@@ -606,6 +794,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           display_name?: string | null
@@ -630,6 +819,7 @@ export type Database = {
           registered_by: string
           source: string
         }
+        ComputedFields: never
         Insert: {
           anilist_id: number
           created_at?: string
@@ -659,7 +849,7 @@ export type Database = {
           cover_url: string | null
           duration_min: number | null
           end_date: string | null
-          external_links: Json
+          external_links: NonNullable<Json>
           favourites: number | null
           format: string | null
           franchise_id: string | null
@@ -676,11 +866,14 @@ export type Database = {
           max_adapted_chapter: number | null
           mean_score: number | null
           next_airing_at: string | null
+          origin_country: string | null
           permanence: string | null
           popularity: number
           search_text: string
           season: string | null
           season_year: number | null
+          short_names: string[]
+          source_origin_country: string | null
           source_relation: string | null
           source_type: string | null
           start_date: string | null
@@ -688,13 +881,10 @@ export type Database = {
           studios: string[]
           synonyms: string[]
           synopsis_html: string | null
-          tags: Json
+          tags: NonNullable<Json>
           title: string
           title_english: string | null
           title_native: string | null
-          origin_country: string | null
-          source_origin_country: string | null
-          short_names: string[]
           title_romanized: string | null
           total_chapters: number | null
           total_episodes: number | null
@@ -703,6 +893,7 @@ export type Database = {
           updated_at: string
           visibility: string
         }
+        ComputedFields: never
         Insert: {
           afl_slug?: string | null
           aired_episodes?: number
@@ -715,7 +906,7 @@ export type Database = {
           cover_url?: string | null
           duration_min?: number | null
           end_date?: string | null
-          external_links?: Json
+          external_links?: NonNullable<Json>
           favourites?: number | null
           format?: string | null
           franchise_id?: string | null
@@ -732,11 +923,14 @@ export type Database = {
           max_adapted_chapter?: number | null
           mean_score?: number | null
           next_airing_at?: string | null
+          origin_country?: string | null
           permanence?: string | null
           popularity?: number
           search_text?: string
           season?: string | null
           season_year?: number | null
+          short_names?: string[]
+          source_origin_country?: string | null
           source_relation?: string | null
           source_type?: string | null
           start_date?: string | null
@@ -744,13 +938,10 @@ export type Database = {
           studios?: string[]
           synonyms?: string[]
           synopsis_html?: string | null
-          tags?: Json
+          tags?: NonNullable<Json>
           title: string
           title_english?: string | null
           title_native?: string | null
-          origin_country?: string | null
-          source_origin_country?: string | null
-          short_names?: string[]
           title_romanized?: string | null
           total_chapters?: number | null
           total_episodes?: number | null
@@ -771,7 +962,7 @@ export type Database = {
           cover_url?: string | null
           duration_min?: number | null
           end_date?: string | null
-          external_links?: Json
+          external_links?: NonNullable<Json>
           favourites?: number | null
           format?: string | null
           franchise_id?: string | null
@@ -788,11 +979,14 @@ export type Database = {
           max_adapted_chapter?: number | null
           mean_score?: number | null
           next_airing_at?: string | null
+          origin_country?: string | null
           permanence?: string | null
           popularity?: number
           search_text?: string
           season?: string | null
           season_year?: number | null
+          short_names?: string[]
+          source_origin_country?: string | null
           source_relation?: string | null
           source_type?: string | null
           start_date?: string | null
@@ -800,13 +994,10 @@ export type Database = {
           studios?: string[]
           synonyms?: string[]
           synopsis_html?: string | null
-          tags?: Json
+          tags?: NonNullable<Json>
           title?: string
           title_english?: string | null
           title_native?: string | null
-          origin_country?: string | null
-          source_origin_country?: string | null
-          short_names?: string[]
           title_romanized?: string | null
           total_chapters?: number | null
           total_episodes?: number | null
@@ -839,6 +1030,7 @@ export type Database = {
           origin: string
           series_id: string
         }
+        ComputedFields: never
         Insert: {
           ch_end?: number | null
           ch_start?: number | null
@@ -889,6 +1081,7 @@ export type Database = {
           series_id: string
           watch_position: number | null
         }
+        ComputedFields: never
         Insert: {
           afl_offset?: number
           afl_slug?: string | null
@@ -932,6 +1125,7 @@ export type Database = {
           series_id: string
           source: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           external_id: string
@@ -961,6 +1155,7 @@ export type Database = {
           id: string
           note: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           deleted_at?: string | null
@@ -981,6 +1176,7 @@ export type Database = {
           kind: string
           to_series: string
         }
+        ComputedFields: never
         Insert: {
           from_series: string
           kind: string
@@ -1019,6 +1215,7 @@ export type Database = {
           start_volume: number | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           afl_slug?: string | null
           end_chapter?: number | null
@@ -1063,6 +1260,7 @@ export type Database = {
           updated_at: string
           verified: boolean
         }
+        ComputedFields: never
         Insert: {
           afg_slug?: string | null
           afl_slug: string
@@ -1101,6 +1299,7 @@ export type Database = {
           source_page: string | null
           volume: number
         }
+        ComputedFields: never
         Insert: {
           chapter_end?: number | null
           chapter_start: number
@@ -1139,6 +1338,7 @@ export type Database = {
           title: string
           volume: number | null
         }
+        ComputedFields: never
         Insert: {
           air_date?: string | null
           anilist_id?: number | null
@@ -1188,7 +1388,21 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
+      empty_episode_chapters: { Args: { positions: Json }; Returns: Json }
       invoke_edge_refresh: { Args: { fn: string }; Returns: undefined }
+      replace_episode_chapters: { Args: { lists: Json }; Returns: Json }
+      replace_episode_chapters_read_from: {
+        Args: {
+          chapter_rows: Json
+          episode: number
+          replaces: Json
+          rows: Json
+          series: string
+          watch_position: number
+        }
+        Returns: Json
+      }
+      replace_series_relations: { Args: { rows: Json }; Returns: number }
       set_vault_secret: {
         Args: { secret_name: string; secret_value: string }
         Returns: undefined
