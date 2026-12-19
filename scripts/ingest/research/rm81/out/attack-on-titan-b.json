@@ -1,0 +1,657 @@
+{
+  "series_id": "attack-on-titan",
+  "asks_answered": [
+    17,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "summary": "Of 12 asks: 10 kept, 1 changed, 1 retired, none left open. The strongest finding is ask 35: the N7 entry 165790 is AniList's '365 Days to the Wedding' (2024), not Attack on Titan; the Kouhen is 162314, which ask 36 already reviews, so 165790 is retired. Ask 38 keeps No Regrets filler for this owner but rewrites its note's 'decision (d) candidate', since the series was minted on 2026-09-06.",
+  "rulings": [
+    {
+      "ask": 17,
+      "rule": "R21",
+      "map": "applied/batch-15",
+      "value_stored": "{\"file\":\"scripts/ingest/research/batch15/out/attack-on-titan.json\",\"anchors\":3,\"zoneAcks\":0}",
+      "verdict": "keep",
+      "finding": "The batch-15 verdict file still exists at the path and holds exactly 3 anchors (eps 61, 62, 63) and an empty zone_level_only list, so 'anchors 3, zoneAcks 0' is what was applied; the context's stored rows 61-63 still carry those three anchors verbatim (61→95 [93], 62→97 [94], 63→98 [98], each with the verdict's chapters_adapted). The verdict predates today's R21 shape (it uses annotation_updates and zone_level_only, has no structure), which does not change the applied record; its one continue_point (ep 61 → 94) is not the stored value (95/open), since the healer derives continues under C2 as amended.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "scripts/ingest/research/batch15/out/attack-on-titan.json",
+          "quote": "\"anchors\": [ {\"episode\": 61, \"end_chapter\": 95, \"start_chapter\": 93 …}, {\"episode\": 62, \"end_chapter\": 97, \"start_chapter\": 94 …}, {\"episode\": 63, \"end_chapter\": 98, \"start_chapter\": 98 …} ], \"zone_level_only\": []",
+          "shows": "three anchors, zero zone-level acknowledgements",
+          "lineage": "the verdict file in the repo, read 2026-12-19"
+        },
+        {
+          "url": "/private/tmp/claude-501/s/818849672816/scratchpad/rm81/w1/context/attack-on-titan.md",
+          "quote": "ep61→95 [93] {93, 94 (present-day part …), 95 (present-day part …)} v24 (manual) … research-tier batch 15",
+          "shows": "the stored rows 61-63 carry the verdict's three anchors at source=manual",
+          "lineage": "the stored state read from the database into the context, 2026-12-19"
+        },
+        {
+          "url": "scripts/ingest/history/apply-research-batch-15.ts",
+          "quote": "totals.zoneAck++ (inside: for (const z of v.zone_level_only ?? []))",
+          "shows": "zoneAcks counts the verdict's zone_level_only entries, here none",
+          "lineage": "the apply script in the repo, read 2026-12-19"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "scripts/ingest/research/batch15/out/attack-on-titan.json",
+          "today": "not a page (a repo file): opens and shows it (3 anchors, zone_level_only [])"
+        }
+      ],
+      "value_after": {
+        "file": "scripts/ingest/research/batch15/out/attack-on-titan.json",
+        "anchors": 3,
+        "zoneAcks": 0
+      },
+      "reason_after": "The batch-15 verdict (scripts/ingest/research/batch15/out/attack-on-titan.json) applied as curated: 3 anchors (eps 61-63, still the stored rows) and no zone-level acknowledgement; its continue_point for ep 61 is superseded by the C2 walk.",
+      "could_not_reach": []
+    },
+    {
+      "ask": 34,
+      "rule": "N7",
+      "map": "reviewed-specials",
+      "value_stored": "146984",
+      "verdict": "keep",
+      "finding": "AniList 146984 is 進撃の巨人 The Final Season完結編 前編 (SPECIAL, 1 episode, 61 min, 2023-03-04), and AFL numbers it row 88 'The Final Chapters (Part One)' 2023-03-04, which is our row 88 by title and date. en-WP numbers the broadcast special 'SP 1' and gives the integers 88-90 to the three-part episode version; ja-WP numbers the episode version #88-#90 within a 7-episode #88-#94 split distributed from 2023-11-05; the licensor's own notice counts 'これまでの全87話' before it and calls it a 1時間スペシャル. Our rows follow AFL and AniList (the broadcast special as one row), so the ruling holds; the episode-version numbering is the other regime.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://www.animefillerlist.com/shows/attack-titan",
+          "quote": "88 | The Final Chapters (Part One) | Manga Canon | 2023-03-04",
+          "shows": "AFL numbers the special into the run as ep 88, matched to our row 88 by title and date",
+          "lineage": "Anime Filler List (fan list), a plain fetch after its robots file, read 2026-12-19"
+        },
+        {
+          "url": "https://graphql.anilist.co (Media id 146984)",
+          "quote": "Shingeki no Kyojin: The Final Season - Kanketsu-hen Zenpen · 進撃の巨人 The Final Season完結編 前編 · SPECIAL · episodes 1 · duration 61 · 2023-03-04 · PREQUEL 131681 · SEQUEL 162314",
+          "shows": "the component id is the first Final Chapters special, aired 2023-03-04",
+          "lineage": "AniList GraphQL (graphql.anilist.co), its API, read 2026-12-19"
+        },
+        {
+          "url": "https://shingeki.tv/news/archives/7639",
+          "quote": "TVアニメ「進撃の巨人」 The Final Season完結編（前編）がNHK総合にて、2023年3月3日（金）24時25分から1時間スペシャルで放送されることが決定！ … これまでの全87話を７本にまとめた特別総集編",
+          "shows": "the licensor counts 87 episodes before the special and airs it as one 1-hour special (24:25 on 3/3 = 00:25 on 2023-03-04)",
+          "lineage": "shingeki.tv (the licensor's official site; its robots file holds only content-signal comments, no rules), a plain fetch, read 2026-12-19"
+        },
+        {
+          "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Attack_on_Titan_season_4&prop=wikitext&format=json&formatversion=2",
+          "quote": "| EpisodeNumber = SP 1 | Title = The Final Chapters (Part 1) | OriginalAirDate = {{Start date|2023|3|4}}{{efn|Premiered on [[NHK General TV]] as a 1 hour special …}} … {{Episode table/part|part=3|subtitle=Episode Version}} | EpisodeNumber = 88 | Title = The Rumbling",
+          "shows": "en-WP numbers the broadcast special SP 1 and gives 88-90 to the split episode version: a different numbering regime",
+          "lineage": "English Wikipedia, MediaWiki API wikitext, read 2026-12-19"
+        },
+        {
+          "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA%20(%E3%82%A2%E3%83%8B%E3%83%A1)&prop=wikitext&format=json",
+          "quote": "完結編は前後編での配信の他、第88話 - 第94話に分割された各話版としても配信されている",
+          "shows": "the episode version (7 parts, #88-#94) is a distribution format beside the two specials",
+          "lineage": "Japanese Wikipedia, 進撃の巨人 (アニメ), MediaWiki API wikitext, read 2026-12-19"
+        }
+      ],
+      "cites_read": [],
+      "value_after": 146984,
+      "reason_after": "Final Chapters Special 1 (AniList 146984, 2023-03-04, 61 min) is AFL's ep 88 'The Final Chapters (Part One)', our row 88 by title and date; en-WP's SP 1 / ja-WP's 完結編（前編）. The 7-part 各話版 (#88-#94 on en-WP and ja-WP) is a second numbering our rows do not follow.",
+      "could_not_reach": []
+    },
+    {
+      "ask": 35,
+      "rule": "N7",
+      "map": "reviewed-specials",
+      "value_stored": "165790",
+      "verdict": "retire",
+      "finding": "AniList 165790 is not an Attack on Titan entry: it is 結婚するって、本当ですか (Kekkon Suru tte, Hontou desu ka / 365 Days to the Wedding), a 12-episode TV series of 2024-10-03 → 2024-12-19. The Final Chapters Kouhen is AniList 162314 (SPECIAL, 2023-11-05, 85 min), which is the series' component 8 for ep 89 and is already ruled by ask 36. The entry keys an audit hit that can never exist, and it duplicates ask 36's ruling.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://graphql.anilist.co (Media id 165790)",
+          "quote": "Kekkon Suru tte, Hontou desu ka · 365 Days to the Wedding · 結婚するって、本当ですか · TV · episodes 12 · 2024-10-03 → 2024-12-19 · ADAPTATION 116401",
+          "shows": "the stored id names another show",
+          "lineage": "AniList GraphQL (graphql.anilist.co), its API, read 2026-12-19"
+        },
+        {
+          "url": "https://graphql.anilist.co (Media id 162314)",
+          "quote": "Shingeki no Kyojin: The Final Season - Kanketsu-hen Kouhen · 進撃の巨人 The Final Season完結編 後編 · SPECIAL · episodes 1 · duration 85 · 2023-11-05 · PREQUEL 146984",
+          "shows": "the Kouhen's real id is 162314",
+          "lineage": "AniList GraphQL (graphql.anilist.co), its API, read 2026-12-19"
+        },
+        {
+          "url": "/private/tmp/claude-501/s/818849672816/scratchpad/rm81/w1/context/attack-on-titan.md",
+          "quote": "8: 162314 89-89 [special] Shingeki no Kyojin: The Final Season - Kanketsu-hen Kouhen",
+          "shows": "the series' stored component for ep 89 is 162314; no component carries 165790",
+          "lineage": "the stored state read into the context, 2026-12-19"
+        }
+      ],
+      "cites_read": [],
+      "value_after": null,
+      "reason_after": null,
+      "retire_why": "scripts/ingest/lib/rulings/reviewed-specials.ts keys each review by component id (\"value = the component's AniList id; the audit key is `${seriesId}:${id}`\"), and scripts/ingest/audit-ui-truth.ts raises special_numbered_unreviewed from the component's own id ('[${c.series_id}:${c.anilist_id}]'). attack-on-titan's ep-89 component is 162314 (the context's components line '8: 162314 89-89 [special]'), already reviewed by the entry 'A (high): Final Chapters Kouhen = ep 89 (twin of the reviewed 88).' (value 162314) in the same file; no attack-on-titan component is 165790, so this entry matches nothing and rules nothing.",
+      "could_not_reach": []
+    },
+    {
+      "ask": 36,
+      "rule": "N7",
+      "map": "reviewed-specials",
+      "value_stored": "162314",
+      "verdict": "keep",
+      "finding": "AniList 162314 is 進撃の巨人 The Final Season完結編 後編 (SPECIAL, 1 episode, 85 min, 2023-11-05), and AFL numbers it row 89 'The Final Chapters (Part Two)' 2023-11-05, our row 89 by title and date. en-WP numbers the broadcast 'SP 2' (2023-11-05, '1 hour and 25 minute special') and gives 91-94 to its four-part episode version; the licensor announced its streaming from 2023-11-05. Our rows follow AFL and AniList, so the ruling holds.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://www.animefillerlist.com/shows/attack-titan",
+          "quote": "89 | The Final Chapters (Part Two) | Manga Canon | 2023-11-05",
+          "shows": "AFL numbers the second special as ep 89, matched to our row 89 by title and date",
+          "lineage": "Anime Filler List (fan list), a plain fetch after its robots file, read 2026-12-19"
+        },
+        {
+          "url": "https://graphql.anilist.co (Media id 162314)",
+          "quote": "Shingeki no Kyojin: The Final Season - Kanketsu-hen Kouhen · SPECIAL · episodes 1 · duration 85 · 2023-11-05 · PREQUEL 146984",
+          "shows": "the component id is the second Final Chapters special",
+          "lineage": "AniList GraphQL (graphql.anilist.co), its API, read 2026-12-19"
+        },
+        {
+          "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Attack_on_Titan_season_4&prop=wikitext&format=json&formatversion=2",
+          "quote": "| EpisodeNumber = SP 2 | Title = The Final Chapters (Part 2) | OriginalAirDate = {{Start date|2023|11|5}}{{efn|Premiered on NHK General TV as a 1 hour and 25 minute special with no advertisement breaks}}",
+          "shows": "en-WP's SP 2 is the same broadcast; its integers 91-94 are the episode version",
+          "lineage": "English Wikipedia, MediaWiki API wikitext, read 2026-12-19"
+        },
+        {
+          "url": "https://shingeki.tv/news/archives/7970",
+          "quote": "『進撃の巨人 The Final Season完結編（後編）』がLemino、dアニメストア、Netflix … にて11月5日（日）正午以降に順次配信決定！",
+          "shows": "the licensor releases the Kouhen as one work on 2023-11-05",
+          "lineage": "shingeki.tv (the licensor's official site; its robots file holds only content-signal comments, no rules), a plain fetch, read 2026-12-19"
+        }
+      ],
+      "cites_read": [],
+      "value_after": 162314,
+      "reason_after": "Final Chapters Special 2 (AniList 162314, 2023-11-05, 85 min) is AFL's ep 89 'The Final Chapters (Part Two)', our row 89 by title and date; en-WP's SP 2 / ja-WP's 完結編（後編）, whose 各話版 parts are numbered 91-94 there.",
+      "could_not_reach": []
+    },
+    {
+      "ask": 37,
+      "rule": "I43",
+      "map": "franchises",
+      "value_stored": "{\"franchise\":\"attack-on-titan\",\"title\":\"Attack on Titan\",\"base\":true}",
+      "verdict": "keep",
+      "finding": "Kodansha's own Attack on Titan product pages list, as 関連シリーズ, 進撃！巨人中学校, 進撃の巨人　悔いなき選択 and 進撃の巨人ＬＯＳＴ　ＧＩＲＬＳ among the series' spin-offs, and AniList links 16498 to Junior High's anime (SPIN_OFF 21281 / PARENT 16498), No Regrets (PREQUEL 20811) and Lost Girls (SIDE_STORY 99634). The franchise 'attack-on-titan' with this series as its base therefore holds. The reason names only Junior High, but franchises.ts now holds three members beside the base: attack-on-titan-junior-high (2026-09-05) and attack-on-titan-lost-girls and attack-on-titan-no-regrets (both 2026-09-06, minted from (d) declarations).",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://www.kodansha.co.jp/comic/products/0000017298",
+          "quote": "関連シリーズ … 進撃の巨人ＬＯＳＴ　ＧＩＲＬＳ … 進撃の巨人　悔いなき選択 … 進撃！巨人中学校",
+          "shows": "the publisher files the three spin-offs as related series of Attack on Titan",
+          "lineage": "Kodansha (www.kodansha.co.jp, the publisher; robots file bars only training crawlers), a plain fetch of the one product page, read 2026-12-19"
+        },
+        {
+          "url": "https://graphql.anilist.co (Media 16498 and 21281)",
+          "quote": "16498: SPIN_OFF 21281 Shingeki! Kyojin Chuugakkou · PREQUEL 20811 · SIDE_STORY 99634 Shingeki no Kyojin: LOST GIRLS; 21281 (進撃！巨人中学校): PARENT 16498",
+          "shows": "AniList's edges join the same works to the base (bootstrap evidence only under I43)",
+          "lineage": "AniList GraphQL (graphql.anilist.co), its API, read 2026-12-19"
+        },
+        {
+          "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA&prop=wikitext&format=json",
+          "quote": "=== 進撃!巨人中学校 === … 中川沙樹作画による『進撃の巨人』の「公式」パロディ[[ギャグ漫画]]",
+          "shows": "Junior High is the official parody spin-off of the same IP",
+          "lineage": "Japanese Wikipedia, 進撃の巨人 (the manga article), MediaWiki API wikitext, read 2026-12-19"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "signed by Sean 2026-09-05 (\"Sign the 39 / 97 franchise table\")",
+          "today": "not a page (Sean's signature, free text)"
+        },
+        {
+          "cite": "the 2026-09-05 franchise bootstrap (connected components of series_relations ∪ AniList story / PARENT / SAME_UNIVERSE edges between owned entries; scripts/ingest/research/discovery/PROPOSAL.md §2)",
+          "today": "not a page (a repo file, scripts/ingest/research/discovery/PROPOSAL.md, present)"
+        }
+      ],
+      "value_after": {
+        "franchise": "attack-on-titan",
+        "title": "Attack on Titan",
+        "base": true
+      },
+      "reason_after": "Attack on Titan is the base of its own IP: Kodansha's product pages list 進撃！巨人中学校, 悔いなき選択 and LOST GIRLS as its related series, and the members ruled today are Junior High (parody spin-off, 2026-09-05) and No Regrets and Lost Girls (minted from (d) declarations, 2026-09-06).",
+      "could_not_reach": []
+    },
+    {
+      "ask": 38,
+      "rule": "I45",
+      "map": "related-works",
+      "value_stored": "{\"anilistId\":20811,\"standing\":\"filler\",\"note\":\"filler for this owner — adapts the spin-off manga 進撃の巨人 悔いなき選択 (Gun Snark / Suruga, 2 vols) — a different run: decision (d) candidate; never 'original'\"}",
+      "verdict": "change",
+      "finding": "The standing holds: the No Regrets OVA adapts the spin-off 悔いなき選択, not the owner's manga (Kodansha: 「スピンオフストーリー「悔いなき選択」待望のアニメ化！前編を収録」; the AoT Wiki: 'anime adaptations of the spin-off manga Attack on Titan: No Regrets, illustrated by Hikaru Suruga and written by Gun Snark'), so it has zero standing in the owner's source. What is wrong is the note's 'decision (d) candidate': the decision was taken, and discovery.ts declares it a series (slug attack-on-titan-no-regrets, prequel of attack-on-titan), minted by the step-2 pass of 2026-09-06 (minted-grids.ts) with its own I38 / T25 rulings. Only the note changes.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://www.kodansha.co.jp/comic/products/0000039927",
+          "quote": "『進撃の巨人』人気キャラクター・リヴァイとエルヴィンの出会いを描くスピンオフストーリー「悔いなき選択」待望のアニメ化！前編を収録。",
+          "shows": "the publisher: the OAD (vol 15 limited edition, 2014-12-09) animates the spin-off story, not the main manga",
+          "lineage": "Kodansha (www.kodansha.co.jp, the publisher; robots file bars only training crawlers), a plain fetch of the one product page, read 2026-12-19"
+        },
+        {
+          "url": "https://attackontitan.fandom.com/api.php?action=parse&page=A%20Choice%20with%20No%20Regrets%3A%20Part%20One&prop=wikitext&format=json",
+          "quote": "Both episodes are anime adaptations of the spin-off manga ''[[Attack on Titan: No Regrets]]'', illustrated by Hikaru Suruga and written by Gun Snark … | Manga chapters = [[Prologue (No Regrets)|Prologue]]<br/>[[The Wings Of Freedom]]",
+          "shows": "the OAD's chapters are the spin-off's (Prologue, The Wings of Freedom), none of the owner's",
+          "lineage": "AoT Wiki (attackontitan.fandom.com), its api.php action=parse, read 2026-12-19"
+        },
+        {
+          "url": "https://attackontitan.fandom.com/api.php?action=parse&page=Attack%20on%20Titan%3A%20No%20Regrets&prop=wikitext&format=json",
+          "quote": "| Volumes = 2 … | Author = Gun Snark | Illustrator = Hikaru Suruga | Publisher (JA) = {{w|Kodansha}}",
+          "shows": "the spin-off manga's credits and size",
+          "lineage": "AoT Wiki (attackontitan.fandom.com), its api.php action=parse, read 2026-12-19"
+        },
+        {
+          "url": "scripts/ingest/lib/rulings/discovery.ts",
+          "quote": "value: { disposition: 'series', relation: { to: 'attack-on-titan', kind: 'prequel' }, slug: 'attack-on-titan-no-regrets', franchise: 'attack-on-titan' }",
+          "shows": "decision (d) was taken: No Regrets is a series of its own",
+          "lineage": "the repo's discovery rulings, read 2026-12-19"
+        },
+        {
+          "url": "scripts/ingest/lib/rulings/minted-grids.ts",
+          "quote": "seriesId: 'attack-on-titan-no-regrets', … the step-2 rows pass (2026-09-06; research/discovery/out/grid__attack-on-titan-no-regrets.json)",
+          "shows": "the series was minted on 2026-09-06",
+          "lineage": "the repo's minted-grid rulings, read 2026-12-19"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "scripts/ingest/research/discovery/out/triage__attack-on-titan.json",
+          "today": "not a page (a repo file, present)"
+        },
+        {
+          "cite": "https://attackontitan.fandom.com/api.php?action=parse&page=A%20Choice%20with%20No%20Regrets%3A%20Part%20One&prop=wikitext&format=json",
+          "today": "opens and shows it (the OAD adapts the spin-off manga)"
+        },
+        {
+          "cite": "https://attackontitan.fandom.com/api.php?action=parse&page=Attack%20on%20Titan%3A%20No%20Regrets&prop=wikitext&format=json",
+          "today": "opens and shows it (2 volumes, Gun Snark / Hikaru Suruga)"
+        },
+        {
+          "cite": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA&prop=wikitext&format=json",
+          "today": "opens and shows it (vols 15 / 16 limited: オリジナルアニメDVD「悔いなき選択」前編 / 後編; 悔いなき選択 listed among 関連作品)"
+        }
+      ],
+      "value_after": {
+        "anilistId": 20811,
+        "standing": "filler",
+        "note": "filler for this owner — adapts the spin-off manga 進撃の巨人 悔いなき選択 (story Gun Snark, art Hikaru Suruga, 2 vols) — a different run, minted as its own series attack-on-titan-no-regrets (decision (d), 2026-09-06); never 'original'"
+      },
+      "reason_after": "No Regrets (AniList 20811) adapts the spin-off 悔いなき選択 (Kodansha's vol-15 limited-edition copy; the AoT Wiki's OAD page), so it is filler for this owner; it is now its own series, attack-on-titan-no-regrets (discovery.ts, minted 2026-09-06).",
+      "could_not_reach": []
+    },
+    {
+      "ask": 39,
+      "rule": "I45",
+      "map": "related-works",
+      "value_stored": "{\"anilistId\":108942,\"standing\":\"filler\",\"note\":\"original (triage): ORIGINAL — the Flash chibi gag shorts ｢進撃の巨人｣ちみキャラ劇場“とんでけ！新生リヴァイ班”, carried as 映像特典 on the Season 3 Blu-ray/DVD volumes; this AniList entry is vols 1-4 (2018-10-17, 2018-12-19, 2019-01-30, 2019-02-27 — the stored date matches vol 1 exactly), which ja-WP's per-volume table … (see the verdict)\"}",
+      "verdict": "keep",
+      "finding": "The licensor's Season 3 vol-1 page lists 映像特典 ｢進撃の巨人｣ちみキャラ劇場”とんでけ！新生リヴァイ班” and dates vols 1-4 2018-10-17, 2018-12-19, 2019-01-30, 2019-02-27; AniList 108942 runs 2018-10-17 → 2019-02-27 with 4 episodes ('one video was included on each of the DVD/BDs for a total of four'), and ja-WP's table gives vols 1-4 the segments #38-#49. A chibi gag short has no standing in the owner's manga, so filler holds. ja-WP titles the series 『ちみキャラ劇場 4コマ!調査兵団リヴァイ班』 where the licensor prints 'とんでけ！新生リヴァイ班'; the note follows the licensor.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://shingeki.tv/season3/product/season3_1.php",
+          "quote": "映像特典 ｢進撃の巨人｣ちみキャラ劇場”とんでけ！新生リヴァイ班” … 1巻 2018年10月17日（水） … 2巻 2018年12月19日（水） … 3巻 2019年1月30日（水） … 4巻 2019年2月27日（水）",
+          "shows": "the licensor: the chibi shorts are a disc bonus; the four dates",
+          "lineage": "shingeki.tv (the licensor's official site; its robots file holds only content-signal comments, no rules), a plain fetch, read 2026-12-19"
+        },
+        {
+          "url": "https://graphql.anilist.co (Media id 108942)",
+          "quote": "｢進撃の巨人｣ちみキャラ劇場”新生リヴァイ班” · SPECIAL · episodes 4 · 2018-10-17 → 2019-02-27 · 'one video was included on each of the DVD/BDs for a total of four. Each video contained three stories (essentially chibi parody short episode 38–49)' · PARENT 99147",
+          "shows": "the entry is vols 1-4, segments 38-49",
+          "lineage": "AniList GraphQL (graphql.anilist.co), its API, read 2026-12-19"
+        },
+        {
+          "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA%20(%E3%82%A2%E3%83%8B%E3%83%A1)&prop=wikitext&format=json",
+          "quote": "|+ちみキャラ劇場 4コマ!調査兵団リヴァイ班 … |1||#38<hr />#39<hr />#40 … |4||#47<hr />#48<hr />#49",
+          "shows": "ja-WP's per-volume table: vols 1-4 = #38-#49",
+          "lineage": "Japanese Wikipedia, 進撃の巨人 (アニメ), MediaWiki API wikitext, read 2026-12-19"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "scripts/ingest/research/discovery/out/triage__attack-on-titan.json",
+          "today": "not a page (a repo file, present)"
+        },
+        {
+          "cite": "https://shingeki.tv/season3/product/season3_1.php",
+          "today": "opens and shows it"
+        },
+        {
+          "cite": "https://shingeki.tv/season3/product/season3_5.php",
+          "today": "opens and shows it (vol 5 carries the same 映像特典; vols 1-7 schedule)"
+        },
+        {
+          "cite": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA%20(%E3%82%A2%E3%83%8B%E3%83%A1)&prop=wikitext&format=json",
+          "today": "opens and shows it (#38-#49 on vols 1-4), under the title 4コマ!調査兵団リヴァイ班"
+        }
+      ],
+      "value_after": {
+        "anilistId": 108942,
+        "standing": "filler",
+        "note": "original (triage): ORIGINAL — the Flash chibi gag shorts ｢進撃の巨人｣ちみキャラ劇場“とんでけ！新生リヴァイ班”, carried as 映像特典 on the Season 3 Blu-ray/DVD volumes; this AniList entry is vols 1-4 (2018-10-17, 2018-12-19, 2019-01-30, 2019-02-27 — the stored date matches vol 1 exactly), which ja-WP's per-volume table … (see the verdict)"
+      },
+      "reason_after": "The Season 3 chibi shorts on vols 1-4 (shingeki.tv's product page: 映像特典 ｢進撃の巨人｣ちみキャラ劇場”とんでけ！新生リヴァイ班”, 2018-10-17 → 2019-02-27; AniList 108942's four videos; ja-WP's #38-#49) carry no chapter of the owner's manga: filler.",
+      "could_not_reach": []
+    },
+    {
+      "ask": 40,
+      "rule": "I45",
+      "map": "related-works",
+      "value_stored": "{\"anilistId\":19391,\"standing\":\"filler\",\"title\":\"Shingeki no Kyojin: Chimi Kyara Gekijou - Tondeke! Kunren Heidan\",\"note\":\"original (triage): ORIGINAL — and MIS-TITLED: this entry is not a picture drama, it is the SEASON 1 chibi theatre 「進撃の巨人」ちみキャラ劇場“とんでけ! 訓練兵団” (MAL 19391 and Kitsu 7889 both carry exactly that Japanese title for this id, 9 videos, 2013-07-17 → 2014-03-19 — the same nine dates as the S1 BD/DVD … (see the verdict) · repair (P8): MAL 19391 / Kitsu 7889 / the licensor's S1 line-up: the entry is the S1 chibi theatre; 'Picture Drama' survives on MAL as a synonym only\"}",
+      "verdict": "keep",
+      "finding": "AniList 19391 still carries the English title 'Attack on Titan Picture Drama' beside the native 「進撃の巨人」ちみキャラ劇場\"とんでけ! 訓練兵団\", 9 episodes, 2013-07-17 → 2014-03-19; the licensor's Season 1 page lists 映像特典 ｢進撃の巨人｣ちみキャラ劇場“とんでけ！訓練兵団” on vol 1 and again under 2～9巻共通特典, with vols 1-9 dated 2013-07-17 → 2014-03-19. So the entry is the Season 1 chibi theatre, the title repair stands and filler holds. The MAL and Kitsu readings the note names are not readable by an agent today (MAL's pages only through its API; Kitsu barred), so the reason now rests on AniList, the licensor and the wiki.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://shingeki.tv/season1/products/bd_01.php",
+          "quote": "映像特典 ｢進撃の巨人｣ちみキャラ劇場“とんでけ！訓練兵団” … 9巻 2014年3月19日（水） … 2～9巻共通特典 … 映像特典 ｢進撃の巨人｣ちみキャラ劇場“とんでけ！訓練兵団”",
+          "shows": "the licensor: the S1 chibi theatre is on all nine volumes, 2013-07-17 → 2014-03-19",
+          "lineage": "shingeki.tv (the licensor's official site; its robots file holds only content-signal comments, no rules), a plain fetch, read 2026-12-19"
+        },
+        {
+          "url": "https://graphql.anilist.co (Media id 19391)",
+          "quote": "Shingeki no Kyojin: Chimi Kyara Gekijou - Tondeke! Kunren Heidan · english 'Attack on Titan Picture Drama' · native 「進撃の巨人」ちみキャラ劇場\"とんでけ! 訓練兵団\" · SPECIAL · episodes 9 · 2013-07-17 → 2014-03-19 · 'Specials included in BD/DVD.'",
+          "shows": "the id is the S1 chibi theatre; the English title is the mis-title",
+          "lineage": "AniList GraphQL (graphql.anilist.co), its API, read 2026-12-19"
+        },
+        {
+          "url": "https://attackontitan.fandom.com/api.php?action=parse&page=Chibi%20Theater%3A%20Fly%2C%20Cadets%2C%20Fly!&prop=wikitext&format=json",
+          "quote": "| Kanji = ちみキャラ劇場 とんでけ！訓練兵団 … | Original run = July 17, 2013 – March 19, 2014 … flash animated gag shorts included with each Blu-Ray Disc/DVD releases … Consisting of nine episodes",
+          "shows": "the wiki: the same work and run",
+          "lineage": "AoT Wiki (attackontitan.fandom.com), its api.php action=parse, read 2026-12-19"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "scripts/ingest/research/discovery/out/triage__attack-on-titan.json",
+          "today": "not a page (a repo file, present)"
+        },
+        {
+          "cite": "https://shingeki.tv/season1/products/bd_01.php",
+          "today": "opens and shows it"
+        },
+        {
+          "cite": "https://shingeki.tv/season1/products/bd_09.php",
+          "today": "opens and shows it (vol 9, Blu-ray 2014-03-19)"
+        },
+        {
+          "cite": "https://attackontitan.fandom.com/api.php?action=parse&page=Chibi%20Theater%3A%20Fly%2C%20Cadets%2C%20Fly!&prop=wikitext&format=json",
+          "today": "opens and shows it"
+        }
+      ],
+      "value_after": {
+        "anilistId": 19391,
+        "standing": "filler",
+        "title": "Shingeki no Kyojin: Chimi Kyara Gekijou - Tondeke! Kunren Heidan",
+        "note": "original (triage): ORIGINAL — and MIS-TITLED: this entry is not a picture drama, it is the SEASON 1 chibi theatre 「進撃の巨人」ちみキャラ劇場“とんでけ! 訓練兵団” (MAL 19391 and Kitsu 7889 both carry exactly that Japanese title for this id, 9 videos, 2013-07-17 → 2014-03-19 — the same nine dates as the S1 BD/DVD … (see the verdict) · repair (P8): MAL 19391 / Kitsu 7889 / the licensor's S1 line-up: the entry is the S1 chibi theatre; 'Picture Drama' survives on MAL as a synonym only"
+      },
+      "reason_after": "AniList 19391 is the Season 1 chibi theatre 「進撃の巨人」ちみキャラ劇場\"とんでけ! 訓練兵団\" (AniList's native title; shingeki.tv's S1 line-up, vols 1-9, 2013-07-17 → 2014-03-19; the AoT Wiki), not a picture drama: filler, and its English title is the mis-title.",
+      "could_not_reach": []
+    },
+    {
+      "ask": 41,
+      "rule": "I45",
+      "map": "related-works",
+      "value_stored": "{\"anilistId\":120257,\"standing\":\"filler\",\"note\":\"original (triage): ORIGINAL — the same ちみキャラ劇場“とんでけ！新生リヴァイ班” shorts, continued on Season 3 Blu-ray/DVD vols 5, 6 and 7 (2019-07-24, 2019-08-21, 2019-09-18 — the stored date matches vol 5), which ja-WP's table numbers as segments #50-#59; AniList's own description says three videos of three stories each.\"}",
+      "verdict": "keep",
+      "finding": "The licensor's Season 3 vol-5 and vol-7 pages list the same 映像特典 ｢進撃の巨人｣ちみキャラ劇場”とんでけ！新生リヴァイ班” and date vols 5-7 2019-07-24, 2019-08-21, 2019-09-18; AniList 120257 runs 2019-07-24 → 2019-09-18 with 3 episodes, and ja-WP's table gives vols 5-7 #50-#59 (vol 7 carries four, #56-#59). Filler holds and the note's facts check.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://shingeki.tv/season3/product/season3_5.php",
+          "quote": "2019年7月24日(水)発売 … 映像特典 ｢進撃の巨人｣ちみキャラ劇場”とんでけ！新生リヴァイ班” … 6巻 2019年8月21日（水） … 7巻 2019年9月18日（水）",
+          "shows": "the licensor: the shorts continue on vols 5-7, with the three dates",
+          "lineage": "shingeki.tv (the licensor's official site; its robots file holds only content-signal comments, no rules), a plain fetch, read 2026-12-19"
+        },
+        {
+          "url": "https://shingeki.tv/season3/product/season3_7.php",
+          "quote": "2019年9月18日(水)発売 … 映像特典 ｢進撃の巨人｣ちみキャラ劇場”とんでけ！新生リヴァイ班”",
+          "shows": "vol 7 carries them too",
+          "lineage": "shingeki.tv (the licensor's official site; its robots file holds only content-signal comments, no rules), a plain fetch, read 2026-12-19"
+        },
+        {
+          "url": "https://graphql.anilist.co (Media id 120257)",
+          "quote": "Shingeki no Kyojin: Chimi Kyara Gekijou - Rivai-han Part 2 · SPECIAL · episodes 3 · 2019-07-24 → 2019-09-18 · 'one video was included on each of the DVD/BDs for a total of three. Each video contained three stories'",
+          "shows": "AniList's own description, as the note quotes it",
+          "lineage": "AniList GraphQL (graphql.anilist.co), its API, read 2026-12-19"
+        },
+        {
+          "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA%20(%E3%82%A2%E3%83%8B%E3%83%A1)&prop=wikitext&format=json",
+          "quote": "|5||#50<hr />#51<hr />#52 … |6||#53<hr />#54<hr />#55 … |7||#56<hr />#57<hr />#58<hr />#59",
+          "shows": "ja-WP: vols 5-7 = #50-#59",
+          "lineage": "Japanese Wikipedia, 進撃の巨人 (アニメ), MediaWiki API wikitext, read 2026-12-19"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "scripts/ingest/research/discovery/out/triage__attack-on-titan.json",
+          "today": "not a page (a repo file, present)"
+        },
+        {
+          "cite": "https://shingeki.tv/season3/product/season3_5.php",
+          "today": "opens and shows it"
+        },
+        {
+          "cite": "https://shingeki.tv/season3/product/season3_7.php",
+          "today": "opens and shows it"
+        },
+        {
+          "cite": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA%20(%E3%82%A2%E3%83%8B%E3%83%A1)&prop=wikitext&format=json",
+          "today": "opens and shows it"
+        }
+      ],
+      "value_after": {
+        "anilistId": 120257,
+        "standing": "filler",
+        "note": "original (triage): ORIGINAL — the same ちみキャラ劇場“とんでけ！新生リヴァイ班” shorts, continued on Season 3 Blu-ray/DVD vols 5, 6 and 7 (2019-07-24, 2019-08-21, 2019-09-18 — the stored date matches vol 5), which ja-WP's table numbers as segments #50-#59; AniList's own description says three videos of three stories each."
+      },
+      "reason_after": "The Season 3 chibi shorts continued on vols 5-7 (shingeki.tv's product pages, 2019-07-24 → 2019-09-18; AniList 120257's three videos; ja-WP's #50-#59) carry no chapter of the owner's manga: filler.",
+      "could_not_reach": []
+    },
+    {
+      "ask": 42,
+      "rule": "I45",
+      "map": "related-works",
+      "value_stored": "{\"anilistId\":139754,\"standing\":\"filler\",\"note\":\"original (triage): ORIGINAL — the same chibi theatre, one video on each of The Final Season Blu-ray/DVD vols 1 and 2 (2021-07-07 and 2021-08-04; the stored date matches vol 1).\"}",
+      "verdict": "keep",
+      "finding": "The licensor's Final Season vol-1 and vol-2 pages (eps 60-67 and 68-75) each list 映像特典 「進撃の巨人」ちみキャラ劇場, released 2021-07-07 and 2021-08-04; AniList 139754 is 2 episodes over the same two dates. Filler holds. The animaru.jp cite was not read (the host has no record in docs/read-from.md and was not surveyed this run); the two licensor pages and AniList carry the facts.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://shingeki.tv/final/product/final_1/",
+          "quote": "2021年7月7日（水）発売 … 収録話数：60〜67話 … 映像特典 … 「進撃の巨人」ちみキャラ劇場",
+          "shows": "vol 1 carries the chibi theatre, 2021-07-07",
+          "lineage": "shingeki.tv (the licensor's official site; its robots file holds only content-signal comments, no rules), a plain fetch, read 2026-12-19"
+        },
+        {
+          "url": "https://shingeki.tv/final/product/final_2/",
+          "quote": "2021年8月4日（水）発売 … 収録話数：68〜75話 … 映像特典 … 「進撃の巨人」ちみキャラ劇場",
+          "shows": "vol 2 carries it, 2021-08-04",
+          "lineage": "shingeki.tv (the licensor's official site; its robots file holds only content-signal comments, no rules), a plain fetch, read 2026-12-19"
+        },
+        {
+          "url": "https://graphql.anilist.co (Media id 139754)",
+          "quote": "「進撃の巨人」ちみキャラ劇場 \"ファイナル\" · SPECIAL · episodes 2 · 2021-07-07 → 2021-08-04 · 'Shingeki no Kyojin: The Final Season DVD/BD specials … 2 video was included on the DVD/BDs'",
+          "shows": "the entry is those two videos",
+          "lineage": "AniList GraphQL (graphql.anilist.co), its API, read 2026-12-19"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "scripts/ingest/research/discovery/out/triage__attack-on-titan.json",
+          "today": "not a page (a repo file, present)"
+        },
+        {
+          "cite": "https://shingeki.tv/final/product/final_1/",
+          "today": "opens and shows it"
+        },
+        {
+          "cite": "https://shingeki.tv/final/product/final_2/",
+          "today": "opens and shows it"
+        },
+        {
+          "cite": "https://animaru.jp/anmr/product/P2100324",
+          "today": "not read today: the host has no record in docs/read-from.md and was not surveyed in this run"
+        }
+      ],
+      "value_after": {
+        "anilistId": 139754,
+        "standing": "filler",
+        "note": "original (triage): ORIGINAL — the same chibi theatre, one video on each of The Final Season Blu-ray/DVD vols 1 and 2 (2021-07-07 and 2021-08-04; the stored date matches vol 1)."
+      },
+      "reason_after": "The Final Season chibi theatre, one video on each of the two Blu-ray/DVD volumes (shingeki.tv's product pages, 2021-07-07 and 2021-08-04; AniList 139754), carries no chapter of the owner's manga: filler.",
+      "could_not_reach": []
+    },
+    {
+      "ask": 43,
+      "rule": "I45",
+      "map": "related-works",
+      "value_stored": "{\"anilistId\":110640,\"standing\":\"filler\",\"airDate\":\"2017-04-10\",\"note\":\"original (triage): ORIGINAL PROMOTIONAL SHORT — 進撃の巨塔 ~attack on SKYTREE~, made for the Tokyo Skytree collaboration event that ran 2017-04-10 → 2017-07-14. · repair (P8): the Skytree event opened 2017-04-10 (shingeki.tv, the venue, MAL)\"}",
+      "verdict": "keep",
+      "finding": "The licensor's news of 2017-04-10 says the Tokyo Skytree collaboration 『進撃の巨塔』 ran 2017年4月10日(月)～7月14日(金) with オリジナルストーリーのアニメ上映, and the venue's own event page (archived 2017-04-27; the live address now redirects to the event index) says 「2017年4月10日より『進撃の巨塔』～attack on SKYTREE～開催！！オリジナルストーリーアニメ「進撃の巨塔」…」. So the short is an original story first shown from 2017-04-10, AniList's 2017-04-17 start date is the off value, and filler with airDate 2017-04-10 holds. The MAL reading the note names is not readable by an agent today.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://shingeki.tv/news/archives/2761",
+          "quote": "2017.04.10 … 東京スカイツリーとのコラボイベント『進撃の巨塔』が 2017年4月10日(月)～7月14日(金)にて開催！！ … オリジナルストーリーのアニメ上映や、ここでしか見られない特別展示",
+          "shows": "the licensor: an original-story anime, screened from the event's opening 2017-04-10",
+          "lineage": "shingeki.tv (the licensor's official site; its robots file holds only content-signal comments, no rules), a plain fetch, read 2026-12-19"
+        },
+        {
+          "url": "https://web.archive.org/web/20170427015101/http://www.tokyo-skytree.jp:80/event/special/shingeki2017/",
+          "quote": "2017年4月10日より『進撃の巨塔』～attack on SKYTREE～開催！！オリジナルストーリーアニメ「進撃の巨塔」の全セリフ収録ビジュアルブック付きの特別企画入場券も好評発売中！",
+          "shows": "the venue: the original story anime is part of the event from 2017-04-10",
+          "lineage": "archive of www.tokyo-skytree.jp, captured 2017-04-27, page gone (the live address redirects to /event/; its robots file bars only test paths), read 2026-12-19"
+        },
+        {
+          "url": "https://shingeki.tv/news/archives/3109",
+          "quote": "2017.06.30 … 東京スカイツリーとのコラボイベント『進撃の巨塔』は7月14日（金）まで",
+          "shows": "the event's close, 2017-07-14",
+          "lineage": "shingeki.tv (the licensor's official site; its robots file holds only content-signal comments, no rules), a plain fetch, read 2026-12-19"
+        },
+        {
+          "url": "https://graphql.anilist.co (Media id 110640)",
+          "quote": "Shingeki no Kyotou · Attack on Skytree · 進撃の巨塔 · SPECIAL · episodes 1 · duration 7 · 2017-04-17 · 'A special anime featuring a battle against the Colossal Titan screened at the Tokyo Skytree.'",
+          "shows": "AniList's date is a week after the opening the two sources give",
+          "lineage": "AniList GraphQL (graphql.anilist.co), its API, read 2026-12-19"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "scripts/ingest/research/discovery/out/triage__attack-on-titan.json",
+          "today": "not a page (a repo file, present)"
+        },
+        {
+          "cite": "https://shingeki.tv/news/archives/2761",
+          "today": "opens and shows it"
+        },
+        {
+          "cite": "https://shingeki.tv/news/archives/3109",
+          "today": "opens and shows it"
+        },
+        {
+          "cite": "http://web.archive.org/web/20170427015101/http://www.tokyo-skytree.jp:80/event/special/shingeki2017/",
+          "today": "opens and shows it (an archive; the live page is gone)"
+        }
+      ],
+      "value_after": {
+        "anilistId": 110640,
+        "standing": "filler",
+        "airDate": "2017-04-10",
+        "note": "original (triage): ORIGINAL PROMOTIONAL SHORT — 進撃の巨塔 ~attack on SKYTREE~, made for the Tokyo Skytree collaboration event that ran 2017-04-10 → 2017-07-14. · repair (P8): the Skytree event opened 2017-04-10 (shingeki.tv, the venue, MAL)"
+      },
+      "reason_after": "進撃の巨塔 ~attack on SKYTREE~ is an original-story short screened at the Tokyo Skytree event from its opening on 2017-04-10 (shingeki.tv news 2017-04-10; the venue's event page, archived 2017-04-27) to 2017-07-14: filler, release 2017-04-10 against AniList's 2017-04-17.",
+      "could_not_reach": []
+    },
+    {
+      "ask": 44,
+      "rule": "I45",
+      "map": "related-works",
+      "value_stored": "{\"anilistId\":18397,\"standing\":\"mixed\",\"chapter\":null,\"volume\":5,\"chaptersAdapted\":\"the unnumbered 特別編「イルゼの手帳」 (head of vol 5, before ch 19; WSM 2011 No. 2-3) — adapted in full by OAD #3.5 inside an original 49th-expedition frame; #3.25 突然の来訪者 and #3.75 困難 are originals (Kodansha: 完全新作アニメ)\",\"position\":3.5,\"note\":\"One AniList id, one standing: a whole special chapter beside two full originals is MIXED (T28); if the bundle is ever split, #3.5 is mixed too (the original frame), never canon. Ruled to 3.5: the licensor numbers the three OADs #3.25 / #3.5 / #3.75 between TV eps 3 and 4; they shipped with manga vols 12-14 limited editions (2013-12-09 → 2014-08-08) — AniList carries only the first date; 25.51 was the air-date proposal.\"}",
+      "verdict": "keep",
+      "finding": "Kodansha's vol-5 contents print 特別編　イルゼの手帳 first, before まだ目を見れない (ch 19), and its 初出 names 『週刊少年マガジン』２０１１年第２・３合併号; the licensor's OAD archive numbers the three as #3.25 突然の来訪者, #3.5 イルゼの手帳, #3.75 困難, and Kodansha's vol-13 and vol-14 limited-edition copy calls the other two 完全新作アニメ. The AoT Wiki's OAD page gives #3.5 'Manga chapters = Ilse's Notebook' and an expanded 49th Exterior Scouting Mission frame, where the chapter's own pages end with Levi and Hange finding the notebook. One AniList id with one special chapter adapted in full beside two complete originals is mixed under T28, the chapter carries no mainline number (N35/N36), and 3.5 is the licensor's own seat between eps 3 and 4.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://www.kodansha.co.jp/comic/products/0000017298",
+          "quote": "目次 特別編　イルゼの手帳 まだ目を見れない 特別作戦班 開門 長距離索敵陣形 … 初出 『別冊少年マガジン』２０１１年４月号～７月号、『週刊少年マガジン』２０１１年第２・３合併号",
+          "shows": "the publisher: the unnumbered special heads vol 5, before ch 19, and first ran in WSM 2011 No. 2-3",
+          "lineage": "Kodansha (www.kodansha.co.jp, the publisher; robots file bars only training crawlers), a plain fetch of the one product page, read 2026-12-19"
+        },
+        {
+          "url": "https://shingeki.tv/final/product/oad/",
+          "quote": "収録内容：OAD全8話 … #0.5A 悔いなき選択―前編― #0.5B 悔いなき選択―後編― #3.25 突然の来訪者―苛まれる青春の呪い― #3.5 イルゼの手帳―ある調査兵団員の手記― #3.75 困難",
+          "shows": "the licensor's own numbering of the three OADs",
+          "lineage": "shingeki.tv (the licensor's official site; its robots file holds only content-signal comments, no rules), a plain fetch, read 2026-12-19"
+        },
+        {
+          "url": "https://www.kodansha.co.jp/comic/products/0000039895",
+          "quote": "付録ＤＶＤには、完全新作アニメ1話分！　故郷に戻ったジャンを見舞った悪夢とは…!?",
+          "shows": "#3.25 (vol 13 limited, 2014-04-09) is a wholly new story",
+          "lineage": "Kodansha (www.kodansha.co.jp, the publisher; robots file bars only training crawlers), a plain fetch of the one product page, read 2026-12-19"
+        },
+        {
+          "url": "https://www.kodansha.co.jp/comic/products/0000039911",
+          "quote": "エレン、ジャン、アルミン、ミカサ、クリスタらの活躍を描いた完全新作アニメ!!",
+          "shows": "#3.75 (vol 14 limited) is a wholly new story",
+          "lineage": "Kodansha (www.kodansha.co.jp, the publisher; robots file bars only training crawlers), a plain fetch of the one product page, read 2026-12-19"
+        },
+        {
+          "url": "https://attackontitan.fandom.com/api.php?action=parse&page=Ilse%27s%20Notebook%3A%20Notes%20from%20a%20Scout%20Regiment%20Member&prop=wikitext&format=json",
+          "quote": "| Number (episode) = 3.5 … | Release date (JA) = December 9, 2013 … | Manga chapters = [[Ilse's Notebook]] … During the 49th Exterior Scouting Mission, Section Commander Hange Zoë and Captain Levi encounter an Abnormal Titan which leads them to the site of Ilse Langnar's",
+          "shows": "the wiki: #3.5 adapts the special chapter inside a 49th-expedition frame",
+          "lineage": "AoT Wiki (attackontitan.fandom.com), its api.php action=parse, read 2026-12-19"
+        },
+        {
+          "url": "https://attackontitan.fandom.com/api.php?action=parse&page=Ilse%27s%20Notebook&prop=wikitext&format=json",
+          "quote": "| Volume = 5 | Number (in vol.) = N/A | Number (overall) = s2 … It was included at the beginning of the 5th volume before [[Still Can't See|Chapter 19]] … Ilse's lost notebook is found a year later in a field by Levi and Hange",
+          "shows": "the chapter is unnumbered, heads vol 5, and its own pages close on the notebook's finding",
+          "lineage": "AoT Wiki (attackontitan.fandom.com), its api.php action=parse, read 2026-12-19"
+        },
+        {
+          "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA%20(%E3%82%A2%E3%83%8B%E3%83%A1)&prop=wikitext&format=json",
+          "quote": "|#3.5||イルゼの手帳 … ||第12巻<br />限定版||'''2013年'''<br />{{nobr|12月9日}} … |#3.25||突然の来訪者 … ||第13巻<br />限定版||'''2014年'''<br />4月9日 … |#3.75||困難 … ||第14巻<br />限定版||8月8日",
+          "shows": "the three OADs, their volumes and dates (2013-12-09 → 2014-08-08)",
+          "lineage": "Japanese Wikipedia, 進撃の巨人 (アニメ), MediaWiki API wikitext, read 2026-12-19"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "scripts/ingest/research/discovery/out/attack-on-titan__18397.json",
+          "today": "not a page (a repo file, present)"
+        },
+        {
+          "cite": "scripts/ingest/research/discovery/verify/attack-on-titan__18397.md",
+          "today": "not a page (a repo file, present)"
+        }
+      ],
+      "value_after": {
+        "anilistId": 18397,
+        "standing": "mixed",
+        "chapter": null,
+        "volume": 5,
+        "chaptersAdapted": "the unnumbered 特別編「イルゼの手帳」 (head of vol 5, before ch 19; WSM 2011 No. 2-3) — adapted in full by OAD #3.5 inside an original 49th-expedition frame; #3.25 突然の来訪者 and #3.75 困難 are originals (Kodansha: 完全新作アニメ)",
+        "position": 3.5,
+        "note": "One AniList id, one standing: a whole special chapter beside two full originals is MIXED (T28); if the bundle is ever split, #3.5 is mixed too (the original frame), never canon. Ruled to 3.5: the licensor numbers the three OADs #3.25 / #3.5 / #3.75 between TV eps 3 and 4; they shipped with manga vols 12-14 limited editions (2013-12-09 → 2014-08-08) — AniList carries only the first date; 25.51 was the air-date proposal."
+      },
+      "reason_after": "AniList 18397 bundles OADs #3.25, #3.5 and #3.75 (shingeki.tv's OAD archive); #3.5 adapts the unnumbered 特別編「イルゼの手帳」 that heads vol 5 before ch 19 (Kodansha's vol-5 目次 and 初出: WSM 2011 No. 2-3) inside a new 49th-expedition frame (the AoT Wiki), and the other two are 完全新作アニメ (Kodansha's vol-13 / vol-14 limited-edition copy): mixed, position 3.5.",
+      "could_not_reach": []
+    }
+  ],
+  "repairs": [],
+  "flags_for_sean": [
+    "Two numberings of the Final Chapters: our rows 88 and 89 follow AFL and AniList (the two broadcast specials, 2023-03-04 and 2023-11-05), while en-WP and ja-WP number the broadcasts SP 1 / SP 2 and give #88-#94 to the 7-part 各話版 streamed from 2023-11-05 (ja-WP cites Comic Natalie). N7 stands as ruled; whether that version ever needs a mention on the page is yours to call.",
+    "ja-WP (one lineage) says the ちみキャラ劇場 shorts animate the official 4コマ 訓練兵団 / 調査兵団 / リヴァイ班 by Yuupon, published on the official site ('『ちみキャラ劇場』のタイトルでアニメ化'). If a second source confirms it, the bucket of asks 39-42 is 'other instrument', not 'original'. Their standing stays filler either way. AniList has no manga entry for the 4-koma.",
+    "Attack on Skytree (ask 43): I45's amendment (e) lists 'promotion' among the kinds that never get a row. This is a story short made for a venue collaboration, which the licensor calls オリジナルストーリーのアニメ, so it is kept as a filler row. Your call if (e) is meant to reach it.",
+    "Ask 35 shows a gap no check catches: a reviewed-specials entry keyed to an AniList id that is none of the series' components fails silently. Worth adding? A census class for such orphans, like related_work_ruling_orphan."
+  ]
+}

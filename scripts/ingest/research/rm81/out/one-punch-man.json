@@ -1,0 +1,341 @@
+{
+ "series_id": "one-punch-man",
+ "asks_answered": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "summary": "Four kept (both season-end anchors, Road to Hero, the S1 OVA bundle) and one changed (the S2 OVA bundle's note only: its standing and 24.5 hold). The strongest finding: the licensor's 2025-09-25 notice credits ONE's 原案 to both seasons' OVAs, so the S2 note's 'the OVAs do not' is wrong; and ask 2's '84/85' is an edition split (one online installment, two tankobon chapters), not a mid-chapter end, since ep 24 closes on ch 85's last beat.",
+ "rulings": [
+  {
+   "ask": 1,
+   "rule": "A3",
+   "map": "applied/batch-5",
+   "value_stored": "{\"episode\":12,\"chapter\":37,\"volume\":null,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Episode 12 adapts the end of the Boros fight and the aftermath of chapters 35-37 (tankobon numbering) and closes on chapter 37's last beats: A-City wiped off the map, Metal Knight taking the ship, the Hero Association HQ rebuilt as an iron fortress; the Pluton post-credits scene is anime-original. The fandom (Chapters = 35, 36, 37) and programming-cafe (第12話 最強のヒーロー, 第7巻 35～37) each state the chapters, and the Netflix Japanese track's closing narration matches chapter 37's summary. END 37 holds; the stored arc wording 'ch 32-37' in the reason is an arc span, not this episode's.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://onepunchman.fandom.com/api.php?action=parse&page=Episode_12&prop=wikitext&format=json&formatversion=2",
+     "quote": "|Chapters = [[Chapter 35|35]], [[Chapter 36|36]], [[Chapter 37|37]] ... *The Pluton scene is anime original.",
+     "shows": "the wiki's adaptation field for ep 12: ch 35-37; the post-credits scene is original",
+     "lineage": "onepunchman.fandom.com wiki (fan wiki editorship), read through its api.php action=parse, 2026-12-19"
+    },
+    {
+     "url": "https://onepunchman.fandom.com/api.php?action=parse&page=Chapter_37&prop=wikitext&format=json&formatversion=2",
+     "quote": "|volume = 7 ... |anime episode = [[Episode 12]] ... The [[Hero Association]] HQ was rebuilt as an Iron Fortress. The spaceship was retrieved by Metal Knight and moved elsewhere.",
+     "shows": "chapter 37 (vol 7, tankobon number; Tonari installment 48) ends on the HQ rebuild; the same wiki lineage as the episode field",
+     "lineage": "onepunchman.fandom.com wiki (fan wiki editorship), read through its api.php action=parse, 2026-12-19"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-onepunchman-list/",
+     "quote": "第12話 最強のヒーロー | | 第7巻 35～37",
+     "shows": "a second lineage stating ep 12 = ch 35-37 (vol 7)",
+     "lineage": "programming-cafe.com (one blogger's episode-to-chapter table), plain fetch after its robots file, 2026-12-19 (page dateModified 2025-12-15)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/One%20Punch%20Man/ワンパンマン.S01E12.最強のヒーロー.WEBRip.Netflix.ja[cc].srt",
+     "quote": "00:20:41 ヒーロー協会本部は その後 / 00:20:44 建物の強化改築を行い 鉄壁の要塞を作り上げた ... 00:23:50 またワンパンで 終わっちまった…",
+     "shows": "the episode's last story narration (20:20-21:00) is chapter 37's closing HQ rebuild; after the ending song (21:04-22:36) comes the Pluton scene (22:43-23:54); the track shows words only, not which cut",
+     "lineage": "subtitles: Netflix ja[cc] WEBRip track, kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror, folder 'One Punch Man', .kitsuinfo anilist_id 21087), Japanese, read 2026-12-19 through raw.githubusercontent.com; not calibrated against a viewing of Sean's"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-5.ts",
+     "today": "not a page (a repo file): moved to scripts/ingest/history/apply-research-batch-5.ts; its line reads ['one-punch-man', 12, 37, 'S1 end: Dark Matter Thieves = ch 32-37 (Boros)'] with the comment 'opm fandom + playbite + firstcuriosity; MANGA numbering' — the playbite and firstcuriosity pages are named by no URL and were not read"
+    }
+   ],
+   "value_after": {
+    "episode": 12,
+    "chapter": 37,
+    "volume": null,
+    "source": "manual"
+   },
+   "reason_after": "S1 end: ep 12 closes on chapter 37 (vol 7, tankobon numbering), the A-City aftermath and HQ rebuild; the fandom's ep-12 field (35-37) and programming-cafe's table (第7巻 35～37) state it, the Netflix Japanese track's closing narration matches ch 37; the Pluton post-credits scene is anime-original.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 2,
+   "rule": "A3",
+   "map": "applied/batch-5",
+   "value_stored": "{\"episode\":24,\"chapter\":85,\"volume\":null,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Episode 24 adapts chapters 83-85 in the tankobon numbering our volume table uses (v16 81-84, v17 85-87) and closes on the end of chapter 85 'Power' (パワー): Saitama's Serious Punch on Elder Centipede and his answer to Genos 「パワーじゃね？」, the line the chapter is titled for. The '84/85' in the stored reason is an edition fact, not a mid-chapter end: the single online installment (Tonari 125) was split in the volumes into ch 84 'Escalation' (vol 16) and ch 85 'Power' (vol 17), and the episode ends at the end of both; ch 86 opens the next episode. The fandom (83, 84, 85) and programming-cafe (84 | 第17巻 85; ep 25 = 86～87) each state the END, and the Netflix Japanese track matches.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://onepunchman.fandom.com/api.php?action=parse&page=Episode_24&prop=wikitext&format=json&formatversion=2",
+     "quote": "|Chapters = [[Chapter 83|83]], [[Chapter 84|84]], [[Chapter 85|85]] ... When Saitama suggest he is lacking power, Genos furiously thanks him for his advice ... Saitama humbly suggests going home.",
+     "shows": "the wiki's adaptation field for ep 24 and its closing beats",
+     "lineage": "onepunchman.fandom.com wiki (fan wiki editorship), read through its api.php action=parse, 2026-12-19"
+    },
+    {
+     "url": "https://onepunchman.fandom.com/api.php?action=parse&page=Chapter_84&prop=wikitext&format=json&formatversion=2",
+     "quote": "*In the Volume Release, this chapter was split into two chapters one in [[Volume 16]] and one in [[Volume 17]]. The split chapter in volume 17 is called '''\"Power\"''' (パワー, ''Pawā'', Tonari: 125).",
+     "shows": "the edition fact behind '84/85': one online installment, two tankobon chapters (84 in vol 16, 85 in vol 17); the webcomic (ONE's) number is ch 54, a third space we do not use",
+     "lineage": "onepunchman.fandom.com wiki (fan wiki editorship), read through its api.php action=parse, 2026-12-19"
+    },
+    {
+     "url": "https://onepunchman.fandom.com/api.php?action=parse&page=Chapter_85&prop=wikitext&format=json&formatversion=2",
+     "quote": "|title = Power ... |volume = 17 ... |anime episode = [[Episode 24]] ... Elder Centipede meets his end when an unnoticed [[Saitama]], standing behind King, lands a '''Serious Punch''' that completely disintegrates the monster",
+     "shows": "ch 85's content ends the Elder Centipede fight; the same wiki lineage",
+     "lineage": "onepunchman.fandom.com wiki (fan wiki editorship), read through its api.php action=parse, 2026-12-19"
+    },
+    {
+     "url": "https://onepunchman.fandom.com/api.php?action=parse&page=Chapter_86&prop=wikitext&format=json&formatversion=2",
+     "quote": "|anime episode = [[Episode 25]] ... The [[Heroes/Hero Association|Hero Association]] staff discuss the recent events.",
+     "shows": "ch 86 opens on the HA staff meeting, which is ep 25's",
+     "lineage": "onepunchman.fandom.com wiki (fan wiki editorship), read through its api.php action=parse, 2026-12-19"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-onepunchman-list/",
+     "quote": "第24話 弟子の尻拭い | | 84 第17巻 85 ... 第25話 作戦の会議 | 86～87",
+     "shows": "a second lineage: ep 24 ends on ch 85 (vol 17), ep 25 opens on ch 86",
+     "lineage": "programming-cafe.com (one blogger's episode-to-chapter table), plain fetch after its robots file, 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/One%20Punch%20Man%202/ワンパンマン.S02E12.弟子の尻拭い.WEBRip.Netflix.ja[cc].srt",
+     "quote": "00:21:23 俺に足りないものは 何だと思いますか？ / 00:21:26 えっ？　パワーじゃね？ ... 00:21:58 （サイタマ）帰るか",
+     "shows": "the episode's story closes at 21:58 on the exchange chapter 85 is titled for; after the ending song a 20-second post-credits shot of Phoenix Man carrying Garou (23:33-23:43, 「もうじき オロチのもとへ着く」) is not placed in a chapter by any page I read",
+     "lineage": "subtitles: Netflix ja[cc] WEBRip track, kitsunekko mirror (folder 'One Punch Man 2', .kitsuinfo anilist_id 97668), Japanese, read 2026-12-19 through raw.githubusercontent.com; not calibrated against a viewing of Sean's"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-5.ts",
+     "today": "not a page (a repo file): moved to scripts/ingest/history/apply-research-batch-5.ts; its line reads ['one-punch-man', 24, 85, 'S2 end mid-chapter 84/85, continue 86 (manga numbering, not webcomic)']; the playbite and firstcuriosity pages its comment names carry no URL and were not read"
+    }
+   ],
+   "value_after": {
+    "episode": 24,
+    "chapter": 85,
+    "volume": null,
+    "source": "manual"
+   },
+   "reason_after": "S2 end: ep 24 closes on the end of chapter 85 'Power' (vol 17, tankobon numbering), Saitama's answer 「パワーじゃね？」; ch 84 and 85 are one online installment (Tonari 125) split in the volumes, so the end is a chapter end, not mid-chapter; the fandom (83-85) and programming-cafe (84 | 第17巻 85; ep 25 from 86) state it, the Netflix Japanese track matches.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 3,
+   "rule": "I45",
+   "map": "related-works",
+   "value_stored": "{\"anilistId\":21386,\"standing\":\"filler\",\"note\":\"An original prequel (Saitama's pre-hero days) told inside a present-day frame with Genos — no numbered chapter and none of the 45 bonus chapters is this story (the fandom's OVA-only characters; ja-WP's アニメオリジナル lists). 原案 ONE (the official site), 脚本 鈴木智尋 — a credit, not an adoption (T26). Shipped with manga vol 10 (2015-12-04) between eps 9 and 10; the \\\"#00\\\" label is a set ordinal, not a run position.\"}",
+   "verdict": "keep",
+   "finding": "Road to Hero is the OAD bundled with the limited manga vol 10 (2015-12-04), an original story about the birth of Saitama's hero suit told in a present-day frame with Genos; the licensor files it as 「コミックス同梱版OVA「ロード・トゥ・ヒーロー」」 and in 2025 as 'OVA 1 #00' under 「原作・ONE原案によるオリジナルストーリー」, ANN calls it 'another completely original story by ONE', and ja-WP lists its tailor and ヤミ金魚 under アニメオリジナル. The fandom's Bonus Chapters category now holds 46 pages (45 at the ruling; the one added, 'Aim', vol 38, 2026-12-04, is a Flashy Flash / Blast extra), so no chapter carries this story; AniList's ADAPTATION edge to the manga makes the standing PENDING under I47, so the ruling is still needed. Standing filler and the note hold.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://onepunchman-anime.net/goods/bd/bdbox.php",
+     "quote": "TV本編全12話＋OVA全6話、さらに原作コミックス10巻に同梱されていたOVAを収録！ ... コミックス同梱版OVA「ロード・トゥ・ヒーロー」",
+     "shows": "the licensor's identification of the work as the vol-10 bundled OVA",
+     "lineage": "the licensor (onepunchman-anime.net, the official site, Bandai Visual / Bandai Namco Arts product pages), plain fetch 2026-12-19; its robots.txt answers 404"
+    },
+    {
+     "url": "https://onepunchman-anime.net/news/archives/6576",
+     "quote": "第1期・第2期OVAは、『ワンパンマン』原作・ONE原案によるオリジナルストーリーとなっております！ ... ・OVA 1 #00コミックス同梱版OVA「ロード・トゥ・ヒーロー」",
+     "shows": "the licensor (2025-09-25) calls the OVAs, Road to Hero listed among them, an original story with ONE's 原案: a credit, and '#00' a set ordinal",
+     "lineage": "the licensor (onepunchman-anime.net, the official site, Bandai Visual / Bandai Namco Arts product pages), plain fetch 2026-12-19; its robots.txt answers 404"
+    },
+    {
+     "url": "https://www.animenewsnetwork.com/daily-briefs/2015-11-15/one-punch-man-anime-dvd-bds-to-include-6-ovas/.95403",
+     "quote": "A bundled edition of the 10th volume of the manga will also include an original video anime ( OVA ) on DVD on December 4. The OVA will feature another completely original story by ONE about the secret story of the birth of Saitama's hero suit.",
+     "shows": "an independent report: an original story, the vol-10 bundle, 2015-12-04",
+     "lineage": "Anime News Network news (staff report of the official Twitter announcement), plain fetch 2026-12-19 after its robots file (no bar on news paths)"
+    },
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%83%AF%E3%83%B3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%B3&prop=wikitext&format=json&formatversion=2",
+     "quote": "==== アニメオリジナル ==== / ; 呉服屋 / : 声 - [[チョー (俳優)|チョー]] / : 単行本10巻付属のOVA『ロード・トゥ・ヒーロー』に登場。 ... | Title = ロード・トゥ・ヒーロー / | Aux0 = {{nobr|鈴木智尋}}",
+     "shows": "its characters are filed anime-original; 脚本 鈴木智尋",
+     "lineage": "ja.wikipedia 'ワンパンマン', MediaWiki API wikitext, 2026-12-19"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_One-Punch_Man_episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "| WrittenBy       = Tomohiro Suzuki ... In present day, after hearing all this, Genos tells Saitama that he should get a better suit.",
+     "shows": "the writer credit and the present-day frame with Genos",
+     "lineage": "en.wikipedia 'List of One-Punch Man episodes', MediaWiki API wikitext, 2026-12-19"
+    },
+    {
+     "url": "https://onepunchman.fandom.com/api.php?action=query&list=categorymembers&cmtitle=Category:Bonus_Chapters&cmlimit=500&format=json",
+     "quote": "46 members, no continuation token; the most recently added (cmsort=timestamp): 'Aim' 2026-12-18T16:23:55Z ('an extra chapter included with [[Volume 38]]', Flashy Flash and Blast)",
+     "shows": "the bonus-chapter set the negative was swept over, as it stands today; the one new member is not this story",
+     "lineage": "onepunchman.fandom.com wiki (fan wiki editorship), read through its api.php action=parse, 2026-12-19"
+    },
+    {
+     "url": "https://graphql.anilist.co",
+     "quote": "21386 One Punch Man: Road to Hero OVA 1 24 MANGA 2015-12-04 ... ADAPTATION 74347 MANGA One Punch-Man",
+     "shows": "AniList tags the work source MANGA with an ADAPTATION edge to the owner's instrument, so I45/I47 derive PENDING, not filler: the ruling is what makes it filler",
+     "lineage": "AniList GraphQL API, 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/discovery/out/one-punch-man__21386.json",
+     "today": "not a page (a repo file); of its URLs, the official BOX page and news 6576, ja-WP, en-WP and the fandom's Bonus Chapters category were read again today and show what it says (news 6576 is now the 2025-09-25 streaming notice); v-storage and ANN's encyclopedia page were not read again"
+    },
+    {
+     "cite": "scripts/ingest/research/discovery/verify/one-punch-man__21386.md",
+     "today": "not a page (a repo file)"
+    }
+   ],
+   "value_after": {
+    "anilistId": 21386,
+    "standing": "filler",
+    "note": "An original prequel (Saitama's pre-hero days) told inside a present-day frame with Genos — no numbered chapter and none of the 45 bonus chapters is this story (the fandom's OVA-only characters; ja-WP's アニメオリジナル lists). 原案 ONE (the official site), 脚本 鈴木智尋 — a credit, not an adoption (T26). Shipped with manga vol 10 (2015-12-04) between eps 9 and 10; the \"#00\" label is a set ordinal, not a run position."
+   },
+   "reason_after": "Filler: the licensor's BOX page (コミックス同梱版OVA) and its 2025-09-25 notice (「原作・ONE原案によるオリジナルストーリー」, OVA 1 #00), ANN 2015-11-15 ('another completely original story by ONE') and ja-WP's アニメオリジナル character list agree it is an original story; the fandom's 46 bonus chapters (read 2026-12-19) hold none of it; ONE's 原案 is a credit (T26).",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 4,
+   "rule": "I45",
+   "map": "related-works",
+   "value_stored": "{\"anilistId\":21416,\"standing\":\"filler\",\"position\":12.5,\"note\":\"FILLER — six OVAs shipped one per S1 BD / DVD volume (2015-12-24 → 2016-05-27), 「ONE原案による完全オリジナルストーリー」 on every disc page (ja-WP; ANN: ONE wrote all six; 脚本 鈴木智尋); no chapter of the instrument carries any of them (the 45-bonus-chapter sweep; ch 30-51 read) and the six named characters are OVA-only; the source-adjacent frames are replays (Sonic's ch-15 defeat, the ch-7 apartment door) — weightless (T28). Position 12.5 on the bundle's LAST member: #06 opens after the Boros invasion ep 12 closes; the members' own windows run 2.5 → 12.5 (one id, one row — I46; the windows are a note). ONE 原案 = a credit (T26); Swim's drawn design cameo is 'designs without the events'.\"}",
+   "verdict": "keep",
+   "finding": "The licensor's six S1 disc pages each print 「ONE原案による完全オリジナルストーリー」 under the OVA (#01 2015-12-24 ... #06 2016-05-27), ANN reports ONE writing the original story for all six, en-WP credits Tomohiro Suzuki's script on all six, and no bonus chapter carries them (46 today; the one new, 'Aim', is not one). #06 is set after the Dark Matter invasion ep 12 closes (fandom: 'After the Dark Matter Thieves' failed invasion'; en-WP: 'the heroes who participated in the largest alien invasion'), so 12.5 holds as watch order under today's I45, and it is alone in the 12-13 gap. The ADAPTATION edge to the manga keeps the ruling necessary (I47).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://onepunchman-anime.net/goods/bd/bd_1.php",
+     "quote": "OVA #01「忍び寄りすぎる影」（約12分） / ONE原案による完全オリジナルストーリー / モスキート娘との激闘を終えたサイタマを執拗に付け狙う怪しい視線― ... 発売日 2015年12月24日",
+     "shows": "disc 1's OVA is an original story, set after the Mosquito Girl fight; the bundle's first date",
+     "lineage": "the licensor (onepunchman-anime.net, the official site, Bandai Visual / Bandai Namco Arts product pages), plain fetch 2026-12-19; its robots.txt answers 404"
+    },
+    {
+     "url": "https://onepunchman-anime.net/goods/bd/bd_6.php",
+     "quote": "OVA #06「不可能すぎる殺人事件」 / ONE原案による完全オリジナルストーリー / ヒーロー協会主催の温泉旅行中に発生したゾンビマン殺人事件！ ... 発売日 2016年5月27日",
+     "shows": "the last member is an original story; the same line on bd_2 to bd_5",
+     "lineage": "the licensor (onepunchman-anime.net, the official site, Bandai Visual / Bandai Namco Arts product pages), plain fetch 2026-12-19; its robots.txt answers 404"
+    },
+    {
+     "url": "https://www.animenewsnetwork.com/daily-briefs/2015-11-15/one-punch-man-anime-dvd-bds-to-include-6-ovas/.95403",
+     "quote": "Original manga creator ONE will write the original story for all six OVAs. The first OVA will ship with the first limited-edition DVD and Blu-ray Disc release on December 24.",
+     "shows": "an independent report of six original stories",
+     "lineage": "Anime News Network news (staff report of the official Twitter announcement), plain fetch 2026-12-19 after its robots file (no bar on news paths)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_One-Punch_Man_episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "#6 不可能すぎる殺人事件 | WrittenBy = Tomohiro Suzuki | ... The episode starts at the Hero Association's hot spring resort with the heroes who participated in the largest alien invasion had found Zombieman murdered on the floor.",
+     "shows": "the script credit and #06's setting after the invasion (ep 12)",
+     "lineage": "en.wikipedia 'List of One-Punch Man episodes', MediaWiki API wikitext, 2026-12-19"
+    },
+    {
+     "url": "https://onepunchman.fandom.com/api.php?action=parse&page=OVA_6&prop=wikitext&format=json&formatversion=2",
+     "quote": "After the [[Dark Matter Thieves]]' failed invasion, the heroes who participated were invited to a hot spring resort, where [[Zombieman]] is later found murdered on the floor.",
+     "shows": "the wiki places #06 after the invasion",
+     "lineage": "onepunchman.fandom.com wiki (fan wiki editorship), read through its api.php action=parse, 2026-12-19"
+    },
+    {
+     "url": "https://graphql.anilist.co",
+     "quote": "21416 One Punch Man OVA OVA 6 13 MANGA 2015-12-24 → 2016-05-27 ... PARENT 21087 ... ADAPTATION 74347 MANGA",
+     "shows": "the rule alone would hold it PENDING (I47); the ruling is needed",
+     "lineage": "AniList GraphQL API, 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/discovery/out/one-punch-man__21416.json",
+     "today": "not a page (a repo file); its licensor pages bd_1 to bd_6 and bdbox, ANN 2015-11-15, en-WP, ja-WP and the fandom's OVA 6 page were read again today and show what it says; anime.eiga.com, the web.archive.org capture and OVA 1 to 5 were not read again"
+    },
+    {
+     "cite": "scripts/ingest/research/discovery/verify/one-punch-man__21416.md",
+     "today": "not a page (a repo file)"
+    }
+   ],
+   "value_after": {
+    "anilistId": 21416,
+    "standing": "filler",
+    "position": 12.5,
+    "note": "FILLER — six OVAs shipped one per S1 BD / DVD volume (2015-12-24 → 2016-05-27), 「ONE原案による完全オリジナルストーリー」 on every disc page (ja-WP; ANN: ONE wrote all six; 脚本 鈴木智尋); no chapter of the instrument carries any of them (the 45-bonus-chapter sweep; ch 30-51 read) and the six named characters are OVA-only; the source-adjacent frames are replays (Sonic's ch-15 defeat, the ch-7 apartment door) — weightless (T28). Position 12.5 on the bundle's LAST member: #06 opens after the Boros invasion ep 12 closes; the members' own windows run 2.5 → 12.5 (one id, one row — I46; the windows are a note). ONE 原案 = a credit (T26); Swim's drawn design cameo is 'designs without the events'."
+   },
+   "reason_after": "Filler at 12.5: the licensor's six disc pages print 「ONE原案による完全オリジナルストーリー」 six for six, ANN 2015-11-15 reports ONE's original story for all six, en-WP credits Suzuki's script; no bonus chapter carries them (fandom, 46, read 2026-12-19); #06 is set after the invasion ep 12 closes (en-WP, fandom), the bundle's latest member.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 5,
+   "rule": "I45",
+   "map": "related-works",
+   "value_stored": "{\"anilistId\":108945,\"standing\":\"filler\",\"position\":24.5,\"note\":\"FILLER — six anime-original shorts on the six S2 discs (2019-10-25 → 2020-03-27, 約10分 each): 「アニメ完全オリジナルストーリー」 once per page, six for six, on the licensor's site and v-storage (one publisher's copy on two outlets; the independent legs are the credits — 脚本 稲本達郎 ×4 / 鈴木智尋 ×2 — and the content: no bonus chapter matches, zero Chapter / Volume backlinks, ten OVA-only characters). Position 24.5 — the derived S2 seam stands because every member's floor is cleared and nothing pins later: #02 12.5 (「ボロスの地球襲撃から1週間」), #03 14.5+, #04 17.5-19.5 (Suiryu introduced ep 17, broken inside ep 20), #05 9.5+, #06 unpinned; disc order is not story order. ONE 原案 = a credit (T26); the discs' audio dramas carry 「プロット原案：ONE」, the OVAs do not. air_date = disc 1 (the bundle convention).\"}",
+   "verdict": "change",
+   "finding": "Standing and position hold: all six S2 disc pages print 「アニメ完全オリジナルストーリー」 under the OVA (2019.10.25 → 2020.03.27, 約10分), en-WP credits Inamoto (#01, #02, #04, #06) and Suzuki (#03, #05), no bonus chapter carries them, #02 is set 「ボロスの地球襲撃から1週間」 and #06 is still pinned by nothing, so 24.5 stands alone in the 24-25 gap. One clause of the note is wrong today: 'the OVAs do not' carry a ONE 原案 credit holds for the disc pages, but the licensor's own 2025-09-25 notice says 「第1期・第2期OVAは、『ワンパンマン』原作・ONE原案によるオリジナルストーリー」. The change rewrites that clause only; it is still a credit, not an adoption (T26).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://onepunchman-anime.net/news/archives/6576",
+     "quote": "第1期・第2期OVAは、『ワンパンマン』原作・ONE原案によるオリジナルストーリーとなっております！ ... ・OVA 2 #01「サイタマとそこそこの能力者達」 ... ・OVA 2 #06「ゾンビマン殺人事件２ ～吹雪の山荘と寒がり達～」",
+     "shows": "the licensor credits ONE's 原案 to the S2 OVAs too, contradicting the note's 'the OVAs do not'",
+     "lineage": "the licensor (onepunchman-anime.net, the official site, Bandai Visual / Bandai Namco Arts product pages), plain fetch 2026-12-19; its robots.txt answers 404"
+    },
+    {
+     "url": "https://onepunchman-anime.net/goods/bd/season2_4.php",
+     "quote": "OVA 2 #04「ゲームとライバル達」（約10分） / アニメ完全オリジナルストーリー ... オーディオドラマ「サイタマと幻のヒロイン」 ... プロット原案：ONE",
+     "shows": "on the disc pages the 原案 line sits under the audio drama, not the OVA (the same shape on season2_3, _5, _6); the OVA line on all six pages; dates 2019.10.25 (season2_1) to 2020.03.27 (season2_6)",
+     "lineage": "the licensor (onepunchman-anime.net, the official site, Bandai Visual / Bandai Namco Arts product pages), plain fetch 2026-12-19; its robots.txt answers 404"
+    },
+    {
+     "url": "https://onepunchman-anime.net/goods/bd/season2_2.php",
+     "quote": "OVA 2 #02「おっさん達と釣り」（約10分） / アニメ完全オリジナルストーリー / 全宇宙の覇者・ボロスの地球襲撃から1週間",
+     "shows": "the #02 window (12.5)",
+     "lineage": "the licensor (onepunchman-anime.net, the official site, Bandai Visual / Bandai Namco Arts product pages), plain fetch 2026-12-19; its robots.txt answers 404"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_One-Punch_Man_episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "1 サイタマとそこそこの能力者達 | Tatsurō Inamoto | 2019-10-25 ... 3 ジェノスと記憶喪失 | Tomohiro Suzuki ... 6 ゾンビマン殺人事件2 〜吹雪の山荘と寒がり達〜 | Tatsurō Inamoto | 2020-03-27 | Child Emperor, Zombieman, Superalloy Darkshine, and Metal Bat are dispatched to a snowy mountain range to hunt a monster.",
+     "shows": "the writers, the dates, and #06's setting with nothing that pins it to a run episode",
+     "lineage": "en.wikipedia 'List of One-Punch Man episodes', MediaWiki API wikitext, 2026-12-19"
+    },
+    {
+     "url": "https://onepunchman.fandom.com/api.php?action=query&list=categorymembers&cmtitle=Category:Bonus_Chapters&cmlimit=500&format=json",
+     "quote": "46 members; newest 'Aim' (Volume 38, 2026-12-04), categorized 2026-12-18",
+     "shows": "no bonus chapter added since the ruling is one of these stories",
+     "lineage": "onepunchman.fandom.com wiki (fan wiki editorship), read through its api.php action=parse, 2026-12-19"
+    },
+    {
+     "url": "https://graphql.anilist.co",
+     "quote": "108945 One Punch Man 2 OVA OVA 6 12 MANGA 2019-10-25 → 2020-03-27 ... ADAPTATION 74347 MANGA ... PARENT 97668",
+     "shows": "the rule alone would hold it PENDING (I47); the ruling is needed",
+     "lineage": "AniList GraphQL API, 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/discovery/out/one-punch-man__108945.json",
+     "today": "not a page (a repo file); its six season2_N.php pages and en-WP were read again and show the OVA line six for six; v-storage (not surveyed in docs/read-from.md) was not read"
+    },
+    {
+     "cite": "scripts/ingest/research/discovery/verify/one-punch-man__108945.md",
+     "today": "not a page (a repo file)"
+    }
+   ],
+   "value_after": {
+    "anilistId": 108945,
+    "standing": "filler",
+    "position": 24.5,
+    "note": "FILLER — six anime-original shorts on the six S2 discs (2019-10-25 → 2020-03-27, 約10分 each): 「アニメ完全オリジナルストーリー」 once per page, six for six, on the licensor's site and v-storage (one publisher's copy on two outlets; the independent legs are the credits — 脚本 稲本達郎 ×4 / 鈴木智尋 ×2 — and the content: no bonus chapter matches, zero Chapter / Volume backlinks, ten OVA-only characters). Position 24.5 — the derived S2 seam stands because every member's floor is cleared and nothing pins later: #02 12.5 (「ボロスの地球襲撃から1週間」), #03 14.5+, #04 17.5-19.5 (Suiryu introduced ep 17, broken inside ep 20), #05 9.5+, #06 unpinned; disc order is not story order. ONE 原案 = a credit (T26): the disc pages print no 原案 line under the OVAs (their audio dramas carry 「プロット原案：ONE」), but the licensor's 2025-09-25 streaming notice credits both seasons' OVAs 「原作・ONE原案によるオリジナルストーリー」. air_date = disc 1 (the bundle convention)."
+   },
+   "reason_after": "Filler at 24.5: the licensor prints 「アニメ完全オリジナルストーリー」 on all six S2 disc pages and in 2025 credits both seasons' OVAs 「原作・ONE原案によるオリジナルストーリー」 (a credit, T26); en-WP credits Inamoto and Suzuki; no bonus chapter carries them (fandom, 46, read 2026-12-19); #02 is pinned to 12.5 by the licensor, #06 by nothing, so the S2 seam holds.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  }
+ ],
+ "repairs": [],
+ "flags_for_sean": [
+  "Road to Hero (21386) carries no ruled position: 9.5 is the writer's air-date seat, which I45 (2026-09-07) calls a proposal; the only in-story floor is its present-day frame with Genos as Saitama's disciple (after ep 2), and the licensor's 'OVA 1 #00' is a set ordinal. Whether 9.5 stands as its watch slot is your call.",
+  "Episodes 23 and 25 carry bonus-chapter pages on the fandom's fields ('A New Wind Blows' pp 2, 3, 9, 10, 25 on ep 23; 'Confidence' on ep 25); no side_story annotation is stored. One lineage, not researched here.",
+  "Ep 24's opening: the fandom lists ch 83 (ep 23 holds 83 pp 1-57), programming-cafe lists only 84 and 85; ep 24's START is not stored. Not an ask; outside this verdict.",
+  "Ep 24's 20-second post-credits shot (Phoenix Man carrying Garou, 23:33-23:43) is placed in no chapter by any page I read; END 85 does not depend on it (A47: ep 25 starts on 86).",
+  "The Japanese subtitle tracks I leaned on (Netflix ja[cc], kitsunekko mirror) were not calibrated against a viewing of yours; both anchors rest on the two written lineages first. The mirror's 'One Punch Man OVA' and 'One Punch Man 2 OVA' folders hold no track."
+ ]
+}

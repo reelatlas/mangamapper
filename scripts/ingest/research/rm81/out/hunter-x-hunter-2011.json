@@ -1,0 +1,1165 @@
+{
+ "series_id": "hunter-x-hunter-2011",
+ "asks_answered": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18
+ ],
+ "summary": "14 kept, 4 changed (asks 14, 15 and 16 get their page ranges, and 16's reason was wrong: ep 87 is the first and only adaptation of ch 197 p.12-13, not a flashback re-adaptation), none retired, none unsettled. The strongest finding is that every ruled END holds on Hunterpedia plus programming-cafe or the Netflix ja captions (ep 136's 318 proven by its own narration). The batch-15 START on ep 83 is a superseded majority-rule start (195 → 194), and the END-only manual rows get their STARTs and spans as repairs.",
+ "rulings": [
+  {
+   "ask": 1,
+   "rule": "R21",
+   "map": "applied/batch-15",
+   "value_stored": "{\"file\":\"scripts/ingest/research/batch15/out/hunter-x-hunter-2011.json\",\"anchors\":1,\"zoneAcks\":0}",
+   "verdict": "keep",
+   "finding": "The file opens and holds one anchor (ep 83 → 196) and an empty zone_level_only list, so the record's counts hold, and its chapter set matches Hunterpedia's ep 83 field today and the Netflix captions' order (the ch 288 call with the world leaders after the opening, then ch 194's five-rank hierarchy exposition). But that anchor's START 195 was set 'by majority rule' (A11, superseded by A10): ch 194's share in ep 83 is 8 pages (p.6-7, 10-15), more than 5, and it is the first on-trend chapter after the relocated 288 opener (A12), so today's START is 194. That goes as a repair, since this ask forces it.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "scripts/ingest/research/batch15/out/hunter-x-hunter-2011.json",
+     "quote": "\"end_chapter\": 196, \"start_chapter\": 195, \"chapters_adapted\": \"288 (p.9-10), 194 (p.6-7, 10-15), 195-196\" … \"START=195 by majority rule\" … \"zone_level_only\": []",
+     "shows": "the record's one anchor and zero zone acks; the START rests on the majority rule",
+     "lineage": "the repo's own verdict file, read from disk"
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_83_(2011)",
+     "quote": "|Adapted = [[Chapter 194]] p. 6-7, 10-15 |Adapted 2 = [[Chapter 195]] |Adapted 3 = [[Chapter 196]] |Adapted 4 = [[Chapter 288]] p. 9-10",
+     "shows": "ep 83's chapters and page splits as stored; 194's share is 8 pages",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_82_(2011)",
+     "quote": "|Adapted = [[Chapter 192]] p. 8-15 |Adapted 2 = [[Chapter 193]] |Adapted 3 = [[Chapter 194]] p. 1, 4-5, 8-9",
+     "shows": "the rest of ch 194 is ep 82's (5 pages)",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E83.%E3%82%AB%E3%83%B3%E3%82%AB%C3%97%E3%82%B7%E3%83%86%C3%97%E3%82%B7%E3%83%B3%E3%82%AB.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "02:19 「我々が望むのは ただ１つ / 危険生物の 速やかな駆除だからね」 … 03:08 （リン）「キ… キメラアントは 女王を頂点に— / ５つの階級で こ… 構成されています」",
+     "shows": "ep 83 opens (after the OP) on the world leaders' call, then the Ant hierarchy exposition; matched to ch 288's 'flashback to Netero on the phone with various government officials. They only desire that the creatures are killed as quickly as possible' (Hunterpedia Chapter 288), the hierarchy being ch 194's per the ep 83 field",
+     "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror, folder 'HUNTER×HUNTER (2011)', .kitsuinfo.json anilist_id 11061; Netflix labels the files S05Exx, joined on the katakana title), read through raw.githubusercontent.com, ja, read 2026-12-19; not yet calibrated against a viewing of Sean's; the file read and removed"
+    },
+    {
+     "url": "docs/rules.md#A10",
+     "quote": "A leading PARTIAL of the immediately preceding chapter IS the start unless it is scraps — at most 5 pages, or sliver/teaser/cold-open/recap/flashback wording.",
+     "shows": "today's START rule; A11 (majority rule) is marked superseded → A10",
+     "lineage": "the repo's ledger"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "`scripts/ingest/research/batch15/out/hunter-x-hunter-2011.json`",
+     "today": "not a page (a repo file); opens and shows the one anchor and zero zone acks the value counts"
+    }
+   ],
+   "value_after": "{\"file\":\"scripts/ingest/research/batch15/out/hunter-x-hunter-2011.json\",\"anchors\":1,\"zoneAcks\":0}",
+   "reason_after": "batch-15 verdict applied as curated: one anchor (ep 83 → 196, chapters 288 p.9-10, 194 p.6-7/10-15, 195-196, matching Hunterpedia's ep 83 field and the Netflix ja captions' order, read 2026-12-19); its START 195 was a majority-rule start (A11) and reads 194 under A10.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 2,
+   "rule": "A3",
+   "map": "applied/batch-5",
+   "value_stored": "{\"episode\":99,\"chapter\":234,\"volume\":null,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 99 adapts ch 232, 233 and 234 and ep 100 opens on 235: Hunterpedia's ep 99 field and programming-cafe's tables state the same set, and both put 235 in ep 100. The stored reason's 'page-level reorder ±1' is not on either page today. The row lacks its START (232) and chapters_adapted, which go as a repair (A14).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_99_(2011)",
+     "quote": "|Adapted = [[Chapter 232]] |Adapted 2 = [[Chapter 233]] |Adapted 3 = [[Chapter 234]]",
+     "shows": "ep 99 = ch 232-234",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_100_(2011)",
+     "quote": "|Adapted = [[Chapter 235]]",
+     "shows": "ep 100 opens on 235",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/",
+     "quote": "99 | コンビネーション×ト×エボリューション | No.232～No.234 … 232 | 9-③ | 99 … 234 | 9-⑤ | 99 … 235 | 8-① | 100",
+     "shows": "ep 99 = 232-234 and 235 is ep 100's, in both of its tables",
+     "lineage": "programming-cafe.com: Japanese アニメと漫画の対応表 for the 2011 キメラ＝アント編 (a forward episode→chapter table and a reverse chapter→episode table), plain fetch after its robots file, 2026-12-19; its own lineage (known ±1 wobble at boundaries)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "`scripts/ingest/apply-research-batch-5.ts`",
+     "today": "does not open at that path (moved to scripts/ingest/history/apply-research-batch-5.ts, which opens and holds the same line); not a page (a repo file): it records the ruling, it does not show the adaptation"
+    }
+   ],
+   "value_after": "{\"episode\":99,\"chapter\":234,\"volume\":null,\"source\":\"manual\"}",
+   "reason_after": "Ep 99 ends on ch 234 (chapters 232-234; ep 100 opens on 235): Hunterpedia's ep 99 field and programming-cafe's キメラ＝アント編 table, read 2026-12-19.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 3,
+   "rule": "A3",
+   "map": "applied/batch-5",
+   "value_stored": "{\"episode\":110,\"chapter\":262,\"volume\":null,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 110 adapts ch 261 (p.1-8, 10-18) and ch 262 to p.19, and ep 111 opens on 262 from p.19, so 262 is the END and is still open after ep 110 (the stored continue 262/open is right). programming-cafe states ep 110 = 261-262 and puts 262 in eps 109, 110 and 111. Its page split is Hunterpedia's alone; programming-cafe states chapters, never pages.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_110_(2011)",
+     "quote": "|Adapted = [[Chapter 261]] page 1-8 and 10-18 |Adapted 2 = [[Chapter 262]] until page 19",
+     "shows": "ep 110 ends inside 262 (19 pages long per Hunterpedia's Chapter 262)",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_111_(2011)",
+     "quote": "|Adapted = [[Chapter 262]] from page 19",
+     "shows": "ep 111 finishes 262",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/",
+     "quote": "110 | コンワク×ト×オモワク | No.261～No.262 … 262 | 突入② | 109,110,111",
+     "shows": "ep 110 reaches 262, which runs on into ep 111",
+     "lineage": "programming-cafe.com: Japanese アニメと漫画の対応表 for the 2011 キメラ＝アント編 (a forward episode→chapter table and a reverse chapter→episode table), plain fetch after its robots file, 2026-12-19; its own lineage (known ±1 wobble at boundaries)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "`scripts/ingest/apply-research-batch-5.ts`",
+     "today": "does not open at that path (moved to scripts/ingest/history/apply-research-batch-5.ts, which opens and holds the same line); not a page (a repo file): it records the ruling, it does not show the adaptation"
+    }
+   ],
+   "value_after": "{\"episode\":110,\"chapter\":262,\"volume\":null,\"source\":\"manual\"}",
+   "reason_after": "Ep 110 ends inside ch 262 (261 p.1-8/10-18, 262 to p.19; ep 111 finishes 262): Hunterpedia's ep 110/111 fields and programming-cafe's table, read 2026-12-19.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 4,
+   "rule": "A3",
+   "map": "applied/batch-5",
+   "value_stored": "{\"episode\":116,\"chapter\":275,\"volume\":null,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 116 adapts ch 273 from p.17, all of 274 and 275 to p.17; programming-cafe states ep 116 = 274-275, so both lineages give the END 275 and the START 274 (273's 3 pages are scraps under A10). Ch 275's pages 18-19 are placed by no summary I read (ep 117 opens on 276 p.18), and none says they were cut. Its page split is Hunterpedia's alone; programming-cafe states chapters, never pages.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_116_(2011)",
+     "quote": "|Adapted = [[Chapter 273]] from page 17 |Adapted 2 = [[Chapter 274]] |Adapted 3 = [[Chapter 275]] until page 17",
+     "shows": "ep 116's chapters; 273 is 19 pages long (Chapter 273 page)",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_117_(2011)",
+     "quote": "|Adapted = [[Chapter 276]] page 18 only |Adapted 2 = [[Chapter 277]] |Adapted 3 = [[Chapter 278]]",
+     "shows": "ep 117 moves on to 276-278",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/",
+     "quote": "116 | フクシュウ×ト×シュウフク | No.274～No.275 … 275 | 約束 | 116",
+     "shows": "ep 116 = 274-275",
+     "lineage": "programming-cafe.com: Japanese アニメと漫画の対応表 for the 2011 キメラ＝アント編 (a forward episode→chapter table and a reverse chapter→episode table), plain fetch after its robots file, 2026-12-19; its own lineage (known ±1 wobble at boundaries)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "`scripts/ingest/apply-research-batch-5.ts`",
+     "today": "does not open at that path (moved to scripts/ingest/history/apply-research-batch-5.ts, which opens and holds the same line); not a page (a repo file): it records the ruling, it does not show the adaptation"
+    }
+   ],
+   "value_after": "{\"episode\":116,\"chapter\":275,\"volume\":null,\"source\":\"manual\"}",
+   "reason_after": "Ep 116 ends on ch 275 (273 p.17-19, 274, 275 to p.17; START 274): Hunterpedia's ep 116 field and programming-cafe's table, read 2026-12-19.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 5,
+   "rule": "A3",
+   "map": "applied/batch-5",
+   "value_stored": "{\"episode\":120,\"chapter\":286,\"volume\":null,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Hunterpedia's ep 120 field ends on ch 286 (to p.12 and p.15-17) and ep 121 takes 286 from p.13; programming-cafe states ep 120 = 284-287 and puts 286 in ep 120 alone. Both agree ep 120 reaches 286; only programming-cafe credits it a share of 287 (Hunterpedia gives 287 p.1-12 to ep 121 and p.14 on to ep 122), so under A47's existence clause the END holds at 286, the furthest chapter both state. START is 284 on both (281 p.18 is one moved page and 283 p.17-19 three, scraps under A10).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_120_(2011)",
+     "quote": "|Adapted = [[Chapter 281]] page 18 only |Adapted 2 = [[Chapter 283]] from page 17 |Adapted 3 = [[Chapter 284]] |Adapted 4 = [[Chapter 285]] |Adapted 5 = [[Chapter 286]] until page 12 and pages 15-17",
+     "shows": "ep 120's chapters and splits",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_121_(2011)",
+     "quote": "|Adapted = [[Chapter 286]] from page 13 |Adapted 2 = [[Chapter 287]] until page 12",
+     "shows": "ep 121 holds 287's first pages",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/",
+     "quote": "120 | ニセモノ×ト×ホンモノ | No.284～No.287 … 286 | 本体 | 120 … 287 | 現状 | 120,121,122",
+     "shows": "ep 120 reaches 286 (and, on this source alone, 287)",
+     "lineage": "programming-cafe.com: Japanese アニメと漫画の対応表 for the 2011 キメラ＝アント編 (a forward episode→chapter table and a reverse chapter→episode table), plain fetch after its robots file, 2026-12-19; its own lineage (known ±1 wobble at boundaries)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "`scripts/ingest/apply-research-batch-5.ts`",
+     "today": "does not open at that path (moved to scripts/ingest/history/apply-research-batch-5.ts, which opens and holds the same line); not a page (a repo file): it records the ruling, it does not show the adaptation"
+    }
+   ],
+   "value_after": "{\"episode\":120,\"chapter\":286,\"volume\":null,\"source\":\"manual\"}",
+   "reason_after": "Ep 120 ends on ch 286 (281 p.18, 283 p.17-19, 284-285, 286 p.1-12/15-17): Hunterpedia's ep 120/121 fields and programming-cafe's table, read 2026-12-19; programming-cafe's 287 is a one-source share and the END holds at 286 (A47 existence clause).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 6,
+   "rule": "A3",
+   "map": "applied/batch-5",
+   "value_stored": "{\"episode\":136,\"chapter\":318,\"volume\":null,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 136 goes back to ch 315 (p.1-13) and 316 (p.5-18) after ep 135 and closes on ch 318 from p.12: the Netflix ja captions open on the narrated aftermath (East Gorteau and NGL under the International Security Agency, five million refugees taken in by the Mitene Union's other three nations, NGL made a nature reserve under the Hunter Association) and close on Netero's resignation video (95% turnout, the Zodiacs, difficulty D), which Hunterpedia's Chapter 318 synopsis places in ch 318's last pages. programming-cafe lists ep 136 as 315-316 and puts 318 in ep 135 alone; the captions contradict that. Ep 136's START is 315, behind ep 135's END 318, and no rearranged annotation sits on it (a repair).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_136_(2011)",
+     "quote": "|Adapted = [[Chapter 315]] page 1 till 13 |Adapted 2 = [[Chapter 316]] page 5 till 18 |Adapted 3 = [[Chapter 318]] from page 12",
+     "shows": "ep 136 = 315 p.1-13, 316 p.5-18, 318 p.12-19 (318 is 19 pages)",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Chapter_318",
+     "quote": "The now five million refugees were accepted by the other three countries within the Mitene Union … the lands of NGL would become a nature reserve and that the Hunter Association would have control of them. The video message from Netero is shown, with him announcing his resignation as Chairman … if there isn't a 95% turnout, the results are to be ignored … the details will be handled by the Zodiacs, estimating the mission's difficulty level to be \"D\"",
+     "shows": "these events are ch 318's, after Meruem's death",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E136.%E3%82%AD%E3%82%AD%E3%83%A7%E3%82%A6%C3%97%E3%83%88%C3%97%E3%83%9B%E3%83%B3%E3%83%9F%E3%83%A7%E3%82%A6.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "01:48 「両国合わせて500万人の生存者は 難民扱いとなり— / ミテネ連邦の残る３国が—」 … 02:08 「機構側が 永世自然保護区に 指定することを提案し—」 … 21:14 （ネテロ）「投票率95パーセント未満なら 無効再選挙」 … 21:23 「達成難度は“Ｄ”ってとこかのぅ」",
+     "shows": "ep 136 opens and closes on ch 318's aftermath and Netero's video (events, matched to the chapter page above)",
+     "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror, folder 'HUNTER×HUNTER (2011)', .kitsuinfo.json anilist_id 11061; Netflix labels the files S05Exx, joined on the katakana title), read through raw.githubusercontent.com, ja, read 2026-12-19; not yet calibrated against a viewing of Sean's; the file read and removed"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Hunter_%C3%97_Hunter_(2011_TV_series)_episodes",
+     "quote": "The leaderless country is governed by the other three nations in the Mitene Union, while the NGL is made into a nature reserve under the Hunter Association's jurisdiction. … the Zodiacs … assemble to organize the election to choose the next president per Netero's final message.",
+     "shows": "ep 136's events (no chapter named)",
+     "lineage": "English Wikipedia, 'List of Hunter × Hunter (2011 TV series) episodes', wikitext through the MediaWiki API, 2026-12-19; events only, names no chapter"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/",
+     "quote": "136 | キキョウ×ト×ホンミョウ | No.315～No.316 … 318 | 遺言 | 135",
+     "shows": "a dissent: this table gives ch 318 to ep 135 alone",
+     "lineage": "programming-cafe.com: Japanese アニメと漫画の対応表 for the 2011 キメラ＝アント編 (a forward episode→chapter table and a reverse chapter→episode table), plain fetch after its robots file, 2026-12-19; its own lineage (known ±1 wobble at boundaries)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "`scripts/ingest/apply-research-batch-5.ts`",
+     "today": "does not open at that path (moved to scripts/ingest/history/apply-research-batch-5.ts, which opens and holds the same line); not a page (a repo file): it records the ruling, it does not show the adaptation"
+    }
+   ],
+   "value_after": "{\"episode\":136,\"chapter\":318,\"volume\":null,\"source\":\"manual\"}",
+   "reason_after": "Ep 136 ends on ch 318 (315 p.1-13, 316 p.5-18, 318 p.12-19, a back-jump behind ep 135): Hunterpedia's ep 136 field, its Chapter 318 synopsis matched to the Netflix ja captions of ep 136 and en-WP's ep 136 summary, read 2026-12-19; programming-cafe's '318 → 135' is contradicted by the captions.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 7,
+   "rule": "A14",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episode\":80,\"chapter\":190,\"volume\":19,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 80 opens on ch 204 p.1-8 (Gyro's childhood, relocated forward), then adapts 189 p.10-15 and all of 190, and closes on 190's last line, Kite's 'unprecedented biohazard'; ep 81 opens on 191. Hunterpedia's field and programming-cafe's forward row both give 190 for ep 80 (programming-cafe's reverse table also spreads 190 over eps 79-81, its boundary wobble), so the END 190 holds and 204 is a relocated opener (A12), not the position. The stored reason's 'linear position ~190' and its animefillerguide cite were not read today; the position is 190 exactly.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_80_(2011)",
+     "quote": "|Adapted = [[Chapter 189]] p. 10-15 |Adapted 2 = [[Chapter 190]] |Adapted 3 = [[Chapter 204]] p. 1-8",
+     "shows": "ep 80's chapters",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Chapter_190",
+     "quote": "The three Hunters sprint off into the distance … with Kite saying that the combination of NGL and Chimera Ants will become an unprecedented biohazard.",
+     "shows": "ch 190's last beat",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E80.%E3%82%B4%E3%82%AF%E3%82%A2%E3%82%AF%C3%97%E3%83%88%C3%97%E3%82%B5%E3%82%A4%E3%82%A2%E3%82%AF.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "01:47 （ナレーター）「彼の名はジャイロ」 01:55 「ジャイロは０歳から12歳まで とある飯場で育った」 … 21:41 「思いつく限り 最悪の組み合わせ」 21:46 「未曽有のバイオハザードになる」",
+     "shows": "ep 80 opens on Gyro's childhood (ch 204's opening per Hunterpedia's Chapter 204: 'grew up in a construction camp until he was 12') and ends on ch 190's last line",
+     "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror, folder 'HUNTER×HUNTER (2011)', .kitsuinfo.json anilist_id 11061; Netflix labels the files S05Exx, joined on the katakana title), read through raw.githubusercontent.com, ja, read 2026-12-19; not yet calibrated against a viewing of Sean's; the file read and removed"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/",
+     "quote": "80 | ゴクアク×ト×サイアク | No.190 … 190 | 狩り | 79,80,81 … 204 | ジャイロは | 87",
+     "shows": "ep 80 = 190; this table gives 204 to ep 87 alone",
+     "lineage": "programming-cafe.com: Japanese アニメと漫画の対応表 for the 2011 キメラ＝アント編 (a forward episode→chapter table and a reverse chapter→episode table), plain fetch after its robots file, 2026-12-19; its own lineage (known ±1 wobble at boundaries)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "`scripts/ingest/apply-research-batch-8.ts`",
+     "today": "does not open at that path (moved to scripts/ingest/history/apply-research-batch-8.ts, which opens and holds the same line); not a page (a repo file)"
+    },
+    {
+     "cite": "`docs/changelog.md §12.25`",
+     "today": "does not open: docs/changelog.md holds no §12.25; the inventory (docs/restructure/t0/s12.json) places §12.25 in docs/data-pipeline.md lines 861-886, which no longer carry it"
+    },
+    {
+     "cite": "`session scratchpad batch8/hunter-x-hunter-2011.json`",
+     "today": "does not open (a session scratchpad of 2026-08-23, not in the repo or on disk)"
+    }
+   ],
+   "value_after": "{\"episode\":80,\"chapter\":190,\"volume\":19,\"source\":\"manual\"}",
+   "reason_after": "Ep 80 ends on ch 190 (204 p.1-8 relocated opener, 189 p.10-15, 190; ep 81 opens on 191): Hunterpedia's ep 80 field, programming-cafe's table and the Netflix ja captions (which close on 190's last line), read 2026-12-19. The 204 pages are a graft (A12), never the position.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 8,
+   "rule": "A3",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episode\":87,\"chapter\":204,\"volume\":20,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 87 opens with ch 197's Queen scene (p.12-13), then finishes 202, adapts 203 and closes on 204 p.9-15; ep 88 = 205-207. Hunterpedia and programming-cafe both state 204 for ep 87 and 205 for ep 88. The animefillerguide cite was not read today.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_87_(2011)",
+     "quote": "|Adapted = [[Chapter 197]] p. 12-13 |Adapted 2 = [[Chapter 202]] |Adapted 3 = [[Chapter 203]] |Adapted 4 = [[Chapter 204]] p.9-15",
+     "shows": "ep 87's chapters",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_88_(2011)",
+     "quote": "|Adapted = [[Chapter 205]] |Adapted 2 = [[Chapter 206]] |Adapted 3 = [[Chapter 207]]",
+     "shows": "ep 88 opens on 205",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/",
+     "quote": "87 | ケットウ×シテ×トウソウ | No.202～No.204 … 204 | ジャイロは | 87 … 205 | 残り時間 | 88",
+     "shows": "ep 87 = 202-204",
+     "lineage": "programming-cafe.com: Japanese アニメと漫画の対応表 for the 2011 キメラ＝アント編 (a forward episode→chapter table and a reverse chapter→episode table), plain fetch after its robots file, 2026-12-19; its own lineage (known ±1 wobble at boundaries)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "`scripts/ingest/apply-research-batch-8.ts`",
+     "today": "does not open at that path (moved to scripts/ingest/history/apply-research-batch-8.ts, which opens and holds the same line); not a page (a repo file)"
+    },
+    {
+     "cite": "`docs/changelog.md §12.25`",
+     "today": "does not open: docs/changelog.md holds no §12.25; the inventory (docs/restructure/t0/s12.json) places §12.25 in docs/data-pipeline.md lines 861-886, which no longer carry it"
+    },
+    {
+     "cite": "`session scratchpad batch8/hunter-x-hunter-2011.json`",
+     "today": "does not open (a session scratchpad of 2026-08-23, not in the repo or on disk)"
+    }
+   ],
+   "value_after": "{\"episode\":87,\"chapter\":204,\"volume\":20,\"source\":\"manual\"}",
+   "reason_after": "Ep 87 ends on ch 204 (197 p.12-13 moved, 202-203, 204 p.9-15; ep 88 opens on 205): Hunterpedia's ep 87/88 fields and programming-cafe's table, read 2026-12-19.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 9,
+   "rule": "A3",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episode\":90,\"chapter\":212,\"volume\":21,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 90 adapts ch 210 (shared with ep 89, no page split stated), 211 and 212; ep 91 adapts 213-214. Hunterpedia and programming-cafe both put 212 in ep 90 (programming-cafe also lists it in ep 91, its boundary convention), and Hunterpedia's Chapter 212 is volume 21.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_90_(2011)",
+     "quote": "|Adapted = [[Chapter 210]] |Adapted 2 = [[Chapter 211]] |Adapted 3 = [[Chapter 212]]",
+     "shows": "ep 90 = 210-212",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_91_(2011)",
+     "quote": "|Adapted = [[Chapter 213]] |Adapted 2 = [[Chapter 214]]",
+     "shows": "ep 91 opens on 213",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/",
+     "quote": "90 | リソク×ト×ジュバク | No.210～No.211 第21巻 No.212 … 212 | 破水 | 90,91",
+     "shows": "ep 90 reaches 212, the first chapter of vol 21",
+     "lineage": "programming-cafe.com: Japanese アニメと漫画の対応表 for the 2011 キメラ＝アント編 (a forward episode→chapter table and a reverse chapter→episode table), plain fetch after its robots file, 2026-12-19; its own lineage (known ±1 wobble at boundaries)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "`scripts/ingest/apply-research-batch-8.ts`",
+     "today": "does not open at that path (moved to scripts/ingest/history/apply-research-batch-8.ts, which opens and holds the same line); not a page (a repo file)"
+    },
+    {
+     "cite": "`docs/changelog.md §12.25`",
+     "today": "does not open: docs/changelog.md holds no §12.25; the inventory (docs/restructure/t0/s12.json) places §12.25 in docs/data-pipeline.md lines 861-886, which no longer carry it"
+    },
+    {
+     "cite": "`session scratchpad batch8/hunter-x-hunter-2011.json`",
+     "today": "does not open (a session scratchpad of 2026-08-23, not in the repo or on disk)"
+    }
+   ],
+   "value_after": "{\"episode\":90,\"chapter\":212,\"volume\":21,\"source\":\"manual\"}",
+   "reason_after": "Ep 90 ends on ch 212 (210-212; ep 91 = 213-214): Hunterpedia's ep 90/91 fields and programming-cafe's table, read 2026-12-19.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 10,
+   "rule": "A3",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episode\":94,\"chapter\":220,\"volume\":21,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 94 adapts ch 218 p.12-15, 219 p.4-15 and all of 220; ep 95 = 221-223. Both lineages state 220 for ep 94 alone. START is 219 under A10 (218's 4 pages are scraps).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_94_(2011)",
+     "quote": "|Adapted = [[Chapter 218]] pg. 12-15 |Adapted 2 = [[Chapter 219]] pg. 4-15 |Adapted 3 = [[Chapter 220]]",
+     "shows": "ep 94's chapters",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/",
+     "quote": "94 | トモダチ×ト×タビダチ | No.218～No.220 … 220 | 再会①ヂートゥ初戦 | 94 … 221 | 再会② | 95",
+     "shows": "ep 94 = 218-220",
+     "lineage": "programming-cafe.com: Japanese アニメと漫画の対応表 for the 2011 キメラ＝アント編 (a forward episode→chapter table and a reverse chapter→episode table), plain fetch after its robots file, 2026-12-19; its own lineage (known ±1 wobble at boundaries)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "`scripts/ingest/apply-research-batch-8.ts`",
+     "today": "does not open at that path (moved to scripts/ingest/history/apply-research-batch-8.ts, which opens and holds the same line); not a page (a repo file)"
+    },
+    {
+     "cite": "`docs/changelog.md §12.25`",
+     "today": "does not open: docs/changelog.md holds no §12.25; the inventory (docs/restructure/t0/s12.json) places §12.25 in docs/data-pipeline.md lines 861-886, which no longer carry it"
+    },
+    {
+     "cite": "`session scratchpad batch8/hunter-x-hunter-2011.json`",
+     "today": "does not open (a session scratchpad of 2026-08-23, not in the repo or on disk)"
+    }
+   ],
+   "value_after": "{\"episode\":94,\"chapter\":220,\"volume\":21,\"source\":\"manual\"}",
+   "reason_after": "Ep 94 ends on ch 220 (218 p.12-15, 219 p.4-15, 220; START 219): Hunterpedia's ep 94 field and programming-cafe's table, read 2026-12-19.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 11,
+   "rule": "A3",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episode\":95,\"chapter\":223,\"volume\":21,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 95 adapts ch 221-223 and ep 96 opens on 224. Ch 223 is the last chapter of volume 21: Hunterpedia's chapter pages give 223 volume 21 and 224 volume 22, and programming-cafe marks 第22巻 at No.224. The 'Wikipedia vol bounds' cite was not read today; the two lineages above carry it.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_95_(2011)",
+     "quote": "|Adapted = [[Chapter 221]] |Adapted 2 = [[Chapter 222]] |Adapted 3 = [[Chapter 223]]",
+     "shows": "ep 95 = 221-223",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Chapter_223",
+     "quote": "|Chapter = 223 |Volume number = 21",
+     "shows": "223 is in vol 21 (Chapter 224: '|Volume number = 22')",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/",
+     "quote": "95 | ウラミ×ト×スゴミ | No.21～No.223 … 96 | ムホウ×ナ×ホーム | 第22巻 No.224～No.227",
+     "shows": "ep 95 ends on 223 ('No.21' is the page's typo for 221) and vol 22 opens on 224",
+     "lineage": "programming-cafe.com: Japanese アニメと漫画の対応表 for the 2011 キメラ＝アント編 (a forward episode→chapter table and a reverse chapter→episode table), plain fetch after its robots file, 2026-12-19; its own lineage (known ±1 wobble at boundaries)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "`scripts/ingest/apply-research-batch-8.ts`",
+     "today": "does not open at that path (moved to scripts/ingest/history/apply-research-batch-8.ts, which opens and holds the same line); not a page (a repo file)"
+    },
+    {
+     "cite": "`docs/changelog.md §12.25`",
+     "today": "does not open: docs/changelog.md holds no §12.25; the inventory (docs/restructure/t0/s12.json) places §12.25 in docs/data-pipeline.md lines 861-886, which no longer carry it"
+    },
+    {
+     "cite": "`session scratchpad batch8/hunter-x-hunter-2011.json`",
+     "today": "does not open (a session scratchpad of 2026-08-23, not in the repo or on disk)"
+    }
+   ],
+   "value_after": "{\"episode\":95,\"chapter\":223,\"volume\":21,\"source\":\"manual\"}",
+   "reason_after": "Ep 95 ends on ch 223, the last chapter of vol 21 (221-223; ep 96 opens vol 22 at 224): Hunterpedia's ep 95 field and chapter pages and programming-cafe's table, read 2026-12-19.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 12,
+   "rule": "A3",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episode\":97,\"chapter\":229,\"volume\":22,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 97 ends on ch 229 and ep 98 opens on 230: Hunterpedia and programming-cafe both state it. Hunterpedia also gives ep 97 chapters 225-227, which ep 96 shares (see ask 17), so ep 97's START is 225.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_97_(2011)",
+     "quote": "|Adapted = [[Chapter 225]] |Adapted 2 = [[Chapter 226]] |Adapted 3 = [[Chapter 227]] |Adapted 4 = [[Chapter 228]] |Adapted 5 = [[Chapter 229]]",
+     "shows": "ep 97 = 225-229",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/",
+     "quote": "97 | ゲキトウ×デ×ゲキメツ | No.228～No.229 … 229 | 10-⑦ | 97 … 230 | 9-① | 98",
+     "shows": "ep 97 ends on 229 (this table assigns each chapter to one episode)",
+     "lineage": "programming-cafe.com: Japanese アニメと漫画の対応表 for the 2011 キメラ＝アント編 (a forward episode→chapter table and a reverse chapter→episode table), plain fetch after its robots file, 2026-12-19; its own lineage (known ±1 wobble at boundaries)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "`scripts/ingest/apply-research-batch-8.ts`",
+     "today": "does not open at that path (moved to scripts/ingest/history/apply-research-batch-8.ts, which opens and holds the same line); not a page (a repo file)"
+    },
+    {
+     "cite": "`docs/changelog.md §12.25`",
+     "today": "does not open: docs/changelog.md holds no §12.25; the inventory (docs/restructure/t0/s12.json) places §12.25 in docs/data-pipeline.md lines 861-886, which no longer carry it"
+    },
+    {
+     "cite": "`session scratchpad batch8/hunter-x-hunter-2011.json`",
+     "today": "does not open (a session scratchpad of 2026-08-23, not in the repo or on disk)"
+    }
+   ],
+   "value_after": "{\"episode\":97,\"chapter\":229,\"volume\":22,\"source\":\"manual\"}",
+   "reason_after": "Ep 97 ends on ch 229 (225-229; ep 98 opens on 230): Hunterpedia's ep 97 field and programming-cafe's table, read 2026-12-19.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 13,
+   "rule": "A3",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episode\":98,\"chapter\":231,\"volume\":22,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 98 adapts ch 230-231 and ep 99 opens on 232. Hunterpedia states it; programming-cafe's reverse table gives 231 to ep 98 and 232 to ep 99, though its forward row prints ep 98 as 'No.230～No.232' (contradicted by its own reverse table and by ep 99's row 'No.232～No.234').",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_98_(2011)",
+     "quote": "|Adapted = [[Chapter 230]] |Adapted 2 = [[Chapter 231]]",
+     "shows": "ep 98 = 230-231",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/",
+     "quote": "231 | 9-② | 98 … 232 | 9-③ | 99 … 98 | センニュウ×ト×センベツ | No.230～No.232",
+     "shows": "ep 98 ends on 231 by the reverse table; the forward row overreaches by one",
+     "lineage": "programming-cafe.com: Japanese アニメと漫画の対応表 for the 2011 キメラ＝アント編 (a forward episode→chapter table and a reverse chapter→episode table), plain fetch after its robots file, 2026-12-19; its own lineage (known ±1 wobble at boundaries)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "`scripts/ingest/apply-research-batch-8.ts`",
+     "today": "does not open at that path (moved to scripts/ingest/history/apply-research-batch-8.ts, which opens and holds the same line); not a page (a repo file)"
+    },
+    {
+     "cite": "`docs/changelog.md §12.25`",
+     "today": "does not open: docs/changelog.md holds no §12.25; the inventory (docs/restructure/t0/s12.json) places §12.25 in docs/data-pipeline.md lines 861-886, which no longer carry it"
+    },
+    {
+     "cite": "`session scratchpad batch8/hunter-x-hunter-2011.json`",
+     "today": "does not open (a session scratchpad of 2026-08-23, not in the repo or on disk)"
+    }
+   ],
+   "value_after": "{\"episode\":98,\"chapter\":231,\"volume\":22,\"source\":\"manual\"}",
+   "reason_after": "Ep 98 ends on ch 231 (230-231; ep 99 opens on 232): Hunterpedia's ep 98 field and programming-cafe's reverse table, read 2026-12-19.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 14,
+   "rule": "A43",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episodes\":[80],\"kind\":\"graft\",\"chapters\":\"204\",\"asterisk_review\":\"pending (if unset)\"}",
+   "verdict": "change",
+   "finding": "The graft holds: ep 80 opens on ch 204's first pages (Gyro's childhood up to killing his father), placed forward from the ch 202-204 run that ep 87 adapts, and ep 87 has 204 p.9-15. Hunterpedia states the split as p.1-8 (of 15), and A10 says page splits a source states are recorded, so the chapters string should carry it, as ep 83's 288 graft already does. Weight: significant, because it is Gyro's whole backstory (8 pages) and these pages appear in no other episode; it stays a graft and never the position (A12).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_80_(2011)",
+     "quote": "|Adapted 3 = [[Chapter 204]] p. 1-8",
+     "shows": "ep 80 holds 204 p.1-8",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_87_(2011)",
+     "quote": "|Adapted 4 = [[Chapter 204]] p.9-15",
+     "shows": "ep 87 holds the rest of 204",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Chapter_204",
+     "quote": "|Page length = 15 … Gyro, the leader of NGL, grew up in a construction camp until he was 12. There he learned how to mix concrete and lay bricks before even learning how to speak.",
+     "shows": "ch 204's opening (15 pages)",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E80.%E3%82%B4%E3%82%AF%E3%82%A2%E3%82%AF%C3%97%E3%83%88%C3%97%E3%82%B5%E3%82%A4%E3%82%A2%E3%82%AF.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "01:55 「ジャイロは０歳から12歳まで とある飯場で育った」 02:02 「言葉より先に レンガの積み方や— / コンクリートの作り方を 覚えさせられた彼は—」",
+     "shows": "ep 80 opens on ch 204's opening narration (events, matched to the chapter page)",
+     "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror, folder 'HUNTER×HUNTER (2011)', .kitsuinfo.json anilist_id 11061; Netflix labels the files S05Exx, joined on the katakana title), read through raw.githubusercontent.com, ja, read 2026-12-19; not yet calibrated against a viewing of Sean's; the file read and removed"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "`scripts/ingest/apply-research-batch-8.ts`",
+     "today": "does not open at that path (moved to scripts/ingest/history/apply-research-batch-8.ts, which opens and holds the same line); not a page (a repo file)"
+    },
+    {
+     "cite": "`docs/changelog.md §12.25`",
+     "today": "does not open: docs/changelog.md holds no §12.25; the inventory (docs/restructure/t0/s12.json) places §12.25 in docs/data-pipeline.md lines 861-886, which no longer carry it"
+    },
+    {
+     "cite": "`session scratchpad batch8/hunter-x-hunter-2011.json`",
+     "today": "does not open (a session scratchpad of 2026-08-23, not in the repo or on disk)"
+    }
+   ],
+   "value_after": "{\"episodes\":[80],\"kind\":\"graft\",\"chapters\":\"204 (p.1-8)\",\"asterisk_review\":\"pending (if unset)\"}",
+   "reason_after": "Ch 204 p.1-8 (Gyro's childhood) is grafted forward as ep 80's opener; ep 87 adapts p.9-15 in order. Weight: significant, but never the position (A12). Hunterpedia's ep 80/87 fields and Chapter 204, matched to the Netflix ja captions of ep 80, read 2026-12-19.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 15,
+   "rule": "A43",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episodes\":[83],\"kind\":\"graft\",\"chapters\":\"288\",\"asterisk_review\":\"pending (if unset)\"}",
+   "verdict": "change",
+   "finding": "The graft holds: ep 83 opens on Netero's call with the world leaders, which the manga tells as a flashback in ch 288 during Netero vs Meruem. Hunterpedia's ep 83 field sizes it at p.9-10, and the stored annotation already reads '288 (p.9-10)' (batch 15's refinement, ask 1). This batch-8 ruling still says '288', so the ruling should take the stored, page-level value. Weight: sliver, because it is two pages of a later chapter, adapted in full (in order) by eps 121-122.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_83_(2011)",
+     "quote": "|Adapted 4 = [[Chapter 288]] p. 9-10",
+     "shows": "ep 83 holds 288 p.9-10",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Chapter_288",
+     "quote": "A flashback to Netero on the phone with various government officials. They only desire that the creatures are killed as quickly as possible. Netero asks them if there are any restrictions, but they defer to the Hunters since they are the experts",
+     "shows": "the call is ch 288's flashback (Chapter 288's Anime field: eps 121, 122)",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E83.%E3%82%AB%E3%83%B3%E3%82%AB%C3%97%E3%82%B7%E3%83%86%C3%97%E3%82%B7%E3%83%B3%E3%82%AB.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "02:22 「我々が望むのは ただ１つ / 危険生物の 速やかな駆除だからね」 … 02:37 （男性）「そこは 君 / 専門家に我々が どうこう言えんよ」",
+     "shows": "ep 83 opens on the call (events, matched to the chapter page)",
+     "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror, folder 'HUNTER×HUNTER (2011)', .kitsuinfo.json anilist_id 11061; Netflix labels the files S05Exx, joined on the katakana title), read through raw.githubusercontent.com, ja, read 2026-12-19; not yet calibrated against a viewing of Sean's; the file read and removed"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/",
+     "quote": "288 | 賞賛百式観音 | 121,122",
+     "shows": "the linear adaptation of 288 is eps 121-122",
+     "lineage": "programming-cafe.com: Japanese アニメと漫画の対応表 for the 2011 キメラ＝アント編 (a forward episode→chapter table and a reverse chapter→episode table), plain fetch after its robots file, 2026-12-19; its own lineage (known ±1 wobble at boundaries)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "`scripts/ingest/apply-research-batch-8.ts`",
+     "today": "does not open at that path (moved to scripts/ingest/history/apply-research-batch-8.ts, which opens and holds the same line); not a page (a repo file)"
+    },
+    {
+     "cite": "`docs/changelog.md §12.25`",
+     "today": "does not open: docs/changelog.md holds no §12.25; the inventory (docs/restructure/t0/s12.json) places §12.25 in docs/data-pipeline.md lines 861-886, which no longer carry it"
+    },
+    {
+     "cite": "`session scratchpad batch8/hunter-x-hunter-2011.json`",
+     "today": "does not open (a session scratchpad of 2026-08-23, not in the repo or on disk)"
+    }
+   ],
+   "value_after": "{\"episodes\":[83],\"kind\":\"graft\",\"chapters\":\"288 (p.9-10)\",\"asterisk_review\":\"pending (if unset)\"}",
+   "reason_after": "Ch 288 p.9-10 (Netero's call with the world leaders, a flashback in the manga) is grafted forward as ep 83's opener; ch 288 is adapted in order by eps 121-122. Weight: sliver. Hunterpedia's ep 83 field and Chapter 288, matched to the Netflix ja captions of ep 83, read 2026-12-19; the page range is batch 15's stored refinement.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 16,
+   "rule": "A43",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episodes\":[87],\"kind\":\"partial\",\"chapters\":\"197\",\"asterisk_review\":\"pending (if unset)\"}",
+   "verdict": "change",
+   "finding": "Ep 87 does hold part of ch 197, but its reason is wrong: ep 87 does not re-adapt pp.12-13 as a flashback. Hunterpedia gives ep 84 p.1-11 and 14-15 and ep 87 p.12-13, and the captions open ep 87 (02:34) on the Queen wanting 250 meatballs a day and feeling her son move, the scene of ch 197 between Pokkle's discovery and Hagya's squad. So ep 87 is the first and only adaptation of those two pages, a scene moved later. Weight: sliver (a two-page cutaway, not a major plot point). Ch 197 is therefore finished at ep 87, not ep 84.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_84_(2011)",
+     "quote": "|Adapted = [[Chapter 197]] p. 1-11, 14-15",
+     "shows": "ep 84 leaves out 197 p.12-13",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_87_(2011)",
+     "quote": "|Adapted = [[Chapter 197]] p. 12-13",
+     "shows": "ep 87 holds them",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Chapter_197",
+     "quote": "the Queen is growing more and more hungry, now requiring the flesh of 250 humans every day. As a small worker Ant adds more meatballs to her pile of food, the Queen chuckles as she suddenly feels her son moving inside the womb.",
+     "shows": "the scene is ch 197's, after Pokkle is found and before Hagya's squad",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E87.%E3%82%B1%E3%83%83%E3%83%88%E3%82%A6%C3%97%E3%82%B7%E3%83%86%C3%97%E3%83%88%E3%82%A6%E3%82%BD%E3%82%A6.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "02:34 （ナレーター）「王を産む準備に入った女王は—」 02:39 「１日250体分の肉団子を—」 02:42 「欲するようになっていた」 … 02:54 （女王）「フフッ… 動いた」",
+     "shows": "ep 87 opens on the Queen scene (events, matched to the chapter page)",
+     "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror, folder 'HUNTER×HUNTER (2011)', .kitsuinfo.json anilist_id 11061; Netflix labels the files S05Exx, joined on the katakana title), read through raw.githubusercontent.com, ja, read 2026-12-19; not yet calibrated against a viewing of Sean's; the file read and removed"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "`scripts/ingest/apply-research-batch-8.ts`",
+     "today": "does not open at that path (moved to scripts/ingest/history/apply-research-batch-8.ts, which opens and holds the same line); not a page (a repo file)"
+    },
+    {
+     "cite": "`docs/changelog.md §12.25`",
+     "today": "does not open: docs/changelog.md holds no §12.25; the inventory (docs/restructure/t0/s12.json) places §12.25 in docs/data-pipeline.md lines 861-886, which no longer carry it"
+    },
+    {
+     "cite": "`session scratchpad batch8/hunter-x-hunter-2011.json`",
+     "today": "does not open (a session scratchpad of 2026-08-23, not in the repo or on disk)"
+    }
+   ],
+   "value_after": "{\"episodes\":[87],\"kind\":\"partial\",\"chapters\":\"197 (p.12-13)\",\"asterisk_review\":\"pending (if unset)\"}",
+   "reason_after": "Ch 197 p.12-13 (the Queen's 250 meatballs a day and her son stirring) is first and only adapted as ep 87's opener; ep 84 adapts 197 p.1-11 and 14-15. Weight: sliver. Hunterpedia's ep 84/87 fields and Chapter 197, matched to the Netflix ja captions of ep 87, read 2026-12-19.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 17,
+   "rule": "A43",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episodes\":[96,97],\"kind\":\"rearranged\",\"chapters\":\"224-229\",\"asterisk_review\":\"pending (if unset)\"}",
+   "verdict": "keep",
+   "finding": "Ch 225-227 cross-cut the Troupe's separate fights in Zazan's castle, and the anime splits them by fight. Ep 96 has Bonolenov's Bapu story and his Battle Cantabile: Jupiter (ch 227) and Feitan's first cut at Zazan (226). Ep 97 has Shizuku vs Pike, Pike's Love Shower (227) and Blinky draining him (228), on to Feitan vs Zazan (228-229). Hunterpedia's episode fields (96 = 224-227 p.1-10; 97 = 225-229) and chapter pages (225-227 → eps 96 and 97) state the shared chapters; the Netflix captions put the named beats in those episodes. programming-cafe assigns each chapter to one episode (224-227 → 96, 228-229 → 97), its convention, not a dissent on content. One lineage states the chapters; I matched the captions to the chapter synopses myself.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_96_(2011)",
+     "quote": "|Adapted = [[Chapter 224]] |Adapted 2 = [[Chapter 225]] |Adapted 3 = [[Chapter 226]] |Adapted 4 = [[Chapter 227]] pg. 1-10",
+     "shows": "ep 96 = 224-227 p.1-10",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Episode_97_(2011)",
+     "quote": "|Adapted = [[Chapter 225]] |Adapted 2 = [[Chapter 226]] |Adapted 3 = [[Chapter 227]] |Adapted 4 = [[Chapter 228]] |Adapted 5 = [[Chapter 229]]",
+     "shows": "ep 97 = 225-229",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/wiki/Chapter_227",
+     "quote": "Bonolenov goes on the offensive and uses Battle Cantabile: Jupiter … Pike jumps up to the ceiling and uses his special move Love Shower to create a net of silk that surrounds Shizuku",
+     "shows": "ch 227 holds both beats",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com): per-episode 'Adapted' infobox fields and per-chapter pages, one wiki = one lineage; read through its api.php (action=query, prop=revisions), 2026-12-19 (its live robots address answered a Cloudflare challenge; api.php answered 200)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E96.%E3%83%A0%E3%83%9B%E3%82%A6%C3%97%E3%83%8A%C3%97%E3%83%9B%E3%83%BC%E3%83%A0.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "「踊る戦士バプと呼ばれる」 … 「{\\an8}木星(ジュピター)！」",
+     "shows": "ep 96 carries Bonolenov's Bapu story and Jupiter (events)",
+     "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror, folder 'HUNTER×HUNTER (2011)', .kitsuinfo.json anilist_id 11061; Netflix labels the files S05Exx, joined on the katakana title), read through raw.githubusercontent.com, ja, read 2026-12-19; not yet calibrated against a viewing of Sean's; the file read and removed"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E97.%E3%82%B2%E3%82%AD%E3%83%88%E3%82%A6%C3%97%E3%83%87%C3%97%E3%82%B2%E3%82%AD%E3%83%A1%E3%83%84.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "「愛の放射線(ラブシャワー)！」",
+     "shows": "ep 97 carries Pike's Love Shower (events)",
+     "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror, folder 'HUNTER×HUNTER (2011)', .kitsuinfo.json anilist_id 11061; Netflix labels the files S05Exx, joined on the katakana title), read through raw.githubusercontent.com, ja, read 2026-12-19; not yet calibrated against a viewing of Sean's; the file read and removed"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/",
+     "quote": "96 | ムホウ×ナ×ホーム | 第22巻 No.224～No.227 … 97 | ゲキトウ×デ×ゲキメツ | No.228～No.229",
+     "shows": "single-assigned chapter sets",
+     "lineage": "programming-cafe.com: Japanese アニメと漫画の対応表 for the 2011 キメラ＝アント編 (a forward episode→chapter table and a reverse chapter→episode table), plain fetch after its robots file, 2026-12-19; its own lineage (known ±1 wobble at boundaries)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "`scripts/ingest/apply-research-batch-8.ts`",
+     "today": "does not open at that path (moved to scripts/ingest/history/apply-research-batch-8.ts, which opens and holds the same line); not a page (a repo file)"
+    },
+    {
+     "cite": "`docs/changelog.md §12.25`",
+     "today": "does not open: docs/changelog.md holds no §12.25; the inventory (docs/restructure/t0/s12.json) places §12.25 in docs/data-pipeline.md lines 861-886, which no longer carry it"
+    },
+    {
+     "cite": "`session scratchpad batch8/hunter-x-hunter-2011.json`",
+     "today": "does not open (a session scratchpad of 2026-08-23, not in the repo or on disk)"
+    }
+   ],
+   "value_after": "{\"episodes\":[96,97],\"kind\":\"rearranged\",\"chapters\":\"224-229\",\"asterisk_review\":\"pending (if unset)\"}",
+   "reason_after": "Eps 96-97 un-cross-cut the Troupe's fights in chs 225-227 (ep 96: Bonolenov and Kalluto, Feitan's first cut; ep 97: Shizuku vs Pike, Feitan vs Zazan), so 225-227 are in both. Hunterpedia's episode fields and chapter pages, matched to the Netflix ja captions of eps 96-97, read 2026-12-19.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 18,
+   "rule": "I43",
+   "map": "franchises",
+   "value_stored": "{\"franchise\":\"hunter-x-hunter\"}",
+   "verdict": "keep",
+   "finding": "The 2011 series and the 1999 series both adapt Togashi's manga (AniList 30026): AniList links 11061 to 136 as ALTERNATIVE and to the manga as ADAPTATION, and en-WP calls the 2011 series a second adaptation, a complete reboot from the start of the manga with no connection to the 1999 series. One IP, two separate series, holds. The reason's word 'remake' is ours: AniList's edge is ALTERNATIVE, en-WP says reboot. Level E (AniList CHARACTER edge) stays outside, as I43 requires.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://graphql.anilist.co (Media id 11061, relations)",
+     "quote": "{\"relationType\":\"ALTERNATIVE\",\"node\":{\"id\":136,\"type\":\"ANIME\",\"format\":\"TV\",\"title\":{\"romaji\":\"HUNTER×HUNTER\"},\"startDate\":{\"year\":1999}}} … {\"relationType\":\"ADAPTATION\",\"node\":{\"id\":30026,\"type\":\"MANGA\"",
+     "shows": "the two series are alternative adaptations of one manga",
+     "lineage": "AniList's GraphQL API, unauthenticated, 2026-12-19"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Hunter_%C3%97_Hunter_(2011_TV_series)_episodes",
+     "quote": "This second anime television series adaptation of Hunter × Hunter was announced on July 24, 2011. It is a complete reboot starting from the beginning of the original manga, with no connection to the first anime television series from 1999.",
+     "shows": "same manga, a separate continuity",
+     "lineage": "English Wikipedia, wikitext through the MediaWiki API, 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "`signed by Sean 2026-09-05 (\"Sign the 39 / 97 franchise table\")`",
+     "today": "not a page (a record of Sean's word)"
+    },
+    {
+     "cite": "`the 2026-09-05 franchise bootstrap (connected components of series_relations ∪ AniList story / PARENT / SAME_UNIVERSE edges between owned entries; scripts/ingest/research/discovery/PROPOSAL.md §2)`",
+     "today": "not a page (a repo process); the AniList edge it read opens today as ALTERNATIVE 11061 ↔ 136"
+    },
+    {
+     "cite": "`docs/franchise-rulings.md \"Final rulings\" Hunter x Hunter`",
+     "today": "opens and shows it: '| Hunter x Hunter | 2 separate | 2011 remake→1999 |'"
+    }
+   ],
+   "value_after": "{\"franchise\":\"hunter-x-hunter\"}",
+   "reason_after": "Hunter x Hunter 1999 and 2011 are two separate adaptations of one manga (AniList 11061 ALTERNATIVE 136, both ADAPTATION of manga 30026; en-WP: 'a complete reboot … with no connection to the first anime television series'), read 2026-12-19; one IP.",
+   "could_not_reach": []
+  }
+ ],
+ "repairs": [
+  {
+   "episode": 83,
+   "field": "start_chapter",
+   "old": "195",
+   "new": "194",
+   "why": "Ask 1 forces it: the batch-15 verdict set START 195 by the majority rule (A11, superseded); under A10 ch 194's 8 leading pages (p.6-7, 10-15, after the relocated 288 opener, A12) are the START.",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_83_(2011)",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E83.%E3%82%AB%E3%83%B3%E3%82%AB%C3%97%E3%82%B7%E3%83%86%C3%97%E3%82%B7%E3%83%B3%E3%82%AB.WEBRip.Netflix.ja%5Bcc%5D.srt (02:00-03:38)",
+    "docs/rules.md#A10"
+   ]
+  },
+  {
+   "episode": 99,
+   "field": "start_chapter",
+   "old": "null",
+   "new": "232",
+   "why": "Ask 2 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 99 field states the chapters. ",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_99_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ]
+  },
+  {
+   "episode": 99,
+   "field": "chapters_adapted",
+   "old": "null",
+   "new": "232-234",
+   "why": "Ask 2 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 99 field states the chapters. Page splits are Hunterpedia's alone (A10: a stated split is recorded).",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_99_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ]
+  },
+  {
+   "episode": 110,
+   "field": "start_chapter",
+   "old": "null",
+   "new": "261",
+   "why": "Ask 3 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 110 field states the chapters. START 261; 262 is shared at p.19 with ep 111 (the stored continue 262/open stands).",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_110_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_111_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ]
+  },
+  {
+   "episode": 110,
+   "field": "chapters_adapted",
+   "old": "null",
+   "new": "261 (p.1-8, 10-18), 262 (to p.19)",
+   "why": "Ask 3 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 110 field states the chapters. Page splits are Hunterpedia's alone (A10: a stated split is recorded).",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_110_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_111_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ]
+  },
+  {
+   "episode": 116,
+   "field": "start_chapter",
+   "old": "null",
+   "new": "274",
+   "why": "Ask 4 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 116 field states the chapters. START 274: 273 p.17-19 is 3 pages, scraps under A10; programming-cafe also starts ep 116 on 274. 275 p.18-19 are placed by no summary I read.",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_116_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ]
+  },
+  {
+   "episode": 116,
+   "field": "chapters_adapted",
+   "old": "null",
+   "new": "273 (p.17-19), 274, 275 (to p.17)",
+   "why": "Ask 4 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 116 field states the chapters. Page splits are Hunterpedia's alone (A10: a stated split is recorded).",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_116_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ]
+  },
+  {
+   "episode": 120,
+   "field": "start_chapter",
+   "old": "null",
+   "new": "284",
+   "why": "Ask 5 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 120 field states the chapters. START 284: 281 p.18 (one moved page) and 283 p.17-19 (3 pages) are scraps under A10; programming-cafe also starts ep 120 on 284.",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_120_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_121_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ]
+  },
+  {
+   "episode": 120,
+   "field": "chapters_adapted",
+   "old": "null",
+   "new": "281 (p.18), 283 (p.17-19), 284-285, 286 (p.1-12, 15-17)",
+   "why": "Ask 5 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 120 field states the chapters. Page splits are Hunterpedia's alone (A10: a stated split is recorded).",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_120_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_121_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ]
+  },
+  {
+   "episode": 136,
+   "field": "start_chapter",
+   "old": "null",
+   "new": "315",
+   "why": "Ask 6 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 136 field states the chapters. START 315: a back-jump behind ep 135's END 318 (the un-cross-cut of 315-316); see the rearranged entry below.",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_136_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Chapter_318",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E136.%E3%82%AD%E3%82%AD%E3%83%A7%E3%82%A6%C3%97%E3%83%88%C3%97%E3%83%9B%E3%83%B3%E3%83%9F%E3%83%A7%E3%82%A6.WEBRip.Netflix.ja%5Bcc%5D.srt"
+   ]
+  },
+  {
+   "episode": 136,
+   "field": "chapters_adapted",
+   "old": "null",
+   "new": "315 (p.1-13), 316 (p.5-18), 318 (p.12-19)",
+   "why": "Ask 6 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 136 field states the chapters. Page splits are Hunterpedia's alone (A10: a stated split is recorded).",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_136_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Chapter_318",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E136.%E3%82%AD%E3%82%AD%E3%83%A7%E3%82%A6%C3%97%E3%83%88%C3%97%E3%83%9B%E3%83%B3%E3%83%9F%E3%83%A7%E3%82%A6.WEBRip.Netflix.ja%5Bcc%5D.srt"
+   ]
+  },
+  {
+   "episode": 80,
+   "field": "start_chapter",
+   "old": "null",
+   "new": "189",
+   "why": "Ask 7 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 80 field states the chapters. START 189: its 6 leading pages exceed A10's 5; the 204 opener is relocated (A12).",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_80_(2011)",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E80.%E3%82%B4%E3%82%AF%E3%82%A2%E3%82%AF%C3%97%E3%83%88%C3%97%E3%82%B5%E3%82%A4%E3%82%A2%E3%82%AF.WEBRip.Netflix.ja%5Bcc%5D.srt",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ]
+  },
+  {
+   "episode": 80,
+   "field": "chapters_adapted",
+   "old": "null",
+   "new": "204 (p.1-8), 189 (p.10-15), 190",
+   "why": "Ask 7 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 80 field states the chapters. Page splits are Hunterpedia's alone (A10: a stated split is recorded).",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_80_(2011)",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E80.%E3%82%B4%E3%82%AF%E3%82%A2%E3%82%AF%C3%97%E3%83%88%C3%97%E3%82%B5%E3%82%A4%E3%82%A2%E3%82%AF.WEBRip.Netflix.ja%5Bcc%5D.srt",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ]
+  },
+  {
+   "episode": 87,
+   "field": "start_chapter",
+   "old": "null",
+   "new": "202",
+   "why": "Ask 8 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 87 field states the chapters. START 202: ep 86 holds 202 p.2-10 and ep 87's share is not sized, so A10 counts it; 197 p.12-13 is a moved opener (A12, ask 16).",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_86_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_87_(2011)",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E87.%E3%82%B1%E3%83%83%E3%83%88%E3%82%A6%C3%97%E3%82%B7%E3%83%86%C3%97%E3%83%88%E3%82%A6%E3%82%BD%E3%82%A6.WEBRip.Netflix.ja%5Bcc%5D.srt",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ]
+  },
+  {
+   "episode": 87,
+   "field": "chapters_adapted",
+   "old": "null",
+   "new": "197 (p.12-13), 202-203, 204 (p.9-15)",
+   "why": "Ask 8 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 87 field states the chapters. Page splits are Hunterpedia's alone (A10: a stated split is recorded).",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_86_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_87_(2011)",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E87.%E3%82%B1%E3%83%83%E3%83%88%E3%82%A6%C3%97%E3%82%B7%E3%83%86%C3%97%E3%83%88%E3%82%A6%E3%82%BD%E3%82%A6.WEBRip.Netflix.ja%5Bcc%5D.srt",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ]
+  },
+  {
+   "episode": 90,
+   "field": "start_chapter",
+   "old": "null",
+   "new": "210",
+   "why": "Ask 9 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 90 field states the chapters. ",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_89_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_90_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ]
+  },
+  {
+   "episode": 90,
+   "field": "chapters_adapted",
+   "old": "null",
+   "new": "210-212",
+   "why": "Ask 9 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 90 field states the chapters. Page splits are Hunterpedia's alone (A10: a stated split is recorded).",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_89_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_90_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ]
+  },
+  {
+   "episode": 94,
+   "field": "start_chapter",
+   "old": "null",
+   "new": "219",
+   "why": "Ask 10 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 94 field states the chapters. START 219: 218 p.12-15 is 4 pages, scraps under A10.",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_93_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_94_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ]
+  },
+  {
+   "episode": 94,
+   "field": "chapters_adapted",
+   "old": "null",
+   "new": "218 (p.12-15), 219 (p.4-15), 220",
+   "why": "Ask 10 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 94 field states the chapters. Page splits are Hunterpedia's alone (A10: a stated split is recorded).",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_93_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_94_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ]
+  },
+  {
+   "episode": 95,
+   "field": "start_chapter",
+   "old": "null",
+   "new": "221",
+   "why": "Ask 11 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 95 field states the chapters. ",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_95_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ]
+  },
+  {
+   "episode": 95,
+   "field": "chapters_adapted",
+   "old": "null",
+   "new": "221-223",
+   "why": "Ask 11 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 95 field states the chapters. Page splits are Hunterpedia's alone (A10: a stated split is recorded).",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_95_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ]
+  },
+  {
+   "episode": 97,
+   "field": "start_chapter",
+   "old": "null",
+   "new": "225",
+   "why": "Ask 12 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 97 field states the chapters. START 225: the back-jump behind ep 96's END 227 that the stored rearranged annotation (ask 17) covers.",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_96_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_97_(2011)"
+   ]
+  },
+  {
+   "episode": 97,
+   "field": "chapters_adapted",
+   "old": "null",
+   "new": "225-229",
+   "why": "Ask 12 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 97 field states the chapters. Page splits are Hunterpedia's alone (A10: a stated split is recorded).",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_96_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_97_(2011)"
+   ]
+  },
+  {
+   "episode": 98,
+   "field": "start_chapter",
+   "old": "null",
+   "new": "230",
+   "why": "Ask 13 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 98 field states the chapters. ",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_98_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ]
+  },
+  {
+   "episode": 98,
+   "field": "chapters_adapted",
+   "old": "null",
+   "new": "230-231",
+   "why": "Ask 13 forces it: the ruled anchor carries END only, and A14 reads a null start as 'genuinely unknown'; Hunterpedia's ep 98 field states the chapters. Page splits are Hunterpedia's alone (A10: a stated split is recorded).",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_98_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ]
+  },
+  {
+   "episode": 136,
+   "field": "annotation",
+   "old": "none",
+   "new": "rearranged {315-316}: ep 136 goes back to ch 315 p.1-13 and 316 p.5-18 after ep 135 (314, 315 p.14-19, 316 p.1-4 and 19, 317, 318 p.1-11), then closes on 318 p.12-19",
+   "why": "Ask 6 forces it: the anchor 318 with START 315 sits behind ep 135's END 318, and A3 makes such a row legal only with the rearranged annotation.",
+   "sources": [
+    "https://hunterxhunter.fandom.com/wiki/Episode_135_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_136_(2011)",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E136.%E3%82%AD%E3%82%AD%E3%83%A7%E3%82%A6%C3%97%E3%83%88%C3%97%E3%83%9B%E3%83%B3%E3%83%9F%E3%83%A7%E3%82%A6.WEBRip.Netflix.ja%5Bcc%5D.srt"
+   ]
+  }
+ ],
+ "flags_for_sean": [
+  "Ep 82 (afg row, not an ask): once ep 83 STARTs on 194 (repair above), A47 holds ep 82's END at 193. Its 194 share is p.1, 4-5, 8-9, 5 pages (Hunterpedia), stored END 194.",
+  "Ep 93 (afg row, not an ask): its tail is 219 p.1-3 (3 pages) and ep 94 STARTs on 219, so A47 makes its END 218 (stored 219).",
+  "Ep 121 (afg row, not an ask): its 286 share is p.13-14 and 18-19 (4 pages; ep 120 holds p.15-17), so A10 makes its START 287 (stored [286]).",
+  "Ep 84 (afg row {197-198}): 197 p.12-13 are ep 87's (ask 16), so ch 197 is finished at ep 87, not 84.",
+  "Canon rows with no anchor: eps 39, 115 and 123. Ep 115 per Hunterpedia = 273 from p.6, 276 to p.17, 279 p.6 only; per programming-cafe = 273～, 276～. Anchoring ep 115 at 276 would make ep 116 (START 274) a back-jump needing rearranged. Ep 123 per programming-cafe = 291, 296.",
+  "programming-cafe (a regular source, call 61) has a 2011 Chimera Ant list (anicomi-hunterhunterchimeraant-list) and lists for the other arcs. It agreed with Hunterpedia on 11 of the 12 ENDs here. It dissents on ep 136 (318 → 135 only, contradicted by the captions) and on ep 120 (287), the ±1 wobble at boundaries.",
+  "Subtitle track: the kitsunekko mirror holds Netflix Japanese closed captions for all of HxH 2011 (anilist_id 11061; files labeled S05Exx by Netflix's season split, joined here by katakana title). Not yet calibrated against a viewing of yours, so nothing here rests on it alone; two lines checked against a viewing would make it a calibrated source for this series.",
+  "The stored rows' animefillerguide cites (asks 7-8) were not read today; nothing in this verdict rests on them.",
+  "Could not reach: https://hunterxhunter.fandom.com/robots.txt answered a Cloudflare challenge ('Just a moment...') on the first request of this run, so there was no page before it. Hunterpedia was then read only through its api.php, as the fandom record says; none of its live pages was read."
+ ]
+}
