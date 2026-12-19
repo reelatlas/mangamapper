@@ -110,3 +110,44 @@ The week's figure when the card was written: 21 % used; Fable 28 % of the week (
   186k and 183k tokens. What each changed in what is put to me is in my calls 95 to 97.
 - **A tool of the run:** `keep.py` in the session's scratch folder writes an agent's final reply to a file without the
   session retyping it; a verifier writes no file, and its report is kept whole that way.
+- **Lane A, fix round 1 and the second blind read (09:20 to 09:40 UTC):** `043b3785`, the hold as a row of its own
+  table, 167k tokens. The second read (`verify/blind-read-holds-2.md`, 148k): sound with fixes, the design holding;
+  five things before a merge, each a line or two (the census line's words, and five lines seven mutants pass). Fix
+  round 2 is out (`briefs/builder-holds-fix2.md`). The session's to write down or do at the deploy: its findings 6
+  (an alias hold cannot lift by the daily retry: a `refix.ts` run re-checks it), 8, 9, 10 and 11 (the migration
+  before any bundle).
+- **My answers to calls 95 to 97 (09:40 UTC) and a page for them:** `page/index.html`, built from the page kit, seen
+  headless at 1440 and 390 px in both themes before it went out; https://claude.ai/artifact/9QWTpqV5iVK9D6AwRceKqs.
+  A follow-up research ask on Soul Eater Not's Japanese labels is out (`briefs/research-soul-eater-not-jp.md`).
+
+## Call 97's apply (Ouran 26), read before it was built: what it takes
+
+Read by the session on 2026-12-19 after my yes; nothing is written yet, and no dry run exists yet. The package, in
+the order it lands, with what is missing for it:
+
+1. **The type** (`T6`): an entry in `scripts/ingest/lib/rulings/episode-types.ts` for episode 26, filler, citing the
+   verdict and its second read. Stored today: canon, minted by `wiki`. The heal's `assert-overrides` writes it.
+2. **The position** (`A1`, `A6`): a `delete_position` entry for episode 26 through the one writer
+   (`lib/anchor-research-write.ts`, the shape `scripts/ingest/research/batch26/rulings-w6-bbb.ts` used for Blood
+   Blockade Battlefront's filler finale), held to the stored sentence "34-36 + anime-original finale (parallels vol-6
+   chs 25-26)", START 34 and END 36. The hand-set reading point of 37 lives on that row and goes with it.
+3. **The three chapter rows on episode 26** (34, 35, 36, written by `manual`): NO PATH EXISTS. The writer of
+   `episode_chapters` refuses a list with no rows ("this writer never empties a position",
+   `lib/episode-chapters-write.ts`), and the position writer does not touch that table. Blood Blockade's finale had
+   no chapter rows, so the gap did not show there; `NEIGHBOR-FLAGS.md` names the same gap for a neighbor whose list
+   became plain. It is a small build of its own: the writer learns to empty a position, only beside a ruling that
+   deletes that position, held to the rows read; with cases, and a blind read, since it is the one writer of that
+   table. Episode 26 holds no source row (`episode_chapters_read_from`: 0).
+4. **The note on episodes 25 and 26** (`divergence`, "anime-original (parallels 25-26)", one entry of batch 10 for
+   both): stays as stored, as I ruled. Whether a `divergence` note may stand on a filler row is read from the census
+   after the dry run (`annotation_invalid`, `annotation_contradicts_row`).
+5. **The rulings it overtakes, marked in place in the commit that lands with the apply**
+   (`scripts/ingest/lib/rulings/applied/batch-10.ts`): the `A3` entry for episode 26, the `C2` entry (37), and the
+   `A40` entry's reason where it says the MU pin gave the continue point.
+6. **Then:** the heal, the census, every class that moves explained; `continue_source_without_kind` 1 to 0.
+
+**One thing that goes back to me before the wider rule lands.** I ruled that a loose series keeps no stored reading
+point until its episodes are mapped. rosario-vampire is loose and holds thirteen hand-set reading points (episodes 1
+to 13, kinds `walk` and `post_series`), which I ruled on 2026-08-27 from research of that day. Episode 26's point is
+cleared by this apply either way; whether the rule also clears those thirteen is put to me with the list, and no
+gate for the rule is built before I answer.
