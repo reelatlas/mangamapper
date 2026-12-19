@@ -603,9 +603,9 @@ export async function clearHeld(slug: string): Promise<void> {
 /** G58 (RM99): the AFL refresh has on file why this slug's page is not staged — an OPEN afl parse_integrity flag whose
  * detail names the page the site serves at that address instead (lib/resolve.ts#stageAfl files it) */
 async function aliasServedOnFile(slug: string): Promise<boolean> {
-  const { data, error } = await db.from('ingest_flags').select('detail').eq('series_key', slug).eq('source', 'afl').eq('kind', 'parse_integrity').eq('status', 'open');
-  if (error) throw new Error(`resolve read flags (${slug}): ${error.message}`);
-  return (data ?? []).some((f: { detail: Record<string, unknown> | null }) => f.detail?.aliasServes != null);
+  // paged and ordered (P32): one slug's open flags are few, and the read is held to the server's count all the same
+  const flags = await selectAll<{ detail: Record<string, unknown> | null }>('ingest_flags', 'detail', (q) => q.eq('series_key', slug).eq('source', 'afl').eq('kind', 'parse_integrity').eq('status', 'open').order('id'));
+  return flags.some((f) => f.detail?.aliasServes != null);
 }
 
 export const STATUS_MAP: Record<string, string> = {
