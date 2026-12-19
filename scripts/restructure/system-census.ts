@@ -17,7 +17,7 @@
 import { spawnSync } from 'node:child_process';
 import { readdirSync, readFileSync, existsSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROSTERED, LIB_SUPPORT } from '../ingest/rosters';
+import { rosterCheck } from '../ingest/rosters';
 import { libHash } from '../ingest/lib-hash';
 import { readFromFileChecks } from './read-from-census';
 import { verdictCoverage } from './verdict-sources';
@@ -38,14 +38,7 @@ run('one-hop-check', ['scripts/restructure/one-hop-check.ts']);
 
 // 4. rosters
 {
-  const dir = join(ROOT, 'scripts/ingest');
-  const files = readdirSync(dir).filter((f) => f.endsWith('.ts'));
-  const unlisted = files.filter((f) => !ROSTERED.has(f) && !LIB_SUPPORT.includes(f));
-  const hist = existsSync(join(dir, 'history')) ? readdirSync(join(dir, 'history')).filter((f) => f.endsWith('.ts')) : [];
-  const rosteredHistory = hist.filter((f) => ROSTERED.has(f));
-  const missing = [...ROSTERED].filter((f) => !existsSync(join(dir, f)));
-  const msg = `${files.length} scripts, ${unlisted.length} unlisted${unlisted.length ? ` (${unlisted.join(', ')})` : ''}, ${rosteredHistory.length} history files still rostered, ${missing.length} rostered files missing${missing.length ? ` (${missing.join(', ')})` : ''}`;
-  const ok = !unlisted.length && !rosteredHistory.length && !missing.length;
+  const { ok, msg } = rosterCheck(join(ROOT, 'scripts/ingest'));
   console.log(`  ${ok ? 'ok  ' : 'FAIL'} rosters: ${msg}`);
   if (!ok) fails.push('rosters');
 }
