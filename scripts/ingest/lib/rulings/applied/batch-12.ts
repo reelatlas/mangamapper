@@ -263,6 +263,19 @@ const AS_STORED_SWEEP: Record<string, { reason: string; retiresWhen: string }> =
   ['ajin-demi-human#13']: { reason: 'start/chapters_adapted REPAIRED in batch 15 (REPAIRS_APPROVED).', retiresWhen: 'OVERTAKEN — start/chapters_adapted repaired in batch 15' },
 };
 
+// entries RM81 wave 2 re-read, marked in place (the batch's close, 2026-12-20; the record is applied/rm81-w2.ts):
+// the entry stays as the record of what this batch applied; no value, reason or day of it changes
+const RM81_W2_OVERTAKEN: Record<string, string> = {
+  "my-hero-academia#42": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-a ask 19)",
+  "my-hero-academia#45": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-a ask 20)",
+  "my-hero-academia#50": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept, its START 94 since RM101 (2026-12-20, §12.199) (applied/rm81-w2.ts, my-hero-academia-a ask 21)",
+  "my-hero-academia#53": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-a ask 22)",
+  "my-hero-academia#57": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-a ask 23)",
+  "my-hero-academia#61": "OVERTAKEN by RM81 wave 2 (2026-12-20): now ep 61 END 121 [117] {117 (p.11-15; p.10, ep 60's last page, shown again first), 118, 119, 120, 121 (p.1-9)} (applied/rm81-w2.ts, my-hero-academia-a ask 24)",
+  "my-hero-academia#partial#39": "OVERTAKEN by RM81 wave 2 (2026-12-20): retired (applied/rm81-w2.ts, my-hero-academia-a ask 25)",
+  "my-hero-academia#graft#58": "OVERTAKEN by RM81 wave 2 (2026-12-20): now divergence {null} on ep 58 (applied/rm81-w2.ts, my-hero-academia-a ask 26)",
+  "my-hero-academia#rearranged#60,62": "OVERTAKEN by RM81 wave 2 (2026-12-20): now graft {115 (p.1-14)} on ep 62 (applied/rm81-w2.ts, my-hero-academia-a ask 27)",
+};
 // ---- entry builders
 const anchorEntry = ([sid, ep, ch, start, adapted, vol, note]: AnchorRow): RulingEntry => {
   const e: RulingEntry = {
@@ -279,6 +292,8 @@ const anchorEntry = ([sid, ep, ch, start, adapted, vol, note]: AnchorRow): Rulin
     e.cite = cite(sid, SWEEP);
     if (sweep.retiresWhen) e.retiresWhen = sweep.retiresWhen;
   }
+  const w2 = RM81_W2_OVERTAKEN[`${sid}#${ep}`];
+  if (w2) e.retiresWhen = w2;
   return e;
 };
 
@@ -327,6 +342,8 @@ const annotationEntry = ([sid, eps, kind, chapters, note]: AnnotationRow): Rulin
   };
   const later = ANNOTATIONS_OVERTAKEN[`${sid}#${kind}#${eps.join(',')}`];
   if (later) e.retiresWhen = later;
+  const w2 = RM81_W2_OVERTAKEN[`${sid}#${kind}#${eps.join(',')}`];
+  if (w2) e.retiresWhen = w2;
   return e;
 };
 

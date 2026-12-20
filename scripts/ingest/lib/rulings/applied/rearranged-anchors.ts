@@ -8,9 +8,18 @@ import type { RulingEntry } from '../types';
 const ON = '2026-08-23';
 const SCRIPT = 'scripts/ingest/apply-rearranged-anchors.ts';
 
+// entries RM81 wave 2 re-read, marked in place (the batch's close, 2026-12-20; the record is applied/rm81-w2.ts):
+// the entry stays as the record of what this batch applied; no value, reason or day of it changes
+const RM81_W2_OVERTAKEN: Record<string, string> = {
+  "my-hero-academia#108": "OVERTAKEN by RM81 wave 2 (2026-12-20): ep 108 END 224 [220] {220 (p.8, 12-15), 221-223, 224 (p.1-6)}, the START by RM101 (applied/rm81-w2.ts, my-hero-academia-b ask 61)",
+  "my-hero-academia#109": "OVERTAKEN by RM81 wave 2 (2026-12-20): now ep 109 END 228 [224] {218 (p.9-11), 224 (p.6-15), 225-226, 227 (p.2-3, 6-7, 9-15), 228} (applied/rm81-w2.ts, my-hero-academia-b ask 62)",
+  "my-hero-academia#110": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-b ask 63)",
+  "my-hero-academia#111": "OVERTAKEN by RM81 wave 2 (2026-12-20): now ep 111 END 236 [233] {233 (p.1-2, 4-15), 234-236} (applied/rm81-w2.ts, my-hero-academia-b ask 64)",
+};
 const anchor = (seriesId: string, batch: string, episode: number, chapter: number, start_chapter: number, chapters_adapted: string, volume: number | null, reason: string, ruledBy: 'Sean' | 'session' = 'session'): RulingEntry => ({
   seriesId, ruleId: 'A3', value: { episode, chapter, start_chapter, chapters_adapted, volume, source: 'manual' }, reason, ruledBy, ruledOn: ON,
   cite: [SCRIPT, 'docs/changelog.md §12.32', `${batch} verdict (${seriesId})`],
+  ...(RM81_W2_OVERTAKEN[`${seriesId}#${episode}`] ? { retiresWhen: RM81_W2_OVERTAKEN[`${seriesId}#${episode}`] } : {}),
 });
 
 export const ENTRIES: RulingEntry[] = [

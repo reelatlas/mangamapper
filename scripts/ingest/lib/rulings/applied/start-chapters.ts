@@ -22,10 +22,20 @@ const RM81_W1_OVERTAKEN: Record<string, string> = {
   "jujutsu-kaisen#42": "OVERTAKEN by RM81 wave 1 (2026-12-20): retired: the row holds START and list; the census re-proves it (audit-ui-truth.ts near line 839) (applied/rm81-w1.ts, jujutsu-kaisen ask 20)",
   "jujutsu-kaisen#45": "OVERTAKEN by RM81 wave 1 (2026-12-20): retired: the row holds START and list; the census re-proves it (audit-ui-truth.ts near line 839) (applied/rm81-w1.ts, jujutsu-kaisen ask 21)",
 };
+// entries RM81 wave 2 re-read, marked in place (the batch's close, 2026-12-20; the record is applied/rm81-w2.ts):
+// the entry stays as the record of what this batch applied; no value, reason or day of it changes
+const RM81_W2_OVERTAKEN: Record<string, string> = {
+  "naruto#110": "OVERTAKEN by RM81 wave 2 (2026-12-20): retired: the row holds START and list; the census re-proves it (audit-ui-truth.ts near line 839) (applied/rm81-w2.ts, naruto-b ask 33)",
+  "naruto#114": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept: START 189 stands (my call 5); the verdict's 190 refuted (applied/rm81-w2.ts, naruto-b ask 34)",
+  "naruto#117": "OVERTAKEN by RM81 wave 2 (2026-12-20): retired: the row holds START and list; the census re-proves it (audit-ui-truth.ts near line 839) (applied/rm81-w2.ts, naruto-b ask 35)",
+  "naruto#124": "OVERTAKEN by RM81 wave 2 (2026-12-20): retired: the row holds START and list; the census re-proves it (audit-ui-truth.ts near line 839) (applied/rm81-w2.ts, naruto-b ask 36)",
+  "naruto#127": "OVERTAKEN by RM81 wave 2 (2026-12-20): retired: the row holds START and list; the census re-proves it (audit-ui-truth.ts near line 839) (applied/rm81-w2.ts, naruto-b ask 37)",
+  "naruto#132": "OVERTAKEN by RM81 wave 2 (2026-12-20): retired: the row holds START and list; the census re-proves it (audit-ui-truth.ts near line 839) (applied/rm81-w2.ts, naruto-b ask 38)",
+};
 const start = (seriesId: string, episode: number, start_chapter: number, reason: string, majority = false): RulingEntry => ({
   seriesId, ruleId: majority ? 'A11' : 'A10', value: { episode, start_chapter }, reason: `${reason}${majority ? ' (majority rule decided this value; sliver rule may differ)' : ' (span opens on a whole chapter — sliver and majority rules agree)'}`,
   ruledBy: 'Sean', ruledOn: ON, cite: [SCRIPT, 'docs/changelog.md §12.27', `batch ${seriesId === 'oshi-no-ko' || seriesId === 'haikyu' || seriesId === 'naruto' ? '9' : '8'} verdict (${seriesId})`],
-  retiresWhen: RM81_W1_OVERTAKEN[`${seriesId}#${episode}`] ? `${RM81_W1_OVERTAKEN[`${seriesId}#${episode}`]} · before it: ${RETIRES}` : RETIRES, ...(majority ? { supersedes: 'A11 majority rule → A10 sliver rule (batch 14 tightened it; never re-normalized — A-6)' } : {}),
+  retiresWhen: RM81_W2_OVERTAKEN[`${seriesId}#${episode}`] ? `${RM81_W2_OVERTAKEN[`${seriesId}#${episode}`]} · before it: ${RETIRES}` : RM81_W1_OVERTAKEN[`${seriesId}#${episode}`] ? `${RM81_W1_OVERTAKEN[`${seriesId}#${episode}`]} · before it: ${RETIRES}` : RETIRES, ...(majority ? { supersedes: 'A11 majority rule → A10 sliver rule (batch 14 tightened it; never re-normalized — A-6)' } : {}),
 });
 
 export const ENTRIES: RulingEntry[] = [

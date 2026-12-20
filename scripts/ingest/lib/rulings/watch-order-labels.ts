@@ -199,10 +199,18 @@ export const ENTRIES: RulingEntry<WatchOrderRuling>[] = [
     ruleId: 'T29',
     value: { position: 113.1, record: { kind: 'movie', anilistId: 126659 } },
     reason:
-      "AniList 126659 format=MOVIE, 104 min, 2021-08-06 = the entry's stated date. en-WP: 'is a 2021 Japanese animated superhero film'. (AniList 142411 'Tabidachi' is a separate 6-min short, not this entry.)",
+      "RM81 wave 2, my-hero-academia-c ask 71, kept: AniList 126659 format=MOVIE, 104 min, 2021-08-06; en-WP: 'a 2021 Japanese animated superhero film', premiered in Japan August 6, 2021 (both read 2026-12-19). AniList 142411 'Tabidachi' is a separate 6-min OVA. No order-only component exists to derive the kind, so the ruling carries it.",
     ruledBy: 'Sean',
-    ruledOn: '2026-08-27',
-    cite: ['scripts/ingest/research/batch19/out/watch-order-kinds.json', 'https://anilist.co/anime/126659', 'https://en.wikipedia.org/wiki/My_Hero_Academia:_World_Heroes%27_Mission'],
+    ruledOn: '2026-12-20',
+    cite: [
+      "scripts/ingest/research/rm81/out/my-hero-academia-c.json",
+      "scripts/ingest/research/rm81/verify/my-hero-academia-c.md",
+      "https://graphql.anilist.co (Media id:126659)",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&redirects=1&format=json&titles=My_Hero_Academia:_World_Heroes%27_Mission",
+      'scripts/ingest/research/batch19/out/watch-order-kinds.json',
+      'https://anilist.co/anime/126659',
+      'https://en.wikipedia.org/wiki/My_Hero_Academia:_World_Heroes%27_Mission',
+    ],
   },
   {
     seriesId: 'prison-school',

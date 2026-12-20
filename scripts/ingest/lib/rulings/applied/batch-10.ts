@@ -238,6 +238,28 @@ const ANNOTATIONS: AnnotationRow[] = [
   ['the-ancient-magus-bride', [23, 24], 'divergence', '44-45', 'anime overtook serialization; execution differs'],
 ];
 
+// entries RM81 wave 2 re-read, marked in place (the batch's close, 2026-12-20; the record is applied/rm81-w2.ts):
+// the entry stays as the record of what this batch applied; no value, reason or day of it changes
+const RM81_W2_OVERTAKEN: Record<string, string> = {
+  "my-hero-academia#66": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-b ask 1)",
+  "my-hero-academia#72": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-b ask 2)",
+  "my-hero-academia#77": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-b ask 3)",
+  "my-hero-academia#80": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-b ask 4)",
+  "my-hero-academia#83": "OVERTAKEN by RM81 wave 2 (2026-12-20): now ep 83 END 174 [173] {173, 174 (the rest: p.1-8, 10-17)} (applied/rm81-w2.ts, my-hero-academia-b ask 5)",
+  "my-hero-academia#86": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-b ask 6)",
+  "my-hero-academia#divergence#64": "OVERTAKEN by RM81 wave 2 (2026-12-20): retired (applied/rm81-w2.ts, my-hero-academia-a ask 7)",
+  "my-hero-academia#rearranged#76,77": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-b ask 8)",
+  "my-hero-academia#graft#88": "OVERTAKEN by RM81 wave 2 (2026-12-20): now graft {192 (p.16-19), 193 (p.11-15)} on ep 88 (applied/rm81-w2.ts, my-hero-academia-b ask 9)",
+  "naruto#84": "OVERTAKEN by RM81 wave 2 (2026-12-20): now ep 84 END 146 [145] {145, 146} (applied/rm81-w2.ts, naruto-a ask 1)",
+  "naruto#87": "OVERTAKEN by RM81 wave 2 (2026-12-20): now ep 87 END 152 [151] {151, 152} (applied/rm81-w2.ts, naruto-a ask 2)",
+  "naruto#91": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, naruto-a ask 3)",
+  "naruto#94": "OVERTAKEN by RM81 wave 2 (2026-12-20): now ep 94 END 167 [165] {165 (closing pages, p.14-19: Jiraiya's plea that Tsunade treat his condition, his orders to Naruto, the snakes and Gamakichi summoned), 166, 167} (applied/rm81-w2.ts, naruto-a ask 4)",
+  "naruto#96": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, naruto-a ask 5)",
+  "naruto#98": "OVERTAKEN by RM81 wave 2 (2026-12-20): now ep 98 END 174 [172] {172, 173 (its opening: Tsunade's examination of Lee and her verdict that he give up being a ninja), 174 (p.1-7: Naruto's lunch with Iruka)} (applied/rm81-w2.ts, naruto-a ask 6)",
+  "naruto#continue#98": "OVERTAKEN by RM81 wave 2 (2026-12-20): retired as a release: the hand-set continue goes back to the healer, which gives 174 from ep 98's list (applied/rm81-w2.ts, naruto-a ask 7)",
+  "naruto#partial#92,93": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, naruto-a ask 8)",
+  "naruto#graft#97": "OVERTAKEN by RM81 wave 2 (2026-12-20): retired (A45, my call 4) (applied/rm81-w2.ts, naruto-a ask 9)",
+};
 // ---- entry builders (the ruleId is the rule each instance APPLIES)
 // a position (its anchor and its continue) a later ruling overtook, keyed sid#episode → the retire line, marked in place
 const POSITIONS_OVERTAKEN: Record<string, string> = {
@@ -261,6 +283,8 @@ const anchorEntry = ([sid, ep, ch, start, adapted, vol, note]: AnchorRow): Rulin
   if (sid === 'black-lagoon') e.retiresWhen = 'OVERTAKEN — replaced by the black-lagoon pass-3 per-episode map (§12.32; batch-10 arc-block anchors were stale)';
   const later = POSITIONS_OVERTAKEN[`${sid}#${ep}`];
   if (later) e.retiresWhen = later;
+  const w2 = RM81_W2_OVERTAKEN[`${sid}#${ep}`];
+  if (w2) e.retiresWhen = w2;
   return e;
 };
 
@@ -294,6 +318,8 @@ const continueEntry = ([sid, ep, cont, why]: ContinueRow): RulingEntry => {
   if (later) e.retiresWhen = later;
   const moved = CONTINUES_OVERTAKEN[`${sid}#${ep}`];
   if (moved) e.retiresWhen = moved;
+  const w2 = RM81_W2_OVERTAKEN[`${sid}#continue#${ep}`];
+  if (w2) e.retiresWhen = w2;
   return e;
 };
 
@@ -311,6 +337,8 @@ const annotationEntry = ([sid, eps, kind, chapters, note]: AnnotationRow): Rulin
   };
   const later = ANNOTATIONS_OVERTAKEN[`${sid}#${kind}#${eps.join(',')}`];
   if (later) e.retiresWhen = later;
+  const w2 = RM81_W2_OVERTAKEN[`${sid}#${kind}#${eps.join(',')}`];
+  if (w2) e.retiresWhen = w2;
   return e;
 };
 

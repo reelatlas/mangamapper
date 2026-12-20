@@ -223,6 +223,19 @@ const ANNOTATIONS_OVERTAKEN: Record<string, string> = {
   'ranking-of-kings#rearranged#2,3': "OVERTAKEN in part 2026-12-16 (batch 26 follow-up, Sean ruled calls 47, 54 and 55; research/batch26/rulings-w1-followups.ts, written by apply-w1-followups.ts) — ep 2's chapters '8-13' → '8, 11-13': of ch 8 ep 2 has only Kage's pledge, its deathbed, will and demon being ep 3's; ep 3's row stands",
 };
 
+// entries RM81 wave 2 re-read, marked in place (the batch's close, 2026-12-20; the record is applied/rm81-w2.ts):
+// the entry stays as the record of what this batch applied; no value, reason or day of it changes
+const RM81_W2_OVERTAKEN: Record<string, string> = {
+  "my-hero-academia#90": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-b ask 10)",
+  "my-hero-academia#96": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-b ask 11)",
+  "my-hero-academia#100": "OVERTAKEN by RM81 wave 2 (2026-12-20): ep 100 END 219 [216] {216 (p.11-13), 217, 218 (p.1-3, 12-15), 219 (p.1-10)}, the START by RM101 (applied/rm81-w2.ts, my-hero-academia-b ask 12)",
+  "my-hero-academia#101": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-b ask 13)",
+  "my-hero-academia#106": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-b ask 14)",
+  "my-hero-academia#112": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-b ask 15)",
+  "my-hero-academia#rearranged#101,102,103,104,105,106,107,108,109,110,111,112": "OVERTAKEN by RM81 wave 2 (2026-12-20): now rearranged {220-240, aired after 241-255} on eps 108, 109, 110, 111, 112 (applied/rm81-w2.ts, my-hero-academia-b ask 16)",
+  "my-hero-academia#divergence#104": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-b ask 17)",
+  "my-hero-academia#graft#113": "OVERTAKEN by RM81 wave 2 (2026-12-20): now graft {246 (p.4-8)} on ep 113 (applied/rm81-w2.ts, my-hero-academia-b ask 18)",
+};
 // ---- entry builders
 const anchorEntry = ([sid, ep, ch, start, adapted, vol, note]: AnchorRow): RulingEntry => {
   const e: RulingEntry = {
@@ -235,6 +248,8 @@ const anchorEntry = ([sid, ep, ch, start, adapted, vol, note]: AnchorRow): Rulin
   };
   if (sid === 'boruto-naruto-next-generations' && ep === 293) e.supersedes = 'the bare boruto ep-293 → 67 anchor (pre-batch-11; no full record)';
   if (sid === 'blood-blockade-battlefront' && ep === 12) e.retiresWhen = "OVERTAKEN 2026-12-17 (batch 26 wave 6, Sean ruled call 59; research/batch26/rulings-w6-bbb.ts, written by apply-w6-bbb.ts) — the season's list left the filler finale (A1) for its own episodes: ep 1 '1-2', 2 '4', 3 '5', 4 '6', 5 '8', 6 '11', 7 '9' (rearranged), 8 '12', 9 '13', 10 '14'; ep 12 holds no position";
+  const w2 = RM81_W2_OVERTAKEN[`${sid}#${ep}`];
+  if (w2) e.retiresWhen = w2;
   return e;
 };
 
@@ -270,6 +285,8 @@ const annotationEntry = ([sid, eps, kind, chapters, note]: AnnotationRow): Rulin
   if (sid === 'berserk' && eps.length === 1 && eps[0] === 1) e.supersedes = 'batch-6 berserk ep-1 annotation (read ep 1 as numbered chs 1-3; those are vol-5 Zodd material)';
   const later = ANNOTATIONS_OVERTAKEN[`${sid}#${kind}#${eps.join(',')}`];
   if (later) e.retiresWhen = later;
+  const w2 = RM81_W2_OVERTAKEN[`${sid}#${kind}#${eps.join(',')}`];
+  if (w2) e.retiresWhen = w2;
   return e;
 };
 

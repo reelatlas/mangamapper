@@ -66,6 +66,7 @@ export const ENTRIES: RulingEntry[] = [
     value: { position: 171, surface: '170+1', title: 'No. 170+1: More', air_date: '2026-05-02', anilist: 204356, adapts: 'ch 431', source: 'ruling', disposition: 'order_only' },
     reason: "adapts ch 431 'More' (vol 42 bonus). Community numbering '170+1' — essential canon the community groups with the series; SURFACE as 170+1 (not ep 171). Order-only after the FINAL SEASON (component via stitch OVERRIDE_CHAINS extras); counts stay 170. Stored at ingest_fractionals position 171 so it sorts after the run",
     ruledBy: 'Sean', ruledOn: D, cite: [SCRIPT, '§12.35'],
+    retiresWhen: "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-c ask 65)",
   },
   {
     seriesId: 'my-hero-academia', ruleId: 'N31',
