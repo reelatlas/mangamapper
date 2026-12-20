@@ -44,6 +44,36 @@ All five ruled 2026-12-20; call 5 opened RM101 (the rules of August read again).
    and if we need it at all, or if we need to restructure." APPLIED catalog-wide 2026-12-20 (changelog §12.199): the
    packages of this wave are built on the edges as they now stand, every `old` read after that repair.
 
+## Read again under RM101 (2026-12-20, after the edges were applied catalog-wide)
+
+"Curated by rule, by series" below was written before call 5 was ruled and before the edges of §12.199 landed. Where a
+line there rests on the five pages (an A10 "scrap", an A47 "tail", a `partial {X}` added only to name a held tail), it
+is read again by these rules, which the writer enforces on the package's own rows (`w2-package.ts`):
+
+1. **START and END are read from the rows the package writes** (`lib/episode-edges.ts`). A share shown for the first
+   time, in story order, sets the edge at any size. No `partial` annotation is added for a share at an edge: the row
+   holds the part and its pages.
+2. **A share is not a story row only where the verdict's finding, as its check corrected it, says so**: pages an
+   earlier episode already adapted (a replay, a recap, a flashback) are `reshown`, naming that episode; a far-earlier
+   piece moved to the opening (A12) or a later piece pulled forward (call 3) is a `moved_scene`; a single panel or a
+   cameo is a `glimpse`. Nothing else is taken out of an edge by its size.
+3. **Every `old` is the database's today** (`stored.ts`), never a verdict's `value_stored`.
+4. **A package lists each position where rules 1 and 2 give another edge than the line below**, with the page facts.
+
+What changes from the lines below, by these rules (each stays as stored on the edge, and the list lands page by page):
+
+- Hunter x Hunter ep 82: END 194 stays (five first-time story pages of 194); no partial. Ep 111: START 262 stays (one
+  page of 262, its closing narration, first adapted here).
+- Demon Slayer eps 31, 32, 45: the ENDs stay 62, 64, 102 (the next chapter's first two pages close each episode);
+  no partials. Ep 26: START 51, END 54 stays (54 p.1-4, first-time pages). Eps 25/26 are still one write (call 3).
+- Jujutsu Kaisen ep 37: START 100 stays (100's last five pages, first shown here); its sentence still gains "the
+  rest" so chapter 100 is finished there.
+- My Hero Academia ep 22: END 38 stays (38 p.1-2); no partial. Ep 60: START 113 stays (113 p.17, first shown here).
+  Eps 37, 51, 52: the START is the chapter of the opening share (61, 97, 99) where its pages are first shown there.
+  Ep 62: START 121 as curated (115 p.1-14 is a moved scene). Ep 109: START 224 as curated (218 p.9-11 a moved scene).
+- Naruto: every START and END by rule 1 on its page-split list (eps 38, 47, 54 open on a closing share of the
+  chapter before; ep 57 on 95 p.6-12; ep 100 on 179 p.11-19), each named in the package's report.
+
 ## Watches (the run sheet, section V)
 
 - The Promised Neverland ep 16, 18:25-19:31: who is under the demon, what becomes of the shelter (END 106, 112, or no
