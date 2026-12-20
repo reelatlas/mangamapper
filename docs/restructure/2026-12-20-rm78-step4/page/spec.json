@@ -1,57 +1,469 @@
 {
- "title": "What an episode's chapter rows say today",
- "sub": "Step 4, page 1: what exists, before any new words",
- "line": "Every kind of fact a row holds, its count, and one real episode for each, drawn as the row would read today.",
+ "title": "An episode's row: today and recommended",
+ "sub": "Step 4 of the rows work: what exists, and what I recommend",
+ "line": "Each case is a real episode, drawn in the app's four columns: episode, chapters, continue point, note.",
  "head_bullets": [
   "Each chapter an episode touches is a stored row: {rows} rows on {positions_with_rows} episodes",
-  "The chapters, the continue point and the note are worked out today from the hand-written list, not from the rows",
-  "On {cell_differs} of {cell_walked} episodes the list read today and the rows give different chapters; each case says where",
-  "My answer of 2026-12-16 stands until page 2: the chapters cell lists what an episode adapts for the first time, and a moved scene or a re-shown chapter shows when the row is opened",
-  "Nothing here is a proposal: the words come on page 2, after my reaction"
+  "Today the chapters, the continue point and the note are worked out from the hand-written list, not from the rows",
+  "On {cell_differs} of {cell_walked} episodes the list read today and the rows give different chapters",
+  "The recommended tables are worked out from the rows by a sketch of the rules, so every example is real",
+  "A column marked back end only is stored and not shown on screen"
  ],
- "facts_head": ["Fact", "Stored as", "Count", "A rule words it today", "Sketched 2026-12-16"],
+ "rec_title": "What I recommend",
+ "rec_bullets": [
+  "Chapters: every chapter the episode shows new story from, in number order; a moved scene's chapter is in the list",
+  "A glimpse and a re-shown chapter are not in the list; the note names them",
+  "Continue point: one chapter; the earliest one the episode leaves open, else the next one not yet adapted",
+  "Note: one fixed phrase for each fact, in chapter order, written by rule",
+  "The rest of a chapter after a glimpse counts as the whole chapter",
+  "Back end only for now: pages, START and END, the continue point's kind, the story weight, how sure a row is"
+ ],
+ "facts_title": "Each fact, and its note",
+ "facts_head": [
+  "Fact",
+  "Stored as",
+  "Count",
+  "Note written automatically today",
+  "Recommended note"
+ ],
  "facts": [
-  ["How much", "Whole", "{whole} rows", "Nothing to say", "whole chapter"],
-  ["How much", "Shortened", "{shortened} rows", "No", "shortened"],
-  ["How much", "Partially adapted", "{partially_adapted} rows, {partially_adapted_with_pages} with pages", "Only the last chapter: \"Ch 46 partially adapted\"", "p.8-21 partially adapted"],
-  ["Shown before", "Re-shown", "{reshown} rows, {reshown_named} name the first episode", "No", "re-shown · first adapted in ep 140"],
-  ["Out of its place", "Moved scene", "{moved_scene} rows", "No", "moved scene · a flashback"],
-  ["Story weight", "Glimpse", "{glimpse} rows; blank on every other row", "No", "Not sketched (added 2026-12-20)"],
-  ["How sure", "Researched", "{researched} rows", "No", "Nothing to say"],
-  ["How sure", "Derived", "{derived} rows", "No", "Nothing to say"],
-  ["How sure", "Worked out", "{worked_out} rows", "No", "best estimate"]
+  [
+   "How much",
+   "Whole",
+   "{whole} rows",
+   "None needed",
+   "None needed"
+  ],
+  [
+   "How much",
+   "Shortened",
+   "{shortened} rows",
+   "None",
+   "Ch 172-176 shortened"
+  ],
+  [
+   "How much",
+   "Partially adapted, left open",
+   "{pos_end_part} episodes end on one",
+   "Only the last chapter: Ch 174 partially adapted",
+   "Every chapter left open: Ch 173, 174 partially adapted"
+  ],
+  [
+   "How much",
+   "Partially adapted, begun earlier",
+   "{pos_start_part} episodes start on one",
+   "None",
+   "Ch 51 begun in ep 25"
+  ],
+  [
+   "Shown before",
+   "Re-shown",
+   "{reshown} rows",
+   "None",
+   "Ch 276 re-shown from ep 81"
+  ],
+  [
+   "Out of its place",
+   "Moved scene",
+   "{moved_scene} rows",
+   "None",
+   "Scene from ch 184"
+  ],
+  [
+   "Story weight",
+   "Glimpse",
+   "{glimpse} rows",
+   "None",
+   "Glimpse of ch 62"
+  ],
+  [
+   "How sure",
+   "Worked out",
+   "{worked_out} rows",
+   "None",
+   "(best estimate), after the words it qualifies"
+  ],
+  [
+   "Skipped chapters",
+   "Worked out from the lists",
+   "{note_skip_previous} + {note_skip_later} + {note_skip_partly} + {note_skip_never} episodes",
+   "Yes: four outcomes",
+   "As today"
+  ],
+  [
+   "Chapters stepped over",
+   "Worked out from the lists",
+   "{note_stepped} episodes",
+   "Yes",
+   "As today"
+  ],
+  [
+   "Pages",
+   "On the row",
+   "{partially_adapted_with_pages} of {partially_adapted} parts",
+   "None",
+   "Back end only for now"
+  ]
  ],
- "notes_head": ["Note, as stored", "Episodes", "What it says"],
- "notes": [
-  ["Ch 46 partially adapted", "{note_end_open}", "The episode stops partway through its last chapter"],
-  ["Skips ch 592, previously adapted in ep 508, 509", "{note_skip_previous}", "A chapter jumped over that an earlier episode adapted"],
-  ["Skips ch 37, not adapted until ep 24", "{note_skip_later}", "A chapter jumped over that a later episode adapts"],
-  ["Skips ch 102, 103, partly adapted in ep 27", "{note_skip_partly}", "A chapter jumped over that other episodes hold only as a part"],
-  ["Skips ch 529, not adapted in later ep", "{note_skip_never}", "A chapter jumped over that no episode adapts"],
-  ["Ch 40-44 previously adapted in ep 15, 16", "{note_stepped}", "The next chapters were adapted earlier, so the continue point steps past them"]
+ "legend": [
+  [
+   "Note written automatically today",
+   "Whether a rule already writes this note, with nobody typing it"
+  ],
+  [
+   "Recommended note",
+   "The words I recommend the note says, written by rule the same way"
+  ],
+  [
+   "Back end only",
+   "Stored and used to work the row out; not shown on screen in the first pass"
+  ],
+  [
+   "Drafted 2026-12-16",
+   "The opened row's words from the nine-cases page, which I answered as recommended; a draft, never built"
+  ]
  ],
  "notes_after": [
-  "{notes_by_rule} episodes carry a note written by rule; {notes_by_hand} carry one written by hand",
+  "{notes_by_rule} episodes carry a note written by rule today; {notes_by_hand} carry one written by hand",
   "{sentences} episodes hold a hand-written list of chapters, {sentences_with_words} of them with words in brackets",
   "{annotations} hand-written annotations hold the rest: {annotation_kinds}",
   "{positions_without_rows} episodes with a position have no rows yet"
  ],
- "sketch_note": "The 2026-12-16 column is the opened row as sketched in words on the nine-cases page, which I answered as recommended. It was a sketch, and none of it is built.",
  "cases": [
-  {"key": "plain", "name": "Whole chapters, nothing else", "count": "{pos_plain} episodes", "what": "Every chapter is adapted start to end.", "series": "demon-slayer-kimetsu-no-yaiba", "episodes": [47], "unsaid": []},
-  {"key": "end-open", "name": "The last chapter is left open", "count": "{pos_end_part} episodes end on a part", "what": "The episode stops partway through its last chapter, and a later one goes on in it.", "series": "naruto", "episodes": [98], "unsaid": ["Which pages of chapter 174 it shows (stored: p.1-7)", "Which episode finishes the chapter", "That chapter 173 is also a part"]},
-  {"key": "start-part", "name": "The first chapter was begun earlier", "count": "{pos_start_part} episodes start on a part", "what": "The episode opens on the rest of a chapter an earlier episode began.", "series": "demon-slayer-kimetsu-no-yaiba", "episodes": [25, 26], "unsaid": ["That episode 26 opens on a part of chapter 51 (stored: p.12-19)", "That chapters 51 and 53 are finished here"], "sketch": "ch 7  partially adapted · finished here"},
-  {"key": "two-open", "name": "Two chapters left open", "count": "{pos_two_parts} episodes hold parts of two chapters or more", "what": "The episode shows part of two chapters and finishes neither.", "series": "fist-of-the-north-star", "episodes": [144, 145], "unsaid": ["That chapters 195 and 196 are both left open", "Why the continue point is the earlier one"], "off": "The continue point of episode 144 is set by hand at 195. The rule alone reads the list's prose and gives 197. Both episodes store chapter 195 whole, which cannot both be true: wave 3 reads them."},
-  {"key": "shared-start", "name": "Several episodes start on one chapter", "count": "{chapters_in_three_or_more} chapters are held as a part by three episodes or more", "what": "One chapter is adapted a part at a time, and each episode starts on it.", "series": "saint-seiya-knights-of-the-zodiac", "episodes": [39, 40, 41], "also": [{"series": "dragon-ball-z", "episodes": [17, 18, 19]}], "unsaid": ["Which part each episode holds (Dragon Ball Z stores p.1-4, p.5-9 and p.10 on; Saint Seiya stores none)", "That the chapter was begun in an earlier episode", "Which episode finishes it"]},
-  {"key": "far-apart", "name": "One chapter in two episodes far apart", "count": "{chapters_split_far_apart} chapters are split between episodes that are not neighbors", "what": "An episode adapts the pages of a chapter that an earlier episode left out.", "series": "naruto", "episodes": [107], "unsaid": ["That chapter 172 is a part here (stored: p.11-12)", "That episode 98 holds the rest", "That chapter 184 is a scene moved here"]},
-  {"key": "glimpse-end", "name": "A glimpse closes the episode", "count": "{glimpse} rows are a glimpse", "what": "The last seconds show a page of the next chapter, which the next episode adapts.", "series": "demon-slayer-kimetsu-no-yaiba", "episodes": [31, 32], "unsaid": ["The glimpse of chapter 62 in episode 31, and of chapter 64 in episode 32", "Whether chapter 62 in episode 32 reads whole: its row is a part, p.3-19, the rest after the glimpse"]},
-  {"key": "glimpse-else", "name": "A glimpse inside an episode", "count": "{pos_glimpse} episodes hold one", "what": "A panel or a moment of another chapter, with no story of its own.", "series": "jujutsu-kaisen", "episodes": [26], "also": [{"series": "d-gray-man", "episodes": [98]}, {"series": "a-certain-scientific-railgun", "episodes": [62]}], "unsaid": ["The glimpse itself", "Which episode adapts the chapter"]},
-  {"key": "reshown", "name": "Shown before, shown again", "count": "{reshown} rows on {pos_reshown} episodes", "what": "Pages an earlier episode adapted, played again.", "series": "kingdom", "episodes": [81, 82], "also": [{"series": "my-hero-academia", "episodes": [169]}, {"series": "kimi-ni-todoke-from-me-to-you", "episodes": [39]}], "unsaid": ["That the chapter is shown again, and where it was first adapted"], "sketch": "ch 227-228  re-shown · first adapted in ep 140"},
-  {"key": "moved-far", "name": "A scene moved from elsewhere", "count": "{moved_scene} rows on {pos_moved} episodes", "what": "A scene from an earlier or a later chapter, placed here.", "series": "bleach-thousand-year-blood-war", "episodes": [31], "also": [{"series": "demon-slayer-kimetsu-no-yaiba", "episodes": [25]}], "unsaid": ["That the scene is here, and which chapter it comes from"], "sketch": "ch 90  moved scene · a flashback"},
-  {"key": "out-of-order", "name": "Chapters out of order", "count": "{rearranged} annotations say an episode goes back in the source", "what": "The episode plays its chapters in another order than the book.", "series": "beastars", "episodes": [27], "unsaid": ["The order the episode plays them in", "Which of the listed chapters are scenes moved here"]},
-  {"key": "shortened", "name": "Chapters cut down", "count": "{shortened} rows on {pos_shortened} episodes", "what": "The chapter is adapted start to end, with material cut.", "series": "beastars", "episodes": [47], "also": [{"series": "ajin-demi-human", "episodes": [1]}], "unsaid": ["That the chapters are shortened"], "sketch": "ch 399-400  shortened"},
-  {"key": "skips", "name": "Chapters skipped", "count": "{note_skip_previous} + {note_skip_later} + {note_skip_partly} + {note_skip_never} episodes, by outcome", "what": "The episode jumps over chapters, and the note says what became of each.", "series": "a-couple-of-cuckoos", "episodes": [24, 25], "also": [{"series": "07-ghost", "episodes": [9]}, {"series": "golden-kamuy", "episodes": [44]}, {"series": "barakamon", "episodes": [2]}], "unsaid": []},
-  {"key": "stepped", "name": "The next chapters were adapted earlier", "count": "{note_stepped} episodes", "what": "The continue point steps past chapters an earlier episode adapted.", "series": "black-butler", "episodes": [2, 3], "unsaid": []},
-  {"key": "estimate", "name": "A best estimate, no page read", "count": "{worked_out} rows", "what": "The filler guide gives a range and nothing more, so a chapter two episodes share is written as a part of each.", "series": "a-couple-of-cuckoos", "episodes": [34, 35, 36], "unsaid": ["That the split is an estimate"], "sketch": "ch 104-105  partially adapted · best estimate"}
+  {
+   "key": "plain",
+   "name": "Whole chapters, nothing else",
+   "count": "{pos_plain} episodes",
+   "what": "Every chapter is adapted start to end.",
+   "series": "demon-slayer-kimetsu-no-yaiba",
+   "episodes": [
+    47
+   ],
+   "changes": [
+    "Nothing changes: no note is needed"
+   ]
+  },
+  {
+   "key": "end-open",
+   "name": "Chapters left open",
+   "count": "{pos_end_part} episodes end on a part",
+   "what": "The episode stops partway through a chapter, and a later episode goes on in it.",
+   "series": "naruto",
+   "episodes": [
+    98
+   ],
+   "changes": [
+    "Today only the last chapter is named; chapter 173, also left open, is not",
+    "Recommended: every chapter left open is named, and the continue point is the earliest of them"
+   ]
+  },
+  {
+   "key": "start-part",
+   "name": "The first chapter was begun earlier",
+   "count": "{pos_start_part} episodes start on a part",
+   "what": "The episode opens on the rest of a chapter an earlier episode began.",
+   "series": "demon-slayer-kimetsu-no-yaiba",
+   "episodes": [
+    25,
+    26
+   ],
+   "changes": [
+    "Today nothing says an episode opens partway into a chapter",
+    "Recommended: \"begun in ep N\" says where its first part is"
+   ],
+   "draft": "ch 7  partially adapted · finished here"
+  },
+  {
+   "key": "two-open",
+   "name": "Two chapters left open",
+   "count": "{pos_two_parts} episodes hold parts of two chapters or more",
+   "what": "The episode shows part of two chapters and finishes neither.",
+   "series": "fist-of-the-north-star",
+   "episodes": [
+    144,
+    145
+   ],
+   "assume": [
+    {
+     "series": "fist-of-the-north-star",
+     "episode": 144,
+     "chapter": 195,
+     "extent": "partially_adapted"
+    },
+    {
+     "series": "fist-of-the-north-star",
+     "episode": 145,
+     "chapter": 195,
+     "extent": "partially_adapted"
+    },
+    {
+     "series": "fist-of-the-north-star",
+     "episode": 145,
+     "chapter": 196,
+     "extent": "partially_adapted"
+    }
+   ],
+   "changes": [
+    "Today the continue point of episode 144 is set by hand at 195; the rule alone reads the list's prose and gives 197",
+    "Recommended: both chapters are named and the continue point is the earlier one, with nothing set by hand"
+   ],
+   "assumed": "Assumed for the recommended table, until wave 3 reads the two episodes: chapter 195 is a part in both, and chapter 196 a part in both. As stored, chapter 195 is whole in both, which cannot be true."
+  },
+  {
+   "key": "shared-start",
+   "name": "Several episodes start on one chapter",
+   "count": "{chapters_in_three_or_more} chapters are held as a part by three episodes or more",
+   "what": "One chapter is adapted a part at a time, and each episode starts on it.",
+   "series": "saint-seiya-knights-of-the-zodiac",
+   "episodes": [
+    39,
+    40,
+    41
+   ],
+   "also": [
+    {
+     "series": "dragon-ball-z",
+     "episodes": [
+      17,
+      18,
+      19
+     ]
+    }
+   ],
+   "changes": [
+    "Today each episode says only that the chapter is partially adapted, and Saint Seiya 40's list comes out empty",
+    "Recommended: each episode says whether the chapter is still open and where it began"
+   ]
+  },
+  {
+   "key": "far-apart",
+   "name": "One chapter in two episodes far apart",
+   "count": "{chapters_split_far_apart} chapters are split between episodes that are not neighbors",
+   "what": "An episode adapts the pages of a chapter that an earlier episode left out.",
+   "series": "naruto",
+   "episodes": [
+    107
+   ],
+   "changes": [
+    "Today nothing says chapters 172 and 173 were begun nine episodes earlier, or that chapter 184 is a scene",
+    "Recommended: both are said, and the scene's chapter joins the list"
+   ]
+  },
+  {
+   "key": "glimpse-end",
+   "name": "A glimpse closes the episode",
+   "count": "{glimpse} rows are a glimpse",
+   "what": "The last seconds show a page of the next chapter, which the next episode adapts.",
+   "series": "demon-slayer-kimetsu-no-yaiba",
+   "episodes": [
+    31,
+    32
+   ],
+   "changes": [
+    "Today the glimpse is stored and said nowhere",
+    "Recommended: the note names it; the continue point is the next chapter either way",
+    "Episode 32 holds the rest of chapter 62 after the glimpse: it counts as the whole chapter"
+   ]
+  },
+  {
+   "key": "glimpse-else",
+   "name": "A glimpse inside an episode",
+   "count": "{pos_glimpse} episodes hold one",
+   "what": "A panel or a moment of another chapter, with no story of its own.",
+   "series": "jujutsu-kaisen",
+   "episodes": [
+    26
+   ],
+   "also": [
+    {
+     "series": "d-gray-man",
+     "episodes": [
+      98
+     ]
+    },
+    {
+     "series": "a-certain-scientific-railgun",
+     "episodes": [
+      62
+     ]
+    }
+   ],
+   "changes": [
+    "Recommended: the note names the glimpse, and its chapter stays out of the list"
+   ]
+  },
+  {
+   "key": "reshown",
+   "name": "Shown before, shown again",
+   "count": "{reshown} rows on {pos_reshown} episodes",
+   "what": "Pages an earlier episode adapted, played again.",
+   "series": "kingdom",
+   "episodes": [
+    81,
+    82
+   ],
+   "also": [
+    {
+     "series": "my-hero-academia",
+     "episodes": [
+      169
+     ]
+    },
+    {
+     "series": "kimi-ni-todoke-from-me-to-you",
+     "episodes": [
+      39
+     ]
+    }
+   ],
+   "changes": [
+    "Today a re-shown chapter is counted as adapted (Kingdom 82, My Hero Academia 169), and Kimi ni Todoke 39's list is the two chapters it skips",
+    "Recommended: it leaves the list and the note names it, with the episode that first adapted it where that is stored"
+   ],
+   "draft": "ch 227-228  re-shown · first adapted in ep 140"
+  },
+  {
+   "key": "moved-far",
+   "name": "A scene moved from elsewhere",
+   "count": "{moved_scene} rows on {pos_moved} episodes",
+   "what": "A scene from an earlier or a later chapter, placed here.",
+   "series": "bleach-thousand-year-blood-war",
+   "episodes": [
+    31
+   ],
+   "also": [
+    {
+     "series": "demon-slayer-kimetsu-no-yaiba",
+     "episodes": [
+      25
+     ]
+    }
+   ],
+   "changes": [
+    "Today the scene is said nowhere, and Bleach 31's list comes out empty",
+    "Recommended, on my words of 2026-12-20: the scene's chapter is in the list, and the note says it is a scene",
+    "This changes one answer of 2026-12-16, where a moved scene showed only when the row was opened"
+   ],
+   "draft": "ch 90  moved scene · a flashback"
+  },
+  {
+   "key": "late-whole",
+   "name": "A skipped chapter adapted later, whole",
+   "count": "My answer of 2026-12-16: it sits in the list as any chapter",
+   "what": "A chapter the anime jumped over comes back whole, beside later chapters.",
+   "series": "jujutsu-kaisen",
+   "episodes": [
+    30
+   ],
+   "changes": [
+    "The list and the skip note stand as today",
+    "Recommended: chapter 79 is also left open, so it is named and the continue point is the earlier one"
+   ],
+   "draft": "ch 64  whole chapter"
+  },
+  {
+   "key": "out-of-order",
+   "name": "Chapters out of order",
+   "count": "{rearranged} annotations say an episode goes back in the source",
+   "what": "The episode plays its chapters in another order than the book.",
+   "series": "beastars",
+   "episodes": [
+    27
+   ],
+   "changes": [
+    "The list stays in number order; the order on screen is not said",
+    "The hardest shape: scenes, a part begun earlier, skips and a chapter left open in one note",
+    "The continue point moves to the earliest chapter left open; the dry run lists every episode where it would"
+   ]
+  },
+  {
+   "key": "shortened",
+   "name": "Chapters cut down",
+   "count": "{shortened} rows on {pos_shortened} episodes",
+   "what": "The chapter is adapted start to end, with material cut.",
+   "series": "beastars",
+   "episodes": [
+    47
+   ],
+   "also": [
+    {
+     "series": "ajin-demi-human",
+     "episodes": [
+      1
+     ]
+    }
+   ],
+   "changes": [
+    "Today a shortened chapter is said nowhere, and Ajin 1's list comes out empty",
+    "Recommended: the note says which chapters are shortened"
+   ],
+   "draft": "ch 399-400  shortened"
+  },
+  {
+   "key": "skips",
+   "name": "Chapters skipped",
+   "count": "{note_skip_previous} + {note_skip_later} + {note_skip_partly} + {note_skip_never} episodes, by outcome",
+   "what": "The episode jumps over chapters, and the note says what became of each.",
+   "series": "a-couple-of-cuckoos",
+   "episodes": [
+    24,
+    25
+   ],
+   "also": [
+    {
+     "series": "07-ghost",
+     "episodes": [
+      9
+     ]
+    },
+    {
+     "series": "golden-kamuy",
+     "episodes": [
+      44
+     ]
+    },
+    {
+     "series": "barakamon",
+     "episodes": [
+      2
+     ]
+    }
+   ],
+   "changes": [
+    "Nothing changes: these notes are written by rule today",
+    "A Couple of Cuckoos 25 has no rows yet, so nothing is worked out for it"
+   ]
+  },
+  {
+   "key": "stepped",
+   "name": "The next chapters were adapted earlier",
+   "count": "{note_stepped} episodes",
+   "what": "The continue point steps past chapters an earlier episode adapted.",
+   "series": "black-butler",
+   "episodes": [
+    2,
+    3
+   ],
+   "changes": [
+    "Nothing changes: this note is written by rule today"
+   ]
+  },
+  {
+   "key": "estimate",
+   "name": "A best estimate, no page read",
+   "count": "{worked_out} rows",
+   "what": "The filler guide gives a range and nothing more, so a chapter two episodes share is written as a part of each.",
+   "series": "a-couple-of-cuckoos",
+   "episodes": [
+    34,
+    35,
+    36
+   ],
+   "changes": [
+    "Today nothing says the split is an estimate",
+    "Recommended: the note says so, as I answered on 2026-12-16"
+   ],
+   "draft": "ch 104-105  partially adapted · best estimate"
+  }
  ]
 }
