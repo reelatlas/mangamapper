@@ -39,7 +39,7 @@ const CALL = 'RM81 wave 1 (my calls of 2026-12-20)';
 
 type VSource = { url: string; quote?: string; shows?: string; lineage?: string };
 type VRuling = { ask: number; value_after: unknown; reason_after: string; sources: VSource[] };
-type VRepair = { episode: number; field: string; old: string; new: string; why: string; sources: (VSource | string)[] };
+type VRepair = { episode: number; field: string; old: string | null; new: string; why: string; sources: (VSource | string)[] };
 export const V: { rulings: VRuling[]; repairs: VRepair[] } = JSON.parse(readFileSync(VERDICT, 'utf8'));
 export const ask = (n: number): VRuling => V.rulings.find((r) => r.ask === n)!;
 export const repair = (episode: number, field: string): VRepair => V.repairs.find((r) => r.episode === episode && r.field === field)!;
@@ -55,7 +55,9 @@ export const REPAIRED = [83, 99, 110, 116, 120, 80, 87, 90, 94, 95, 97, 98];
 const change = (episode: number, field: 'start_chapter' | 'chapters_adapted', note: string): ResearchChange => {
   const r = repair(episode, field);
   const value = episode === 110 && field === 'chapters_adapted' ? EP110_SPAN : r.new;
-  return { series_id: S, episode, field, old: r.old, new: value, why: words(`${CALL} (${note}): ${r.why}`) };
+  // a verdict's old for an empty field is its word for NULL; the writer holds old: null to IS NULL (since a6d875f0)
+  const stored = r.old === null || r.old === 'null' || r.old === '' ? null : r.old;
+  return { series_id: S, episode, field, old: stored, new: value, why: words(`${CALL} (${note}): ${r.why}`) };
 };
 export const CHANGES: ResearchChange[] = REPAIRED.flatMap((ep) => [
   change(ep, 'start_chapter', ep === 83 ? 'ep 83 START, the curation' : 'a repair, as the verdict'),

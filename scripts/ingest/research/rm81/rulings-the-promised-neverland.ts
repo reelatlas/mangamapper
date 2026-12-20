@@ -30,8 +30,8 @@ export const S = 'the-promised-neverland';
 export const VERDICT = 'scripts/ingest/research/rm81/out/the-promised-neverland.json';
 export const REPORT = 'scripts/ingest/research/rm81/verify/the-promised-neverland.md';
 const CALL = 'RM81 wave 1, my call of 2026-12-20';
-/** a stored NULL as the verdict read it: the writer matches no `old` to it (above) */
-export const STORED_NULL = '';
+/** a stored NULL as the verdict read it: the change names old: null (the writer holds it to IS NULL since a6d875f0) */
+export const STORED_NULL = null;
 
 /** ep 22's tail, as the sentence and the row say it (A47) */
 export const TAIL_171 = "171 (one scene, the next chapter's opening, trailing: the Mamas' chest chips already nullified)";
@@ -40,7 +40,7 @@ export const CHANGES: ResearchChange[] = [
   { series_id: S, episode: 15, field: 'end_chapter', old: '50', new: '55', why: `${CALL}, ask 2: S2 ep 3 runs through ch 55 (the shelter's water and power, matched on the episode's track); the fan wiki's Episode 15 field and chapter pages, en-WP's summary` },
   { series_id: S, episode: 15, field: 'start_chapter', old: STORED_NULL, new: '50', why: `${CALL}, ask 2: the episode opens on ch 50's farewell (the track at 01:46-03:40 against the wiki's Chapter 50 page)` },
   { series_id: S, episode: 15, field: 'chapters_adapted', old: STORED_NULL, new: '50, 51, 52 (to the way into the shelter), 54 (the HELP room), 55', why: `${CALL}, ask 2: the verdict's sentence; the man of 53-54 is not in the episode` },
-  { series_id: S, episode: 22, field: 'chapters_adapted', old: '166-170', new: `166-170, ${TAIL_171}`, why: `${CALL}, ask 6: the tail stays in the sentence (A47); END 170` },
+  { series_id: S, episode: 22, field: 'chapters_adapted', old: '166, 167, 168, 169, 170', new: `166, 167, 168, 169, 170, ${TAIL_171}`, why: `${CALL}, ask 6: the tail stays in the sentence (A47); END 170` },
 ];
 
 export const NEW_ANNOTATIONS: NewAnnotation[] = [
