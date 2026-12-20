@@ -1,0 +1,864 @@
+[rm101 apply-edges] APPLY
+
+1. the moves (stored first), by series
+  a-certain-scientific-railgun ep 32 — stored: canon: START 26 -> 25
+  a-certain-scientific-railgun ep 34 — stored: canon: START 30 -> 29
+  a-certain-scientific-railgun ep 39 — stored: canon: START 36 -> 35
+  a-certain-scientific-railgun ep 57 — stored: canon: START 57 -> 56
+  a-certain-scientific-railgun ep 59 — stored: canon: START 62 -> 61
+  a-certain-scientific-railgun ep 60 — stored: canon: START 64 -> 63
+  ace-of-the-diamond-act-ii ep 18 — stored: canon: START 50 -> 49
+  ace-of-the-diamond-act-ii ep 19 — stored: canon: START 53 -> 52
+  ace-of-the-diamond-act-ii ep 20 — stored: canon: START 56 -> 55
+  ace-of-the-diamond-act-ii ep 21 — stored: canon: START 59 -> 58
+  ace-of-the-diamond-act-ii ep 23 — stored: canon: START 64 -> 63
+  ace-of-the-diamond-act-ii ep 25 — stored: canon: START 71 -> 70
+  ace-of-the-diamond-act-ii ep 33 — stored: canon: START 93 -> 92
+  ace-of-the-diamond-act-ii ep 35 — stored: canon: START 101 -> 100
+  ace-of-the-diamond-act-ii ep 37 — stored: canon: START 111 -> 110
+  ace-of-the-diamond-act-ii ep 38 — stored: canon: START 114 -> 113
+  ace-of-the-diamond-act-ii ep 39 — stored: canon: START 118 -> 117
+  ajin-demi-human ep 5 — stored: canon: START 7 -> 6
+  attack-on-titan ep 63 — stored: canon: START 98 -> 97
+  attack-on-titan ep 75 — stored: canon: END 116 -> 117
+  attack-on-titan ep 77 — stored: canon: START 118 -> 117, END 118 -> 119 (volume v29 -> v30)
+  attack-on-titan ep 80 — stored: canon: END 123 -> 124
+  attack-on-titan ep 86 — stored: canon: END 129 -> 130
+  beastars ep 29 — stored: canon: END 117 -> 118
+  beastars ep 35 — stored: canon: START 139 -> 138
+  beastars ep 36 — stored: canon: END 140 -> 141
+  berserk ep 12 — stored: canon: END 17 -> 18 (volume v7 -> v·)
+  berserk ep 16 — stored: canon: END 28 -> 29 (volume v8 -> v·)
+  berserk ep 21 — stored: canon: START 44 -> 43
+  black-butler ep 49 — stored: canon: END 71 -> 72
+  black-butler ep 52 — stored: canon: START 76 -> 75
+  black-butler ep 54 — stored: canon: START 81 -> 80
+  black-butler ep 57 — stored: canon: END 85 -> 86
+  black-butler ep 60 — stored: canon: START 90 -> 89
+  bleach ep 112 — stored: canon: END 189 -> 190 (volume v22 -> v·)
+  bleach ep 114 — stored: canon: START 193 -> 192
+  bleach ep 120 — stored: mixed: START 207 -> 206
+  bleach ep 122 — stored: canon: END 215 -> 216 (volume v25 -> v·)
+  bleach ep 124 — stored: mixed: END 220 -> 221 (volume v25 -> v·)
+  bleach ep 153 — stored: canon: END 262 -> 263
+  bleach ep 155 — stored: canon: START 266 -> 265
+  bleach ep 160 — stored: mixed: START 268 -> 267
+  bleach ep 163 — stored: canon: START 273 -> 272
+  bleach ep 200 — stored: canon: END 307 -> 308 (volume v35 -> v·)
+  boruto-naruto-next-generations ep 287 — stored: canon: END 56 -> 57
+  boruto-naruto-next-generations ep 290 — stored: canon: END 62 -> 63
+  boruto-naruto-next-generations ep 291 — stored: canon: END 64 -> 65
+  claymore ep 8 — stored: canon: START 22 -> 21
+  claymore ep 9 — stored: canon: START 25 -> 24
+  claymore ep 11 — stored: canon: START 30 -> 29, END 30 -> 31
+  claymore ep 17 — stored: canon: START 47 -> 46, END 49 -> 50
+  claymore ep 19 — stored: canon: END 54 -> 55
+  claymore ep 20 — stored: canon: START 55 -> 54
+  d-gray-man ep 11 — stored: canon: END 24 -> 25
+  d-gray-man ep 54 — stored: canon: END 52 -> 53
+  d-gray-man ep 60 — stored: canon: START 64 -> 63
+  d-gray-man ep 68 — stored: canon: END 80 -> 81
+  d-gray-man ep 71 — stored: canon: END 85 -> 86
+  d-gray-man ep 91 — stored: canon: END 129 -> 130
+  d-gray-man ep 95 — stored: canon: START 136 -> 135
+  d-gray-man ep 99 — stored: canon: START 143 -> 144
+  d-gray-man ep 104 — stored: canon: END 168 -> 169
+  d-gray-man ep 108 — stored: canon: START 188 -> 187, END 189 -> 190
+  d-gray-man ep 112 — stored: canon: END 200 -> 201
+  d-gray-man ep 114 — stored: canon: END 204 -> 205
+  dragon-ball-z-kai ep 4 — stored: canon: START 205 -> 204
+  dragon-ball-z-kai ep 6 — stored: canon: START 210 -> 209, END 210 -> 211
+  dragon-ball-z-kai ep 9 — stored: canon: START 214 -> 213
+  dragon-ball-z-kai ep 11 — stored: mixed: START 220 -> 219
+  dragon-ball-z-kai ep 13 — stored: canon: START 227 -> 226
+  dragon-ball-z-kai ep 14 — stored: canon: START 231 -> 230
+  dragon-ball-z-kai ep 15 — stored: canon: START 234 -> 233
+  dragon-ball-z-kai ep 16 — stored: canon: START 238 -> 237
+  dragon-ball-z-kai ep 17 — stored: canon: START 242 -> 241
+  dragon-ball-z-kai ep 18 — stored: canon: START 244 -> 243
+  dragon-ball-z-kai ep 20 — stored: canon: START 248 -> 247
+  dragon-ball-z-kai ep 21 — stored: canon: END 253 -> 254
+  dragon-ball-z-kai ep 24 — stored: canon: START 261 -> 260
+  dragon-ball-z-kai ep 26 — stored: mixed: START 266 -> 265
+  dragon-ball-z-kai ep 27 — stored: mixed: START 269 -> 268
+  dragon-ball-z-kai ep 28 — stored: canon: START 271 -> 270
+  dragon-ball-z-kai ep 29 — stored: canon: START 273 -> 272
+  dragon-ball-z-kai ep 32 — stored: mixed: START 283 -> 282
+  dragon-ball-z-kai ep 34 — stored: mixed: START 287 -> 286
+  dragon-ball-z-kai ep 35 — stored: canon: START 289 -> 288
+  dragon-ball-z-kai ep 36 — stored: mixed: START 293 -> 292
+  dragon-ball-z-kai ep 37 — stored: mixed: START 295 -> 294
+  dragon-ball-z-kai ep 39 — stored: canon: START 301 -> 300
+  dragon-ball-z-kai ep 41 — stored: mixed: START 306 -> 305
+  dragon-ball-z-kai ep 43 — stored: mixed: START 309 -> 308
+  dragon-ball-z-kai ep 46 — stored: mixed: START 315 -> 314, END 315 -> 316
+  dragon-ball-z-kai ep 48 — stored: canon: END 319 -> 320
+  dragon-ball-z-kai ep 50 — stored: mixed: START 322 -> 321
+  dragon-ball-z-kai ep 52 — stored: canon: START 325 -> 324
+  dragon-ball-z-kai ep 53 — stored: mixed: START 327 -> 326
+  dragon-ball-z-kai ep 54 — stored: canon: START 329 -> 328
+  dragon-ball-z-kai ep 55 — stored: mixed: START 330 -> 329, END 330 -> 331
+  dragon-ball-z-kai ep 56 — stored: canon: END 332 -> 333
+  dragon-ball-z-kai ep 59 — stored: mixed: END 339 -> 340
+  dragon-ball-z-kai ep 61 — stored: mixed: START 343 -> 342
+  dragon-ball-z-kai ep 62 — stored: canon: START 346 -> 345
+  dragon-ball-z-kai ep 63 — stored: mixed: START 348 -> 347
+  dragon-ball-z-kai ep 64 — stored: mixed: START 350 -> 349
+  dragon-ball-z-kai ep 66 — stored: canon: START 356 -> 355
+  dragon-ball-z-kai ep 68 — stored: mixed: END 360 -> 361
+  dragon-ball-z-kai ep 70 — stored: mixed: START 364 -> 363
+  dragon-ball-z-kai ep 73 — stored: mixed: START 368 -> 367
+  dragon-ball-z-kai ep 75 — stored: canon: START 371 -> 370
+  dragon-ball-z-kai ep 76 — stored: mixed: START 374 -> 373
+  dragon-ball-z-kai ep 77 — stored: mixed: START 377 -> 376
+  dragon-ball-z-kai ep 79 — stored: canon: START 381 -> 380
+  dragon-ball-z-kai ep 80 — stored: canon: START 383 -> 382
+  dragon-ball-z-kai ep 83 — stored: mixed: START 389 -> 388
+  dragon-ball-z-kai ep 85 — stored: mixed: END 392 -> 393
+  dragon-ball-z-kai ep 87 — stored: mixed: START 395 -> 394
+  dragon-ball-z-kai ep 89 — stored: mixed: END 401 -> 402
+  dragon-ball-z-kai ep 91 — stored: mixed: START 405 -> 404
+  dragon-ball-z-kai ep 92 — stored: mixed: START 407 -> 406
+  dragon-ball-z-kai ep 93 — stored: mixed: END 408 -> 409 (volume v34 -> v35)
+  dragon-ball-z-kai ep 99 — stored: canon: END 423 -> 424
+  dragon-ball-z-kai ep 103 — stored: mixed: START 427 -> 426
+  dragon-ball-z-kai ep 105 — stored: mixed: START 430 -> 429
+  dragon-ball-z-kai ep 109 — stored: canon: START 438 -> 437
+  dragon-ball-z-kai ep 112 — stored: mixed: START 442 -> 441
+  dragon-ball-z-kai ep 113 — stored: mixed: END 444 -> 445
+  dragon-ball-z-kai ep 116 — stored: canon: START 450 -> 449
+  dragon-ball-z-kai ep 117 — stored: mixed: START 452 -> 451
+  dragon-ball-z-kai ep 118 — stored: mixed: END 453 -> 454
+  dragon-ball-z-kai ep 119 — stored: mixed: END 454 -> 455
+  dragon-ball-z-kai ep 121 — stored: mixed: START 457 -> 456
+  dragon-ball-z-kai ep 123 — stored: mixed: START 460 -> 459, END 460 -> 461
+  dragon-ball-z-kai ep 126 — stored: mixed: START 465 -> 464, END 465 -> 466
+  dragon-ball-z-kai ep 128 — stored: mixed: END 468 -> 469
+  dragon-ball-z-kai ep 130 — stored: mixed: START 470 -> 469
+  dragon-ball-z-kai ep 131 — stored: mixed: START 471 -> 470
+  dragon-ball-z-kai ep 132 — stored: mixed: END 472 -> 473 (volume v39 -> v40)
+  dragon-ball-z-kai ep 134 — stored: mixed: START 475 -> 474
+  dragon-ball-z-kai ep 135 — stored: mixed: END 476 -> 477
+  dragon-ball-z-kai ep 136 — stored: mixed: END 477 -> 478
+  dragon-ball-z-kai ep 138 — stored: mixed: START 480 -> 479
+  dragon-ball-z-kai ep 139 — stored: canon: START 481 -> 480
+  dragon-ball-z-kai ep 142 — stored: mixed: START 486 -> 485
+  dragon-ball-z-kai ep 143 — stored: mixed: START 488 -> 487
+  dragon-ball-z-kai ep 145 — stored: mixed: START 491 -> 490
+  dragon-ball-z-kai ep 146 — stored: mixed: START 493 -> 492
+  dragon-ball-z-kai ep 149 — stored: mixed: START 498 -> 497
+  dragon-ball-z-kai ep 151 — stored: mixed: START 501 -> 500
+  dragon-ball-z-kai ep 152 — stored: mixed: START 503 -> 502
+  dragon-ball-z-kai ep 154 — stored: mixed: START 505 -> 504
+  dragon-ball-z-kai ep 156 — stored: mixed: END 507 -> 508
+  dragon-ball-z-kai ep 160 — stored: mixed: START 511 -> 510
+  dragon-ball-z-kai ep 161 — stored: canon: START 512 -> 511
+  dragon-ball-z-kai ep 162 — stored: mixed: START 514 -> 513, END 514 -> 515
+  dragon-ball-z-kai ep 164 — stored: mixed: START 517 -> 516
+  dragon-ball-z-kai ep 166 — stored: mixed: START 518 -> 517, END 518 -> 519
+  dragon-quest-the-adventure-of-dai ep 4 — stored: canon: START 9 -> 8
+  dragon-quest-the-adventure-of-dai ep 6 — stored: canon: START 16 -> 15
+  dragon-quest-the-adventure-of-dai ep 10 — stored: canon: START 32 -> 31
+  dragon-quest-the-adventure-of-dai ep 11 — stored: canon: START 36 -> 35
+  dragon-quest-the-adventure-of-dai ep 27 — stored: canon: END 97 -> 98
+  dragon-quest-the-adventure-of-dai ep 46 — stored: canon: END 165 -> 166
+  dragon-quest-the-adventure-of-dai ep 51 — stored: canon: END 183 -> 184
+  dragon-quest-the-adventure-of-dai ep 54 — stored: canon: START 193 -> 192
+  dragon-quest-the-adventure-of-dai ep 57 — stored: canon: END 208 -> 209
+  dragon-quest-the-adventure-of-dai ep 74 — stored: canon: END 261 -> 262
+  dragon-quest-the-adventure-of-dai ep 83 — stored: canon: END 289 -> 290
+  dragon-quest-the-adventure-of-dai ep 86 — stored: canon: END 300 -> 301
+  dragon-quest-the-adventure-of-dai ep 92 — stored: canon: END 320 -> 321
+  dragon-quest-the-adventure-of-dai ep 96 — stored: canon: END 334 -> 335
+  edens-zero ep 1 — stored: canon: END 1 -> 2
+  edens-zero ep 5 — stored: canon: START 8 -> 7
+  edens-zero ep 6 — stored: canon: START 11 -> 10
+  edens-zero ep 8 — stored: canon: START 16 -> 15
+  edens-zero ep 9 — stored: canon: START 19 -> 18
+  edens-zero ep 16 — stored: canon: START 40 -> 39
+  edens-zero ep 18 — stored: canon: START 46 -> 45
+  edens-zero ep 19 — stored: canon: START 49 -> 48
+  edens-zero ep 26 — stored: canon: END 70 -> 71
+  edens-zero ep 29 — stored: canon: END 79 -> 80
+  edens-zero ep 37 — stored: canon: START 102 -> 101
+  edens-zero ep 38 — stored: canon: START 104 -> 103
+  edens-zero ep 43 — stored: canon: START 118 -> 117
+  edens-zero ep 44 — stored: canon: START 121 -> 120
+  edens-zero ep 49 — stored: canon: START 135 -> 134
+  eyeshield-21 ep 55 — stored: canon: START 113 -> 112
+  fist-of-the-north-star ep 43 — stored: canon: START 60 -> 59
+  fist-of-the-north-star ep 119 — stored: canon: END 153 -> 154
+  fist-of-the-north-star ep 126 — stored: canon: END 171 -> 172
+  fist-of-the-north-star ep 133 — stored: mixed: END 179 -> 180 (volume v20 -> v21)
+  fist-of-the-north-star ep 144 — stored: canon: END 195 -> 196
+  fist-of-the-north-star ep 149 — stored: canon: END 205 -> 204
+  food-wars ep 16 — stored: canon: START 42 -> 41
+  food-wars ep 19 — stored: canon: START 45 -> 44
+  food-wars ep 23 — stored: canon: START 54 -> 53
+  food-wars ep 57 — stored: canon: START 202 -> 201
+  ghost-in-the-shell-2026 ep 2 — stored: canon: START 3 -> 2
+  golden-kamuy ep 15 — stored: canon: START 82 -> 81
+  golden-kamuy ep 31 — stored: canon: START 167 -> 166
+  golden-kamuy ep 32 — stored: canon: END 170 -> 171 (volume v17 -> v18)
+  golden-kamuy ep 35 — stored: canon: START 185 -> 184
+  golden-kamuy ep 36 — stored: canon: START 190 -> 189, END 200 -> 201 (volume v20 -> v21)
+  golden-kamuy ep 42 — stored: canon: END 210 -> 211
+  golden-kamuy ep 49 — stored: canon: END 243 -> 244
+  golden-kamuy ep 56 — stored: canon: START 272 -> 271
+  hajime-no-ippo-the-fighting ep 90 — stored: canon: START 358 -> 357
+  hajime-no-ippo-the-fighting ep 97 — stored: canon: END 383 -> 384 (volume v43 -> v·)
+  hajime-no-ippo-the-fighting ep 125 — stored: canon: START 403 -> 402, END 405 -> 406 (volume v45 -> v·)
+  hajime-no-ippo-the-fighting ep 127 — stored: canon: START 411 -> 410
+  hellsing ep 6 — stored: canon: START 8 -> 7
+  hunter-x-hunter ep 6 — stored: mixed: END 6 -> 7
+  hunter-x-hunter ep 7 — stored: mixed: END 7 -> 8
+  hunter-x-hunter ep 12 — stored: mixed: START 14 -> 13
+  hunter-x-hunter ep 13 — stored: canon: END 16 -> 17
+  hunter-x-hunter ep 16 — stored: canon: START 21 -> 20
+  hunter-x-hunter ep 17 — stored: canon: START 22 -> 21
+  hunter-x-hunter ep 21 — stored: canon: START 23 -> 22, END 24 -> 25
+  hunter-x-hunter ep 24 — stored: canon: START 29 -> 28
+  hunter-x-hunter ep 25 — stored: canon: START 31 -> 30, END 31 -> 32
+  hunter-x-hunter ep 26 — stored: mixed: END 32 -> 33
+  hunter-x-hunter ep 29 — stored: canon: START 35 -> 34
+  hunter-x-hunter ep 30 — stored: canon: START 36 -> 35
+  hunter-x-hunter ep 36 — stored: canon: END 43 -> 44
+  hunter-x-hunter ep 56 — stored: canon: START 81 -> 80
+  hunter-x-hunter ep 57 — stored: canon: END 88 -> 89
+  hunter-x-hunter ep 80 — stored: canon: START 143 -> 142
+  hunter-x-hunter-2011 ep 94 — stored: canon: START 219 -> 218
+  hunter-x-hunter-2011 ep 116 — stored: canon: START 274 -> 273
+  jujutsu-kaisen ep 34 — stored: canon: START 91 -> 90
+  kamisama-kiss ep 12 — stored: canon: END 28 -> 29 (volume v5 -> v·)
+  kamisama-kiss ep 16 — stored: canon: END 42 -> 43 (volume v7 -> v·)
+  kamisama-kiss ep 17 — stored: canon: END 45 -> 46 (volume v8 -> v·)
+  kamisama-kiss ep 20 — stored: canon: START 52 -> 51
+  kamisama-kiss ep 21 — stored: canon: END 55 -> 56 (volume v10 -> v·)
+  kamisama-kiss ep 23 — stored: canon: START 59 -> 58
+  kimi-ni-todoke-from-me-to-you ep 39 — stored: canon: START 46 -> 47
+  kingdom ep 3 — stored: canon: START 5 -> 4, END 7 -> 8
+  kingdom ep 6 — stored: canon: START 14 -> 13
+  kingdom ep 7 — stored: canon: END 18 -> 19
+  kingdom ep 12 — stored: canon: START 34 -> 33
+  kingdom ep 14 — stored: canon: START 41 -> 40
+  kingdom ep 15 — stored: canon: START 45 -> 44
+  kingdom ep 20 — stored: canon: START 64 -> 63
+  kingdom ep 21 — stored: canon: START 68 -> 67
+  kingdom ep 24 — stored: canon: START 105 -> 104
+  kingdom ep 26 — stored: canon: START 113 -> 112
+  kingdom ep 28 — stored: canon: START 125 -> 124
+  kingdom ep 33 — stored: canon: START 150 -> 149
+  kingdom ep 47 — stored: canon: START 80 -> 79
+  kingdom ep 48 — stored: canon: START 186 -> 185
+  kingdom ep 51 — stored: canon: START 192 -> 191
+  kingdom ep 54 — stored: canon: START 198 -> 197
+  kingdom ep 60 — stored: canon: START 214 -> 213
+  kingdom ep 65 — stored: canon: START 225 -> 224
+  kingdom ep 68 — stored: canon: START 232 -> 231
+  kingdom ep 69 — stored: canon: START 234 -> 233
+  kingdom ep 70 — stored: canon: START 237 -> 236
+  kingdom ep 76 — stored: canon: START 256 -> 255
+  kingdom ep 78 — stored: canon: START 262 -> 261
+  kingdom ep 80 — stored: canon: START 269 -> 268
+  kingdom ep 81 — stored: canon: START 273 -> 272
+  kingdom ep 89 — stored: canon: START 305 -> 304
+  kingdom ep 90 — stored: canon: START 309 -> 308, END 312 -> 313
+  kingdom ep 95 — stored: canon: START 327 -> 326
+  kingdom ep 96 — stored: canon: END 332 -> 333
+  kingdom ep 102 — stored: canon: START 355 -> 354
+  kingdom ep 103 — stored: canon: START 360 -> 359, END 363 -> 364
+  kingdom ep 104 — stored: canon: END 366 -> 367
+  kingdom ep 107 — stored: canon: START 374 -> 373
+  kingdom ep 108 — stored: canon: START 377 -> 376
+  kingdom ep 112 — stored: canon: START 389 -> 388
+  kingdom ep 116 — stored: canon: START 401 -> 400
+  kingdom ep 120 — stored: canon: START 413 -> 412
+  kingdom ep 125 — stored: canon: START 428 -> 427
+  kingdom ep 132 — stored: canon: END 452 -> 453
+  kingdom ep 135 — stored: canon: END 462 -> 463
+  kingdom ep 140 — stored: canon: START 478 -> 477
+  kingdom ep 141 — stored: canon: START 481 -> 480
+  kingdom ep 142 — stored: canon: START 486 -> 485
+  kingdom ep 147 — stored: canon: START 506 -> 505
+  kingdom ep 150 — stored: canon: END 521 -> 522
+  kingdom ep 152 — stored: canon: START 526 -> 525
+  kingdom ep 153 — stored: canon: START 530 -> 529
+  kingdom ep 155 — stored: canon: START 537 -> 536
+  kinnikuman ep 44 — stored: canon: END 116 -> 117 (volume v9 -> v·)
+  komi-cant-communicate ep 10 — stored: canon: END 57 -> 58 (volume v4 -> v5)
+  magic-knight-rayearth ep 3 — stored: mixed: START 6 -> 5
+  mf-ghost ep 12 — stored: canon: START 53 -> 52
+  my-hero-academia ep 27 — stored: canon: START 47 -> 46
+  my-hero-academia ep 50 — stored: canon: START 95 -> 94
+  my-hero-academia ep 61 — stored: canon: END 120 -> 121
+  my-hero-academia ep 100 — stored: canon: START 217 -> 216
+  my-hero-academia ep 103 — stored: canon: START 246 -> 245
+  my-hero-academia ep 105 — stored: mixed: START 249 -> 248
+  my-hero-academia ep 108 — stored: canon: START 221 -> 220
+  my-hero-academia ep 109 — stored: canon: START 225 -> 224
+  my-hero-academia ep 113 — stored: canon: END 257 -> 258
+  my-hero-academia ep 114 — stored: canon: START 258 -> 259
+  my-hero-academia ep 116 — stored: canon: START 264 -> 263
+  my-hero-academia ep 118 — stored: canon: START 271 -> 270
+  my-hero-academia ep 121 — stored: canon: END 281 -> 282
+  my-hero-academia ep 123 — stored: canon: END 288 -> 289
+  my-hero-academia ep 124 — stored: canon: START 289 -> 288
+  my-hero-academia ep 137 — stored: canon: END 325 -> 326
+  my-hero-academia ep 141 — stored: canon: START 336 -> 335, END 337 -> 338
+  my-hero-academia ep 149 — stored: canon: START 360 -> 359
+  my-hero-academia ep 153 — stored: canon: START 373 -> 372
+  my-hero-academia ep 154 — stored: canon: START 376 -> 375
+  my-hero-academia ep 158 — stored: canon: START 391 -> 390
+  my-hero-academia ep 166 — stored: canon: START 418 -> 417
+  my-hero-academia ep 169 — stored: canon: START 427 -> 426
+  naruto-shippuden ep 72 — stored: canon: START 312 -> 313, END 314 -> 313
+  naruto-shippuden ep 114 — stored: canon: START 345 -> 344
+  naruto-shippuden ep 117 — stored: canon: END 350 -> 351
+  naruto-shippuden ep 155 — stored: canon: END 416 -> 417
+  naruto-shippuden ep 157 — stored: canon: START 419 -> 418, END 420 -> 421
+  naruto-shippuden ep 159 — stored: canon: START 421 -> 420, END 424 -> 425
+  naruto-shippuden ep 160 — stored: canon: END 425 -> 426
+  naruto-shippuden ep 161 — stored: canon: START 426 -> 425
+  naruto-shippuden ep 162 — stored: canon: START 428 -> 427, END 429 -> 430
+  naruto-shippuden ep 165 — stored: canon: START 435 -> 434
+  naruto-shippuden ep 167 — stored: canon: START 438 -> 437
+  naruto-shippuden ep 168 — stored: canon: START 440 -> 439
+  naruto-shippuden ep 169 — stored: canon: START 443 -> 442
+  naruto-shippuden ep 172 — stored: canon: END 445 -> 446
+  naruto-shippuden ep 174 — stored: canon: START 448 -> 447
+  naruto-shippuden ep 375 — stored: canon: START 635 -> 634
+  nisekoi ep 24 — stored: canon: END 62 -> 63 (volume v7 -> v8)
+  one-piece ep 209 — stored: canon: START 307 -> 306
+  one-piece ep 419 — stored: mixed: END 523 -> 524
+  one-piece-log-fish-man-island-saga ep 10 — stored: no row: END 617 -> 618
+  one-piece-log-fish-man-island-saga ep 12 — stored: no row: START 621 -> 620
+  one-piece-log-fish-man-island-saga ep 18 — stored: no row: START 637 -> 636
+  orient ep 12 — stored: canon: END 46 -> 47 (volume v6 -> v·)
+  orient ep 24 — stored: canon: START 112 -> 111
+  oshi-no-ko ep 14 — stored: canon: END 48 -> 49
+  oshi-no-ko ep 21 — stored: canon: END 70 -> 71 (volume v7 -> v8)
+  oshi-no-ko ep 26 — stored: canon: START 85 -> 84
+  oshi-no-ko ep 34 — stored: canon: START 115 -> 114
+  platinum-end ep 17 — stored: canon: END 33 -> 34 (volume v10 -> v·)
+  project-arms ep 2 — stored: canon: START 4 -> 3
+  project-arms ep 42 — stored: canon: START 140 -> 139
+  ranking-of-kings ep 11 — stored: canon: END 68 -> 69 (volume v5 -> v·)
+  rave-master ep 7 — stored: canon: START 16 -> 15
+  rave-master ep 8 — stored: mixed: START 18 -> 17
+  rave-master ep 9 — stored: canon: START 19 -> 18
+  rave-master ep 22 — stored: canon: START 44 -> 43
+  rave-master ep 44 — stored: canon: START 79 -> 78
+  rave-master ep 45 — stored: canon: END 82 -> 83
+  rave-master ep 48 — stored: canon: START 88 -> 87
+  reborn ep 44 — stored: canon: START 99 -> 98
+  reborn ep 94 — stored: canon: END 168 -> 169 (volume v19 -> v·)
+  record-of-ragnarok ep 14 — stored: canon: END 24 -> 25 (volume v6 -> v·)
+  record-of-ragnarok ep 27 — stored: canon: END 54 -> 55 (volume v14 -> v·)
+  rurouni-kenshin ep 29 — stored: canon: START 50 -> 49
+  rurouni-kenshin ep 50 — stored: canon: START 116 -> 115
+  rurouni-kenshin ep 51 — stored: canon: START 120 -> 119
+  rurouni-kenshin ep 55 — stored: canon: START 131 -> 130
+  rurouni-kenshin ep 56 — stored: canon: START 134 -> 133
+  rurouni-kenshin ep 61 — stored: canon: START 147 -> 146
+  rurouni-kenshin-2023 ep 26 — stored: canon: START 61 -> 60, END 63 -> 64
+  rurouni-kenshin-2023 ep 40 — stored: canon: START 97 -> 96
+  rurouni-kenshin-2023 ep 45 — stored: canon: END 102 -> 103 (volume v12 -> v13)
+  sailor-moon ep 46 — stored: canon: END 13 -> 14 (volume v3 -> v4)
+  sailor-moon ep 83 — stored: canon: END 20 -> 21 (volume v5 -> v6)
+  sailor-moon ep 173 — stored: canon: END 50 -> 51
+  sailor-moon ep 180 — stored: canon: END 52 -> 53 (volume v15 -> v17)
+  saint-seiya-knights-of-the-zodiac ep 112 — stored: canon: END 61 -> 62 (volume v17 -> v18)
+  shadows-house ep 20 — stored: canon: END 66 -> 67
+  sket-dance ep 16 — stored: canon: END 49 -> 50
+  sket-dance ep 36 — stored: canon: END 58 -> 59
+  skip-beat ep 2 — stored: canon: END 3 -> 4
+  skip-beat ep 10 — stored: canon: END 19 -> 20
+  the-ancient-magus-bride ep 27 — stored: canon: START 49 -> 48
+  the-ancient-magus-bride ep 28 — stored: canon: START 51 -> 50
+  the-ancient-magus-bride ep 42 — stored: canon: START 80 -> 79
+  the-heroic-legend-of-arslan ep 10 — stored: canon: START 21 -> 20
+  the-prince-of-tennis-national-tournament ep 14 — stored: canon: START 306 -> 305
+  the-promised-neverland ep 22 — stored: mixed: END 170 -> 171
+  the-seven-deadly-sins ep 82 — stored: canon: START 278 -> 277
+  the-seven-deadly-sins-four-knights-of-the-apocalypse ep 2 — stored: canon: END 3 -> 4
+  the-seven-deadly-sins-four-knights-of-the-apocalypse ep 7 — stored: canon: END 20 -> 21
+  the-seven-deadly-sins-four-knights-of-the-apocalypse ep 8 — stored: canon: START 21 -> 20
+  the-seven-deadly-sins-four-knights-of-the-apocalypse ep 14 — stored: canon: END 40 -> 41
+  the-seven-deadly-sins-four-knights-of-the-apocalypse ep 16 — stored: canon: START 47 -> 46
+  the-seven-deadly-sins-four-knights-of-the-apocalypse ep 17 — stored: canon: END 54 -> 55
+  to-love-ru-darkness ep 6 — stored: canon: START 9 -> 8
+  to-love-ru-darkness ep 11 — stored: canon: START 16 -> 15
+  to-love-ru-darkness ep 21 — stored: canon: START 34 -> 33
+  to-love-ru-darkness ep 23 — stored: canon: START 39 -> 38
+  tokyo-mew-mew ep 38 — stored: canon: START 20 -> 19
+  toriko ep 132 — stored: canon: START 217 -> 216
+  trigun ep 8 — stored: canon: START 7 -> 6
+  we-never-learn-bokuben ep 26 — stored: no row: END 69 -> 68 (volume v8 -> v·)
+  welcome-to-demon-school-iruma-kun ep 50 — stored: canon: START 107 -> 106
+  world-trigger ep 79 — stored: canon: START 140 -> 139
+  world-trigger ep 83 — stored: canon: START 151 -> 150
+  world-trigger ep 88 — stored: canon: END 167 -> 168
+  world-trigger ep 94 — stored: canon: START 180 -> 179
+  world-trigger ep 96 — stored: canon: END 186 -> 187
+  world-trigger ep 98 — stored: canon: END 192 -> 193
+  x ep 8 — stored: canon: START 22 -> 21
+  yowamushi-pedal ep 1 — stored: canon: END 2 -> 3
+  yowamushi-pedal ep 4 — stored: canon: START 10 -> 9
+  yowamushi-pedal ep 7 — stored: canon: START 21 -> 20
+  yowamushi-pedal ep 12 — stored: canon: START 41 -> 40
+  yowamushi-pedal ep 28 — stored: canon: START 89 -> 90
+  yowamushi-pedal ep 30 — stored: canon: START 102 -> 101
+  yowamushi-pedal ep 32 — stored: canon: START 111 -> 110
+  yowamushi-pedal ep 33 — stored: canon: START 114 -> 113
+  yu-yu-hakusho-ghostfiles ep 1 — stored: canon: END 1 -> 2 (volume v1 -> v·)
+  yu-yu-hakusho-ghostfiles ep 27 — stored: canon: END 53 -> 54
+  yu-yu-hakusho-ghostfiles ep 36 — stored: canon: START 65 -> 64, END 65 -> 66
+  zatch-bell ep 121 — stored: canon: END 186 -> 187
+
+2. not moved (30)
+  beastars ep 25: a story row reaches 98, two chapters or more beyond an edge (edge_beyond_rows): curate
+  bleach-thousand-year-blood-war ep 27: a story row reaches 608, two chapters or more beyond an edge (edge_beyond_rows): curate
+  bleach-thousand-year-blood-war ep 39: a story row reaches 647, two chapters or more beyond an edge (edge_beyond_rows): curate
+  cardcaptor-sakura ep 9: START 8 -> 9 rests on a row the converter worked out (not research): listed
+  dragon-quest-the-adventure-of-dai ep 70: END 249 held by a ruling (rows say 250; lib/rulings/edge-holds.ts)
+  dragon-quest-the-adventure-of-dai ep 80: END 280 held by a ruling (rows say 281; lib/rulings/edge-holds.ts)
+  dragon-quest-the-adventure-of-dai ep 87: a story row reaches 299, two chapters or more beyond an edge (edge_beyond_rows): curate
+  food-wars ep 20: a story row reaches 50, two chapters or more beyond an edge (edge_beyond_rows): curate
+  gantz ep 7: a story row reaches 30, two chapters or more beyond an edge (edge_beyond_rows): curate
+  golden-kamuy ep 21: a story row reaches 118, two chapters or more beyond an edge (edge_beyond_rows): curate
+  golden-kamuy ep 43: a story row reaches 217, two chapters or more beyond an edge (edge_beyond_rows): curate
+  haikyu ep 27: START 72 -> 73 rests on a row the converter worked out (not research): listed
+  hunter-x-hunter-2011 ep 120: a story row reaches 281, two chapters or more beyond an edge (edge_beyond_rows): curate
+  inuyasha ep 169: a story row reaches 365, two chapters or more beyond an edge (edge_beyond_rows): curate
+  inuyasha ep 172: a story row reaches 399, two chapters or more beyond an edge (edge_beyond_rows): curate
+  jujutsu-kaisen ep 33: a story row reaches 85, two chapters or more beyond an edge (edge_beyond_rows): curate
+  jujutsu-kaisen ep 47: a story row reaches 139, two chapters or more beyond an edge (edge_beyond_rows): curate
+  kingdom ep 50: a story row reaches 188, two chapters or more beyond an edge (edge_beyond_rows): curate
+  komi-cant-communicate ep 5: a story row reaches 21 and 32, two chapters or more beyond an edge (edge_beyond_rows): curate
+  mashle-magic-and-muscles ep 24: a story row reaches 74, two chapters or more beyond an edge (edge_beyond_rows): curate
+  oshi-no-ko ep 13: a story row reaches 41, two chapters or more beyond an edge (edge_beyond_rows): curate
+  oshi-no-ko ep 33: a story row reaches 108, two chapters or more beyond an edge (edge_beyond_rows): curate
+  project-arms ep 3: a story row reaches 5, two chapters or more beyond an edge (edge_beyond_rows): curate
+  ranking-of-kings ep 3: a story row reaches 9, two chapters or more beyond an edge (edge_beyond_rows): curate
+  sailor-moon ep 73: a story row reaches 15, two chapters or more beyond an edge (edge_beyond_rows): curate
+  the-seven-deadly-sins ep 37: END 139 -> 138 rests on a row the converter worked out (not research): listed
+  welcome-to-demon-school-iruma-kun ep 39: a story row reaches 76, two chapters or more beyond an edge (edge_beyond_rows): curate
+  hunter-x-hunter ep 48: held by the writer: A41 back-jump: END 68 falls below ep 45's END 83, and no rearranged or graft annotation on ep 48 names ch 68, stored or new (isRearrangementAnchor); held
+  hunter-x-hunter ep 54: held by the writer: A41 back-jump: END 80 falls below ep 45's END 83, and no rearranged or graft annotation on ep 54 names ch 80, stored or new (isRearrangementAnchor); held
+  the-seven-deadly-sins ep 37: held by the writer: A47 would move END 139 -> 138 (end-not-shown)
+
+[rm101 apply-edges] plans: 438 edge changes on 413 positions in 68 series; 30 not moved; 0 refused; 0 held; package 1ca6fb91be6d
+  wrote a-certain-scientific-railgun ep 32: start_chapter
+  wrote a-certain-scientific-railgun ep 34: start_chapter
+  wrote a-certain-scientific-railgun ep 39: start_chapter
+  wrote a-certain-scientific-railgun ep 57: start_chapter
+  wrote a-certain-scientific-railgun ep 59: start_chapter
+  wrote a-certain-scientific-railgun ep 60: start_chapter
+  wrote ace-of-the-diamond-act-ii ep 18: start_chapter
+  wrote ace-of-the-diamond-act-ii ep 19: start_chapter
+  wrote ace-of-the-diamond-act-ii ep 20: start_chapter
+  wrote ace-of-the-diamond-act-ii ep 21: start_chapter
+  wrote ace-of-the-diamond-act-ii ep 23: start_chapter
+  wrote ace-of-the-diamond-act-ii ep 25: start_chapter
+  wrote ace-of-the-diamond-act-ii ep 33: start_chapter
+  wrote ace-of-the-diamond-act-ii ep 35: start_chapter
+  wrote ace-of-the-diamond-act-ii ep 37: start_chapter
+  wrote ace-of-the-diamond-act-ii ep 38: start_chapter
+  wrote ace-of-the-diamond-act-ii ep 39: start_chapter
+  wrote ajin-demi-human ep 5: start_chapter
+  wrote attack-on-titan ep 63: start_chapter
+  wrote attack-on-titan ep 75: end_chapter
+  wrote attack-on-titan ep 77: start_chapter, end_chapter
+  wrote attack-on-titan ep 80: end_chapter
+  wrote attack-on-titan ep 86: end_chapter
+  wrote beastars ep 29: end_chapter
+  wrote beastars ep 35: start_chapter
+  wrote beastars ep 36: end_chapter
+  wrote berserk ep 12: end_chapter
+  wrote berserk ep 16: end_chapter
+  wrote berserk ep 21: start_chapter
+  wrote black-butler ep 49: end_chapter
+  wrote black-butler ep 52: start_chapter
+  wrote black-butler ep 54: start_chapter
+  wrote black-butler ep 57: end_chapter
+  wrote black-butler ep 60: start_chapter
+  wrote bleach ep 112: end_chapter
+  wrote bleach ep 114: start_chapter
+  wrote bleach ep 120: start_chapter
+  wrote bleach ep 122: end_chapter
+  wrote bleach ep 124: end_chapter
+  wrote bleach ep 153: end_chapter
+  wrote bleach ep 155: start_chapter
+  wrote bleach ep 160: start_chapter
+  wrote bleach ep 163: start_chapter
+  wrote bleach ep 200: end_chapter
+  wrote boruto-naruto-next-generations ep 287: end_chapter
+  wrote boruto-naruto-next-generations ep 290: end_chapter
+  wrote boruto-naruto-next-generations ep 291: end_chapter
+  wrote claymore ep 8: start_chapter
+  wrote claymore ep 9: start_chapter
+  wrote claymore ep 11: start_chapter, end_chapter
+  wrote claymore ep 17: start_chapter, end_chapter
+  wrote claymore ep 19: end_chapter
+  wrote claymore ep 20: start_chapter
+  wrote d-gray-man ep 11: end_chapter
+  wrote d-gray-man ep 54: end_chapter
+  wrote d-gray-man ep 60: start_chapter
+  wrote d-gray-man ep 68: end_chapter
+  wrote d-gray-man ep 71: end_chapter
+  wrote d-gray-man ep 91: end_chapter
+  wrote d-gray-man ep 95: start_chapter
+  wrote d-gray-man ep 99: start_chapter
+  wrote d-gray-man ep 104: end_chapter
+  wrote d-gray-man ep 108: start_chapter, end_chapter
+  wrote d-gray-man ep 112: end_chapter
+  wrote d-gray-man ep 114: end_chapter
+  wrote dragon-ball-z-kai ep 4: start_chapter
+  wrote dragon-ball-z-kai ep 6: start_chapter, end_chapter
+  wrote dragon-ball-z-kai ep 9: start_chapter
+  wrote dragon-ball-z-kai ep 11: start_chapter
+  wrote dragon-ball-z-kai ep 13: start_chapter
+  wrote dragon-ball-z-kai ep 14: start_chapter
+  wrote dragon-ball-z-kai ep 15: start_chapter
+  wrote dragon-ball-z-kai ep 16: start_chapter
+  wrote dragon-ball-z-kai ep 17: start_chapter
+  wrote dragon-ball-z-kai ep 18: start_chapter
+  wrote dragon-ball-z-kai ep 20: start_chapter
+  wrote dragon-ball-z-kai ep 21: end_chapter
+  wrote dragon-ball-z-kai ep 24: start_chapter
+  wrote dragon-ball-z-kai ep 26: start_chapter
+  wrote dragon-ball-z-kai ep 27: start_chapter
+  wrote dragon-ball-z-kai ep 28: start_chapter
+  wrote dragon-ball-z-kai ep 29: start_chapter
+  wrote dragon-ball-z-kai ep 32: start_chapter
+  wrote dragon-ball-z-kai ep 34: start_chapter
+  wrote dragon-ball-z-kai ep 35: start_chapter
+  wrote dragon-ball-z-kai ep 36: start_chapter
+  wrote dragon-ball-z-kai ep 37: start_chapter
+  wrote dragon-ball-z-kai ep 39: start_chapter
+  wrote dragon-ball-z-kai ep 41: start_chapter
+  wrote dragon-ball-z-kai ep 43: start_chapter
+  wrote dragon-ball-z-kai ep 46: start_chapter, end_chapter
+  wrote dragon-ball-z-kai ep 48: end_chapter
+  wrote dragon-ball-z-kai ep 50: start_chapter
+  wrote dragon-ball-z-kai ep 52: start_chapter
+  wrote dragon-ball-z-kai ep 53: start_chapter
+  wrote dragon-ball-z-kai ep 54: start_chapter
+  wrote dragon-ball-z-kai ep 55: start_chapter, end_chapter
+  wrote dragon-ball-z-kai ep 56: end_chapter
+  wrote dragon-ball-z-kai ep 59: end_chapter
+  wrote dragon-ball-z-kai ep 61: start_chapter
+  wrote dragon-ball-z-kai ep 62: start_chapter
+  wrote dragon-ball-z-kai ep 63: start_chapter
+  wrote dragon-ball-z-kai ep 64: start_chapter
+  wrote dragon-ball-z-kai ep 66: start_chapter
+  wrote dragon-ball-z-kai ep 68: end_chapter
+  wrote dragon-ball-z-kai ep 70: start_chapter
+  wrote dragon-ball-z-kai ep 73: start_chapter
+  wrote dragon-ball-z-kai ep 75: start_chapter
+  wrote dragon-ball-z-kai ep 76: start_chapter
+  wrote dragon-ball-z-kai ep 77: start_chapter
+  wrote dragon-ball-z-kai ep 79: start_chapter
+  wrote dragon-ball-z-kai ep 80: start_chapter
+  wrote dragon-ball-z-kai ep 83: start_chapter
+  wrote dragon-ball-z-kai ep 85: end_chapter
+  wrote dragon-ball-z-kai ep 87: start_chapter
+  wrote dragon-ball-z-kai ep 89: end_chapter
+  wrote dragon-ball-z-kai ep 91: start_chapter
+  wrote dragon-ball-z-kai ep 92: start_chapter
+  wrote dragon-ball-z-kai ep 93: end_chapter
+  wrote dragon-ball-z-kai ep 99: end_chapter
+  wrote dragon-ball-z-kai ep 103: start_chapter
+  wrote dragon-ball-z-kai ep 105: start_chapter
+  wrote dragon-ball-z-kai ep 109: start_chapter
+  wrote dragon-ball-z-kai ep 112: start_chapter
+  wrote dragon-ball-z-kai ep 113: end_chapter
+  wrote dragon-ball-z-kai ep 116: start_chapter
+  wrote dragon-ball-z-kai ep 117: start_chapter
+  wrote dragon-ball-z-kai ep 118: end_chapter
+  wrote dragon-ball-z-kai ep 119: end_chapter
+  wrote dragon-ball-z-kai ep 121: start_chapter
+  wrote dragon-ball-z-kai ep 123: start_chapter, end_chapter
+  wrote dragon-ball-z-kai ep 126: start_chapter, end_chapter
+  wrote dragon-ball-z-kai ep 128: end_chapter
+  wrote dragon-ball-z-kai ep 130: start_chapter
+  wrote dragon-ball-z-kai ep 131: start_chapter
+  wrote dragon-ball-z-kai ep 132: end_chapter
+  wrote dragon-ball-z-kai ep 134: start_chapter
+  wrote dragon-ball-z-kai ep 135: end_chapter
+  wrote dragon-ball-z-kai ep 136: end_chapter
+  wrote dragon-ball-z-kai ep 138: start_chapter
+  wrote dragon-ball-z-kai ep 139: start_chapter
+  wrote dragon-ball-z-kai ep 142: start_chapter
+  wrote dragon-ball-z-kai ep 143: start_chapter
+  wrote dragon-ball-z-kai ep 145: start_chapter
+  wrote dragon-ball-z-kai ep 146: start_chapter
+  wrote dragon-ball-z-kai ep 149: start_chapter
+  wrote dragon-ball-z-kai ep 151: start_chapter
+  wrote dragon-ball-z-kai ep 152: start_chapter
+  wrote dragon-ball-z-kai ep 154: start_chapter
+  wrote dragon-ball-z-kai ep 156: end_chapter
+  wrote dragon-ball-z-kai ep 160: start_chapter
+  wrote dragon-ball-z-kai ep 161: start_chapter
+  wrote dragon-ball-z-kai ep 162: start_chapter, end_chapter
+  wrote dragon-ball-z-kai ep 164: start_chapter
+  wrote dragon-ball-z-kai ep 166: start_chapter, end_chapter
+  wrote dragon-quest-the-adventure-of-dai ep 4: start_chapter
+  wrote dragon-quest-the-adventure-of-dai ep 6: start_chapter
+  wrote dragon-quest-the-adventure-of-dai ep 10: start_chapter
+  wrote dragon-quest-the-adventure-of-dai ep 11: start_chapter
+  wrote dragon-quest-the-adventure-of-dai ep 27: end_chapter
+  wrote dragon-quest-the-adventure-of-dai ep 46: end_chapter
+  wrote dragon-quest-the-adventure-of-dai ep 51: end_chapter
+  wrote dragon-quest-the-adventure-of-dai ep 54: start_chapter
+  wrote dragon-quest-the-adventure-of-dai ep 57: end_chapter
+  wrote dragon-quest-the-adventure-of-dai ep 74: end_chapter
+  wrote dragon-quest-the-adventure-of-dai ep 83: end_chapter
+  wrote dragon-quest-the-adventure-of-dai ep 86: end_chapter
+  wrote dragon-quest-the-adventure-of-dai ep 92: end_chapter
+  wrote dragon-quest-the-adventure-of-dai ep 96: end_chapter
+  wrote edens-zero ep 1: end_chapter
+  wrote edens-zero ep 5: start_chapter
+  wrote edens-zero ep 6: start_chapter
+  wrote edens-zero ep 8: start_chapter
+  wrote edens-zero ep 9: start_chapter
+  wrote edens-zero ep 16: start_chapter
+  wrote edens-zero ep 18: start_chapter
+  wrote edens-zero ep 19: start_chapter
+  wrote edens-zero ep 26: end_chapter
+  wrote edens-zero ep 29: end_chapter
+  wrote edens-zero ep 37: start_chapter
+  wrote edens-zero ep 38: start_chapter
+  wrote edens-zero ep 43: start_chapter
+  wrote edens-zero ep 44: start_chapter
+  wrote edens-zero ep 49: start_chapter
+  wrote eyeshield-21 ep 55: start_chapter
+  wrote fist-of-the-north-star ep 43: start_chapter
+  wrote fist-of-the-north-star ep 119: end_chapter
+  wrote fist-of-the-north-star ep 126: end_chapter
+  wrote fist-of-the-north-star ep 133: end_chapter
+  wrote fist-of-the-north-star ep 144: end_chapter
+  wrote fist-of-the-north-star ep 149: end_chapter
+  wrote food-wars ep 16: start_chapter
+  wrote food-wars ep 19: start_chapter
+  wrote food-wars ep 23: start_chapter
+  wrote food-wars ep 57: start_chapter
+  wrote ghost-in-the-shell-2026 ep 2: start_chapter
+  wrote golden-kamuy ep 15: start_chapter
+  wrote golden-kamuy ep 31: start_chapter
+  wrote golden-kamuy ep 32: end_chapter
+  wrote golden-kamuy ep 35: start_chapter
+  wrote golden-kamuy ep 36: start_chapter, end_chapter
+  wrote golden-kamuy ep 42: end_chapter
+  wrote golden-kamuy ep 49: end_chapter
+  wrote golden-kamuy ep 56: start_chapter
+  wrote hajime-no-ippo-the-fighting ep 90: start_chapter
+  wrote hajime-no-ippo-the-fighting ep 97: end_chapter
+  wrote hajime-no-ippo-the-fighting ep 125: start_chapter, end_chapter
+  wrote hajime-no-ippo-the-fighting ep 127: start_chapter
+  wrote hellsing ep 6: start_chapter
+  wrote hunter-x-hunter ep 6: end_chapter
+  wrote hunter-x-hunter ep 7: end_chapter
+  wrote hunter-x-hunter ep 12: start_chapter
+  wrote hunter-x-hunter ep 13: end_chapter
+  wrote hunter-x-hunter ep 16: start_chapter
+  wrote hunter-x-hunter ep 17: start_chapter
+  wrote hunter-x-hunter ep 21: start_chapter, end_chapter
+  wrote hunter-x-hunter ep 24: start_chapter
+  wrote hunter-x-hunter ep 25: start_chapter, end_chapter
+  wrote hunter-x-hunter ep 26: end_chapter
+  wrote hunter-x-hunter ep 29: start_chapter
+  wrote hunter-x-hunter ep 30: start_chapter
+  wrote hunter-x-hunter ep 36: end_chapter
+  wrote hunter-x-hunter ep 56: start_chapter
+  wrote hunter-x-hunter ep 57: end_chapter
+  wrote hunter-x-hunter ep 80: start_chapter
+  wrote hunter-x-hunter-2011 ep 94: start_chapter
+  wrote hunter-x-hunter-2011 ep 116: start_chapter
+  wrote jujutsu-kaisen ep 34: start_chapter
+  wrote kamisama-kiss ep 12: end_chapter
+  wrote kamisama-kiss ep 16: end_chapter
+  wrote kamisama-kiss ep 17: end_chapter
+  wrote kamisama-kiss ep 20: start_chapter
+  wrote kamisama-kiss ep 21: end_chapter
+  wrote kamisama-kiss ep 23: start_chapter
+  wrote kimi-ni-todoke-from-me-to-you ep 39: start_chapter
+  wrote kingdom ep 3: start_chapter, end_chapter
+  wrote kingdom ep 6: start_chapter
+  wrote kingdom ep 7: end_chapter
+  wrote kingdom ep 12: start_chapter
+  wrote kingdom ep 14: start_chapter
+  wrote kingdom ep 15: start_chapter
+  wrote kingdom ep 20: start_chapter
+  wrote kingdom ep 21: start_chapter
+  wrote kingdom ep 24: start_chapter
+  wrote kingdom ep 26: start_chapter
+  wrote kingdom ep 28: start_chapter
+  wrote kingdom ep 33: start_chapter
+  wrote kingdom ep 47: start_chapter
+  wrote kingdom ep 48: start_chapter
+  wrote kingdom ep 51: start_chapter
+  wrote kingdom ep 54: start_chapter
+  wrote kingdom ep 60: start_chapter
+  wrote kingdom ep 65: start_chapter
+  wrote kingdom ep 68: start_chapter
+  wrote kingdom ep 69: start_chapter
+  wrote kingdom ep 70: start_chapter
+  wrote kingdom ep 76: start_chapter
+  wrote kingdom ep 78: start_chapter
+  wrote kingdom ep 80: start_chapter
+  wrote kingdom ep 81: start_chapter
+  wrote kingdom ep 89: start_chapter
+  wrote kingdom ep 90: start_chapter, end_chapter
+  wrote kingdom ep 95: start_chapter
+  wrote kingdom ep 96: end_chapter
+  wrote kingdom ep 102: start_chapter
+  wrote kingdom ep 103: start_chapter, end_chapter
+  wrote kingdom ep 104: end_chapter
+  wrote kingdom ep 107: start_chapter
+  wrote kingdom ep 108: start_chapter
+  wrote kingdom ep 112: start_chapter
+  wrote kingdom ep 116: start_chapter
+  wrote kingdom ep 120: start_chapter
+  wrote kingdom ep 125: start_chapter
+  wrote kingdom ep 132: end_chapter
+  wrote kingdom ep 135: end_chapter
+  wrote kingdom ep 140: start_chapter
+  wrote kingdom ep 141: start_chapter
+  wrote kingdom ep 142: start_chapter
+  wrote kingdom ep 147: start_chapter
+  wrote kingdom ep 150: end_chapter
+  wrote kingdom ep 152: start_chapter
+  wrote kingdom ep 153: start_chapter
+  wrote kingdom ep 155: start_chapter
+  wrote kinnikuman ep 44: end_chapter
+  wrote komi-cant-communicate ep 10: end_chapter
+  wrote magic-knight-rayearth ep 3: start_chapter
+  wrote mf-ghost ep 12: start_chapter
+  wrote my-hero-academia ep 27: start_chapter
+  wrote my-hero-academia ep 50: start_chapter
+  wrote my-hero-academia ep 61: end_chapter
+  wrote my-hero-academia ep 100: start_chapter
+  wrote my-hero-academia ep 103: start_chapter
+  wrote my-hero-academia ep 105: start_chapter
+  wrote my-hero-academia ep 108: start_chapter
+  wrote my-hero-academia ep 109: start_chapter
+  wrote my-hero-academia ep 113: end_chapter
+  wrote my-hero-academia ep 114: start_chapter
+  wrote my-hero-academia ep 116: start_chapter
+  wrote my-hero-academia ep 118: start_chapter
+  wrote my-hero-academia ep 121: end_chapter
+  wrote my-hero-academia ep 123: end_chapter
+  wrote my-hero-academia ep 124: start_chapter
+  wrote my-hero-academia ep 137: end_chapter
+  wrote my-hero-academia ep 141: start_chapter, end_chapter
+  wrote my-hero-academia ep 149: start_chapter
+  wrote my-hero-academia ep 153: start_chapter
+  wrote my-hero-academia ep 154: start_chapter
+  wrote my-hero-academia ep 158: start_chapter
+  wrote my-hero-academia ep 166: start_chapter
+  wrote my-hero-academia ep 169: start_chapter
+  wrote naruto-shippuden ep 72: start_chapter, end_chapter
+  wrote naruto-shippuden ep 114: start_chapter
+  wrote naruto-shippuden ep 117: end_chapter
+  wrote naruto-shippuden ep 155: end_chapter
+  wrote naruto-shippuden ep 157: start_chapter, end_chapter
+  wrote naruto-shippuden ep 159: start_chapter, end_chapter
+  wrote naruto-shippuden ep 160: end_chapter
+  wrote naruto-shippuden ep 161: start_chapter
+  wrote naruto-shippuden ep 162: start_chapter, end_chapter
+  wrote naruto-shippuden ep 165: start_chapter
+  wrote naruto-shippuden ep 167: start_chapter
+  wrote naruto-shippuden ep 168: start_chapter
+  wrote naruto-shippuden ep 169: start_chapter
+  wrote naruto-shippuden ep 172: end_chapter
+  wrote naruto-shippuden ep 174: start_chapter
+  wrote naruto-shippuden ep 375: start_chapter
+  wrote nisekoi ep 24: end_chapter
+  wrote one-piece ep 209: start_chapter
+  wrote one-piece ep 419: end_chapter
+  wrote one-piece-log-fish-man-island-saga ep 10: end_chapter
+  wrote one-piece-log-fish-man-island-saga ep 12: start_chapter
+  wrote one-piece-log-fish-man-island-saga ep 18: start_chapter
+  wrote orient ep 12: end_chapter
+  wrote orient ep 24: start_chapter
+  wrote oshi-no-ko ep 14: end_chapter
+  wrote oshi-no-ko ep 21: end_chapter
+  wrote oshi-no-ko ep 26: start_chapter
+  wrote oshi-no-ko ep 34: start_chapter
+  wrote platinum-end ep 17: end_chapter
+  wrote project-arms ep 2: start_chapter
+  wrote project-arms ep 42: start_chapter
+  wrote ranking-of-kings ep 11: end_chapter
+  wrote rave-master ep 7: start_chapter
+  wrote rave-master ep 8: start_chapter
+  wrote rave-master ep 9: start_chapter
+  wrote rave-master ep 22: start_chapter
+  wrote rave-master ep 44: start_chapter
+  wrote rave-master ep 45: end_chapter
+  wrote rave-master ep 48: start_chapter
+  wrote reborn ep 44: start_chapter
+  wrote reborn ep 94: end_chapter
+  wrote record-of-ragnarok ep 14: end_chapter
+  wrote record-of-ragnarok ep 27: end_chapter
+  wrote rurouni-kenshin ep 29: start_chapter
+  wrote rurouni-kenshin ep 50: start_chapter
+  wrote rurouni-kenshin ep 51: start_chapter
+  wrote rurouni-kenshin ep 55: start_chapter
+  wrote rurouni-kenshin ep 56: start_chapter
+  wrote rurouni-kenshin ep 61: start_chapter
+  wrote rurouni-kenshin-2023 ep 26: start_chapter, end_chapter
+  wrote rurouni-kenshin-2023 ep 40: start_chapter
+  wrote rurouni-kenshin-2023 ep 45: end_chapter
+  wrote sailor-moon ep 46: end_chapter
+  wrote sailor-moon ep 83: end_chapter
+  wrote sailor-moon ep 173: end_chapter
+  wrote sailor-moon ep 180: end_chapter
+  wrote saint-seiya-knights-of-the-zodiac ep 112: end_chapter
+  wrote shadows-house ep 20: end_chapter
+  wrote sket-dance ep 16: end_chapter
+  wrote sket-dance ep 36: end_chapter
+  wrote skip-beat ep 2: end_chapter
+  wrote skip-beat ep 10: end_chapter
+  wrote the-ancient-magus-bride ep 27: start_chapter
+  wrote the-ancient-magus-bride ep 28: start_chapter
+  wrote the-ancient-magus-bride ep 42: start_chapter
+  wrote the-heroic-legend-of-arslan ep 10: start_chapter
+  wrote the-prince-of-tennis-national-tournament ep 14: start_chapter
+  wrote the-promised-neverland ep 22: end_chapter
+  wrote the-seven-deadly-sins ep 82: start_chapter
+  wrote the-seven-deadly-sins-four-knights-of-the-apocalypse ep 2: end_chapter
+  wrote the-seven-deadly-sins-four-knights-of-the-apocalypse ep 7: end_chapter
+  wrote the-seven-deadly-sins-four-knights-of-the-apocalypse ep 8: start_chapter
+  wrote the-seven-deadly-sins-four-knights-of-the-apocalypse ep 14: end_chapter
+  wrote the-seven-deadly-sins-four-knights-of-the-apocalypse ep 16: start_chapter
+  wrote the-seven-deadly-sins-four-knights-of-the-apocalypse ep 17: end_chapter
+  wrote to-love-ru-darkness ep 6: start_chapter
+  wrote to-love-ru-darkness ep 11: start_chapter
+  wrote to-love-ru-darkness ep 21: start_chapter
+  wrote to-love-ru-darkness ep 23: start_chapter
+  wrote tokyo-mew-mew ep 38: start_chapter
+  wrote toriko ep 132: start_chapter
+  wrote trigun ep 8: start_chapter
+  wrote we-never-learn-bokuben ep 26: end_chapter
+  wrote welcome-to-demon-school-iruma-kun ep 50: start_chapter
+  wrote world-trigger ep 79: start_chapter
+  wrote world-trigger ep 83: start_chapter
+  wrote world-trigger ep 88: end_chapter
+  wrote world-trigger ep 94: start_chapter
+  wrote world-trigger ep 96: end_chapter
+  wrote world-trigger ep 98: end_chapter
+  wrote x ep 8: start_chapter
+  wrote yowamushi-pedal ep 1: end_chapter
+  wrote yowamushi-pedal ep 4: start_chapter
+  wrote yowamushi-pedal ep 7: start_chapter
+  wrote yowamushi-pedal ep 12: start_chapter
+  wrote yowamushi-pedal ep 28: start_chapter
+  wrote yowamushi-pedal ep 30: start_chapter
+  wrote yowamushi-pedal ep 32: start_chapter
+  wrote yowamushi-pedal ep 33: start_chapter
+  wrote yu-yu-hakusho-ghostfiles ep 1: end_chapter
+  wrote yu-yu-hakusho-ghostfiles ep 27: end_chapter
+  wrote yu-yu-hakusho-ghostfiles ep 36: start_chapter, end_chapter
+  wrote zatch-bell ep 121: end_chapter
+[rm101 apply-edges] written; next: npm run heal (the continues), then the census

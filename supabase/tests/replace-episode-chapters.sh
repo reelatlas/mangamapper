@@ -1,5 +1,7 @@
 #!/bin/sh
 # RM99: and the cases of empty_episode_chapters (20261219200000), in empty-episode-chapters.sql, run after the others.
+# RM101 (2026-12-20): both functions as 20261220100000 makes them again, story_weight among the row's columns; its
+# cases are the last block of replace-episode-chapters.sql.
 # RM78 step 3: the cases of replace_episode_chapters (migration 20261216100000, replaced by 20261217100300 to carry a
 # list's sources, RM96), and of replace_episode_chapters_read_from (20261217100200) and the table it writes
 # (20261217100100, its `tells` nullable since 20261217100400; RM96), run BY HAND against a throwaway local
@@ -31,7 +33,8 @@ psql_ -c "create role anon; create role authenticated; create role service_role;
 psql_ -f "$root/supabase/migrations/20261215100000_episode_chapters.sql" -f "$root/supabase/migrations/20261216100000_replace_episode_chapters.sql" \
   -f "$root/supabase/migrations/20261217100000_episode_chapters_source_kind_thirteen.sql" -f "$root/supabase/migrations/20261217100100_episode_chapters_read_from.sql" \
   -f "$root/supabase/migrations/20261217100200_replace_episode_chapters_read_from.sql" -f "$root/supabase/migrations/20261217100300_replace_episode_chapters_with_read_from.sql" \
-  -f "$root/supabase/migrations/20261217100400_episode_chapters_read_from_tells_nullable.sql" -f "$root/supabase/migrations/20261219200000_empty_episode_chapters.sql"
+  -f "$root/supabase/migrations/20261217100400_episode_chapters_read_from_tells_nullable.sql" -f "$root/supabase/migrations/20261219200000_empty_episode_chapters.sql" \
+  -f "$root/supabase/migrations/20261220100000_episode_chapters_story_weight.sql"
 psql_ -f "$here/replace-episode-chapters.sql" >"$dir/out.txt" 2>&1 || { cat "$dir/out.txt"; exit 1; }
 psql_ -f "$here/empty-episode-chapters.sql" >>"$dir/out.txt" 2>&1 || { cat "$dir/out.txt"; exit 1; }
 grep -oE '(held|MISS): .*' "$dir/out.txt"

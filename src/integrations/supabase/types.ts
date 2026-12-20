@@ -166,6 +166,7 @@ export type Database = {
           seq: number
           series_id: string
           source_kind: string | null
+          story_weight: string | null
           updated_at: string
           verdict: string | null
           volume: number | null
@@ -189,6 +190,7 @@ export type Database = {
           seq: number
           series_id: string
           source_kind?: string | null
+          story_weight?: string | null
           updated_at?: string
           verdict?: string | null
           volume?: number | null
@@ -211,6 +213,7 @@ export type Database = {
           seq?: number
           series_id?: string
           source_kind?: string | null
+          story_weight?: string | null
           updated_at?: string
           verdict?: string | null
           volume?: number | null
