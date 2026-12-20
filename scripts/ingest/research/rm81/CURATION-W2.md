@@ -1,4 +1,4 @@
-# RM81 wave 2: curation (step 4: my five calls ruled, 2026-12-20)
+# RM81 wave 2: curation (APPLIED 2026-12-20, `docs/changelog.md` §12.202; my five calls ruled that day)
 
 The session's reading of every verdict in `out/` against its check in `verify/` (`WAVE2-RECOVERY.md`). What the rule
 decides is curated here; what is mine is numbered under "My calls", each with the recommendation. Nothing lands before
@@ -161,3 +161,40 @@ after-credits half-minute). Eps 25/26 as one write of four (call 3).
 - "The anchors that jump" read pairwise (A41) and against the running maximum (A25).
 - `sliverStart` never sizes a lead equal to START (`lead-is-start`).
 - `statedPages` drops single pages once a range is present.
+
+## Applied (2026-12-20), and what it left
+
+Each series went as one package through `w2-package.ts` (the dry runs: `dry/w2-<series>-2026-12-20.txt`; the maps:
+`rulings-w2-<series>.ts`, each header saying item by item what landed). The record of the 138 asks:
+`lib/rulings/applied/rm81-w2.ts`.
+
+### My calls from the apply
+
+1. **Fist of the North Star 144's continue point**, set by hand at 195 (my ruling of 2026-09-02). Its END is 196 since
+   §12.199 and the next episode opens on 195 again. The session's recommendation: keep 195, and have wave 3 read
+   episode 144's rows (they hold 195 whole at both 144 and 145, which cannot both be true).
+2. **My Hero Academia's chapter total, 432 → 431.** Three sources give 431 (programming-cafe "全431話", the fan wiki's
+   Chapter 431 in volume 42, en-WP's volume 42 running 423 to 431); 432 is AniList's, which counts the fan book's
+   one-shot. No publisher page was read. The session's recommendation: 431, as a chapter-space entry (N35, N36).
+3. **Demon Slayer 31 and 45: the END on the next chapter's first two pages.** The fan wiki's field and the caption
+   track against the pages show the share; programming-cafe's rows end a chapter earlier (60-61, 98-101). The session
+   kept the stored ENDs (62, 102), reading the track as a second source for the share. Say if the existence clause
+   should hold them at 61 and 101 until a second written source credits the pages.
+4. **Naruto 107: START 173 → 172.** Two pages of 172 (Asuma's toast, the lunch's opening) are first shown there, nine
+   episodes after episode 98 adapted the rest of 172. By the rule as ruled it is the START; it is the one edge this
+   wave moved that the curation's own line had kept.
+
+### Wave 3's list
+
+- Watches (the run sheet, section V): The Promised Neverland 16 (18:25-19:31), Naruto 99 (any shot of ch 177),
+  Naruto 114 (01:51-03:10 against ch 189 p.14-19), My Hero Academia 160 (the recap half against ep 159).
+- Positions: My Hero Academia 89 (mixed, no position); My Hero Academia 113 (are its three pages of 258 a teaser
+  pulled forward, END 257; do its 240 pages continue ep 112 in order); Naruto 92-93 and 74; Naruto 67 (is the line at
+  01:56 ch 112's last page); Hunter x Hunter 97 (START 225 or 227), 110 (does it reach p.19 of 262) and 112 (264 p.1,
+  265 from p.15); Naruto 98 (its bare 172 against ep 107's p.11-12).
+- Re-shown rows no source was read for again: Yowamushi Pedal 28 (89, 91, 93), D.Gray-man 99 (143), Naruto
+  Shippuden 72 (312, 314), World Trigger 74 (124).
+- From §12.199: the 88 positions of `edge_beyond_rows`; Haikyu 27, Cardcaptor Sakura 9, The Seven Deadly Sins 37
+  (a converter's guess); Fist of the North Star 144's rows.
+- Whether the manga numbers "More" (drawn new for volume 42) as chapter 431 (call 2 above rests on it).
+- Register records owed: heroaca.com (its archived page), listfist, animestoryguide, the My Hero Academia fandom's 402.

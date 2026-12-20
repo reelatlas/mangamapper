@@ -323,6 +323,35 @@ describe('step 3: the plan (the dry run)', () => {
       expect(plan.refusedByP8.length, `${now} over ${old}`).toBe(refused ? 1 : 0);
     }
   });
+  it('RM101: a whole row stored re-shown over an earlier part is refused on a position the lists touch, and only there (My Hero Academia 114: ch 258)', async () => {
+    const part = { extent: 'partially_adapted', ...manual } as const;
+    const ep113 = [...at('s', 113, [257], manual), ...at('s', 113, [258], part).map((r) => ({ ...r, seq: 2 }))];
+    const ep114bad = [...at('s', 114, [258], { ...manual, reshown: true, first_episode: 113 }), ...at('s', 114, [259], manual).map((r) => ({ ...r, seq: 2 }))];
+    const ep114good = [...at('s', 114, [258], manual), ...at('s', 114, [259], manual).map((r) => ({ ...r, seq: 2 }))];
+    const stored = (rows: StoredEpisodeChapterRow[]) => rows.map((r, i) => ({ ...r, id: i + 1 }));
+    // the list writes the faulty row
+    expect(planLists(listsOf(ep114bad), stored(ep113)).reshownOverAPart).toEqual([expect.stringMatching(/^s: ep 114 ch 258 is stored re-shown whole.*ep 113 partially_adapted/)]);
+    // the list writes the earlier part beside a stored row that then says too much
+    expect(planLists(listsOf(ep113), stored(ep114bad)).reshownOverAPart).toHaveLength(1);
+    // the proof can fail: the row not re-shown, or the earlier showing whole
+    expect(planLists(listsOf(ep114good), stored(ep113)).reshownOverAPart).toEqual([]);
+    expect(planLists(listsOf(ep114bad), stored(at('s', 113, [257, 258], manual))).reshownOverAPart).toEqual([]);
+    // a fault that stands elsewhere in the series is the census's, never a refusal of an unrelated write
+    expect(planLists(listsOf(at('s', 200, [400], manual)), stored([...ep113, ...ep114bad])).reshownOverAPart).toEqual([]);
+    // the blind read's first fault: a write that takes the only whole earlier showing away makes the fault, and is refused
+    const three = stored([...at('s', 37, [46], part), ...at('s', 38, [46], manual), ...at('s', 39, [46], { ...manual, reshown: true })]);
+    expect(planLists(listsOf(at('s', 39, [46], { ...manual, reshown: true })), three).reshownOverAPart).toEqual([]); // restated as stored: nothing written, nothing answered for
+    expect(planLists(listsOf(at('s', 38, [47], manual)), three).reshownOverAPart).toEqual([expect.stringMatching(/^s: ep 39 ch 46 is stored re-shown whole.*ep 37 partially_adapted/)]);
+    // its sixth: a list that restates a faulty position as stored, beside an unrelated new one, refuses nothing
+    expect(planLists(listsOf([...ep114bad, ...at('s', 300, [700], manual)]), stored([...ep113, ...ep114bad])).reshownOverAPart).toEqual([]);
+    // and a list that replaces the faulty row with another faulty one answers for it
+    expect(planLists(listsOf(ep114bad.map((r) => ({ ...r, note: 'again' }))), stored([...ep113, ...ep114bad])).reshownOverAPart).toHaveLength(1);
+    // and the apply refuses the run, nothing written
+    const store = fakeStore(ep113);
+    const plan = await planWrite(store.client, listsOf(ep114bad));
+    await expect(apply(store, plan).go()).rejects.toThrow(/1 rows would stand re-shown over an earlier part: refused, nothing written: s: ep 114 ch 258/);
+    expect(store.calls).toEqual([]);
+  });
   it('reads the stored rows of every series, paged against the exact count, forty series a read, or the whole table', async () => {
     const ids = Array.from({ length: 45 }, (_, i) => `s${String(i).padStart(2, '0')}`);
     const stored = [...at('s00', 1, Array.from({ length: 1500 }, (_, i) => i + 1)), ...ids.slice(1).flatMap((id) => at(id, 1, [1]))];

@@ -22,7 +22,7 @@ export type EdgeRow = {
 };
 
 /** a stored row of episode_chapters as the edges read it */
-export type EdgeSourceRow = { series_id: string; episode: number | null; chapter: number | string | null; volume: number | null; extent: EpisodeChapterExtent; reshown: boolean; story_weight?: string | null };
+export type EdgeSourceRow = { series_id: string; episode: number | null; chapter: number | string | null; volume: number | null; extent: EpisodeChapterExtent; reshown: boolean; story_weight?: string | null; pages_from?: number | null; pages_to?: number | null; work?: string | null };
 
 /** a position's key in the maps of rows: the anchor writer's own (lib/anchor-research-write.ts) */
 export const edgeKey = (seriesId: string, episode: number): string => `${seriesId}#${episode}`;
@@ -83,6 +83,62 @@ export const deriveEnd = (rows: readonly EdgeRow[], end: number): EndVerdict => 
   if (units.includes(end + 1)) return { end: end + 1, reason: 'first-showing-after', beyond };
   if (!units.includes(end) && units.includes(end - 1)) return { end: end - 1, reason: 'end-not-shown', beyond };
   return { end, reason: 'holds', beyond };
+};
+
+/** RM101 (2026-12-20): a row stored re-shown says its piece was adapted before; `reshown` belongs on the pages shown
+ * before, never on the chapter. Two shapes are listed, both read off stored facts alone:
+ * (1) a WHOLE or shortened re-shown row whose every earlier first-time showing of that unit is a part, a moved scene or
+ *     a glimpse, all in ONE earlier episode: the pages that episode left out are first shown here. The case: My Hero
+ *     Academia 114, ch 258 (ep 113 shows p.14, 16-17 as epilogue teasers; ep 114 adapts the chapter in full): the edges
+ *     of 2026-12-20 moved its START 258 -> 259 on that row;
+ * (2) a re-shown part or moved scene with pages, where every earlier first-time showing carries pages and none holds
+ *     any of its pages (World Trigger 74's shape).
+ * The unit is the work, the volume and the chapter (a volume alone where the row names no chapter: T24), so another
+ * work's chapter 5, or another volume's chapter 1, is never an earlier showing.
+ * WHAT IT DOES NOT DECIDE, and so never lists (the blind read of 2026-12-20, its faults each a case in the test):
+ * - parts in two or more earlier episodes: together they may hold the whole chapter (72 p.1-10, 73 p.11-19, then a
+ *   recap of it), and no row says where a chapter's pages end;
+ * - a re-shown glimpse (it claims no chapter), and a re-shown row with no first-time row before it at all;
+ * - a unit a row at a watch position (a film, an OVA: episode null) first shows whole: where it sits among the
+ *   episodes is not on this scale, so the re-showing is taken as true; and a re-shown row AT a watch position is not read.
+ * It does not prove a row it passes is truly re-shown (an earlier whole row may itself be wrong) */
+export type ReshownOverAPart = { series_id: string; episode: number; chapter: number | null; volume: number | null; work: string | null; extent: string; pages: string | null; earlier: { episode: number; extent: string; pages: string | null }[] };
+const pageSpan = (r: EdgeSourceRow): [number, number] | null => (r.pages_from == null && r.pages_to == null ? null : [r.pages_from ?? 1, r.pages_to ?? Infinity]);
+const pagesOfRow = (r: EdgeSourceRow): string | null => { const p = pageSpan(r); return p ? `p.${p[0]}-${p[1] === Infinity ? '' : p[1]}` : null; };
+const unitKey = (r: EdgeSourceRow): string | null => (r.chapter == null && r.volume == null ? null : `${r.series_id}#${r.work ?? ''}#${r.volume ?? ''}#${r.chapter == null ? '' : Number(r.chapter)}`);
+const isPart = (r: EdgeSourceRow) => r.extent === 'partially_adapted' || r.extent === 'moved_scene' || r.story_weight === 'glimpse';
+export function reshownOverAPart(rows: readonly EdgeSourceRow[]): ReshownOverAPart[] {
+  const first = new Map<string, EdgeSourceRow[]>(); // unit -> its first-time rows at an episode
+  const atAWatchPosition = new Set<string>(); // units a row with no episode first shows whole
+  for (const r of rows) {
+    const k = unitKey(r);
+    if (k == null || r.reshown) continue;
+    if (r.episode == null) { if (!isPart(r)) atAWatchPosition.add(k); continue; }
+    (first.get(k) ?? first.set(k, []).get(k)!).push(r);
+  }
+  const out: ReshownOverAPart[] = [];
+  for (const r of rows) {
+    const k = unitKey(r);
+    if (!r.reshown || r.episode == null || k == null || r.story_weight === 'glimpse' || atAWatchPosition.has(k)) continue;
+    const earlier = (first.get(k) ?? []).filter((x) => x.episode! < r.episode!);
+    if (!earlier.length || !earlier.every(isPart)) continue;
+    const whole = r.extent === 'whole' || r.extent === 'shortened';
+    const partEpisodes = new Set(earlier.filter((x) => x.extent === 'partially_adapted' && x.story_weight !== 'glimpse').map((x) => x.episode));
+    const span = pageSpan(r);
+    const overAPart = whole && partEpisodes.size <= 1;
+    const otherPages = !whole && span != null && earlier.every((x) => pageSpan(x) != null) && !earlier.some((x) => { const e = pageSpan(x)!; return span[0] <= e[1] && e[0] <= span[1]; });
+    if (overAPart || otherPages) out.push({ series_id: r.series_id, episode: r.episode, chapter: r.chapter == null ? null : Number(r.chapter), volume: r.volume ?? null, work: r.work ?? null, extent: r.extent, pages: whole ? null : pagesOfRow(r), earlier: earlier.map((x) => ({ episode: x.episode!, extent: x.story_weight === 'glimpse' ? 'glimpse' : x.extent, pages: pagesOfRow(x) })).sort((a, b) => a.episode - b.episode) });
+  }
+  return out.sort((a, b) => a.series_id.localeCompare(b.series_id) || a.episode - b.episode || (a.chapter ?? a.volume ?? 0) - (b.chapter ?? b.volume ?? 0));
+}
+/** a fault's key: the row it names (the writer compares what a write leaves with what stood before) */
+export const reshownOverAPartKey = (f: ReshownOverAPart): string => `${f.series_id}#${f.episode}#${f.work ?? ''}#${f.volume ?? ''}#${f.chapter ?? ''}#${f.pages ?? ''}`;
+export const reshownOverAPartLine = (f: ReshownOverAPart): string => {
+  const earlier = [...new Set(f.earlier.map((e) => `ep ${e.episode} ${e.extent}${e.pages ? ` ${e.pages}` : ''}`))].join(', ');
+  const unit = `${f.work ? `${f.work} ` : ''}${f.chapter != null ? `ch ${f.chapter}` : `vol ${f.volume}`}`;
+  return f.pages
+    ? `${f.series_id}: ep ${f.episode} ${unit} ${f.pages} is stored re-shown, and no earlier showing holds those pages (${earlier}): they are first shown here (A10, A47)`
+    : `${f.series_id}: ep ${f.episode} ${unit} is stored re-shown ${f.extent}, and every earlier showing is a part (${earlier}): the pages it leaves out are first shown here (A10, A47; re-shown belongs on the pages shown before)`;
 };
 
 // A position whose list has no rows yet (303 of 4,611 researched lists, 2026-12-20) keeps its stored edges: no words
