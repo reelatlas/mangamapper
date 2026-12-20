@@ -1,0 +1,237 @@
+[rm81 w2 naruto] DRY RUN, nothing written
+
+0. the map entries the package rests on (written by the heal's assert-overrides)
+  ep 52 partial: retired in the map (A45)
+  ep 55 partial: retired in the map (A45)
+  ep 97 graft: retired in the map (A45)
+  ep 134 partial: retired in the map (A45)
+
+2. each new list read through the walk (lib/coverage.ts#spanReadings) against its rows
+  ep 37 ch 65: rows #2 65 partially_adapted pp 1-14 "p.1-14 and the top of p.15: the Third Hokage's address on the exam's true purpose, to Hayate's arrival and his request before the exam"; the walk reads part from "65 (p.1-14 and the top of p.15: the Third Hokage's address on the exam's true purpose, to Hayate's arrival and his request before the exam)"
+  ep 38 ch 65: rows #1 65 partially_adapted pp 15-19 "closing pages, p.15-19: Hayate announces the preliminaries; Kabuto withdraws" (closes the chapter); the walk reads part, closing from "65 (closing pages, p.15-19: Hayate announces the preliminaries; Kabuto withdraws)"
+  ep 38 ch 67: rows #3 67 partially_adapted "its opening: Kakashi's warning, the match's start, Yoroi draining Sasuke's chakra"; the walk reads part from "67 (its opening: Kakashi's warning, the match's start, Yoroi draining Sasuke's chakra)"
+  ep 47 ch 79: rows #1 79 partially_adapted pp 16-19 "closing pages, p.16-19 from folio 138: Neji shows Hinata her chakra points were sealed from the start, and his ultimatum" (closes the chapter); the walk reads part, closing from "79 (closing pages, p.16-19 from folio 138: Neji shows Hinata her chakra points were sealed from the start, and his ultimatum)"
+  ep 47 ch 81: rows #3 81 partially_adapted pp 1-8 "p.1-8, to folio 170: Lee stops Naruto, Hinata is rushed to the medics, Naruto's oath on her blood"; the walk reads part from "81 (p.1-8, to folio 170: Lee stops Naruto, Hinata is rushed to the medics, Naruto's oath on her blood)"
+  ep 53 ch 91: rows #1 91 partially_adapted "all but its closing scene: Jiraiya takes Naruto on, removes the seal and ends the day's training"; the walk reads part from "91 (all but its closing scene: Jiraiya takes Naruto on, removes the seal and ends the day's training)"
+  ep 54 ch 91: rows #1 91 partially_adapted "closing scene: Dosu's attack on Gaara" (closes the chapter); the walk reads part, closing from "91 (closing scene: Dosu's attack on Gaara)"
+  ep 57 ch 95: rows #1 95 partially_adapted pp 6-12 "p.6-12: the Kazekage's orders to Baki's team in Sunagakure"; the walk reads part from "95 (p.6-12: the Kazekage's orders to Baki's team in Sunagakure)"
+  ep 57 ch 96: rows #2 96 partially_adapted "its opening: Gamabunta, from Naruto on his head to the hospital"; the walk reads part from "96 (its opening: Gamabunta, from Naruto on his head to the hospital)"
+  ep 80 ch 139: rows #2 139 whole "Narutopedia's ep 83 page also lists ch 139 (Jiraiya recalling his time under the Third), unsized and one lineage; END 139 is ep 80's"; the walk reads whole from "139"
+  ep 94 ch 165: rows #1 165 partially_adapted pp 14-19 "closing pages, p.14-19: Jiraiya's plea that Tsunade treat his condition, his orders to Naruto, the snakes and Gamakichi summoned" (closes the chapter); the walk reads part, closing from "165 (closing pages, p.14-19: Jiraiya's plea that Tsunade treat his condition, his orders to Naruto, the snakes and Gamakichi summoned)"
+  ep 98 ch 173: rows #2 173 partially_adapted "its opening: Tsunade's examination of Lee and her verdict that he give up being a ninja"; the walk reads part from "173 (its opening: Tsunade's examination of Lee and her verdict that he give up being a ninja)"
+  ep 98 ch 174: rows #3 174 partially_adapted pp 1-7 "p.1-7: Naruto's lunch with Iruka"; the walk reads part from "174 (p.1-7: Naruto's lunch with Iruka)"
+  ep 100 ch 179: rows #1 179 partially_adapted "its Lee scenes, folio 158 on: Lee's memories of meeting Guy, and Guy's visit"; the walk reads part from "179 (its Lee scenes, folio 158 on: Lee's memories of meeting Guy, and Guy's visit)"
+  ep 107 ch 172: rows #1 172 partially_adapted pp 11-12 "p.11-12"; the walk reads part from "172 (p.11-12)"
+  ep 107 ch 173: rows #2 173 partially_adapted "the rest: Team 10's lunch, Sasuke's brooding, the Sound Four sent out" (closes the chapter); the walk reads part, closing from "173 (the rest: Team 10's lunch, Sasuke's brooding, the Sound Four sent out)"
+  ep 107 ch 184: rows #5 184 moved_scene "a part: Tsunade and Lee's surgery scene"; the walk reads part from "184 (a part: Tsunade and Lee's surgery scene)"
+  ep 114 ch 189: rows #1 189 partially_adapted pp 14-19 "p.14-19"; the walk reads part from "189 (p.14-19)"
+  ep 114 ch 191: rows #3 191 partially_adapted "opening: Jirōbō's death and Chōji's collapse"; the walk reads part from "191 (opening: Jirōbō's death and Chōji's collapse)"
+  ep 117 ch 198: rows #3 198 partially_adapted "opening: Kidōmaru's last words and Neji's collapse"; the walk reads part from "198 (opening: Kidōmaru's last words and Neji's collapse)"
+  ep 135 ch 236: rows #2 236 partially_adapted "a part: Shikamaru's visit and Naruto's apology to Sakura"; the walk reads part from "236 (a part: Shikamaru's visit and Naruto's apology to Sakura)"
+  ep 135 ch 238: rows #4 238 partially_adapted "a part: its opening at Orochimaru's base and its closing Akatsuki meeting"; the walk reads part from "238 (a part: its opening at Orochimaru's base and its closing Akatsuki meeting)"
+
+3. the positions (lib/anchor-research-write.ts#planResearchedChanges; the edges read from the rows of step 5)
+  naruto ep 38 — stored: mixed, no position → proposed: "65 (closing pages, p.15-19: Hayate announces the preliminaries; Kabuto withdraws), 66, 67 (its opening: Kakashi's warning, the match's start, Yoroi draining Sasuke's chakra)", START 65, END 67, vol 8 (derived)
+    gate: A1: a mixed row takes a position
+    gate: A10 START 65 holds on its rows
+    gate: A47 END 67 holds on its rows
+    gate: volume v8 (the boundary table's for the END)
+    gate: tier manual (P8)
+    why: RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101): ask 24 and its repair: ep 38 opens on ch 65's closing pages, first shown here (RM101 rule 1: START 65, not the verdict's 66), and ends in ch 67 on Yoroi draining Sasuke's chakra
+  naruto ep 52 — stored: mixed, no position → proposed: "90", START 90, END 90, vol 10 (derived)
+    gate: A1: a mixed row takes a position
+    gate: A10 START 90 holds on its rows
+    gate: A47 END 90 holds on its rows
+    gate: volume v10 (the boundary table's for the END)
+    gate: tier manual (P8)
+    why: RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101): ask 23: ep 52 adapts ch 90 (its opening re-shows ch 89's last beat, not a row)
+  naruto ep 53 — stored: mixed, no position → proposed: "91 (all but its closing scene: Jiraiya takes Naruto on, removes the seal and ends the day's training)", START 91, END 91, vol 11 (derived)
+    gate: A1: a mixed row takes a position
+    gate: A10 START 91 holds on its rows
+    gate: A47 END 91 holds on its rows
+    gate: volume v11 (the boundary table's for the END)
+    gate: tier manual (P8)
+    why: RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101): ask 23: ep 53 adapts ch 91 to Jiraiya ending the day's training; its closing scene is ep 54's
+  naruto ep 54 — stored: mixed, no position → proposed: "91 (closing scene: Dosu's attack on Gaara), 92", START 91, END 92, vol 11 (derived)
+    gate: A1: a mixed row takes a position
+    gate: A10 START 91 holds on its rows
+    gate: A47 END 92 holds on its rows
+    gate: volume v11 (the boundary table's for the END)
+    gate: tier manual (P8)
+    why: RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101): ask 23: ep 54 opens on ch 91's closing Dosu-Gaara scene, first shown here (RM101 rule 1: START 91, not the verdict's 92), and adapts ch 92
+  naruto ep 55 — stored: mixed, no position → proposed: "93", START 93, END 93, vol 11 (derived)
+    gate: A1: a mixed row takes a position
+    gate: A10 START 93 holds on its rows
+    gate: A47 END 93 holds on its rows
+    gate: volume v11 (the boundary table's for the END)
+    gate: tier manual (P8)
+    why: RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101): ask 23: ep 55 adapts ch 93 with original scenes around it
+  naruto ep 134 — stored: canon, no position → proposed: "232, 233, 234", START 232, END 234, vol 26 (derived)
+    gate: A1: a canon row takes a position
+    gate: A10 START 232 holds on its rows
+    gate: A47 END 234 holds on its rows
+    gate: volume v26 (the boundary table's for the END)
+    gate: tier manual (P8)
+    why: RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101): ask 32's repair: ep 134 opens on ch 232's first story page (folio 108) and ends on ch 234's last beat; no chapter is split with ep 135
+  ep 37 — stored: mixed; START null, END 65, vol 8 [manual], null → proposed: no type change
+    chapters_adapted: null -> "64, 65 (p.1-14 and the top of p.15: the Third Hokage's address on the exam's true purpose, to Hayate's arrival and his request before the exam)"
+    start_chapter: null -> "64"
+    note: "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Forest of Death ends, Hokage's address. listfist + animestoryguide (both ep37=63-65)" -> "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Forest of Death ends, Hokage's address. listfist + animestoryguide (both ep37=63-65) | RM81 wave 2 (2026-12-20): the list from Narutopedia's episode field, the Hulu Japanese track and the fan scan's pages (out/naruto-a.json, out/naruto-b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 64 holds on its rows; A47 END 65 holds on its rows; tier manual -> manual
+  ep 47 — stored: mixed; START null, END 81, vol 9 [manual], null → proposed: no type change
+    chapters_adapted: null -> "79 (closing pages, p.16-19 from folio 138: Neji shows Hinata her chakra points were sealed from the start, and his ultimatum), 80, 81 (p.1-8, to folio 170: Lee stops Naruto, Hinata is rushed to the medics, Naruto's oath on her blood)"
+    start_chapter: null -> "79"
+    note: "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Neji vs Hinata concludes; ends slightly INTO ch 81 — MEDIUM. listfist + animestoryguide" -> "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Neji vs Hinata concludes; ends slightly INTO ch 81 — MEDIUM. listfist + animestoryguide | RM81 wave 2 (2026-12-20): the list from Narutopedia's episode field, the Hulu Japanese track and the fan scan's pages (out/naruto-a.json, out/naruto-b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 79 holds on its rows; A47 END 81 holds on its rows; tier manual -> manual
+  ep 57 — stored: mixed; START null, END 96, vol 11 [manual], null → proposed: no type change
+    chapters_adapted: null -> "95 (p.6-12: the Kazekage's orders to Baki's team in Sunagakure), 96 (its opening: Gamabunta, from Naruto on his head to the hospital)"
+    start_chapter: null -> "95"
+    note: "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Naruto summons Gamabunta. listfist + animestoryguide + fandom snippet" -> "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Naruto summons Gamabunta. listfist + animestoryguide + fandom snippet | RM81 wave 2 (2026-12-20): the list from Narutopedia's episode field, the Hulu Japanese track and the fan scan's pages (out/naruto-a.json, out/naruto-b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 95 holds on its rows; A47 END 96 holds on its rows; tier manual -> manual
+  ep 62 — stored: canon; START null, END 105, vol 12 [manual], null → proposed: no type change
+    chapters_adapted: null -> "103, 104"
+    start_chapter: null -> "103"
+    chapter: "105" -> "104"
+    note: "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Naruto defeats Neji — finals opener ends. listfist + animestoryguide + animeoshi" -> "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Naruto defeats Neji — finals opener ends. listfist + animestoryguide + animeoshi | RM81 wave 2 (2026-12-20): the list from Narutopedia's episode field, the Hulu Japanese track and the fan scan's pages (out/naruto-a.json, out/naruto-b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 103 holds on its rows; A47 END 104 holds on its rows; volume v12 -> v12 (the boundary table's for the new END); tier manual -> manual
+  ep 67 — stored: canon; START null, END 114, vol 13 [manual], null → proposed: no type change
+    chapters_adapted: null -> "113, 114"
+    start_chapter: null -> "113"
+    note: "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Chidori pierces Gaara; Kabuto's genjutsu signals the Crush. listfist + animestoryguide" -> "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Chidori pierces Gaara; Kabuto's genjutsu signals the Crush. listfist + animestoryguide | RM81 wave 2 (2026-12-20): the list from Narutopedia's episode field, the Hulu Japanese track and the fan scan's pages (out/naruto-a.json, out/naruto-b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 113 holds on its rows; A47 END 114 holds on its rows; tier manual -> manual
+  ep 80 — stored: canon; START null, END 138, vol 16 [manual], null → proposed: no type change
+    chapters_adapted: null -> "138, 139"
+    start_chapter: null -> "138"
+    chapter: "138" -> "139"
+    note: "research-tier batch 5 (2026-08-23, agent-verified 2+ sources): Konoha Crush end: ep 80 = ch 138-139 (Hiruzen's funeral is 138)" -> "research-tier batch 5 (2026-08-23, agent-verified 2+ sources): Konoha Crush end: ep 80 = ch 138-139 (Hiruzen's funeral is 138) | RM81 wave 2 (2026-12-20): the list from Narutopedia's episode field, the Hulu Japanese track and the fan scan's pages (out/naruto-a.json, out/naruto-b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 138 holds on its rows; A47 END 139 holds on its rows; volume v16 -> v16 (the boundary table's for the new END); tier manual -> manual
+  ep 87 — stored: canon; START 151, END 151, vol 17 [manual], "151" → proposed: no type change
+    chapters_adapted: "151" -> "151, 152"
+    chapter: "151" -> "152"
+    note: "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): single-chapter ep (water-balloon training). 3 sources" -> "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): single-chapter ep (water-balloon training). 3 sources | RM81 wave 2 (2026-12-20): the list from Narutopedia's episode field, the Hulu Japanese track and the fan scan's pages (out/naruto-a.json, out/naruto-b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 151 holds on its rows; A47 END 152 holds on its rows; volume v17 -> v17 (the boundary table's for the new END); tier manual -> manual
+  ep 94 — stored: canon; START 165, END 167, vol 19 [manual], "165, 166, 167" → proposed: no type change
+    chapters_adapted: "165, 166, 167" -> "165 (closing pages, p.14-19: Jiraiya's plea that Tsunade treat his condition, his orders to Naruto, the snakes and Gamakichi summoned), 166, 167"
+    note: "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): Rasengan vs Kabuto; majority of 165 here. 3 sources" -> "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): Rasengan vs Kabuto; majority of 165 here. 3 sources | RM81 wave 2 (2026-12-20): the list from Narutopedia's episode field, the Hulu Japanese track and the fan scan's pages (out/naruto-a.json, out/naruto-b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 165 holds on its rows; A47 END 167 holds on its rows; tier manual -> manual
+  ep 98 — stored: mixed; START 172, END 174, vol 20 [manual], "172, 173, 174" → proposed: no type change
+    chapters_adapted: "172, 173, 174" -> "172, 173 (its opening: Tsunade's examination of Lee and her verdict that he give up being a ninja), 174 (p.1-7: Naruto's lunch with Iruka)"
+    note: "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): Tsunade's diagnosis of Lee; 174 tail uncertain — MEDIUM. 3 sources" -> "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): Tsunade's diagnosis of Lee; 174 tail uncertain — MEDIUM. 3 sources | RM81 wave 2 (2026-12-20): the list from Narutopedia's episode field, the Hulu Japanese track and the fan scan's pages (out/naruto-a.json, out/naruto-b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 172 holds on its rows; A47 END 174 holds on its rows; tier manual -> manual
+  ep 100 — stored: mixed; START null, END 180, vol 20 [manual], null → proposed: no type change
+    chapters_adapted: null -> "179 (its Lee scenes, folio 158 on: Lee's memories of meeting Guy, and Guy's visit), 180"
+    start_chapter: null -> "179"
+    note: "research-tier batch 5 (2026-08-23, agent-verified 2+ sources): ep 100 = ch 179-180 (hospital material woven before the 101-106 filler block; NP arc table splits differently — listfist per-episode preferred)" -> "research-tier batch 5 (2026-08-23, agent-verified 2+ sources): ep 100 = ch 179-180 (hospital material woven before the 101-106 filler block; NP arc table splits differently — listfist per-episode preferred) | RM81 wave 2 (2026-12-20): the list from Narutopedia's episode field, the Hulu Japanese track and the fan scan's pages (out/naruto-a.json, out/naruto-b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 179 holds on its rows; A47 END 180 holds on its rows; tier manual -> manual
+  ep 107 — stored: canon; START 173, END 175, vol 20 [manual], "173-175, 184" → proposed: no type change
+    chapters_adapted: "173-175, 184" -> "172 (p.11-12), 173 (the rest: Team 10's lunch, Sasuke's brooding, the Sound Four sent out), 174, 175, 184 (a part: Tsunade and Lee's surgery scene)"
+    start_chapter: "173" -> "172"
+    note: "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Hospital-rooftop episode: re-adapts 173-174 (also touched pre-filler by ep 98), grafts the Tsunade–Lee surgery conversation from ch 184 mid-episode (per ch 184 trivia: scene 'moved to episode 107'), and ends on ch 175's cliffhanger (Rasengan vs Chidori charge). Honest non-monotonic end=175 (vol 20) despite eps 98-100 having reached ~180; resume = 176 (end+1). [high] <https://naruto.fandom.com/wiki/The_Battle_Begins:_Naruto_vs._Sasuke ; https://naruto.fandom.com/wiki/Oto_vs._Konoha!! ; https://naruto.fandom.com/wiki/Naruto_vs._Sasuke!!>" -> "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Hospital-rooftop episode: re-adapts 173-174 (also touched pre-filler by ep 98), grafts the Tsunade–Lee surgery conversation from ch 184 mid-episode (per ch 184 trivia: scene 'moved to episode 107'), and ends on ch 175's cliffhanger (Rasengan vs Chidori charge). Honest non-monotonic end=175 (vol 20) despite eps 98-100 having reached ~180; resume = 176 (end+1). [high] <https://naruto.fandom.com/wiki/The_Battle_Begins:_Naruto_vs._Sasuke ; https://naruto.fandom.com/wiki/Oto_vs._Konoha!! ; https://naruto.fandom.com/wiki/Naruto_vs._Sasuke!!> | RM81 wave 2 (2026-12-20): the list from Narutopedia's episode field, the Hulu Japanese track and the fan scan's pages (out/naruto-a.json, out/naruto-b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 172 holds on its rows; A47 END 175 holds on its rows; tier manual -> manual
+  ep 114 — stored: mixed; START 189, END 191, vol 22 [manual], "189-191" → proposed: no type change
+    chapters_adapted: "189-191" -> "189 (p.14-19), 190, 191 (opening: Jirōbō's death and Chōji's collapse)"
+    note: "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): Choji defeats Jirobo (189-191). listfist + animestoryguide" -> "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): Choji defeats Jirobo (189-191). listfist + animestoryguide | RM81 wave 2 (2026-12-20): the list from Narutopedia's episode field, the Hulu Japanese track and the fan scan's pages (out/naruto-a.json, out/naruto-b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 189 holds on its rows; A47 END 191 holds on its rows; tier manual -> manual
+  ep 117 — stored: canon; START 196, END 198, vol 22 [manual], "196-198" → proposed: no type change
+    chapters_adapted: "196-198" -> "196, 197, 198 (opening: Kidōmaru's last words and Neji's collapse)"
+    note: "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): Neji defeats Kidomaru (196-198). listfist + animestoryguide" -> "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): Neji defeats Kidomaru (196-198). listfist + animestoryguide | RM81 wave 2 (2026-12-20): the list from Narutopedia's episode field, the Hulu Japanese track and the fan scan's pages (out/naruto-a.json, out/naruto-b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 196 holds on its rows; A47 END 198 holds on its rows; tier manual -> manual
+  ep 135 — stored: canon; START null, END 238, vol 27 [manual], null → proposed: no type change
+    chapters_adapted: null -> "235, 236 (a part: Shikamaru's visit and Naruto's apology to Sakura), 237, 238 (a part: its opening at Orochimaru's base and its closing Akatsuki meeting)"
+    start_chapter: null -> "235"
+    note: "research-tier batch 5 (2026-08-23, agent-verified 2+ sources): Sasuke Recovery end = ch 235-238; last canon ep before the filler wall (136-219)" -> "research-tier batch 5 (2026-08-23, agent-verified 2+ sources): Sasuke Recovery end = ch 235-238; last canon ep before the filler wall (136-219) | RM81 wave 2 (2026-12-20): the list from Narutopedia's episode field, the Hulu Japanese track and the fan scan's pages (out/naruto-a.json, out/naruto-b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 235 holds on its rows; A47 END 238 holds on its rows; tier manual -> manual
+
+4. words corrected (lib/annotation-research-write.ts#planAnnotationCorrections, lib/anchor-research-write.ts#planNoteAppends)
+  ep 38 partial: chapters "65-67" -> "65, 67"; note "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): sources disagree on endpoint (66 vs 67) — not anchored" -> "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101): ch 65 is split with ep 37 (its p.1-14 there, p.15-19 here) and ch 67 with ep 39 (it stops on Yoroi draining Sasuke's chakra; ep 39 finishes it)"
+  ep 53 partial: chapters "89-93" -> "91"; note "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): training-month eps ~1 ch each with anime-original padding; position maps loosely" -> "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101): ch 91 is split between ep 53 (to Jiraiya ending the day's training) and ep 54 (its closing scene, Dosu's attack on Gaara)"
+  ep 54 partial: chapters "89-93" -> "91"; note "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): training-month eps ~1 ch each with anime-original padding; position maps loosely" -> "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101): ch 91 is split between ep 53 (to Jiraiya ending the day's training) and ep 54 (its closing scene, Dosu's attack on Gaara)"
+  ep 107 rearranged: chapters "173-175, 184" -> "172 (p.11-12), 173-175, 184 (a part: Tsunade and Lee's surgery scene)"; note "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): hospital-rooftop fight adapts pre-108 chapters + ch 184 graft; non-monotonic 107-111" -> "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101): the hospital-rooftop episode rewinds behind ep 100's END 180 to ch 172's last lunch pages, the rest of 173, 174 and 175, with ch 184's surgery scene pulled forward; non-monotonic 107-111"
+  ep 135 partial: chapters "231-238" -> "238"; note "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): ep 134 ends mid-235; ep 135 re-opens in 235 → 238" -> "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101): ch 238 is split between ep 135 (Sasuke at Orochimaru's base, the Akatsuki meeting) and ep 220 (the Konoha farewell and Naruto's departure); ep 134 ends on ch 234's last beat"
+
+5. the chapter rows (lib/episode-chapters-write.ts#planWrite)
+  ep 37: new
+    stored: no rows
+    ruled:  #1 64 whole · #2 65 partially_adapted pp 1-14 "p.1-14 and the top of p.15: the Third Hokage's address on the exam's true purpose, to Hayate's arrival and his request before the exam" [manual]
+    sources: 0 stored -> 6 (fandom not said, kitsunekko-mirror episode, weeb-central chapters, kitsunekko-mirror episode, kitsunekko-mirror episode, listfist mapping)
+  ep 38: new
+    stored: no rows
+    ruled:  #1 65 partially_adapted pp 15-19 "closing pages, p.15-19: Hayate announces the preliminaries; Kabuto withdraws" · #2 66 whole · #3 67 partially_adapted "its opening: Kakashi's warning, the match's start, Yoroi draining Sasuke's chakra" [manual]
+    sources: 0 stored -> 6 (fandom not said, kitsunekko-mirror episode, weeb-central chapters, weeb-central chapters, fandom chapters, listfist mapping)
+  ep 47: new
+    stored: no rows
+    ruled:  #1 79 partially_adapted pp 16-19 "closing pages, p.16-19 from folio 138: Neji shows Hinata her chakra points were sealed from the start, and his ultimatum" · #2 80 whole · #3 81 partially_adapted pp 1-8 "p.1-8, to folio 170: Lee stops Naruto, Hinata is rushed to the medics, Naruto's oath on her blood" [manual]
+    sources: 0 stored -> 6 (fandom not said, kitsunekko-mirror episode, weeb-central chapters, weeb-central chapters, kitsunekko-mirror episode, wikipedia chapters)
+  ep 52: new
+    stored: no rows
+    ruled:  #1 90 whole [manual]
+    sources: 0 stored -> 3 (fandom not said, kitsunekko-mirror episode, fandom not said)
+  ep 53: new
+    stored: no rows
+    ruled:  #1 91 partially_adapted "all but its closing scene: Jiraiya takes Naruto on, removes the seal and ends the day's training" [manual]
+    sources: 0 stored -> 3 (fandom not said, kitsunekko-mirror episode, weeb-central chapters)
+  ep 54: new
+    stored: no rows
+    ruled:  #1 91 partially_adapted "closing scene: Dosu's attack on Gaara" · #2 92 whole [manual]
+    sources: 0 stored -> 4 (fandom not said, kitsunekko-mirror episode, fandom not said, weeb-central chapters)
+  ep 55: new
+    stored: no rows
+    ruled:  #1 93 whole [manual]
+    sources: 0 stored -> 3 (fandom not said, kitsunekko-mirror episode, fandom not said)
+  ep 57: new
+    stored: no rows
+    ruled:  #1 95 partially_adapted pp 6-12 "p.6-12: the Kazekage's orders to Baki's team in Sunagakure" · #2 96 partially_adapted "its opening: Gamabunta, from Naruto on his head to the hospital" [manual]
+    sources: 0 stored -> 6 (fandom not said, kitsunekko-mirror episode, weeb-central chapters, weeb-central chapters, kitsunekko-mirror episode, kitsunekko-mirror episode)
+  ep 62: new
+    stored: no rows
+    ruled:  #1 103 whole · #2 104 whole [manual]
+    sources: 0 stored -> 6 (fandom not said, fandom not said, kitsunekko-mirror episode, weeb-central chapters, kitsunekko-mirror episode, listfist mapping)
+  ep 67: new
+    stored: no rows
+    ruled:  #1 113 whole · #2 114 whole [manual]
+    sources: 0 stored -> 5 (fandom not said, kitsunekko-mirror episode, kitsunekko-mirror episode, weeb-central chapters, kitsunekko-mirror episode)
+  ep 80: new
+    stored: no rows
+    ruled:  #1 138 whole · #2 139 whole "Narutopedia's ep 83 page also lists ch 139 (Jiraiya recalling his time under the Third), unsized and one lineage; END 139 is ep 80's" [manual]
+    sources: 0 stored -> 4 (fandom not said, fandom chapters, fandom not said, kitsunekko-mirror episode)
+  ep 87: replacement
+    stored: #1 151 whole [manual]
+    ruled:  #1 151 whole · #2 152 whole [manual]
+    sources: 0 stored -> 6 (fandom not said, kitsunekko-mirror episode, fandom chapters, weeb-central chapters, kitsunekko-mirror episode, listfist mapping)
+  ep 94: replacement
+    stored: #1 165 whole [manual] · #2 166 whole [manual] · #3 167 whole [manual]
+    ruled:  #1 165 partially_adapted pp 14-19 "closing pages, p.14-19: Jiraiya's plea that Tsunade treat his condition, his orders to Naruto, the snakes and Gamakichi summoned" · #2 166 whole · #3 167 whole [manual]
+    sources: 0 stored -> 6 (fandom not said, fandom not said, kitsunekko-mirror episode, kitsunekko-mirror episode, weeb-central chapters, fandom chapters)
+  ep 98: replacement
+    stored: #1 172 whole [manual] · #2 173 partially_adapted [manual] · #3 174 partially_adapted [manual]
+    ruled:  #1 172 whole · #2 173 partially_adapted "its opening: Tsunade's examination of Lee and her verdict that he give up being a ninja" · #3 174 partially_adapted pp 1-7 "p.1-7: Naruto's lunch with Iruka" [manual]
+    sources: 0 stored -> 5 (fandom not said, kitsunekko-mirror episode, fandom not said, fandom chapters, weeb-central chapters)
+  ep 100: new
+    stored: no rows
+    ruled:  #1 179 partially_adapted "its Lee scenes, folio 158 on: Lee's memories of meeting Guy, and Guy's visit" · #2 180 whole [manual]
+    sources: 0 stored -> 5 (fandom not said, kitsunekko-mirror episode, weeb-central chapters, fandom chapters, fandom not said)
+  ep 107: new
+    stored: no rows
+    ruled:  #1 172 partially_adapted pp 11-12 "p.11-12" · #2 173 partially_adapted "the rest: Team 10's lunch, Sasuke's brooding, the Sound Four sent out" · #3 174 whole · #4 175 whole · #5 184 moved_scene "a part: Tsunade and Lee's surgery scene" [manual]
+    sources: 0 stored -> 5 (kitsunekko-mirror episode, weeb-central chapters, fandom not said, fandom not said, kitsunekko-mirror episode)
+  ep 114: replacement
+    stored: #1 189 whole [manual] · #2 190 whole [manual] · #3 191 whole [manual]
+    ruled:  #1 189 partially_adapted pp 14-19 "p.14-19" · #2 190 whole · #3 191 partially_adapted "opening: Jirōbō's death and Chōji's collapse" [manual]
+    sources: 0 stored -> 9 (kitsunekko-mirror episode, kitsunekko-mirror episode, weeb-central chapters, fandom not said, fandom not said, kitsunekko-mirror episode, fandom not said, weeb-central chapters, weeb-central chapters)
+  ep 117: replacement
+    stored: #1 196 whole [manual] · #2 197 whole [manual] · #3 198 whole [manual]
+    ruled:  #1 196 whole · #2 197 whole · #3 198 partially_adapted "opening: Kidōmaru's last words and Neji's collapse" [manual]
+    sources: 0 stored -> 5 (fandom not said, fandom not said, kitsunekko-mirror episode, kitsunekko-mirror episode, fandom not said)
+  ep 134: new
+    stored: no rows
+    ruled:  #1 232 whole · #2 233 whole · #3 234 whole [manual]
+    sources: 0 stored -> 7 (kitsunekko-mirror episode, kitsunekko-mirror episode, fandom not said, fandom not said, fandom episode, kitsunekko-mirror episode, anime-filler-guide not said)
+  ep 135: new
+    stored: no rows
+    ruled:  #1 235 whole · #2 236 partially_adapted "a part: Shikamaru's visit and Naruto's apology to Sakura" · #3 237 whole · #4 238 partially_adapted "a part: its opening at Orochimaru's base and its closing Akatsuki meeting" [manual]
+    sources: 0 stored -> 10 (kitsunekko-mirror episode, kitsunekko-mirror episode, fandom not said, fandom not said, fandom episode, kitsunekko-mirror episode, anime-filler-guide not said, fandom not said, listfist mapping, fandom episode)
+
+[rm81 w2 naruto] plans: continues 0 (4f53cda18c2b); positions 32 (01ac9ee0e02a: 14 changed, 6 first, 0 annotations, 0 deletions); corrections 5 (0994b2b7f899); notes 0 (4f53cda18c2b); rows 49 in 20 lists (616161cbb41d); 0 refused or held; package edf72f9f3733
+  after the apply and its heal: --after (1 continues released on the walk as it then stands)
+
+To write it: --apply --expect-plan edf72f9f3733
