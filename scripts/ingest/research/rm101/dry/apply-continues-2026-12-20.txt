@@ -1,0 +1,164 @@
+[rm101 apply-continues] 9 rulings (rulings-continues.ts) on 9 series — DRY RUN, nothing written
+  no screen reads a stored continue today: src/data/catalog/supabaseSource.ts selects episode, volume, chapter, start_chapter;
+  src/data/catalog/assemble.ts derives a series' continue as its latest known chapter + 1; docs/labels.md: "no screen reads them yet";
+  outside scripts/ only refresh-afg's bundle (lib/anchors.ts, C7) carries the four columns over a rebuild; no view or RPC reads them
+
+[1] black-butler ep 57 · RELEASE to the walk [stored type canon]
+  stored sentence:  "85, 86 (opening pages: the German werewolf-forest prologue, as the closing/teaser scene)", START 85, END 86
+  stored continue:  85 [open] source manual
+  stored note:      "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 85 — ch 85 is left open here; the anime skips ahead: ep 58 opens at ch 86 | was 86 [parity]: "
+  ruled:            86 (was 85)
+  the apply writes: continue_source "manual" -> "healer" (value, kind and note as read)
+  held to:          chapters_adapted, start_chapter, chapter, continue_chapter, continue_kind, continue_note, continue_source as read
+  after the apply:  85 [open] source healer, note "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 85 — ch 85 is left open here; the anime skips ahead: ep 58 opens at ch 86 | was 86 [parity]: "
+  listed between:   continue_offwalk_healer (healer continue 85 [open]; the walk says 86 [open]): until the healer's next run
+  the hash binds:   the walk's value, kind, stored, note as planned
+  the next heal:    writes 86 [open] source healer, note "Ch 86 partially adapted"
+  listed after it:  by no continue class
+  the walk today:   86 [open], note "Ch 86 partially adapted"
+  not (b):          kept curated it would store 86 [open] source manual, a curated value that restates the walk (C5: the apply writes a curated continue only for page-level facts the walk cannot see)
+  why: my go of 2026-12-20 (RM101, the ten continues): the END is 86 since the edges were read from the rows (A47), chapter 85 is shown whole and 86 in its opening pages, and ep 58 opens on 86: chapter 86 is still open after this episode, so the book opens at 86 (C1, C2)
+  plan: RELEASE
+
+[2] bleach ep 153 · RELEASE to the walk [stored type canon]
+  stored sentence:  "254 (p.10-19), 255, 256 (p.1-4), 262 (p.15-19), 263 (p.1-2)", START 254, END 263
+  stored continue:  262 [open] source manual
+  stored note:      "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): Skips ch 257-261, not adapted until ep 156-158 · Ch 262 partially adapted | was 257 [hole]: CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 257 — this episode skipped ch 257-261 (unread) — ep 156 adapts them; already seen here: ch 262-263 — skip on arrival; the anime skips ahead: ep 154 opens at ch 263 | was 263 [parity]: research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): parity with the anime: ep 154 opens at 263 p.11. Not yet animated at this point — 256 p.5 to 262 p.14 (the Uryu/Cirucci and Chad/Gantenbainne threads, which eps 156-159 go back for) and 263 p.3-10 (ep 159); skip them on arrival and read 263 p.11 onward (C2/C3)"
+  ruled:            263 (was 262)
+  the apply writes: continue_source "manual" -> "healer" (value, kind and note as read)
+  held to:          chapters_adapted, start_chapter, chapter, continue_chapter, continue_kind, continue_note, continue_source as read
+  after the apply:  262 [open] source healer, note "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): Skips ch 257-261, not adapted until ep 156-158 · Ch 262 partially adapted | was 257 [hole]: CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 257 — this episode skipped ch 257-261 (unread) — ep 156 adapts them; already seen here: ch 262-263 — skip on arrival; the anime skips ahead: ep 154 opens at ch 263 | was 263 [parity]: research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): parity with the anime: ep 154 opens at 263 p.11. Not yet animated at this point — 256 p.5 to 262 p.14 (the Uryu/Cirucci and Chad/Gantenbainne threads, which eps 156-159 go back for) and 263 p.3-10 (ep 159); skip them on arrival and read 263 p.11 onward (C2/C3)"
+  listed between:   continue_offwalk_healer (healer continue 262 [open]; the walk says 263 [open]): until the healer's next run
+  the hash binds:   the walk's value, kind, stored, note as planned
+  the next heal:    writes 263 [open] source healer, note "Skips ch 257-261, not adapted until ep 156-158 · Ch 263 partially adapted"
+  listed after it:  by no continue class
+  the walk today:   263 [open], note "Skips ch 257-261, not adapted until ep 156-158 · Ch 263 partially adapted"
+  not (b):          kept curated it would store 263 [open] source manual, a curated value that restates the walk (C5: the apply writes a curated continue only for page-level facts the walk cannot see)
+  why: my go of 2026-12-20 (RM101, the ten continues): the END is 263 since the edges were read from the rows (A47), the row holds 262 (p.15-19) and 263 (p.1-2); what the episode jumps over (256 from p.5 to 262 p.14) is a fact on the row, named in its note, and never moves the point (C2), and ep 154 opens on 263: chapter 263 is still open after this episode, so the book opens at 263 (C1, C2)
+  plan: RELEASE
+
+[3] d-gray-man ep 71 · RELEASE to the walk [stored type canon]
+  stored sentence:  "85 (p10 onward), 86 (p11-14, out of order)", START 85, END 86
+  stored continue:  85 [open] source manual
+  stored note:      "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 85 — ch 85 is left open here; already seen here: ch 86 — skip on arrival; the anime skips ahead: ep 72 opens at ch 86 | was 86 [parity]: "
+  ruled:            86 (was 85)
+  the apply writes: continue_source "manual" -> "healer" (value, kind and note as read)
+  held to:          chapters_adapted, start_chapter, chapter, continue_chapter, continue_kind, continue_note, continue_source as read
+  after the apply:  85 [open] source healer, note "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 85 — ch 85 is left open here; already seen here: ch 86 — skip on arrival; the anime skips ahead: ep 72 opens at ch 86 | was 86 [parity]: "
+  listed between:   continue_offwalk_healer (healer continue 85 [open]; the walk says 86 [open]): until the healer's next run
+  the hash binds:   the walk's value, kind, stored, note as planned
+  the next heal:    writes 86 [open] source healer, note "Ch 86 partially adapted"
+  listed after it:  by no continue class
+  the walk today:   86 [open], note "Ch 86 partially adapted"
+  not (b):          kept curated it would store 86 [open] source manual, a curated value that restates the walk (C5: the apply writes a curated continue only for page-level facts the walk cannot see)
+  why: my go of 2026-12-20 (RM101, the ten continues): the END is 86 since the edges were read from the rows (A47), chapter 85 is finished here (p.10 onward) and 86 is shown in p.11-14, and ep 72 opens on 86: chapter 86 is still open after this episode, so the book opens at 86 (C1, C2)
+  plan: RELEASE
+
+[4] fist-of-the-north-star ep 126 · RELEASE to the walk [stored type canon]
+  stored sentence:  "169-171 + ch 172 pp 3-6 (the Shachi/Lin exchange at the shore, played mid-episode — A47 leaves it out of the END)", START 169, END 172
+  stored continue:  171 [open] source manual
+  stored note:      "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 171 — ch 171 is left open here; already seen here: ch 172 — skip on arrival; the anime skips ahead: ep 127 opens at ch 172 | was 172 [parity]: C2/C3 parity with the anime: episode 127 opens on ch 172's first pages (the pirates urging Akashachi to leave), so read on from ch 172 — but four of its pages are already behind you: pp 3-6, Shachi and Lin at the shore up to Shachi's 'Love?!', were played inside episode 126, out of the manga's order. batch 20 wave 10 (2026-09-02; Sean ruled)"
+  ruled:            172 (was 171)
+  the apply writes: continue_source "manual" -> "healer" (value, kind and note as read)
+  held to:          chapters_adapted, start_chapter, chapter, continue_chapter, continue_kind, continue_note, continue_source as read
+  after the apply:  171 [open] source healer, note "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 171 — ch 171 is left open here; already seen here: ch 172 — skip on arrival; the anime skips ahead: ep 127 opens at ch 172 | was 172 [parity]: C2/C3 parity with the anime: episode 127 opens on ch 172's first pages (the pirates urging Akashachi to leave), so read on from ch 172 — but four of its pages are already behind you: pp 3-6, Shachi and Lin at the shore up to Shachi's 'Love?!', were played inside episode 126, out of the manga's order. batch 20 wave 10 (2026-09-02; Sean ruled)"
+  listed between:   continue_offwalk_healer (healer continue 171 [open]; the walk says 172 [open]): until the healer's next run
+  the hash binds:   the walk's value, kind, stored, note as planned
+  the next heal:    writes 172 [open] source healer, note "Ch 172 partially adapted"
+  listed after it:  by no continue class
+  the walk today:   172 [open], note "Ch 172 partially adapted"
+  not (b):          kept curated it would store 172 [open] source manual, a curated value that restates the walk (C5: the apply writes a curated continue only for page-level facts the walk cannot see)
+  why: my go of 2026-12-20 (RM101, the ten continues): the END is 172 since the edges were read from the rows (A47), chapters 169-171 are shown whole and 172 in p.3-6, and ep 127 opens on 172: chapter 172 is still open after this episode, so the book opens at 172 (C1, C2)
+  plan: RELEASE
+
+[5] hajime-no-ippo-the-fighting ep 125 · RELEASE to the walk [stored type canon]
+  stored sentence:  "402 (p.16-19), 403-404, 405 (p.1, 3, 5-19), 406 (p.2-5)", START 402, END 406
+  stored continue:  405 [open] source manual
+  stored note:      "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 405 — ch 405 is left open here; already seen here: ch 406 — skip on arrival; the anime skips ahead: ep 126 opens at ch 406 | was 406 [parity]: "
+  ruled:            406 (was 405)
+  the apply writes: continue_source "manual" -> "healer" (value, kind and note as read)
+  held to:          chapters_adapted, start_chapter, chapter, continue_chapter, continue_kind, continue_note, continue_source as read
+  after the apply:  405 [open] source healer, note "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 405 — ch 405 is left open here; already seen here: ch 406 — skip on arrival; the anime skips ahead: ep 126 opens at ch 406 | was 406 [parity]: "
+  listed between:   continue_offwalk_healer (healer continue 405 [open]; the walk says 406 [open]): until the healer's next run
+  the hash binds:   the walk's value, kind, stored, note as planned
+  the next heal:    writes 406 [open] source healer, note "Ch 406 partially adapted"
+  listed after it:  by no continue class
+  the walk today:   406 [open], note "Ch 406 partially adapted"
+  not (b):          kept curated it would store 406 [open] source manual, a curated value that restates the walk (C5: the apply writes a curated continue only for page-level facts the walk cannot see)
+  why: my go of 2026-12-20 (RM101, the ten continues): the END is 406 since the edges were read from the rows (A47), chapter 405 is shown to its last page (p.1, 3, 5-19) and 406 in p.2-5, and ep 126 opens on 406: chapter 406 is still open after this episode, so the book opens at 406 (C1, C2)
+  plan: RELEASE
+
+[6] naruto-shippuden ep 117 · RELEASE to the walk [stored type canon]
+  stored sentence:  "349 (Karin's warning about Jūgo on the road — the willing prisoner, the enzyme the cursed seals were made from — and the first rampaging cursed-seal prisoner cut down at the gate), 350 (the horde of escaped prisoners put down without killing, the descent into the hideout, Jūgo in his cell remembering Kimimaro, Karin sending Suigetsu down the wrong corridor, the cell unlocked and Jūgo attacking as the door opens; plus the chapter's Konoha half, moved to the end of the episode — Naruto and Sakura summoned to Tsunade's office and told by her and Jiraiya that Sasuke has killed Orochimaru), 351 (opening pages only: Sasuke's own cursed-seal transformation shielding him from Jūgo's first strike and his 'I did not come to fight, I came to talk' — ep 118 starts here and carries the rest)", START 349, END 351
+  stored continue:  350 [open] source manual
+  stored note:      "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 350 — ch 350 is left open here; already seen here: ch 351 — skip on arrival; the anime skips ahead: ep 118 opens at ch 351 | was 351 [parity]: C2 parity with the anime: ep 118 ('Formation!') has a stored START of 351 and finishes the Jūgo recruitment there (351-352). C3 note for the reader on arrival: ch 351's first 2-3 pages have already been seen — this episode ended on Sasuke's cursed-seal shield against Jūgo's opening strike and the 'I came to talk' line — so 351 resumes in practice at Suigetsu engaging Jūgo. Nothing between ep 117's END (350) and this continue is skipped: chs 343-350 are covered contiguously by eps 113-117. batch 21 wave 3 (2026-09-04; the ep-112 holes + the last STRONG type rows; Sean ruled)"
+  ruled:            351 (was 350)
+  the apply writes: continue_source "manual" -> "healer" (value, kind and note as read)
+  held to:          chapters_adapted, start_chapter, chapter, continue_chapter, continue_kind, continue_note, continue_source as read
+  after the apply:  350 [open] source healer, note "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 350 — ch 350 is left open here; already seen here: ch 351 — skip on arrival; the anime skips ahead: ep 118 opens at ch 351 | was 351 [parity]: C2 parity with the anime: ep 118 ('Formation!') has a stored START of 351 and finishes the Jūgo recruitment there (351-352). C3 note for the reader on arrival: ch 351's first 2-3 pages have already been seen — this episode ended on Sasuke's cursed-seal shield against Jūgo's opening strike and the 'I came to talk' line — so 351 resumes in practice at Suigetsu engaging Jūgo. Nothing between ep 117's END (350) and this continue is skipped: chs 343-350 are covered contiguously by eps 113-117. batch 21 wave 3 (2026-09-04; the ep-112 holes + the last STRONG type rows; Sean ruled)"
+  listed between:   continue_offwalk_healer (healer continue 350 [open]; the walk says 351 [open]): until the healer's next run
+  the hash binds:   the walk's value, kind, stored, note as planned
+  the next heal:    writes 351 [open] source healer, note "Ch 351 partially adapted"
+  listed after it:  by no continue class
+  the walk today:   351 [open], note "Ch 351 partially adapted"
+  not (b):          kept curated it would store 351 [open] source manual, a curated value that restates the walk (C5: the apply writes a curated continue only for page-level facts the walk cannot see)
+  why: my go of 2026-12-20 (RM101, the ten continues): the END is 351 since the edges were read from the rows (A47), chapters 349 and 350 are shown whole and 351 in its opening pages, and ep 118 opens on 351: chapter 351 is still open after this episode, so the book opens at 351 (C1, C2)
+  plan: RELEASE
+
+[7] platinum-end ep 17 · RELEASE to the walk [stored type canon]
+  stored sentence:  "31 (pp.33-39), 32, 33, 34 (pp.2-9)", START 31, END 34
+  stored continue:  33 [open] source manual
+  stored note:      "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 33 — ch 33 is left open here; already seen here: ch 34 — skip on arrival; the anime skips ahead: ep 23 opens at ch 53 | was 34 [parity]: "
+  ruled:            34 (was 33)
+  the apply writes: continue_source "manual" -> "healer" (value, kind and note as read)
+  held to:          chapters_adapted, start_chapter, chapter, continue_chapter, continue_kind, continue_note, continue_source as read
+  after the apply:  33 [open] source healer, note "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 33 — ch 33 is left open here; already seen here: ch 34 — skip on arrival; the anime skips ahead: ep 23 opens at ch 53 | was 34 [parity]: "
+  listed between:   continue_offwalk_healer (healer continue 33 [open]; the walk says 34 [open]): until the healer's next run
+  the hash binds:   the walk's value, kind, stored, note as planned
+  the next heal:    writes 34 [open] source healer, note "Ch 34 partially adapted"
+  listed after it:  by no continue class
+  the walk today:   34 [open], note "Ch 34 partially adapted"
+  not (b):          kept curated it would store 34 [open] source manual, a curated value that restates the walk (C5: the apply writes a curated continue only for page-level facts the walk cannot see)
+  why: my go of 2026-12-20 (RM101, the ten continues): the END is 34 since the edges were read from the rows (A47), chapters 32 and 33 are shown whole and 34 in p.2-9: chapter 34 is still open after this episode, so the book opens at 34 (C1, C2)
+  plan: RELEASE
+
+[8] record-of-ragnarok ep 14 · RELEASE to the walk [stored type canon]
+  stored sentence:  "22 (pp.14-34), 23, 24 (pp.27-54), 25 (pp.1-3)", START 22, END 25
+  stored continue:  24 [open] source manual
+  stored note:      "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 24 — ch 24 is left open here; already seen here: ch 25 — skip on arrival; the anime skips ahead: ep 15 opens at ch 25 | was 25 [parity]: C1 + C2 agree on 25. The episode stops 3 pages into ch 25, so the reader is mid-chapter and continues IN ch 25 (C1); and the next canon row, ep 15, STARTS on ch 25 at p.4, so parity lands on the same number. Nothing is skipped and there is no C3 note to give: eps 13 and 14 between them cover chs 20-24 completely (ch 22 = 1-13 + 14-34, ch 24 = 1-26 + 27-54), just not in the manga's order. [batch 22 wave 3, verified R24, Sean ruled 2026-09-05 — WAVE3-RECOVERY.md]"
+  ruled:            25 (was 24)
+  the apply writes: continue_source "manual" -> "healer" (value, kind and note as read)
+  held to:          chapters_adapted, start_chapter, chapter, continue_chapter, continue_kind, continue_note, continue_source as read
+  after the apply:  24 [open] source healer, note "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 24 — ch 24 is left open here; already seen here: ch 25 — skip on arrival; the anime skips ahead: ep 15 opens at ch 25 | was 25 [parity]: C1 + C2 agree on 25. The episode stops 3 pages into ch 25, so the reader is mid-chapter and continues IN ch 25 (C1); and the next canon row, ep 15, STARTS on ch 25 at p.4, so parity lands on the same number. Nothing is skipped and there is no C3 note to give: eps 13 and 14 between them cover chs 20-24 completely (ch 22 = 1-13 + 14-34, ch 24 = 1-26 + 27-54), just not in the manga's order. [batch 22 wave 3, verified R24, Sean ruled 2026-09-05 — WAVE3-RECOVERY.md]"
+  listed between:   continue_offwalk_healer (healer continue 24 [open]; the walk says 25 [open]): until the healer's next run
+  the hash binds:   the walk's value, kind, stored, note as planned
+  the next heal:    writes 25 [open] source healer, note "Ch 25 partially adapted"
+  listed after it:  by no continue class
+  the walk today:   25 [open], note "Ch 25 partially adapted"
+  not (b):          kept curated it would store 25 [open] source manual, a curated value that restates the walk (C5: the apply writes a curated continue only for page-level facts the walk cannot see)
+  why: my go of 2026-12-20 (RM101, the ten continues): the END is 25 since the edges were read from the rows (A47), chapter 24 is finished here (p.27-54; p.1-26 were ep 13) and 25 is shown in p.1-3, and ep 15 opens on 25: chapter 25 is still open after this episode, so the book opens at 25 (C1, C2)
+  plan: RELEASE
+
+[9] yowamushi-pedal ep 1 · RELEASE to the walk [stored type canon]
+  stored sentence:  "1 (p.6-53), 2 (p.1-30), 3 (p.1-5)", START 1, END 3
+  stored continue:  2 [open] source manual
+  stored note:      "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 2 — ch 2 is left open here; already seen here: ch 3 — skip on arrival; the anime skips ahead: ep 2 opens at ch 3 | was 3 [parity]: "
+  ruled:            3 (was 2)
+  the apply writes: continue_source "manual" -> "healer" (value, kind and note as read)
+  held to:          chapters_adapted, start_chapter, chapter, continue_chapter, continue_kind, continue_note, continue_source as read
+  after the apply:  2 [open] source healer, note "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 2 — ch 2 is left open here; already seen here: ch 3 — skip on arrival; the anime skips ahead: ep 2 opens at ch 3 | was 3 [parity]: "
+  listed between:   continue_offwalk_healer (healer continue 2 [open]; the walk says 3 [open]): until the healer's next run
+  the hash binds:   the walk's value, kind, stored, note as planned
+  the next heal:    writes 3 [open] source healer, note "Ch 3 partially adapted"
+  listed after it:  by no continue class
+  the walk today:   3 [open], note "Ch 3 partially adapted"
+  not (b):          kept curated it would store 3 [open] source manual, a curated value that restates the walk (C5: the apply writes a curated continue only for page-level facts the walk cannot see)
+  why: my go of 2026-12-20 (RM101, the ten continues): the END is 3 since the edges were read from the rows (A47), chapter 2 is shown in p.1-30 and 3 in p.1-5, and ep 2 opens on 3: chapter 3 is still open after this episode, so the book opens at 3 (C1, C2)
+  plan: RELEASE
+
+[rm101 apply-continues] 9 changes: releases 9, curated continues 0; 0 already standing; 0 refused
+  plan f6d50f1ed2c6
+  continue_offwalk_curated over the catalog: 17 today, 8 after the apply, 8 after the heal
+    after the heal: fist-of-the-north-star 144, hajime-no-ippo-the-fighting 127, naruto-shippuden 120, naruto-shippuden 199, naruto-shippuden 211, naruto-shippuden 213, naruto-shippuden 243, naruto-shippuden 302
+
+To write them, on my ruling only, then the heal (npm run heal): npx tsx --env-file=.env.ingest scripts/ingest/research/rm101/apply-continues.ts --apply --expect-changes 9 --expect-plan f6d50f1ed2c6
