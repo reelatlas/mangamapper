@@ -8,11 +8,43 @@ import type { RulingEntry } from '../types';
 const ON = '2026-08-23';
 const SCRIPT = 'scripts/ingest/apply-research-batch-8.ts';
 const cite = (seriesId: string) => [SCRIPT, 'docs/changelog.md §12.25', `session scratchpad batch8/${seriesId}.json`];
+// entries RM81 wave 1 re-read, marked in place (the batch's close, 2026-12-20; the record is applied/rm81-w1.ts):
+// the entry stays as the record of what this batch applied; no value, reason or day of it changes
+const RM81_W1_OVERTAKEN: Record<string, string> = {
+  "attack-on-titan#64": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, attack-on-titan-a ask 23)",
+  "attack-on-titan#67": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, attack-on-titan-a ask 24)",
+  "attack-on-titan#68": "OVERTAKEN by RM81 wave 1 (2026-12-20): now ep 68 END 107 [106] {106, 107 (its present-day scenes: Nicolo and the Braus family at Sasha's grave, Yelena's serums and her detention, Zeke taken to the Titan forest)} (applied/rm81-w1.ts, attack-on-titan-a ask 25)",
+  "attack-on-titan#73": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, attack-on-titan-a ask 26)",
+  "attack-on-titan#74": "OVERTAKEN by RM81 wave 1 (2026-12-20): now ep 74 END 115 [114] {114, 115 (Zeke's dying memories: Ksaver's royal-blood workaround, inheriting the Beast Titan, learning of Eren and meeting him in Marley; told before ch 114's closing explosion)} (applied/rm81-w1.ts, attack-on-titan-a ask 27)",
+  "attack-on-titan#rearranged#61,62,63": "OVERTAKEN by RM81 wave 1 (2026-12-20): now rearranged {93-98} on eps 61, 62, 63 (applied/rm81-w1.ts, attack-on-titan-a ask 28)",
+  "jujutsu-kaisen#34": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, jujutsu-kaisen ask 7)",
+  "jujutsu-kaisen#35": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, jujutsu-kaisen ask 8)",
+  "jujutsu-kaisen#40": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, jujutsu-kaisen ask 9)",
+  "jujutsu-kaisen#42": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, jujutsu-kaisen ask 10)",
+  "jujutsu-kaisen#45": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, jujutsu-kaisen ask 11)",
+  "jujutsu-kaisen#graft#30": "OVERTAKEN by RM81 wave 1 (2026-12-20): now rearranged {64} on ep 30 (applied/rm81-w1.ts, jujutsu-kaisen ask 12)",
+  "jujutsu-kaisen#partial#31,32,33": "OVERTAKEN by RM81 wave 1 (2026-12-20): now partial {83 (p.1-9)} on ep 31; partial {85 (p.20-22), 88 (p.8-10)} on ep 32; partial {91 (p.1-2)} on ep 33 (applied/rm81-w1.ts, jujutsu-kaisen ask 13)",
+  "jujutsu-kaisen#rearranged#36,37,38,39": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, jujutsu-kaisen ask 14)",
+  "jujutsu-kaisen#rearranged#44": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, jujutsu-kaisen ask 15)",
+  "hunter-x-hunter-2011#80": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, hunter-x-hunter-2011 ask 7)",
+  "hunter-x-hunter-2011#87": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, hunter-x-hunter-2011 ask 8)",
+  "hunter-x-hunter-2011#90": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, hunter-x-hunter-2011 ask 9)",
+  "hunter-x-hunter-2011#94": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, hunter-x-hunter-2011 ask 10)",
+  "hunter-x-hunter-2011#95": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, hunter-x-hunter-2011 ask 11)",
+  "hunter-x-hunter-2011#97": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, hunter-x-hunter-2011 ask 12)",
+  "hunter-x-hunter-2011#98": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, hunter-x-hunter-2011 ask 13)",
+  "hunter-x-hunter-2011#graft#80": "OVERTAKEN by RM81 wave 1 (2026-12-20): now graft {204 (p.1-8)} on ep 80 (applied/rm81-w1.ts, hunter-x-hunter-2011 ask 14)",
+  "hunter-x-hunter-2011#graft#83": "OVERTAKEN by RM81 wave 1 (2026-12-20): now graft {288 (p.9-10)} on ep 83 (applied/rm81-w1.ts, hunter-x-hunter-2011 ask 15)",
+  "hunter-x-hunter-2011#partial#87": "OVERTAKEN by RM81 wave 1 (2026-12-20): now graft {197 (p.12-13)} on ep 87 (applied/rm81-w1.ts, hunter-x-hunter-2011 ask 16)",
+  "hunter-x-hunter-2011#rearranged#96,97": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, hunter-x-hunter-2011 ask 17)",
+};
 const anchor = (seriesId: string, episode: number, chapter: number, volume: number | null, reason: string, ruleId: 'A3' | 'A14' = 'A3', ruledBy: 'Sean' | 'session' = 'session'): RulingEntry => ({
   seriesId, ruleId, value: { episode, chapter, volume, source: 'manual' }, reason, ruledBy, ruledOn: ON, cite: cite(seriesId),
+  ...(RM81_W1_OVERTAKEN[`${seriesId}#${episode}`] ? { retiresWhen: RM81_W1_OVERTAKEN[`${seriesId}#${episode}`] } : {}),
 });
 const annotate = (seriesId: string, episodes: number[], kind: string, chapters: string | null, reason: string): RulingEntry => ({
   seriesId, ruleId: 'A43', value: { episodes, kind, chapters, asterisk_review: 'pending (if unset)' }, reason, ruledBy: 'session', ruledOn: ON, cite: cite(seriesId),
+  ...(RM81_W1_OVERTAKEN[`${seriesId}#${kind}#${episodes.join(',')}`] ? { retiresWhen: RM81_W1_OVERTAKEN[`${seriesId}#${kind}#${episodes.join(',')}`] } : {}),
 });
 
 export const ENTRIES: RulingEntry[] = [

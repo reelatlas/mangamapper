@@ -14,9 +14,16 @@ const RETIRES = 'RETIRED 2026-08-27 (batch 19 wave 2 deep) — the parity healer
 const CONTINUES_OVERTAKEN: Record<string, string> = {
   "the-case-study-of-vanitas#5": "OVERTAKEN by C2 as amended 2026-12-13 (the deep consolidate of 2026-12-19): stored 11 [walk] manual on END 10",
 };
+// entries RM81 wave 1 re-read, marked in place (the batch's close, 2026-12-20; the record is applied/rm81-w1.ts):
+// the entry stays as the record of what this batch applied; no value, reason or day of it changes
+const RM81_W1_OVERTAKEN: Record<string, string> = {
+  "jujutsu-kaisen#47": "OVERTAKEN by RM81 wave 1 (2026-12-20): retired as a release: the hand-set continue goes back to the healer, which gives 138 from END 137 (applied/rm81-w1.ts, jujutsu-kaisen ask 16)",
+};
 // the RETIRED line stands; a mark the data later moved past is added to it
 const retires = (seriesId: string, episode: number): string => {
   const moved = CONTINUES_OVERTAKEN[`${seriesId}#${episode}`];
+  const rm81 = RM81_W1_OVERTAKEN[`${seriesId}#${episode}`];
+  if (rm81) return `${rm81} · before it: ${moved ? `${RETIRES} · ${moved}` : RETIRES}`;
   return moved ? `${RETIRES} · ${moved}` : RETIRES;
 };
 const cont = (seriesId: string, episode: number, continue_chapter: number, reason: string, batch: 8 | 9, ruleId: 'C9' | 'C1' = 'C9'): RulingEntry => ({

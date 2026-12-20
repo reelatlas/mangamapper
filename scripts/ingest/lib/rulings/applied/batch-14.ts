@@ -17,6 +17,7 @@ export const ENTRIES: RulingEntry[] = [
     reason: "AoT ep 87 start 123→130 (Sean's out-of-order report 2026-08-23): the ch-123 first-half cold open is a relocated flashback sliver — majority rule + start-sanity: off-trend openers stay in chapters_adapted (kept: '123 (first half, relocated flashback), 130 (remainder)') with the rearranged annotation; the position is 130",
     ruledBy: 'Sean', ruledOn: date,
     cite: ['scripts/ingest/apply-research-batch-14.ts#SESSION_REPAIRS'],
+    retiresWhen: "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, attack-on-titan-a ask 16)",
   },
 
   // ---- verdict FILES applied (25 files; anchors upserted at source 'manual')

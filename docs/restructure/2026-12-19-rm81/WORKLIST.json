@@ -34,18 +34,18 @@
   "none"
  ],
  "counts": {
-  "rows": 2887,
+  "rows": 3005,
   "byTier": {
-   "revalidate": 2832,
+   "revalidate": 2816,
    "reliable": 51,
-   "more_reliable": 4
+   "more_reliable": 138
   },
   "byMap": {
    "afg-chart-suppressed": 1,
    "afg-registrations": 2,
    "air-date-order": 10,
    "air-date-window": 1,
-   "air-dates": 50,
+   "air-dates": 51,
    "anchor-suppressed": 24,
    "applied/aot-finale": 3,
    "applied/aot-s4p2": 14,
@@ -75,6 +75,7 @@
    "applied/rearranged-anchors": 47,
    "applied/rearranged-anchors-2": 24,
    "applied/rearranged-anchors-3": 9,
+   "applied/rm81-w1": 107,
    "applied/rulings-20260824": 8,
    "applied/rulings-20260825-mashle": 5,
    "applied/rulings-20260825b": 8,
@@ -97,8 +98,8 @@
    "override-chains": 41,
    "related-works": 151,
    "relations": 29,
-   "retired-annotations": 17,
-   "reviewed-specials": 27,
+   "retired-annotations": 19,
+   "reviewed-specials": 26,
    "ruled-splits": 2,
    "source-chains": 9,
    "source-kinds": 9,
@@ -106,32 +107,32 @@
    "standing-annotations": 43,
    "structure": 16,
    "title-exclusions": 5,
-   "volume-tables": 1,
+   "volume-tables": 10,
    "watch-order-labels": 35,
    "wiki-pages": 4
   },
   "byStrongest": {
-   "subtitle_track": 4,
+   "subtitle_track": 116,
    "scan_reader": 200,
-   "licensor": 319,
+   "licensor": 330,
    "episode_writeup": 112,
-   "wikipedia": 378,
-   "a_fan_wiki": 94,
+   "wikipedia": 375,
+   "a_fan_wiki": 93,
    "anilist": 14,
    "another_site": 2,
-   "none": 1764
+   "none": 1763
   },
   "byTierAndStrongest": {
    "revalidate": {
     "subtitle_track": 3,
     "scan_reader": 178,
-    "licensor": 295,
+    "licensor": 284,
     "episode_writeup": 107,
-    "wikipedia": 377,
-    "a_fan_wiki": 94,
+    "wikipedia": 374,
+    "a_fan_wiki": 93,
     "anilist": 14,
     "another_site": 2,
-    "none": 1762
+    "none": 1761
    },
    "reliable": {
     "scan_reader": 20,
@@ -141,22 +142,22 @@
     "none": 2
    },
    "more_reliable": {
-    "subtitle_track": 1,
+    "subtitle_track": 113,
     "scan_reader": 2,
-    "licensor": 1
+    "licensor": 23
    }
   },
   "byInReach": {
-   "subtitle track": 2425,
-   "none known": 462
+   "subtitle track": 2422,
+   "none known": 583
   },
-  "withNamedInScript": 282,
+  "withNamedInScript": 285,
   "scriptOnly": 81,
   "byTierAndSource": {
    "revalidate": {
-    "verdict kinds": 1070,
+    "verdict kinds": 1055,
     "script only": 81,
-    "none": 1681
+    "none": 1680
    },
    "reliable": {
     "verdict kinds": 49,
@@ -164,7 +165,7 @@
     "none": 2
    },
    "more_reliable": {
-    "verdict kinds": 4,
+    "verdict kinds": 138,
     "script only": 0,
     "none": 0
    }
@@ -19366,6 +19367,7 @@
    "moved": [],
    "strongest": "none",
    "named_in_script": [
+    "subtitle_track",
     "licensor",
     "episode_writeup",
     "wikipedia",
@@ -37561,25 +37563,6 @@
   },
   {
    "map": "franchises",
-   "seriesId": "attack-on-titan",
-   "ruleId": "I43",
-   "ruledOn": "2026-09-05",
-   "tier": "revalidate",
-   "cites": [
-    "signed by Sean 2026-09-05 (\"Sign the 39 / 97 franchise table\")",
-    "the 2026-09-05 franchise bootstrap (connected components of series_relations ∪ AniList story / PARENT / SAME_UNIVERSE edges between owned entries; scripts/ingest/research/discovery/PROPOSAL.md §2)"
-   ],
-   "citeKinds": [
-    "free text",
-    "free text"
-   ],
-   "moved": [],
-   "strongest": "none",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "franchises",
    "seriesId": "attack-on-titan-junior-high",
    "ruleId": "I43",
    "ruledOn": "2026-09-05",
@@ -38629,27 +38612,6 @@
   },
   {
    "map": "franchises",
-   "seriesId": "hunter-x-hunter-2011",
-   "ruleId": "I43",
-   "ruledOn": "2026-09-05",
-   "tier": "revalidate",
-   "cites": [
-    "signed by Sean 2026-09-05 (\"Sign the 39 / 97 franchise table\")",
-    "the 2026-09-05 franchise bootstrap (connected components of series_relations ∪ AniList story / PARENT / SAME_UNIVERSE edges between owned entries; scripts/ingest/research/discovery/PROPOSAL.md §2)",
-    "docs/franchise-rulings.md \"Final rulings\" Hunter x Hunter"
-   ],
-   "citeKinds": [
-    "free text",
-    "free text",
-    "verdict: no URL a record names"
-   ],
-   "moved": [],
-   "strongest": "none",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "franchises",
    "seriesId": "initial-d",
    "ruleId": "I43",
    "ruledOn": "2026-09-05",
@@ -38712,23 +38674,6 @@
   {
    "map": "franchises",
    "seriesId": "jojos-bizarre-adventure",
-   "ruleId": "I43",
-   "ruledOn": "2026-09-06",
-   "tier": "revalidate",
-   "cites": [
-    "scripts/ingest/research/discovery/EXTRAS-SITTING.md §6.3"
-   ],
-   "citeKinds": [
-    "verdict: no URL a record names"
-   ],
-   "moved": [],
-   "strongest": "none",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "franchises",
-   "seriesId": "jujutsu-kaisen",
    "ruleId": "I43",
    "ruledOn": "2026-09-06",
    "tier": "revalidate",
@@ -39794,27 +39739,6 @@
    "strongest": "none",
    "named_in_script": [],
    "inReach": "none known"
-  },
-  {
-   "map": "franchises",
-   "seriesId": "tokyo-ghoul",
-   "ruleId": "I43",
-   "ruledOn": "2026-09-05",
-   "tier": "revalidate",
-   "cites": [
-    "signed by Sean 2026-09-05 (\"Sign the 39 / 97 franchise table\")",
-    "the 2026-09-05 franchise bootstrap (connected components of series_relations ∪ AniList story / PARENT / SAME_UNIVERSE edges between owned entries; scripts/ingest/research/discovery/PROPOSAL.md §2)",
-    "docs/franchise-rulings.md \"Rulings 2026-08-24\" (Tokyo Ghoul :re stays a SEPARATE entry)"
-   ],
-   "citeKinds": [
-    "free text",
-    "free text",
-    "verdict: no URL a record names"
-   ],
-   "moved": [],
-   "strongest": "none",
-   "named_in_script": [],
-   "inReach": "subtitle track"
   },
   {
    "map": "franchises",
@@ -41130,19 +41054,6 @@
   },
   {
    "map": "override-chains",
-   "seriesId": "tokyo-ghoul",
-   "ruleId": "I24",
-   "ruledOn": "2026-08-23",
-   "tier": "revalidate",
-   "cites": [],
-   "citeKinds": [],
-   "moved": [],
-   "strongest": "none",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "override-chains",
    "seriesId": "tokyo-ghoul-re-0",
    "ruleId": "I24",
    "ruledOn": "2026-08-23",
@@ -41910,45 +41821,6 @@
   },
   {
    "map": "reviewed-specials",
-   "seriesId": "attack-on-titan",
-   "ruleId": "N7",
-   "ruledOn": "2026-08-24",
-   "tier": "revalidate",
-   "cites": [],
-   "citeKinds": [],
-   "moved": [],
-   "strongest": "none",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "reviewed-specials",
-   "seriesId": "attack-on-titan",
-   "ruleId": "N7",
-   "ruledOn": "2026-08-24",
-   "tier": "revalidate",
-   "cites": [],
-   "citeKinds": [],
-   "moved": [],
-   "strongest": "none",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "reviewed-specials",
-   "seriesId": "attack-on-titan",
-   "ruleId": "N7",
-   "ruledOn": "2026-08-23",
-   "tier": "revalidate",
-   "cites": [],
-   "citeKinds": [],
-   "moved": [],
-   "strongest": "none",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "reviewed-specials",
    "seriesId": "black-lagoon",
    "ruleId": "N7",
    "ruledOn": "2026-08-23",
@@ -42281,23 +42153,6 @@
    "inReach": "subtitle track"
   },
   {
-   "map": "ruled-splits",
-   "seriesId": "tokyo-ghoul",
-   "ruleId": "I20",
-   "ruledOn": "2026-08-24",
-   "tier": "revalidate",
-   "cites": [
-    "docs/franchise-rulings.md \"Sean's :re ruling\""
-   ],
-   "citeKinds": [
-    "verdict: no URL a record names"
-   ],
-   "moved": [],
-   "strongest": "none",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
    "map": "source-chains",
    "seriesId": "blood-blockade-battlefront",
    "ruleId": "I41",
@@ -42454,6 +42309,7 @@
    "moved": [],
    "strongest": "none",
    "named_in_script": [
+    "subtitle_track",
     "licensor",
     "episode_writeup",
     "wikipedia",
@@ -42480,6 +42336,7 @@
    "moved": [],
    "strongest": "none",
    "named_in_script": [
+    "subtitle_track",
     "licensor",
     "episode_writeup",
     "wikipedia",
@@ -42597,6 +42454,7 @@
    "moved": [],
    "strongest": "none",
    "named_in_script": [
+    "subtitle_track",
     "licensor",
     "episode_writeup",
     "wikipedia",
@@ -42781,6 +42639,142 @@
    ],
    "citeKinds": [
     "record"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "volume-tables",
+   "seriesId": "manga:30014",
+   "ruleId": "V6",
+   "ruledOn": "2026-08-23",
+   "tier": "revalidate",
+   "cites": [
+    "batch 17: stored v9 \"65-14\" and v10 \"15-79\" are corrupt (omake chapter numbering 0014/0015 polluted the parse); true v9=65-73, v10=74-79 per Wikipedia chapter list + fandom chapter pages"
+   ],
+   "citeKinds": [
+    "free text"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "volume-tables",
+   "seriesId": "manga:30041",
+   "ruleId": "V6",
+   "ruledOn": "2026-08-25",
+   "tier": "revalidate",
+   "cites": [
+    "batch 17: no boundaries stored; 83-unit space (chs 1-79 WSJ + Finale 80 + Period 81 + Embalming one-shot 82 + After 83) per MangaDex aggregate + en-WP + fandom (verifier-confirmed; flag #699). v10 starts at 81 (80.5 is a bonus, boundaries stay integer)"
+   ],
+   "citeKinds": [
+    "free text"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "volume-tables",
+   "seriesId": "manga:30092",
+   "ruleId": "V6",
+   "ruledOn": "2026-08-24",
+   "tier": "revalidate",
+   "cites": [
+    "batch 17: restores two of the volumes the monotonic-start heal dropped (their parsed starts were the VOLUME NUMBER — v4 \"4\", v7 \"7\" — the corruption signature): true v4 = Acts 14-17 and v7 = Acts 25-27 per the crystal verdict's volume fields (Wikipedia original-18-volume distribution). Shared manga "
+   ],
+   "citeKinds": [
+    "free text"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "volume-tables",
+   "seriesId": "manga:30119",
+   "ruleId": "V6",
+   "ruledOn": "2026-08-25",
+   "tier": "revalidate",
+   "cites": [
+    "batch 17: Sean's 15-ruling (2026-08-25, verifier-corrected): MKR I serialization numbering 1-15 over 3 volumes (Nakayoshi record + tankōbon; the storefront re-cut's 5b/14 labels rejected)"
+   ],
+   "citeKinds": [
+    "free text"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "volume-tables",
+   "seriesId": "manga:30658",
+   "ruleId": "V6",
+   "ruledOn": "2026-08-25",
+   "tier": "revalidate",
+   "cites": [
+    "JP v30 = acts 198-206 (Wikipedia chapter list; verifier 2026-08-25) — stored v31 was Dark Horse volume-count leakage"
+   ],
+   "citeKinds": [
+    "free text"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "volume-tables",
+   "seriesId": "manga:31503",
+   "ruleId": "V6",
+   "ruledOn": "2026-08-25",
+   "tier": "revalidate",
+   "cites": [
+    "batch 17: stored table was EMPTY; rebuilt from Shogakukan per-volume TOCs (Kinokuniya 出版社内容情報) for 19/22 volumes + MangaDex chapter feed for all 22, zero mismatches (verifier-confirmed; v7=12 chapters is the load-bearing count)"
+   ],
+   "citeKinds": [
+    "free text"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "volume-tables",
+   "seriesId": "manga:31512",
+   "ruleId": "V6",
+   "ruledOn": "2026-08-23",
+   "tier": "revalidate",
+   "cites": [
+    "batch 17: stored v6 \"56-77\" merges v6+v7 (v7 row missing); Coamix MangaHot + en-WP + fr-WP chapter lists all agree v6 = 56-66, v7 = 67-77 (out/angel-heart.json)"
+   ],
+   "citeKinds": [
+    "free text"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "volume-tables",
+   "seriesId": "manga:86399",
+   "ruleId": "V6",
+   "ruledOn": "2026-08-24",
+   "tier": "revalidate",
+   "cites": [
+    "batch 14 Slime verdict — Wikipedia volume list + fandom Chapters index (the previous rows were scraped from Cells at Work!'s page)"
+   ],
+   "citeKinds": [
+    "free text"
    ],
    "moved": [],
    "strongest": "none",
@@ -43075,7 +43069,12 @@
    ],
    "moved": [],
    "strongest": "anilist",
-   "named_in_script": [],
+   "named_in_script": [
+    "licensor",
+    "wikipedia",
+    "anime_filler_list",
+    "anilist"
+   ],
    "inReach": "subtitle track"
   },
   {
@@ -45461,23 +45460,6 @@
    "citeKinds": [
     "verdict: a_fan_wiki",
     "verdict: no URL a record names"
-   ],
-   "moved": [],
-   "strongest": "a_fan_wiki",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "episode-types",
-   "seriesId": "the-promised-neverland",
-   "ruleId": "T6",
-   "ruledOn": "2026-08-25",
-   "tier": "revalidate",
-   "cites": [
-    "scripts/ingest/research/batch17/out2/the-promised-neverland-a1.json"
-   ],
-   "citeKinds": [
-    "verdict: a_fan_wiki"
    ],
    "moved": [],
    "strongest": "a_fan_wiki",
@@ -51423,23 +51405,6 @@
   },
   {
    "map": "episode-types",
-   "seriesId": "demon-slayer-kimetsu-no-yaiba",
-   "ruleId": "T6",
-   "ruledOn": "2026-08-26",
-   "tier": "revalidate",
-   "cites": [
-    "scripts/ingest/research/batch18/out/demon-slayer-kimetsu-no-yaiba.json"
-   ],
-   "citeKinds": [
-    "verdict: wikipedia, a_fan_wiki, anime_filler_list"
-   ],
-   "moved": [],
-   "strongest": "wikipedia",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "episode-types",
    "seriesId": "detective-conan",
    "ruleId": "T6",
    "ruledOn": "2026-08-25",
@@ -52336,25 +52301,6 @@
   },
   {
    "map": "related-works",
-   "seriesId": "demon-slayer-kimetsu-no-yaiba",
-   "ruleId": "I45",
-   "ruledOn": "2026-09-05",
-   "tier": "revalidate",
-   "cites": [
-    "scripts/ingest/research/discovery/out/demon-slayer-kimetsu-no-yaiba__112151.json",
-    "scripts/ingest/research/discovery/verify/demon-slayer-kimetsu-no-yaiba__112151.md"
-   ],
-   "citeKinds": [
-    "verdict: wikipedia, a_fan_wiki, mangaupdates, another_site",
-    "verdict: wikipedia, a_fan_wiki, mangaupdates, another_site"
-   ],
-   "moved": [],
-   "strongest": "wikipedia",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "related-works",
    "seriesId": "dragon-ball-super",
    "ruleId": "I45",
    "ruledOn": "2026-09-06",
@@ -52999,23 +52945,6 @@
     "verdict: no URL a record names",
     "anime-anime (another_site)",
     "anime-anime (another_site)"
-   ],
-   "moved": [],
-   "strongest": "wikipedia",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "standing-annotations",
-   "seriesId": "demon-slayer-kimetsu-no-yaiba",
-   "ruleId": "T26",
-   "ruledOn": "2026-08-26",
-   "tier": "revalidate",
-   "cites": [
-    "scripts/ingest/research/batch18/out/demon-slayer-kimetsu-no-yaiba.json"
-   ],
-   "citeKinds": [
-    "verdict: wikipedia, a_fan_wiki, anime_filler_list"
    ],
    "moved": [],
    "strongest": "wikipedia",
@@ -60402,27 +60331,6 @@
   },
   {
    "map": "episode-types",
-   "seriesId": "the-promised-neverland",
-   "ruleId": "T6",
-   "ruledOn": "2026-09-03",
-   "tier": "revalidate",
-   "cites": [
-    "scripts/ingest/research/batch21/WAVE2-RECOVERY.md",
-    "scripts/ingest/research/batch21/verify/w2-flips.md",
-    "scripts/ingest/research/batch21/out/the-promised-neverland-w2.json"
-   ],
-   "citeKinds": [
-    "verdict: no URL a record names",
-    "verdict: no URL a record names",
-    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_guide"
-   ],
-   "moved": [],
-   "strongest": "licensor",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "episode-types",
    "seriesId": "toriko",
    "ruleId": "T6",
    "ruledOn": "2026-08-27",
@@ -60718,163 +60626,6 @@
   },
   {
    "map": "related-works",
-   "seriesId": "attack-on-titan",
-   "ruleId": "I45",
-   "ruledOn": "2026-09-05",
-   "tier": "revalidate",
-   "cites": [
-    "scripts/ingest/research/discovery/out/triage__attack-on-titan.json",
-    "https://attackontitan.fandom.com/api.php?action=parse&page=A%20Choice%20with%20No%20Regrets%3A%20Part%20One&prop=wikitext&format=json",
-    "https://attackontitan.fandom.com/api.php?action=parse&page=Attack%20on%20Titan%3A%20No%20Regrets&prop=wikitext&format=json",
-    "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA&prop=wikitext&format=json"
-   ],
-   "citeKinds": [
-    "verdict: licensor, wikipedia, a_fan_wiki, another_site",
-    "fandom (a_fan_wiki)",
-    "fandom (a_fan_wiki)",
-    "wikipedia (wikipedia)"
-   ],
-   "moved": [],
-   "strongest": "licensor",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "related-works",
-   "seriesId": "attack-on-titan",
-   "ruleId": "I45",
-   "ruledOn": "2026-09-05",
-   "tier": "revalidate",
-   "cites": [
-    "scripts/ingest/research/discovery/out/triage__attack-on-titan.json",
-    "https://shingeki.tv/season3/product/season3_1.php",
-    "https://shingeki.tv/season3/product/season3_5.php",
-    "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA%20(%E3%82%A2%E3%83%8B%E3%83%A1)&prop=wikitext&format=json"
-   ],
-   "citeKinds": [
-    "verdict: licensor, wikipedia, a_fan_wiki, another_site",
-    "shingeki-tv (licensor)",
-    "shingeki-tv (licensor)",
-    "wikipedia (wikipedia)"
-   ],
-   "moved": [],
-   "strongest": "licensor",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "related-works",
-   "seriesId": "attack-on-titan",
-   "ruleId": "I45",
-   "ruledOn": "2026-09-05",
-   "tier": "revalidate",
-   "cites": [
-    "scripts/ingest/research/discovery/out/triage__attack-on-titan.json",
-    "https://shingeki.tv/season1/products/bd_01.php",
-    "https://shingeki.tv/season1/products/bd_09.php",
-    "https://attackontitan.fandom.com/api.php?action=parse&page=Chibi%20Theater%3A%20Fly%2C%20Cadets%2C%20Fly!&prop=wikitext&format=json"
-   ],
-   "citeKinds": [
-    "verdict: licensor, wikipedia, a_fan_wiki, another_site",
-    "shingeki-tv (licensor)",
-    "shingeki-tv (licensor)",
-    "fandom (a_fan_wiki)"
-   ],
-   "moved": [],
-   "strongest": "licensor",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "related-works",
-   "seriesId": "attack-on-titan",
-   "ruleId": "I45",
-   "ruledOn": "2026-09-05",
-   "tier": "revalidate",
-   "cites": [
-    "scripts/ingest/research/discovery/out/triage__attack-on-titan.json",
-    "https://shingeki.tv/season3/product/season3_5.php",
-    "https://shingeki.tv/season3/product/season3_7.php",
-    "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA%20(%E3%82%A2%E3%83%8B%E3%83%A1)&prop=wikitext&format=json"
-   ],
-   "citeKinds": [
-    "verdict: licensor, wikipedia, a_fan_wiki, another_site",
-    "shingeki-tv (licensor)",
-    "shingeki-tv (licensor)",
-    "wikipedia (wikipedia)"
-   ],
-   "moved": [],
-   "strongest": "licensor",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "related-works",
-   "seriesId": "attack-on-titan",
-   "ruleId": "I45",
-   "ruledOn": "2026-09-05",
-   "tier": "revalidate",
-   "cites": [
-    "scripts/ingest/research/discovery/out/triage__attack-on-titan.json",
-    "https://shingeki.tv/final/product/final_1/",
-    "https://shingeki.tv/final/product/final_2/",
-    "https://animaru.jp/anmr/product/P2100324"
-   ],
-   "citeKinds": [
-    "verdict: licensor, wikipedia, a_fan_wiki, another_site",
-    "shingeki-tv (licensor)",
-    "shingeki-tv (licensor)",
-    "no record"
-   ],
-   "moved": [],
-   "strongest": "licensor",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "related-works",
-   "seriesId": "attack-on-titan",
-   "ruleId": "I45",
-   "ruledOn": "2026-09-05",
-   "tier": "revalidate",
-   "cites": [
-    "scripts/ingest/research/discovery/out/triage__attack-on-titan.json",
-    "https://shingeki.tv/news/archives/2761",
-    "https://shingeki.tv/news/archives/3109",
-    "http://web.archive.org/web/20170427015101/http://www.tokyo-skytree.jp:80/event/special/shingeki2017/"
-   ],
-   "citeKinds": [
-    "verdict: licensor, wikipedia, a_fan_wiki, another_site",
-    "shingeki-tv (licensor)",
-    "shingeki-tv (licensor)",
-    "no record"
-   ],
-   "moved": [],
-   "strongest": "licensor",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "related-works",
-   "seriesId": "attack-on-titan",
-   "ruleId": "I45",
-   "ruledOn": "2026-09-05",
-   "tier": "revalidate",
-   "cites": [
-    "scripts/ingest/research/discovery/out/attack-on-titan__18397.json",
-    "scripts/ingest/research/discovery/verify/attack-on-titan__18397.md"
-   ],
-   "citeKinds": [
-    "verdict: licensor, wikipedia, a_fan_wiki",
-    "verdict: wikipedia"
-   ],
-   "moved": [],
-   "strongest": "licensor",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "related-works",
    "seriesId": "blue-exorcist",
    "ruleId": "I45",
    "ruledOn": "2026-09-06",
@@ -60885,25 +60636,6 @@
    ],
    "citeKinds": [
     "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, mangaupdates, another_site",
-    "verdict: no URL a record names"
-   ],
-   "moved": [],
-   "strongest": "licensor",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "related-works",
-   "seriesId": "demon-slayer-kimetsu-no-yaiba",
-   "ruleId": "I45",
-   "ruledOn": "2026-09-05",
-   "tier": "revalidate",
-   "cites": [
-    "scripts/ingest/research/discovery/out/demon-slayer-kimetsu-no-yaiba__178788.json",
-    "scripts/ingest/research/discovery/verify/demon-slayer-kimetsu-no-yaiba__178788.md"
-   ],
-   "citeKinds": [
-    "verdict: licensor, wikipedia, a_fan_wiki, mangaupdates, another_site",
     "verdict: no URL a record names"
    ],
    "moved": [],
@@ -62036,63 +61768,6 @@
   },
   {
    "map": "related-works",
-   "seriesId": "one-punch-man",
-   "ruleId": "I45",
-   "ruledOn": "2026-09-05",
-   "tier": "revalidate",
-   "cites": [
-    "scripts/ingest/research/discovery/out/one-punch-man__21386.json",
-    "scripts/ingest/research/discovery/verify/one-punch-man__21386.md"
-   ],
-   "citeKinds": [
-    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki",
-    "verdict: no URL a record names"
-   ],
-   "moved": [],
-   "strongest": "licensor",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "related-works",
-   "seriesId": "one-punch-man",
-   "ruleId": "I45",
-   "ruledOn": "2026-09-06",
-   "tier": "revalidate",
-   "cites": [
-    "scripts/ingest/research/discovery/out/one-punch-man__21416.json",
-    "scripts/ingest/research/discovery/verify/one-punch-man__21416.md"
-   ],
-   "citeKinds": [
-    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, another_site",
-    "verdict: no URL a record names"
-   ],
-   "moved": [],
-   "strongest": "licensor",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "related-works",
-   "seriesId": "one-punch-man",
-   "ruleId": "I45",
-   "ruledOn": "2026-09-06",
-   "tier": "revalidate",
-   "cites": [
-    "scripts/ingest/research/discovery/out/one-punch-man__108945.json",
-    "scripts/ingest/research/discovery/verify/one-punch-man__108945.md"
-   ],
-   "citeKinds": [
-    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, mangaupdates",
-    "verdict: no URL a record names"
-   ],
-   "moved": [],
-   "strongest": "licensor",
-   "named_in_script": [],
-   "inReach": "subtitle track"
-  },
-  {
-   "map": "related-works",
    "seriesId": "overlord",
    "ruleId": "I45",
    "ruledOn": "2026-09-06",
@@ -62637,6 +62312,23 @@
    "strongest": "licensor",
    "named_in_script": [],
    "inReach": "subtitle track"
+  },
+  {
+   "map": "volume-tables",
+   "seriesId": "manga:129117",
+   "ruleId": "V6",
+   "ruledOn": "2026-09-03",
+   "tier": "revalidate",
+   "cites": [
+    "scripts/ingest/research/batch20/out/the-seven-deadly-sins-four-knights-of-the-apocalypse-w12a.json structure.notes (agrees with -w12b, -w12c; fandom Volume pages + programming-cafe 単行本 + Kodansha)"
+   ],
+   "citeKinds": [
+    "verdict: licensor, a_fan_wiki, another_site"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [],
+   "inReach": "none known"
   },
   {
    "map": "wiki-pages",
@@ -67798,6 +67490,332 @@
    "inReach": "subtitle track"
   },
   {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "I43",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-b.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-b.md",
+    "https://www.kodansha.co.jp/comic/products/0000017298",
+    "https://graphql.anilist.co (Media 16498 and 21281)",
+    "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA&prop=wikitext&format=json"
+   ],
+   "citeKinds": [
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "kodansha (licensor)",
+    "anilist (anilist)",
+    "wikipedia (wikipedia)"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-b.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-b.md",
+    "https://www.kodansha.co.jp/comic/products/0000039927",
+    "https://attackontitan.fandom.com/api.php?action=parse&page=A%20Choice%20with%20No%20Regrets%3A%20Part%20One&prop=wikitext&format=json",
+    "https://attackontitan.fandom.com/api.php?action=parse&page=Attack%20on%20Titan%3A%20No%20Regrets&prop=wikitext&format=json",
+    "scripts/ingest/lib/rulings/discovery.ts",
+    "scripts/ingest/lib/rulings/minted-grids.ts"
+   ],
+   "citeKinds": [
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "kodansha (licensor)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "repo file",
+    "repo file"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [
+    "licensor",
+    "wikipedia",
+    "no record"
+   ],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-b.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-b.md",
+    "https://shingeki.tv/season3/product/season3_1.php",
+    "https://graphql.anilist.co (Media id 108942)",
+    "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA%20(%E3%82%A2%E3%83%8B%E3%83%A1)&prop=wikitext&format=json"
+   ],
+   "citeKinds": [
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "shingeki-tv (licensor)",
+    "anilist (anilist)",
+    "wikipedia (wikipedia)"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-b.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-b.md",
+    "https://shingeki.tv/season1/products/bd_01.php",
+    "https://graphql.anilist.co (Media id 19391)",
+    "https://attackontitan.fandom.com/api.php?action=parse&page=Chibi%20Theater%3A%20Fly%2C%20Cadets%2C%20Fly!&prop=wikitext&format=json"
+   ],
+   "citeKinds": [
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "shingeki-tv (licensor)",
+    "anilist (anilist)",
+    "fandom (a_fan_wiki)"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-b.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-b.md",
+    "https://shingeki.tv/season3/product/season3_5.php",
+    "https://shingeki.tv/season3/product/season3_7.php",
+    "https://graphql.anilist.co (Media id 120257)",
+    "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA%20(%E3%82%A2%E3%83%8B%E3%83%A1)&prop=wikitext&format=json"
+   ],
+   "citeKinds": [
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "shingeki-tv (licensor)",
+    "shingeki-tv (licensor)",
+    "anilist (anilist)",
+    "wikipedia (wikipedia)"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-b.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-b.md",
+    "https://shingeki.tv/final/product/final_1/",
+    "https://shingeki.tv/final/product/final_2/",
+    "https://graphql.anilist.co (Media id 139754)"
+   ],
+   "citeKinds": [
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "shingeki-tv (licensor)",
+    "shingeki-tv (licensor)",
+    "anilist (anilist)"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-b.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-b.md",
+    "https://shingeki.tv/news/archives/2761",
+    "https://web.archive.org/web/20170427015101/http://www.tokyo-skytree.jp:80/event/special/shingeki2017/",
+    "https://shingeki.tv/news/archives/3109",
+    "https://graphql.anilist.co (Media id 110640)"
+   ],
+   "citeKinds": [
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "shingeki-tv (licensor)",
+    "no record",
+    "shingeki-tv (licensor)",
+    "anilist (anilist)"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-b.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-b.md",
+    "https://www.kodansha.co.jp/comic/products/0000017298",
+    "https://shingeki.tv/final/product/oad/",
+    "https://www.kodansha.co.jp/comic/products/0000039895",
+    "https://www.kodansha.co.jp/comic/products/0000039911",
+    "https://attackontitan.fandom.com/api.php?action=parse&page=Ilse%27s%20Notebook%3A%20Notes%20from%20a%20Scout%20Regiment%20Member&prop=wikitext&format=json",
+    "https://attackontitan.fandom.com/api.php?action=parse&page=Ilse%27s%20Notebook&prop=wikitext&format=json",
+    "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA%20(%E3%82%A2%E3%83%8B%E3%83%A1)&prop=wikitext&format=json"
+   ],
+   "citeKinds": [
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "kodansha (licensor)",
+    "shingeki-tv (licensor)",
+    "kodansha (licensor)",
+    "kodansha (licensor)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "wikipedia (wikipedia)"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "N7",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-b.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-b.md",
+    "https://www.animefillerlist.com/shows/attack-titan",
+    "https://graphql.anilist.co (Media id 146984)",
+    "https://shingeki.tv/news/archives/7639",
+    "https://en.wikipedia.org/w/api.php?action=parse&page=Attack_on_Titan_season_4&prop=wikitext&format=json&formatversion=2",
+    "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA%20(%E3%82%A2%E3%83%8B%E3%83%A1)&prop=wikitext&format=json"
+   ],
+   "citeKinds": [
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "anime-filler-list (anime_filler_list)",
+    "anilist (anilist)",
+    "shingeki-tv (licensor)",
+    "wikipedia (wikipedia)",
+    "wikipedia (wikipedia)"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "N7",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-b.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-b.md",
+    "https://graphql.anilist.co (Media id 165790)",
+    "https://graphql.anilist.co (Media id 162314)",
+    "/private/tmp/claude-501/s/818849672816/scratchpad/rm81/w1/context/attack-on-titan.md"
+   ],
+   "citeKinds": [
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "anilist (anilist)",
+    "anilist (anilist)",
+    "missing file"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "N7",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-b.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-b.md",
+    "https://www.animefillerlist.com/shows/attack-titan",
+    "https://graphql.anilist.co (Media id 162314)",
+    "https://en.wikipedia.org/w/api.php?action=parse&page=Attack_on_Titan_season_4&prop=wikitext&format=json&formatversion=2",
+    "https://shingeki.tv/news/archives/7970"
+   ],
+   "citeKinds": [
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "anime-filler-list (anime_filler_list)",
+    "anilist (anilist)",
+    "wikipedia (wikipedia)",
+    "shingeki-tv (licensor)"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "R21",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-b.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-b.md",
+    "scripts/ingest/research/batch15/out/attack-on-titan.json",
+    "/private/tmp/claude-501/s/818849672816/scratchpad/rm81/w1/context/attack-on-titan.md",
+    "scripts/ingest/history/apply-research-batch-15.ts"
+   ],
+   "citeKinds": [
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: episode_writeup, a_fan_wiki, anime_filler_guide",
+    "missing file",
+    "repo file"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
    "map": "episode-types",
    "seriesId": "ouran-high-school-host-club",
    "ruleId": "T6",
@@ -67810,6 +67828,304 @@
    "citeKinds": [
     "verdict: licensor, wikipedia, a_fan_wiki, mangaupdates, another_site",
     "verdict: licensor, wikipedia, a_fan_wiki, mangaupdates, another_site"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "franchises",
+   "seriesId": "attack-on-titan",
+   "ruleId": "I43",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-b.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-b.md",
+    "https://www.kodansha.co.jp/comic/products/0000017298",
+    "https://graphql.anilist.co (Media 16498 and 21281)",
+    "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA&prop=wikitext&format=json",
+    "signed by Sean 2026-09-05 (\"Sign the 39 / 97 franchise table\")",
+    "the 2026-09-05 franchise bootstrap (connected components of series_relations ∪ AniList story / PARENT / SAME_UNIVERSE edges between owned entries; scripts/ingest/research/discovery/PROPOSAL.md §2)"
+   ],
+   "citeKinds": [
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "kodansha (licensor)",
+    "anilist (anilist)",
+    "wikipedia (wikipedia)",
+    "free text",
+    "free text"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "related-works",
+   "seriesId": "attack-on-titan",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-b.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-b.md",
+    "https://www.kodansha.co.jp/comic/products/0000039927",
+    "https://attackontitan.fandom.com/api.php?action=parse&page=A%20Choice%20with%20No%20Regrets%3A%20Part%20One&prop=wikitext&format=json",
+    "https://attackontitan.fandom.com/api.php?action=parse&page=Attack%20on%20Titan%3A%20No%20Regrets&prop=wikitext&format=json",
+    "scripts/ingest/lib/rulings/discovery.ts",
+    "scripts/ingest/lib/rulings/minted-grids.ts"
+   ],
+   "citeKinds": [
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "kodansha (licensor)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "repo file",
+    "repo file"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [
+    "licensor",
+    "wikipedia",
+    "no record"
+   ],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "related-works",
+   "seriesId": "attack-on-titan",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-b.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-b.md",
+    "https://shingeki.tv/season3/product/season3_1.php",
+    "https://graphql.anilist.co (Media id 108942)",
+    "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA%20(%E3%82%A2%E3%83%8B%E3%83%A1)&prop=wikitext&format=json",
+    "scripts/ingest/research/discovery/out/triage__attack-on-titan.json",
+    "https://shingeki.tv/season3/product/season3_5.php"
+   ],
+   "citeKinds": [
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "shingeki-tv (licensor)",
+    "anilist (anilist)",
+    "wikipedia (wikipedia)",
+    "verdict: licensor, wikipedia, a_fan_wiki, another_site",
+    "shingeki-tv (licensor)"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "related-works",
+   "seriesId": "attack-on-titan",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-b.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-b.md",
+    "https://shingeki.tv/season1/products/bd_01.php",
+    "https://graphql.anilist.co (Media id 19391)",
+    "https://attackontitan.fandom.com/api.php?action=parse&page=Chibi%20Theater%3A%20Fly%2C%20Cadets%2C%20Fly!&prop=wikitext&format=json",
+    "scripts/ingest/research/discovery/out/triage__attack-on-titan.json",
+    "https://shingeki.tv/season1/products/bd_09.php"
+   ],
+   "citeKinds": [
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "shingeki-tv (licensor)",
+    "anilist (anilist)",
+    "fandom (a_fan_wiki)",
+    "verdict: licensor, wikipedia, a_fan_wiki, another_site",
+    "shingeki-tv (licensor)"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "related-works",
+   "seriesId": "attack-on-titan",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-b.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-b.md",
+    "https://shingeki.tv/season3/product/season3_5.php",
+    "https://shingeki.tv/season3/product/season3_7.php",
+    "https://graphql.anilist.co (Media id 120257)",
+    "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA%20(%E3%82%A2%E3%83%8B%E3%83%A1)&prop=wikitext&format=json",
+    "scripts/ingest/research/discovery/out/triage__attack-on-titan.json"
+   ],
+   "citeKinds": [
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "shingeki-tv (licensor)",
+    "shingeki-tv (licensor)",
+    "anilist (anilist)",
+    "wikipedia (wikipedia)",
+    "verdict: licensor, wikipedia, a_fan_wiki, another_site"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "related-works",
+   "seriesId": "attack-on-titan",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-b.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-b.md",
+    "https://shingeki.tv/final/product/final_1/",
+    "https://shingeki.tv/final/product/final_2/",
+    "https://graphql.anilist.co (Media id 139754)",
+    "scripts/ingest/research/discovery/out/triage__attack-on-titan.json",
+    "https://animaru.jp/anmr/product/P2100324"
+   ],
+   "citeKinds": [
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "shingeki-tv (licensor)",
+    "shingeki-tv (licensor)",
+    "anilist (anilist)",
+    "verdict: licensor, wikipedia, a_fan_wiki, another_site",
+    "no record"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "related-works",
+   "seriesId": "attack-on-titan",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-b.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-b.md",
+    "https://shingeki.tv/news/archives/2761",
+    "https://web.archive.org/web/20170427015101/http://www.tokyo-skytree.jp:80/event/special/shingeki2017/",
+    "https://shingeki.tv/news/archives/3109",
+    "https://www.animenewsnetwork.com/news/2017-03-15/new-attack-on-titan-event-anime-to-be-screened-at-skytree-tower/.113456"
+   ],
+   "citeKinds": [
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "shingeki-tv (licensor)",
+    "no record",
+    "shingeki-tv (licensor)",
+    "anime-news-network (episode_writeup)"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "related-works",
+   "seriesId": "attack-on-titan",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-b.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-b.md",
+    "https://www.kodansha.co.jp/comic/products/0000017298",
+    "https://shingeki.tv/final/product/oad/",
+    "https://www.kodansha.co.jp/comic/products/0000039895",
+    "https://www.kodansha.co.jp/comic/products/0000039911",
+    "https://attackontitan.fandom.com/api.php?action=parse&page=Ilse%27s%20Notebook%3A%20Notes%20from%20a%20Scout%20Regiment%20Member&prop=wikitext&format=json",
+    "https://attackontitan.fandom.com/api.php?action=parse&page=Ilse%27s%20Notebook&prop=wikitext&format=json",
+    "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA%20(%E3%82%A2%E3%83%8B%E3%83%A1)&prop=wikitext&format=json",
+    "scripts/ingest/research/discovery/out/attack-on-titan__18397.json",
+    "scripts/ingest/research/discovery/verify/attack-on-titan__18397.md"
+   ],
+   "citeKinds": [
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "kodansha (licensor)",
+    "shingeki-tv (licensor)",
+    "kodansha (licensor)",
+    "kodansha (licensor)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "wikipedia (wikipedia)",
+    "verdict: licensor, wikipedia, a_fan_wiki",
+    "verdict: wikipedia"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "reviewed-specials",
+   "seriesId": "attack-on-titan",
+   "ruleId": "N7",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-b.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-b.md",
+    "https://www.animefillerlist.com/shows/attack-titan",
+    "https://graphql.anilist.co (Media id 146984)",
+    "https://shingeki.tv/news/archives/7639",
+    "https://en.wikipedia.org/w/api.php?action=parse&page=Attack_on_Titan_season_4&prop=wikitext&format=json&formatversion=2",
+    "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA%20(%E3%82%A2%E3%83%8B%E3%83%A1)&prop=wikitext&format=json"
+   ],
+   "citeKinds": [
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "anime-filler-list (anime_filler_list)",
+    "anilist (anilist)",
+    "shingeki-tv (licensor)",
+    "wikipedia (wikipedia)",
+    "wikipedia (wikipedia)"
+   ],
+   "moved": [],
+   "strongest": "licensor",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "reviewed-specials",
+   "seriesId": "attack-on-titan",
+   "ruleId": "N7",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-b.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-b.md",
+    "https://www.animefillerlist.com/shows/attack-titan",
+    "https://graphql.anilist.co (Media id 162314)",
+    "https://en.wikipedia.org/w/api.php?action=parse&page=Attack_on_Titan_season_4&prop=wikitext&format=json&formatversion=2",
+    "https://shingeki.tv/news/archives/7970"
+   ],
+   "citeKinds": [
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, anime_filler_list, anilist",
+    "anime-filler-list (anime_filler_list)",
+    "anilist (anilist)",
+    "wikipedia (wikipedia)",
+    "shingeki-tv (licensor)"
    ],
    "moved": [],
    "strongest": "licensor",
@@ -67859,6 +68175,2529 @@
    "inReach": "none known"
   },
   {
+   "map": "air-dates",
+   "seriesId": "tokyo-ghoul",
+   "ruleId": "G53",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/tokyo-ghoul.json",
+    "scripts/ingest/research/rm81/verify/tokyo-ghoul.md",
+    "https://en.wikipedia.org/w/api.php?action=parse&page=Tokyo_Ghoul_%E2%88%9AA&prop=wikitext",
+    "https://tokyoghoul.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Episode_20"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anime_filler_guide, anime_filler_list, mangaupdates, anilist",
+    "verdict: anime_filler_guide",
+    "wikipedia (wikipedia)",
+    "fandom (a_fan_wiki)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A10",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Declaration%20of%20War%20%28Episode%29",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A10",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Assassin%27s%20Bullet%20%28Episode%29",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/",
+    "https://weebcentral.com/chapters/01J76XYYRQ1Q63HWDE4R64390B"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)",
+    "weeb-central (scan_reader)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A10",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Visitor"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "programming-cafe (another_site)",
+    "fandom (a_fan_wiki)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A10",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Sole%20Salvation%20%28Episode%29",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A11",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Savagery%20%28Episode%29",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A12",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The%20Dawn%20of%20Humanity%20%28Episode%29",
+    "https://en.wikipedia.org/wiki/Attack_on_Titan_season_4",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "wikipedia (wikipedia)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A14",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Toward%20the%20Tree%20on%20That%20Hill%20%28Chapter%29",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=THE%20FINAL%20CHAPTERS%20Special%202",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Scream%20%28Episode%29",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Squad%20Levi",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Shingeki%20no%20Kyojin%202/%5BJudas%5D%20Shingeki%20no%20Kyojin%20S2%20-%2012.srt"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)",
+    "kitsunekko-mirror (subtitle_track)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Night%20of%20the%20Battle%20to%20Retake%20the%20Wall%20%28Episode%29",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The%20Other%20Side%20of%20the%20Wall",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Above%20and%20Below%20%28Episode%29",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/",
+    "https://en.wikipedia.org/wiki/Attack_on_Titan_season_4"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)",
+    "wikipedia (wikipedia)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The%20Dawn%20of%20Humanity%20%28Episode%29",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/",
+    "https://en.wikipedia.org/wiki/Attack_on_Titan_season_4"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)",
+    "wikipedia (wikipedia)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Declaration%20of%20War%20%28Episode%29",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Assassin%27s%20Bullet%20%28Episode%29",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Visitor",
+    "https://en.wikipedia.org/wiki/Attack_on_Titan_season_4",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "wikipedia (wikipedia)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Savagery%20%28Episode%29",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Sole%20Salvation%20%28Episode%29",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Support",
+    "https://en.wikipedia.org/wiki/Attack_on_Titan_season_4",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/",
+    "https://weebcentral.com/chapters/01J76XYZWPJ64SB22EY2ZQ50MJ",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Shingeki%20no%20Kyojin.%20The%20Final%20Season/%5BJudas%5D%20%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA%20S4%20-%2015%20-%20%5B1080p%20HEVC%20x265%2010bit%5D.srt"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "wikipedia (wikipedia)",
+    "programming-cafe (another_site)",
+    "weeb-central (scan_reader)",
+    "kitsunekko-mirror (subtitle_track)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A30",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=THE%20FINAL%20CHAPTERS%20Special%201",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/",
+    "https://api.github.com/repos/Ajatt-Tools/kitsunekko-mirror/git/trees/2032c2e6820adc7d333d4870294afc6eb0556de4"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)",
+    "kitsunekko-mirror (subtitle_track)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A30",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Judgment%20%28Episode%29",
+    "https://en.wikipedia.org/wiki/Attack_on_Titan_season_4",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "wikipedia (wikipedia)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A30",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Sneak%20Attack%20%28Episode%29",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/",
+    "https://weebcentral.com/chapters/01J76XYZWPVNMTTYVP9YST06VJ",
+    "https://weebcentral.com/chapters/01J76XYZ4428GQKCW56Q3M6YW9",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Shingeki%20no%20Kyojin.%20The%20Final%20Season%20Part%202/%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA.S06E77.%E9%A8%99%E3%81%97%E8%A8%8E%E3%81%A1.WEBRip.Netflix.ja%5Bcc%5D.srt",
+    "https://en.wikipedia.org/wiki/Attack_on_Titan_season_4"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)",
+    "weeb-central (scan_reader)",
+    "weeb-central (scan_reader)",
+    "kitsunekko-mirror (subtitle_track)",
+    "wikipedia (wikipedia)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A30",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Two%20Brothers%20%28Episode%29",
+    "https://en.wikipedia.org/wiki/Attack_on_Titan_season_4",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "wikipedia (wikipedia)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A30",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://en.wikipedia.org/wiki/Attack_on_Titan_season_4",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "wikipedia (wikipedia)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A30",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=From%20You%2C%202%2C000%20Years%20Ago%20%28Episode%29",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Thaw%20%28Episode%29",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/",
+    "https://weebcentral.com/chapters/01J76XZ1AYGVC7C9HVD2V8SADE"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)",
+    "weeb-central (scan_reader)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A30",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Thaw%20%28Episode%29",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A30",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Sunset%20%28Episode%29",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A30",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Pride%20%28Episode%29",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A30",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Night%20of%20the%20End%20%28Episode%29",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A30",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Traitor%20%28Episode%29",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A30",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Retrospective%20%28Episode%29",
+    "https://en.wikipedia.org/wiki/Attack_on_Titan_season_4",
+    "https://weebcentral.com/chapters/01J76XZ1QTRTDHD3JJRH1EHCSN",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Shingeki%20no%20Kyojin.%20The%20Final%20Season%20Part%202/%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA.S06E86.%E6%87%90%E5%8F%A4.WEBRip.Netflix.ja%5Bcc%5D.srt",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "wikipedia (wikipedia)",
+    "weeb-central (scan_reader)",
+    "kitsunekko-mirror (subtitle_track)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A43",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=From%20You%2C%202%2C000%20Years%20Ago%20%28Episode%29",
+    "https://weebcentral.com/chapters/01J76XZ1AYGVC7C9HVD2V8SADE",
+    "https://en.wikipedia.org/wiki/Attack_on_Titan_season_4"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "weeb-central (scan_reader)",
+    "wikipedia (wikipedia)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A43",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The%20Dawn%20of%20Humanity%20%28Episode%29",
+    "https://en.wikipedia.org/wiki/Attack_on_Titan_season_4",
+    "https://weebcentral.com/chapters/01J76XZ1QTRTDHD3JJRH1EHCSN",
+    "https://weebcentral.com/chapters/01J76XZ1AYGVC7C9HVD2V8SADE"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "wikipedia (wikipedia)",
+    "weeb-central (scan_reader)",
+    "weeb-central (scan_reader)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "attack-on-titan",
+   "ruleId": "A43",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/attack-on-titan-a.json",
+    "scripts/ingest/research/rm81/verify/attack-on-titan-a.md",
+    "https://attackontitan.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Midnight%20Train%20%28Episode%29",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-shingeki-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, another_site",
+    "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "demon-slayer-kimetsu-no-yaiba",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/demon-slayer-kimetsu-no-yaiba.json",
+    "scripts/ingest/research/rm81/verify/demon-slayer-kimetsu-no-yaiba.md",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_33",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_34",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_66",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kimetsu%20no%20Yaiba.%20Mugen%20Ressha-hen%20%28TV%29/%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83.S02E07.%E5%BF%83%E3%82%92%E7%87%83%E3%82%84%E3%81%9B.WEBRip.Netflix.ja%5Bcc%5D.srt",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kimetsu%20no%20Yaiba.%20Yuukaku-hen/%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83.S03E01.%E9%9F%B3%E6%9F%B1%E3%83%BB%E5%AE%87%E9%AB%84%E5%A4%A9%E5%85%83.WEBRip.Netflix.ja%5Bcc%5D.srt"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, mangaupdates, anilist, another_site",
+    "verdict: mangaupdates, another_site",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)",
+    "kitsunekko-mirror (subtitle_track)",
+    "kitsunekko-mirror (subtitle_track)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "demon-slayer-kimetsu-no-yaiba",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/demon-slayer-kimetsu-no-yaiba.json",
+    "scripts/ingest/research/rm81/verify/demon-slayer-kimetsu-no-yaiba.md",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_44",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_97",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
+    "https://api.mangaupdates.com/v1/series/36271319846",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kimetsu%20no%20Yaiba.%20Yuukaku-hen/%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83.S03E11.%E4%BD%95%E5%BA%A6%E7%94%9F%E3%81%BE%E3%82%8C%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%A6%E3%82%82.WEBRip.Netflix.ja%5Bcc%5D.srt"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, mangaupdates, anilist, another_site",
+    "verdict: mangaupdates, another_site",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)",
+    "mangaupdates (mangaupdates)",
+    "kitsunekko-mirror (subtitle_track)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "demon-slayer-kimetsu-no-yaiba",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/demon-slayer-kimetsu-no-yaiba.json",
+    "scripts/ingest/research/rm81/verify/demon-slayer-kimetsu-no-yaiba.md",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_55",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_128",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
+    "https://api.mangaupdates.com/v1/series/36271319846",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kimetsu%20no%20Yaiba.%20Katanakaji%20no%20Sato-hen/%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83.S04E11.%E7%B9%8B%E3%81%84%E3%81%A0%E7%B5%86.%E5%BD%BC%E3%81%AF%E8%AA%B0%E6%99%82.%E6%9C%9D%E3%81%BC%E3%82%89%E3%81%91.WEBRip.Netflix.ja%5Bcc%5D.srt"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, mangaupdates, anilist, another_site",
+    "verdict: mangaupdates, another_site",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)",
+    "mangaupdates (mangaupdates)",
+    "kitsunekko-mirror (subtitle_track)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "demon-slayer-kimetsu-no-yaiba",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/demon-slayer-kimetsu-no-yaiba.json",
+    "scripts/ingest/research/rm81/verify/demon-slayer-kimetsu-no-yaiba.md",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_28",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_33",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Demon_Slayer:_Kimetsu_no_Yaiba_%E2%80%93_The_Movie:_Mugen_Train",
+    "https://api.mangaupdates.com/v1/series/36271319846",
+    "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&redirects=1&titles=%E5%8A%87%E5%A0%B4%E7%89%88%E3%80%8C%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83%E3%80%8D%E7%84%A1%E9%99%90%E5%88%97%E8%BB%8A%E7%B7%A8",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, mangaupdates, anilist, another_site",
+    "verdict: mangaupdates, another_site",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "mangaupdates (mangaupdates)",
+    "wikipedia (wikipedia)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "demon-slayer-kimetsu-no-yaiba",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/demon-slayer-kimetsu-no-yaiba.json",
+    "scripts/ingest/research/rm81/verify/demon-slayer-kimetsu-no-yaiba.md",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Demon_Slayer:_Kimetsu_no_Yaiba_%E2%80%93_Infinity_Castle",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
+    "https://api.mangaupdates.com/v1/series/36271319846",
+    "https://graphql.anilist.co"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, mangaupdates, anilist, another_site",
+    "verdict: mangaupdates, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)",
+    "mangaupdates (mangaupdates)",
+    "anilist (anilist)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "demon-slayer-kimetsu-no-yaiba",
+   "ruleId": "T26",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/demon-slayer-kimetsu-no-yaiba.json",
+    "scripts/ingest/research/rm81/verify/demon-slayer-kimetsu-no-yaiba.md",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_27",
+    "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&redirects=1&titles=%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83%20%28%E3%82%A2%E3%83%8B%E3%83%A1%29",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kimetsu%20no%20Yaiba.%20Mugen%20Ressha-hen%20%28TV%29/%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83.S02E01.%E7%82%8E%E6%9F%B1%E3%83%BB%E7%85%89%F3%A0%84%81%E7%8D%84%E6%9D%8F%E5%AF%BF%E9%83%8E.WEBRip.Netflix.ja%5Bcc%5D.srt",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_54"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, mangaupdates, anilist, another_site",
+    "verdict: mangaupdates, another_site",
+    "fandom (a_fan_wiki)",
+    "wikipedia (wikipedia)",
+    "programming-cafe (another_site)",
+    "kitsunekko-mirror (subtitle_track)",
+    "fandom (a_fan_wiki)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "demon-slayer-kimetsu-no-yaiba",
+   "ruleId": "T6",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/demon-slayer-kimetsu-no-yaiba.json",
+    "scripts/ingest/research/rm81/verify/demon-slayer-kimetsu-no-yaiba.md",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_27",
+    "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&redirects=1&titles=%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83%20%28%E3%82%A2%E3%83%8B%E3%83%A1%29",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kimetsu%20no%20Yaiba.%20Mugen%20Ressha-hen%20%28TV%29/%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83.S02E01.%E7%82%8E%E6%9F%B1%E3%83%BB%E7%85%89%F3%A0%84%81%E7%8D%84%E6%9D%8F%E5%AF%BF%E9%83%8E.WEBRip.Netflix.ja%5Bcc%5D.srt",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_54"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, mangaupdates, anilist, another_site",
+    "verdict: mangaupdates, another_site",
+    "fandom (a_fan_wiki)",
+    "wikipedia (wikipedia)",
+    "programming-cafe (another_site)",
+    "kitsunekko-mirror (subtitle_track)",
+    "fandom (a_fan_wiki)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "hunter-x-hunter-2011",
+   "ruleId": "A14",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json",
+    "scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md",
+    "https://hunterxhunter.fandom.com/wiki/Episode_80_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Chapter_190",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E80.%E3%82%B4%E3%82%AF%E3%82%A2%E3%82%AF%C3%97%E3%83%88%C3%97%E3%82%B5%E3%82%A4%E3%82%A2%E3%82%AF.WEBRip.Netflix.ja%5Bcc%5D.srt",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: a_fan_wiki",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "kitsunekko-mirror (subtitle_track)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "hunter-x-hunter-2011",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json",
+    "scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md",
+    "https://hunterxhunter.fandom.com/wiki/Episode_99_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_100_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: a_fan_wiki",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "hunter-x-hunter-2011",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json",
+    "scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md",
+    "https://hunterxhunter.fandom.com/wiki/Episode_110_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_111_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: a_fan_wiki",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "hunter-x-hunter-2011",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json",
+    "scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md",
+    "https://hunterxhunter.fandom.com/wiki/Episode_116_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_117_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: a_fan_wiki",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "hunter-x-hunter-2011",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json",
+    "scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md",
+    "https://hunterxhunter.fandom.com/wiki/Episode_120_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_121_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: a_fan_wiki",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "hunter-x-hunter-2011",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json",
+    "scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md",
+    "https://hunterxhunter.fandom.com/wiki/Episode_136_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Chapter_318",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E136.%E3%82%AD%E3%82%AD%E3%83%A7%E3%82%A6%C3%97%E3%83%88%C3%97%E3%83%9B%E3%83%B3%E3%83%9F%E3%83%A7%E3%82%A6.WEBRip.Netflix.ja%5Bcc%5D.srt",
+    "https://en.wikipedia.org/wiki/List_of_Hunter_%C3%97_Hunter_(2011_TV_series)_episodes",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: a_fan_wiki",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "kitsunekko-mirror (subtitle_track)",
+    "wikipedia (wikipedia)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "hunter-x-hunter-2011",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json",
+    "scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md",
+    "https://hunterxhunter.fandom.com/wiki/Episode_87_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_88_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: a_fan_wiki",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "hunter-x-hunter-2011",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json",
+    "scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md",
+    "https://hunterxhunter.fandom.com/wiki/Episode_90_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_91_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: a_fan_wiki",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "hunter-x-hunter-2011",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json",
+    "scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md",
+    "https://hunterxhunter.fandom.com/wiki/Episode_94_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: a_fan_wiki",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "hunter-x-hunter-2011",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json",
+    "scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md",
+    "https://hunterxhunter.fandom.com/wiki/Episode_95_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Chapter_223",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: a_fan_wiki",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "hunter-x-hunter-2011",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json",
+    "scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md",
+    "https://hunterxhunter.fandom.com/wiki/Episode_97_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: a_fan_wiki",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "hunter-x-hunter-2011",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json",
+    "scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md",
+    "https://hunterxhunter.fandom.com/wiki/Episode_98_(2011)",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: a_fan_wiki",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "hunter-x-hunter-2011",
+   "ruleId": "A43",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json",
+    "scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md",
+    "https://hunterxhunter.fandom.com/wiki/Episode_80_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_87_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Chapter_204",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E80.%E3%82%B4%E3%82%AF%E3%82%A2%E3%82%AF%C3%97%E3%83%88%C3%97%E3%82%B5%E3%82%A4%E3%82%A2%E3%82%AF.WEBRip.Netflix.ja%5Bcc%5D.srt"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: a_fan_wiki",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "kitsunekko-mirror (subtitle_track)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "hunter-x-hunter-2011",
+   "ruleId": "A43",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json",
+    "scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md",
+    "https://hunterxhunter.fandom.com/wiki/Episode_83_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Chapter_288",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E83.%E3%82%AB%E3%83%B3%E3%82%AB%C3%97%E3%82%B7%E3%83%86%C3%97%E3%82%B7%E3%83%B3%E3%82%AB.WEBRip.Netflix.ja%5Bcc%5D.srt",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: a_fan_wiki",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "kitsunekko-mirror (subtitle_track)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "hunter-x-hunter-2011",
+   "ruleId": "A43",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json",
+    "scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md",
+    "https://hunterxhunter.fandom.com/wiki/Episode_84_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_87_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Chapter_197",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E87.%E3%82%B1%E3%83%83%E3%83%88%E3%82%A6%C3%97%E3%82%B7%E3%83%86%C3%97%E3%83%88%E3%82%A6%E3%82%BD%E3%82%A6.WEBRip.Netflix.ja%5Bcc%5D.srt"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: a_fan_wiki",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "kitsunekko-mirror (subtitle_track)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "hunter-x-hunter-2011",
+   "ruleId": "A43",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json",
+    "scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md",
+    "https://hunterxhunter.fandom.com/wiki/Episode_96_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_97_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Chapter_227",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E96.%E3%83%A0%E3%83%9B%E3%82%A6%C3%97%E3%83%8A%C3%97%E3%83%9B%E3%83%BC%E3%83%A0.WEBRip.Netflix.ja%5Bcc%5D.srt",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E97.%E3%82%B2%E3%82%AD%E3%83%88%E3%82%A6%C3%97%E3%83%87%C3%97%E3%82%B2%E3%82%AD%E3%83%A1%E3%83%84.WEBRip.Netflix.ja%5Bcc%5D.srt",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: a_fan_wiki",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "kitsunekko-mirror (subtitle_track)",
+    "kitsunekko-mirror (subtitle_track)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "hunter-x-hunter-2011",
+   "ruleId": "I43",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json",
+    "scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md",
+    "https://graphql.anilist.co (Media id 11061, relations)",
+    "https://en.wikipedia.org/wiki/List_of_Hunter_%C3%97_Hunter_(2011_TV_series)_episodes"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: a_fan_wiki",
+    "anilist (anilist)",
+    "wikipedia (wikipedia)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "hunter-x-hunter-2011",
+   "ruleId": "R21",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json",
+    "scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md",
+    "scripts/ingest/research/batch15/out/hunter-x-hunter-2011.json",
+    "https://hunterxhunter.fandom.com/wiki/Episode_83_(2011)",
+    "https://hunterxhunter.fandom.com/wiki/Episode_82_(2011)",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20(2011)/HUNTER%C3%97HUNTER.S05E83.%E3%82%AB%E3%83%B3%E3%82%AB%C3%97%E3%82%B7%E3%83%86%C3%97%E3%82%B7%E3%83%B3%E3%82%AB.WEBRip.Netflix.ja%5Bcc%5D.srt",
+    "docs/rules.md#A10"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: a_fan_wiki",
+    "verdict: wikipedia, a_fan_wiki, anime_filler_guide",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "kitsunekko-mirror (subtitle_track)",
+    "verdict: no URL a record names"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "A10",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2035",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "A10",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2040",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "A10",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2045",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "A11",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2034",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "A11",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2042",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2029",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/",
+    "https://weebcentral.com/chapters/01J76XZ2S4BJW7V58NTCB3CHZM",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Jujutsu%20Kaisen%202nd%20Season/%E5%91%AA%E8%A1%93%E5%BB%BB%E6%88%A6.S02E29.%E7%8E%89%E6%8A%98.WEBRip.Netflix.ja%5Bcc%5D.srt"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)",
+    "weeb-central (scan_reader)",
+    "kitsunekko-mirror (subtitle_track)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2047",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%20137",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Jujutsu%20Kaisen%202nd%20Season/%E5%91%AA%E8%A1%93%E5%BB%BB%E6%88%A6.S02E47.%E6%B8%8B%E8%B0%B7%E4%BA%8B%E5%A4%89.%E9%96%89%E9%96%80.WEBRip.Netflix.ja%5Bcc%5D.srt"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)",
+    "kitsunekko-mirror (subtitle_track)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2059",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%20181",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/",
+    "https://weebcentral.com/chapters/01J76XZ7950B7YPT8G8987H7KB",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Jujutsu%20Kaisen.%20Shimetsu%20Kaiyuu%20-%20Zenpen/%E5%91%AA%E8%A1%93%E5%BB%BB%E6%88%A6.S03E59.%E4%BB%99%E5%8F%B0%E7%B5%90%E7%95%8C.WEBRip.Netflix.ja%5Bcc%5D.srt"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)",
+    "weeb-central (scan_reader)",
+    "kitsunekko-mirror (subtitle_track)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2034",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2035",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2040",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2042",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2045",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "A43",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2030",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2064",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Jujutsu%20Kaisen%202nd%20Season/%E5%91%AA%E8%A1%93%E5%BB%BB%E6%88%A6.S02E30.%E3%81%9D%E3%81%86%E3%81%84%E3%81%86%E3%81%93%E3%81%A8.WEBRip.Netflix.ja%5Bcc%5D.srt"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)",
+    "kitsunekko-mirror (subtitle_track)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "A43",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2031",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2032",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2033",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "A43",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2038",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2039",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "A43",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2044",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%20133",
+    "https://weebcentral.com/chapters/01J76XZ4A21KS3CEY0GBGK4NFD",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Jujutsu%20Kaisen%202nd%20Season/%E5%91%AA%E8%A1%93%E5%BB%BB%E6%88%A6.S02E44.%E7%90%86%E9%9D%9E.-%E5%8F%82-.WEBRip.Netflix.ja%5Bcc%5D.srt",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "weeb-central (scan_reader)",
+    "kitsunekko-mirror (subtitle_track)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "C8",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%20181"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "programming-cafe (another_site)",
+    "fandom (a_fan_wiki)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "C9",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%20138"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "programming-cafe (another_site)",
+    "fandom (a_fan_wiki)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "I43",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://graphql.anilist.co (Media id 113415)",
+    "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&titles=%E5%91%AA%E8%A1%93%E5%BB%BB%E6%88%A6"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "anilist (anilist)",
+    "wikipedia (wikipedia)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "R12",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2029",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2079",
+    "https://weebcentral.com/chapters/01J76XZ2S4BJW7V58NTCB3CHZM",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Jujutsu%20Kaisen%202nd%20Season/%E5%91%AA%E8%A1%93%E5%BB%BB%E6%88%A6.S02E29.%E7%8E%89%E6%8A%98.WEBRip.Netflix.ja%5Bcc%5D.srt",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "weeb-central (scan_reader)",
+    "kitsunekko-mirror (subtitle_track)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "R21",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2038",
+    "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2037",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/",
+    "https://weebcentral.com/chapters/01J76XZ4A21KS3CEY0GBGK4NFD",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Jujutsu%20Kaisen%202nd%20Season/%E5%91%AA%E8%A1%93%E5%BB%BB%E6%88%A6.S02E44.%E7%90%86%E9%9D%9E.-%E5%8F%82-.WEBRip.Netflix.ja%5Bcc%5D.srt"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)",
+    "weeb-central (scan_reader)",
+    "kitsunekko-mirror (subtitle_track)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "one-punch-man",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/one-punch-man.json",
+    "scripts/ingest/research/rm81/verify/one-punch-man.md",
+    "https://onepunchman.fandom.com/api.php?action=parse&page=Episode_12&prop=wikitext&format=json&formatversion=2",
+    "https://onepunchman.fandom.com/api.php?action=parse&page=Chapter_37&prop=wikitext&format=json&formatversion=2",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-onepunchman-list/",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/One%20Punch%20Man/ワンパンマン.S01E12.最強のヒーロー.WEBRip.Netflix.ja[cc].srt"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, licensor, episode_writeup, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: licensor, another_site",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)",
+    "kitsunekko-mirror (subtitle_track)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "one-punch-man",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/one-punch-man.json",
+    "scripts/ingest/research/rm81/verify/one-punch-man.md",
+    "https://onepunchman.fandom.com/api.php?action=parse&page=Episode_24&prop=wikitext&format=json&formatversion=2",
+    "https://onepunchman.fandom.com/api.php?action=parse&page=Chapter_84&prop=wikitext&format=json&formatversion=2",
+    "https://onepunchman.fandom.com/api.php?action=parse&page=Chapter_85&prop=wikitext&format=json&formatversion=2",
+    "https://onepunchman.fandom.com/api.php?action=parse&page=Chapter_86&prop=wikitext&format=json&formatversion=2",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-onepunchman-list/",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/One%20Punch%20Man%202/ワンパンマン.S02E12.弟子の尻拭い.WEBRip.Netflix.ja[cc].srt"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, licensor, episode_writeup, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: licensor, another_site",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)",
+    "kitsunekko-mirror (subtitle_track)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "one-punch-man",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/one-punch-man.json",
+    "scripts/ingest/research/rm81/verify/one-punch-man.md",
+    "https://onepunchman-anime.net/goods/bd/bdbox.php",
+    "https://onepunchman-anime.net/news/archives/6576",
+    "https://www.animenewsnetwork.com/daily-briefs/2015-11-15/one-punch-man-anime-dvd-bds-to-include-6-ovas/.95403",
+    "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%83%AF%E3%83%B3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%B3&prop=wikitext&format=json&formatversion=2",
+    "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_One-Punch_Man_episodes&prop=wikitext&format=json&formatversion=2",
+    "https://onepunchman.fandom.com/api.php?action=query&list=categorymembers&cmtitle=Category:Bonus_Chapters&cmlimit=500&format=json",
+    "https://graphql.anilist.co"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, licensor, episode_writeup, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: licensor, another_site",
+    "one-punch-man-anime (licensor)",
+    "one-punch-man-anime (licensor)",
+    "anime-news-network (episode_writeup)",
+    "wikipedia (wikipedia)",
+    "wikipedia (wikipedia)",
+    "fandom (a_fan_wiki)",
+    "anilist (anilist)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "one-punch-man",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/one-punch-man.json",
+    "scripts/ingest/research/rm81/verify/one-punch-man.md",
+    "https://onepunchman-anime.net/goods/bd/bd_1.php",
+    "https://onepunchman-anime.net/goods/bd/bd_6.php",
+    "https://www.animenewsnetwork.com/daily-briefs/2015-11-15/one-punch-man-anime-dvd-bds-to-include-6-ovas/.95403",
+    "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_One-Punch_Man_episodes&prop=wikitext&format=json&formatversion=2",
+    "https://onepunchman.fandom.com/api.php?action=parse&page=OVA_6&prop=wikitext&format=json&formatversion=2",
+    "https://graphql.anilist.co"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, licensor, episode_writeup, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: licensor, another_site",
+    "one-punch-man-anime (licensor)",
+    "one-punch-man-anime (licensor)",
+    "anime-news-network (episode_writeup)",
+    "wikipedia (wikipedia)",
+    "fandom (a_fan_wiki)",
+    "anilist (anilist)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "one-punch-man",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/one-punch-man.json",
+    "scripts/ingest/research/rm81/verify/one-punch-man.md",
+    "https://onepunchman-anime.net/news/archives/6576",
+    "https://onepunchman-anime.net/goods/bd/season2_4.php",
+    "https://onepunchman-anime.net/goods/bd/season2_2.php",
+    "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_One-Punch_Man_episodes&prop=wikitext&format=json&formatversion=2",
+    "https://onepunchman.fandom.com/api.php?action=query&list=categorymembers&cmtitle=Category:Bonus_Chapters&cmlimit=500&format=json",
+    "https://graphql.anilist.co"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, licensor, episode_writeup, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: licensor, another_site",
+    "one-punch-man-anime (licensor)",
+    "one-punch-man-anime (licensor)",
+    "one-punch-man-anime (licensor)",
+    "wikipedia (wikipedia)",
+    "fandom (a_fan_wiki)",
+    "anilist (anilist)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "the-promised-neverland",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/the-promised-neverland.json",
+    "scripts/ingest/research/rm81/verify/the-promised-neverland.md",
+    "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2012",
+    "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2037",
+    "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Promised_Neverland_(TV_series)",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Yakusoku%20no%20Neverland/%5BCrunchyroll%20Retime%5D%20The%20Promised%20Neverland%20S01E12.srt"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, licensor, wikipedia, a_fan_wiki",
+    "verdict: wikipedia",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "wikipedia (wikipedia)",
+    "kitsunekko-mirror (subtitle_track)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "the-promised-neverland",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/the-promised-neverland.json",
+    "scripts/ingest/research/rm81/verify/the-promised-neverland.md",
+    "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2015",
+    "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2051",
+    "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2052",
+    "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2054",
+    "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2055",
+    "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Anime%20and%20Manga%20Differences",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Yakusoku%20no%20Neverland%202/%5BCrunchyroll%20Retime%5D%20The%20Promised%20Neverland%20S02E03.srt",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Yakusoku%20no%20Neverland%202/%5BCrunchyroll%20Retime%5D%20The%20Promised%20Neverland%20S02E04.srt",
+    "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Promised_Neverland_(TV_series)",
+    "https://neverland-anime.com/story/?id=ep3"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, licensor, wikipedia, a_fan_wiki",
+    "verdict: wikipedia",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "kitsunekko-mirror (subtitle_track)",
+    "kitsunekko-mirror (subtitle_track)",
+    "wikipedia (wikipedia)",
+    "neverland-anime (licensor)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "the-promised-neverland",
+   "ruleId": "A43",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/the-promised-neverland.json",
+    "scripts/ingest/research/rm81/verify/the-promised-neverland.md",
+    "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Promised_Neverland_(TV_series)",
+    "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Anime%20and%20Manga%20Differences",
+    "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2016%7CEpisode%2017%7CEpisode%2018%7CEpisode%2019"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, licensor, wikipedia, a_fan_wiki",
+    "verdict: wikipedia",
+    "wikipedia (wikipedia)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "the-promised-neverland",
+   "ruleId": "T26",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/the-promised-neverland.json",
+    "scripts/ingest/research/rm81/verify/the-promised-neverland.md",
+    "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%20171",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Yakusoku%20no%20Neverland%202/%5BCrunchyroll%20Retime%5D%20The%20Promised%20Neverland%20S02E10.srt",
+    "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Promised_Neverland_(TV_series)"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, licensor, wikipedia, a_fan_wiki",
+    "verdict: wikipedia",
+    "fandom (a_fan_wiki)",
+    "kitsunekko-mirror (subtitle_track)",
+    "wikipedia (wikipedia)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "the-promised-neverland",
+   "ruleId": "T6",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/the-promised-neverland.json",
+    "scripts/ingest/research/rm81/verify/the-promised-neverland.md",
+    "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%20173%7CChapter%20174",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Yakusoku%20no%20Neverland%202/%5BCrunchyroll%20Retime%5D%20The%20Promised%20Neverland%20S02E11.srt",
+    "https://neverland-anime.com/story/?id=ep11",
+    "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Anime%20and%20Manga%20Differences",
+    "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Promised_Neverland_(TV_series)"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, licensor, wikipedia, a_fan_wiki",
+    "verdict: wikipedia",
+    "fandom (a_fan_wiki)",
+    "kitsunekko-mirror (subtitle_track)",
+    "neverland-anime (licensor)",
+    "fandom (a_fan_wiki)",
+    "wikipedia (wikipedia)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "the-promised-neverland",
+   "ruleId": "T6",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/the-promised-neverland.json",
+    "scripts/ingest/research/rm81/verify/the-promised-neverland.md",
+    "https://neverland-anime.com/story/?id=ep8",
+    "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Smee",
+    "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Anime%20and%20Manga%20Differences",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Yakusoku%20no%20Neverland%202/%5BCrunchyroll%20Retime%5D%20The%20Promised%20Neverland%20S02E09.srt",
+    "https://neverland-anime.com/story/?id=ep10",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Yakusoku%20no%20Neverland%202/%5BCrunchyroll%20Retime%5D%20The%20Promised%20Neverland%20S02E10.srt",
+    "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%20169%7CChapter%20170"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, licensor, wikipedia, a_fan_wiki",
+    "verdict: wikipedia",
+    "neverland-anime (licensor)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "kitsunekko-mirror (subtitle_track)",
+    "neverland-anime (licensor)",
+    "kitsunekko-mirror (subtitle_track)",
+    "fandom (a_fan_wiki)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "tokyo-ghoul",
+   "ruleId": "A3",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/tokyo-ghoul.json",
+    "scripts/ingest/research/rm81/verify/tokyo-ghoul.md",
+    "https://tokyoghoul.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Episode_12",
+    "https://tokyoghoul.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Chapter_66",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Tokyo%20Ghoul/%5BCleo%5DTokyo%20Ghoul%20-%2012%20%28Dual%20Audio%2010bit%20BD720p%20x265%29.ja-en.ass",
+    "https://api.mangaupdates.com/v1/series/26272522291"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anime_filler_guide, anime_filler_list, mangaupdates, anilist",
+    "verdict: anime_filler_guide",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "kitsunekko-mirror (subtitle_track)",
+    "mangaupdates (mangaupdates)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "tokyo-ghoul",
+   "ruleId": "A43",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/tokyo-ghoul.json",
+    "scripts/ingest/research/rm81/verify/tokyo-ghoul.md",
+    "https://tokyoghoul.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Episode_13",
+    "https://tokyoghoul.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Episode_14|Episode_24",
+    "https://tokyoghoul.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Chapter_70|Chapter_75|Chapter_79",
+    "https://en.wikipedia.org/w/api.php?action=parse&page=Tokyo_Ghoul_%E2%88%9AA&prop=wikitext",
+    "https://api.mangaupdates.com/v1/series/26272522291",
+    "https://www.animefillerlist.com/shows/tokyo-ghoul"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anime_filler_guide, anime_filler_list, mangaupdates, anilist",
+    "verdict: anime_filler_guide",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "wikipedia (wikipedia)",
+    "mangaupdates (mangaupdates)",
+    "anime-filler-list (anime_filler_list)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "tokyo-ghoul",
+   "ruleId": "I20",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/tokyo-ghoul.json",
+    "scripts/ingest/research/rm81/verify/tokyo-ghoul.md",
+    "https://en.wikipedia.org/w/api.php?action=parse&page=Tokyo_Ghoul:re_(TV_series)&prop=wikitext",
+    "https://graphql.anilist.co (Media id 100240, 102351)",
+    "https://www.animefillerlist.com/shows/tokyo-ghoul-re-0"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anime_filler_guide, anime_filler_list, mangaupdates, anilist",
+    "verdict: anime_filler_guide",
+    "wikipedia (wikipedia)",
+    "anilist (anilist)",
+    "anime-filler-list (anime_filler_list)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "tokyo-ghoul",
+   "ruleId": "I24",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/tokyo-ghoul.json",
+    "scripts/ingest/research/rm81/verify/tokyo-ghoul.md",
+    "https://graphql.anilist.co (Media id 20605, 20850)",
+    "https://www.animefillerlist.com/shows/tokyo-ghoul",
+    "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Tokyo_Ghoul_episodes&prop=wikitext"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anime_filler_guide, anime_filler_list, mangaupdates, anilist",
+    "verdict: anime_filler_guide",
+    "anilist (anilist)",
+    "anime-filler-list (anime_filler_list)",
+    "wikipedia (wikipedia)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w1",
+   "seriesId": "tokyo-ghoul",
+   "ruleId": "I43",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/tokyo-ghoul.json",
+    "scripts/ingest/research/rm81/verify/tokyo-ghoul.md",
+    "https://graphql.anilist.co (Media id 20605, 20850, 100240)",
+    "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Tokyo_Ghoul_episodes&prop=wikitext"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anime_filler_guide, anime_filler_list, mangaupdates, anilist",
+    "verdict: anime_filler_guide",
+    "anilist (anilist)",
+    "wikipedia (wikipedia)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "episode-types",
+   "seriesId": "demon-slayer-kimetsu-no-yaiba",
+   "ruleId": "T6",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/demon-slayer-kimetsu-no-yaiba.json",
+    "scripts/ingest/research/rm81/verify/demon-slayer-kimetsu-no-yaiba.md",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_27",
+    "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&redirects=1&titles=%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83%20%28%E3%82%A2%E3%83%8B%E3%83%A1%29",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kimetsu%20no%20Yaiba.%20Mugen%20Ressha-hen%20%28TV%29/%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83.S02E01.%E7%82%8E%E6%9F%B1%E3%83%BB%E7%85%89%F3%A0%84%81%E7%8D%84%E6%9D%8F%E5%AF%BF%E9%83%8E.WEBRip.Netflix.ja%5Bcc%5D.srt",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_54",
+    "scripts/ingest/research/batch18/out/demon-slayer-kimetsu-no-yaiba.json"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, mangaupdates, anilist, another_site",
+    "verdict: mangaupdates, another_site",
+    "fandom (a_fan_wiki)",
+    "wikipedia (wikipedia)",
+    "programming-cafe (another_site)",
+    "kitsunekko-mirror (subtitle_track)",
+    "fandom (a_fan_wiki)",
+    "verdict: wikipedia, a_fan_wiki, anime_filler_list"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
    "map": "episode-types",
    "seriesId": "my-dress-up-darling",
    "ruleId": "T6",
@@ -67873,6 +70712,431 @@
     "verdict: a_fan_wiki, another_site",
     "verdict: subtitle_track, scan_reader, a_fan_wiki, another_site",
     "verdict: episode_writeup, a_fan_wiki, another_site"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "episode-types",
+   "seriesId": "the-promised-neverland",
+   "ruleId": "T6",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/the-promised-neverland.json",
+    "scripts/ingest/research/rm81/verify/the-promised-neverland.md",
+    "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%20173%7CChapter%20174",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Yakusoku%20no%20Neverland%202/%5BCrunchyroll%20Retime%5D%20The%20Promised%20Neverland%20S02E11.srt",
+    "https://neverland-anime.com/story/?id=ep11",
+    "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Anime%20and%20Manga%20Differences",
+    "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Promised_Neverland_(TV_series)",
+    "scripts/ingest/research/batch17/out2/the-promised-neverland-a1.json"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, licensor, wikipedia, a_fan_wiki",
+    "verdict: wikipedia",
+    "fandom (a_fan_wiki)",
+    "kitsunekko-mirror (subtitle_track)",
+    "neverland-anime (licensor)",
+    "fandom (a_fan_wiki)",
+    "wikipedia (wikipedia)",
+    "verdict: a_fan_wiki"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "episode-types",
+   "seriesId": "the-promised-neverland",
+   "ruleId": "T6",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/the-promised-neverland.json",
+    "scripts/ingest/research/rm81/verify/the-promised-neverland.md",
+    "https://neverland-anime.com/story/?id=ep8",
+    "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Smee",
+    "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Anime%20and%20Manga%20Differences",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Yakusoku%20no%20Neverland%202/%5BCrunchyroll%20Retime%5D%20The%20Promised%20Neverland%20S02E09.srt",
+    "https://neverland-anime.com/story/?id=ep10",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Yakusoku%20no%20Neverland%202/%5BCrunchyroll%20Retime%5D%20The%20Promised%20Neverland%20S02E10.srt",
+    "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%20169%7CChapter%20170",
+    "scripts/ingest/research/batch21/WAVE2-RECOVERY.md",
+    "scripts/ingest/research/batch21/verify/w2-flips.md",
+    "scripts/ingest/research/batch21/out/the-promised-neverland-w2.json"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, licensor, wikipedia, a_fan_wiki",
+    "verdict: wikipedia",
+    "neverland-anime (licensor)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "kitsunekko-mirror (subtitle_track)",
+    "neverland-anime (licensor)",
+    "kitsunekko-mirror (subtitle_track)",
+    "fandom (a_fan_wiki)",
+    "verdict: no URL a record names",
+    "verdict: no URL a record names",
+    "verdict: licensor, wikipedia, a_fan_wiki, anime_filler_guide"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "franchises",
+   "seriesId": "hunter-x-hunter-2011",
+   "ruleId": "I43",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json",
+    "scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md",
+    "https://graphql.anilist.co (Media id 11061, relations)",
+    "https://en.wikipedia.org/wiki/List_of_Hunter_%C3%97_Hunter_(2011_TV_series)_episodes",
+    "signed by Sean 2026-09-05 (\"Sign the 39 / 97 franchise table\")",
+    "the 2026-09-05 franchise bootstrap (connected components of series_relations ∪ AniList story / PARENT / SAME_UNIVERSE edges between owned entries; scripts/ingest/research/discovery/PROPOSAL.md §2)",
+    "docs/franchise-rulings.md \"Final rulings\" Hunter x Hunter"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: a_fan_wiki",
+    "anilist (anilist)",
+    "wikipedia (wikipedia)",
+    "free text",
+    "free text",
+    "verdict: no URL a record names"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "franchises",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "I43",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "https://graphql.anilist.co (Media id 113415)",
+    "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&titles=%E5%91%AA%E8%A1%93%E5%BB%BB%E6%88%A6",
+    "scripts/ingest/research/discovery/EXTRAS-SITTING.md §6.3"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "anilist (anilist)",
+    "wikipedia (wikipedia)",
+    "verdict: no URL a record names"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "franchises",
+   "seriesId": "tokyo-ghoul",
+   "ruleId": "I43",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/tokyo-ghoul.json",
+    "scripts/ingest/research/rm81/verify/tokyo-ghoul.md",
+    "https://graphql.anilist.co (Media id 20605, 20850, 100240)",
+    "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Tokyo_Ghoul_episodes&prop=wikitext",
+    "signed by Sean 2026-09-05 (\"Sign the 39 / 97 franchise table\")",
+    "the 2026-09-05 franchise bootstrap (connected components of series_relations ∪ AniList story / PARENT / SAME_UNIVERSE edges between owned entries; scripts/ingest/research/discovery/PROPOSAL.md §2)",
+    "docs/franchise-rulings.md \"Rulings 2026-08-24\" (Tokyo Ghoul :re stays a SEPARATE entry)"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anime_filler_guide, anime_filler_list, mangaupdates, anilist",
+    "verdict: anime_filler_guide",
+    "anilist (anilist)",
+    "wikipedia (wikipedia)",
+    "free text",
+    "free text",
+    "verdict: no URL a record names"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "override-chains",
+   "seriesId": "tokyo-ghoul",
+   "ruleId": "I24",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/tokyo-ghoul.json",
+    "scripts/ingest/research/rm81/verify/tokyo-ghoul.md"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anime_filler_guide, anime_filler_list, mangaupdates, anilist",
+    "verdict: anime_filler_guide"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "related-works",
+   "seriesId": "demon-slayer-kimetsu-no-yaiba",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/demon-slayer-kimetsu-no-yaiba.json",
+    "scripts/ingest/research/rm81/verify/demon-slayer-kimetsu-no-yaiba.md",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_28",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_33",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Demon_Slayer:_Kimetsu_no_Yaiba_%E2%80%93_The_Movie:_Mugen_Train",
+    "https://api.mangaupdates.com/v1/series/36271319846",
+    "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&redirects=1&titles=%E5%8A%87%E5%A0%B4%E7%89%88%E3%80%8C%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83%E3%80%8D%E7%84%A1%E9%99%90%E5%88%97%E8%BB%8A%E7%B7%A8",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
+    "scripts/ingest/research/discovery/out/demon-slayer-kimetsu-no-yaiba__112151.json",
+    "scripts/ingest/research/discovery/verify/demon-slayer-kimetsu-no-yaiba__112151.md"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, mangaupdates, anilist, another_site",
+    "verdict: mangaupdates, another_site",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "mangaupdates (mangaupdates)",
+    "wikipedia (wikipedia)",
+    "programming-cafe (another_site)",
+    "verdict: wikipedia, a_fan_wiki, mangaupdates, another_site",
+    "verdict: wikipedia, a_fan_wiki, mangaupdates, another_site"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "related-works",
+   "seriesId": "demon-slayer-kimetsu-no-yaiba",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/demon-slayer-kimetsu-no-yaiba.json",
+    "scripts/ingest/research/rm81/verify/demon-slayer-kimetsu-no-yaiba.md",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Demon_Slayer:_Kimetsu_no_Yaiba_%E2%80%93_Infinity_Castle",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
+    "https://api.mangaupdates.com/v1/series/36271319846",
+    "https://graphql.anilist.co",
+    "scripts/ingest/research/discovery/out/demon-slayer-kimetsu-no-yaiba__178788.json",
+    "scripts/ingest/research/discovery/verify/demon-slayer-kimetsu-no-yaiba__178788.md"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, mangaupdates, anilist, another_site",
+    "verdict: mangaupdates, another_site",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)",
+    "mangaupdates (mangaupdates)",
+    "anilist (anilist)",
+    "verdict: licensor, wikipedia, a_fan_wiki, mangaupdates, another_site",
+    "verdict: no URL a record names"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "related-works",
+   "seriesId": "one-punch-man",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/one-punch-man.json",
+    "scripts/ingest/research/rm81/verify/one-punch-man.md",
+    "https://onepunchman-anime.net/goods/bd/bdbox.php",
+    "https://onepunchman-anime.net/news/archives/6576",
+    "https://www.animenewsnetwork.com/daily-briefs/2015-11-15/one-punch-man-anime-dvd-bds-to-include-6-ovas/.95403",
+    "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%83%AF%E3%83%B3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%B3&prop=wikitext&format=json&formatversion=2",
+    "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_One-Punch_Man_episodes&prop=wikitext&format=json&formatversion=2",
+    "https://onepunchman.fandom.com/api.php?action=query&list=categorymembers&cmtitle=Category:Bonus_Chapters&cmlimit=500&format=json",
+    "https://graphql.anilist.co",
+    "scripts/ingest/research/discovery/out/one-punch-man__21386.json",
+    "scripts/ingest/research/discovery/verify/one-punch-man__21386.md"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, licensor, episode_writeup, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: licensor, another_site",
+    "one-punch-man-anime (licensor)",
+    "one-punch-man-anime (licensor)",
+    "anime-news-network (episode_writeup)",
+    "wikipedia (wikipedia)",
+    "wikipedia (wikipedia)",
+    "fandom (a_fan_wiki)",
+    "anilist (anilist)",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki",
+    "verdict: no URL a record names"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "related-works",
+   "seriesId": "one-punch-man",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/one-punch-man.json",
+    "scripts/ingest/research/rm81/verify/one-punch-man.md",
+    "https://onepunchman-anime.net/goods/bd/bd_1.php",
+    "https://onepunchman-anime.net/goods/bd/bd_6.php",
+    "https://www.animenewsnetwork.com/daily-briefs/2015-11-15/one-punch-man-anime-dvd-bds-to-include-6-ovas/.95403",
+    "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_One-Punch_Man_episodes&prop=wikitext&format=json&formatversion=2",
+    "https://onepunchman.fandom.com/api.php?action=parse&page=OVA_6&prop=wikitext&format=json&formatversion=2",
+    "https://graphql.anilist.co",
+    "scripts/ingest/research/discovery/out/one-punch-man__21416.json",
+    "scripts/ingest/research/discovery/verify/one-punch-man__21416.md"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, licensor, episode_writeup, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: licensor, another_site",
+    "one-punch-man-anime (licensor)",
+    "one-punch-man-anime (licensor)",
+    "anime-news-network (episode_writeup)",
+    "wikipedia (wikipedia)",
+    "fandom (a_fan_wiki)",
+    "anilist (anilist)",
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, another_site",
+    "verdict: no URL a record names"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "related-works",
+   "seriesId": "one-punch-man",
+   "ruleId": "I45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/discovery/out/one-punch-man__108945.json",
+    "scripts/ingest/research/discovery/verify/one-punch-man__108945.md",
+    "scripts/ingest/research/rm81/out/one-punch-man.json",
+    "scripts/ingest/research/rm81/verify/one-punch-man.md",
+    "https://onepunchman-anime.net/news/archives/6576"
+   ],
+   "citeKinds": [
+    "verdict: licensor, episode_writeup, wikipedia, a_fan_wiki, mangaupdates",
+    "verdict: no URL a record names",
+    "verdict: subtitle_track, licensor, episode_writeup, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: licensor, another_site",
+    "one-punch-man-anime (licensor)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "retired-annotations",
+   "seriesId": "hunter-x-hunter-2011",
+   "ruleId": "A45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json",
+    "scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md",
+    "scripts/ingest/research/rm81/CURATION.md",
+    "docs/FINDINGS.md (eleventh pass, 2026-12-20)"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: a_fan_wiki",
+    "verdict: no URL a record names",
+    "verdict: licensor, a_fan_wiki, another_site"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "retired-annotations",
+   "seriesId": "jujutsu-kaisen",
+   "ruleId": "A45",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/jujutsu-kaisen.json",
+    "scripts/ingest/research/rm81/verify/jujutsu-kaisen.md",
+    "scripts/ingest/research/rm81/CURATION.md",
+    "docs/FINDINGS.md (eleventh pass, 2026-12-20)"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, wikipedia, a_fan_wiki, anime_filler_guide, anilist, another_site",
+    "verdict: a_fan_wiki, anime_filler_guide, another_site",
+    "verdict: no URL a record names",
+    "verdict: licensor, a_fan_wiki, another_site"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "ruled-splits",
+   "seriesId": "tokyo-ghoul",
+   "ruleId": "I20",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "docs/franchise-rulings.md \"Sean's :re ruling\"",
+    "scripts/ingest/research/rm81/out/tokyo-ghoul.json",
+    "scripts/ingest/research/rm81/verify/tokyo-ghoul.md",
+    "https://www.animefillerguide.com/tokyo-ghoul/"
+   ],
+   "citeKinds": [
+    "verdict: no URL a record names",
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anime_filler_guide, anime_filler_list, mangaupdates, anilist",
+    "verdict: anime_filler_guide",
+    "anime-filler-guide (anime_filler_guide)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "standing-annotations",
+   "seriesId": "demon-slayer-kimetsu-no-yaiba",
+   "ruleId": "T26",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/batch18/out/demon-slayer-kimetsu-no-yaiba.json",
+    "scripts/ingest/research/rm81/out/demon-slayer-kimetsu-no-yaiba.json",
+    "scripts/ingest/research/rm81/verify/demon-slayer-kimetsu-no-yaiba.md"
+   ],
+   "citeKinds": [
+    "verdict: wikipedia, a_fan_wiki, anime_filler_list",
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, mangaupdates, anilist, another_site",
+    "verdict: mangaupdates, another_site"
    ],
    "moved": [],
    "strongest": "subtitle_track",

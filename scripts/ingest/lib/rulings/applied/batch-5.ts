@@ -6,9 +6,37 @@ import type { RulingEntry } from '../types';
 const ON = '2026-08-23';
 const SCRIPT = 'scripts/ingest/apply-research-batch-5.ts';
 const base = { ruledBy: 'session' as const, ruledOn: ON, cite: [SCRIPT] };
-const anchor = (seriesId: string, episode: number, chapter: number, reason: string): RulingEntry => ({ seriesId, ruleId: 'A3', value: { episode, chapter, volume: null, source: 'manual' }, reason, ...base });
-const annotate = (seriesId: string, episodes: number[], kind: string, chapters: string | null, reason: string): RulingEntry => ({ seriesId, ruleId: 'A43', value: { episodes, kind, chapters, asterisk_review: 'pending (if unset)' }, reason, ...base });
-const cont = (seriesId: string, continue_from_chapter: number, reason: string): RulingEntry => ({ seriesId, ruleId: 'C8', value: { continue_from_chapter }, reason, ...base });
+// entries RM81 wave 1 re-read, marked in place (the batch's close, 2026-12-20; the record is applied/rm81-w1.ts):
+// the entry stays as the record of what this batch applied; no value, reason or day of it changes
+const RM81_W1_OVERTAKEN: Record<string, string> = {
+  "attack-on-titan#37": "OVERTAKEN by RM81 wave 1 (2026-12-20): now ep 37 END 51 [50] {50, 51 (from the return over the Wall to Hange's Ragako report and Erwin's smile)} (applied/rm81-w1.ts, attack-on-titan-a ask 18)",
+  "attack-on-titan#49": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, attack-on-titan-a ask 19)",
+  "attack-on-titan#59": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, attack-on-titan-a ask 20)",
+  "attack-on-titan#75": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, attack-on-titan-a ask 21)",
+  "attack-on-titan#87": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, attack-on-titan-a ask 22)",
+  "jujutsu-kaisen#29": "OVERTAKEN by RM81 wave 1 (2026-12-20): now ep 29 END 79 (applied/rm81-w1.ts, jujutsu-kaisen ask 3)",
+  "jujutsu-kaisen#47": "OVERTAKEN by RM81 wave 1 (2026-12-20): now ep 47 END 137 [136] {136, 137, 138 (p.13-14), 139 (p.1-3)} (applied/rm81-w1.ts, jujutsu-kaisen ask 4)",
+  "jujutsu-kaisen#59": "OVERTAKEN by RM81 wave 1 (2026-12-20): now ep 59 END 181 [174] {174 (p.3-19), 175, 176, 177, 178, 179, 180, 181 (p.4-8, 17)} (applied/rm81-w1.ts, jujutsu-kaisen ask 5)",
+  "jujutsu-kaisen#continue#181": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, jujutsu-kaisen ask 6)",
+  "hunter-x-hunter-2011#99": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, hunter-x-hunter-2011 ask 2)",
+  "hunter-x-hunter-2011#110": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, hunter-x-hunter-2011 ask 3)",
+  "hunter-x-hunter-2011#116": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, hunter-x-hunter-2011 ask 4)",
+  "hunter-x-hunter-2011#120": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, hunter-x-hunter-2011 ask 5)",
+  "hunter-x-hunter-2011#136": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, hunter-x-hunter-2011 ask 6)",
+  "demon-slayer-kimetsu-no-yaiba#33": "OVERTAKEN by RM81 wave 1 (2026-12-20): now ep 33 END 66 [64] {64 (pp. 3-18), 65, 66} (applied/rm81-w1.ts, demon-slayer-kimetsu-no-yaiba ask 2)",
+  "demon-slayer-kimetsu-no-yaiba#44": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, demon-slayer-kimetsu-no-yaiba ask 3)",
+  "demon-slayer-kimetsu-no-yaiba#55": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, demon-slayer-kimetsu-no-yaiba ask 4)",
+  "the-promised-neverland#12": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, the-promised-neverland ask 1)",
+  "the-promised-neverland#15": "OVERTAKEN by RM81 wave 1 (2026-12-20): now ep 15 END 55 [50] {50, 51, 52 (to the way into the shelter), 54 (the HELP room), 55} (applied/rm81-w1.ts, the-promised-neverland ask 2)",
+  "the-promised-neverland#divergence#16,17,18,19,20,21,22,23": "OVERTAKEN by RM81 wave 1 (2026-12-20): now divergence {null} on eps 16, 17, 18, 19 (applied/rm81-w1.ts, the-promised-neverland ask 3)",
+  "one-punch-man#12": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, one-punch-man ask 1)",
+  "one-punch-man#24": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, one-punch-man ask 2)",
+  "tokyo-ghoul#12": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, tokyo-ghoul ask 1)",
+  "tokyo-ghoul#divergence#13,14,15,16,17,18,19,20,21,22,23,24": "OVERTAKEN by RM81 wave 1 (2026-12-20): now divergence {67-143} on eps 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 (applied/rm81-w1.ts, tokyo-ghoul ask 2)",
+};
+const anchor = (seriesId: string, episode: number, chapter: number, reason: string): RulingEntry => ({ seriesId, ruleId: 'A3', value: { episode, chapter, volume: null, source: 'manual' }, reason, ...base, ...(RM81_W1_OVERTAKEN[`${seriesId}#${episode}`] ? { retiresWhen: RM81_W1_OVERTAKEN[`${seriesId}#${episode}`] } : {}) });
+const annotate = (seriesId: string, episodes: number[], kind: string, chapters: string | null, reason: string): RulingEntry => ({ seriesId, ruleId: 'A43', value: { episodes, kind, chapters, asterisk_review: 'pending (if unset)' }, reason, ...base, ...(RM81_W1_OVERTAKEN[`${seriesId}#${kind}#${episodes.join(',')}`] ? { retiresWhen: RM81_W1_OVERTAKEN[`${seriesId}#${kind}#${episodes.join(',')}`] } : {}) });
+const cont = (seriesId: string, continue_from_chapter: number, reason: string): RulingEntry => ({ seriesId, ruleId: 'C8', value: { continue_from_chapter }, reason, ...base, ...(RM81_W1_OVERTAKEN[`${seriesId}#continue#${continue_from_chapter}`] ? { retiresWhen: RM81_W1_OVERTAKEN[`${seriesId}#continue#${continue_from_chapter}`] } : {}) });
 
 export const ENTRIES: RulingEntry[] = [
   // Attack on Titan (mangashed + wikipedia season pages + MAL/comicbook)

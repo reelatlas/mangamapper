@@ -8,10 +8,24 @@ const ON = '2026-08-23';
 const SCRIPT = 'scripts/ingest/apply-start-chapters.ts';
 const RETIRES = 'RETIRED 2026-08-26 — batch 19 E3 (§12.67): lib/sliver.ts re-derived all 27 under A10 and every seed STANDS; the seeding comments became chapters_adapted on Sean\'s signature (start_without_span 0)';
 
+// entries RM81 wave 1 re-read, marked in place (the batch's close, 2026-12-20; the record is applied/rm81-w1.ts):
+// the entry stays as the record of what this batch applied; no value, reason or day of it changes
+const RM81_W1_OVERTAKEN: Record<string, string> = {
+  "attack-on-titan#64": "OVERTAKEN by RM81 wave 1 (2026-12-20): retired: the row holds START and list; the census re-proves it (audit-ui-truth.ts near line 839) (applied/rm81-w1.ts, attack-on-titan-a ask 29)",
+  "attack-on-titan#67": "OVERTAKEN by RM81 wave 1 (2026-12-20): now ep 67 START 104 (applied/rm81-w1.ts, attack-on-titan-a ask 30)",
+  "attack-on-titan#68": "OVERTAKEN by RM81 wave 1 (2026-12-20): retired: the row holds START and list; the census re-proves it (audit-ui-truth.ts near line 839) (applied/rm81-w1.ts, attack-on-titan-a ask 31)",
+  "attack-on-titan#73": "OVERTAKEN by RM81 wave 1 (2026-12-20): retired: the row holds START and list; the census re-proves it (audit-ui-truth.ts near line 839) (applied/rm81-w1.ts, attack-on-titan-a ask 32)",
+  "attack-on-titan#74": "OVERTAKEN by RM81 wave 1 (2026-12-20): retired: the row holds START and list; the census re-proves it (audit-ui-truth.ts near line 839) (applied/rm81-w1.ts, attack-on-titan-a ask 33)",
+  "jujutsu-kaisen#34": "OVERTAKEN by RM81 wave 1 (2026-12-20): retired: the row holds START and list; the census re-proves it (audit-ui-truth.ts near line 839) (applied/rm81-w1.ts, jujutsu-kaisen ask 17)",
+  "jujutsu-kaisen#35": "OVERTAKEN by RM81 wave 1 (2026-12-20): retired: the row holds START and list; the census re-proves it (audit-ui-truth.ts near line 839) (applied/rm81-w1.ts, jujutsu-kaisen ask 18)",
+  "jujutsu-kaisen#40": "OVERTAKEN by RM81 wave 1 (2026-12-20): retired: the row holds START and list; the census re-proves it (audit-ui-truth.ts near line 839) (applied/rm81-w1.ts, jujutsu-kaisen ask 19)",
+  "jujutsu-kaisen#42": "OVERTAKEN by RM81 wave 1 (2026-12-20): retired: the row holds START and list; the census re-proves it (audit-ui-truth.ts near line 839) (applied/rm81-w1.ts, jujutsu-kaisen ask 20)",
+  "jujutsu-kaisen#45": "OVERTAKEN by RM81 wave 1 (2026-12-20): retired: the row holds START and list; the census re-proves it (audit-ui-truth.ts near line 839) (applied/rm81-w1.ts, jujutsu-kaisen ask 21)",
+};
 const start = (seriesId: string, episode: number, start_chapter: number, reason: string, majority = false): RulingEntry => ({
   seriesId, ruleId: majority ? 'A11' : 'A10', value: { episode, start_chapter }, reason: `${reason}${majority ? ' (majority rule decided this value; sliver rule may differ)' : ' (span opens on a whole chapter — sliver and majority rules agree)'}`,
   ruledBy: 'Sean', ruledOn: ON, cite: [SCRIPT, 'docs/changelog.md §12.27', `batch ${seriesId === 'oshi-no-ko' || seriesId === 'haikyu' || seriesId === 'naruto' ? '9' : '8'} verdict (${seriesId})`],
-  retiresWhen: RETIRES, ...(majority ? { supersedes: 'A11 majority rule → A10 sliver rule (batch 14 tightened it; never re-normalized — A-6)' } : {}),
+  retiresWhen: RM81_W1_OVERTAKEN[`${seriesId}#${episode}`] ? `${RM81_W1_OVERTAKEN[`${seriesId}#${episode}`]} · before it: ${RETIRES}` : RETIRES, ...(majority ? { supersedes: 'A11 majority rule → A10 sliver rule (batch 14 tightened it; never re-normalized — A-6)' } : {}),
 });
 
 export const ENTRIES: RulingEntry[] = [
