@@ -205,12 +205,12 @@ export const ENTRIES: RulingEntry<RelatedWorkRuling>[] = [
   {
     seriesId: 'attack-on-titan',
     ruleId: 'I45',
-    value: { anilistId: 20811, standing: 'filler', note: "filler for this owner — adapts the spin-off manga 進撃の巨人 悔いなき選択 (Gun Snark / Suruga, 2 vols) — a different run: decision (d) candidate; never 'original'" },
+    value: { anilistId: 20811, standing: 'filler', note: "filler for this owner — adapts the spin-off manga 進撃の巨人 悔いなき選択 (story Gun Snark, art Hikaru Suruga, 2 vols), itself based on the visual novel (the AoT Wiki) — a different run, minted as its own series attack-on-titan-no-regrets (decision (d), 2026-09-06); never 'original'" },
     reason:
-      "Owner triage (triage__attack-on-titan.json): Attack on Titan: No Regrets adapts no chapters of the instrument — OTHER INSTRUMENT — decision (d), not a mainline adaptation.",
+      "No Regrets (AniList 20811) adapts the spin-off 悔いなき選択 (Kodansha's vol-15 limited-edition copy; the AoT Wiki's OAD page), so it is filler for this owner; it is now its own series, attack-on-titan-no-regrets (discovery.ts, minted 2026-09-06). RM81 wave 1 (research/rm81/CURATION.md, ask 38): the note's 'decision (d) candidate' corrected, and the wiki's 'based in turn on the visual novel' named beside the manga.",
     ruledBy: 'Sean',
-    ruledOn: '2026-09-05',
-    cite: ["scripts/ingest/research/discovery/out/triage__attack-on-titan.json","https://attackontitan.fandom.com/api.php?action=parse&page=A%20Choice%20with%20No%20Regrets%3A%20Part%20One&prop=wikitext&format=json","https://attackontitan.fandom.com/api.php?action=parse&page=Attack%20on%20Titan%3A%20No%20Regrets&prop=wikitext&format=json","https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA&prop=wikitext&format=json"],
+    ruledOn: '2026-12-20',
+    cite: ["scripts/ingest/research/rm81/out/attack-on-titan-b.json","scripts/ingest/research/rm81/verify/attack-on-titan-b.md","https://www.kodansha.co.jp/comic/products/0000039927","https://attackontitan.fandom.com/api.php?action=parse&page=A%20Choice%20with%20No%20Regrets%3A%20Part%20One&prop=wikitext&format=json","https://attackontitan.fandom.com/api.php?action=parse&page=Attack%20on%20Titan%3A%20No%20Regrets&prop=wikitext&format=json","scripts/ingest/lib/rulings/discovery.ts","scripts/ingest/lib/rulings/minted-grids.ts"],
   },
   {
     seriesId: 'attack-on-titan',
@@ -255,12 +255,12 @@ export const ENTRIES: RulingEntry<RelatedWorkRuling>[] = [
   {
     seriesId: 'attack-on-titan',
     ruleId: 'I45',
-    value: { anilistId: 110640, standing: 'filler', airDate: '2017-04-10', note: "original (triage): ORIGINAL PROMOTIONAL SHORT — 進撃の巨塔 ~attack on SKYTREE~, made for the Tokyo Skytree collaboration event that ran 2017-04-10 → 2017-07-14. · repair (P8): the Skytree event opened 2017-04-10 (shingeki.tv, the venue, MAL)" },
+    value: { anilistId: 110640, standing: 'filler', airDate: '2017-04-10', note: "original (triage): ORIGINAL PROMOTIONAL SHORT — 進撃の巨塔 ~attack on SKYTREE~, made for the Tokyo Skytree collaboration event that ran 2017-04-10 → 2017-07-14. · repair (P8): the Skytree event opened 2017-04-10 (shingeki.tv, the venue)" },
     reason:
-      "Owner triage (triage__attack-on-titan.json): Attack on Skytree adapts no chapters of the instrument — ORIGINAL PROMOTIONAL SHORT — 進撃の巨塔 ~attack on SKYTREE~, made for the Tokyo Skytree collaboration event that ran 2017-04-10 → 2017-07-14.",
+      "進撃の巨塔 ~attack on SKYTREE~ is an original-story short screened at the Tokyo Skytree event from its opening on 2017-04-10 (shingeki.tv news 2017-04-10; the venue's event page, archived 2017-04-27) to 2017-07-14: filler, release 2017-04-10 against AniList's 2017-04-17. Anime News Network (2017-03-15): it \"will screen a new 'original story animation' inside Tokyo Skytree from April 10 to July 14\". RM81 wave 1 (research/rm81/CURATION.md, ask 43): kept; MAL, which no agent read, dropped from the note.",
     ruledBy: 'Sean',
-    ruledOn: '2026-09-05',
-    cite: ["scripts/ingest/research/discovery/out/triage__attack-on-titan.json","https://shingeki.tv/news/archives/2761","https://shingeki.tv/news/archives/3109","http://web.archive.org/web/20170427015101/http://www.tokyo-skytree.jp:80/event/special/shingeki2017/"],
+    ruledOn: '2026-12-20',
+    cite: ["scripts/ingest/research/rm81/out/attack-on-titan-b.json","scripts/ingest/research/rm81/verify/attack-on-titan-b.md","https://shingeki.tv/news/archives/2761","https://web.archive.org/web/20170427015101/http://www.tokyo-skytree.jp:80/event/special/shingeki2017/","https://shingeki.tv/news/archives/3109","https://www.animenewsnetwork.com/news/2017-03-15/new-attack-on-titan-event-anime-to-be-screened-at-skytree-tower/.113456"],
   },
   {
     seriesId: 'detective-conan',
@@ -1115,9 +1115,9 @@ export const ENTRIES: RulingEntry<RelatedWorkRuling>[] = [
   {
     seriesId: 'the-prince-of-tennis',
     ruleId: 'I45',
-    value: { anilistId: 20942, standing: 'filler', note: "filler for this owner — adapts the 4-koma spin-off 放課後の王子様 (原案・監修 許斐剛 / 漫画 佐倉ケンイチ, 9 vols) — a different run: decision (d) candidate" },
+    value: { anilistId: 20942, standing: 'filler', note: "filler for this owner — adapts the 4-koma spin-off 放課後の王子様 (原案・監修 許斐剛 / 漫画 佐倉ケンイチ, 9 vols) — a different run, minted as its own series houkago-no-ouji-sama (decision (d), 2026-09-06)" },
     reason:
-      "Owner triage (triage__the-prince-of-tennis.json): Houkago no Ouji-sama adapts no chapters of the instrument — It adapts a manga — but a DIFFERENT run, so 'no' against this owner's instrument.",
+      "Owner triage (triage__the-prince-of-tennis.json): Houkago no Ouji-sama adapts no chapters of the instrument — It adapts a manga — but a DIFFERENT run, so 'no' against this owner's instrument. RM81 wave 1 (research/rm81/CURATION.md, ask 38): the note's 'decision (d) candidate' corrected, since discovery.ts declares the series houkago-no-ouji-sama (I13, 2026-09-06).",
     ruledBy: 'Sean',
     ruledOn: '2026-09-05',
     cite: ["scripts/ingest/research/discovery/out/triage__the-prince-of-tennis.json","https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%83%86%E3%83%8B%E3%82%B9%E3%81%AE%E7%8E%8B%E5%AD%90%E6%A7%98%20(%E3%82%A2%E3%83%8B%E3%83%A1)&prop=wikitext","https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%83%86%E3%83%8B%E3%82%B9%E3%81%AE%E7%8E%8B%E5%AD%90%E6%A7%98&prop=wikitext","https://princeoftennis.fandom.com/api.php?action=parse&page=List%20of%20The%20Prince%20of%20After%20School%20Chapters&prop=wikitext"],
@@ -1146,12 +1146,12 @@ export const ENTRIES: RulingEntry<RelatedWorkRuling>[] = [
   {
     seriesId: 'attack-on-titan',
     ruleId: 'I45',
-    value: { anilistId: 18397, standing: 'mixed', chapter: null, volume: 5, chaptersAdapted: 'the unnumbered 特別編「イルゼの手帳」 (head of vol 5, before ch 19; WSM 2011 No. 2-3) — adapted in full by OAD #3.5 inside an original 49th-expedition frame; #3.25 突然の来訪者 and #3.75 困難 are originals (Kodansha: 完全新作アニメ)', position: 3.5, note: 'One AniList id, one standing: a whole special chapter beside two full originals is MIXED (T28); if the bundle is ever split, #3.5 is mixed too (the original frame), never canon. Ruled to 3.5: the licensor numbers the three OADs #3.25 / #3.5 / #3.75 between TV eps 3 and 4; they shipped with manga vols 12-14 limited editions (2013-12-09 → 2014-08-08) — AniList carries only the first date; 25.51 was the air-date proposal.' },
+    value: { anilistId: 18397, standing: 'mixed', chapter: null, volume: 5, chaptersAdapted: 'the unnumbered 特別編「イルゼの手帳」 (head of vol 5, before ch 19; WSM 2011 No. 2-3) — adapted in full by OAD #3.5 inside an original 49th-expedition frame; #3.25 突然の来訪者 and #3.75 困難 are originals (Kodansha: 完全新作アニメ)', position: 3.5, note: 'One AniList id, one standing: a whole special chapter beside two full originals is MIXED (T28); if the bundle is ever split, #3.5 is mixed too (the original frame), never canon. Ruled to 3.5: the licensor numbers the three OADs #3.25 / #3.5 / #3.75 between TV eps 3 and 4; they shipped with manga vols 12-14 limited editions (2013-12-09 → 2014-08-08); 25.51 was the air-date proposal.' },
     reason:
-      "Wave 3 (verified SOUND WITH NOTES): Kodansha's vol-5 目次 prints 特別編 イルゼの手帳 first, before ch 19; the AoT Wiki's chapter infobox (Number N/A, overall s2) and OAD pages (Manga chapters = Ilse's Notebook on #3.5 only); shingeki.tv's OAD Archive lists #3.25 / #3.5 / #3.75; Kodansha's limited-edition copy calls the other two 完全新作アニメ. Sean 2026-09-05 (with Cursor): mixed, position 3.5, volume 5 by hand.",
+      "AniList 18397 bundles OADs #3.25, #3.5 and #3.75 (shingeki.tv's OAD archive); #3.5 adapts the unnumbered 特別編「イルゼの手帳」 that heads vol 5 before ch 19 (Kodansha's vol-5 目次 and 初出: WSM 2011 No. 2-3) inside a new 49th-expedition frame (the AoT Wiki), and the other two are 完全新作アニメ (Kodansha's vol-13 / vol-14 limited-edition copy): mixed, position 3.5. RM81 wave 1 (research/rm81/CURATION.md, ask 44): kept; the note's 'AniList carries only the first date' struck (AniList gives the end date 2014-08-08 today).",
     ruledBy: 'Sean',
-    ruledOn: '2026-09-05',
-    cite: ['scripts/ingest/research/discovery/out/attack-on-titan__18397.json', 'scripts/ingest/research/discovery/verify/attack-on-titan__18397.md'],
+    ruledOn: '2026-12-20',
+    cite: ['scripts/ingest/research/rm81/out/attack-on-titan-b.json', 'scripts/ingest/research/rm81/verify/attack-on-titan-b.md', 'https://www.kodansha.co.jp/comic/products/0000017298', 'https://shingeki.tv/final/product/oad/', 'https://www.kodansha.co.jp/comic/products/0000039895', 'https://www.kodansha.co.jp/comic/products/0000039911', "https://attackontitan.fandom.com/api.php?action=parse&page=Ilse%27s%20Notebook%3A%20Notes%20from%20a%20Scout%20Regiment%20Member&prop=wikitext&format=json", "https://attackontitan.fandom.com/api.php?action=parse&page=Ilse%27s%20Notebook&prop=wikitext&format=json", 'https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA%20(%E3%82%A2%E3%83%8B%E3%83%A1)&prop=wikitext&format=json', 'scripts/ingest/research/discovery/out/attack-on-titan__18397.json', 'scripts/ingest/research/discovery/verify/attack-on-titan__18397.md'],
   },
   {
     seriesId: 'konosuba-gods-blessing-on-this-wonderful-world',
