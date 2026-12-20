@@ -1,0 +1,1398 @@
+{
+ "series_id": "naruto",
+ "asks_answered": [
+  11,
+  12,
+  15,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45
+ ],
+ "summary": "16 kept, 3 changed (ep 114's START to 190, ep 107's rearranged list, the 134/135 partial moved to ep 135 on ch 238), 5 retired (the START seeds the sliver gate derives), 0 not settled. The strongest finding: the 134/135 split the annotation records does not exist (ep 134 ends on ch 234's last beat and ep 135 opens on 235's first), while ch 238 is shared by ep 135 and ep 220.",
+ "rulings": [
+  {
+   "ask": 11,
+   "rule": "R21",
+   "map": "applied/batch-15",
+   "value_stored": "{\"file\":\"scripts/ingest/research/batch15/out/naruto.json\",\"anchors\":1,\"zoneAcks\":0}",
+   "verdict": "keep",
+   "finding": "The file is on disk and holds exactly one anchor (ep 107 → 175, START 173, chapters '173-175, 184', vol 20) and an empty zone_level_only list, and the stored ep 107 row today reads the same (175 [173] {173-175, 184} v20), so 'anchors 1, zoneAcks 0' was applied as curated. Two things the file says no longer hold as written: the Narutopedia field it quoted ('173, 174, 175, 184') was edited on 2026-12-04 to '172, 173, 174, 175, 176, 184', and its bare '184' reads as finished under C2 though only the Tsunade-Lee surgery talk of ch 184 is in ep 107 (ch 184's own trivia). Both are carried by ask 31 and its repair.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "scripts/ingest/research/batch15/out/naruto.json",
+     "quote": "\"episode\": 107, \"end_chapter\": 175, \"start_chapter\": 173, \"chapters_adapted\": \"173-175, 184\", \"volume\": 20 ... \"zone_level_only\": []",
+     "shows": "the file is on disk with one anchor and no zone acknowledgement",
+     "lineage": "the repo, read 2026-12-19 (the verdict file)"
+    },
+    {
+     "url": "/private/tmp/claude-501/s/818849672816/scratchpad/rm81w2/ctx/naruto.md",
+     "quote": "ep107→175 [173] {173-175, 184} v20 (manual) | continue 181/walk — research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion)",
+     "shows": "the stored row still says what the file applied",
+     "lineage": "the database read today, as the context prints it"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&titles=The%20Battle%20Begins:%20Naruto%20vs.%20Sasuke&rvprop=ids|timestamp|user|comment|content&rvslots=main&rvlimit=50",
+     "quote": "2012-02-05 Adv193 'Just confirmed that the scenes regarding Rock Lee and Tsunade from Chapter 184 w…': 173, 174, 175, 184 → 2026-12-04 Jiner455 (no summary): 172, 173, 174, 175, 176, 184",
+     "shows": "the field the file quoted was rewritten after it, unsummarized",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/batch15/out/naruto.json",
+     "today": "opens and shows it: one anchor (ep 107), zone_level_only empty"
+    }
+   ],
+   "value_after": "{\"file\":\"scripts/ingest/research/batch15/out/naruto.json\",\"anchors\":1,\"zoneAcks\":0}",
+   "reason_after": "Batch-15 verdict (scripts/ingest/research/batch15/out/naruto.json) applied as curated: one anchor, ep 107 → 175 [173], still the stored row (read 2026-12-19). Its chapter list is refined by RM81 wave 2 (ask 31): 172's two lunch pages and only the surgery-talk share of 184.",
+   "could_not_reach": [
+    {
+     "before": "https://listfist.com/list-of-naruto-episode-to-chapter-conversion",
+     "refused": "https://naruto.fandom.com/robots.txt",
+     "would_show": "the wiki's robots file: it answered 403 with a Cloudflare 'Just a moment...' challenge. Not worked past; the fandom record in docs/read-from.md says the file was read in Sean's Chrome and routes agents to the wiki's api.php, which is what was read"
+    }
+   ]
+  },
+  {
+   "ask": 12,
+   "rule": "R21",
+   "map": "applied/batch-16",
+   "value_stored": "{\"file\":\"scripts/ingest/research/batch16/out/naruto.json\",\"anchors\":2,\"zoneAcks\":0}",
+   "verdict": "keep",
+   "finding": "The file is on disk and holds exactly two anchors (ep 108 → 177 [176] '176-177' vol 20; ep 109 → 181 [178] '178-179, 181' vol 21) and an empty zone_level_only list, and the stored rows 108 and 109 read the same today, so 'anchors 2, zoneAcks 0' was applied as curated. The Hulu track agrees with both at their edges: ep 108 opens by re-showing ep 107's last line and ends on Sasuke repelling the Sound Four (ch 177's last beat), and ep 109 opens by re-showing that and goes on to their renewed attack (ch 178). Narutopedia's ep 108 field gained '178' on 2026-12-04 (unsummarized); whether the Sound Four's roll-call at ep 108 19:41 is ch 177's last page or ch 178's first is not established.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "scripts/ingest/research/batch16/out/naruto.json",
+     "quote": "\"episode\": 108, \"end_chapter\": 177, \"start_chapter\": 176, \"chapters_adapted\": \"176-177\" ... \"episode\": 109, \"end_chapter\": 181, \"start_chapter\": 178, \"chapters_adapted\": \"178-179, 181\" ... \"zone_level_only\": []",
+     "shows": "the file is on disk with two anchors and no zone acknowledgement",
+     "lineage": "the repo, read 2026-12-19 (the verdict file)"
+    },
+    {
+     "url": "/private/tmp/claude-501/s/818849672816/scratchpad/rm81w2/ctx/naruto.md",
+     "quote": "ep108→177 [176] {176-177} v20 (manual) ... ep109→181 [178] {178-179, 181} v21 (manual)",
+     "shows": "the stored rows still say what the file applied",
+     "lineage": "the database read today, as the context prints it"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E108.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E8%A6%8B%E3%81%88%E3%81%AA%E3%81%84%E4%BA%80%E8%A3%82.WEB-DL.Hulu.ja.srt",
+     "quote": "00:02:01 やめてよ！ … 00:20:54 俺は今 機嫌が悪いんだ / 00:21:00 手加減しねえぜ",
+     "shows": "ep 108 opens by re-showing ep 107's last line (Sakura's scream, ch 175's end) and ends on Sasuke repelling the Sound Four",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&titles=Bitter%20Rivals%20and%20Broken%20Bonds&rvprop=ids|timestamp|user|comment|content&rvslots=main&rvlimit=50",
+     "quote": "2009-10-02 Simant: 176, 177 → 2026-12-04 Jiner455: 176, 177, 178",
+     "shows": "the wiki field batch 16 read was edited after it",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/batch16/out/naruto.json",
+     "today": "opens and shows it: two anchors (eps 108, 109), zone_level_only empty"
+    }
+   ],
+   "value_after": "{\"file\":\"scripts/ingest/research/batch16/out/naruto.json\",\"anchors\":2,\"zoneAcks\":0}",
+   "reason_after": "Batch-16 verdict (scripts/ingest/research/batch16/out/naruto.json) applied as curated: two anchors, ep 108 → 177 [176] and ep 109 → 181 [178], still the stored rows (read 2026-12-19); the Hulu ja track matches both episodes' edges.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 15,
+   "rule": "A3",
+   "map": "applied/batch-5",
+   "value_stored": "{\"episode\":135,\"chapter\":238,\"volume\":null,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 135 opens on ch 235's first beat (Naruto waking on Kakashi's back, then the team's fates and Shikamaru with his father) and closes on ch 238's last (the Akatsuki meeting), with ch 236 (Shikamaru's visit, Naruto's apology to Sakura) and ch 237 (Jiraiya's offer) between, and Sasuke's arrival at Orochimaru's base (ch 238's opening) moved to 09:33; Narutopedia's field reads 235, 236, 237, 238 since 2009. So END 238 holds (vol 27). The reason's 'last canon ep before the filler wall' is not the whole story: ch 238's Konoha farewell montage and Naruto's departure are in ep 220 (Narutopedia's ep 220 field '238'; the track's ep 220 from 17:35), so 238 stays open after ep 135 (C1), and the row lacks the START and the list (repair).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&redirects=1&titles=The%20Promise%20That%20Could%20Not%20Be%20Kept",
+     "quote": "| chapters = 235, 236, 237, 238",
+     "shows": "the wiki states ep 135's chapters (unchanged since 2009-10-03, Snapper2)",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E135.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E5%AE%88%E3%82%8C%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E7%B4%84%E6%9D%9F.WEB-DL.Hulu.ja.srt",
+     "quote": "00:01:44 カカシ先生… / 00:01:47 サスケは？ … 00:02:36 奈良シカマルは軽傷 / 00:02:38 犬塚キバは傷が深いですが 命に別状はありません … 00:09:33 フフ… サスケ君 / 00:09:35 君は選ばれた人間よ … 00:14:41 これから ワシの正式な弟子として 3年間でお前を一人前に育てる … 00:20:58 例の九尾を含め 全てを手にすることだ",
+     "shows": "ep 135 opens on Naruto waking on Kakashi's back, holds Sasuke at Orochimaru's, Jiraiya's offer, and ends on Akatsuki's meeting",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&generator=categorymembers&gcmtitle=Category:Chapters&prop=revisions&rvprop=content&rvslots=main",
+     "quote": "CH 235: 'Naruto wakes up as Kakashi carries him back to Konoha ...' · CH 238: 'Sasuke arrives at Orochimaru's base ... Naruto has a meal with Iruka before departing ... Elsewhere, Akatsuki meets and resolves to accelerate their plans.'",
+     "shows": "the chapter side: 235 opens where ep 135 opens; 238 opens and closes on the scenes that bracket ep 135's end, with the Konoha montage between",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19 (chapter pages; one lineage with the episode field)"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&redirects=1&titles=Departure%20(episode)",
+     "quote": "| episode = 220 ... | chapters = 238",
+     "shows": "ep 220 also carries ch 238",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S09E220.%E3%80%90%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E7%B7%A84%E3%80%91%E6%97%85%E7%AB%8B%E3%81%A1.WEB-DL.Hulu.ja.srt",
+     "quote": "00:17:44 みんな 参加してたのに～！ … 00:19:51 じゃ 行ってくるってばよ イルカ先生",
+     "shows": "ep 220 carries ch 238's Konoha farewell (Kiba on the missed mission, Naruto leaving Iruka)",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://listfist.com/list-of-naruto-episode-to-chapter-conversion",
+     "quote": "135 | The Promise That Could Not Be Kept | 235 | 236 | 237 | 238",
+     "shows": "cross-check only (a copy of the wiki)",
+     "lineage": "ListFist (listfist.com), a plain fetch after its robots file (User-agent: * / Crawl-Delay: 20), read 2026-12-19; an aggregator, cross-check only, and a copy of Narutopedia's pre-2026-12-04 fields (one lineage with it)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-5.ts",
+     "today": "not a page (a repo file): moved to scripts/ingest/history/apply-research-batch-5.ts; its comment names \"narutopedia + listfist + animestoryguide\""
+    }
+   ],
+   "value_after": "{\"episode\":135,\"chapter\":238,\"volume\":null,\"source\":\"manual\"}",
+   "reason_after": "Ep 135 ends on ch 238's Akatsuki meeting (END 238, vol 27): Narutopedia's field '235, 236, 237, 238' and the Hulu ja track (read 2026-12-19) against the wiki's chapter summaries. Ch 238's Konoha farewell and Naruto's departure are ep 220's, so 238 stays open after ep 135 (C1).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 25,
+   "rule": "A3",
+   "map": "applied/batch-9",
+   "value_stored": "{\"episode\":110,\"chapter\":183,\"volume\":21,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 110 opens by re-showing ch 181's last beat (Sakura's 「ありがとう」, 01:39-01:52), then Izumo and Kotetsu waking Sakura and Tsunade sending for Shikamaru (ch 182), and ends on the Sound Four telling Sasuke he must die once (ch 183's closing line, 「あなたに一度 死んでもらわなきゃなりません」 at 20:58). Narutopedia's field reads 182, 183 and its ep 111 field opens on 184 (183 dropped there on 2023-09-01), which the track's seam bears out. One editorship states the chapters; the episode-to-chapter match is mine, track against chapter summaries.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&redirects=1&titles=Formation!%20The%20Sasuke%20Recovery%20Team",
+     "quote": "| chapters = 182, 183",
+     "shows": "the wiki states ep 110's chapters",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E110.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E7%B5%90%E6%88%90.%E9%89%84%E5%A3%81%E3%81%AE%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3.WEB-DL.Hulu.ja.srt",
+     "quote": "00:02:28 おい 起きろ こんなとこで寝てっと 風邪ひくぞ … 00:18:57 一生の約束だってばよ！ … 00:20:58 あなたに一度 死んでもらわなきゃなりません",
+     "shows": "ep 110 runs from Izumo and Kotetsu finding Sakura to the Sound Four's 'die once'",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&generator=categorymembers&gcmtitle=Category:Chapters&prop=revisions&rvprop=content&rvslots=main",
+     "quote": "CH 182: 'Izumo and Kotetsu find Sakura unconscious ...' · CH 183: '... Sakura stops them before they leave and pleads with Naruto ... telling him that he needs to die once.'",
+     "shows": "the chapter side of both ends",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19 (chapter pages; one lineage with the episode field)"
+    },
+    {
+     "url": "https://listfist.com/list-of-naruto-episode-to-chapter-conversion",
+     "quote": "110 | Formation! The Sasuke Retrieval Squad | 182 | 183",
+     "shows": "cross-check only",
+     "lineage": "ListFist (listfist.com), a plain fetch after its robots file (User-agent: * / Crawl-Delay: 20), read 2026-12-19; an aggregator, cross-check only, and a copy of Narutopedia's pre-2026-12-04 fields (one lineage with it)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-9.ts",
+     "today": "not a page (a repo file): moved to scripts/ingest/history/apply-research-batch-9.ts, where the row is the value and the reason as stored"
+    },
+    {
+     "cite": "docs/changelog.md §12.26",
+     "today": "not a page (a § entry): item 26 of docs/changelog.md, the batch-9 record"
+    },
+    {
+     "cite": "session scratchpad batch9/naruto.json",
+     "today": "does not open: a session scratchpad file, not on disk"
+    },
+    {
+     "cite": "listfist (named in the reason)",
+     "today": "opens and shows it, but as a copy of Narutopedia's pre-2026-12-04 fields (its 111 = 183-186, 118 = 198-199, 134 = 231-235 are Narutopedia's old values), so one lineage with the wiki, cross-check only"
+    },
+    {
+     "cite": "animestoryguide (named in the reason)",
+     "today": "does not open: www.animestoryguide.com/naruto answers a script that sends every page to /lander (a parked domain; robots file open, read first and alone), and the Wayback CDX holds no capture of a Naruto guide on the host"
+    }
+   ],
+   "value_after": "{\"episode\":110,\"chapter\":183,\"volume\":21,\"source\":\"manual\"}",
+   "reason_after": "Ep 110 = chs 182-183, END 183 (vol 21): Narutopedia's field '182, 183' and the Hulu ja track's ending line (ch 183's 'die once'), read 2026-12-19; listfist is a copy of the wiki and animestoryguide is gone.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 26,
+   "rule": "A3",
+   "map": "applied/batch-9",
+   "value_stored": "{\"episode\":114,\"chapter\":191,\"volume\":22,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 114 ends on the opening of ch 191: Jirōbō dead, Chōji following the team's marks and collapsing (「“早くこいってばよ”」 at 18:49), while ep 115 opens on the rest of ch 191 (no traps, Shikamaru disguised as Jirōbō, Kidōmaru's web); Narutopedia gives ep 114 189, 190, 191 and ep 115 191, 192, 193. So END 191 holds (vol 22, the first chapter of it), but 191 is only begun here and the stored list '189-191' reads it as finished (repair); ep 115 has no anchor, so A47 does not apply. Its START is ask 34.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&redirects=1&titles=Good-bye%20Old%20Friend…!%20I'll%20Always%20Believe%20in%20You!",
+     "quote": "| chapters = 189, 190, 191",
+     "shows": "the wiki states ep 114's chapters",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&redirects=1&titles=Your%20Opponent%20is%20Me!",
+     "quote": "| chapters = 191, 192, 193",
+     "shows": "the wiki puts ch 191 in ep 115 as well",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E114.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E3%81%95%E3%82%89%E3%81%B0%E5%8F%8B%E3%82%88%E2%80%A6.%E3%81%9D%E3%82%8C%E3%81%A7%E3%82%82%E3%82%AA%E3%83%AC%E3%81%AF%E4%BF%A1%E3%81%98%E3%81%A6%E3%82%8B.WEB-DL.Hulu.ja.srt",
+     "quote": "00:16:57 勝った… … 00:18:49 “早くこいってばよ” / 00:18:52 ヘッ ナルトだな … 00:19:57 仲間が いっぱいできたよ",
+     "shows": "ep 114 ends on Chōji finding the marks and collapsing",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E115.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E3%81%8A%E5%89%8D%E3%81%AE%E7%9B%B8%E6%89%8B%E3%81%AF%E3%81%93%E3%81%AE%E3%82%AA%E3%83%AC%E3%81%A0.WEB-DL.Hulu.ja.srt",
+     "quote": "00:02:01 妙だな / 00:02:04 さっきからトラップが ひとつも仕掛けられていない … 00:03:58 てめーは次郎坊じゃねーからな！",
+     "shows": "ep 115 opens on the rest of ch 191",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&generator=categorymembers&gcmtitle=Category:Chapters&prop=revisions&rvprop=content&rvslots=main",
+     "quote": "CH 191: 'Jirōbō dies and Chōji starts walking ... he collapses ... Meanwhile, the rest of the team notices that the Sound Four has not set traps for them ... Shikamaru transforms into Jirōbō ...'",
+     "shows": "ch 191 holds both the end of ep 114 and the opening of ep 115",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19 (chapter pages; one lineage with the episode field)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-9.ts",
+     "today": "not a page (a repo file): moved to scripts/ingest/history/apply-research-batch-9.ts, where the row is the value and the reason as stored"
+    },
+    {
+     "cite": "docs/changelog.md §12.26",
+     "today": "not a page (a § entry): item 26 of docs/changelog.md, the batch-9 record"
+    },
+    {
+     "cite": "session scratchpad batch9/naruto.json",
+     "today": "does not open: a session scratchpad file, not on disk"
+    },
+    {
+     "cite": "listfist (named in the reason)",
+     "today": "opens and shows it, but as a copy of Narutopedia's pre-2026-12-04 fields (its 111 = 183-186, 118 = 198-199, 134 = 231-235 are Narutopedia's old values), so one lineage with the wiki, cross-check only"
+    },
+    {
+     "cite": "animestoryguide (named in the reason)",
+     "today": "does not open: www.animestoryguide.com/naruto answers a script that sends every page to /lander (a parked domain; robots file open, read first and alone), and the Wayback CDX holds no capture of a Naruto guide on the host"
+    }
+   ],
+   "value_after": "{\"episode\":114,\"chapter\":191,\"volume\":22,\"source\":\"manual\"}",
+   "reason_after": "Ep 114 ends in ch 191 (END 191, vol 22): Narutopedia's fields (114: 189-191; 115: 191-193) and the Hulu ja track, read 2026-12-19; ch 191's opening (Jirōbō's death, Chōji's collapse) is here and its rest is ep 115's, so the row's list names the share.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 27,
+   "rule": "A3",
+   "map": "applied/batch-9",
+   "value_stored": "{\"episode\":117,\"chapter\":198,\"volume\":22,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 117 opens on Neji surviving the arrow (ch 196, after ep 116 ends on the shot, 「死ねえ！」 at 20:59) and ends on Kidōmaru's last words and Neji entrusting the mission and passing out (「後は… 頼んだぞ…」 at 19:42), the opening of ch 198; ep 118 opens on the team closing on the Sound Four, the rest of ch 198. Narutopedia gives ep 117 196, 197, 198 and ep 118 198, 199, 200 (the 2019-06-16 edit 'true based on summaries'). END 198 holds (vol 22), but 198 is only begun here and the stored list '196-198' reads it as finished (repair); ep 118 has no anchor, so A47 does not apply.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&redirects=1&titles=Losing%20is%20Not%20an%20Option!",
+     "quote": "| chapters = 196, 197, 198",
+     "shows": "the wiki states ep 117's chapters",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&redirects=1&titles=The%20Vessel%20Arrives%20Too%20Late",
+     "quote": "| chapters = 198, 199, 200",
+     "shows": "the wiki puts ch 198 in ep 118 as well",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E117.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E8%B2%A0%E3%81%91%E3%82%89%E3%82%8C%E3%81%AA%E3%81%84%E7%90%86%E7%94%B1.WEB-DL.Hulu.ja.srt",
+     "quote": "00:02:08 《ギリギリだ… 今のは危なかった》 … 00:17:12 お前は俺より いい目を持ってる … 00:19:42 《後は… / 00:19:45 頼んだぞ…》",
+     "shows": "ep 117 runs from the dodged arrow to Neji entrusting the mission",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E118.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E5%A5%AA%E9%82%84%EF%BD%9E%E9%96%93%E3%81%AB%E5%90%88%E3%82%8F%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E5%99%A8%EF%BD%9E.WEB-DL.Hulu.ja.srt",
+     "quote": "00:01:57 敵はあと2人 … 00:03:05 次郎坊も鬼童丸も来ねえ",
+     "shows": "ep 118 opens on the rest of ch 198",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&generator=categorymembers&gcmtitle=Category:Chapters&prop=revisions&rvprop=content&rvslots=main",
+     "quote": "CH 198: 'With his dying breath, Kidōmaru tells Neji ... passes out after entrusting Sasuke's retrieval to the rest of the team. The retrieval team near the remaining Sound Four ... Kabuto has several prisoners fight ...'",
+     "shows": "ch 198 holds the end of ep 117 and the opening of ep 118",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19 (chapter pages; one lineage with the episode field)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-9.ts",
+     "today": "not a page (a repo file): moved to scripts/ingest/history/apply-research-batch-9.ts, where the row is the value and the reason as stored"
+    },
+    {
+     "cite": "docs/changelog.md §12.26",
+     "today": "not a page (a § entry): item 26 of docs/changelog.md, the batch-9 record"
+    },
+    {
+     "cite": "session scratchpad batch9/naruto.json",
+     "today": "does not open: a session scratchpad file, not on disk"
+    },
+    {
+     "cite": "listfist (named in the reason)",
+     "today": "opens and shows it, but as a copy of Narutopedia's pre-2026-12-04 fields (its 111 = 183-186, 118 = 198-199, 134 = 231-235 are Narutopedia's old values), so one lineage with the wiki, cross-check only"
+    },
+    {
+     "cite": "animestoryguide (named in the reason)",
+     "today": "does not open: www.animestoryguide.com/naruto answers a script that sends every page to /lander (a parked domain; robots file open, read first and alone), and the Wayback CDX holds no capture of a Naruto guide on the host"
+    }
+   ],
+   "value_after": "{\"episode\":117,\"chapter\":198,\"volume\":22,\"source\":\"manual\"}",
+   "reason_after": "Ep 117 ends in ch 198 (END 198, vol 22): Narutopedia's fields (117: 196-198; 118: 198-200) and the Hulu ja track, read 2026-12-19; ch 198's opening (Kidōmaru's last words, Neji's collapse) is here and its rest is ep 118's.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 28,
+   "rule": "A3",
+   "map": "applied/batch-9",
+   "value_stored": "{\"episode\":124,\"chapter\":212,\"volume\":24,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 124 holds Lee's drunken fist and Kimimaro's bones (ch 211), Lee sobering, Ukon in Kiba's coat and the Sand siblings' rescue (ch 212), ending on 「木の葉同盟国 / 砂の… / 忍だ」 (20:46-20:51); ep 123 ends on Lee drunk (ch 210's end) and ep 125 opens by re-showing 124's last minutes. Narutopedia gives 211, 212 (unchanged since 2009). Whether the closing self-introduction is ch 212's last page or ch 213's first is not established; ep 125 has no anchor, so END 212 holds either way.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&redirects=1&titles=The%20Beast%20Within",
+     "quote": "| chapters = 211, 212",
+     "shows": "the wiki states ep 124's chapters",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E124.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E9%87%8E%E7%8D%A3%E7%82%B8%E8%A3%82.%E5%BC%BE%E3%81%91%E3%82%8D%E5%90%B9%E3%81%A3%E9%A3%9B%E3%81%B9%E7%AA%81%E3%81%8D%E6%8A%9C%E3%81%91%E3%82%8D.WEB-DL.Hulu.ja.srt",
+     "quote": "00:03:37 引っかかったなぁぁぁ … 00:14:32 これが僕の血継限界 … 00:17:51 《俺の上着!?》 … 00:20:46 木の葉同盟国 / 00:20:49 砂の… / 00:20:51 忍だ",
+     "shows": "ep 124 runs from Lee's drunken fist to the Sand siblings' arrival",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E123.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E6%9C%A8%E3%83%8E%E8%91%89%E3%81%AE%E7%A2%A7%E3%81%8D%E9%87%8E%E7%8D%A3.%E8%A6%8B%E5%8F%82.WEB-DL.Hulu.ja.srt",
+     "quote": "00:19:54 酔拳の使い手なんです",
+     "shows": "ep 123 ends on Lee drunk, ch 210's end",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&generator=categorymembers&gcmtitle=Category:Chapters&prop=revisions&rvprop=content&rvslots=main",
+     "quote": "CH 211: '... Lee, drunk, attacks Kimimaro ...' · CH 212: '... Ukon, who could approach unnoticed by wearing Kiba's coat ... one of the Three Sand Siblings appears and rescues each.'",
+     "shows": "the chapter side",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19 (chapter pages; one lineage with the episode field)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-9.ts",
+     "today": "not a page (a repo file): moved to scripts/ingest/history/apply-research-batch-9.ts, where the row is the value and the reason as stored"
+    },
+    {
+     "cite": "docs/changelog.md §12.26",
+     "today": "not a page (a § entry): item 26 of docs/changelog.md, the batch-9 record"
+    },
+    {
+     "cite": "session scratchpad batch9/naruto.json",
+     "today": "does not open: a session scratchpad file, not on disk"
+    },
+    {
+     "cite": "listfist (named in the reason)",
+     "today": "opens and shows it, but as a copy of Narutopedia's pre-2026-12-04 fields (its 111 = 183-186, 118 = 198-199, 134 = 231-235 are Narutopedia's old values), so one lineage with the wiki, cross-check only"
+    },
+    {
+     "cite": "animestoryguide (named in the reason)",
+     "today": "does not open: www.animestoryguide.com/naruto answers a script that sends every page to /lander (a parked domain; robots file open, read first and alone), and the Wayback CDX holds no capture of a Naruto guide on the host"
+    }
+   ],
+   "value_after": "{\"episode\":124,\"chapter\":212,\"volume\":24,\"source\":\"manual\"}",
+   "reason_after": "Ep 124 = chs 211-212, END 212 (vol 24): Narutopedia's field '211, 212' and the Hulu ja track against the wiki's chapter summaries, read 2026-12-19.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 29,
+   "rule": "A3",
+   "map": "applied/batch-9",
+   "value_stored": "{\"episode\":127,\"chapter\":217,\"volume\":25,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 127 opens by re-showing ep 126's last line (Lee's 「あの姿は…」 at Kimimaro's second state), then holds the bone battering ram against Gaara's Shukaku shield and Orochimaru and Kabuto on the Kaguya clan (ch 216), Kimimaro's death and Gaara and Lee on fighting for someone precious (ch 217), and ends on Naruto's 「サスケーッ！」 (20:43), ch 217's last beat at the Valley of the End. Narutopedia gives ep 126 215, 216, ep 127 216, 217, and ep 128 218, 219, 220 (220 added on 2026-12-04). END 217 holds (vol 24).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&redirects=1&titles=Vengeful%20Strike!%20The%20Bracken%20Dance!",
+     "quote": "| chapters = 216, 217",
+     "shows": "the wiki states ep 127's chapters",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E127.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E5%9F%B7%E5%BF%B5%E3%81%AE%E4%B8%80%E6%92%83.%E6%97%A9%E8%95%A8%E3%81%AE%E8%88%9E.WEB-DL.Hulu.ja.srt",
+     "quote": "00:04:41 最高絶対防御 守鶴の盾！ … 00:18:16 死んでる … 00:19:53 その大切な者のために戦う … 00:20:43 サスケーッ！",
+     "shows": "ep 127 runs from the Shukaku shield to Kimimaro's death and Naruto reaching Sasuke",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&generator=categorymembers&gcmtitle=Category:Chapters&prop=revisions&rvprop=content&rvslots=main",
+     "quote": "CH 216: 'With level two of his cursed seal active ... a Shukaku replica ...' · CH 217: '... He succumbs to his illness ... At the Valley of the End, Naruto finally tracks Sasuke down.'",
+     "shows": "the chapter side",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19 (chapter pages; one lineage with the episode field)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-9.ts",
+     "today": "not a page (a repo file): moved to scripts/ingest/history/apply-research-batch-9.ts, where the row is the value and the reason as stored"
+    },
+    {
+     "cite": "docs/changelog.md §12.26",
+     "today": "not a page (a § entry): item 26 of docs/changelog.md, the batch-9 record"
+    },
+    {
+     "cite": "session scratchpad batch9/naruto.json",
+     "today": "does not open: a session scratchpad file, not on disk"
+    },
+    {
+     "cite": "listfist (named in the reason)",
+     "today": "opens and shows it, but as a copy of Narutopedia's pre-2026-12-04 fields (its 111 = 183-186, 118 = 198-199, 134 = 231-235 are Narutopedia's old values), so one lineage with the wiki, cross-check only"
+    },
+    {
+     "cite": "animestoryguide (named in the reason)",
+     "today": "does not open: www.animestoryguide.com/naruto answers a script that sends every page to /lander (a parked domain; robots file open, read first and alone), and the Wayback CDX holds no capture of a Naruto guide on the host"
+    }
+   ],
+   "value_after": "{\"episode\":127,\"chapter\":217,\"volume\":25,\"source\":\"manual\"}",
+   "reason_after": "Ep 127 = chs 216-217, END 217 (vol 24): Narutopedia's field '216, 217' and the Hulu ja track (ending on Naruto reaching the Valley of the End), read 2026-12-19.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 30,
+   "rule": "A3",
+   "map": "applied/batch-9",
+   "value_stored": "{\"episode\":132,\"chapter\":228,\"volume\":26,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 132 opens on Kakashi learning of the mission and summoning his dogs (ch 228's opening, moved to the front, 01:36-04:08), then the Chidori-Rasengan clash (ch 226) and Naruto's memories and the Nine-Tails' first chakra (ch 227), and ends on Naruto vowing to break Sasuke's bones to stop him (20:54, ch 228's last beat); ep 131 ends on ch 225's 'closest friend' and ep 133 opens on ch 229's 「友達だ」. Narutopedia gives 226, 227, 228 (unchanged since 2009). END 228 holds (vol 26).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&redirects=1&titles=For%20a%20Friend…",
+     "quote": "| chapters = 226, 227, 228",
+     "shows": "the wiki states ep 132's chapters",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E132.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E8%A6%AA%E5%8F%8B.%E3%81%A8%E3%82%82.%E3%82%88.WEB-DL.Hulu.ja.srt",
+     "quote": "00:03:17 口寄せの術！ … 00:18:53 ぐっ … 00:20:54 俺がお前の手足の骨 全部 折ってでも / 00:20:59 止めてやらあ！",
+     "shows": "ep 132 opens on Kakashi's dogs and ends on Naruto's vow",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E133.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E6%B6%99%E3%81%AE%E5%92%86%E5%93%AE.%E3%82%AA%E3%83%9E%E3%82%A8%E3%81%AF%E3%82%AA%E3%83%AC%E3%81%AE%E5%8F%8B%E9%81%94%E3%81%A0.WEB-DL.Hulu.ja.srt",
+     "quote": "00:02:05 お前はいったい なんなんだ？ / 00:02:09 友達だ",
+     "shows": "ep 133 opens on ch 229",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&generator=categorymembers&gcmtitle=Category:Chapters&prop=revisions&rvprop=content&rvslots=main",
+     "quote": "CH 228: 'Kakashi learns of Sasuke's defection ... instructs his ninken ... Naruto threatens to break all of the bones in Sasuke's body ...' · CH 229: 'Sasuke asks Naruto what he is. Naruto responds that he is a friend.'",
+     "shows": "the chapter side of both seams",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19 (chapter pages; one lineage with the episode field)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-9.ts",
+     "today": "not a page (a repo file): moved to scripts/ingest/history/apply-research-batch-9.ts, where the row is the value and the reason as stored"
+    },
+    {
+     "cite": "docs/changelog.md §12.26",
+     "today": "not a page (a § entry): item 26 of docs/changelog.md, the batch-9 record"
+    },
+    {
+     "cite": "session scratchpad batch9/naruto.json",
+     "today": "does not open: a session scratchpad file, not on disk"
+    },
+    {
+     "cite": "listfist (named in the reason)",
+     "today": "opens and shows it, but as a copy of Narutopedia's pre-2026-12-04 fields (its 111 = 183-186, 118 = 198-199, 134 = 231-235 are Narutopedia's old values), so one lineage with the wiki, cross-check only"
+    },
+    {
+     "cite": "animestoryguide (named in the reason)",
+     "today": "does not open: www.animestoryguide.com/naruto answers a script that sends every page to /lander (a parked domain; robots file open, read first and alone), and the Wayback CDX holds no capture of a Naruto guide on the host"
+    }
+   ],
+   "value_after": "{\"episode\":132,\"chapter\":228,\"volume\":26,\"source\":\"manual\"}",
+   "reason_after": "Ep 132 = chs 226-228, END 228 (vol 26): Narutopedia's field '226, 227, 228' and the Hulu ja track (ch 228's Kakashi scene moved to the front, its last beat at the end), read 2026-12-19.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 31,
+   "rule": "A43",
+   "map": "applied/batch-9",
+   "value_stored": "{\"episodes\":[107],\"kind\":\"rearranged\",\"chapters\":\"173-175, 184\",\"asterisk_review\":\"pending (if unset)\"}",
+   "verdict": "change",
+   "finding": "Ep 107 rewinds behind ep 100's END 180 (rearranged holds), and its list misses ch 172's last lunch pages: the scan shows the yakiniku lunch opening on story pp.11-12 of ch 172 (Asuma's 'Let's celebrate Shikamaru's promotion to chūnin!' on folio 18) and the track has that toast at 03:38, after which ep 107 runs into ch 173's lunch (Narutopedia's ch 173 trivia: 'The part of Team 10 having lunch was adapted to episode 107'). Ch 184 is here only as the Tsunade-Lee surgery talk (ch 184's trivia), its Sound Four half being ep 111's, so the bare '184' that reads as finished is wrong. Narutopedia's 2026-12-04 '176' for ep 107 is against the track: ep 107 ends on Sakura's 「やめてよ！」 (20:56, ch 175's end) and ep 108 re-shows that line before going on.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E107.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E3%82%AA%E3%83%9E%E3%82%A8%E3%81%A8%E6%88%A6%E3%81%84%E3%81%9F%E3%81%84.%E3%81%A4%E3%81%84%E3%81%AB%E6%BF%80%E7%AA%81%E3%80%81%E3%82%B5%E3%82%B9%E3%82%B1VS%E3%83%8A%E3%83%AB%E3%83%88.WEB-DL.Hulu.ja.srt",
+     "quote": "00:03:38 とりあえず シカマルの 中忍昇格を祝って乾杯だな … 00:05:26 最後の一口 これが締めくくりであり … 00:10:22 忍を諦めれば 死ぬことはないんだぞ … 00:20:56 やめてよ！",
+     "shows": "ep 107 holds the lunch toast, Chōji's last morsel, Tsunade and Lee's surgery talk, and ends on Sakura's scream",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://hot.planeptune.us/manga/Naruto/0172-019.png",
+     "quote": "'ANYWAY, LET'S CELEBRATE SHIKAMARU'S PROMOTION TO CHŪNIN! CHEERS!' (folio 18); image 18: 'WELL YOU'RE CERTAINLY ALL TRUSSED UP LIKE A PROPER NINJA NOW' at Yakiniku Q; image 20 (folio 19): Tsunade at Konoha Hospital",
+     "shows": "ch 172's lunch is story pp.11-12 (image 8 is the title page 'Number 172: The Return' = p.1; folio 18 on image 19 fixed the count); the page after it moves to the hospital",
+     "lineage": "fan scan: uploader not named on the pages (Viz English edition), weebcentral.com (images on hot.planeptune.us) through batch26/wcget.py, read 2026-12-19; chapters identified by their printed titles against en-WP's chapter list"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&generator=categorymembers&gcmtitle=Category:Chapters&prop=revisions&rvprop=content&rvslots=main",
+     "quote": "CH 173 Trivia: 'The part of Team 10 having lunch was adapted to episode 107 in the anime due to filler episodes taking place first.' · CH 184 Trivia: 'The part of Tsunade's conversation with Lee regarding his surgery was moved to episode 107 in the anime.'",
+     "shows": "the chapter pages place the lunch and the surgery talk in ep 107",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19 (chapter pages)"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&redirects=1&titles=The%20Battle%20Begins:%20Naruto%20vs.%20Sasuke",
+     "quote": "| chapters = 172, 173, 174, 175, 176, 184",
+     "shows": "the wiki's field since 2026-12-04 (Jiner455, unsummarized; it read 173, 174, 175, 184 from 2012)",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E108.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E8%A6%8B%E3%81%88%E3%81%AA%E3%81%84%E4%BA%80%E8%A3%82.WEB-DL.Hulu.ja.srt",
+     "quote": "00:02:01 やめてよ！ / 00:02:26 いつ来ても のどかな里だ 警備がなってねえぜよ",
+     "shows": "ep 108 re-shows ep 107's last line, so ch 176 follows in ep 108",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-9.ts",
+     "today": "not a page (a repo file): moved to scripts/ingest/history/apply-research-batch-9.ts, where the row is the value and the reason as stored"
+    },
+    {
+     "cite": "docs/changelog.md §12.26",
+     "today": "not a page (a § entry): item 26 of docs/changelog.md, the batch-9 record"
+    },
+    {
+     "cite": "session scratchpad batch9/naruto.json",
+     "today": "does not open: a session scratchpad file, not on disk"
+    }
+   ],
+   "value_after": {
+    "episodes": [
+     107
+    ],
+    "kind": "rearranged",
+    "chapters": "172 (p.11-12), 173-175, 184 (Tsunade and Lee's surgery talk)",
+    "asterisk_review": "pending (if unset)"
+   },
+   "reason_after": "Ep 107 rewinds to chs 172 (p.11-12, the lunch's start), 173-175, with ch 184's Tsunade-Lee surgery talk grafted: the Hulu ja track, Weeb Central's ch 172 pages, and Narutopedia's ch 173 and ch 184 trivia, read 2026-12-19. Two pages of 172 are scraps under A10, so START 173 stands.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 32,
+   "rule": "A43",
+   "map": "applied/batch-9",
+   "value_stored": "{\"episodes\":[134,135],\"kind\":\"partial\",\"chapters\":\"231-238\",\"asterisk_review\":\"pending (if unset)\"}",
+   "verdict": "change",
+   "finding": "The split the annotation records does not exist: ep 134 ends on ch 234's last beat (an Akatsuki member, 「面白いことになってきただろ？」 at 20:51) and ep 135 opens on ch 235's first (Naruto waking on Kakashi's back), and Narutopedia's ep 134 field was corrected on 2026-12-04 from '231, 232, 233, 234, 235' (the value listfist and AFG still copy) to '232, 233, 234'. What is split is ch 238: ep 135 holds its opening (Sasuke at Orochimaru's base) and close (the Akatsuki meeting), and ep 220 holds its Konoha farewell montage and Naruto's departure (Narutopedia's ep 220 field '238'). So the partial is ep 135's, on 238.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E134.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E6%B6%99%E9%9B%A8.%E3%81%AA%E3%81%BF%E3%81%A0%E3%81%82%E3%82%81.%E3%81%AE%E7%B5%90%E6%9C%AB.WEB-DL.Hulu.ja.srt",
+     "quote": "00:01:51 特別って… … 00:08:47 千鳥！ >> 螺旋丸！ … 00:14:44 遅かったか … 00:19:35 《俺は 俺のやり方であんたを超える！》 … 00:20:53 面白いことになってきただろ？",
+     "shows": "ep 134 runs from the seal's second state to Zetsu's line, chs 232-234",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E135.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E5%AE%88%E3%82%8C%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E7%B4%84%E6%9D%9F.WEB-DL.Hulu.ja.srt",
+     "quote": "00:01:44 カカシ先生… / 00:01:47 サスケは？",
+     "shows": "ep 135 opens on ch 235's first beat",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&titles=The%20End%20of%20Tears&rvprop=ids|timestamp|user|comment|content&rvslots=main&rvlimit=50",
+     "quote": "2010-07-23 Kunoichi101: 231, 232, 233, 234, 235 → 2026-12-04 Jiner455: 232, 233, 234",
+     "shows": "the wiki's ep 134 field now stops at 234",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&generator=categorymembers&gcmtitle=Category:Chapters&prop=revisions&rvprop=content&rvslots=main",
+     "quote": "CH 234: '... Meanwhile, an Akatsuki member emerges from the ground and comments on the battle.' · CH 235: 'Naruto wakes up as Kakashi carries him back to Konoha ...'",
+     "shows": "the chapter seam sits exactly at the episode seam",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19 (chapter pages)"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&redirects=1&titles=Departure%20(episode)",
+     "quote": "| episode = 220 ... | chapters = 238",
+     "shows": "ch 238 is also ep 220's",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S09E220.%E3%80%90%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E7%B7%A84%E3%80%91%E6%97%85%E7%AB%8B%E3%81%A1.WEB-DL.Hulu.ja.srt",
+     "quote": "00:17:44 みんな 参加してたのに～！ … 00:19:51 じゃ 行ってくるってばよ イルカ先生",
+     "shows": "ep 220 carries ch 238's farewell montage",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://www.animefillerguide.com/anime/naruto/",
+     "quote": "134. (28).(24) The End of Tears 231, 232, 233, 234, 235",
+     "shows": "cross-check only: AFG and listfist still print the wiki's pre-2026-12-04 value",
+     "lineage": "Anime Filler Guide (animefillerguide.com) through batch26/wcget.py, read 2026-12-19; cross-check only, the same old Narutopedia values"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-9.ts",
+     "today": "not a page (a repo file): moved to scripts/ingest/history/apply-research-batch-9.ts, where the row is the value and the reason as stored"
+    },
+    {
+     "cite": "docs/changelog.md §12.26",
+     "today": "not a page (a § entry): item 26 of docs/changelog.md, the batch-9 record"
+    },
+    {
+     "cite": "session scratchpad batch9/naruto.json",
+     "today": "does not open: a session scratchpad file, not on disk"
+    },
+    {
+     "cite": "listfist (named in the reason)",
+     "today": "opens and shows it, but as a copy of Narutopedia's pre-2026-12-04 fields (its 111 = 183-186, 118 = 198-199, 134 = 231-235 are Narutopedia's old values), so one lineage with the wiki, cross-check only"
+    }
+   ],
+   "value_after": {
+    "episodes": [
+     135
+    ],
+    "kind": "partial",
+    "chapters": "238",
+    "asterisk_review": "pending (if unset)"
+   },
+   "reason_after": "Ch 238 is split between ep 135 (Sasuke at Orochimaru's base; the Akatsuki meeting) and ep 220 (the Konoha farewell and Naruto's departure): Narutopedia's fields (135: 235-238; 220: 238) and the Hulu ja track, read 2026-12-19. Ep 134 = 232-234 ends on 234's last beat; no chapter is split between 134 and 135.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 33,
+   "rule": "A10",
+   "map": "applied/start-chapters",
+   "value_stored": "{\"episode\":110,\"start_chapter\":182}",
+   "verdict": "retire",
+   "finding": "The value holds today: ep 110's new material opens on ch 182 (Izumo and Kotetsu find Sakura), after a 13-second re-showing of ch 181's last beat, which is a recap and never the START (A10). The seed is not needed: the row's chapters_adapted '182-183' gives START 182 (sliverStart: 'lead-is-start').",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&redirects=1&titles=Formation!%20The%20Sasuke%20Recovery%20Team",
+     "quote": "| chapters = 182, 183",
+     "shows": "the wiki opens ep 110 on 182",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E110.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E7%B5%90%E6%88%90.%E9%89%84%E5%A3%81%E3%81%AE%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3.WEB-DL.Hulu.ja.srt",
+     "quote": "00:01:39 目的を忘れるな … 00:01:48 ありがとう … 00:02:28 おい 起きろ こんなとこで寝てっと 風邪ひくぞ",
+     "shows": "a re-shown beat of ch 181, then ch 182's first scene",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-start-chapters.ts",
+     "today": "not a page (a repo file): moved to scripts/ingest/history/apply-start-chapters.ts; the seed lives on in scripts/ingest/lib/rulings/applied/start-chapters.ts"
+    },
+    {
+     "cite": "docs/changelog.md §12.27",
+     "today": "not a page (a § entry): item 27 of docs/changelog.md"
+    },
+    {
+     "cite": "batch 9 verdict (naruto)",
+     "today": "does not open: a session scratchpad verdict, not on disk"
+    }
+   ],
+   "value_after": null,
+   "reason_after": "Ep 110 START 182: derived from the row's own chapters_adapted ('182-183') by A10 (lib/sliver.ts, 'lead-is-start'); Narutopedia and the Hulu ja track open the episode on ch 182, read 2026-12-19.",
+   "retire_why": "scripts/ingest/lib/rulings/applied/start-chapters.ts: RETIRES = 'RETIRED 2026-08-26 — batch 19 E3 (§12.67): lib/sliver.ts re-derived all 27 under A10 and every seed STANDS; the seeding comments became chapters_adapted on Sean\\'s signature (start_without_span 0)'; scripts/ingest/lib/sliver.ts's header: 'This is now the ONE derivation (P2): apply scripts normalize through it, the census proves standing rows with it (start_sliver_mismatch)'; scripts/ingest/audit-ui-truth.ts near line 853 runs sliverStart over every manual anchor's chapters_adapted and lists a mismatch. The row's own chapters_adapted gives the same START ('lead-is-start'), and today's sources confirm it, so nothing is lost.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 34,
+   "rule": "A10",
+   "map": "applied/start-chapters",
+   "value_stored": "{\"episode\":114,\"start_chapter\":189}",
+   "verdict": "change",
+   "finding": "Ep 114 opens by re-showing ep 113's last minute (Shikamaru's 「俺や ネジ ここにいる誰よりも あいつは強い」, which ep 113 already carries at 20:23, and Chōji's first expansion) and then adapts only the last four story pages of ch 189: the two-page Super Expansion spread (pp.16-17), and Jirōbō forced into his second state (p.19, folio 189: 'Never thought a loser like you would force me into second state', the track's 「こんなやつを相手に 状態2になるとはな」 at 03:10). A leading partial of the chapter before of at most 5 pages is scraps (A10), so START is 190, not 189; lib/sliver.ts would not move a stored 189 by itself ('lead-is-start'), so the value must change, with the row's list naming '189 (p.16-19)' (repair).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E113.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E3%83%91%E3%83%AF%E3%83%BC%E5%85%A8%E9%96%8B.%E7%87%83%E3%81%88%E3%82%8D%E3%83%81%E3%83%A7%E3%82%A6%E3%82%B8.WEB-DL.Hulu.ja.srt",
+     "quote": "00:20:23 俺や ネジ ここにいる誰よりも / 00:20:27 あいつは強い！ … 00:20:52 部分倍化の術！",
+     "shows": "ep 113 already ends on Shikamaru's line and Chōji's first expansion",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E114.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E3%81%95%E3%82%89%E3%81%B0%E5%8F%8B%E3%82%88%E2%80%A6.%E3%81%9D%E3%82%8C%E3%81%A7%E3%82%82%E3%82%AA%E3%83%AC%E3%81%AF%E4%BF%A1%E3%81%98%E3%81%A6%E3%82%8B.WEB-DL.Hulu.ja.srt",
+     "quote": "00:01:35 俺やネジ ここにいる誰よりも / 00:01:39 あいつは強い！ … 00:02:34 超倍化の術！ … 00:03:10 こんなやつを相手に 状態2になるとはな",
+     "shows": "ep 114 re-shows that line, then the Super Expansion and Jirōbō's second state",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://hot.planeptune.us/manga/Naruto/0189-015.png",
+     "quote": "image 15: 'THAT COMPARED TO ME OR NEJI, OR ANYONE ELSE HERE... CHOJI IS BY FAR THE STRONGEST.' · image 16: 'THE ART OF SUPER-EXPANSION!!!' (a two-page spread) · image 18: 'NEVER THOUGHT A LOSER LIKE YOU... WOULD FORCE ME INTO SECOND STATE...' (folio 189) · image 19: the author's note, not a story page",
+     "shows": "image 1 is the title page 'Number 189: Faith...!!' at folio 171 (p.1), so images 15-18 are story pp.15-19 with 16-17 one spread; the share new in ep 114 is pp.16-19",
+     "lineage": "fan scan: uploader not named on the pages (Viz English edition), weebcentral.com (images on hot.planeptune.us) through batch26/wcget.py, read 2026-12-19; chapters identified by their printed titles against en-WP's chapter list"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&redirects=1&titles=Good-bye%20Old%20Friend…!%20I'll%20Always%20Believe%20in%20You!",
+     "quote": "| chapters = 189, 190, 191",
+     "shows": "the wiki lists 189 as touched (a list of chapters touched, not a size)",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-start-chapters.ts",
+     "today": "not a page (a repo file): moved to scripts/ingest/history/apply-start-chapters.ts; the seed lives on in scripts/ingest/lib/rulings/applied/start-chapters.ts"
+    },
+    {
+     "cite": "docs/changelog.md §12.27",
+     "today": "not a page (a § entry): item 27 of docs/changelog.md"
+    },
+    {
+     "cite": "batch 9 verdict (naruto)",
+     "today": "does not open: a session scratchpad verdict, not on disk"
+    }
+   ],
+   "value_after": {
+    "episode": 114,
+    "start_chapter": 190
+   },
+   "reason_after": "Ep 114 START 190 (A10): its share of ch 189 is story pp.16-19 (Weeb Central's pages, folios 171 and 189, read 2026-12-19) after a recap of ep 113's last minute (the Hulu ja track), at most 5 pages; the row's list carries '189 (p.16-19)'.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 35,
+   "rule": "A10",
+   "map": "applied/start-chapters",
+   "value_stored": "{\"episode\":117,\"start_chapter\":196}",
+   "verdict": "retire",
+   "finding": "The value holds today: ep 116 ends on the arrow being loosed (「死ねえ！」 at 20:59) and ep 117 opens on Neji having shifted it by a hair (ch 196) and runs through 197 into 198. The seed is not needed: the row's chapters_adapted '196-198' gives START 196 (sliverStart: 'lead-is-start').",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&redirects=1&titles=Losing%20is%20Not%20an%20Option!",
+     "quote": "| chapters = 196, 197, 198",
+     "shows": "the wiki opens ep 117 on 196",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E117.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E8%B2%A0%E3%81%91%E3%82%89%E3%82%8C%E3%81%AA%E3%81%84%E7%90%86%E7%94%B1.WEB-DL.Hulu.ja.srt",
+     "quote": "00:02:08 《ギリギリだ… 今のは危なかった》 / 00:02:12 《が… ほんの少し ずらせた》",
+     "shows": "ep 117 opens on ch 196's dodge",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-start-chapters.ts",
+     "today": "not a page (a repo file): moved to scripts/ingest/history/apply-start-chapters.ts; the seed lives on in scripts/ingest/lib/rulings/applied/start-chapters.ts"
+    },
+    {
+     "cite": "docs/changelog.md §12.27",
+     "today": "not a page (a § entry): item 27 of docs/changelog.md"
+    },
+    {
+     "cite": "batch 9 verdict (naruto)",
+     "today": "does not open: a session scratchpad verdict, not on disk"
+    }
+   ],
+   "value_after": null,
+   "reason_after": "Ep 117 START 196: derived from the row's own chapters_adapted ('196-198') by A10 (lib/sliver.ts, 'lead-is-start'); Narutopedia and the Hulu ja track open the episode on ch 196, read 2026-12-19.",
+   "retire_why": "scripts/ingest/lib/rulings/applied/start-chapters.ts: RETIRES = 'RETIRED 2026-08-26 — batch 19 E3 (§12.67): lib/sliver.ts re-derived all 27 under A10 and every seed STANDS; the seeding comments became chapters_adapted on Sean\\'s signature (start_without_span 0)'; scripts/ingest/lib/sliver.ts's header: 'This is now the ONE derivation (P2): apply scripts normalize through it, the census proves standing rows with it (start_sliver_mismatch)'; scripts/ingest/audit-ui-truth.ts near line 853 runs sliverStart over every manual anchor's chapters_adapted and lists a mismatch. The row's own chapters_adapted gives the same START ('lead-is-start'), and today's sources confirm it, so nothing is lost.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 36,
+   "rule": "A10",
+   "map": "applied/start-chapters",
+   "value_stored": "{\"episode\":124,\"start_chapter\":211}",
+   "verdict": "retire",
+   "finding": "The value holds today: ep 123 ends on Lee drunk (ch 210's end) and ep 124 opens on his drunken fist against Kimimaro (ch 211). The seed is not needed: the row's chapters_adapted '211-212' gives START 211 (sliverStart: 'lead-is-start').",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&redirects=1&titles=The%20Beast%20Within",
+     "quote": "| chapters = 211, 212",
+     "shows": "the wiki opens ep 124 on 211",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E124.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E9%87%8E%E7%8D%A3%E7%82%B8%E8%A3%82.%E5%BC%BE%E3%81%91%E3%82%8D%E5%90%B9%E3%81%A3%E9%A3%9B%E3%81%B9%E7%AA%81%E3%81%8D%E6%8A%9C%E3%81%91%E3%82%8D.WEB-DL.Hulu.ja.srt",
+     "quote": "00:02:26 人のこと… ジロジロと見てんじゃ… / 00:02:31 ねぇ！ … 00:02:52 何か特殊な成分でも 含まれていたのか？",
+     "shows": "ep 124 opens on the drunken fist",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-start-chapters.ts",
+     "today": "not a page (a repo file): moved to scripts/ingest/history/apply-start-chapters.ts; the seed lives on in scripts/ingest/lib/rulings/applied/start-chapters.ts"
+    },
+    {
+     "cite": "docs/changelog.md §12.27",
+     "today": "not a page (a § entry): item 27 of docs/changelog.md"
+    },
+    {
+     "cite": "batch 9 verdict (naruto)",
+     "today": "does not open: a session scratchpad verdict, not on disk"
+    }
+   ],
+   "value_after": null,
+   "reason_after": "Ep 124 START 211: derived from the row's own chapters_adapted ('211-212') by A10 (lib/sliver.ts, 'lead-is-start'); Narutopedia and the Hulu ja track open the episode on ch 211, read 2026-12-19.",
+   "retire_why": "scripts/ingest/lib/rulings/applied/start-chapters.ts: RETIRES = 'RETIRED 2026-08-26 — batch 19 E3 (§12.67): lib/sliver.ts re-derived all 27 under A10 and every seed STANDS; the seeding comments became chapters_adapted on Sean\\'s signature (start_without_span 0)'; scripts/ingest/lib/sliver.ts's header: 'This is now the ONE derivation (P2): apply scripts normalize through it, the census proves standing rows with it (start_sliver_mismatch)'; scripts/ingest/audit-ui-truth.ts near line 853 runs sliverStart over every manual anchor's chapters_adapted and lists a mismatch. The row's own chapters_adapted gives the same START ('lead-is-start'), and today's sources confirm it, so nothing is lost.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 37,
+   "rule": "A10",
+   "map": "applied/start-chapters",
+   "value_stored": "{\"episode\":127,\"start_chapter\":216}",
+   "verdict": "retire",
+   "finding": "The value holds today: ep 126 ends on Kimimaro's second-state form being revealed (Lee's 「あの姿は…」) and ep 127, after re-showing that line, adapts ch 216's chase, spine and Shukaku shield, then 217. The seed is not needed: the row's chapters_adapted '216-217' gives START 216 (sliverStart: 'lead-is-start').",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&redirects=1&titles=Vengeful%20Strike!%20The%20Bracken%20Dance!",
+     "quote": "| chapters = 216, 217",
+     "shows": "the wiki opens ep 127 on 216 (ep 126's field also touches 216)",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E127.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E5%9F%B7%E5%BF%B5%E3%81%AE%E4%B8%80%E6%92%83.%E6%97%A9%E8%95%A8%E3%81%AE%E8%88%9E.WEB-DL.Hulu.ja.srt",
+     "quote": "00:01:30 《あの姿は…》 … 00:03:44 《脊柱を引きずり出した》 … 00:04:41 最高絶対防御 守鶴の盾！",
+     "shows": "ep 127 is ch 216's fight from its re-shown first line",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-start-chapters.ts",
+     "today": "not a page (a repo file): moved to scripts/ingest/history/apply-start-chapters.ts; the seed lives on in scripts/ingest/lib/rulings/applied/start-chapters.ts"
+    },
+    {
+     "cite": "docs/changelog.md §12.27",
+     "today": "not a page (a § entry): item 27 of docs/changelog.md"
+    },
+    {
+     "cite": "batch 9 verdict (naruto)",
+     "today": "does not open: a session scratchpad verdict, not on disk"
+    }
+   ],
+   "value_after": null,
+   "reason_after": "Ep 127 START 216: derived from the row's own chapters_adapted ('216-217') by A10 (lib/sliver.ts, 'lead-is-start'); Narutopedia and the Hulu ja track open the episode on ch 216, read 2026-12-19.",
+   "retire_why": "scripts/ingest/lib/rulings/applied/start-chapters.ts: RETIRES = 'RETIRED 2026-08-26 — batch 19 E3 (§12.67): lib/sliver.ts re-derived all 27 under A10 and every seed STANDS; the seeding comments became chapters_adapted on Sean\\'s signature (start_without_span 0)'; scripts/ingest/lib/sliver.ts's header: 'This is now the ONE derivation (P2): apply scripts normalize through it, the census proves standing rows with it (start_sliver_mismatch)'; scripts/ingest/audit-ui-truth.ts near line 853 runs sliverStart over every manual anchor's chapters_adapted and lists a mismatch. The row's own chapters_adapted gives the same START ('lead-is-start'), and today's sources confirm it, so nothing is lost.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 38,
+   "rule": "A10",
+   "map": "applied/start-chapters",
+   "value_stored": "{\"episode\":132,\"start_chapter\":226}",
+   "verdict": "retire",
+   "finding": "The value holds today: ep 131 ends on Sasuke naming Naruto his closest friend (ch 225's end) and ep 132's fight opens with ch 226's Chidori against Rasengan; ch 228's Kakashi scene is moved to the episode's first three minutes, a reorder inside the episode, never the START (A12 reads a relocated opener as no position). The seed is not needed: the row's chapters_adapted '226-228' gives START 226 (sliverStart: 'lead-is-start').",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&redirects=1&titles=For%20a%20Friend…",
+     "quote": "| chapters = 226, 227, 228",
+     "shows": "the wiki opens ep 132 on 226",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E132.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E8%A6%AA%E5%8F%8B.%E3%81%A8%E3%82%82.%E3%82%88.WEB-DL.Hulu.ja.srt",
+     "quote": "00:01:36 何ですって？ / 00:01:38 それじゃ 新米たちだけでサスケを？ … 00:03:17 口寄せの術！",
+     "shows": "ch 228's Kakashi scene opens the episode, moved",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E131.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E9%96%8B%E7%9C%BC.%E4%B8%87%E8%8F%AF%E9%8F%A1%E5%86%99%E8%BC%AA%E7%9C%BC%E3%81%AE%E7%A7%98%E5%AF%86.WEB-DL.Hulu.ja.srt",
+     "quote": "00:20:21 親しい友になった … 00:20:32 だからこそ お前には倒す価値がある",
+     "shows": "ep 131 ends on ch 225's end",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder NARUTO, .kitsuinfo.json anilist_id 20) read through raw.githubusercontent.com, Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so medium at most"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-start-chapters.ts",
+     "today": "not a page (a repo file): moved to scripts/ingest/history/apply-start-chapters.ts; the seed lives on in scripts/ingest/lib/rulings/applied/start-chapters.ts"
+    },
+    {
+     "cite": "docs/changelog.md §12.27",
+     "today": "not a page (a § entry): item 27 of docs/changelog.md"
+    },
+    {
+     "cite": "batch 9 verdict (naruto)",
+     "today": "does not open: a session scratchpad verdict, not on disk"
+    }
+   ],
+   "value_after": null,
+   "reason_after": "Ep 132 START 226: derived from the row's own chapters_adapted ('226-228') by A10 (lib/sliver.ts, 'lead-is-start'); Narutopedia and the Hulu ja track open the episode on ch 226, read 2026-12-19.",
+   "retire_why": "scripts/ingest/lib/rulings/applied/start-chapters.ts: RETIRES = 'RETIRED 2026-08-26 — batch 19 E3 (§12.67): lib/sliver.ts re-derived all 27 under A10 and every seed STANDS; the seeding comments became chapters_adapted on Sean\\'s signature (start_without_span 0)'; scripts/ingest/lib/sliver.ts's header: 'This is now the ONE derivation (P2): apply scripts normalize through it, the census proves standing rows with it (start_sliver_mismatch)'; scripts/ingest/audit-ui-truth.ts near line 853 runs sliverStart over every manual anchor's chapters_adapted and lists a mismatch. The row's own chapters_adapted gives the same START ('lead-is-start'), and today's sources confirm it, so nothing is lost.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 39,
+   "rule": "I43",
+   "map": "franchises",
+   "value_stored": "{\"franchise\":\"naruto\",\"title\":\"Naruto\",\"base\":true}",
+   "verdict": "keep",
+   "finding": "Naruto (2002) is the IP's entry point: AniList's entry 20 is the first anime of the franchise, adapts manga 30011 (ADAPTATION) and leads by SEQUEL to Shippuden (1735), with the three Part I films, the Jump Festa shorts and the game OVA as its SIDE_STORY edges. English Wikipedia's article calls Naruto a manga 'told in two parts' adapted 'into two anime television series', and says 'The story continues in Boruto', which matches the map's three members (naruto base; naruto-shippuden and boruto-naruto-next-generations under it, scripts/ingest/lib/rulings/franchises.ts).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://graphql.anilist.co",
+     "quote": "Media(id:20) title NARUTO / NARUTO -ナルト-, TV, 2002-10-03; relations: SEQUEL 1735 NARUTO: Shippuuden; ADAPTATION 30011 MANGA NARUTO; SIDE_STORY 442, 594, 761, 936, 1074, 2144, 7367, 10659; SUMMARY 155348; CHARACTER 162561 NARUTO×NINKU",
+     "shows": "the first anime of the IP, with the sequel chain and the extras hanging off it",
+     "lineage": "AniList, its GraphQL API, read 2026-12-19"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&titles=Naruto",
+     "quote": "The story is told in two parts ... The manga was adapted into two anime television series by Pierrot and Aniplex ... The story continues in Boruto, where Naruto's son Boruto Uzumaki creates his own ninja path",
+     "shows": "one IP: the manga, its two anime series, and Boruto as its continuation",
+     "lineage": "English Wikipedia, its MediaWiki API, read 2026-12-19"
+    },
+    {
+     "url": "scripts/ingest/lib/rulings/franchises.ts",
+     "quote": "seriesId: 'naruto' ... value: { franchise: 'naruto', title: \"Naruto\", base: true } · seriesId: 'naruto-shippuden' ... { franchise: 'naruto' } · seriesId: 'boruto-naruto-next-generations' ... { franchise: 'naruto' }",
+     "shows": "the map today",
+     "lineage": "the repo, read 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "signed by Sean 2026-09-05 (\"Sign the 39 / 97 franchise table\")",
+     "today": "not a page (a signature recorded in the map)"
+    },
+    {
+     "cite": "the 2026-09-05 franchise bootstrap (connected components of series_relations ∪ AniList story / PARENT / SAME_UNIVERSE edges between owned entries; scripts/ingest/research/discovery/PROPOSAL.md §2)",
+     "today": "not a page (a repo file); AniList's edges for entry 20, read today, still give SEQUEL 1735"
+    },
+    {
+     "cite": "docs/franchise-rulings.md intro (the Naruto→Shippuden pattern)",
+     "today": "not a page (a repo file); it still names the Naruto→Shippuden pattern as the separate-series baseline"
+    }
+   ],
+   "value_after": "{\"franchise\":\"naruto\",\"title\":\"Naruto\",\"base\":true}",
+   "reason_after": "Naruto is the base of its IP: AniList's entry 20 adapts the manga and leads by SEQUEL to Shippuden, and en-WP says the story continues in Boruto (read 2026-12-19); the three series stay separate (I16) under one franchise.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 40,
+   "rule": "I45",
+   "map": "related-works",
+   "value_stored": "{\"anilistId\":442,\"standing\":\"filler\",\"note\":\"original (triage): Original screenplay: ja-WP credits 監督 岡村天斎 / 脚本 隅沢克之, with 岸本斉史 listed only in the Infobox Film 原作 slot (the franchise-creator credit every Naruto film carries), and heads the ENTIRE guest cast list === オリジナルキャラクター === (Fujikaze Yukie / Kazahana Koyuki, Sandayu Asama, director Makino, Doto's team).\"}",
+   "verdict": "keep",
+   "finding": "ja-WP still credits 監督 岡村天斎 / 脚本 隅沢克之 with 岸本斉史 only in the 原作 slot and heads the guests 「=== オリジナルキャラクター ===」, Koyuki first; Narutopedia's own article names the same director and writer, and Koyuki's debut row is the film alone. The film is an original screenplay, not an adaptation: filler holds and the note's facts check.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&pageids=716216",
+     "quote": "| 監督 = [[岡村天斎]] | 脚本 = [[隅沢克之]] | 原案 =  | 原作 = [[岸本斉史]] … === オリジナルキャラクター === ==== 映画関係者 ==== ; 富士風雪絵（ふじかぜ ゆきえ） / 風花小雪（かざはな こゆき）",
+     "shows": "an original screenplay by the anime staff; Kishimoto only in the 原作 slot; the guests filed as original characters",
+     "lineage": "Japanese Wikipedia, its MediaWiki API (action=query revisions), read 2026-12-19"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Naruto%20the%20Movie:%20Ninja%20Clash%20in%20the%20Land%20of%20Snow",
+     "quote": "is a 2004 film which was directed by Tensai Okamura and written by Katsuyuki Sumisawa. … The film chronologically took place right after episode 101",
+     "shows": "Narutopedia's own credits: the film's writer and director, no chapter",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&prop=text&page=Koyuki_Kazahana",
+     "quote": "Debut Movie Naruto the Movie: Ninja Clash in the Land of Snow Appears in Movie",
+     "shows": "the film's lead guest debuts in the film, with no Manga row (control: Zabuza Momochi's reads 'Debut Manga Naruto Chapter #10')",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19 (character page, rendered)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/discovery/out/triage__naruto.json",
+     "today": "not a page (a repo file): the triage entry for this id, its why as the ruling quotes it"
+    },
+    {
+     "cite": "https://naruto.fandom.com/api.php?action=parse&page=Naruto%20the%20Movie%3A%20Ninja%20Clash%20in%20the%20Land%20of%20Snow&prop=wikitext&format=json",
+     "today": "opens and shows it (read through action=query revisions, the same page)"
+    },
+    {
+     "cite": "https://ja.wikipedia.org/w/api.php?action=parse&pageid=716216&prop=wikitext&format=json",
+     "today": "opens and shows it (read through action=query revisions, pageid 716216, revision of 2026-12-13)"
+    },
+    {
+     "cite": "https://naruto.fandom.com/api.php?action=parse&page=Koyuki%20Kazahana&prop=text&format=json",
+     "today": "opens and shows it: Debut Movie only"
+    }
+   ],
+   "value_after": "{\"anilistId\":442,\"standing\":\"filler\",\"note\":\"original (triage): Original screenplay: ja-WP credits 監督 岡村天斎 / 脚本 隅沢克之, with 岸本斉史 listed only in the Infobox Film 原作 slot (the franchise-creator credit every Naruto film carries), and heads the ENTIRE guest cast list === オリジナルキャラクター === (Fujikaze Yukie / Kazahana Koyuki, Sandayu Asama, director Makino, Doto's team).\"}",
+   "reason_after": "Filler: an original screenplay (ja-WP: 監督 岡村天斎, 脚本 隅沢克之, 岸本斉史 only as 原作; its guests under オリジナルキャラクター; Narutopedia: 'directed by Tensai Okamura and written by Katsuyuki Sumisawa', Koyuki's debut the film), read 2026-12-19.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 41,
+   "rule": "I45",
+   "map": "related-works",
+   "value_stored": "{\"anilistId\":936,\"standing\":\"filler\",\"note\":\"original (triage): Original screenplay: ja-WP credits 監督・脚本 川崎博嗣 with 宮田由佳 (no 原作 episode cited) and files Haido, Temujin, Fugai, Kamira, Ranke, Emina, Kahiko and the ferret Nerugui under === オリジナルキャラクター ===, noting their names are riffs on Jekyll & Hyde / Carmilla / Frankenstein.\"}",
+   "verdict": "keep",
+   "finding": "ja-WP still credits 監督・脚本 川崎博嗣 with 宮田由佳 and files Haido's band under 「=== オリジナルキャラクター ===」 with the Jekyll and Hyde, Carmilla and Frankenstein models named; Narutopedia's article gives the same director and co-writers, and Temujin's debut row is the film alone. An original screenplay: filler holds. The note's '監督・脚本 川崎博嗣 with 宮田由佳' reads as ja-WP's infobox does (監督 川崎博嗣; 脚本 川崎博嗣, 宮田由佳).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&pageids=715275",
+     "quote": "| 監督 = [[川崎博嗣]] … | 脚本 = [[川崎博嗣]]<br />[[宮田由佳]] … === オリジナルキャラクター === ==== ハイドとその部下 ==== テムジンを除く4人の名前と個性 … には元ネタになった怪物（モンスター）がいる（『[[ジキル博士とハイド氏]]』・『[[カーミラ]]』・『[[フランケンシュタイン]]』…",
+     "shows": "an original screenplay; the guests filed as original characters, their names riffs on European monsters",
+     "lineage": "Japanese Wikipedia, its MediaWiki API (action=query revisions), read 2026-12-19"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Naruto%20the%20Movie:%20Legend%20of%20the%20Stone%20of%20Gelel",
+     "quote": "is a 2005 film which was directed by Hirotsugu Kawasaki and co-written by Kawasaki and Yuka Miyata.",
+     "shows": "Narutopedia's own credits: the film's writer and director, no chapter",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&prop=text&page=Temujin",
+     "quote": "Debut Movie Naruto the Movie: Legend of the Stone of Gelel Appears in Movie",
+     "shows": "the film's lead guest debuts in the film, with no Manga row (control: Zabuza Momochi's reads 'Debut Manga Naruto Chapter #10')",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19 (character page, rendered)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/discovery/out/triage__naruto.json",
+     "today": "not a page (a repo file): the triage entry for this id, its why as the ruling quotes it"
+    },
+    {
+     "cite": "https://naruto.fandom.com/api.php?action=parse&page=Naruto%20the%20Movie%3A%20Legend%20of%20the%20Stone%20of%20Gelel&prop=wikitext&format=json",
+     "today": "opens and shows it (read through action=query revisions)"
+    },
+    {
+     "cite": "https://ja.wikipedia.org/w/api.php?action=parse&pageid=715275&prop=wikitext&format=json",
+     "today": "opens and shows it (pageid 715275, revision of 2026-10-23)"
+    },
+    {
+     "cite": "https://naruto.fandom.com/api.php?action=parse&page=Temujin&prop=text&format=json",
+     "today": "opens and shows it: Debut Movie only"
+    }
+   ],
+   "value_after": "{\"anilistId\":936,\"standing\":\"filler\",\"note\":\"original (triage): Original screenplay: ja-WP credits 監督・脚本 川崎博嗣 with 宮田由佳 (no 原作 episode cited) and files Haido, Temujin, Fugai, Kamira, Ranke, Emina, Kahiko and the ferret Nerugui under === オリジナルキャラクター ===, noting their names are riffs on Jekyll & Hyde / Carmilla / Frankenstein.\"}",
+   "reason_after": "Filler: an original screenplay (ja-WP: 監督 川崎博嗣, 脚本 川崎博嗣・宮田由佳, its guests under オリジナルキャラクター; Narutopedia: 'directed by Hirotsugu Kawasaki and co-written by Kawasaki and Yuka Miyata', Temujin's debut the film), read 2026-12-19.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 42,
+   "rule": "I45",
+   "map": "related-works",
+   "value_stored": "{\"anilistId\":2144,\"standing\":\"filler\",\"note\":\"original (triage): Original screenplay: ja-WP credits 監督・脚本 都留稔幸 (one man, no source episode) and heads the Land of the Moon cast === オリジナルキャラクター === (Tsuki Michiru, Tsuki Hikaru, Amayo, Tsuki Kakeru, Shabadaba, Ishidate, Karenbana, Kongo).\"}",
+   "verdict": "keep",
+   "finding": "ja-WP still credits 監督・脚本 都留稔幸 and heads the Land of the Moon cast 「=== オリジナルキャラクター ===」 (ツキミチル, ツキヒカル, アマヨ, ツキカケル and on); Narutopedia's article says 'written and directed by Toshiyuki Tsuru' and sets it among the anime's filler arcs, and Hikaru Tsuki's debut rows are the film and a game. An original screenplay: filler holds and the note's facts check.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&pageids=521967",
+     "quote": "| 監督 = [[都留稔幸]] … | 脚本 = [[都留稔幸]] … * 監督・脚本 - [[都留稔幸]] … === オリジナルキャラクター === ==== 月の国 ==== ; ツキミチル … ; ツキヒカル … ; アマヨ … ; ツキカケル",
+     "shows": "an original screenplay by one man; the Land of the Moon cast filed as original characters",
+     "lineage": "Japanese Wikipedia, its MediaWiki API (action=query revisions), read 2026-12-19"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Naruto%20the%20Movie:%20Guardians%20of%20the%20Crescent%20Moon%20Kingdom",
+     "quote": "is a 2006 film written and directed by Toshiyuki Tsuru. … The movie takes place after Naruto episode 196, during the original anime's filler arcs.",
+     "shows": "Narutopedia's own credits: the film's writer and director, no chapter",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&prop=text&page=Hikaru_Tsuki",
+     "quote": "Debut Movie Naruto the Movie: Guardians of the Crescent Moon Kingdom Game Naruto: Path of the Ninja 2 (movie poster) Appears in Game, Movie",
+     "shows": "the film's lead guest debuts in the film, with no Manga row (control: Zabuza Momochi's reads 'Debut Manga Naruto Chapter #10')",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19 (character page, rendered)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/discovery/out/triage__naruto.json",
+     "today": "not a page (a repo file): the triage entry for this id, its why as the ruling quotes it"
+    },
+    {
+     "cite": "https://naruto.fandom.com/api.php?action=parse&page=Naruto%20the%20Movie%3A%20Guardians%20of%20the%20Crescent%20Moon%20Kingdom&prop=wikitext&format=json",
+     "today": "opens and shows it (read through action=query revisions)"
+    },
+    {
+     "cite": "https://ja.wikipedia.org/w/api.php?action=parse&pageid=521967&prop=wikitext&format=json",
+     "today": "opens and shows it (pageid 521967, revision of 2026-10-23)"
+    },
+    {
+     "cite": "https://naruto.fandom.com/api.php?action=parse&page=Hikaru%20Tsuki&prop=text&format=json",
+     "today": "opens and shows it: Debut Movie and Game, no Manga row"
+    }
+   ],
+   "value_after": "{\"anilistId\":2144,\"standing\":\"filler\",\"note\":\"original (triage): Original screenplay: ja-WP credits 監督・脚本 都留稔幸 (one man, no source episode) and heads the Land of the Moon cast === オリジナルキャラクター === (Tsuki Michiru, Tsuki Hikaru, Amayo, Tsuki Kakeru, Shabadaba, Ishidate, Karenbana, Kongo).\"}",
+   "reason_after": "Filler: an original screenplay (ja-WP: 監督・脚本 都留稔幸, its cast under オリジナルキャラクター; Narutopedia: 'written and directed by Toshiyuki Tsuru', set during the anime's filler arcs), read 2026-12-19.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 43,
+   "rule": "I45",
+   "map": "related-works",
+   "value_stored": "{\"anilistId\":594,\"standing\":\"filler\",\"note\":\"original (triage): A 40-minute Jump Festa short, not an adaptation.\"}",
+   "verdict": "keep",
+   "finding": "ja-WP's anime article files the short under 「== ジャンプフェスタ ==」, whose first sentence says original anime were shown at Jump Festa 2003, 2004 and 2009, and gives it 「ジャンプフェスタ2004で公開。上映時間40分。」 with 監督 伊達勇登 and 脚本 隅沢克之 and a plot of escorting Shibuki to Takigakure for the Hero's Water. Narutopedia's OVA page carries the same plot (Japanese release December 20, 2003), and Shibuki's debut rows are an anime episode, a novel and the OVA, with no Manga row. An original short, not an adaptation: filler holds.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&pageids=684529",
+     "quote": "== ジャンプフェスタ == [[ジャンプフェスタ]]2003と2004および2009では、オリジナルアニメが公開された。 … === 滝隠れの死闘 オレが英雄だってばよ！ === ジャンプフェスタ2004で公開。上映時間40分。 … ;スタッフ :*監督 - [[伊達勇登]] :*脚本 - [[隅沢克之]]",
+     "shows": "an original anime for Jump Festa, 40 minutes, written by the TV series' writer",
+     "lineage": "Japanese Wikipedia, its MediaWiki API (action=query revisions), read 2026-12-19"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Mission:%20Protect%20the%20Waterfall%20Village!",
+     "quote": "|japanese release=December 20, 2003 … is the second Naruto OVA. … Team 7, along with Kakashi Hatake, were assigned a C-rank mission escorting a ninja named Shibuki, to his home Takigakure.",
+     "shows": "Narutopedia's own synopsis, no chapter",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&prop=text&page=Shibuki",
+     "quote": "Debut Anime Naruto Episode #198 Novel Naruto: Mission: Protect The Waterfall Village! (novel) OVA Mission: Protect the Waterfall Village! Appears in Anime, Novel",
+     "shows": "the short's guest has no Manga debut (control: Zabuza's 'Debut Manga Naruto Chapter #10')",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19 (character page, rendered)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/discovery/out/triage__naruto.json",
+     "today": "not a page (a repo file): the triage entry for this id, its why as the ruling quotes it"
+    },
+    {
+     "cite": "https://naruto.fandom.com/api.php?action=parse&page=Mission%3A%20Protect%20the%20Waterfall%20Village!&prop=wikitext&format=json",
+     "today": "opens and shows it (read through action=query revisions)"
+    },
+    {
+     "cite": "https://ja.wikipedia.org/w/api.php?action=parse&pageid=684529&prop=wikitext&format=json",
+     "today": "opens and shows it: NARUTO -ナルト- (アニメ), revision of 2026-11-13, its ジャンプフェスタ section"
+    },
+    {
+     "cite": "https://ja.wikipedia.org/w/api.php?action=parse&pageid=816381&prop=wikitext&format=json",
+     "today": "opens: ジャンプフェスタ (revision of 2026-06-09); read for the page only, the standing does not rest on it"
+    }
+   ],
+   "value_after": "{\"anilistId\":594,\"standing\":\"filler\",\"note\":\"original (triage): A 40-minute Jump Festa short, not an adaptation.\"}",
+   "reason_after": "Filler: an original 40-minute Jump Festa 2004 short (ja-WP's NARUTO (アニメ) ジャンプフェスタ section: 「オリジナルアニメが公開された」, 監督 伊達勇登, 脚本 隅沢克之; Narutopedia's OVA page and Shibuki's debut rows, no manga), read 2026-12-19.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 44,
+   "rule": "I45",
+   "map": "related-works",
+   "value_stored": "{\"anilistId\":761,\"standing\":\"filler\",\"note\":\"original (triage): A 13-minute Jump Festa short under the same ja-WP == ジャンプフェスタ == heading whose lead sentence is 「…オリジナルアニメが公開された」; staff 監督 伊達勇登 / 脚本 隅沢克之; ja-WP's plot (Konohamaru hunting the crimson four-leaf clover in Akagahara for Kaede) matches Narutopedia's.\"}",
+   "verdict": "keep",
+   "finding": "ja-WP's anime article still files it under the same 「== ジャンプフェスタ ==」 heading (「…オリジナルアニメが公開された」) with 「ジャンプフェスタ2003で公開。時間13分。」, 監督 伊達勇登 / 脚本 隅沢克之, and the plot 「引っ越すことになったカエデのために、木の葉丸は願いがかなうという赤い四つ葉のクローバーをナルトと供に探し始める。それは、赤ヶ原にあるという。」; Narutopedia's OVA page tells the same story and Kaede Yoshino's only debut row is the OVA. An original short: filler holds and the note's facts check. Its release date is a separate open question the triage flagged (stored 2003-05-24 against Narutopedia's December 20, 2002), not this standing.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&pageids=684529",
+     "quote": "== ジャンプフェスタ == [[ジャンプフェスタ]]2003と2004および2009では、オリジナルアニメが公開された。 === 紅き四つ葉のクローバーを探せ === ジャンプフェスタ2003で公開。時間13分。 ;ストーリー :引っ越すことになったカエデのために、木の葉丸は願いがかなうという赤い四つ葉のクローバーをナルトと供に探し始める。それは、赤ヶ原にあるという。 … :*監督 - [[伊達勇登]] :*脚本 - [[隅沢克之]]",
+     "shows": "an original 13-minute Jump Festa anime",
+     "lineage": "Japanese Wikipedia, its MediaWiki API (action=query revisions), read 2026-12-19"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Find%20the%20Four-Leaf%20Red%20Clover!",
+     "quote": "|japanese release=December 20, 2002 … is the first Naruto OVA. … his mission is to find the crimson four leaf clover, located in a dangerous and forbidden place called Akagahara",
+     "shows": "Narutopedia's own synopsis, no chapter",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&prop=text&page=Kaede_Yoshino",
+     "quote": "Debut OVA Find the Four-Leaf Red Clover! Appears in Anime",
+     "shows": "the short's guest debuts in it, no Manga row",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19 (character page, rendered)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/discovery/out/triage__naruto.json",
+     "today": "not a page (a repo file): the triage entry for this id, its why as the ruling quotes it"
+    },
+    {
+     "cite": "https://naruto.fandom.com/api.php?action=parse&page=Find%20the%20Four-Leaf%20Red%20Clover!&prop=wikitext&format=json",
+     "today": "opens and shows it (read through action=query revisions)"
+    },
+    {
+     "cite": "https://ja.wikipedia.org/w/api.php?action=parse&pageid=684529&prop=wikitext&format=json",
+     "today": "opens and shows it (revision of 2026-11-13)"
+    },
+    {
+     "cite": "https://naruto.fandom.com/api.php?action=parse&page=Kaede%20Yoshino&prop=text&format=json",
+     "today": "opens and shows it: Debut OVA only"
+    }
+   ],
+   "value_after": "{\"anilistId\":761,\"standing\":\"filler\",\"note\":\"original (triage): A 13-minute Jump Festa short under the same ja-WP == ジャンプフェスタ == heading whose lead sentence is 「…オリジナルアニメが公開された」; staff 監督 伊達勇登 / 脚本 隅沢克之; ja-WP's plot (Konohamaru hunting the crimson four-leaf clover in Akagahara for Kaede) matches Narutopedia's.\"}",
+   "reason_after": "Filler: an original 13-minute Jump Festa 2003 short (ja-WP's ジャンプフェスタ section: 「オリジナルアニメが公開された」, 監督 伊達勇登, 脚本 隅沢克之, its plot; Narutopedia's OVA page and Kaede's debut row), read 2026-12-19.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 45,
+   "rule": "I45",
+   "map": "related-works",
+   "value_stored": "{\"anilistId\":1074,\"standing\":\"filler\",\"note\":\"original (triage): A game bonus video, not an adaptation of anything.\"}",
+   "verdict": "keep",
+   "finding": "en-WP's OVA list says the short, in which Tsunade sets a jōnin-against-genin contest, was 'Released on a bonus disk with the Japanese edition of the Naruto: Ultimate Ninja 3 video game for the PlayStation 2', and ja-WP's game article dates ナルティメットヒーロー3 2005-12-22, the stored date. Narutopedia's page says the contest 'was portrayed in Ultimate Ninja 3' and shows characters dead in the manga (Hiruzen, Haku, Zabuza, the Sound Four, Kimimaro) alive, which no chapter can hold. A game bonus video adapting no chapter: filler holds.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&pageids=74871410",
+     "quote": "Finally a clash! Jonin VS Genin!! Indiscriminate grand melee tournament meeting!! (2005) Fifth Hokage Tsunade creates a competition between Jonin (high level ninja) and Genin (low level ninja). Released on a bonus disk with the Japanese edition of the Naruto: Ultimate Ninja 3 video game for the PlayStation 2.",
+     "shows": "a game bonus video (en-WP cites amazon.co.jp's listing of the game for it)",
+     "lineage": "English Wikipedia, its MediaWiki API, read 2026-12-19"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&pageids=19701",
+     "quote": "|japanese release=December 22, 2005 … is the fourth Naruto OVA. … This OVA was portrayed in Ultimate Ninja 3 … In this OVA, it is possible to see some dead characters such as Hiruzen Sarutobi … Haku, Zabuza Momochi, the Sound Four, Kimimaro and Tobirama Senju.",
+     "shows": "a game-tied short whose cast no chapter can hold",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=query prop=revisions; page histories with rvlimit=50), read 2026-12-19"
+    },
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&pageids=688144",
+     "quote": ";NARUTO -ナルト- ナルティメットヒーロー3 :発売日：[[2005年]][[12月22日]] :対応機種：PlayStation 2",
+     "shows": "the game's Japanese release date, the stored date",
+     "lineage": "Japanese Wikipedia, its MediaWiki API (action=query revisions), read 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/discovery/out/triage__naruto.json",
+     "today": "not a page (a repo file): the triage entry for this id, its why as the ruling quotes it"
+    },
+    {
+     "cite": "https://naruto.fandom.com/api.php?action=parse&pageid=19701&prop=wikitext&format=json",
+     "today": "opens and shows it (read through action=query revisions, pageid 19701)"
+    },
+    {
+     "cite": "https://en.wikipedia.org/w/api.php?action=parse&pageid=74871410&prop=wikitext&format=json",
+     "today": "opens and shows it: Naruto (TV series), its OVAs section"
+    },
+    {
+     "cite": "https://ja.wikipedia.org/w/api.php?action=parse&pageid=688144&prop=wikitext&format=json",
+     "today": "opens and shows the game and its date; it says nothing of the bonus video"
+    }
+   ],
+   "value_after": "{\"anilistId\":1074,\"standing\":\"filler\",\"note\":\"original (triage): A game bonus video, not an adaptation of anything.\"}",
+   "reason_after": "Filler: a bonus video on the first-print disk of the PS2 game ナルティメットヒーロー3 (en-WP's OVA list; ja-WP dates the game 2005-12-22), a contest no chapter holds, with characters dead in the manga alive (Narutopedia), read 2026-12-19.",
+   "could_not_reach": []
+  }
+ ],
+ "repairs": [
+  {
+   "episode": 107,
+   "field": "chapters_adapted",
+   "old": "173-175, 184",
+   "new": "172 (p.11-12), 173-175, 184 (Tsunade and Lee's surgery talk)",
+   "why": "Forced by ask 31 (and recorded under ask 11): ch 172's yakiniku lunch opens on its story pp.11-12 and ep 107 carries that toast; ch 184 is here only as the surgery talk (its Sound Four half is ep 111's), so the bare '184' read as finished under C2 is wrong. Two pages of 172 are scraps under A10: START 173 stands.",
+   "sources": [
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E107.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E3%82%AA%E3%83%9E%E3%82%A8%E3%81%A8%E6%88%A6%E3%81%84%E3%81%9F%E3%81%84.%E3%81%A4%E3%81%84%E3%81%AB%E6%BF%80%E7%AA%81%E3%80%81%E3%82%B5%E3%82%B9%E3%82%B1VS%E3%83%8A%E3%83%AB%E3%83%88.WEB-DL.Hulu.ja.srt",
+    "https://hot.planeptune.us/manga/Naruto/0172-019.png",
+    "https://naruto.fandom.com/api.php?action=query&generator=categorymembers&gcmtitle=Category:Chapters&prop=revisions&rvprop=content&rvslots=main"
+   ]
+  },
+  {
+   "episode": 114,
+   "field": "start_chapter",
+   "old": "189",
+   "new": "190",
+   "why": "Forced by ask 34: the share of ch 189 new in ep 114 is story pp.16-19, at most 5 pages (A10).",
+   "sources": [
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E113.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E3%83%91%E3%83%AF%E3%83%BC%E5%85%A8%E9%96%8B.%E7%87%83%E3%81%88%E3%82%8D%E3%83%81%E3%83%A7%E3%82%A6%E3%82%B8.WEB-DL.Hulu.ja.srt",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E114.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E3%81%95%E3%82%89%E3%81%B0%E5%8F%8B%E3%82%88%E2%80%A6.%E3%81%9D%E3%82%8C%E3%81%A7%E3%82%82%E3%82%AA%E3%83%AC%E3%81%AF%E4%BF%A1%E3%81%98%E3%81%A6%E3%82%8B.WEB-DL.Hulu.ja.srt",
+    "https://hot.planeptune.us/manga/Naruto/0189-001.png",
+    "https://hot.planeptune.us/manga/Naruto/0189-018.png"
+   ]
+  },
+  {
+   "episode": 114,
+   "field": "chapters_adapted",
+   "old": "189-191",
+   "new": "189 (p.16-19), 190, 191 (Jirōbō's death and Chōji's collapse)",
+   "why": "Forced by asks 26 and 34: 189's share is pp.16-19, and ch 191 is only begun in ep 114 (its rest opens ep 115), so a bare 191 read as finished sends a reader past half a chapter.",
+   "sources": [
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E114.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E3%81%95%E3%82%89%E3%81%B0%E5%8F%8B%E3%82%88%E2%80%A6.%E3%81%9D%E3%82%8C%E3%81%A7%E3%82%82%E3%82%AA%E3%83%AC%E3%81%AF%E4%BF%A1%E3%81%98%E3%81%A6%E3%82%8B.WEB-DL.Hulu.ja.srt",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E115.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E3%81%8A%E5%89%8D%E3%81%AE%E7%9B%B8%E6%89%8B%E3%81%AF%E3%81%93%E3%81%AE%E3%82%AA%E3%83%AC%E3%81%A0.WEB-DL.Hulu.ja.srt",
+    "https://naruto.fandom.com/api.php?action=query&generator=categorymembers&gcmtitle=Category:Chapters&prop=revisions&rvprop=content&rvslots=main"
+   ]
+  },
+  {
+   "episode": 117,
+   "field": "chapters_adapted",
+   "old": "196-198",
+   "new": "196, 197, 198 (Kidōmaru's last words and Neji's collapse)",
+   "why": "Forced by ask 27: ch 198 is only begun in ep 117; its rest opens ep 118.",
+   "sources": [
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E117.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E8%B2%A0%E3%81%91%E3%82%89%E3%82%8C%E3%81%AA%E3%81%84%E7%90%86%E7%94%B1.WEB-DL.Hulu.ja.srt",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E118.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E5%A5%AA%E9%82%84%EF%BD%9E%E9%96%93%E3%81%AB%E5%90%88%E3%82%8F%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E5%99%A8%EF%BD%9E.WEB-DL.Hulu.ja.srt",
+    "https://naruto.fandom.com/api.php?action=query&generator=categorymembers&gcmtitle=Category:Chapters&prop=revisions&rvprop=content&rvslots=main"
+   ]
+  },
+  {
+   "episode": 135,
+   "field": "start_chapter",
+   "old": "null",
+   "new": "235",
+   "why": "Forced by ask 15: ep 135 opens on ch 235's first beat, after ep 134 ends on ch 234's last.",
+   "sources": [
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E135.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E5%AE%88%E3%82%8C%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E7%B4%84%E6%9D%9F.WEB-DL.Hulu.ja.srt",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E134.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E6%B6%99%E9%9B%A8.%E3%81%AA%E3%81%BF%E3%81%A0%E3%81%82%E3%82%81.%E3%81%AE%E7%B5%90%E6%9C%AB.WEB-DL.Hulu.ja.srt",
+    "https://naruto.fandom.com/api.php?action=query&generator=categorymembers&gcmtitle=Category:Chapters&prop=revisions&rvprop=content&rvslots=main"
+   ]
+  },
+  {
+   "episode": 135,
+   "field": "chapters_adapted",
+   "old": "null",
+   "new": "235, 236 (Shikamaru's visit and Naruto's apology to Sakura), 237, 238 (Sasuke at Orochimaru's base; the Akatsuki meeting)",
+   "why": "Forced by asks 15 and 32: ch 238's Konoha farewell and Naruto's departure are ep 220's, so 238 stays open after ep 135 (C1); 236 names only the scenes the track shows.",
+   "sources": [
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E135.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E5%AE%88%E3%82%8C%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E7%B4%84%E6%9D%9F.WEB-DL.Hulu.ja.srt",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S09E220.%E3%80%90%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E7%B7%A84%E3%80%91%E6%97%85%E7%AB%8B%E3%81%A1.WEB-DL.Hulu.ja.srt",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Departure%20(episode)"
+   ]
+  },
+  {
+   "episode": 134,
+   "field": "anchor",
+   "old": "null (no anchor; the partial annotation said ep 134 ends mid-235)",
+   "new": "{\"episode\":134,\"end_chapter\":234,\"start_chapter\":232,\"chapters_adapted\":\"232, 233, 234\",\"volume\":26,\"source\":\"manual\"}",
+   "why": "Forced by ask 32: with the annotation's split gone, ep 134 is an exact per-episode adaptation (A3): it opens on Naruto's answer to Sasuke's second state and the seal's erosion (ch 232) and ends on the Akatsuki member at the Valley (ch 234's last beat). Its first line may sit on ch 231's last page, a scrap at most.",
+   "sources": [
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S05E134.%E3%80%90%E3%82%B5%E3%82%B9%E3%82%B1%E5%A5%AA%E9%82%84%E7%B7%A8%E3%80%91%E6%B6%99%E9%9B%A8.%E3%81%AA%E3%81%BF%E3%81%A0%E3%81%82%E3%82%81.%E3%81%AE%E7%B5%90%E6%9C%AB.WEB-DL.Hulu.ja.srt",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&titles=The%20End%20of%20Tears&rvprop=ids|timestamp|user|comment|content&rvslots=main&rvlimit=50",
+    "https://naruto.fandom.com/api.php?action=query&generator=categorymembers&gcmtitle=Category:Chapters&prop=revisions&rvprop=content&rvslots=main"
+   ]
+  }
+ ],
+ "flags_for_sean": [
+  "fan scan only: the page counts behind asks 31 (ch 172 pp.11-12) and 34 (ch 189 pp.16-19) rest on Weeb Central's pages alone (folios 18, 171 and 189 fixed the counts); a second check is another scan or an official page.",
+  "Narutopedia's ep fields 107 (172-176, 184), 108 (176-178), 128 (218-220) and 134 (232-234) were rewritten on 2026-12-04 by one editor with no summaries: 134's edit is borne out by the Hulu track; 107's '176' is against it (ep 107 ends on Sakura's scream); 108's '178' and 128's '220' are not established.",
+  "listfist.com and animefillerguide.com print Narutopedia's pre-2026-12-04 fields for eps 107-135 (111 = 183-186, 118 = 198-199, 134 = 231-235), so they are one lineage with the wiki, never a second source; animestoryguide.com is a parked domain with no archived Naruto guide, so every Naruto anchor whose note says 'listfist + animestoryguide' rests on one lineage.",
+  "Ep 220 'Departure' (mixed) carries ch 238's Konoha farewell montage and Naruto's departure (Narutopedia's field '238'; the Hulu track from 17:35) and holds no anchor; after it the walk would read 239 (Kakashi Gaiden, 239-244, not in this anime). A row for the anchor research.",
+  "Canon and mixed rows 111-113, 115-116, 118-123, 125-126, 128-131 and 133 hold no anchor though Narutopedia states each one's chapters (111: 184-186; 112: 186-187; 113: 188-189; 115: 191-193; 116: 194-195; 118: 198-200; 119: 200-202; 120: 202-204; 121: 205-206; 122: 207-208; 123: 209-210; 125: 213-215; 126: 215-216; 128: 218-220; 129: 220-223; 130: 223-224; 133: 229-231): A3 promotion targets, and the C2 walk sees nothing between the anchored rows.",
+  "Outside this split (naruto-a's rows): ja-WP's 各話リスト gives eps 13-18, 31 and 65 other first-air dates than stored (13: 2002-12-26 vs 2002-12-21; 14-17: 2003-01-09/16/23/30 vs 2002-12-22..25; 18: 2003-02-06 vs 2003-01-31; 31: 2003-04-30 vs 2003-05-02; 65: 2004-01-07 vs 2003-12-31) and prints no date for 83; syobocal TID 210 would settle it.",
+  "Not established: whether ep 124's closing self-introduction 「木の葉同盟国 砂の…忍だ」 is ch 212's last page or ch 213's first (END 212 holds either way while ep 125 is unanchored).",
+  "No wave-2 folder for the shared fetch clock was named, so this run made /private/tmp/claude-501/s/818849672816/scratchpad/rm81w2/wcget; any other wave-2 agent on Weeb Central should use the same folder.",
+  "naruto.fandom.com/robots.txt answered a Cloudflare challenge (403) to a plain fetch; per the fandom record the wiki was read only through its api.php."
+ ]
+}

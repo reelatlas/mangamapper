@@ -1,0 +1,1783 @@
+{
+ "series_id": "my-hero-academia",
+ "asks_answered": [
+  7,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  33,
+  34,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  59,
+  60,
+  67,
+  72,
+  73,
+  75
+ ],
+ "summary": "Of 27 asks: 18 kept, 7 changed, 2 retired, none unsettled; every anchor ruling rests on the fandom's episode and chapter pages beside programming-cafe's independent table, with the subtitle tracks for the episode side. The strongest changes: ep 61's END moves 120 → 121 (nine pages of 121, no scrap under A47), eps 60 and 62 get the STARTs A10 and A12 give (114 and 121), the 60/62 reorder narrows to ch 115, and eps 32 and 58 become divergence rows instead of chapterless grafts.",
+ "rulings": [
+  {
+   "ask": 7,
+   "rule": "A43",
+   "map": "applied/batch-10",
+   "value_stored": "{\"episodes\":[64],\"kind\":\"divergence\",\"chapters\":null,\"note\":\"research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): anime-original recap (journalist visits U.A.)\"}",
+   "verdict": "retire",
+   "finding": "Ep 64 is anime-original (freelance journalist Taneo Tokuda visits Class 1-A's dorm hunting All Might's successor) built around retold material of the series so far, so the batch-10 fact holds. But the divergence row this ruling made is gone: the 2026-09-04 rekind moved it to recap{the series so far (an anime-original recap framed as a news feature)} with keepFrom false, and the stored annotations hold only that recap on ep 64 (ask 72 is its live record).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2064",
+     "quote": "|adapted from = ",
+     "shows": "the fandom names no chapter for ep 64",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第64話 スクープ雄英1年A組 … オリジナル",
+     "shows": "an independent table calls ep 64 original",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2%20(%E3%82%A2%E3%83%8B%E3%83%A1)",
+     "quote": "| Title = スクープ雄英1年A組{{Efn2|name=\"aniori\"}}",
+     "shows": "ja-WP marks ep 64 アニメオリジナルエピソード",
+     "lineage": "ja.wikipedia 僕のヒーローアカデミア (アニメ), wikitext through the MediaWiki API (revision 2026-12-11T21:25:47Z), read 2026-12-19; its 各話リスト marks アニメオリジナル episodes by a footnote; a lineage of its own (it names no chapters)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%204/%5BHorribleSubs%5D%20Boku%20no%20Hero%20Academia%20-%2064%20%5B1080p%5D%5BRetimed%20From%20Netflix%5D.srt",
+     "quote": "（特田）17番 爆豪勝己(かつき)",
+     "shows": "about 11:43, Tokuda's roll call of Class 1-A's Quirks over the students, one of the retold passages; 03:08 re-tells All Might's 'UNITED STATES OF SMASH' from the Kamino fight",
+     "lineage": "subtitles: the file '[HorribleSubs] Boku no Hero Academia - 64 [1080p][Retimed From Netflix].srt' (Japanese text), Ajatt-Tools/kitsunekko-mirror (folder anilist_id 104276), read through raw.githubusercontent.com after its robots file (404), Japanese, read 2026-12-19; the episode's own words; not calibrated against a viewing of Sean's, so medium at most where it stands alone; the file was read and deleted"
+    },
+    {
+     "url": "the RM81 wave 2 context (stored state read 2026-12-19): ctx/my-hero-academia.md",
+     "quote": "ep64 recap {the series so far (an anime-original recap framed as a news feature)}: batch 10: \"anime-original recap\" filed as an empty divergence.",
+     "shows": "no divergence row stands on ep 64 today",
+     "lineage": "our stored state as the context prints it (not a source on the episode)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-10.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-research-batch-10.ts, line 176 holds this entry verbatim"
+    },
+    {
+     "cite": "scratchpad batch10/my-hero-academia.json (session scratchpad, not on disk)",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    },
+    {
+     "cite": "docs/changelog.md §12.29",
+     "today": "not a page; changelog §12 item 29 opens (ITEM-4 BATCH 5 = research batch 10, 2026-08-23)"
+    }
+   ],
+   "value_after": null,
+   "reason_after": "Ep 64 is anime-original (fandom, programming-cafe, ja-WP) around retold material (its subtitle track); the fact now stands as recap{…} (ask 72), so this divergence record describes a row that no longer exists.",
+   "retire_why": "scripts/ingest/lib/rulings/applied/batch-20-waves-9-16.ts (RK_MOVES): recap('my-hero-academia', 64, 'divergence', 'the series so far (an anime-original recap framed as a news feature)', false, 'batch 10: \"anime-original recap\" filed as an empty divergence', …), under the block header 'The old row is deleted unless keepFrom'; scripts/ingest/history/rekind-recaps.ts line 37 deletes the divergence row when keepFrom is unset. The context's stored annotations list only 'ep64 recap {…}'.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 19,
+   "rule": "A3",
+   "map": "applied/batch-12",
+   "value_stored": "{\"episode\":42,\"chapter\":76,\"start_chapter\":74,\"chapters_adapted\":\"74, 75, 76\",\"volume\":9,\"source\":\"manual\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): 'My Hero' — Kota rescue. fandom + Wikipedia S3\"}",
+   "verdict": "keep",
+   "finding": "Ep 42 'My Hero' adapts chs 74-76 whole on both lineages, and ch 76's title is the episode's ('My Hero'); ep 43 opens on ch 77. END 76, START 74, volume 9 (vol 9 = 72-80) hold.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2042",
+     "quote": "|adapted from = [[Chapter 74]]<br> … [[Chapter 75]]<br> … [[Chapter 76]]",
+     "shows": "ep 42 adapts 74, 75, 76 with no page split",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2076",
+     "quote": "|chapter title = My Hero",
+     "shows": "ch 76's title is the episode's; its page names '[[Episode 42]]' only",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2077",
+     "quote": "|anime episode = [[Episode 43]]",
+     "shows": "ch 77 opens ep 43",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第42話 僕のヒーロー … 74～76",
+     "shows": "an independent table gives ep 42 = 74-76",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-12.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-research-batch-12.ts, which holds this entry verbatim"
+    },
+    {
+     "cite": "scratchpad batch12/my-hero-academia.json (session scratchpad, not on disk)",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    },
+    {
+     "cite": "docs/changelog.md §12.31",
+     "today": "not a page; changelog §12 item 31 opens (ITEM-4 BATCH 7 = research batch 12, 2026-08-23)"
+    }
+   ],
+   "value_after": "{\"episode\":42,\"chapter\":76,\"start_chapter\":74,\"chapters_adapted\":\"74, 75, 76\",\"volume\":9,\"source\":\"manual\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): 'My Hero' — Kota rescue. fandom + Wikipedia S3\"}",
+   "reason_after": "Ep 42 'My Hero' adapts chs 74-76 (fandom episode and chapter pages; programming-cafe 74～76, read 2026-12-19); ch 76's title is the episode's and ep 43 opens on 77.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 20,
+   "rule": "A3",
+   "map": "applied/batch-12",
+   "value_stored": "{\"episode\":45,\"chapter\":83,\"start_chapter\":82,\"chapters_adapted\":\"82, 83\",\"volume\":10,\"source\":\"manual\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Forest Training Camp ends; 46 opens Hideout Raid at 84. fandom + Wikipedia\"}",
+   "verdict": "keep",
+   "finding": "Ep 45 'What a Twist!' adapts chs 82-83 whole on both lineages (ch 82's title is the episode's), and ep 46 'From Iida to Midoriya' opens on ch 84, whose title it carries. END 83, START 82, volume 10 hold.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2045",
+     "quote": "|adapted from = [[Chapter 82]]<br> … [[Chapter 83]]",
+     "shows": "ep 45 adapts 82 and 83",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2084",
+     "quote": "|chapter title = From Ida to Midoriya",
+     "shows": "ch 84 is ep 46's title chapter; its page names '[[Episode 46]]'",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第45話 転転転！ … 82～83",
+     "shows": "ep 45 = 82-83",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第46話 飯田から緑谷へ … 84～85",
+     "shows": "ep 46 opens on 84",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-12.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-research-batch-12.ts, which holds this entry verbatim"
+    },
+    {
+     "cite": "scratchpad batch12/my-hero-academia.json (session scratchpad, not on disk)",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    },
+    {
+     "cite": "docs/changelog.md §12.31",
+     "today": "not a page; changelog §12 item 31 opens (ITEM-4 BATCH 7 = research batch 12, 2026-08-23)"
+    }
+   ],
+   "value_after": "{\"episode\":45,\"chapter\":83,\"start_chapter\":82,\"chapters_adapted\":\"82, 83\",\"volume\":10,\"source\":\"manual\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Forest Training Camp ends; 46 opens Hideout Raid at 84. fandom + Wikipedia\"}",
+   "reason_after": "Ep 45 adapts chs 82-83 (fandom; programming-cafe 82～83, read 2026-12-19); ep 46 opens the hideout raid on ch 84, its title chapter.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 21,
+   "rule": "A3",
+   "map": "applied/batch-12",
+   "value_stored": "{\"episode\":50,\"chapter\":97,\"start_chapter\":95,\"chapters_adapted\":\"94 (p18-22), 95, 96, 97 (p1-15)\",\"volume\":11,\"source\":\"manual\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): All Might vs AFO climax. fandom + Wikipedia\"}",
+   "verdict": "keep",
+   "finding": "Ep 50 adapts the last five pages of ch 94 (pp.18-22 in the volume's 22-page count), chs 95-96 and ch 97 pp.1-15; programming-cafe gives 94～97. Five pages are scraps under A10, so START 95; the 15-page share of 97 is no scrap (A47), so END 97 with the continue in 97.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2050",
+     "quote": "|adapted from = [[Chapter 94]] (p. 18 - 22)<br> … [[Chapter 95]]<br> … [[Chapter 96]]<br> … [[Chapter 97]] (p. 1 - 15)",
+     "shows": "the page splits of ep 50",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2094",
+     "quote": "|anime episode = [[Episode 49]] <small>(p. 1 – 17)</small> <br>",
+     "shows": "ch 94's first 17 pages are ep 49's; its page count is '19<br> 22 (Volume)'",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2097",
+     "quote": "|anime episode = [[Episode 50]] <small>(p. 1 – 15)</small> <br>",
+     "shows": "ch 97 split p.1-15 (ep 50) / p.16-19 (ep 51)",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第50話 始まりの終わり 終わりの始まり … 94～97",
+     "shows": "an independent table gives ep 50 = 94-97",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-12.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-research-batch-12.ts, which holds this entry verbatim"
+    },
+    {
+     "cite": "scratchpad batch12/my-hero-academia.json (session scratchpad, not on disk)",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    },
+    {
+     "cite": "docs/changelog.md §12.31",
+     "today": "not a page; changelog §12 item 31 opens (ITEM-4 BATCH 7 = research batch 12, 2026-08-23)"
+    }
+   ],
+   "value_after": "{\"episode\":50,\"chapter\":97,\"start_chapter\":95,\"chapters_adapted\":\"94 (p18-22), 95, 96, 97 (p1-15)\",\"volume\":11,\"source\":\"manual\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): All Might vs AFO climax. fandom + Wikipedia\"}",
+   "reason_after": "Ep 50 = 94 (pp.18-22, five pages: scraps, A10), 95, 96, 97 (pp.1-15) on the fandom's episode and chapter pages; programming-cafe 94～97 (read 2026-12-19). END 97 open (C1).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 22,
+   "rule": "A3",
+   "map": "applied/batch-12",
+   "value_stored": "{\"episode\":53,\"chapter\":103,\"start_chapter\":102,\"chapters_adapted\":\"102, 103\",\"volume\":12,\"source\":\"manual\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): 'The Test' = ch 103 title. fandom + Wikipedia\"}",
+   "verdict": "keep",
+   "finding": "Ep 53 'The Test' adapts chs 102-103 on the fandom's episode page and on programming-cafe, and its track ends on the close of ch 103 (the 'Crushing of U.A.' volley; Aizawa's line that a hero overturns a pinch), while ep 54 opens on ch 104's counterattack. The fandom's chapter pages also list ep 53 under chs 101 and 104 with no pages; that single-lineage mark does not move the END (A47's existence clause), so END 103, START 102, volume 12 hold.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2053",
+     "quote": "|adapted from = [[Chapter 102]]<br> … [[Chapter 103]]",
+     "shows": "ep 53 = 102, 103",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%20103",
+     "quote": "|chapter title = The Test ",
+     "shows": "ch 103's title is the episode's",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%20104",
+     "quote": "|anime episode = [[Episode 53]]<br> … [[Episode 54]]",
+     "shows": "the chapter page alone also names ep 53 for ch 104, with no page count",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第53話 THE試験 … 102～103",
+     "shows": "an independent table gives ep 53 = 102-103",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第54話 這い寄る士傑高校 … 104～106",
+     "shows": "ep 54 opens on 104",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%203/%5BHorribleSubs%5D%20Boku%20no%20Hero%20Academia%20-%2053%20%5B1080p%5D%5BRetimed%20From%20Netflix%5D.srt",
+     "quote": "理不尽(ピンチ)を覆していくのがヒーロー",
+     "shows": "about 21:21, Aizawa's line that closes ch 103 ('being a Hero means that they have to get themselves out of a pinch', the fandom's ch 103 summary); 20:18 Ms. Joke names 雄英潰し",
+     "lineage": "subtitles: the file '[HorribleSubs] Boku no Hero Academia - 53 [1080p][Retimed From Netflix].srt' (Japanese text), Ajatt-Tools/kitsunekko-mirror (folder anilist_id 100166), read through raw.githubusercontent.com after its robots file (404), Japanese, read 2026-12-19; the episode's own words; not calibrated against a viewing of Sean's, so medium at most where it stands alone; the file was read and deleted"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%203/%5BHorribleSubs%5D%20Boku%20no%20Hero%20Academia%20-%2054%20%5B1080p%5D%5BRetimed%20From%20Netflix%5D.srt",
+     "quote": "（耳郎）音響増幅 アンプリファージャック",
+     "shows": "about 04:44 of ep 54, Jiro's Heartbeat Distortion, which the fandom's ch 104 summary places in ch 104",
+     "lineage": "subtitles: the file '[HorribleSubs] Boku no Hero Academia - 54 [1080p][Retimed From Netflix].srt' (Japanese text), Ajatt-Tools/kitsunekko-mirror (folder anilist_id 100166), read through raw.githubusercontent.com after its robots file (404), Japanese, read 2026-12-19; the episode's own words; not calibrated against a viewing of Sean's, so medium at most where it stands alone; the file was read and deleted"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-12.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-research-batch-12.ts, which holds this entry verbatim"
+    },
+    {
+     "cite": "scratchpad batch12/my-hero-academia.json (session scratchpad, not on disk)",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    },
+    {
+     "cite": "docs/changelog.md §12.31",
+     "today": "not a page; changelog §12 item 31 opens (ITEM-4 BATCH 7 = research batch 12, 2026-08-23)"
+    }
+   ],
+   "value_after": "{\"episode\":53,\"chapter\":103,\"start_chapter\":102,\"chapters_adapted\":\"102, 103\",\"volume\":12,\"source\":\"manual\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): 'The Test' = ch 103 title. fandom + Wikipedia\"}",
+   "reason_after": "Ep 53 adapts chs 102-103 (fandom episode page; programming-cafe 102～103, read 2026-12-19); its subtitle track ends on ch 103's close and ep 54 opens on 104. The fandom's chapter-page mark of ep 53 on 101 and 104 is one lineage with no pages (A47's existence clause).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 23,
+   "rule": "A3",
+   "map": "applied/batch-12",
+   "value_stored": "{\"episode\":57,\"chapter\":110,\"start_chapter\":109,\"chapters_adapted\":\"109, 110\",\"volume\":13,\"source\":\"manual\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): last manga ep before the movie tie-in. fandom + Wikipedia\"}",
+   "verdict": "keep",
+   "finding": "Ep 57 'Rescue Exercises' adapts chs 109-110 whole on both lineages; ep 58 is the anime-original special and ep 59 opens on ch 111. END 110, START 109, volume 13 hold.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2057",
+     "quote": "|adapted from = [[Chapter 109]]<br> … [[Chapter 110]]",
+     "shows": "ep 57 = 109, 110",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%20111",
+     "quote": "|anime episode = [[Episode 59]]",
+     "shows": "ch 111 opens ep 59",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第57話 救助演習 … 第13巻 109～110",
+     "shows": "an independent table gives ep 57 = 109-110",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第59話 何をしてんだよ … 111～113",
+     "shows": "ep 59 opens on 111",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-12.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-research-batch-12.ts, which holds this entry verbatim"
+    },
+    {
+     "cite": "scratchpad batch12/my-hero-academia.json (session scratchpad, not on disk)",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    },
+    {
+     "cite": "docs/changelog.md §12.31",
+     "today": "not a page; changelog §12 item 31 opens (ITEM-4 BATCH 7 = research batch 12, 2026-08-23)"
+    }
+   ],
+   "value_after": "{\"episode\":57,\"chapter\":110,\"start_chapter\":109,\"chapters_adapted\":\"109, 110\",\"volume\":13,\"source\":\"manual\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): last manga ep before the movie tie-in. fandom + Wikipedia\"}",
+   "reason_after": "Ep 57 adapts chs 109-110 (fandom; programming-cafe 109～110, read 2026-12-19), the last manga episode before the ep 58 special; ep 59 opens on 111.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 24,
+   "rule": "A3",
+   "map": "applied/batch-12",
+   "value_stored": "{\"episode\":61,\"chapter\":120,\"start_chapter\":118,\"chapters_adapted\":\"117 (p10-15), 118, 119, 120, 121 (p1-9)\",\"volume\":14,\"source\":\"manual\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): 'Deku vs. Kacchan 2' — majority holds END at 120. fandom + Wikipedia\"}",
+   "verdict": "change",
+   "finding": "Ep 61 ends inside ch 121, adapting its first nine pages: All Might's explanation of One For All to Bakugo, the punishment of house arrest, and the next day's cleaning with Bakugo's advice on Shoot Style; ep 62 takes pp.10-17. Programming-cafe also puts 121 in ep 61. Nine pages is no scrap, so under A4 and A47 as they read today the END is 121, not 120 (the 'majority holds END' convention of batch 12 is retired); START 117 holds (6 pages of the preceding chapter count under A10).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2061",
+     "quote": "|adapted from = [[Chapter 117]] (p. 10 - 15)<br> … [[Chapter 121]] (p. 1 - 9)",
+     "shows": "ep 61's span with its page splits",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%20121",
+     "quote": "|anime episode = [[Episode 61]] <small>(p. 1 – 9)</small> <br>",
+     "shows": "ch 121 split p.1-9 (ep 61) / p.10-17 (ep 62)",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第61話 デクVSかっちゃん2 … 118 第14巻 119～121",
+     "shows": "an independent table puts ch 121 in ep 61",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%203/%5BHorribleSubs%5D%20Boku%20no%20Hero%20Academia%20-%2061%20%5B1080p%5D%5BRetimed%20From%20Netflix%5D.srt",
+     "quote": "爆豪は４日間 緑谷は３日間の寮内謹慎！",
+     "shows": "about 20:00, Aizawa's house arrest, which the fandom's ch 121 summary places in that chapter; 22:18 Todoroki asks about the license supplementary course and 22:38 Bakugo's Shoot Style advice, also ch 121 before the opening ceremony",
+     "lineage": "subtitles: the file '[HorribleSubs] Boku no Hero Academia - 61 [1080p][Retimed From Netflix].srt' (Japanese text), Ajatt-Tools/kitsunekko-mirror (folder anilist_id 100166), read through raw.githubusercontent.com after its robots file (404), Japanese, read 2026-12-19; the episode's own words; not calibrated against a viewing of Sean's, so medium at most where it stands alone; the file was read and deleted"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%203/%5BHorribleSubs%5D%20Boku%20no%20Hero%20Academia%20-%2062%20%5B1080p%5D%5BRetimed%20From%20Netflix%5D.srt",
+     "quote": "（飯田(いいだ)） みんな いいか？",
+     "shows": "about 10:56 of ep 62, Iida keeping formation on the way to the ceremony, the scene the ch 121 summary gives after the cleaning: ep 62 takes the chapter from there",
+     "lineage": "subtitles: the file '[HorribleSubs] Boku no Hero Academia - 62 [1080p][Retimed From Netflix].srt' (Japanese text), Ajatt-Tools/kitsunekko-mirror (folder anilist_id 100166), read through raw.githubusercontent.com after its robots file (404), Japanese, read 2026-12-19; the episode's own words; not calibrated against a viewing of Sean's, so medium at most where it stands alone; the file was read and deleted"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-12.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-research-batch-12.ts, which holds this entry verbatim"
+    },
+    {
+     "cite": "scratchpad batch12/my-hero-academia.json (session scratchpad, not on disk)",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    },
+    {
+     "cite": "docs/changelog.md §12.31",
+     "today": "not a page; changelog §12 item 31 opens (ITEM-4 BATCH 7 = research batch 12, 2026-08-23)"
+    }
+   ],
+   "value_after": "{\"episode\": 61, \"chapter\": 121, \"start_chapter\": 117, \"chapters_adapted\": \"117 (p.10-15), 118, 119, 120, 121 (p.1-9)\", \"volume\": 14, \"source\": \"manual\", \"note\": \"RM81 wave 2 (2026-12-19): 'Deku vs. Kacchan 2' — ch 121 pp.1-9 (All Might tells Bakugo the truth of One For All, Aizawa's house arrest, the next day's dorm cleaning) is nine pages, no scrap, so END 121 (A4; A47 holds back five pages or fewer) and the continue is in 121 (C1). fandom episode and chapter pages + programming-cafe 118, 119～121 + the ep 61 subtitle track\"}",
+   "reason_after": "Ep 61 adapts 117 (pp.10-15), 118-120 and 121 (pp.1-9) (fandom episode and chapter pages; programming-cafe 118, 119～121; the ep 61 subtitle track, read 2026-12-19); nine pages of 121 is no scrap, so END 121 open (A4, A47, C1).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 25,
+   "rule": "A43",
+   "map": "applied/batch-12",
+   "value_stored": "{\"episodes\":[39],\"kind\":\"partial\",\"chapters\":\"49.5 (partial) + recap\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): recap ep with anime-original pool scene\"}",
+   "verdict": "retire",
+   "finding": "Ep 39 is an anime-original pool day around retold flashbacks, and its one source tie is ch 49.5 'The Summer Hope', a two-page extra (Kaminari and Mineta daydreaming of the girls in swimsuits) that is the episode's excuse. The partial{49.5 (partial) + recap} this ruling made no longer exists: the recap became recap{the series so far} on 2026-09-04 and Sean replaced the partial with graft{49.5} (weight sliver) the same day; both stand today.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2049.5",
+     "quote": "|pages = 2",
+     "shows": "ch 49.5 is a two-page extra; its page names '[[Episode 39]]' and its summary is 'Denki Kaminari and Minoru Mineta both relax and think about seeing the girls in [[Class 1-A]] in swimsuits because it's summer.'",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%203/%5BHorribleSubs%5D%20Boku%20no%20Hero%20Academia%20-%2039%20%5B1080p%5D%5BRetimed%20From%20Netflix%5D.srt",
+     "quote": "（峰田）ふだんとは違う 女子の新たな魅力を―",
+     "shows": "about 09:20, Mineta's scheme that is ch 49.5's whole content, used as the episode's premise",
+     "lineage": "subtitles: the file '[HorribleSubs] Boku no Hero Academia - 39 [1080p][Retimed From Netflix].srt' (Japanese text), Ajatt-Tools/kitsunekko-mirror (folder anilist_id 100166), read through raw.githubusercontent.com after its robots file (404), Japanese, read 2026-12-19; the episode's own words; not calibrated against a viewing of Sean's, so medium at most where it stands alone; the file was read and deleted"
+    },
+    {
+     "url": "the RM81 wave 2 context (stored state read 2026-12-19): ctx/my-hero-academia.md",
+     "quote": "ep39 graft {49.5}: weight: SLIVER -- because the two pages are the episode's EXCUSE, not its story.",
+     "shows": "the stored annotations on ep 39 today are graft{49.5} and recap{the series so far}; no partial",
+     "lineage": "our stored state as the context prints it (not a source on the episode)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-12.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-research-batch-12.ts, which holds this entry verbatim"
+    },
+    {
+     "cite": "scratchpad batch12/my-hero-academia.json (session scratchpad, not on disk)",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    },
+    {
+     "cite": "docs/changelog.md §12.31",
+     "today": "not a page; changelog §12 item 31 opens (ITEM-4 BATCH 7 = research batch 12, 2026-08-23)"
+    }
+   ],
+   "value_after": null,
+   "reason_after": "The 49.5 tie is a two-page graft (fandom ch 49.5; the ep 39 subtitle track) and the recap has its own row; this partial was deleted by Sean's ruling of 2026-09-04 (ask 75).",
+   "retire_why": "scripts/ingest/lib/rulings/applied/batch-21.ts: { seriesId: 'my-hero-academia', ruleId: 'T28', value: { episode: 39, deletedKind: 'partial' }, reason: 'replaced by graft{49.5} weight sliver (the recap became its own kind on 2026-09-04)', ruledBy: 'Sean' } (applied by scripts/ingest/history/batch21-apply-wave2.ts line 26); the recap half is scripts/ingest/lib/rulings/applied/batch-20-waves-9-16.ts recap('my-hero-academia', 39, 'partial', 'the series so far', …). The rows it rules on are gone.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 26,
+   "rule": "A43",
+   "map": "applied/batch-12",
+   "value_stored": "{\"episodes\":[58],\"kind\":\"graft\",\"chapters\":null,\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): 'Save the World with Love!' — Two Heroes tie-in; adapts nothing\"}",
+   "verdict": "change",
+   "finding": "Ep 58 is an anime-original 24時間テレビ special that sets up the film Two Heroes and adapts no manga page, as the ruling's own note says ('adapts nothing'). But the kind is wrong: a graft is a scene moved from elsewhere in the source (the labels registry reads graft as 'moved scene'), and a graft with no chapters on this row claims a tie that does not exist; the shape for a wholly original episode is the divergence the catalog already uses on ep 104 (the Selkie movie prologue). The stored graft is retired under A45 and the divergence takes its place.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2058",
+     "quote": "|adapted from = ''[[My Hero Academia: Two Heroes]]''",
+     "shows": "the fandom ties ep 58 to the film, not to a chapter",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2%20(%E3%82%A2%E3%83%8B%E3%83%A1)",
+     "quote": "本作の宣伝も兼ねたオリジナルアニメ「特別編・愛で地球を救え！」が放送された",
+     "shows": "ja-WP: an original anime that doubles as the film's promotion",
+     "lineage": "ja.wikipedia 僕のヒーローアカデミア (アニメ), wikitext through the MediaWiki API (revision 2026-12-11T21:25:47Z), read 2026-12-19; its 各話リスト marks アニメオリジナル episodes by a footnote; a lineage of its own (it names no chapters)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=My%20Hero%20Academia%20season%203",
+     "quote": "In this anime-exclusive story taking place before the summer training camp",
+     "shows": "en-WP calls it anime-exclusive",
+     "lineage": "en.wikipedia 'My Hero Academia season 3', wikitext through the MediaWiki API, read 2026-12-19; its summaries are partly copied from the fandom's (the sentence quoted is not in the fandom's summary)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第58話 特別編・愛で地球を救え！",
+     "shows": "an independent table leaves ep 58's chapter cell empty (between 第57話 … 109～110 and 第59話 … 111～113)",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%203/%5BHorribleSubs%5D%20Boku%20no%20Hero%20Academia%20-%2058%20%5B1080p%5D%5BRetimed%20From%20Netflix%5D.srt",
+     "quote": "（出久）ヴィランが死んでる",
+     "shows": "about 08:41, the staged-murder training scenario, original throughout (04:34 Aizawa: 状況判断力 対応力を 鍛える訓練)",
+     "lineage": "subtitles: the file '[HorribleSubs] Boku no Hero Academia - 58 [1080p][Retimed From Netflix].srt' (Japanese text), Ajatt-Tools/kitsunekko-mirror (folder anilist_id 100166), read through raw.githubusercontent.com after its robots file (404), Japanese, read 2026-12-19; the episode's own words; not calibrated against a viewing of Sean's, so medium at most where it stands alone; the file was read and deleted"
+    },
+    {
+     "url": "the RM81 wave 2 context (stored state read 2026-12-19): ctx/my-hero-academia.md",
+     "quote": "ep104 divergence: research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): 100% anime-original ('Long Time No See, Selkie') — movie prologue",
+     "shows": "the catalog's shape for the other wholly original movie tie-in",
+     "lineage": "our stored state as the context prints it (not a source on the episode)"
+    },
+    {
+     "url": "scripts/ingest/lib/annotations.ts",
+     "quote": "'graft', // scenes from elsewhere in the source woven in (bonus / fractional chapters)",
+     "shows": "what the graft kind claims",
+     "lineage": "the repo's own file, read 2026-12-19 (a record, not a source on the episode)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-12.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-research-batch-12.ts, which holds this entry verbatim"
+    },
+    {
+     "cite": "scratchpad batch12/my-hero-academia.json (session scratchpad, not on disk)",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    },
+    {
+     "cite": "docs/changelog.md §12.31",
+     "today": "not a page; changelog §12 item 31 opens (ITEM-4 BATCH 7 = research batch 12, 2026-08-23)"
+    }
+   ],
+   "value_after": "{\"episodes\": [58], \"kind\": \"divergence\", \"chapters\": null, \"note\": \"RM81 wave 2 (2026-12-19): 'Special Episode: Save the World with Love!' is 100% anime-original — a capture-training mystery with All Might as the villain and teachers as hostages, closing on All Might's invitation to I-Expo that sets up the film Two Heroes; it adapts no manga pages (ja-WP: 「本作の宣伝も兼ねたオリジナルアニメ」; en-WP: 'anime-exclusive story'). Filed as a graft in batch 12; a graft names a moved scene from the source and there is none (the ep 104 precedent: divergence, 'movie prologue').\"}",
+   "reason_after": "Ep 58 is a wholly original movie tie-in that adapts no chapter (fandom, ja-WP, en-WP, programming-cafe's empty cell, its subtitle track, read 2026-12-19): divergence with no chapters, as ep 104; the graft is retired (A45).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 27,
+   "rule": "A43",
+   "map": "applied/batch-12",
+   "value_stored": "{\"episodes\":[60,62],\"kind\":\"rearranged\",\"chapters\":\"113-122\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): ch 115 aired out of order (60 pulls p15-17 forward; 62 goes back for p1-14)\"}",
+   "verdict": "change",
+   "finding": "The fact holds: ch 115 is split, its closing Tartarus pages (pp.15-17) in ep 60 and its first 14 pages (Twice's introduction, ending on Overhaul's first appearance) held back to open ep 62, after ep 61 reached ch 121. But the chapters field names the whole stretch 113-122 when only ch 115 moves; A41 asks the annotation to name what actually jumps, so the value narrows to 115 and the note says what moved where.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%20115",
+     "quote": "|anime episode = [[Episode 60]] <small>(p. 15 – 17)</small> <br/>",
+     "shows": "ch 115 split p.15-17 (ep 60) / p.1-14 (ep 62); its summary ends 'the scene switches to the maximum high-security prison … All Might states that he is here to settle things with him'",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第62話 出会いの季節 … 第13巻 115 第14巻 121～122",
+     "shows": "an independent table puts ch 115 in ep 62 beside 121-122",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第60話 てめェの“個性”の話だ … 114～117",
+     "shows": "ep 60 = 114-117",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%203/%5BHorribleSubs%5D%20Boku%20no%20Hero%20Academia%20-%2062%20%5B1080p%5D%5BRetimed%20From%20Netflix%5D.srt",
+     "quote": "（分倍河原(ぶばいがわら)）大事なのは 自分が誰なのか よく知ることだ",
+     "shows": "00:08, ep 62 opens on Twice's monologue (ch 115's first page per its summary); 09:16 Overhaul appears (（オーバーホール） 大の大人が何人もそろって―), then 10:56 the ch 121 scenes",
+     "lineage": "subtitles: the file '[HorribleSubs] Boku no Hero Academia - 62 [1080p][Retimed From Netflix].srt' (Japanese text), Ajatt-Tools/kitsunekko-mirror (folder anilist_id 100166), read through raw.githubusercontent.com after its robots file (404), Japanese, read 2026-12-19; the episode's own words; not calibrated against a viewing of Sean's, so medium at most where it stands alone; the file was read and deleted"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%203/%5BHorribleSubs%5D%20Boku%20no%20Hero%20Academia%20-%2060%20%5B1080p%5D%5BRetimed%20From%20Netflix%5D.srt",
+     "quote": "オール･フォー･ワン",
+     "shows": "about 10:16, All Might meets All For One in Tartarus (115's closing pages into ch 116), between the license results (ch 114) and the Bakugo scene of ch 117",
+     "lineage": "subtitles: the file '[HorribleSubs] Boku no Hero Academia - 60 [1080p][Retimed From Netflix].srt' (Japanese text), Ajatt-Tools/kitsunekko-mirror (folder anilist_id 100166), read through raw.githubusercontent.com after its robots file (404), Japanese, read 2026-12-19; the episode's own words; not calibrated against a viewing of Sean's, so medium at most where it stands alone; the file was read and deleted"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-12.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-research-batch-12.ts, which holds this entry verbatim"
+    },
+    {
+     "cite": "scratchpad batch12/my-hero-academia.json (session scratchpad, not on disk)",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    },
+    {
+     "cite": "docs/changelog.md §12.31",
+     "today": "not a page; changelog §12 item 31 opens (ITEM-4 BATCH 7 = research batch 12, 2026-08-23)"
+    }
+   ],
+   "value_after": "{\"episodes\": [60, 62], \"kind\": \"rearranged\", \"chapters\": \"115\", \"note\": \"RM81 wave 2 (2026-12-19): ch 115 is told out of order — ep 60 airs its closing pages (pp.15-17, All Might arriving to face All For One in Tartarus) in running order before ch 116, and ep 62 opens with pp.1-14 (Twice's introduction, Giran's call, Dabi, Overhaul's first appearance) after ep 61 reached ch 121. Nothing else in 113-122 airs out of order. fandom page splits + programming-cafe (ep 62 = 115, 121～122) + the eps 60 and 62 subtitle tracks\"}",
+   "reason_after": "Ch 115 alone is out of order: pp.15-17 in ep 60, pp.1-14 opening ep 62 after ch 121 (fandom page splits; programming-cafe; the eps 60 and 62 subtitle tracks, read 2026-12-19).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 33,
+   "rule": "A3",
+   "map": "applied/batch-5",
+   "value_stored": "{\"episode\":38,\"chapter\":70,\"volume\":null,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 38 'Encounter', the season 2 finale, adapts chs 68-69 and the first six pages of ch 70; ep 40 resumes ch 70 at p.9. Six pages is no scrap (A47) and the finale's tail stands besides (C1), so END 70 with the continue in 70; volume 8 (63-71). The stored row lacks START and chapters_adapted: repairs below add 68 and the list.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2038",
+     "quote": "|adapted from = [[Chapter 68]]<br> … [[Chapter 69]]<br> … [[Chapter 70]] (p. 1 - 6)",
+     "shows": "ep 38's span",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2070",
+     "quote": "|anime episode = [[Episode 38]] <small>(p. 1 – 6)</small> <br>",
+     "shows": "ch 70 split p.1-6 (ep 38) / p.9-19 (ep 40)",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第38話 エンカウンター … 68～70",
+     "shows": "an independent table gives ep 38 = 68-70",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第40話 ワイルド・ワイルド・プッシーキャッツ … 70～71",
+     "shows": "ep 40 resumes 70",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-5.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-research-batch-5.ts, which holds this entry verbatim (a season-end list with no source named)"
+    }
+   ],
+   "value_after": "{\"episode\":38,\"chapter\":70,\"volume\":null,\"source\":\"manual\"}",
+   "reason_after": "S2 ends on ch 70: ep 38 = 68, 69, 70 (pp.1-6) (fandom episode and chapter pages; programming-cafe 68～70, read 2026-12-19); END 70 open (A47: six pages; C1).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 34,
+   "rule": "A3",
+   "map": "applied/batch-5",
+   "value_stored": "{\"episode\":63,\"chapter\":124,\"volume\":null,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 63 'Unrivaled', the season 3 finale, adapts chs 123-124 on both lineages (ch 123's title is the episode's); the fandom's ch 124 page adds that ep 65 re-uses part of it. END 124, volume 14; the stored row lacks START and chapters_adapted, added by a repair below.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2063",
+     "quote": "|adapted from = [[Chapter 123]]<br> … [[Chapter 124]]",
+     "shows": "ep 63 = 123, 124",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%20124",
+     "quote": "|anime episode = [[Episode 63]]<br> … [[Episode 65]] (Partially)",
+     "shows": "ch 124 is ep 63's, partly shown again in ep 65",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第63話 無敵 … 第巻 123～124",
+     "shows": "an independent table gives ep 63 = 123-124",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第65話 オーバーホール … 125～126",
+     "shows": "ep 65 opens on 125",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-5.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-research-batch-5.ts, which holds this entry verbatim (a season-end list with no source named)"
+    }
+   ],
+   "value_after": "{\"episode\":63,\"chapter\":124,\"volume\":null,\"source\":\"manual\"}",
+   "reason_after": "S3 ends on ch 124: ep 63 = 123, 124 (fandom; programming-cafe 123～124, read 2026-12-19); ep 64 is original and ep 65 opens on 125.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 40,
+   "rule": "A3",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episode\":18,\"chapter\":30,\"volume\":4,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 18 'Cavalry Battle Finale' adapts chs 29-30 whole on both lineages (ch 30 'Cavalry-Match Finale'); ep 19 opens on ch 31, whose title it carries. END 30, volume 4 hold; a repair adds START 29 and the list.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2018",
+     "quote": "|adapted from = [[Chapter 29]]<br> … [[Chapter 30]]",
+     "shows": "ep 18 = 29, 30",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2031",
+     "quote": "|anime episode = [[Episode 19]]",
+     "shows": "ch 31 opens ep 19",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第18話 騎馬戦決着 … 29～30",
+     "shows": "an independent table gives ep 18 = 29-30",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第19話 全てを持って生まれた男の子 … 31～32",
+     "shows": "ep 19 opens on 31",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-8.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-research-batch-8.ts, which holds this entry verbatim (its header: 'fandom infoboxes + animefillerguide agree on all 25 eps')"
+    },
+    {
+     "cite": "docs/changelog.md §12.25",
+     "today": "not a page; changelog §12 item 25 opens (ITEM-4 BATCH 3 = research batch 8, 2026-08-23)"
+    },
+    {
+     "cite": "session scratchpad batch8/my-hero-academia.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": "{\"episode\":18,\"chapter\":30,\"volume\":4,\"source\":\"manual\"}",
+   "reason_after": "Ep 18 = chs 29-30 (fandom; programming-cafe 29～30, read 2026-12-19); ep 19 opens on 31.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 41,
+   "rule": "A3",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episode\":21,\"chapter\":35,\"volume\":4,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 21 'Battle on, Challengers!' adapts ch 35 alone, its title chapter, on both lineages; ch 35 closes vol 4 (programming-cafe's 第5巻 marker falls on ep 22's 36). END 35 holds; a repair adds START 35 and the list.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2021",
+     "quote": "|adapted from = [[Chapter 35]]",
+     "shows": "ep 21 = 35",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2035",
+     "quote": "|chapter title = Battle On, Challengers!",
+     "shows": "ch 35's title is the episode's; '|volume = 4'",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第21話 奮え！チャレンジャー … 35",
+     "shows": "an independent table gives ep 21 = 35",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第22話 爆豪VS麗日 … 第5巻 36～37",
+     "shows": "vol 5 opens on 36, so 35 closes vol 4",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-8.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-research-batch-8.ts, which holds this entry verbatim (its header: 'fandom infoboxes + animefillerguide agree on all 25 eps')"
+    },
+    {
+     "cite": "docs/changelog.md §12.25",
+     "today": "not a page; changelog §12 item 25 opens (ITEM-4 BATCH 3 = research batch 8, 2026-08-23)"
+    },
+    {
+     "cite": "session scratchpad batch8/my-hero-academia.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": "{\"episode\":21,\"chapter\":35,\"volume\":4,\"source\":\"manual\"}",
+   "reason_after": "Ep 21 = ch 35 alone, the last of vol 4 (fandom; programming-cafe 35 and its 第5巻 marker at 36, read 2026-12-19).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 42,
+   "rule": "A3",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episode\":25,\"chapter\":44,\"volume\":5,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 25 'Todoroki vs. Bakugo' adapts ch 42 pp.13-19, ch 43 and ch 44 (the Sports Festival's close and day off), the last chapter of vol 5; ep 26 opens on ch 45. END 44 holds; a repair adds START 42 (seven pages of the preceding chapter count under A10) and the list.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2025",
+     "quote": "|adapted from = [[Chapter 42]] (p. 13 - 19)<br> … [[Chapter 43]]<br> … [[Chapter 44]]",
+     "shows": "ep 25's span",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2045",
+     "quote": "|anime episode = [[Episode 26]]",
+     "shows": "ch 45 opens ep 26",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第25話 轟VS爆豪 … 42～44",
+     "shows": "an independent table gives ep 25 = 42-44",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第26話 名前をつけてみようの会 … 第6巻 45～46",
+     "shows": "vol 6 and ep 26 open on 45",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-8.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-research-batch-8.ts, which holds this entry verbatim (its header: 'fandom infoboxes + animefillerguide agree on all 25 eps')"
+    },
+    {
+     "cite": "docs/changelog.md §12.25",
+     "today": "not a page; changelog §12 item 25 opens (ITEM-4 BATCH 3 = research batch 8, 2026-08-23)"
+    },
+    {
+     "cite": "session scratchpad batch8/my-hero-academia.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": "{\"episode\":25,\"chapter\":44,\"volume\":5,\"source\":\"manual\"}",
+   "reason_after": "Ep 25 = 42 (pp.13-19), 43, 44, closing the Sports Festival and vol 5 (fandom; programming-cafe 42～44 with 第6巻 at 45, read 2026-12-19).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 43,
+   "rule": "A3",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episode\":29,\"chapter\":53,\"volume\":6,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 29 adapts chs 51-53 whole on both lineages; ch 53 closes vol 6 and ep 30 opens on ch 54. END 53 holds; a repair adds START 51 and the list.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2029",
+     "quote": "|adapted from = [[Chapter 51]]<br> … [[Chapter 52]]<br> … [[Chapter 53]]",
+     "shows": "ep 29 = 51-53",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2054",
+     "quote": "|anime episode = [[Episode 30]]",
+     "shows": "ch 54 opens ep 30",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第29話 ヒーロー殺しステインVS雄英生徒 … 51～53",
+     "shows": "an independent table gives ep 29 = 51-53",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第30話 決着 … 第7巻 54～56",
+     "shows": "vol 7 and ep 30 open on 54",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-8.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-research-batch-8.ts, which holds this entry verbatim (its header: 'fandom infoboxes + animefillerguide agree on all 25 eps')"
+    },
+    {
+     "cite": "docs/changelog.md §12.25",
+     "today": "not a page; changelog §12 item 25 opens (ITEM-4 BATCH 3 = research batch 8, 2026-08-23)"
+    },
+    {
+     "cite": "session scratchpad batch8/my-hero-academia.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": "{\"episode\":29,\"chapter\":53,\"volume\":6,\"source\":\"manual\"}",
+   "reason_after": "Ep 29 = chs 51-53, the end of vol 6 (fandom; programming-cafe 51～53 with 第7巻 at 54, read 2026-12-19).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 44,
+   "rule": "A3",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episode\":33,\"chapter\":59,\"volume\":7,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 33 'Listen Up!! A Tale From the Past' adapts chs 58-59 whole on both lineages (ch 59's title is the episode's); its track opens on ch 58's farewell to Gran Torino, and ep 34 opens the Final Exams on ch 60. END 59 holds; a repair adds START 58 and the list. tvtropes, named in the old reason, is barred by its robots file and was not read.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2033",
+     "quote": "|adapted from = [[Chapter 58]]<br> … [[Chapter 59]]",
+     "shows": "ep 33 = 58, 59",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2059",
+     "quote": "|chapter title = Listen Up!! A Tale from the Past",
+     "shows": "ch 59's title is the episode's",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第33話 知れ！昔の話 … 58～59",
+     "shows": "an independent table gives ep 33 = 58-59",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第34話 備えろ期末テスト … 60～61",
+     "shows": "ep 34 opens on 60",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%202/%5BHorribleSubs%5D%20Boku%20no%20Hero%20Academia%20-%2033%20%5B1080p%5D%5BRetimed%20From%20Netflix%5D.srt",
+     "quote": "（出久(いずく)）短い間でしたが お世話になりました",
+     "shows": "00:01, Izuku's goodbye to Gran Torino, the opening scene of ch 58 (the fandom's ch 58 summary)",
+     "lineage": "subtitles: the file '[HorribleSubs] Boku no Hero Academia - 33 [1080p][Retimed From Netflix].srt' (Japanese text), Ajatt-Tools/kitsunekko-mirror (folder anilist_id 21856), read through raw.githubusercontent.com after its robots file (404), Japanese, read 2026-12-19; the episode's own words; not calibrated against a viewing of Sean's, so medium at most where it stands alone; the file was read and deleted"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-8.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-research-batch-8.ts, which holds this entry verbatim (its header: 'fandom infoboxes + animefillerguide agree on all 25 eps')"
+    },
+    {
+     "cite": "docs/changelog.md §12.25",
+     "today": "not a page; changelog §12 item 25 opens (ITEM-4 BATCH 3 = research batch 8, 2026-08-23)"
+    },
+    {
+     "cite": "session scratchpad batch8/my-hero-academia.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": "{\"episode\":33,\"chapter\":59,\"volume\":7,\"source\":\"manual\"}",
+   "reason_after": "Ep 33 = chs 58-59 (fandom; programming-cafe 58～59; its track opens on ch 58's farewell, read 2026-12-19); ep 34 opens on 60.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 45,
+   "rule": "A3",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episode\":37,\"chapter\":67,\"volume\":8,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 37 tells the Bakugo and Midoriya vs All Might exam out of the manga's interleave (61 pp.16-19, 62, 63 pp.1-6, 64 pp.18-19, 65, 66 pp.1-2) and ends on ch 67's last two pages: the announcement that the practical exams are over and Giran bringing Dabi and Toga to the League, both in its track. Ch 67 is finished in ep 37 and ep 38 opens on 68, so END 67 holds (A47 does not apply: ep 38 does not start on 67). Programming-cafe lists only 62, 65～66 for ep 37, so the 67 share rests on the fandom's page split matched to the track: medium. A repair adds START 62 (61's four pages are scraps, A10) and the list.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2037",
+     "quote": "|adapted from = [[Chapter 61]] (p. 16 - 19)<br> … [[Chapter 67]] (p. 18 - 19)",
+     "shows": "ep 37's span",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2067",
+     "quote": "[[Episode 37]] <small>(p. 18 – 19)</small>",
+     "shows": "ch 67's last two pages are ep 37's; its summary ends 'Recovery Girl announces that time is up and the End of Term Test is over … the same man from the hostess bar brings in two visitors'",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%202/%5BHorribleSubs%5D%20Boku%20no%20Hero%20Academia%20-%2037%20%5B1080p%5D%5BRetimed%20From%20Netflix%5D.srt",
+     "quote": "（アナウンス） 緑谷･爆豪チーム 条件達成",
+     "shows": "about 19:11-19:18, the pass and '1年Ａ組 期末テスト 演習試験の全演習 終了'; 21:06 Giran arrives with Dabi and Toga (（義爛(ぎらん)）死柄木さん): ch 67's closing pages",
+     "lineage": "subtitles: the file '[HorribleSubs] Boku no Hero Academia - 37 [1080p][Retimed From Netflix].srt' (Japanese text), Ajatt-Tools/kitsunekko-mirror (folder anilist_id 21856), read through raw.githubusercontent.com after its robots file (404), Japanese, read 2026-12-19; the episode's own words; not calibrated against a viewing of Sean's, so medium at most where it stands alone; the file was read and deleted"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第37話 爆豪勝己：オリジン … 第7巻 62 第8巻 65～66",
+     "shows": "the independent table names 62, 65-66 for ep 37 and does not list 67",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第38話 エンカウンター … 68～70",
+     "shows": "ep 38 opens on 68",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-8.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-research-batch-8.ts, which holds this entry verbatim (its header: 'fandom infoboxes + animefillerguide agree on all 25 eps')"
+    },
+    {
+     "cite": "docs/changelog.md §12.25",
+     "today": "not a page; changelog §12 item 25 opens (ITEM-4 BATCH 3 = research batch 8, 2026-08-23)"
+    },
+    {
+     "cite": "session scratchpad batch8/my-hero-academia.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": "{\"episode\":37,\"chapter\":67,\"volume\":8,\"source\":\"manual\"}",
+   "reason_after": "Ep 37 finishes ch 67 (pp.18-19: the exams end, Dabi and Toga join) after the Bakugo/Midoriya exam (fandom page splits matched to its subtitle track, read 2026-12-19; programming-cafe lists 62, 65～66); ep 38 opens on 68. Medium: one lineage places 67.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 46,
+   "rule": "A43",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episodes\":[32],\"kind\":\"graft\",\"chapters\":null,\"asterisk_review\":\"pending (if unset)\"}",
+   "verdict": "change",
+   "finding": "Ep 32 'Everyone's Internships' is anime-original: the other students' internships (Tsuyu aboard Selkie's ship against the smuggler Innsmouth, Ochaco's knife-defense lesson with Gunhead, Bakugo's patrol with Best Jeanist) set between ch 57 (adapted by ep 31) and ch 58 (which opens ep 33 in its track). It adapts no manga page, so a graft (a scene moved from elsewhere in the source) is the wrong kind; the shape for a wholly original episode is the divergence the catalog uses on ep 104. The stored graft is retired under A45 and the divergence takes its place; programming-cafe's '58' cell for ep 32 is a dissent the track refutes.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2032",
+     "quote": "|ep title = Everyone's Internships",
+     "shows": "the fandom's ep 32 infobox has no 'adapted from' field at all",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2%20(%E3%82%A2%E3%83%8B%E3%83%A1)",
+     "quote": "| Title = それぞれの職場体験{{Efn2|name=\"aniori\"|アニメオリジナルエピソード}}",
+     "shows": "ja-WP marks ep 32 アニメオリジナルエピソード",
+     "lineage": "ja.wikipedia 僕のヒーローアカデミア (アニメ), wikitext through the MediaWiki API (revision 2026-12-11T21:25:47Z), read 2026-12-19; its 各話リスト marks アニメオリジナル episodes by a footnote; a lineage of its own (it names no chapters)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=My%20Hero%20Academia%20season%202",
+     "quote": "Anime-original episode showing what some of the other characters did during their internships",
+     "shows": "en-WP calls ep 32 anime-original",
+     "lineage": "en.wikipedia 'My Hero Academia season 2', wikitext through the MediaWiki API, read 2026-12-19; its summaries are partly copied from the fandom's (the sentence quoted is not in the fandom's summary)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%202/%5BHorribleSubs%5D%20Boku%20no%20Hero%20Academia%20-%2032%20%5B1080p%5D%5BRetimed%20From%20Netflix%5D.srt",
+     "quote": "フロッピーは免許こそないが もう立派なヒーローだ",
+     "shows": "about 21:23, Selkie's closing praise of Tsuyu: the original Selkie story; the episode ends there and its preview names ep 33",
+     "lineage": "subtitles: the file '[HorribleSubs] Boku no Hero Academia - 32 [1080p][Retimed From Netflix].srt' (Japanese text), Ajatt-Tools/kitsunekko-mirror (folder anilist_id 21856), read through raw.githubusercontent.com after its robots file (404), Japanese, read 2026-12-19; the episode's own words; not calibrated against a viewing of Sean's, so medium at most where it stands alone; the file was read and deleted"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%202/%5BHorribleSubs%5D%20Boku%20no%20Hero%20Academia%20-%2033%20%5B1080p%5D%5BRetimed%20From%20Netflix%5D.srt",
+     "quote": "（出久(いずく)）短い間でしたが お世話になりました",
+     "shows": "00:01 of ep 33: ch 58's opening (Izuku's goodbye to Gran Torino) is ep 33's, not ep 32's",
+     "lineage": "subtitles: the file '[HorribleSubs] Boku no Hero Academia - 33 [1080p][Retimed From Netflix].srt' (Japanese text), Ajatt-Tools/kitsunekko-mirror (folder anilist_id 21856), read through raw.githubusercontent.com after its robots file (404), Japanese, read 2026-12-19; the episode's own words; not calibrated against a viewing of Sean's, so medium at most where it stands alone; the file was read and deleted"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第32話 それぞれの職場体験 … 58",
+     "shows": "the independent table prints 58 for ep 32 (and 58～59 for ep 33): a dissent the subtitle track refutes",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-8.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-research-batch-8.ts, which holds this entry verbatim (its header: 'fandom infoboxes + animefillerguide agree on all 25 eps')"
+    },
+    {
+     "cite": "docs/changelog.md §12.25",
+     "today": "not a page; changelog §12 item 25 opens (ITEM-4 BATCH 3 = research batch 8, 2026-08-23)"
+    },
+    {
+     "cite": "session scratchpad batch8/my-hero-academia.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": "{\"episodes\": [32], \"kind\": \"divergence\", \"chapters\": null, \"asterisk_review\": \"pending (if unset)\"}",
+   "reason_after": "Ep 32 is anime-original between ch 57 (ep 31) and ch 58 (which opens ep 33): ja-WP, en-WP, the fandom's empty field and the eps 32-33 subtitle tracks (read 2026-12-19); divergence with no chapters, the graft retired (A45).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 47,
+   "rule": "A43",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episodes\":[34,35,36,37],\"kind\":\"rearranged\",\"chapters\":\"60-67 (+34.5)\",\"asterisk_review\":\"pending (if unset)\"}",
+   "verdict": "keep",
+   "finding": "The Final Exams are interleaved across eps 34-37 exactly as the zone says: the fandom's chapter pages partition chs 61-67 page by page across the four episodes (every chapter closes: e.g. 67 = ep 34 pp.1-2, ep 35 pp.2-5, ep 36 pp.5-17, ep 37 pp.18-19), and programming-cafe's sets show the same back-jump (ep 36 = 66～67, then ep 37 = 62, 65～66). The batch-8 reason ('only ep37|38 boundary clean') is out of date: batch 15's exact interleave is stored.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2067",
+     "quote": "|anime episode = [[Episode 34]] <small>(p. 1 – 2)</small> <br>",
+     "shows": "ch 67 is split across eps 34, 35, 36 and 37",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2061",
+     "quote": "[[Episode 35]] <small>(p. 13 – 15)</small> <br>",
+     "shows": "ch 61 = ep 34 pp.1-12, ep 35 pp.13-15, ep 37 pp.16-19",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2034",
+     "quote": "|adapted from = [[Chapter 34.5]]<br> … [[Chapter 67]] (p. 1 - 2)",
+     "shows": "ep 34 = 34.5, 60, 61 (pp.1-12), 67 (pp.1-2)",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第36話 むけろ一皮 … 66～67",
+     "shows": "ep 36 = 66-67",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第37話 爆豪勝己：オリジン … 第7巻 62 第8巻 65～66",
+     "shows": "ep 37 goes back to 62 after ep 36's 67",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-8.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-research-batch-8.ts, which holds this entry verbatim (its header: 'fandom infoboxes + animefillerguide agree on all 25 eps')"
+    },
+    {
+     "cite": "docs/changelog.md §12.25",
+     "today": "not a page; changelog §12 item 25 opens (ITEM-4 BATCH 3 = research batch 8, 2026-08-23)"
+    },
+    {
+     "cite": "session scratchpad batch8/my-hero-academia.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": "{\"episodes\":[34,35,36,37],\"kind\":\"rearranged\",\"chapters\":\"60-67 (+34.5)\",\"asterisk_review\":\"pending (if unset)\"}",
+   "reason_after": "Chs 60-67 (+ the 34.5 omake) are interleaved across eps 34-37: the fandom's chapter pages partition every page of 61-67 across the four episodes, and programming-cafe's sets show ep 37 going back to 62 (read 2026-12-19).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 48,
+   "rule": "A43",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episodes\":[27,28],\"kind\":\"rearranged\",\"chapters\":\"46-50 (+57 p.4)\",\"asterisk_review\":\"pending (if unset)\"}",
+   "verdict": "keep",
+   "finding": "Eps 27-28 hold a small reorder: ch 47's first two pages wait for ep 28, and one page of ch 57 (Best Jeanist combing Bakugo's hair into eight-two) is pulled forward into ep 28's internship montage, its track showing that montage (Gunhead, Fourth Kind, Best Jeanist's 'これが そうさ', Uwabami). Programming-cafe gives only the sets (46～48, 49～50), so the page-level reorder rests on the fandom matched to the track: medium. The batch-8 reason ('interpolation fine to ~1 chapter') is out of date; batch 15's exact interleave is stored.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2028",
+     "quote": "|adapted from = [[Chapter 47]] (p. 1 - 2)<br> … [[Chapter 57]] (p. 4)",
+     "shows": "ep 28 = 47 (pp.1-2), 49, 50, 57 (p.4)",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2057",
+     "quote": "|anime episode = [[Episode 28]] <small>(p. 4)</small> <br/>",
+     "shows": "ch 57 p.4 in ep 28, the rest in ep 31",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2047",
+     "quote": "|anime episode = [[Episode 27]] <small>(p. 3 – 19)</small> <br>",
+     "shows": "ch 47 = ep 27 pp.3-19, ep 28 pp.1-2",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%202/%5BHorribleSubs%5D%20Boku%20no%20Hero%20Academia%20-%2028%20%5B1080p%5D%5BRetimed%20From%20Netflix%5D.srt",
+     "quote": "（ベストジーニスト） これが そうさ",
+     "shows": "about 06:00, Best Jeanist presenting Bakugo's styled hair in the internship montage (05:02-06:30)",
+     "lineage": "subtitles: the file '[HorribleSubs] Boku no Hero Academia - 28 [1080p][Retimed From Netflix].srt' (Japanese text), Ajatt-Tools/kitsunekko-mirror (folder anilist_id 21856), read through raw.githubusercontent.com after its robots file (404), Japanese, read 2026-12-19; the episode's own words; not calibrated against a viewing of Sean's, so medium at most where it stands alone; the file was read and deleted"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第27話 怪奇！グラントリノ現る … 46～48",
+     "shows": "ep 27 = 46-48",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第28話 緑谷と死柄木 … 49～50",
+     "shows": "ep 28 = 49-50 (no page detail)",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-8.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-research-batch-8.ts, which holds this entry verbatim (its header: 'fandom infoboxes + animefillerguide agree on all 25 eps')"
+    },
+    {
+     "cite": "docs/changelog.md §12.25",
+     "today": "not a page; changelog §12 item 25 opens (ITEM-4 BATCH 3 = research batch 8, 2026-08-23)"
+    },
+    {
+     "cite": "session scratchpad batch8/my-hero-academia.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": "{\"episodes\":[27,28],\"kind\":\"rearranged\",\"chapters\":\"46-50 (+57 p.4)\",\"asterisk_review\":\"pending (if unset)\"}",
+   "reason_after": "Ep 27 = 46 (pp.15-19), 47 (pp.3-19), 48; ep 28 = 47 (pp.1-2), 49, 50, 57 (p.4) (fandom pages matched to the ep 28 subtitle track; programming-cafe's sets 46～48 / 49～50, read 2026-12-19). Medium: the page-level reorder is one lineage.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 59,
+   "rule": "A3",
+   "map": "applied/rearranged-anchors-2",
+   "value_stored": "{\"episode\":60,\"chapter\":117,\"start_chapter\":113,\"chapters_adapted\":\"113 (p17), 114, 115 (p15-17), 116, 117 (p1-10)\",\"volume\":13,\"source\":\"manual\"}",
+   "verdict": "change",
+   "finding": "Ep 60 opens on the last page of ch 113 (the results announcement) and then adapts 114, 115's closing Tartarus pages, 116 and 117 pp.1-10. The leading share of 113 is one page, scraps under A10, so START is 114, not 113 (lib/sliver.ts never tests a lead that equals the stored START, so the census could not catch it); programming-cafe opens ep 60 on 114. END 117 (ten pages: no scrap) and volume 13 hold.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%20113",
+     "quote": "|anime episode = [[Episode 59]] <small>(p. 1 – 16)</small> <br>",
+     "shows": "ch 113 = ep 59 pp.1-16, ep 60 p.17",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2060",
+     "quote": "|adapted from = [[Chapter 113]] (p. 17)<br> … [[Chapter 117]] (p. 1 - 10)",
+     "shows": "ep 60's span with its page splits",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第60話 てめェの“個性”の話だ … 114～117",
+     "shows": "an independent table opens ep 60 on 114",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%203/%5BHorribleSubs%5D%20Boku%20no%20Hero%20Academia%20-%2060%20%5B1080p%5D%5BRetimed%20From%20Netflix%5D.srt",
+     "quote": "（出久(いずく)）ヒーロー仮免許取得試験が 終わり―",
+     "shows": "00:01, the results announcement that ends ch 113, before ch 114's results board",
+     "lineage": "subtitles: the file '[HorribleSubs] Boku no Hero Academia - 60 [1080p][Retimed From Netflix].srt' (Japanese text), Ajatt-Tools/kitsunekko-mirror (folder anilist_id 100166), read through raw.githubusercontent.com after its robots file (404), Japanese, read 2026-12-19; the episode's own words; not calibrated against a viewing of Sean's, so medium at most where it stands alone; the file was read and deleted"
+    },
+    {
+     "url": "scripts/ingest/lib/sliver.ts",
+     "quote": "if (leadNum === start) return { start, lead, leadChapter: null, pages: 0, reason: 'lead-is-start' };",
+     "shows": "the census accepts a lead equal to START without sizing it",
+     "lineage": "the repo's own file, read 2026-12-19 (a record, not a source on the episode)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-rearranged-anchors-2.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-rearranged-anchors-2.ts, which holds this entry verbatim"
+    },
+    {
+     "cite": "docs/changelog.md §12.32",
+     "today": "not a page; changelog §12 item 32 opens (START-SANITY + OSHI/BLACK-LAGOON FULL MAPS, 2026-08-23)"
+    },
+    {
+     "cite": "batch-12 verdict (my-hero-academia)",
+     "today": "does not open (the batch-12 verdicts lived in a session scratchpad, not on disk)"
+    }
+   ],
+   "value_after": "{\"episode\": 60, \"chapter\": 117, \"start_chapter\": 114, \"chapters_adapted\": \"113 (p.17), 114, 115 (p.15-17), 116, 117 (p.1-10)\", \"volume\": 13, \"source\": \"manual\"}",
+   "reason_after": "Ep 60 = 113 (p.17), 114, 115 (pp.15-17), 116, 117 (pp.1-10) (fandom episode and chapter pages; programming-cafe 114～117; its subtitle track, read 2026-12-19); one page of 113 is scraps, so START 114 (A10).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 60,
+   "rule": "A3",
+   "map": "applied/rearranged-anchors-2",
+   "value_stored": "{\"episode\":62,\"chapter\":122,\"start_chapter\":115,\"chapters_adapted\":\"115 (p1-14), 121 (p10-17), 122\",\"volume\":14,\"source\":\"manual\"}",
+   "verdict": "change",
+   "finding": "Ep 62 opens with ch 115's first 14 pages (Twice's introduction, ending on Overhaul), relocated six chapters back, and then adapts ch 121 pp.10-17 and ch 122 in running order. A12 as it reads today: a far-earlier relocation that opens an episode stays leading in chapters_adapted with its rearranged annotation and never becomes START when on-trend content follows; the first on-trend chapter is 121 (eight pages: no scrap), so START 121, not 115. END 122 and volume 14 hold; the list stays in screen order.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2062",
+     "quote": "|adapted from = [[Chapter 115]] (p. 1 - 14)<br> … [[Chapter 121]] (p. 10 - 17)<br> … [[Chapter 122]]",
+     "shows": "ep 62's span",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%20121",
+     "quote": "[[Episode 62]] <small>(p. 10 – 17)</small>",
+     "shows": "ch 121's last eight pages are ep 62's",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第62話 出会いの季節 … 第13巻 115 第14巻 121～122",
+     "shows": "an independent table gives ep 62 = 115 + 121-122",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%203/%5BHorribleSubs%5D%20Boku%20no%20Hero%20Academia%20-%2062%20%5B1080p%5D%5BRetimed%20From%20Netflix%5D.srt",
+     "quote": "（物間）２名！ そちら仮免落ちが",
+     "shows": "about 11:09, Monoma at the opening-ceremony line-up (ch 121 p.10 on), after the Twice block that runs 00:08-10:13",
+     "lineage": "subtitles: the file '[HorribleSubs] Boku no Hero Academia - 62 [1080p][Retimed From Netflix].srt' (Japanese text), Ajatt-Tools/kitsunekko-mirror (folder anilist_id 100166), read through raw.githubusercontent.com after its robots file (404), Japanese, read 2026-12-19; the episode's own words; not calibrated against a viewing of Sean's, so medium at most where it stands alone; the file was read and deleted"
+    },
+    {
+     "url": "docs/rules.md (A12)",
+     "quote": "A far-earlier relocation, flashback or graft that opens an episode stays leading in chapters_adapted with a graft/rearranged annotation and never becomes start_chapter or the position",
+     "shows": "the rule as it reads today",
+     "lineage": "the repo's own file, read 2026-12-19 (a record, not a source on the episode)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-rearranged-anchors-2.ts",
+     "today": "not a page; moved to scripts/ingest/history/apply-rearranged-anchors-2.ts, which holds this entry verbatim"
+    },
+    {
+     "cite": "docs/changelog.md §12.32",
+     "today": "not a page; changelog §12 item 32 opens (START-SANITY + OSHI/BLACK-LAGOON FULL MAPS, 2026-08-23)"
+    },
+    {
+     "cite": "batch-12 verdict (my-hero-academia)",
+     "today": "does not open (the batch-12 verdicts lived in a session scratchpad, not on disk)"
+    }
+   ],
+   "value_after": "{\"episode\": 62, \"chapter\": 122, \"start_chapter\": 121, \"chapters_adapted\": \"115 (p.1-14), 121 (p.10-17), 122\", \"volume\": 14, \"source\": \"manual\"}",
+   "reason_after": "Ep 62 opens on ch 115's relocated pp.1-14, then 121 (pp.10-17) and 122 (fandom; programming-cafe; its subtitle track, read 2026-12-19); START is the first on-trend chapter, 121 (A12), with rearranged{115} (ask 27).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 67,
+   "rule": "T6",
+   "map": "episode-types",
+   "value_stored": "{\"39\":\"filler\"}",
+   "verdict": "keep",
+   "finding": "Ep 39 'Game Start' is anime-original: a pool day the class spends training, a fifty-metre race and the League's 'new game', around retold flashbacks of seasons 1-2. Its one source tie is the two-page ch 49.5 premise, a sliver (T28) and a duplicate of nothing; the recap is weightless and the remainder is original, so filler holds. Two lineages call it original beside AFL's filler.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2%20(%E3%82%A2%E3%83%8B%E3%83%A1)",
+     "quote": "| Title = ゲーム・スタート{{Efn2|name=\"aniori\"}}",
+     "shows": "ja-WP marks ep 39 アニメオリジナルエピソード",
+     "lineage": "ja.wikipedia 僕のヒーローアカデミア (アニメ), wikitext through the MediaWiki API (revision 2026-12-11T21:25:47Z), read 2026-12-19; its 各話リスト marks アニメオリジナル episodes by a footnote; a lineage of its own (it names no chapters)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第39話 ゲーム・スタート … オリジナル",
+     "shows": "an independent table calls ep 39 original",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2039",
+     "quote": "|adapted from = [[Chapter 49.5]] (partial)<br> … [[My Hero Academia Season 2|Season 2]]",
+     "shows": "the fandom's only chapter is the 49.5 extra, beside 'Season 1' and 'Season 2'",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%203/%5BHorribleSubs%5D%20Boku%20no%20Hero%20Academia%20-%2039%20%5B1080p%5D%5BRetimed%20From%20Netflix%5D.srt",
+     "quote": "（飯田）緑谷君 （出久）あっ",
+     "shows": "about 11:20; the pool training and race (10:31-15:41) and the S1-S2 flashbacks (11:45-13:16, 16:37-17:36) are the episode's body",
+     "lineage": "subtitles: the file '[HorribleSubs] Boku no Hero Academia - 39 [1080p][Retimed From Netflix].srt' (Japanese text), Ajatt-Tools/kitsunekko-mirror (folder anilist_id 100166), read through raw.githubusercontent.com after its robots file (404), Japanese, read 2026-12-19; the episode's own words; not calibrated against a viewing of Sean's, so medium at most where it stands alone; the file was read and deleted"
+    },
+    {
+     "url": "the RM81 wave 2 context (stored state read 2026-12-19): ctx/my-hero-academia.md",
+     "quote": "39 [filler | AFL: filler] Game Start (2018-04-07) tv",
+     "shows": "the stored type and AFL's",
+     "lineage": "our stored state as the context prints it (not a source on the episode)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/batch21/WAVE2-RECOVERY.md",
+     "today": "not a page (a repo file); opens, its recap-baseline table for my-hero-academia proposes ep 39 'anchor_hostile; + graft{49.5}, recap{the series so far}'"
+    },
+    {
+     "cite": "scripts/ingest/research/batch21/verify/w2-flips.md",
+     "today": "not a page (a repo file); opens, and holds no my-hero-academia finding (its scope names other series)"
+    },
+    {
+     "cite": "scripts/ingest/research/batch21/out/my-hero-academia-w2.json",
+     "today": "not a page (a repo file); opens, and confirms filler on the fandom's 49.5 page, its Season 1/2 field and en-WP"
+    }
+   ],
+   "value_after": "{\"39\":\"filler\"}",
+   "reason_after": "Ep 39 is anime-original around a recap (ja-WP アニメオリジナル, programming-cafe オリジナル, its subtitle track, read 2026-12-19); its one tie is the two-page ch 49.5 premise, a sliver: filler (T27, T28).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 72,
+   "rule": "T28",
+   "map": "applied/batch-20-waves-9-16",
+   "value_stored": "{\"episode\":64,\"from\":\"divergence\",\"chapters\":\"the series so far (an anime-original recap framed as a news feature)\",\"keepFrom\":false}",
+   "verdict": "keep",
+   "finding": "Ep 64 is an anime-original frame (Tokuda's scoop on Class 1-A, All Might's meat buns, the 18-year-old rescue photo) around retold material of the series so far: the opening's One For All lines, the Kamino fight's 'UNITED STATES OF SMASH', a roll call of all twenty Quirks over the students, and Tokuda's recounting of Kamino and Kota. Recap is the right kind, weightless (T28), the remainder original, the row filler; keepFrom false (the divergence deleted) matches today's stored annotations.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%204/%5BHorribleSubs%5D%20Boku%20no%20Hero%20Academia%20-%2064%20%5B1080p%5D%5BRetimed%20From%20Netflix%5D.srt",
+     "quote": "（オールマイト） UNITED(ユナイテッド) STATES(ステイツ) OF(オブ) SMASH(スマッシュ)！",
+     "shows": "about 03:08, the Kamino finale re-told under a reporter's commentary; 09:50-12:11 the Quirk roll call",
+     "lineage": "subtitles: the file '[HorribleSubs] Boku no Hero Academia - 64 [1080p][Retimed From Netflix].srt' (Japanese text), Ajatt-Tools/kitsunekko-mirror (folder anilist_id 104276), read through raw.githubusercontent.com after its robots file (404), Japanese, read 2026-12-19; the episode's own words; not calibrated against a viewing of Sean's, so medium at most where it stands alone; the file was read and deleted"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2064",
+     "quote": "|adapted from = ",
+     "shows": "no chapter; its summary: 'He records Class 1-A's daily lives and reviews their Quirks.'",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2%20(%E3%82%A2%E3%83%8B%E3%83%A1)",
+     "quote": "| Title = スクープ雄英1年A組{{Efn2|name=\"aniori\"}}",
+     "shows": "ja-WP marks ep 64 アニメオリジナルエピソード",
+     "lineage": "ja.wikipedia 僕のヒーローアカデミア (アニメ), wikitext through the MediaWiki API (revision 2026-12-11T21:25:47Z), read 2026-12-19; its 各話リスト marks アニメオリジナル episodes by a footnote; a lineage of its own (it names no chapters)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第64話 スクープ雄英1年A組 … オリジナル",
+     "shows": "an independent table calls ep 64 original",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/history/apply-research-batch-10.ts",
+     "today": "not a page (a repo file); opens, line 176 holds the batch-10 divergence"
+    },
+    {
+     "cite": "scripts/ingest/history/rekind-recaps.ts",
+     "today": "not a page (a repo file); opens, line 17 holds this move with no keepFrom"
+    },
+    {
+     "cite": "§12.107",
+     "today": "not a page; changelog §12 item 107 opens (DEEP CONSOLIDATE UNDER THE SLIVER CLAUSE)"
+    }
+   ],
+   "value_after": "{\"episode\":64,\"from\":\"divergence\",\"chapters\":\"the series so far (an anime-original recap framed as a news feature)\",\"keepFrom\":false}",
+   "reason_after": "Ep 64 is an original frame around retold material of the series so far (its subtitle track; fandom; ja-WP; programming-cafe, read 2026-12-19): recap, weightless; the remainder decides (filler).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 73,
+   "rule": "T28",
+   "map": "applied/batch-20-waves-9-16",
+   "value_stored": "{\"episode\":39,\"from\":\"partial\",\"chapters\":\"the series so far\",\"keepFrom\":true}",
+   "verdict": "change",
+   "finding": "The recap half holds: ep 39's track re-tells the entrance exam ('ここが 君のヒーローアカデミアだ'), the battle trial, the Sports Festival and the Hosu fight with Stain, and the fandom lists 'Season 1' and 'Season 2' as what it draws on. But the ruling kept the partial{49.5} ('the partial{49.5} stays', keepFrom true), and the same day Sean replaced that partial with graft{49.5}, a sliver (ask 75); no partial stands today. As it should read now the move keeps nothing of the old kind: keepFrom false.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%203/%5BHorribleSubs%5D%20Boku%20no%20Hero%20Academia%20-%2039%20%5B1080p%5D%5BRetimed%20From%20Netflix%5D.srt",
+     "quote": "ここが 君のヒーローアカデミアだ",
+     "shows": "about 12:22, All Might's line from season 1's entrance exam, inside Iida's flashback (11:45-13:16); 16:37-17:36 the Hosu fight with Stain",
+     "lineage": "subtitles: the file '[HorribleSubs] Boku no Hero Academia - 39 [1080p][Retimed From Netflix].srt' (Japanese text), Ajatt-Tools/kitsunekko-mirror (folder anilist_id 100166), read through raw.githubusercontent.com after its robots file (404), Japanese, read 2026-12-19; the episode's own words; not calibrated against a viewing of Sean's, so medium at most where it stands alone; the file was read and deleted"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2039",
+     "quote": "|adapted from = [[Chapter 49.5]] (partial)<br> … [[My Hero Academia Season 1|Season 1]]<br>",
+     "shows": "the fandom names seasons 1 and 2 as material ep 39 draws on",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=My%20Hero%20Academia%20season%203",
+     "quote": "The students of Class 1-A have a PE class at the pool, while reminiscing about the main events of the previous seasons.",
+     "shows": "en-WP: the episode reminisces over the earlier seasons",
+     "lineage": "en.wikipedia 'My Hero Academia season 3', wikitext through the MediaWiki API, read 2026-12-19; its summaries are partly copied from the fandom's (the sentence quoted is not in the fandom's summary)"
+    },
+    {
+     "url": "scripts/ingest/lib/rulings/applied/batch-21.ts",
+     "quote": "value: { episode: 39, deletedKind: 'partial' }, reason: 'replaced by graft{49.5} weight sliver (the recap became its own kind on 2026-09-04)', ruledBy: 'Sean'",
+     "shows": "the partial this ruling kept was deleted by Sean's ruling",
+     "lineage": "the repo's own file, read 2026-12-19 (a record, not a source on the episode)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/history/apply-research-batch-12.ts",
+     "today": "not a page (a repo file); opens, line 196 holds the batch-12 partial{49.5 (partial) + recap}"
+    },
+    {
+     "cite": "scripts/ingest/history/rekind-recaps.ts",
+     "today": "not a page (a repo file); opens, line 18 holds this move with keepFrom: true"
+    },
+    {
+     "cite": "§12.107",
+     "today": "not a page; changelog §12 item 107 opens (DEEP CONSOLIDATE UNDER THE SLIVER CLAUSE)"
+    }
+   ],
+   "value_after": "{\"episode\": 39, \"from\": \"partial\", \"chapters\": \"the series so far\", \"keepFrom\": false}",
+   "reason_after": "Ep 39 re-tells seasons 1-2 (its subtitle track; the fandom's Season 1/2 field; en-WP, read 2026-12-19): recap{the series so far}, weightless; the 49.5 tie is graft{49.5} (ask 75), so no partial is kept.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 75,
+   "rule": "T28",
+   "map": "applied/batch-21",
+   "value_stored": "{\"episode\":39,\"deletedKind\":\"partial\"}",
+   "verdict": "keep",
+   "finding": "Ch 49.5 'The Summer Hope' is a two-page extra (Shonen Jump NEXT!! 3, 2015) whose whole content is Kaminari and Mineta daydreaming of the girls in swimsuits; ep 39 uses exactly that as the scheme that brings the class to the pool, then turns it (the girls arrive in school swimsuits) and tells its own story. A two-page premise placed far from its manga position is a moved scene: graft, weight sliver, replacing the partial, as Sean ruled. One lineage names the chapter; the track shows the scene: medium.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2049.5",
+     "quote": "|issue = Shonen Jump Next!! 3, 2015",
+     "shows": "ch 49.5 is a two-page extra ('|pages = 2') whose page names '[[Episode 39]]'; summary: 'Denki Kaminari and Minoru Mineta both relax and think about seeing the girls in [[Class 1-A]] in swimsuits because it's summer.'",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%203/%5BHorribleSubs%5D%20Boku%20no%20Hero%20Academia%20-%2039%20%5B1080p%5D%5BRetimed%20From%20Netflix%5D.srt",
+     "quote": "（峰田･上鳴）いざ行かん 俺たちの楽園へ～！",
+     "shows": "about 09:24, the end of Mineta and Kaminari's swimsuit scheme (08:09-09:24); 09:58 Kaminari's 'ビキニ着ろよ' as the girls arrive in school swimsuits",
+     "lineage": "subtitles: the file '[HorribleSubs] Boku no Hero Academia - 39 [1080p][Retimed From Netflix].srt' (Japanese text), Ajatt-Tools/kitsunekko-mirror (folder anilist_id 100166), read through raw.githubusercontent.com after its robots file (404), Japanese, read 2026-12-19; the episode's own words; not calibrated against a viewing of Sean's, so medium at most where it stands alone; the file was read and deleted"
+    },
+    {
+     "url": "scripts/ingest/lib/annotations.ts",
+     "quote": "'graft', // scenes from elsewhere in the source woven in (bonus / fractional chapters)",
+     "shows": "graft is the kind for a bonus chapter woven in",
+     "lineage": "the repo's own file, read 2026-12-19 (a record, not a source on the episode)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/history/batch21-apply-wave2.ts",
+     "today": "not a page (a repo file); opens, line 26 deletes the ep 39 partial with this reason"
+    },
+    {
+     "cite": "scripts/ingest/research/batch21/verify/w2-flips.md",
+     "today": "not a page (a repo file); opens, and holds no my-hero-academia finding (its scope names other series)"
+    }
+   ],
+   "value_after": "{\"episode\":39,\"deletedKind\":\"partial\"}",
+   "reason_after": "Ch 49.5's two pages (fandom) are ep 39's premise (its subtitle track, 08:09-09:24, read 2026-12-19): graft{49.5}, weight sliver, replacing the partial.",
+   "could_not_reach": []
+  }
+ ],
+ "repairs": [
+  {
+   "episode": 18,
+   "field": "start_chapter, chapters_adapted",
+   "old": "null, null (the stored row is END-only: 'ep18→30 v4 (manual)')",
+   "new": "29, \"29, 30\"",
+   "why": "Ask 40 reads this anchor again: the END holds and the sources give its START and list.",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2018",
+     "quote": "|adapted from = [[Chapter 29]]<br> … [[Chapter 30]]",
+     "shows": "ep 18 = 29, 30",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第18話 騎馬戦決着 … 29～30",
+     "shows": "ep 18 = 29-30",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ]
+  },
+  {
+   "episode": 21,
+   "field": "start_chapter, chapters_adapted",
+   "old": "null, null ('ep21→35 v4 (manual)')",
+   "new": "35, \"35\"",
+   "why": "Ask 41.",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2021",
+     "quote": "|adapted from = [[Chapter 35]]",
+     "shows": "ep 21 = 35",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第21話 奮え！チャレンジャー … 35",
+     "shows": "ep 21 = 35",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ]
+  },
+  {
+   "episode": 25,
+   "field": "start_chapter, chapters_adapted",
+   "old": "null, null ('ep25→44 v5 (manual)')",
+   "new": "42, \"42 (p.13-19), 43, 44\"",
+   "why": "Ask 42; seven pages of ch 42 count under A10, so START 42.",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2025",
+     "quote": "|adapted from = [[Chapter 42]] (p. 13 - 19)<br> … [[Chapter 43]]<br> … [[Chapter 44]]",
+     "shows": "ep 25's span",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第25話 轟VS爆豪 … 42～44",
+     "shows": "ep 25 = 42-44",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ]
+  },
+  {
+   "episode": 29,
+   "field": "start_chapter, chapters_adapted",
+   "old": "null, null ('ep29→53 v6 (manual)')",
+   "new": "51, \"51, 52, 53\"",
+   "why": "Ask 43.",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2029",
+     "quote": "|adapted from = [[Chapter 51]]<br> … [[Chapter 52]]<br> … [[Chapter 53]]",
+     "shows": "ep 29 = 51-53",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第29話 ヒーロー殺しステインVS雄英生徒 … 51～53",
+     "shows": "ep 29 = 51-53",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ]
+  },
+  {
+   "episode": 33,
+   "field": "start_chapter, chapters_adapted",
+   "old": "null, null ('ep33→59 v7 (manual)')",
+   "new": "58, \"58, 59\"",
+   "why": "Ask 44.",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2033",
+     "quote": "|adapted from = [[Chapter 58]]<br> … [[Chapter 59]]",
+     "shows": "ep 33 = 58, 59",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第33話 知れ！昔の話 … 58～59",
+     "shows": "ep 33 = 58-59",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ]
+  },
+  {
+   "episode": 37,
+   "field": "start_chapter, chapters_adapted",
+   "old": "null, null ('ep37→67 v8 (manual)')",
+   "new": "62, \"61 (p.16-19), 62, 63 (p.1-6), 64 (p.18-19), 65, 66 (p.1-2), 67 (p.18-19)\"",
+   "why": "Ask 45; the episode's whole source share is the jumped-back exam plus 67's close, so START is its first chapter under A10: 61's four pages are scraps, START 62 (programming-cafe opens ep 37 on 62). 64's share is the chapter page's pp.18-19 (the episode page says pp.17-19; p.17 is also ep 36's).",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2037",
+     "quote": "|adapted from = [[Chapter 61]] (p. 16 - 19)<br> … [[Chapter 67]] (p. 18 - 19)",
+     "shows": "ep 37's span",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2064",
+     "quote": "[[Episode 37]] <small>(p. 18 – 19)</small>",
+     "shows": "the chapter page's split of 64",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第37話 爆豪勝己：オリジン … 第7巻 62 第8巻 65～66",
+     "shows": "ep 37 opens on 62",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ]
+  },
+  {
+   "episode": 38,
+   "field": "start_chapter, chapters_adapted",
+   "old": "null, null ('ep38→70 v8 (manual)')",
+   "new": "68, \"68, 69, 70 (p.1-6)\"",
+   "why": "Ask 33.",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2038",
+     "quote": "|adapted from = [[Chapter 68]]<br> … [[Chapter 69]]<br> … [[Chapter 70]] (p. 1 - 6)",
+     "shows": "ep 38's span",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第38話 エンカウンター … 68～70",
+     "shows": "ep 38 = 68-70",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ]
+  },
+  {
+   "episode": 63,
+   "field": "start_chapter, chapters_adapted",
+   "old": "null, null ('ep63→124 v14 (manual)')",
+   "new": "123, \"123, 124\"",
+   "why": "Ask 34.",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2063",
+     "quote": "|adapted from = [[Chapter 123]]<br> … [[Chapter 124]]",
+     "shows": "ep 63 = 123, 124",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第63話 無敵 … 第巻 123～124",
+     "shows": "ep 63 = 123-124",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ]
+  },
+  {
+   "episode": 22,
+   "field": "anchor (END, START, chapters_adapted, volume), the whole row at the manual tier (P8)",
+   "old": "38 [36] {36-38} v5 (afg)",
+   "new": "37 [36] {36, 37, 38 (p.1-2)} v5 (manual), with partial{38} naming the two-page tail (A47)",
+   "why": "No ask forces it (a row in this run the pages prove wrong): ep 22 ends on ch 38's first two pages and ep 23 STARTS on 38, so A47 holds the END on 37; the continue stays 38 by the walk.",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2022",
+     "quote": "|adapted from = [[Chapter 36]]<br> … [[Chapter 37]]<br> … [[Chapter 38]] (p. 1 - 2) ",
+     "shows": "a two-page tail of 38",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter%2038",
+     "quote": "|anime episode = [[Episode 22]] <small>(p. 1 – 2)</small> <br>",
+     "shows": "ch 38 = ep 22 pp.1-2, ep 23 pp.3-19",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第22話 爆豪VS麗日 … 第5巻 36～37",
+     "shows": "an independent table ends ep 22 on 37",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第23話 轟焦凍：オリジン … 38～40",
+     "shows": "ep 23 opens on 38",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ]
+  },
+  {
+   "episode": 51,
+   "field": "anchor (START, chapters_adapted), the whole row at the manual tier (P8)",
+   "old": "99 [97] {97-99} v11 (afg)",
+   "new": "99 [98] {97 (p.16-19), 98, 99 (p.1-17)} v11 (manual)",
+   "why": "No ask forces it; next to ask 21 (ep 50 holds 97 pp.1-15): ep 51 opens on ch 97's last four pages, scraps under A10, so START 98.",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2051",
+     "quote": "|adapted from = [[Chapter 97]] (p. 16 - 19)<br> … [[Chapter 98]]<br> … [[Chapter 99]] (p. 1 - 17)",
+     "shows": "ep 51's span",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第51話 入れ寮 … 98～99",
+     "shows": "an independent table opens ep 51 on 98",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ]
+  },
+  {
+   "episode": 52,
+   "field": "anchor (START, chapters_adapted), the whole row at the manual tier (P8)",
+   "old": "101 [99] {99-101} v12 (afg)",
+   "new": "101 [100] {99 (p.18-19), 100, 101} v12 (manual)",
+   "why": "No ask forces it: ep 52 opens on ch 99's last two pages, scraps under A10, so START 100.",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2052",
+     "quote": "|adapted from = [[Chapter 99]] (p. 18 - 19)<br> … [[Chapter 100]]<br> … [[Chapter 101]]",
+     "shows": "ep 52's span",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions), read 2026-12-19; its episode and chapter pages are one lineage (animefillerguide's MHA chart copies these fields, so it is the same lineage)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第52話 編め必殺技 … 第12巻 100～101",
+     "shows": "an independent table opens ep 52 on 100",
+     "lineage": "programming-cafe.com (Japanese episode-to-chapter table, datePublished 2023-10-31, dateModified 2025-12-13), plain fetch after its robots file, read 2026-12-19; a lineage independent of the fandom (chapter sets only, no page splits, its own volume markers)"
+    }
+   ]
+  }
+ ],
+ "flags_for_sean": [
+  "Asks 26 and 46 (eps 58, 32): a graft with no chapters on a wholly original filler row claims a moved scene that does not exist; each becomes divergence and the graft is retired (A45). The same shape stands elsewhere (naruto 97's batch-10 graft{null} 'all-filler hot-spring ep'): a census class for graft/partial rows with no chapters would find the rest.",
+  "Asks 73 and 75 are one package: the recap move on ep 39 kept the partial (keepFrom true) and Sean replaced it with graft{49.5} the same day; ask 73's keepFrom becomes false so the two records agree with the stored rows.",
+  "Ep 35 (no ask, inside ask 47's interleave): stored END 64, but it also adapts 66 pp.3-10 (eight pages) and 67 pp.2-5; by A4 as it reads today the END would be 67 (A47 holds a tail back only when the next episode starts on that chapter; ep 36 starts on 66). Batch 15 chose 64 as the bulk: the END convention inside an interleave is your call.",
+  "Asks 59 and 60 changed STARTs that lib/sliver.ts#sliverStart cannot test: a leading segment equal to the stored START returns 'lead-is-start' unsized, so a one-page lead (ep 60's 113 p.17) or a relocated opener (ep 62's 115) passes start_sliver_mismatch and anchor_start_offtrend (the rearranged annotation exempts it). A check that sizes a lead equal to START would find the class.",
+  "Ep 55 'Class 1-A' is marked アニメオリジナルエピソード by ja-WP while stored mixed (fandom: 106 pp.1-6, 14-20); the mixed type looks right, the mark is one line to check, not a finding.",
+  "The subtitle tracks read here (Japanese text in files named '[HorribleSubs] … [Retimed From Netflix]', the kitsunekko mirror) are not calibrated against a viewing of yours; every ruling that leans on one also has a written lineage, and asks 45, 48 and 75, where the track carries the episode side alone, are medium.",
+  "Eps 1-17 were not read (no ask there). A wave-shared folder for the shared fetch tool's clock was made at scratchpad/rm81w2/wcget (one animefillerguide page read through it: its MHA chart copies the fandom's fields, so it is not a second lineage)."
+ ]
+}
