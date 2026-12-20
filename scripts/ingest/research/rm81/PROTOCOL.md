@@ -112,7 +112,25 @@ the page that refused), the tool calls used, the file written.
 - **Wave 1** (2026-12-19), eight agents: attack-on-titan in two (its anchor rulings, the A family, asks by number in
   the task; its other rulings), jujutsu-kaisen, hunter-x-hunter-2011, demon-slayer-kimetsu-no-yaiba,
   the-promised-neverland, one-punch-man, tokyo-ghoul. Fullmetal Alchemist: Brotherhood's four asks open wave 2.
-- **Wave 2**: fullmetal-alchemist-brotherhood, my-hero-academia and naruto, each split by rule.
+- **Wave 2** (2026-12-20), eight agents: fullmetal-alchemist-brotherhood; my-hero-academia in three and naruto in two,
+  split by episode run rather than by rule (added 2026-12-20, before the wave: neighbors' anchor and annotation
+  rulings rest on the same pages, so a split by rule would have two agents read the same chapters); the asks of each
+  split are `validate.py`'s `SPLITS` and the task names them: my-hero-academia-a eps 1-64, -b eps 66-113, -c eps
+  117-171 with the specials, the movie, the watch-order entries and the batch records; naruto-a eps 37-100, -b eps
+  107-135 with the six films and shorts and the batch records. Two agents on wave 1's held positions ("Held positions",
+  below): jujutsu-kaisen-held; hunter-x-hunter-2011-held, demon-slayer-kimetsu-no-yaiba-held and
+  the-promised-neverland-held in one task, a file each.
+
+## Held positions (wave 2, added 2026-12-20 before the wave: a task shape, the output unchanged)
+
+A held position is a row wave 1 read and could not land (`CURATION.md` ▸ "Held, listed"). Its context is
+`<series>-held.md`: each ask's value is the stored row as read today (`{episode, type, anchor}`, the anchor null where
+the row holds none) and the question the hold left open; the series' whole stored state is `<series>.md` beside it,
+and wave 1's verdict and verifier report on it are leads, never proof. The verdict is the same as for a ruling:
+`keep` (the stored row holds as it is), `change` (`value_after` the whole row as it should stand, the anchor whole,
+A4, A10 and A47 read as the rule reads today), or `could_not_settle` (what would settle it; a row only an eye on the
+episode can settle says so, "watch", in `for_sean`). `retire` is not an answer for a position. The output file is
+`out/<series>-held.json`, its `series_id` the series'.
 
 ## Verification (R23, R24)
 

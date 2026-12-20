@@ -40,6 +40,46 @@ export const TARGETS: [string, number][] = [
   ['naruto', 2],
 ];
 
+/** wave 1's held positions (rm81/CURATION.md ▸ "Held, listed"), read again in wave 2: each is an ask whose value is
+ * the stored row as read today (its anchor, or null where it holds none, and its type), with the question the hold
+ * left open and the files that hold wave 1's reading of it. Written to <series>-held.md beside the series' context. */
+type Held = { episode: number; rule: string; question: string };
+const HELD: Record<string, { leads: string; rows: Held[] }> = {
+  'jujutsu-kaisen': {
+    leads: 'out/jujutsu-kaisen.json; verify/jujutsu-kaisen.md; CURATION.md ▸ Jujutsu Kaisen',
+    rows: [
+      { episode: 26, rule: 'A3', question: 'no anchor: what the episode adapts (since ep 25 now ends on 66, the census lists ep 28 jumping over 67-72 after eps 26 and 27)' },
+      { episode: 27, rule: 'A3', question: 'no anchor: what the episode adapts (the same gap as ep 26)' },
+      { episode: 32, rule: 'A47', question: 'END 88 rests on three pages of ch 88 (the sibling of ep 33, whose END moved to 90): do two lineages give the share, and is END 87 with a partial the honest row' },
+      { episode: 37, rule: 'A10', question: 'START 101 lands only if ch 100 (p.17-21) is the chapter\'s close, so the walk still finishes 100: what those pages are' },
+      { episode: 44, rule: 'A3', question: 'its note on ch 133\'s opening: the stored "trio flashback" gloss is wrong; what ch 133\'s opening in the episode is' },
+    ],
+  },
+  'hunter-x-hunter-2011': {
+    leads: 'out/hunter-x-hunter-2011.json; verify/hunter-x-hunter-2011.md; CURATION.md ▸ Hunter x Hunter 2011',
+    rows: [
+      { episode: 82, rule: 'A47', question: 'wave 1 flagged END 193 (A47) against stored 194; the verifier found Kite\'s compliments scene (ch 194 p.2-3?) in the captions, making the share 7 pages: which stands' },
+      { episode: 96, rule: 'A3', question: 'stored END 225 (afg) against 227 on both lineages' },
+      { episode: 111, rule: 'A10', question: 'stored START 262 rests on one page: is the opening a sliver (A10) or the episode\'s real start' },
+    ],
+  },
+  'demon-slayer-kimetsu-no-yaiba': {
+    leads: 'out/demon-slayer-kimetsu-no-yaiba.json; verify/demon-slayer-kimetsu-no-yaiba.md; CURATION.md ▸ Demon Slayer',
+    rows: [
+      { episode: 26, rule: 'A10', question: 'START 51 on the episode field alone, contradicted by the wiki\'s own Chapter 51 infobox and programming-cafe (52); a cluster with ep 25 (END 53, "skips ch 52")' },
+      { episode: 31, rule: 'A47', question: 'END 62 on "62 (p.1-2)" (the wiki) against programming-cafe 60-61: the same shape as eps 32 and 45' },
+      { episode: 32, rule: 'A47', question: 'END 64 [62] (afg) with ch 64 on two pages (the wiki alone; programming-cafe gives 62-64; captions 21:26): END 63 with a partial, or 64' },
+      { episode: 45, rule: 'A47', question: 'END 102 on "102 (p. 1-2)" (the wiki) against programming-cafe 98-101: the same shape' },
+    ],
+  },
+  'the-promised-neverland': {
+    leads: 'out/the-promised-neverland.json; verify/the-promised-neverland.md; CURATION.md ▸ The Promised Neverland',
+    rows: [
+      { episode: 16, rule: 'A3', question: 'START 72 holds on the track (01:36-03:20); landing it moves the row to the manual tier, so its END 109 and list {73, 104-109} must be verified too' },
+    ],
+  },
+};
+
 type WorkRow = { map: string; seriesId: string; ruleId: string; ruledOn: string; cites: string[]; citeKinds: string[]; strongest: string; named_in_script: string[]; inReach: string };
 const WORK: WorkRow[] = JSON.parse(readFileSync('docs/restructure/2026-12-19-rm81/WORKLIST.json', 'utf8')).rows;
 
@@ -138,6 +178,28 @@ async function main() {
     writeFileSync(`${OUT}/${id}.md`, L.join('\n') + '\n');
     const unmatched = asks.filter((a) => !a.w).length;
     index.push(`${id}: ${asks.length} asks (${unmatched} not matched to a worklist row), ${standing.length} standing, ${gone.length} overtaken; rows ${eps.length}, anchors ${anchors.length}, annotations ${ann.length}`);
+  }
+  if (WAVE === 2) {
+    for (const [id, h] of Object.entries(HELD)) {
+      const anchors = await selectAll<any>('chapter_anchors', 'episode, chapter, start_chapter, chapters_adapted, volume, source, continue_chapter, continue_kind, note', (q) => q.eq('series_id', id).in('episode', h.rows.map((r) => r.episode)));
+      const eps = await selectAll<any>('episodes', 'number, type', (q) => q.eq('series_id', id).in('number', h.rows.map((r) => r.episode)));
+      const L: string[] = [];
+      L.push(`# ${id}: RM81 wave 2, wave 1's held positions read again`);
+      L.push('');
+      L.push(`The asks are the ${h.rows.length} positions below, numbered. The series' whole stored state is its context, ${id}.md, beside this file. Wave 1's reading of each: ${h.leads} (leads, never proof). Answer each by rm81/PROTOCOL.md ▸ "Held positions".`);
+      L.push('');
+      L.push(`## The asks: ${h.rows.length} held positions`);
+      h.rows.forEach((r, i) => {
+        const a = anchors.find((x) => x.episode === r.episode) ?? null;
+        const type = eps.find((x) => x.number === r.episode)?.type ?? null;
+        L.push('');
+        L.push(`### Ask ${i + 1}: ${r.rule}, map held (wave 1), ep ${r.episode}`);
+        L.push(`- value: ${JSON.stringify({ episode: r.episode, type, anchor: a })}`);
+        L.push(`- question: ${r.question}`);
+      });
+      writeFileSync(`${OUT}/${id}-held.md`, L.join('\n') + '\n');
+      index.push(`${id}-held: ${h.rows.length} held positions`);
+    }
   }
   console.log(index.join('\n'));
 }
