@@ -273,3 +273,14 @@ begin
   perform t.refused_alone('alone: a tells outside the three', 'u', 3, null, jsonb_build_array(t.src('stills', null, '{"tells": "everything"}')), t.ids('u', 3), t.srcids('u', 3), 'episode_chapters_read_from_tells_check');
   perform t.say('alone: no refused call changed a source', (select count(*) = 2 and bool_and(tells is null) from public.episode_chapters_read_from where series_id = 'u' and episode = 3));
 end $$;
+
+-- RM101 (2026-12-20, 20261220100000): story_weight is one of the row's columns, its words held by the table's check;
+-- few_pages is no extent any more
+do $$
+declare a jsonb;
+begin
+  a := public.replace_episode_chapters(jsonb_build_array(t.l('u', 91, '[]', jsonb_build_array(t.r(7, 'manual'), t.r(8, 'manual', '{"extent": "partially_adapted", "pages_from": 1, "pages_to": 1, "story_weight": "glimpse"}')))));
+  perform t.say('a row carries story_weight glimpse, written and read back', (select string_agg(coalesce(story_weight, '-'), ',' order by seq) from public.episode_chapters where series_id = 'u' and episode = 91) = '-,glimpse');
+  perform t.refused('a story_weight outside the list is refused by the table', jsonb_build_array(t.l('u', 92, '[]', jsonb_build_array(t.r(7, 'manual', '{"story_weight": "sliver"}')))), 'episode_chapters_story_weight_check');
+  perform t.refused('few_pages is refused as an extent', jsonb_build_array(t.l('u', 93, '[]', jsonb_build_array(t.r(7, 'manual', '{"extent": "few_pages", "pages_from": 1, "pages_to": 3}')))), 'episode_chapters_extent_check');
+end $$;
