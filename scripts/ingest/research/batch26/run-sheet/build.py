@@ -97,6 +97,71 @@ SECTIONS = [
                 "where": "the minutes before the grave scene", "url": None,
                 "qs": [{"q": "The ship back to Shanghai and the arrival at the port", "opts": ["in it", "not in it"]}],
             },
+            {
+                "title": "Attack on Titan, episode 80", "settles": "a one-source piece (RM81 wave 1, my call 3)", "stored": "END 123; 124 (opening) kept as a one-source partial",
+                "where": "21:01 to 22:05, the last scene before the credits", "url": None,
+                "qs": [
+                    {"q": "Annie's father kneeling alone in the sand (chapter 124's first page, wordless)", "opts": ["in it", "not in it"]},
+                ],
+            },
+            {
+                "title": "Attack on Titan, episode 77", "settles": "the subtitle track and two page counts", "stored": "START 118, END 118: 117 (from Reiner pinning Eren to Zeke's arrival), 118, 119 (pp.1-2)",
+                "where": "the middle, and the last minute before the credits", "url": None,
+                "qs": [
+                    {"q": "Reiner pins the Attack Titan and tears its jaw", "opts": ["in it", "not in it"]},
+                    {"q": "Levi: \"the last person who should have that power is you, Eren\"", "opts": ["in it", "not in it"]},
+                ],
+            },
+            {
+                "title": "Attack on Titan, episode 86", "settles": "a page count the scan alone gives", "stored": "END 129; 130 (pp.1-4) as its post-credits scene",
+                "where": "after the credits", "url": None,
+                "qs": [
+                    {"q": "Hange and Annie on the ship, setting the course for Odiha", "opts": ["after the credits", "before them", "not in it"]},
+                ],
+            },
+            {
+                "title": "Hunter x Hunter (2011), episode 136", "settles": "where its START sits (my call 2)", "stored": "START 315, END 318, rearranged {315-316}",
+                "where": "the first three minutes", "url": None,
+                "qs": [
+                    {"q": "It opens on the narrated aftermath (five million survivors, refugees)", "opts": ["yes, under a minute", "yes, longer", "no"]},
+                ],
+            },
+            {
+                "title": "Hunter x Hunter (2011), episode 87", "settles": "the subtitle track", "stored": "a moved scene: 197 (p.12-13), the Queen's meatballs",
+                "where": "around 02:34", "url": None,
+                "qs": [
+                    {"q": "The Queen asks for 250 meatballs a day", "opts": ["in it", "not in it"]},
+                ],
+            },
+            {
+                "title": "The Promised Neverland, episode 22", "settles": "a one-page lineage", "stored": "+ 171 (one scene): the Mamas' chips already disabled",
+                "where": "around 16:48", "url": None,
+                "qs": [
+                    {"q": "Isabella says the chips in their chests were nullified in the system hack", "opts": ["in it", "not in it"]},
+                ],
+            },
+            {
+                "title": "The Promised Neverland, episode 15", "settles": "the subtitle track", "stored": "END 55 [50]: 50, 51, 52, 54 (the HELP room), 55",
+                "where": "around 17:13, and the last minute", "url": None,
+                "qs": [
+                    {"q": "Mujika's people explain the shelter's water and geothermal power", "opts": ["in it", "not in it"]},
+                    {"q": "It ends on a phone call behind a closing door", "opts": ["yes", "no"]},
+                ],
+            },
+            {
+                "title": "Demon Slayer, episode 26", "settles": "the size of chapter 51's share", "stored": "END 53 [51] proposed (a flag, not applied)",
+                "where": "between the reflex test and the biwa", "url": None,
+                "qs": [
+                    {"q": "The Lower Moons summoned before Muzan", "opts": ["most of the meeting", "only its end", "not in it"]},
+                ],
+            },
+            {
+                "title": "Jujutsu Kaisen, episode 59", "settles": "the subtitle track and a finale's tail", "stored": "END 181 [174]: ch 181's first pages",
+                "where": "the last minutes", "url": None,
+                "qs": [
+                    {"q": "Yuta spares Ryu and Uro and takes their points", "opts": ["in it", "not in it"]},
+                ],
+            },
         ],
     },
     {
