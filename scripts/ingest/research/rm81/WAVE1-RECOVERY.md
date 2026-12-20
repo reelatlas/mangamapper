@@ -52,3 +52,7 @@ A verifier changed its client name partway through a run after a robots request 
   20 and second `divergence` on eps 21 and 22 are not stored): `upsertAnnotation` keys on series, episode and kind,
   so a second fact of a kind on one episode replaces the first. Whether that is a loss is for the verifier and then
   me (a shape question: RM77 (5)).
+
+## Applied and closed (2026-12-20)
+
+The seven packages applied at 01:36 UTC, each to its hash (attack-on-titan 41f344cc3281, jujutsu-kaisen d1427329b1e3, hunter-x-hunter-2011 682aa18daba9, demon-slayer-kimetsu-no-yaiba bddba79dc609, the-promised-neverland 8bae9ff7f918, tokyo-ghoul bed361e7cdfc; one-punch-man through the heal); heal, census, deploy and the close as `docs/changelog.md` §12.198 records. Wave 2 opens on Fullmetal Alchemist: Brotherhood, My Hero Academia and Naruto.
