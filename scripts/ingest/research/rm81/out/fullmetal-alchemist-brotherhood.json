@@ -1,0 +1,275 @@
+{
+ "series_id": "fullmetal-alchemist-brotherhood",
+ "asks_answered": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "summary": "Three kept (ep 1's filler pin, the alternative relation to 2003, the franchise) and one changed (ep 1's divergence note, its words only); none retired or left open. The strongest finding: ja-WP now exempts episodes 1 and 27 (its revision of 2026-10-31), and Irie's 2017 interview adds that Arakawa checked the first episodes' scripts, a check rather than an act of authorship over ep 1, so filler with no adoption stands.",
+ "rulings": [
+  {
+   "ask": 1,
+   "rule": "T26",
+   "map": "standing-annotations",
+   "value_stored": [
+    {
+     "episodes": [
+      1
+     ],
+     "kind": "divergence",
+     "note": "Anime-original prologue (Isaac McDougal, the Freezing Alchemist); ja-WP: faithful except episode 1. Isaac's design came from Arakawa's rough illustration and she attended script meetings — commissioned, not declared."
+    }
+   ],
+   "verdict": "change",
+   "finding": "Ep 1 is an anime-original prologue with no manga pages: ja-WP and fma.fandom each say so, and the licensor's synopsis and the episode's own subtitle track show the Isaac McDougal story. The stored note misquotes today's ja-WP, whose revision of 2026-10-31 reads 'except episodes 1 and 27' (batch 18 read the older 'except episode 1'). Irie's 2017 ANN interview adds that Arakawa checked the first episodes' scripts and storyboards; with the rough design, that is a design and a check of the series' opening, not an act putting ep 1's events into the source, so the annotation stays a divergence with no adoption. The change is to the note's words only.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%8B%BC%E3%81%AE%E9%8C%AC%E9%87%91%E8%A1%93%E5%B8%AB_FULLMETAL_ALCHEMIST&prop=wikitext&format=json&formatversion=2",
+     "quote": "本作品は第1話・第27話{{Efn2|第27話は所謂[[総集編]]となっており…}}を除けば、ほぼ原作に沿った展開や内容でストーリーが進行する。 … === アニメ版の人物 === ; アイザック・マクドゥーガル … キャラクターデザインは、原作者のラフイラストを基にして、スカーに近しい「哀」のイメージをプラスして描かれた … 原作者自ら何度か脚本会議に出席しており",
+     "shows": "ep 1 (and the recap ep 27) are the exceptions to a faithful adaptation; Isaac is listed among the anime-version characters; his design was drawn from Arakawa's rough illustration; she attended script meetings several times",
+     "lineage": "ja.wikipedia (its editors, citing the official guidebook, Animage and Nintendo DREAM), read through the MediaWiki API action=parse, 2026-12-19"
+    },
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=compare&fromrev=111468851&torev=111587399&format=json&formatversion=2",
+     "quote": "本作品は第1話を除けば、… → 本作品は第1話 ・第27話{{Efn2|第27話は所謂[[総集編]]…}} を除けば、…",
+     "shows": "the '第27話' exception was added by revision 111587399 of 2026-10-31; the stored note quotes the earlier wording",
+     "lineage": "ja.wikipedia (its editors, citing the official guidebook, Animage and Nintendo DREAM), read through the MediaWiki API action=parse, 2026-12-19"
+    },
+    {
+     "url": "https://fma.fandom.com/api.php?action=parse&page=Episode%201%20(2009%20Anime)&prop=wikitext&format=json&formatversion=2",
+     "quote": "It features an anime-original story and is almost entirely noncanonical to the original manga. … skipping this episode and starting with Episode 2: The First Day makes it so that the anime starts at the exact same point in the story as the manga. … Isaac the Freezer does not appear in the manga nor the first Fullmetal Alchemist anime, making him a character exclusive to the 2009 anime.",
+     "shows": "a second editorship stating ep 1 is anime-original and that the manga begins at ep 2",
+     "lineage": "fma.fandom.com (fan wiki editorship), read through its api.php action=parse, 2026-12-19"
+    },
+    {
+     "url": "https://fma.fandom.com/api.php?action=parse&page=Isaac%20McDougal&prop=wikitext&format=json&formatversion=2",
+     "quote": "is an original character exclusive to the 2009 anime series. … In the manga, there is a scene where Riza Hawkeye mentions the name of a man named Isaac, who is never seen. In the same scene during the anime, the man's name is changed to Ian",
+     "shows": "the manga's only Isaac is an unseen name, which the anime renamed: no carry-forward of the episode's events into the source",
+     "lineage": "fma.fandom.com (fan wiki editorship), read through its api.php action=parse, 2026-12-19"
+    },
+    {
+     "url": "https://www.animenewsnetwork.com/feature/2017-11-30/interview-yasuhiro-irie/.124659",
+     "quote": "the original author, Arakawa-sensei, did attend first meetings, and of course she also checked the storyboards and the scripts at that time, but she was too busy because of the magazine serialization schedule, so she and the editor just attended the meetings for the first episodes. They were there to sort of check and see what kind of direction the production was heading",
+     "shows": "Arakawa's involvement was a check of the opening episodes' direction, the same for canon episodes as for ep 1; it names no authorship of ep 1's story",
+     "lineage": "Anime News Network (an interview it conducted with director Yasuhiro Irie, published 2017-11-30 per the page's datePublished 2017-11-30T13:00:00-05:00), plain fetch after its robots file, 2026-12-19"
+    },
+    {
+     "url": "https://www.b-ch.com/titles/2887/001",
+     "quote": "元国家錬金術師でありながら、イシュヴァール殲滅戦後、反体制派に寝返った男「氷結の錬金術師」アイザック・マクドゥーガル。そのアイザックがセントラルに姿を現した。",
+     "shows": "the licensor's ep 1 synopsis: the Isaac story (events only; it names no chapter)",
+     "lineage": "Bandai Channel (b-ch.com, the licensed streaming service's own synopsis and credits), plain fetch after its robots file (404, none), 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Hagane%20no%20Renkinjutsushi.%20FULLMETAL%20ALCHEMIST/%5BCoalgirls%5D%20Fullmetal%20Alchemist%20Brotherhood%20-%2001%20(BD%20720)(Hi10).ja-en.ass",
+     "quote": "0:05:38 名前はアイザック·マクドゥーガル / 0:05:40 元国家錬金術師　氷結のアイザックと呼ばれた男だ … 0:21:56 そう　アイザックは死んだのね",
+     "shows": "the episode's own words: the Isaac hunt runs from the cold open to the Lust and Gluttony coda (words only; scenes without dialogue are not shown)",
+     "lineage": "subtitles: Coalgirls BD release (ja-en .ass), kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror, folder 'Hagane no Renkinjutsushi. FULLMETAL ALCHEMIST', .kitsuinfo anilist_id 5114), Japanese and English, read 2026-12-19 through raw.githubusercontent.com; not calibrated against a viewing of Sean's"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/batch18/out/fullmetal-alchemist-brotherhood.json",
+     "today": "not a page (a repo file). Its leads read again: fma.fandom's Episode 1 (2009 Anime) and Isaac McDougal pages open and show it; ja-WP's 鋼の錬金術師 FULLMETAL ALCHEMIST opens and shows otherwise in one detail: since 2026-10-31 it reads 'except episodes 1 and 27', not 'except episode 1'"
+    }
+   ],
+   "value_after": [
+    {
+     "episodes": [
+      1
+     ],
+     "kind": "divergence",
+     "note": "Anime-original prologue: the hunt for Isaac McDougal, the Freezing Alchemist, a character exclusive to the 2009 anime (fma.fandom); no manga pages are adapted (the manga starts at ep 2). ja-WP (its 2026-10-31 revision): faithful 'except episodes 1 and 27' (27 a recap). Not adopted (T26): Isaac's design was drawn from Arakawa's rough illustration (official guidebook, via ja-WP) and she attended the first episodes' meetings and checked their scripts and storyboards (Irie, ANN 2017-11-30; Nintendo DREAM 2009 via ja-WP): a design and a check of the series' opening, never an act writing this episode's events into the manga, whose only Isaac is an unseen name."
+    }
+   ],
+   "reason_after": "Ep 1 adapts no manga pages: ja-WP (rev. 2026-10-31: 'except episodes 1 and 27') and fma.fandom ('an anime-original story') agree, and Bandai Channel's synopsis and the subtitle track show the Isaac story. No adoption under today's T26: Arakawa's rough design and her check of the first episodes' scripts (ANN's 2017 Irie interview; ja-WP) are a design and a check, not an act on this episode's events.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 2,
+   "rule": "T6",
+   "map": "episode-types",
+   "value_stored": {
+    "1": "filler"
+   },
+   "verdict": "keep",
+   "finding": "Ep 1 holds no standing in the manga: ja-WP and fma.fandom each state it is anime-original, and the licensor's synopsis and the episode's own track show the Isaac McDougal story from start to finish. Under T27 a story with no source pages is filler. The one adoption lead, Arakawa's design sketch and her check of the first episodes' scripts, is a design and a check, never an act under T26. The pin still has work to do: AFL calls ep 1 anime canon, which the writer maps to filler, and this ruling is what keeps the row off the afl_anime_canon_unruled queue.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%8B%BC%E3%81%AE%E9%8C%AC%E9%87%91%E8%A1%93%E5%B8%AB_FULLMETAL_ALCHEMIST&prop=wikitext&format=json&formatversion=2",
+     "quote": "本作品は第1話・第27話…を除けば、ほぼ原作に沿った展開や内容でストーリーが進行する。",
+     "shows": "ep 1 is an exception to the faithful adaptation",
+     "lineage": "ja.wikipedia (its editors, citing the official guidebook, Animage and Nintendo DREAM), read through the MediaWiki API action=parse, 2026-12-19"
+    },
+    {
+     "url": "https://fma.fandom.com/api.php?action=parse&page=Episode%201%20(2009%20Anime)&prop=wikitext&format=json&formatversion=2",
+     "quote": "It features an anime-original story and is almost entirely noncanonical to the original manga.",
+     "shows": "ep 1 is anime-original; the manga begins at ep 2",
+     "lineage": "fma.fandom.com (fan wiki editorship), read through its api.php action=parse, 2026-12-19"
+    },
+    {
+     "url": "https://www.b-ch.com/titles/2887/001",
+     "quote": "多くの人を殺めながらも、何かを企みセントラルで暗躍するアイザック。その狙いとは…？",
+     "shows": "the licensor's synopsis: the episode is the Isaac story (events only)",
+     "lineage": "Bandai Channel (b-ch.com, the licensed streaming service's own synopsis and credits), plain fetch after its robots file (404, none), 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Hagane%20no%20Renkinjutsushi.%20FULLMETAL%20ALCHEMIST/%5BCoalgirls%5D%20Fullmetal%20Alchemist%20Brotherhood%20-%2001%20(BD%20720)(Hi10).ja-en.ass",
+     "quote": "0:00:11 氷結の錬金術師　ですか … 0:05:38 名前はアイザック·マクドゥーガル",
+     "shows": "the Isaac hunt opens the episode before the opening song and carries it to the end",
+     "lineage": "subtitles: Coalgirls BD release (ja-en .ass), kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror, folder 'Hagane no Renkinjutsushi. FULLMETAL ALCHEMIST', .kitsuinfo anilist_id 5114), Japanese and English, read 2026-12-19 through raw.githubusercontent.com; not calibrated against a viewing of Sean's"
+    },
+    {
+     "url": "https://www.animenewsnetwork.com/feature/2017-11-30/interview-yasuhiro-irie/.124659",
+     "quote": "she and the editor just attended the meetings for the first episodes. They were there to sort of check and see what kind of direction the production was heading",
+     "shows": "Arakawa checked the opening episodes as a whole; no authorship of ep 1's events",
+     "lineage": "Anime News Network (an interview it conducted with director Yasuhiro Irie, published 2017-11-30 per the page's datePublished 2017-11-30T13:00:00-05:00), plain fetch after its robots file, 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/batch18/out/fullmetal-alchemist-brotherhood.json",
+     "today": "not a page (a repo file). Its leads read again: fma.fandom's Episode 1 (2009 Anime) opens and shows it; ja-WP opens and shows it, with 'except episodes 1 and 27' since 2026-10-31; animefillerlist.com was not read again (the context prints its claim, 'anime canon')"
+    }
+   ],
+   "value_after": {
+    "1": "filler"
+   },
+   "reason_after": "Ep 1 is an anime-original prologue with no manga pages (ja-WP: 'except episodes 1 and 27'; fma.fandom: 'an anime-original story'; Bandai Channel's synopsis and the subtitle track show the Isaac story) → filler under T27. No adoption under T26: Arakawa's rough design and her check of the first episodes (ANN's 2017 Irie interview) are a design and a check. The pin settles AFL's 'anime canon' claim (afl_anime_canon_unruled).",
+   "could_not_reach": [
+    {
+     "before": "https://www.hagaren.jp/fa/story/ (404: the official 2009 site's story page is gone)",
+     "refused": "https://web.archive.org/cdx/search/cdx?url=hagaren.jp/fa/&matchType=prefix&collapse=urlkey&fl=timestamp,original,statuscode&limit=300 (answered 'Internet Archive: Temporarily Offline')",
+     "would_show": "the official site's own ep 1 story text and introduction, archived; not needed for the verdict, which rests on Bandai Channel's licensed synopsis"
+    }
+   ]
+  },
+  {
+   "ask": 3,
+   "rule": "I17",
+   "map": "relations",
+   "value_stored": {
+    "to": "fullmetal-alchemist",
+    "kind": "alternative"
+   },
+   "verdict": "keep",
+   "finding": "The two series tell divergent stories from one manga. ja-WP calls the 2003 series an independent, wholly original story with no tie to the 2009 series. The licensor-hosted 2003 page says its latter half is entirely original. en-WP calls Brotherhood 'the second independent' adaptation, and AniList's own edge between the two is ALTERNATIVE. That fits I17's alternative (mutually divergent tellings) better than remake (a superseding re-adaptation), because the 2003 continuity is finished in its own right: its sequel film Conqueror of Shamballa (AniList SEQUEL; ja-WP's 完結編) concludes it, so Brotherhood replaces nothing. The direction, newer (2009) to base (2003), is I17's. relations.ts's AniList layer would write the same kind, so the ruling is a pin; it stays, because I17's ledger record names fullmetal-alchemist as a witness and the pin holds if AniList's edge changes.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%8B%BC%E3%81%AE%E9%8C%AC%E9%87%91%E8%A1%93%E5%B8%AB_FULLMETAL_ALCHEMIST&prop=wikitext&format=json&formatversion=2",
+     "quote": "本作品は2003年にも一度アニメ化されているが、これは原作の終了予定の目途も立っていない時期に製作されたことから、ストーリー・設定にオリジナル要素が強い独自の完全オリジナルストーリーとなっており、本作品との関係性はない。",
+     "shows": "ja-WP: the 2003 series is an independent, wholly original story with no tie to the 2009 series",
+     "lineage": "ja.wikipedia (its editors, citing the official guidebook, Animage and Nintendo DREAM), read through the MediaWiki API action=parse, 2026-12-19"
+    },
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E9%8B%BC%E3%81%AE%E9%8C%AC%E9%87%91%E8%A1%93%E5%B8%AB_(%E3%82%A2%E3%83%8B%E3%83%A1)&prop=wikitext&format=json&formatversion=2",
+     "quote": "物語の序盤は原作に沿ったストーリーが展開されるが、原作第7巻以降の登場人物は登場せず、中盤以降は完全アニメオリジナルのストーリーとなり、いわゆる物語の“黒幕”となる存在やその目的、主人公たちが迎える物語の結末も原作とは異なる。 … 2005年には本作品の最終話の後日談を描く完結編として、『劇場版 鋼の錬金術師 シャンバラを征く者』が…上映された。",
+     "shows": "the 2003 series diverges from its midpoint, with its own villain and ending, and is concluded by its own film: a complete continuity of its own",
+     "lineage": "ja.wikipedia (its editors, citing the official guidebook, Animage and Nintendo DREAM), read through the MediaWiki API action=parse, 2026-12-19"
+    },
+    {
+     "url": "https://www.b-ch.com/titles/215/",
+     "quote": "原作：荒川弘。2003年秋から2004年にかけて放送されたテレビシリーズ。連載初期にスタートした作品で、脚本家・會川昇と水島精二監督が原作の本質を重視したうえで考案したアニメ用展開を多く含み、後半から終盤は完全オリジナルとなっている。 … 最終回後の物語は『劇場版 鋼の錬金術師 シャンバラを征く者』に続いている【アニメ評論家　氷川竜介】",
+     "shows": "the licensor-hosted text (critic Ryusuke Hikawa) states the 2003 series' latter half is entirely original and continues into its own film",
+     "lineage": "Bandai Channel (b-ch.com, the licensed streaming service's own synopsis and credits), plain fetch after its robots file (404, none), 2026-12-19"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Fullmetal_Alchemist:_Brotherhood_episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "is the second independent anime television series adaptation produced by Bones and Aniplex based on the manga series Fullmetal Alchemist by Hiromu Arakawa. … Unlike the original 2003 anime adaptation, which diverged into a story exclusive to that series near the beginning of its run, the second series directly follows the entire story from the original manga.",
+     "shows": "en-WP: two independent adaptations, the first diverging into its own story",
+     "lineage": "en.wikipedia (its editors, citing ANN), read through the MediaWiki API action=parse, 2026-12-19"
+    },
+    {
+     "url": "https://graphql.anilist.co",
+     "quote": "Media 5114 relations: ALTERNATIVE 121 ANIME TV Hagane no Renkinjutsushi; ADAPTATION 30025 MANGA. Media 121 relations: ALTERNATIVE 5114; SEQUEL 430 ANIME MOVIE Hagane no Renkinjutsushi: Shamballa wo Yuku Mono",
+     "shows": "AniList's own edge is ALTERNATIVE both ways, and the 2003 series has its own sequel film",
+     "lineage": "AniList (its relation edges), read through its GraphQL API, 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "docs/franchise-rulings.md \"Fullmetal Alchemist\"",
+     "today": "not a page (a repo file): its Final rulings row reads '| Fullmetal Alchemist | 2 separate | Brotherhood alternative→2003 |', and its intro names 'alternative (mutually divergent tellings — FMA 2003 vs Brotherhood)'; it names no outside source"
+    }
+   ],
+   "value_after": {
+    "to": "fullmetal-alchemist",
+    "kind": "alternative"
+   },
+   "reason_after": "Two separate series telling divergent stories from Arakawa's manga: the 2003 series turns wholly original from its midpoint and is concluded by its own film (ja-WP; Bandai Channel's Hikawa text; AniList SEQUEL 430), and Brotherhood follows the manga to its end (en-WP: 'the second independent' adaptation). That is I17's alternative, not a superseding remake; AniList's edge agrees (ALTERNATIVE).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 4,
+   "rule": "I43",
+   "map": "franchises",
+   "value_stored": {
+    "franchise": "fullmetal-alchemist"
+   },
+   "verdict": "keep",
+   "finding": "Both TV series adapt one manga by one author: Bandai Channel credits 原作：荒川 弘 on each series' page, and AniList points both at manga 30025. One official site carries both, hagaren.jp, with the 2009 series at /fa/, a banner to it on the 2003 site's front page, and the 2009 BD box on that page's news. They are one IP under I43, a membership and never a merge: they stay two series, joined by the alternative relation of ask 3.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.b-ch.com/titles/2887/",
+     "quote": "原作：荒川 弘 ／ … 監督：入江泰浩 ／ シリーズ構成：大野木 寛 ／ … (C)荒川弘／鋼の錬金術師製作委員会・MBS",
+     "shows": "the 2009 series credits Arakawa's manga as its source",
+     "lineage": "Bandai Channel (b-ch.com, the licensed streaming service's own synopsis and credits), plain fetch after its robots file (404, none), 2026-12-19"
+    },
+    {
+     "url": "https://www.b-ch.com/titles/215/",
+     "quote": "原作：荒川 弘 ／ 掲載：月刊「少年ガンガン」 ／ … 監督：水島精二 ／ … (C)荒川弘／スクウェアエニックス・毎日放送・アニプレックス・ボンズ・電通2003",
+     "shows": "the 2003 series credits the same manga (Monthly Shōnen Gangan)",
+     "lineage": "Bandai Channel (b-ch.com, the licensed streaming service's own synopsis and credits), plain fetch after its robots file (404, none), 2026-12-19"
+    },
+    {
+     "url": "https://www.hagaren.jp/",
+     "quote": "TVアニメ「鋼の錬金術師」公式サイト … <a href=\"http://www.hagaren.jp/fa/\" target=\"_blank\"…><img src=\"img/top/left_bar/banner_fa.jpg\" … 2019.01.12 鋼の錬金術師 FULLMETAL ALCHEMIST Blu-ray Disc Box発売決定！",
+     "shows": "the 2003 series' official site links to the 2009 series' site on the same host and announces its BD box: one property, one site",
+     "lineage": "hagaren.jp (the official site of both TV series, Aniplex footer), plain fetch after its robots file (404, none), 2026-12-19"
+    },
+    {
+     "url": "https://www.hagaren.jp/fa/",
+     "quote": "鋼の錬金術師 FULLMETAL ALCHEMIST　公式ホームページ … © 荒川弘／鋼の錬金術師製作委員会・MBS … Aniplex",
+     "shows": "the 2009 series' official site sits under hagaren.jp/fa/",
+     "lineage": "hagaren.jp (the official site of both TV series, Aniplex footer), plain fetch after its robots file (404, none), 2026-12-19"
+    },
+    {
+     "url": "https://graphql.anilist.co",
+     "quote": "Media 5114: ADAPTATION 30025 MANGA Hagane no Renkinjutsushi; Media 121: ADAPTATION 30025 MANGA Hagane no Renkinjutsushi",
+     "shows": "both TV entries adapt the one manga entry",
+     "lineage": "AniList (its relation edges), read through its GraphQL API, 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "signed by Sean 2026-09-05 (\"Sign the 39 / 97 franchise table\")",
+     "today": "not a page (Sean's signature on the franchise table, a record of the sitting)"
+    },
+    {
+     "cite": "the 2026-09-05 franchise bootstrap (connected components of series_relations ∪ AniList story / PARENT / SAME_UNIVERSE edges between owned entries; scripts/ingest/research/discovery/PROPOSAL.md §2)",
+     "today": "not a page (a repo file and a method); the edge it rests on, AniList's ALTERNATIVE between 5114 and 121, reads the same today"
+    },
+    {
+     "cite": "docs/franchise-rulings.md \"Final rulings\" Fullmetal Alchemist",
+     "today": "not a page (a repo file): '| Fullmetal Alchemist | 2 separate | Brotherhood alternative→2003 |'"
+    }
+   ],
+   "value_after": {
+    "franchise": "fullmetal-alchemist"
+   },
+   "reason_after": "Both TV series adapt Arakawa's manga (Bandai Channel's credits 原作：荒川 弘 on each; AniList ADAPTATION → 30025 for both) and share one official site (hagaren.jp, the 2009 series at /fa/); one IP, two series joined by the alternative relation (I17).",
+   "could_not_reach": []
+  }
+ ],
+ "repairs": [],
+ "flags_for_sean": [
+  "Relation kinds across the same shape: fruits-basket-2019 → 2001 and shaman-king-2021 → 2001 are ruled remake, while Brotherhood → 2003 is alternative, and AniList prints ALTERNATIVE on all three (FMA read today). My reading keeps FMA as alternative because the 2003 continuity is finished by its own sequel film. Whether that is the line between the two kinds is your call; the other two pairs were not read.",
+  "I17's ledger 'why' ('HxH 2011 and FMA 2003 vs Brotherhood each needed a kind AniList cannot express') does not hold for FMA: AniList's own edge is ALTERNATIVE, so the ruled pair equals the auto layer (relations.ts AUTO_KINDS has 'ALTERNATIVE'). The ruling still pins the kind; the why line could be reworded.",
+  "A code reading, not checked against stored data: relations.ts's RULED loop deletes only the from→to auto rows, so the reverse AniList row (base → newer, 'alternative') stays beside each ruled pair. For FMA the two agree. For a ruled 'remake' pair (hunter-x-hunter, fruits-basket-2019, shaman-king-2021, rurouni-kenshin-2023, sailor-moon-crystal), the reverse row would read 'alternative'.",
+  "ja-WP's 2026-10-31 edit now names ep 27 (a recap, 総集編) beside ep 1 as the exceptions to a faithful adaptation; ep 27 is stored filler, so they agree and no repair is proposed."
+ ]
+}

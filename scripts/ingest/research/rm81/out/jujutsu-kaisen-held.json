@@ -1,0 +1,464 @@
+{
+  "series_id": "jujutsu-kaisen",
+  "asks_answered": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "summary": "5 changed, none kept, none unsettled: eps 26 and 27 get anchors (67-69 and 70-72, so eps 25-28 account for 65-76), ep 37's START moves to 101 with ch 100's close written as its rest, ep 44's note is corrected (ch 133 pp. 1-3 are Todo and Nitta at the platform; the trio memory is ch 126's first page), and ep 32 is recorded whole in running order at END 88. The strongest finding: ep 32's 3 pages of ch 88 are real on two lineages but sit mid-episode, before ch 84's Gojo scene, so A47 as written does not move its END; that reading is put to Sean.",
+  "rulings": [
+    {
+      "ask": 1,
+      "rule": "A3",
+      "map": "held (wave 1)",
+      "value_stored": {
+        "episode": 26,
+        "type": "canon",
+        "anchor": null
+      },
+      "verdict": "change",
+      "finding": "Ep 26 adapts ch 67, 68 and 69 whole, opening on ch 67's Kokun scene and closing on ch 69's last beat (Riko's text that Kuroi has been kidnapped); both written lineages state 67-69, at chapter level from both directions, and the captions carry both ends. It also flashes one panel of ch 74 p.11 (Shoko explaining reverse cursed technique, 04:56-05:01), a moved scene that ep 28 adapts in place. So the row takes END 69 (vol 8), START 67, and eps 25-28 account for 65-76 with no gap at 67-69.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content|timestamp&rvslots=main&format=json&titles=Episode%2026",
+          "quote": "|adapted from = [[Chapter 67]]<br/>[[Chapter 74]] (p. 11)<br/>[[Chapter 68]]<br/>[[Chapter 69]]",
+          "shows": "the episode page's field: 67, 68, 69 whole and one page of 74",
+          "lineage": "fan wiki: jujutsu-kaisen.fandom.com, its api.php (action=query, revisions), the copy wave 1's verifier fetched on 2026-12-19 (verify-jjk/dl), reused; its episode and chapter pages are one lineage"
+        },
+        {
+          "url": "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content|timestamp&rvslots=main&format=json&titles=Chapter%2067|Chapter%2068|Chapter%2069|Chapter%2074",
+          "quote": "[chs 67, 68, 69:] |anime episode = [[Episode 26]] ; [ch 74:] |anime episode = [[Episode 26]] (p. 11)<br/>[[Episode 28]] ; [ch 69:] \"Suddenly she gets a text with a picture of Kuroi captured by the enemy.\"",
+          "shows": "the chapter pages name ep 26 for 67-69 and ep 26 for one page of 74 beside ep 28; ch 69's summary ends on the beat ep 26 ends on",
+          "lineage": "fan wiki: jujutsu-kaisen.fandom.com, its api.php (action=query, revisions), fetched by this task through scripts/ingest/lib/request.ts on 2026-12-19; its episode and chapter pages are one lineage"
+        },
+        {
+          "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/",
+          "quote": "第26話 懐玉-弐- … 67〜69 ; 67 懐玉―参― 2-2(26) / 68 懐玉―肆― 2-2(26) / 69 懐玉―伍― 2-2(26) ; 74 懐玉―拾― 2-4(28)",
+          "shows": "ep 26 = 67-69 in the forward table; 67, 68, 69 assigned to ep 26 alone in the reverse table; 74 to ep 28 (it omits the one-panel share)",
+          "lineage": "programming-cafe.com, its episode-to-chapter table and its chapter-to-episode table, plain fetch after its robots file (read first and alone), read 2026-12-19; independent of the fandom (its splits and omissions differ)"
+        },
+        {
+          "url": "https://hot.planeptune.us/manga/Jujutsu-Kaisen/0074-011.png",
+          "quote": "THE ONE PERSON I KNOW WHO CAN DO IT JUST TALKS A BUNCH OF GIBBERISH TOO. / YOU JUST FWOOSH. THEN FWISH. FWOOSH AND FWISH! DON'T YOU GET IT, LOSER?",
+          "shows": "ch 74 image 11 (no folio read; the fandom calls it p. 11) holds the Shoko panel ep 26 flashes",
+          "lineage": "fan scan: uploader not named (the English lettering reads as Viz's), Weeb Central (hot.planeptune.us) through batch26/wcget.py, read 2026-12-19; image numbers matched to story pages by the printed folios named"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Jujutsu%20Kaisen%202nd%20Season/%E5%91%AA%E8%A1%93%E5%BB%BB%E6%88%A6.S02E26.%E6%87%90%E7%8E%89.-%E5%BC%90-.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "00:28 ハッ！　頼む！ … 04:56 （硝子） ひゅーっとやって ひょいっだよ … 21:55 黒井からじゃ … 22:01 黒井が！",
+          "shows": "the episode side: the Kokun opening, the Shoko flashback, and the Kuroi text as the last line before the ending song (22:06)",
+          "lineage": "subtitles: Netflix ja[cc] captions (WEBRip), kitsunekko mirror on GitHub (raw.githubusercontent.com, folder anilist_id 145064), Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so an episode-side witness beside the written lineages, never alone"
+        }
+      ],
+      "cites_read": [],
+      "value_after": {
+        "episode": 26,
+        "type": "canon",
+        "anchor": {
+          "episode": 26,
+          "chapter": 69,
+          "start_chapter": 67,
+          "chapters_adapted": "67, 74 (p.11), 68, 69",
+          "volume": 8,
+          "source": "manual",
+          "continue_chapter": null,
+          "continue_kind": null,
+          "note": "RM81 wave 2 (read 2026-12-19): Hidden Inventory, Part 2 adapts ch 67-69 whole, in order: it opens on ch 67's Kokun scene (Bayer's defeat on Suguru's phone; captions 00:26) and closes on ch 69's last beat, Riko's text that Kuroi has been taken (captions 21:55-22:01). The fandom (episode and chapter pages) and programming-cafe (both of its tables) state 67-69 for ep 26; ep 25 ends on 66 and ep 27 opens on 70, so nothing of 67-69 is left open. 74 (p.11) is a one-panel flashback, Shoko's 'fwoosh' explanation of reverse cursed technique (captions 04:56-05:01; the ch 74 scan, image 11): a moved scene of no weight (graft), ch 74 is adapted whole in ep 28. Continue: the walk gives 70 (C2)."
+        }
+      },
+      "reason_after": "Ep 26 adapts ch 67-69 whole (the fandom's episode and chapter pages; programming-cafe's two tables; the Netflix captions at both ends), END 69 vol 8, START 67; ch 74 p.11 is a one-panel moved scene (the scan, image 11; captions 04:56), adapted whole by ep 28.",
+      "could_not_reach": [],
+      "for_sean": null
+    },
+    {
+      "ask": 2,
+      "rule": "A3",
+      "map": "held (wave 1)",
+      "value_stored": {
+        "episode": 27,
+        "type": "canon",
+        "anchor": null
+      },
+      "verdict": "change",
+      "finding": "Ep 27 adapts ch 70, 71 and 72 whole, from Suguru's apology for losing Kuroi (ch 70's opening) to Toji announcing he killed Gojo and Suguru summoning two curses (ch 72's last beat); both written lineages state 70-72 from both directions, and the captions carry both ends. Its cold open re-shows ep 26's last line (ch 69, 00:26-00:34), a recap that is not cited. So the row takes END 72 (vol 9), START 70, and ep 28's START 73 follows on.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content|timestamp&rvslots=main&format=json&titles=Episode%2027",
+          "quote": "|adapted from = [[Chapter 70]]<br/>[[Chapter 71]]<br/>[[Chapter 72]]",
+          "shows": "the episode page's field: 70-72 whole",
+          "lineage": "fan wiki: jujutsu-kaisen.fandom.com, its api.php (action=query, revisions), the copy wave 1's verifier fetched on 2026-12-19 (verify-jjk/dl), reused; its episode and chapter pages are one lineage"
+        },
+        {
+          "url": "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content|timestamp&rvslots=main&format=json&titles=Chapter%2070|Chapter%2071|Chapter%2072",
+          "quote": "[chs 70, 71, 72:] |anime episode = [[Episode 27]] ; [ch 70:] \"Suguru apologizes to Riko and Satoru for leaving Kuroi behind\" ; [ch 72:] \"Suguru believes him and brings out two of his strongest cursed spirits immediately.\"",
+          "shows": "the chapter pages name ep 27 for each; ch 70's summary opens and ch 72's closes on the beats ep 27 opens and closes on",
+          "lineage": "fan wiki: jujutsu-kaisen.fandom.com, its api.php (action=query, revisions), fetched by this task through scripts/ingest/lib/request.ts on 2026-12-19; its episode and chapter pages are one lineage"
+        },
+        {
+          "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/",
+          "quote": "第27話 懐玉-参- … 70 第9巻 71〜72 ; 70 懐玉―陸― 2-3(27) / 71 懐玉―漆― 2-3(27) / 72 懐玉―捌― 2-3(27)",
+          "shows": "ep 27 = 70-72 in the forward table (vol 9 from 71); 70-72 assigned to ep 27 alone in the reverse table",
+          "lineage": "programming-cafe.com, its episode-to-chapter table and its chapter-to-episode table, plain fetch after its robots file (read first and alone), read 2026-12-19; independent of the fandom (its splits and omissions differ)"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Jujutsu%20Kaisen%202nd%20Season/%E5%91%AA%E8%A1%93%E5%BB%BB%E6%88%A6.S02E27.%E6%87%90%E7%8E%89.-%E5%8F%82-.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "00:26 （理子(りこ)）黒井(くろい)からじゃ … 00:47 （夏油）すまない 私のミスだ … 21:44 五条 悟は 俺が殺した … 22:02 死ね",
+          "shows": "the episode side: the recap cold open, the ch 70 opening and the ch 72 close before the ending song (22:06)",
+          "lineage": "subtitles: Netflix ja[cc] captions (WEBRip), kitsunekko mirror on GitHub (raw.githubusercontent.com, folder anilist_id 145064), Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so an episode-side witness beside the written lineages, never alone"
+        }
+      ],
+      "cites_read": [],
+      "value_after": {
+        "episode": 27,
+        "type": "canon",
+        "anchor": {
+          "episode": 27,
+          "chapter": 72,
+          "start_chapter": 70,
+          "chapters_adapted": "70-72",
+          "volume": 9,
+          "source": "manual",
+          "continue_chapter": null,
+          "continue_kind": null,
+          "note": "RM81 wave 2 (read 2026-12-19): Hidden Inventory, Part 3 adapts ch 70-72 whole, in order: after a cold open that re-shows ep 26's last beat (Riko's text about Kuroi, captions 00:26-00:34, a recap of ch 69, not cited), it opens ch 70 on Suguru's apology for leaving Kuroi (00:47) and closes on ch 72's last beat, Toji's 'I killed Satoru Gojo' and Suguru summoning his two strongest curses (21:44-22:02). The fandom (episode and chapter pages) and programming-cafe (both tables) state 70-72; ep 28 opens on 73. Ch 70 closes vol 8, 71-72 are vol 9. Continue: the walk gives 73 (C2)."
+        }
+      },
+      "reason_after": "Ep 27 adapts ch 70-72 whole (the fandom's episode and chapter pages; programming-cafe's two tables; the Netflix captions at both ends), END 72 vol 9, START 70; its cold open re-shows ep 26's ch 69 close and is not cited.",
+      "could_not_reach": [],
+      "for_sean": null
+    },
+    {
+      "ask": 3,
+      "rule": "A47",
+      "map": "held (wave 1)",
+      "value_stored": {
+        "episode": 32,
+        "type": "canon",
+        "anchor": {
+          "episode": 32,
+          "chapter": 88,
+          "start_chapter": 83,
+          "chapters_adapted": "83-88",
+          "volume": 10,
+          "source": "afg",
+          "continue_chapter": 88,
+          "continue_kind": "open",
+          "note": null
+        }
+      },
+      "verdict": "change",
+      "finding": "Two lineages give ep 32 a share of ch 88: the fandom gives pp. 8-10, programming-cafe gives 88 to eps 32 and 33, and the scan read against the captions sizes it at three pages (folios 176-178: Mei Mei's praise, 'too late', the lone civilian at 15:46-16:22, with ch 88 p.7 and the civilian's answer in ep 33 at 09:44 and 10:07). But in running order the episode does not end there: after the ch 88 pages it returns to ch 84, Gojo on the Fukutoshin platform (16:36-21:57), as the fandom's own episode summary also orders it. So the share is not a trailing scrap, A47 does not hold the END back, and END 88 stands under A4; END 87 would rest on reading A47's tail as the span's top chapter rather than the episode's close. The change is the row's record, which the pages now give whole in running order, at the manual tier.",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content|timestamp&rvslots=main&format=json&titles=Episode%2032",
+          "quote": "|adapted from = [[Chapter 83]] (p. 10 - 19)<br/>[[Chapter 84]]<br/>[[Chapter 85]] (p. 20 - 22)<br/>[[Chapter 86]]<br/>[[Chapter 87]]<br/>[[Chapter 88]] (p. 8 - 10) ; [plot:] \"Team Mei Mei regroups, and the grade 1 sorcerer commends Yuji for his performance.\" … then \"Back at the Fukutoshin line, Hanami blocks the atrium above the tracks with wooden roots.\"",
+          "shows": "the page-level share of 88 (3 pages), and the summary's order: the ch 88 regroup before the closing Gojo scene",
+          "lineage": "fan wiki: jujutsu-kaisen.fandom.com, its api.php (action=query, revisions), the copy wave 1's verifier fetched on 2026-12-19 (verify-jjk/dl), reused; its episode and chapter pages are one lineage"
+        },
+        {
+          "url": "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content|timestamp&rvslots=main&format=json&titles=Chapter%2088",
+          "quote": "|pages = 19 ; |anime episode = [[Episode 32]] (p. 8 - 10)<br/>[[Episode 33]] (pp. 1 - 7, 10 - 19)",
+          "shows": "the chapter page gives the same split from the chapter side",
+          "lineage": "fan wiki: jujutsu-kaisen.fandom.com, its api.php (action=query, revisions), the copy wave 1's verifier fetched on 2026-12-19 (verify-jjk/dl), reused; its episode and chapter pages are one lineage"
+        },
+        {
+          "url": "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content|timestamp&rvslots=main&format=json&titles=Chapter%2084",
+          "quote": "|anime episode = [[Episode 32]] ; \"The strongest sorcerer points out Hanami and says since this is their third meeting, the weed is getting cut first.\"",
+          "shows": "ch 84 is ep 32's Gojo platform material; its last beat is the line ep 33 speaks at 02:36",
+          "lineage": "fan wiki: jujutsu-kaisen.fandom.com, its api.php (action=query, revisions), fetched by this task through scripts/ingest/lib/request.ts on 2026-12-19; its episode and chapter pages are one lineage"
+        },
+        {
+          "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/",
+          "quote": "第32話 渋谷事変 … 83〜84、86〜88 ; 第33話 渋谷事変 開門 … 85、88 ; [ch 88 row, three cells:] 渋谷事変⑥ / 2-8(32) / 2-9(33)",
+          "shows": "a second lineage puts ch 88 in both eps 32 and 33 (existence of the share), and END 88 for ep 32 at chapter level; it gives no pages",
+          "lineage": "programming-cafe.com, its episode-to-chapter table and its chapter-to-episode table, plain fetch after its robots file (read first and alone), read 2026-12-19; independent of the fandom (its splits and omissions differ)"
+        },
+        {
+          "url": "https://hot.planeptune.us/manga/Jujutsu-Kaisen/0088-008.png",
+          "quote": "YOU'RE AMAZING, ITADORI. … YOU'RE ON PAR WITH A GRADE 1 SORCERER AT THIS POINT. … IT WASN'T PATCHFACE. [folio 176] ; [0088-009.png:] LOOKS LIKE WE WERE TOO LATE... / HEY! YOU!! [folio 177] ; [0088-010.png:] ARE YOU OKAY? WHERE IS EVERYONE? / … ON THE TRAIN... [folio 178] ; [0088-007.png:] IT'S STILL... …TOO EASY FOR SATORU GOJO.",
+          "shows": "ch 88 images 7-10 (consecutive folios, no spread): images 8, 9 and the top of 10 are the share ep 32 speaks; image 7 and the bottom of 10 are ep 33's",
+          "lineage": "fan scan: uploader not named (the English lettering reads as Viz's), Weeb Central (hot.planeptune.us) through batch26/wcget.py, read 2026-12-19; image numbers matched to story pages by the printed folios named"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Jujutsu%20Kaisen%202nd%20Season/%E5%91%AA%E8%A1%93%E5%BB%BB%E6%88%A6.S02E32.%E6%B8%8B%E8%B0%B7%E4%BA%8B%E5%A4%89.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "15:46 （冥冥） すごいね 虎杖君 … 16:04 ツギハギじゃなかった … 16:19 （冥冥）遅かったかな… 16:22 大丈夫か？　他の人たちは… ; 16:36 んなことしなくたって逃げないよ … 21:42 この程度で僕に勝てると思ってる 脳みそに驚いたって言ってんだよ … 21:57 私と“獄門疆(ごくもんきょう)”の出番だ",
+          "shows": "the episode side: the ch 88 lines at 15:46-16:22, then ch 84's Gojo scene to the ending song (22:06)",
+          "lineage": "subtitles: Netflix ja[cc] captions (WEBRip), kitsunekko mirror on GitHub (raw.githubusercontent.com, folder anilist_id 145064), Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so an episode-side witness beside the written lineages, never alone"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Jujutsu%20Kaisen%202nd%20Season/%E5%91%AA%E8%A1%93%E5%BB%BB%E6%88%A6.S02E33.%E6%B8%8B%E8%B0%B7%E4%BA%8B%E5%A4%89.%E9%96%8B%E9%96%80.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "02:36 （五条）そこの雑草 会うのは３度目だな？ … 09:44 全然 余裕じゃん … 10:07 （一般人）みんな… 化物に… 電車に 乗って…",
+          "shows": "ep 33 carries ch 88 p.7 (Geto) and p.10's lower panels (the civilian's answer), so ep 32's share is pp. 8-10 only",
+          "lineage": "subtitles: Netflix ja[cc] captions (WEBRip), kitsunekko mirror on GitHub (raw.githubusercontent.com, folder anilist_id 145064), Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so an episode-side witness beside the written lineages, never alone"
+        }
+      ],
+      "cites_read": [],
+      "value_after": {
+        "episode": 32,
+        "type": "canon",
+        "anchor": {
+          "episode": 32,
+          "chapter": 88,
+          "start_chapter": 83,
+          "chapters_adapted": "83 (p.10-19), 85 (p.20-22), 86, 87, 88 (p.8-10), 84",
+          "volume": 10,
+          "source": "manual",
+          "continue_chapter": 88,
+          "continue_kind": "open",
+          "note": "RM81 wave 2 (read 2026-12-19), chapters in running order: 83 pp.10-19 (Gojo enters, meets Jogo, Hanami and Choso on B5; captions to 02:35), then the Mei Mei team's thread: 85 pp.20-22 (the debrief at Meiji-Jingumae, 04:15), 86-87 (Yuji and the grasshopper curse, 08:04-15:08), 88 pp.8-10 (Mei Mei's praise, the arrival on B5F, the lone civilian; 15:46-16:22; the scan's folios 176-178), and last ch 84, Gojo on the Fukutoshin platform (16:36-21:57). The anime un-cross-cuts the manga's threads, so ch 88's three pages are the row's furthest chapter but not its tail: A47's trailing-scrap exception does not reach them and END 88 stands (A4), open for ep 33, which starts on 88 (A12) and finishes it (C1). Ch 84's last beat (Gojo naming Hanami first) airs at ep 33 02:36. Fandom (pages) and programming-cafe (chapters) agree; 85 and 88 are partial here (A43 partial)."
+        }
+      },
+      "reason_after": "Ep 32 adapts 83 pp.10-19, 85 pp.20-22, 86, 87, 88 pp.8-10 and 84, in that running order (the fandom's field and summary; programming-cafe; the ch 88 scan, folios 176-178; the Netflix captions); the ch 88 share is not the episode's tail, so A47 does not apply and END 88 stands (A4), open for ep 33 (C1).",
+      "could_not_reach": [],
+      "for_sean": "A reading of A47: ep 32's 3 pages of ch 88 are its highest chapter but sit mid-episode (ch 84 follows for five minutes); as written ('trailing scrap', the lib's last segment) END stays 88; if you read A47's tail as the span's top chapter, the row is END 87 with the same list in chapter order and partial{88 (p.8-10)}."
+    },
+    {
+      "ask": 4,
+      "rule": "A10",
+      "map": "held (wave 1)",
+      "value_stored": {
+        "episode": 37,
+        "type": "canon",
+        "anchor": {
+          "episode": 37,
+          "chapter": 106,
+          "start_chapter": 100,
+          "chapters_adapted": "100 (p.17-21), 101 (p.9-19), 102 (p.2-4), 103-105, 106 (p.1-7)",
+          "volume": 12,
+          "source": "manual",
+          "continue_chapter": 106,
+          "continue_kind": "open",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Opens at ch 100 p.17 — first-run content, not a recap tail (ep 36 stopped at p.17), so start=100 despite the fragment structure. 101 p.9-13 is re-shown from another perspective (overlap with ep 36). 102 is a 3-page forward-graft (p.2-4); its bulk (p.5-21) airs in ep 38. Ends mid-106 (p.7). [high] <https://jujutsu-kaisen.fandom.com/wiki/Episode_37 ; https://jujutsu-kaisen.fandom.com/wiki/Chapter_100 ; https://jujutsu-kaisen.fandom.com/wiki/Chapter_102>"
+        }
+      },
+      "verdict": "change",
+      "finding": "Ch 100 pp. 17-21 are the chapter's close: the fandom counts 21 pages and gives ep 36 pp. 2-17 and ep 37 pp. 17-21, and the scan's last story image is 21 (Inumaki's 'Don't move', Yuji entering Shibuya Station at 10:10 P.M., Choso waiting), its 22nd a bonus page. Ep 37 opens on p.17's last panel (Yuji running, 00:07) and runs to p.21 (00:48-01:04), while ep 36 ends its share on p.17's top (18:18-18:26). Five pages at the head are scraps under A10, so START is 101 (the lib's sliverStart agrees), and written as 'the rest' the share still finishes ch 100 at ep 37 for the walk.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content|timestamp&rvslots=main&format=json&titles=Chapter%20100",
+          "quote": "|pages = 21 ; |anime episode = [[Episode 36]] (p. 2 - 17)<br/>[[Episode 37]] (p. 17 - 21) ; \"Shortly after helping [[Toge Inumaki|Toge]] rescue the civilians, Yuji enters Shibuya Station at 10:10 P.M.\"",
+          "shows": "ch 100's page count and split from the chapter side; its last beat",
+          "lineage": "fan wiki: jujutsu-kaisen.fandom.com, its api.php (action=query, revisions), the copy wave 1's verifier fetched on 2026-12-19 (verify-jjk/dl), reused; its episode and chapter pages are one lineage"
+        },
+        {
+          "url": "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content|timestamp&rvslots=main&format=json&titles=Episode%2037",
+          "quote": "|adapted from = [[Chapter 100]] (p. 17 - 21)<br/>[[Chapter 101]] (p. 9 - 19)",
+          "shows": "the episode page opens ep 37 on 100 pp. 17-21",
+          "lineage": "fan wiki: jujutsu-kaisen.fandom.com, its api.php (action=query, revisions), the copy wave 1's verifier fetched on 2026-12-19 (verify-jjk/dl), reused; its episode and chapter pages are one lineage"
+        },
+        {
+          "url": "https://hot.planeptune.us/manga/Jujutsu-Kaisen/0100-021.png",
+          "quote": "\"DON'T MOVE.\" / 10:10 P.M. YUJI ITADORI ENTERS SHIBUYA STATION ; [0100-022.png, a bonus page:] IT'S ACTUALLY INCREDIBLE! AUSPICIOUS BEAST SUMMON ; [0100-017.png, then a wordless panel of Yuji running on the overpass:] …A GRADE 1 SORCERER!! / LET'S GO FIND NITTA. ; [0100-018.png: a wordless spread of the crowd attacked by transfigured humans]",
+          "shows": "image 21 is ch 100's last story page (21 story images = the fandom's 21 pages; no folio on these pages); image 17 splits between ep 36's close and ep 37's opening",
+          "lineage": "fan scan: uploader not named (the English lettering reads as Viz's), Weeb Central (hot.planeptune.us) through batch26/wcget.py, read 2026-12-19; image numbers matched to story pages by the printed folios named"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Jujutsu%20Kaisen%202nd%20Season/%E5%91%AA%E8%A1%93%E5%BB%BB%E6%88%A6.S02E37.%E8%B5%AB%E9%B1%97.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "00:35 （虎杖）何つう数だよ！ … 00:48 （狗巻(いぬまき)）明太子(めんたいこ)！ … 01:04 （狗巻）“動くな” ; 03:31 （脹相(ちょうそう)）虎杖悠仁(ゆうじ)！",
+          "shows": "the episode side: ep 37 opens on ch 100's Yuji/Inumaki close, before the opening song (01:07)",
+          "lineage": "subtitles: Netflix ja[cc] captions (WEBRip), kitsunekko mirror on GitHub (raw.githubusercontent.com, folder anilist_id 145064), Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so an episode-side witness beside the written lineages, never alone"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Jujutsu%20Kaisen%202nd%20Season/%E5%91%AA%E8%A1%93%E5%BB%BB%E6%88%A6.S02E36.%E9%88%8D%E5%88%80.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "18:18 これが １級術師！ 18:23 （七海） 新田さんの所へ向かいましょう",
+          "shows": "ep 36 carries p.17's top (Nanami's line) and no line of pp. 18-21",
+          "lineage": "subtitles: Netflix ja[cc] captions (WEBRip), kitsunekko mirror on GitHub (raw.githubusercontent.com, folder anilist_id 145064), Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so an episode-side witness beside the written lineages, never alone"
+        },
+        {
+          "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/",
+          "quote": "第37話 赫鱗 弟の仇…！ … 101〜106 ; 100 渋谷事変⑱ 2-12(36)",
+          "shows": "chapter level: ep 37 = 101-106 (it opens ep 37 on 101 and gives ch 100 to ep 36 alone, omitting the small share, as it does elsewhere)",
+          "lineage": "programming-cafe.com, its episode-to-chapter table and its chapter-to-episode table, plain fetch after its robots file (read first and alone), read 2026-12-19; independent of the fandom (its splits and omissions differ)"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "https://jujutsu-kaisen.fandom.com/wiki/Episode_37",
+          "today": "opens and shows it (read through api.php, not the live page): 100 (p. 17 - 21), 101 (p. 9 - 19), 102 (p. 2 - 4), 103-105, 106 (p. 1 - 7)"
+        },
+        {
+          "cite": "https://jujutsu-kaisen.fandom.com/wiki/Chapter_100",
+          "today": "opens and shows it (api.php): pages = 21; Episode 36 (p. 2 - 17), Episode 37 (p. 17 - 21). It does not show the stored reason's 'so start=100', which A10 today reads as scraps"
+        },
+        {
+          "cite": "https://jujutsu-kaisen.fandom.com/wiki/Chapter_102",
+          "today": "opens and shows it (api.php): pages = 21; Episode 37 (p. 2 - 4), Episode 38 (p. 5 - 21)"
+        }
+      ],
+      "value_after": {
+        "episode": 37,
+        "type": "canon",
+        "anchor": {
+          "episode": 37,
+          "chapter": 106,
+          "start_chapter": 101,
+          "chapters_adapted": "100 (the rest, p.17-21), 101 (p.9-19), 102 (p.2-4), 103-105, 106 (p.1-7)",
+          "volume": 12,
+          "source": "manual",
+          "continue_chapter": 106,
+          "continue_kind": "open",
+          "note": "RM81 wave 2 (read 2026-12-19): ch 100 has 21 story pages and ep 37 opens on its close: p.17's last panel (Yuji running on the overpass, captions 00:07) through p.21 (Inumaki's 'Don't move', '10:10 P.M. Yuji Itadori enters Shibuya Station', Choso waiting; 00:48-01:04); the scan's 22nd image is a bonus page, and ep 36 ends its ch 100 share on p.17's top (Nanami's 'Let's go find Nitta', ep 36 18:23). Five pages are scraps under A10, so START is 101; the share is written as the chapter's rest so the walk finishes ch 100 at ep 37 (C1 closing share). 101 pp.9-13 re-show ep 36's Choso confrontation; 102 is a 3-page forward graft (pp.2-4) whose bulk (pp.5-21) airs in ep 38. Ends mid-106 (p.7). Fandom (episode and chapter pages, page level); programming-cafe (101-106 for ep 37; it omits the ch 100 share)."
+        }
+      },
+      "reason_after": "Ep 37 opens on ch 100's close, pp. 17-21 of 21 (the fandom's chapter and episode pages; the scan, whose last story image is 21; the Netflix captions 00:07-01:04), five pages that A10 calls scraps, so START 101; the share is worded as the chapter's rest so ch 100 is finished at ep 37.",
+      "could_not_reach": [],
+      "for_sean": null
+    },
+    {
+      "ask": 5,
+      "rule": "A3",
+      "map": "held (wave 1)",
+      "value_stored": {
+        "episode": 44,
+        "type": "canon",
+        "anchor": {
+          "episode": 44,
+          "chapter": 128,
+          "start_chapter": 126,
+          "chapters_adapted": "126, 133 (p.1-3), 127-128",
+          "volume": 15,
+          "source": "manual",
+          "continue_chapter": null,
+          "continue_kind": null,
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Ch 133 p.1-3 (Yuji/Megumi/Nobara flashback) grafted between 126's ending and 127; the rest of 133 (p.3-19) airs in ep 46. Ends clean at 128; continue = 129 = end+1. bamsmackpow confirms the trio-flashback placement at event level. [high] <https://jujutsu-kaisen.fandom.com/wiki/Episode_44 ; https://jujutsu-kaisen.fandom.com/wiki/Chapter_133 ; https://www.animefillerguide.com/anime/jujutsu-kaisen/>"
+        }
+      },
+      "verdict": "change",
+      "finding": "Ch 133's opening pages in ep 44 are Todo and Nitta arriving at 11:09 P.M. on the B5 Fukutoshin Line platform, finding the crowd still entranced and the Prison Realm gone, and turning to rescue their allies (06:38-07:16, after the opening song); the scan's images 1-3 carry those lines (folio 174 on image 2) and the fandom's ch 133 summary opens on them. The Yuji/Megumi/Nobara memory the stored note names is ch 126's first page (Nobara spilling coffee on Gojo's shirt, 00:08-01:35), per the ch 126 scan and the fandom's ch 126 summary. The anchor (END 128, START 126, the list, vol 15) holds; only its note changes.",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content|timestamp&rvslots=main&format=json&titles=Chapter%20133",
+          "quote": "|anime episode = [[Episode 44]] (p. 1 - 3)<br/>[[Episode 46]] (p. 3 - 19) ; \"When [[Aoi Todo]] and [[Arata Nitta]] first arrived in [[Shibuya]] at 11:09 PM, they headed straight for the Fukutoshin Line Platform where Satoru Gojo was sealed.\"",
+          "shows": "ch 133 opens on Todo and Nitta at the platform; pp. 1-3 to ep 44",
+          "lineage": "fan wiki: jujutsu-kaisen.fandom.com, its api.php (action=query, revisions), the copy wave 1's verifier fetched on 2026-12-19 (verify-jjk/dl), reused; its episode and chapter pages are one lineage"
+        },
+        {
+          "url": "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content|timestamp&rvslots=main&format=json&titles=Chapter%20126",
+          "quote": "\"While the three first-year students were lounging at a table one day enjoying their cups of coffee, Nobara knocked over her drink onto a shirt belonging to their sensei.\" ; |anime episode = [[Episode 44]]",
+          "shows": "the trio memory is ch 126's opening",
+          "lineage": "fan wiki: jujutsu-kaisen.fandom.com, its api.php (action=query, revisions), fetched by this task through scripts/ingest/lib/request.ts on 2026-12-19; its episode and chapter pages are one lineage"
+        },
+        {
+          "url": "https://hot.planeptune.us/manga/Jujutsu-Kaisen/0133-001.png",
+          "quote": "11:09 P.M. FLOOR B5, FUKUTOSHIN LINE PLATFORM … THESE PEOPLE... / THEY'RE ALIVE, RIGHT? / CHAPTER 133: THE SHIBUYA INCIDENT, PART 50 ; [0133-002.png:] …THAT SUGURU GETO HAS ALREADY LEFT WITH THE PRISON REALM. / LET'S MOVE ON! [folio 174] ; [0133-003.png:] THIS FIGHT'S GOAL HAS CHANGED… / LET'S HURRY. KNOWING BROTHER, HE'S NEARBY. / I THOUGHT HE WAS AN ONLY CHILD. ; [then:] 11:28 P.M. IN FRONT OF SHIBUYA STREAM",
+          "shows": "ch 133's first three pages are the Todo/Nitta scene; p.3's lower half begins ep 46's material",
+          "lineage": "fan scan: uploader not named (the English lettering reads as Viz's), Weeb Central (hot.planeptune.us) through batch26/wcget.py, read 2026-12-19; image numbers matched to story pages by the printed folios named"
+        },
+        {
+          "url": "https://hot.planeptune.us/manga/Jujutsu-Kaisen/0126-001.png",
+          "quote": "AH! / OH MAN... / YOU'VE DONE IT NOW, KUGISAKI. / THIS IS GOJO SENSEI'S, RIGHT? / CHAPTER 126: THE SHIBUYA INCIDENT, PART 43",
+          "shows": "the coffee-on-the-shirt memory is ch 126's first page",
+          "lineage": "fan scan: uploader not named (the English lettering reads as Viz's), Weeb Central (hot.planeptune.us) through batch26/wcget.py, read 2026-12-19; image numbers matched to story pages by the printed folios named"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Jujutsu%20Kaisen%202nd%20Season/%E5%91%AA%E8%A1%93%E5%BB%BB%E6%88%A6.S02E44.%E7%90%86%E9%9D%9E.-%E5%8F%82-.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "00:15 （虎杖）やっちったな 釘崎 これ 五条(ごじょう)先生のだろ？ … 06:38 （新(あらた)）この人らは… 06:41 （新）生きてますよね？ 06:48 どうやら 夏油(げとう)傑(すぐる)は すでに獄門疆(ごくもんきょう)を持ち去ったようだな … 07:16 （新）兄弟おったんや 絶対 一人っ子やと思ってたわ",
+          "shows": "the episode side: the ch 126 memory opens the episode; the ch 133 scene at 06:38-07:16",
+          "lineage": "subtitles: Netflix ja[cc] captions (WEBRip), kitsunekko mirror on GitHub (raw.githubusercontent.com, folder anilist_id 145064), Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so an episode-side witness beside the written lineages, never alone"
+        },
+        {
+          "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-jujutsu-list/",
+          "quote": "第44話 理非 -参- … 126〜128 ; 133 渋谷事変㊿ 2-22(46)",
+          "shows": "chapter level: ep 44 = 126-128 (it gives 133 to ep 46 alone, omitting the 3-page share)",
+          "lineage": "programming-cafe.com, its episode-to-chapter table and its chapter-to-episode table, plain fetch after its robots file (read first and alone), read 2026-12-19; independent of the fandom (its splits and omissions differ)"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "https://jujutsu-kaisen.fandom.com/wiki/Episode_44",
+          "today": "opens and shows it (api.php): 126, 133 (p. 1 - 3), 127, 128; its plot places the trio memory at the episode's start and the Todo/Nitta scene after Todo's arrival"
+        },
+        {
+          "cite": "https://jujutsu-kaisen.fandom.com/wiki/Chapter_133",
+          "today": "opens and shows otherwise (api.php): Episode 44 (p. 1 - 3) as stored, but its summary opens on Todo and Nitta at the platform, not a Yuji/Megumi/Nobara flashback"
+        },
+        {
+          "cite": "https://www.animefillerguide.com/anime/jujutsu-kaisen/",
+          "today": "opens (through batch26/wcget.py) and shows ep 44 as '126, 133, 127, 128', the fandom's list in the fandom's order without pages (one lineage with the fandom); it says nothing of the scene"
+        },
+        {
+          "cite": "bamsmackpow (named in the stored note, no address)",
+          "today": "not a page: no address is stored, and the note's gloss it 'confirms' is wrong on the scan"
+        }
+      ],
+      "value_after": {
+        "episode": 44,
+        "type": "canon",
+        "anchor": {
+          "episode": 44,
+          "chapter": 128,
+          "start_chapter": 126,
+          "chapters_adapted": "126, 133 (p.1-3), 127-128",
+          "volume": 15,
+          "source": "manual",
+          "continue_chapter": null,
+          "continue_kind": null,
+          "note": "RM81 wave 2 (read 2026-12-19): opens on ch 126 from its first page (the first-years' memory of Nobara spilling coffee on Gojo's shirt, captions 00:08-01:35; the ch 126 scan, image 1), through Mahito's Black Flash and Todo's arrival. After the opening song, ch 133 pp.1-3 are pulled forward: Todo and Nitta at 11:09 P.M. on the B5 Fukutoshin Line platform, the entranced crowd, the Prison Realm gone, the goal changed to saving allies, 'knowing brother, he's nearby' (captions 06:38-07:16; the ch 133 scan, images 1-2, folio 174, and the top of image 3). Then 127-128 in order; the rest of 133 (pp.3-19, from 11:28 P.M. at Shibuya Stream) airs in ep 46. Ends clean at 128; the walk gives 129. Weight of the 133 pages: a sliver, adapted properly by ep 46. Fandom (page level); programming-cafe (126-128, chapter level)."
+        }
+      },
+      "reason_after": "Ep 44's ch 133 pp. 1-3 are Todo and Nitta on the B5 Fukutoshin platform at 11:09 P.M. (the ch 133 scan, images 1-3; the fandom's ch 133 summary; captions 06:38-07:16); the trio memory is ch 126's first page (its scan and summary; captions 00:08-01:35). The anchor holds as stored.",
+      "could_not_reach": [],
+      "for_sean": null
+    }
+  ],
+  "repairs": [
+    {
+      "episode": 26,
+      "field": "annotation (A43, new)",
+      "old": null,
+      "new": "graft {74 (p.11)}",
+      "why": "Forced by ask 1: ep 26's list names one page of ch 74 out of place (Shoko's reverse-cursed-technique panel, captions 04:56-05:01); the sliver clause (T28) has it noted as a moved scene, weight: sliver, because it is a five-second flashback panel and ch 74 is adapted whole in ep 28 (the fandom's ch 74 page; programming-cafe 74 2-4(28)).",
+      "sources": [
+        {
+          "url": "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content|timestamp&rvslots=main&format=json&titles=Episode%2026",
+          "quote": "This scene is adapted from Chapter 74 when Satoru explains to Toji that he knows someone who's bad at explaining reverse cursed technique.",
+          "shows": "the insert's source chapter",
+          "lineage": "fan wiki: jujutsu-kaisen.fandom.com, its api.php (action=query, revisions), the copy wave 1's verifier fetched on 2026-12-19 (verify-jjk/dl), reused; its episode and chapter pages are one lineage"
+        },
+        {
+          "url": "https://hot.planeptune.us/manga/Jujutsu-Kaisen/0074-011.png",
+          "quote": "YOU JUST FWOOSH. THEN FWISH. FWOOSH AND FWISH! DON'T YOU GET IT, LOSER?",
+          "shows": "the panel on ch 74 image 11",
+          "lineage": "fan scan: uploader not named (the English lettering reads as Viz's), Weeb Central (hot.planeptune.us) through batch26/wcget.py, read 2026-12-19; image numbers matched to story pages by the printed folios named"
+        }
+      ]
+    },
+    {
+      "episode": 32,
+      "field": "annotation (A43, new)",
+      "old": null,
+      "new": "rearranged {84-88}",
+      "why": "Forced by ask 3: ep 32 tells the Mei Mei team's thread (85 pp.20-22, 86, 87, 88 pp.8-10) before Gojo's platform scene (84), un-cross-cutting the manga, so its END (88) sits on a chapter it reaches before its last scene; the rearranged annotation names the reorder (A3, A8). The stored partial {85 (p.20-22), 88 (p.8-10)} stays.",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Jujutsu%20Kaisen%202nd%20Season/%E5%91%AA%E8%A1%93%E5%BB%BB%E6%88%A6.S02E32.%E6%B8%8B%E8%B0%B7%E4%BA%8B%E5%A4%89.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "16:22 大丈夫か？　他の人たちは… ; 16:36 んなことしなくたって逃げないよ … 21:42 この程度で僕に勝てると思ってる 脳みそに驚いたって言ってんだよ",
+          "shows": "the ch 88 lines, then ch 84's scene to the end",
+          "lineage": "subtitles: Netflix ja[cc] captions (WEBRip), kitsunekko mirror on GitHub (raw.githubusercontent.com, folder anilist_id 145064), Japanese, read 2026-12-19; not calibrated against a viewing of Sean's, so an episode-side witness beside the written lineages, never alone"
+        },
+        {
+          "url": "https://jujutsu-kaisen.fandom.com/api.php?action=query&prop=revisions&rvprop=content|timestamp&rvslots=main&format=json&titles=Episode%2032",
+          "quote": "Team Mei Mei regroups, and the grade 1 sorcerer commends Yuji for his performance. … Back at the Fukutoshin line, Hanami blocks the atrium above the tracks with wooden roots.",
+          "shows": "the same order in the fandom's summary",
+          "lineage": "fan wiki: jujutsu-kaisen.fandom.com, its api.php (action=query, revisions), the copy wave 1's verifier fetched on 2026-12-19 (verify-jjk/dl), reused; its episode and chapter pages are one lineage"
+        }
+      ]
+    }
+  ],
+  "flags_for_sean": [
+    "CURATION.md's wording for ep 37, '100 (p.17-21, its close)', does not read as closing in lib/coverage.ts (spanReadings gives 100:part, so the walk would finish ch 100 nowhere); '100 (the rest, p.17-21)' reads as closing and is what ask 4 delivers.",
+    "Ask 3 rests on a reading of A47 (for_sean there): its 3 pages of ch 88 are the row's top chapter but not its last scene; END 88 as written, END 87 if A47's tail means the span's top chapter.",
+    "Ep 33 opens (after the opening song, 02:36) on ch 84's last beat, Gojo naming Hanami first (「そこの雑草 会うのは３度目だな？」; the fandom's ch 84 summary places it there), which the fandom's ep 33 field does not list (it gives 85 p.4-19); not researched further, no position moves.",
+    "Wave 1's flag that ep 44's trio cold open is 'placed by no source read' is answered: it is ch 126's first page (the scan, image 1; the fandom's ch 126 summary).",
+    "Anime Filler Guide's chart, read today, prints the fandom's lists in the fandom's order without pages (ep 26 '67, 74, 68, 69'; ep 32 '83, 84, 85, 86, 87, 88'): one lineage with the fandom, as wave 1's verifier found.",
+    "The Netflix captions are not calibrated against a viewing of yours; every ruling here has two written or scanned lineages beside them.",
+    "This task used rm81w2/wcget as the wave's shared wcget clock folder (none was named); the log shows the naruto and demon-slayer agents on the same clock."
+  ]
+}

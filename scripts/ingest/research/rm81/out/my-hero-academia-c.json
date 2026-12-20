@@ -1,0 +1,1613 @@
+{
+ "series_id": "my-hero-academia",
+ "asks_answered": [
+  28,
+  29,
+  32,
+  37,
+  38,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  65,
+  66,
+  68,
+  69,
+  70,
+  71,
+  74,
+  76
+ ],
+ "summary": "Of 23 asks, 17 kept and 6 changed, none retired or left open. The strongest finding: the Eri special's 'ch 431.5' (asks 66, 68, 70) is the fandom's page title for an unnumbered 5-page one-shot printed in the Ultra Age fan book (AniList 218980), not a chapter of vol 42, so under N35 it is named, never numbered. The other changes narrow annotations to what the pages show: the 117/118 interleave to 267-270, ep 126's graft to 220 (p.1-11), a memory of Mr. Compress, not Twice's backstory, and ep 160's abridged note dropped beside its recap-2.",
+ "rulings": [
+  {
+   "ask": 28,
+   "rule": "R21",
+   "map": "applied/batch-14",
+   "value_stored": {
+    "file": "scripts/ingest/research/batch14/out/my-hero-academia-a.json",
+    "anchors": 38
+   },
+   "verdict": "keep",
+   "finding": "The file is on disk at the path (git tracks it as my-hero-academia-a.json) and holds 38 anchors, eps 100-103 and 105-138 (104 is filler and has none), so the count holds. Every one of the 38 is the stored row's END, list and volume today; the two differences are STARTs a later rule re-derived, ep 119 (file 274, stored 273: ch 273's 8-page lead counts under A10) and ep 135 (file 317, stored 316: ch 316's 6-page lead). For eps 117-138, the fandom's episode fields read today match the stored lists page for page, and programming-cafe's table gives the same END for each of them but ep 129 (it moves ch 300 to ep 130; the captions and ep 129's title put it in ep 129) and ep 136 (its cell is open-ended, '320～').",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "scripts/ingest/research/batch14/out/my-hero-academia-a.json",
+     "quote": "\"episode\": 119, \"end_chapter\": 276, \"start_chapter\": 274",
+     "shows": "the file's 38 anchors, eps 100-138 less 104; START 274 on ep 119 and 317 on ep 135, the old majority starts",
+     "lineage": "repo file scripts/ingest/research/batch14/out/my-hero-academia-a.json, read 2026-12-19"
+    },
+    {
+     "url": "/private/tmp/claude-501/s/818849672816/scratchpad/rm81w2/ctx/my-hero-academia.md",
+     "quote": "ep119→276 [273] {273 (p.12-19), 274-275, 276 (p.4-13)} v28 (manual)",
+     "shows": "the stored row: same END, list and volume, START 273 under A10",
+     "lineage": "the context's stored state, read 2026-12-19"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_119",
+     "quote": "|adapted from = [[Chapter 273]] (p. 12 - 19)<br> [[Chapter 274]]<br> [[Chapter 275]]<br> [[Chapter 276]] (p. 4 - 13)",
+     "shows": "today's fandom field for ep 119, the file's list, unchanged",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第119話 エンカウンター2 273～276",
+     "shows": "ep 119 holds chs 273-276 at chapter level, a second lineage",
+     "lineage": "programming-cafe.com (a Japanese episode-to-chapter table), its robots file read first and alone, then the list page by a plain fetch, 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/batch14/out/my-hero-academia-a.json",
+     "today": "not a page (a repo file); opens and shows 38 anchors (eps 100-103, 105-138), 8 continue points in the retired parity shape, two repairs (ep 111's volume 24 to 25, ep 100's continue)"
+    }
+   ],
+   "value_after": {
+    "file": "scripts/ingest/research/batch14/out/my-hero-academia-a.json",
+    "anchors": 38
+   },
+   "reason_after": "The batch-14 verdict (scripts/ingest/research/batch14/out/my-hero-academia-a.json) applied as curated: 38 anchors, eps 100-138 less the filler ep 104, still the stored ENDs, lists and volumes; the STARTs of eps 119 and 135 now read under A10 (273, 316) and its continue points are superseded by the C2 walk. Its S6 rows match the fandom's episode fields and programming-cafe's table, read 2026-12-19.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 29,
+   "rule": "R21",
+   "map": "applied/batch-14",
+   "value_stored": {
+    "file": "scripts/ingest/research/batch14/out/my-hero-academia-b.json",
+    "anchors": 32
+   },
+   "verdict": "keep",
+   "finding": "The file is on disk and holds 32 anchors, eps 139-170, so the count holds; every END, list and volume is the stored row's but one. Ep 141's END reads 337 against the file's 338 because A47 moved it on 2026-09-02 (the stored note says so: the 5-page tail of ch 338 is ep 142's, which starts on it), and six STARTs read one lower under A10 (eps 142, 148, 156, 157, 164, 170: each opens on 6 or more pages of the chapter before). Spot checks today: ep 159 ends on ch 398 and ep 160's new material is 399-400 on the captions, the fandom fields and programming-cafe alike.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "scripts/ingest/research/batch14/out/my-hero-academia-b.json",
+     "quote": "\"episode\": 141, \"end_chapter\": 338",
+     "shows": "the file's 32 anchors, eps 139-170; ep 141's END 338 before the A47 migration",
+     "lineage": "repo file scripts/ingest/research/batch14/out/my-hero-academia-b.json, read 2026-12-19"
+    },
+    {
+     "url": "/private/tmp/claude-501/s/818849672816/scratchpad/rm81w2/ctx/my-hero-academia.md",
+     "quote": "ep141→337 [336] {335 (p.11-15), 336-337, 338 (p.1-5)} v34 (manual) | continue 338/walk — [A47 migrated 2026-09-02] END 338 → 337",
+     "shows": "the stored row and the migration that explains the one END difference",
+     "lineage": "the context's stored state, read 2026-12-19"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_159",
+     "quote": "|adapted from = [[Chapter 395]]<br> [[Chapter 396]]<br> [[Chapter 397]]<br> [[Chapter 398]]",
+     "shows": "ep 159's list today, the file's",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第159話 \"個性\"無き戦い 395～398",
+     "shows": "the same chapters at chapter level, a second lineage",
+     "lineage": "programming-cafe.com (a Japanese episode-to-chapter table), its robots file read first and alone, then the list page by a plain fetch, 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/batch14/out/my-hero-academia-b.json",
+     "today": "not a page (a repo file); opens and shows 32 anchors (eps 139-170), 13 continue points in the retired parity shape, no repairs"
+    }
+   ],
+   "value_after": {
+    "file": "scripts/ingest/research/batch14/out/my-hero-academia-b.json",
+    "anchors": 32
+   },
+   "reason_after": "The batch-14 verdict (scripts/ingest/research/batch14/out/my-hero-academia-b.json) applied as curated: 32 anchors, eps 139-170, still the stored ENDs, lists and volumes except ep 141's END (A47, 2026-09-02) and six STARTs re-derived under A10; its continue points are superseded by the C2 walk. Checked against the fandom's fields, programming-cafe's table and the Netflix captions, 2026-12-19.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 32,
+   "rule": "R21",
+   "map": "applied/batch-15",
+   "value_stored": {
+    "file": "scripts/ingest/research/batch15/out/my-hero-academia.json",
+    "anchors": 7,
+    "zoneAcks": 0
+   },
+   "verdict": "keep",
+   "finding": "The file is on disk and holds 7 anchors (eps 27, 28, 34, 35, 36, 76, 104) and an empty zone_level_only list, so 'anchors 7, zoneAcks 0' is what it carried. Six landed and are the stored rows today, END, START, list and volume alike; the seventh (ep 104, END 248 with no START or list) was excluded by your ruling of 2026-08-24 (ask 31: A1, a filler row takes no anchor), and ep 104 holds none today. The file predates today's R21 shape (annotation_updates, zone_level_only, no structure), which does not change what was applied.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "scripts/ingest/research/batch15/out/my-hero-academia.json",
+     "quote": "\"zone_level_only\": []",
+     "shows": "7 anchors, the zone list empty; ep 104's anchor 248 with an empty list",
+     "lineage": "repo file scripts/ingest/research/batch15/out/my-hero-academia.json, read 2026-12-19"
+    },
+    {
+     "url": "/private/tmp/claude-501/s/818849672816/scratchpad/rm81w2/ctx/my-hero-academia.md",
+     "quote": "104 [filler | AFL: filler] Long Time No See, Selkie (2021-07-17) tv",
+     "shows": "ep 104 is filler and the stored anchors hold none for it; eps 27-36 and 76 match the file",
+     "lineage": "the context's stored state, read 2026-12-19"
+    },
+    {
+     "url": "scripts/ingest/lib/rulings/applied/batch-15.ts",
+     "quote": "seriesId: 'my-hero-academia', ruleId: 'A1'",
+     "shows": "the exclusion of ep 104's anchor, ruled by you",
+     "lineage": "repo file scripts/ingest/lib/rulings/applied/batch-15.ts, read 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/batch15/out/my-hero-academia.json",
+     "today": "not a page (a repo file); opens and shows 7 anchors, zone_level_only empty, 4 continue points in the retired parity shape, 1 repair (ep 103's continue)"
+    }
+   ],
+   "value_after": {
+    "file": "scripts/ingest/research/batch15/out/my-hero-academia.json",
+    "anchors": 7,
+    "zoneAcks": 0
+   },
+   "reason_after": "The batch-15 verdict (scripts/ingest/research/batch15/out/my-hero-academia.json) applied as curated: of its 7 anchors, eps 27, 28, 34, 35, 36 and 76 are the stored rows today and ep 104's was excluded by Sean's A1 ruling of 2026-08-24; no zone-level acknowledgement.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 37,
+   "rule": "A3",
+   "map": "applied/batch-5",
+   "value_stored": {
+    "episode": 138,
+    "chapter": 328,
+    "volume": null,
+    "source": "manual"
+   },
+   "verdict": "keep",
+   "finding": "Ep 138 adapts 326 (p.2-17), 327 and 328 on the fandom, and its last chapter scene is Star and Stripe flying off to help her 'master', ch 328's close, followed by a half-minute coda no chapter summary I read places (Izuku dreaming of All For One, waking among Class 1-A, 21:18-21:50); programming-cafe gives 326-328 and closes season 6 at No.328. Ep 139 opens season 7 on ch 329 on both. The ruling's null volume is the writer's to derive; the stored row reads v33 (the volume table: 319-328).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_138",
+     "quote": "|adapted from = [[Chapter 326]] (p. 2 - 17)<br> [[Chapter 327]]<br> [[Chapter 328]]",
+     "shows": "ep 138's list ends on ch 328, whole",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_139",
+     "quote": "|adapted from = [[Chapter 329]]<br> [[Chapter 330]]<br> [[Chapter 331]]",
+     "shows": "ep 139 opens on ch 329",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第138話 つながるつながる 326～328 | 第7期 ... 第139話 欧米ギリギリ!!ぶっちぎりの凄い奴 第34巻 329～331; and 第6期 第26巻(No.258)～第33巻(No.328)",
+     "shows": "programming-cafe gives ep 138 the same chapter set, ending at 328, and ep 139 opening on 329",
+     "lineage": "programming-cafe.com (a Japanese episode-to-chapter table), its robots file read first and alone, then the list page by a plain fetch, 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%206/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S06E138.%E3%81%A4%E3%81%AA%E3%81%8C%E3%82%8B%E3%81%A4%E3%81%AA%E3%81%8C%E3%82%8B.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "20:52 （スターアンドストライプ） 行くことは決定しているんだ / 21:02 師(マスター)が困ってる",
+     "shows": "ep 138's last chapter scene: Star and Stripe leaving for Japan, ch 328's close (a short coda follows at 21:18-21:50)",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%207/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S07E139.%E6%AC%A7%E7%B1%B3%E3%82%AE%E3%83%AA%E3%82%AE%E3%83%AA%21%21.%E3%81%B6%E3%81%A3%E3%81%A1%E3%81%8E%E3%82%8A%E3%81%AE%E5%87%84%E3%81%84%E5%A5%B4.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "00:17 （出久(いずく)）洗濯なんて何日ぶりだろ (cold open, then the opening song 01:44-03:08)",
+     "shows": "ep 139 opens on a recap of Ochaco's speech and Izuku's resolve, then the opening; nothing of ch 328 is re-adapted",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_328",
+     "quote": "|volume = 33",
+     "shows": "ch 328 is in vol 33, the stored v33",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-5.ts",
+     "today": "does not open at that path; moved to scripts/ingest/history/apply-research-batch-5.ts, which opens and shows the entry"
+    }
+   ],
+   "value_after": {
+    "episode": 138,
+    "chapter": 328,
+    "volume": null,
+    "source": "manual"
+   },
+   "reason_after": "Ep 138 (the S6 finale) ends on ch 328: the fandom's field (326 p.2-17, 327, 328) and programming-cafe's table (326-328; season 6 = No.258-No.328) agree, and the Netflix captions end on Star and Stripe's departure, ch 328's last scene; ep 139 opens on 329. Read 2026-12-19.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 38,
+   "rule": "A3",
+   "map": "applied/batch-5",
+   "value_stored": {
+    "episode": 159,
+    "chapter": 398,
+    "volume": null,
+    "source": "manual"
+   },
+   "verdict": "keep",
+   "finding": "Ep 159's captions end on All Might firing 'Thrusters: Uravity and Ingenium' and Izuku waking to 'オールマイト!', which the fandom's ch 398 summary gives as that chapter's close (the thrusters, then the vestige of All Might sensing the battle). Ep 160's new material starts at 10:09 on ch 399's opening (Froppy, Tailman, Anima), after a recap of ep 159; the fandom and programming-cafe both end season 7 at 398. So the END is 398, not 398 ±1: the '399 minority' the reason recalls is not borne out.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_159",
+     "quote": "|adapted from = [[Chapter 395]]<br> [[Chapter 396]]<br> [[Chapter 397]]<br> [[Chapter 398]]",
+     "shows": "ep 159's list ends on ch 398, whole",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_160",
+     "quote": "|adapted from = [[Chapter 377]] (p. 1)<br> [[Chapter 399]]<br> [[Chapter 400]]",
+     "shows": "ep 160 opens on ch 399",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第159話 \"個性\"無き戦い 395～398 | 第8期 | 第160話 八木俊典：ライジングオリジン 396～398 | 第40巻 399～400; and 第7期 第34巻(No.329)～第39巻(No.398)",
+     "shows": "programming-cafe gives ep 159 the same chapter set, ending at 398, and ep 160 opening on 399",
+     "lineage": "programming-cafe.com (a Japanese episode-to-chapter table), its robots file read first and alone, then the list page by a plain fetch, 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%207/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S07E159.%20%E5%80%8B%E6%80%A7%20%E7%84%A1%E3%81%8D%E6%88%A6%E3%81%84.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "20:37 スラスター “ウラビティ” “インゲニウム” 出力全開！ / 20:43 Ａ組よ 私に力を貸してくれ！ / 21:25 オールマイト！",
+     "shows": "ep 159's last lines before the ending song: All Might's 'Thrusters: Uravity and Ingenium, full throttle' and the vestige in Izuku sensing the fight, ch 398's last scenes",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%20FINAL%20SEASON/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S08E160.%E5%85%AB%E6%9C%A8%E4%BF%8A%E5%85%B8%20.%E3%83%A9%E3%82%A4%E3%82%B8%E3%83%B3%E3%82%B0%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%B3.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "10:12 吸盤 “ＦＲＯＰＰＹ(フロッピー)” / 10:24 “テイルマン” / 10:43 頼むぞ “アニマ”！",
+     "shows": "ep 160's first story lines: after a ten-minute recap of ep 159, the Froppy suction cups, Tailman and the Anima drones, ch 399's opening",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_398",
+     "quote": "|volume = 39",
+     "shows": "ch 398 is in vol 39, the stored v39",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-5.ts",
+     "today": "does not open at that path; moved to scripts/ingest/history/apply-research-batch-5.ts, which opens and shows the entry"
+    },
+    {
+     "cite": "Sportskeeda (named in the reason)",
+     "today": "not read: www.sportskeeda.com names Claude-User with Disallow: / (docs/read-from.md, sportskeeda); not read live or archived"
+    },
+    {
+     "cite": "mangashed (named in the reason)",
+     "today": "not read: mangashed.com is not surveyed (docs/read-from.md) and not needed for this ask"
+    }
+   ],
+   "value_after": {
+    "episode": 159,
+    "chapter": 398,
+    "volume": null,
+    "source": "manual"
+   },
+   "reason_after": "Ep 159 (the S7 finale) ends on ch 398: the fandom's field (395-398), programming-cafe's table (395-398; season 7 = No.329-No.398) and the Netflix captions (ending on the thrusters and the vestige sensing the fight, ch 398's close) agree; ep 160's new material opens on 399. Read 2026-12-19; Sportskeeda (barred by its robots file) and mangashed were not read.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 49,
+   "rule": "A3",
+   "map": "applied/batch-9",
+   "value_stored": {
+    "episode": 122,
+    "chapter": 285,
+    "volume": 29,
+    "source": "manual"
+   },
+   "verdict": "keep",
+   "finding": "The fandom gives ep 122 282 (p.5-17), 283, 284 and 285, and programming-cafe 282-285; ep 123 opens on 286 on both. The captions end on Bakugo throwing himself in front of Deku ('体が勝手に動いてた'), which the fandom's ch 285 summary gives as its last beat, and ep 123 opens on the stabbed Bakugo of ch 286. Ch 285 closes vol 29 on the fandom's infobox, on en-WP's list (vol 29 = 277-285) and on programming-cafe, which marks 第30巻 at ep 123.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_122",
+     "quote": "|adapted from = [[Chapter 282]] (p. 5 - 17)<br>[[Chapter 283]]<br>[[Chapter 284]]<br>[[Chapter 285]]",
+     "shows": "ep 122's list ends on ch 285, whole",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_123",
+     "quote": "|adapted from = [[Chapter 286]]<br> [[Chapter 287]]<br> [[Chapter 288]] (p. 2 - 17)<br> [[Chapter 289]] (p. 1)",
+     "shows": "ep 123 opens on ch 286",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第122話 爆豪勝己：ライジング 282～285 | 第123話 僕らの中の人 第30巻 286～288",
+     "shows": "programming-cafe gives ep 122 the same chapter set, ending at 285, and ep 123 opening on 286",
+     "lineage": "programming-cafe.com (a Japanese episode-to-chapter table), its robots file read first and alone, then the list page by a plain fetch, 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%206/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S06E122.%E7%88%86%E8%B1%AA%E5%8B%9D%E5%B7%B1%20.%E3%83%A9%E3%82%A4%E3%82%B8%E3%83%B3%E3%82%B0.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "21:13 なぜ… 死なん… / 21:17 （死柄木･オール･フォー･ワン） 弟を… / 21:46 体が勝手に動いてた",
+     "shows": "ep 122's last lines before the ending song: Endeavor's Prominence Burn, Tomura's tendrils fired at Deku and Bakugo's body moving on its own to shield him, ch 285's close",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%206/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S06E123.%E5%83%95%E3%82%89%E3%81%AE%E4%B8%AD%E3%81%AE%E4%BA%BA.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "02:35 ひ… １人で… 勝とうとしてんじゃねえ",
+     "shows": "ep 123's first story lines: Bakugo, stabbed, telling Deku not to win alone, ch 286's opening",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_My_Hero_Academia_chapters&prop=wikitext&format=json",
+     "quote": "| VolumeNumber    = 29 ... {{Numbered list|start=277 (nine entries, to 285)",
+     "shows": "vol 29 = chs 277-285, so 285 closes it",
+     "lineage": "en-WP: List of My Hero Academia chapters, wikitext through the MediaWiki API, 2026-12-19 (its volume entries cite Shueisha's contents pages)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-9.ts",
+     "today": "does not open at that path; moved to scripts/ingest/history/apply-research-batch-9.ts, which opens and shows the entry"
+    },
+    {
+     "cite": "docs/changelog.md §12.26",
+     "today": "not a page (a § entry); opens and names research batch 9 and MHA S6 among its gap tier"
+    },
+    {
+     "cite": "session scratchpad batch9/my-hero-academia.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": {
+    "episode": 122,
+    "chapter": 285,
+    "volume": 29,
+    "source": "manual"
+   },
+   "reason_after": "Ep 122 ends on ch 285, vol 29's last chapter: the fandom's field and programming-cafe's table agree, the Netflix captions end on Bakugo shielding Deku (285's close), and ep 123 opens on 286; volume on the fandom, en-WP and programming-cafe. Read 2026-12-19.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 50,
+   "rule": "A3",
+   "map": "applied/batch-9",
+   "value_stored": {
+    "episode": 124,
+    "chapter": 291,
+    "volume": 30,
+    "source": "manual"
+   },
+   "verdict": "keep",
+   "finding": "The fandom gives ep 124 288 (p.1), 289 (p.2-19), 290 and 291, programming-cafe 289-291; ep 125 opens on 292 on both. The captions end on Dabi's 'Thanks for going strong' leap and Best Jeanist returning to duty, the fandom's ch 291 close, and ep 125 opens after its opening song on Best Jeanist reading Dabi's recording, ch 292's opening. Ch 291 is in vol 30 (fandom infobox; en-WP vol 30 = 286-295).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_124",
+     "quote": "|adapted from = [[Chapter 288]] (p. 1)<br> [[Chapter 289]] (p. 2 - 19)<br> [[Chapter 290]]<br> [[Chapter 291]]",
+     "shows": "ep 124's list ends on ch 291, whole",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_125",
+     "quote": "|adapted from = [[Chapter 292]]<br> [[Chapter 293]]<br> [[Chapter 294]] (p. 1 - 8)",
+     "shows": "ep 125 opens on ch 292",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第124話 ダビダンス 289～291 | 第125話 一縷の希望たち 292～294",
+     "shows": "programming-cafe gives ep 124 the same chapter set, ending at 291, and ep 125 opening on 292",
+     "lineage": "programming-cafe.com (a Japanese episode-to-chapter table), its robots file read first and alone, then the list page by a plain fetch, 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%206/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S06E124.%E3%83%80%E3%83%93%E3%83%80%E3%83%B3%E3%82%B9.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "20:46 今日まで元気でいてくれて ありがとう / 21:39 （ベストジーニスト） 遅れて すまない / 21:46 今日より 活動復帰する！",
+     "shows": "ep 124's last lines before the ending song: Dabi's 'thanks for going strong' and Best Jeanist's arrival, ch 291's close",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%206/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S06E125.%E4%B8%80%E7%B8%B7%E3%81%AE%E5%B8%8C%E6%9C%9B%E3%81%9F%E3%81%A1.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "03:32 （ベストジーニスト） 待っていたんだな 荼毘め",
+     "shows": "ep 125's first story lines: Best Jeanist on Dabi's recording, ch 292's opening",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_291",
+     "quote": "|volume = 30",
+     "shows": "ch 291 is in vol 30",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-9.ts",
+     "today": "does not open at that path; moved to scripts/ingest/history/apply-research-batch-9.ts, which opens and shows the entry"
+    },
+    {
+     "cite": "docs/changelog.md §12.26",
+     "today": "not a page (a § entry); opens and names research batch 9 and MHA S6 among its gap tier"
+    },
+    {
+     "cite": "session scratchpad batch9/my-hero-academia.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": {
+    "episode": 124,
+    "chapter": 291,
+    "volume": 30,
+    "source": "manual"
+   },
+   "reason_after": "Ep 124 ends on ch 291 (vol 30): the fandom's field and programming-cafe's table agree, the Netflix captions end on Best Jeanist's arrival (291's close), and ep 125 opens on 292. Read 2026-12-19.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 51,
+   "rule": "A3",
+   "map": "applied/batch-9",
+   "value_stored": {
+    "episode": 126,
+    "chapter": 295,
+    "volume": 30,
+    "source": "manual"
+   },
+   "verdict": "keep",
+   "finding": "The fandom gives ep 126 the ch 220 flashback (p.1-11), 294 (p.8-17) and 295, programming-cafe 294-295; ep 127 opens vol 31 on 296 on both. The captions end on Deku seeing in Tomura 'a face that looked like it needed help', the fandom's ch 295 close. Ch 295 closes vol 30 (fandom infobox; en-WP vol 30 = 286-295; programming-cafe marks 第31巻 at ep 127).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_126",
+     "quote": "|adapted from = [[Chapter 220]] (p. 1 - 11)<br> [[Chapter 294]] (p. 8 - 17)<br> [[Chapter 295]]",
+     "shows": "ep 126's list ends on ch 295, whole",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_127",
+     "quote": "|adapted from = [[Chapter 296]]<br> [[Chapter 298]] (p. 1 - 3)<br> [[Chapter 300]] (p. 8)",
+     "shows": "ep 127 opens on ch 296",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第126話 ラストステージ 294～295 | 第127話 極々、地獄 第31巻 296",
+     "shows": "programming-cafe gives ep 126 the same chapter set, ending at 295, and ep 127 opening on 296",
+     "lineage": "programming-cafe.com (a Japanese episode-to-chapter table), its robots file read first and alone, then the list page by a plain fetch, 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%206/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S06E126.%E3%83%A9%E3%82%B9%E3%83%88%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "19:35 出来損ないの緑谷出久 / 20:07 あの時 オール･フォー･ワンに のまれたお前が… / 20:22 助けを求めたように見えた",
+     "shows": "ep 126's last lines before the ending song: All For One sending Deku flying and Deku seeing in Tomura a face that needed saving, ch 295's close",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%206/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S06E127.%E6%A5%B5%E3%80%85%E3%80%81%E5%9C%B0%E7%8D%84.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "00:05 （出久(いずく)） かなり後になってからだけど / 00:08 ヒーロー公安委員会による 報告書を読み",
+     "shows": "ep 127's first story lines: an anime-original frame (Izuku reading the Commission's report) and the Rikiya double at the Commission (ch 298 p.1-3) before the ch 296 aftermath",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_My_Hero_Academia_chapters&prop=wikitext&format=json",
+     "quote": "| VolumeNumber    = 30 ... {{Numbered list|start=286 (ten entries, to 295)",
+     "shows": "vol 30 = chs 286-295, so 295 closes it",
+     "lineage": "en-WP: List of My Hero Academia chapters, wikitext through the MediaWiki API, 2026-12-19 (its volume entries cite Shueisha's contents pages)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-9.ts",
+     "today": "does not open at that path; moved to scripts/ingest/history/apply-research-batch-9.ts, which opens and shows the entry"
+    },
+    {
+     "cite": "docs/changelog.md §12.26",
+     "today": "not a page (a § entry); opens and names research batch 9 and MHA S6 among its gap tier"
+    },
+    {
+     "cite": "session scratchpad batch9/my-hero-academia.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": {
+    "episode": 126,
+    "chapter": 295,
+    "volume": 30,
+    "source": "manual"
+   },
+   "reason_after": "Ep 126 ends on ch 295, vol 30's last chapter: the fandom's field and programming-cafe's table agree, the Netflix captions end on 295's close (Deku seeing in Tomura a face that needed saving), and ep 127 opens vol 31. Read 2026-12-19.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 52,
+   "rule": "A3",
+   "map": "applied/batch-9",
+   "value_stored": {
+    "episode": 131,
+    "chapter": 306,
+    "volume": 31,
+    "source": "manual"
+   },
+   "verdict": "keep",
+   "finding": "The fandom and programming-cafe both give ep 131 304-306 and ep 132 307-309. The captions end on Izuku's letters, 'in April, Deku left the Hero Academia' and his 'でっけー敵', which the fandom's ch 306 summary gives as its last page; ep 132's cold open replays the letter, then opens ch 307 on Shindo and Nakagame. Ch 306 closes vol 31 (fandom infobox; en-WP vol 31 = 296-306; programming-cafe marks 第32巻 at ep 132).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_131",
+     "quote": "|adapted from = [[Chapter 304]]<br> [[Chapter 305]]<br> [[Chapter 306]]",
+     "shows": "ep 131's list ends on ch 306, whole",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_132",
+     "quote": "|adapted from = [[Chapter 307]]<br> [[Chapter 308]]<br> [[Chapter 309]]",
+     "shows": "ep 132 opens on ch 307",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第131話 緑谷出久と死柄木弔 304～306 | 第132話 全力!! 第32巻 307～309",
+     "shows": "programming-cafe gives ep 131 the same chapter set, ending at 306, and ep 132 opening on 307",
+     "lineage": "programming-cafe.com (a Japanese episode-to-chapter table), its robots file read first and alone, then the list page by a plain fetch, 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%206/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S06E131.%E7%B7%91%E8%B0%B7%E5%87%BA%E4%B9%85%E3%81%A8%E6%AD%BB%E6%9F%84%E6%9C%A8%E5%BC%94.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "20:24 （出久）“麗日さん 今まで ありがとう” / 21:23 ４月 デク君が ヒーローアカデミアを去った / 21:41 （出久）でっけー敵(ヴィラン)",
+     "shows": "ep 131's last lines before the ending song: Izuku's letters to Class 1-A, 'in April Deku left the Hero Academia', and the big villain he notices, ch 306's last page",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%206/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S06E132.%E5%85%A8%E5%8A%9B%21%21.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "03:07 （真堂(しんどう)）居残りの誘導 手早く解決しよう",
+     "shows": "ep 132's first story lines: after a cold open that replays the letter, Shindo and Nakagame guiding holdouts, ch 307's opening",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_My_Hero_Academia_chapters&prop=wikitext&format=json",
+     "quote": "| VolumeNumber    = 31 ... {{Numbered list|start=296 (eleven entries, to 306)",
+     "shows": "vol 31 = chs 296-306",
+     "lineage": "en-WP: List of My Hero Academia chapters, wikitext through the MediaWiki API, 2026-12-19 (its volume entries cite Shueisha's contents pages)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-9.ts",
+     "today": "does not open at that path; moved to scripts/ingest/history/apply-research-batch-9.ts, which opens and shows the entry"
+    },
+    {
+     "cite": "docs/changelog.md §12.26",
+     "today": "not a page (a § entry); opens and names research batch 9 and MHA S6 among its gap tier"
+    },
+    {
+     "cite": "session scratchpad batch9/my-hero-academia.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": {
+    "episode": 131,
+    "chapter": 306,
+    "volume": 31,
+    "source": "manual"
+   },
+   "reason_after": "Ep 131 ends on ch 306, vol 31's last chapter (the Paranormal Liberation War's close): the fandom's field and programming-cafe's table agree, and the Netflix captions end on 306's last page (Izuku alone, a big villain ahead); ep 132 opens on 307. Read 2026-12-19.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 53,
+   "rule": "A3",
+   "map": "applied/batch-9",
+   "value_stored": {
+    "episode": 133,
+    "chapter": 312,
+    "volume": 32,
+    "source": "manual"
+   },
+   "verdict": "keep",
+   "finding": "The fandom and programming-cafe both give ep 133 310-312 and ep 134 313 on. The captions end on All For One's contract and the Air Walk Quirk handed to Nagant, the fandom's ch 312 close, and ep 134 opens on All Might's car surviving the blast, ch 313's first scene. Ch 312 is in vol 32 (fandom infobox; en-WP vol 32 = 307-318).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_133",
+     "quote": "|adapted from = [[Chapter 310]]<br> [[Chapter 311]]<br> [[Chapter 312]]",
+     "shows": "ep 133's list ends on ch 312, whole",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_134",
+     "quote": "|adapted from = [[Chapter 313]]<br> [[Chapter 314]]<br> [[Chapter 315]]<br> [[Chapter 316]] (p. 1 - 11)",
+     "shows": "ep 134 opens on ch 313",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第133話 刺客 310～312 | 第134話 麗しきレディ・ナガン 313～316",
+     "shows": "programming-cafe gives ep 133 the same chapter set, ending at 312, and ep 134 opening on 313",
+     "lineage": "programming-cafe.com (a Japanese episode-to-chapter table), its robots file read first and alone, then the list page by a plain fetch, 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%206/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S06E133.%E5%88%BA%E5%AE%A2.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "21:33 契約を結ぼう / 21:38 これは ほんの手付金さ / 21:43 （レディ･ナガン） “個性” 「エアウォーク」",
+     "shows": "ep 133's last lines before the ending song: All For One's contract with Lady Nagant and the Air Walk he gives her, ch 312's close",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%206/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S06E134.%E9%BA%97%E3%81%97%E3%81%8D%E3%83%AC%E3%83%87%E3%82%A3%E3%83%BB%E3%83%8A%E3%82%AC%E3%83%B3.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "00:21 （オールマイト）刺客だ！ 少年が狙われている！",
+     "shows": "ep 134's first story lines: All Might's car and the two villains sent to split him from Deku, ch 313's opening",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_312",
+     "quote": "|volume = 32",
+     "shows": "ch 312 is in vol 32",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-9.ts",
+     "today": "does not open at that path; moved to scripts/ingest/history/apply-research-batch-9.ts, which opens and shows the entry"
+    },
+    {
+     "cite": "docs/changelog.md §12.26",
+     "today": "not a page (a § entry); opens and names research batch 9 and MHA S6 among its gap tier"
+    },
+    {
+     "cite": "session scratchpad batch9/my-hero-academia.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": {
+    "episode": 133,
+    "chapter": 312,
+    "volume": 32,
+    "source": "manual"
+   },
+   "reason_after": "Ep 133 ends on ch 312 (vol 32): the fandom's field and programming-cafe's table agree, the Netflix captions end on Nagant's contract and Air Walk (312's close), and ep 134 opens on 313. Read 2026-12-19.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 54,
+   "rule": "A3",
+   "map": "applied/batch-9",
+   "value_stored": {
+    "episode": 136,
+    "chapter": 322,
+    "volume": 33,
+    "source": "manual"
+   },
+   "verdict": "keep",
+   "finding": "The fandom gives ep 136 320-322; programming-cafe's cell reads '320～' with its end missing, and opens ep 137 on 323. The captions end on the protest at U.A.'s gate and Ochaco's 'we won't let you go', the fandom's ch 322 close, and ep 137 opens on Nezu and the moving U.A., ch 323. So 322 stands on the fandom and the captions, with programming-cafe's ep 137 start at 323 as the second lineage's bound.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_136",
+     "quote": "|adapted from = [[Chapter 320]]<br> [[Chapter 321]]<br> [[Chapter 322]]",
+     "shows": "ep 136's list ends on ch 322, whole",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_137",
+     "quote": "|adapted from = [[Chapter 323]]<br> [[Chapter 324]]<br> [[Chapter 325]]<br> [[Chapter 326]] (p. 1)",
+     "shows": "ep 137 opens on ch 323",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第136話 デクvsA組 320～ | 第137話 未成年の主張 323～325",
+     "shows": "ep 136's cell reads '320～' (its end missing); ep 137 opens on 323, so 322 is bounded on this lineage",
+     "lineage": "programming-cafe.com (a Japanese episode-to-chapter table), its robots file read first and alone, then the list page by a plain fetch, 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%206/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S06E136.%E3%83%87%E3%82%AFvsA%E7%B5%84.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "20:57 （避難民） その少年を雄英に入れるな！ / 21:35 私たちは もう 君を離さない 離されない",
+     "shows": "ep 136's last lines before the ending song: the shelterers protesting at the gate and Ochaco's 'we won't let you go', ch 322's close",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%206/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S06E137.%E6%9C%AA%E6%88%90%E5%B9%B4%E3%81%AE%E4%B8%BB%E5%BC%B5.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "02:24 もちろん感情論じゃないさ / 03:24 雄英は 動く",
+     "shows": "ep 137's first story lines: Nezu explaining the U.A. Barrier to Class 1-A, ch 323's opening",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_322",
+     "quote": "|volume = 33",
+     "shows": "ch 322 is in vol 33",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-9.ts",
+     "today": "does not open at that path; moved to scripts/ingest/history/apply-research-batch-9.ts, which opens and shows the entry"
+    },
+    {
+     "cite": "docs/changelog.md §12.26",
+     "today": "not a page (a § entry); opens and names research batch 9 and MHA S6 among its gap tier"
+    },
+    {
+     "cite": "session scratchpad batch9/my-hero-academia.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": {
+    "episode": 136,
+    "chapter": 322,
+    "volume": 33,
+    "source": "manual"
+   },
+   "reason_after": "Ep 136 ends on ch 322 (vol 33): the fandom's field gives 320-322, programming-cafe opens ep 137 on 323 (its ep 136 cell reads '320～'), and the Netflix captions end on Ochaco's 'we won't let you go' (322's close). Read 2026-12-19.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 55,
+   "rule": "A43",
+   "map": "applied/batch-9",
+   "value_stored": {
+    "episodes": [
+     117,
+     118
+    ],
+    "kind": "rearranged",
+    "chapters": "267-273",
+    "asterisk_review": "pending (if unset)"
+   },
+   "verdict": "change",
+   "finding": "The pair is told out of order, but only over 267-270: the fandom gives ep 117 267 (p.1-18, 20), 268, 269 (p.1-14, 17) and 270 (p.1-18), and opens ep 118 on the pages it held back (267 p.19, 269 p.15-16, 270 p.2, 19) before 271, 272 and 273 (p.1-11) run in order. The captions show the same order: ep 117 ends on Tomura rejecting his family's vestiges (270), and ep 118 opens on Mirko's renewed assault, Present Mic and X-Less at Garaki's capsule and Tomura's '寒い' waking before the opening song, scenes the fandom's chapter summaries put in 267, 269 and 270. The reason's 'no anchors inside the pair' no longer holds: both rows carry anchors (117 → 270, 118 → 273), as the stored annotation's note already says.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_118",
+     "quote": "|adapted from = [[Chapter 267]] (p. 19)<br> [[Chapter 269]] (p. 15 - 16)<br> [[Chapter 270]] (p. 2, 19)<br> [[Chapter 271]]<br> [[Chapter 272]]<br> [[Chapter 273]] (p. 1 - 11)",
+     "shows": "ep 118 opens on held-back pages of 267, 269 and 270, then 271-273 in order",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_270",
+     "quote": "|anime episode = [[Episode 117]] (p. 1 - 18)<br> [[Episode 118]] (p. 2, 19)",
+     "shows": "the reverse field splits 270 the same way",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%206/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S06E117.%E7%B6%99%E6%89%BF.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "21:32 （死柄木）もう / 21:35 俺を否定するな",
+     "shows": "ep 117 ends on Tomura rejecting his family's vestiges, ch 270's bulk",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%206/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S06E118.%E7%A0%B4%E6%BB%85%E3%81%AE%E3%83%9C%E3%83%AB%E3%83%86%E3%83%BC%E3%82%B8.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "00:23 踵半月輪(ルナアーク)！ / 00:35 （プレゼント･マイク）ふっ！ / 02:27 （エクスレス）壊しとこう / 02:49 （死柄木）寒い",
+     "shows": "ep 118 opens on Mirko (267), Present Mic and X-Less at the capsule (269) and Tomura waking (270), before 271",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第117話 継承 267 第28巻 268～270 | 第118話 破滅のボルテージ 271～273",
+     "shows": "chapter level only: it shows the sets, not the interleave",
+     "lineage": "programming-cafe.com (a Japanese episode-to-chapter table), its robots file read first and alone, then the list page by a plain fetch, 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-9.ts",
+     "today": "does not open at that path; moved to scripts/ingest/history/apply-research-batch-9.ts, which opens and shows the entry"
+    },
+    {
+     "cite": "docs/changelog.md §12.26",
+     "today": "not a page (a § entry); opens and names research batch 9 and MHA S6 among its gap tier"
+    },
+    {
+     "cite": "session scratchpad batch9/my-hero-academia.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": {
+    "episodes": [
+     117,
+     118
+    ],
+    "kind": "rearranged",
+    "chapters": "267-270",
+    "asterisk_review": "pending (if unset)"
+   },
+   "reason_after": "Eps 117-118 interleave pages of 267-270: ep 118 opens on 267 (p.19), 269 (p.15-16) and 270 (p.2, 19) before 271-273 run in order (the fandom's episode and chapter fields; the Netflix captions' scene order, read 2026-12-19). Both rows carry anchors (117 → 270, 118 → 273).",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 56,
+   "rule": "A43",
+   "map": "applied/batch-9",
+   "value_stored": {
+    "episodes": [
+     126
+    ],
+    "kind": "graft",
+    "chapters": "220 + 294-295",
+    "asterisk_review": "pending (if unset)"
+   },
+   "verdict": "change",
+   "finding": "The moved scene is ch 220 (p.1-11) alone: 294 (p.8-17) and 295 are ep 126's own mainline (its START and END), carried by its list and its partial{294}, not a graft. The scene is not Twice's backstory: the captions run it as Mr. Compress's memory (03:38-07:30) of the League raiding the Creature Rejection Clan's mansion, the run-down hideout, Dabi's return and Spinner's outburst, which the fandom's ch 220 summary gives as that chapter's opening; ep 108 used only p.8 and 12-15 of it (the fandom's field and the stored partial{220} on ep 108).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_126",
+     "quote": "|adapted from = [[Chapter 220]] (p. 1 - 11)<br> [[Chapter 294]] (p. 8 - 17)<br> [[Chapter 295]]",
+     "shows": "ep 126 holds ch 220 p.1-11 beside its mainline 294-295",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_220",
+     "quote": "|anime episode = [[Episode 108]] (p. 8, 12 - 15)<br> [[Episode 126]] (p. 1 - 11)",
+     "shows": "ch 220 is split between ep 108 and ep 126",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%206/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S06E126.%E3%83%A9%E3%82%B9%E3%83%88%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "03:38 （Mr.コンプレス） 誰も過去を詮索したりしなかった / 03:52 （ＣＲＣ団員） なぜ この屋敷に入った？ / 06:15 俺は ステインに触発されて ここにいる / 07:30 （Mr.コンプレス）俺… 敵(ヴィラン)連合… 好きだったぜ…",
+     "shows": "the flashback is Mr. Compress's memory of the CRC raid, the hideout and Spinner's speech, ch 220's opening, inside the 294 climax",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第126話 ラストステージ 294～295",
+     "shows": "programming-cafe names only the mainline 294-295 for ep 126; it says nothing of the flashback",
+     "lineage": "programming-cafe.com (a Japanese episode-to-chapter table), its robots file read first and alone, then the list page by a plain fetch, 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-9.ts",
+     "today": "does not open at that path; moved to scripts/ingest/history/apply-research-batch-9.ts, which opens and shows the entry"
+    },
+    {
+     "cite": "docs/changelog.md §12.26",
+     "today": "not a page (a § entry); opens and names research batch 9 and MHA S6 among its gap tier"
+    },
+    {
+     "cite": "session scratchpad batch9/my-hero-academia.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": {
+    "episodes": [
+     126
+    ],
+    "kind": "graft",
+    "chapters": "220 (p.1-11)",
+    "asterisk_review": "pending (if unset)"
+   },
+   "reason_after": "Ch 220 (p.1-11), the League's raid on the Creature Rejection Clan and their hideout (ep 108 used only p.8, 12-15), is moved into ep 126 as Mr. Compress's memory during his escape (the fandom's episode and chapter fields; the Netflix captions, 03:38-07:30, read 2026-12-19). 294-295 are the row's own mainline.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 57,
+   "rule": "A43",
+   "map": "applied/batch-9",
+   "value_stored": {
+    "episodes": [
+     127,
+     128,
+     129
+    ],
+    "kind": "rearranged",
+    "chapters": "296-300",
+    "asterisk_review": "pending (if unset)"
+   },
+   "verdict": "keep",
+   "finding": "The fandom splits the stretch ep 127 = 296 + 298 (p.1-3) + 300 (p.8), ep 128 = 297 + 298 (p.4-19), ep 129 = 299 + 300, so pages of 298 and 300 air before 297. The captions agree: ep 127 opens on the Rikiya double's attack on the Commission (00:32-04:42), which the fandom's ch 298 summary opens with, and only ep 128 reaches Tartarus (297); ep 129 carries ch 300 whole (Wash and the Cider House gang, Yoroi Musha's retirement, Endeavor's tears, Rei's arrival) and ep 130 opens on ch 301's Himura family, so the order is restored by the end of ep 129. Programming-cafe's chapter sets agree for 127 and 128 but put ch 300 in ep 130, which the captions and ep 129's title (ch 300's, 地獄の轟くん家2) refute; the page split rests on the fandom's one lineage.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_127",
+     "quote": "|adapted from = [[Chapter 296]]<br> [[Chapter 298]] (p. 1 - 3)<br> [[Chapter 300]] (p. 8)",
+     "shows": "ep 127 pulls pages of 298 and 300 ahead of 297",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_300",
+     "quote": "|chapter title = The Hellish Todoroki Family, Part 2 ... |anime episode = [[Episode 127]] (p. 8)<br> [[Episode 129]]",
+     "shows": "ch 300 (ep 129's title) is in ep 129, with p.8 in ep 127",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%206/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S06E127.%E6%A5%B5%E3%80%85%E3%80%81%E5%9C%B0%E7%8D%84.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "03:17 （会長） お待たせして申し訳ありません / 04:42 種は既に まかれているのだ",
+     "shows": "ep 127 opens on the Rikiya double at the Commission, ch 298's opening",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%206/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S06E129.%E5%9C%B0%E7%8D%84%E3%81%AE%E8%BD%9F%E3%81%8F%E3%82%93%E5%AE%B62.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "16:09 （ウォッシュ）ウォッシュ！ / 17:39 引退表明 / 21:25 （冷(れい)）心が何？",
+     "shows": "ep 129 carries ch 300: Wash, Yoroi Musha's retirement, Rei's arrival",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%206/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S06E130.%E7%81%AB%E3%81%AE%E4%B8%8D%E5%A7%8B%E6%9C%AB.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "00:05 （氷叢） 次期ナンバー１(ワン)の呼び声高い⸺ / 00:34 これは “個性婚”",
+     "shows": "ep 130 opens on ch 301 (the Himura family), so 296-300 are all aired by the end of ep 129",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第127話 極々、地獄 第31巻 296 | 第128話 タルタロス 297～298 | 第129話 地獄の轟くん家2 299 | 第130話 火の不始末 300～303",
+     "shows": "chapter sets; its ch 300 in ep 130 is refuted by the captions",
+     "lineage": "programming-cafe.com (a Japanese episode-to-chapter table), its robots file read first and alone, then the list page by a plain fetch, 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-9.ts",
+     "today": "does not open at that path; moved to scripts/ingest/history/apply-research-batch-9.ts, which opens and shows the entry"
+    },
+    {
+     "cite": "docs/changelog.md §12.26",
+     "today": "not a page (a § entry); opens and names research batch 9 and MHA S6 among its gap tier"
+    },
+    {
+     "cite": "session scratchpad batch9/my-hero-academia.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": {
+    "episodes": [
+     127,
+     128,
+     129
+    ],
+    "kind": "rearranged",
+    "chapters": "296-300",
+    "asterisk_review": "pending (if unset)"
+   },
+   "reason_after": "The war's aftermath is told out of order: ep 127 airs 298 (p.1-3, the Commission attack) and 300 (p.8) before ep 128's Tartarus (297), and ep 129 restores the order with 299-300 (the fandom's episode and chapter fields; the Netflix captions, read 2026-12-19).",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 58,
+   "rule": "A43",
+   "map": "applied/batch-9",
+   "value_stored": {
+    "episodes": [
+     134,
+     135
+    ],
+    "kind": "partial",
+    "chapters": "316",
+    "asterisk_review": "pending (if unset)"
+   },
+   "verdict": "keep",
+   "finding": "Ch 316 is split across the pair on both lineages: the fandom gives ep 134 its p.1-11 and ep 135 its p.12-17, and programming-cafe lists 316 under both (313～316, 316～318). The captions put the cut where the fandom's ch 316 summary turns: ep 134 ends on All Might's arrival and Nagant and Chisaki secured, and ep 135 opens, after replaying Nagant's last words, on the raid of the empty hideout and All For One's hologram ('次は 君だ'), the chapter's last scenes.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_316",
+     "quote": "|anime episode = [[Episode 134]] (p. 1 - 11)<br> [[Episode 135]] (p. 12 - 17)",
+     "shows": "the page split",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第134話 麗しきレディ・ナガン 313～316 | 第135話 友だち 316～318 第33巻 319",
+     "shows": "316 in both episodes, a second lineage at chapter level",
+     "lineage": "programming-cafe.com (a Japanese episode-to-chapter table), its robots file read first and alone, then the list page by a plain fetch, 2026-12-19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%206/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S06E134.%E9%BA%97%E3%81%97%E3%81%8D%E3%83%AC%E3%83%87%E3%82%A3%E3%83%BB%E3%83%8A%E3%82%AC%E3%83%B3.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "21:23 少年！　無事か！ / 21:28 レディ･ナガンと治崎 廻(かい) 確保だ！",
+     "shows": "ep 134 ends on All Might's arrival, ch 316's middle",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%206/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S06E135.%E5%8F%8B%E3%81%A0%E3%81%A1.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "01:11 （エンデヴァー） やはり もぬけの殻か / 02:28 次は 君だ",
+     "shows": "ep 135 opens on the hideout and AFO's hologram, ch 316's close",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-9.ts",
+     "today": "does not open at that path; moved to scripts/ingest/history/apply-research-batch-9.ts, which opens and shows the entry"
+    },
+    {
+     "cite": "docs/changelog.md §12.26",
+     "today": "not a page (a § entry); opens and names research batch 9 and MHA S6 among its gap tier"
+    },
+    {
+     "cite": "session scratchpad batch9/my-hero-academia.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": {
+    "episodes": [
+     134,
+     135
+    ],
+    "kind": "partial",
+    "chapters": "316",
+    "asterisk_review": "pending (if unset)"
+   },
+   "reason_after": "Ch 316 is split: ep 134 holds p.1-11 (to All Might's arrival), ep 135 p.12-17 (the empty hideout and All For One's hologram); the fandom's fields and programming-cafe's table agree, and the Netflix captions place the cut, read 2026-12-19.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 65,
+   "rule": "N31",
+   "map": "applied/rulings-20260824",
+   "value_stored": {
+    "position": 171,
+    "surface": "170+1",
+    "title": "No. 170+1: More",
+    "air_date": "2026-05-02",
+    "anilist": 204356,
+    "adapts": "ch 431",
+    "source": "ruling",
+    "disposition": "order_only"
+   },
+   "verdict": "keep",
+   "finding": "AniList 204356 is 'Boku no Hero Academia No. 170+1: More', a 23-minute SPECIAL first aired 2026-05-02, the sequel of the FINAL SEASON, adapting the manga; the fandom's Episode 171 gives the same date and 'adapted from = Chapter 431', and its Chapter 431 is 'More', vol 42, 38 pages (en-WP's vol 42 list ends on 'More' as 431). Every field holds. Two words of the reason do not: '170+1' is the special's own title (AniList's native title 僕のヒーローアカデミア No. 170+1 「More」), not only a community number, and ch 431 is the volume's last numbered chapter (N36), which 'bonus' undersells; the fandom counts the special as episode 171, the eighth season's twelfth, and Netflix's file numbers it S08E171, which your surfacing ruling sets aside on purpose.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://graphql.anilist.co (Media id:204356)",
+     "quote": "\"format\": \"SPECIAL\", \"duration\": 23, \"title\": {\"romaji\": \"Boku no Hero Academia No. 170+1: More\" ... \"native\": \"僕のヒーローアカデミア No. 170+1 「More」\"}, \"startDate\": {\"year\": 2026, \"month\": 5, \"day\": 2}",
+     "shows": "the entry, its date, its title carrying 170+1",
+     "lineage": "AniList GraphQL API (graphql.anilist.co), no key, 2026-12-19"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_171",
+     "quote": "|jp air date = 2026-05-02 ... |adapted from = [[Chapter 431]] ... is the one hundred and seventy-first (Stylized as ''170+1'') and final episode",
+     "shows": "the date and the chapter, a second lineage",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_431",
+     "quote": "|chapter title = More ... |volume = 42 |pages = 38 |date = December 4, 2024 ... |anime episode = [[Episode 171]]",
+     "shows": "ch 431 'More' is a numbered chapter of vol 42, adapted by the special",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_My_Hero_Academia_chapters&prop=wikitext&format=json",
+     "quote": "| VolumeNumber    = 42 | OriginalRelDate = December 4, 2024 ... {{Numbered list|start=423 ... |\"More\"<!-- title already in English -->",
+     "shows": "en-WP's vol 42 numbers 423 on, its ninth and last entry 'More' = 431",
+     "lineage": "en-WP: List of My Hero Academia chapters, wikitext through the MediaWiki API, 2026-12-19 (its volume entries cite Shueisha's contents pages)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-rulings-20260824.ts",
+     "today": "does not open at that path; moved to scripts/ingest/history/apply-rulings-20260824.ts, which opens and shows the two specials' records (171 and 171.5)"
+    },
+    {
+     "cite": "§12.35",
+     "today": "not a page (a § entry); docs/changelog.md item 35 opens and names the 170+1 and 170+1.5 surfacing and its parking"
+    }
+   ],
+   "value_after": {
+    "position": 171,
+    "surface": "170+1",
+    "title": "No. 170+1: More",
+    "air_date": "2026-05-02",
+    "anilist": 204356,
+    "adapts": "ch 431",
+    "source": "ruling",
+    "disposition": "order_only"
+   },
+   "reason_after": "Adapts ch 431 'More', vol 42's last numbered chapter (the fandom's Chapter 431; en-WP's vol 42 list). '170+1' is the special's own title (AniList 204356, first aired 2026-05-02, as the fandom's Episode 171). Sean 2026-08-24: surfaced as 170+1, order-only after the FINAL SEASON; counts stay 170. Read 2026-12-19.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 66,
+   "rule": "N31",
+   "map": "applied/rulings-20260824",
+   "value_stored": {
+    "position": 171.5,
+    "surface": "170+1.5",
+    "title": "I am a hero too (Eri special)",
+    "air_date": "2026-08-03",
+    "anilist": 211711,
+    "adapts": "ch 431.5",
+    "source": "ruling",
+    "disposition": "order_only"
+   },
+   "verdict": "change",
+   "finding": "The special (AniList 211711, a 6-minute SPECIAL, 2026-08-03; the fandom adds a limited Anime Expo screening on 2026-07-03) adapts the one-shot 僕のヒーローアカデミア 特別読切, a 5-page Eri story printed in the Ultra Age final fan book on 2025-05-02 (AniList 218980; the fandom's 'Chapter 431.5' page). The manga gives it no number: '431.5' is the fandom's page title, a sort key, and the printed space has no chapter 431.5 (N35: unnumbered one-shots are recorded, never numbered). So 'adapts' should name the one-shot; the other fields hold. The surface 170+1.5 is your convention, but its stated ground, that the .5 matches the manga's bonus-chapter format, is not borne out by either source.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://graphql.anilist.co (Media id:211711)",
+     "quote": "\"format\": \"SPECIAL\", \"duration\": 6, \"startDate\": {\"year\": 2026, \"month\": 8, \"day\": 3} ... ('ADAPTATION', 218980, 'ONE_SHOT', 'Boku no Hero Academia: Tokubetsu Yomikiri')",
+     "shows": "the special, 6 minutes, 2026-08-03, adapting a one-shot",
+     "lineage": "AniList GraphQL API (graphql.anilist.co), no key, 2026-12-19"
+    },
+    {
+     "url": "https://graphql.anilist.co (Media id:218980)",
+     "quote": "\"format\": \"ONE_SHOT\", \"title\": {\"native\": \"僕のヒーローアカデミア 特別読切\"}, \"startDate\": {\"year\": 2025, \"month\": 5, \"day\": 2}, \"description\": \"<i>Note: Included in My Hero Academia: Ultra Age: The Final Fan Book by Kohei Horikoshi.</i>\"",
+     "shows": "the source is a one-shot in the Ultra Age fan book, May 2025",
+     "lineage": "AniList GraphQL API (graphql.anilist.co), no key, 2026-12-19"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_431.5",
+     "quote": "|series = One-shot ... |chapter title = Special One-Shot |japanese = 特別読切 ... |volume = ''[[My Hero Academia: Ultra Age: The Final Fan Book]]'' |pages = 5 |date = May 2, 2025 ... is an omake chapter included in ''My Hero Academia: Ultra Age: The Final Fan Book''",
+     "shows": "the same one-shot on the fandom: unnumbered (431.5 is the page's title, a sort key), 5 pages, in the fan book, not vol 42",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=I_am_a_hero_too",
+     "quote": "|jp air date = July 3, 2026 (Anime Expo 2026, Limited)<br> August 3, 2026 ... |adapted from = [[Chapter 431.5]]",
+     "shows": "the date (a limited screening a month earlier) and the source",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-rulings-20260824.ts",
+     "today": "does not open at that path; moved to scripts/ingest/history/apply-rulings-20260824.ts, which opens and shows the two specials' records (171 and 171.5)"
+    },
+    {
+     "cite": "§12.35",
+     "today": "not a page (a § entry); docs/changelog.md item 35 opens and names the 170+1 and 170+1.5 surfacing and its parking"
+    }
+   ],
+   "value_after": {
+    "position": 171.5,
+    "surface": "170+1.5",
+    "title": "I am a hero too (Eri special)",
+    "air_date": "2026-08-03",
+    "anilist": 211711,
+    "adapts": "the Special One-Shot (特別読切, 5 pages, unnumbered) printed in My Hero Academia: Ultra Age: The Final Fan Book (2025-05-02)",
+    "source": "ruling",
+    "disposition": "order_only"
+   },
+   "reason_after": "Adapts the unnumbered Special One-Shot (特別読切) in the Ultra Age final fan book, 2025-05-02 (AniList 211711 → 218980; the fandom's 'Chapter 431.5' page, whose number is its own sort key). SURFACE as 170+1.5: mangaMapper's own convention (Sean 2026-08-24), not a number the manga prints. Order-only; counts stay 170. Read 2026-12-19.",
+   "retire_why": null,
+   "could_not_reach": [
+    {
+     "before": "https://heroaca.com/robots.txt",
+     "refused": "https://heroaca.com/ (and https://heroaca.com/wp-sitemap.xml): a Cloudflare challenge, 'Just a moment...', 403",
+     "would_show": "the official site's own news of the two specials: the broadcast or streaming date of 'I am a hero too' and how the site numbers 'No. 170+1'"
+    }
+   ],
+   "for_sean": "Your 170+1.5 rests in its reason on 'the manga's .5 bonus-chapter format'; the manga prints the Eri one-shot unnumbered (431.5 is the fandom's page title). Keep 170+1.5 as your convention on other grounds (the special's length, its order), or pick another surface?"
+  },
+  {
+   "ask": 68,
+   "rule": "I27",
+   "map": "override-chains",
+   "value_stored": {
+    "ids": [
+     21459,
+     21856,
+     100166,
+     104276,
+     117193,
+     139630,
+     163139,
+     182896
+    ],
+    "extras": [
+     {
+      "id": 204356,
+      "after": 182896
+     },
+     {
+      "id": 211711,
+      "after": 182896
+     }
+    ],
+    "ruledExtent": "post-finale specials join as order-only entries (Sean 2026-08-24: essential canon the community groups with the series; surfaced with the community +N format — 'No. 170+1: More' at 170+1, the Eri fan-book special at Sean's 170+1.5, matching the manga's .5 bonus format). Counts stay 170"
+   },
+   "verdict": "change",
+   "finding": "The chain holds: AniList links the eight TV entries SEQUEL to SEQUEL (21459 → 21856 → 100166 → 104276 → 117193 → 139630 → 163139 → 182896) with 13 + 25 + 25 + 25 + 25 + 25 + 21 + 11 = 170 episodes, and the FINAL SEASON's sequel is 204356, whose sequel is 211711, so both extras sit after the last season. One clause of the ruled extent does not: 'matching the manga's .5 bonus format'. The Eri special adapts an unnumbered one-shot from the Ultra Age fan book (AniList 218980; the fandom, whose '431.5' is its own page title), so the clause is reworded, the structure unchanged; '170+1' is also the special's own title, not only a community number.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://graphql.anilist.co (Media id:182896)",
+     "quote": "182896 TV 11 {'year': 2025, 'month': 10, 'day': 4} [('PREQUEL', 163139, 'TV'), ('SEQUEL', 204356, 'SPECIAL')]",
+     "shows": "the last season and its sequel, the first extra; the other seven entries walked the same way (13, 25, 25, 25, 25, 25, 21 episodes)",
+     "lineage": "AniList GraphQL API (graphql.anilist.co), no key, 2026-12-19"
+    },
+    {
+     "url": "https://graphql.anilist.co (Media id:204356)",
+     "quote": "('PREQUEL', 182896, 'TV', 'Boku no Hero Academia FINAL SEASON'), ('SEQUEL', 211711, 'SPECIAL', 'Boku no Hero Academia: I am a hero too')",
+     "shows": "the second extra follows the first",
+     "lineage": "AniList GraphQL API (graphql.anilist.co), no key, 2026-12-19"
+    },
+    {
+     "url": "https://graphql.anilist.co (Media id:218980)",
+     "quote": "\"format\": \"ONE_SHOT\" ... \"Note: Included in My Hero Academia: Ultra Age: The Final Fan Book\"",
+     "shows": "the Eri special's source is an unnumbered one-shot",
+     "lineage": "AniList GraphQL API (graphql.anilist.co), no key, 2026-12-19"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_431.5",
+     "quote": "|series = One-shot ... |chapter title = Special One-Shot |japanese = 特別読切 ... |volume = ''[[My Hero Academia: Ultra Age: The Final Fan Book]]''",
+     "shows": "the same, on a second lineage",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    }
+   ],
+   "cites_read": [],
+   "value_after": {
+    "ids": [
+     21459,
+     21856,
+     100166,
+     104276,
+     117193,
+     139630,
+     163139,
+     182896
+    ],
+    "extras": [
+     {
+      "id": 204356,
+      "after": 182896
+     },
+     {
+      "id": 211711,
+      "after": 182896
+     }
+    ],
+    "ruledExtent": "post-finale specials join as order-only entries (Sean 2026-08-24: essential canon the community groups with the series; surfaced with the +N format — 'No. 170+1: More' at 170+1, its own title, the Eri fan-book special at Sean's 170+1.5, mangaMapper's convention: the one-shot it adapts is unnumbered). Counts stay 170"
+   },
+   "reason_after": "Post-finale specials join as order-only entries (Sean 2026-08-24). 'No. 170+1: More' (204356, 2026-05-02, ch 431) at 170+1, its own title; the 'I am a hero too' Eri special (211711, 2026-08-03, the Ultra Age fan book's unnumbered one-shot) at Sean's 170+1.5. AniList's SEQUEL chain, read 2026-12-19, runs 21459 → 182896 → 204356 → 211711; counts stay 170.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": "The words of your ruled extent: '…matching the manga's .5 bonus format' becomes '…mangaMapper's convention: the one-shot it adapts is unnumbered'; the ids and extras are unchanged."
+  },
+  {
+   "ask": 69,
+   "rule": "N31",
+   "map": "watch-order-labels",
+   "value_stored": {
+    "position": 171,
+    "record": {
+     "chapter": 431,
+     "volume": 42,
+     "chapters_adapted": "431",
+     "kind": "special"
+    }
+   },
+   "verdict": "keep",
+   "finding": "Ch 431 'More' is vol 42's ninth and last chapter on en-WP's list (numbered from 423) and on the fandom's Chapter 431 (vol 42, 38 pages, released with the volume on 2024-12-04); the fandom's Episode 171 adapts it alone, and AniList's format for 204356 is SPECIAL. Every field holds. The label stays parked (retiresWhen: the STATUS design pass), which nothing read today changes.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_431",
+     "quote": "|chapter title = More ... |volume = 42 |pages = 38 |date = December 4, 2024 ... |anime episode = [[Episode 171]]",
+     "shows": "ch 431 'More' is a numbered chapter of vol 42, adapted by the special",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_My_Hero_Academia_chapters&prop=wikitext&format=json",
+     "quote": "| VolumeNumber    = 42 | OriginalRelDate = December 4, 2024 ... {{Numbered list|start=423 ... |\"More\"<!-- title already in English -->",
+     "shows": "en-WP's vol 42 numbers 423 on, its ninth and last entry 'More' = 431",
+     "lineage": "en-WP: List of My Hero Academia chapters, wikitext through the MediaWiki API, 2026-12-19 (its volume entries cite Shueisha's contents pages)"
+    },
+    {
+     "url": "https://graphql.anilist.co (Media id:204356)",
+     "quote": "\"format\": \"SPECIAL\", \"episodes\": 1, \"duration\": 23",
+     "shows": "kind special",
+     "lineage": "AniList GraphQL API (graphql.anilist.co), no key, 2026-12-19"
+    }
+   ],
+   "cites_read": [],
+   "value_after": {
+    "position": 171,
+    "record": {
+     "chapter": 431,
+     "volume": 42,
+     "chapters_adapted": "431",
+     "kind": "special"
+    }
+   },
+   "reason_after": "'No. 170+1: More' (AniList 204356, SPECIAL, 2026-05-02) adapts ch 431, vol 42's last numbered chapter (the fandom's Chapter 431 and Episode 171; en-WP's vol 42 list), read 2026-12-19. Order-only after the FINAL SEASON; counts stay 170. Label PARKED pending the STATUS design pass.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 70,
+   "rule": "N31",
+   "map": "watch-order-labels",
+   "value_stored": {
+    "position": 171.5,
+    "record": {
+     "chapter": 431.5,
+     "volume": 42,
+     "chapters_adapted": "431.5",
+     "kind": "special"
+    }
+   },
+   "verdict": "change",
+   "finding": "The record numbers an unnumbered one-shot and puts it in the wrong book: the Eri special adapts 僕のヒーローアカデミア 特別読切, a 5-page one-shot printed in My Hero Academia: Ultra Age: The Final Fan Book (2025-05-02), not in vol 42 (released 2024-12-04, its contents 423-431 on en-WP). AniList (218980, ONE_SHOT) and the fandom (whose '431.5' is the page's title, with volume = the fan book) agree. Under N35 an unnumbered one-shot is recorded, never numbered, so chapter, volume and chapters_adapted go null and the one-shot is named in the reason; kind stays special (AniList's SPECIAL; the fandom files it as an OVA).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://graphql.anilist.co (Media id:211711)",
+     "quote": "\"format\": \"SPECIAL\", \"duration\": 6, \"startDate\": {\"year\": 2026, \"month\": 8, \"day\": 3} ... ('ADAPTATION', 218980, 'ONE_SHOT', 'Boku no Hero Academia: Tokubetsu Yomikiri')",
+     "shows": "the special, 6 minutes, 2026-08-03, adapting a one-shot",
+     "lineage": "AniList GraphQL API (graphql.anilist.co), no key, 2026-12-19"
+    },
+    {
+     "url": "https://graphql.anilist.co (Media id:218980)",
+     "quote": "\"format\": \"ONE_SHOT\", \"title\": {\"native\": \"僕のヒーローアカデミア 特別読切\"}, \"startDate\": {\"year\": 2025, \"month\": 5, \"day\": 2}, \"description\": \"<i>Note: Included in My Hero Academia: Ultra Age: The Final Fan Book by Kohei Horikoshi.</i>\"",
+     "shows": "the source is a one-shot in the Ultra Age fan book, May 2025",
+     "lineage": "AniList GraphQL API (graphql.anilist.co), no key, 2026-12-19"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_431.5",
+     "quote": "|series = One-shot ... |chapter title = Special One-Shot |japanese = 特別読切 ... |volume = ''[[My Hero Academia: Ultra Age: The Final Fan Book]]'' |pages = 5 |date = May 2, 2025 ... is an omake chapter included in ''My Hero Academia: Ultra Age: The Final Fan Book''",
+     "shows": "the same one-shot on the fandom: unnumbered (431.5 is the page's title, a sort key), 5 pages, in the fan book, not vol 42",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=I_am_a_hero_too",
+     "quote": "|jp air date = July 3, 2026 (Anime Expo 2026, Limited)<br> August 3, 2026 ... |adapted from = [[Chapter 431.5]]",
+     "shows": "the date (a limited screening a month earlier) and the source",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_My_Hero_Academia_chapters&prop=wikitext&format=json",
+     "quote": "| VolumeNumber    = 42 | OriginalRelDate = December 4, 2024 ... {{Numbered list|start=423 ... |\"More\"",
+     "shows": "vol 42 ends on 'More' (431): the Eri one-shot is not in it",
+     "lineage": "en-WP: List of My Hero Academia chapters, wikitext through the MediaWiki API, 2026-12-19 (its volume entries cite Shueisha's contents pages)"
+    }
+   ],
+   "cites_read": [],
+   "value_after": {
+    "position": 171.5,
+    "record": {
+     "chapter": null,
+     "volume": null,
+     "chapters_adapted": null,
+     "kind": "special"
+    }
+   },
+   "reason_after": "'I am a hero too' (AniList 211711, SPECIAL, 2026-08-03) adapts the unnumbered Special One-Shot (特別読切, 5 pages) in My Hero Academia: Ultra Age: The Final Fan Book, 2025-05-02 (AniList 218980; the fandom's 'Chapter 431.5' page), read 2026-12-19; no chapter number or volume of the manga (N35). Sean's position 170+1.5; order-only, counts stay 170. Label PARKED pending the STATUS design pass.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": "The record goes chapter-less (N35): if the UI should still say what the special adapts, a side_story-style note naming the one-shot is the carrier, a shape of yours to rule."
+  },
+  {
+   "ask": 71,
+   "rule": "T29",
+   "map": "watch-order-labels",
+   "value_stored": {
+    "position": 113.1,
+    "record": {
+     "kind": "movie",
+     "anilistId": 126659
+    }
+   },
+   "verdict": "keep",
+   "finding": "AniList 126659 is 'Boku no Hero Academia THE MOVIE: World Heroes' Mission', format MOVIE, 104 minutes, 2021-08-06, a child of season 5 (117193); en-WP's article calls it 'a 2021 Japanese animated superhero film' that 'premiered in Japan on August 6, 2021' (runtime 105 minutes in its infobox). AniList 142411 'Tabidachi' is a separate 6-minute OVA of the Blu-ray, as the reason says. The kind is still a ruling's to give: sync-watch-order.ts takes a wiki-origin entry's kind from RULED_RECORDS or an air-date join to an order-only component, and the movie has no component.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://graphql.anilist.co (Media id:126659)",
+     "quote": "\"format\": \"MOVIE\", \"duration\": 104, ... \"startDate\": {\"year\": 2021, \"month\": 8, \"day\": 6} ... ('PARENT', 117193, 'TV', 'Boku no Hero Academia 5') ... ('SIDE_STORY', 142411, 'OVA', ...Tabidachi)",
+     "shows": "the entry is a movie of 2021-08-06; Tabidachi is its separate OVA",
+     "lineage": "AniList GraphQL API (graphql.anilist.co), no key, 2026-12-19"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&redirects=1&format=json&titles=My_Hero_Academia:_World_Heroes%27_Mission",
+     "quote": "is a 2021 Japanese animated superhero film based on an original story featuring the characters of My Hero Academia ... The film premiered in Japan on August 6, 2021",
+     "shows": "a theatrical film, the same date",
+     "lineage": "en-WP: My Hero Academia: World Heroes' Mission, through the MediaWiki API, 2026-12-19"
+    },
+    {
+     "url": "scripts/ingest/sync-watch-order.ts",
+     "quote": "const derivedKind = rec?.kind ?? (f.air_date ? kindByDate.get(`${f.series_id}|${f.air_date}`) ?? null : null);",
+     "shows": "the kind of this entry comes only from the ruling (no order-only component for the movie)",
+     "lineage": "repo file scripts/ingest/sync-watch-order.ts, read 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/batch19/out/watch-order-kinds.json",
+     "today": "not a page (a repo file); not re-read, its facts re-read at AniList and en-WP"
+    },
+    {
+     "cite": "https://anilist.co/anime/126659",
+     "today": "not opened as a page; the same entry read through AniList's API, which shows it"
+    },
+    {
+     "cite": "https://en.wikipedia.org/wiki/My_Hero_Academia:_World_Heroes%27_Mission",
+     "today": "read through the MediaWiki API: opens and shows it"
+    }
+   ],
+   "value_after": {
+    "position": 113.1,
+    "record": {
+     "kind": "movie",
+     "anilistId": 126659
+    }
+   },
+   "reason_after": "AniList 126659 format=MOVIE, 104 min, 2021-08-06; en-WP: 'a 2021 Japanese animated superhero film', premiered in Japan August 6, 2021 (both read 2026-12-19). AniList 142411 'Tabidachi' is a separate 6-min OVA. No order-only component exists to derive the kind, so the ruling carries it.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 74,
+   "rule": "T28",
+   "map": "applied/batch-20-waves-9-16",
+   "value_stored": {
+    "episode": 160,
+    "from": "abridged",
+    "chapters": "396-398",
+    "keepFrom": true
+   },
+   "verdict": "change",
+   "finding": "The recap half is real: of ep 160's caption lines before 10:00, 117 are word for word ep 159's from 10:21 to 20:43 (All Might's 'I am here' through the thrusters, chs 396-398), after a new Izuku narration and a Commission-room minute, and programming-cafe lists 396-398 again under ep 160. The rest is no condensed adaptation: from 10:09 the captions walk ch 399 and ch 400 beat by beat in the fandom summaries' order (Froppy, Tailman and Anima; the Mouth Quirks; 'symbol of impotence'; Kunieda, Aoyama and Fat Gum; Can't Stop Twinkling; Earphone Jack, Creati and Grape Juice; the boy and his grandmother; the child-sized All For One; Stain), with 400's Aoyama and Hagakure scene after the ending song. So recap{396-398} holds and the abridged note need not be kept: it was the stand-in for the recap kind (batch 14's 'recap' half), and no page sizes 399-400 as cut. Whether the recap is re-used footage or newly drawn, the captions cannot say.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%20FINAL%20SEASON/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S08E160.%E5%85%AB%E6%9C%A8%E4%BF%8A%E5%85%B8%20.%E3%83%A9%E3%82%A4%E3%82%B8%E3%83%B3%E3%82%B0%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%B3.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "07:32 みんなが 笑って暮らせる世の中にしたいです / 09:47 スラスター “ウラビティ” “インゲニウム” 出力全開！ (both verbatim ep 159's 18:08 and 20:37)",
+     "shows": "ep 160's first ten minutes repeat ep 159's chs 396-398 lines",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%207/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S07E159.%20%E5%80%8B%E6%80%A7%20%E7%84%A1%E3%81%8D%E6%88%A6%E3%81%84.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "10:21 （オールマイト）私が来た！ ... 20:37 スラスター “ウラビティ” “インゲニウム” 出力全開！",
+     "shows": "the ep 159 stretch the recap repeats",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+     "quote": "第160話 八木俊典：ライジングオリジン 396～398 第40巻 399～400",
+     "shows": "ep 160 carries 396-398 again beside its new 399-400",
+     "lineage": "programming-cafe.com (a Japanese episode-to-chapter table), its robots file read first and alone, then the list page by a plain fetch, 2026-12-19"
+    },
+    {
+     "url": "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_160",
+     "quote": "|adapted from = [[Chapter 377]] (p. 1)<br> [[Chapter 399]]<br> [[Chapter 400]]",
+     "shows": "the new material is 399 and 400, unsplit",
+     "lineage": "fan wiki: myheroacademia.fandom.com, read through its api.php (action=query, revisions) on 2026-12-19; episode and chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%20FINAL%20SEASON/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2.S08E160.%E5%85%AB%E6%9C%A8%E4%BF%8A%E5%85%B8%20.%E3%83%A9%E3%82%A4%E3%82%B8%E3%83%B3%E3%82%B0%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%B3.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "10:12 吸盤 “ＦＲＯＰＰＹ(フロッピー)” / 16:36 音波振動 “イヤホン＝ジャック” / 17:54 （少年）ねえ おばあちゃん / 19:50 （ステイン）等しく赤い / 22:02 見ないで！",
+     "shows": "399 and 400's scenes in order, 400's opening after the ending",
+     "lineage": "subtitles: Netflix ja[cc] (official captions), Ajatt-Tools/kitsunekko-mirror via raw.githubusercontent.com, Japanese, read 2026-12-19; folder matched on .kitsuinfo.json anilist_id; not calibrated against a viewing of yours (none exists for this series); events only, matched by me to the fandom chapter summaries"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/history/apply-research-batch-14.ts",
+     "today": "not a page (a repo file); opens"
+    },
+    {
+     "cite": "scripts/ingest/history/rekind-recaps.ts",
+     "today": "not a page (a repo file); opens and shows the entry: 'the abridged note stays for 399-400 (condensed adaptation)'"
+    },
+    {
+     "cite": "§12.107",
+     "today": "not a page (a § entry); docs/changelog.md item 107 opens"
+    }
+   ],
+   "value_after": {
+    "episode": 160,
+    "from": "abridged",
+    "chapters": "396-398",
+    "keepFrom": false
+   },
+   "reason_after": "Batch 14's '396-398 (recap) + 399-400': ep 160's first ten minutes repeat ep 159's 396-398 lines word for word (the Netflix captions; programming-cafe lists 396-398 under ep 160), so recap{396-398}; the rest adapts 399-400 in full order (the captions against the fandom's chapter summaries, read 2026-12-19), so the abridged note, the recap's stand-in, is not kept. THE RECAP CLAUSE (T28): the remainder decides the type.",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 76,
+   "rule": "I43",
+   "map": "franchises",
+   "value_stored": {
+    "franchise": "my-hero-academia",
+    "title": "My Hero Academia",
+    "base": true
+   },
+   "verdict": "keep",
+   "finding": "The base entry holds: My Hero Academia is the IP's own series, and its one other member, the Vigilantes anime (AniList 185736, 2025, with a second season 195322 in 2026), adapts the spin-off manga Vigilante: Boku no Hero Academia ILLEGALS (97842), whose PARENT is the main manga (85486) and whose original creator is Horikoshi; AniList also gives the anime a PARENT edge to 21459. En-WP calls the manga 'both a spin-off and a prequel to Kōhei Horikoshi's manga series My Hero Academia', adapted for TV 'from April to June 2025' with 'a second season … from January to March 2026'.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://graphql.anilist.co (Media id:185736)",
+     "quote": "185736 TV {'year': 2025, 'month': 4, 'day': 7} ... ('ADAPTATION', 97842, 'MANGA', 'Vigilante: Boku no Hero Academia ILLEGALS'), ('PARENT', 21459, 'ANIME', 'Boku no Hero Academia') ... ('SEQUEL', 195322, ...)",
+     "shows": "the spin-off anime and its edges to this series; 97842's PARENT is 85486, Original Creator Kouhei Horikoshi",
+     "lineage": "AniList GraphQL API (graphql.anilist.co), no key, 2026-12-19"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&redirects=1&format=json&titles=My_Hero_Academia:_Vigilantes",
+     "quote": "It is both a spin-off and a prequel to Kōhei Horikoshi's manga series My Hero Academia. ... An anime television series adaptation produced by Bones Film aired from April to June 2025. A second season aired from January to March 2026.",
+     "shows": "one IP: the spin-off of this manga, with its two seasons",
+     "lineage": "en-WP: My Hero Academia: Vigilantes, through the MediaWiki API, 2026-12-19"
+    },
+    {
+     "url": "scripts/ingest/lib/rulings/franchises.ts",
+     "quote": "seriesId: 'my-hero-academia-vigilantes', ruleId: 'I43', value: { franchise: 'my-hero-academia' }",
+     "shows": "the one other member ruled into the franchise",
+     "lineage": "repo file scripts/ingest/lib/rulings/franchises.ts, read 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "signed by Sean 2026-09-05 (\"Sign the 39 / 97 franchise table\")",
+     "today": "not a page (a sign-off of yours); the membership it signed is in lib/rulings/franchises.ts"
+    },
+    {
+     "cite": "the 2026-09-05 franchise bootstrap (connected components of series_relations ∪ AniList story / PARENT / SAME_UNIVERSE edges between owned entries; scripts/ingest/research/discovery/PROPOSAL.md §2)",
+     "today": "not a page; its AniList edges re-read today (185736 PARENT 21459)"
+    }
+   ],
+   "value_after": {
+    "franchise": "my-hero-academia",
+    "title": "My Hero Academia",
+    "base": true
+   },
+   "reason_after": "My Hero Academia and Vigilantes (the 2025-26 adaptation of the spin-off and prequel manga by Furuhashi and Betten Court, from Horikoshi's work); one IP, this series its entry point (AniList 185736 → 97842 → 85486; en-WP, read 2026-12-19).",
+   "retire_why": null,
+   "could_not_reach": [],
+   "for_sean": null
+  }
+ ],
+ "repairs": [],
+ "flags_for_sean": [
+  "heroaca.com (the official site) answered a Cloudflare challenge on its first page after its robots file (before: https://heroaca.com/robots.txt; refused: https://heroaca.com/ and https://heroaca.com/wp-sitemap.xml); not read, live or archived; it would give the specials' dates in the licensor's words.",
+  "The stored total_chapters=432 (AniList's 432) is not N36's total: the main story's last numbered chapter is 431 \"More\" (vol 42; the fandom, en-WP, programming-cafe's 全431話); the Ultra Age one-shot is unnumbered. No ask of this split forces it.",
+  "programming-cafe puts ch 300 in ep 130 (ep 129 = 299 only); ep 129's title is ch 300's and its captions carry ch 300's scenes, ep 130 opens on 301: a one-chapter dissent by that table, no stored value changes.",
+  "Every episode-side reading here rests on Netflix ja captions from the kitsunekko mirror, not calibrated against a viewing of yours (none exists for this series); each was matched to the fandom's chapter summaries and paired with the fandom fields and programming-cafe.",
+  "Ep 160's recap (00:44-10:00) repeats ep 159's lines word for word; whether the footage is re-used or newly drawn (T28's recap boundary) the captions cannot say. A look at ep 160 02:15-02:35 against ep 159 10:21-10:41 (All Might's 私が来た!) would settle it; recap{396-398} stands either way on what is said.",
+  "The fandom counts \"No. 170+1: More\" as episode 171 (the eighth season's 12th) and Netflix's file numbers it S08E171; AniList keeps it a separate SPECIAL. Your surfacing ruling (170+1, counts 170) is the standing call; noted only."
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "series_id": "hunter-x-hunter-2011",
+ "asks_answered": [
+  1,
+  2,
+  3
+ ],
+ "summary": "Three changes, no keeps or open asks. The strongest finding is ep 82: the Viz pages show ch 194's pp.2-3 are the wordless title spread and the compliments scene is p.4, so the share is Hunterpedia's five pages and A47 holds the END at 193 (the verifier's 7-page inference is refuted). Ep 96 ends on 227 on both lineages; ep 111 STARTs on 263 (262 is one page).",
+ "rulings": [
+  {
+   "ask": 1,
+   "rule": "A47",
+   "map": "held (wave 1)",
+   "value_stored": "{\"episode\":82,\"type\":\"canon\",\"anchor\":{\"episode\":82,\"chapter\":194,\"start_chapter\":192,\"chapters_adapted\":\"192-194\",\"volume\":19,\"source\":\"afg\",\"continue_chapter\":194,\"continue_kind\":\"open\",\"note\":null}}",
+   "verdict": "change",
+   "finding": "Ep 82 holds five story pages of ch 194: p.1 (Crazy Slots' roulette), p.4 (Kite's compliments), p.5 (Hagya's squad), p.8-9 (Rammot's awakening); pp.2-3 are the chapter's wordless two-page title spread, folios 104-105, which no episode stages, so the verifier's inference that the compliments scene is p.2-3 is refuted on the pages (the scene is p.4, folio 106, already in Hunterpedia's count). Ep 83 STARTs on 194 (p.6-7, 10-15) and the five-page share is page-marked by Hunterpedia and proven page by page on the scan against the captions, so A47 holds the END on 193 with 194's share in the list and a partial naming it. START stays 192 (p.8-15, eight pages, A10), and the afg list \"192-194\" read 192 and 194 as whole, which the pages contradict.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_82_(2011)",
+     "quote": "|Adapted = [[Chapter 192]] p. 8-15 |Adapted 2 = [[Chapter 193]] |Adapted 3 = [[Chapter 194]] p. 1, 4-5, 8-9",
+     "shows": "ep 82's chapters and pages: 194 is a five-page share (p.1, 4-5, 8-9); 192 from p.8 (eight pages)",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com) editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_83_(2011)",
+     "quote": "|Adapted = [[Chapter 194]] p. 6-7, 10-15 |Adapted 2 = [[Chapter 195]] |Adapted 3 = [[Chapter 196]] |Adapted 4 = [[Chapter 288]] p. 9-10",
+     "shows": "the rest of 194 is ep 83's, which STARTs on 194 (the stored manual row, START 194)",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com) editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XZ229JANNQYRGXR9VYB9S (images hot.planeptune.us/manga/Hunter-X-Hunter/0194-001.png to -010.png)",
+     "quote": "p.1: \"In my mouth is a roulette with the numbers one through nine!!\" … \"And once I get one, I can't exchange it or put it away until I've used it.\" / image 2: the two-page title spread \"Chapter 194: vs. Hagya's Squad: Part 1\", no dialogue / folio 106: \"Compared to mine, your abilities… seem more useful.\" … \"The nest is close.\" / folio 107: \"We'll feast tonight!\" / folio 108-109: the hierarchy chart, \"The first extermination team will be arriving… in three days.\" / folio 110-111: \"Rammot's acting strangely.\" \"I feel reborn!\" \"Can you see that light, Peggy?\" / folio 112: \"Rammot, come hit me.\"",
+     "shows": "the chapter's own pages and printed folios (p.1 = folio 103, so p.N = folio 102+N): p.4 is the compliments, p.2-3 the title spread; ep 82's scenes sit on p.1, 4, 5, 8, 9 and ep 83's on p.6-7 and 10 on, exactly Hunterpedia's split",
+     "lineage": "fan scan: the Viz Media English edition (vol 19) as uploaded to Weeb Central, weebcentral.com / hot.planeptune.us through batch26/wcget.py (the wave's shared clock), read 2026-12-19; chapter matched by its printed title \"Chapter 194: vs. Hagya's Squad: Part 1\"; 10 page images read (list hxh-ep82) and removed; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20%282011%29/HUNTER%C3%97HUNTER.S05E82.%E3%82%AB%E3%82%A4%E3%83%88%C3%97%E3%83%8E%C3%97%E3%82%B9%E3%83%AD%E3%83%83%E3%83%88.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "18:19 口の中にルーレット / 18:21 数字は１から９ 出た目によって武器が変わる … 18:46 その上 １度 出した武器は— / 18:49 ちゃんと使わない限り 替えられないし 消せない … 19:08 （フラッタ）ユンジュたちの 信号が途絶えましたね … 19:40 （ハギャ） 行くぜ　今夜はごちそうだ … 19:48 （カイト）俺に比べて— / 19:49 お前たち２人の力は 使い勝手がよさそうだ … 20:23 巣は近い / 20:38 （ラモット）ハア ハア ハア… … 21:27 生まれ変わった気分だぜ … 21:34 見えるか ペギー　あの光が … 21:54 （ナレーター） ついに キメラアントにも— 念能力者が…",
+     "shows": "the episode's own words for ch 194, in order: p.1, p.5, p.4, p.8-9, then the credits; nothing of p.6-7 (the hierarchy, the three days) or p.10 on (Colt's \"hit me\")",
+     "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror), read through api.github.com and raw.githubusercontent.com (robots files 404), Japanese, read 2026-12-19; not calibrated against a viewing of Sean's; the file read and removed; folder \"HUNTER×HUNTER (2011)\", .kitsuinfo.json anilist_id 11061, files labeled S05Exx by Netflix and joined here by katakana title"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/",
+     "quote": "82 | カイト×ノ×スロット | No.193～No.194 / 83 | カンカ×シテ×シンカ | No.194～No.196",
+     "shows": "a second editorship puts 194 in both eps 82 and 83 (the tail exists on two lineages); chapter-level, it sizes nothing",
+     "lineage": "programming-cafe.com (one editor's anime-to-manga table, a regular source by call 61); robots file read first and alone, then the list page by a plain fetch, 2026-12-19; chapter-level only, never pages"
+    },
+    {
+     "url": "docs/rules.md#A47",
+     "quote": "a tail of at most 5 pages (or sliver / teaser / cold-open wording) of chapter X, when the next anchored episode STARTS on X, is that episode's chapter; the position stays on X-1, the tail stays in chapters_adapted and a `partial` annotation names it",
+     "shows": "the rule as it reads today; lib/sliver.ts#sliverEnd on \"192 (p.8-15), 193, 194 (p.1, 4-5, 8-9)\" with next START 194 gives owned-tail, END 193 (run 2026-12-19)",
+     "lineage": "the repo's ledger and lib, read from disk"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "out/hunter-x-hunter-2011.json flags_for_sean[0] (\"A47 holds ep 82's END at 193 … p.1, 4-5, 8-9, 5 pages\")",
+     "today": "not a page (a repo file); its page count holds on the scan"
+    },
+    {
+     "cite": "verify/hunter-x-hunter-2011.md (\"Ep 82 flag (A47 → END 193) is weak … By the Chapter 194 synopsis order that is p.2-3 … This is my inference from synopsis order\")",
+     "today": "not a page (a repo file); the inference is refuted by the pages: p.2-3 is the title spread and the compliments are p.4 (folio 106)"
+    }
+   ],
+   "value_after": "{\"episode\": 82, \"type\": \"canon\", \"anchor\": {\"episode\": 82, \"chapter\": 193, \"start_chapter\": 192, \"chapters_adapted\": \"192 (p.8-15), 193, 194 (p.1, 4-5, 8-9)\", \"volume\": 19, \"source\": \"manual\", \"continue_chapter\": 194, \"continue_kind\": \"walk\", \"note\": \"RM81 wave 2, held ask 1 (A47): ch 194's share here is five story pages, p.1 (Crazy Slots' roulette), p.4 (Kite's compliments), p.5 (Hagya's squad) and p.8-9 (Rammot's awakening); pp.2-3 are the chapter's wordless title spread, and ep 83 STARTs on 194 with p.6-7 and 10-15, so the END stays 193 and partial {194} names the share. Hunterpedia's Episode 82 and 83 fields; the Viz pages (folios 103-111) against the Netflix ja captions 18:14-21:57; programming-cafe 82 = 193-194, 83 = 194-196.\"}}",
+   "reason_after": "Ep 82 adapts 192 (p.8-15), 193 and five pages of 194 (p.1, 4-5, 8-9; pp.2-3 are the title spread), and ep 83 STARTs on 194, so A47 holds the END at 193 with partial {194}: Hunterpedia's Episode 82/83 fields, the Viz vol 19 pages (folios 103-111) matched to the Netflix ja captions, programming-cafe's rows, read 2026-12-19.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 2,
+   "rule": "A3",
+   "map": "held (wave 1)",
+   "value_stored": "{\"episode\":96,\"type\":\"canon\",\"anchor\":{\"episode\":96,\"chapter\":225,\"start_chapter\":224,\"chapters_adapted\":\"224-225\",\"volume\":22,\"source\":\"afg\",\"continue_chapter\":225,\"continue_kind\":\"open\",\"note\":null}}",
+   "verdict": "change",
+   "finding": "Both written lineages end ep 96 on ch 227: Hunterpedia's field gives 224, 225, 226 and 227 pg.1-10, programming-cafe gives 224-227, and the captions close on Bonolenov's Jupiter (ch 227's opening kill) after the Shalnark, Phinks, Kalluto, Pike and Feitan threads of 225-226. The stored afg END 225 counts only the first two chapters; ep 97, which STARTs on 225 behind it under the stored rearranged {224-229}, picks up with 227's later pages, so 227 stays open (C1).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_96_(2011)",
+     "quote": "|Adapted = [[Chapter 224]] |Adapted 2 = [[Chapter 225]] |Adapted 3 = [[Chapter 226]] |Adapted 4 = [[Chapter 227]] pg. 1-10",
+     "shows": "ep 96 = 224-226 and 227 p.1-10 (page revision 2026-11-07); END 227",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com) editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_227",
+     "quote": "Bonolenov goes on the offensive and uses Battle Cantabile: Jupiter to summon a giant boulder … Pulling out his cell phone, Shalnark turns autopilot on … Elsewhere, Shizuku continues her battle with Pike … Pike jumps up to the ceiling and uses his special move Love Shower",
+     "shows": "ch 227's scenes (15 pages by its infobox): Bonolenov's kill and Shalnark's autopilot, then Shizuku and Pike",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com) editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/",
+     "quote": "96 | ムホウ×ナ×ホーム | 第22巻 | No.224～No.227 / 97 | ゲキトウ×デ×ゲキメツ | No.228～No.229",
+     "shows": "a second editorship ends ep 96 on 227",
+     "lineage": "programming-cafe.com (one editor's anime-to-manga table, a regular source by call 61); robots file read first and alone, then the list page by a plain fetch, 2026-12-19; chapter-level only, never pages"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20%282011%29/HUNTER%C3%97HUNTER.S05E96.%E3%83%A0%E3%83%9B%E3%82%A6%C3%97%E3%83%8A%C3%97%E3%83%9B%E3%83%BC%E3%83%A0.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "00:02 （アナウンサー） 次のニュースは— … 15:32 本当に死なれても困るんでね これを撃ち込めば… … 16:18 （携帯電話） ミッション コンプリート … 19:43 隠すのが好きなの？　坊や … 21:18 木星(ジュピター)！ / 21:39 踏み潰されて息絶える / 21:53 キメラアントを倒すため 幻影旅団(げんえいりょだん)の戦いは続く",
+     "shows": "the episode opens on ch 224's news broadcast and its last story beats are ch 227's (Shalnark's autopilot, Bonolenov's Jupiter); events matched by me to the chapter pages",
+     "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror), read through api.github.com and raw.githubusercontent.com (robots files 404), Japanese, read 2026-12-19; not calibrated against a viewing of Sean's; the file read and removed; folder \"HUNTER×HUNTER (2011)\", .kitsuinfo.json anilist_id 11061, files labeled S05Exx by Netflix and joined here by katakana title"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20%282011%29/HUNTER%C3%97HUNTER.S05E97.%E3%82%B2%E3%82%AD%E3%83%88%E3%82%A6%C3%97%E3%83%87%C3%97%E3%82%B2%E3%82%AD%E3%83%A1%E3%83%84.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "03:56 （シズク）うーん… 防戦一方 … 04:45 愛の放射線(ラブシャワー)！ … 07:03 あいつの血を １滴 残らず吸い取れ",
+     "shows": "ep 97 carries ch 227's Shizuku/Pike pages (Love Shower) and ch 228, so 227's remainder is ep 97's",
+     "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror), read through api.github.com and raw.githubusercontent.com (robots files 404), Japanese, read 2026-12-19; not calibrated against a viewing of Sean's; the file read and removed; folder \"HUNTER×HUNTER (2011)\", .kitsuinfo.json anilist_id 11061, files labeled S05Exx by Netflix and joined here by katakana title"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "verify/hunter-x-hunter-2011.md (\"Ep 96's stored END 225 sits against 227 on both lineages\")",
+     "today": "not a page (a repo file); both lineages read again today say 227"
+    }
+   ],
+   "value_after": "{\"episode\": 96, \"type\": \"canon\", \"anchor\": {\"episode\": 96, \"chapter\": 227, \"start_chapter\": 224, \"chapters_adapted\": \"224, 225, 226, 227 (p.1-10)\", \"volume\": 22, \"source\": \"manual\", \"continue_chapter\": 227, \"continue_kind\": \"open\", \"note\": \"RM81 wave 2, held ask 2: ep 96 adapts 224, 225, 226 and 227 p.1-10 (Bonolenov's Jupiter, Shalnark's autopilot); 227's Shizuku and Pike pages are ep 97's, so 227 stays open (C1). The stored afg END 225 counted two of the four chapters. Hunterpedia's Episode 96 field, programming-cafe 96 = 224-227, the Netflix ja captions.\"}}",
+   "reason_after": "Ep 96 ends on ch 227 (224-226, 227 p.1-10): Hunterpedia's Episode 96 field and programming-cafe's row, with the Netflix ja captions closing on ch 227's Jupiter kill, read 2026-12-19; ep 97 holds 227's remainder under the stored rearranged {224-229}.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 3,
+   "rule": "A10",
+   "map": "held (wave 1)",
+   "value_stored": "{\"episode\":111,\"type\":\"canon\",\"anchor\":{\"episode\":111,\"chapter\":265,\"start_chapter\":262,\"chapters_adapted\":\"262-265\",\"volume\":25,\"source\":\"afg\",\"continue_chapter\":265,\"continue_kind\":\"open\",\"note\":null}}",
+   "verdict": "change",
+   "finding": "Ep 111's share of ch 262 is its last page (Hunterpedia: \"from page 19\" of a 19-page chapter): in the captions it is a pre-credits replay of ep 110's close (00:02-00:24) and an 18-second narration after the OP (02:51-03:09, \"two minutes before Morel's command … two men jumped\"), which is ch 262's closing line in the chapter page. One page is scraps under A10, so START is 263, whose Pitou-senses-the-sky opening follows at 03:47. END 265 stands (265 p.1-15, fifteen pages; ep 112 holds p.15 on), and the list gets the pages Hunterpedia states.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_111_(2011)",
+     "quote": "|Adapted = [[Chapter 262]] from page 19 |Adapted 2 = [[Chapter 263]] |Adapted 3 = [[Chapter 264]] from page 3 |Adapted 4 = [[Chapter 265]] until page 15",
+     "shows": "ep 111's pages: 262 p.19 only, 263, 264 p.3 on, 265 to p.15",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com) editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_262",
+     "quote": "|Page length = 19 … it's stated that two minutes before Morel's command to charge, two men jumped off a large creature flying high above East Gorteau.",
+     "shows": "ch 262 is 19 pages and closes on the two men jumping",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com) editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_263",
+     "quote": "Maintaining their En and monitoring the crowd, Pitou sits alone at the main gate and senses something high up in the sky, simply because they had a vague feeling to look up.",
+     "shows": "ch 263's opening, which ep 111 plays from 03:47",
+     "lineage": "Hunterpedia (hunterxhunter.fandom.com) editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/HUNTER%C3%97HUNTER%20%282011%29/HUNTER%C3%97HUNTER.S05E111.%E3%83%88%E3%83%84%E3%83%8B%E3%83%A5%E3%82%A6%C3%97%E3%82%B7%E3%83%86%C3%97%E3%82%B7%E3%83%B3%E3%83%8B%E3%83%A5%E3%82%A6.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "00:19 -（モラウ）時間だ … 00:21 （モラウ）突入１分前 集まってくれ … 00:27 ♪～ … 02:51 （ナレーター） モラウの檄(げき)の およそ２分前 / 03:03 東ゴルトー共和国の はるか上空を飛ぶ怪鳥から— / 03:09 ２人の男が飛び降りた / 03:47 （ナレーター） 最初に気づいたのは ピトー",
+     "shows": "the episode's 262 content is a replay of ep 110's last lines (ep 110 21:30-21:36 carries the same cues) and one narration of 262's last page; ch 263 follows",
+     "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror), read through api.github.com and raw.githubusercontent.com (robots files 404), Japanese, read 2026-12-19; not calibrated against a viewing of Sean's; the file read and removed; folder \"HUNTER×HUNTER (2011)\", .kitsuinfo.json anilist_id 11061, files labeled S05Exx by Netflix and joined here by katakana title"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-hunterhunterchimeraant-list/",
+     "quote": "111 | トツニュウ×シテ×シンニュウ | No.262～No.265 / 112 | カイブツ×ト×カイブツ | No.266～No.268",
+     "shows": "a second editorship touches 262 in ep 111 and ends it on 265; chapter-level, it sizes nothing",
+     "lineage": "programming-cafe.com (one editor's anime-to-manga table, a regular source by call 61); robots file read first and alone, then the list page by a plain fetch, 2026-12-19; chapter-level only, never pages"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "verify/hunter-x-hunter-2011.md (\"Ep 111's stored START 262 rests on one page\"; \"ep 111 holds only `from page 19`\")",
+     "today": "not a page (a repo file); it holds: one page, scraps under A10"
+    }
+   ],
+   "value_after": "{\"episode\": 111, \"type\": \"canon\", \"anchor\": {\"episode\": 111, \"chapter\": 265, \"start_chapter\": 263, \"chapters_adapted\": \"262 (p.19), 263, 264 (p.3-19), 265 (p.1-15)\", \"volume\": 25, \"source\": \"manual\", \"continue_chapter\": 265, \"continue_kind\": \"open\", \"note\": \"RM81 wave 2, held ask 3 (A10): the episode's ch 262 is its last page only (a replay of ep 110's close before the OP and an 18-second narration of the two men jumping), scraps, so START 263. 264 p.1 is ep 112's and p.2 is placed by no field; 265 p.15-19 is ep 112's. Hunterpedia's Episode 111 field and Chapter 262 (19 pages), the Netflix ja captions, programming-cafe 111 = 262-265.\"}}",
+   "reason_after": "Ep 111 STARTs on ch 263: its 262 share is p.19 alone (a replay and one narration line), scraps under A10; END 265 (p.1-15). Hunterpedia's Episode 111 field and Chapter 262/263 pages with the Netflix ja captions, programming-cafe's row, read 2026-12-19.",
+   "could_not_reach": []
+  }
+ ],
+ "repairs": [
+  {
+   "episode": 82,
+   "field": "annotation partial (new)",
+   "old": "none",
+   "new": "partial {194 (p.1, 4-5, 8-9)}: weight: significant (four scenes, the Crazy Slots exchange, Kite's compliments, Hagya's squad and Rammot's awakening, first adapted here), a share of the next chapter that ep 83, which STARTs on 194, finishes (p.6-7, 10-15)",
+   "why": "Ask 1 forces it: A47 names the held tail with a partial annotation.",
+   "sources": [
+    "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_82_(2011)",
+    "https://weebcentral.com/chapters/01J76XZ229JANNQYRGXR9VYB9S (images hot.planeptune.us/manga/Hunter-X-Hunter/0194-001.png to -010.png)"
+   ]
+  }
+ ],
+ "flags_for_sean": [
+  "Ep 97 (manual, START 225, not an ask): its captions open on 227's later pages and 228 (Pike's Love Shower at 04:45, Shizuku's drain at 07:03) after a replay; whether any first-time page of 225-226 is in it is not established, so START 227 (and the rearranged {224-229} on 96-97) may be worth a narrow look.",
+  "Ep 112 (afg, START 265 {264-268}, not an ask): Hunterpedia gives 264 p.1 only, 265 from p.15 (five pages), 266, 267, 268 to p.10; programming-cafe gives 266-268. Under A10 its START would be 266 and its list page-split.",
+  "Hunterpedia's Episode 96 field was last revised 2026-11-07; the stored afg END 225 is our derivation from animefillerguide's chart, which was not read today.",
+  "The shared tool's wave folder: my first Weeb Central request ran with WCGET_DIR set to the fmab agent's folder (empty of tool files at that moment), and when I moved my files to rm81w2/wcget I overwrote that folder's log.tsv and last, which another agent had started at 19:01 local (a hot.planeptune.us robots read); its earlier lines are lost. Pacing was kept (every later request went through the one clock); the image counts of that agent's lists from before 19:05 are no longer in the log.",
+  "Fan scan (Viz edition on Weeb Central) behind ask 1's page placement, with Hunterpedia's field as the other lineage; not fan scan only."
+ ]
+}
