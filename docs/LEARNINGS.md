@@ -790,3 +790,11 @@ Tidied: 2026-12-19 at a5956b09, since the last (fixed 37, for Sean 0, logged 1; 
 - What I do now: a gate line in a brief is written with plain `&&` and read back as the agent will run it; a package's writers are dry-run by the session before the curation is called done; a new listing class's first reading is read row by row.
 
 **Promoted:** the gate line, kit `tooling/brief-check.py` (offered as a kit session on my yes of 2026-12-20) kit: pending; the NULL fill, `scripts/ingest/lib/anchor-research-write.ts` (its header, `old: null`); the first reading, a rule followed (`.claude/skills/apply-batch/SKILL.md` ▸ "read every new listing class's first run for false positives BEFORE reporting"); the ruling, ledger R33 (`scripts/ingest/lib/ledger/r.ts`).
+
+### 2026-12-20: A gate red on 5-second timeouts a second time; the suite's limit sized for a loaded machine
+
+- The commit of RM81 wave 2's checks went red on two cases of `scripts/ingest/lib/refresh-runners.test.ts` ("Test timed out in 5000ms") with no code changed; `uptime` read 24.9 (Spotlight's indexer and two browsers, no other gate), and the file alone passed in 0.4 s. Each runner case drops its modules and imports a function's whole code afresh, so its time is mostly that import, and Vitest's 5-second default is an idle machine's number.
+- It came back: the entry of 2026-12-19 met the same timeouts at a load of 226 and read the load and ran again. A fault met a second time is fixed at the tool (S21), so the suite's own setting moved: `testTimeout: 30_000` in `vite.config.ts`, the reason beside it. A hung case still fails.
+- What I do now: a unit case's limit is the platform's setting, sized for the load the gate meets on this machine; a red gate on a timeout is still read beside `uptime` first, and a second one changes the setting, not the rerun.
+
+**Promoted:** `vite.config.ts` (`test.testTimeout`, its comment); the kit's H36 says a time-bound failure is run again on a quiet machine, and a repo whose unit cases import heavy code per case sizes its limit for a loaded one: kit: pending.
