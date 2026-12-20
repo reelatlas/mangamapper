@@ -1,4 +1,4 @@
-# RM81 wave 2: curation (step 4's proposal, awaiting my rulings)
+# RM81 wave 2: curation (step 4: four of my five calls ruled, 2026-12-20)
 
 The session's reading of every verdict in `out/` against its check in `verify/` (`WAVE2-RECOVERY.md`). What the rule
 decides is curated here; what is mine is numbered under "My calls", each with the recommendation. Nothing lands before
@@ -8,25 +8,31 @@ my rulings; each series then goes as one package (kit B63: one script, one hash,
 
 ## My calls
 
-1. **FMA:B ep 1 stays filler** with the author's check of the first episodes' scripts and storyboards (Irie, ANN
-   2017-11-30) named in the reason as a check of the series' opening, canon episodes included: the blanket-supervision
-   shape I rejected for Kodachi (`standing-annotations.ts`). Alternative: canon + adopted{author}, medium.
-2. **The Eri special's label `170+1.5`.** By rule (N35, A44) its record loses "ch 431.5" and volume 42: it adapts a
-   5-page unnumbered one-shot from the Ultra Age fan book (2025-05-02). The label's stored reason ("the manga's .5
-   bonus format") falls; "the special's shorter length" (6 min against 23) still stands. Recommendation: keep the
-   label `170+1.5`, its reason rewritten to the length and its order after 170+1. Alternative: relabel it "Special".
-3. **An END is the last chapter adapted as main content (A8), not the highest chapter touched.** Three rows turn on
-   it: Jujutsu Kaisen ep 32 (END 88 → 87: ch 88's three pages air before a return to ch 84), My Hero Academia ep 35
-   (stored 64; 66 and 67 are pulled-forward pieces of the eps 34-37 interleave), Demon Slayer ep 25 (END 53 → 51: ch
-   53's four pages are Shinobu's check-up shown ahead of ch 52, with graft {53 (p.1-4)}). Recommendation: A8 on all
-   three: 87, 64, 51. Alternative: the highest chapter (88, 67, 53 with rearranged on ep 26).
-4. **A `graft` with no chapters on a wholly original episode** (My Hero Academia eps 32, 58; Naruto ep 97).
-   Recommendation: retire it (A45) with nothing in its place: the filler type already says it. Alternative:
-   `divergence` {null}, as My Hero Academia ep 104 holds.
-5. **A first-time part page counts toward A10's five pages.** Naruto ep 94 (p.14's last tier, first shown here:
-   START 165 stays, not 166), Naruto ep 114 (p.14 from the blow: START 189 stays, not 190). A replayed page does not
-   count (My Hero Academia ep 61: p.10 replayed as the cold open, START 118 stays). Recommendation: yes. Alternative:
-   whole pages only (166, 190).
+Ruled 2026-12-20 (1, 3, 4, 5); 2 waits for the list I asked to see.
+
+1. **FMA:B ep 1 stays filler, its note giving the author's check** (ruled). My words: "technically filler ... because
+   it's not directly from source, it's called filler, but then we can give some context to ... where the oversight
+   was." The divergence note names the check of the first episodes' scripts and storyboards (Irie, ANN 2017-11-30)
+   as a check of the series' opening, canon episodes included.
+2. **The Eri special's label `170+1.5`** (open: I asked for the rows in order before I rule). By rule (N35, A44) its
+   record loses "ch 431.5" and volume 42: it adapts a 5-page unnumbered one-shot from the Ultra Age fan book
+   (2025-05-02). `170+1` is the special's own title ("No. 170+1: More"); `170+1.5` was our invention of 2026-08-24.
+   Recommendation now: no invented number on screen; its label is its title and kind; 171.5 stays a sort position.
+3. **An END is where the episode's storyline leaves off (A8), not the highest chapter touched** (ruled). My words:
+   "if it takes chapters from ... further down the road and just has some scenes here and there ... but the main
+   story continuity ... goes back to a previous chapter, and that's ... where the episode leaves off ... that's ...
+   where the end would be." Jujutsu Kaisen ep 32 END 88 → 87; My Hero Academia ep 35 stays 64; Demon Slayer ep 25
+   END 53 → 51 with graft {53 (p.1-4)}. The pulled-forward scenes are named on the row (graft or partial). Made
+   mechanical in the `/add-rule` piece below, so a list's order never decides an END.
+4. **A `graft` with no chapters on a wholly original episode** (ruled, my recommendation taken). A note stays only
+   where it says what "filler" cannot: My Hero Academia ep 58's graft becomes `divergence` {"a tie-in for the film
+   Two Heroes; adapts nothing"}, as ep 104 holds ("movie prologue"); eps 32 (MHA) and 97 (Naruto) have the graft
+   retired (A45) with nothing in its place.
+5. **A first-time part page counts toward A10's five pages; a replayed page never does** (ruled). Naruto ep 94 START
+   165 stays (not 166); Naruto ep 114 START 189 stays (not 190); My Hero Academia ep 61 START 118 stays (p.10 replayed
+   as the cold open). My words add: an episode that replays a scene and then goes on into more of the same chapter
+   starts in that chapter, which is A10 as written once the new pages pass five. I also asked whether five pages is
+   too severe a scrap; A10 (my ruling of 2026-08-23) is unchanged unless I rule again.
 
 ## Watches (the run sheet, section V)
 
