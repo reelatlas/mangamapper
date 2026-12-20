@@ -77,7 +77,7 @@ export const ANNOTATIONS: NewAnnotation[] = [
 ];
 
 export const CORRECTIONS: AnnotationCorrection[] = [
-  { series_id: S, episode: 80, kind: 'graft', untrue: '204', chapters: String(after(14).chapters), words: words(`${CALL} (ask 14): ${ask(14).reason_after}`), why: 'ask 14: the page range, as the verdict', restsOn: [] },
+  { series_id: S, episode: 80, kind: 'graft', untrue: "ch 204 'Gyro's Story' grafted forward into ep 80", chapters: String(after(14).chapters), words: words(`ch 204 'Gyro's Story', pp. 1-8, grafted forward into ep 80 (${CALL}, ask 14: Hunterpedia's Episode 80 field; pp. 9-15 are ep 87's)`), why: 'ask 14: the page range, as the verdict', restsOn: [] },
 ];
 
 // the lists: rows read from the sentence (a bare number or a range is whole; a share is its extent, the pages in its

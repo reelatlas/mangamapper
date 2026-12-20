@@ -87,8 +87,8 @@ export const ANNOTATIONS: NewAnnotation[] = [
 
 /** asks 14 and 15: the stored rearranged rows (origin research) corrected, never upserted over */
 export const CORRECTIONS: AnnotationCorrection[] = [
-  { series_id: S, episode: 80, kind: 'rearranged', untrue: '123 (second half only)', chapters: '123 (its closing present-day scenes only)', words: `${CALL}, ask 14: ep 80 adapts only ch 123's present-day close (the ruins, Eren's declaration); its Marley flashback, most of the chapter, is ep 87's cold open`, why: `${CALL}, ask 14: not a half (the scan has the present day back by image 36 of 46)`, restsOn: [] },
-  { series_id: S, episode: 87, kind: 'rearranged', untrue: '123 (first half) + 130 (remainder)', chapters: '123 (its Marley flashback) + 130 (from p.5)', words: `${CALL}, ask 15: ep 87 cold-opens on ch 123's Marley flashback, the part ep 80 skipped, then adapts ch 130 from p.5`, why: `${CALL}, ask 15: ch 130's pp.1-4 are ep 86's post-credits scene`, restsOn: [] },
+  { series_id: S, episode: 80, kind: 'rearranged', untrue: "adapts 123's second half; first half deferred to ep 87's cold open", chapters: '123 (its closing present-day scenes only)', words: `${CALL}, ask 14: ep 80 adapts only ch 123's present-day close (the ruins, Eren's declaration); its Marley flashback, most of the chapter, is ep 87's cold open`, why: `${CALL}, ask 14: not a half (the scan has the present day back by image 36 of 46)`, restsOn: [] },
+  { series_id: S, episode: 87, kind: 'rearranged', untrue: "finale opens with ch 123's relocated first half before finishing 130", chapters: '123 (its Marley flashback) + 130 (from p.5)', words: `${CALL}, ask 15: ep 87 cold-opens on ch 123's Marley flashback, the part ep 80 skipped, then adapts ch 130 from p.5`, why: `${CALL}, ask 15: ch 130's pp.1-4 are ep 86's post-credits scene`, restsOn: [] },
 ];
 
 // ---------------------------------------------------------------------------------------------------------------

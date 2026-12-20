@@ -30,7 +30,7 @@ export const READING_GUIDANCE = 'necessary to read chapters 136 to 143';
 const ASK2_WORDS = `${CALL}: ${REASON_AFTER} Reading guidance kept: animefillerguide.com reads it '${READING_GUIDANCE} … (but if you want to know the original story, read chapters 67 to 143)'`;
 
 export const ANNOTATIONS: AnnotationCorrection[] = [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24].map((episode) => ({
-  series_id: S, episode, kind: 'divergence' as const, untrue: 'parallels ch 67-143 timeframe', chapters: '67-143', words: ASK2_WORDS, why: `${CALL}, ask 2: the chapters as the plain range √A's material spans`, restsOn: [],
+  series_id: S, episode, kind: 'divergence' as const, untrue: '√A is anime-original from the first minute (Kaneki joins Aogiri — opposite of the manga)', chapters: '67-143', words: ASK2_WORDS, why: `${CALL}, ask 2: the chapters as the plain range √A's material spans`, restsOn: [],
 }));
 
 /** the live maps this commit edits, read back by the dry run */
