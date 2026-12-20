@@ -50,8 +50,8 @@ export const CHANGES: ResearchChange[] = [
   // ask 18: ep 37. START and the sentence fill a stored NULL, which the writer refuses (its header: "a stored NULL
   // START or END cannot be filled through this writer as a change"); kept, so the refusal shows in the dry run
   { series_id: S, episode: 37, field: 'end_chapter', old: '50', new: '51', why: `${CALL}, ask 18: ch 51 is in ep 37 up to Erwin's smile (fandom, programming-cafe, the track); only its closing scene is ep 38's (A4)` },
-  { series_id: S, episode: 37, field: 'start_chapter', old: 'null', new: '50', why: `${CALL}, ask 18: the episode opens on ch 50` },
-  { series_id: S, episode: 37, field: 'chapters_adapted', old: 'null', new: "50, 51 (from the return over the Wall to Hange's Ragako report and Erwin's smile)", why: `${CALL}, ask 18` },
+  { series_id: S, episode: 37, field: 'start_chapter', old: null, new: '50', why: `${CALL}, ask 18: the episode opens on ch 50` },
+  { series_id: S, episode: 37, field: 'chapters_adapted', old: null, new: "50, 51 (from the return over the Wall to Hange's Ragako report and Erwin's smile)", why: `${CALL}, ask 18` },
   // ask 30 with the repairs on eps 66 and 67: one package; ep 66 lands whole at the manual tier (P8)
   { series_id: S, episode: 66, field: 'chapters_adapted', old: '102-104', new: '102-103, 104 (up to the Armored Titan rising again)', why: `${CALL}, ask 30's repair: ep 66 stops at Reiner rising as the Armored Titan; ep 67 opens on ch 104's last pages ("up to": an opening share, verify/attack-on-titan-a.md)` },
   { series_id: S, episode: 67, field: 'start_chapter', old: '105', new: '104', why: `${CALL}, ask 30: a leading partial of ch 104, about 8 story pages (A10)` },
@@ -63,8 +63,8 @@ export const CHANGES: ResearchChange[] = [
   { series_id: S, episode: 74, field: 'end_chapter', old: '114', new: '115', why: `${CALL}, ask 27: ch 115's memory block, more than 5 pages, is ep 74's (A4)` },
   { series_id: S, episode: 74, field: 'chapters_adapted', old: '114', new: "114, 115 (Zeke's dying memories: Ksaver's royal-blood workaround, inheriting the Beast Titan, learning of Eren and meeting him in Marley; told before ch 114's closing explosion)", why: `${CALL}, ask 27` },
   // ep 75 (repairs, as curated): both fill a stored NULL, refused as ep 37's are
-  { series_id: S, episode: 75, field: 'start_chapter', old: 'null', new: '115', why: `${CALL}: ep 75 opens on ch 115's present-day scenes after ep 74's END 115` },
-  { series_id: S, episode: 75, field: 'chapters_adapted', old: 'null', new: '115 (present-day scenes, and the closing cell scene: Eren appears to Gabi), 116, 117 (p.1)', why: `${CALL}: the verifier's ep 75 list (117 p.1 on the track and the scan; 115's cell scene on the wiki)` },
+  { series_id: S, episode: 75, field: 'start_chapter', old: null, new: '115', why: `${CALL}: ep 75 opens on ch 115's present-day scenes after ep 74's END 115` },
+  { series_id: S, episode: 75, field: 'chapters_adapted', old: null, new: '115 (present-day scenes, and the closing cell scene: Eren appears to Gabi), 116, 117 (p.1)', why: `${CALL}: the verifier's ep 75 list (117 p.1 on the track and the scan; 115's cell scene on the wiki)` },
   // ep 76 (ask 3), 118 split again: its opening only
   { series_id: S, episode: 76, field: 'chapters_adapted', old: '115 (paths flashback), 117-118', new: "115 (its late scenes, relocated: Hange finds Levi; Zeke steps out healed and tells of the Paths), 117 (to Reiner running Eren through with the spike), 118 (its opening: Onyankopon frees the Survey Corps, their debate, to the silence after Armin's suggestion)", why: `${CALL}, ask 3: ep 76 holds 118's opening only (the verifier refuted "its prison scenes")` },
   // ep 77 (ask 4): START stays 118 (my call 2), END 118, the list in screen order

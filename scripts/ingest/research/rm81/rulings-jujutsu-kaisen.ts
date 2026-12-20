@@ -62,14 +62,14 @@ export const EP59_SENTENCE = String(a5.chapters_adapted).replace(/(\d+) \(p\.2-1
 export const CHANGES: ResearchChange[] = [
   // ep 47 (ask 4): END and the list; START and the sentence stand on a stored NULL (refused by the writer, shown)
   { series_id: S, episode: 47, field: 'end_chapter', old: '136', new: String(a4.chapter), why: `${CALL}, call 1 (ask 4): ${ask(4).reason_after}` },
-  { series_id: S, episode: 47, field: 'start_chapter', old: 'null', new: String(a4.start_chapter), why: `${CALL}, call 1 (ask 4): START 136, the verdict's` },
-  { series_id: S, episode: 47, field: 'chapters_adapted', old: 'null', new: String(a4.chapters_adapted), why: `${CALL}, call 1 (ask 4): the verdict's list` },
+  { series_id: S, episode: 47, field: 'start_chapter', old: null, new: String(a4.start_chapter), why: `${CALL}, call 1 (ask 4): START 136, the verdict's` },
+  { series_id: S, episode: 47, field: 'chapters_adapted', old: null, new: String(a4.chapters_adapted), why: `${CALL}, call 1 (ask 4): the verdict's list` },
   // ep 48 (repair 4, in the ep 47 package)
   { series_id: S, episode: 48, field: 'start_chapter', old: String(repair(48, 'start_chapter').old), new: String(repair(48, 'start_chapter').new), why: `${CALL}, call 1 (repair 4): ${repair(48, 'start_chapter').why}` },
   // ep 59 (ask 5): END; START and the sentence stand on a stored NULL (refused by the writer, shown)
   { series_id: S, episode: 59, field: 'end_chapter', old: '180', new: String(a5.chapter), why: `${CALL} (ask 5): ${ask(5).reason_after}` },
-  { series_id: S, episode: 59, field: 'start_chapter', old: 'null', new: String(a5.start_chapter), why: `${CALL} (ask 5): START 174, the verdict's` },
-  { series_id: S, episode: 59, field: 'chapters_adapted', old: 'null', new: EP59_SENTENCE, why: `${CALL} (ask 5): the verdict's list with whole chapters bare (a p.2-19 is the chapter less its title page), 181's share as pages (the curation)` },
+  { series_id: S, episode: 59, field: 'start_chapter', old: null, new: String(a5.start_chapter), why: `${CALL} (ask 5): START 174, the verdict's` },
+  { series_id: S, episode: 59, field: 'chapters_adapted', old: null, new: EP59_SENTENCE, why: `${CALL} (ask 5): the verdict's list with whole chapters bare (a p.2-19 is the chapter less its title page), 181's share as pages (the curation)` },
   // repairs on afg rows: each row whole at the manual tier (P8: the writer moves the tier with the change)
   { series_id: S, episode: 25, field: 'end_chapter', old: String(repair(25, 'end_chapter').old), new: String(repair(25, 'end_chapter').new), why: `${CALL} (repair 2): ${repair(25, 'end_chapter').why}` },
   { series_id: S, episode: 25, field: 'chapters_adapted', old: '76, 65-66', new: '65, 66', why: `${CALL} (repair 2): the verdict's list; the 4-page cold open of 76 is not a position (its graft is held, the head comment)` },

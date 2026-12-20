@@ -26,8 +26,8 @@ export const S = 'demon-slayer-kimetsu-no-yaiba';
 export const VERDICT = 'scripts/ingest/research/rm81/out/demon-slayer-kimetsu-no-yaiba.json';
 export const REPORT = 'scripts/ingest/research/rm81/verify/demon-slayer-kimetsu-no-yaiba.md';
 const CALL = 'RM81 wave 1, my call of 2026-12-20';
-/** a stored NULL as the verdict read it: the writer matches no `old` to it (above) */
-export const STORED_NULL = '';
+/** a stored NULL as the verdict read it: the change names old: null (the writer holds it to IS NULL since a6d875f0) */
+export const STORED_NULL = null;
 
 export const CHANGES: ResearchChange[] = [
   { series_id: S, episode: 33, field: 'end_chapter', old: '69', new: '66', why: `${CALL}, ask 2: ep 33 ends on ch 66 (the fan wiki's Episode 33 field and Mugen Train arc page; programming-cafe's 65〜66 and its arc line 7巻(54話)～8巻(66話); the episode's captions close on ch 66's last scene); chs 67-69 are ep 34's` },
@@ -36,8 +36,9 @@ export const CHANGES: ResearchChange[] = [
 ];
 
 /** ask 1: the stored annotation's words, through the corrections path (refused on a ruling-origin row: above) */
+/** ep 27's note lands through its ruling's map entry (lib/rulings/standing-annotations.ts), asserted by the heal: a
+ * ruling-origin row is never corrected here (the dry run of 2026-12-20 refused it) */
 export const ANNOTATIONS: AnnotationCorrection[] = [
-  { series_id: S, episode: 27, kind: 'loose_parallel', untrue: '(adapted properly in ep 28)', chapters: '53-54', words: `${CALL}: the station arrival the final scene restages is adapted in ep 26, pp. 1-4; ep 28 starts at p. 5 (fandom Episode 26's field, Chapter 54's anime episode = 26, 28)`, why: `${CALL}, ask 1: the note names the wrong episode for the restaged pages`, restsOn: [] },
 ];
 
 /** the map entry's words (lib/rulings/standing-annotations.ts), read back by the dry run: the stored words and the ruled */
