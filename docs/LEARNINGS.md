@@ -780,3 +780,13 @@ Audited: 2026-12-19 at e054d1df, through "2026-12-19: Three rulings each through
 **Promoted:** `.claude/skills/consolidate/SKILL.md` §2 (the minute read in the deploy's own command line). A script that deploys and refuses the minute itself would be the gate (`P30`), offered, not built.
 
 Tidied: 2026-12-19 at a5956b09, since the last (fixed 37, for Sean 0, logged 1; two read-only readers on Opus over the 48 commits since 4acbc481, the code and the docs and skills: the roster, six duplicates and a dead export, architecture and the runbook brought to the tree, US spelling, the app's database types made again, three register cases held to a dated copy; the deploy guard's first real deploy and its read-back; RM100)
+
+### 2026-12-20: RM81 wave 1 landed; a brief's gate line that ran nothing; a writer's gap shown only by the session's dry run; a new census class read before it was trusted
+
+- Six builder briefs carried the gate as `sh -c "… \&\& …"`: inside the double quotes the backslashes reached `sh -c`, the operators were words, and `tsc` failed on a path made of them. Every builder caught it on its first run and re-ran with plain `&&`; a builder less careful could have committed on a gate that checked nothing.
+- The package builders, with no database, could not see that the anchor writer refused to fill a field stored NULL; the session's dry runs showed it on fourteen positions. The writer learned `old: null` (held to IS NULL) before any apply.
+- The new census class `ruling_row_orphan` read 32 on its first run; 17 were false (`override-chains.ts` is keyed by the AFL slug). It was read row by row before it was reported, and reads 15 after the slug fix.
+- My ruling: a correction replaces the stored words new evidence invalidates, every other ruling's words kept, their source in the ruling's record (R33). The corrections were reworded to name the false clause itself, not the chapters beside it.
+- What I do now: a gate line in a brief is written with plain `&&` and read back as the agent will run it; a package's writers are dry-run by the session before the curation is called done; a new listing class's first reading is read row by row.
+
+**Promoted:** the gate line, kit `tooling/brief-check.py` (offered as a kit session on my yes of 2026-12-20) kit: pending; the NULL fill, `scripts/ingest/lib/anchor-research-write.ts` (its header, `old: null`); the first reading, a rule followed (`.claude/skills/apply-batch/SKILL.md` ▸ "read every new listing class's first run for false positives BEFORE reporting"); the ruling, ledger R33 (`scripts/ingest/lib/ledger/r.ts`).
