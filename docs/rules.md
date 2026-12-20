@@ -26,7 +26,7 @@
 - `A7` Proven zone-level-only knowledge is acknowledged, not open — aka `zone-acknowledged`, `zone-acknowledged marker`, `acknowledged approximation`
 - `A8` END = last mainline chapter in running order (honest record) — aka `END = running order`, `honest record`, `anchor = honest record`, `finale anchors to what it adapts`, `END definition`, `pages, not numbers`, `behind is not a basis`
 - `A9` An END below its START is lifted to the max adapted chapter — aka `running-order END normalization`, `running-order END convention`, `Dagashi S1 normalization`
-- `A10` Sliver rule: START = first chapter animated — aka `sliver rule`, `START = first chapter animated`, `A1 + sliver rule`, `A-6`, `E3`, `batch-19 E3`, `start_sliver_mismatch`, `start_without_span`, `seeded starts`
+- `A10` START: the first chapter first shown, in story order — aka `sliver rule`, `START = first chapter animated`, `A1 + sliver rule`, `A-6`, `E3`, `batch-19 E3`, `start_sliver_mismatch`, `start_without_span`, `seeded starts`, `start_off_rows`, `edges_without_rows`, `deriveStart`, `first showing START`
 - `A11` Majority rule for START (superseded by the sliver rule) *(superseded)* — aka `majority rule`, `START majority rule`, `first FULL chapter rule`
 - `A12` Relocated openers are never the START — aka `AoT ep-87 rule`, `AoT-87 rule`, `relocated openers`, `relocated openers are never the START`
 - `A13` An episode row displays the FIRST chapter it animates — aka `first-chapter ruling`, `first-chapter display`, `episode display = FIRST chapter animated`, `display shows START`, `display anchors at starts`, `display/continue split`
@@ -61,7 +61,7 @@
 - `A44` Position-less rows: a ruled row never takes an anchor — aka `anchor suppression`, `ANCHOR_SUPPRESSED`, `anchorless rows`, `position-less rows`, `cover-page serial rule`, `suppressed anchor`
 - `A45` Retired annotations: a refuted fact is retired by ruling — aka `retired annotations`, `RETIRED_ANNOTATIONS`, `annotation retirement`, `annotation-delete shape`, `annotation deletion`, `annotation_retired_standing`, `retire an annotation`
 - `A46` Positions on a parallel series are correspondence — aka `correspondence`, `correspondence not adaptation`, `series_arcs`, `episode_correspondence`, `RULED_ARCS`, `RULED_CORRESPONDENCE`, `arcs partition`, `aligned divergent anime_only manga_only`, `no anchors on a parallel series`, `parallel_has_anchor`, `arcs_not_partition`, `correspondence_incomplete`, `correspondence_invalid`, `the L-P queue`, `two views one table`, `honest dash on a parallel series`
-- `A47` End-side sliver: an END never advances on an owned tail — aka `END-side sliver`, `end sliver`, `owned tail`, `tail sliver`, `the A10 twin`, `sliverEnd`, `end_sliver_mismatch`, `END does not advance on a tail`, `trailing scrap`
+- `A47` END: where the storyline leaves off, at any size — aka `END-side sliver`, `end sliver`, `owned tail`, `tail sliver`, `the A10 twin`, `sliverEnd`, `end_sliver_mismatch`, `END does not advance on a tail`, `trailing scrap`, `end_off_rows`, `deriveEnd`, `first showing END`, `existence clause`
 - `A48` A re-derive never removes a stored anchor without a flag — aka `no silent anchor removal`, `stop and list`, `held anchors`, `anchors_held`, `anchors_removed`, `RM58 call 5a`, `RM58 call 5b`, `the Shippuden 1-31 loss`, `RM68`
 
 **C — Continue-read regimes** (9)
@@ -462,19 +462,20 @@ When an agent's running-order END sits BELOW the episode's START (a scrambled sa
 - aliases: running-order END normalization, running-order END convention, Dagashi S1 normalization
 - see: A8, A10, A30
 
-### A10 · Sliver rule: START = first chapter animated
+### A10 · START: the first chapter first shown, in story order
 
-START (chapter_anchors.start_chapter) is the first chapter the episode animates. A leading PARTIAL of the immediately preceding chapter IS the start unless it is scraps — at most 5 pages, or sliver/teaser/cold-open/recap/flashback wording. Page splits a source states are recorded in chapters_adapted. The apply layer normalizes agent records mechanically from their page counts so one rule governs every record.
+START (chapter_anchors.start_chapter) is the first chapter the episode shows for the first time in story order, at any size: a leading part of the chapter before it IS the START, however few its pages. Read from the position's own chapter rows (episode_chapters; lib/episode-edges.ts#deriveStart), never from a page count or a neighbor: a row re-shown from an earlier episode, a scene moved here from elsewhere in the source (A12: a far-earlier opener) and a glimpse (story_weight `glimpse`: a panel or a reaction shot that carries no story) never set it, and a stored START whose own chapter is only re-shown, moved or a glimpse here moves to the next. One chapter at a time: a story row two chapters or more before START is a disagreement to curate (edge_beyond_rows), never a move. A chapter split between two episodes is in both, its pages in the list and the continue point (C2). A position with no rows has its START unread until its rows land (RM78). A START that stands where its rows would move it is a ruling (lib/rulings/edge-holds.ts).
 
-*Why:* MHA ep 170: 429 p.3-4,14-19 (8 pages) makes the start 429, not 430; batch 14 corrected 33 starts mechanically.
+*Why:* MHA ep 170: 429 p.3-4,14-19 makes the start 429, not 430 (2026-08-23). Ruled again 2026-12-20 (my call 5 of RM81 wave 2; RM101's first case): the five pages of 2026-08-23 held 282 STARTs in 50 series one chapter late, 168 of them on a piece of no stated size, while A47 needed proof of size the other way; Naruto ep 94 (165 p.14-19, first shown) starts on 165, My Hero Academia ep 61 (117 p.11-15 first shown after p.10 replayed) on 117. My words: "even if it's just a few pages, but it's the first time it's adapted and it's like kind of continuing the story, I think it makes sense to have the start there."
 
-- ruled Sean 2026-08-23 (data-pipeline §10 "Sliver rule (Sean 2026-08-23 s2, MHA ep 170)")
+- ruled Sean 2026-08-23 (data-pipeline §10 "Sliver rule (Sean 2026-08-23 s2, MHA ep 170)"; ruled again: scripts/ingest/research/rm81/CURATION-W2.md ▸ call 5 (2026-12-20))
 - layer **writer**
-- enforced: [lib/sliver.ts#sliverStart](../scripts/ingest/lib/sliver.ts) · [research/batch19/apply-e3.ts#SEEDED_SPANS](../scripts/ingest/research/batch19/apply-e3.ts) · [audit-ui-truth.ts#start_sliver_mismatch](../scripts/ingest/audit-ui-truth.ts) · [history/apply-research-batch-14.ts#main](../scripts/ingest/history/apply-research-batch-14.ts) · [history/apply-research-batch-17.ts#main](../scripts/ingest/history/apply-research-batch-17.ts) · [research/batch17/PROTOCOL.md](../scripts/ingest/research/batch17/PROTOCOL.md)
-- audit: `start_sliver_mismatch`, `start_without_span`
-- witnesses: my-hero-academia, hajime-no-ippo-the-fighting, we-never-learn-bokuben, oshi-no-ko, attack-on-titan
-- aliases: sliver rule, START = first chapter animated, A1 + sliver rule, A-6, E3, batch-19 E3, start_sliver_mismatch, start_without_span, seeded starts
-- see: A11, A12, A13, A2
+- enforced: [lib/episode-edges.ts#deriveStart](../scripts/ingest/lib/episode-edges.ts) · [lib/anchor-research-write.ts#deriveStart](../scripts/ingest/lib/anchor-research-write.ts) · [lib/census-checks.ts#edgesOffRows](../scripts/ingest/lib/census-checks.ts) · [audit-ui-truth.ts#start_off_rows](../scripts/ingest/audit-ui-truth.ts) · [lib/rulings/edge-holds.ts#edgeHold](../scripts/ingest/lib/rulings/edge-holds.ts)
+- audit: `start_off_rows`, `edge_beyond_rows`, `edges_without_rows`
+- witnesses: my-hero-academia, naruto, hajime-no-ippo-the-fighting, we-never-learn-bokuben, oshi-no-ko, attack-on-titan
+- aliases: sliver rule, START = first chapter animated, A1 + sliver rule, A-6, E3, batch-19 E3, start_sliver_mismatch, start_without_span, seeded starts, start_off_rows, edges_without_rows, deriveStart, first showing START
+- retired wording (P38): “A leading PARTIAL of the immediately preceding chapter IS the start unless it is scraps — at most 5 pages, or sliver/teaser/cold-open/recap/flashback wording” · “Sliver rule: START = first chapter animated”
+- see: A11, A12, A13, A2, A47, T28
 - supersedes: A11
 
 ### A11 · Majority rule for START (superseded by the sliver rule) *(superseded → A10)*
@@ -953,19 +954,20 @@ On a parallel series (I40) chapter numbers are CORRESPONDENCE, never adaptation:
 - aliases: correspondence, correspondence not adaptation, series_arcs, episode_correspondence, RULED_ARCS, RULED_CORRESPONDENCE, arcs partition, aligned divergent anime_only manga_only, no anchors on a parallel series, parallel_has_anchor, arcs_not_partition, correspondence_incomplete, correspondence_invalid, the L-P queue, two views one table, honest dash on a parallel series
 - see: I40, T30, A1, A44, C5, P6, P9, T21
 
-### A47 · End-side sliver: an END never advances on an owned tail
+### A47 · END: where the storyline leaves off, at any size
 
-END (chapter_anchors.chapter) is the furthest mainline chapter the episode adapts (A4) — but it does not ADVANCE on a trailing scrap of the next chapter that the NEXT episode owns: a tail of at most 5 pages (or sliver / teaser / cold-open wording) of chapter X, when the next anchored episode STARTS on X, is that episode's chapter; the position stays on X-1, the tail stays in chapters_adapted and a `partial` annotation names it. Without a next anchored episode (a finale) the tail stands and the reader continues IN it (C1). A tail that is the episode's ONLY record never moves (X-1 would be a chapter the episode never adapts — d-gray-man 66's one page of 78, reborn 159's sliver of 232): such a row is a judgment call (A44 position-less, or the value stands), listed, never derived. The apply layer normalizes curated anchors through lib/sliver.ts#sliverEnd (the one derivation, P2); the census re-runs it over every manual anchor with a record (end_sliver_mismatch — a listing class, Sean signs each move). THE UNPROVEN-TAIL CONVENTION (Sean, wave 13, 2026-09-02): the exception needs EVIDENCE of size — a page count of at most 5, or sliver / teaser / cold-open wording. Position language alone ('the opening of ch 90', 'ch 104's first scene') proves nothing about size, so the END ADVANCES to the furthest chapter played (A4's default), a `partial` names the tail so it is not read as full coverage, and the continue lands in that same chapter. Dai 23 / 25 / 28 / 29 were ruled this way (two agents had held on position language; five had advanced — one convention for the catalog). Sean's stated reasoning is an ASSUMPTION he asked not to be cited as confirmed logic: a source that bothers to cite a chapter usually adapted a meaningful share of it, and a true sliver usually comes with an explanation. THE EXISTENCE CLAUSE (Sean, wave 14, 2026-09-03 — R3 BEFORE A47): the unproven-tail convention presumes the tail EXISTS on two sources and only its size is unknown. When a single source's straddle mark alone credits a trailing share (dragonquest.fandom's '281 (partial)' while coco13 and Toei stop at 280, no teaser wording), the END HOLDS at the furthest chapter two sources agree on; the single-source share stays in chapters_adapted and its `partial` says so; the continue is the next START either way (dai 70 → 249, 80 → 280, 87 → 303). A position shown is TRUE: understating an END by a scrap is the smaller error than naming a chapter on one source's word. Teaser wording in the licensor's own episode close (Toei 「――？」 / 「――」) is A47 evidence as written — dai 83 / 86 / 92 held on it.
+END (chapter_anchors.chapter) is the chapter the episode's storyline leaves off in (A8), a first showing at any size: a trailing part of the chapter after it IS the END, however few its pages, and the next episode that goes on in it STARTS there too (A10), the chapter in both. Read from the position's own chapter rows (episode_chapters; lib/episode-edges.ts#deriveEnd), never from a page count or the next episode's START: a row re-shown, a later scene pulled forward and stored as a moved scene (my call 3 of 2026-12-20: scenes from further ahead never move the END) and a glimpse never set it, and a stored END whose own chapter is only one of those here moves back. One chapter at a time: a story row two chapters or more past END is a disagreement to curate (edge_beyond_rows), never a move. THE EXISTENCE CLAUSE (my ruling of 2026-09-03, R3 before A47, kept): a share only one source credits is not yet a first showing two sources agree on; the END holds at the furthest chapter two sources agree on, the share stays in the list, and the hold is a ruling (lib/rulings/edge-holds.ts) until a second source answers. A position with no rows has its END unread until its rows land (RM78).
 
-*Why:* orient ep 12 (wave 8): ch 47 pp 1-5 close the first cour as a teaser and ep 13 re-stages pp 2-4 and finishes the chapter — the Opus author ruled END 46 'by analogy with A10' and the Fable verifier found the ledger had no END-side rule at all (A10 governs STARTs only), so the same fork on one-piece-log ep 10 (618 pp 3-4, ep 11 starts on 618) had been called the other way (618). Sean ruled 2026-09-02: one rule, applied to both — 46 and 617; display impact zero (A13 shows the START; the continues are unchanged).
+*Why:* orient ep 12 (wave 8, 2026-09-02): ch 47 pp 1-5 close the first cour and the ledger had no END-side rule, so one-piece-log ep 10's same fork was called the other way. Ruled again 2026-12-20 (my call 5 of RM81 wave 2; RM101's first case): the five pages of 2026-09-02, and the hold on teaser wording, measured size where the rule is about story order; about 160 stored ENDs stopped one chapter short of a first-time tail their own rows list (Kingdom ep 103: 364 p.1-5). My words: "if it takes chapters from ... further down the road and just has some scenes here and there ... but the main story continuity ... goes back to a previous chapter, and that's ... where the episode leaves off ... that's ... where the end would be."
 
-- ruled Sean 2026-09-02 (scripts/ingest/research/batch20/WAVE8-RECOVERY.md §THE DECISIONS item 2; verify/orient.md (the verifier's finding); changelog §12.96; the unproven-tail convention: WAVE13-RECOVERY.md §THE DECISIONS item 2, changelog §12.103; the existence clause: WAVE14-RECOVERY.md §THE DECISIONS item 2, verify/dragon-quest-the-adventure-of-dai-w14abd.md + -w14cefg.md, changelog §12.104)
+- ruled Sean 2026-09-02 (scripts/ingest/research/batch20/WAVE8-RECOVERY.md §THE DECISIONS item 2; verify/orient.md; changelog §12.96; the unproven-tail convention: WAVE13-RECOVERY.md §THE DECISIONS item 2, changelog §12.103; the existence clause: WAVE14-RECOVERY.md §THE DECISIONS item 2, changelog §12.104; ruled again: scripts/ingest/research/rm81/CURATION-W2.md ▸ calls 3 and 5 (2026-12-20))
 - layer **writer**
-- enforced: [lib/sliver.ts#sliverEnd](../scripts/ingest/lib/sliver.ts) · [history/apply-wave8.ts#sliverEnd](../scripts/ingest/history/apply-wave8.ts) · [history/a47-migrate.ts#sliverEnd](../scripts/ingest/history/a47-migrate.ts) · [audit-ui-truth.ts#end_sliver_mismatch](../scripts/ingest/audit-ui-truth.ts) · [lib/sliver.test.ts#sliverEnd (A47](../scripts/ingest/lib/sliver.test.ts)
-- audit: `end_sliver_mismatch`
-- witnesses: orient, one-piece-log-fish-man-island-saga, d-gray-man, reborn, dragon-ball-z-kai, dragon-quest-the-adventure-of-dai
-- aliases: END-side sliver, end sliver, owned tail, tail sliver, the A10 twin, sliverEnd, end_sliver_mismatch, END does not advance on a tail, trailing scrap
-- see: A10, A4, A13, A44, C1, T28, P2, N22
+- enforced: [lib/episode-edges.ts#deriveEnd](../scripts/ingest/lib/episode-edges.ts) · [lib/anchor-research-write.ts#deriveEnd](../scripts/ingest/lib/anchor-research-write.ts) · [lib/census-checks.ts#edgesOffRows](../scripts/ingest/lib/census-checks.ts) · [audit-ui-truth.ts#end_off_rows](../scripts/ingest/audit-ui-truth.ts) · [lib/rulings/edge-holds.ts#edgeHold](../scripts/ingest/lib/rulings/edge-holds.ts)
+- audit: `end_off_rows`, `edge_beyond_rows`
+- witnesses: orient, one-piece-log-fish-man-island-saga, kingdom, dragon-quest-the-adventure-of-dai, jujutsu-kaisen, demon-slayer-kimetsu-no-yaiba
+- aliases: END-side sliver, end sliver, owned tail, tail sliver, the A10 twin, sliverEnd, end_sliver_mismatch, END does not advance on a tail, trailing scrap, end_off_rows, deriveEnd, first showing END, existence clause
+- retired wording (P38): “a tail of at most 5 pages (or sliver / teaser / cold-open wording) of chapter X, when the next anchored episode STARTS on X, is that episode's chapter” · “THE UNPROVEN-TAIL CONVENTION” · “End-side sliver: an END never advances on an owned tail”
+- see: A10, A4, A8, A13, A44, C1, T28, P2, R3
 
 ### A48 · A re-derive never removes a stored anchor without a flag
 
@@ -1442,7 +1444,7 @@ Light-novel-sourced series (source_type light_novel — the 86 / Re:Zero class) 
 - ruled Sean 2026-08-23 (data-pipeline §10 "LN instrument ruling"; §12.16 / §12.23 Q3; apply-research-batch-7.ts comment)
 - layer **both**
 - enforced: [lib/sliver.ts#volumeUnit](../scripts/ingest/lib/sliver.ts) · [lib/sliver.ts#sliverStart](../scripts/ingest/lib/sliver.ts) · [lib/sliver.ts#sliverEnd](../scripts/ingest/lib/sliver.ts) · [lib/rulings/chapter-spaces.ts](../scripts/ingest/lib/rulings/chapter-spaces.ts) · [lib/rulings/applied/batch-24.ts](../scripts/ingest/lib/rulings/applied/batch-24.ts)
-- audit: `start_sliver_mismatch`, `end_sliver_mismatch`
+- audit: `start_off_rows`, `end_off_rows`
 - witnesses: re-zero-starting-life-in-another-world, 86-eighty-six, sword-art-online, overlord
 - aliases: LN instrument ruling, LN class, light-novel instrument, Queue 3 LN ruling, LN volume-space instrument
 - see: T20, T22, N35, A10, A47
@@ -4895,6 +4897,8 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - derived start fallback → `A15`
 - derived watch position → `I45`
 - derived-tier monotonicity → `A20`
+- deriveEnd → `A47`
+- deriveStart → `A10`
 - deriveVisibility → `P39`
 - deriveWatchPosition → `I45`
 - direction of travel → `P30`
@@ -4930,6 +4934,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - early-stop → `I22`
 - edge hash → `P4`
 - edge wall clock → `G58`
+- edges_without_rows → `A10`
 - effective total → `N24`
 - effectiveTotalChapters → `N24`
 - empty hold → `G11`
@@ -4937,6 +4942,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - END definition → `A8`
 - END does not advance on a tail → `A47`
 - end sliver → `A47`
+- end_off_rows → `A47`
 - end_sliver_mismatch → `A47`
 - END-side sliver → `A47`
 - end+1 default → `C9`
@@ -4977,6 +4983,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - exact-record-outranks-derivation → `A14`
 - exceed-totals flag → `V6`
 - excluded_recap → `N8`
+- existence clause → `A47`
 - expansion guards → `I30`
 - expansion is stitch-aware → `I31`
 - explain every census delta → `P17`
@@ -5013,6 +5020,8 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - finished-total trim → `V6`
 - first failure stops the run → `P42`
 - first FULL chapter rule → `A11`
+- first showing END → `A47`
+- first showing START → `A10`
 - first unfinished chapter → `C2`
 - first-chapter display → `A13`
 - first-chapter ruling → `A13`
@@ -5699,6 +5708,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - START majority rule → `A11`
 - start reaches back → `A18`
 - start sanity → `A21`
+- start_off_rows → `A10`
 - start_sliver_mismatch → `A10`
 - start_without_span → `A10`
 - start-sanity guard → `A21`

@@ -532,7 +532,7 @@ export const RULES: Rule[] = [
     ],
     layer: 'both',
     amendedOn: ['2026-09-07'],
-    auditClass: ['start_sliver_mismatch', 'end_sliver_mismatch'],
+    auditClass: ['start_off_rows', 'end_off_rows'],
     witnesses: ['re-zero-starting-life-in-another-world', '86-eighty-six', 'sword-art-online', 'overlord'],
     status: 'live',
     see: ['T20', 'T22', 'N35', 'A10', 'A47'],

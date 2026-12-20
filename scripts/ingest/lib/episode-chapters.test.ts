@@ -9,6 +9,7 @@ import {
   EPISODE_CHAPTER_COLUMN_KINDS,
   EPISODE_CHAPTER_DERIVATION_WRITERS,
   EPISODE_CHAPTER_EXTENTS,
+  EPISODE_CHAPTER_STORY_WEIGHTS,
   EPISODE_CHAPTER_RESEARCH_WRITERS,
   EPISODE_CHAPTER_SOURCE_KINDS,
   EPISODE_CHAPTER_WRITERS,
@@ -61,6 +62,7 @@ const TABLE = ALL.find((m) => m.file === '20261215100000_episode_chapters.sql')!
 describe('RM78: the words of episode_chapters', () => {
   it.each([
     ['episode_chapters_extent_check', 'extent', EPISODE_CHAPTER_EXTENTS],
+    ['episode_chapters_story_weight_check', 'story_weight', EPISODE_CHAPTER_STORY_WEIGHTS],
     ['episode_chapters_written_by_check', 'written_by', EPISODE_CHAPTER_WRITERS],
     ['episode_chapters_source_kind_check', 'source_kind', EPISODE_CHAPTER_SOURCE_KINDS],
     ['episode_chapters_certainty_check', 'certainty', EPISODE_CHAPTER_CERTAINTIES],
@@ -109,7 +111,8 @@ describe('RM78: the words of episode_chapters', () => {
   });
 
   it('answers the guards for its own words only', () => {
-    expect(isEpisodeChapterExtent('few_pages')).toBe(true);
+    expect(isEpisodeChapterExtent('partially_adapted')).toBe(true);
+    expect(isEpisodeChapterExtent('few_pages')).toBe(false); // retired 2026-12-20 (RM101)
     expect(isEpisodeChapterExtent('sliver')).toBe(false);
     expect(isEpisodeChapterWriter('afg-continua')).toBe(true);
     expect(isEpisodeChapterWriter('research')).toBe(false);
@@ -146,7 +149,8 @@ describe('RM78: the words of episode_chapters', () => {
   it('fails loudly, never passing on an older list, when a later migration touches a check it cannot read', () => {
     const base = ALL.filter((m) => m.file <= '20261215100000_episode_chapters.sql');
     const later = (sql: string) => [...base, { file: '20991231000000_later.sql', sql }];
-    expect(newestCheck(later('create index y on public.episode_chapters (note);'), 'episode_chapters', 'episode_chapters_extent_check', 'extent')).toEqual([...EPISODE_CHAPTER_EXTENTS]);
+    // the base is the table as 20261215100000 made it, so its list is that day's five (few_pages among them)
+    expect(newestCheck(later('create index y on public.episode_chapters (note);'), 'episode_chapters', 'episode_chapters_extent_check', 'extent')).toEqual(['whole', 'shortened', 'partially_adapted', 'few_pages', 'moved_scene']);
     for (const sql of [
       'alter table public.episode_chapters drop constraint episode_chapters_extent_check;',
       "alter table public.episode_chapters add constraint episode_chapters_extent_check check (extent = any (array['whole']));",
@@ -175,7 +179,9 @@ describe('RM78: the words of episode_chapters', () => {
       if (!m) throw new Error(`a column of a kind this test does not read: ${l}`);
       return m;
     });
-    const read = columns.filter((m) => !['id', 'created_at', 'updated_at'].includes(m[1]));
+    // and every column a later migration adds, in the order the files run (story_weight, 20261220100000)
+    const added = ALL.filter((m) => m.file > '20261215100000_episode_chapters.sql').flatMap((m) => [...m.sql.replace(/--.*$/gm, '').matchAll(/alter table public\.episode_chapters add column (\w+ (?:text|integer|numeric|boolean)\b[^;]*);/g)].map((x) => x[1].match(/^(\w+) (text|integer|numeric|boolean)\b(.*)$/)!));
+    const read = [...columns.filter((m) => !['id', 'created_at', 'updated_at'].includes(m[1])), ...added];
     expect(read.map((m) => m[1])).toEqual([...EPISODE_CHAPTER_COLUMNS]);
     expect(Object.fromEntries(read.map((m) => [m[1], { kind: m[2], nullable: !/not null/.test(m[3]) }]))).toEqual(EPISODE_CHAPTER_COLUMN_KINDS);
   });
@@ -194,7 +200,7 @@ describe('RM78: the words of episode_chapters', () => {
 
   it("lets the converter's narrow row stand where the stored row is asked for", () => {
     const narrow: EpisodeChapterRow = {
-      series_id: 's', episode: 1, watch_position: null, seq: 1, work: null, volume: null, chapter: 12, extent: 'whole', pages_from: null, pages_to: null,
+      series_id: 's', episode: 1, watch_position: null, seq: 1, work: null, volume: null, chapter: 12, extent: 'whole', story_weight: null, pages_from: null, pages_to: null,
       reshown: false, first_episode: null, note: null, written_by: 'afg', source_kind: 'anime_filler_guide', certainty: 'derived', verdict: null,
     };
     const full: StoredEpisodeChapterRow = narrow; // a compile-time check: tsc -b fails the gate if it stops being assignable

@@ -44,7 +44,7 @@ export const CENSUS_CLASS_KINDS: Record<string, CensusClassKind> = {
   integrity_eps_beyond_total: 'listing', integrity_total_beyond_eps: 'queue', integrity_double_claimed: 'violation', integrity_degenerate_span: 'violation',
   special_numbered_unreviewed: 'queue', anchor_gap_research: 'queue', frontier_tail_null: 'queue',
   anchor_volume_mismatch: 'violation', row_minted_by_missing: 'violation',
-  anchor_nonmonotonic: 'queue', anchor_start_offtrend: 'queue', start_sliver_mismatch: 'queue', start_without_span: 'queue', end_sliver_mismatch: 'queue',
+  anchor_nonmonotonic: 'queue', anchor_start_offtrend: 'queue', start_off_rows: 'queue', end_off_rows: 'queue', edge_beyond_rows: 'queue', edges_without_rows: 'queue',
   anchor_beyond_chapter_space: 'violation', anchor_beyond_display_total: 'violation', anchor_fractional_chapter: 'violation', anchor_on_noncanon_row: 'violation',
   continue_provenance_missing: 'violation', ruling_violation: 'violation', repair_on_derivation_tier: 'violation',
   mu_pin_unverified: 'queue', mu_pin_flag_redundant: 'listing', anchor_without_row: 'listing', annotation_without_row: 'listing',

@@ -30,6 +30,8 @@
 // header: "a stored NULL START or END cannot be filled through this writer as a change"), and eps 47 and 59 hold END
 // only. Their START and sentence are stated as changes against the NULL the verdict read, so the dry run shows the
 // refusal; nothing works around it.
+// 2026-12-20 (RM101): `few_pages` retired with A10's and A47's five pages; the rows this package wrote as few_pages
+// were moved to partially_adapted by 20261220100000, and the word here follows them. Applied; never run again (P34).
 import { readFileSync } from 'node:fs';
 import type { NewAnnotation, ResearchChange } from '../../lib/anchor-research-write';
 import type { AnnotationCorrection } from '../../lib/annotation-research-write';
@@ -104,7 +106,7 @@ export const CORRECTIONS: AnnotationCorrection[] = a13.map((v) => ({
 // the lists: rows read from the sentence (a bare number or a range is whole; a share is its extent, the pages in its
 // note), and the sources the verdict gives that episode
 const row = (episode: number, seq: number, chapter: number, extent: EpisodeChapterExtent, note: string | null): StoredEpisodeChapterRow =>
-  ({ series_id: S, episode, watch_position: null, seq, work: null, volume: null, chapter, extent, pages_from: null, pages_to: null, reshown: false, first_episode: null, note, written_by: 'manual', source_kind: null, certainty: 'researched', verdict: VERDICT });
+  ({ series_id: S, episode, watch_position: null, seq, work: null, volume: null, chapter, extent, story_weight: null, pages_from: null, pages_to: null, reshown: false, first_episode: null, note, written_by: 'manual', source_kind: null, certainty: 'researched', verdict: VERDICT });
 /** the sentence's parts, split at the commas outside parentheses */
 export const partsOf = (sentence: string): string[] => {
   const out: string[] = []; let depth = 0, cur = '';
@@ -138,7 +140,7 @@ export const sourceOf = (s: VSource | string, episode: number, chapter: number |
 };
 
 export const LISTS: { episode: number; sentence: string; rows: StoredEpisodeChapterRow[]; read_from: ReadFromEntry[] }[] = [
-  { episode: 47, sentence: String(a4.chapters_adapted), shares: { 138: 'few_pages', 139: 'few_pages' }, from: ask(4).sources, scans: {} },
+  { episode: 47, sentence: String(a4.chapters_adapted), shares: { 138: 'partially_adapted', 139: 'partially_adapted' }, from: ask(4).sources, scans: {} },
   { episode: 59, sentence: EP59_SENTENCE, shares: {}, from: ask(5).sources, scans: { 3: 181 } },
   { episode: 25, sentence: '65, 66', shares: {}, from: repair(25, 'end_chapter').sources, scans: {} },
 ].map((l) => ({ episode: l.episode, sentence: l.sentence, rows: rowsOf(l.episode, l.sentence, l.shares as Record<number, EpisodeChapterExtent>), read_from: l.from.map((s, i) => sourceOf(s, l.episode, (l.scans as Record<number, number>)[i] ?? null)) }));

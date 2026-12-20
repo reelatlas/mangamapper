@@ -1,3 +1,10 @@
+// RETIRED AS A LIVE RULE 2026-12-20 (RM101's first case; my call 5 of RM81 wave 2): sliverStart, sliverEnd and
+// statedPages decided an edge by a page count, and no writer or census reads them now; START and END are worked out
+// from a position's chapter rows (lib/episode-edges.ts). They stay only for the applied scripts under history/ and
+// research/batch19-24 that import them (P34: never run again), and go when those leave the type check. The segment
+// readers below them (leadingSegment, trailingSegment, allSegments, volumeUnit) are live: the converter and the edges
+// read them.
+//
 // Sliver rule (A10, Sean 2026-08-23 s2 — MHA ep 170; lifted into lib for
 // batch 19 E3 / drift item A-6, 2026-08-26). START is the FIRST CHAPTER
 // ANIMATED: a leading PARTIAL of the immediately preceding chapter IS the

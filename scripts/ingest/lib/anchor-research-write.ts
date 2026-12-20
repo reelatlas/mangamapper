@@ -13,28 +13,18 @@
 //   "1e1", "0x10", "7 ", "-1") is refused by name (a leading "+" too). Left as it is: a change fills a field of a
 //   position that stands; a position on an episode that holds none is a FIRST POSITION (below).
 //   Each changed position is then answered by the gates, here and nowhere else: START never above
-//   END; A44 (isAnchorSuppressed); A1 (anchorsOnNoncanonRows); A10 (sliverStart); A47 (sliverEnd) against the TRUE next
-//   START (the planned ep + 1, else the stored ep + 1, else none) and, when START changes, on the stored ep - 1 against
-//   the new START; the volume, derived only when END changes, by the boundary table's volume for the new END
+//   END; A44 (isAnchorSuppressed); A1 (anchorsOnNoncanonRows); A10 and A47 (lib/episode-edges.ts#deriveStart,
+//   #deriveEnd: the position's own chapter rows, the package's planned rows where it writes them, else the stored ones;
+//   ruled again 2026-12-20, my call 5 of RM81 wave 2: story order and a first showing decide, never pages, and never a
+//   neighbor's START); the volume, derived only when END changes, by the boundary table's volume for the new END
 //   (volumeForChapter, the derivation anchors.ts#volumeAtWrite runs; no table or no row: null, as it answers), and kept
 //   as stored otherwise; and P8 (a derivation-tier row moves to the manual tier). A gate that answers otherwise holds the
 //   position: it is reported, never forced, and --apply refuses until it is curated (P10). The plan hashes every
 //   position's columns as set and as read.
-//   THE NEIGHBOR TABLE (A47 across two positions; ep + 1 for the next, ep - 1 for the previous, never the nearest).
-//   "Planned" is a position with changes of its own in this plan, or a first position it places; one only LISTED (its
-//   change already stands, or its old is its new) is read as stored, exactly as one not listed. The table is read in
-//   the state the WHOLE plan leaves, never in an intermediate one: a position the same plan deletes is absent:
-//     neighbor   its state                               what is read
-//     next       absent (no row), or deleted by the plan no next START: this END is read against none (the tail stands, C1)
-//     next       present, not planned (any type,         this END against its STORED START
-//                with or without a sentence)
-//     next       planned                                 this END against its PLANNED START
-//     previous   this START unchanged                    nothing: the previous END was read against this START already
-//     previous   absent (no row), or deleted by the plan nothing
-//     previous   present, not planned (any type; no      its STORED sentence and END against this PLANNED START
-//                sentence: sliverEnd answers no-tail)
-//     previous   planned                                 nothing here: its own row reads this PLANNED START as its next
-//   A filler neighbor is read as any row: A1 on that row is not this writer's (it writes only the rows it plans).
+//   THE NEIGHBOR TABLE (A47 across two positions, 2026-12-16 to 2026-12-20) retired with the five pages: an edge is read
+//   on its own position's rows alone. A position with no rows (none stored, none planned) has its edges unread, said in
+//   its gates (RM78 step 4 brings the rest). A story row two chapters or more beyond an edge holds the position: a moved
+//   scene not marked so, or a wrong edge, curated (P10).
 // - A FIRST POSITION (opts.firsts; RM89 wave 6, 2026-12-16): a ruled sentence, START and END for an episode that holds no
 //   chapter_anchors row (blood-blockade-battlefront season 1: the whole list on its filler finale, eps 1-10 bare).
 //   Batch scripts used to insert these rows themselves, the drift P2 names. In the same plan as the changes, one hash:
@@ -45,8 +35,7 @@
 //   HELD (reported, never forced; --apply refuses until curated, P10): no episode row (A42 lets a row-less anchor land,
 //   but whether it should is a G57 row-lineage call, so it waits for curation here); a row anchorsOnNoncanonRows lists
 //   (A1: filler, or any type but canon and mixed), and an untyped row (its type decides); isAnchorSuppressed (A44);
-//   sliverStart (A10); sliverEnd (A47), both by the neighbor table above (ep - 1 read when it is stored, not planned,
-//   not deleted); and an unruled BACK-JUMP.
+//   A10 and A47 on its rows, as for a change; and an unruled BACK-JUMP.
 //   THE BACK-JUMP (A41: a rearranged or graft annotation settles a reorder), read on every END the plan PLACES OR
 //   CHANGES: a position whose END falls below an END at an earlier episode is legal only where
 //   lib/rearrangement.ts#isRearrangementAnchor says so (A25's and A48's reading of a ruled back-jump, re-exported by
@@ -122,7 +111,7 @@ import { anchorsOnNoncanonRows } from './census-map';
 import { EPISODE_CHAPTER_DERIVATION_WRITERS } from './episode-chapters';
 import { isAnchorSuppressed } from './rulings/anchor-suppressed';
 import { standingAnnotationHolds } from './rulings/standing-annotations';
-import { sliverEnd, sliverStart } from './sliver';
+import { deriveEnd, deriveStart, edgeKey, edgeRowsOf, type EdgeRow, type EdgeSourceRow } from './episode-edges';
 import { volumeForChapter, type VolumeBound } from './volumes';
 
 /** the stored field a researched change replaces */
@@ -143,7 +132,8 @@ export type AnnotationPlan = { series_id: string; episode: number; type: string 
 type ContinueColumns = { continue_chapter?: number | null; continue_kind?: string | null; continue_note?: string | null; continue_source?: string | null };
 /** what the plan reads: the stored positions of the changes' series, their episode types, each series' boundary table,
  * and their stored rearranged and graft annotations (the back-jump's legal-maker) */
-export type ResearchInput = { anchors: (StoredAnchor & ContinueColumns)[]; types: { series_id: string; number: number; type: string | null }[]; bounds: Map<string, VolumeBound[]>; annotations?: SeriesMark[] };
+/** `rows`: each position's stored chapter rows as A10 and A47 read them (lib/episode-edges.ts), keyed by edgeKey (`series#episode`) */
+export type ResearchInput = { anchors: (StoredAnchor & ContinueColumns)[]; types: { series_id: string; number: number; type: string | null }[]; bounds: Map<string, VolumeBound[]>; annotations?: SeriesMark[]; rows?: ReadonlyMap<string, EdgeRow[]> };
 /** one ruled first position: a position for an episode that holds none, START and END as the verdict writes them */
 export type FirstPosition = { series_id: string; episode: number; sentence: string; start: string; end: string; why: string };
 export type ResearchOptions = {
@@ -156,6 +146,9 @@ export type ResearchOptions = {
   annotations?: readonly NewAnnotation[];
   /** the back-jump's reading: lib/rearrangement.ts#isRearrangementAnchor, unless a test hands another */
   isRearrangement?: typeof isRearrangementAnchor;
+  /** the chapter rows the same package writes, keyed by edgeKey (lib/episode-edges.ts#edgeRowsOf): A10 and A47 read
+   * these in place of the stored rows of that position */
+  rows?: ReadonlyMap<string, EdgeRow[]>;
 };
 
 /** a START or END as a verdict may write it: digits, or digits with a decimal part (the numeric columns hold 545.5), no
@@ -196,7 +189,7 @@ export type ResearchPlan = {
   changes: number; hash: string;
 };
 
-const key = (sid: string, ep: number) => `${sid}#${ep}`;
+const key = edgeKey; // `series#episode`, the one key the maps of rows use too (lib/episode-edges.ts)
 const q = (v: unknown) => (v == null ? 'null' : JSON.stringify(String(v)));
 
 /** the plan: pure. `changes` in any order; positions come out by series, then episode */
@@ -219,7 +212,6 @@ export function planResearchedChanges(input: ResearchInput, changes: readonly Re
   for (const c of [...changes].sort((a, b) => a.series_id.localeCompare(b.series_id) || a.episode - b.episode)) byPosition.set(key(c.series_id, c.episode), [...(byPosition.get(key(c.series_id, c.episode)) ?? []), c]);
   const refused: string[] = [...deletion.refused], standing: string[] = [...deletion.standing];
   const proposed: { a: StoredAnchor; start: number | null; end: number; sentence: string | null; changes: PlannedChange[] }[] = [];
-  const plannedStart = new Map<string, number | null>();
   for (const [k, cs] of byPosition) {
     const at = `${cs[0].series_id} ep ${cs[0].episode}`;
     const a = stored.get(k);
@@ -249,7 +241,7 @@ export function planResearchedChanges(input: ResearchInput, changes: readonly Re
       if (c.field === 'chapters_adapted') p.sentence = next as string; else if (c.field === 'start_chapter') p.start = next as number; else p.end = next as number;
       p.changes.push({ field: c.field, old: raw, new: next, why: c.why });
     }
-    if (p.changes.length) { proposed.push(p); plannedStart.set(k, p.start); } // planned: a position with changes of its own
+    if (p.changes.length) proposed.push(p); // planned: a position with changes of its own
   }
   // FIRST POSITIONS (the header): refused by name, or standing, before any gate reads them
   const placing: { f: FirstPosition; start: number; end: number }[] = [];
@@ -278,17 +270,21 @@ export function planResearchedChanges(input: ResearchInput, changes: readonly Re
       continue;
     }
     placing.push({ f, start, end });
-    plannedStart.set(k, start); // planned: its START is its neighbors' to read
   }
-  /** a neighbor's START as this plan leaves it: its planned START when it is planned, else its stored one, else none */
-  const startOf = (k: string): number | null => (plannedStart.has(k) ? plannedStart.get(k)! : (left(k)?.start_chapter ?? null));
-  /** A47 on ep - 1 against a new START: read when ep - 1 is stored, not planned and not deleted (the neighbor table) */
-  const previousRead = (sid: string, ep: number, start: number, gates: string[], held: string[]) => {
-    const pk = key(sid, ep - 1), prev = left(pk);
-    if (!prev || plannedStart.has(pk)) return;
-    const pe = sliverEnd(prev.chapters_adapted, prev.chapter, start);
-    if (pe.end !== prev.chapter) held.push(`A47 would move END ${prev.chapter} -> ${pe.end} on ep ${ep - 1}, against this START ${start} (tail ${q(pe.tail.slice(0, 60))}, ${pe.reason})`);
-    else gates.push(`A47 ep ${ep - 1}'s END ${prev.chapter} holds against this START (${pe.reason})`);
+  /** A10 and A47 on a position's own rows (lib/episode-edges.ts): the rows the plan writes for it, else the stored ones */
+  const edges = (sid: string, ep: number, start: number | null, end: number, gates: string[], held: string[]) => {
+    const rows = opts.rows?.get(key(sid, ep)) ?? input.rows?.get(key(sid, ep)) ?? [];
+    if (!rows.length) { gates.push('A10, A47: the position holds no chapter rows; its edges are not read (RM78)'); return; }
+    if (start != null) {
+      const v = deriveStart(rows, start);
+      if (v.start !== start) held.push(`A10 would move START ${start} -> ${v.start} (${v.reason})`);
+      else gates.push(`A10 START ${start} holds on its rows`);
+      if (v.beyond != null) held.push(`A10: a first showing of ${v.beyond}, two chapters or more before START ${start}: a moved scene not marked so, or the START; curate`);
+    }
+    const w = deriveEnd(rows, end);
+    if (w.end !== end) held.push(`A47 would move END ${end} -> ${w.end} (${w.reason})`);
+    else gates.push(`A47 END ${end} holds on its rows`);
+    if (w.beyond != null) held.push(`A47: a first showing of ${w.beyond}, two chapters or more past END ${end}: a moved scene not marked so, or the END; curate`);
   };
   // the new annotations are planned before the back-jump reads them: a refused one rules nothing
   const annotations = planNewAnnotations(input, opts.annotations ?? [], typeOf, refused, standing);
@@ -304,18 +300,7 @@ export function planResearchedChanges(input: ResearchInput, changes: readonly Re
     if (isAnchorSuppressed(sid, ep)) held.push('A44: ruled position-less; refused');
     const noncanon = anchorsOnNoncanonRows([{ series_id: sid, episode: ep, chapter: p.end, source: 'manual' }], [{ series_id: sid, number: ep, type }]);
     if (noncanon.length) held.push(`A1: a ${noncanon[0].rowType} row carries no anchor; refused`);
-    if (p.start != null) {
-      const s = sliverStart(p.sentence, p.start);
-      if (s.start !== p.start) held.push(`A10 would move START ${p.start} -> ${s.start} (lead ${q(s.lead.slice(0, 60))}, ${s.reason})`);
-      else gates.push(`A10 START ${p.start} holds (${s.reason})`);
-    }
-    const nk = key(sid, ep + 1);
-    const nextStart = startOf(nk);
-    const e = sliverEnd(p.sentence, p.end, nextStart);
-    if (e.end !== p.end) held.push(`A47 would move END ${p.end} -> ${e.end} (tail ${q(e.tail.slice(0, 60))}, ${e.pages} pp, ${e.reason})`);
-    else gates.push(`A47 END ${p.end} holds (${e.reason}; next START ${nextStart ?? 'none'})`);
-    // the NEIGHBOR TABLE (the header): a changed START is the previous position's next START
-    if (p.start !== a.start_chapter && p.start != null) previousRead(sid, ep, p.start, gates, held);
+    edges(sid, ep, p.start, p.end, gates, held);
     let volume = a.volume;
     if (p.end !== a.chapter) {
       volume = volumeForChapter(input.bounds.get(sid) ?? [], p.end);
@@ -343,14 +328,7 @@ export function planResearchedChanges(input: ResearchInput, changes: readonly Re
     else if (row && type == null) held.push('an untyped row: its type decides whether it takes a position (A1); held until it is typed');
     else if (row) gates.push(`A1: a ${type} row takes a position`);
     if (isAnchorSuppressed(sid, ep)) held.push('A44: ruled position-less; held');
-    const s = sliverStart(f.sentence, start);
-    if (s.start !== start) held.push(`A10 would move START ${start} -> ${s.start} (lead ${q(s.lead.slice(0, 60))}, ${s.reason})`);
-    else gates.push(`A10 START ${start} holds (${s.reason})`);
-    const nextStart = startOf(key(sid, ep + 1));
-    const e = sliverEnd(f.sentence, end, nextStart);
-    if (e.end !== end) held.push(`A47 would move END ${end} -> ${e.end} (tail ${q(e.tail.slice(0, 60))}, ${e.pages} pp, ${e.reason})`);
-    else gates.push(`A47 END ${end} holds (${e.reason}; next START ${nextStart ?? 'none'})`);
-    previousRead(sid, ep, start, gates, held);
+    edges(sid, ep, start, end, gates, held);
     for (const j of jumps.get(k) ?? []) (j.hold ? held : gates).push(j.line);
     const volume = volumeForChapter(input.bounds.get(sid) ?? [], end);
     gates.push(`volume v${volume ?? '·'} (${volume != null ? 'the boundary table\'s for the END' : 'no boundary row for the END'})`);
@@ -458,7 +436,10 @@ export async function readResearchInput(read: Reader, seriesIds: readonly string
   const annotations = await read<SeriesMark>('episode_annotations', 'series_id, episode, kind, chapters, note, origin', (x) => x.in('series_id', ids).order('series_id').order('episode').order('kind'));
   const bounds = new Map<string, VolumeBound[]>();
   for (const s of series) bounds.set(s.id, await boundsOf(s.manga_anilist_id)); // the script passes lib/anchors.ts#boundsFor
-  return { anchors, types, bounds, annotations };
+  // each position's chapter rows, for A10 and A47 (lib/episode-edges.ts); counted in volumes where its sentence is (T24)
+  const stored = await read<EdgeSourceRow & { series_id: string; episode: number }>('episode_chapters', 'series_id, episode, seq, chapter, volume, extent, reshown, story_weight', (x) => x.in('series_id', ids).order('series_id').order('episode').order('seq'));
+  const rows = edgeRowsOf(stored.filter((r) => r.episode != null), new Map(anchors.map((a) => [key(a.series_id, a.episode), a.chapters_adapted])));
+  return { anchors, types, bounds, annotations, rows };
 }
 
 type Answer<T> = PromiseLike<{ data: T | null; error: { message: string } | null }>;

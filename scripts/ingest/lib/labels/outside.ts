@@ -22,4 +22,5 @@ export const OUTSIDE: StoredOutside[] = [
   // RM78: a boolean column's false says nothing, left empty as a null is; its true lands on Treated: Re-shown
   { table: 'episode_chapters', column: 'reshown', key: 'false', kind: 'left_empty', who: 'rule' },
   { table: 'episode_chapters', column: 'source_kind', key: null, kind: 'left_empty', who: 'rule', how: 'Where the row was read is not stored yet' },
+  { table: 'episode_chapters', column: 'story_weight', key: null, kind: 'left_empty', who: 'rule', how: 'Not said' },
 ];

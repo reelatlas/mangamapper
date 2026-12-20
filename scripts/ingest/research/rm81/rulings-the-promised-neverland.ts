@@ -55,7 +55,7 @@ export const ANNOTATIONS: AnnotationCorrection[] = [16, 17, 18, 19].map((episode
 }));
 
 const row = (episode: number, seq: number, chapter: number, extent: StoredEpisodeChapterRow['extent'], note: string | null): StoredEpisodeChapterRow =>
-  ({ series_id: S, episode, watch_position: null, seq, work: null, volume: null, chapter, extent, pages_from: null, pages_to: null, reshown: false, first_episode: null, note, written_by: 'manual', source_kind: null, certainty: 'researched', verdict: VERDICT });
+  ({ series_id: S, episode, watch_position: null, seq, work: null, volume: null, chapter, extent, story_weight: null, pages_from: null, pages_to: null, reshown: false, first_episode: null, note, written_by: 'manual', source_kind: null, certainty: 'researched', verdict: VERDICT });
 
 /** ask 2's list: its rows as the sentence names them, and the ask's sources (read from the verdict in the apply) */
 export const LISTS: { episode: number; ask: number; rows: StoredEpisodeChapterRow[] }[] = [

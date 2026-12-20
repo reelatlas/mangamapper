@@ -12,6 +12,7 @@ import { EPISODE_CHAPTER_SOURCE_KINDS, READ_FROM_TELLS, isEpisodeChapterExtent, 
 import { positionKey, sourceFaultsAgainstRows } from './episode-chapters-write';
 import { SITES, kindOfLineage, siteOf } from './read-from';
 import { hostOfEntry } from './read-from/coverage';
+import { deriveEnd, deriveStart, edgeKey, type EdgeRow } from './episode-edges';
 
 export type BoundaryRow = { manga_anilist_id: number; volume: number; chapter_start: number; chapter_end: number | null; source: string; source_page: string | null };
 export type MangaSeries = { id: string; total_chapters: number | null; manga_status: string | null };
@@ -174,7 +175,7 @@ export type ReadingRow = { episode: number | null; chapter: number | null; volum
 /** walk_touch_offrows (C2, 2026-12-16; a listing): two readers of one sentence, side by side. For every episode whose
  * position has a sentence (chapter_anchors.chapters_adapted) and rows in episode_chapters, each chapter either names:
  * the walk's reading of the sentence (lib/coverage.ts#spanReadings: whole / part / never) against the rows' extent read
- * by EXTENT_TOUCH (whole and shortened are whole; partially_adapted and few_pages are part; moved_scene is never, the
+ * by EXTENT_TOUCH (whole and shortened are whole; partially_adapted is part; moved_scene is never, the
  * walk's own reading of a moved piece). A chapter the sentence names that no row holds (a reading's left_out) is never;
  * a chapter in rows the sentence does not name is never to the walk. Another work's rows are not the series' chapters
  * and are left out, as the walk leaves them; a fractional chapter is read at its whole number, as the walk reads it;
@@ -331,4 +332,36 @@ export function readFromWordsUnused(readFrom: readonly Pick<ReadFromCensusRow, '
     ...EPISODE_CHAPTER_SOURCE_KINDS.filter((w) => !kinds.has(w)).map((w) => `kind '${w}': held by no read-from row`),
     ...READ_FROM_TELLS.filter((w) => !tells.has(w)).map((w) => `tells '${w}': held by no read-from row`),
   ];
+}
+
+// A10 and A47 ON THE ROWS (2026-12-20, my call 5 of RM81 wave 2; RM101's first case): every researched position's START
+// and END read against its own chapter rows (lib/episode-edges.ts), the census half of the writer's gate
+// (lib/anchor-research-write.ts). Listing classes, never flips: a stored edge the rows would move is the repair's to
+// make or a hold's to rule (lib/rulings/edge-holds.ts, read here so a ruled edge is never listed); a story row two
+// chapters or more beyond an edge is a disagreement to curate; a position with a START and no rows is RM78's queue.
+// Replaces start_sliver_mismatch, end_sliver_mismatch and start_without_span (the five pages, retired that day).
+export type EdgeAnchor = { series_id: string; episode: number; chapter: number; start_chapter: number | null; chapters_adapted: string | null; source: string };
+export type EdgeCensus = { start_off_rows: string[]; end_off_rows: string[]; edge_beyond_rows: string[]; edges_without_rows: string[] };
+export function edgesOffRows(
+  anchors: readonly EdgeAnchor[],
+  rows: ReadonlyMap<string, EdgeRow[]>,
+  hold: (seriesId: string, episode: number, edge: 'start' | 'end') => { value: number } | undefined = () => undefined,
+): EdgeCensus {
+  const out: EdgeCensus = { start_off_rows: [], end_off_rows: [], edge_beyond_rows: [], edges_without_rows: [] };
+  for (const a of anchors) {
+    if (a.source !== 'manual') continue;
+    const at = `${a.series_id}: ep ${a.episode}`;
+    const rs = rows.get(edgeKey(a.series_id, a.episode));
+    if (!rs?.length) { if (a.start_chapter != null) out.edges_without_rows.push(`${at} START ch${a.start_chapter} END ch${a.chapter}: no chapter rows; its edges are unread (RM78)`); continue; }
+    const end = Number(a.chapter);
+    if (a.start_chapter != null) {
+      const start = Number(a.start_chapter), v = deriveStart(rs, start), h = hold(a.series_id, a.episode, 'start');
+      if (v.start !== start && h?.value !== start) out.start_off_rows.push(`${at} START ch${start}, its rows say ${v.start} (${v.reason}) — A10; the repair's, or a hold's to rule`);
+      if (v.beyond != null) out.edge_beyond_rows.push(`${at} START ch${start}: a first showing of ${v.beyond} on its rows, two or more before it — a moved scene not marked so, or the START`);
+    }
+    const w = deriveEnd(rs, end), h = hold(a.series_id, a.episode, 'end');
+    if (w.end !== end && h?.value !== end) out.end_off_rows.push(`${at} END ch${end}, its rows say ${w.end} (${w.reason}) — A47; the repair's, or a hold's to rule`);
+    if (w.beyond != null) out.edge_beyond_rows.push(`${at} END ch${end}: a first showing of ${w.beyond} on its rows, two or more past it — a moved scene not marked so, or the END`);
+  }
+  return out;
 }

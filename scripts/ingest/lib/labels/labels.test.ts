@@ -234,7 +234,14 @@ describe('resolveStored', () => {
   it("reads episode_chapters' extent as Treated's own values, whole as Whole chapter (RM78 call 1)", () => {
     expect(resolveStored('episode_chapters', 'extent', 'whole')).toEqual({ kind: 'lands', targets: [{ question: 'treated', value: 'whole_chapter' }], who: 'rule' });
     expect(valueOf('treated', 'whole_chapter')).toMatchObject({ label: 'Whole chapter', means: 'The episode adapts the whole chapter: shown as the bare number, never as a tag', status: 'in_use', agreedAt: 'RM78' });
-    expect(resolveStored('episode_chapters', 'extent', 'few_pages')).toEqual({ kind: 'lands', targets: [{ question: 'treated', value: 'a_few_pages' }], who: 'rule' });
+    // few_pages retired 2026-12-20 (RM101): its word reads retired, as hole's does
+    expect(resolveStored('episode_chapters', 'extent', 'few_pages')).toEqual({ kind: 'retired' });
+  });
+
+  // RM101 (2026-12-20): episode_chapters.story_weight, glimpse on Story weight's Glimpse, its empty case left empty
+  it("reads episode_chapters' story_weight: glimpse as Glimpse, nothing set as left empty", () => {
+    expect(resolveStored('episode_chapters', 'story_weight', 'glimpse')).toEqual({ kind: 'lands', targets: [{ question: 'story_weight', value: 'glimpse' }], who: 'rule' });
+    expect(valueOf('story_weight', 'glimpse')).toMatchObject({ label: 'Glimpse', status: 'in_use', agreedAt: 'RM101' });
   });
 
   it('lands partially_adapted where the note partial lands: one idea, one name', () => {

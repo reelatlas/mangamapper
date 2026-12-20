@@ -22,7 +22,6 @@ import {
   checkFolders,
   checkReading,
   couldName,
-  extentsByPages,
   governedNumbers,
   hasWords,
   manifestOf,
@@ -77,7 +76,7 @@ const list = (episode: number, sentence: string, o: Partial<PacketList> = {}): P
 });
 const packet = (lists: PacketList[], series_id = 'wt'): Packet => ({ series_id, title: null, source_type: 'manga', lists });
 const row = (chapter: number | null, read_from: string, o: Partial<ReadingRow> = {}): ReadingRow => ({
-  chapter, extent: 'whole', pages_from: null, pages_to: null, reshown: false, first_episode: null, work: null, volume: null, note: null, read_from, ...o,
+  chapter, extent: 'whole', story_weight: null, pages_from: null, pages_to: null, reshown: false, first_episode: null, work: null, volume: null, note: null, read_from, ...o,
 });
 const answer = (episode: number, sentence: string, rows: ReadingRow[], o: Partial<ReadingList> = {}): ReadingList => ({
   episode, sentence, outcome: 'rows', rows, left_out: [], question: null, remark: null, ...o,
@@ -309,7 +308,7 @@ describe('the check: a passing reading', () => {
   it('real sentences pass, with what they leave out', () => {
     const cases: [string, ReadingRow[], ReadingList['left_out']][] = [
       ['78, 80-81 (ch 79 held back to ep 32)', [row(78, '78'), row(80, '80-81'), row(81, '80-81')], [{ chapter: 79, why: 'held back to ep 32' }]],
-      ['58 (last 5 pages), 59-60', [row(58, '58 (last 5 pages)', { extent: 'few_pages' }), row(59, '59-60'), row(60, '59-60')], [{ chapter: 5, why: 'a count of pages' }]],
+      ['58 (last 5 pages), 59-60', [row(58, '58 (last 5 pages)', { extent: 'partially_adapted' }), row(59, '59-60'), row(60, '59-60')], [{ chapter: 5, why: 'a count of pages' }]],
       ['34.5, 60, 61 (p.1-12), 67 (p.1-2)', [row(34.5, '34.5'), row(60, '60'), row(61, '61 (p.1-12)', { extent: 'partially_adapted', pages_from: 1, pages_to: 12 }), row(67, '67 (p.1-2)', { extent: 'partially_adapted', pages_from: 1, pages_to: 2 })], []],
       ['126 (+ grafted 129)', [row(126, '126'), row(129, 'grafted 129', { extent: 'moved_scene' })], []],
     ];
@@ -363,7 +362,7 @@ describe('the check: every rule, each broken copy fails', () => {
     only(broken((l) => { l.outcome = 'needs_research'; l.rows = []; }), /needs_research needs a question/);
   });
   it('each row\'s extent one of the table\'s five', () => {
-    only(broken((l) => { (l.rows[1] as { extent: string }).extent = 'most'; }), /row 2 \(chapter 158\): extent "most" is not one of whole, shortened, partially_adapted, few_pages, moved_scene/);
+    only(broken((l) => { (l.rows[1] as { extent: string }).extent = 'most'; }), /row 2 \(chapter 158\): extent "most" is not one of whole, shortened, partially_adapted, moved_scene/);
   });
   it('its pages whole numbers, in order', () => {
     only(broken((l) => { l.rows[0].pages_from = 19; l.rows[0].pages_to = 10; }), /pages_from 19 is after pages_to 10/);
@@ -634,14 +633,6 @@ describe('builder Y: the check on the places (decisions 3 to 9)', () => {
     const many = upTo(1, 9999);
     expect(read(many.join(', '), many.map((c) => P(c, String(c))), [], 10_000)).toEqual([]);
   }, 120_000);
-  it('9: a reading never writes few_pages on a row with pages: the lib decides', () => {
-    const s = '58 (last 5 pages), 59, 60 (p.1-3)';
-    const rows = [P(58, '58 (last 5 pages)', { extent: 'few_pages' }), P(59, '59'), P(60, '60 (p.1-3)', { extent: 'partially_adapted', pages_from: 1, pages_to: 3 })];
-    expect(read(s, rows, [{ chapter: 5, why: 'a count of pages' }])).toEqual([]);
-    rows[2].extent = 'few_pages';
-    only(read(s, rows, [{ chapter: 5, why: 'a count of pages' }]), /row 3 \(chapter 60\): few_pages is not written on a row with pages; the lib decides it from the page count/);
-    only(read('60 (p.3)', [P(60, '60 (p.3)', { extent: 'few_pages', pages_from: 3 })]), /few_pages is not written on a row with pages/);
-  });
 });
 
 describe('builder Z: a worded span written with a spaced dash is a span (decision 1)', () => {
@@ -788,45 +779,21 @@ describe('the fix round on 98fd501d: the check (decisions 1 to 3)', () => {
     // a number governed in one place and written as a chapter in another stands on the chapter
     expect(read('5 (ep 3), 3', [row(5, '5'), row(3, '3')], [])).toEqual([]);
   });
-  it('3: the page rule\'s edge is the first and the last chapter row; a volume row at an end is skipped over', () => {
-    const pg = (c: number) => row(c, String(c), { extent: 'partially_adapted', pages_from: 1, pages_to: 3 });
-    const vol = row(null, 'vol 2', { volume: 2 });
-    expect(extentsByPages([vol, pg(14), row(15, '15')])).toEqual(['whole', 'few_pages', 'whole']);
-    expect(extentsByPages([row(15, '15'), pg(16), vol])).toEqual(['whole', 'few_pages', 'whole']);
-    expect(extentsByPages([vol])).toEqual(['whole']);
-  });
 });
 
-describe('builder Y: five pages or fewer is the lib\'s (decision 9)', () => {
-  const pg = (c: number, from: number | null, to: number | null, o: Partial<ReadingRow> = {}) => row(c, String(c), { extent: 'partially_adapted', pages_from: from, pages_to: to, ...o });
+describe('no extent from a page count (2026-12-20, RM101: decision 9 of 2026-12-16 retired with A10\'s and A47\'s five pages)', () => {
   const whole = (c: number) => row(c, String(c));
-  it('a chapter of five pages or fewer at the list\'s edge is few_pages; inside, or longer, it stays', () => {
-    expect(extentsByPages([pg(67, 1, 2)])).toEqual(['few_pages']);
-    expect(extentsByPages([whole(12), whole(13), pg(14, 1, 3)])).toEqual(['whole', 'whole', 'few_pages']);
-    expect(extentsByPages([pg(14, 18, 22), whole(15), whole(16)])).toEqual(['few_pages', 'whole', 'whole']);
-    expect(extentsByPages([whole(12), pg(13, 1, 3), whole(14)])).toEqual(['whole', 'partially_adapted', 'whole']);
-    expect(extentsByPages([pg(14, 1, 6), whole(15)])).toEqual(['partially_adapted', 'whole']);
-  });
-  it('counts a chapter\'s pages together, over every row of it', () => {
-    expect(extentsByPages([pg(14, 1, 3), pg(14, 9, 10), whole(15)])).toEqual(['few_pages', 'few_pages', 'whole']);
-    expect(extentsByPages([pg(14, 1, 3), pg(14, 9, 11), whole(15)])).toEqual(['partially_adapted', 'partially_adapted', 'whole']);
-    expect(extentsByPages([pg(14, 1, 3), whole(15), pg(14, 9, 10)])).toEqual(['few_pages', 'whole', 'few_pages']); // first and last
-  });
-  it('needs both page ends on every row, and leaves what the words gave', () => {
-    expect(extentsByPages([pg(14, 3, null), whole(15)])).toEqual(['partially_adapted', 'whole']);
-    expect(extentsByPages([pg(14, 1, 3), pg(14, null, null), whole(15)])).toEqual(['partially_adapted', 'partially_adapted', 'whole']);
-    expect(extentsByPages([pg(14, 1, 3, { extent: 'whole' }), whole(15)])).toEqual(['whole', 'whole']);
-    expect(extentsByPages([pg(14, 1, 3, { extent: 'moved_scene' }), whole(15)])).toEqual(['moved_scene', 'whole']);
-    expect(extentsByPages([pg(14, 1, 3, { reshown: true }), whole(15)])).toEqual(['partially_adapted', 'whole']);
-  });
-  it('another work\'s chapter is a chapter of its own', () => {
-    expect(extentsByPages([whole(45), pg(45, 1, 2, { work: 'Kanna' })])).toEqual(['whole', 'few_pages']);
-    expect(extentsByPages([pg(45, 1, 2), whole(46), row(45, '45', { work: 'Kanna' })])).toEqual(['few_pages', 'whole', 'whole']);
-  });
-  it('rowsFromReading stores it', () => {
+  it('rowsFromReading keeps the extent the reading gives, a part of any size, and its story weight', () => {
     const s = '12, 13 (p.1-4)';
-    const r: Reading = { series_id: 'wt', lists: [answer(9, s, [whole(12), row(13, '13 (p.1-4)', { extent: 'partially_adapted', pages_from: 1, pages_to: 4 })])] };
-    expect(rowsFromReading(packet([list(9, s)]), r, 'v.json', OFF).lists[0].rows.map((x) => [x.chapter, x.extent, x.pages_from, x.pages_to])).toEqual([[12, 'whole', null, null], [13, 'few_pages', 1, 4]]);
+    const r: Reading = { series_id: 'wt', lists: [answer(9, s, [whole(12), row(13, '13 (p.1-4)', { extent: 'partially_adapted', pages_from: 1, pages_to: 4, story_weight: 'glimpse' })])] };
+    expect(rowsFromReading(packet([list(9, s)]), r, 'v.json', OFF).lists[0].rows.map((x) => [x.chapter, x.extent, x.story_weight, x.pages_from, x.pages_to])).toEqual([[12, 'whole', null, null, null], [13, 'partially_adapted', 'glimpse', 1, 4]]);
+  });
+  it('few_pages is refused as an extent, and a story weight is one of the list or null', () => {
+    const s = '12, 13 (p.1-4)';
+    const bad = (o: Partial<ReadingRow>) => { const c0 = checkReading(packet([list(9, s)]), { series_id: 'wt', lists: [answer(9, s, [whole(12), row(13, '13 (p.1-4)', { extent: 'partially_adapted', pages_from: 1, pages_to: 4, ...o })])] }, OFF); const all = [...c0.failures, ...c0.lists.flatMap((l) => l.failures)]; return all.join(' | '); };
+    expect(bad({ extent: 'few_pages' as never })).toMatch(/extent "few_pages" is not one of whole, shortened, partially_adapted, moved_scene/);
+    expect(bad({ story_weight: 'sliver' as never })).toMatch(/story_weight "sliver" is not one of turning_point, main_story, side_story, glimpse, or null/);
+    expect(bad({ story_weight: null })).toBe('');
   });
 });
 
@@ -863,7 +830,7 @@ describe('rows from a reading', () => {
     expect(out.needsResearch).toEqual([]);
     expect(out.lists.map((l) => [l.series_id, l.episode, l.rows.length])).toEqual([['wt', 85, 4]]);
     expect(out.lists[0].rows[0]).toEqual({
-      series_id: 'wt', episode: 85, watch_position: null, seq: 1, work: null, volume: null, chapter: 157, extent: 'partially_adapted',
+      series_id: 'wt', episode: 85, watch_position: null, seq: 1, work: null, volume: null, chapter: 157, extent: 'partially_adapted', story_weight: null,
       pages_from: 10, pages_to: 19, reshown: false, first_episode: null, note: null,
       written_by: 'afg', source_kind: 'anime_filler_guide', certainty: 'derived', verdict: 'docs/restructure/2026-12-16-rm78-step3/readings/wt.json',
     });
@@ -1011,7 +978,7 @@ describe('builder Y: the readings\' apply (decision 13)', () => {
     expect(store.calls).toEqual([]);
   });
   it('7 (the fix round): the printed apply line never carries --replace; a line under it says how many and to add it by hand', async () => {
-    const stored: StoredEpisodeChapterRow = { series_id: 'wt', episode: 85, watch_position: null, seq: 1, work: null, volume: null, chapter: 157, extent: 'whole', pages_from: null, pages_to: null, reshown: false, first_episode: null, note: null, written_by: 'afg', source_kind: null, certainty: 'derived', verdict: 'v' };
+    const stored: StoredEpisodeChapterRow = { series_id: 'wt', episode: 85, watch_position: null, seq: 1, work: null, volume: null, chapter: 157, extent: 'whole', story_weight: null, pages_from: null, pages_to: null, reshown: false, first_episode: null, note: null, written_by: 'afg', source_kind: null, certainty: 'derived', verdict: 'v' };
     const { plan } = await go(fakeStore([stored]), { mode: 'dry' });
     expect(applyLines(plan!)).toEqual([
       `--apply --expect-rows 5 --expect-lists 2 --expect-plan ${plan!.hash}`,
@@ -1020,7 +987,7 @@ describe('builder Y: the readings\' apply (decision 13)', () => {
     expect(applyLines(plan!).join(' ')).not.toMatch(/--replace(?! to)/);
   });
   it('a replacement needs --replace, and P8 holds a derivation writer off a researched position', async () => {
-    const stored = (writer: 'manual' | 'afg'): StoredEpisodeChapterRow => ({ series_id: 'wt', episode: 85, watch_position: null, seq: 1, work: null, volume: null, chapter: 157, extent: 'whole', pages_from: null, pages_to: null, reshown: false, first_episode: null, note: null, written_by: writer, source_kind: null, certainty: 'researched', verdict: 'v' });
+    const stored = (writer: 'manual' | 'afg'): StoredEpisodeChapterRow => ({ series_id: 'wt', episode: 85, watch_position: null, seq: 1, work: null, volume: null, chapter: 157, extent: 'whole', story_weight: null, pages_from: null, pages_to: null, reshown: false, first_episode: null, note: null, written_by: writer, source_kind: null, certainty: 'researched', verdict: 'v' });
     const mine = fakeStore([stored('afg')]);
     const { plan } = await go(mine, { mode: 'dry' });
     expect(plan!.counts).toEqual({ new: 1, same: 0, replacement: 1 });
@@ -1126,7 +1093,7 @@ describe('RM96: a reading says where a list was read (its `sources`)', () => {
     const KEPT = 'docs/restructure/2026-12-17-rm96/readings';
     const anchors: AnchorRow[] = manualPacket().lists.map((l) => ({ series_id: 'two', episode: l.episode, chapters_adapted: l.sentence, source: l.writer }));
     const held = { series_id: 'two', episode: 1, watch_position: null, chapter: 6, tells: 'mapping' as const, kind: 'stills' as const, site: null, url: null, archived: false, read_on: null, lineage: null, verdict: null, written_by: 'manual' as const };
-    const row6 = { series_id: 'two', episode: 1, watch_position: null, seq: 1, work: null, volume: null, chapter: 6, extent: 'whole' as const, pages_from: null, pages_to: null, reshown: false, first_episode: null, note: null, written_by: 'manual' as const, source_kind: null, certainty: 'researched' as const, verdict: null };
+    const row6 = { series_id: 'two', episode: 1, watch_position: null, seq: 1, work: null, volume: null, chapter: 6, extent: 'whole' as const, story_weight: null, pages_from: null, pages_to: null, reshown: false, first_episode: null, note: null, written_by: 'manual' as const, source_kind: null, certainty: 'researched' as const, verdict: null };
     const store = fakeStore([row6], { sources: [held] });
     const { got, plan } = await applyReadings({
       client: store.client, packets: [{ name: 'two', packet: manualPacket() }], readings: [{ name: 'two', path: 'r/two.json', json: manualReading() }], verdict: KEPT, mode: { mode: 'dry' }, log: () => {}, ...OFF,

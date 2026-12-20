@@ -4,10 +4,17 @@
 // episode-chapters.test.ts, which also holds the Source and Certainty lists to the labels registry they are taken
 // from. Pure: no database import, so a script, a cron and the app read the same lists (P2).
 
-/** how much of the chapter the episode adapts (DESIGN §2; calls 1 and 2: `whole` is shown as the bare number, and
- * "A few pages" is its own extent) */
-export const EPISODE_CHAPTER_EXTENTS = ['whole', 'shortened', 'partially_adapted', 'few_pages', 'moved_scene'] as const;
+/** how much of the chapter the episode adapts (DESIGN §2; call 1: `whole` is shown as the bare number). "A few pages"
+ * (`few_pages`, call 2) retired 2026-12-20 with A10's and A47's five pages (RM101; 20261220100000): a piece of story is
+ * a part at any size */
+export const EPISODE_CHAPTER_EXTENTS = ['whole', 'shortened', 'partially_adapted', 'moved_scene'] as const;
 export type EpisodeChapterExtent = (typeof EPISODE_CHAPTER_EXTENTS)[number];
+
+/** what the piece is to the story (the labels registry's Story weight, lib/labels/episode-parts.ts), with `glimpse`
+ * added 2026-12-20 (my yes: "glimpse storing it as data"): a piece that carries no story, which never sets an
+ * episode's START or END (lib/episode-edges.ts). Empty where it is not said (20261220100000) */
+export const EPISODE_CHAPTER_STORY_WEIGHTS = ['turning_point', 'main_story', 'side_story', 'glimpse'] as const;
+export type EpisodeChapterStoryWeight = (typeof EPISODE_CHAPTER_STORY_WEIGHTS)[number];
 
 /** who owns the row: the words chapter_anchors.source allows today (chapter_anchors_source_check, 20260825000000).
  * A cron rewrites only the rows it owns (P8) */
@@ -43,6 +50,7 @@ export type EpisodeChapterCertainty = (typeof EPISODE_CHAPTER_CERTAINTIES)[numbe
 
 const has = <T extends string>(list: readonly T[], v: unknown): v is T => typeof v === 'string' && (list as readonly string[]).includes(v);
 export const isEpisodeChapterExtent = (v: unknown): v is EpisodeChapterExtent => has(EPISODE_CHAPTER_EXTENTS, v);
+export const isEpisodeChapterStoryWeight = (v: unknown): v is EpisodeChapterStoryWeight => has(EPISODE_CHAPTER_STORY_WEIGHTS, v);
 export const isEpisodeChapterWriter = (v: unknown): v is EpisodeChapterWriter => has(EPISODE_CHAPTER_WRITERS, v);
 export const isEpisodeChapterSourceKind = (v: unknown): v is EpisodeChapterSourceKind => has(EPISODE_CHAPTER_SOURCE_KINDS, v);
 export const isEpisodeChapterCertainty = (v: unknown): v is EpisodeChapterCertainty => has(EPISODE_CHAPTER_CERTAINTIES, v);
@@ -55,7 +63,8 @@ export const isDerivationWriter = (v: unknown): boolean => has(EPISODE_CHAPTER_D
 export const isResearchWriter = (v: unknown): boolean => has(EPISODE_CHAPTER_RESEARCH_WRITERS, v);
 
 /** the columns of a stored row, in the migration's order: every column of 20261215100000 but the key (`id`) and the
- * times (`created_at`, `updated_at`); held to the migration, name for name, by the test */
+ * times (`created_at`, `updated_at`), then the columns later migrations add, in their order (`story_weight`,
+ * 20261220100000); held to the migrations, name for name, by the test */
 export const EPISODE_CHAPTER_COLUMNS = [
   'series_id',
   'episode',
@@ -74,6 +83,7 @@ export const EPISODE_CHAPTER_COLUMNS = [
   'source_kind',
   'certainty',
   'verdict',
+  'story_weight',
 ] as const;
 export type EpisodeChapterColumn = (typeof EPISODE_CHAPTER_COLUMNS)[number];
 
@@ -89,6 +99,7 @@ export type StoredEpisodeChapterRow = {
   volume: number | null;
   chapter: number | null;
   extent: EpisodeChapterExtent;
+  story_weight: EpisodeChapterStoryWeight | null;
   pages_from: number | null;
   pages_to: number | null;
   reshown: boolean;
@@ -112,6 +123,7 @@ export const EPISODE_CHAPTER_COLUMN_KINDS = {
   volume: { kind: 'integer', nullable: true },
   chapter: { kind: 'numeric', nullable: true },
   extent: { kind: 'text', nullable: false },
+  story_weight: { kind: 'text', nullable: true },
   pages_from: { kind: 'integer', nullable: true },
   pages_to: { kind: 'integer', nullable: true },
   reshown: { kind: 'boolean', nullable: false },

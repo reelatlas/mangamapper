@@ -29,6 +29,8 @@
 //   missing anchor; the volume table's v1 "2-4"; the stored notes of eps 76, 80 and 81, which keep their words (each
 //   changed position gains the one clause NOTE below).
 // - the verdict's START 117 on ep 77 (my call 2 keeps 118) and its ep 75 list (refuted as incomplete).
+// 2026-12-20 (RM101): `few_pages` retired with A10's and A47's five pages; the rows this package wrote as few_pages
+// were moved to partially_adapted by 20261220100000, and the word here follows them. Applied; never run again (P34).
 import { readFileSync } from 'node:fs';
 import type { NewAnnotation, ResearchChange } from '../../lib/anchor-research-write';
 import type { AnnotationCorrection } from '../../lib/annotation-research-write';
@@ -172,7 +174,7 @@ export function sourcesOf(episode: number): { entries: ReadFromEntry[]; unplaced
 const SCAN_ONLY = 'pages: fan scan only (medium)';
 type Extent = StoredEpisodeChapterRow['extent'];
 const row = (episode: number, seq: number, chapter: number, extent: Extent, note: string | null, verdict = VA, pages: [number | null, number | null] = [null, null]): StoredEpisodeChapterRow =>
-  ({ series_id: S, episode, watch_position: null, seq, work: null, volume: null, chapter, extent, pages_from: pages[0], pages_to: pages[1], reshown: false, first_episode: null, note, written_by: 'manual', source_kind: null, certainty: 'researched', verdict });
+  ({ series_id: S, episode, watch_position: null, seq, work: null, volume: null, chapter, extent, story_weight: null, pages_from: pages[0], pages_to: pages[1], reshown: false, first_episode: null, note, written_by: 'manual', source_kind: null, certainty: 'researched', verdict });
 
 export const ROWS: Readonly<Record<number, StoredEpisodeChapterRow[]>> = {
   37: [row(37, 1, 50, 'whole', null), row(37, 2, 51, 'partially_adapted', "from the return over the Wall to Hange's Ragako report and Erwin's smile; its closing scene (the new Squad Levi at the hideout) is ep 38's")],
@@ -180,7 +182,7 @@ export const ROWS: Readonly<Record<number, StoredEpisodeChapterRow[]>> = {
   67: [row(67, 1, 104, 'partially_adapted', `from Eren's punch to the chapter's end, about 8 story pages (images 36-42); ${SCAN_ONLY}`), row(67, 2, 105, 'whole', null)],
   68: [row(68, 1, 106, 'whole', null), row(68, 2, 107, 'partially_adapted', "its present-day scenes (Sasha's grave, Yelena's serums and her detention, Zeke taken to the Titan forest); its cell talk and flashback open ep 69")],
   74: [row(74, 1, 114, 'whole', null), row(74, 2, 115, 'partially_adapted', "Zeke's dying memories, told before ch 114's closing explosion; its present-day scenes are ep 75's")],
-  75: [row(75, 1, 115, 'partially_adapted', 'present-day scenes, and the closing cell scene: Eren appears to Gabi'), row(75, 2, 116, 'whole', null), row(75, 3, 117, 'few_pages', `p.1 (the track; the scan); ${SCAN_ONLY}`, VERIFY_A, [1, 1])],
+  75: [row(75, 1, 115, 'partially_adapted', 'present-day scenes, and the closing cell scene: Eren appears to Gabi'), row(75, 2, 116, 'whole', null), row(75, 3, 117, 'partially_adapted', `p.1 (the track; the scan); ${SCAN_ONLY}`, VERIFY_A, [1, 1])],
   76: [
     row(76, 1, 115, 'moved_scene', 'its late scenes, relocated: Hange finds Levi; Zeke steps out healed and tells of the Paths'),
     row(76, 2, 117, 'partially_adapted', 'to Reiner running Eren through with the spike; its close is ep 77\'s'),
@@ -189,15 +191,15 @@ export const ROWS: Readonly<Record<number, StoredEpisodeChapterRow[]>> = {
   77: [
     row(77, 1, 118, 'partially_adapted', "the rest: they agree to save Eren, the cells opened, Mikasa's scarf; finishes the chapter", CURATION),
     row(77, 2, 117, 'partially_adapted', `from Reiner pinning Eren to Zeke's arrival, about seven pages; ${SCAN_ONLY}`, CURATION),
-    row(77, 3, 119, 'few_pages', `pp.1-2 (the verifier's p.2); ${SCAN_ONLY}`, VERIFY_A, [1, 2]),
+    row(77, 3, 119, 'partially_adapted', `pp.1-2 (the verifier's p.2); ${SCAN_ONLY}`, VERIFY_A, [1, 2]),
   ],
   80: [
     row(80, 1, 121, 'partially_adapted', 'its end'),
     row(80, 2, 122, 'whole', null),
     row(80, 3, 123, 'partially_adapted', "its closing present-day scenes: Mikasa and Armin in Shiganshina's ruins, Eren's declaration; its Marley flashback is ep 87's"),
-    row(80, 4, 124, 'few_pages', 'p.1, one source (the wiki\'s chapter page); a wordless page, unsettled by eye', CURATION, [1, 1]),
+    row(80, 4, 124, 'partially_adapted', 'p.1, one source (the wiki\'s chapter page); a wordless page, unsettled by eye', CURATION, [1, 1]),
   ],
-  86: [row(86, 1, 129, 'whole', null), row(86, 2, 130, 'few_pages', `pp.1-4, the post-credits scene: Hange and Annie on the ship; ${SCAN_ONLY}`, VA, [1, 4])],
+  86: [row(86, 1, 129, 'whole', null), row(86, 2, 130, 'partially_adapted', `pp.1-4, the post-credits scene: Hange and Annie on the ship; ${SCAN_ONLY}`, VA, [1, 4])],
   87: [row(87, 1, 123, 'moved_scene', 'its Marley flashback, relocated: the part ep 80 skipped'), row(87, 2, 130, 'partially_adapted', `from p.5; ${SCAN_ONLY}`, VA, [5, null])],
 };
 

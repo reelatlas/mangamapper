@@ -45,7 +45,7 @@ export const ANNOTATIONS: AnnotationCorrection[] = [
 export const STANDING_NOTE = { untrue: '(adapted properly in ep 28)', ruled: '(adapted in ep 26, pp. 1-4)' };
 
 const row = (seq: number, chapter: number, extent: StoredEpisodeChapterRow['extent'], pages: [number, number] | null, note: string | null): StoredEpisodeChapterRow =>
-  ({ series_id: S, episode: 33, watch_position: null, seq, work: null, volume: null, chapter, extent, pages_from: pages?.[0] ?? null, pages_to: pages?.[1] ?? null, reshown: false, first_episode: null, note, written_by: 'manual', source_kind: null, certainty: 'researched', verdict: VERDICT });
+  ({ series_id: S, episode: 33, watch_position: null, seq, work: null, volume: null, chapter, extent, story_weight: null, pages_from: pages?.[0] ?? null, pages_to: pages?.[1] ?? null, reshown: false, first_episode: null, note, written_by: 'manual', source_kind: null, certainty: 'researched', verdict: VERDICT });
 
 /** ask 2's list: its rows, and the ask's sources (the verdict's, read by lib/read-from#readFromOfVerdict in the apply) */
 export const LISTS: { episode: number; ask: number; rows: StoredEpisodeChapterRow[]; dissent: { url: string; words: string }[] }[] = [
