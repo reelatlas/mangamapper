@@ -74,8 +74,8 @@ const PARTIAL_WORDS = /\bp\.?\s*\d|\bpp\.?|pages?\b|partial|\bhalf\b|opening|clo
 // tail, end of (its end); "an a or b after the number" is a chapter's first or second half.
 // A word inside a description names something else ("to start the Living Corpse Reincarnation", "the Dead End Symphony",
 // "eighth tail", "emerges from the incense burner"), so the lead words are read as the entry's first word only.
-//   - OPENING: up to (anywhere); start, head, begun, beginning, a lone `a` (first word; gintama 357 "648(beginning)" is
-//     a few_pages row). With them the walk's older opening, first, start of.
+//   - OPENING: up to (anywhere); start, head, begun, beginning, a lone `a` (first word; gintama 357 "648(beginning)" was
+//     a few_pages row, a part since 2026-12-20). With them the walk's older opening, first, start of.
 const OPENING_ANY = /\bup to\b/i;
 const OPENING_LEAD = /^(?:ch\.?\s*\d+\s+)?(?:start|head|begun|beginning)(?![\w-])|^a$/i;
 //   - MIDDLE or unsized: a part / parts / partly / pt.N, most, the bulk, cont. (anywhere); a NAMED scene: the entry's
@@ -203,11 +203,11 @@ export function spanReadings(chaptersAdapted: string | null | undefined): Map<nu
 }
 
 /** C2 (2026-12-16, walk_touch_offrows): what a reading's row (episode_chapters.extent, RM78) says the walk should read of
- * its chapter. `whole` and `shortened` say the viewer has seen the chapter: whole. `partially_adapted` and `few_pages`
- * say a part of it is here: part. `moved_scene` is a piece taken from elsewhere and placed here, which is what the
+ * its chapter. `whole` and `shortened` say the viewer has seen the chapter: whole. `partially_adapted` says a part of it
+ * is here, at any size (`few_pages` retired into it 2026-12-20, RM101): part. `moved_scene` is a piece taken from elsewhere and placed here, which is what the
  * walk's own SCRAP words (graft, relocated, pulled forward) name: never, as the walk reads a scrap or a graft. */
-export const EXTENT_TOUCH: Readonly<Record<'whole' | 'shortened' | 'partially_adapted' | 'few_pages' | 'moved_scene', Touch>> = {
-  whole: 'whole', shortened: 'whole', partially_adapted: 'part', few_pages: 'part', moved_scene: 'never',
+export const EXTENT_TOUCH: Readonly<Record<'whole' | 'shortened' | 'partially_adapted' | 'moved_scene', Touch>> = {
+  whole: 'whole', shortened: 'whole', partially_adapted: 'part', moved_scene: 'never',
 };
 
 /** the strongest touch among a chapter's rows (a chapter written twice is two rows: the walk keeps the stronger too) */

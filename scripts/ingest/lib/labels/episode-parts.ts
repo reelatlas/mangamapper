@@ -112,11 +112,14 @@ export const EPISODE_PARTS: LabelQuestion[] = [
           { table: 'episode_chapters', column: 'extent', key: 'partially_adapted', who: 'rule' },
         ],
       },
-      // RM78 call 2 (2026-12-15)
-      { key: 'a_few_pages', label: 'A few pages', means: 'Five pages or fewer at an episode\'s edge, owned by the neighboring episode', status: 'in_use', agreedAt: 'RM78',
+      // RM78 call 2 (2026-12-15); retired 2026-12-20 (RM101, my call 5 of RM81 wave 2): START and END are decided by story
+      // order and a first showing, never by pages, so a part is a part at any size. Its stored word kept, as hole's is, so a
+      // row that still carried it would read retired; 20261220100000 moved its 512 rows to partially_adapted
+      { key: 'few_pages', label: 'A few pages', means: 'Five pages or fewer at an episode\'s edge, owned by the neighboring episode', status: 'retired', agreedAt: 'RM78',
         stored: [
           { table: 'episode_chapters', column: 'extent', key: 'few_pages', who: 'rule' },
         ],
+        note: 'A10 and A47 ruled again 2026-12-20: no page count decides an edge',
       },
       { key: 'minor_changes', label: 'Minor changes', means: 'The same events, with small differences in staging or detail', status: 'in_use', agreedAt: 'labels page',
         stored: [
@@ -166,6 +169,12 @@ export const EPISODE_PARTS: LabelQuestion[] = [
       { key: 'side_story', label: 'Side story', means: 'From the source, outside the main line: a one-shot, an extra chapter', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'episode_annotations', column: 'kind', key: 'side_story', who: 'rule', how: 'Moves from a note to its own answer' },
+        ],
+      },
+      // RM101 (2026-12-20, my yes): a piece with no story in it, stored on the row (20261220100000); it never sets START or END
+      { key: 'glimpse', label: 'Glimpse', means: 'A piece that carries no story (a panel, a reaction shot): noted, and it never sets an episode\'s START or END', status: 'in_use', agreedAt: 'RM101',
+        stored: [
+          { table: 'episode_chapters', column: 'story_weight', key: 'glimpse', who: 'rule' },
         ],
       },
     ],

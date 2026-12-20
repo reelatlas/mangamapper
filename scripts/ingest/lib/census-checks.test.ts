@@ -4,7 +4,8 @@
 // case's own, the clock is never read.
 import { describe, expect, it } from 'vitest';
 import { AUDIT } from './fixtures/audit-source';
-import { walkTouchOffRows, type ReadingRow } from './census-checks';
+import { walkTouchOffRows, edgesOffRows, type ReadingRow } from './census-checks';
+import { edgeKey, type EdgeRow } from './episode-edges';
 import { anchorNotesRepeated, asteriskPendingTargets, boundariesBeyondTotal, lockSourceBlock, continueBehindUnmapped, jumpsAcrossUnmapped, openFlagGroups, openFlagLine, positionlessUnexplained, secondShowingsUnexplained, tableVolumeMismatch, unmappedStretches, type BoundaryRow, type MangaSeries } from './census-checks';
 import { buildCoverage, type CoverageAnchor } from './coverage';
 import { CENSUS_CLASS_KINDS } from './census-kinds';
@@ -201,8 +202,8 @@ describe('walk_touch_offrows: the walk\'s reading of a sentence against its read
   const r = (episode: number, chapter: number | null, extent: string, extra: Partial<ReadingRow> = {}): ReadingRow => ({ episode, chapter, volume: null, work: null, extent, ...extra });
   // ranking-of-kings 2 as stored, and its rows: 5 and 11 to 13 are partially_adapted; 6 to 8 as the readings hold them
   const sentence = { episode: 2, chapters_adapted: "5 (rest), 6 (part: the beating and Apeas's spear), 11 (from the Shadow clan's fall), 13 (part: the man's death and Kage's wandering)" };
-  it('agrees where the walk reads a part and the rows say partially_adapted or few_pages', () => {
-    expect(walkTouchOffRows('ranking-of-kings', [sentence], [r(2, 5, 'partially_adapted'), r(2, 6, 'few_pages'), r(2, 11, 'partially_adapted'), r(2, 13, 'partially_adapted')])).toEqual([]);
+  it('agrees where the walk reads a part and the rows say partially_adapted (few_pages until 2026-12-20)', () => {
+    expect(walkTouchOffRows('ranking-of-kings', [sentence], [r(2, 5, 'partially_adapted'), r(2, 6, 'partially_adapted'), r(2, 11, 'partially_adapted'), r(2, 13, 'partially_adapted')])).toEqual([]);
   });
   it('lists a chapter the walk reads whole while its row says a part, with the words it read', () => {
     expect(walkTouchOffRows('golden-kamuy', [{ episode: 24, chapters_adapted: '137-138, 139 (to the voyage)' }], [r(24, 137, 'whole'), r(24, 138, 'shortened'), r(24, 139, 'partially_adapted')]))
@@ -333,5 +334,23 @@ describe('R32: where a researched list was read (RM96 piece 4; my rulings of 202
     expect(AUDIT).toMatch(/selectAll<ReadFromCensusRow>\('episode_chapters_read_from'/);
     expect(AUDIT).toMatch(/by series, the first 20 of/);
     expect(AUDIT).toMatch(/first: 40/);
+  });
+});
+
+describe('edgesOffRows: A10 and A47 on the rows (2026-12-20, RM101)', () => {
+  const er = (unit: number, extent: EdgeRow['extent'] = 'whole', more: Partial<EdgeRow> = {}): EdgeRow => ({ unit, extent, reshown: false, ...more });
+  const an = (episode: number, start: number | null, chapter: number, source = 'manual') => ({ series_id: 's', episode, chapter, start_chapter: start, chapters_adapted: 'x', source });
+  it('lists a stored START or END its rows would move, a story row two or more beyond, and a START with no rows', () => {
+    const rows = new Map([[edgeKey('s', 1), [er(4, 'partially_adapted'), er(5), er(6), er(7, 'partially_adapted')]], [edgeKey('s', 2), [er(2), er(8), er(9)]]]);
+    const c = edgesOffRows([an(1, 5, 6), an(2, 8, 9), an(3, 10, 11)], rows);
+    expect(c.start_off_rows).toEqual(['s: ep 1 START ch5, its rows say 4 (first-showing-before) — A10; the repair\'s, or a hold\'s to rule']);
+    expect(c.end_off_rows).toEqual(['s: ep 1 END ch6, its rows say 7 (first-showing-after) — A47; the repair\'s, or a hold\'s to rule']);
+    expect(c.edge_beyond_rows).toEqual(['s: ep 2 START ch8: a first showing of 2 on its rows, two or more before it — a moved scene not marked so, or the START']);
+    expect(c.edges_without_rows).toEqual(['s: ep 3 START ch10 END ch11: no chapter rows; its edges are unread (RM78)']);
+  });
+  it('a ruled hold is never listed; a derivation-tier anchor is not read', () => {
+    const rows = new Map([[edgeKey('s', 1), [er(5), er(6), er(7, 'partially_adapted')]]]);
+    expect(edgesOffRows([an(1, 5, 6)], rows, (_s, _e, edge) => (edge === 'end' ? { value: 6 } : undefined)).end_off_rows).toEqual([]);
+    expect(edgesOffRows([an(1, 5, 6, 'afg')], rows).end_off_rows).toEqual([]);
   });
 });

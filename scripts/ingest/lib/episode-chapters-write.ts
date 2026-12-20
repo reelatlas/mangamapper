@@ -27,6 +27,7 @@ import { createHash } from 'node:crypto';
 import {
   EPISODE_CHAPTER_CERTAINTIES,
   EPISODE_CHAPTER_COLUMNS,
+  EPISODE_CHAPTER_STORY_WEIGHTS,
   EPISODE_CHAPTER_COLUMN_KINDS,
   EPISODE_CHAPTER_EXTENTS,
   EPISODE_CHAPTER_SOURCE_KINDS,
@@ -157,7 +158,7 @@ export function listsOf(rows: readonly StoredEpisodeChapterRow[]): PositionList[
 
 /** the integer column's bounds: a whole number from -2,147,483,648 up, below 2,147,483,648 */
 const INT_MIN = -(2 ** 31), INT_MAX = 2 ** 31;
-const WORDS = { written_by: EPISODE_CHAPTER_WRITERS, extent: EPISODE_CHAPTER_EXTENTS, certainty: EPISODE_CHAPTER_CERTAINTIES, source_kind: EPISODE_CHAPTER_SOURCE_KINDS } as const;
+const WORDS = { written_by: EPISODE_CHAPTER_WRITERS, extent: EPISODE_CHAPTER_EXTENTS, story_weight: EPISODE_CHAPTER_STORY_WEIGHTS, certainty: EPISODE_CHAPTER_CERTAINTIES, source_kind: EPISODE_CHAPTER_SOURCE_KINDS } as const;
 /** what a text column cannot hold (the fix round on 98fd501d, decision 8): a NUL character, which Postgres text
  * refuses, or a lone surrogate, which is not well-formed Unicode */
 const LONE_SURROGATE = /[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(?<![\uD800-\uDBFF])[\uDC00-\uDFFF]/;
@@ -563,7 +564,7 @@ export const applyFlags = (plan: WritePlan): string =>
 const CHUNK_LISTS = 100;
 const rowPayload = (r: StoredEpisodeChapterRow) => ({
   work: r.work, volume: r.volume, chapter: r.chapter, extent: r.extent, pages_from: r.pages_from, pages_to: r.pages_to, reshown: r.reshown,
-  first_episode: r.first_episode, note: r.note, written_by: r.written_by, source_kind: r.source_kind, certainty: r.certainty, verdict: r.verdict,
+  first_episode: r.first_episode, note: r.note, written_by: r.written_by, source_kind: r.source_kind, certainty: r.certainty, verdict: r.verdict, story_weight: r.story_weight,
 });
 /** a source as the functions take it: every column but the position's, in READ_FROM_ENTRY_KEYS' order (RM96) */
 const sourcePayload = (e: ReadFromEntry) => Object.fromEntries(READ_FROM_ENTRY_KEYS.map((k) => [k, e[k]]));

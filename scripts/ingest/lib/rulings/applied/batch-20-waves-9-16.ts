@@ -367,7 +367,7 @@ const W14_END_OVERRIDE: RulingEntry<EndOverride>[] = [
   // THE FANDOM-ONLY FORK (both verifiers): a trailing share asserted by the
   // fandom's straddle mark ALONE (coco13 / Toei stop one short, no teaser
   // wording). B held ep 70 (249), E held ep 87 (303), D advanced ep 80 (281).
-  // The alternative — ADVANCE under the unproven-tail convention, { 70: 250,
+  // The alternative — ADVANCE under the convention for an unsized tail (A47 of 2026-09-02, retired 2026-12-20), { 70: 250,
   // 96: 335 } — was NOT taken.
   { seriesId: DAI, ruleId: 'R3', value: { episode: 80, end_chapter: 280, delivered: 281 }, reason: "HOLD — Sean ruled 2026-09-03: a tail's existence needs two sources before its size is a question (R3 before A47); hold, keep the share in chapters_adapted, the partial notes it single-source. 70 (249) and 87 (303) stand as delivered under the same ruling", ruledBy: 'Sean', ruledOn: D3, cite: [`${OUT}/${DAI}-w14d.json`, V14ABD, V14CEFG, S14, '§12.104'] },
 ];

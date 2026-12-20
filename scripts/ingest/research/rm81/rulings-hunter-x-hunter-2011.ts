@@ -27,6 +27,8 @@
 // header: "a stored NULL START or END cannot be filled through this writer as a change"), and every repaired row but
 // ep 83 holds END only. Their STARTs and sentences are stated as changes against the "null" the verdict read, so the
 // dry run shows each refusal; nothing works around it.
+// 2026-12-20 (RM101): `few_pages` retired with A10's and A47's five pages; the rows this package wrote as few_pages
+// were moved to partially_adapted by 20261220100000, and the word here follows them. Applied; never run again (P34).
 import { readFileSync } from 'node:fs';
 import type { NewAnnotation, ResearchChange } from '../../lib/anchor-research-write';
 import type { AnnotationCorrection } from '../../lib/annotation-research-write';
@@ -83,7 +85,7 @@ export const CORRECTIONS: AnnotationCorrection[] = [
 // the lists: rows read from the sentence (a bare number or a range is whole; a share is its extent, the pages in its
 // note), and the sources the verdict gives that episode's list
 const row = (episode: number, seq: number, chapter: number, extent: EpisodeChapterExtent, note: string | null): StoredEpisodeChapterRow =>
-  ({ series_id: S, episode, watch_position: null, seq, work: null, volume: null, chapter, extent, pages_from: null, pages_to: null, reshown: false, first_episode: null, note, written_by: 'manual', source_kind: null, certainty: 'researched', verdict: VERDICT });
+  ({ series_id: S, episode, watch_position: null, seq, work: null, volume: null, chapter, extent, story_weight: null, pages_from: null, pages_to: null, reshown: false, first_episode: null, note, written_by: 'manual', source_kind: null, certainty: 'researched', verdict: VERDICT });
 export const partsOf = (sentence: string): string[] => {
   const out: string[] = []; let depth = 0, cur = '';
   for (const ch of sentence) { if (ch === '(') depth++; if (ch === ')') depth--; if (ch === ',' && depth === 0) { out.push(cur.trim()); cur = ''; } else cur += ch; }
@@ -114,10 +116,10 @@ export const sourceOf = (s: VSource | string, episode: number, chapter: number |
   return { chapter: chapter ?? (page ? Number(page[1]) : null), tells, kind, site: m?.site.id ?? null, url, archived: m?.archived ?? false, read_on: '2026-12-19', lineage: `${kin?.lineage ?? 'as the verdict cites it'}; shows: ${shows}${live}`, verdict: VERDICT, written_by: 'manual' };
 };
 
-/** the extent of a share where it is not `partially_adapted`: five pages or fewer at the episode's edge (few_pages), a
+/** the extent of a share where it is not `partially_adapted`: five pages or fewer at the episode's edge (few_pages until 2026-12-20; partially_adapted since), a
  * moved scene (moved_scene: the grafts of asks 14 and 16) */
 const SHARES: Record<number, Record<number, EpisodeChapterExtent>> = {
-  80: { 204: 'moved_scene' }, 87: { 197: 'moved_scene' }, 94: { 218: 'few_pages' }, 116: { 273: 'few_pages' }, 120: { 281: 'few_pages', 283: 'few_pages' },
+  80: { 204: 'moved_scene' }, 87: { 197: 'moved_scene' }, 94: { 218: 'partially_adapted' }, 116: { 273: 'partially_adapted' }, 120: { 281: 'partially_adapted', 283: 'partially_adapted' },
 };
 export const LISTS: { episode: number; sentence: string; rows: StoredEpisodeChapterRow[]; read_from: ReadFromEntry[] }[] = [...REPAIRED, 136]
   .filter((ep) => V.repairs.some((r) => r.episode === ep && r.field === 'chapters_adapted'))

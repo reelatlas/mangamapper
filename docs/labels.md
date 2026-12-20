@@ -1,8 +1,8 @@
 # Labels — the words that classify an episode, a series and a related work
 
-> GENERATED from `scripts/ingest/lib/labels/*.ts` by `scripts/restructure/gen-labels.ts` — do not edit by hand. A word is added, renamed or retired in its record; `labels.test.ts` holds the records to the baseline of 2026-12-17-rm96 (RM58).
+> GENERATED from `scripts/ingest/lib/labels/*.ts` by `scripts/restructure/gen-labels.ts` — do not edit by hand. A word is added, renamed or retired in its record; `labels.test.ts` holds the records to the baseline of 2026-12-20-rm101 (RM58).
 
-- questions: 29 · values: 135 (in use 90 · agreed 41 · retired 4) · stored words on a value: 157 · stored words on no value: 16
+- questions: 29 · values: 136 (in use 90 · agreed 41 · retired 5) · stored words on a value: 158 · stored words on no value: 17
 
 ## An episode, and a related work
 
@@ -125,7 +125,7 @@ How is the material handled? · `treated` · Any number
 | Out of order | `out_of_order` | The source's events in another order | in use (labels page) | `episode_annotations.kind` `rearranged` |
 | Shortened | `shortened` | Chapters cut down | in use (labels page) | `episode_annotations.kind` `abridged`; `episode_chapters.extent` `shortened` |
 | Partially adapted | `partially_adapted` | Only part of the chapter, or of the chapters, it covers | in use (labels page) | `episode_annotations.kind` `partial`; `episode_chapters.extent` `partially_adapted` |
-| A few pages | `a_few_pages` | Five pages or fewer at an episode's edge, owned by the neighboring episode | in use (RM78) | `episode_chapters.extent` `few_pages` |
+| A few pages | `few_pages` | Five pages or fewer at an episode's edge, owned by the neighboring episode — A10 and A47 ruled again 2026-12-20: no page count decides an edge | retired (RM78) | `episode_chapters.extent` `few_pages` |
 | Minor changes | `minor_changes` | The same events, with small differences in staging or detail | in use (labels page) | `episode_annotations.kind` `divergence` [look] (430 on a canon episode, 282 on a filler one, 133 on a mixed one. The type alone cannot say which (of all 845 notes; the 3 that record a recap are among them)) |
 | Different events | `different_events` | What happens is not what the source has | in use (labels page) | `episode_annotations.kind` `divergence` [look] (430 on a canon episode, 282 on a filler one, 133 on a mixed one. The type alone cannot say which (of all 845 notes; the 3 that record a recap are among them)) |
 | Loosely follows | `loosely_follows` | Echoes the arc's shape, a beat or an outcome, and adapts no scene | in use (labels page) | `episode_annotations.kind` `loose_parallel` |
@@ -143,6 +143,7 @@ What is it to the story? · `story_weight` · One
 | Turning point | `turning_point` | The story turns on it: a death, a reveal, an arc's end | agreed (labels page) | my rulings: “load-bearing” |
 | Main story | `main_story` | Ordinary main-story material | agreed (labels page) |  |
 | Side story | `side_story` | From the source, outside the main line: a one-shot, an extra chapter | in use (labels page) | `episode_annotations.kind` `side_story` (Moves from a note to its own answer) |
+| Glimpse | `glimpse` | A piece that carries no story (a panel, a reaction shot): noted, and it never sets an episode's START or END | in use (RM101) | `episode_chapters.story_weight` `glimpse` |
 
 ## Material that is not in the source
 
@@ -434,3 +435,4 @@ A column left empty on purpose, and AniList's own relation words, kept as AniLis
 | `chapter_anchors.continue_source` | nothing set | left empty |  |
 | `episode_chapters.reshown` | `false` | left empty |  |
 | `episode_chapters.source_kind` | nothing set | left empty | Where the row was read is not stored yet |
+| `episode_chapters.story_weight` | nothing set | left empty | Not said |

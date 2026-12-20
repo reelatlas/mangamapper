@@ -47,7 +47,7 @@ const src = (url: string | null, kind: ReadFromEntry['kind'], site: string | nul
   ({ chapter, tells, kind, site, url, archived: false, read_on: '2026-12-19', lineage, verdict, written_by: 'manual' });
 
 const row = (episode: number, seq: number, chapter: number, extent: StoredEpisodeChapterRow['extent'], note: string | null, verdict: string): StoredEpisodeChapterRow =>
-  ({ series_id: S, episode, watch_position: null, seq, work: null, volume: null, chapter, extent, pages_from: null, pages_to: null, reshown: false, first_episode: null, note, written_by: 'manual', source_kind: null, certainty: 'researched', verdict });
+  ({ series_id: S, episode, watch_position: null, seq, work: null, volume: null, chapter, extent, story_weight: null, pages_from: null, pages_to: null, reshown: false, first_episode: null, note, written_by: 'manual', source_kind: null, certainty: 'researched', verdict });
 
 export const LISTS: { episode: number; rows: StoredEpisodeChapterRow[]; read_from: ReadFromEntry[] }[] = [
   {

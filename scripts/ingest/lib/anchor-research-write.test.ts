@@ -7,6 +7,7 @@ import { ENTRIES as STANDING, standingAnnotationHolds } from './rulings/standing
 import { unruledLines } from '../research/batch26/w1-common';
 import { isRearrangementAnchor, REARRANGEMENT_KINDS } from './rearrangement';
 import { EPISODE_CHAPTER_DERIVATION_WRITERS, EPISODE_CHAPTER_RESEARCH_WRITERS } from './episode-chapters';
+import { edgeKey, type EdgeRow } from './episode-edges';
 
 vi.mock('./db', async () => (await import('./fixtures/fake-db')).fakeDbModule(() => { throw new Error('no database in this test'); }));
 
@@ -16,6 +17,9 @@ const input = (anchors: StoredAnchor[], type = 'canon'): ResearchInput => ({
   types: anchors.map((a) => ({ series_id: a.series_id, number: a.episode, type })),
   bounds: new Map([['s', [{ volume: 1, chapter_start: 1, chapter_end: 6 }, { volume: 2, chapter_start: 7, chapter_end: 12 }]]]),
 });
+/** a position's chapter rows as A10 and A47 read them (lib/episode-edges.ts), keyed as the writer keys them */
+const er = (unit: number, extent: EdgeRow['extent'] = 'whole', more: Partial<EdgeRow> = {}): EdgeRow => ({ unit, extent, reshown: false, ...more });
+const rowsAt = (...at: [number, EdgeRow[]][]): Map<string, EdgeRow[]> => new Map(at.map(([ep, rs]) => [edgeKey('s', ep), rs]));
 const change = (o: Partial<ResearchChange>): ResearchChange => ({ series_id: 's', episode: 2, field: 'chapters_adapted', old: '5-6', new: '5, 6 (part)', why: 'w', ...o });
 
 describe('planResearchedChanges', () => {
@@ -90,25 +94,20 @@ describe('planResearchedChanges', () => {
       expect(plan.positions[0].changes.map((c) => [c.field, c.old, c.new])).toEqual([['start_chapter', null, 5], ['chapters_adapted', null, '5-6']]);
       expect(plan.positions[0].set).toEqual({ chapters_adapted: '5-6', start_chapter: 5, chapter: 6, volume: 1, source: 'manual' });
       expect(plan.positions[0].expect).toEqual({ chapters_adapted: null, start_chapter: null, chapter: 6, volume: 1, source: 'afg' });
-      expect(plan.positions[0].gates).toEqual(expect.arrayContaining(['A10 START 5 holds (lead-is-start)', expect.stringMatching(/^A47 END 6 holds/), 'tier afg -> manual (P8)']));
+      expect(plan.positions[0].gates).toEqual(expect.arrayContaining(['A10, A47: the position holds no chapter rows; its edges are not read (RM78)', 'tier afg -> manual (P8)']));
       expect(researchApplyFlags(plan)).toBe(`--apply --expect-changes 2 --expect-plan ${plan.hash}`);
     });
     it('a NULL START filled is held where A10 moves it, never forced', () => {
-      const plan = planResearchedChanges(input([bare({ chapters_adapted: '4 (the second half), 5-6' })]), [change({ field: 'start_chapter', old: null, new: '5' })]);
-      expect(plan.positions[0].held).toEqual([expect.stringMatching(/^A10 would move START 5 -> 4/)]);
+      const plan = planResearchedChanges({ ...input([bare({ chapters_adapted: '4 (the second half), 5-6' })]), rows: rowsAt([2, [er(4, 'partially_adapted'), er(5), er(6)]]) }, [change({ field: 'start_chapter', old: null, new: '5' })]);
+      expect(plan.positions[0].held).toEqual(['A10 would move START 5 -> 4 (first-showing-before)']);
       expect(researchApplyFlags(plan)).toBeNull();
     });
-    it('a NULL START filled is the previous position\'s next START (A47 on ep - 1)', () => {
-      const stored = [row({ episode: 1, start_chapter: 3, chapter: 5, chapters_adapted: '3-4, 5 (teaser)' }), bare({ chapters_adapted: '5 (rest), 6' })];
-      const plan = planResearchedChanges(input(stored), [change({ field: 'start_chapter', old: null, new: '5' })]);
-      expect(plan.positions[0].held).toEqual([expect.stringMatching(/^A47 would move END 5 -> 4 on ep 1, against this START 5/)]);
-    });
     it('a NULL sentence filled alone keeps the stored START and END; A10 reads it', () => {
-      const plan = planResearchedChanges(input([row({ episode: 2, chapters_adapted: null })]), [change({ old: null, new: '5-6' })]);
+      const plan = planResearchedChanges({ ...input([row({ episode: 2, chapters_adapted: null })]), rows: rowsAt([2, [er(5), er(6)]]) }, [change({ old: null, new: '5-6' })]);
       expect(plan.refused).toEqual([]);
       expect(plan.positions[0].set).toMatchObject({ chapters_adapted: '5-6', start_chapter: 5, chapter: 6 });
       expect(plan.positions[0].expect).toMatchObject({ chapters_adapted: null });
-      expect(plan.positions[0].gates).toContain('A10 START 5 holds (lead-is-start)');
+      expect(plan.positions[0].gates).toEqual(expect.arrayContaining(['A10 START 5 holds on its rows', 'A47 END 6 holds on its rows']));
     });
     it('`old: null` against a stored value is refused, both named; one already at its new stands', () => {
       const plan = planResearchedChanges(input([row({ episode: 2 })]), [change({ field: 'start_chapter', old: null, new: '4' }), change({ old: null, new: '5, 6 (part)' })]);
@@ -126,57 +125,24 @@ describe('planResearchedChanges', () => {
       expect(plan.positions).toEqual([]);
     });
   });
-  it('a START change is read against the stored previous position\'s END (A47 on ep - 1)', () => {
-    const stored = [row({ episode: 2, chapter: 7, chapters_adapted: '5-6, 7 (teaser)', volume: 2 }), row({ episode: 3, start_chapter: 8, chapter: 9, chapters_adapted: '7 (rest), 8-9', volume: 2 })];
-    const plan = planResearchedChanges(input(stored), [change({ episode: 3, field: 'start_chapter', old: '8', new: '7' })]);
-    expect(plan.positions[0].held).toEqual([expect.stringMatching(/^A47 would move END 7 -> 6 on ep 2, against this START 7/)]);
-    expect(researchApplyFlags(plan)).toBeNull();
-  });
-  // the neighbor table (the writer's header), one case a row; ep 2 ends on a teaser of ch 7, ep 3 starts on 8 today
-  describe('the neighbor table', () => {
-    const pair = (o2: Partial<StoredAnchor> = {}) => [row({ episode: 2, chapter: 7, chapters_adapted: '5-6, 7 (teaser)', volume: 2, ...o2 }), row({ episode: 3, start_chapter: 8, chapter: 9, chapters_adapted: '7 (rest), 8-9', volume: 2 })];
-    const start7 = change({ episode: 3, field: 'start_chapter', old: '8', new: '7' });
-    const heldOf = (p: ReturnType<typeof planResearchedChanges>) => p.positions.flatMap((x) => x.held);
-    it('next absent: the END is read against no next START (the tail stands)', () => {
-      const plan = planResearchedChanges(input([row({ episode: 2, chapter: 7, chapters_adapted: '5-7' })]), [change({ old: '5-7', new: '5-6, 7 (teaser)' })]);
-      expect(plan.positions[0].gates).toContain('A47 END 7 holds (no-next; next START none)');
-    });
-    it('next present, not planned (here a filler row): the END is read against its stored START', () => {
-      const st = [row({ episode: 2, chapter: 7, chapters_adapted: '5-7' }), row({ episode: 3, start_chapter: 7, chapter: 9, chapters_adapted: null })];
-      const plan = planResearchedChanges({ ...input(st), types: [{ series_id: 's', number: 2, type: 'canon' }, { series_id: 's', number: 3, type: 'filler' }] }, [change({ old: '5-7', new: '5-6, 7 (teaser)' })]);
-      expect(heldOf(plan)).toEqual([expect.stringMatching(/^A47 would move END 7 -> 6/)]);
-    });
-    it('next planned: the END is read against its planned START', () => {
-      const plan = planResearchedChanges(input(pair({ chapters_adapted: '5-7' })), [start7, change({ old: '5-7', new: '5-6, 7 (teaser)' })]);
-      expect(heldOf(plan)).toEqual([expect.stringMatching(/^A47 would move END 7 -> 6 \(/)]);
-    });
-    it('previous, this START unchanged: nothing is read on it', () => {
-      const plan = planResearchedChanges(input(pair()), [change({ episode: 3, old: '7 (rest), 8-9', new: '7 (rest), 8, 9' })]);
+  // A10 and A47 since 2026-12-20 (my call 5 of RM81 wave 2): each edge on its own position's rows, never a neighbor's
+  describe('the edges, on the position\'s own rows', () => {
+    it('reads no neighbor: ep 3\'s START moved onto a chapter ep 2 ends in is a shared chapter, both stand', () => {
+      const stored = [row({ episode: 2, chapter: 7, chapters_adapted: '5-6, 7 (p.1-3)', volume: 2 }), row({ episode: 3, start_chapter: 8, chapter: 9, chapters_adapted: '7 (p.4-19), 8-9', volume: 2 })];
+      const rows = rowsAt([2, [er(5), er(6), er(7, 'partially_adapted')]], [3, [er(7, 'partially_adapted'), er(8), er(9)]]);
+      const plan = planResearchedChanges({ ...input(stored), rows }, [change({ episode: 3, field: 'start_chapter', old: '8', new: '7' })]);
+      expect(plan.positions[0].held).toEqual([]);
+      expect(plan.positions[0].gates).toEqual(expect.arrayContaining(['A10 START 7 holds on its rows', 'A47 END 9 holds on its rows']));
       expect(plan.positions[0].gates.join()).not.toMatch(/ep 2/);
     });
-    it('previous absent: nothing is read, nothing held', () => {
-      expect(heldOf(planResearchedChanges(input([pair()[1]]), [start7]))).toEqual([]);
+    it('the rows the package writes win over the stored ones', () => {
+      const plan = planResearchedChanges({ ...input([row({ episode: 2 })]), rows: rowsAt([2, [er(4, 'partially_adapted'), er(5), er(6)]]) }, [change({})], { rows: rowsAt([2, [er(5), er(6)]]) });
+      expect(plan.positions[0].held).toEqual([]);
     });
-    it('previous present, not planned, with no sentence: read, and nothing to move', () => {
-      expect(heldOf(planResearchedChanges(input(pair({ chapters_adapted: null })), [start7]))).toEqual([]);
-    });
-    it('previous present and only LISTED (its change already stands, or its old is its new): read as stored, held', () => {
-      for (const listed of [change({ old: '5-7', new: '5-6, 7 (teaser)' }), change({ old: '5-6, 7 (teaser)', new: '5-6, 7 (teaser)' })]) {
-        const plan = planResearchedChanges(input(pair()), [start7, listed]);
-        expect(plan.positions.map((x) => x.episode)).toEqual([3]);
-        expect(heldOf(plan)).toEqual([expect.stringMatching(/^A47 would move END 7 -> 6 on ep 2, against this START 7/)]);
-      }
-    });
-    it('previous planned (its END lowered off the teaser): read once, on its own row at its planned END; nothing held', () => {
-      const plan = planResearchedChanges(input(pair()), [start7, change({ field: 'end_chapter', old: '7', new: '6' })]);
-      expect(heldOf(plan)).toEqual([]);
-      expect(plan.positions.find((x) => x.episode === 3)!.gates.join()).not.toMatch(/on ep 2/);
-      expect(researchApplyFlags(plan)).toMatch(/--expect-changes 2 /);
-    });
-    it('previous planned: read on its own row, against this planned START', () => {
-      const plan = planResearchedChanges(input(pair({ chapters_adapted: '5-7' })), [start7, change({ old: '5-7', new: '5-6, 7 (teaser)' })]);
-      expect(plan.positions.find((x) => x.episode === 2)!.held).toEqual([expect.stringMatching(/^A47 would move END 7 -> 6 \(/)]);
-      expect(plan.positions.find((x) => x.episode === 3)!.gates.join()).not.toMatch(/on ep 2/);
+    it('a position with no rows has its edges unread, said in its gates, never held', () => {
+      const plan = planResearchedChanges(input([row({ episode: 2 })]), [change({})]);
+      expect(plan.positions[0].gates).toContain('A10, A47: the position holds no chapter rows; its edges are not read (RM78)');
+      expect(plan.positions[0].held).toEqual([]);
     });
   });
   it('a START or END equal to the stored number written another way ("5.0" on 5) is no change: no tier move', () => {
@@ -203,17 +169,26 @@ describe('planResearchedChanges', () => {
     const plan = planResearchedChanges(input([row({ episode: 2 })], 'filler'), [change({})]);
     expect(plan.positions[0].held).toEqual(['A1: a filler row carries no anchor; refused']);
   });
-  it('A10: a START the leading partial moves is held, never forced', () => {
-    const plan = planResearchedChanges(input([row({ episode: 2 })]), [change({ new: '4 (the second half), 5-6' })]);
-    expect(plan.positions[0].held[0]).toMatch(/^A10 would move START 5 -> 4/);
+  it('A10: a first showing of the chapter before START, at any size, moves it: held, never forced', () => {
+    const plan = planResearchedChanges({ ...input([row({ episode: 2 })]), rows: rowsAt([2, [er(4, 'partially_adapted', { story_weight: null }), er(5), er(6)]]) }, [change({ new: '4 (p.18-19), 5-6' })]);
+    expect(plan.positions[0].held).toEqual(['A10 would move START 5 -> 4 (first-showing-before)']);
     expect(researchApplyFlags(plan)).toBeNull();
+    // a re-shown page, a moved scene and a glimpse never do
+    for (const lead of [er(4, 'partially_adapted', { reshown: true }), er(4, 'moved_scene'), er(4, 'partially_adapted', { story_weight: 'glimpse' })]) {
+      expect(planResearchedChanges({ ...input([row({ episode: 2 })]), rows: rowsAt([2, [lead, er(5), er(6)]]) }, [change({})]).positions[0].held).toEqual([]);
+    }
   });
-  it('A47: an END the trailing scrap moves is held, read against the planned START of ep + 1', () => {
-    const stored = [row({ episode: 2, chapter: 7, chapters_adapted: '5-7' }), row({ episode: 3, start_chapter: 8, chapter: 9, chapters_adapted: '8-9' })];
-    const ch = [change({ old: '5-7', new: '5-6, 7 (teaser)' })];
-    expect(planResearchedChanges(input(stored), ch).positions[0].held).toEqual([]); // the stored ep 3 starts on 8: the tail is no one's
-    const plan = planResearchedChanges(input(stored), [...ch, change({ episode: 3, field: 'start_chapter', old: '8', new: '7' })]);
-    expect(plan.positions[0].held[0]).toMatch(/^A47 would move END 7 -> 6/);
+  it('A10 and A47: a story row two chapters or more beyond an edge holds the position for curation', () => {
+    const plan = planResearchedChanges({ ...input([row({ episode: 2 })]), rows: rowsAt([2, [er(2), er(5), er(6), er(9)]]) }, [change({})]);
+    expect(plan.positions[0].held).toEqual([
+      'A10: a first showing of 2, two chapters or more before START 5: a moved scene not marked so, or the START; curate',
+      'A47: a first showing of 9, two chapters or more past END 6: a moved scene not marked so, or the END; curate',
+    ]);
+  });
+  it('A47: a first-time tail of the chapter after END, at any size, moves it; a later scene pulled forward does not (call 3)', () => {
+    const plan = planResearchedChanges({ ...input([row({ episode: 2 })]), rows: rowsAt([2, [er(5), er(6), er(7, 'partially_adapted')]]) }, [change({ new: '5-6, 7 (p.1-3)' })]);
+    expect(plan.positions[0].held).toEqual(['A47 would move END 6 -> 7 (first-showing-after)']);
+    expect(planResearchedChanges({ ...input([row({ episode: 2 })]), rows: rowsAt([2, [er(5), er(6), er(7, 'moved_scene')]]) }, [change({})]).positions[0].held).toEqual([]);
   });
   it('derives the volume of a moved END from the boundary table', () => {
     const plan = planResearchedChanges(input([row({ episode: 2, chapter: 7, volume: 2, chapters_adapted: '5-7' })]), [change({ old: '5-7', new: '5-6' }), change({ field: 'end_chapter', old: '7', new: '6' })]);
@@ -407,14 +382,14 @@ describe('first positions', () => {
     const plan = planResearchedChanges(typed(stored, { 6: 'canon', 7: 'canon' }), [], { ...check, firsts: [first({ episode: 6, sentence: '11', start: '11', end: '11' })] });
     expect(plan.firsts[0].held).toEqual([expect.stringMatching(/^A41 back-jump made: this END 11 puts ep 7's END 9 below it/)]);
   });
-  it('a first position\'s START is read against the stored ep - 1\'s END, unless the plan deletes that row', () => {
-    const teaser = { ...row({ episode: 2, chapter: 7, chapters_adapted: '5-6, 7 (teaser)', volume: 2 }), continue_chapter: null, continue_kind: null, continue_note: null, continue_source: null };
-    const third = first({ episode: 3, sentence: '7 (rest), 8', start: '7', end: '8' });
-    const read = planResearchedChanges(typed([teaser], { 2: 'canon', 3: 'canon' }), [], { ...check, firsts: [third] });
-    expect(read.firsts[0].held).toEqual([expect.stringMatching(/^A47 would move END 7 -> 6 on ep 2, against this START 7/)]);
-    const gone = planResearchedChanges(typed([teaser], { 2: 'filler', 3: 'canon' }), [], { ...check, firsts: [third], deletions: [{ series_id: 's', episode: 2, rule: 'A1', why: 'w' }] });
-    expect(gone.firsts[0].held).toEqual([]);
-    expect(gone.firsts[0].gates.join()).not.toMatch(/on ep 2/);
+  it('a first position\'s edges are read on the rows the package writes for it, never on ep - 1', () => {
+    const teaser = { ...row({ episode: 2, chapter: 7, chapters_adapted: '5-6, 7 (p.1-3)', volume: 2 }), continue_chapter: null, continue_kind: null, continue_note: null, continue_source: null };
+    const third = first({ episode: 3, sentence: '7 (p.4-19), 8', start: '7', end: '8' });
+    const read = planResearchedChanges(typed([teaser], { 2: 'canon', 3: 'canon' }), [], { ...check, firsts: [third], rows: rowsAt([3, [er(7, 'partially_adapted'), er(8)]]) });
+    expect(read.firsts[0].held).toEqual([]);
+    expect(read.firsts[0].gates).toEqual(expect.arrayContaining(['A10 START 7 holds on its rows', 'A47 END 8 holds on its rows']));
+    const moved = planResearchedChanges(typed([teaser], { 2: 'canon', 3: 'canon' }), [], { ...check, firsts: [third], rows: rowsAt([3, [er(6, 'partially_adapted'), er(7, 'partially_adapted'), er(8)]]) });
+    expect(moved.firsts[0].held).toEqual(['A10 would move START 7 -> 6 (first-showing-before)']);
   });
   it('a plan of changes alone hashes as main\'s writer hashed it (pinned: a printed apply line holds)', () => {
     // the literals are what origin/main 1fffa26f's planResearchedChanges gives for these two plans (computed 2026-12-16)
@@ -474,14 +449,9 @@ describe('first positions', () => {
       expect(plan.changes).toBe(11);
       expect(plan.firsts.map((f) => f.set.volume)).toEqual([1, 1, 2, 2, 2, 3, 2, 3, 3, 3]);
     });
-    it('reads each END against the next planned START, and ep 10\'s against none: the deleted carrier is absent', () => {
+    it('reads each first position\'s edges on its own rows: none stored or planned here, so none is read', () => {
       const plan = planResearchedChanges(season(), [], { ...check, firsts, deletions: del() });
-      expect(plan.firsts[0].gates).toContain('A47 END 2 holds (tail-not-end; next START 4)');
-      expect(plan.firsts[9].gates).toContain('A47 END 14 holds (sole-segment; next START none)');
-      expect(plan.firsts.flatMap((f) => f.gates).join('\n')).not.toMatch(/against this START/); // every previous is planned (or absent): read on its own row
-      // the carrier at ep 11 instead: deleted in the plan, ep 10 reads no next START; not deleted, it reads its START 1
-      expect(planResearchedChanges(season(11), [], { ...check, firsts, deletions: del(11) }).firsts[9].gates).toContain('A47 END 14 holds (sole-segment; next START none)');
-      expect(planResearchedChanges(season(11), [], { ...check, firsts }).firsts[9].gates).toContain('A47 END 14 holds (sole-segment; next START 1)');
+      expect(plan.firsts.every((f) => f.gates.includes('A10, A47: the position holds no chapter rows; its edges are not read (RM78)'))).toBe(true);
     });
     it('holds the back-jump at ep 7 without its legal-maker, and only it', () => {
       const plan = planResearchedChanges(season(), [], { ...check, firsts, deletions: del() });
@@ -695,10 +665,10 @@ describe('first positions', () => {
     client.from = ((t: 'chapter_anchors') => ({ ...from(t), insert: () => ({ select: async () => ({ data: [{ series_id: 's', episode: 2 }], error: null }) }) })) as typeof client.from; // the INSERT answers, no row lands
     await expect(applyResearchedPlan({ client, plan, expectChanges: 1, expectPlan: plan.hash, log: () => {} })).rejects.toThrow(/^s ep 2: read back after the INSERT, 0 rows hold the planned columns .*; one expected\./);
   });
-  it('next episode stored and not planned: the A47 hold fires for a first position', () => {
-    const stored = [row({ episode: 3, chapters_adapted: '7 (rest), 8-9', start_chapter: 7, chapter: 9, volume: 2 })];
-    const plan = planResearchedChanges(typed(stored, { 2: 'canon', 3: 'canon' }), [], { ...check, firsts: [first({ sentence: '5-6, 7 (teaser)', end: '7' })] });
-    expect(plan.firsts[0].held).toEqual([expect.stringMatching(/^A47 would move END 7 -> 6 \(/)]);
+  it('a first position\'s END is never held back by the next episode\'s START (the neighbor table retired 2026-12-20)', () => {
+    const stored = [row({ episode: 3, chapters_adapted: '7 (p.4-19), 8-9', start_chapter: 7, chapter: 9, volume: 2 })];
+    const plan = planResearchedChanges(typed(stored, { 2: 'canon', 3: 'canon' }), [], { ...check, firsts: [first({ sentence: '5-6, 7 (p.1-3)', end: '7' })], rows: rowsAt([2, [er(5), er(6), er(7, 'partially_adapted')]]) });
+    expect(plan.firsts[0].held).toEqual([]);
   });
   it('an untyped episode row holds a first position (its type decides)', () => {
     const plan = planResearchedChanges(typed([], { 2: null }), [], { ...check, firsts: [first()] });

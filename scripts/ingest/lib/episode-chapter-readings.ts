@@ -38,14 +38,17 @@ import {
 } from './episode-chapters-convert';
 import {
   EPISODE_CHAPTER_EXTENTS,
+  EPISODE_CHAPTER_STORY_WEIGHTS,
   READ_FROM_ENTRY_KEYS,
   WRITER_PROVENANCE,
   isEpisodeChapterExtent,
+  isEpisodeChapterStoryWeight,
   isEpisodeChapterWriter,
   isResearchWriter,
   type EpisodeChapterCertainty,
   type EpisodeChapterExtent,
   type EpisodeChapterSourceKind,
+  type EpisodeChapterStoryWeight,
   type EpisodeChapterWriter,
   type ReadFromEntry,
 } from './episode-chapters';
@@ -270,6 +273,9 @@ export type ReadingRow = {
   /** null only on a row counted in volumes: `volume` set, and the sentence writes it after a volume word */
   chapter: number | null;
   extent: EpisodeChapterExtent;
+  /** what the piece is to the story (lib/episode-chapters.ts, 2026-12-20): `glimpse` where it carries no story; absent
+   * or null where the words do not say */
+  story_weight?: EpisodeChapterStoryWeight | null;
   pages_from: number | null;
   pages_to: number | null;
   reshown: boolean;
@@ -330,7 +336,7 @@ export type Reading = { series_id: string; lists: ReadingList[] };
 /** the fields of the contract, at each level: any other field fails the reading, by name */
 const READING_FIELDS = ['series_id', 'lists'];
 const LIST_FIELDS = ['episode', 'sentence', 'outcome', 'rows', 'left_out', 'question', 'remark', 'sources'];
-const ROW_FIELDS = ['chapter', 'extent', 'pages_from', 'pages_to', 'reshown', 'first_episode', 'work', 'volume', 'note', 'read_from'];
+const ROW_FIELDS = ['chapter', 'extent', 'story_weight', 'pages_from', 'pages_to', 'reshown', 'first_episode', 'work', 'volume', 'note', 'read_from'];
 const LEFT_OUT_FIELDS = ['chapter', 'why', 'work'];
 
 // ————————————————————————————————— what a sentence could name
@@ -511,7 +517,7 @@ const stretchesOf = (sentence: string): Stretches => {
  * sentence where its read_from stands and holds what the row names (its chapter, or its volume) */
 function rowFailures(row: unknown, n: number, list: PacketList, names: SentenceNames, stretches: Stretches): { failures: string[]; at: number[] } {
   const at = `row ${n}`;
-  if (!isObj(row)) return { failures: [`${at} is not an object: write each row as { chapter, extent, pages_from, pages_to, reshown, first_episode, work, volume, note, read_from }`], at: [] };
+  if (!isObj(row)) return { failures: [`${at} is not an object: write each row as { chapter, extent, story_weight (optional), pages_from, pages_to, reshown, first_episode, work, volume, note, read_from }`], at: [] };
   const c = row.chapter, v = row.volume;
   const me = isNum(c) ? `${at} (chapter ${c})` : c === null && isInt(v) ? `${at} (volume ${v})` : at;
   const out: string[] = extraFields(row, ROW_FIELDS, me);
@@ -524,8 +530,8 @@ function rowFailures(row: unknown, n: number, list: PacketList, names: SentenceN
     if (!nullOr(row[k], (x) => isWhole(x, 1))) out.push(`${me}: ${k} must be a whole page number from 1 up, below ${BELOW}, or null, not ${JSON.stringify(row[k])}`);
   }
   if (isWhole(row.pages_from, 1) && isWhole(row.pages_to, 1) && row.pages_from > row.pages_to) out.push(`${me}: pages_from ${row.pages_from} is after pages_to ${row.pages_to}; write the pages in order`);
-  // decision 5 of 2026-12-16 (builder Y, decision 9): five pages or fewer is the lib's rule, never a reading's
-  if (row.extent === 'few_pages' && (row.pages_from != null || row.pages_to != null)) out.push(`${me}: few_pages is not written on a row with pages; the lib decides it from the page count (five pages or fewer, at the list's edge). Write the extent the words give (partially_adapted where they give only pages) and the pages as written`);
+  // 2026-12-20 (RM101): few_pages retired with A10's and A47's five pages; a part of any size is partially_adapted
+  if (row.story_weight !== undefined && row.story_weight !== null && !isEpisodeChapterStoryWeight(row.story_weight)) out.push(`${me}: story_weight ${JSON.stringify(row.story_weight)} is not one of ${EPISODE_CHAPTER_STORY_WEIGHTS.join(', ')}, or null`);
   if (typeof row.reshown !== 'boolean') out.push(`${me}: reshown must be true or false`);
   if (!nullOr(row.first_episode, (x) => isWhole(x, 0))) out.push(`${me}: first_episode must be a whole episode number from 0 up, below ${BELOW}, or null`);
   else if (row.first_episode !== null && row.reshown !== true) out.push(`${me}: first_episode is set but reshown is not true; a first episode is named only for a chapter shown again`);
@@ -725,6 +731,7 @@ export type ReadingStoredRow = {
   /** null only on a row counted in volumes */
   chapter: number | null;
   extent: EpisodeChapterExtent;
+  story_weight: EpisodeChapterStoryWeight | null;
   pages_from: number | null;
   pages_to: number | null;
   reshown: boolean;
@@ -742,36 +749,13 @@ export type ReadingRows = {
   needsResearch: { episode: number; question: string }[];
 };
 
-/** five pages or fewer: the most a chapter's pages may come to for the lib to call it a few pages */
-export const FEW_PAGES = 5;
-/** decision 5 of 2026-12-16 (builder Y, decision 9): the extents of a list's rows once the lib has set `few_pages` from
- * the pages. A chapter (of its work) is a few pages when it is the first or the last chapter row of its list (a volume
- * row at either end is skipped over) and every row of it carries both page ends, together FEW_PAGES pages or fewer.
- * DECISION 5'S READING (builder Y, held by the fix round on 98fd501d): the rule applies only to rows the reading wrote
- * `partially_adapted` and not re-shown. A whole chapter whose pages say where it sits (decision 11), a shortened one, a
- * moved scene and a re-shown scrap keep what their words give, and so does a chapter with any such row */
-export function extentsByPages(rows: readonly ReadingRow[]): EpisodeChapterExtent[] {
-  const out = rows.map((r) => r.extent);
-  if (!rows.length) return out;
-  const unit = (r: ReadingRow) => (r.chapter === null ? null : JSON.stringify([r.work ?? null, r.chapter]));
-  // the edge is the first and the last chapter row: a volume row at either end is skipped over (the fix round's decision 3)
-  const chapters = rows.filter((r) => r.chapter !== null);
-  if (!chapters.length) return out;
-  for (const edge of new Set([unit(chapters[0]), unit(chapters[chapters.length - 1])])) {
-    if (edge === null) continue;
-    const of = rows.flatMap((r, k) => (unit(r) === edge ? [k] : []));
-    const scrap = of.every((k) => {
-      const r = rows[k];
-      return r.extent === 'partially_adapted' && !r.reshown && r.pages_from !== null && r.pages_to !== null;
-    });
-    if (scrap && of.reduce((n, k) => n + rows[k].pages_to! - rows[k].pages_from! + 1, 0) <= FEW_PAGES) for (const k of of) out[k] = 'few_pages';
-  }
-  return out;
-}
+// FEW_PAGES and extentsByPages (decision 5 of 2026-12-16: the lib set `few_pages` on an edge chapter of five pages or
+// fewer) retired 2026-12-20 with A10's and A47's five pages (RM101, my call 5 of RM81 wave 2): a row keeps the extent
+// its reading gives.
 
 /** a checked reading and its packet → the stored rows. Refused (thrown) on a reading the check fails, and on a list
  * whose position's writer is not one of the table's words. `verdict` is the reading's file, as the caller names it.
- * The extents are the reading's, with few_pages set by the lib from the pages (extentsByPages) */
+ * The extents and story weights are the reading's (since 2026-12-20 no extent is set from a page count) */
 export function rowsFromReading(packet: Packet, reading: Reading, verdict: string, opts: ReadFromRequirement = {}): ReadingRows {
   const c = checkReading(packet, reading, opts);
   if (!c.ok) throw new Error(`the reading of ${packet.series_id} fails its check; run check-episode-chapter-readings.ts and fix it first`);
@@ -783,13 +767,12 @@ export function rowsFromReading(packet: Packet, reading: Reading, verdict: strin
     if (a.outcome === 'needs_research') { out.needsResearch.push({ episode: list.episode, question: a.question! }); continue; }
     if (!isEpisodeChapterWriter(list.writer)) throw new Error(`${packet.series_id} ep ${list.episode}: its position's writer ${JSON.stringify(list.writer)} is not one of the table's words`);
     const own = WRITER_PROVENANCE[list.writer];
-    const extents = extentsByPages(a.rows);
     out.lists.push({
       series_id: packet.series_id,
       episode: list.episode,
       rows: a.rows.map((r, k) => ({
         series_id: packet.series_id, episode: list.episode, watch_position: null, seq: k + 1,
-        work: r.work, volume: r.volume, chapter: r.chapter, extent: extents[k], pages_from: r.pages_from, pages_to: r.pages_to,
+        work: r.work, volume: r.volume, chapter: r.chapter, extent: r.extent, story_weight: r.story_weight ?? null, pages_from: r.pages_from, pages_to: r.pages_to,
         reshown: r.reshown, first_episode: r.first_episode, note: r.note,
         written_by: list.writer as EpisodeChapterWriter, source_kind: own.sourceKind, certainty: own.certainty, verdict,
       })),

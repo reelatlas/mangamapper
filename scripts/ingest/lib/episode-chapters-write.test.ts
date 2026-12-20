@@ -88,7 +88,7 @@ function fakeTable(o: { holds?: number; failInsertAt?: number; failDelete?: bool
 }
 
 const row = (chapter: number): EpisodeChapterRow => ({
-  series_id: 's', episode: 1, watch_position: null, seq: chapter, work: null, volume: null, chapter, extent: 'whole', pages_from: null, pages_to: null,
+  series_id: 's', episode: 1, watch_position: null, seq: chapter, work: null, volume: null, chapter, extent: 'whole', story_weight: null, pages_from: null, pages_to: null,
   reshown: false, first_episode: null, note: null, written_by: 'afg', source_kind: 'anime_filler_guide', certainty: 'derived', verdict: null,
 });
 const rows = (n: number) => Array.from({ length: n }, (_, i) => row(i + 1));
@@ -177,7 +177,7 @@ const MIGRATION = newestDefinition('replace_episode_chapters').sql;
 
 const at = (series_id: string, episode: number | null, chapters: number[], over: Partial<StoredEpisodeChapterRow> = {}, watch_position: number | null = null): StoredEpisodeChapterRow[] =>
   chapters.map((chapter, i) => ({
-    series_id, episode, watch_position, seq: i + 1, work: null, volume: null, chapter, extent: 'whole', pages_from: null, pages_to: null,
+    series_id, episode, watch_position, seq: i + 1, work: null, volume: null, chapter, extent: 'whole', story_weight: null, pages_from: null, pages_to: null,
     reshown: false, first_episode: null, note: null, written_by: 'afg', source_kind: 'anime_filler_guide', certainty: 'derived', verdict: null, ...over,
   }));
 const manual = { written_by: 'manual', source_kind: null, certainty: 'researched' } as const;
@@ -241,7 +241,7 @@ describe("step 3, builder Y (decision 14): a row the table would refuse is refus
   const big = 2 ** 31;
   it.each([
     [{ written_by: 'scraper' }, 'written_by: "scraper" is not one of afg, manual, wiki, mu, afg-continua'],
-    [{ extent: 'sliver' }, 'extent: "sliver" is not one of whole, shortened, partially_adapted, few_pages, moved_scene'],
+    [{ extent: 'sliver' }, 'extent: "sliver" is not one of whole, shortened, partially_adapted, moved_scene'],
     [{ certainty: 'sure' }, 'certainty: "sure" is not one of derived, worked_out, researched, ruled'],
     [{ source_kind: 'a_blog' }, 'source_kind: "a_blog" is not one of anime_filler_list, anime_filler_guide, anilist, mangaupdates, wikipedia, a_fan_wiki, another_site, scan_reader'],
     [{ chapter: null, volume: null }, 'a row holds a chapter or a volume (both are empty)'],
@@ -288,7 +288,7 @@ describe("step 3, builder Y (decision 14): a row the table would refuse is refus
       ...at('s', 1, [1], { chapter: null, volume: 3 }),
       ...at('s', 2, [1], { reshown: true, first_episode: 0 }),
       ...at('s', 3, [1], { pages_from: 5 }),
-      ...at('s', 4, [1], { pages_from: 5, pages_to: 5, extent: 'few_pages' }),
+      ...at('s', 4, [1], { pages_from: 5, pages_to: 5, extent: 'partially_adapted', story_weight: 'glimpse' }),
       ...at('s', 5, [1], { ...manual, work: 'Gaiden', note: 'the duel', verdict: 'docs/r/s.json' }),
     ];
     expect(listFaults(listsOf(ok))).toEqual([]);
@@ -373,7 +373,7 @@ describe('step 3: the write (--apply)', () => {
     expect(await h.go()).toEqual({ lists: 250, rows: 500 });
     expect(store.calls.map((c) => c.lists.length)).toEqual([100, 100, 50]);
     expect(store.calls[0].lists[0]).toEqual({ series_id: 's', episode: 2, watch_position: null, replaces: [], rows: [expect.not.objectContaining({ seq: 1 }), expect.anything()] });
-    expect(Object.keys(store.calls[0].lists[0].rows[0])).toEqual(['work', 'volume', 'chapter', 'extent', 'pages_from', 'pages_to', 'reshown', 'first_episode', 'note', 'written_by', 'source_kind', 'certainty', 'verdict']);
+    expect(Object.keys(store.calls[0].lists[0].rows[0])).toEqual(['work', 'volume', 'chapter', 'extent', 'pages_from', 'pages_to', 'reshown', 'first_episode', 'note', 'written_by', 'source_kind', 'certainty', 'verdict', 'story_weight']);
     expect(store.table()).toHaveLength(501);
     expect(h.runs).toEqual([{ status: 'ok', changed: 500, note: 'ok note' }]);
   });
@@ -878,7 +878,7 @@ describe('RM96: the two migrations of the functions (their words; supabase/tests
   const ALONE = newestDefinition('replace_episode_chapters_read_from').sql.replace(/--.*$/gm, '');
   const REPLACE = MIGRATION.replace(/--.*$/gm, '');
   it('replace_episode_chapters keeps its one argument, and takes a list\'s read_from', () => {
-    expect(newestDefinition('replace_episode_chapters').file).toBe('20261217100400_episode_chapters_read_from_tells_nullable.sql');
+    expect(newestDefinition('replace_episode_chapters').file).toBe('20261220100000_episode_chapters_story_weight.sql');
     expect(REPLACE).toMatch(/l \? 'read_from' and \(jsonb_typeof\(l->'read_from'\) <> 'array' or jsonb_array_length\(l->'read_from'\) = 0\) then\s+raise exception/);
     expect(REPLACE).toMatch(/if l \? 'read_from' then\s+if exists[\s\S]*?with deleted as \(delete from public\.episode_chapters_read_from x where x\.series_id = s and x\.episode = e returning x\.id\)/);
     expect(REPLACE).toMatch(/jsonb_build_object\('read_from_deleted', cardinality\(sources_gone\), 'read_from_inserted', sources_made\) else '\{\}'::jsonb end/);
@@ -909,8 +909,20 @@ describe('RM96: the two migrations of the functions (their words; supabase/tests
     const dir = resolve(process.cwd(), 'supabase/migrations');
     const strip = (sql: string) => sql.replace(/--.*$/gm, '').replace(/\n\s*if (l \? 'read_from' and )?exists \(select 1 from jsonb_array_elements\((l->'read_from'|given)\) r where not \(r \? 'tells'\)\) then\s+raise exception [^;]*;\s+end if;/g, '').replace(/\s+/g, ' ').trim();
     const before = (f: string) => { const sql = readFileSync(resolve(dir, f), 'utf8'); return sql.slice(sql.indexOf('create or replace function')); };
-    expect(strip(MIGRATION)).toBe(strip(before('20261217100300_replace_episode_chapters_with_read_from.sql')));
+    const of = (f: string, fn: string) => { const sql = readFileSync(resolve(dir, f), 'utf8'); const from = sql.indexOf(`create or replace function public.${fn}(`); return sql.slice(from, sql.indexOf('$$;', from) + 3); };
+    expect(strip(of('20261217100400_episode_chapters_read_from_tells_nullable.sql', 'replace_episode_chapters'))).toBe(strip(of('20261217100300_replace_episode_chapters_with_read_from.sql', 'replace_episode_chapters')));
     expect(strip(newestDefinition('replace_episode_chapters_read_from').sql)).toBe(strip(before('20261217100200_replace_episode_chapters_read_from.sql')));
+  });
+  it('20261220100000 makes replace_episode_chapters and empty_episode_chapters again, word for word but story_weight among the row\'s columns, last (RM101)', () => {
+    const dir = resolve(process.cwd(), 'supabase/migrations');
+    const of = (f: string, fn: string) => { const sql = readFileSync(resolve(dir, f), 'utf8'); const from = sql.indexOf(`create or replace function public.${fn}(`); return sql.slice(from, sql.indexOf('$$;', from) + 3); };
+    const strip = (sql: string) => sql.replace(/--.*$/gm, '').replace(/,? ?'story_weight'|,? ?\b[cr]\.story_weight\b|, story_weight\b/g, '').replace(/\s+/g, ' ').trim();
+    const NEW = '20261220100000_episode_chapters_story_weight.sql';
+    expect(strip(of(NEW, 'replace_episode_chapters'))).toBe(strip(of('20261217100400_episode_chapters_read_from_tells_nullable.sql', 'replace_episode_chapters')));
+    expect(strip(of(NEW, 'empty_episode_chapters'))).toBe(strip(of('20261219200000_empty_episode_chapters.sql', 'empty_episode_chapters')));
+    expect(of(NEW, 'replace_episode_chapters').match(/story_weight/g)).toHaveLength(3);
+    expect(of(NEW, 'empty_episode_chapters').match(/story_weight/g)).toHaveLength(4);
+    expect(newestDefinition('empty_episode_chapters').file).toBe(NEW);
   });
   it.each([['replace_episode_chapters', MIGRATION], ['replace_episode_chapters_read_from', newestDefinition('replace_episode_chapters_read_from').sql]])("%s lets a source name only the table's own columns but its position, inserts every column, and holds archived, the chapter and the writer to the rows (fixes 4, 5, 7)", (_fn, sql) => {
     const said = sql.replace(/--.*$/gm, '');
@@ -1064,7 +1076,7 @@ describe('RM99: a position emptied, applied (applyEmptyings)', () => {
     expect(await e.go()).toEqual({ positions: 1, rows: 3, sources: 0 });
     expect(h.calls).toHaveLength(1);
     expect(h.calls[0].positions).toEqual([{ series_id: OURAN, episode: 26, rows: plan.positions[0].rows.map((r) => ({ id: r.id, ...Object.fromEntries(EPISODE_CHAPTER_COLUMNS.filter((c) => !['series_id', 'episode', 'watch_position'].includes(c)).map((c) => [c, r[c]])) })), read_from: [] }]);
-    expect(Object.keys(h.calls[0].positions[0].rows[0])).toEqual(['id', 'seq', 'work', 'volume', 'chapter', 'extent', 'pages_from', 'pages_to', 'reshown', 'first_episode', 'note', 'written_by', 'source_kind', 'certainty', 'verdict']);
+    expect(Object.keys(h.calls[0].positions[0].rows[0])).toEqual(['id', 'seq', 'work', 'volume', 'chapter', 'extent', 'pages_from', 'pages_to', 'reshown', 'first_episode', 'note', 'written_by', 'source_kind', 'certainty', 'verdict', 'story_weight']);
     expect(h.store.table().map((r) => [r.episode, r.chapter])).toEqual([[25, 33]]);
     expect(e.runs).toEqual([{ status: 'ok', changed: 3, note: 'emptied' }]);
     const again = await emptyPlan(h, [ruled(OURAN, 26)], { deleting: new Set([`${OURAN}#26`]), types: filler(OURAN, 26) });
@@ -1144,7 +1156,8 @@ describe('RM99: a position emptied, applied (applyEmptyings)', () => {
 });
 
 describe('RM99: the migration of empty_episode_chapters (its words; read before it is applied)', () => {
-  const SQL = readFileSync(resolve(process.cwd(), 'supabase/migrations/20261219200000_empty_episode_chapters.sql'), 'utf8').replace(/--.*$/gm, '');
+  // the newest definition (20261220100000 since RM101: story_weight among the columns, held word for word to 20261219200000 above)
+  const SQL = newestDefinition('empty_episode_chapters').sql.replace(/--.*$/gm, '');
   it("adds one function, with the caller's rights, an empty search path, the service role alone; no table changes", () => {
     expect(SQL.match(/create or replace function/g)).toHaveLength(1);
     expect(SQL).toMatch(/create or replace function public\.empty_episode_chapters\(positions jsonb\)\s+returns jsonb/);
@@ -1162,7 +1175,7 @@ describe('RM99: the migration of empty_episode_chapters (its words; read before 
     expect(SQL).toMatch(/select f\.id from public\.episode_chapters_read_from f where f\.series_id = s and f\.episode = e for update\s+\) x;/);
     expect(SQL).toMatch(/if have <> want then\s+raise exception/);
     expect(SQL).toMatch(/if sources_have <> sources_want then\s+raise exception/);
-    expect(SQL).toMatch(/is distinct from \(r\.seq, r\.work, r\.volume, r\.chapter, r\.extent, r\.pages_from, r\.pages_to, r\.reshown, r\.first_episode, r\.note, r\.written_by, r\.source_kind, r\.certainty, r\.verdict\)/);
+    expect(SQL).toMatch(/is distinct from \(r\.seq, r\.work, r\.volume, r\.chapter, r\.extent, r\.pages_from, r\.pages_to, r\.reshown, r\.first_episode, r\.note, r\.written_by, r\.source_kind, r\.certainty, r\.verdict, r\.story_weight\)/);
     expect(SQL).toMatch(/is distinct from \(r\.chapter, r\.tells, r\.kind, r\.site, r\.url, r\.archived, r\.read_on, r\.lineage, r\.verdict, r\.written_by\)/);
     expect(SQL).toMatch(/written_by in \('afg', 'afg-continua', 'mu'\)\)\s+or exists/);
     expect(SQL).toMatch(/count\(distinct w\)[\s\S]*\) > 1 then\s+raise exception/);

@@ -2,9 +2,9 @@
 
 > GENERATED from `scripts/ingest/lib/rulings/**` by `scripts/restructure/gen-rulings.ts` — do not edit by hand. A ruling is an INSTANCE of a rule (`docs/rules.md`); the map is the record, this is the index.
 
-- rulings: 3005 across 405 series/keys · by Sean: 1499 · UNRECORDED reasons: 9 · with a retire condition: 245
+- rulings: 3008 across 405 series/keys · by Sean: 1502 · UNRECORDED reasons: 9 · with a retire condition: 248
 
-- a ruling's tier is worked out from its day (`scripts/ingest/lib/rulings/tier.ts`, RM81), printed beside it: `revalidate` before 2026-12-01 (2816) · `reliable` from 2026-12-01 (51) · `more_reliable` from 2026-12-19 (138)
+- a ruling's tier is worked out from its day (`scripts/ingest/lib/rulings/tier.ts`, RM81), printed beside it: `revalidate` before 2026-12-01 (2819) · `reliable` from 2026-12-01 (51) · `more_reliable` from 2026-12-19 (138)
 
 ## Retire conditions (re-evaluate when…)
 
@@ -175,6 +175,7 @@
 - **RETIRED — stitched 2026-08-23 (§12.34: Kingdom S5/S6 → 155); the record is history** — kingdom (I33)
 - **RETIRED — stitched 2026-08-23 (§12.34: Rent-a-Girlfriend S4/S5 → 60); the record is history** — rent-a-girlfriend (I33)
 - **RM78 step 4 reads the words after a span and the walk says 410 here: then the row is released to the walk (lib/continues.ts#planContinueRulings) and this entry retired** — naruto-shippuden (C2)
+- **RM81 reads Dai again (a September ruling): a second source for the share moves the END to it, none retires the share from the list** — dragon-quest-the-adventure-of-dai (R3), dragon-quest-the-adventure-of-dai (R3), dragon-quest-the-adventure-of-dai (R3)
 - **S3 Part 2 (anilist 200927) is dated to the day / airs — add it to ids; or an AFL page appears (I44 adoption)** — the-apothecary-diaries (I27)
 - **S5 (anilist 199185) is dated — add it to ids** — rising-shield-hero (I27)
 - **Sean re-rules the JoJo chain (the D2 per-part split) — then the works are re-labelled to his split** — jojos-bizarre-adventure (I41)
@@ -1850,7 +1851,7 @@
 | `I45` | {"anilistId":14837,"standing":"filler","position":165.5,"note":"FILLER — the same story point as DBZ 288.5: ja-WP's 改 slot 「第157話と第158話の間」 converted by TITLE… | Wave 5 (verified SOUND WITH NOTES, one work under three owners — verify/dragon-ball__14837.md): the placement sources reproduce verbatim (Toei's 2012-07-17 release, ANN / WSJ #33, ja-WP 神と神's three-owner slot, the wiki); the DBS standing was a genuine fork the verdict delivered honestly — the verifier and the sitting read CANON as the ruled model (I40 / T30 outrank the protocol's adaptation-owner example, whose adopted-note premise the 2026-09-05 sitting removed) and required the chapter string to say correspondence (a bare 'vol 1 · ch 4' would render as adaptation). Sean 2026-09-06: DBS canon; DBZ 288.5 and Kai 165.5 as one story point. Queued (same class, next wave): Resurrection 'F' 20778 under all three owners; Yo! Son Goku 5152 (Age 776) at DBZ 291.53; the protocol's stale Battle-of-Gods sentence; a parallel-owner clause; the writer / census gap for chapter fields on a parallel owner. | Sean 2026-09-06 (`revalidate`) · scripts/ingest/research/discovery/out/dragon-ball-z-kai__14837.json, scripts/ingest/research/discovery/verify/dragon-ball__14837.md |  |
 | `I45` | {"anilistId":20778,"standing":"filler","position":165.51,"note":"FILLER — the same story point as DBZ 288.52 (Age 779, the ch 517 / 518 gap): ja-WP's 改 slot … | Wave 6 (the narrow slot ask, verified SOUND): the wave-5 conversion repeated correctly (exactly eight international-only rows on en-WP; row 165 NULL-dated filler); 165.51 free; nothing to re-rule. Sean 2026-09-06: filler, 165.51. | Sean 2026-09-06 (`revalidate`) · scripts/ingest/research/discovery/out/dragon-ball-z-kai__20778.json, scripts/ingest/research/discovery/verify/dragon-ball__20778.md |  |
 
-### dragon-quest-the-adventure-of-dai (33)
+### dragon-quest-the-adventure-of-dai (36)
 
 | rule | value | reason | ruled | retires when |
 |---|---|---|---|---|
@@ -1887,6 +1888,9 @@
 | `P8` | {"map":"chapter_anchors","episodes":[100],"note":"ep 100's stored MU pin (348 v37, verified by G) enriched with START 345 + the span and flipped mu → manual;… | a verified MU pin enriched at the manual tier so the next mu re-derive cannot strip the START and span (P8); the finale tail stands (C1) | Sean 2026-09-03 (`revalidate`) · scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14g.json, scripts/ingest/research/batch20/verify/dragon-quest-the-adventure-of-dai-w14cefg.md, scripts/ingest/history/apply-wave14.ts, §12.104 |  |
 | `A44` | {"map":"lib/rulings/anchor-suppressed.ts","episodes":[61],"note":"ep 61 adapts ONLY the unnumbered 番外編「勇者アバン」 — position-less; its side_story annotation was … | pointer only: the A44 ruling lives in ANCHOR_SUPPRESSED | Sean 2026-09-03 (`revalidate`) · scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14a.json, scripts/ingest/history/apply-wave14.ts, §12.104 |  |
 | `T6` | {"map":"lib/rulings/episode-types.ts","note":"the wave-14 verdicts' type_corrections asserted by the healer"} | pointer only: the ruled types live in EPISODE_TYPE_OVERRIDES | Sean 2026-09-03 (`revalidate`) · scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14a.json, scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14b.json, scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14c.json, scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14d.json, scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14e.json, scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14f.json, scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14g.json, scripts/ingest/history/apply-wave14.ts, §12.104 |  |
+| `R3` | {"episode":70,"edge":"end","value":249,"rows_say":250} | ep 70, ch 250's tail: my ruling of 2026-09-03 (batch 20 wave 14, R3 before A47): only the fandom's straddle mark credits the share; coco13 and Toei stop at the stored END, so the END holds there and the share stays in the list as single-source | Sean 2026-09-03 (`revalidate`) · scripts/ingest/research/batch20/WAVE14-RECOVERY.md, scripts/ingest/lib/rulings/applied/batch-20-waves-9-16.ts | RM81 reads Dai again (a September ruling): a second source for the share moves the END to it, none retires the share from the list |
+| `R3` | {"episode":80,"edge":"end","value":280,"rows_say":281} | ep 80, ch 281's opening: my ruling of 2026-09-03 (batch 20 wave 14, R3 before A47): only the fandom's straddle mark credits the share; coco13 and Toei stop at the stored END, so the END holds there and the share stays in the list as single-source | Sean 2026-09-03 (`revalidate`) · scripts/ingest/research/batch20/WAVE14-RECOVERY.md, scripts/ingest/lib/rulings/applied/batch-20-waves-9-16.ts | RM81 reads Dai again (a September ruling): a second source for the share moves the END to it, none retires the share from the list |
+| `R3` | {"episode":87,"edge":"end","value":303,"rows_say":304} | ep 87, ch 304's share: my ruling of 2026-09-03 (batch 20 wave 14, R3 before A47): only the fandom's straddle mark credits the share; coco13 and Toei stop at the stored END, so the END holds there and the share stays in the list as single-source | Sean 2026-09-03 (`revalidate`) · scripts/ingest/research/batch20/WAVE14-RECOVERY.md, scripts/ingest/lib/rulings/applied/batch-20-waves-9-16.ts | RM81 reads Dai again (a September ruling): a second source for the share moves the END to it, none retires the share from the list |
 
 ### drifters (1)
 

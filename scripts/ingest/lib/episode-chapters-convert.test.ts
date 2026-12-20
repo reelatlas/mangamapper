@@ -492,7 +492,7 @@ describe('who wrote it, and how sure', () => {
     ['manual', 'researched', null],
   ])('a %s row is %s, read from %s', (source, certainty, kind) => {
     expect(one('7', { source }).rows).toEqual([{
-      series_id: 's', episode: 1, watch_position: null, seq: 1, work: null, volume: null, chapter: 7, extent: 'whole', pages_from: null, pages_to: null,
+      series_id: 's', episode: 1, watch_position: null, seq: 1, work: null, volume: null, chapter: 7, extent: 'whole', story_weight: null, pages_from: null, pages_to: null,
       reshown: false, first_episode: null, note: null, written_by: source, source_kind: kind, certainty, verdict: null,
     }]);
   });
@@ -689,18 +689,18 @@ describe('the second round (rules 27 to 33)', () => {
     expect(waits(conv(series))).toEqual([[81, 'shared_chapter'], [82, 'outside_start_end']]);
     const c = two(series);
     expect(rowsAt(c, 81)).toEqual([274, 275, 276, 277].map((ch) => [ch, 'whole', 'researched']));
-    expect(rowsAt(c, 82)).toEqual([[277, 'few_pages', 'worked_out'], [278, 'whole', 'researched'], [279, 'whole', 'researched'], [280, 'whole', 'researched']]);
+    expect(rowsAt(c, 82)).toEqual([[277, 'partially_adapted', 'worked_out'], [278, 'whole', 'researched'], [279, 'whole', 'researched'], [280, 'whole', 'researched']]);
     expect(at(c, 82).second!.sized).toEqual([{ seq: 1, chapter: 277, rule: 28, partner: 81 }]);
     expect(at(c, 81).second!.sized).toEqual([{ seq: 4, chapter: 277, rule: 28, partner: 82 }]);
     const sins: P[] = [[36, '127-130', { start: 127, end: 130, source: 'manual' }], [37, '130-131, 138-139', { start: 131, end: 139, source: 'manual' }]];
-    expect(rowsAt(two(sins), 37)).toEqual([[130, 'few_pages', 'worked_out'], [131, 'whole', 'researched'], [138, 'whole', 'researched'], [139, 'whole', 'researched']]);
+    expect(rowsAt(two(sins), 37)).toEqual([[130, 'partially_adapted', 'worked_out'], [131, 'whole', 'researched'], [138, 'whole', 'researched'], [139, 'whole', 'researched']]);
     expect(rowsAt(two(sins), 36).map((r) => r[1])).toEqual(['whole', 'whole', 'whole', 'whole']);
   });
   it('rule 28 turned around: a researched END leaves out a few pages of the chapter the next position starts on (zatch-bell 121/124)', () => {
     const series: P[] = [[121, '186-187', { start: 186, end: 186, source: 'manual' }], [122, null], [124, '187', { start: 187, end: 187, source: 'manual' }]];
     expect(waits(conv(series))).toEqual([[121, 'outside_start_end'], [122, 'no_sentence'], [124, 'shared_chapter']]);
     const c = two(series);
-    expect(rowsAt(c, 121)).toEqual([[186, 'whole', 'researched'], [187, 'few_pages', 'worked_out']]);
+    expect(rowsAt(c, 121)).toEqual([[186, 'whole', 'researched'], [187, 'partially_adapted', 'worked_out']]);
     expect(rowsAt(c, 124)).toEqual([[187, 'whole', 'researched']]);
   });
   it('rule 28 asks the researched side only: a derived later row\'s START is no evidence', () => {
@@ -712,11 +712,11 @@ describe('the second round (rules 27 to 33)', () => {
     expect(researchedEdge(pos([121, '186-187', { start: 186, end: 186, source: 'manual' }]), pos([124, '185, 187', { start: 188, end: 188 }]), 187, [186, 187], [185, 187])).toBeNull();
     expect(researchedEdge(pos([121, '186-187', { start: 186, end: 186, source: 'manual' }]), pos([124, '187', { start: 188, end: 188, source: 'manual' }]), 187, [186, 187], [187])).toBeNull();
   });
-  it('decision E: manual 8-10 END 9 then afg 10-12 (its computed START 11): 10 few_pages in the manual list, whole in the afg list', () => {
+  it('decision E: manual 8-10 END 9 then afg 10-12 (its computed START 11): 10 a part in the manual list (few_pages until 2026-12-20), whole in the afg list', () => {
     const series: P[] = [[1, '8-10', { start: 8, end: 9, source: 'manual' }], [3, '10-12', { start: 11, end: 12 }]];
     expect(conv(series).lists.map((l) => l.wait)).toEqual(['outside_start_end', 'outside_start_end']);
     const c = two(series);
-    expect(rowsAt(c, 1)).toEqual([[8, 'whole', 'researched'], [9, 'whole', 'researched'], [10, 'few_pages', 'worked_out']]);
+    expect(rowsAt(c, 1)).toEqual([[8, 'whole', 'researched'], [9, 'whole', 'researched'], [10, 'partially_adapted', 'worked_out']]);
     expect(rowsAt(c, 3)).toEqual([[10, 'whole', 'derived'], [11, 'whole', 'derived'], [12, 'whole', 'derived']]);
   });
   it('neighbors sharing three chapters or more, not identical, both wait (cardcaptor-sakura 70/71)', () => {
@@ -865,9 +865,10 @@ describe('the second round\'s checks: the rules by hand, each made to fail', () 
   it('rule 27: a facing chapter written whole fails', () => {
     expect(misses(CASES[0], setRow(two(CASES[0]), 34, 104, 'whole'))).toContain('rule 27 by hand');
   });
-  it('rule 28: a few pages written whole, or a few pages where no researched range leaves it out, fails', () => {
-    expect(misses(CASES[1], setRow(two(CASES[1]), 82, 277, 'whole'))).toContain('rule 28 by hand');
-    expect(misses(CASES[1], setRow(two(CASES[1]), 81, 277, 'few_pages'))).toContain('rule 28 by hand');
+  // rule 28's row is a part since 2026-12-20 (few_pages retired, RM101), read under rule 27's count
+  it('rule 28: its part written whole, or a part where no researched range leaves it out, fails', () => {
+    expect(misses(CASES[1], setRow(two(CASES[1]), 82, 277, 'whole'))).toContain('rule 27 by hand');
+    expect(misses(CASES[1], setRow(two(CASES[1]), 81, 277, 'partially_adapted'))).toContain('rule 27 by hand');
   });
   it('rule 29: a moved scene written whole, or a whole row of the earlier list written as a moved scene, fails', () => {
     expect(misses(CASES[0], setRow(two(CASES[0]), 36, 108, 'whole'))).toContain('rule 29 by hand');

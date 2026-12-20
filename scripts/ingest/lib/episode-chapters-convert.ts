@@ -71,6 +71,7 @@ export type EpisodeChapterRow = {
   volume: null;
   chapter: number;
   extent: EpisodeChapterExtent;
+  story_weight: null;
   pages_from: null;
   pages_to: null;
   reshown: false;
@@ -473,7 +474,7 @@ export function convertSeries(seriesId: string, positions: ConvertPosition[], fa
       const part = boundary.has(c);
       rows.push({
         series_id: seriesId, episode: p.episode, watch_position: null, seq: k + 1, work: null, volume: null, chapter: c,
-        extent: part ? 'partially_adapted' : 'whole', pages_from: null, pages_to: null, reshown: false, first_episode: null,
+        extent: part ? 'partially_adapted' : 'whole', story_weight: null, pages_from: null, pages_to: null, reshown: false, first_episode: null,
         note: null, written_by: p.source as EpisodeChapterWriter, source_kind: own.sourceKind, certainty: part ? 'worked_out' : own.certainty, verdict: null,
       });
     });
@@ -508,11 +509,13 @@ export function facingPair(earlier: readonly number[], later: readonly number[])
  * of two neighbors that face and share one or two chapters, or when the two lists are identical (any number) */
 export const rule27 = (pair: Pair, c: number): boolean => pair.shared.includes(c) && (pair.identical || (pair.shared.length <= 2 && pair.edge.includes(c)));
 /** RULE 28, a researched range is evidence (A10, A47): of two neighbors that both list chapter c plainly, the side
- * that has c as a few pages, or null. The later is `manual` or `wiki` and c is its stored START − 1; or, turned around,
+ * that has c as a part outside its stored START to END, or null (a few pages until 2026-12-20: few_pages retired with
+ * A10's and A47's five pages, RM101; the row is partially_adapted, and the edge repair of that day brings c inside the
+ * range). The later is `manual` or `wiki` and c is its stored START − 1; or, turned around,
  * the earlier is researched and c is its stored END + 1. The neighbor must agree: a researched neighbor by its stored
  * END (the earlier's END is c) or START (the later's START is c); a derived neighbor, whose START is computed, by listing
  * c at its facing edge: the earlier's highest whole-number chapter, the later's lowest chapter (the second fix round,
- * decision E: manual `8-10` END 9 then afg `10-12` has 10 as few_pages in the manual list). The other side's row is not
+ * decision E: manual `8-10` END 9 then afg `10-12` has 10 as a part in the manual list). The other side's row is not
  * touched by the few pages' mention. `earlierChapters` and `laterChapters` are the two lists' chapters */
 export function researchedEdge(earlier: ConvertPosition, later: ConvertPosition, c: number, earlierChapters: readonly number[] = [], laterChapters: readonly number[] = []): 'earlier' | 'later' | null {
   const whole = earlierChapters.filter((x) => Number.isInteger(x));
@@ -628,7 +631,7 @@ function secondRound(seriesId: string, one: RoundOne, lists: ListOutcome[], rows
         rules.add(rule);
       };
       // rule 28: a researched range is evidence. The side whose stored START or END leaves the chapter out has it as a
-      // few pages; the other side's row is as its own rules give it, the few pages' mention set aside
+      // part (a few pages until 2026-12-20); the other side's row is as its own rules give it, that mention set aside
       let few: number | null = null, untouched: number | null = null;
       for (const k of [before, after]) {
         if (k === null || !ks.includes(k) || !seen[k].plainAt.has(c) || !seen[i].plainAt.has(c)) continue;
@@ -637,7 +640,7 @@ function secondRound(seriesId: string, one: RoundOne, lists: ListOutcome[], rows
         if ((side === 'later') === (k < i)) few = k;
         else { untouched = k; ks = ks.filter((x) => x !== k); }
       }
-      if (few !== null) { size('few_pages', 28, few); continue; }
+      if (few !== null) { size('partially_adapted', 28, few); continue; }
       // rule 27: neighbors at facing edges sharing one or two chapters, or identical neighbors: partially_adapted in both
       const facing = [before, after].find((k) => k !== null && ks.includes(k) && rule27(k < i ? pairOf(k, i) : pairOf(i, k), c));
       if (facing != null) {
@@ -672,7 +675,7 @@ function secondRound(seriesId: string, one: RoundOne, lists: ListOutcome[], rows
     const own = WRITER_PROVENANCE[p.source as EpisodeChapterWriter];
     const mine: EpisodeChapterRow[] = chapters.map((c, k) => ({
       series_id: seriesId, episode: p.episode, watch_position: null, seq: k + 1, work: null, volume: null, chapter: c,
-      extent: extents[k], pages_from: null, pages_to: null, reshown: false, first_episode: null,
+      extent: extents[k], story_weight: null, pages_from: null, pages_to: null, reshown: false, first_episode: null,
       note: null, written_by: p.source as EpisodeChapterWriter, source_kind: own.sourceKind, certainty: extents[k] === 'whole' ? own.certainty : 'worked_out', verdict: null,
     }));
     rowsOf.set(p.episode, mine);
@@ -1052,7 +1055,7 @@ function secondRoundProof(
     const near = neighborsOf(q).filter((x): x is StoredPosition => !!x && others.some((o) => o.episode === x.episode));
     for (const x of near) {
       const few = fewOf(q, x, c);
-      if (few?.episode === q.episode) return 'few_pages';
+      if (few?.episode === q.episode) return 'partially_adapted';
       if (few) others = others.filter((o) => o.episode !== x.episode);
     }
     if (near.some((x) => others.some((o) => o.episode === x.episode) && pairSizes(q, x, c))) return 'partially_adapted';
@@ -1070,7 +1073,9 @@ function secondRoundProof(
     return null;
   };
 
-  let rows = 0, expected = 0, order = 0, wholeBad = 0, anyBad = 0, outside = 0, r27 = 0, r28 = 0, r29 = 0, rangeBad = 0, twice = 0, stray = 0, overlap = 0, worded = 0, changed = 0;
+  // rule 28's rows are parts since 2026-12-20 (few_pages retired, RM101) and counted under r27; its count stays, at 0
+  const r28 = 0;
+  let rows = 0, expected = 0, order = 0, wholeBad = 0, anyBad = 0, outside = 0, r27 = 0, r29 = 0, rangeBad = 0, twice = 0, stray = 0, overlap = 0, worded = 0, changed = 0;
   for (const s of all) for (const l of s.lists) {
     if (l.wait || !l.second) continue;
     const k = key(s.seriesId, l.episode), r = raw.get(k), p = at.get(k);
@@ -1084,7 +1089,7 @@ function secondRoundProof(
     const research = researchedBy(p);
     if ((research && once.length !== r.expanded.length) || new Set(mine.map((x) => x.chapter)).size !== mine.length) { twice++; offend('twice', here()); }
     const out = research
-      ? mine.some((row) => row.extent !== 'few_pages' && row.extent !== 'moved_scene' && !inRange(p, row.chapter))
+      ? mine.some((row) => row.extent !== 'moved_scene' && !inRange(p, row.chapter) && !neighborsOf(p).some((x) => !!x && fewOf(p, x, row.chapter)?.episode === p.episode))
       : once.some((c) => Number.isInteger(c) && p.chapter != null && c > Number(p.chapter));
     if (out) { outside++; offend('outside2', `${here()} (START ${p.start_chapter ?? '…'}, END ${p.chapter ?? '…'})`); }
     const [prev, next] = neighborsOf(p);
@@ -1099,9 +1104,10 @@ function secondRoundProof(
     if (mine.some((row) => (bySeries.get(s.seriesId) ?? []).some((o) => o.episode !== l.episode && (!plainChars(o) || filler(o)) && (anywhere.get(key(o.series_id, o.episode))!(row.chapter) || (named.get(s.seriesId)?.get(row.chapter)?.has(o.episode) ?? false))))) { worded++; offend('worded', here()); }
     for (const row of mine) {
       const hand = extentOf(p, row.chapter);
-      for (const [extent, tag] of [['partially_adapted', 'r27'], ['few_pages', 'r28'], ['moved_scene', 'r29']] as const) {
+      // rule 28's rows are partially_adapted since 2026-12-20 and are read under r27's tag (the by-hand extent says the same)
+      for (const [extent, tag] of [['partially_adapted', 'r27'], ['moved_scene', 'r29']] as const) {
         if ((row.extent === extent) === (hand === extent)) continue;
-        if (tag === 'r27') r27++; else if (tag === 'r28') r28++; else r29++;
+        if (tag === 'r27') r27++; else r29++;
         offend(tag, `${here()} → ${rowText(row)} (by hand ${hand})`);
       }
       if (!research && row.extent === 'whole' && prev && chaptersOf(prev).length && row.chapter < Math.max(...chaptersOf(prev)) && !namersOf(p, row.chapter).some((o) => !filler(o) && o.episode < p.episode && holds(o, row.chapter))) { stray++; offend('stray', `${here()} → ${rowText(row)} | ep ${prev.episode}: ${prev.chapters_adapted ?? 'null'}`); }
@@ -1115,8 +1121,8 @@ function secondRoundProof(
   }
   // decision I (the third fix round): who wrote each row and how sure, by hand, apart from WRITER_PROVENANCE: every
   // row of every converted list, both rounds, is written by the position's own writer from its own place of reading;
-  // on a second-round list a row is worked_out exactly where a rule sized it (partially_adapted, few_pages,
-  // moved_scene), and on a first-round list exactly where the boundary case did (partially_adapted, the first round's
+  // on a second-round list a row is worked_out exactly where a rule sized it (partially_adapted, moved_scene; few_pages
+  // until 2026-12-20), and on a first-round list exactly where the boundary case did (partially_adapted, the first round's
   // rule at 51f9f909); every other row carries the writer's own certainty
   const OWN: Record<string, [string, string | null]> = { afg: ['derived', 'anime_filler_guide'], 'afg-continua': ['derived', 'anime_filler_guide'], mu: ['derived', 'mangaupdates'], wiki: ['researched', 'a_fan_wiki'], manual: ['researched', null] };
   let provenance = 0;
@@ -1124,7 +1130,7 @@ function secondRoundProof(
     if (l.wait) continue;
     const q = at.get(key(s.seriesId, l.episode)), own = q?.source ? OWN[q.source] : undefined;
     for (const row of s.rows.filter((x) => x.episode === l.episode)) {
-      const sized = l.second ? row.extent === 'partially_adapted' || row.extent === 'few_pages' || row.extent === 'moved_scene' : row.extent === 'partially_adapted';
+      const sized = l.second ? row.extent === 'partially_adapted' || row.extent === 'moved_scene' : row.extent === 'partially_adapted';
       const want = sized ? 'worked_out' : own?.[0];
       if (!own || row.written_by !== q!.source || row.source_kind !== own[1] || row.certainty !== want) { provenance++; offend('provenance', `${s.seriesId}, ${l.episode}: ${l.sentence ?? 'null'} → ${rowText(row)} written_by ${row.written_by}, source_kind ${row.source_kind ?? 'null'}, certainty ${row.certainty} (by hand ${q?.source ?? '?'}, ${own?.[1] ?? 'null'}, ${want ?? '?'})`); }
     }

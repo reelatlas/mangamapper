@@ -12,7 +12,7 @@
 //   npx tsx --env-file=.env.ingest scripts/ingest/audit-ui-truth.ts
 
 import { selectAll } from './lib/db';
-import { anchorNotesRepeated, boundariesBeyondTotal, continueBehindUnmapped, countBySeries, jumpsAcrossUnmapped, listWithoutReadFromLine, lockSourceBlock, openFlagGroups, openFlagLine, positionlessUnexplained, readFromOffList, readFromOutsideRegister, readFromWordsUnused, researchedListsWithoutReadFrom, secondShowingsUnexplained, tableVolumeMismatch, walkTouchOffRows, type MangaSeries, type PositionChapterRow, type ReadFromCensusRow, type ReadingRow } from './lib/census-checks';
+import { anchorNotesRepeated, boundariesBeyondTotal, edgesOffRows, continueBehindUnmapped, countBySeries, jumpsAcrossUnmapped, listWithoutReadFromLine, lockSourceBlock, openFlagGroups, openFlagLine, positionlessUnexplained, readFromOffList, readFromOutsideRegister, readFromWordsUnused, researchedListsWithoutReadFrom, secondShowingsUnexplained, tableVolumeMismatch, walkTouchOffRows, type MangaSeries, type PositionChapterRow, type ReadFromCensusRow, type ReadingRow } from './lib/census-checks';
 import { censusKindLines, censusKindMark, censusKindSummary } from './lib/census-kinds';
 import { anchorsOnNoncanonRows, continueSourceWithoutKind, originalWithSourceStatus, seriesWithoutSourceStatus } from './lib/census-map';
 import { columns as labelColumns } from './lib/labels';
@@ -21,7 +21,8 @@ import { namesAndOrigins, shortNamesOf } from './lib/names';
 import { COMMUNITY_COUNT_OVERRIDES, CONTINUA_SUPPRESSED, EPISODE_TYPE_OVERRIDES, SOURCE_NUMBERING_SHIFTS, translateEpisodeNumber } from './lib/resolve';
 import { AIRDATE_REGRESSION_THRESHOLD_DAYS, airdateOrderWalk } from './lib/airdate-order';
 import { offWindowRows, seriesDatesInvalid } from './lib/wiki-identity';
-import { sliverStart, sliverEnd } from './lib/sliver';
+import { edgeKey, edgeRowsOf } from './lib/episode-edges';
+import { edgeHold } from './lib/rulings/edge-holds';
 import { RULED_STRUCTURE, RULED_EXTRA_KEYS } from './lib/rulings/structure';
 import { RETIRED_ANNOTATIONS } from './lib/rulings/retired-annotations';
 import { honestTerminal, pinRedundant } from './lib/honest-terminal';
@@ -125,7 +126,7 @@ async function main() {
     integrity_degenerate_span: degenerateSpans,
     special_numbered_unreviewed: [], ruling_row_orphan: [], anchor_gap_research: [], frontier_tail_null: [],
     anchor_volume_mismatch: [], row_minted_by_missing: [],
-    anchor_nonmonotonic: [], anchor_start_offtrend: [], start_sliver_mismatch: [], start_without_span: [], end_sliver_mismatch: [], anchor_note_repeated: [], anchor_beyond_chapter_space: [], anchor_beyond_display_total: [], anchor_fractional_chapter: [], anchor_on_noncanon_row: [], continue_offwalk_healer: [], continue_offwalk_curated: [], continue_provenance_missing: [], continue_source_without_kind: [], afl_page_stale: [], boundaries_degenerate: [], ruling_violation: [], repair_on_derivation_tier: [],
+    anchor_nonmonotonic: [], anchor_start_offtrend: [], start_off_rows: [], end_off_rows: [], edge_beyond_rows: [], edges_without_rows: [], anchor_note_repeated: [], anchor_beyond_chapter_space: [], anchor_beyond_display_total: [], anchor_fractional_chapter: [], anchor_on_noncanon_row: [], continue_offwalk_healer: [], continue_offwalk_curated: [], continue_provenance_missing: [], continue_source_without_kind: [], afl_page_stale: [], boundaries_degenerate: [], ruling_violation: [], repair_on_derivation_tier: [],
     mu_pin_unverified: [], mu_pin_flag_redundant: [], anchor_without_row: [], annotation_without_row: [],
     rearranged_zone_unanchored: [], rearranged_zone_acknowledged: [], annotation_contradicts_row: [],
     title_incomplete: [], airdate_incomplete: [], airdate_regression: [], airdate_withheld: [], episode_date_off_window: [], asterisk_unreviewed: [],
@@ -836,40 +837,21 @@ async function main() {
     // research, honest terminal on the last canon/mixed ep) or the row's
     // TYPE is wrong — triage, never auto-delete. Read over every anchor below
     // the per-series loops (lib/census-map.ts#anchorsOnNoncanonRows).
-    // SLIVER RULE (A10, 2026-08-26 — batch 19 E3 / drift item A-6): the ONE
-    // derivation in lib/sliver.ts re-run over EVERY manual anchor's own
-    // chapters_adapted record — loose series included (their starts are
-    // stored values too). Two listing classes, never flips:
-    //   start_sliver_mismatch — stored START ≠ what the rule derives
-    //     (batch-12 rows predate the rule; Sean signs each move)
-    //   start_without_span — a START with no chapters_adapted record cannot
-    //     be proven (the 27 batch-8/9 seeds until their spans land)
     // anchor_note_repeated (P5, 2026-09-07 — the Ace act II verifier's aside): an anchor note carrying the same ' | '-separated sentence twice
     // is a writer's append loop (batch 17's re-runs appended their REPAIR sentence on every pass; 8 rows) — a violation, deduped at the apply.
     // RM58 fix 6c: every anchor's note, any source, with or without a start (lib/census-checks.ts)
     classes.anchor_note_repeated.push(...anchorNotesRepeated(anchors));
-    for (const a of anchors) {
-      if (a.source !== 'manual' || a.start_chapter == null) continue;
-      if (!a.chapters_adapted) { classes.start_without_span.push(`${a.series_id}: ep ${a.episode} start ch${a.start_chapter} has no chapters_adapted record — unprovable under A10 (apply-e3 carries the seeding record)`); continue; }
-      const v = sliverStart(a.chapters_adapted, a.start_chapter);
-      if (v.start !== a.start_chapter) classes.start_sliver_mismatch.push(`${a.series_id}: ep ${a.episode} start ch${a.start_chapter} but the record opens on ch${v.start} '${v.lead.slice(0, 40)}' (≈${v.pages || '?'} p, ${v.reason}) — A10 says ${v.start}; Sean signs`);
-    }
-    // END-SIDE SLIVER (A47, Sean 2026-09-02 — the A10 twin; witnesses orient
-    // ep 12, one-piece-log ep 10): the ONE derivation in lib/sliver.ts
-    // (sliverEnd) re-run over every manual anchor with a chapters_adapted
-    // record and a NEXT anchored episode — an END that advanced on a ≤5-page
-    // (or teaser-worded) tail of the chapter the next episode STARTS on is
-    // that episode's chapter. Listing class, never flips (Sean signs each).
-    for (const [, list] of bySeries) {
-      const sorted = [...list].sort((x: any, y: any) => x.episode - y.episode);
-      for (let i = 0; i < sorted.length; i++) {
-        const a = sorted[i];
-        if (a.source !== 'manual' || !a.chapters_adapted) continue;
-        const next = sorted[i + 1];
-        const nextStart = next ? (next.start_chapter ?? next.chapter) : null;
-        const v = sliverEnd(a.chapters_adapted, a.chapter, nextStart);
-        if (v.end !== a.chapter) classes.end_sliver_mismatch.push(`${a.series_id}: ep ${a.episode} END ch${a.chapter} but its tail '${v.tail.slice(0, 40)}' (≈${v.pages || '?'} p) is ep ${next.episode}'s (START ${nextStart}) — A47 says ${v.end}; Sean signs`);
-      }
+    // A10 AND A47 ON THE ROWS (2026-12-20, my call 5 of RM81 wave 2; RM101's first case): every researched position's
+    // START and END against its own chapter rows (lib/census-checks.ts#edgesOffRows, the derivation of
+    // lib/episode-edges.ts), a ruled hold read so it is never listed (lib/rulings/edge-holds.ts). Listing classes, never
+    // flips. They replace start_sliver_mismatch, end_sliver_mismatch and start_without_span (the five pages, retired).
+    {
+      const stored = await selectAll<any>('episode_chapters', 'series_id, episode, seq, chapter, volume, extent, reshown, story_weight', (q) => q.not('episode', 'is', null).order('series_id').order('episode').order('seq'));
+      const edges = edgesOffRows(anchors, edgeRowsOf(stored, new Map(anchors.map((a: any) => [edgeKey(a.series_id, a.episode), a.chapters_adapted]))), edgeHold);
+      classes.start_off_rows.push(...edges.start_off_rows);
+      classes.end_off_rows.push(...edges.end_off_rows);
+      classes.edge_beyond_rows.push(...edges.edge_beyond_rows);
+      classes.edges_without_rows.push(...edges.edges_without_rows);
     }
     // ANCHOR VOLUME vs THE BOUNDARY TABLE (V11; Sean 2026-08-27, batch 20 wave
     // 2 — the saint-seiya witness): an anchor whose stored volume is not

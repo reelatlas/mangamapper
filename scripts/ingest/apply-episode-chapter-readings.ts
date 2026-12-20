@@ -2,7 +2,8 @@
 // 13): the one path a reading takes to episode_chapters. Every reading in scope is checked against the packet file of
 // its name first (lib/episode-chapter-readings.ts#checkReading), and one failing list stops the run before anything is
 // read from the database. Each list answered with rows becomes its position's rows through rowsFromReading (the
-// position's owner kept, decision 2; few_pages set from the pages, decision 5; each row's verdict the kept folder's
+// position's owner kept, decision 2; the extent and story weight the reading's, no extent from a page count since
+// 2026-12-20 (RM101; decision 5 retired); each row's verdict the kept folder's
 // path and the reading file's name), and goes through the one writer of a position's rows
 // (lib/episode-chapters-write.ts#planWrite and #applyPlan, the function replace_episode_chapters), nothing else. P8
 // is the writer's: a derivation writer's list never replaces a research writer's rows. An EVENT entry: run by the
