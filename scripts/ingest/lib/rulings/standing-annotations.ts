@@ -448,12 +448,12 @@ export const ENTRIES: RulingEntry<StandingAnnotation[]>[] = [
     seriesId: 'demon-slayer-kimetsu-no-yaiba',
     ruleId: 'T26',
     value: [
-      { episodes: [27], kind: 'loose_parallel', chapters: "53-54", note: "Reading-position tie only (T28: record the tie, do not let it colour the typing): the episode is placed inside manga ch 53 by the fandom's own Anime Notes, and its final scene - Fuku watching Inosuke headbutt the locomotive while Zenitsu scolds him - is an original-vantage restaging of the trio's arrival at the station, the beat the manga uses to open ch 54 (adapted properly in ep 28). No manga pages are adapted." },
+      { episodes: [27], kind: 'loose_parallel', chapters: "53-54", note: "Reading-position tie only (T28: record the tie, do not let it colour the typing): the episode is placed inside manga ch 53 by the fandom's own Anime Notes, and its final scene - Fuku watching Inosuke headbutt the locomotive while Zenitsu scolds him - is an original-vantage restaging of the trio's arrival at the station, the beat the manga uses to open ch 54 (adapted in ep 26, pp. 1-4). No manga pages are adapted." },
     ],
-    reason: "Batch 18 wave 3 (2026-08-26): filler + loose_parallel.",
+    reason: "Batch 18 wave 3 (2026-08-26): filler + loose_parallel. RM81 wave 1 (verified R24), Sean ruled 2026-12-20: kept; the note's '(adapted properly in ep 28)' corrected to ep 26's pp. 1-4 (fandom Episode 26's field '54 (p. 1-4)', Chapter 54's 'anime episode = 26, 28'; ep 28 starts at p. 5), the episode's own captions showing the tie is a 20-second restaging of those pages.",
     ruledBy: 'Sean',
-    ruledOn: '2026-08-26',
-    cite: ["scripts/ingest/research/batch18/out/demon-slayer-kimetsu-no-yaiba.json"],
+    ruledOn: '2026-12-20',
+    cite: ["scripts/ingest/research/batch18/out/demon-slayer-kimetsu-no-yaiba.json", 'scripts/ingest/research/rm81/out/demon-slayer-kimetsu-no-yaiba.json', 'scripts/ingest/research/rm81/verify/demon-slayer-kimetsu-no-yaiba.md'],
   },
   {
     seriesId: 'durarara',

@@ -22,11 +22,11 @@ export const ENTRIES: RulingEntry<{ splitOffSeries: string; splitAt: number }>[]
   {
     seriesId: 'tokyo-ghoul',
     ruleId: 'I20',
-    value: { splitOffSeries: 'tokyo-ghoul-re-0', splitAt: 25 },
-    reason: "AFG's tokyo-ghoul page numbers :re as 25+; :re is a separate entry (Sean 2026-08-24: Naruto/Shippuden pattern), so the page's tail belongs to tokyo-ghoul-re-0's own scope.",
+    value: { splitOffSeries: 'tokyo-ghoul-re', splitAt: 25 },
+    reason: "AFG's tokyo-ghoul page numbers :re as 25-48 (flag #578: afgMax 48; en-WP numbers :re from 25); :re is our separate series tokyo-ghoul-re (Sean 2026-08-24, the Naruto/Shippuden pattern; AFL keeps it at its own slug tokyo-ghoul-re-0), so the page's tail belongs to tokyo-ghoul-re's scope. RM81 wave 1 (verified R24), Sean ruled 2026-12-20: the split-off series named by our id, not AFL's slug.",
     ruledBy: 'Sean',
-    ruledOn: '2026-08-24',
-    cite: ['docs/franchise-rulings.md "Sean\'s :re ruling"'],
+    ruledOn: '2026-12-20',
+    cite: ['docs/franchise-rulings.md "Sean\'s :re ruling"', 'scripts/ingest/research/rm81/out/tokyo-ghoul.json', 'scripts/ingest/research/rm81/verify/tokyo-ghoul.md', 'https://www.animefillerguide.com/tokyo-ghoul/'],
   },
 ];
 
