@@ -1,8 +1,9 @@
 """validate.py <contextdir> [out files...]: RM81's verdicts held to PROTOCOL.md's output, mechanically (P13, R25).
 
 For each verdict file in rm81/out/ (or the files named): it parses; its series is a context's; `asks_answered` is
-the asks the file's task named (the protocol's wave line: attack-on-titan-a holds the A family, -b the rest, every
-other file all of its context's asks), each answered once, in order; every `value_stored` is the context's value,
+the asks the file's task named (the protocol's wave lines: attack-on-titan-a holds the A family, -b the rest; wave 2's
+split files hold the asks SPLITS names; a <series>-held file is read against <series>-held.md; every other file all of
+its context's asks), each answered once, in order; every `value_stored` is the context's value,
 character for character (JSON compared as JSON); the verdict is one of the four words; a `keep` carries
 `value_after` equal to `value_stored`, a `change` a different one, a `retire` its `retire_why`, a
 `could_not_settle` its `for_sean`; a `high` names two sources or more, of two lineages or more; no `keep` or
@@ -18,8 +19,18 @@ VERDICTS = {'keep', 'change', 'retire', 'could_not_settle'}
 ASK = re.compile(r'^### Ask (\d+): (\S+?),.*\n- value: (.*)$', re.M)
 
 
-def asks_of(series):
-    text = open(os.path.join(ctxdir, f'{series}.md'), encoding='utf-8').read()
+# wave 2's splits by episode run (PROTOCOL.md ▸ Waves): neighbors' rulings rest on the same pages, so one agent reads them
+SPLITS = {
+    'my-hero-academia-a': [7, *range(19, 28), 33, 34, *range(40, 49), 59, 60, 67, 72, 73, 75],
+    'my-hero-academia-b': [*range(1, 7), *range(8, 19), 30, 31, 35, 36, 39, 61, 62, 63, 64],
+    'my-hero-academia-c': [28, 29, 32, 37, 38, *range(49, 59), 65, 66, 68, 69, 70, 71, 74, 76],
+    'naruto-a': [*range(1, 11), 13, 14, *range(16, 25)],
+    'naruto-b': [11, 12, 15, *range(25, 46)],
+}
+
+
+def asks_of(ctxname):
+    text = open(os.path.join(ctxdir, f'{ctxname}.md'), encoding='utf-8').read()
     return {int(n): (rule, json.loads(v)) for n, rule, v in ASK.findall(text)}
 
 
@@ -28,6 +39,8 @@ def task_asks(name, asks):
         return [n for n, (r, _) in sorted(asks.items()) if r.startswith('A')]
     if name == 'attack-on-titan-b':
         return [n for n, (r, _) in sorted(asks.items()) if not r.startswith('A')]
+    if name in SPLITS:
+        return sorted(SPLITS[name])
     return sorted(asks)
 
 
@@ -50,7 +63,7 @@ for path in files:
     series = d.get('series_id')
     if not series or not os.path.exists(os.path.join(ctxdir, f'{series}.md')):
         faults.append(f'{name}: series_id {series!r} has no context'); continue
-    asks = asks_of(series)
+    asks = asks_of(name if name.endswith('-held') else series)
     want = task_asks(name, asks)
     got = [r.get('ask') for r in d.get('rulings', [])]
     if d.get('asks_answered') != want:
