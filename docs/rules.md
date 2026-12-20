@@ -4347,15 +4347,15 @@ A new rule enters in one sequence: (1) the gate in scripts/ingest/lib/, never in
 
 ### P32 · Completeness is an outcome: walks prove processed = total
 
-Every catalog walk reads through a paged selectAll with an exact count, reports processed/total, and FAILS if short; a walk that cannot prove completeness fails closed. Healers no-op on a clean catalog (the idempotency check). No unpaged select on a table that can exceed the 1000-row page.
+Every catalog walk reads through a paged selectAll with an exact count, reports processed/total, and FAILS if short; a walk that cannot prove completeness fails closed. Healers no-op on a clean catalog (the idempotency check). No unpaged select on a table that can exceed the 1000-row page. AMENDED 2026-12-20 (RM102): every page of a walk is cut from ONE order — the table's primary key closes the ORDER BY after the caller's own (lib/paged-read.ts#TABLE_KEYS), a key read twice throws, and a table with no key there is refused before its first page. Postgres promises no order without one: a filtered read of episode_chapters came back with one position's rows missing and others twice at the exact count (RM101's edge repair, cardcaptor-sakura 9).
 
 *Why:* syncAnchors' unpaged per-series episode select lets one-piece and detective-conan rows past 1000 pass the A1 allow-list as row-less (DRIFT-LIST §E.2); the first c3 healer under-processed silently (§12.46).
 
 - ruled Sean 2026-08-26 (docs/restructure-plan.md §3 T2.3; DRIFT-LIST §E.2)
 - layer **writer**
-- enforced: [lib/db.ts#selectAll](../scripts/ingest/lib/db.ts) · [scripts/restructure/unpaged-selects.ts](../scripts/restructure/unpaged-selects.ts)
+- enforced: [lib/db.ts#selectAll](../scripts/ingest/lib/db.ts) · [lib/paged-read.ts#walkPages](../scripts/ingest/lib/paged-read.ts) · [lib/paged-read.ts#TABLE_KEYS](../scripts/ingest/lib/paged-read.ts) · [scripts/restructure/unpaged-selects.ts](../scripts/restructure/unpaged-selects.ts)
 - **audit: none — automation backlog**
-- witnesses: one-piece, detective-conan
+- witnesses: one-piece, detective-conan, cardcaptor-sakura
 - aliases: completeness as an outcome, completeness sidecar, T2.3, healer-pagination trap
 - see: P20, P33, A1
 

@@ -1,5 +1,6 @@
 import { createClient } from '@supabase/supabase-js';
 import { DRY_RUN_ENV, DRY_RUN_ID, isDryRun, readOnlyFetch } from './dry-run';
+import { tableKey, walkPages } from './paged-read';
 
 // Runs under Node (tsx scripts) AND the Supabase Edge runtime (Deno) — the
 // edge runtime injects SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY by default.
@@ -31,6 +32,10 @@ export const db = createClient(url, secretKey, {
 // until a short page, asks the server for the exact count on the first
 // page, and THROWS if the two disagree — a walk that cannot prove it was
 // complete does not return. `apply` adds filters/order to the query.
+// RM102 (2026-12-20): every page is cut from ONE order. The table's primary
+// key (lib/paged-read.ts#TABLE_KEYS) closes the ORDER BY after whatever
+// `apply` ordered by, and a key read twice throws; a table with no key
+// there is refused before the first page.
 //   const rows = await selectAll<{ id: string }>('series', 'id', (q) => q.eq('status', 'finished'));
 export async function selectAll<T = Record<string, unknown>>(
   table: string,
@@ -38,21 +43,13 @@ export async function selectAll<T = Record<string, unknown>>(
   apply?: (q: any) => any, // eslint-disable-line @typescript-eslint/no-explicit-any
   pageSize = 1000,
 ): Promise<T[]> {
-  const out: T[] = [];
-  let expected: number | null = null;
-  for (let from = 0; ; from += pageSize) {
-    let q: any = db.from(table).select(select, from === 0 ? { count: 'exact' } : undefined); // eslint-disable-line @typescript-eslint/no-explicit-any
+  const key = tableKey(table);
+  return walkPages<T>(table, key, (from, to, first) => {
+    let q: any = db.from(table).select(select, first ? { count: 'exact' } : undefined); // eslint-disable-line @typescript-eslint/no-explicit-any
     if (apply) q = apply(q);
-    const { data, error, count } = await q.range(from, from + pageSize - 1);
-    if (error) throw new Error(`selectAll(${table}): ${error.message}`);
-    if (from === 0 && typeof count === 'number') expected = count;
-    out.push(...((data ?? []) as T[]));
-    if (!data || data.length < pageSize) break;
-  }
-  if (expected != null && out.length !== expected) {
-    throw new Error(`selectAll(${table}): walk incomplete — ${out.length} rows read, server count ${expected} (P32)`);
-  }
-  return out;
+    for (const c of key) q = q.order(c);
+    return q.range(from, to);
+  }, pageSize);
 }
 
 // Every ingest write goes through a run so provenance is queryable. A job runs under

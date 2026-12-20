@@ -805,5 +805,5 @@ Tidied: 2026-12-19 at a5956b09, since the last (fixed 37, for Sean 0, logged 1; 
 - The same day, three whole-table reads with no filter came back whole: the risk is a filtered or index-driven read, where the planner's order differs page to page.
 - What I do now: a paged read that more than one page answers names a unique order; the repair's read was ordered by id before its apply, and the shared reader is RM102.
 
-**Promoted:** `scripts/ingest/research/rm101/apply-edges.ts` (its read, `order('id')`); `docs/PLAN.md` ▸ RM102 (the shared reader); the kit's pitfalls for PostgREST or Supabase, a paged read needs a unique order, kit: pending
+**Promoted:** `scripts/ingest/research/rm101/apply-edges.ts` (its read, `order('id')`); `scripts/ingest/lib/paged-read.ts` (the shared reader orders every page by the table's key and refuses a key read twice, RM102 done 2026-12-20; `P32` amended); the kit's pitfalls for PostgREST or Supabase, a paged read needs a unique order, kit: pending
 
