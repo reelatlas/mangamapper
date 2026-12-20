@@ -315,7 +315,7 @@
 - `P21` Deep runs when a rule change invalidates prior decisions — aka `deep trigger`, `consolidate deep trigger`, `two modes`
 - `P22` Deep is REQUIRED when a ledger enforcement site changed — aka `sharper deep trigger`, `enforcement-site deep trigger`, `T3.3`
 - `P23` Notes are precedence, not blindfolds — aka `notes are precedence, not blindfolds`, `deep rescan notes rule`
-- `P24` Delete with evidence; every removal is listed — aka `delete with evidence`, `stale cleanup`, `every deletion listed`
+- `P24` Delete with evidence; every removal is listed — aka `delete with evidence`, `stale cleanup`, `every deletion listed`, `ruling orphan`, `ruling_row_orphan`, `a ruling with no row`
 - `P25` Permanence tiers: finished, Sean-signed series are LOCKED — aka `permanence tiers`, `permanence tier`, `LOCKED`, `locked series`, `permanence locks`, `permanence_candidate`, `permanence_violation`, `routine deep skips locked`, `signing queue`
 - `P27` Gates before commit: the Profile's gate line, every step — aka `tsc -b gate`, `frontend gate`, `gates before commit`, `gates before any commit`, `frontend gate is tsc -b`
 - `P28` Every piece ends at a save point; the next step is offered — aka `save point`, `next-step offer`, `no silent TODO`, `offer it, don't assume it`
@@ -4235,15 +4235,16 @@ In a deep rescan, rulings, suppressions, overrides, closed flags and "don't touc
 
 ### P24 · Delete with evidence; every removal is listed
 
-Logic, rulings, staging rows, flags and scripts are removed only when the inventory shows their effect is asserted elsewhere or their subject no longer exists; reasoning is extracted BEFORE a script becomes history; every deletion appears in the pass report. Batch apply scripts and verdict files stay in the repo as records by design — they are never "dead" cleanup.
+Logic, rulings, staging rows, flags and scripts are removed only when the inventory shows their effect is asserted elsewhere or their subject no longer exists; reasoning is extracted BEFORE a script becomes history; every deletion appears in the pass report. Batch apply scripts and verdict files stay in the repo as records by design — they are never "dead" cleanup. A ruling keyed on a row's identity (a component's AniList id, a related work's AniList id, a watch-order position, an episode number) that matches no row of its series is dead weight, listed until it is retired with its reason or its row restored (ruling_row_orphan; the related-works map: related_work_ruling_orphan).
 
-*Why:* Consolidate §9 stale cleanup and restructure principle 7 say the same thing; §12.52 "nothing dead found" applied it.
+*Why:* Consolidate §9 stale cleanup and restructure principle 7 say the same thing; §12.52 "nothing dead found" applied it. Amended 2026-12-19 (RM81 wave 1, my yes): reviewed-specials held attack-on-titan:165790 from August to December 2026, an AniList id no component of the series carries, because every audit of the map asked only whether a row is in it; one pure match now lists such entries for every map of the kind (P9).
 
 - ruled Sean 2026-08-23 (consolidate skill §9 "Stale cleanup"; docs/restructure-plan.md §2 principle 7)
 - layer **process**
-- enforced: [.claude/skills/consolidate/SKILL.md#Stale cleanup](../.claude/skills/consolidate/SKILL.md) · [docs/restructure/restructure-plan.md#Delete with evidence](../docs/restructure/restructure-plan.md)
-- **audit: none — automation backlog**
-- aliases: delete with evidence, stale cleanup, every deletion listed
+- enforced: [.claude/skills/consolidate/SKILL.md#Stale cleanup](../.claude/skills/consolidate/SKILL.md) · [docs/restructure/restructure-plan.md#Delete with evidence](../docs/restructure/restructure-plan.md) · [lib/ruling-orphans.ts#rulingOrphans](../scripts/ingest/lib/ruling-orphans.ts) · [lib/ruling-orphans.ts#ROW_KEYED_MAPS](../scripts/ingest/lib/ruling-orphans.ts) · [audit-ui-truth.ts#ruling_row_orphan](../scripts/ingest/audit-ui-truth.ts) · [audit-discovery.ts#related_work_ruling_orphan](../scripts/ingest/audit-discovery.ts)
+- audit: `ruling_row_orphan`, `related_work_ruling_orphan`
+- witnesses: attack-on-titan
+- aliases: delete with evidence, stale cleanup, every deletion listed, ruling orphan, ruling_row_orphan, a ruling with no row
 - see: P23, P34
 
 ### P25 · Permanence tiers: finished, Sean-signed series are LOCKED
@@ -4483,6 +4484,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - a page adopts a series → `I44`
 - a researched list names what it was read from → `R32`
 - a roster run stops at the first failure → `P42`
+- a ruling with no row → `P24`
 - a shorts spin-off is an extra → `I48`
 - a skip is a fact on the row → `C2`
 - a stamp hides a field it did not write → `G61`
@@ -5522,6 +5524,8 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - rules live in lib → `P2`
 - rules_applied → `R30`
 - rules_applied[] → `R30`
+- ruling orphan → `P24`
+- ruling_row_orphan → `P24`
 - ruling_violation = 0 gate → `P18`
 - ruling_violation MUST be 0 → `P18`
 - run_stuck → `G58`

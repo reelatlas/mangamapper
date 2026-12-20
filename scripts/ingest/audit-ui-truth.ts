@@ -53,6 +53,7 @@ import { pickManga, stagedTotalsDrift, type ScopeRow } from './lib/resolve';
 import { annotationProblem } from './lib/annotations';
 import { loadAllEpisodeTies, sideSourceStandingProblem } from './lib/side-source';
 import { REVIEWED_NUMBERED_SPECIALS } from './lib/rulings/reviewed-specials';
+import { ROW_KEYED_MAPS, rowIndex, rulingOrphanLine, rulingOrphans } from './lib/ruling-orphans';
 import { FRANCHISES, FRANCHISE_OF, OWN_IP } from './lib/rulings/franchises';
 import { deriveVisibility } from './lib/rulings/visibility';
 import { RULED_DELETIONS } from './lib/rulings/deleted-series';
@@ -122,7 +123,7 @@ async function main() {
     boundaries_wrong_page: [], boundaries_beyond_total: [],
     integrity_eps_beyond_total: [], integrity_total_beyond_eps: [], integrity_double_claimed: [],
     integrity_degenerate_span: degenerateSpans,
-    special_numbered_unreviewed: [], anchor_gap_research: [], frontier_tail_null: [],
+    special_numbered_unreviewed: [], ruling_row_orphan: [], anchor_gap_research: [], frontier_tail_null: [],
     anchor_volume_mismatch: [], row_minted_by_missing: [],
     anchor_nonmonotonic: [], anchor_start_offtrend: [], start_sliver_mismatch: [], start_without_span: [], end_sliver_mismatch: [], anchor_note_repeated: [], anchor_beyond_chapter_space: [], anchor_beyond_display_total: [], anchor_fractional_chapter: [], anchor_on_noncanon_row: [], continue_offwalk_healer: [], continue_offwalk_curated: [], continue_provenance_missing: [], continue_source_without_kind: [], afl_page_stale: [], boundaries_degenerate: [], ruling_violation: [], repair_on_derivation_tier: [],
     mu_pin_unverified: [], mu_pin_flag_redundant: [], anchor_without_row: [], annotation_without_row: [],
@@ -274,6 +275,20 @@ async function main() {
     if (c.kind && c.kind !== 'season' && c.episode_start != null && hasSeason.has(c.series_id) && !REVIEWED_NUMBERED_SPECIALS.has(`${c.series_id}:${c.anilist_id}`) && !RULED_EXTRA_KEYS.has(`${c.series_id}:${c.anilist_id}`)) {
       classes.special_numbered_unreviewed.push(`${c.series_id}: ${c.kind} "${c.label ?? c.anilist_id}" numbered ${c.episode_start}-${c.episode_end ?? '?'} [${c.series_id}:${c.anilist_id}]`);
     }
+  }
+  // P24 (amended 2026-12-19, RM81 wave 1): the other direction of every check above that reads `if (row && …)` — a ruling
+  // keyed on a row's identity that matches no row of its series (attack-on-titan:165790 sat in reviewed-specials four
+  // months, no component carrying it). One pure match for every such map (lib/ruling-orphans.ts); a listing, never a delete.
+  {
+    const wo = await selectAll<{ series_id: string; position: number; anilist_id: number | null }>('watch_order_entries', 'series_id, position, anilist_id');
+    const rows = rowIndex({
+      component: comps.map((c: any) => ({ seriesId: c.series_id, key: c.anilist_id })),
+      related_work: wo.map((w) => ({ seriesId: w.series_id, key: w.anilist_id })),
+      watch_position: wo.map((w) => ({ seriesId: w.series_id, key: w.position == null ? null : Number(w.position) })),
+      episode: episodes.map((e: any) => ({ seriesId: e.series_id, key: e.number })),
+    });
+    const seriesOfSlug = new Map<string, string>(series.filter((s: any) => s.afl_slug).map((s: any) => [s.afl_slug, s.id]));
+    for (const o of rulingOrphans(ROW_KEYED_MAPS, rows, seriesOfSlug)) classes.ruling_row_orphan.push(rulingOrphanLine(o));
   }
   // A42 outcome check (2026-08-26, the third post-wave-1 /add-rule): an
   // anchor or annotation standing on an episode row the sources have not

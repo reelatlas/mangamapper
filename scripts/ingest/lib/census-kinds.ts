@@ -16,6 +16,8 @@ export const CENSUS_CLASS_KINDS: Record<string, CensusClassKind> = {
   anilist_resolve_held: 'listing',
   // P24 (the 2026-09-06 consolidate): a ruling with no row is dead weight
   related_work_ruling_orphan: 'listing',
+  // P24 (amended 2026-12-19, RM81 wave 1): the same for every other map keyed on a row's identity (lib/ruling-orphans.ts) — inventory the session retires
+  ruling_row_orphan: 'listing',
   // I45 — the related-works buckets (AniList's CLAIM, a bucket census — not a work-list)
   extra_same_instrument: 'listing', extra_other_instrument: 'listing', extra_unknown: 'listing', extra_unstaged: 'listing',
   extra_recap: 'listing', extra_original: 'listing', extra_crossover: 'listing', extra_promo: 'listing', extra_alternative: 'listing',
