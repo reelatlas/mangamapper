@@ -1,0 +1,99 @@
+{
+ "series_id": "the-promised-neverland",
+ "asks_answered": [
+  1
+ ],
+ "summary": "One change. START 72 holds on the track (ch 72's recorded message), but the afg row's END 109 and list {73, 104-109} are the fan wiki's field alone: the episode's track and en-WP carry the attack and escape of chs 104-106 and nothing of 107-109, so the row lands at the manual tier as 106 [72] at medium.",
+ "rulings": [
+  {
+   "ask": 1,
+   "rule": "A3",
+   "map": "held (wave 1)",
+   "value_stored": "{\"episode\":16,\"type\":\"mixed\",\"anchor\":{\"episode\":16,\"chapter\":109,\"start_chapter\":73,\"chapters_adapted\":\"73, 104-109\",\"volume\":13,\"source\":\"afg\",\"continue_chapter\":110,\"continue_kind\":\"walk\",\"note\":null}}",
+   "verdict": "change",
+   "finding": "START 72 holds: after the OP the episode plays Minerva's recorded message (01:31-03:20: the Ratri name, his atonement, the books that led escapees to the shelter, \"I wanted to hear your voices\"), which is ch 72's body in the fan wiki's chapter page, while ep 15 carried only the ringing phone (rearranged {71, 72}). The END does not stand at 109: the track and en-WP's summary carry the shelter attack and escape of chs 104-106 (the bombing, the decision to abandon the shelter, both exits held and \"you never had a normal life\", the way out by another exit) and then, to the ED, the forest standoff, the monster demon and Isabella's deal; chs 107-109 (in the wiki's chapter plots Lucas and Mister's stand, the shelter's explosion, the Bloodsucker Trees) are placed by the wiki's episode field alone, by no episode source. The row stands on 72 to 106, matched by me from the episode's track and en-WP against the wiki's chapter plots (two kinds of page, the wiki's field the only one naming 107-109), so medium.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_16",
+     "quote": "|adaptation_of=[[Chapter 73]]<br />[[Chapter 104]]<br />[[Chapter 105]]<br />[[Chapter 106]]<br />[[Chapter 107]]<br />[[Chapter 108]]<br />[[Chapter 109]]}} … Emma hears, to her surprise, William Minerva's voice, but her hopes are somewhat dampened by Ray, who explains it to be a recording.",
+     "shows": "the stored afg list is this field verbatim; its own plot opens on the recording (ch 72) and runs through the escape into the forest, the soldiers and the demon",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com) editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_72",
+     "quote": "he is an ascendant of the Ratri clan, the same ones who made the promise … he began giving messages throughout the years as William Minerva, hoping some children would recognize them as morse and escape the farms … he congratulates the escapees for finding him, and expresses how he wanted to hear their voices",
+     "shows": "the recorded message is ch 72's body",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com) editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_73",
+     "quote": "It is revealed that this person is William Minerva, aka James Ratri.",
+     "shows": "the name James Ratri is ch 73's, a fragment the episode's recording speaks",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com) editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_104",
+     "quote": "Andrew and his men bomb the place in order to make an opening … With the enemy knowing the shelter's location, Emma decided to abandon the shelter … Mister showed the other children the three exits of the shelter",
+     "shows": "ch 104: the bombing, the abandonment, the exits",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com) editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_105",
+     "quote": "He also informed them they've secured every exit … He told them that it was all a pipe dream, and they never had a normal life to begin with.",
+     "shows": "ch 105: every exit held, the \"normal life\" exchange",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com) editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_106",
+     "quote": "Meanwhile, Lucas kills the guard on the normal exit and met Emma and the others, successfully escaping. Lucas and Mister decided to stay in order to finish off the other six.",
+     "shows": "ch 106: the escape by another exit, then Lucas and Mister stay",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com) editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://yakusokunoneverland.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_108",
+     "quote": "Before he can shoot, Mister gives the signal and Lucas shoots a gas tank. From a distance, Shelter B06-32 explodes.",
+     "shows": "chs 107-108 are Lucas and Mister's stand and the explosion; ch 109 (its page): the children under the Bloodsucker Trees, Emma's dream of Mister",
+     "lineage": "Promised Neverland fan wiki (yakusokunoneverland.fandom.com) editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Yakusoku%20no%20Neverland%202/%E7%B4%84%E6%9D%9F%E3%81%AE%E3%83%8D%E3%83%90%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89.S02E04.EPISODE4.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "01:52 録音だ / 01:54 （ミネルヴァ）私の本名は ジェームズ･ラートリー … 02:30 ウィリアム･ミネルヴァという 架空の人物を名乗って … 02:49 声がききたかった 姿が見たかった … 13:50 （バーンという爆発音） … 15:04 まずいな　とにかく逃げよう ここはもうダメだ … 17:44 （男Ｄ）そんなもの 最初から君たちにはない / 17:47 諦めるんだ　出入口は２つとも 把握している … 18:08 みんな 出入口はもう１つあるんだ … 18:50 （野良鬼の音） … 20:46 必ず連れ戻します",
+     "shows": "the episode's own words, in order: ch 72's message (with 73's name), the attack and escape of 104-106, then the monster demon and Isabella's deal to the ED at 21:24; its sound captions after the escape carry no explosion",
+     "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror), read through api.github.com and raw.githubusercontent.com (robots files 404), Japanese, read 2026-12-19; not calibrated against a viewing of Sean's; the file read and removed; folder \"Yakusoku no Neverland 2\", .kitsuinfo.json anilist_id 108725 (S02E04 = our row 16); Netflix's track opens on the OP, so its minutes run about 1:30 behind the Crunchyroll retime wave 1 read (01:36-03:20 there is 01:31-03:20 here)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Promised_Neverland_(TV_series)",
+     "quote": "One night, the complex is attacked by a troop of armed humans who have been sent by the demons to recover the children. They manage to escape through an undocumented exit, but as they approach the forest they are captured by waiting troops. Suddenly a monster demon attacks the armed humans, giving the children an opportunity to escape",
+     "shows": "an independent episode summary (revision 1390263691, 2026-12-08): the attack and escape, then the standoff and the demon; events only, no chapters",
+     "lineage": "English Wikipedia, \"The Promised Neverland (TV series)\", MediaWiki API, plain client name, read 2026-12-19"
+    },
+    {
+     "url": "https://neverland-anime.com/story/?id=ep4",
+     "quote": "唐突に鳴り響く電話の音。エマは恐る恐る受話器を取ると、それはウィリアム・ミネルヴァからの連絡だった。 しかし、その音声は録音されたもので、ミネルヴァから告げられた事実を噛みしめる一同。",
+     "shows": "the licensor's synopsis: the episode opens on the recorded call; events only",
+     "lineage": "the licensor's site (neverland-anime.com, Aniplex); robots file read first and alone (404, no rules), then the page by a plain fetch, 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "out/the-promised-neverland.json repairs[0] (ep 16 START 73 → 72, list \"72, 73, 104-109\")",
+     "today": "not a page (a repo file); START 72 holds; the 104-109 it carried over is the fan wiki's field verbatim, which the episode's sources support to 106"
+    },
+    {
+     "cite": "verify/the-promised-neverland.md (\"A manual-tier write also promotes END 109 and \\\"104-109\\\", which is the wiki's field verbatim and which neither batch 21 nor this verdict verified\")",
+     "today": "not a page (a repo file); read again today: 104-106 hold on the episode's sources, 107-109 are placed by the field alone"
+    }
+   ],
+   "value_after": "{\"episode\": 16, \"type\": \"mixed\", \"anchor\": {\"episode\": 16, \"chapter\": 106, \"start_chapter\": 72, \"chapters_adapted\": \"72 (Minerva's recorded message, abridged), 73 (the name James Ratri only), 104 (part: the attack, the hiding and the decision to abandon the shelter), 105 (part: both exits held and the line that they never had a normal life), 106 (part: the escape by another exit)\", \"volume\": 12, \"source\": \"manual\", \"continue_chapter\": 106, \"continue_kind\": \"open\", \"note\": \"RM81 wave 2, held ask 1: the episode opens on ch 72's recorded message (START 72; ep 15 carried only the ringing phone) and adapts the shelter attack and escape of chs 104-106; after the escape it runs to its own forest standoff, monster demon and Isabella's deal; chs 107-109 (Lucas and Mister's stand, the explosion, the Bloodsucker Trees) are placed by the wiki's episode field alone, by no episode source. The fan wiki's Episode 16 field lists 104-109; the Netflix ja track, en-WP's summary and the licensor's EP4 synopsis against the wiki's chapter plots carry 72 and 104-106. Volume 12 by the table (v12: 98-106).\"}}",
+   "reason_after": "Ep 16 STARTs on ch 72 (Minerva's recording) and ends on ch 106 (the escape by another exit): the Netflix ja track and en-WP's summary matched to the fan wiki's chapter plots, read 2026-12-19; the wiki's Episode 16 field's 107-109 is placed by no episode source.",
+   "could_not_reach": []
+  }
+ ],
+ "repairs": [],
+ "flags_for_sean": [
+  "Ep 16's continue: with END 106 worded as a part and no later row adapting 106's remainder, the walk reads 106 as open (continue 106, C1); the healer's stored note on this row (\"Skips ch 51-72, 74-103\", from the afg row) goes stale with the landing.",
+  "Ep 17 (afg, 118 [118] {118}, not an ask): its field is the fan wiki's alone, and the wiki's own Episode 17 trivia calls it the beginning of the anime-original content; not checked here.",
+  "The fan wiki's per-episode field lists chapters an episode does not carry (Episode 16's 107-109), beside dropping one it opens on (72, wave 1): on this wiki the field is a touch list, never a coverage claim."
+ ]
+}
