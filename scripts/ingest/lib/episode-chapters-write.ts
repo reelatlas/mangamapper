@@ -24,6 +24,7 @@
 //   lists, which still never empty a position: an episode typed filler, or one whose chapter_anchors position the same
 //   apply deletes (A1, A6), rows of one research writer only (P8), and the call held to every row and source as read.
 import { createHash } from 'node:crypto';
+import { reshownOverAPart, reshownOverAPartKey, reshownOverAPartLine } from './episode-edges';
 import {
   EPISODE_CHAPTER_CERTAINTIES,
   EPISODE_CHAPTER_COLUMNS,
@@ -372,6 +373,9 @@ export type WritePlan = {
    * `removed`, the stored sources the lists sent without `read_from` take away (the plan's hash holds them all) */
   readFrom: { lists: number; rows: number; replaced: number; removed: number };
   refusedByP8: ListPlan[];
+  /** RM101: a whole row stored re-shown whose every earlier showing is a part, on a position the lists write or beside
+   * one (lib/episode-edges.ts#reshownOverAPart, read on the series' rows as the plan leaves them); --apply refuses the run */
+  reshownOverAPart: string[];
   /** what --expect-plan holds: a hash over every list a write sends, every column of its rows, the ids it replaces, and
    * where it carries `read_from` its sources and the ids of the stored sources they replace */
   hash: string;
@@ -395,6 +399,26 @@ export function planHash(plans: readonly ListPlan[]): string {
     })
     .sort((a, b) => ((a[0] as string) < (b[0] as string) ? -1 : (a[0] as string) > (b[0] as string) ? 1 : 0));
   return createHash('sha256').update(JSON.stringify(sent)).digest('hex').slice(0, 12);
+}
+
+/** RM101: the re-shown faults a write is answerable for (lib/episode-edges.ts#reshownOverAPart), read on the series'
+ * rows as the plan leaves them (the stored rows of the positions no list names, and the lists' own). Two kinds are
+ * refused: a fault that did not stand before the write (the write made it: by writing the row, by making an earlier
+ * whole showing a part, or by taking the only whole showing away), and a fault on a row a list writes anew or
+ * replaces. A fault that stood before, on a row this write does not change, is the census's to list
+ * (reshown_over_a_part), never a refusal of an unrelated write; a list that restates its position as stored writes
+ * nothing and answers for nothing. An emptying (applyEmptyings) passes no such gate: the census is its outcome check */
+export function reshownFaults(lists: readonly PositionList[], stored: readonly HeldRow[]): string[] {
+  const at = byPosition(stored);
+  const written = lists.filter((l) => !sameRows([...(at.get(positionKey(l)) ?? [])].sort((a, b) => a.seq - b.seq), l.rows));
+  if (!written.length) return [];
+  const named = new Set(lists.map(positionKey));
+  const left = [...stored.filter((r) => !named.has(positionKey(r))), ...lists.flatMap((l) => l.rows)];
+  const before = new Set(reshownOverAPart(stored).map(reshownOverAPartKey));
+  const writes = new Set(written.filter((l) => l.episode != null).map((l) => `${l.series_id}#${l.episode}`));
+  return reshownOverAPart(left)
+    .filter((f) => !before.has(reshownOverAPartKey(f)) || writes.has(`${f.series_id}#${f.episode}`))
+    .map(reshownOverAPartLine);
 }
 
 /** each list beside the stored rows of its position (pure). The stored rows may hold other positions; they are not
@@ -424,6 +448,7 @@ export function planLists(lists: readonly PositionList[], stored: readonly HeldR
       removed: sent.filter((p) => p.list.read_from === undefined).reduce((n, p) => n + p.storedReadFrom.length, 0),
     },
     refusedByP8: plans.filter((p) => p.p8),
+    reshownOverAPart: reshownFaults(lists, stored),
     hash: planHash(plans),
     read: [...stored],
   };
@@ -597,6 +622,7 @@ export async function applyPlan(o: {
 }): Promise<{ lists: number; rows: number }> {
   const { client, plan } = o;
   if (plan.refusedByP8.length) throw new Error(`P8: ${plan.refusedByP8.length} lists of a derivation writer (afg, afg-continua, mu) would replace a researched position's rows (manual, wiki): refused, nothing written: ${named(plan.refusedByP8)}`);
+  if (plan.reshownOverAPart.length) throw new Error(`${plan.reshownOverAPart.length} rows would stand re-shown over an earlier part: refused, nothing written: ${plan.reshownOverAPart.join('; ')}`);
   const replacing = plan.lists.filter((p) => p.kind === 'replacement');
   if (replacing.length && !o.replace) throw new Error(`${replacing.length} lists would replace stored rows and --replace was not given: refused, nothing written: ${named(replacing)}`);
   if (plan.toWrite.lists !== o.expectLists || plan.toWrite.rows !== o.expectRows) throw new Error(`computed ${plan.toWrite.lists} lists and ${plan.toWrite.rows} rows to write, the dry run read said ${o.expectLists} and ${o.expectRows}: refused, nothing written (a sentence or a row changed since)`);

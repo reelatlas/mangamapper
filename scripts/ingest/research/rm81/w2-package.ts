@@ -282,7 +282,8 @@ export async function runPackage(pkg: W2Package): Promise<void> {
   }
   for (const f of (wplan as unknown as { faults?: string[] }).faults ?? []) { refused++; say(`  FAULT ${f}`); }
   for (const r of wplan.refusedByP8 ?? []) say(`  REFUSED P8 ${r.list.series_id} ep ${r.list.episode}`);
-  refused += unplaced + (wplan.refusedByP8?.length ?? 0);
+  for (const r of wplan.reshownOverAPart) say(`  REFUSED ${r}`);
+  refused += unplaced + (wplan.refusedByP8?.length ?? 0) + wplan.reshownOverAPart.length;
 
   const hash = createHash('sha256').update([cplan.hash, plan.hash, aplan.hash, nplan.hash, wplan.hash, JSON.stringify(pkg.types ?? null)].join('|')).digest('hex').slice(0, 12);
   say(`\n${NAME} plans: continues ${cplan.changes} (${cplan.hash}); positions ${plan.changes} (${plan.hash}: ${plan.positions.length} changed, ${plan.firsts.length} first, ${plan.annotations.length} annotations, ${plan.deletions.length} deletions); corrections ${aplan.positions.length} (${aplan.hash}); notes ${nplan.positions.length} (${nplan.hash}); rows ${wplan.toWrite.rows} in ${wplan.toWrite.lists} lists (${wplan.hash}); ${refused} refused or held; package ${hash}`);

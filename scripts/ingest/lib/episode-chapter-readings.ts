@@ -849,6 +849,7 @@ export function readingsReport(got: ReadingLists, plan: WritePlan): { lines: str
   if (plan.readFrom.lists) lines.push(`  sources: ${plan.readFrom.rows} on ${plan.readFrom.lists} lists${plan.readFrom.replaced ? `, replacing ${plan.readFrom.replaced} stored sources` : ''}; by kind: ${tallyBy(sent.flatMap((p) => (p.list.read_from ?? []).map((e) => e.kind)))}`);
   if (plan.readFrom.removed) lines.push(`  sources removed: ${plan.readFrom.removed} stored sources of lists replaced without sources`);
   if (plan.refusedByP8.length) lines.push(`  P8: ${plan.refusedByP8.length} lists of a derivation writer would replace a researched position's rows; --apply refuses the run: ${plan.refusedByP8.map((p) => positionText(p.list)).join('; ')}`);
+  if (plan.reshownOverAPart.length) lines.push(`  RE-SHOWN: ${plan.reshownOverAPart.length} rows would stand re-shown over an earlier part; --apply refuses the run: ${plan.reshownOverAPart.join('; ')}`);
   const said = (p: WritePlan['lists'][number]) => got.sentences.get(positionText(p.list));
   const out = plan.lists.map((p) => {
     const at = said(p);
