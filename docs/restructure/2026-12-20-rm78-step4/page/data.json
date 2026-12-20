@@ -177,7 +177,7 @@
      "chapters": "172-174",
      "start": 172,
      "end": 174,
-     "value": 173,
+     "value": 174,
      "kind": "Partially adapted",
      "note": "Ch 173, 174 partially adapted",
      "backend": [
@@ -263,12 +263,12 @@
      "chapters": "179, 180",
      "start": 179,
      "end": 180,
-     "value": 179,
-     "kind": "Partially adapted",
+     "value": 181,
+     "kind": "Next chapter",
      "note": "Skips ch 175-178, not adapted until ep 107-109 · Ch 179 partially adapted",
      "backend": [
       "START 179, END 180",
-      "Continue point: Partially adapted"
+      "Continue point: Next chapter"
      ]
     },
     "rec_as_stored": null,
@@ -489,7 +489,7 @@
      "chapters": "194-196",
      "start": 194,
      "end": 196,
-     "value": 195,
+     "value": 196,
      "kind": "Partially adapted",
      "note": "Ch 195, 196 partially adapted",
      "backend": [
@@ -918,12 +918,12 @@
      "chapters": "210, 211",
      "start": 210,
      "end": 211,
-     "value": 212,
-     "kind": "Next chapter",
-     "note": "Ch 210 begun in ep 17",
+     "value": 211,
+     "kind": "Partially adapted",
+     "note": "Ch 210 begun in ep 17 · Ch 211 partially adapted",
      "backend": [
       "START 210, END 211",
-      "Continue point: Next chapter",
+      "Continue point: Partially adapted",
       "Ch 210: p.10 on"
      ]
     },
@@ -2083,7 +2083,7 @@
      "chapters": "64, 79, 80",
      "start": 64,
      "end": 80,
-     "value": 79,
+     "value": 80,
      "kind": "Partially adapted",
      "note": "Skips ch 65-78, previously adapted in ep 25-29 · Ch 79, 80 partially adapted",
      "backend": [
@@ -2162,7 +2162,7 @@
      "chapters": "102-104, 106, 107, 114, 125",
      "start": 104,
      "end": 114,
-     "value": 107,
+     "value": 114,
      "kind": "Partially adapted",
      "note": "Scenes from ch 102, 103, 125 · Ch 104 begun in ep 25 · Skips ch 105, 108-113: 110 previously adapted in ep 26; 108, 109 not adapted until ep 28; 105, 111, 113 partly adapted in ep 26, 28; 112 not adapted in later ep · Ch 107, 114 partially adapted",
      "backend": [
@@ -2279,12 +2279,12 @@
      "chapters": "156, 172-176, 181",
      "start": 172,
      "end": 176,
-     "value": 177,
-     "kind": "Next chapter",
-     "note": "Scenes from ch 156, 181 · Skips ch 169-171, not adapted in later ep · Ch 172-176 shortened",
+     "value": 176,
+     "kind": "Partially adapted",
+     "note": "Scenes from ch 156, 181 · Skips ch 169-171, not adapted in later ep · Ch 172-176 shortened · Ch 176 partially adapted",
      "backend": [
       "START 172, END 176",
-      "Continue point: Next chapter"
+      "Continue point: Partially adapted"
      ]
     },
     "rec_as_stored": null,
@@ -2907,7 +2907,7 @@
      "chapters": "100-105",
      "start": 100,
      "end": 105,
-     "value": 104,
+     "value": 105,
      "kind": "Partially adapted",
      "note": "Ch 104, 105 partially adapted (best estimate)",
      "backend": [
