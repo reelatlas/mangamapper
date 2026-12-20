@@ -474,7 +474,7 @@ export const ENTRIES: RulingEntry<StandingAnnotation[]>[] = [
     ],
     reason: "Batch 18 wave 3 (2026-08-26): filler + divergence; adoption laid out, not proposed. RM81 wave 2 (my call 1 of 2026-12-20): stays filler, the note giving the author's check; my words: \"technically filler ... because it's not directly from source, it's called filler, but then we can give some context to ... where the oversight was.\" The note's wording as the second read corrected it (verify/fullmetal-alchemist-brotherhood.md, notes 1 to 5).",
     ruledBy: 'Sean',
-    ruledOn: '2026-08-26',
+    ruledOn: '2026-12-20',
     cite: ["scripts/ingest/research/batch18/out/fullmetal-alchemist-brotherhood.json", "scripts/ingest/research/rm81/out/fullmetal-alchemist-brotherhood.json"],
   },
   {

@@ -308,7 +308,7 @@ export const ENTRIES: RulingEntry<OverrideChain>[] = [
     reason:
       "Post-finale specials join as order-only entries — Sean 2026-08-24: essential canon the community groups with the series. 'No. 170+1: More' (204356, 2026-05-02, ch 431) at 170+1, its makers' own number; the 'I am a hero too' Eri special (211711, 2026-08-03, the unnumbered Special One-Shot of the Ultra Age fan book) with no number of its makers, shown as a special and sorted after it (my call 2 of 2026-12-20, RM81 wave 2; '170+1.5' of 2026-08-24 retired). AniList's SEQUEL chain runs 21459 → 182896 → 204356 → 211711. Counts stay 170.",
     ruledBy: 'Sean',
-    ruledOn: '2026-08-24',
+    ruledOn: '2026-12-20',
   },
   {
     seriesId: 'heroic-legend-arslan',

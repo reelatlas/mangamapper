@@ -37,7 +37,7 @@ export const ENTRIES: RulingEntry<WatchOrderRuling>[] = [
     reason:
       "'No. 170+1: More' (AniList 204356, 2026-05-02) adapts ch 431 (vol 42 bonus). Sean 2026-08-24: essential canon the community groups with the series — order-only after the FINAL SEASON; counts stay 170. My call 2 of 2026-12-20 (RM81 wave 2): a special shows its makers' number, else its kind; '170+1' is the makers' own number (the title itself), so that is its label. Label PARKED pending the specials/OVAs/movies STATUS design pass.",
     ruledBy: 'Sean',
-    ruledOn: '2026-08-24',
+    ruledOn: '2026-12-20',
     retiresWhen: 'the STATUS design pass rules on surfacing — then the label is restored (N32)',
   },
   {
@@ -47,7 +47,7 @@ export const ENTRIES: RulingEntry<WatchOrderRuling>[] = [
     reason:
       "'I am a hero too' Eri special (AniList 211711, SPECIAL, 6 minutes, 2026-08-03) adapts the unnumbered Special One-Shot (特別読切, 5 pages; AniList 218980, a ONE_SHOT filed as a side story of the manga) printed in My Hero Academia: Ultra Age: The Final Fan Book (2025-05-02), five months after volume 42 and in another book: no chapter number and no volume of the manga (N35, A44; the fandom's 'Chapter 431.5' is its own sort key, and volume 42 is refuted: en-WP's volume 42 runs 423 to 431). My call 2 of 2026-12-20 (RM81 wave 2): a special shows its makers' number, else its kind; this one has none and shows 'Special'; '170+1.5' (ours, 2026-08-24, for the manga's .5 format and the special's shorter length) is retired, and 171.5 stays its sort position, never shown. Order-only after the FINAL SEASON; counts stay 170. Label PARKED pending the specials/OVAs/movies STATUS design pass.",
     ruledBy: 'Sean',
-    ruledOn: '2026-08-24',
+    ruledOn: '2026-12-20',
     retiresWhen: 'the STATUS design pass rules on surfacing — then the label is restored (N32)',
     cite: ['scripts/ingest/research/rm81/out/my-hero-academia-c.json', 'scripts/ingest/research/rm81/verify/my-hero-academia-c.md', 'scripts/ingest/research/rm81/CURATION-W2.md'],
   },
