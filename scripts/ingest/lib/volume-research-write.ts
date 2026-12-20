@@ -19,6 +19,18 @@
 //   does not name (this writer deletes nothing). Every ruled volume is then one of: NEW (no row; a plain INSERT); EQUAL
 //   (a research row of the same START and END: standing, its source_page as stored); REPLACED (a research row whose
 //   START or END differs: its START, END and source_page set, held to every stored column).
+// - A PATCH (`patch: true` on the entry's value, lib/rulings/volume-tables.ts's head; my call 5 of RM81 wave 1,
+//   2026-12-20) names only some volumes, beside the manga's Wikipedia rows or with no row around it. A whole table
+//   keeps every check above, and one that does not start at v1 is refused (a table of only some volumes is a patch). A
+//   patch's checks (volumePatchProblems) read its volumes against the manga's other stored rows: no volume named twice;
+//   the chapter ranges as above; V1, each named volume's START above the stored or named volume before it and below
+//   the one after; V9, a named volume ends where volume+1 begins when a row (named or stored) holds volume+1, below
+//   the next row's START when a volume no row holds lies between, and is open only with no row after it; and the N35
+//   close only when the patch names the manga's last volume (no stored row of a higher volume) on a closed manga. A
+//   patch volume a Wikipedia row holds is refused, the pair named (a patch never stands over a page's volume), as is
+//   one a row of any other source holds; a research row at a volume the patch does not name is refused as above. The
+//   Wikipedia rows and the continua rows beside a patch are read, never planned: this writer touches research rows
+//   only, and volumes-backfill.ts (lib/anchors.ts#boundariesBesideHeld) leaves every volume a patch holds.
 // - ONE PLAN, ONE HASH: the rows by manga, then volume, whatever order the map and its volumes are written in, each
 //   with its action, the values set and the values read; one changed value moves the hash. `--apply --expect-rows N
 //   --expect-plan H` is printed only while nothing is refused (volumeTableFlags).
@@ -49,7 +61,7 @@ export type VolumeRowPlan =
   | { manga_anilist_id: number; volume: number; action: 'new'; set: BoundaryRow; expect: null }
   | { manga_anilist_id: number; volume: number; action: 'replaced'; set: Pick<BoundaryRow, 'chapter_start' | 'chapter_end' | 'source_page'>; expect: { chapter_start: number; chapter_end: number | null; source: string; source_page: string | null } };
 /** one entry as the plan read it, for the dry run's lines */
-export type TablePlan = { key: string; manga_anilist_id: number | null; series: string[]; total: number | null; closed: boolean; stored: StoredBoundary[]; ruled: RuledVolume[]; refused: string[] };
+export type TablePlan = { key: string; manga_anilist_id: number | null; patch: boolean; series: string[]; total: number | null; closed: boolean; stored: StoredBoundary[]; ruled: RuledVolume[]; refused: string[] };
 export type VolumeTablePlan = { tables: TablePlan[]; rows: VolumeRowPlan[]; standing: string[]; refused: string[]; changes: number; hash: string };
 
 const range = (start: number, end: number | null) => `${start}-${end ?? 'open'}`;
@@ -80,6 +92,46 @@ export function volumeTableProblems(table: readonly RuledVolume[], facts: { tota
   return out;
 }
 
+/** a patch's checks (the header): its volumes read against the manga's other stored rows (`beside`: every stored row
+ *  of the manga not of source research; a row at a volume the patch names is the plan's refusal, not read here) */
+export function volumePatchProblems(patch: readonly RuledVolume[], beside: readonly StoredBoundary[], facts: { total: number | null; closed: boolean }): string[] {
+  const out: string[] = [];
+  if (!patch.length) return ['the table names no volume'];
+  const chapter = (v: number | null) => v === null || (Number.isFinite(v) && v >= 0);
+  const named = new Set<number>();
+  for (const v of [...patch].sort((a, b) => a.volume - b.volume)) {
+    if (!Number.isInteger(v.volume) || v.volume < 1) out.push(`volume ${v.volume} is not a whole number from 1`);
+    if (named.has(v.volume)) out.push(`v${v.volume} is named twice`);
+    named.add(v.volume);
+    if (!chapter(v.start) || v.start === null || !chapter(v.end)) out.push(`v${v.volume}: ${range(v.start, v.end)} is not a chapter range (finite numbers, 0 or more)`);
+    else if (v.end !== null && v.start > v.end) out.push(`v${v.volume}: START ${v.start} is above END ${v.end}`);
+  }
+  if (out.length) return out;
+  type Row = { volume: number; start: number; end: number | null; source: string | null };
+  const rows: Row[] = [
+    ...patch.map((v) => ({ volume: v.volume, start: v.start, end: v.end, source: null })),
+    ...beside.filter((r) => !named.has(Number(r.volume))).map((r) => ({ volume: Number(r.volume), start: Number(r.chapter_start), end: num(r.chapter_end), source: r.source })),
+  ].sort((a, b) => a.volume - b.volume);
+  const label = (r: Row) => (r.source === null ? `v${r.volume}` : `v${r.volume} (${r.source})`);
+  rows.forEach((v, i) => {
+    if (v.source !== null) return;
+    const prev = rows[i - 1], next = rows[i + 1];
+    if (prev && !(v.start > prev.start)) out.push(`V1: v${v.volume} starts at ${v.start}, not above ${label(prev)}'s ${prev.start}`);
+    if (!next) {
+      if (!facts.closed) return;
+      if (facts.total == null) out.push('the manga is closed (T32) with no known total: the last volume\'s close cannot be read (N35)');
+      else if (v.end !== facts.total) out.push(`the manga is closed (T32): the patch names its last volume, v${v.volume}, which ends at ${v.end ?? 'open'}, not at its N35 total ${facts.total}`);
+      return;
+    }
+    if (next.source !== null && !(next.start > v.start)) out.push(`V1: ${label(next)} starts at ${next.start}, not above v${v.volume}'s ${v.start}`);
+    if (v.end === null) out.push(`v${v.volume}: an open END before ${label(next)}; only the manga's last volume may be open (V9)`);
+    else if (next.volume === v.volume + 1) {
+      if (!(v.end < next.start) || Math.ceil(next.start) - 1 > v.end) out.push(`V9: v${v.volume} ends at ${v.end} and ${label(next)} starts at ${next.start}; a volume ends where the next begins`);
+    } else if (!(v.end < next.start)) out.push(`V9: v${v.volume} ends at ${v.end}, not below ${label(next)}'s start ${next.start}`);
+  });
+  return out;
+}
+
 /** a manga's total and closed state, from the series that hold it: the N35 total as ruled, T32's closed */
 export function mangaFactsOf(series: readonly SeriesTotals[], mangaId: number): { series: string[]; total: number | null; closed: boolean; problems: string[] } {
   const of = [...series].filter((s) => s.manga_anilist_id === mangaId).sort((a, b) => a.id.localeCompare(b.id));
@@ -102,7 +154,8 @@ export function planVolumeTables(input: VolumeTableInput, entries: readonly Ruli
     const ruled = [...e.value.volumes].sort((a, b) => a.volume - b.volume);
     const stored = id == null ? [] : input.stored.filter((r) => Number(r.manga_anilist_id) === id).sort((a, b) => a.volume - b.volume);
     const facts = id == null ? { series: [], total: null, closed: false, problems: [] } : mangaFactsOf(input.series, id);
-    const t: TablePlan = { key: e.seriesId, manga_anilist_id: id, series: facts.series, total: facts.total, closed: facts.closed, stored, ruled, refused: [] };
+    const patch = e.value.patch === true;
+    const t: TablePlan = { key: e.seriesId, manga_anilist_id: id, patch, series: facts.series, total: facts.total, closed: facts.closed, stored, ruled, refused: [] };
     tables.push(t);
     const refuse = (why: string) => { t.refused.push(why); refused.push(`${e.seriesId}: ${why}`); };
     if (id == null) { refuse("the key is not 'manga:<anilistId>'"); continue; }
@@ -111,12 +164,22 @@ export function planVolumeTables(input: VolumeTableInput, entries: readonly Ruli
     const page = e.cite?.[0];
     if (!page) refuse("the entry cites nothing: its first cite is every row's source_page");
     for (const p of facts.problems) refuse(p);
-    for (const p of volumeTableProblems(ruled, facts)) refuse(p);
-    const wiki = stored.filter((r) => r.source === 'wikipedia');
-    if (wiki.length) refuse(`it holds ${wiki.length} wikipedia row(s) (${wiki[0].source_page ?? 'no page named'}): a ruled table does not replace a page's table`);
-    const other = stored.filter((r) => r.source !== 'wikipedia' && r.source !== RESEARCH_BOUNDARY_SOURCE);
-    for (const r of other) refuse(`v${r.volume} is held by a ${r.source} row (${range(Number(r.chapter_start), num(r.chapter_end))}): a ruled table replaces only research rows`);
     const named = new Set(ruled.map((v) => v.volume));
+    const notResearch = stored.filter((r) => r.source !== RESEARCH_BOUNDARY_SOURCE);
+    const heldBy = (r: StoredBoundary) => `v${r.volume} is held by a ${r.source} row (${range(Number(r.chapter_start), num(r.chapter_end))}): a ruled table replaces only research rows`;
+    if (patch) {
+      for (const p of volumePatchProblems(ruled, notResearch, facts)) refuse(p);
+      for (const r of notResearch.filter((x) => named.has(Number(x.volume)))) {
+        const v = ruled.find((x) => x.volume === Number(r.volume))!;
+        refuse(r.source === 'wikipedia' ? `v${r.volume}: the patch's ${range(v.start, v.end)} and the wikipedia row there (${range(Number(r.chapter_start), num(r.chapter_end))}, ${r.source_page ?? 'no page named'}) are one volume; a patch names only volumes a page does not hold` : heldBy(r));
+      }
+    } else {
+      if (ruled.length && ruled[0].volume !== 1) refuse(`a whole table starts at v1, and this one starts at v${ruled[0].volume}: a table of only some volumes is a patch (patch: true)`);
+      for (const p of volumeTableProblems(ruled, facts)) refuse(p);
+      const wiki = stored.filter((r) => r.source === 'wikipedia');
+      if (wiki.length) refuse(`it holds ${wiki.length} wikipedia row(s) (${wiki[0].source_page ?? 'no page named'}): a ruled table does not replace a page's table`);
+      for (const r of notResearch.filter((x) => x.source !== 'wikipedia')) refuse(heldBy(r));
+    }
     for (const r of stored.filter((x) => x.source === RESEARCH_BOUNDARY_SOURCE && !named.has(Number(x.volume)))) refuse(`a research row stands at v${r.volume} (${range(Number(r.chapter_start), num(r.chapter_end))}), a volume the table does not name; this writer deletes nothing`);
     if (t.refused.length) continue;
     const byVol = new Map(stored.map((r) => [Number(r.volume), r]));
@@ -153,7 +216,7 @@ export function volumeTableMode(argv: readonly string[]): { mode: 'dry' } | { mo
 export function volumeTableLines(plan: VolumeTablePlan): string[] {
   const out: string[] = [];
   for (const t of plan.tables) {
-    out.push(`${t.key} (${t.series.join(', ') || 'no series'}; ${t.closed ? 'closed' : 'running'}, N35 total ${t.total ?? 'unknown'})`);
+    out.push(`${t.key} (${t.series.join(', ') || 'no series'}; ${t.closed ? 'closed' : 'running'}, N35 total ${t.total ?? 'unknown'}${t.patch ? '; a patch' : ''})`);
     out.push(`  stored: ${t.stored.length ? t.stored.map((r) => `v${r.volume} ${range(Number(r.chapter_start), num(r.chapter_end))} ${r.source}`).join(' · ') : 'no row'}`);
     for (const v of t.ruled) {
       const r = plan.rows.find((x) => x.manga_anilist_id === t.manga_anilist_id && x.volume === v.volume);

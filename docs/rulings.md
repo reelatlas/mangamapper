@@ -2,9 +2,9 @@
 
 > GENERATED from `scripts/ingest/lib/rulings/**` by `scripts/restructure/gen-rulings.ts` — do not edit by hand. A ruling is an INSTANCE of a rule (`docs/rules.md`); the map is the record, this is the index.
 
-- rulings: 2892 across 401 series/keys · by Sean: 1387 · UNRECORDED reasons: 9 · with a retire condition: 174
+- rulings: 2896 across 405 series/keys · by Sean: 1387 · UNRECORDED reasons: 9 · with a retire condition: 174
 
-- a ruling's tier is worked out from its day (`scripts/ingest/lib/rulings/tier.ts`, RM81), printed beside it: `revalidate` before 2026-12-01 (2837) · `reliable` from 2026-12-01 (51) · `more_reliable` from 2026-12-19 (4)
+- a ruling's tier is worked out from its day (`scripts/ingest/lib/rulings/tier.ts`, RM81), printed beside it: `revalidate` before 2026-12-01 (2841) · `reliable` from 2026-12-01 (51) · `more_reliable` from 2026-12-19 (4)
 
 ## Retire conditions (re-evaluate when…)
 
@@ -2869,11 +2869,23 @@
 |---|---|---|---|---|
 | `V6` | {"volumes":[{"volume":1,"start":1,"end":5},{"volume":2,"start":6,"end":14},{"volume":3,"start":15,"end":23},{"volume":4,"start":24,"end":32},{"volume":5,"sta… | Moved into the map 2026-12-19 from the rows as written (2026-09-03), unchanged (RM99 item 3: one writer for every research row of volume_boundaries). The rows' own record: scripts/ingest/research/batch20/out/the-seven-deadly-sins-four-knights-of-the-apocalypse-w12a.json structure.notes (agrees with -w12b, -w12c; fandom Volume pages + programming-cafe 単行本 + Kodansha) | session 2026-09-03 (`revalidate`) · scripts/ingest/research/batch20/out/the-seven-deadly-sins-four-knights-of-the-apocalypse-w12a.json structure.notes (agrees with -w12b, -w12c; fandom Volume pages + programming-cafe 単行本 + Kodansha) |  |
 
+### manga:30014 (1)
+
+| rule | value | reason | ruled | retires when |
+|---|---|---|---|---|
+| `V6` | {"patch":true,"volumes":[{"volume":9,"start":65,"end":73},{"volume":10,"start":74,"end":79}]} | A patch, moved into the map 2026-12-20 from the rows as written (2026-08-23), unchanged (my call 5 of RM81 wave 1: researched rows held beside the page's table). The rows' own record: batch 17: stored v9 "65-14" and v10 "15-79" are corrupt (omake chapter numbering 0014/0015 polluted the parse); true v9=65-73, v10=74-79 per Wikipedia chapter list + fandom chapter pages | session 2026-08-23 (`revalidate`) · batch 17: stored v9 "65-14" and v10 "15-79" are corrupt (omake chapter numbering 0014/0015 polluted the parse); true v9=65-73, v10=74-79 per Wikipedia chapter list + fandom chapter pages |  |
+
 ### manga:30041 (1)
 
 | rule | value | reason | ruled | retires when |
 |---|---|---|---|---|
 | `V6` | {"volumes":[{"volume":1,"start":1,"end":7},{"volume":2,"start":8,"end":17},{"volume":3,"start":18,"end":26},{"volume":4,"start":27,"end":36},{"volume":5,"sta… | Moved into the map 2026-12-19 from the rows as written (2026-08-25), unchanged (RM99 item 3: one writer for every research row of volume_boundaries). The rows' own record: batch 17: no boundaries stored; 83-unit space (chs 1-79 WSJ + Finale 80 + Period 81 + Embalming one-shot 82 + After 83) per MangaDex aggregate + en-WP + fandom (verifier-confirmed; flag #699). v10 starts at 81 (80.5 is a bonus, boundaries stay integer) | session 2026-08-25 (`revalidate`) · batch 17: no boundaries stored; 83-unit space (chs 1-79 WSJ + Finale 80 + Period 81 + Embalming one-shot 82 + After 83) per MangaDex aggregate + en-WP + fandom (verifier-confirmed; flag #699). v10 starts at 81 (80.5 is a bonus, boundaries stay integer) |  |
+
+### manga:30092 (1)
+
+| rule | value | reason | ruled | retires when |
+|---|---|---|---|---|
+| `V6` | {"patch":true,"volumes":[{"volume":4,"start":14,"end":17},{"volume":7,"start":25,"end":27}]} | A patch, moved into the map 2026-12-20 from the rows as written (2026-08-24), unchanged (my call 5 of RM81 wave 1: researched rows held beside the page's table). The rows' own record: batch 17: restores two of the volumes the monotonic-start heal dropped (their parsed starts were the VOLUME NUMBER — v4 "4", v7 "7" — the corruption signature): true v4 = Acts 14-17 and v7 = Acts 25-27 per the crystal verdict's volume fields (Wikipedia original-18-volume distribution). Shared manga  | session 2026-08-24 (`revalidate`) · batch 17: restores two of the volumes the monotonic-start heal dropped (their parsed starts were the VOLUME NUMBER — v4 "4", v7 "7" — the corruption signature): true v4 = Acts 14-17 and v7 = Acts 25-27 per the crystal verdict's volume fields (Wikipedia original-18-volume distribution). Shared manga  |  |
 
 ### manga:30119 (1)
 
@@ -2881,11 +2893,23 @@
 |---|---|---|---|---|
 | `V6` | {"volumes":[{"volume":1,"start":1,"end":5},{"volume":2,"start":6,"end":10},{"volume":3,"start":11,"end":15}]} | Moved into the map 2026-12-19 from the rows as written (2026-08-25), unchanged (RM99 item 3: one writer for every research row of volume_boundaries). The rows' own record: batch 17: Sean's 15-ruling (2026-08-25, verifier-corrected): MKR I serialization numbering 1-15 over 3 volumes (Nakayoshi record + tankōbon; the storefront re-cut's 5b/14 labels rejected) | Sean 2026-08-25 (`revalidate`) · batch 17: Sean's 15-ruling (2026-08-25, verifier-corrected): MKR I serialization numbering 1-15 over 3 volumes (Nakayoshi record + tankōbon; the storefront re-cut's 5b/14 labels rejected) |  |
 
+### manga:30658 (1)
+
+| rule | value | reason | ruled | retires when |
+|---|---|---|---|---|
+| `V6` | {"patch":true,"volumes":[{"volume":30,"start":198,"end":206}]} | A patch, moved into the map 2026-12-20 from the rows as written (2026-08-25), unchanged (my call 5 of RM81 wave 1: researched rows held beside the page's table). The rows' own record: JP v30 = acts 198-206 (Wikipedia chapter list; verifier 2026-08-25) — stored v31 was Dark Horse volume-count leakage | session 2026-08-25 (`revalidate`) · JP v30 = acts 198-206 (Wikipedia chapter list; verifier 2026-08-25) — stored v31 was Dark Horse volume-count leakage |  |
+
 ### manga:31503 (1)
 
 | rule | value | reason | ruled | retires when |
 |---|---|---|---|---|
 | `V6` | {"volumes":[{"volume":1,"start":1,"end":10},{"volume":2,"start":11,"end":21},{"volume":3,"start":22,"end":32},{"volume":4,"start":33,"end":43},{"volume":5,"s… | Moved into the map 2026-12-19 from the rows as written (2026-08-25), unchanged (RM99 item 3: one writer for every research row of volume_boundaries). The rows' own record: batch 17: stored table was EMPTY; rebuilt from Shogakukan per-volume TOCs (Kinokuniya 出版社内容情報) for 19/22 volumes + MangaDex chapter feed for all 22, zero mismatches (verifier-confirmed; v7=12 chapters is the load-bearing count) | session 2026-08-25 (`revalidate`) · batch 17: stored table was EMPTY; rebuilt from Shogakukan per-volume TOCs (Kinokuniya 出版社内容情報) for 19/22 volumes + MangaDex chapter feed for all 22, zero mismatches (verifier-confirmed; v7=12 chapters is the load-bearing count) |  |
+
+### manga:31512 (1)
+
+| rule | value | reason | ruled | retires when |
+|---|---|---|---|---|
+| `V6` | {"patch":true,"volumes":[{"volume":6,"start":56,"end":66},{"volume":7,"start":67,"end":77}]} | A patch, moved into the map 2026-12-20 from the rows as written (2026-08-23), unchanged (my call 5 of RM81 wave 1: researched rows held beside the page's table). The rows' own record: batch 17: stored v6 "56-77" merges v6+v7 (v7 row missing); Coamix MangaHot + en-WP + fr-WP chapter lists all agree v6 = 56-66, v7 = 67-77 (out/angel-heart.json) | session 2026-08-23 (`revalidate`) · batch 17: stored v6 "56-77" merges v6+v7 (v7 row missing); Coamix MangaHot + en-WP + fr-WP chapter lists all agree v6 = 56-66, v7 = 67-77 (out/angel-heart.json) |  |
 
 ### manga:53661 (1)
 
