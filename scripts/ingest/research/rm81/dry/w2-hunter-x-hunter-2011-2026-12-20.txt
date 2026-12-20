@@ -1,0 +1,45 @@
+[rm81 w2 hunter-x-hunter-2011] DRY RUN, nothing written
+
+2. each new list read through the walk (lib/coverage.ts#spanReadings) against its rows
+  ep 82 ch 192: rows #1 192 partially_adapted pp 8-15 "p.8-15"; the walk reads part from "192 (p.8-15)"
+  ep 82 ch 194: rows #3 194 partially_adapted pp 1-1 "p.1, 4-5, 8-9" + #4 194 partially_adapted pp 4-5 "p.1, 4-5, 8-9" + #5 194 partially_adapted pp 8-9 "p.1, 4-5, 8-9"; the walk reads part from "194 (p.1, 4-5, 8-9)"
+  ep 96 ch 227: rows #4 227 partially_adapted pp 1-10 "p.1-10"; the walk reads part from "227 (p.1-10)"
+  ep 111 ch 262: rows #1 262 partially_adapted pp 19-19 "p.19: the chapter's closing narration"; the walk reads part from "262 (p.19: the chapter's closing narration)"
+  ep 111 ch 264: rows #3 264 partially_adapted pp 3-19 "p.3-19"; the walk reads part from "264 (p.3-19)"
+  ep 111 ch 265: rows #4 265 partially_adapted pp 1-15 "p.1-15"; the walk reads part from "265 (p.1-15)"
+
+3. the positions (lib/anchor-research-write.ts#planResearchedChanges; the edges read from the rows of step 5)
+  ep 82 — stored: canon; START 192, END 194, vol 19 [afg], "192-194" → proposed: no type change
+    chapters_adapted: "192-194" -> "192 (p.8-15), 193, 194 (p.1, 4-5, 8-9)"
+    source: "afg" -> "manual"
+    note: null -> "RM81 wave 2 (2026-12-20): the list page by page from Hunterpedia's episode field, the pages and the caption track (out/hunter-x-hunter-2011-held.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 192 holds on its rows; A47 END 194 holds on its rows; tier afg -> manual (P8)
+  ep 96 — stored: canon; START 224, END 225, vol 22 [afg], "224-225" → proposed: no type change
+    chapters_adapted: "224-225" -> "224, 225, 226, 227 (p.1-10)"
+    chapter: "225" -> "227"
+    source: "afg" -> "manual"
+    note: null -> "RM81 wave 2 (2026-12-20): the list page by page from Hunterpedia's episode field, the pages and the caption track (out/hunter-x-hunter-2011-held.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 224 holds on its rows; A47 END 227 holds on its rows; volume v22 -> v22 (the boundary table's for the new END); tier afg -> manual (P8)
+  ep 111 — stored: canon; START 262, END 265, vol 25 [afg], "262-265" → proposed: no type change
+    chapters_adapted: "262-265" -> "262 (p.19: the chapter's closing narration), 263, 264 (p.3-19), 265 (p.1-15)"
+    source: "afg" -> "manual"
+    note: null -> "RM81 wave 2 (2026-12-20): the list page by page from Hunterpedia's episode field, the pages and the caption track (out/hunter-x-hunter-2011-held.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 262 holds on its rows; A47 END 265 holds on its rows; tier afg -> manual (P8)
+
+5. the chapter rows (lib/episode-chapters-write.ts#planWrite)
+  ep 82: replacement
+    stored: #1 192 whole [afg] · #2 193 whole [afg] · #3 194 partially_adapted [afg]
+    ruled:  #1 192 partially_adapted pp 8-15 "p.8-15" · #2 193 whole · #3 194 partially_adapted pp 1-1 "p.1, 4-5, 8-9" · #4 194 partially_adapted pp 4-5 "p.1, 4-5, 8-9" · #5 194 partially_adapted pp 8-9 "p.1, 4-5, 8-9" [manual]
+    sources: 0 stored -> 6 (fandom episode, fandom episode, weeb-central chapters, kitsunekko-mirror episode, programming-cafe mapping, another_site, no record not said)
+  ep 96: replacement
+    stored: #1 224 whole [afg] · #2 225 whole [afg]
+    ruled:  #1 224 whole · #2 225 whole · #3 226 whole · #4 227 partially_adapted pp 1-10 "p.1-10" [manual]
+    sources: 0 stored -> 5 (fandom episode, fandom chapters, programming-cafe mapping, kitsunekko-mirror episode, kitsunekko-mirror episode)
+  ep 111: replacement
+    stored: #1 262 whole [afg] · #2 263 whole [afg] · #3 264 partially_adapted [afg] · #4 265 partially_adapted [afg]
+    ruled:  #1 262 partially_adapted pp 19-19 "p.19: the chapter's closing narration" · #2 263 whole · #3 264 partially_adapted pp 3-19 "p.3-19" · #4 265 partially_adapted pp 1-15 "p.1-15" [manual]
+    sources: 0 stored -> 5 (fandom episode, fandom chapters, fandom chapters, kitsunekko-mirror episode, programming-cafe mapping)
+
+[rm81 w2 hunter-x-hunter-2011] plans: continues 0 (4f53cda18c2b); positions 4 (fdf41c67ac67: 3 changed, 0 first, 0 annotations, 0 deletions); corrections 0 (4f53cda18c2b); notes 0 (4f53cda18c2b); rows 13 in 3 lists (94ce120f57e9); 0 refused or held; package 9c9c239dd6cb
+
+To write it: --apply --expect-plan 9c9c239dd6cb
