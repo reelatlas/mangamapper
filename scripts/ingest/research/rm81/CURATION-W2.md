@@ -1,4 +1,4 @@
-# RM81 wave 2: curation (step 4: four of my five calls ruled, 2026-12-20)
+# RM81 wave 2: curation (step 4: my five calls ruled, 2026-12-20)
 
 The session's reading of every verdict in `out/` against its check in `verify/` (`WAVE2-RECOVERY.md`). What the rule
 decides is curated here; what is mine is numbered under "My calls", each with the recommendation. Nothing lands before
@@ -8,16 +8,19 @@ my rulings; each series then goes as one package (kit B63: one script, one hash,
 
 ## My calls
 
-Ruled 2026-12-20 (1, 3, 4, 5); 2 waits for the list I asked to see.
+All five ruled 2026-12-20; call 5 opened RM101 (the rules of August read again).
 
 1. **FMA:B ep 1 stays filler, its note giving the author's check** (ruled). My words: "technically filler ... because
    it's not directly from source, it's called filler, but then we can give some context to ... where the oversight
    was." The divergence note names the check of the first episodes' scripts and storyboards (Irie, ANN 2017-11-30)
    as a check of the series' opening, canon episodes included.
-2. **The Eri special's label `170+1.5`** (open: I asked for the rows in order before I rule). By rule (N35, A44) its
-   record loses "ch 431.5" and volume 42: it adapts a 5-page unnumbered one-shot from the Ultra Age fan book
-   (2025-05-02). `170+1` is the special's own title ("No. 170+1: More"); `170+1.5` was our invention of 2026-08-24.
-   Recommendation now: no invented number on screen; its label is its title and kind; 171.5 stays a sort position.
+2. **A special's label is its makers' number, else its kind** (ruled 2026-12-20). "No. 170+1: More" is the makers'
+   own title (animeanime.jp 2026-05-02, Dengeki Online 2026-04), so it shows `170+1`; the Eri special has no number
+   from its makers and shows "Special"; `170+1.5` (ours, 2026-08-24) retires, and its record loses "ch 431.5" and
+   volume 42 by N35 (the one-shot is named). 171.5 stays its sort position, never shown. The same logic covers every
+   OVA and film when surfacing is built (RM86). My words: "let's get the data set mapped out really accurately, how
+   people expect it and how our logic fits, and then ... at a later time figure out if ... we want to change it."
+   Queued for wave 3: whether the manga numbers "More" (drawn new for volume 42) as chapter 431.
 3. **An END is where the episode's storyline leaves off (A8), not the highest chapter touched** (ruled). My words:
    "if it takes chapters from ... further down the road and just has some scenes here and there ... but the main
    story continuity ... goes back to a previous chapter, and that's ... where the episode leaves off ... that's ...
@@ -28,11 +31,17 @@ Ruled 2026-12-20 (1, 3, 4, 5); 2 waits for the list I asked to see.
    where it says what "filler" cannot: My Hero Academia ep 58's graft becomes `divergence` {"a tie-in for the film
    Two Heroes; adapts nothing"}, as ep 104 holds ("movie prologue"); eps 32 (MHA) and 97 (Naruto) have the graft
    retired (A45) with nothing in its place.
-5. **A first-time part page counts toward A10's five pages; a replayed page never does** (ruled). Naruto ep 94 START
-   165 stays (not 166); Naruto ep 114 START 189 stays (not 190); My Hero Academia ep 61 START 118 stays (p.10 replayed
-   as the cold open). My words add: an episode that replays a scene and then goes on into more of the same chapter
-   starts in that chapter, which is A10 as written once the new pages pass five. I also asked whether five pages is
-   too severe a scrap; A10 (my ruling of 2026-08-23) is unchanged unless I rule again.
+5. **START and END are decided by story order and a first showing, never by pages** (ruled 2026-12-20, my A10 of
+   2026-08-23 and A47 of 2026-09-02 read again; RM101's first case). START is the first chapter the episode shows for
+   the first time in story order, any size; END is the chapter its storyline leaves off in, any size; a replay, a
+   recap, a flashback, a far-earlier piece moved to the opening (A12) and a later piece pulled forward (call 3) never
+   count; one floor stays, by weight (T28): a glimpse never sets a START or an END. A chapter split between two
+   episodes sits in both, its page in the list and the continue point. Measured 2026-12-20: A10 holds 282 STARTs in
+   50 series one chapter late (168 of them on a piece of no stated size), A47 two ENDs; 512 list rows in 79 series
+   carry the part kind `few_pages`. In this wave: My Hero Academia ep 61 START 118 → 117; Naruto eps 94 and 114
+   unchanged. Built as one `/add-rule` piece before the wave's packages, the words for it put to me first (S70).
+   My words: "That's how we should judge the start and end logic ... rethink if scrap is the most appropriate word,
+   and if we need it at all, or if we need to restructure."
 
 ## Watches (the run sheet, section V)
 
