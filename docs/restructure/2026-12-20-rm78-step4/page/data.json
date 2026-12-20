@@ -25,6 +25,19 @@
      "note": "",
      "cell": "105-107"
     },
+    "rec": {
+     "chapters": "105-107",
+     "start": 105,
+     "end": 107,
+     "value": 108,
+     "kind": "Next chapter",
+     "note": "",
+     "backend": [
+      "START 105, END 107",
+      "Continue point: Next chapter"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 105,
@@ -87,6 +100,20 @@
      "note": "Ch 174 partially adapted",
      "cell": "172-174"
     },
+    "rec": {
+     "chapters": "172-174",
+     "start": 172,
+     "end": 174,
+     "value": 173,
+     "kind": "Partially adapted",
+     "note": "Ch 173, 174 partially adapted",
+     "backend": [
+      "START 172, END 174",
+      "Continue point: Partially adapted",
+      "Ch 174: p.1-7"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 172,
@@ -149,6 +176,22 @@
      "note": "Ch 51 partially adapted",
      "cell": "50, 51"
     },
+    "rec": {
+     "chapters": "50, 51, 53",
+     "start": 50,
+     "end": 51,
+     "value": 51,
+     "kind": "Partially adapted",
+     "note": "Ch 50 begun in ep 24 · Ch 51 partially adapted · Scene from ch 53",
+     "backend": [
+      "START 50, END 51",
+      "Continue point: Partially adapted",
+      "Ch 50: p.14-21",
+      "Ch 51: p.1-11",
+      "Ch 53: p.1-4"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 50,
@@ -206,6 +249,22 @@
      "note": "Ch 54 partially adapted",
      "cell": "51-54"
     },
+    "rec": {
+     "chapters": "51-54",
+     "start": 51,
+     "end": 54,
+     "value": 54,
+     "kind": "Partially adapted",
+     "note": "Ch 51, 53 begun in ep 25 · Ch 54 partially adapted",
+     "backend": [
+      "START 51, END 54",
+      "Continue point: Partially adapted",
+      "Ch 51: p.12-19",
+      "Ch 53: p.5-21",
+      "Ch 54: p.1-4"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 51,
@@ -278,6 +337,30 @@
      "note": "",
      "cell": "194"
     },
+    "rec": {
+     "chapters": "194-196",
+     "start": 194,
+     "end": 196,
+     "value": 195,
+     "kind": "Partially adapted",
+     "note": "Ch 195, 196 partially adapted",
+     "backend": [
+      "START 194, END 196",
+      "Continue point: Partially adapted"
+     ]
+    },
+    "rec_as_stored": {
+     "chapters": "194-196",
+     "start": 194,
+     "end": 196,
+     "value": 196,
+     "kind": "Partially adapted",
+     "note": "Ch 196 partially adapted",
+     "backend": [
+      "START 194, END 196",
+      "Continue point: Partially adapted"
+     ]
+    },
     "rows": [
      {
       "chapter": 194,
@@ -336,6 +419,30 @@
      "note": "",
      "cell": "195, 196"
     },
+    "rec": {
+     "chapters": "195, 196",
+     "start": 195,
+     "end": 196,
+     "value": 197,
+     "kind": "Next chapter",
+     "note": "Ch 195, 196 begun in ep 144",
+     "backend": [
+      "START 195, END 196",
+      "Continue point: Next chapter"
+     ]
+    },
+    "rec_as_stored": {
+     "chapters": "195, 196",
+     "start": 195,
+     "end": 196,
+     "value": 197,
+     "kind": "Next chapter",
+     "note": "",
+     "backend": [
+      "START 195, END 196",
+      "Continue point: Next chapter"
+     ]
+    },
     "rows": [
      {
       "chapter": 195,
@@ -390,6 +497,20 @@
      "note": "Ch 28 partially adapted",
      "cell": "28"
     },
+    "rec": {
+     "chapters": "28",
+     "start": 28,
+     "end": 28,
+     "value": 28,
+     "kind": "Partially adapted",
+     "note": "Ch 28 partially adapted (best estimate)",
+     "backend": [
+      "START 28, END 28",
+      "Continue point: Partially adapted",
+      "Ch 28: worked out"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 28,
@@ -425,6 +546,20 @@
      "note": "Ch 28 partially adapted",
      "cell": ""
     },
+    "rec": {
+     "chapters": "28",
+     "start": 28,
+     "end": 28,
+     "value": 28,
+     "kind": "Partially adapted",
+     "note": "Ch 28 partially adapted, begun in ep 39 (best estimate)",
+     "backend": [
+      "START 28, END 28",
+      "Continue point: Partially adapted",
+      "Ch 28: worked out"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 28,
@@ -462,6 +597,21 @@
      "note": "Ch 29 partially adapted",
      "cell": "29"
     },
+    "rec": {
+     "chapters": "28, 29",
+     "start": 28,
+     "end": 29,
+     "value": 29,
+     "kind": "Partially adapted",
+     "note": "Ch 28 begun in ep 39 (best estimate) · Ch 29 partially adapted (best estimate)",
+     "backend": [
+      "START 28, END 29",
+      "Continue point: Partially adapted",
+      "Ch 28: worked out",
+      "Ch 29: worked out"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 28,
@@ -516,6 +666,20 @@
      "note": "Ch 210 partially adapted",
      "cell": "210"
     },
+    "rec": {
+     "chapters": "210",
+     "start": 210,
+     "end": 210,
+     "value": 210,
+     "kind": "Partially adapted",
+     "note": "Ch 210 partially adapted",
+     "backend": [
+      "START 210, END 210",
+      "Continue point: Partially adapted",
+      "Ch 210: p.1-4"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 210,
@@ -553,6 +717,20 @@
      "note": "Ch 210 partially adapted",
      "cell": "210"
     },
+    "rec": {
+     "chapters": "210",
+     "start": 210,
+     "end": 210,
+     "value": 210,
+     "kind": "Partially adapted",
+     "note": "Ch 210 partially adapted, begun in ep 17",
+     "backend": [
+      "START 210, END 210",
+      "Continue point: Partially adapted",
+      "Ch 210: p.5-9"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 210,
@@ -588,6 +766,20 @@
      "note": "Ch 211 partially adapted",
      "cell": "210, 211"
     },
+    "rec": {
+     "chapters": "210, 211",
+     "start": 210,
+     "end": 211,
+     "value": 212,
+     "kind": "Next chapter",
+     "note": "Ch 210 begun in ep 17",
+     "backend": [
+      "START 210, END 211",
+      "Continue point: Next chapter",
+      "Ch 210: p.10 on"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 210,
@@ -640,6 +832,20 @@
      "note": "",
      "cell": "172-175"
     },
+    "rec": {
+     "chapters": "172-175, 184",
+     "start": 172,
+     "end": 175,
+     "value": 176,
+     "kind": "Next chapter",
+     "note": "Ch 172, 173 begun in ep 98 · Scene from ch 184",
+     "backend": [
+      "START 172, END 175",
+      "Continue point: Next chapter",
+      "Ch 172: p.11-12"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 172,
@@ -724,6 +930,20 @@
      "note": "",
      "cell": "60, 61"
     },
+    "rec": {
+     "chapters": "60, 61",
+     "start": 60,
+     "end": 61,
+     "value": 62,
+     "kind": "Next chapter",
+     "note": "Glimpse of ch 62",
+     "backend": [
+      "START 60, END 61",
+      "Continue point: Next chapter",
+      "Ch 62: p.1-2"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 60,
@@ -779,6 +999,21 @@
      "note": "",
      "cell": "62, 63"
     },
+    "rec": {
+     "chapters": "62, 63",
+     "start": 62,
+     "end": 63,
+     "value": 64,
+     "kind": "Next chapter",
+     "note": "Glimpse of ch 64",
+     "backend": [
+      "START 62, END 63",
+      "Continue point: Next chapter",
+      "Ch 62: p.3-19, the rest after a glimpse, read whole",
+      "Ch 64: p.1-2"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 62,
@@ -841,6 +1076,20 @@
      "note": "",
      "cell": "67-69"
     },
+    "rec": {
+     "chapters": "67-69",
+     "start": 67,
+     "end": 69,
+     "value": 70,
+     "kind": "Next chapter",
+     "note": "Glimpse of ch 74",
+     "backend": [
+      "START 67, END 69",
+      "Continue point: Next chapter",
+      "Ch 74: p.11"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 67,
@@ -915,6 +1164,19 @@
      "note": "Ch 143 partially adapted",
      "cell": "141-143"
     },
+    "rec": {
+     "chapters": "141-143",
+     "start": 141,
+     "end": 143,
+     "value": 144,
+     "kind": "Next chapter",
+     "note": "Glimpse of ch 144",
+     "backend": [
+      "START 141, END 143",
+      "Continue point: Next chapter"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 141,
@@ -989,6 +1251,19 @@
      "note": "",
      "cell": "67-69"
     },
+    "rec": {
+     "chapters": "67, 69",
+     "start": 67,
+     "end": 69,
+     "value": 70,
+     "kind": "Next chapter",
+     "note": "Glimpse of ch 68",
+     "backend": [
+      "START 67, END 69",
+      "Continue point: Next chapter"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 67,
@@ -1053,6 +1328,20 @@
      "note": "Ch 276 partially adapted",
      "cell": "272-276"
     },
+    "rec": {
+     "chapters": "272-276",
+     "start": 272,
+     "end": 276,
+     "value": 276,
+     "kind": "Partially adapted",
+     "note": "Ch 272 begun in ep 80 · Ch 276 partially adapted",
+     "backend": [
+      "START 272, END 276",
+      "Continue point: Partially adapted",
+      "Ch 272: p.16-18"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 272,
@@ -1130,6 +1419,19 @@
      "note": "",
      "cell": "276-280"
     },
+    "rec": {
+     "chapters": "277-280",
+     "start": 277,
+     "end": 280,
+     "value": 281,
+     "kind": "Next chapter",
+     "note": "Ch 276 re-shown from ep 81",
+     "backend": [
+      "START 277, END 280",
+      "Continue point: Next chapter"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 276,
@@ -1214,6 +1516,23 @@
      "note": "Ch 429 partially adapted",
      "cell": "425-429"
     },
+    "rec": {
+     "chapters": "426-429",
+     "start": 426,
+     "end": 429,
+     "value": 429,
+     "kind": "Partially adapted",
+     "note": "Ch 425 re-shown · Ch 426 begun in ep 168 · Ch 429 partially adapted",
+     "backend": [
+      "START 426, END 429",
+      "Continue point: Partially adapted",
+      "Ch 425: p.13-14",
+      "Ch 426: p.13-14",
+      "Ch 429: p.3",
+      "Ch 429: p.5-14"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 425,
@@ -1309,6 +1628,19 @@
      "note": "",
      "cell": "50, 51"
     },
+    "rec": {
+     "chapters": "47-49, 52, 53",
+     "start": 47,
+     "end": 53,
+     "value": 54,
+     "kind": "Next chapter",
+     "note": "Ch 46 re-shown · Skips ch 50, 51, not adapted in later ep",
+     "backend": [
+      "START 47, END 53",
+      "Continue point: Next chapter"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 46,
@@ -1404,6 +1736,19 @@
      "note": "",
      "cell": ""
     },
+    "rec": {
+     "chapters": "612-614, 621-624",
+     "start": 621,
+     "end": 624,
+     "value": 625,
+     "kind": "Next chapter",
+     "note": "Scenes from ch 612-614",
+     "backend": [
+      "START 621, END 624",
+      "Continue point: Next chapter"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 612,
@@ -1506,6 +1851,22 @@
      "note": "Ch 51 partially adapted",
      "cell": "50, 51"
     },
+    "rec": {
+     "chapters": "50, 51, 53",
+     "start": 50,
+     "end": 51,
+     "value": 51,
+     "kind": "Partially adapted",
+     "note": "Ch 50 begun in ep 24 · Ch 51 partially adapted · Scene from ch 53",
+     "backend": [
+      "START 50, END 51",
+      "Continue point: Partially adapted",
+      "Ch 50: p.14-21",
+      "Ch 51: p.1-11",
+      "Ch 53: p.1-4"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 50,
@@ -1545,6 +1906,85 @@
   ]
  },
  {
+  "key": "late-whole",
+  "series": "jujutsu-kaisen",
+  "title": "JUJUTSU KAISEN",
+  "episodes": [
+   {
+    "episode": 30,
+    "title": "It's Like That",
+    "type": "canon",
+    "start": 79,
+    "end": 80,
+    "sentence": "64, 79 (p.8-21), 80 (p.1-13)",
+    "tier": "manual",
+    "stored_continue": {
+     "value": 80,
+     "kind": "open",
+     "source": "manual",
+     "note": null
+    },
+    "walk": {
+     "value": 80,
+     "kind": "open",
+     "stored": true,
+     "note": "Skips ch 65-78, previously adapted in ep 25-29 · Ch 80 partially adapted",
+     "cell": "64, 79, 80"
+    },
+    "rec": {
+     "chapters": "64, 79, 80",
+     "start": 64,
+     "end": 80,
+     "value": 79,
+     "kind": "Partially adapted",
+     "note": "Skips ch 65-78, previously adapted in ep 25-29 · Ch 79, 80 partially adapted",
+     "backend": [
+      "START 64, END 80",
+      "Continue point: Partially adapted",
+      "Ch 79: p.8-21",
+      "Ch 80: p.1-13"
+     ]
+    },
+    "rec_as_stored": null,
+    "rows": [
+     {
+      "chapter": 64,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "skipped S1-era ch 64 grafted before the return-to-present",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 79,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": "p.8-21",
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 80,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": "p.1-13",
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": [
+     "rearranged {64}"
+    ]
+   }
+  ]
+ },
+ {
   "key": "out-of-order",
   "series": "beastars",
   "title": "BEASTARS",
@@ -1570,6 +2010,19 @@
      "note": "Skips ch 105, 108-113: 110 previously adapted in ep 26; 108, 109 not adapted until ep 28; 105, 111, 113 partly adapted in ep 26, 28; 112 not adapted in later ep · Ch 114 partially adapted",
      "cell": "102-104, 106, 107, 114"
     },
+    "rec": {
+     "chapters": "102-104, 106, 107, 114, 125",
+     "start": 104,
+     "end": 114,
+     "value": 107,
+     "kind": "Partially adapted",
+     "note": "Scenes from ch 102, 103, 125 · Ch 104 begun in ep 25 · Skips ch 105, 108-113: 110 previously adapted in ep 26; 108, 109 not adapted until ep 28; 105, 111, 113 partly adapted in ep 26, 28; 112 not adapted in later ep · Ch 107, 114 partially adapted",
+     "backend": [
+      "START 104, END 114",
+      "Continue point: Partially adapted"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 114,
@@ -1674,6 +2127,19 @@
      "note": "Skips ch 157-171: 158, 162, 164, 167, 168 previously adapted in ep 41, 45, 46; 163 partly adapted in ep 45; 157, 159-161, 165, 166, 169-171 not adapted in later ep · Ch 176 partially adapted",
      "cell": "156, 172-176"
     },
+    "rec": {
+     "chapters": "156, 172-176, 181",
+     "start": 172,
+     "end": 176,
+     "value": 177,
+     "kind": "Next chapter",
+     "note": "Scenes from ch 156, 181 · Skips ch 169-171, not adapted in later ep · Ch 172-176 shortened",
+     "backend": [
+      "START 172, END 176",
+      "Continue point: Next chapter"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 181,
@@ -1779,6 +2245,19 @@
      "note": "",
      "cell": ""
     },
+    "rec": {
+     "chapters": "1",
+     "start": 1,
+     "end": 1,
+     "value": 2,
+     "kind": "Next chapter",
+     "note": "Ch 1 shortened",
+     "backend": [
+      "START 1, END 1",
+      "Continue point: Next chapter"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 1,
@@ -1821,6 +2300,19 @@
      "note": "Skips ch 57, 58, not adapted until ep 25",
      "cell": "56, 59, 60"
     },
+    "rec": {
+     "chapters": "56, 59, 60",
+     "start": 56,
+     "end": 60,
+     "value": 61,
+     "kind": "Next chapter",
+     "note": "Skips ch 57, 58, not adapted until ep 25",
+     "backend": [
+      "START 56, END 60",
+      "Continue point: Next chapter"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 56,
@@ -1876,6 +2368,8 @@
      "note": "Skips ch 59, 60, previously adapted in ep 24",
      "cell": "57, 58, 61"
     },
+    "rec": null,
+    "rec_as_stored": null,
     "rows": [],
     "annotations": []
    }
@@ -1907,6 +2401,19 @@
      "note": "Skips ch 6, not adapted in later ep",
      "cell": "7"
     },
+    "rec": {
+     "chapters": "7",
+     "start": 7,
+     "end": 7,
+     "value": 8,
+     "kind": "Next chapter",
+     "note": "Skips ch 6, not adapted in later ep",
+     "backend": [
+      "START 7, END 7",
+      "Continue point: Next chapter"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 7,
@@ -1949,6 +2456,21 @@
      "note": "Skips ch 216, partly adapted in ep 43",
      "cell": "217-221"
     },
+    "rec": {
+     "chapters": "217-221",
+     "start": 217,
+     "end": 221,
+     "value": 222,
+     "kind": "Next chapter",
+     "note": "Skips ch 216, partly adapted in ep 43 · Ch 217 begun in ep 43",
+     "backend": [
+      "START 217, END 221",
+      "Continue point: Next chapter",
+      "Ch 217: p.4",
+      "Ch 217: p.9-17"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 217,
@@ -2041,6 +2563,19 @@
      "note": "Skips ch 3, 5, 7-15: 9 not adapted until ep 5; 3, 5, 7, 8, 10-15 not adapted in later ep",
      "cell": "4, 6, 16"
     },
+    "rec": {
+     "chapters": "4, 6, 16",
+     "start": 4,
+     "end": 16,
+     "value": 17,
+     "kind": "Next chapter",
+     "note": "Skips ch 3, 5, 7-15: 9 not adapted until ep 5; 3, 5, 7, 8, 10-15 not adapted in later ep",
+     "backend": [
+      "START 4, END 16",
+      "Continue point: Next chapter"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 4,
@@ -2103,6 +2638,19 @@
      "note": "Skips ch 2, not adapted until ep 3",
      "cell": "3, 4"
     },
+    "rec": {
+     "chapters": "3, 4",
+     "start": 3,
+     "end": 4,
+     "value": 5,
+     "kind": "Next chapter",
+     "note": "Skips ch 2, not adapted until ep 3",
+     "backend": [
+      "START 3, END 4",
+      "Continue point: Next chapter"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 3,
@@ -2150,6 +2698,19 @@
      "note": "Ch 3, 4 previously adapted in ep 2",
      "cell": "2"
     },
+    "rec": {
+     "chapters": "2",
+     "start": 2,
+     "end": 2,
+     "value": 5,
+     "kind": "Next new chapter",
+     "note": "Ch 3, 4 previously adapted in ep 2",
+     "backend": [
+      "START 2, END 2",
+      "Continue point: Next new chapter"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 2,
@@ -2194,6 +2755,21 @@
      "note": "Ch 105 partially adapted",
      "cell": "100-105"
     },
+    "rec": {
+     "chapters": "100-105",
+     "start": 100,
+     "end": 105,
+     "value": 104,
+     "kind": "Partially adapted",
+     "note": "Ch 104, 105 partially adapted (best estimate)",
+     "backend": [
+      "START 100, END 105",
+      "Continue point: Partially adapted",
+      "Ch 104: worked out",
+      "Ch 105: worked out"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 100,
@@ -2279,6 +2855,21 @@
      "note": "",
      "cell": "104-109"
     },
+    "rec": {
+     "chapters": "104-109",
+     "start": 104,
+     "end": 109,
+     "value": 110,
+     "kind": "Next chapter",
+     "note": "Ch 104, 105 begun in ep 34 (best estimate)",
+     "backend": [
+      "START 104, END 109",
+      "Continue point: Next chapter",
+      "Ch 104: worked out",
+      "Ch 105: worked out"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 104,
@@ -2364,6 +2955,20 @@
      "note": "Skips ch 109, previously adapted in ep 35",
      "cell": "108, 110-112"
     },
+    "rec": {
+     "chapters": "108, 110-112",
+     "start": 110,
+     "end": 112,
+     "value": 113,
+     "kind": "Next chapter",
+     "note": "Scene from ch 108 (best estimate)",
+     "backend": [
+      "START 110, END 112",
+      "Continue point: Next chapter",
+      "Ch 108: worked out"
+     ]
+    },
+    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 108,

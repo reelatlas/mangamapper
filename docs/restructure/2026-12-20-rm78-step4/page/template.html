@@ -4,9 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title><!--TITLE--></title>
-<meta name="claude:search" content="A working page for an anime-to-manga chapter catalog: what each stored chapter row of an episode can say, with counts, the notes a rule writes today, and fifteen real episodes drawn as their row reads today. A list of what exists, in tables and cards, with a light and dark theme switch.">
+<meta name="claude:search" content="A working page for an anime-to-manga chapter catalog: how an episode's row reads in four columns (episode, chapters, continue point, note), today and as recommended, on sixteen real episodes. Tables with a back-end-only column, a list of each stored fact with its note, and a light and dark theme switch.">
 <!--PAGE-KIT-->
 <style>
+[hidden] { display: none !important; }
 .points { display: flex; flex-direction: column; gap: var(--spacing-gap-tight); margin: 0; padding-left: calc(var(--spacing) * 5); font: var(--text-small--font); }
 .jump { display: flex; flex-wrap: wrap; gap: var(--spacing-gap-row); font: var(--text-small--font); }
 .jump a { white-space: nowrap; }
@@ -15,6 +16,7 @@
 .where { margin: 0; color: var(--soft); font: var(--text-small--font); overflow-wrap: anywhere; }
 .part { display: grid; grid-template-columns: calc(var(--spacing) * 28) minmax(0, 1fr); gap: var(--spacing-gap-row) var(--spacing-gap-part); padding-top: var(--spacing-pad-row); border-top: var(--border-hairline) solid var(--line); }
 .lab { color: var(--soft); font: var(--text-small--font); }
+.lab b { display: block; color: var(--ink); font: var(--text-label--font); }
 .body { display: flex; flex-direction: column; gap: var(--spacing-gap-row); min-width: 0; }
 .sent { margin: 0; color: var(--soft); font: var(--text-code--font); overflow-wrap: anywhere; }
 .line { display: flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-gap-tight) var(--spacing-gap-row); line-height: var(--size-line-room); }
@@ -27,13 +29,21 @@
 .ep { display: flex; flex-direction: column; gap: var(--spacing-gap-row); min-width: 0; }
 .ep + .ep { padding-top: var(--spacing-pad-row); border-top: var(--border-hairline) solid var(--line); }
 .ep-name { margin: 0; font: var(--text-label--font); overflow-wrap: anywhere; }
-.reads { table-layout: auto; min-width: calc(var(--spacing) * 130); }
+.reads { table-layout: auto; min-width: calc(var(--spacing) * 150); }
 .reads thead th { overflow-wrap: normal; white-space: nowrap; }
 .reads td, .reads th { width: auto; overflow-wrap: break-word; vertical-align: top; white-space: normal; }
+.reads .be { color: var(--soft); }
+.reads .moved { font-weight: var(--font-weight-semibold); }
 .off { margin: 0; font: var(--text-small--font); }
 .app { margin: 0; padding: var(--spacing-pad-row); border: var(--border-hairline) solid var(--line); overflow-x: auto; white-space: pre; font: var(--text-code--font); }
 .said { margin: 0; font: var(--text-small--font); }
-@media (max-width: 640px) { .part { grid-template-columns: minmax(0, 1fr); } }
+.legend { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: var(--spacing-gap-tight) var(--spacing-gap-part); margin: 0; font: var(--text-small--font); }
+.legend dt { font-weight: var(--font-weight-medium); }
+.legend dd { margin: 0; color: var(--soft); }
+.rows-fold summary { cursor: pointer; font: var(--text-label--font); }
+.rows-fold summary:focus-visible { outline: var(--border-ring) solid var(--ring); outline-offset: var(--spacing-gap-tight); }
+.rows-fold[open] summary { margin-bottom: var(--spacing-gap-row); }
+@media (max-width: 640px) { .part { grid-template-columns: minmax(0, 1fr); } .legend { grid-template-columns: minmax(0, 1fr); } }
 </style>
 </head>
 <body>
@@ -53,14 +63,14 @@
   <section class="panel" aria-label="About this page">
     <ul class="points"><!--BULLETS--></ul>
   </section>
-  <section class="panel" aria-labelledby="h-facts">
-    <h2 id="h-facts">What a row can hold</h2>
-    <div class="scroll"><table class="table reads" id="facts"><!--FACTS--></table></div>
-    <p class="note"><!--SKETCH--></p>
+  <section class="panel" aria-labelledby="h-rec">
+    <h2 id="h-rec"><!--RECTITLE--></h2>
+    <ul class="points"><!--REC--></ul>
   </section>
-  <section class="panel" aria-labelledby="h-notes">
-    <h2 id="h-notes">The notes a rule writes today</h2>
-    <div class="scroll"><table class="table reads" id="notes"><!--NOTES--></table></div>
+  <section class="panel" aria-labelledby="h-facts">
+    <h2 id="h-facts"><!--FACTSTITLE--></h2>
+    <div class="scroll"><table class="table reads" id="facts"><!--FACTS--></table></div>
+    <dl class="legend"><!--LEGEND--></dl>
     <ul class="points"><!--AFTER--></ul>
   </section>
   <nav class="jump" aria-label="Cases"><!--JUMP--></nav>

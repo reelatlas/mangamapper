@@ -20,6 +20,7 @@ for (const [w, h] of [[1280, 900], [390, 844]]) for (const theme of ['light', 'd
   p.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()) })
   await p.goto(pathToFileURL(join(page, 'index.html')).href)
   await p.locator(`input[name="theme"][value="${theme}"]`).check()
+  await p.locator('#case-7 details summary').click()
   await p.waitForTimeout(200)
   await p.screenshot({ path: `${out}/${w}-${theme}.png`, fullPage: true })
   const wide = await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)
@@ -28,10 +29,12 @@ for (const [w, h] of [[1280, 900], [390, 844]]) for (const theme of ['light', 'd
     ok(`${spec.cases.length} case panels`, await p.locator('section.panel[id^="case-"]').count() === spec.cases.length)
     ok('jump links', await p.locator('.jump a').count() === spec.cases.length)
     const text = norm(await p.evaluate(() => document.body.textContent))
-    const strings = [spec.title, spec.sub, spec.line, spec.sketch_note, ...spec.cases.flatMap((c) => [c.name, c.what, ...(c.unsaid ?? []), ...(c.sketch ? [c.sketch] : []), ...(c.off ? [c.off] : [])])]
+    const strings = [spec.title, spec.sub, spec.line, spec.rec_title, ...spec.rec_bullets, ...spec.legend.flat(), ...spec.cases.flatMap((c) => [c.name, c.what, ...c.changes, ...(c.draft ? [c.draft] : []), ...(c.assumed ? [c.assumed] : [])])]
     const miss = strings.filter((s) => !text.includes(norm(s)))
     ok('every word of the spec is on the page', miss.length === 0, JSON.stringify(miss.slice(0, 5)))
     ok('no unfilled count', !/\{[a-z_]+\}/.test(text))
+    ok('two tables a case, five columns each', await p.locator('section.panel[id^="case-"] table.reads').count() === spec.cases.length * 2 && await p.locator('section.panel[id^="case-"] table.reads thead th').count() === spec.cases.length * 10)
+    ok('every table has a back end only column', await p.locator('section.panel[id^="case-"] table.reads thead th', { hasText: 'Back end only' }).count() === spec.cases.length * 2)
   }
   await ctx.close()
 }

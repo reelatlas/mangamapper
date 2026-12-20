@@ -7,8 +7,8 @@ chapter an episode leaves open; a glimpse is shown in the note.
 
 | step | what | where it stands |
 |---|---|---|
-| 1 | Page 1, what exists: each kind of fact a row holds, its count, one real episode for each | published 2026-12-20, awaiting my reaction: https://claude.ai/artifact/4RFQMKKLzMtmdszKeuwyTt (source: `page/`) |
-| 2 | Page 2, the words: one recommended phrase a case, and their order | after my reaction to page 1 |
+| 1 | Page 1, what exists: each kind of fact a row holds, its count, one real episode for each | published 2026-12-20; my reaction the same day: good, more context and the recommendation wanted |
+| 2 | The words: one recommended phrase a case, and their order | folded into the same page at round 2, on my word (https://claude.ai/artifact/4RFQMKKLzMtmdszKeuwyTt, source: `page/`); awaiting my calls below |
 | 3 | The build: the walk and the note read the rows; a dry run of every value that moves, by kind | after the words |
 | 4 | The weights: the edges on a piece of one or two pages, in RM81's waves | with wave 3 |
 
@@ -37,3 +37,25 @@ What the page found, read 2026-12-20:
 
 Cases my words of 2026-12-20 add, each on the page: several episodes starting on one chapter (case 5), the rest of a
 chapter after a glimpse (case 7), a chapter far out of order in the list (case 10).
+
+## Rounds
+
+**Round 1, what exists** (2026-12-20, the page). Built and published as above. Picture: `page/shots/round-1-1280-light.jpg`.
+
+**Round 2, today and recommended side by side** (2026-12-20, the page). My note: "I need a little help understanding what is the column. Oh, rule words it today ... And then your column sketched ... if you have like a recommended in there ... how we'll potentially showcase it in the UI with episode, chapter, continue point, and note. Then anything that's just ... to help me understand the back end, that can be in like a column next to it ... only on back end"; and examples with a range of chapters and chapters out of place. The cause: the page listed what exists and held the recommendation back for a second page (S70), and two column heads were the session's shorthand. The change: the heads are "Note written automatically today" and "Recommended note", with a legend; a list "What I recommend"; each case draws two tables in the screen's four columns, today (the repo's walk, read from the list) and recommended (`page/sketch.ts`, a sketch of the rules run on the stored rows), each with a fifth column, back end only; the continue point is the chapter alone and the note carries the rest; a line for every episode whose chapters or continue point the recommendation moves; the stored list and rows fold away under each case; one case added (a skipped chapter adapted later, whole: Jujutsu Kaisen 30). The evidence: 11 checks pass at 1280 and 390 px in both themes (`page/scripts/shots.mjs`); the page kit's check passes; the live file is the built one by its hash (`17ee0337ccad`, 119,979 bytes, the artifact's file list against `shasum`). The page has no script, so there was no script to check or smoke-call. Not read back in a browser tab after the publish. Picture: `page/shots/round-2-1280-light.jpg`.
+
+What the sketch gives on the page's 37 episodes: the chapters differ from today's reading on 12, and the continue point moves on 9 (Naruto 98, 174 to 173; A Couple of Cuckoos 34, 105 to 104; Jujutsu Kaisen 30, 80 to 79; Beastars 27, 114 to 107, and 47, 176 to 177; D.Gray-man 98, 143 to 144; Dragon Ball Z 19, 211 to 212; Fist of the North Star 144 stays 195 with nothing set by hand, on rows assumed until wave 3).
+
+The recommended phrases, each written by rule from the rows: "Ch 173, 174 partially adapted" (every chapter left open); "Ch 51 begun in ep 25" (a part whose first part is in an earlier episode); "Ch 28 partially adapted, begun in ep 39" (both); "Glimpse of ch 62"; "Ch 276 re-shown from ep 81"; "Scene from ch 184"; "Ch 172-176 shortened"; "(best estimate)" after the words it qualifies; the skip and stepped-over notes as today.
+
+Resume: my calls on the page's recommendations, then the build (step 3) with its dry run of every value that moves.
+
+| my call | the recommendation first, then the other choice | where it stands |
+|---|---|---|
+| 1. The phrases | As listed above, one a fact, in chapter order, joined by " · ". The other choice: my own words for any of them | open, mine |
+| 2. A moved scene's chapter in the chapters list | In the list, the note saying it is a scene (my words of 2026-12-20: "150, 172 to 175"); this changes my answer of 2026-12-16, where it showed only when the row was opened. The other choice: out of the list, named in the note only | open, mine |
+| 3. The rest of a chapter after a glimpse | Counts as the whole chapter (Demon Slayer 32's chapter 62). The other choice: a part, noted | open, mine |
+| 4. A chapter shown once, as a part, and never again | Stays open: the continue point is that chapter (Jujutsu Kaisen 30 reads 79). The other choice: counted finished where no later episode goes on in it | open, mine |
+| 5. "(best estimate)" on screen | Shown in the note, as I answered on 2026-12-16. The other choice: back end only for the first pass | open, mine |
+| 6. Demon Slayer 32's two pages | Keep them a glimpse. The other choice: a part, END back to 64 | open, mine (carried from the reply before) |
+
