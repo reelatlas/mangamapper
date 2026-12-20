@@ -140,9 +140,10 @@ export const ENTRIES: RulingEntry<OverrideChain>[] = [
     seriesId: 'tokyo-ghoul',
     ruleId: 'I24',
     value: { ids: [20605, 20850] },
-    reason: 'AniList relation-graph gap found post-recovery: S1 + √A — the AFL page covers both (24 eps). :re is a SEPARATE entry (Sean 2026-08-24, Naruto/Shippuden pattern), so the chain stops at √A.',
-    ruledBy: 'session',
-    ruledOn: '2026-08-23',
+    reason: "S1 (AniList 20605) + √A (20850) are the 24 episodes of AFL's tokyo-ghoul page (AniList's SEQUEL edge, en-WP's two 12-episode seasons); :re (100240) is a SEPARATE entry (Sean 2026-08-24, Naruto/Shippuden pattern), so the chain stops at √A. RM81 wave 1 (verified R24), Sean ruled 2026-12-20: kept. No AniList gap shows today; the override is still needed because lib/chain.ts#walkChain, started mid-chain at source_map's 20850, leaves the start id in `seen` after walking back and walkForward then skips any sequel in `seen`, so the walk returns 20605 alone (12 episodes against 24).",
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-20',
+    cite: ['scripts/ingest/research/rm81/out/tokyo-ghoul.json', 'scripts/ingest/research/rm81/verify/tokyo-ghoul.md'],
   },
   {
     seriesId: 'tokyo-ghoul-re-0',
