@@ -273,7 +273,7 @@ export type ReadingRow = {
   /** null only on a row counted in volumes: `volume` set, and the sentence writes it after a volume word */
   chapter: number | null;
   extent: EpisodeChapterExtent;
-  /** what the piece is to the story (lib/episode-chapters.ts, 2026-12-20): `glimpse` where it carries no story; absent
+  /** what the piece is to the story (lib/episode-chapters.ts, 2026-12-20): `glimpse` where it is brief and carries no story; absent
    * or null where the words do not say */
   story_weight?: EpisodeChapterStoryWeight | null;
   pages_from: number | null;

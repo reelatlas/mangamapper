@@ -2,7 +2,7 @@
 // 2026-12-20, my call 5 of RM81 wave 2; RM101's first case). START is the first chapter the episode shows for the
 // first time in story order, at any size; END is the chapter its storyline leaves off in, at any size. A piece
 // re-shown from an earlier episode, a scene moved here from elsewhere in the source (a far-earlier opener, A12; a
-// later scene pulled forward, call 3) and a glimpse (a panel or a reaction shot that carries no story, T28) never
+// later scene pulled forward, call 3) and a glimpse (a brief first showing that does not carry the story, T28) never
 // set either. No page count decides anything: the five pages of 2026-08-23 retired the day the rows could say what
 // a piece is. Pure; unit-tested (episode-edges.test.ts); the one derivation the writers and the census read (P2).
 //
@@ -145,7 +145,7 @@ export const reshownOverAPartLine = (f: ReshownOverAPart): string => {
 // are read in the rows' place (3 of the 282 STARTs A10 held sit there, listed in the record of 2026-12-20). Its rows
 // come with RM78 step 4 or its research.
 
-/** the words that mark a row a glimpse when a list is read: a piece that carries no story. Size words ("sliver", "a few
+/** the words that mark a row a glimpse when a list is read: a brief piece that carries no story. Size words ("sliver", "a few
  * pages", "fragment") are not among them: in the research of 2026-08 to 2026-12 they named a size, and a small first
  * showing of story counts (my call 5 of 2026-12-20) */
 export const GLIMPSE_WORDS = /\bglimpsed?\b|\bcameo\b|single panel|one panel|reaction shot/i;

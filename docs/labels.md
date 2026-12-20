@@ -1,6 +1,6 @@
 # Labels — the words that classify an episode, a series and a related work
 
-> GENERATED from `scripts/ingest/lib/labels/*.ts` by `scripts/restructure/gen-labels.ts` — do not edit by hand. A word is added, renamed or retired in its record; `labels.test.ts` holds the records to the baseline of 2026-12-20-rm101 (RM58).
+> GENERATED from `scripts/ingest/lib/labels/*.ts` by `scripts/restructure/gen-labels.ts` — do not edit by hand. A word is added, renamed or retired in its record; `labels.test.ts` holds the records to the baseline of 2026-12-20-glimpse (RM58).
 
 - questions: 29 · values: 136 (in use 90 · agreed 41 · retired 5) · stored words on a value: 158 · stored words on no value: 17
 
@@ -143,7 +143,7 @@ What is it to the story? · `story_weight` · One
 | Turning point | `turning_point` | The story turns on it: a death, a reveal, an arc's end | agreed (labels page) | my rulings: “load-bearing” |
 | Main story | `main_story` | Ordinary main-story material | agreed (labels page) |  |
 | Side story | `side_story` | From the source, outside the main line: a one-shot, an extra chapter | in use (labels page) | `episode_annotations.kind` `side_story` (Moves from a note to its own answer) |
-| Glimpse | `glimpse` | A piece that carries no story (a panel, a reaction shot): noted, and it never sets an episode's START or END | in use (RM101) | `episode_chapters.story_weight` `glimpse` |
+| Glimpse | `glimpse` | A brief first showing (about a page, a few seconds, a line) that does not carry the story: noted, not adapted, and it never sets an episode's START or END | in use (RM101) | `episode_chapters.story_weight` `glimpse` |
 
 ## Material that is not in the source
 

@@ -11,7 +11,7 @@ export const EPISODE_CHAPTER_EXTENTS = ['whole', 'shortened', 'partially_adapted
 export type EpisodeChapterExtent = (typeof EPISODE_CHAPTER_EXTENTS)[number];
 
 /** what the piece is to the story (the labels registry's Story weight, lib/labels/episode-parts.ts), with `glimpse`
- * added 2026-12-20 (my yes: "glimpse storing it as data"): a piece that carries no story, which never sets an
+ * added 2026-12-20 (my yes: "glimpse storing it as data"): a brief first showing that does not carry the story (its meaning as ruled the same day, the twelfth sitting), which never sets an
  * episode's START or END (lib/episode-edges.ts). Empty where it is not said (20261220100000) */
 export const EPISODE_CHAPTER_STORY_WEIGHTS = ['turning_point', 'main_story', 'side_story', 'glimpse'] as const;
 export type EpisodeChapterStoryWeight = (typeof EPISODE_CHAPTER_STORY_WEIGHTS)[number];

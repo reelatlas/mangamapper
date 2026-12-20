@@ -171,8 +171,10 @@ export const EPISODE_PARTS: LabelQuestion[] = [
           { table: 'episode_annotations', column: 'kind', key: 'side_story', who: 'rule', how: 'Moves from a note to its own answer' },
         ],
       },
-      // RM101 (2026-12-20, my yes): a piece with no story in it, stored on the row (20261220100000); it never sets START or END
-      { key: 'glimpse', label: 'Glimpse', means: 'A piece that carries no story (a panel, a reaction shot): noted, and it never sets an episode\'s START or END', status: 'in_use', agreedAt: 'RM101',
+      // RM101 (2026-12-20, my yes): stored on the row (20261220100000); it never sets START or END. Its meaning ruled again the
+      // same day (the twelfth sitting, FINDINGS ▸ Thirteenth pass, call 1): brief AND carrying no story; a first showing that
+      // carries the story is a part at any size, and a replay by the next episode does not make a glimpse
+      { key: 'glimpse', label: 'Glimpse', means: 'A brief first showing (about a page, a few seconds, a line) that does not carry the story: noted, not adapted, and it never sets an episode\'s START or END', status: 'in_use', agreedAt: 'RM101',
         stored: [
           { table: 'episode_chapters', column: 'story_weight', key: 'glimpse', who: 'rule' },
         ],
