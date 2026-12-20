@@ -87,7 +87,8 @@ export const makeRows = (series: string, verdict: string) =>
   };
 
 // ───────────────────────────── the package ─────────────────────────────
-export type W2List = { episode: number; sentence: string; marks?: Readonly<Record<number, Mark>>; rows: StoredEpisodeChapterRow[]; sources: unknown[] };
+/** `verdict`: the verdict file this list's sources are read from, where a package draws on more than one (else the package's) */
+export type W2List = { episode: number; sentence: string; marks?: Readonly<Record<number, Mark>>; rows: StoredEpisodeChapterRow[]; sources: unknown[]; verdict?: string };
 export type W2Package = {
   series: string; name: string; verdict: string;
   /** appended to the note of every position the plan changes (after ' | ') */
@@ -254,7 +255,7 @@ export async function runPackage(pkg: W2Package): Promise<void> {
   const rowsNow = await readStored(client, [S]);
   let unplaced = 0;
   const plists: PositionList[] = lists.map((l) => {
-    const got = readFromOfVerdict(l.sources, { writtenBy: 'manual', verdict: pkg.verdict });
+    const got = readFromOfVerdict(l.sources, { writtenBy: 'manual', verdict: l.verdict ?? pkg.verdict });
     for (const u of got.unplaced) { unplaced++; say(`  REFUSED ep ${l.episode} source ${u.index}: ${u.reason}`); }
     return { series_id: S, episode: l.episode, watch_position: null, rows: l.rows, read_from: got.entries };
   });
