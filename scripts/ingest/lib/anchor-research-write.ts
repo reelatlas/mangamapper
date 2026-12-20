@@ -3,12 +3,15 @@
 // drift P2 names; a batch script now states its ruled changes and calls this. Split as episode-chapters-write.ts splits
 // planWrite and applyPlan:
 // - THE PLAN (planResearchedChanges) is pure. Each change is held to the value its verdict read: a stored value that is
-//   not the change's `old` refuses it, both named (a stored NULL matches no `old`: a verdict's `old` is always words or
-//   digits, and "" is never NULL); one already at its `new` stands; one whose `old` is its `new` is no change; a second
-//   change of one field of one position is refused, both named; a START or END is a chapter number written as digits,
-//   or digits with a decimal part as the numeric columns hold (545.5), and anything else ("", "1e1", "0x10", "7 ", "-1")
-//   is refused by name (a leading "+" too). Left as it is: a stored NULL START or END cannot be filled through this
-//   writer as a change, since NULL matches no `old`; a position on an episode that holds none is a FIRST POSITION (below).
+//   not the change's `old` refuses it, both named. An `old` of null says the verdict read the field stored NULL (RM81
+//   wave 1, 2026-12-19): it is held to a stored NULL exactly as a value is held to its value, so a START or a sentence
+//   stored NULL is filled as a change, through every gate below, and a stored value refuses it, both named; a stored
+//   NULL matches no string `old`, and "" is never NULL. An END is never NULL on a stored row (the column is the
+//   position), so `old: null` on END is refused by name. One already at its `new` stands; one whose `old` is its `new`
+//   is no change; a second change of one field of one position is refused, both named; a START or END is a chapter
+//   number written as digits, or digits with a decimal part as the numeric columns hold (545.5), and anything else ("",
+//   "1e1", "0x10", "7 ", "-1") is refused by name (a leading "+" too). Left as it is: a change fills a field of a
+//   position that stands; a position on an episode that holds none is a FIRST POSITION (below).
 //   Each changed position is then answered by the gates, here and nowhere else: START never above
 //   END; A44 (isAnchorSuppressed); A1 (anchorsOnNoncanonRows); A10 (sliverStart); A47 (sliverEnd) against the TRUE next
 //   START (the planned ep + 1, else the stored ep + 1, else none) and, when START changes, on the stored ep - 1 against
@@ -126,8 +129,9 @@ import { volumeForChapter, type VolumeBound } from './volumes';
 export type ResearchField = 'chapters_adapted' | 'start_chapter' | 'end_chapter';
 /** the column it is stored in */
 export const RESEARCH_COLUMN: Record<ResearchField, 'chapters_adapted' | 'start_chapter' | 'chapter'> = { chapters_adapted: 'chapters_adapted', start_chapter: 'start_chapter', end_chapter: 'chapter' };
-/** one ruled change: `old` the value the verdict read, `new` the value it proposes, both as the verdict writes them */
-export type ResearchChange = { series_id: string; episode: number; field: ResearchField; old: string; new: string; why: string };
+/** one ruled change: `old` the value the verdict read (null: it read the field stored NULL), `new` the value it proposes,
+ * both as the verdict writes them */
+export type ResearchChange = { series_id: string; episode: number; field: ResearchField; old: string | null; new: string; why: string };
 export type StoredAnchor = { series_id: string; episode: number; chapter: number; start_chapter: number | null; chapters_adapted: string | null; volume: number | null; source: string; note: string | null };
 /** an annotation of a series as stored (any kind: isRearrangementAnchor picks the back-jump's) */
 export type SeriesMark = RearrangementMark & { series_id: string; origin?: string | null };
@@ -226,6 +230,7 @@ export function planResearchedChanges(input: ResearchInput, changes: readonly Re
       const first = seen.get(c.field);
       if (first) { refused.push(`${at} ${c.field}: changed twice (${q(first.new)} and ${q(c.new)}); one change a field`); continue; }
       seen.set(c.field, c);
+      if (c.old === null && c.field === 'end_chapter') { refused.push(`${at} end_chapter: the verdict was written against a stored NULL, and an END is never NULL on a stored row (the column is the position)`); continue; }
       if (c.old === c.new) { standing.push(`${at} ${c.field}: its old and new are both ${q(c.new)}; no change`); continue; }
       const raw = a[RESEARCH_COLUMN[c.field]];
       const now = raw == null ? null : String(raw);
@@ -240,7 +245,7 @@ export function planResearchedChanges(input: ResearchInput, changes: readonly Re
       const same = now !== null && (typeof next === 'number' ? Number(raw) === next : now === next);
       if (same && now === c.old) { standing.push(`${at} ${c.field}: ${q(c.new)} is the stored ${q(now)}; no change`); continue; }
       if (same) { standing.push(`${at} ${c.field}: already ${q(c.new)}`); continue; }
-      if (now !== c.old) { refused.push(`${at} ${c.field}: stored ${q(now)}, the verdict was written against ${q(c.old)}`); continue; }
+      if (now !== c.old) { refused.push(`${at} ${c.field}: stored ${q(now)}, the verdict was written against ${c.old === null ? 'a stored NULL' : q(c.old)}`); continue; }
       if (c.field === 'chapters_adapted') p.sentence = next as string; else if (c.field === 'start_chapter') p.start = next as number; else p.end = next as number;
       p.changes.push({ field: c.field, old: raw, new: next, why: c.why });
     }

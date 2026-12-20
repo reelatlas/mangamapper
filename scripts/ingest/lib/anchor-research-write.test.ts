@@ -79,6 +79,53 @@ describe('planResearchedChanges', () => {
     const plan = planResearchedChanges(input([row({ episode: 2, chapters_adapted: null })]), [change({ old: '', new: '5-6' })]);
     expect(plan.refused).toEqual(['s ep 2 chapters_adapted: stored null, the verdict was written against ""']);
   });
+  // `old: null` (RM81 wave 1): the verdict read the field stored NULL; a position that holds only an END gains its START
+  // and its sentence as changes, through every gate (hunter-x-hunter eps 80-136, jujutsu-kaisen eps 47 and 59)
+  describe('a field stored NULL, filled by `old: null`', () => {
+    const bare = (o: Partial<StoredAnchor> = {}) => row({ episode: 2, start_chapter: null, chapters_adapted: null, source: 'afg', ...o });
+    it('a NULL START and a NULL sentence are filled, held to the NULLs read; A10 and A47 run, P8 moves the tier', () => {
+      const plan = planResearchedChanges(input([bare()]), [change({ field: 'start_chapter', old: null, new: '5' }), change({ old: null, new: '5-6' })]);
+      expect(plan.refused).toEqual([]);
+      expect(plan.changes).toBe(2);
+      expect(plan.positions[0].changes.map((c) => [c.field, c.old, c.new])).toEqual([['start_chapter', null, 5], ['chapters_adapted', null, '5-6']]);
+      expect(plan.positions[0].set).toEqual({ chapters_adapted: '5-6', start_chapter: 5, chapter: 6, volume: 1, source: 'manual' });
+      expect(plan.positions[0].expect).toEqual({ chapters_adapted: null, start_chapter: null, chapter: 6, volume: 1, source: 'afg' });
+      expect(plan.positions[0].gates).toEqual(expect.arrayContaining(['A10 START 5 holds (lead-is-start)', expect.stringMatching(/^A47 END 6 holds/), 'tier afg -> manual (P8)']));
+      expect(researchApplyFlags(plan)).toBe(`--apply --expect-changes 2 --expect-plan ${plan.hash}`);
+    });
+    it('a NULL START filled is held where A10 moves it, never forced', () => {
+      const plan = planResearchedChanges(input([bare({ chapters_adapted: '4 (the second half), 5-6' })]), [change({ field: 'start_chapter', old: null, new: '5' })]);
+      expect(plan.positions[0].held).toEqual([expect.stringMatching(/^A10 would move START 5 -> 4/)]);
+      expect(researchApplyFlags(plan)).toBeNull();
+    });
+    it('a NULL START filled is the previous position\'s next START (A47 on ep - 1)', () => {
+      const stored = [row({ episode: 1, start_chapter: 3, chapter: 5, chapters_adapted: '3-4, 5 (teaser)' }), bare({ chapters_adapted: '5 (rest), 6' })];
+      const plan = planResearchedChanges(input(stored), [change({ field: 'start_chapter', old: null, new: '5' })]);
+      expect(plan.positions[0].held).toEqual([expect.stringMatching(/^A47 would move END 5 -> 4 on ep 1, against this START 5/)]);
+    });
+    it('a NULL sentence filled alone keeps the stored START and END; A10 reads it', () => {
+      const plan = planResearchedChanges(input([row({ episode: 2, chapters_adapted: null })]), [change({ old: null, new: '5-6' })]);
+      expect(plan.refused).toEqual([]);
+      expect(plan.positions[0].set).toMatchObject({ chapters_adapted: '5-6', start_chapter: 5, chapter: 6 });
+      expect(plan.positions[0].expect).toMatchObject({ chapters_adapted: null });
+      expect(plan.positions[0].gates).toContain('A10 START 5 holds (lead-is-start)');
+    });
+    it('`old: null` against a stored value is refused, both named; one already at its new stands', () => {
+      const plan = planResearchedChanges(input([row({ episode: 2 })]), [change({ field: 'start_chapter', old: null, new: '4' }), change({ old: null, new: '5, 6 (part)' })]);
+      expect(plan.refused).toEqual(['s ep 2 start_chapter: stored "5", the verdict was written against a stored NULL', 's ep 2 chapters_adapted: stored "5-6", the verdict was written against a stored NULL']);
+      expect(plan.positions).toEqual([]);
+      expect(planResearchedChanges(input([row({ episode: 2 })]), [change({ field: 'start_chapter', old: null, new: '5' })]).standing).toEqual(['s ep 2 start_chapter: already "5"']);
+    });
+    it('a stored NULL against a string old is refused as before, both named', () => {
+      const plan = planResearchedChanges(input([bare()]), [change({ field: 'start_chapter', old: '5', new: '4' })]);
+      expect(plan.refused).toEqual(['s ep 2 start_chapter: stored null, the verdict was written against "5"']);
+    });
+    it('`old: null` on END is refused by name: an END is never NULL on a stored row', () => {
+      const plan = planResearchedChanges(input([bare()]), [change({ field: 'end_chapter', old: null, new: '7' })]);
+      expect(plan.refused).toEqual(['s ep 2 end_chapter: the verdict was written against a stored NULL, and an END is never NULL on a stored row (the column is the position)']);
+      expect(plan.positions).toEqual([]);
+    });
+  });
   it('a START change is read against the stored previous position\'s END (A47 on ep - 1)', () => {
     const stored = [row({ episode: 2, chapter: 7, chapters_adapted: '5-6, 7 (teaser)', volume: 2 }), row({ episode: 3, start_chapter: 8, chapter: 9, chapters_adapted: '7 (rest), 8-9', volume: 2 })];
     const plan = planResearchedChanges(input(stored), [change({ episode: 3, field: 'start_chapter', old: '8', new: '7' })]);
@@ -275,6 +322,17 @@ describe('applyResearchedPlan', () => {
     const filled = [{ ...stored, start_chapter: 4 }];
     await expect(applyResearchedPlan({ client: fakeClient({ chapter_anchors: filled, series: [] }), plan, expectChanges: 1, expectPlan: plan.hash, log })).rejects.toThrow(/not what the plan read/);
     expect(filled[0].chapters_adapted).toBe('5-6');
+  });
+  it('a NULL START and sentence filled by `old: null` are written by IS NULL; one filled since the dry run is not written over', async () => {
+    const stored = row({ episode: 2, start_chapter: null, chapters_adapted: null, source: 'afg' });
+    const plan = planResearchedChanges(input([stored]), [change({ field: 'start_chapter', old: null, new: '5' }), change({ old: null, new: '5-6' })]);
+    const same = [{ ...stored }];
+    expect(await applyResearchedPlan({ client: fakeClient({ chapter_anchors: same, series: [] }), plan, expectChanges: 2, expectPlan: plan.hash, log })).toEqual({ positions: 1, changes: 2 });
+    expect(same[0]).toMatchObject({ start_chapter: 5, chapters_adapted: '5-6', chapter: 6, source: 'manual' });
+    const filled = [{ ...stored, chapters_adapted: '5-6 (another session)' }];
+    await expect(applyResearchedPlan({ client: fakeClient({ chapter_anchors: filled, series: [] }), plan, expectChanges: 2, expectPlan: plan.hash, log }))
+      .rejects.toThrow(/s ep 2: the row is not what the plan read\. Planned against .*"chapters_adapted":null.*stored now .*"chapters_adapted":"5-6 \(another session\)"/);
+    expect(filled[0]).toMatchObject({ start_chapter: null, chapters_adapted: '5-6 (another session)', source: 'afg' });
   });
   it('review sets asterisk_review pending only where it is null', async () => {
     const stored = row({ episode: 2 });
