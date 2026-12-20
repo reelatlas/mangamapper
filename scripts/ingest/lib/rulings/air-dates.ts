@@ -520,6 +520,16 @@ export const ENTRIES: RulingEntry<Record<number, RuledAirDate>>[] = [
     ruledOn: '2026-09-02',
     cite: ['scripts/ingest/research/batch20/out/gangsta.json', 'scripts/ingest/research/batch20/verify/gangsta.md', 'https://cal.syoboi.jp/db.php?Command=ProgLookup&TID=3815'],
   },
+  {
+    seriesId: 'tokyo-ghoul',
+    ruleId: 'G53',
+    value: { 20: '2015-02-27' },
+    reason:
+      "RM81 wave 1 (verified R24), Sean ruled 2026-12-20: √A aired weekly on Fridays (13 is 2015-01-09, 19 is 02-20, 21 is 03-06); the stored 2015-02-24 is a Tuesday and is AFL's value. en-WP (its date column cited to the Media Arts Database), the fan wiki's Episode 20 page and AniList's airing schedule for 20850 (episode 8) give 2015-02-27.",
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-20',
+    cite: ['scripts/ingest/research/rm81/out/tokyo-ghoul.json', 'scripts/ingest/research/rm81/verify/tokyo-ghoul.md', 'https://en.wikipedia.org/w/api.php?action=parse&page=Tokyo_Ghoul_%E2%88%9AA&prop=wikitext', 'https://tokyoghoul.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Episode_20'],
+  },
 ];
 
 export const AIR_DATE_OVERRIDES: Record<string, Record<number, RuledAirDate>> = toMergedRecord(ENTRIES);
