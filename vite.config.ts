@@ -31,6 +31,10 @@ export default defineConfig({
     setupFiles: ["./src/test/setup.ts"],
     include: ["src/**/*.{test,spec}.{ts,tsx}", "scripts/ingest/lib/**/*.test.ts", "scripts/ingest/deploy/**/*.test.ts", "scripts/ingest/rosters.test.ts"],
     css: false,
+    // a case's time limit sized for a loaded machine, not an idle one: the edge runners' cases import a function's
+    // whole code afresh (vi.resetModules), 0.4 s for the file alone, and past Vitest's 5 s default with the load at 25
+    // (2026-12-20) and at 226 (2026-12-19, another session's gate). A hung case still fails, 25 s later.
+    testTimeout: 30_000,
     // a unit test never reaches the database: the client is built on placeholder values, so the suite runs in a
     // tree with no .env (a builder's worktree). The browser suite sets its own (e2e/fixtures/postgrest.ts).
     env: {
