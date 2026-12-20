@@ -1,7 +1,9 @@
 // The blind reader's cases for the batch-26 follow-ups' writers (round 2 of its read, 2026-12-16), lifted as they were
 // written, with these changes said where they are: a stored row carries the columns the plan now reads (source, START,
 // END, sentence, continue; P8 and `restsOn`), case 13 holds P8's move, case 22 names the values its words rest on, and
-// the deletion's refusal guard has a case of its own (53). Each `it` states what holds. Pure; no DB.
+// the deletion's refusal guard has a case of its own (53); since R33 (my ruling of 2026-12-20) a correction's words go
+// in place of the untrue ones, which the note holds once (cases 04-06, 08, 13, 16, 38, 46, 50 say R33 in their titles,
+// and the stored annotation's note holds its untrue '2-4'). Each `it` states what holds. Pure; no DB.
 import { describe, expect, it } from 'vitest';
 import { applyAnchorDeletions, applyNoteAppends, planAnchorDeletions, planNoteAppends, type DeletableAnchor, type NoteAppend, type StoredNotes } from './anchor-research-write';
 import { applyAnnotationCorrections, planAnnotationCorrections, type AnnotationCorrection, type StoredAnnotation } from './annotation-research-write';
@@ -34,24 +36,27 @@ const A = (o: Partial<NoteAppend> = {}): NoteAppend => ({ series_id: 's', episod
 const anchor = (o: Partial<DeletableAnchor> = {}): DeletableAnchor => ({ series_id: 's', episode: 12, chapter: 14, start_chapter: 1, chapters_adapted: '1-14', volume: 6, source: 'manual', note: 'n', continue_chapter: 14, continue_kind: null, continue_note: null, continue_source: 'manual', ...o });
 const types = (t: Record<number, string | null>, sid = 's') => Object.entries(t).map(([n, type]) => ({ series_id: sid, number: Number(n), type }));
 const D = [{ series_id: 's', episode: 12, rule: 'A1' as const, why: 'w' }];
-const S = (o: Partial<StoredAnnotation> = {}): StoredAnnotation => ({ series_id: 's', episode: 9, kind: 'rearranged', chapters: '2-4', note: 'batch 10: vol-1 material moved', basis: null, origin: 'research', ...o });
+const S = (o: Partial<StoredAnnotation> = {}): StoredAnnotation => ({ series_id: 's', episode: 9, kind: 'rearranged', chapters: '2-4', note: 'batch 10: vol-1 material moved to 2-4', basis: null, origin: 'research', ...o });
 const C = (o: Partial<AnnotationCorrection> = {}): AnnotationCorrection => ({ series_id: 's', episode: 9, kind: 'rearranged', untrue: '2-4', chapters: '3-4', words: W, why: 'w', restsOn: [], ...o });
 
 describe('note appends: the plan', () => {
   it('01 a stale row (the corrected words reworded) is refused', () => { expect(planNoteAppends([N({ note: 'batch 9: ends at chapter four' })], [A()]).refused).toHaveLength(1); });
   it('02 a missing row is refused, never minted', () => { const p = planNoteAppends([], [A()]); expect(p.positions).toEqual([]); expect(p.refused).toHaveLength(1); });
   it('03 an empty stored note ("") is refused', () => { expect(planNoteAppends([N({ note: '' })], [A()]).refused).toHaveLength(1); });
-  it('04 a 20,000-character note is kept whole, nothing cut', () => {
+  it('04 R33: a 20,000-character note keeps every other character, nothing cut', () => {
     const long = 'x'.repeat(20000) + ' ends at ch 4';
     const p = planNoteAppends([N({ note: long })], [A()]);
-    expect(p.positions[0].set.note).toBe(`${long} | ${W}`);
-    expect(p.positions[0].set.note.length).toBe(long.length + 3 + W.length);
+    expect(p.positions[0].set.note).toBe(`${'x'.repeat(20000)} ${W}`);
+    expect(p.positions[0].set.note.length).toBe(long.length - 'ends at ch 4'.length + W.length);
   });
-  it('05 a stored note that already ends in " | " gains one separator, not two', () => {
+  it('05 R33 (was: gains one separator, not two): a stored note that ends in " | " keeps it as stored, and gains none', () => {
     const p = planNoteAppends([N({ note: 'batch 9: ends at ch 4 | ' })], [A()]);
-    expect(p.positions[0].set.note).not.toContain('|  |');
+    expect(p.positions[0].set.note).toBe(`batch 9: ${W} | `);
   });
-  it('06 a note that already carries the clause stands', () => { const p = planNoteAppends([N({ note: `batch 9: ends at ch 4 | ${W}` })], [A()]); expect(p.positions).toEqual([]); expect(p.standing).toHaveLength(1); });
+  it('06 R33 (was: a note carrying the clause beside the untrue words stands): the words in place stand; both held is refused', () => {
+    const p = planNoteAppends([N({ note: `batch 9: ${W}` })], [A()]); expect(p.positions).toEqual([]); expect(p.standing).toHaveLength(1);
+    expect(planNoteAppends([N({ note: `batch 9: ends at ch 4 | ${W}` })], [A()]).refused[0]).toContain('holds both');
+  });
   it('07 short words found INSIDE other stored words are not "already carried"', () => {
     // the stored note holds 'ch 30'; the append's words are 'ch 3' — never appended, yet it must not read as standing
     const p = planNoteAppends([N({ note: 'batch 9: ends at ch 4; see ch 30' })], [A({ words: 'ch 3' })]);
@@ -61,7 +66,7 @@ describe('note appends: the plan', () => {
     const note = "ep title ビッグバン！金牛宮の戦闘 is exactly the stored ch 29 title 金牛宮の戦闘 | space migration −1 (phantom ch 30 removed)";
     const p = planNoteAppends([N({ note })], [A({ untrue: 'is exactly the stored ch 29 title 金牛宮の戦闘', words: 'batch 26: 金牛宮の戦闘 is ch 30’s title — Deluxe' })]);
     expect(p.refused).toEqual([]);
-    expect(p.positions[0].set.note).toBe(`${note} | batch 26: 金牛宮の戦闘 is ch 30’s title — Deluxe`);
+    expect(p.positions[0].set.note).toBe('ep title ビッグバン！金牛宮の戦闘 batch 26: 金牛宮の戦闘 is ch 30’s title — Deluxe | space migration −1 (phantom ch 30 removed)'); // R33: in place
     expect(p.positions[0].expect.note).toBe(note);
   });
   it('09 a decomposed (NFD) stored note against composed (NFC) `untrue` refuses rather than guesses', () => {
@@ -85,18 +90,18 @@ describe('note appends: the plan', () => {
   it('13 P8: an append to a derivation-tier row (afg) is moved to manual or refused, never left for the re-derive', () => {
     // round 3: refused (a note is not a repaired value; the conservative answer); a manual row is planned, no source set
     for (const source of ['afg', 'mu', 'afg-continua']) expect(planNoteAppends([N({ source })], [A()]).refused).toHaveLength(1);
-    expect(planNoteAppends([N({ source: 'manual' })], [A()]).positions[0].set).toEqual({ note: `batch 9: ends at ch 4 | ${W}` });
+    expect(planNoteAppends([N({ source: 'manual' })], [A()]).positions[0].set).toEqual({ note: `batch 9: ${W}` }); // R33: in place
   });
   it('14 whitespace-only words or untrue are refused', () => { expect(planNoteAppends([N()], [A({ untrue: '  ' })]).refused).toHaveLength(1); expect(planNoteAppends([N()], [A({ words: '\n' })]).refused).toHaveLength(1); });
   it('15 same episode number in another series is not touched', () => { const p = planNoteAppends([N({ series_id: 't' })], [A()]); expect(p.positions).toEqual([]); });
 });
 
 describe('note appends: the apply', () => {
-  it('16 a second apply of the same plan writes nothing and the note is not doubled', async () => {
+  it('16 R33: a second apply of the same plan writes nothing and the words are not placed twice', async () => {
     const rows: Row[] = [{ ...N() }]; const plan = planNoteAppends([N()], [A()]); const f = fake(rows);
     await applyNoteAppends({ client: f.client, plan, log });
     await expect(applyNoteAppends({ client: f.client, plan, log })).rejects.toThrow();
-    expect(rows[0].note).toBe(`batch 9: ends at ch 4 | ${W}`);
+    expect(rows[0].note).toBe(`batch 9: ${W}`);
   });
   it('17 a plan made again after the apply plans nothing', async () => {
     const rows: Row[] = [{ ...N() }]; await applyNoteAppends({ client: fake(rows).client, plan: planNoteAppends([N()], [A()]), log });
@@ -196,7 +201,7 @@ describe('annotation corrections', () => {
     expect(plan.positions[0].expect).toEqual({ chapters: null, note: 'batch 10: covers 2-4', origin: 'research' }); // lifted: origin held (point 6)
     const rows: Row[] = [{ ...st }]; expect(await applyAnnotationCorrections({ client: fake(rows).client, plan, log })).toBe(1); expect(rows[0].chapters).toBe('3-4');
   });
-  it('38 stored note NULL: the words become the note, no leading separator', () => { expect(planAnnotationCorrections([S({ note: null })], [C()]).positions[0].set.note).toBe(W); });
+  it('38 R33: a stored note NULL with the untrue words in the chapters: the chapters are corrected and the words become the note', () => { const p = planAnnotationCorrections([S({ note: null })], [C()]); expect(p.refused).toEqual([]); expect(p.positions[0].set.note).toBe(C().words.trim()); });
   it('39 only chapters and note are ever set; kind, origin, basis never', async () => {
     const f = fake([{ ...S() }]); await applyAnnotationCorrections({ client: f.client, plan: planAnnotationCorrections([S()], [C()]), log });
     expect(Object.keys(f.statements[0].set!).sort()).toEqual(['chapters', 'note']);
@@ -215,7 +220,7 @@ describe('annotation corrections', () => {
   });
   it('43 another kind on the same episode is never touched', async () => {
     const rows: Row[] = [{ ...S({ kind: 'graft' }) }, { ...S() }]; await applyAnnotationCorrections({ client: fake(rows).client, plan: planAnnotationCorrections(rows as StoredAnnotation[], [C()]), log });
-    expect(rows[0]).toMatchObject({ kind: 'graft', chapters: '2-4', note: 'batch 10: vol-1 material moved' });
+    expect(rows[0]).toMatchObject({ kind: 'graft', chapters: '2-4', note: 'batch 10: vol-1 material moved to 2-4' });
   });
   it('44 two stored rows of one kind on one episode (the reader handed a duplicate) are refused, not picked between', () => {
     const p = planAnnotationCorrections([S({ note: 'first: 2-4' }), S({ note: 'second: 2-4' })], [C()]);
@@ -226,17 +231,17 @@ describe('annotation corrections', () => {
     const note = p.positions[0]?.set.note ?? '';
     expect(note.split(W).length - 1).toBeLessThanOrEqual(1);
   });
-  it('46 a second apply writes nothing; a plan made again stands', async () => {
+  it('46 R33: a second apply writes nothing; a plan made again stands', async () => {
     const rows: Row[] = [{ ...S() }]; const plan = planAnnotationCorrections([S()], [C()]); const f = fake(rows);
     await applyAnnotationCorrections({ client: f.client, plan, log });
     await expect(applyAnnotationCorrections({ client: f.client, plan, log })).rejects.toThrow();
-    expect(rows[0].note).toBe(`batch 10: vol-1 material moved | ${W}`);
+    expect(rows[0].note).toBe(`batch 10: vol-1 material moved to ${W}`);
     const again = planAnnotationCorrections(rows as StoredAnnotation[], [C()]); expect(again.positions).toEqual([]); expect(again.standing).toHaveLength(1);
   });
   it('47 the hash moves on one character of the words, the chapters, the kind, the stored values', () => {
     const h = (s: StoredAnnotation, c: AnnotationCorrection) => planAnnotationCorrections([s], [c]).hash; const base = h(S(), C());
     expect(h(S(), C({ words: W + '.' }))).not.toBe(base); expect(h(S(), C({ chapters: '3-5' }))).not.toBe(base);
-    expect(h(S({ kind: 'graft' }), C({ kind: 'graft' }))).not.toBe(base); expect(h(S({ note: 'batch 10: vol-1 material moved.' }), C())).not.toBe(base);
+    expect(h(S({ kind: 'graft' }), C({ kind: 'graft' }))).not.toBe(base); expect(h(S({ note: 'batch 10: vol-1 material moved to 2-4.' }), C())).not.toBe(base);
   });
   it('48 a retired key (A45) is refused at the plan', () => {
     const e = RETIRED[0]; const v = e.value as { episodes: number[]; kind: string };
@@ -250,9 +255,9 @@ describe('annotation corrections', () => {
     const rows: Row[] = [{ ...S({ series_id: e.seriesId, episode: v.episodes[0], kind: v.kind as never }) }];
     await expect(applyAnnotationCorrections({ client: fake(rows).client, plan: { ...good, positions: [pos] }, log })).rejects.toThrow(/A45/); expect(rows[0].chapters).toBe('2-4');
   });
-  it('50 a 20,000-character note with Japanese is kept whole', () => {
+  it('50 R33: a 20,000-character note with Japanese keeps every other character', () => {
     const long = '聖域！十二の宮殿 '.repeat(2000) + '2-4'; const p = planAnnotationCorrections([S({ note: long })], [C()]);
-    expect(p.positions[0].set.note).toBe(`${long} | ${W}`);
+    expect(p.positions[0].set.note).toBe(`${'聖域！十二の宮殿 '.repeat(2000)}${W}`);
   });
   it('51 a stale row, a missing row and a plan with a refusal each write nothing', async () => {
     const plan = planAnnotationCorrections([S()], [C()]);

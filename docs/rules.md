@@ -260,7 +260,7 @@
 - `V10` A verdict's volume is the END chapter's volume — aka `volume = END's volume`, `verdict volume`
 - `V11` Anchor volume = the boundary table's volume for its chapter — aka `anchor volume mismatch`, `anchor_volume_mismatch`, `volume vs table`, `wrong chapter space by volume`, `seiya +1 space witness`
 
-**R — Research protocol** (31)
+**R — Research protocol** (32)
 - `R1` Research first — nothing reaches Sean unresearched — aka `invariant 5`, `hard invariant 5`, `research-first rule`, `RESEARCH-FIRST rule`, `Sean's accuracy directive`, `nothing reaches Sean unresearched`
 - `R2` Ties and oddities escalate to research, never to precedence — aka `ties escalate to research`, `no blanket precedence rule`
 - `R3` Two or more independent sources per anchor, with URLs — aka `2+ sources`, `≥2 sources`, `two-source rule`, `2+ independent sources per anchor`
@@ -292,6 +292,7 @@
 - `R30` Verdicts cite the rule ids they applied (planned) *(planned)* — aka `rules_applied`, `rules_applied[]`, `verdict cites rule ids`
 - `R31` The PROTOCOL is pinned for an in-flight batch (planned) *(planned)* — aka `PROTOCOL pin`, `protocol pinned`, `pinned protocol`
 - `R32` A researched list names what it was read from — aka `a researched list names what it was read from`, `read-from rows`, `researched fact with no source`, `READ_FROM_REQUIRED_FOR_RESEARCH`, `researched_list_without_read_from`, `read_from_outside_register`, `read_from_off_list`, `read_from_word_unused`, `RM96 call 80`
+- `R33` A correction replaces the words evidence invalidates — aka `a correction replaces the words evidence invalidates`, `untrue words replaced in place`, `replacementOf`, `RM81 replace untrue`
 
 **P — Process & pipeline** (38)
 - `P1` The data cycle, seven steps run in order — aka `the data cycle`, `data cycle`, `the cycle`
@@ -3953,6 +3954,20 @@ Every list of episode_chapters rows a research writer (`manual`, `wiki`) writes 
 - aliases: a researched list names what it was read from, read-from rows, researched fact with no source, READ_FROM_REQUIRED_FOR_RESEARCH, researched_list_without_read_from, read_from_outside_register, read_from_off_list, read_from_word_unused, RM96 call 80
 - see: R3, G50, G57, P8, P5
 
+### R33 · A correction replaces the words evidence invalidates
+
+A researched correction of a stored note (an anchor's note or continue_note, an annotation's note) puts its words in place of the words it names as untrue, which the stored note must hold exactly once (else it is refused, naming the count), and keeps every other word of the note as stored; it is never a whole-note write and never an append beside the untrue words.
+
+*Why:* My words, 2026-12-20: "if the stored words are wrong or no longer relevant, then we also dont need them right? the rule is keep the history if we know its correct or verfiable, or if we cant invalidate necsesarily, but if we have new evidence that invalidates it do we want to keep the hsitory? i guess we may reference wher it was came from so we know what is agood bad source but anyway if we have more accurate info i want to use that". Where the replaced words came from is kept in the ruling's record, never in the note.
+
+- ruled Sean 2026-12-20 (docs/restructure/2026-12-19-rm81/briefs/builder-replace-untrue.md (RM81 wave 1; my ruling of 2026-12-20))
+- layer **writer**
+- enforced: [lib/anchor-research-write.ts#replacementOf](../scripts/ingest/lib/anchor-research-write.ts) · [lib/anchor-research-write.ts#planNoteAppends](../scripts/ingest/lib/anchor-research-write.ts) · [lib/annotation-research-write.ts#planAnnotationCorrections](../scripts/ingest/lib/annotation-research-write.ts) · [.claude/skills/apply-batch/SKILL.md#A CORRECTION of stored words is never a whole-note write](../.claude/skills/apply-batch/SKILL.md)
+- **audit: none — automation backlog**
+- witnesses: planNoteAppends › R33: a note of several rulings' clauses keeps every other clause, word for word, planAnnotationCorrections › R33: untrue found twice is refused, naming the count
+- aliases: a correction replaces the words evidence invalidates, untrue words replaced in place, replacementOf, RM81 replace untrue
+- see: R25, P2, P27
+
 ## P — Process & pipeline
 
 ### P1 · The data cycle, seven steps run in order
@@ -4480,6 +4495,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - 365-day rule → `G54`
 - 40-chapter band → `C8`
 - 6–8 wave cap → `P12`
+- a correction replaces the words evidence invalidates → `R33`
 - a healer that half-ran → `P42`
 - a licence is not adoption → `T26`
 - a license is not adoption → `T26`
@@ -5472,6 +5488,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - repairs live at the manual tier → `P8`
 - repairs never silent → `R12`
 - repairs with old/new → `R12`
+- replacementOf → `R33`
 - report, don't apply uncurated → `P10`
 - research-agent contract → `R22`
 - research-first rule → `R1`
@@ -5495,6 +5512,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - RM58 call 5a → `A48`
 - RM58 call 5b → `A48`
 - RM68 → `A48`
+- RM81 replace untrue → `R33`
 - RM9 → `P41`
 - RM96 call 80 → `R32`
 - routine deep skips locked → `P25`
@@ -5844,6 +5862,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - universal MU targeting → `G39`
 - unnumbered final chapter → `N36`
 - unresolved disagreement → `R17`
+- untrue words replaced in place → `R33`
 - unverified_share → `T28`
 - upcoming-other → `T31`
 - Urusei Yatsura wipe → `V2`
@@ -5919,6 +5938,6 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 
 ## Scoreboard
 
-- rules: 299 (live 284, planned 7, superseded 8)
-- live data rules with no audit class (the automation backlog): 80
-- by layer: writer 154 · display 23 · both 35 · process 87
+- rules: 300 (live 285, planned 7, superseded 8)
+- live data rules with no audit class (the automation backlog): 81
+- by layer: writer 155 · display 23 · both 35 · process 87
