@@ -225,6 +225,61 @@ export const ENTRIES: RulingEntry<RetiredAnnotation>[] = [
     ruledBy: 'Sean', ruledOn: '2026-12-20',
     cite: ['scripts/ingest/research/rm81/out/naruto-b.json', 'scripts/ingest/research/rm81/verify/naruto-b.md', 'scripts/ingest/research/rm81/CURATION-W2.md'],
   },
+  // ---- RM81 wave 2, My Hero Academia (my calls of 2026-12-20; rm81/rulings-w2-my-hero-academia.ts, the same commit)
+  {
+    seriesId: 'my-hero-academia',
+    ruleId: 'A45',
+    value: { episodes: [32], kind: 'graft' },
+    reason:
+      "Ep 32 'Everyone's Internships' carried batch 8's empty graft ('anime-original between ch 57 and 58 — not a manga anchor'). RM81 wave 2 finds it adapts no manga page (ja-WP's アニメオリジナル note, en-WP's 'Anime-original episode', the fandom's empty adapted-from field, and the eps 32-33 caption tracks: ep 33 opens on ch 58's first scene). A graft names a scene moved from the source, and there is none; retired with nothing in its place (my call 4: a note stays only where it says what 'filler' cannot).",
+    ruledBy: 'Sean', ruledOn: '2026-12-20',
+    cite: ['scripts/ingest/research/rm81/out/my-hero-academia-a.json', 'scripts/ingest/research/rm81/verify/my-hero-academia-a.md', 'scripts/ingest/research/rm81/CURATION-W2.md'],
+  },
+  {
+    seriesId: 'my-hero-academia',
+    ruleId: 'A45',
+    value: { episodes: [58], kind: 'graft' },
+    reason:
+      "Ep 58 'Save the World with Love!' carried batch 12's empty graft ('Two Heroes tie-in; adapts nothing'). RM81 wave 2 finds it wholly anime-original (the fandom's adapted-from field names the film, ja-WP's 本作の宣伝も兼ねたオリジナルアニメ, en-WP's 'anime-exclusive story', programming-cafe's empty cell, its caption track): a graft names a scene moved from the source, and there is none. Replaced by divergence ('a tie-in for the film Two Heroes; adapts nothing'), the shape ep 104 holds (my call 4).",
+    ruledBy: 'Sean', ruledOn: '2026-12-20',
+    cite: ['scripts/ingest/research/rm81/out/my-hero-academia-a.json', 'scripts/ingest/research/rm81/verify/my-hero-academia-a.md', 'scripts/ingest/research/rm81/CURATION-W2.md'],
+  },
+  {
+    seriesId: 'my-hero-academia',
+    ruleId: 'A45',
+    value: { episodes: [60, 62], kind: 'rearranged' },
+    reason:
+      "Eps 60 and 62 carried batch 12's rearranged {113-122} ('ch 115 aired out of order'). RM81 wave 2 finds ch 115 alone split (pp.15-17 in ep 60, pp.1-14 opening ep 62 after ep 61 reached ch 121), and once ep 62's START is 121 (A12: a far-earlier opener never sets START) no anchor jumps: ep 59 ends on 113, ep 60 runs 113-117, ep 61 117-121, ep 62 121-122. Ep 62's moved lead is graft {115 (p.1-14)}, the ep 126 shape; the verdict's rearranged {115} is not taken (the curation).",
+    ruledBy: 'Sean', ruledOn: '2026-12-20',
+    cite: ['scripts/ingest/research/rm81/out/my-hero-academia-a.json', 'scripts/ingest/research/rm81/verify/my-hero-academia-a.md', 'scripts/ingest/research/rm81/CURATION-W2.md'],
+  },
+  {
+    seriesId: 'my-hero-academia',
+    ruleId: 'A45',
+    value: { episodes: [101, 102, 103, 104, 105, 106, 107], kind: 'rearranged' },
+    reason:
+      "Eps 101-112 carried batch 11's blanket rearranged {241-252 aired before 218-240}. RM81 wave 2 finds season 5 aired 241-255 (eps 101-107) before 220-240 (eps 108-112) (the fandom's and programming-cafe's per-episode rows, en-WP's footnote). The anchors that jump are eps 108-112's, each below the running maximum 255 (A25, lib/rearrangement.ts) and pairwise at 107 to 108 (A41), so the fact stands on 108-112 as rearranged {220-240, aired after 241-255} and is retired on 101-107, whose anchors run in order.",
+    ruledBy: 'Sean', ruledOn: '2026-12-20',
+    cite: ['scripts/ingest/research/rm81/out/my-hero-academia-b.json', 'scripts/ingest/research/rm81/verify/my-hero-academia-b.md', 'scripts/ingest/research/rm81/CURATION-W2.md'],
+  },
+  {
+    seriesId: 'my-hero-academia',
+    ruleId: 'A45',
+    value: { episodes: [113], kind: 'rearranged' },
+    reason:
+      "Ep 113 carried an arc-level rearranged {Endeavor Agency / MVA arcs} (mangashed, wheredoestheanimeleaveoff). RM81 wave 2: its START 256 follows ep 112's END 240 upward and the highest END before it (255, ep 107), so no reorder check raises it; its one moved scene is graft {246 (p.4-8)}, and the season's swap is told on eps 108-112.",
+    ruledBy: 'Sean', ruledOn: '2026-12-20',
+    cite: ['scripts/ingest/research/rm81/out/my-hero-academia-b.json', 'scripts/ingest/research/rm81/verify/my-hero-academia-b.md', 'scripts/ingest/research/rm81/CURATION-W2.md'],
+  },
+  {
+    seriesId: 'my-hero-academia',
+    ruleId: 'A45',
+    value: { episodes: [160], kind: 'abridged' },
+    reason:
+      "Ep 160 carried batch 14's abridged {396-398 (recap) + 399-400}, kept by the 2026-09-04 rekind for 399-400 ('condensed adaptation'). RM81 wave 2: the first ten minutes repeat ep 159's 396-398 lines word for word (the recap {396-398} stands), and from 10:09 the Netflix captions walk ch 399 and ch 400 beat by beat in the fandom summaries' order; the fandom's own differences say the battle 'is extended in the anime'. Nothing is condensed, so the abridged fact retires; the position's note keeps its title warning.",
+    ruledBy: 'Sean', ruledOn: '2026-12-20',
+    cite: ['scripts/ingest/research/rm81/out/my-hero-academia-c.json', 'scripts/ingest/research/rm81/verify/my-hero-academia-c.md', 'scripts/ingest/research/rm81/CURATION-W2.md'],
+  },
 ];
 const key = (seriesId: string, episode: number, kind: string) => `${seriesId}#${episode}#${kind}`;
 

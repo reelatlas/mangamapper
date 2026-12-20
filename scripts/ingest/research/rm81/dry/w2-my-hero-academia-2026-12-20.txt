@@ -1,0 +1,220 @@
+[rm81 w2 my-hero-academia] DRY RUN, nothing written
+
+0. the map entries the package rests on (written by the heal's assert-overrides)
+  ep 32 graft: retired in the map (A45)
+  ep 58 graft: retired in the map (A45)
+  ep 60 rearranged: retired in the map (A45)
+  ep 62 rearranged: retired in the map (A45)
+  ep 101 rearranged: retired in the map (A45)
+  ep 102 rearranged: retired in the map (A45)
+  ep 103 rearranged: retired in the map (A45)
+  ep 104 rearranged: retired in the map (A45)
+  ep 105 rearranged: retired in the map (A45)
+  ep 106 rearranged: retired in the map (A45)
+  ep 107 rearranged: retired in the map (A45)
+  ep 113 rearranged: retired in the map (A45)
+  ep 160 abridged: retired in the map (A45)
+
+1. the continues (lib/continues.ts#planContinueRulings, on the walk as it stands today)
+  ep 103 — stored: 248 [open] source healer, note "Ch 248 partially adapted"
+    the walk today: 248 [open]
+  STANDS my-hero-academia ep 103: not curated today (continue_source "healer"); the healer owns it
+
+2. each new list read through the walk (lib/coverage.ts#spanReadings) against its rows
+  ep 22 ch 38: rows #3 38 partially_adapted pp 1-2 "p.1-2"; the walk reads part from "38 (p.1-2)"
+  ep 25 ch 42: rows #1 42 partially_adapted pp 13-19 "p.13-19"; the walk reads part from "42 (p.13-19)"
+  ep 37 ch 61: rows #1 61 partially_adapted pp 16-19 "p.16-19"; the walk reads part from "61 (p.16-19)"
+  ep 37 ch 63: rows #3 63 partially_adapted pp 1-6 "p.1-6"; the walk reads part from "63 (p.1-6)"
+  ep 37 ch 64: rows #4 64 partially_adapted pp 18-19 "p.18-19 (the chapter page); the episode page gives p.17-19, and p.17 is also ep 36's"; the walk reads part from "64 (p.18-19)"
+  ep 37 ch 66: rows #6 66 partially_adapted pp 1-2 "p.1-2"; the walk reads part from "66 (p.1-2)"
+  ep 37 ch 67: rows #7 67 partially_adapted pp 18-19 "closing pages, p.18-19" (closes the chapter); the walk reads part, closing from "67 (closing pages, p.18-19)"
+  ep 38 ch 70: rows #3 70 partially_adapted pp 1-6 "p.1-6"; the walk reads part from "70 (p.1-6)"
+  ep 51 ch 97: rows #1 97 partially_adapted pp 16-19 "p.16-19"; the walk reads part from "97 (p.16-19)"
+  ep 51 ch 99: rows #3 99 partially_adapted pp 1-17 "p.1-17"; the walk reads part from "99 (p.1-17)"
+  ep 52 ch 99: rows #1 99 partially_adapted pp 18-19 "p.18-19"; the walk reads part from "99 (p.18-19)"
+  ep 59 ch 113: rows #3 113 partially_adapted pp 1-16 "p.1-16"; the walk reads part from "113 (p.1-16)"
+  ep 61 ch 117: rows #1 117 partially_adapted pp 11-15 "p.11-15; p.10, ep 60's last page, shown again first"; the walk reads part from "117 (p.11-15; p.10, ep 60's last page, shown again first)"
+  ep 61 ch 121: rows #5 121 partially_adapted pp 1-9 "p.1-9"; the walk reads part from "121 (p.1-9)"
+  ep 62 ch 115: rows #1 115 moved_scene pp 1-14 "p.1-14: Twice, Giran, Dabi and Overhaul, held back six chapters to open the episode (A12)"; the walk reads part from "115 (p.1-14)"
+  ep 62 ch 121: rows #2 121 partially_adapted pp 10-17 "p.10-17"; the walk reads part from "121 (p.10-17)"
+  ep 82 ch 174: rows #3 174 moved_scene pp 9-9 "p.9: Gentle's Royal Flush video, pulled forward to close the episode (ch 173 is ep 83's)"; the walk reads part from "174 (p.9)"
+  ep 83 ch 174: rows #2 174 partially_adapted pp 1-8 "the rest: p.1-8, 10-17; p.9, which the fandom places in ep 82, matches Gentle's Royal Flush video that closes ep 82" + #3 174 partially_adapted pp 10-17 "the rest: p.1-8, 10-17; p.9, which the fandom places in ep 82, matches Gentle's Royal Flush video that closes ep 82" (closes the chapter); the walk reads part, closing from "174 (the rest: p.1-8, 10-17)"
+  ep 88 ch 190: rows #4 190 partially_adapted pp 1-13 "p.1-13"; the walk reads part from "190 (p.1-13)"
+  ep 88 ch 192: rows #5 192 moved_scene pp 16-19 "p.16-19: the after-credits teaser of Izuku's One For All dream, adapted in ep 90"; the walk reads part from "192 (p.16-19)"
+  ep 88 ch 193: rows #6 193 moved_scene pp 11-15 "p.11-15: the after-credits teaser of Izuku's One For All dream, adapted in ep 90"; the walk reads part from "193 (p.11-15)"
+
+3. the positions (lib/anchor-research-write.ts#planResearchedChanges; the edges read from the rows of step 5)
+  my-hero-academia ep 58 — stored: filler, annotations: graft → proposed: + divergence: "RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101), call 4 (ask 26): a tie-in for the film Two Heroes; adapts nothing"
+    why: call 4: the retired graft (A45) is replaced by divergence, as ep 104 holds ("movie prologue")
+  my-hero-academia ep 62 — stored: canon, annotations: rearranged → proposed: + graft 115 (p.1-14): "RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101) (asks 60, 27): ch 115's first 14 pages (Twice's introduction, Giran's call, Dabi, Overhaul's first appearance) held back six chapters to open the episode after ep 61 reached ch 121; ep 60 aired its closing pp.15-17 (the fandom's page splits, programming-cafe, the eps 60 and 62 caption tracks)"
+    why: the curation: the moved-back lead as a graft (the ep 126 shape), the rearranged retired on eps 60 and 62
+  ep 18 — stored: canon; START null, END 30, vol 4 [manual], null → proposed: no type change
+    chapters_adapted: null -> "29, 30"
+    start_chapter: null -> "29"
+    note: "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Cavalry Battle ends; ep 19 starts ch 31. mha fandom Episode_18 + animefillerguide" -> "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Cavalry Battle ends; ep 19 starts ch 31. mha fandom Episode_18 + animefillerguide | RM81 wave 2 (2026-12-20): the list page by page from the fandom's episode and chapter fields, programming-cafe's table and the caption tracks (out/my-hero-academia-a.json, -b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 29 holds on its rows; A47 END 30 holds on its rows; tier manual -> manual
+  ep 21 — stored: canon; START null, END 35, vol 4 [manual], null → proposed: no type change
+    chapters_adapted: null -> "35"
+    start_chapter: null -> "35"
+    note: "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Tournament round 1 midpoint; exact vol 4 end. fandom Episode_21 + animefillerguide + Wikipedia ch list" -> "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Tournament round 1 midpoint; exact vol 4 end. fandom Episode_21 + animefillerguide + Wikipedia ch list | RM81 wave 2 (2026-12-20): the list page by page from the fandom's episode and chapter fields, programming-cafe's table and the caption tracks (out/my-hero-academia-a.json, -b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 35 holds on its rows; A47 END 35 holds on its rows; tier manual -> manual
+  ep 22 — stored: canon; START 36, END 38, vol 5 [afg], "36-38" → proposed: no type change
+    chapters_adapted: "36-38" -> "36, 37, 38 (p.1-2)"
+    source: "afg" -> "manual"
+    note: null -> "RM81 wave 2 (2026-12-20): the list page by page from the fandom's episode and chapter fields, programming-cafe's table and the caption tracks (out/my-hero-academia-a.json, -b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 36 holds on its rows; A47 END 38 holds on its rows; tier afg -> manual (P8)
+  ep 25 — stored: canon; START null, END 44, vol 5 [manual], null → proposed: no type change
+    chapters_adapted: null -> "42 (p.13-19), 43, 44"
+    start_chapter: null -> "42"
+    note: "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): U.A. Sports Festival arc ends (22-44 = eps 14-25); exact vol 5 end. fandom Episode_25 + animefillerguide + Wikipedia" -> "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): U.A. Sports Festival arc ends (22-44 = eps 14-25); exact vol 5 end. fandom Episode_25 + animefillerguide + Wikipedia | RM81 wave 2 (2026-12-20): the list page by page from the fandom's episode and chapter fields, programming-cafe's table and the caption tracks (out/my-hero-academia-a.json, -b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 42 holds on its rows; A47 END 44 holds on its rows; tier manual -> manual
+  ep 29 — stored: canon; START null, END 53, vol 6 [manual], null → proposed: no type change
+    chapters_adapted: null -> "51, 52, 53"
+    start_chapter: null -> "51"
+    note: "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Mid-Stain fight, ep = 51-53 exact; vol 6 end. fandom Episode_29 + animefillerguide" -> "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Mid-Stain fight, ep = 51-53 exact; vol 6 end. fandom Episode_29 + animefillerguide | RM81 wave 2 (2026-12-20): the list page by page from the fandom's episode and chapter fields, programming-cafe's table and the caption tracks (out/my-hero-academia-a.json, -b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 51 holds on its rows; A47 END 53 holds on its rows; tier manual -> manual
+  ep 33 — stored: canon; START null, END 59, vol 7 [manual], null → proposed: no type change
+    chapters_adapted: null -> "58, 59"
+    start_chapter: null -> "58"
+    note: "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Hero Killer arc ends (45-59); ep 34 starts Final Exams at 60. fandom Episode_33 + animefillerguide + tvtropes" -> "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Hero Killer arc ends (45-59); ep 34 starts Final Exams at 60. fandom Episode_33 + animefillerguide + tvtropes | RM81 wave 2 (2026-12-20): the list page by page from the fandom's episode and chapter fields, programming-cafe's table and the caption tracks (out/my-hero-academia-a.json, -b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 58 holds on its rows; A47 END 59 holds on its rows; tier manual -> manual
+  ep 37 — stored: canon; START null, END 67, vol 8 [manual], null → proposed: no type change
+    chapters_adapted: null -> "61 (p.16-19), 62, 63 (p.1-6), 64 (p.18-19), 65, 66 (p.1-2), 67 (closing pages, p.18-19)"
+    start_chapter: null -> "61"
+    note: "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Final Exams practicals conclude; ep 38 starts clean at 68. fandom Episode_37 + animefillerguide" -> "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Final Exams practicals conclude; ep 38 starts clean at 68. fandom Episode_37 + animefillerguide | RM81 wave 2 (2026-12-20): the list page by page from the fandom's episode and chapter fields, programming-cafe's table and the caption tracks (out/my-hero-academia-a.json, -b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 61 holds on its rows; A47 END 67 holds on its rows; tier manual -> manual
+  ep 38 — stored: canon; START null, END 70, vol 8 [manual], null → proposed: no type change
+    chapters_adapted: null -> "68, 69, 70 (p.1-6)"
+    start_chapter: null -> "68"
+    note: "research-tier batch 5 (2026-08-23, agent-verified 2+ sources): S2 end = ch 70" -> "research-tier batch 5 (2026-08-23, agent-verified 2+ sources): S2 end = ch 70 | RM81 wave 2 (2026-12-20): the list page by page from the fandom's episode and chapter fields, programming-cafe's table and the caption tracks (out/my-hero-academia-a.json, -b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 68 holds on its rows; A47 END 70 holds on its rows; tier manual -> manual
+  ep 51 — stored: canon; START 97, END 99, vol 11 [afg], "97-99" → proposed: no type change
+    chapters_adapted: "97-99" -> "97 (p.16-19), 98, 99 (p.1-17)"
+    source: "afg" -> "manual"
+    note: null -> "RM81 wave 2 (2026-12-20): the list page by page from the fandom's episode and chapter fields, programming-cafe's table and the caption tracks (out/my-hero-academia-a.json, -b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 97 holds on its rows; A47 END 99 holds on its rows; tier afg -> manual (P8)
+  ep 52 — stored: canon; START 99, END 101, vol 12 [afg], "99-101" → proposed: no type change
+    chapters_adapted: "99-101" -> "99 (p.18-19), 100, 101"
+    source: "afg" -> "manual"
+    note: null -> "RM81 wave 2 (2026-12-20): the list page by page from the fandom's episode and chapter fields, programming-cafe's table and the caption tracks (out/my-hero-academia-a.json, -b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 99 holds on its rows; A47 END 101 holds on its rows; tier afg -> manual (P8)
+  ep 59 — stored: canon; START 111, END 113, vol 13 [afg], "111-113" → proposed: no type change
+    chapters_adapted: "111-113" -> "111, 112, 113 (p.1-16)"
+    source: "afg" -> "manual"
+    note: null -> "RM81 wave 2 (2026-12-20): the list page by page from the fandom's episode and chapter fields, programming-cafe's table and the caption tracks (out/my-hero-academia-a.json, -b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 111 holds on its rows; A47 END 113 holds on its rows; tier afg -> manual (P8)
+  ep 61 — stored: canon; START 117, END 121, vol 14 [manual], "117 (p10-15), 118, 119, 120, 121 (p1-9)" → proposed: no type change
+    chapters_adapted: "117 (p10-15), 118, 119, 120, 121 (p1-9)" -> "117 (p.11-15; p.10, ep 60's last page, shown again first), 118, 119, 120, 121 (p.1-9)"
+    note: "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): 'Deku vs. Kacchan 2' — majority holds END at 120. fandom + Wikipedia | RM101 (2026-12-20): START and END read from the chapter rows, at any size (A10, A47 ruled again; my call 5 of RM81 wave 2)" -> "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): 'Deku vs. Kacchan 2' — majority holds END at 120. fandom + Wikipedia | RM101 (2026-12-20): START and END read from the chapter rows, at any size (A10, A47 ruled again; my call 5 of RM81 wave 2) | RM81 wave 2 (2026-12-20): the list page by page from the fandom's episode and chapter fields, programming-cafe's table and the caption tracks (out/my-hero-academia-a.json, -b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 117 holds on its rows; A47 END 121 holds on its rows; tier manual -> manual
+  ep 62 — stored: canon; START 115, END 122, vol 14 [manual], "115 (p1-14), 121 (p10-17), 122" → proposed: no type change
+    chapters_adapted: "115 (p1-14), 121 (p10-17), 122" -> "115 (p.1-14), 121 (p.10-17), 122"
+    start_chapter: "115" -> "121"
+    note: "rearranged-zone promotion 2 (2026-08-23, Sean report — per-episode values from batch 10-12 verdicts): goes back for ch 115 then finishes 121-122 — as-stored" -> "rearranged-zone promotion 2 (2026-08-23, Sean report — per-episode values from batch 10-12 verdicts): goes back for ch 115 then finishes 121-122 — as-stored | RM81 wave 2 (2026-12-20): the list page by page from the fandom's episode and chapter fields, programming-cafe's table and the caption tracks (out/my-hero-academia-a.json, -b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 121 holds on its rows; A47 END 122 holds on its rows; tier manual -> manual
+  ep 63 — stored: canon; START null, END 124, vol 14 [manual], null → proposed: no type change
+    chapters_adapted: null -> "123, 124"
+    start_chapter: null -> "123"
+    note: "research-tier batch 5 (2026-08-23, agent-verified 2+ sources): S3 end = ch 124" -> "research-tier batch 5 (2026-08-23, agent-verified 2+ sources): S3 end = ch 124 | RM81 wave 2 (2026-12-20): the list page by page from the fandom's episode and chapter fields, programming-cafe's table and the caption tracks (out/my-hero-academia-a.json, -b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 123 holds on its rows; A47 END 124 holds on its rows; tier manual -> manual
+  ep 82 — stored: canon; START 171, END 174, vol 19 [afg], "171-172, 174" → proposed: no type change
+    chapters_adapted: "171-172, 174" -> "171-172, 174 (p.9)"
+    chapter: "174" -> "172"
+    source: "afg" -> "manual"
+    note: null -> "RM81 wave 2 (2026-12-20): the list page by page from the fandom's episode and chapter fields, programming-cafe's table and the caption tracks (out/my-hero-academia-a.json, -b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 171 holds on its rows; A47 END 172 holds on its rows; volume v19 -> v19 (the boundary table's for the new END); tier afg -> manual (P8)
+  ep 83 — stored: canon; START 173, END 174, vol 19 [manual], "173 (p.1-8, 10-17), 174" → proposed: no type change
+    chapters_adapted: "173 (p.1-8, 10-17), 174" -> "173, 174 (the rest: p.1-8, 10-17)"
+    note: "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): S4E20 'Gold Tips Imperial' = ch 174 title. fandom + Wikipedia" -> "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): S4E20 'Gold Tips Imperial' = ch 174 title. fandom + Wikipedia | RM81 wave 2 (2026-12-20): the list page by page from the fandom's episode and chapter fields, programming-cafe's table and the caption tracks (out/my-hero-academia-a.json, -b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 173 holds on its rows; A47 END 174 holds on its rows; tier manual -> manual
+  ep 88 — stored: canon; START null, END 190, vol 21 [manual], null → proposed: no type change
+    chapters_adapted: null -> "187-189, 190 (p.1-13), 192 (p.16-19), 193 (p.11-15)"
+    start_chapter: null -> "187"
+    note: "research-tier batch 5 (2026-08-23, agent-verified 2+ sources): S4 end = ch 190 (Endeavor vs Hood); S5 re-covers some 190-area content" -> "research-tier batch 5 (2026-08-23, agent-verified 2+ sources): S4 end = ch 190 (Endeavor vs Hood); S5 re-covers some 190-area content | RM81 wave 2 (2026-12-20): the list page by page from the fandom's episode and chapter fields, programming-cafe's table and the caption tracks (out/my-hero-academia-a.json, -b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 187 holds on its rows; A47 END 190 holds on its rows; tier manual -> manual
+
+4. words corrected (lib/annotation-research-write.ts#planAnnotationCorrections, lib/anchor-research-write.ts#planNoteAppends)
+  ep 88 graft: chapters "187-190 + 192 (p.16-19) + 193 (p.11-15)" -> "192 (p.16-19), 193 (p.11-15)"; note "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): finale grafts Hawks/Dabi High-End scenes; end stays 190 (title match); S5 re-covers" -> "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): a post-credits teaser of Izuku's One For All dream (he sleeps; the first user says he is the ninth; Izuku wakes having smashed his room), from ch 192's close and ch 193's, which ep 90 adapts in full; 187-190 are the episode's own story"
+  ep 108 rearranged: chapters "241-252 aired before 218-240" -> "220-240, aired after 241-255"; note "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): S5's famous reorder; interpolation 106-113 meaningless (per-ep runs in research)" -> "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): season 5 aired the Endeavor Agency arc and the war's prologue (241-255, eps 101-107) before the Meta Liberation Army arc (220-240, eps 108-112), so the anchors of eps 108-112 fall below ep 107's 255; every row 101-113 but the filler ep 104 holds an exact anchor"
+  ep 109 rearranged: chapters "241-252 aired before 218-240" -> "220-240, aired after 241-255"; note "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): S5's famous reorder; interpolation 106-113 meaningless (per-ep runs in research)" -> "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): season 5 aired the Endeavor Agency arc and the war's prologue (241-255, eps 101-107) before the Meta Liberation Army arc (220-240, eps 108-112), so the anchors of eps 108-112 fall below ep 107's 255; every row 101-113 but the filler ep 104 holds an exact anchor"
+  ep 110 rearranged: chapters "241-252 aired before 218-240" -> "220-240, aired after 241-255"; note "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): S5's famous reorder; interpolation 106-113 meaningless (per-ep runs in research)" -> "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): season 5 aired the Endeavor Agency arc and the war's prologue (241-255, eps 101-107) before the Meta Liberation Army arc (220-240, eps 108-112), so the anchors of eps 108-112 fall below ep 107's 255; every row 101-113 but the filler ep 104 holds an exact anchor"
+  ep 111 rearranged: chapters "241-252 aired before 218-240" -> "220-240, aired after 241-255"; note "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): S5's famous reorder; interpolation 106-113 meaningless (per-ep runs in research)" -> "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): season 5 aired the Endeavor Agency arc and the war's prologue (241-255, eps 101-107) before the Meta Liberation Army arc (220-240, eps 108-112), so the anchors of eps 108-112 fall below ep 107's 255; every row 101-113 but the filler ep 104 holds an exact anchor"
+  ep 112 rearranged: chapters "241-252 aired before 218-240" -> "220-240, aired after 241-255"; note "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): S5's famous reorder; interpolation 106-113 meaningless (per-ep runs in research)" -> "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): season 5 aired the Endeavor Agency arc and the war's prologue (241-255, eps 101-107) before the Meta Liberation Army arc (220-240, eps 108-112), so the anchors of eps 108-112 fall below ep 107's 255; every row 101-113 but the filler ep 104 holds an exact anchor"
+  ep 113 graft: chapters "240 fragments + 246 (p4-8) + 256-257 + 258 fragments" -> "246 (p.4-8)"; note "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): finale stitches MVA close + Agency-era scene; 113→257 stands" -> "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): Ujiko's operation on Shigaraki (the four months of agony) moved from ch 246, whose rest ep 103 adapts, to open the finale; first shown here. 240's remainder (pp.12-13, 15) continues ep 112 (partial{240} on ep 112) and 258's three pages are the teaser (partial{258})"
+  ep 117 rearranged: chapters "267-273" -> "267-270"; note "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): exact interleave (supersedes 'no anchors inside the pair'): ep 117 = 267 (p.1-18, 20), 268, 269 (p.1-14, 17), 270 (p.1-18); ep 118 = 267 (p.19), 269 (p.15-16), 270 (p.2, 19), 271-272, 273 (p.1-11). Anchors 117->270, 118->273 are safe" -> "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): exact interleave (supersedes 'no anchors inside the pair'): ep 117 = 267 (p.1-18, 20), 268, 269 (p.1-14, 17), 270 (p.1-18); ep 118 = 267 (p.19), 269 (p.15-16), 270 (p.2, 19), 271-272, 273 (p.1-11). Anchors 117->270, 118->273 are safe | RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101) (ask 55): only 267-270 are told out of order (ep 118 opens on 267 p.19, 269 p.15-16 and 270 p.2, 19); 271-273 run in order (the fandom's episode and chapter fields, the Netflix captions)"
+  ep 118 rearranged: chapters "267-273" -> "267-270"; note "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): exact interleave (supersedes 'no anchors inside the pair'): ep 117 = 267 (p.1-18, 20), 268, 269 (p.1-14, 17), 270 (p.1-18); ep 118 = 267 (p.19), 269 (p.15-16), 270 (p.2, 19), 271-272, 273 (p.1-11). Anchors 117->270, 118->273 are safe" -> "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): exact interleave (supersedes 'no anchors inside the pair'): ep 117 = 267 (p.1-18, 20), 268, 269 (p.1-14, 17), 270 (p.1-18); ep 118 = 267 (p.19), 269 (p.15-16), 270 (p.2, 19), 271-272, 273 (p.1-11). Anchors 117->270, 118->273 are safe | RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101) (ask 55): only 267-270 are told out of order (ep 118 opens on 267 p.19, 269 p.15-16 and 270 p.2, 19); 271-273 run in order (the fandom's episode and chapter fields, the Netflix captions)"
+  ep 126 graft: chapters "220 + 294-295" -> "220 (p.1-11)"; note "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): ch 220 p.1-11 (Twice backstory) grafted into the war climax" -> "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): ch 220 p.1-11 (Mr. Compress's memory of the League's raid on the Creature Rejection Clan and the hideout, cut from ep 108) grafted into the war climax"
+
+5. the chapter rows (lib/episode-chapters-write.ts#planWrite)
+  ep 18: new
+    stored: no rows
+    ruled:  #1 29 whole · #2 30 whole [manual]
+    sources: 0 stored -> 2 (fandom episode, programming-cafe mapping)
+  ep 21: new
+    stored: no rows
+    ruled:  #1 35 whole [manual]
+    sources: 0 stored -> 2 (fandom episode, programming-cafe mapping)
+  ep 22: replacement
+    stored: #1 36 whole [afg] · #2 37 whole [afg] · #3 38 partially_adapted [afg]
+    ruled:  #1 36 whole · #2 37 whole · #3 38 partially_adapted pp 1-2 "p.1-2" [manual]
+    sources: 0 stored -> 3 (fandom episode, fandom chapters, programming-cafe mapping)
+  ep 25: new
+    stored: no rows
+    ruled:  #1 42 partially_adapted pp 13-19 "p.13-19" · #2 43 whole · #3 44 whole [manual]
+    sources: 0 stored -> 2 (fandom episode, programming-cafe mapping)
+  ep 29: new
+    stored: no rows
+    ruled:  #1 51 whole · #2 52 whole · #3 53 whole [manual]
+    sources: 0 stored -> 2 (fandom episode, programming-cafe mapping)
+  ep 33: new
+    stored: no rows
+    ruled:  #1 58 whole · #2 59 whole [manual]
+    sources: 0 stored -> 2 (fandom episode, programming-cafe mapping)
+  ep 37: new
+    stored: no rows
+    ruled:  #1 61 partially_adapted pp 16-19 "p.16-19" · #2 62 whole · #3 63 partially_adapted pp 1-6 "p.1-6" · #4 64 partially_adapted pp 18-19 "p.18-19 (the chapter page); the episode page gives p.17-19, and p.17 is also ep 36's" · #5 65 whole · #6 66 partially_adapted pp 1-2 "p.1-2" · #7 67 partially_adapted pp 18-19 "closing pages, p.18-19" [manual]
+    sources: 0 stored -> 5 (fandom episode, fandom chapters, kitsunekko-mirror episode, programming-cafe mapping, fandom chapters)
+  ep 38: new
+    stored: no rows
+    ruled:  #1 68 whole · #2 69 whole · #3 70 partially_adapted pp 1-6 "p.1-6" [manual]
+    sources: 0 stored -> 2 (fandom episode, programming-cafe mapping)
+  ep 51: replacement
+    stored: #1 97 partially_adapted [afg] · #2 98 whole [afg] · #3 99 whole [afg]
+    ruled:  #1 97 partially_adapted pp 16-19 "p.16-19" · #2 98 whole · #3 99 partially_adapted pp 1-17 "p.1-17" [manual]
+    sources: 0 stored -> 2 (fandom episode, programming-cafe mapping)
+  ep 52: replacement
+    stored: #1 99 partially_adapted [afg] · #2 100 whole [afg] · #3 101 whole [afg]
+    ruled:  #1 99 partially_adapted pp 18-19 "p.18-19" · #2 100 whole · #3 101 whole [manual]
+    sources: 0 stored -> 2 (fandom episode, programming-cafe mapping)
+  ep 59: replacement
+    stored: #1 111 whole [afg] · #2 112 whole [afg] · #3 113 whole [afg]
+    ruled:  #1 111 whole · #2 112 whole · #3 113 partially_adapted pp 1-16 "p.1-16" [manual]
+    sources: 0 stored -> 4 (fandom chapters, fandom episode, programming-cafe mapping, kitsunekko-mirror episode)
+  ep 61: replacement
+    stored: #1 117 partially_adapted pp 10-15 [manual] · #2 118 whole [manual] · #3 119 whole [manual] · #4 120 whole [manual] · #5 121 partially_adapted pp 1-9 [manual]
+    ruled:  #1 117 partially_adapted pp 11-15 "p.11-15; p.10, ep 60's last page, shown again first" · #2 118 whole · #3 119 whole · #4 120 whole · #5 121 partially_adapted pp 1-9 "p.1-9" [manual]
+    sources: 0 stored -> 5 (fandom episode, fandom chapters, programming-cafe mapping, kitsunekko-mirror episode, kitsunekko-mirror episode)
+  ep 62: replacement
+    stored: #1 115 partially_adapted pp 1-14 [manual] · #2 121 partially_adapted pp 10-17 [manual] · #3 122 whole [manual]
+    ruled:  #1 115 moved_scene pp 1-14 "p.1-14: Twice, Giran, Dabi and Overhaul, held back six chapters to open the episode (A12)" · #2 121 partially_adapted pp 10-17 "p.10-17" · #3 122 whole [manual]
+    sources: 0 stored -> 6 (fandom episode, fandom chapters, programming-cafe mapping, kitsunekko-mirror episode, fandom chapters, kitsunekko-mirror episode)
+  ep 63: new
+    stored: no rows
+    ruled:  #1 123 whole · #2 124 whole [manual]
+    sources: 0 stored -> 2 (fandom episode, programming-cafe mapping)
+  ep 82: replacement
+    stored: #1 171 whole [afg] · #2 172 whole [afg] · #3 174 whole [afg]
+    ruled:  #1 171 whole · #2 172 whole · #3 174 moved_scene pp 9-9 "p.9: Gentle's Royal Flush video, pulled forward to close the episode (ch 173 is ep 83's)" [manual]
+    sources: 0 stored -> 6 (fandom chapters, fandom chapters, fandom episode, fandom episode, programming-cafe mapping, wikipedia episode)
+  ep 83: replacement
+    stored: #1 173 partially_adapted pp 1-8 [manual] · #2 173 partially_adapted pp 10-17 [manual] · #3 174 whole [manual]
+    ruled:  #1 173 whole · #2 174 partially_adapted pp 1-8 "the rest: p.1-8, 10-17; p.9, which the fandom places in ep 82, matches Gentle's Royal Flush video that closes ep 82" · #3 174 partially_adapted pp 10-17 "the rest: p.1-8, 10-17; p.9, which the fandom places in ep 82, matches Gentle's Royal Flush video that closes ep 82" [manual]
+    sources: 0 stored -> 6 (fandom chapters, fandom chapters, fandom episode, fandom episode, programming-cafe mapping, wikipedia episode)
+  ep 88: new
+    stored: no rows
+    ruled:  #1 187 whole · #2 188 whole · #3 189 whole · #4 190 partially_adapted pp 1-13 "p.1-13" · #5 192 moved_scene pp 16-19 "p.16-19: the after-credits teaser of Izuku's One For All dream, adapted in ep 90" · #6 193 moved_scene pp 11-15 "p.11-15: the after-credits teaser of Izuku's One For All dream, adapted in ep 90" [manual]
+    sources: 0 stored -> 8 (fandom episode, fandom chapters, programming-cafe mapping, another_site, no record not said, kitsunekko-mirror episode, fandom chapters, fandom chapters, kitsunekko-mirror episode)
+
+[rm81 w2 my-hero-academia] plans: continues 0 (4f53cda18c2b); positions 30 (7d51101c96e4: 17 changed, 0 first, 2 annotations, 0 deletions); corrections 10 (1eb42845130a); notes 0 (4f53cda18c2b); rows 55 in 17 lists (ae6baf143320); 0 refused or held; package 04e397203ff1
+
+To write it: --apply --expect-plan 04e397203ff1
