@@ -72,7 +72,13 @@ def episode(series_title, ep):
 
 HEAD = '<thead><tr><th scope="col">Ep</th><th scope="col">Chapters</th><th scope="col">Continue point</th><th scope="col">Note</th><th scope="col">Back end only</th></tr></thead>'
 def row(ep, chapters, cont, note, backend, moved=False):
-    return f'<tr><th scope="row">{e(ep)}</th><td>{e(chapters) or "None"}</td><td' + (' class="moved"' if moved else '') + f'>{e(cont)}</td><td>{e(note) or "None"}</td><td class="be">{e(backend)}</td></tr>'
+    return f'<tr><th scope="row">{e(ep["episode"])} <span class="ty">{e(ep["type"] or "")}</span></th><td>{e(chapters) or "None"}</td><td' + (' class="moved"' if moved else '') + f'>{e(cont)}</td><td>{e(note) or "None"}</td><td class="be">{e(backend)}</td></tr>'
+
+def bare(ep):
+    """an episode with no position: a dash where its chapters and its continue point would stand (A1, A44)"""
+    if ep['type'] == 'filler':
+        return row(ep, '—', '—', '', 'Filler: no source chapters')
+    return row(ep, '—', '—', '', 'No position stored' + (': ' + '; '.join(ep['annotations']) if ep['annotations'] else ''))
 
 def today_value(ep):
     w, sc = ep['walk'], ep['stored_continue'] or {}
@@ -83,15 +89,17 @@ def tables(groups, assumed):
     for title, eps in groups:
         for ep in eps:
             w, sc, r = ep['walk'], ep['stored_continue'] or {}, ep['rec']
-            if not w: continue
+            if not w:
+                today += bare(ep); rec += bare(ep)
+                continue
             by_hand = sc.get('source') == 'manual' and sc.get('value') is not None
             be = KIND[w['kind']] if not by_hand else 'Set by hand' + (f'; the rule alone gives ch {g(w["value"])}' if float(sc['value']) != float(w['value']) else '')
-            today += row(ep['episode'], w['cell'], f'Ch {g(today_value(ep))}', w['note'], be)
+            today += row(ep, w['cell'], f'Ch {g(today_value(ep))}', w['note'], be)
             if not r:
-                rec += row(ep['episode'], '', 'Not worked out', '', 'No rows yet for this episode')
+                rec += row(ep, '', 'Not worked out', '', 'No rows yet for this episode')
                 continue
             moved = r['value'] is not None and float(r['value']) != today_value(ep)
-            rec += row(ep['episode'], r['chapters'], f'Ch {g(r["value"])}' if r['value'] is not None else 'None', r['note'], ' · '.join(r['backend']), moved)
+            rec += row(ep, r['chapters'], f'Ch {g(r["value"])}' if r['value'] is not None else 'None', r['note'], ' · '.join(r['backend']), moved)
             if moved: moves.append(f'{title} {ep["episode"]}: the continue point moves from {g(today_value(ep))} to {g(r["value"])}')
             if r['chapters'] != w['cell']: moves.append(f'{title} {ep["episode"]}: the chapters read {w["cell"] or "nothing"} today and {r["chapters"]} from the rows')
     t = lambda body: '<div class="scroll"><table class="table reads">' + HEAD + '<tbody>' + body + '</tbody></table></div>'
