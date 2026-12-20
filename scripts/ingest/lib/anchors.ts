@@ -300,7 +300,8 @@ type Bound = { volume: number; chapter_start: number; chapter_end: number | null
 
 /** RM58 fix 2: what volumes-backfill inserts beside the rows it does not own. A row of another source (research, the AFG
  *  continua) holds its volume: Wikipedia's row there is not inserted (the primary key allows one), and a Wikipedia row
- *  that disagrees with it is returned to be flagged — sources verify each other, neither deletes the other (V7). */
+ *  that disagrees with it is returned to be flagged — sources verify each other, neither deletes the other (V7). A ruled
+ *  research patch (lib/rulings/volume-tables.ts, `patch: true`; RM81 wave 1 call 5) is held the same way. */
 export function boundariesBesideHeld<T extends Bound>(wiki: readonly T[], held: readonly (Bound & { source: string })[]): { insert: T[]; disagree: { wiki: T; held: Bound & { source: string } }[] } {
   const byVol = new Map(held.map((h) => [Number(h.volume), h]));
   const insert: T[] = [];

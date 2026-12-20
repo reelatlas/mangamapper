@@ -8,10 +8,22 @@
 //
 // A volume's chapters are in the manga's ruled space (N35), its own printed numbering; `end` null is an open final
 // volume (V9), allowed only while the manga runs. Pure (no db import).
+//
+// A WHOLE TABLE or A PATCH, told apart by one field of the value, `patch` (my call 5 of RM81 wave 1, 2026-12-20):
+// - no `patch` field: a WHOLE TABLE, every volume of the manga from v1 with none skipped. The manga holds no row of
+//   another source (a Wikipedia row refuses it: a ruled table does not replace a page's table).
+// - `patch: true`: a PATCH, only some volumes of the manga, from any volume, numbers that may skip. It stands beside
+//   the manga's Wikipedia rows (or an AFG continua row) or with no row around it (a partial table alone), the pattern
+//   lib/anchors.ts#boundariesBesideHeld gives the continua (V7): each source holds its own volumes, and neither writer
+//   deletes the other's rows. A patch names no volume a Wikipedia row holds (the pair is refused, named), and its
+//   volumes are checked against the manga's other stored rows: their starts rise (V1), each ends where the next named
+//   or stored volume begins (V9), and the N35 total is read only when the patch names the manga's last volume (no
+//   stored row of a higher volume).
 import { toRecord, type RulingEntry } from './types';
 
 export type RuledVolume = { volume: number; start: number; end: number | null };
-export type VolumeTable = { volumes: RuledVolume[] };
+/** `patch: true` marks a patch (some volumes, beside the manga's other rows); without it the table is whole (the head) */
+export type VolumeTable = { volumes: RuledVolume[]; patch?: true };
 
 export const ENTRIES: RulingEntry<VolumeTable>[] = [
   {
@@ -167,6 +179,65 @@ export const ENTRIES: RulingEntry<VolumeTable>[] = [
     ruledBy: 'session',
     ruledOn: '2026-09-03',
     cite: ["scripts/ingest/research/batch20/out/the-seven-deadly-sins-four-knights-of-the-apocalypse-w12a.json structure.notes (agrees with -w12b, -w12c; fandom Volume pages + programming-cafe 単行本 + Kodansha)"],
+  },
+  {
+    seriesId: 'manga:30014',
+    ruleId: 'V6',
+    value: {
+      patch: true,
+      volumes: [
+        { volume: 9, start: 65, end: 73 },
+        { volume: 10, start: 74, end: 79 },
+      ],
+    },
+    reason: "A patch, moved into the map 2026-12-20 from the rows as written (2026-08-23), unchanged (my call 5 of RM81 wave 1: researched rows held beside the page's table). The rows' own record: batch 17: stored v9 \"65-14\" and v10 \"15-79\" are corrupt (omake chapter numbering 0014/0015 polluted the parse); true v9=65-73, v10=74-79 per Wikipedia chapter list + fandom chapter pages",
+    ruledBy: 'session',
+    ruledOn: '2026-08-23',
+    cite: ["batch 17: stored v9 \"65-14\" and v10 \"15-79\" are corrupt (omake chapter numbering 0014/0015 polluted the parse); true v9=65-73, v10=74-79 per Wikipedia chapter list + fandom chapter pages"],
+  },
+  {
+    seriesId: 'manga:30092',
+    ruleId: 'V6',
+    value: {
+      patch: true,
+      volumes: [
+        { volume: 4, start: 14, end: 17 },
+        { volume: 7, start: 25, end: 27 },
+      ],
+    },
+    reason: "A patch, moved into the map 2026-12-20 from the rows as written (2026-08-24), unchanged (my call 5 of RM81 wave 1: researched rows held beside the page's table). The rows' own record: batch 17: restores two of the volumes the monotonic-start heal dropped (their parsed starts were the VOLUME NUMBER — v4 \"4\", v7 \"7\" — the corruption signature): true v4 = Acts 14-17 and v7 = Acts 25-27 per the crystal verdict's volume fields (Wikipedia original-18-volume distribution). Shared manga ",
+    ruledBy: 'session',
+    ruledOn: '2026-08-24',
+    cite: ["batch 17: restores two of the volumes the monotonic-start heal dropped (their parsed starts were the VOLUME NUMBER — v4 \"4\", v7 \"7\" — the corruption signature): true v4 = Acts 14-17 and v7 = Acts 25-27 per the crystal verdict's volume fields (Wikipedia original-18-volume distribution). Shared manga "],
+  },
+  {
+    seriesId: 'manga:30658',
+    ruleId: 'V6',
+    value: {
+      patch: true,
+      volumes: [
+        { volume: 30, start: 198, end: 206 },
+      ],
+    },
+    reason: "A patch, moved into the map 2026-12-20 from the rows as written (2026-08-25), unchanged (my call 5 of RM81 wave 1: researched rows held beside the page's table). The rows' own record: JP v30 = acts 198-206 (Wikipedia chapter list; verifier 2026-08-25) — stored v31 was Dark Horse volume-count leakage",
+    ruledBy: 'session',
+    ruledOn: '2026-08-25',
+    cite: ["JP v30 = acts 198-206 (Wikipedia chapter list; verifier 2026-08-25) — stored v31 was Dark Horse volume-count leakage"],
+  },
+  {
+    seriesId: 'manga:31512',
+    ruleId: 'V6',
+    value: {
+      patch: true,
+      volumes: [
+        { volume: 6, start: 56, end: 66 },
+        { volume: 7, start: 67, end: 77 },
+      ],
+    },
+    reason: "A patch, moved into the map 2026-12-20 from the rows as written (2026-08-23), unchanged (my call 5 of RM81 wave 1: researched rows held beside the page's table). The rows' own record: batch 17: stored v6 \"56-77\" merges v6+v7 (v7 row missing); Coamix MangaHot + en-WP + fr-WP chapter lists all agree v6 = 56-66, v7 = 67-77 (out/angel-heart.json)",
+    ruledBy: 'session',
+    ruledOn: '2026-08-23',
+    cite: ["batch 17: stored v6 \"56-77\" merges v6+v7 (v7 row missing); Coamix MangaHot + en-WP + fr-WP chapter lists all agree v6 = 56-66, v7 = 67-77 (out/angel-heart.json)"],
   },
 ];
 
