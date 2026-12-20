@@ -49,9 +49,9 @@ export const NEW_ANNOTATIONS: NewAnnotation[] = [
 ];
 
 /** ask 3: rows 16-19's divergence, its prose chapters nulled and its note corrected */
-const ASK3_WORDS = `${CALL}: 'ep 4+ anime-original' and 'compresses ch 53-181' are struck: rows 16-19 adapt numbered chapters (the fan wiki's Episode 16 to 19 fields), within season 2's abbreviated telling of the events of chapters 38-181 (en-WP), which skips the Goldy Pond and Seven Walls arcs and largely skips Cuvitidala and King of Paradise (the fan wiki's Anime and Manga Differences page); rows 20-23 carry their own divergences (batches 17 and 21)`;
+const ASK3_WORDS = `${CALL}: rows 16-19 adapt numbered chapters (the fan wiki's Episode 16 to 19 fields), within season 2's abbreviated telling of the events of chapters 38-181 (en-WP), which skips the Goldy Pond and Seven Walls arcs and largely skips Cuvitidala and King of Paradise (the fan wiki's Anime and Manga Differences page); rows 20-23 carry their own divergences (batches 17 and 21)`;
 export const ANNOTATIONS: AnnotationCorrection[] = [16, 17, 18, 19].map((episode) => ({
-  series_id: S, episode, kind: 'divergence' as const, untrue: 'ep 4+ anime-original', chapters: null, words: ASK3_WORDS, why: `${CALL}, ask 3: the divergence narrowed to 16-19, chapters null`, restsOn: [],
+  series_id: S, episode, kind: 'divergence' as const, untrue: 'ep 4+ anime-original with cherry-picked scenes; Goldy Pond and later arcs skipped entirely', chapters: null, words: ASK3_WORDS, why: `${CALL}, ask 3: the divergence narrowed to 16-19, chapters null`, restsOn: [],
 }));
 
 const row = (episode: number, seq: number, chapter: number, extent: StoredEpisodeChapterRow['extent'], note: string | null): StoredEpisodeChapterRow =>

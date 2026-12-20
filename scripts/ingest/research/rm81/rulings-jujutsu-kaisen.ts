@@ -97,7 +97,7 @@ export const ANNOTATIONS: NewAnnotation[] = [
 /** ask 13: the three stored partial {80-91}, each narrowed to the shares its row leaves open */
 const a13 = ask(13).value_after as { episodes: number[]; chapters: string }[];
 export const CORRECTIONS: AnnotationCorrection[] = a13.map((v) => ({
-  series_id: S, episode: v.episodes[0], kind: 'partial', untrue: '80-91', chapters: v.chapters,
+  series_id: S, episode: v.episodes[0], kind: 'partial', untrue: 'Shibuya onset boundaries page-split; nearest safe anchor = ep 34', chapters: v.chapters,
   words: words(`${CALL} (ask 13): ${ask(13).reason_after}`), why: 'ask 13: one partial a row, as the verdict', restsOn: [],
 }));
 
