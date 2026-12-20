@@ -6,7 +6,9 @@
 //  - the rest of a chapter after a glimpse counts as the whole chapter;
 //  - a chapter is finished at the first episode that holds it whole, else at the last episode that shows a new part
 //    of it (my answer of 2026-12-16), and a chapter shown only once, as a part, is never finished;
-//  - the continue point: the earliest chapter the episode leaves open, else the next chapter not yet finished;
+//  - the continue point: the episode's last chapter in order where it stops partway through it, else the next chapter
+//    not yet finished; a chapter left open earlier in the episode, a scene and a skip never move it (C1 and C2 as they
+//    stand; the "earliest chapter left open" of round 2 was reversed by me the same day);
 //  - the note: one phrase a fact, ordered by the first chapter each names, joined by " · ".
 // What it does not do: a skip is taken from today's note where today's list agrees with the rows, and worked out only
 // from the rows otherwise (no rule for an episode not mapped between two rows).
@@ -19,7 +21,7 @@ const story = (r: SRow) => !r.reshown && r.weight !== 'glimpse';
 const moved = (r: SRow) => r.extent === 'moved_scene';
 const wholeExtent = (r: SRow) => r.extent === 'whole' || r.extent === 'shortened';
 
-export function sketchSeries(rows: SRow[], ends: Map<number, number>) {
+export function sketchSeries(rows: SRow[], ends: Map<number, number>, starts: Map<number, number> = new Map()) {
   const byEp = new Map<number, SRow[]>();
   for (const r of rows) (byEp.get(r.episode) ?? byEp.set(r.episode, []).get(r.episode)!).push(r);
   const byCh = new Map<number, SRow[]>();
@@ -59,9 +61,17 @@ export function sketchSeries(rows: SRow[], ends: Map<number, number>) {
     const start = inOrder.length ? inOrder[0] : null, end = inOrder.length ? inOrder[inOrder.length - 1] : null;
     const partHere = (c: number) => rs.some((r) => r.chapter === c && isPart(r)) && !rs.some((r) => r.chapter === c && isWhole(r));
     const open = inOrder.filter((c) => partHere(c) && finishedAt(c) > ep);
+    // C1 as it stands: the next episode with a position STARTS on this END, so the two share the chapter and this
+    // episode stops partway through it, also where its own row holds the chapter whole (a row no page was read for)
+    const later = [...starts.keys()].filter((e) => e > ep).sort((x, y) => x - y)[0];
+    if (end != null && later != null && starts.get(later) === end && !open.includes(end)) open.push(end);
+    open.sort((x, y) => x - y);
     let value: number | null = null, kind = 'Next chapter';
     const stepped: number[] = [];
-    if (open.length) { value = open[0]; kind = 'Partially adapted'; }
+    // my ruling of 2026-12-20, later the same day: the continue point follows the main continuity. It is the episode's
+    // last chapter in order where the episode stops partway through it, else the next chapter not yet adapted; a
+    // chapter left open earlier in the episode never pulls it back (the note names it)
+    if (end != null && open.includes(end)) { value = end; kind = 'Partially adapted'; }
     else if (end != null) {
       let next = Math.floor(end) + 1;
       while (next <= end + 500 && finishedAt(next) <= ep) { stepped.push(next); next++; }

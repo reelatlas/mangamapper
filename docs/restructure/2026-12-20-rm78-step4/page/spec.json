@@ -13,7 +13,8 @@
  "rec_bullets": [
   "Chapters: every chapter the episode shows new story from, in number order; a moved scene's chapter is in the list",
   "A glimpse and a re-shown chapter are not in the list; the note names them",
-  "Continue point: one chapter; the earliest one the episode leaves open, else the next one not yet adapted",
+  "Continue point: one chapter; the last chapter the episode reached where it stops partway through it, else the next chapter not yet adapted",
+  "A chapter left open earlier in the episode, a scene out of order and a skip never move the continue point; the note names them",
   "Note: one fixed phrase for each fact, in chapter order, written by rule",
   "The rest of a chapter after a glimpse counts as the whole chapter",
   "Back end only for now: pages, START and END, the continue point's kind, the story weight, how sure a row is"
@@ -158,7 +159,7 @@
    ],
    "changes": [
     "Today only the last chapter is named; chapter 173, also left open in episode 98, is not",
-    "Recommended: every chapter left open is named, and the continue point is the earliest of them",
+    "Recommended: every chapter left open is named; the continue point stays the last chapter the episode reached",
     "Episode 97 is filler and episode 99 has no position stored, so each shows a dash"
    ]
   },
@@ -210,7 +211,7 @@
    ],
    "changes": [
     "Today the continue point of episode 144 is set by hand at 195; the rule alone reads the list's prose and gives 197",
-    "Recommended: both chapters are named and the continue point is the earlier one, with nothing set by hand"
+    "Recommended: both chapters are named, and the continue point is the last one the episode reached, with nothing set by hand"
    ],
    "assumed": "Assumed for the recommended table, until wave 3 reads the two episodes: chapter 195 is a part in both, and chapter 196 a part in both. As stored, chapter 195 is whole in both, which cannot be true."
   },
@@ -361,8 +362,8 @@
     30
    ],
    "changes": [
-    "The list and the skip note stand as today",
-    "Recommended: chapter 79 is also left open, so it is named and the continue point is the earlier one"
+    "The list, the skip note and the continue point stand as today",
+    "Recommended: chapter 79, also left open, is named in the note"
    ],
    "draft": "ch 64  whole chapter"
   },
@@ -377,8 +378,8 @@
    ],
    "changes": [
     "The list stays in number order; the order on screen is not said",
-    "The hardest shape: scenes, a part begun earlier, skips and a chapter left open in one note",
-    "The continue point moves to the earliest chapter left open; the dry run lists every episode where it would"
+    "The hardest shape: scenes, a part begun earlier, skips and chapters left open in one note",
+    "The continue point stays the last chapter in order; the scenes and the skips never move it"
    ]
   },
   {

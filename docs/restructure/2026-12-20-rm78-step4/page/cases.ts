@@ -28,7 +28,8 @@ async function main() {
       return { episode: r.episode as number, chapter: Number(r.chapter), extent: as ? as.extent : (r.extent as string), weight: (r.story_weight as string | null) ?? null, reshown: !!r.reshown, first_episode: (r.first_episode as number | null) ?? null, pages_from: (r.pages_from as number | null) ?? null, pages_to: (r.pages_to as number | null) ?? null, certainty: r.certainty as string } satisfies SRow;
     });
     const ends = new Map(cin.rows.filter((r) => r.series_id === series && r.chapter != null).map((r) => [r.episode, Number(r.chapter)] as [number, number]));
-    return sketchSeries(mine, ends);
+    const starts = new Map(cin.rows.filter((r) => r.series_id === series && r.start_chapter != null).map((r) => [r.episode, Number(r.start_chapter)] as [number, number]));
+    return sketchSeries(mine, ends, starts);
   };
   const out = picks.map((p) => ({
     key: p.key, series: p.series, title: titles.find((t) => t.id === p.series)?.title ?? p.series,
