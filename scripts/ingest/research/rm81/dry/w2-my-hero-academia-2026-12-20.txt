@@ -42,6 +42,17 @@
   ep 88 ch 190: rows #4 190 partially_adapted pp 1-13 "p.1-13"; the walk reads part from "190 (p.1-13)"
   ep 88 ch 192: rows #5 192 moved_scene pp 16-19 "p.16-19: the after-credits teaser of Izuku's One For All dream, adapted in ep 90"; the walk reads part from "192 (p.16-19)"
   ep 88 ch 193: rows #6 193 moved_scene pp 11-15 "p.11-15: the after-credits teaser of Izuku's One For All dream, adapted in ep 90"; the walk reads part from "193 (p.11-15)"
+  ep 60 ch 113: rows #1 113 partially_adapted pp 17-17 "p17"; the walk reads part from "113 (p17)"
+  ep 60 ch 115: rows #3 115 partially_adapted pp 15-17 "p15-17"; the walk reads part from "115 (p15-17)"
+  ep 60 ch 117: rows #5 117 partially_adapted pp 1-10 "p1-10"; the walk reads part from "117 (p1-10)"
+  ep 114 ch 258: rows #1 258 whole "adapted in full here; p.14 and 16-17 were ep 113's epilogue teasers"; the walk reads whole from "258-260"
+  ep 126 ch 220: rows #1 220 moved_scene pp 1-11 "p.1-11: the League's raid on the Creature Rejection Clan and the hideout, moved here as Mr. Compress's memory (ep 108 used only p.8, 12-15)"; the walk reads part from "220 (p.1-11)"
+  ep 126 ch 294: rows #2 294 partially_adapted pp 8-17 "p.8-17"; the walk reads part from "294 (p.8-17)"
+  ep 160 ch 377: rows #1 377 moved_scene pp 1-1 "p.1: the cold open of the Final Season premiere, skipped in ep 154"; the walk reads part from "377 (p.1)"
+  ep 60: the rows alone are corrected; the sentence stands as stored
+  ep 114: the rows alone are corrected; the sentence stands as stored
+  ep 126: the rows alone are corrected; the sentence stands as stored
+  ep 160: the rows alone are corrected; the sentence stands as stored
 
 3. the positions (lib/anchor-research-write.ts#planResearchedChanges; the edges read from the rows of step 5)
   my-hero-academia ep 58 — stored: filler, annotations: graft → proposed: + divergence: "RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101), call 4 (ask 26): a tie-in for the film Two Heroes; adapts nothing"
@@ -132,6 +143,10 @@
     start_chapter: null -> "187"
     note: "research-tier batch 5 (2026-08-23, agent-verified 2+ sources): S4 end = ch 190 (Endeavor vs Hood); S5 re-covers some 190-area content" -> "research-tier batch 5 (2026-08-23, agent-verified 2+ sources): S4 end = ch 190 (Endeavor vs Hood); S5 re-covers some 190-area content | RM81 wave 2 (2026-12-20): the list page by page from the fandom's episode and chapter fields, programming-cafe's table and the caption tracks (out/my-hero-academia-a.json, -b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
     gates: A10 START 187 holds on its rows; A47 END 190 holds on its rows; tier manual -> manual
+  ep 114 — stored: canon; START 259, END 260, vol 27 [manual], "258-260" → proposed: no type change
+    start_chapter: "259" -> "258"
+    note: "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Title = ch 259. Ch 258 re-covered in full (ep 113 had only p.14,16-17); Wikipedia S6: starts from the final chapter of vol 26. Hawks' PLF regiment intel, raid planning. [high] <https://myheroacademia.fandom.com/wiki/Episode_114 ; https://myheroacademia.fandom.com/wiki/Chapter_258 ; https://myheroacademia.fandom.com/wiki/Chapter_259> | RM101 (2026-12-20): START and END read from the chapter rows, at any size (A10, A47 ruled again; my call 5 of RM81 wave 2)" -> "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Title = ch 259. Ch 258 re-covered in full (ep 113 had only p.14,16-17); Wikipedia S6: starts from the final chapter of vol 26. Hawks' PLF regiment intel, raid planning. [high] <https://myheroacademia.fandom.com/wiki/Episode_114 ; https://myheroacademia.fandom.com/wiki/Chapter_258 ; https://myheroacademia.fandom.com/wiki/Chapter_259> | RM101 (2026-12-20): START and END read from the chapter rows, at any size (A10, A47 ruled again; my call 5 of RM81 wave 2) | RM81 wave 2 (2026-12-20): the list page by page from the fandom's episode and chapter fields, programming-cafe's table and the caption tracks (out/my-hero-academia-a.json, -b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 258 holds on its rows; A47 END 260 holds on its rows; tier manual -> manual
 
 4. words corrected (lib/annotation-research-write.ts#planAnnotationCorrections, lib/anchor-research-write.ts#planNoteAppends)
   ep 88 graft: chapters "187-190 + 192 (p.16-19) + 193 (p.11-15)" -> "192 (p.16-19), 193 (p.11-15)"; note "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): finale grafts Hawks/Dabi High-End scenes; end stays 190 (title match); S5 re-covers" -> "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): a post-credits teaser of Izuku's One For All dream (he sleeps; the first user says he is the ninth; Izuku wakes having smashed his room), from ch 192's close and ch 193's, which ep 90 adapts in full; 187-190 are the episode's own story"
@@ -144,6 +159,12 @@
   ep 117 rearranged: chapters "267-273" -> "267-270"; note "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): exact interleave (supersedes 'no anchors inside the pair'): ep 117 = 267 (p.1-18, 20), 268, 269 (p.1-14, 17), 270 (p.1-18); ep 118 = 267 (p.19), 269 (p.15-16), 270 (p.2, 19), 271-272, 273 (p.1-11). Anchors 117->270, 118->273 are safe" -> "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): exact interleave (supersedes 'no anchors inside the pair'): ep 117 = 267 (p.1-18, 20), 268, 269 (p.1-14, 17), 270 (p.1-18); ep 118 = 267 (p.19), 269 (p.15-16), 270 (p.2, 19), 271-272, 273 (p.1-11). Anchors 117->270, 118->273 are safe | RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101) (ask 55): only 267-270 are told out of order (ep 118 opens on 267 p.19, 269 p.15-16 and 270 p.2, 19); 271-273 run in order (the fandom's episode and chapter fields, the Netflix captions)"
   ep 118 rearranged: chapters "267-273" -> "267-270"; note "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): exact interleave (supersedes 'no anchors inside the pair'): ep 117 = 267 (p.1-18, 20), 268, 269 (p.1-14, 17), 270 (p.1-18); ep 118 = 267 (p.19), 269 (p.15-16), 270 (p.2, 19), 271-272, 273 (p.1-11). Anchors 117->270, 118->273 are safe" -> "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): exact interleave (supersedes 'no anchors inside the pair'): ep 117 = 267 (p.1-18, 20), 268, 269 (p.1-14, 17), 270 (p.1-18); ep 118 = 267 (p.19), 269 (p.15-16), 270 (p.2, 19), 271-272, 273 (p.1-11). Anchors 117->270, 118->273 are safe | RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101) (ask 55): only 267-270 are told out of order (ep 118 opens on 267 p.19, 269 p.15-16 and 270 p.2, 19); 271-273 run in order (the fandom's episode and chapter fields, the Netflix captions)"
   ep 126 graft: chapters "220 + 294-295" -> "220 (p.1-11)"; note "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): ch 220 p.1-11 (Twice backstory) grafted into the war climax" -> "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): ch 220 p.1-11 (Mr. Compress's memory of the League's raid on the Creature Rejection Clan and the hideout, cut from ep 108) grafted into the war climax"
+  my-hero-academia ep 61 note
+    stored:  "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): 'Deku vs. Kacchan 2' — majority holds END at 120. fandom + Wikipedia | RM101 (2026-12-20): START and END read from the chapter rows, at any size (A10, A47 ruled again; my call 5 of RM81 wave 2) | RM81 wave 2 (2026-12-20): the list page by page from the fandom's episode and chapter fields, programming-cafe's table and the caption tracks (out/my-hero-academia-a.json, -b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    planned: "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): 'Deku vs. Kacchan 2' — its END is 121: ch 121 p.1-9 (All Might tells Bakugo the truth) close the episode (RM81 wave 2, ask 24: the fandom's episode and chapter pages, programming-cafe, the caption track). fandom + Wikipedia | RM101 (2026-12-20): START and END read from the chapter rows, at any size (A10, A47 ruled again; my call 5 of RM81 wave 2) | RM81 wave 2 (2026-12-20): the list page by page from the fandom's episode and chapter fields, programming-cafe's table and the caption tracks (out/my-hero-academia-a.json, -b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+  my-hero-academia ep 109 note
+    stored:  "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): CONFIRMS existing 228 [225] v24. Title = ch 224. Opens with grafted 218 p.9-11 (Destro/MLA origin narration) then 224's tail (10 pp, not the bulk of the episode) -> start 225 per the first-full-chapter rule. [high] <https://myheroacademia.fandom.com/wiki/Episode_109 ; https://myheroacademia.fandom.com/wiki/Chapter_218 ; https://myheroacademia.fandom.com/wiki/Chapter_224> | RM101 (2026-12-20): START and END read from the chapter rows, at any size (A10, A47 ruled again; my call 5 of RM81 wave 2)"
+    planned: "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): CONFIRMS existing 228 [225] v24. Title = ch 224. Opens with grafted 218 p.9-11 (Destro/MLA origin narration) then 224's tail (10 pp, not the bulk of the episode) -> START 224: its ten pages are first shown here (RM81 wave 2, ask 62; a START is read at any size since 2026-12-20). [high] <https://myheroacademia.fandom.com/wiki/Episode_109 ; https://myheroacademia.fandom.com/wiki/Chapter_218 ; https://myheroacademia.fandom.com/wiki/Chapter_224> | RM101 (2026-12-20): START and END read from the chapter rows, at any size (A10, A47 ruled again; my call 5 of RM81 wave 2)"
 
 5. the chapter rows (lib/episode-chapters-write.ts#planWrite)
   ep 18: new
@@ -214,7 +235,23 @@
     stored: no rows
     ruled:  #1 187 whole · #2 188 whole · #3 189 whole · #4 190 partially_adapted pp 1-13 "p.1-13" · #5 192 moved_scene pp 16-19 "p.16-19: the after-credits teaser of Izuku's One For All dream, adapted in ep 90" · #6 193 moved_scene pp 11-15 "p.11-15: the after-credits teaser of Izuku's One For All dream, adapted in ep 90" [manual]
     sources: 0 stored -> 8 (fandom episode, fandom chapters, programming-cafe mapping, another_site, no record not said, kitsunekko-mirror episode, fandom chapters, fandom chapters, kitsunekko-mirror episode)
+  ep 60: replacement
+    stored: #1 113 partially_adapted pp 17-17 [manual] · #2 114 whole [manual] · #3 115 moved_scene pp 15-17 "60 pulls p15-17 forward" [manual] · #4 116 whole [manual] · #5 117 partially_adapted pp 1-10 [manual]
+    ruled:  #1 113 partially_adapted pp 17-17 "p17" · #2 114 whole · #3 115 partially_adapted pp 15-17 "p15-17" · #4 116 whole · #5 117 partially_adapted pp 1-10 "p1-10" [manual]
+    sources: 0 stored -> 6 (fandom chapters, fandom episode, programming-cafe mapping, kitsunekko-mirror episode, fandom chapters, kitsunekko-mirror episode)
+  ep 114: replacement
+    stored: #1 258 whole reshown (first ep 113) "re-adapts ch 258 in full" [manual] · #2 259 whole [manual] · #3 260 whole [manual]
+    ruled:  #1 258 whole "adapted in full here; p.14 and 16-17 were ep 113's epilogue teasers" · #2 259 whole · #3 260 whole [manual]
+    sources: 8 stored -> 3 (fandom episode, fandom chapters, fandom chapters)
+  ep 126: replacement
+    stored: #1 220 partially_adapted pp 1-11 "Twice backstory grafted into the war climax" [manual] · #2 294 partially_adapted pp 8-17 [manual] · #3 295 whole [manual]
+    ruled:  #1 220 moved_scene pp 1-11 "p.1-11: the League's raid on the Creature Rejection Clan and the hideout, moved here as Mr. Compress's memory (ep 108 used only p.8, 12-15)" · #2 294 partially_adapted pp 8-17 "p.8-17" · #3 295 whole [manual]
+    sources: 8 stored -> 4 (fandom episode, fandom chapters, kitsunekko-mirror episode, programming-cafe mapping)
+  ep 160: replacement
+    stored: #1 377 moved_scene pp 1-1 "cold open of the Final Season premiere" [manual] · #2 399 shortened "condensed adaptation" [manual] · #3 400 shortened "condensed adaptation" [manual]
+    ruled:  #1 377 moved_scene pp 1-1 "p.1: the cold open of the Final Season premiere, skipped in ep 154" · #2 399 whole · #3 400 whole [manual]
+    sources: 5 stored -> 4 (kitsunekko-mirror episode, kitsunekko-mirror episode, programming-cafe mapping, fandom episode)
 
-[rm81 w2 my-hero-academia] plans: continues 0 (4f53cda18c2b); positions 30 (7d51101c96e4: 17 changed, 0 first, 2 annotations, 0 deletions); corrections 10 (1eb42845130a); notes 0 (4f53cda18c2b); rows 55 in 17 lists (ae6baf143320); 0 refused or held; package 04e397203ff1
+[rm81 w2 my-hero-academia] plans: continues 0 (4f53cda18c2b); positions 31 (ca452dd1652b: 18 changed, 0 first, 2 annotations, 0 deletions); corrections 10 (1eb42845130a); notes 2 (a229ba6407af); rows 69 in 21 lists (aa2976a5b0dc); 0 refused or held; package b552a33789f8
 
-To write it: --apply --expect-plan 04e397203ff1
+To write it: --apply --expect-plan b552a33789f8

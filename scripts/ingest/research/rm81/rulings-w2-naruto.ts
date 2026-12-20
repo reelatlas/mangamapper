@@ -25,17 +25,16 @@
 //   (172 p.11-12 is first shown here, in story order). Its rearranged annotation's chapters corrected (ask 31).
 // - ep 117: the curated list. Eps 134/135: ep 134 a FIRST POSITION 232-234, its partial {231-238} retired (A45); ep 135
 //   START 235 (a stored NULL filled), its list, partial {231-238} corrected to {238} (ask 32).
+// - ADDED BY THE SESSION (2026-12-20): the untrue words in two notes, which w2-package.ts can now correct on a position
+//   the plan also changes: ep 80's "(Hiruzen's funeral is 138)" (the funeral is ch 139, ask 13) and ep 94's "majority of
+//   165 here" (165 p.1-13 are ep 93's, the second read).
 // NOT LANDED HERE:
 // - eps 92-93, ep 74 (queued for wave 3), ep 99 (a watch), the Gelel note, the films and the records (asks 3, 5, 8, 11,
 //   12, 18, 22, 25-30, 33, 35-45, kept or retired seeds: written at the batch's close).
 // - volumes: never typed (the boundary table's at a new END, else the stored one).
-// - the note corrections on eps 80 ("Hiruzen's funeral is 138") and 94 ("majority of 165 here"): both positions change
-//   in this plan, which appends NOTE to their note first, so a correction held to the stored note would match no row at
-//   the apply (lib/anchor-research-write.ts#applyNoteAppends, a compare-and-set on the note). Left for a note pass after
-//   the apply.
 // - the verdicts' "walk" continues (the healer derives them, C2, C6).
 import type { AnnotationCorrection } from '../../lib/annotation-research-write';
-import type { FirstPosition } from '../../lib/anchor-research-write';
+import type { FirstPosition, NoteAppend } from '../../lib/anchor-research-write';
 import type { Mark, Verdict, W2List, W2Package } from './w2-package';
 import { makeRows, position, readVerdict, sourcesOf } from './w2-package';
 
@@ -107,9 +106,15 @@ const CORRECTIONS: AnnotationCorrection[] = [
   fix(135, 'partial', 'ep 134 ends mid-235; ep 135 re-opens in 235 → 238', '238', "ch 238 is split between ep 135 (Sasuke at Orochimaru's base, the Akatsuki meeting) and ep 220 (the Konoha farewell and Naruto's departure); ep 134 ends on ch 234's last beat", 'ask 32: no chapter is split between eps 134 and 135; ch 238 is'),
 ];
 
+const NOTES: NoteAppend[] = [
+  { series_id: S, episode: 80, field: 'note', untrue: "(Hiruzen's funeral is 138)", words: "(the Third Hokage's funeral is ch 139; RM81 wave 2, ask 13: Narutopedia's chapter page and the Hulu Japanese track)", why: `${CALL}, ask 13: the funeral is ch 139, which is why ep 80 ends on 139`, restsOn: ['chapter'] },
+  { series_id: S, episode: 94, field: 'note', untrue: 'majority of 165 here', words: "ch 165's closing pages here, from p.14's last tier; p.1-13 are ep 93's (RM81 wave 2, ask 4 and its second read)", why: `${CALL}, ask 4: the note's share of 165 no longer stands`, restsOn: ['start_chapter'] },
+];
+
 export const PACKAGE: W2Package = {
   series: S, name: 'naruto', verdict: VA.path,
   note: "RM81 wave 2 (2026-12-20): the list from Narutopedia's episode field, the Hulu Japanese track and the fan scan's pages (out/naruto-a.json, out/naruto-b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)",
+  noteAppends: NOTES,
   changes: [
     ...position(S, 37, `${CALL}, ask 16: ep 37 adapts ch 64 and ch 65 to p.14 and the top of p.15 (its opening poem re-shows ep 36's close, not a row)`, { start: [null, '64'], sentence: [null, EP37] }),
     ...position(S, 47, `${CALL}, ask 17: ep 47 opens on ch 79's closing pages (p.16-19, first shown here: START 79 by RM101 rule 1) and ends on Naruto's oath, ch 81 p.8`, { start: [null, '79'], sentence: [null, EP47] }),
@@ -152,6 +157,9 @@ export const PACKAGE: W2Package = {
   ],
   continuesAfter: [
     { action: 'release', series_id: S, episode: 98, was: 175, ruled: 174, why: `${CALL}, ask 7: with ep 98's list, ch 174 stays open after it (only p.1-7 aired), so the walk gives 174 and the hand-set 175 is released to the healer` },
+    // the session's, on the census after the apply (continue_offwalk_curated 8 -> 9): ep 100's list now holds 179 in part and 180, so
+    // ep 108's hand-set 181, whose note says "Ch 178-180 previously adapted in ep 100", no longer stands; ch 178 is first adapted in ep 109
+    { action: 'release', series_id: S, episode: 108, was: 181, ruled: 178, why: `${CALL}: ep 100 adapts ch 179's Lee scenes and ch 180 (ask 14), never 178, which ep 109 adapts first; after ep 108 (END 177) the book opens at 178, the walk's own value, so the hand-set 181 is released to the healer` },
   ],
   retired: [{ episode: 52, kind: 'partial' }, { episode: 55, kind: 'partial' }, { episode: 97, kind: 'graft' }, { episode: 134, kind: 'partial' }],
 };

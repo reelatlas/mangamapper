@@ -206,16 +206,18 @@ export async function runPackage(pkg: W2Package): Promise<void> {
   for (const l of wf.lines) say(l);
   for (const f of wf.faults) say(`  REFUSED ${f}`);
   refused += wf.faults.length;
-  // a list and its sentence are one fact: a list with no sentence change of the same words is a fault
+  // 3. the positions: annotations, first positions, changes, deletions, on the package's own rows (RM101)
+  const input = await readResearchInput(selectAll, [S], boundsFor);
+  // a list and its sentence are one fact: the list is of the sentence the plan leaves on the position (a change's, a
+  // first position's, or the stored one where the package corrects the rows alone)
   for (const l of lists) {
     const c = [...(pkg.changes ?? [])].find((x) => x.episode === l.episode && x.field === 'chapters_adapted');
     const f = (pkg.firsts ?? []).find((x) => x.episode === l.episode);
-    const words = c?.new ?? f?.sentence;
+    const words = c?.new ?? f?.sentence ?? input.anchors.find((x) => x.episode === l.episode)?.chapters_adapted ?? null;
     if (words !== l.sentence) { refused++; say(`  REFUSED ep ${l.episode}: the list is of ${q(l.sentence)} and the position's sentence is ${q(words)}`); }
+    else if (!c && !f) say(`  ep ${l.episode}: the rows alone are corrected; the sentence stands as stored`);
   }
 
-  // 3. the positions: annotations, first positions, changes, deletions, on the package's own rows (RM101)
-  const input = await readResearchInput(selectAll, [S], boundsFor);
   const planned = pkg.types ? { ...input, types: input.types.map((x) => (x.series_id === S && pkg.types![x.number] ? { ...x, type: pkg.types![x.number] } : x)) } : input;
   const sentences = new Map(lists.map((l) => [edgeKey(S, l.episode), l.sentence] as [string, string | null]));
   const rowsOfPackage = edgeRowsOf(lists.flatMap((l) => l.rows), sentences);
@@ -240,7 +242,17 @@ export async function runPackage(pkg: W2Package): Promise<void> {
   const storedAnn = await selectAll<StoredAnnotation>('episode_annotations', 'series_id, episode, kind, chapters, note, basis, origin', (x) => x.eq('series_id', S).order('episode'));
   const aplan = planAnnotationCorrections(storedAnn, pkg.corrections ?? []);
   const storedNotes = await selectAll<StoredNotes>('chapter_anchors', 'series_id, episode, note, continue_note, source, chapter, start_chapter, chapters_adapted, continue_chapter', (x) => x.eq('series_id', S).order('episode'));
-  const nplan = planNoteAppends(storedNotes, pkg.noteAppends ?? [], new Set(plan.deletions.map((d) => edgeKey(d.series_id, d.episode))), movedToManual(plan));
+  // a correction on a position the plan also changes is read against the row AS THE PLAN LEAVES IT (the package's note
+  // appended, the tier moved, the new sentence and edges): the positions are written first, so that is what the
+  // correction's compare-and-set meets (a correction held to today's note would match nothing and stop the run)
+  const leftBy = new Map(plan.positions.map((p) => [edgeKey(p.series_id, p.episode), p.set as Record<string, unknown>]));
+  const notesAsLeft = storedNotes.map((r) => {
+    const set = leftBy.get(edgeKey(r.series_id, r.episode));
+    if (!set) return r;
+    const pick = <K extends keyof StoredNotes>(k: K): StoredNotes[K] => (k in set ? (set[k] as StoredNotes[K]) : r[k]);
+    return { ...r, note: pick('note'), source: pick('source'), chapter: Number(pick('chapter')), start_chapter: pick('start_chapter') == null ? null : Number(pick('start_chapter')), chapters_adapted: pick('chapters_adapted') };
+  });
+  const nplan = planNoteAppends(notesAsLeft, pkg.noteAppends ?? [], new Set(plan.deletions.map((d) => edgeKey(d.series_id, d.episode))), movedToManual(plan));
   if (pkg.corrections?.length || pkg.noteAppends?.length) {
     say('\n4. words corrected (lib/annotation-research-write.ts#planAnnotationCorrections, lib/anchor-research-write.ts#planNoteAppends)');
     for (const p of aplan.positions) say(`  ep ${p.episode} ${p.kind}: chapters ${q(p.expect.chapters)} -> ${q(p.set.chapters)}; note ${q(p.expect.note)} -> ${q(p.set.note)}`);

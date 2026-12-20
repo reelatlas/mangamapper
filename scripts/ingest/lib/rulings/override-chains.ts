@@ -300,13 +300,13 @@ export const ENTRIES: RulingEntry<OverrideChain>[] = [
     value: {
       ids: [21459, 21856, 100166, 104276, 117193, 139630, 163139, 182896],
       extras: [
-        { id: 204356, after: 182896 }, // "No. 170+1: More" (2026-05-02, ch 431) — community-numbered 170+1 (Sean 2026-08-24)
-        { id: 211711, after: 182896 }, // "I am a hero too" Eri special (2026-08-03, ch 431.5) — mangaMapper position 170+1.5 (Sean's ruling)
+        { id: 204356, after: 182896 }, // "No. 170+1: More" (2026-05-02, ch 431) — 170+1 is its makers' own number (my call 2 of 2026-12-20)
+        { id: 211711, after: 182896 }, // "I am a hero too" Eri special (2026-08-03, the unnumbered fan-book one-shot) — shows as a special; sort position 171.5 (my call 2 of 2026-12-20)
       ],
-      ruledExtent: "post-finale specials join as order-only entries (Sean 2026-08-24: essential canon the community groups with the series; surfaced with the community +N format — 'No. 170+1: More' at 170+1, the Eri fan-book special at Sean's 170+1.5, matching the manga's .5 bonus format). Counts stay 170",
+      ruledExtent: "post-finale specials join as order-only entries (Sean 2026-08-24: essential canon the community groups with the series). A special shows its makers' number, else its kind (my call 2 of 2026-12-20): 'No. 170+1: More' at 170+1, its own title; the Eri fan-book special as a special, sorted after it. Counts stay 170",
     },
     reason:
-      "Post-finale specials join as order-only entries — Sean 2026-08-24: essential canon the community groups with the series. 'No. 170+1: More' (204356, 2026-05-02, ch 431) at community position 170+1; the 'I am a hero too' Eri special (211711, 2026-08-03, ch 431.5) at Sean's 170+1.5, matching the manga's .5 bonus format. Counts stay 170.",
+      "Post-finale specials join as order-only entries — Sean 2026-08-24: essential canon the community groups with the series. 'No. 170+1: More' (204356, 2026-05-02, ch 431) at 170+1, its makers' own number; the 'I am a hero too' Eri special (211711, 2026-08-03, the unnumbered Special One-Shot of the Ultra Age fan book) with no number of its makers, shown as a special and sorted after it (my call 2 of 2026-12-20, RM81 wave 2; '170+1.5' of 2026-08-24 retired). AniList's SEQUEL chain runs 21459 → 182896 → 204356 → 211711. Counts stay 170.",
     ruledBy: 'Sean',
     ruledOn: '2026-08-24',
   },

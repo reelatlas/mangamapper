@@ -58,14 +58,26 @@
 // - sources the verdicts cite that are repo files (lib/sliver.ts, docs/rules.md): a list's read-from names pages read.
 // - ep 160's keepFrom (ask 74): the curation lands the drop as the A45 retirement only (the check's note 9: keepFrom
 //   alone removes nothing); the applied record is left as it is.
+// ADDED BY THE SESSION on reading the builder's report (2026-12-20), each a row or a note the facts above already decide:
+// - ep 114: START 259 -> 258. The edges of 2026-12-20 moved it to 259 because its row for ch 258 was stored as
+//   re-shown (ep 113 shows 258 p.14, 16-17 as epilogue teasers); ep 114 adapts ch 258 in full, so all but three of its
+//   pages are first shown there. The row is whole and not re-shown; START 258 (the stored note: "Ch 258 re-covered in
+//   full (ep 113 had only p.14,16-17)"; Wikipedia's season 6: "starts from the final chapter of vol 26").
+// - ep 60: the row for 115 (p.15-17) is a part in running order, not a moved scene (ask 27: ep 60 airs them "in running
+//   order before ch 116"); the rows alone, the sentence as stored.
+// - ep 126: the row for 220 (p.1-11) is a moved scene, Mr. Compress's memory (ask 56), no longer "Twice backstory".
+// - ep 160: the rows for 399 and 400 are whole (ask 74: "adapts 399-400 in full order"), as the abridged retires.
+// - the untrue words in ep 61's and ep 109's notes, which w2-package.ts can now correct on a position the plan changes.
+// Left for wave 3: ep 113 (whether 258 p.14, 16-17 is a teaser pulled forward, END 257, and its 240 rows).
 import type { AnnotationCorrection } from '../../lib/annotation-research-write';
-import type { NewAnnotation } from '../../lib/anchor-research-write';
+import type { NewAnnotation, NoteAppend } from '../../lib/anchor-research-write';
 import type { Mark, Verdict, W2List, W2Package } from './w2-package';
 import { makeRows, position, readVerdict, sourcesOf } from './w2-package';
 
 export const S = 'my-hero-academia';
 const VA = readVerdict('scripts/ingest/research/rm81/out/my-hero-academia-a.json');
 const VB = readVerdict('scripts/ingest/research/rm81/out/my-hero-academia-b.json');
+const VC = readVerdict('scripts/ingest/research/rm81/out/my-hero-academia-c.json');
 const CALL = 'RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101)';
 
 // ───────────────────────────── the sentences ─────────────────────────────
@@ -100,6 +112,10 @@ const M88: Record<number, Mark> = {
   193: { extent: 'moved_scene', note: "p.11-15: the after-credits teaser of Izuku's One For All dream, adapted in ep 90" },
 };
 
+const M114: Record<number, Mark> = { 258: { note: 'adapted in full here; p.14 and 16-17 were ep 113\'s epilogue teasers' } };
+const M126: Record<number, Mark> = { 220: { extent: 'moved_scene', note: "p.1-11: the League's raid on the Creature Rejection Clan and the hideout, moved here as Mr. Compress's memory (ep 108 used only p.8, 12-15)" } };
+const M160: Record<number, Mark> = { 377: { extent: 'moved_scene', note: 'p.1: the cold open of the Final Season premiere, skipped in ep 154' } };
+
 /** a source the verdict cites that is a page read (a URL), never a repo file it cites for a rule (lib/sliver.ts, docs/rules.md) */
 const isPage = (s: unknown) => /^https?:\/\//.test(typeof s === 'string' ? s : String((s as { url?: string }).url ?? ''));
 const list = (v: Verdict, episode: number, sentence: string, from: { asks?: number[]; repairs?: number[] }, marks: Record<number, Mark> = {}): W2List =>
@@ -120,6 +136,12 @@ const CORRECTIONS: AnnotationCorrection[] = [
   { series_id: S, episode: 113, kind: 'graft', untrue: 'finale stitches MVA close + Agency-era scene; 113→257 stands', chapters: '246 (p.4-8)', words: `Ujiko's operation on Shigaraki (the four months of agony) moved from ch 246, whose rest ep 103 adapts, to open the finale; first shown here. 240's remainder (pp.12-13, 15) continues ep 112 (partial{240} on ep 112) and 258's three pages are the teaser (partial{258})`, why: "ask 18: the one moved scene is 246's; the verdict's '113→257 stands' is not written (END 258 since RM101)", restsOn: [] },
   ...[117, 118].map((episode): AnnotationCorrection => ({ series_id: S, episode, kind: 'rearranged', untrue: '267-273', chapters: '267-270', words: `${CALL} (ask 55): only 267-270 are told out of order (ep 118 opens on 267 p.19, 269 p.15-16 and 270 p.2, 19); 271-273 run in order (the fandom's episode and chapter fields, the Netflix captions)`, why: 'ask 55: the pair narrowed to the chapters that interleave', restsOn: [] })),
   { series_id: S, episode: 126, kind: 'graft', untrue: 'Twice backstory', chapters: '220 (p.1-11)', words: "Mr. Compress's memory of the League's raid on the Creature Rejection Clan and the hideout, cut from ep 108", why: "ask 56: the moved scene is 220 (p.1-11) alone, told as Mr. Compress's memory (the captions, 03:38-07:30)", restsOn: [] },
+];
+
+// ───────────────────────────── the notes' untrue words ─────────────────────────────
+const NOTES: NoteAppend[] = [
+  { series_id: S, episode: 61, field: 'note', untrue: 'majority holds END at 120', words: "its END is 121: ch 121 p.1-9 (All Might tells Bakugo the truth) close the episode (RM81 wave 2, ask 24: the fandom's episode and chapter pages, programming-cafe, the caption track)", why: `${CALL} (ask 24): the note's END no longer stands`, restsOn: ['chapter'] },
+  { series_id: S, episode: 109, field: 'note', untrue: '-> start 225 per the first-full-chapter rule', words: "-> START 224: its ten pages are first shown here (RM81 wave 2, ask 62; a START is read at any size since 2026-12-20)", why: `${CALL} (ask 62): the note's START no longer stands`, restsOn: ['start_chapter'] },
 ];
 
 // ───────────────────────────── the retirements (A45, lib/rulings/retired-annotations.ts, the same commit) ─────────────────────────────
@@ -154,9 +176,12 @@ export const PACKAGE: W2Package = {
     ...position(S, 82, `${CALL} (flag 1, with ask 5): ep 82 adapts 171, 172 and only ch 174's p.9 (Gentle's Royal Flush video, pulled forward to close the episode); ch 173 is ep 83's, so END 172 and the reader goes on to 173`, { end: ['174', '172'], sentence: ['171-172, 174', EP82] }),
     ...position(S, 83, `${CALL} (ask 5): ep 83 adapts ch 173 whole and ch 174 less its p.9, which the fandom places in ep 82 (it matches Gentle's Royal Flush video closing ep 82); START 173 and END 174 stand`, { sentence: ['173 (p.1-8, 10-17), 174', EP83] }),
     ...position(S, 88, `${CALL} (asks 35, 9): ep 88 adapts 187-189 and ch 190 to p.13 (pp.13-15 are ep 89's), START 187, END 190; the after-credits teaser of 192 and 193 is ep 90's dream pulled forward`, { start: [null, '187'], sentence: [null, EP88] }),
+    // the session's (the header): ep 114's START back on its first full showing of ch 258
+    ...position(S, 114, `${CALL}: ep 114 adapts ch 258 in full, all but three of its pages first shown there (ep 113 shows p.14, 16-17 as epilogue teasers); the row was stored as re-shown and the edges of 2026-12-20 moved START to 259 on it`, { start: ['259', '258'] }),
   ],
   annotations: ANNOTATIONS,
   corrections: CORRECTIONS,
+  noteAppends: NOTES,
   lists: [
     list(VA, 18, EP18, { repairs: [18] }),
     list(VA, 21, EP21, { repairs: [21] }),
@@ -175,6 +200,11 @@ export const PACKAGE: W2Package = {
     list(VB, 82, EP82, { asks: [5] }, M82),
     list(VB, 83, EP83, { asks: [5] }, M83),
     list(VB, 88, EP88, { asks: [35, 9] }, M88),
+    // the session's: rows alone, each on its stored sentence
+    list(VA, 60, '113 (p17), 114, 115 (p15-17), 116, 117 (p1-10)', { asks: [59, 27] }),
+    { episode: 114, sentence: '258-260', marks: M114, rows: makeRows(S, VB.path)(114, '258-260', M114), sources: ['https://myheroacademia.fandom.com/wiki/Episode_114', 'https://myheroacademia.fandom.com/wiki/Chapter_258', 'https://myheroacademia.fandom.com/wiki/Chapter_259'], verdict: 'scripts/ingest/research/batch14/out/my-hero-academia-b.json' },
+    list(VC, 126, '220 (p.1-11), 294 (p.8-17), 295', { asks: [56] }, M126),
+    list(VC, 160, '377 (p.1), 399-400', { asks: [74] }, M160),
   ],
   continues: [
     { action: 'release', series_id: S, episode: 103, was: 248, ruled: 248, why: `${CALL} (ask 30): ep 103 ends inside ch 248 (p.1-12; p.13 is ep 105's), the value the walk derives from "248 (p.1-12)", so the hand-set point goes back to the healer` },

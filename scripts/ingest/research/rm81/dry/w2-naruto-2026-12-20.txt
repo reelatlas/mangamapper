@@ -148,6 +148,12 @@
   ep 54 partial: chapters "89-93" -> "91"; note "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): training-month eps ~1 ch each with anime-original padding; position maps loosely" -> "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101): ch 91 is split between ep 53 (to Jiraiya ending the day's training) and ep 54 (its closing scene, Dosu's attack on Gaara)"
   ep 107 rearranged: chapters "173-175, 184" -> "172 (p.11-12), 173-175, 184 (a part: Tsunade and Lee's surgery scene)"; note "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): hospital-rooftop fight adapts pre-108 chapters + ch 184 graft; non-monotonic 107-111" -> "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101): the hospital-rooftop episode rewinds behind ep 100's END 180 to ch 172's last lunch pages, the rest of 173, 174 and 175, with ch 184's surgery scene pulled forward; non-monotonic 107-111"
   ep 135 partial: chapters "231-238" -> "238"; note "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): ep 134 ends mid-235; ep 135 re-opens in 235 → 238" -> "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101): ch 238 is split between ep 135 (Sasuke at Orochimaru's base, the Akatsuki meeting) and ep 220 (the Konoha farewell and Naruto's departure); ep 134 ends on ch 234's last beat"
+  naruto ep 80 note
+    stored:  "research-tier batch 5 (2026-08-23, agent-verified 2+ sources): Konoha Crush end: ep 80 = ch 138-139 (Hiruzen's funeral is 138) | RM81 wave 2 (2026-12-20): the list from Narutopedia's episode field, the Hulu Japanese track and the fan scan's pages (out/naruto-a.json, out/naruto-b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    planned: "research-tier batch 5 (2026-08-23, agent-verified 2+ sources): Konoha Crush end: ep 80 = ch 138-139 (the Third Hokage's funeral is ch 139; RM81 wave 2, ask 13: Narutopedia's chapter page and the Hulu Japanese track) | RM81 wave 2 (2026-12-20): the list from Narutopedia's episode field, the Hulu Japanese track and the fan scan's pages (out/naruto-a.json, out/naruto-b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+  naruto ep 94 note
+    stored:  "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): Rasengan vs Kabuto; majority of 165 here. 3 sources | RM81 wave 2 (2026-12-20): the list from Narutopedia's episode field, the Hulu Japanese track and the fan scan's pages (out/naruto-a.json, out/naruto-b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    planned: "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): Rasengan vs Kabuto; ch 165's closing pages here, from p.14's last tier; p.1-13 are ep 93's (RM81 wave 2, ask 4 and its second read). 3 sources | RM81 wave 2 (2026-12-20): the list from Narutopedia's episode field, the Hulu Japanese track and the fan scan's pages (out/naruto-a.json, out/naruto-b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
 
 5. the chapter rows (lib/episode-chapters-write.ts#planWrite)
   ep 37: new
@@ -231,7 +237,7 @@
     ruled:  #1 235 whole · #2 236 partially_adapted "a part: Shikamaru's visit and Naruto's apology to Sakura" · #3 237 whole · #4 238 partially_adapted "a part: its opening at Orochimaru's base and its closing Akatsuki meeting" [manual]
     sources: 0 stored -> 10 (kitsunekko-mirror episode, kitsunekko-mirror episode, fandom not said, fandom not said, fandom episode, kitsunekko-mirror episode, anime-filler-guide not said, fandom not said, listfist mapping, fandom episode)
 
-[rm81 w2 naruto] plans: continues 0 (4f53cda18c2b); positions 32 (01ac9ee0e02a: 14 changed, 6 first, 0 annotations, 0 deletions); corrections 5 (0994b2b7f899); notes 0 (4f53cda18c2b); rows 49 in 20 lists (616161cbb41d); 0 refused or held; package edf72f9f3733
+[rm81 w2 naruto] plans: continues 0 (4f53cda18c2b); positions 32 (01ac9ee0e02a: 14 changed, 6 first, 0 annotations, 0 deletions); corrections 5 (0994b2b7f899); notes 2 (5c4c51464c0b); rows 49 in 20 lists (616161cbb41d); 0 refused or held; package af90ef88a45b
   after the apply and its heal: --after (1 continues released on the walk as it then stands)
 
-To write it: --apply --expect-plan edf72f9f3733
+To write it: --apply --expect-plan af90ef88a45b

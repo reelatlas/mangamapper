@@ -149,11 +149,18 @@ export async function snapshotRankings(opts: { timeBudgetMs?: number; sleepMs?: 
   return out;
 }
 
-/** the latest snapshot of every list, for the census and the recap */
+/** the latest snapshot of every list, for the census and the recap. Two reads (2026-12-20): which snapshot is each
+ * list's latest (two narrow columns of every row), then that snapshot's rows with their `raw`. The one read of the
+ * whole table with `raw` (66 MB over 17 snapshots, a day's more each day) met the statement timeout once every page
+ * was cut from one order (RM102): only a seventeenth of it was ever kept */
 export async function loadLatestRankings(): Promise<RankingRow[]> {
   const { selectAll } = await import('./db');
-  const rows = await selectAll<RankingRow>('ingest_anilist_rankings', 'list, snapshot, rank, anilist_id, raw');
+  const heads = await selectAll<Pick<RankingRow, 'list' | 'snapshot'>>('ingest_anilist_rankings', 'list, snapshot');
   const latest = new Map<string, string>();
-  for (const r of rows) if (!latest.has(r.list) || r.snapshot > latest.get(r.list)!) latest.set(r.list, r.snapshot);
-  return rows.filter((r) => r.snapshot === latest.get(r.list));
+  for (const r of heads) if (!latest.has(r.list) || r.snapshot > latest.get(r.list)!) latest.set(r.list, r.snapshot);
+  const out: RankingRow[] = [];
+  for (const [list, snapshot] of [...latest].sort(([a], [b]) => a.localeCompare(b))) {
+    out.push(...(await selectAll<RankingRow>('ingest_anilist_rankings', 'list, snapshot, rank, anilist_id, raw', (q) => q.eq('list', list).eq('snapshot', snapshot))));
+  }
+  return out;
 }

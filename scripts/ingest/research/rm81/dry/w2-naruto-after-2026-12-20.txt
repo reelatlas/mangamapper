@@ -1,0 +1,15 @@
+[rm81 w2 naruto] --after: 1 continues released on the walk as it stands now — DRY RUN, nothing written
+  ep 98 — stored: 175 [walk] source manual, note null
+    the walk today: 174 [open], note "Ch 174 partially adapted"
+  -> RELEASE ep 98: continue_source "manual" -> "healer"; the next heal: 174 [open] "Ch 174 partially adapted"
+[rm81 w2 naruto] --after plans 1 changes; 0 refused; plan 11078a9924a4
+Then: --after --apply --expect-plan 11078a9924a4, and the heal
+[rm81 w2 naruto] --after: 2 continues released on the walk as it stands now — DRY RUN, nothing written
+  ep 98 — stored: 174 [open] source healer, note "Ch 174 partially adapted"
+    the walk today: 174 [open], note "Ch 174 partially adapted"
+  ep 108 — stored: 181 [walk] source manual, note "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): Ch 178-180 previously adapted in ep 100 | was 178 [walk]: CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 178 | was 180 [parity]: C5 (Sean 2026-09-04, back-jump exit): chs 180 a
+    the walk today: 178 [default] (END + 1, nothing stored), note ""
+  -> RELEASE ep 108: continue_source "manual" -> "healer"; the next heal: null [null] null
+  STANDS naruto ep 98: not curated today (continue_source "healer"); the healer owns it
+[rm81 w2 naruto] --after plans 1 changes; 0 refused; plan e600276c8bd6
+Then: --after --apply --expect-plan e600276c8bd6, and the heal
