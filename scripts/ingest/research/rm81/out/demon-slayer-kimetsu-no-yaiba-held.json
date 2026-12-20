@@ -1,0 +1,358 @@
+{
+ "series_id": "demon-slayer-kimetsu-no-yaiba",
+ "asks_answered": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "summary": "Four changes. The class (eps 31, 32, 45) lands one way: a two-page share of the next chapter, read on the Viz pages against the captions, so A47 holds each END at X-1 (61, 63, 101) with a partial; ep 26 gets START 51 and END 53. The strongest finding is the ep 25/26 pair: ep 25 must end on 51 with its 53 (p.1-4) a moved scene, or the stored 53 sends a reader past ch 51's close and ch 52, which the viewer has not seen.",
+ "rulings": [
+  {
+   "ask": 1,
+   "rule": "A10",
+   "map": "held (wave 1)",
+   "value_stored": "{\"episode\":26,\"type\":\"canon\",\"anchor\":{\"episode\":26,\"chapter\":54,\"start_chapter\":53,\"chapters_adapted\":\"51-54\",\"volume\":null,\"source\":\"afg\",\"continue_chapter\":54,\"continue_kind\":\"open\",\"note\":null}}",
+   "verdict": "change",
+   "finding": "Ep 26 opens (00:56-03:53, after a 44-second training race) on ch 51's closing eight pages, the Infinity Castle summons to Muzan reading Lower Six's thoughts: the Viz pages put that scene on p.11's last panel and p.12-19, the fan wiki's field says 51 (p.12-19), so it is no scrap and START is 51 (A10) though programming-cafe and the wiki's own Chapter 51 infobox assign 51 to ep 25 alone (a chapter-level convention). Its last chapter is a four-page share of 54 (p.1-4, the train arrival), page-marked by the wiki and by MangaUpdates' S1/S2 seam, and ep 28 STARTs on 54, so A47 holds the END at 53, which the episode finishes (p.5-21). The pair with ep 25 only stands if ep 25's END is 51, not 53: its 53 (p.1-4) is Shinobu's check-up moved ahead of 51's close and all of 52 (a moved scene, the HxH ep 80 shape), so the repairs give ep 25 END 51 with graft {53 (p.1-4)} and no back-jump is needed.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_26",
+     "quote": "|chapters = [[Chapter 51|51]] (p. 12-19), [[Chapter 52|52]], [[Chapter 53|53]] (p. 5-21), [[Chapter 54|54]] (p. 1-4)",
+     "shows": "ep 26's chapters and pages: an eight-page lead of 51, a four-page tail of 54",
+     "lineage": "kimetsu-no-yaiba.fandom.com editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_25",
+     "quote": "|chapters = [[Chapter 50|50]] (p. 14-21), [[Chapter 51|51]] (p. 1-11), [[Chapter 53|53]] (p. 1-4), [[Bonus Manga]]",
+     "shows": "ep 25 ends on 53's first four pages, skipping 51's close and 52",
+     "lineage": "kimetsu-no-yaiba.fandom.com editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_51",
+     "quote": "Inside an enormous space of warped staircases and platforms, a biwa-wielding demon strums, causing Lower Rank Six to appear … her familiar voice commands them to bow … Lower Six questions why Muzan expects so much of them, \"What are we supposed to say to that?\", only for Muzan speaks his exact thoughts out loud.",
+     "shows": "the Lower Ranks meeting is ch 51's closing scene (its infobox: pages = 19, anime episode = 25)",
+     "lineage": "kimetsu-no-yaiba.fandom.com editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZFQZYBSC5JQ2DEDFHFD (images hot.planeptune.us/manga/Kimetsu-No-Yaiba/0051-011.png to -020.png)",
+     "quote": "p.11: \"Tonight, I'll take you to where this flower was blooming!\" … (last panel) the biwa \"STRUM\" / p.12: \"What is this place?\" / p.13: \"Space seems to warp with her at the center. Is that her Blood Demon Art?\" / p.15: \"Who is this woman?\" \"We've moved!\" / p.19: \"What are we supposed to say to that?\" … \"He can read our thoughts?\" / image 20: a wordless bonus sketch (Zenitsu, Nezuko, the goldfish bowl)",
+     "shows": "the chapter's pages: image 19 is its last story page and image 20 a bonus sketch, so with the wiki's 19 pages images 1-19 are p.1-19 (images 1-10 were not read; no folio is printed on these pages); the Infinity Castle runs from p.11's last panel through p.19, eight pages and a panel, its pages read (p.11-13, 15, 19) are scenes of ep 26's 00:56-03:53 in the same order, and the wiki's Chapter 51 summary has nothing else between them",
+     "lineage": "fan scan: the Viz Media English edition as uploaded to Weeb Central (official badge), weebcentral.com / hot.planeptune.us through batch26/wcget.py (the wave's shared clock), read 2026-12-19; chapter matched by Weeb Central's listing number (Chapter 51) and by its events against the wiki's Chapter 51 summary (its title page, p.1, was not read); images 11-20 fetched for list ds-ep26 (10 counted), images 11, 12, 13, 15, 19 and 20 viewed, all removed; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kimetsu%20no%20Yaiba/%5BCrunchyroll%20Retime%5D%20Kimetsu%20no%20Yaiba%20-%20S01E26.ja.srt",
+     "quote": "00:22 （アオイ） 今日は これで10勝10敗ですね … 00:56 （琵琶の音） / 01:00 （下弦の陸(ろく)）あっ… / 01:03 何だ？　ここは… … 01:45 （下弦の陸） 十二鬼月(じゅうにきづき)の下弦のみ集められている … 03:46 （下弦の陸） 思考が… 読めるのか？ … 17:59 （汽笛） … 18:29 この土地の 守り神かもしれないだろう … 19:03 （駅員） あっ… こいつら 刀持ってるぞ … 20:34 ううん これでいい",
+     "shows": "the episode's own words: ch 51's close at its head, and ch 54's opening (the \"Lord of the Land\", the station police) as its last story beats before the ED",
+     "lineage": "subtitles: [Crunchyroll Retime] Japanese track, kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror, folder \"Kimetsu no Yaiba\", .kitsuinfo.json anilist_id 101922), read through api.github.com and raw.githubusercontent.com (robots files 404), Japanese, read 2026-12-19; not calibrated against a viewing of Sean's; the file read and removed"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kimetsu%20no%20Yaiba/%5BCrunchyroll%20Retime%5D%20Kimetsu%20no%20Yaiba%20-%20S01E25.ja.srt",
+     "quote": "18:06 体は もう大丈夫ですから 安心して任務に邁進(まいしん)してください … 18:23 ヒノカミ神楽って 聞いたことありますか？ … 19:09 炎柱(えんばしら)の煉獄(れんごく)さんなら",
+     "shows": "ep 25 closes on ch 53's opening (Shinobu's check-up, the Hinokami Kagura question, the Flame Hashira), matched by me to the wiki's Chapter 53 summary",
+     "lineage": "subtitles: [Crunchyroll Retime] Japanese track, kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror, folder \"Kimetsu no Yaiba\", .kitsuinfo.json anilist_id 101922), read through api.github.com and raw.githubusercontent.com (robots files 404), Japanese, read 2026-12-19; not calibrated against a viewing of Sean's; the file read and removed"
+    },
+    {
+     "url": "https://api.mangaupdates.com/v1/series/36271319846",
+     "quote": "end: \"Vol 7, Chap 54 Page 4 (S1) / …\"; start: \"… / Vol 7, Chap 54 Page 5 (S2) / …\"",
+     "shows": "a second lineage marks season 1's last page as 54 p.4, the page count A47 needs",
+     "lineage": "MangaUpdates (users' coverage prose), read through its public API (api.mangaupdates.com/v1/series/36271319846), 2026-12-19; season-level segments only"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
+     "quote": "第二十五話 | 継子・栗花落カナヲ | 50〜51 / 第二十六話 | 新たなる任務 | 52 | 第7巻 | 53〜54 / 無限列車編 第一話 | 炎柱・煉󠄁獄杏寿郎 | 54〜55; chapter table: 第51話 日輪刀還る。 | 1-25; 第53話 君は | 1-26",
+     "shows": "the dissent: ep 25 = 50-51 and ep 26 = 52-54, ch 51 filed under ep 25 and ch 53 under ep 26 alone (single-assigned); it agrees that ep 25 ends on 51 and ep 26 on the 53/54 seam",
+     "lineage": "programming-cafe.com (one editor's anime-to-manga table, a regular source by call 61); robots file read first and alone, then the list page by a plain fetch, 2026-12-19; chapter-level only, single-assigns a shared chapter by convention, never pages"
+    },
+    {
+     "url": "docs/rules.md#A47",
+     "quote": "a tail of at most 5 pages (or sliver / teaser / cold-open wording) of chapter X, when the next anchored episode STARTS on X, is that episode's chapter; the position stays on X-1, the tail stays in chapters_adapted and a `partial` annotation names it",
+     "shows": "the rule as it reads today; its existence clause holds the END at the furthest chapter two sources agree on where a single source's straddle mark alone credits the tail, so both readings give X-1 here",
+     "lineage": "the repo's ledger, read from disk"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "out/demon-slayer-kimetsu-no-yaiba.json flags_for_sean[1] (\"END would be 53 with 54 (pp. 1-4) as a partial, and START would be 51, an 8-page lead that counts under A10\")",
+     "today": "not a page (a repo file); both hold on the wiki, MangaUpdates and the pages"
+    },
+    {
+     "cite": "verify/demon-slayer-kimetsu-no-yaiba.md (\"START 51 makes a 53 → 51 back-jump that is a real reorder … it cannot land alone\")",
+     "today": "not a page (a repo file); it holds as written; the repair on ep 25 below removes the back-jump instead of annotating it"
+    }
+   ],
+   "value_after": "{\"episode\": 26, \"type\": \"canon\", \"anchor\": {\"episode\": 26, \"chapter\": 53, \"start_chapter\": 51, \"chapters_adapted\": \"51 (p.12-19), 52, 53 (the rest, p.5-21), 54 (p.1-4)\", \"volume\": null, \"source\": \"manual\", \"continue_chapter\": 54, \"continue_kind\": \"walk\", \"note\": \"RM81 wave 2, held ask 1: the episode opens on ch 51's closing eight pages (the Infinity Castle summons, p.12-19, after p.11's last panel), so START 51 (A10); ch 54 p.1-4 (the train arrival) is a four-page tail of the next chapter and ep 28 STARTs on 54, so the END stays 53 (A47) and partial {54} names it; 53 is finished here (p.5-21, after ep 25's p.1-4). The fan wiki's Episode 26 field, the Viz pages of ch 51, MangaUpdates' S1/S2 seam at 54 p.4/p.5, the Crunchyroll ja track; programming-cafe dissents on the START (52). Lands with ep 25's repair (END 51) or not at all. Volume null: the series' volume table holds one row (v18: 152-160), and the writer derives a volume from it (V11), so the table is the gap, not the anchor.\"}}",
+   "reason_after": "Ep 26: START 51 (an eight-page lead, the Lower Ranks meeting: the fan wiki's Episode 26 field and the Viz pages), END 53 under A47 (54 p.1-4 marked by the wiki and MangaUpdates; ep 28 STARTs on 54), read 2026-12-19; one package with ep 25 END 51 [graft {53 (p.1-4)}].",
+   "could_not_reach": [],
+   "for_sean": "The pair is my reading, with one alternative: ep 25 END 53 kept and rearranged {51-52} on ep 26. The recommendation is END 51 on ep 25, because after ep 25 the viewer has not seen ch 51's close or ch 52, and a stored 53 would send the reader past them."
+  },
+  {
+   "ask": 2,
+   "rule": "A47",
+   "map": "held (wave 1)",
+   "value_stored": "{\"episode\":31,\"type\":\"canon\",\"anchor\":{\"episode\":31,\"chapter\":62,\"start_chapter\":60,\"chapters_adapted\":\"60-62\",\"volume\":null,\"source\":\"afg\",\"continue_chapter\":62,\"continue_kind\":\"open\",\"note\":null}}",
+   "verdict": "change",
+   "finding": "Ep 31's ch 62 is ten seconds of Enmu's scream (p.2) after ch 61's closing slash; p.1 is the title page and p.3 on is ep 32's, which STARTs on 62, and programming-cafe ends ep 31 on 61. Under A47 (two pages, page-marked by the wiki, the pages read against the captions) the END is 61 with 62 (p.1-2) in the list and partial {62}; the existence clause gives the same END. One class with asks 3 and 4: a two-page share of the next chapter at the episode's close, page-marked by the fan wiki and read page by page on the Viz scan against the captions, the next episode STARTing on that chapter.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_31",
+     "quote": "|chapters = [[Chapter 60|60]], [[Chapter 61|61]], [[Chapter 62|62]] (p.1-2)",
+     "shows": "ep 31's chapters: a two-page share of 62 at its close",
+     "lineage": "kimetsu-no-yaiba.fandom.com editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_32",
+     "quote": "|chapters = [[Chapter 62|62]] (p. 3-19), [[Chapter 63|63]], [[Chapter 64|64]] (p.1-2)",
+     "shows": "ep 32 STARTs on 62 (the stored row's START 62)",
+     "lineage": "kimetsu-no-yaiba.fandom.com editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_62",
+     "quote": "Tanjiro’s Hinokami Kagura: Clear Blue Sky has slashed the locomotive in half. Enmu, realizing that he has been decapitated, screams in horror",
+     "shows": "ch 62's opening beat in the chapter page",
+     "lineage": "kimetsu-no-yaiba.fandom.com editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZJ3A6YKQHMN1K22XPWA (images hot.planeptune.us/manga/Kimetsu-No-Yaiba/0062-007.png to -010.png)",
+     "quote": "p.1 (image 7): the title page \"Chapter 62: Ending in a Dream\", Tanjiro lying on the ground, no dialogue / p.2: the locomotive slashed, Enmu's head \"GYAAH!\" / p.3: \"Those're some death throes! Everything's shaking!\" / p.4: \"We're gonna flip!\" \"You cut off its head, so it's thrashing around!\"",
+     "shows": "the chapter's own pages (images 1-6 are vol 8's cover and front matter, read and set aside; p.1 is image 7): p.2's scream closes ep 31, p.3's \"everything's shaking\" is ep 32's 03:28",
+     "lineage": "fan scan: the Viz Media English edition as uploaded to Weeb Central (official badge), weebcentral.com / hot.planeptune.us through batch26/wcget.py (the wave's shared clock), read 2026-12-19; chapter matched by its printed title \"Chapter 62: Ending in a Dream\"; 7 page images fetched for this list, read or (vol 8's front matter) set aside, and removed; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md), and on this series ch 64 p.3 lines up with wave 1's ep 33 list \"64 (pp. 3-18)\""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kimetsu%20no%20Yaiba.%20Mugen%20Ressha-hen%20%28TV%29/%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83.S02E05.%E5%89%8D%E3%81%B8.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "18:24 ヒノカミ神楽 / 18:28 碧羅(へきら)の天(てん)！ / 18:33 ぎっ… / 18:35 ぎゃあああ！ / 18:42 ふん！ / 18:57 {\\an8}♪～",
+     "shows": "ep 31's last story beat: ch 61's closing slash, then ten seconds of Enmu's scream (ch 62 p.2) before the ED; ep 32 replays both (03:11-03:23) and goes on at 03:28 with 「すさまじい断末魔と 揺れが… 横転する！」 (p.3)",
+     "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror), read through api.github.com and raw.githubusercontent.com (robots files 404), Japanese, read 2026-12-19; not calibrated against a viewing of Sean's; the file read and removed; folder \"Kimetsu no Yaiba. Mugen Ressha-hen (TV)\", .kitsuinfo.json anilist_id 129874 (S02E05 = our row 31, S02E06 = row 32, S02E07 = row 33)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
+     "quote": "第五話 | 前へ！ | 60〜61 / 第六話 | 猗窩座 | 第8巻 | 62〜64; chapter table: 第62話 悪夢に終わる | 2-6",
+     "shows": "a second editorship ends ep 31 on 61 and files ch 62 under ep 32 alone",
+     "lineage": "programming-cafe.com (one editor's anime-to-manga table, a regular source by call 61); robots file read first and alone, then the list page by a plain fetch, 2026-12-19; chapter-level only, single-assigns a shared chapter by convention, never pages"
+    },
+    {
+     "url": "docs/rules.md#A47",
+     "quote": "a tail of at most 5 pages (or sliver / teaser / cold-open wording) of chapter X, when the next anchored episode STARTS on X, is that episode's chapter; the position stays on X-1, the tail stays in chapters_adapted and a `partial` annotation names it",
+     "shows": "the rule as it reads today; its existence clause holds the END at the furthest chapter two sources agree on where a single source's straddle mark alone credits the tail, so both readings give X-1 here",
+     "lineage": "the repo's ledger, read from disk"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "verify/demon-slayer-kimetsu-no-yaiba.md (\"ep 31 (wiki \\\"62 (p.1-2)\\\", stored END 62, stored continue note \\\"Ch 62 partially adapted\\\", programming-cafe 60〜61) … This is a class\")",
+     "today": "not a page (a repo file); the wiki and programming-cafe say so today"
+    }
+   ],
+   "value_after": "{\"episode\": 31, \"type\": \"canon\", \"anchor\": {\"episode\": 31, \"chapter\": 61, \"start_chapter\": 60, \"chapters_adapted\": \"60, 61, 62 (p.1-2)\", \"volume\": null, \"source\": \"manual\", \"continue_chapter\": 62, \"continue_kind\": \"walk\", \"note\": \"RM81 wave 2, held ask 2 (A47, one class with eps 32 and 45): ch 62's share here is its first two pages (the title page and Enmu's scream, ten seconds before the ED) and ep 32 STARTs on 62, so the END stays 61 and partial {62} names the share. The fan wiki's Episode 31 field, the Viz pages of ch 62 (p.1-4), the Netflix ja captions 18:24-18:42; programming-cafe 31 = 60-61. Volume null: the series' volume table holds one row (v18: 152-160), and the writer derives a volume from it (V11), so the table is the gap, not the anchor.\"}}",
+   "reason_after": "Ep 31 ends on ch 61 (A47): its 62 is p.1-2 (the scream; the fan wiki's Episode 31 field and the Viz pages against the Netflix ja captions) and ep 32 STARTs on 62; programming-cafe 60-61, read 2026-12-19.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 3,
+   "rule": "A47",
+   "map": "held (wave 1)",
+   "value_stored": "{\"episode\":32,\"type\":\"canon\",\"anchor\":{\"episode\":32,\"chapter\":64,\"start_chapter\":62,\"chapters_adapted\":\"62-64\",\"volume\":null,\"source\":\"afg\",\"continue_chapter\":64,\"continue_kind\":\"open\",\"note\":null}}",
+   "verdict": "change",
+   "finding": "Ep 32 closes on ch 64 p.1-2: the dust settles and Akaza says \"Don't die yet, Kyojuro\" (p.1, captions 21:26), then the wordless wounded Kyojuro (p.2), and the ED; p.3 (\"Rengoku!\") is ep 33's, which STARTs on 64 and opens its new pages there (01:43). programming-cafe lists 62-64 for ep 32 but sizes nothing, so the two-page count rests on the wiki and on my reading of the pages against the captions. Under A47 the END is 63 with 64 (p.1-2) in the list and partial {64}; START 62 holds (p.3-19, seventeen pages). One class with asks 3 and 4: a two-page share of the next chapter at the episode's close, page-marked by the fan wiki and read page by page on the Viz scan against the captions, the next episode STARTing on that chapter.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_32",
+     "quote": "|chapters = [[Chapter 62|62]] (p. 3-19), [[Chapter 63|63]], [[Chapter 64|64]] (p.1-2)",
+     "shows": "ep 32's chapters: a two-page share of 64 at its close",
+     "lineage": "kimetsu-no-yaiba.fandom.com editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_33",
+     "quote": "|chapters = [[Chapter 64|64]] (p. 3-18), [[Chapter 65|65]], [[Chapter 66|66]]",
+     "shows": "ep 33 STARTs on 64 (the stored row's START 64)",
+     "lineage": "kimetsu-no-yaiba.fandom.com editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_64",
+     "quote": "As the dust of the clash settles, Tanjiro is left speechless to see Akaza telling Kyojuro not to die yet",
+     "shows": "ch 64's opening beat in the chapter page",
+     "lineage": "kimetsu-no-yaiba.fandom.com editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZJ3JEPHF0AFFQDRYBW6 (images hot.planeptune.us/manga/Kimetsu-No-Yaiba/0064-001.png to -003.png)",
+     "quote": "p.1: the title page \"Chapter 64: The Strength of the Hashira\", Tanjiro staring, Akaza: \"Don't die yet, Kyojuro.\" / p.2: Kyojuro wounded, \"HUFF\", no dialogue / p.3: \"Rengoku! Rengoku…\" Inosuke: \"There's no opening. I can't get in.\"",
+     "shows": "the chapter's own pages: p.1-2 are the reveal ep 32 closes on; p.3's calls and Inosuke's thoughts are ep 33's (01:43-02:40)",
+     "lineage": "fan scan: the Viz Media English edition as uploaded to Weeb Central (official badge), weebcentral.com / hot.planeptune.us through batch26/wcget.py (the wave's shared clock), read 2026-12-19; chapter matched by its printed title \"Chapter 64: The Strength of the Hashira\"; 3 page images fetched for this list, read or (vol 8's front matter) set aside, and removed; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md), and on this series ch 64 p.3 lines up with wave 1's ep 33 list \"64 (pp. 3-18)\""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kimetsu%20no%20Yaiba.%20Mugen%20Ressha-hen%20%28TV%29/%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83.S02E06.%E7%8C%97%E7%AA%A9%E5%BA%A7.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "20:32 おお… やったか？　勝ったのか！ … 21:06 （炭治郎）まさか… / 21:14 そんな… / 21:23 もっと戦おう / 21:26 死ぬな 杏寿郎 / 21:34 {\\an8}♪～ … 23:05 煉獄さん… 煉獄さん！ … 23:36 （煉獄） 俺は 俺の責務を全うする！",
+     "shows": "ep 32 closes on ch 64 p.1-2 (the dust settling, Akaza's line) before the ED; its post-credits lines are a preview of ep 33 (00:01-03:05 there)",
+     "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror), read through api.github.com and raw.githubusercontent.com (robots files 404), Japanese, read 2026-12-19; not calibrated against a viewing of Sean's; the file read and removed; folder \"Kimetsu no Yaiba. Mugen Ressha-hen (TV)\", .kitsuinfo.json anilist_id 129874 (S02E05 = our row 31, S02E06 = row 32, S02E07 = row 33)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
+     "quote": "第六話 | 猗窩座 | 第8巻 | 62〜64 / 第七話 | 心を燃やせ | 65〜66; chapter table: 第64話 上弦の力・柱の力 | 2-6",
+     "shows": "a second editorship credits 64 to ep 32 (the tail exists on two lineages) and single-assigns it there; chapter-level, it sizes nothing",
+     "lineage": "programming-cafe.com (one editor's anime-to-manga table, a regular source by call 61); robots file read first and alone, then the list page by a plain fetch, 2026-12-19; chapter-level only, single-assigns a shared chapter by convention, never pages"
+    },
+    {
+     "url": "docs/rules.md#A47",
+     "quote": "a tail of at most 5 pages (or sliver / teaser / cold-open wording) of chapter X, when the next anchored episode STARTS on X, is that episode's chapter; the position stays on X-1, the tail stays in chapters_adapted and a `partial` annotation names it",
+     "shows": "the rule as it reads today; its existence clause holds the END at the furthest chapter two sources agree on where a single source's straddle mark alone credits the tail, so both readings give X-1 here",
+     "lineage": "the repo's ledger, read from disk"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "out/demon-slayer-kimetsu-no-yaiba.json flags_for_sean[0] (\"END would be 63 with ch 64 (pp. 1-2) kept as a partial\")",
+     "today": "not a page (a repo file); it holds on the pages"
+    },
+    {
+     "cite": "verify/demon-slayer-kimetsu-no-yaiba.md (\"Size: the two-page count is the wiki's alone\")",
+     "today": "not a page (a repo file); the Viz pages now confirm the two pages"
+    }
+   ],
+   "value_after": "{\"episode\": 32, \"type\": \"canon\", \"anchor\": {\"episode\": 32, \"chapter\": 63, \"start_chapter\": 62, \"chapters_adapted\": \"62 (p.3-19), 63, 64 (p.1-2)\", \"volume\": null, \"source\": \"manual\", \"continue_chapter\": 64, \"continue_kind\": \"walk\", \"note\": \"RM81 wave 2, held ask 3 (A47, one class with eps 31 and 45): ch 64's share here is its first two pages (the dust settles, Akaza's \\\"don't die yet\\\", the wounded Kyojuro) before the ED, and ep 33 STARTs on 64, so the END stays 63 and partial {64} names the share; the post-credits lines are ep 33's preview. The fan wiki's Episode 32 field, the Viz pages of ch 64 (p.1-3), the Netflix ja captions 20:32-21:26; programming-cafe 32 = 62-64 (unsized). Volume null: the series' volume table holds one row (v18: 152-160), and the writer derives a volume from it (V11), so the table is the gap, not the anchor.\"}}",
+   "reason_after": "Ep 32 ends on ch 63 (A47): its 64 is p.1-2 (the fan wiki's Episode 32 field and the Viz pages against the Netflix ja captions) and ep 33 STARTs on 64, read 2026-12-19; START 62 (p.3-19).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 4,
+   "rule": "A47",
+   "map": "held (wave 1)",
+   "value_stored": "{\"episode\":45,\"type\":\"canon\",\"anchor\":{\"episode\":45,\"chapter\":102,\"start_chapter\":98,\"chapters_adapted\":\"98-102\",\"volume\":null,\"source\":\"afg\",\"continue_chapter\":102,\"continue_kind\":\"open\",\"note\":null}}",
+   "verdict": "change",
+   "finding": "Ep 45 closes on about thirty seconds of ch 102's opening (Tanjiro sees the boy refuse Muichiro the key), which ep 46, STARTing on 102, replays and carries on from p.2; the Viz pages put the refusal on p.2 and the strike on p.3 (ep 46 00:20). programming-cafe ends ep 45 on 101, as does the wiki's own Chapter 102 infobox, so the END is 101 under A47 (and under its existence clause), with 102 (p.1-2) in the list and partial {102}. One class with asks 3 and 4: a two-page share of the next chapter at the episode's close, page-marked by the fan wiki and read page by page on the Viz scan against the captions, the next episode STARTing on that chapter.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_45",
+     "quote": "|chapters = [[Chapter 98|98]], [[Chapter 99|99]], [[Chapter 100|100]], [[Chapter 101|101]], [[Chapter 102|102]] (p. 1-2)",
+     "shows": "ep 45's chapters: a two-page share of 102 at its close",
+     "lineage": "kimetsu-no-yaiba.fandom.com editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_46",
+     "quote": "|chapters = [[Chapter 102|102]] (p. 2-19), [[Chapter 103|103]], [[Chapter 104|104]] (p. 1-3, 6-19)",
+     "shows": "ep 46 STARTs on 102 (the stored row's START 102)",
+     "lineage": "kimetsu-no-yaiba.fandom.com editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_102",
+     "quote": "Behind the trees in the forest, Tanjiro worriedly watches a young child yell at the Mist Hashira, proclaiming that he wouldn’t hand over his key and his knowledge to him.",
+     "shows": "ch 102's opening beat in the chapter page",
+     "lineage": "kimetsu-no-yaiba.fandom.com editors; read through its api.php (action=query, prop=revisions), plain client name, 2026-12-19; its episode fields and chapter pages are one lineage"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZHFD9YZ0QD8N3E4H9RE (images hot.planeptune.us/manga/Kimetsu-No-Yaiba/0102-001.png to -003.png)",
+     "quote": "p.1: the title page \"Chapter 102: Hello, Tokito\", Muichiro in the forest, no dialogue / p.2: \"Get out of here! Whatever happens, I won't give you the key! And I definitely won't tell you how to use it!\" … \"What's wrong? Are they fighting?\" \"Eavesdropping is rude.\" … \"SWIP\" / p.3: Muichiro strikes the boy, \"WHAM\"",
+     "shows": "the chapter's own pages: ep 45 closes on p.1 and the key refusal of p.2; ep 46 opens on p.2 whole (00:01-00:20) and p.3 (00:20-00:25)",
+     "lineage": "fan scan: the Viz Media English edition as uploaded to Weeb Central (official badge), weebcentral.com / hot.planeptune.us through batch26/wcget.py (the wave's shared clock), read 2026-12-19; chapter matched by its printed title \"Chapter 102: Hello, Tokito\"; 3 page images fetched for this list, read or (vol 8's front matter) set aside, and removed; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md), and on this series ch 64 p.3 lines up with wave 1's ep 33 list \"64 (pp. 3-18)\""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kimetsu%20no%20Yaiba.%20Katanakaji%20no%20Sato-hen/%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83.S04E01.%E8%AA%B0%E3%81%8B%E3%81%AE%E5%A4%A2.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "43:13 （小鉄(こてつ)）しつこいな！ いい加減にしろ … 43:33 そうだ　霞柱(かすみばしら) 時透無一郎 … 43:44 （無一郎）ほら 鍵 / 43:45 （小鉄）渡さない　これは俺の 先祖が作った大事なものなんだ！ … 44:08 （炭治郎の声）知ってる… 俺— / 44:12 見覚えがある / 44:20 ♪～",
+     "shows": "ep 45's last story beats: ch 101's last page (Tanjiro sees two figures, one the Mist Hashira) and the key refusal of ch 102 p.2, about 30 seconds, before the ED; ep 46 replays the refusal and goes on (00:01-00:28)",
+     "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror), read through api.github.com and raw.githubusercontent.com (robots files 404), Japanese, read 2026-12-19; not calibrated against a viewing of Sean's; the file read and removed; folder \"Kimetsu no Yaiba. Katanakaji no Sato-hen\", .kitsuinfo.json anilist_id 145139 (S04E01 = our row 45, S04E02 = row 46)"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
+     "quote": "刀鍛冶の里編 第一話 | 誰かの夢 | 第12巻 | 98〜101 / 第二話 | 縁壱零式 | 102〜103; chapter table: 第102話 時透くんコンニチハ | 4-2",
+     "shows": "a second editorship ends ep 45 on 101 and files ch 102 under ep 46 alone (the wiki's own Chapter 102 infobox: anime episode = 46)",
+     "lineage": "programming-cafe.com (one editor's anime-to-manga table, a regular source by call 61); robots file read first and alone, then the list page by a plain fetch, 2026-12-19; chapter-level only, single-assigns a shared chapter by convention, never pages"
+    },
+    {
+     "url": "docs/rules.md#A47",
+     "quote": "a tail of at most 5 pages (or sliver / teaser / cold-open wording) of chapter X, when the next anchored episode STARTS on X, is that episode's chapter; the position stays on X-1, the tail stays in chapters_adapted and a `partial` annotation names it",
+     "shows": "the rule as it reads today; its existence clause holds the END at the furthest chapter two sources agree on where a single source's straddle mark alone credits the tail, so both readings give X-1 here",
+     "lineage": "the repo's ledger, read from disk"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "verify/demon-slayer-kimetsu-no-yaiba.md (\"ep 45 (wiki \\\"102 (p. 1-2)\\\", stored END 102, programming-cafe 98〜101)\")",
+     "today": "not a page (a repo file); the wiki and programming-cafe say so today"
+    }
+   ],
+   "value_after": "{\"episode\": 45, \"type\": \"canon\", \"anchor\": {\"episode\": 45, \"chapter\": 101, \"start_chapter\": 98, \"chapters_adapted\": \"98, 99, 100, 101, 102 (p.1-2)\", \"volume\": null, \"source\": \"manual\", \"continue_chapter\": 102, \"continue_kind\": \"walk\", \"note\": \"RM81 wave 2, held ask 4 (A47, one class with eps 31 and 32): ch 102's share here is its opening, the title page and the boy refusing Muichiro the key (p.1-2, about thirty seconds before the ED), which ep 46 replays as it STARTs on 102, so the END stays 101 and partial {102} names the share. The fan wiki's Episode 45/46 fields, the Viz pages of ch 102 (p.1-3), the Netflix ja captions 43:13-44:12; programming-cafe 45 = 98-101, the wiki's Chapter 102 infobox (episode 46). Volume null: the series' volume table holds one row (v18: 152-160), and the writer derives a volume from it (V11), so the table is the gap, not the anchor.\"}}",
+   "reason_after": "Ep 45 ends on ch 101 (A47): its 102 is p.1-2 (the fan wiki's Episode 45 field and the Viz pages against the Netflix ja captions) and ep 46 STARTs on 102; programming-cafe 98-101, read 2026-12-19.",
+   "could_not_reach": []
+  }
+ ],
+ "repairs": [
+  {
+   "episode": 25,
+   "field": "anchor (whole row, afg → manual)",
+   "old": "{\"chapter\":53,\"start_chapter\":50,\"chapters_adapted\":\"50-51, 53\",\"volume\":null,\"source\":\"afg\",\"continue_chapter\":53,\"continue_kind\":\"open\"}",
+   "new": "{\"chapter\":51,\"start_chapter\":50,\"chapters_adapted\":\"50 (p.14-21), 51 (p.1-11), 53 (p.1-4, Shinobu's check-up, pulled forward)\",\"volume\":null,\"source\":\"manual\",\"continue_chapter\":51,\"continue_kind\":\"open\",\"note\":\"RM81 wave 2 (held ask 1, the pair with ep 26): ep 25 adapts 50 from p.14 and 51 to p.11, then plays ch 53's first four pages (Shinobu's check-up, the Hinokami Kagura question) ahead of 51's close and all of 52, which open ep 26; a moved scene never sets the position (graft {53 (p.1-4)}), so the END is 51 and the reader continues in it. The fan wiki's Episode 24/25 fields, the Crunchyroll ja track 18:01-19:43; programming-cafe 25 = 50-51.\"}",
+   "why": "Ask 1 forces it: ep 26's START 51 sits behind this row's END 53 and cannot land alone; the stored 53 would tell a reader after ep 25 to open ch 53 while ch 51's close and ch 52 are unseen. A whole row at the manual tier (P8).",
+   "sources": [
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_24",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_25",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_53",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kimetsu%20no%20Yaiba/%5BCrunchyroll%20Retime%5D%20Kimetsu%20no%20Yaiba%20-%20S01E25.ja.srt",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/"
+   ]
+  },
+  {
+   "episode": 25,
+   "field": "annotation graft (new)",
+   "old": "none",
+   "new": "graft {53 (p.1-4)}: Shinobu's check-up and the Hinokami Kagura / Flame Hashira talk, moved ahead of ch 51's close and ch 52 (ep 26's opening); first and only adapted here (ep 26 has p.5-21). Weight: significant (the scene that sends Tanjiro to Rengoku), but never the position (A12; the HxH ep 80 shape)",
+   "why": "Ask 1 forces it: the moved scene that ep 25's END 51 leaves out of the position.",
+   "sources": [
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_25",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_53"
+   ]
+  },
+  {
+   "episode": 26,
+   "field": "annotation partial (new)",
+   "old": "none",
+   "new": "partial {54 (p.1-4)}: the train arrival (the \"Lord of the Land\", the station police), a four-page share of the next chapter that ep 28, which STARTs on 54, finishes from p.5. Weight: significant, first-time pages",
+   "why": "Ask 1 forces it: A47 names the held tail with a partial annotation.",
+   "sources": [
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_26",
+    "https://api.mangaupdates.com/v1/series/36271319846"
+   ]
+  },
+  {
+   "episode": 31,
+   "field": "annotation partial (new)",
+   "old": "none",
+   "new": "partial {62 (p.1-2)}: Enmu's scream on p.2 (p.1 is the title page), ten seconds before the ED; ep 32 replays it and STARTs on 62. Weight: sliver (a cliffhanger beat ep 32 adapts in full from p.3)",
+   "why": "The ask on ep 31 forces it: A47 names the held tail with a partial annotation.",
+   "sources": [
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_31",
+    "https://weebcentral.com/chapters/01J76XYZJ3A6YKQHMN1K22XPWA"
+   ]
+  },
+  {
+   "episode": 32,
+   "field": "annotation partial (new)",
+   "old": "none",
+   "new": "partial {64 (p.1-2)}: the dust settles and Akaza's \"Don't die yet, Kyojuro\" (p.1), the wounded Kyojuro (p.2), before the ED; ep 33 STARTs on 64 and finishes it from p.3. Weight: sliver (a cliffhanger reveal ep 33 replays and carries on)",
+   "why": "The ask on ep 32 forces it: A47 names the held tail with a partial annotation.",
+   "sources": [
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_32",
+    "https://weebcentral.com/chapters/01J76XYZJ3JEPHF0AFFQDRYBW6"
+   ]
+  },
+  {
+   "episode": 45,
+   "field": "annotation partial (new)",
+   "old": "none",
+   "new": "partial {102 (p.1-2)}: the title page and the boy refusing Muichiro the key (p.1-2), about thirty seconds before the ED; ep 46 replays the refusal and STARTs on 102. Weight: sliver (a teaser ep 46 adapts properly)",
+   "why": "The ask on ep 45 forces it: A47 names the held tail with a partial annotation.",
+   "sources": [
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_45",
+    "https://weebcentral.com/chapters/01J76XYZHFD9YZ0QD8N3E4H9RE"
+   ]
+  }
+ ],
+ "flags_for_sean": [
+  "The ep 25/26 pair is one package: ep 25 END 51 with graft {53 (p.1-4)}, ep 26 START 51 / END 53 with partial {54 (p.1-4)}. The alternative (ep 25 END 53, rearranged {51-52} on ep 26) is listed in ask 1's for_sean; I recommend the package.",
+  "The fan wiki's Episode 25 field lists [[Bonus Manga]]: the post-credits 大正コソコソ噂話 at 23:11 of the track; not a numbered chapter and not placed here.",
+  "Fan scan (the Viz edition on Weeb Central) behind the page placements on all four asks, beside the fan wiki's field on each; not fan scan only. 23 Weeb Central page images across four lists (ds-ep26 10, ds-ep31 7 of which 3 were vol 8 front matter, ds-ep32 3, ds-ep45 3).",
+  "The series' volume table holds one row (v18), so every anchor here keeps volume null; the table is the backfill (wave 1's verifier said the same)."
+ ]
+}

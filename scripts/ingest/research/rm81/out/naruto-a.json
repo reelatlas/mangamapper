@@ -1,0 +1,1541 @@
+{
+ "series_id": "naruto",
+ "asks_answered": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  13,
+  14,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24
+ ],
+ "summary": "Of 21 asks: 5 kept, 14 changed, 1 retired (ep 97's chapterless graft), 1 not settled (ep 99's partial {177}). The strongest finding: five stored ENDs or spans misplace a chapter boundary, read on the Hulu Japanese tracks against Weeb Central's pages: ep 62 ends on ch 104 (not 105), ep 80 on ch 139 (the funeral is 139), ep 87 on ch 152 (not 151), ep 94 starts on 166 (ch 165 is mostly ep 93's) and ep 98 holds only the openings of 173 and 174, so its continue is 174, not 175.",
+ "rulings": [
+  {
+   "ask": 1,
+   "rule": "A3",
+   "map": "applied/batch-10",
+   "value_stored": "{\"episode\":84,\"chapter\":146,\"start_chapter\":145,\"chapters_adapted\":\"145, 146\",\"volume\":16,\"source\":\"manual\",\"note\":\"research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): Sasuke vs Itachi hotel fight; 3 sources identical. listfist + animefillerguide + narutopedia\"}",
+   "verdict": "change",
+   "finding": "Ep 84 opens on ch 145's first beat (Naruto at the door sees Itachi's Sharingan, the beat ep 83 ends on) and ends on ch 146's last (Jiraiya's entrance stopping Kisame); Narutopedia's field reads 145, 146 and the Japanese track holds both beats, so END 146, START 145 and the list stand. The ruled volume 16 is wrong: ch 145 opens volume 17 (en-WP's volume list; the scan's folios agree: ch 152's first story page is folio 147 of its volume, seven chapters into a volume that opens at folio 7), and the stored row already holds v17, the table's value (V11).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Roar%2C_Chidori%21_Brother_vs._Brother%21",
+     "quote": "|chapters=145, 146",
+     "shows": "Narutopedia places chs 145-146 in ep 84.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S04E84.%E3%80%90%E7%B6%B1%E6%89%8B%E6%8D%9C%E7%B4%A2%E7%B7%A8%E3%80%91.%E5%94%B8%E3%82%8C%E5%8D%83%E9%B3%A5.%E5%90%A0%E3%81%88%E3%82%8D%E3%82%B5%E3%82%B9%E3%82%B1.WEB-DL.Hulu.ja.srt",
+     "quote": "00:01:43 《サスケの写輪眼とおんなじ》 … 00:20:44 口説き落とすがめっぽう得意！ / ってな … 00:20:55 己の色香で 女がはしゃぐ！",
+     "shows": "The episode opens on Naruto facing Itachi's Sharingan and closes on Jiraiya's entrance chant (events only, no chapter named).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Together_with_Hatred%E2%80%A6%21%21",
+     "quote": "As Kisame moves to incapacitate him, Jiraiya appears and stops the attack.",
+     "shows": "Ch 146 ends on Jiraiya's arrival, the episode's last scene; ch 147 opens on Naruto mocking his entrance, which ep 85 opens on.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=List_of_Naruto_chapters_(Part_I)",
+     "quote": "| VolumeNumber=17 … | ChapterList= … #<li value=\"145\">{{nihongo|\"Memories of Despair\"|絶望の記憶|\"Zetsubō no kioku\"}}</li> (nine entries, 145-153)",
+     "shows": "Volume 17 opens on ch 145 and holds 145-153, as the context's volume table has it.",
+     "lineage": "en.wikipedia.org (List of Naruto chapters (Part I)), its MediaWiki API (wikitext), read 2026-12-19; the lineage our volume table was written from"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZY17K9418CZJNVNS6WZ",
+     "quote": "ch 152, image 18 of 20: folio 164, 'I've only managed to make a hole in it.'",
+     "shows": "Ch 152's p.18 is folio 164, so its p.1 is folio 147: consistent with volume 17 opening on ch 145 at folio 7.",
+     "lineage": "fan scan: uploader not named on the site (the pages carry Viz's English text), Weeb Central through batch26/wcget.py, read 2026-12-19; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md); each chapter matched by its title page or its events; a page is the chapter's story page, fixed from a printed folio where one is named"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-10.ts",
+     "today": "not a page (a repo file; moved to scripts/ingest/history/apply-research-batch-10.ts, read: it holds the row verbatim and no source text)"
+    },
+    {
+     "cite": "scratchpad batch10/naruto.json (session scratchpad, not on disk)",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    },
+    {
+     "cite": "docs/changelog.md §12.29",
+     "today": "not a page (a § entry)"
+    }
+   ],
+   "value_after": {
+    "episode": 84,
+    "chapter": 146,
+    "start_chapter": 145,
+    "chapters_adapted": "145, 146",
+    "volume": 17,
+    "source": "manual",
+    "note": "RM81 wave 2 (2026-12-19): Itachi at the inn, from Naruto facing his Sharingan (ch 145) to Jiraiya's entrance (ch 146's last beat). Narutopedia's field and the Japanese track; volume from the table (v17 = 145-153)."
+   },
+   "reason_after": "Ep 84 adapts chs 145-146, from Naruto facing Itachi's Sharingan to Jiraiya's entrance (Narutopedia's field, the Hulu Japanese track read against Narutopedia's chapter pages); volume 17 by the volume table (en-WP: 145-153).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 2,
+   "rule": "A3",
+   "map": "applied/batch-10",
+   "value_stored": "{\"episode\":87,\"chapter\":151,\"start_chapter\":151,\"chapters_adapted\":\"151\",\"volume\":17,\"source\":\"manual\",\"note\":\"research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): single-chapter ep (water-balloon training). 3 sources\"}",
+   "verdict": "change",
+   "finding": "Ep 87 adapts ch 151 whole (the stalled balloon, the three-days vow, the cat, the pop) and then ch 152 up to its p.18: the two-handed pop, the rubber-ball second step and Naruto only making a hole in it (scan p.18, folio 164: 'I've only managed to make a hole in it' = the track's 20:19 'ほう 少しは進歩があったようだのう'). Ch 152's last two pages, Jiraiya drawing the mark on Naruto's palm, open ep 88 (its track at 03:37-05:22). So END 152, open (C1); the stored END 151 with list '151' misses most of 152. Narutopedia's field reads 151, 152, 153; listfist (cross-check) reads 151.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Keep_on_Training%3A_Pop_Goes_the_Water_Balloon%21",
+     "quote": "|chapters=151 ,152, 153",
+     "shows": "Narutopedia places chs 151-153 in ep 87 (153's mark lesson is ep 88's on the track).",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S04E87.%E3%80%90%E7%B6%B1%E6%89%8B%E6%8D%9C%E7%B4%A2%E7%B7%A8%E3%80%91.%E6%A0%B9%E6%80%A7.%E5%89%B2%E3%82%8C%E3%82%8D%E6%B0%B4%E9%A2%A8%E8%88%B9.WEB-DL.Hulu.ja.srt",
+     "quote": "00:10:59 第1段階 クリアだってばよ！ … 00:13:45 ええ では / これから第2段階に入る … 00:20:19 ほう 少しは進歩があったようだのう",
+     "shows": "The episode holds the first step's clearing, the second step's start and Jiraiya's 'some progress' at the hole (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Second_Step",
+     "quote": "Naruto once again struggles with the step as he cannot burst the ball, only managing to create a hole in it. Content with this development, Jiraiya draws a mark on the palm of his hand to help.",
+     "shows": "Ch 152 runs from the two-handed pop to the hole and closes on the palm mark.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZY17K9418CZJNVNS6WZ",
+     "quote": "ch 152, image 18 of 20, folio 164: 'Humph! I've only managed to make a hole in it.' / 'Ho... it looks like you've made some progress...'",
+     "shows": "The hole is p.18; pp.19-20 are left for the mark.",
+     "lineage": "fan scan: uploader not named on the site (the pages carry Viz's English text), Weeb Central through batch26/wcget.py, read 2026-12-19; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md); each chapter matched by its title page or its events; a page is the chapter's story page, fixed from a printed folio where one is named"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S04E88.%E3%80%90%E7%B6%B1%E6%89%8B%E6%8D%9C%E7%B4%A2%E7%B7%A8%E3%80%91.%E6%9C%A8%E3%83%8E%E8%91%89%E3%83%9E%E3%83%BC%E3%82%AF%E3%81%A8%E9%A1%8D%E5%BD%93%E3%81%A6.WEB-DL.Hulu.ja.srt",
+     "quote": "00:03:44 お前 アカデミーで / 集中力がないと怒られたタイプだろう？ … 00:05:22 これから練ったチャクラを / 右手にため込む時は",
+     "shows": "Ep 88 holds the palm-mark lesson, ch 152's close (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://listfist.com/list-of-naruto-episode-to-chapter-conversion",
+     "quote": "87 | Keep on Training: Pop Goes the Water Balloon! | 151",
+     "shows": "An aggregator's dissent (cross-check only): it gives 151 alone.",
+     "lineage": "listfist.com (a WordPress list blog: an aggregator, cross-check only under R3, never one of the two lineages), plain fetch after its robots file (User-agent: * / Crawl-Delay: 20), read 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-10.ts",
+     "today": "not a page (a repo file; moved to scripts/ingest/history/apply-research-batch-10.ts, read: it holds the row verbatim and no source text)"
+    },
+    {
+     "cite": "scratchpad batch10/naruto.json (session scratchpad, not on disk)",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    },
+    {
+     "cite": "docs/changelog.md §12.29",
+     "today": "not a page (a § entry)"
+    }
+   ],
+   "value_after": {
+    "episode": 87,
+    "chapter": 152,
+    "start_chapter": 151,
+    "chapters_adapted": "151, 152 (p.1-18: the two-handed pop, the rubber ball, the hole)",
+    "volume": 17,
+    "source": "manual",
+    "note": "RM81 wave 2 (2026-12-19): ch 151 whole and ch 152 to the hole Naruto makes in the rubber ball (p.18); 152's last two pages, the palm mark, open ep 88 (C1: read on in 152). Narutopedia's field, the Japanese track, the scan's p.18."
+   },
+   "reason_after": "Ep 87 adapts ch 151 and ch 152 to p.18 (the hole in the rubber ball); 152's palm-mark close is ep 88's (Narutopedia's field, the Hulu Japanese track, Weeb Central's ch 152 p.18 at folio 164).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 3,
+   "rule": "A3",
+   "map": "applied/batch-10",
+   "value_stored": "{\"episode\":91,\"chapter\":160,\"start_chapter\":159,\"chapters_adapted\":\"159, 160\",\"volume\":18,\"source\":\"manual\",\"note\":\"research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): First Hokage's necklace bet. 3 sources\"}",
+   "verdict": "keep",
+   "finding": "Ep 91 opens on ch 159 (Tsunade's fissure swallowing the Rasengan; ep 90 ends on Naruto readying it, ch 158's close) and holds 159 and 160 whole by their beats (the bet, the drink with Jiraiya, Shizune's story of the necklace). Narutopedia's field adds 161: the episode's last minute is Tsunade recalling Orochimaru's offer (20:15-20:35), the recollection that opens ch 161, under a minute and flashback-worded, while ep 92 opens on 161's training week; by A47's sense that scrap is not an END. One written lineage (Narutopedia) plus my own match of the track to its chapter pages: medium.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Inheritance%21_The_Necklace_of_Death%21",
+     "quote": "|chapters=159, 160, 161",
+     "shows": "Narutopedia places 159-161 in ep 91.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S04E91.%E3%80%90%E7%B6%B1%E6%89%8B%E6%8D%9C%E7%B4%A2%E7%B7%A8%E3%80%91.%E5%88%9D%E4%BB%A3%E7%81%AB%E5%BD%B1%E3%81%AE%E9%81%BA%E7%94%A3.%E6%AD%BB%E3%82%92%E5%91%BC%E3%81%B6%E9%A6%96%E9%A3%BE%E3%82%8A.WEB-DL.Hulu.ja.srt",
+     "quote": "00:15:36 久々に こいつと飲みたいんでの … 00:19:55 お前の愛した弟と男を / 生き返らせてあげるわ … 00:20:35 綱手",
+     "shows": "The drink with Jiraiya (ch 159), then a closing recollection of Orochimaru's offer (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Necklace_of_Death%E2%80%A6%21%21",
+     "quote": "Shizune tells Naruto about why she is now so pessimistic and why her necklace is so important.",
+     "shows": "Ch 160's Nawaki and Dan story is ep 91's Shizune scene.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Tsunade%27s_Decision%21%21",
+     "quote": "Tsunade thinks about Orochimaru's offer to revive Dan and Nawaki and, in turn, her time with them when they were alive.",
+     "shows": "Ch 161 opens on the recollection ep 91 ends on.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S04E92.%E3%80%90%E7%B6%B1%E6%89%8B%E6%8D%9C%E7%B4%A2%E7%B7%A8%E3%80%91.YES%E3%81%8BNO%E3%81%8B.%E3%83%84%E3%83%8A%E3%83%87%E3%81%AE%E5%9B%9E%E7%AD%94.WEB-DL.Hulu.ja.srt",
+     "quote": "00:02:23 ぜってえ今度こそは！ … 00:05:29 これまでに覚えたものを / 100％出し切り それを留める",
+     "shows": "Ep 92 opens on Naruto's training week, the body of ch 161 (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-10.ts",
+     "today": "not a page (a repo file; moved to scripts/ingest/history/apply-research-batch-10.ts, read: it holds the row verbatim and no source text)"
+    },
+    {
+     "cite": "scratchpad batch10/naruto.json (session scratchpad, not on disk)",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    },
+    {
+     "cite": "docs/changelog.md §12.29",
+     "today": "not a page (a § entry)"
+    }
+   ],
+   "value_after": {
+    "episode": 91,
+    "chapter": 160,
+    "start_chapter": 159,
+    "chapters_adapted": "159, 160",
+    "volume": 18,
+    "source": "manual",
+    "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): First Hokage's necklace bet. 3 sources"
+   },
+   "reason_after": "Ep 91 adapts chs 159-160 whole; its last minute recalls Orochimaru's offer, ch 161's opening recollection, a scrap ep 92 picks up (Narutopedia's field, the Hulu Japanese track read against Narutopedia's chapter pages).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 4,
+   "rule": "A3",
+   "map": "applied/batch-10",
+   "value_stored": "{\"episode\":94,\"chapter\":167,\"start_chapter\":165,\"chapters_adapted\":\"165, 166, 167\",\"volume\":19,\"source\":\"manual\",\"note\":\"research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): Rasengan vs Kabuto; majority of 165 here. 3 sources\"}",
+   "verdict": "change",
+   "finding": "Ch 165 is ep 93's in the main, not ep 94's: ep 93's track carries its blood trick, Kabuto's spy reveal, Naruto's failed attack and Jiraiya's 'Shizune takes the glasses, I take Orochimaru' (20:27-20:35, p.14), and ep 94's new material starts at p.15 (folio 62: 'You and Piggy stay here and protect Tsunade') through the summonings, five pages. Under A10 a leading share of at most five pages is not the START, so ep 94's START is 166 and 165 stays in its list as its closing pages; END 167 (the Rasengan to Kabuto, ep 94's close) stands. The note's 'majority of 165 here' is refuted.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Attack%21_Fury_of_the_Rasengan%21",
+     "quote": "|chapters=165, 166, 167",
+     "shows": "Narutopedia places 165-167 in ep 94 (and 163-165 in ep 93).",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Breakdown%21_The_Deal_is_Off%21",
+     "quote": "|chapters=163, 164, 165",
+     "shows": "Narutopedia also places 165 in ep 93.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S04E93.%E3%80%90%E7%B6%B1%E6%89%8B%E6%8D%9C%E7%B4%A2%E7%B7%A8%E3%80%91.%E4%BA%A4%E6%B8%89%E6%B1%BA%E8%A3%82.WEB-DL.Hulu.ja.srt",
+     "quote": "00:13:51 あんた 血が怖いんだろ？ … 00:16:21 こいつは大蛇丸の部下だよ … 00:20:27 眼鏡はシズネ お前がやれ / 00:20:35 大蛇丸は わしがやる！",
+     "shows": "Ep 93 holds the blood trick, the spy reveal and Jiraiya's pairings (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S04E94.%E3%80%90%E7%B6%B1%E6%89%8B%E6%8D%9C%E7%B4%A2%E7%B7%A8%E3%80%91.%E3%81%8F%E3%82%89%E3%81%88.%E6%80%92%E3%82%8A%E3%81%AE%E8%9E%BA%E6%97%8B%E4%B8%B8.WEB-DL.Hulu.ja.srt",
+     "quote": "00:03:07 じゃあさ 俺は 俺は？ … 00:03:46 影分身は使うな / まるで意味がないからのう … 00:06:55 なんで おめえが出てくるんじゃ",
+     "shows": "Ep 94's new material opens on Naruto's 'what about me?' and the clone warning, then Gamakichi (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZY1YD25RBVAA1D0VAQN",
+     "quote": "ch 165, image 15 of 19, folio 62: 'Hey! What about me?' / 'You and Piggy stay here and protect Tsunade.'; image 16: 'Don't use doppelgangers. They're useless in this case.'",
+     "shows": "Ep 94's share of ch 165 begins at p.15 (p.1 = folio 48), so it is pp.15-19, five pages.",
+     "lineage": "fan scan: uploader not named on the site (the pages carry Viz's English text), Weeb Central through batch26/wcget.py, read 2026-12-19; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md); each chapter matched by its title page or its events; a page is the chapter's story page, fixed from a printed folio where one is named"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Naruto%2C_Attack%21%21",
+     "quote": "They all split up; Shizune will fight Kabuto, while Jiraiya will fight Orochimaru, and Naruto will protect Tsunade … he only manages to summon Gamakichi.",
+     "shows": "Ch 165 closes on the pairings and the summonings.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-10.ts",
+     "today": "not a page (a repo file; moved to scripts/ingest/history/apply-research-batch-10.ts, read: it holds the row verbatim and no source text)"
+    },
+    {
+     "cite": "scratchpad batch10/naruto.json (session scratchpad, not on disk)",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    },
+    {
+     "cite": "docs/changelog.md §12.29",
+     "today": "not a page (a § entry)"
+    }
+   ],
+   "value_after": {
+    "episode": 94,
+    "chapter": 167,
+    "start_chapter": 166,
+    "chapters_adapted": "165 (closing pages, p.15-19: Jiraiya's assignments, the snakes and Gamakichi summoned), 166, 167",
+    "volume": 19,
+    "source": "manual",
+    "note": "RM81 wave 2 (2026-12-19): ch 165's closing pages (p.15-19), then 166-167 to Naruto's Rasengan on Kabuto; the bulk of 165 (the blood trick to Jiraiya's pairings, p.1-14) is ep 93's. A10: a five-page lead is not the START. Narutopedia's field, the Japanese tracks of eps 93-94, the scan's p.15 at folio 62."
+   },
+   "reason_after": "Ep 94 adapts ch 165's closing pages (p.15-19), 166 and 167; 165's p.1-14 are ep 93's, so START is 166 under A10 (Narutopedia's fields for eps 93-94, the Hulu Japanese tracks, Weeb Central's ch 165 p.15 at folio 62).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 5,
+   "rule": "A3",
+   "map": "applied/batch-10",
+   "value_stored": "{\"episode\":96,\"chapter\":171,\"start_chapter\":170,\"chapters_adapted\":\"170, 171\",\"volume\":19,\"source\":\"manual\",\"note\":\"research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): Sannin showdown climax; matches animestoryguide arc bound. 4 sources\"}",
+   "verdict": "keep",
+   "finding": "Ep 96 opens on ch 170 (the three summons appear, Gamakichi and Gamatatsu greet their father, Katsuyu carries Naruto to Shizune) and ends on ch 171's last beat (Tsunade's kiss on Naruto's forehead, the return to Konoha); ep 95 ends on the hand signs that close ch 169. Narutopedia's field reads 170, 171. One written lineage plus my match of the track to its chapter pages: medium; the old 'animestoryguide arc bound' was not read (its robots file was read; it is a cross-check only).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Deadlock%21_Sannin_Showdown%21",
+     "quote": "|chapters=170, 171",
+     "shows": "Narutopedia places 170-171 in ep 96.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S04E96.%E3%80%90%E7%B6%B1%E6%89%8B%E6%8D%9C%E7%B4%A2%E7%B7%A8%E3%80%91.%E4%B8%89%E3%81%99%E3%81%8F%E3%81%BF%E3%81%AE%E6%88%A6%E3%81%84.WEB-DL.Hulu.ja.srt",
+     "quote": "00:01:48 あっ 父ちゃん！ … 00:03:47 カツユ そこのガキを / シズネのところに連れて行け … 00:20:12 よーし じゃあ帰るか 木ノ葉の里に",
+     "shows": "Opens on the summons' greeting and Katsuyu taking Naruto to Shizune; closes on the departure for Konoha (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=A_Three-Way_Deadlock_of_Offence_and_Defence%21%21",
+     "quote": "Orochimaru summons Manda, Tsunade summons Katsuyu, and Jiraiya summons Gamabunta. Gamakichi and Gamatatsu say hello to their father; Tsunade has Katsuyu take Naruto to Shizune",
+     "shows": "Ch 170 opens on the beats ep 96 opens on.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Successor",
+     "quote": "Rather than defeat him, Tsunade kisses him on the forehead. They head back to Konoha",
+     "shows": "Ch 171 closes on ep 96's last beats.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S04E95.%E3%80%90%E7%B6%B1%E6%89%8B%E6%8D%9C%E7%B4%A2%E7%B7%A8%E3%80%91.%E4%BA%94%E4%BB%A3%E7%9B%AE%E7%81%AB%E5%BD%B1.%E5%91%BD%E3%82%92%E8%B3%AD%E3%81%91%E3%81%9F%E9%97%98%E3%81%84.WEB-DL.Hulu.ja.srt",
+     "quote": "00:19:24 亥 戌 酉 申 未",
+     "shows": "Ep 95 ends on the summoning hand signs (ch 169's close), so ep 96 opens on 170.",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-10.ts",
+     "today": "not a page (a repo file; moved to scripts/ingest/history/apply-research-batch-10.ts, read: it holds the row verbatim and no source text)"
+    },
+    {
+     "cite": "scratchpad batch10/naruto.json (session scratchpad, not on disk)",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    },
+    {
+     "cite": "docs/changelog.md §12.29",
+     "today": "not a page (a § entry)"
+    }
+   ],
+   "value_after": {
+    "episode": 96,
+    "chapter": 171,
+    "start_chapter": 170,
+    "chapters_adapted": "170, 171",
+    "volume": 19,
+    "source": "manual",
+    "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): Sannin showdown climax; matches animestoryguide arc bound. 4 sources"
+   },
+   "reason_after": "Ep 96 adapts chs 170-171, from the three summons to Tsunade's kiss and the return (Narutopedia's field, the Hulu Japanese track read against Narutopedia's chapter pages).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 6,
+   "rule": "A3",
+   "map": "applied/batch-10",
+   "value_stored": "{\"episode\":98,\"chapter\":174,\"start_chapter\":172,\"chapters_adapted\":\"172, 173, 174\",\"volume\":19,\"source\":\"manual\",\"note\":\"research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): Tsunade's diagnosis of Lee; 174 tail uncertain — MEDIUM. 3 sources\"}",
+   "verdict": "change",
+   "finding": "Ep 98 adapts ch 172 (Tsunade's return, Shikamaru's grumbling, Neji's birds, her healing of Kakashi and Sasuke), ch 174's opening (pp.1-7, Naruto's lunch with Iruka about the village's missions, 15:31-17:07; scan p.7 shows Naruto running off) and ch 173's opening (Tsunade's diagnosis of Lee, 17:48-20:50), in that screen order. Ch 173's later scenes (Team 10's lunch, which ch 173's own trivia says 'was adapted to episode 107', Sasuke's brooding, the Sound Four sent) and ch 174 after p.7 (Team 10 after lunch, Sasuke's challenge) are not in the track; ep 107 holds them. So the stored bare '172, 173, 174', which the walk reads as all three finished, is wrong: 173 and 174 are parts, and END 174 stands open (A4; the lunch is a seven-page first-time scene, not a scrap).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Tsunade%27s_Warning%3A_Ninja_No_More%21",
+     "quote": "|chapters=172, 173, 174",
+     "shows": "Narutopedia places 172-174 in ep 98.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S04E98.%E3%80%90%E7%B6%B1%E6%89%8B%E6%8D%9C%E7%B4%A2%E7%B7%A8%E3%80%91.%E5%BF%8D%E8%80%85%E3%82%92%E8%BE%9E%E3%82%81%E3%82%8D.%E3%83%84%E3%83%8A%E3%83%87%E3%81%AE%E9%80%9A%E5%91%8A.WEB-DL.Hulu.ja.srt",
+     "quote": "00:12:43 サスケくんを 助けてあげてください … 00:16:23 三代目をはじめ / 多くの優秀な忍を失って … 00:16:45 病み上がりのカカシ先生にすら / 任務の話がいくだろう … 00:17:48 重要な神経系の周辺に / 骨の破片が多数 … 00:19:37 忍を辞めて 別の道を探った方がいい",
+     "shows": "The healing (172), Iruka's lunch talk (174's opening), Tsunade's verdict on Lee (173's opening) (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Those_Suffering",
+     "quote": "The part of Team 10 having lunch was adapted to episode 107 in the anime due to filler episodes taking place first.",
+     "shows": "Narutopedia's own trivia moves part of ch 173 to ep 107.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Feelings%2C_Each_One%E2%80%A6%21",
+     "quote": "Naruto thinks about his lunch with Iruka. Iruka is happy with Naruto's development, but informs him that he will now need to start doing actual work. … Naruto visits Sasuke in the hospital. Because so many others have shown a special interest in Naruto, Sasuke demands that they fight each other.",
+     "shows": "Ch 174 opens on Iruka's lunch and closes on Sasuke's challenge.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZY14V851Z5V8SM756X3",
+     "quote": "ch 174, image 5: Iruka: 'Naruto... Konoha's in big trouble.' 'If we turn down a mission... it's like saying the village is weak.'; image 7: Naruto: 'All right! Here I come!' and a sky panel",
+     "shows": "Iruka's lunch runs to p.7, where Naruto runs off and the chapter turns to Team 10 (image 1 the title page).",
+     "lineage": "fan scan: uploader not named on the site (the pages carry Viz's English text), Weeb Central through batch26/wcget.py, read 2026-12-19; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md); each chapter matched by its title page or its events; a page is the chapter's story page, fixed from a printed folio where one is named"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-10.ts",
+     "today": "not a page (a repo file; moved to scripts/ingest/history/apply-research-batch-10.ts, read: it holds the row verbatim and no source text)"
+    },
+    {
+     "cite": "scratchpad batch10/naruto.json (session scratchpad, not on disk)",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    },
+    {
+     "cite": "docs/changelog.md §12.29",
+     "today": "not a page (a § entry)"
+    }
+   ],
+   "value_after": {
+    "episode": 98,
+    "chapter": 174,
+    "start_chapter": 172,
+    "chapters_adapted": "172, 173 (its opening: Tsunade's examination of Lee and her verdict that he give up being a ninja), 174 (p.1-7: Naruto's lunch with Iruka)",
+    "volume": 20,
+    "source": "manual",
+    "note": "RM81 wave 2 (2026-12-19): ch 172, ch 174's opening (Iruka's lunch, p.1-7) and ch 173's opening (Lee's diagnosis); 173's later scenes and 174 after p.7 are ep 107's (ch 173's trivia; the track). Narutopedia's field, the Japanese track, the scan's p.7."
+   },
+   "reason_after": "Ep 98 adapts ch 172, ch 174's opening (p.1-7, Iruka's lunch) and ch 173's opening (Lee's diagnosis); the rest of 173-174 is ep 107's (Narutopedia's field and ch 173 trivia, the Hulu Japanese track, Weeb Central's ch 174 p.5-7).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 7,
+   "rule": "C2",
+   "map": "applied/batch-10",
+   "value_stored": "{\"episode\":98,\"continue_chapter\":175}",
+   "verdict": "change",
+   "finding": "The reason's premise ('174 tail uncertain', read from 175) is answered by ask 6: ep 98 holds only ch 174's opening (p.1-7), and 174's remaining pages, with 173's later scenes, are first adapted in ep 107. A reader stopping after ep 98 opens the book in 174, not 175 (C1: the END while it is open). That is the coverage walk's own value from ask 6's sentence, so the row needs no hand-set continue: it lands as a release to the healer once ask 6 lands.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S04E98.%E3%80%90%E7%B6%B1%E6%89%8B%E6%8D%9C%E7%B4%A2%E7%B7%A8%E3%80%91.%E5%BF%8D%E8%80%85%E3%82%92%E8%BE%9E%E3%82%81%E3%82%8D.%E3%83%84%E3%83%8A%E3%83%87%E3%81%AE%E9%80%9A%E5%91%8A.WEB-DL.Hulu.ja.srt",
+     "quote": "00:15:52 ナルト … 00:16:55 お前も 綱手様を助けて 里のために / 任務をこなさなきゃ駄目だ",
+     "shows": "Ep 98's only ch 174 scene is Iruka's lunch (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZY14V851Z5V8SM756X3",
+     "quote": "ch 174, image 7: 'All right! Here I come!' then the chapter turns to Team 10",
+     "shows": "Ch 174 goes on past p.7, past what ep 98 shows.",
+     "lineage": "fan scan: uploader not named on the site (the pages carry Viz's English text), Weeb Central through batch26/wcget.py, read 2026-12-19; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md); each chapter matched by its title page or its events; a page is the chapter's story page, fixed from a printed folio where one is named"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Feelings%2C_Each_One%E2%80%A6%21",
+     "quote": "Naruto visits Sasuke in the hospital. Because so many others have shown a special interest in Naruto, Sasuke demands that they fight each other. Naruto accepts.",
+     "shows": "Ch 174's close, which ep 98's track does not hold.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-10.ts",
+     "today": "not a page (a repo file; moved to scripts/ingest/history/apply-research-batch-10.ts, read: it holds the row verbatim and no source text)"
+    },
+    {
+     "cite": "scratchpad batch10/naruto.json (session scratchpad, not on disk)",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    },
+    {
+     "cite": "docs/changelog.md §12.29",
+     "today": "not a page (a § entry)"
+    }
+   ],
+   "value_after": {
+    "episode": 98,
+    "continue_chapter": 174
+   },
+   "reason_after": "Ep 98 ends with ch 174 open (only its p.1-7, Iruka's lunch, aired), so the walk's continue is 174 (C1) from ask 6's sentence; no curated value is needed (lib/continues.ts: a value the walk derives is released, never curated).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 8,
+   "rule": "A43",
+   "map": "applied/batch-10",
+   "value_stored": "{\"episodes\":[92,93],\"kind\":\"partial\",\"chapters\":\"163\",\"note\":\"research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): split across boundary; 164/165 seam soft\"}",
+   "verdict": "keep",
+   "finding": "Ch 163 is split between eps 92 and 93: ep 92 ends on its opening (Tsunade about to heal Orochimaru, Kabuto stops her: 20:27-20:53 'ここにきて私を裏切るなんて…'), and ep 93 opens on the rest (Kabuto naming her killing intent, Tsunade's reasons). Narutopedia's fields put 163 in both (92: 161-163; 93: 163-165). The note's '164/165 seam soft' is now measured (ask 4): ch 165's p.1-14 are ep 93's and p.15-19 ep 94's. One written lineage plus my match of the tracks: medium.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=A_Dubious_Offer%21_Tsunade%27s_Choice%21",
+     "quote": "|chapters=161, 162, 163",
+     "shows": "Narutopedia places 163 in ep 92.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Breakdown%21_The_Deal_is_Off%21",
+     "quote": "|chapters=163, 164, 165",
+     "shows": "Narutopedia places 163 in ep 93.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S04E92.%E3%80%90%E7%B6%B1%E6%89%8B%E6%8D%9C%E7%B4%A2%E7%B7%A8%E3%80%91.YES%E3%81%8BNO%E3%81%8B.%E3%83%84%E3%83%8A%E3%83%87%E3%81%AE%E5%9B%9E%E7%AD%94.WEB-DL.Hulu.ja.srt",
+     "quote": "00:20:53 ここにきて私を裏切るなんて…",
+     "shows": "Ep 92 ends on Kabuto's interruption (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S04E93.%E3%80%90%E7%B6%B1%E6%89%8B%E6%8D%9C%E7%B4%A2%E7%B7%A8%E3%80%91.%E4%BA%A4%E6%B8%89%E6%B1%BA%E8%A3%82.WEB-DL.Hulu.ja.srt",
+     "quote": "00:02:07 チャクラに / 殺気がみなぎっていました … 00:03:01 もう一度でいいから 触れたかった",
+     "shows": "Ep 93 opens on Kabuto naming the killing intent and Tsunade's reasons (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Undecayed%E2%80%A6%21%21",
+     "quote": "At the last moment, they are stopped by Kabuto. … Kabuto explains that her jutsu was filled with killing intent",
+     "shows": "Both halves are ch 163's.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-10.ts",
+     "today": "not a page (a repo file; moved to scripts/ingest/history/apply-research-batch-10.ts, read: it holds the row verbatim and no source text)"
+    },
+    {
+     "cite": "scratchpad batch10/naruto.json (session scratchpad, not on disk)",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    },
+    {
+     "cite": "docs/changelog.md §12.29",
+     "today": "not a page (a § entry)"
+    }
+   ],
+   "value_after": {
+    "episodes": [
+     92,
+     93
+    ],
+    "kind": "partial",
+    "chapters": "163",
+    "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): split across boundary; 164/165 seam soft"
+   },
+   "reason_after": "Ch 163 is split: ep 92 ends on Kabuto stopping Tsunade, ep 93 opens on his reading of her intent (Narutopedia's fields for both episodes, the Hulu Japanese tracks). The 165 seam is ask 4's (p.1-14 ep 93, p.15-19 ep 94).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 9,
+   "rule": "A43",
+   "map": "applied/batch-10",
+   "value_stored": "{\"episodes\":[97],\"kind\":\"graft\",\"chapters\":null,\"note\":\"research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): all-filler hot-spring ep between chs 171 and 172\"}",
+   "verdict": "retire",
+   "finding": "Ep 97 is anime-original end to end: ja-WP sets its title in bold, its mark for an anime-original story; Narutopedia's page carries no chapters field and its synopsis is the Akagi gang's debt-collecting, a story no chapter has; the track's lines are that story throughout. A graft is a moved scene from the source; this one names no chapter, so it records nothing: a filler row with zero standing needs no annotation (T27).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_(%E3%82%A2%E3%83%8B%E3%83%A1)",
+     "quote": "|8月18日||97||colspan=\"2\"|'''ナルトの湯けむり珍道中'''",
+     "shows": "ja-WP bolds ep 97; its key: 「サブタイトルが'''太字'''の回はアニメ版オリジナルストーリー。」",
+     "lineage": "ja.wikipedia.org (NARUTO -ナルト- (アニメ), 各話リスト), its MediaWiki API (wikitext), read 2026-12-19"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Kidnapped%21_Naruto%27s_Hot_Spring_Adventure%21",
+     "quote": "Naruto Uzumaki learns that the two are Senta and Bunzō (two members of the Akagi gang) who cannot return home unless they collect Tsunade's debts",
+     "shows": "Narutopedia's ep 97: an original story, no chapters field on the page.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S04E97.%E3%80%90%E7%B6%B1%E6%89%8B%E6%8D%9C%E7%B4%A2%E7%B7%A8%E3%80%91.%E3%83%8A%E3%83%AB%E3%83%88%E3%81%AE%E6%B9%AF%E3%81%91%E3%82%80%E3%82%8A%E7%8F%8D%E9%81%93%E4%B8%AD.WEB-DL.Hulu.ja.srt",
+     "quote": "00:06:15 赤城の山を旅立ちやした … 00:10:45 これまでの借金 / 耳を揃えて返してもらおう",
+     "shows": "The track is the Akagi debt story (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-10.ts",
+     "today": "not a page (a repo file; moved to scripts/ingest/history/apply-research-batch-10.ts, read: it holds the row verbatim and no source text)"
+    },
+    {
+     "cite": "scratchpad batch10/naruto.json (session scratchpad, not on disk)",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    },
+    {
+     "cite": "docs/changelog.md §12.29",
+     "today": "not a page (a § entry)"
+    }
+   ],
+   "value_after": null,
+   "reason_after": "Retired: ep 97 is anime-original (ja-WP's bold, Narutopedia's page with no chapters field, the Hulu Japanese track); a graft that names no chapter records nothing.",
+   "could_not_reach": [],
+   "retire_why": "docs/labels.md: graft is 'Moved scene | `moved_scene` | A scene or a bonus chapter from elsewhere in the source, placed here' (a graft with chapters null names no scene); scripts/ingest/lib/coverage.ts lists graft in SAYS_WHAT_IT_ADAPTS ('adopted', 'side_source', 'chain_source', 'side_story', 'recap', 'partial', 'graft', 'loose_parallel'), an annotation that says what an episode adapts, and this one adapts nothing; T27 (context's rules): filler = ZERO standing in the source."
+  },
+  {
+   "ask": 10,
+   "rule": "A43",
+   "map": "applied/batch-10",
+   "value_stored": "{\"episodes\":[99],\"kind\":\"partial\",\"chapters\":\"177 (175, 176, 178 skipped)\",\"note\":\"research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): mixed ep adapts only 177; skipped chapters are canon — readers should read them\"}",
+   "verdict": "could_not_settle",
+   "finding": "Ep 99's whole Japanese track is Konohamaru's blockade of the Hokage's office, Sakura's visit to Lee and Tsunade at work with Shizune, ending on Tsunade studying Kabuto's cell-renewal technique to raise Lee's odds (17:45-19:02); no line in it is spoken by Kakashi, Sasuke or the Sound Four, the speakers of ch 177's scenes as Narutopedia sums them and as the scan's p.10 and p.12 show (Sasuke alone at night; the Sound Four's attack). ja-WP bolds ep 99 as anime-original; Narutopedia's field reads 177. What I read does not place any ch 177 scene in ep 99, and a track cannot show a wordless shot, so the partial's chapter is not established; its words '(175, 176, 178 skipped)' are also skip words a sentence may not carry (batch 26: what an episode leaves out is a note's).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Will_of_Fire_Still_Burns%21",
+     "quote": "|chapters=177",
+     "shows": "Narutopedia places ch 177 in ep 99.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S04E99.%E3%80%90%E7%B6%B1%E6%89%8B%E6%8D%9C%E7%B4%A2%E7%B7%A8%E3%80%91.%E7%81%AB%E3%81%AE%E6%84%8F%E5%BF%97%E3%82%92%E7%B6%99%E3%81%90%E3%82%82%E3%81%AE.WEB-DL.Hulu.ja.srt",
+     "quote": "00:17:45 細胞を活性化させる か… … 00:18:29 あいつの / 新しく細胞を作り変えていく能力 / 00:18:34 あれを患者に施す方法を / 探っていたのさ",
+     "shows": "Tsunade studies Kabuto's technique for Lee: the only beat of ep 99 that may come from the manga (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_(%E3%82%A2%E3%83%8B%E3%83%A1)",
+     "quote": "|9月1日||99||colspan=\"2\"|'''火の意志を継ぐもの'''",
+     "shows": "ja-WP bolds ep 99 (anime-original story).",
+     "lineage": "ja.wikipedia.org (NARUTO -ナルト- (アニメ), 各話リスト), its MediaWiki API (wikitext), read 2026-12-19"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Oto_Four",
+     "quote": "Kakashi ties Sasuke to a tree so that he can speak to him without running off. … Before he can reach a conclusion he is attacked by the Sound Four.",
+     "shows": "Ch 177's scenes, as Narutopedia sums them.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZY1NCMSNVT22ZFN4T6Z",
+     "quote": "ch 177, image 10, folio 116: Sasuke alone under the moon ('No... no...'); image 12, folio 118: the Sound Four's silhouettes against the moon and their attack",
+     "shows": "Ch 177's p.10 and p.12, scenes ep 99's track does not hold.",
+     "lineage": "fan scan: uploader not named on the site (the pages carry Viz's English text), Weeb Central through batch26/wcget.py, read 2026-12-19; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md); each chapter matched by its title page or its events; a page is the chapter's story page, fixed from a printed folio where one is named"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-10.ts",
+     "today": "not a page (a repo file; moved to scripts/ingest/history/apply-research-batch-10.ts, read: it holds the row verbatim and no source text)"
+    },
+    {
+     "cite": "scratchpad batch10/naruto.json (session scratchpad, not on disk)",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    },
+    {
+     "cite": "docs/changelog.md §12.29",
+     "today": "not a page (a § entry)"
+    }
+   ],
+   "value_after": null,
+   "reason_after": "Not settled: Narutopedia's field gives ch 177, but ep 99's Hulu Japanese track holds none of ch 177's scenes and ja-WP marks the episode anime-original.",
+   "could_not_reach": [],
+   "for_sean": "Ep 99 (The Will of Fire Still Burns!): is any shot of ch 177 (Kakashi tying Sasuke to a tree, the Sound Four) in it, and which chapter, if any, holds Tsunade studying Kabuto's cell technique for Lee (17:45-19:02)? If neither is manga, the partial {177} goes and ep 99's stored mixed is a typing question."
+  },
+  {
+   "ask": 13,
+   "rule": "A3",
+   "map": "applied/batch-5",
+   "value_stored": "{\"episode\":80,\"chapter\":138,\"volume\":null,\"source\":\"manual\"}",
+   "verdict": "change",
+   "finding": "Ep 80 adapts ch 138 (Orochimaru's retreat, Naruto and Gaara on the ground, Gaara's apology) and ch 139 too: the Third Hokage's funeral (12:25), Iruka's memory of the Third comforting him (13:43-14:58, ch 139 pp.7-9 by Narutopedia's own trivia), Kakashi at the memorial stone (15:28) and Naruto's talk with Iruka on why people die for others (17:46-19:27), ending on the two cloaked men outside the village (20:33), ch 139's opening shot moved to the end. The reason's 'Hiruzen's funeral is 138' is wrong: the funeral is ch 139, so the END is 139, not 138. Narutopedia's field reads 138, 139; ep 81 opens on ch 140 (the pair entering Konoha).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Third_Hokage%2C_Forever%E2%80%A6",
+     "quote": "|chapters=138, 139",
+     "shows": "Narutopedia places 138-139 in ep 80.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=That_Person%27s_Name_is%E2%80%A6%21%21",
+     "quote": "Two cloaked individuals look upon a devastated Konoha. Two days after the failed Konoha Crush, a funeral for the Third Hokage is held. Iruka comforts the Third's grandson … Naruto asks Iruka why people die to protect others",
+     "shows": "Ch 139 is the funeral chapter.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Inherited_Will%21%21",
+     "quote": "Hiruzen's design during the flashback is inconsistent with how old he is depicted chronologically earlier in other flashbacks, such as when he comforted Iruka.<ref>''Naruto'' chapter 139, pages 7-9</ref>",
+     "shows": "Iruka's comfort flashback is ch 139 pp.7-9.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S03E80.%E3%80%90%E6%9C%A8%E3%83%8E%E8%91%89%E5%B4%A9%E3%81%97%E7%B7%A8%E3%80%91.%E4%B8%89%E4%BB%A3%E7%9B%AE%E3%82%88%E3%80%81%E6%B0%B8%E4%B9%85.%E3%81%A8%E3%82%8F.%E3%81%AB%E2%80%A6%E2%80%A6.WEB-DL.Hulu.ja.srt",
+     "quote": "00:12:34 並びにその犠牲者を / 弔うための葬儀を行う … 00:13:54 僕は悲しくなんかないんだ！ … 00:17:58 人間が一人死ぬ… なくなる … 00:20:49 故郷は やはり未練がありますか？",
+     "shows": "The funeral, Iruka's flashback, Naruto and Iruka's talk, and Itachi and Kisame outside the village (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-5.ts",
+     "today": "not a page (a repo file; moved to scripts/ingest/history/apply-research-batch-5.ts, read: 'Naruto (narutopedia + listfist + animestoryguide)' and the row verbatim)"
+    }
+   ],
+   "value_after": {
+    "episode": 80,
+    "chapter": 139,
+    "start_chapter": 138,
+    "chapters_adapted": "138, 139",
+    "volume": 16,
+    "source": "manual"
+   },
+   "reason_after": "Ep 80 adapts chs 138-139: Orochimaru's retreat and Gaara's apology, then the Third's funeral and Naruto's talk with Iruka, closing on ch 139's opening shot of the cloaked pair (Narutopedia's field and ch 122 trivia, the Hulu Japanese track).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 14,
+   "rule": "A3",
+   "map": "applied/batch-5",
+   "value_stored": "{\"episode\":100,\"chapter\":180,\"volume\":null,\"source\":\"manual\"}",
+   "verdict": "change",
+   "finding": "Ep 100 adapts ch 180 (Guy's promise, Lee's decision to have the operation) and ch 179's Lee scenes from p.11 (scan folio 158: Lee at the hospital window at night, his childhood Henge practice; p.12: 'That's the first time I met master Guy' = the track's 04:48), but not ch 179's opening Sound Four scenes, which ep 109 holds (stored 178-179, 181). The END 180 stands; the row needs its START and list, because an END stored alone holds from the chapter after the previous mapped row's END (C2: ep 98's 174), so the walk now reads 175-178 as finished at ep 100, though eps 107-109 adapt them. The reason's 'hospital material woven' is the Lee material.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Sensei_and_Student%3A_The_Bond_of_the_Shinobi",
+     "quote": "|chapters=179, 180",
+     "shows": "Narutopedia places 179-180 in ep 100.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S04E100.%E3%80%90%E7%B6%B1%E6%89%8B%E6%8D%9C%E7%B4%A2%E7%B7%A8%E3%80%91.%E7%86%B1%E8%A1%80%E5%B8%AB%E5%BC%9F%E3%81%AE%E7%B5%86.%EF%BD%9E%E7%94%B7%E3%81%8C%E5%BF%8D%E9%81%93%E3%82%92%E8%B2%AB%E3%81%8F%E3%81%A8%E3%81%8D%EF%BD%9E.WEB-DL.Hulu.ja.srt",
+     "quote": "00:04:06 変化の術！ … 00:04:48 (リー)《あのとき初めて / ガイ先生に出会ったんです》 … 00:05:52 君たち！ 熱血さえあれば / そうとも限らないぞ",
+     "shows": "Lee's memories of meeting Guy (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZY19DR66TDX1R7YDH9Z",
+     "quote": "ch 179, image 11, folio 158: Lee at the hospital window at night, then his childhood Henge practice; image 12: 'That's the first time I met master Guy.'; image 14: 'That's not necessarily true if you have passion!!'",
+     "shows": "Ch 179's Lee scenes begin at p.11 (p.1 = folio 148); pp.1-10 are the Sound Four's.",
+     "lineage": "fan scan: uploader not named on the site (the pages carry Viz's English text), Weeb Central through batch26/wcget.py, read 2026-12-19; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md); each chapter matched by its title page or its events; a page is the chapter's story page, fixed from a printed folio where one is named"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Don%27t_Forget%E2%80%A6%21%21",
+     "quote": "They leave Sasuke to pick between Orochimaru and Konoha, and Sasuke reaches a decision. Elsewhere, Lee reflects on his dreams … Guy comes to see him.",
+     "shows": "Ch 179's two halves.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=It%27s_a_Promise%21%21",
+     "quote": "Lee decides to go through with the operation.",
+     "shows": "Ch 180's close, ep 100's.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-5.ts",
+     "today": "not a page (a repo file; moved to scripts/ingest/history/apply-research-batch-5.ts, read: 'Naruto (narutopedia + listfist + animestoryguide)' and the row verbatim)"
+    }
+   ],
+   "value_after": {
+    "episode": 100,
+    "chapter": 180,
+    "start_chapter": 179,
+    "chapters_adapted": "179 (its Lee scenes, p.11-19: Lee's memories of meeting Guy, and Guy's visit), 180",
+    "volume": 20,
+    "source": "manual"
+   },
+   "reason_after": "Ep 100 adapts ch 179's Lee scenes (p.11-19) and ch 180; 179's Sound Four pages are ep 109's (Narutopedia's field, the Hulu Japanese track, Weeb Central's ch 179 p.11-14).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 16,
+   "rule": "A3",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episode\":37,\"chapter\":65,\"volume\":8,\"source\":\"manual\"}",
+   "verdict": "change",
+   "finding": "Ep 37 adapts ch 64 (Iruka from the scrolls, the chūnin motto, the Hokage and Anko on Orochimaru) and ch 65 to p.14: the Third Hokage's address on the exam as a proxy war (16:04-20:20 = scan p.13, folio 40) to Hayate's arrival ('Gekko Hayate, proctor of the third exam', p.14, folio 41). Its opening poem is a re-show of ep 36's last minute (ch 63's close), not a START. Ch 65's p.15-19 (the preliminaries announced, Kabuto withdrawing) are ep 38's. So END 65 holds, but the stored END alone reads 65 as finished; the row needs START 64 and the share, so the walk leaves 65 open (C1). Narutopedia's field reads 64, 65; listfist (cross-check) 63-65.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Surviving_the_Cut%3A_The_Rookie_9_Together_Again%21",
+     "quote": "|chapters=64, 65",
+     "shows": "Narutopedia places 64-65 in ep 37.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S02E37.%E3%80%90%E4%B8%AD%E5%BF%8D%E8%A9%A6%E9%A8%93%E7%B7%A8%E3%80%91%E7%AC%AC%E4%BA%8C%E8%A9%A6%E9%A8%93%E7%AA%81%E7%A0%B4%E5%8B%A2%E3%81%9E%E3%82%8D%E3%81%84%E3%83%AB%E3%83%BC%E3%82%AD%E3%83%BC%E3%83%8A%E3%82%A4%E3%83%B3.WEB-DL.Hulu.ja.srt",
+     "quote": "00:03:07 あ… あんたは… … 00:06:29 これは火影様が記した 中忍の心得だ … 00:17:04 同盟国間の戦いの縮図なのだ … 00:20:28 ここからは審判を仰せつかった / この… / 00:20:33 任せよう",
+     "shows": "Iruka's motto, the Hokage's address, the hand-over to the proctor (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZY1NBCNVH0XKMHXW7EN",
+     "quote": "ch 65, image 13, folio 40: '...but the dignity and prestige of your home village as well.' 'Now I get it!'; image 14, folio 41: '...to me, Gekko Hayate, proctor of the third exam.' 'Go ahead.'",
+     "shows": "Ch 65's p.13-14 are ep 37's last scenes; p.1 is folio 28.",
+     "lineage": "fan scan: uploader not named on the site (the pages carry Viz's English text), Weeb Central through batch26/wcget.py, read 2026-12-19; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md); each chapter matched by its title page or its events; a page is the chapter's story page, fixed from a printed folio where one is named"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S02E38.%E3%80%90%E4%B8%AD%E5%BF%8D%E8%A9%A6%E9%A8%93%E7%B7%A8%E3%80%91%E5%90%88%E6%A0%BC%E8%80%85%E4%BA%8C%E5%88%86%E3%81%AE%E4%B8%80%E3%82%A4%E3%82%AD%E3%83%8A%E3%83%AA%E8%A9%A6%E5%90%88%E3%81%A0%E3%81%A3%E3%81%A6%E3%81%B0%E3%82%88.WEB-DL.Hulu.ja.srt",
+     "quote": "00:02:30 それは本戦の出場をかけた / 第三の試験 予選です … 00:07:22 カ… カブトさん？",
+     "shows": "Ep 38 opens on the preliminaries' announcement and Kabuto's withdrawal (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S02E36.%E3%80%90%E4%B8%AD%E5%BF%8D%E8%A9%A6%E9%A8%93%E7%B7%A8%E3%80%91%E5%88%86%E8%BA%AB%E5%AF%BE%E6%B1%BA%E3%82%AA%E3%83%AC%E3%81%8C%E4%B8%BB%E5%BD%B9%E3%81%A0%E3%81%A3%E3%81%A6%E3%81%B0%E3%82%88.WEB-DL.Hulu.ja.srt",
+     "quote": "00:20:12 “天 無くば 智を識り機に備え / 地 無くば 野を駆け利を求めん”",
+     "shows": "Ep 36 ends on the poem ep 37 re-shows (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://listfist.com/list-of-naruto-episode-to-chapter-conversion",
+     "quote": "37 | Surviving the Cut! The Rookie Nine Together Again! | 63 | 64 | 65",
+     "shows": "An aggregator (cross-check only) gives 63-65.",
+     "lineage": "listfist.com (a WordPress list blog: an aggregator, cross-check only under R3, never one of the two lineages), plain fetch after its robots file (User-agent: * / Crawl-Delay: 20), read 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-8.ts",
+     "today": "not a page (a repo file; moved to scripts/ingest/history/apply-research-batch-8.ts, read: the row verbatim, 'listfist + animestoryguide charts agree throughout')"
+    },
+    {
+     "cite": "docs/changelog.md §12.25",
+     "today": "not a page (a § entry)"
+    },
+    {
+     "cite": "session scratchpad batch8/naruto.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": {
+    "episode": 37,
+    "chapter": 65,
+    "start_chapter": 64,
+    "chapters_adapted": "64, 65 (p.1-14: the Third Hokage's address on the exam's true purpose, to Hayate's arrival)",
+    "volume": 8,
+    "source": "manual"
+   },
+   "reason_after": "Ep 37 adapts ch 64 and ch 65 to p.14 (the Hokage's address to Hayate's arrival); 65's p.15-19 are ep 38's (Narutopedia's field, the Hulu Japanese tracks of eps 36-38, Weeb Central's ch 65 p.13-14 at folios 40-41).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 17,
+   "rule": "A3",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episode\":47,\"chapter\":81,\"volume\":10,\"source\":\"manual\"}",
+   "verdict": "change",
+   "finding": "'Slightly into ch 81' measures eight pages: ep 47 ends on Naruto's oath on Hinata's blood ('I vow... to win!!', scan p.8, folio 170, after the title page 'Number 81: Gaara versus...'), having shown Lee stopping Naruto and Hinata rushed to the medics; ep 48 picks up at p.9 (the ninth match drawn). Over five pages and no teaser wording, so END 81 stands (A4, A47) and 81 stays open (C1). The episode opens on ch 79's last four pages (p.16-19: Neji baring Hinata's sealed tenketsu, 'From the very beginning...?', folio 138; p.20 is an author essay), at most five, so START is 80 (A10); ch 80 is whole. The ruled volume 10 is wrong: ch 81 closes volume 9 (en-WP 73-81; the scan's essay page), as the stored row already has it.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=A_Failure_Stands_Tall%21",
+     "quote": "|chapters=79, 80, 81",
+     "shows": "Narutopedia places 79-81 in ep 47 (and 81-83 in ep 48).",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S02E47.%E3%80%90%E4%B8%AD%E5%BF%8D%E8%A9%A6%E9%A8%93%E7%B7%A8%E3%80%91%E6%86%A7%E3%82%8C%E3%81%AE%E4%BA%BA%E3%81%AE%E7%9B%AE%E3%81%AE%E5%89%8D%E3%81%A7.WEB-DL.Hulu.ja.srt",
+     "quote": "00:04:28 まさか… それじゃ 最初から？ … 00:16:36 ネジ君 もう試合は終了です … 00:19:21 《あ… まずい / 心室細動を起こしている》 … 00:20:38 《約束するってばよ》 … 00:21:00 ぜってえ勝つ！",
+     "shows": "Ep 47: the tenketsu reveal, the match stopped, Hinata's emergency, the oath (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZY1KCARCFTZY1GD2T3A",
+     "quote": "ch 81, image 1: title page 'Number 81: Gaara versus...'; image 8, folio 170: 'I vow... ...to win!!'",
+     "shows": "The oath is ch 81's p.8.",
+     "lineage": "fan scan: uploader not named on the site (the pages carry Viz's English text), Weeb Central through batch26/wcget.py, read 2026-12-19; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md); each chapter matched by its title page or its events; a page is the chapter's story page, fixed from a printed folio where one is named"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZY1P9P3DEH73K4KR9TT",
+     "quote": "ch 79, image 15, folio 137: Hinata's blows land; image 16, folio 138: 'You mean... from the very beginning...?'; image 20: 'The World of Kishimoto Masashi, My Personal History, Part II'",
+     "shows": "Ch 79's story ends at p.19; ep 47's share of it is p.16-19, four pages.",
+     "lineage": "fan scan: uploader not named on the site (the pages carry Viz's English text), Weeb Central through batch26/wcget.py, read 2026-12-19; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md); each chapter matched by its title page or its events; a page is the chapter's story page, fixed from a printed folio where one is named"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S02E48.%E3%80%90%E4%B8%AD%E5%BF%8D%E8%A9%A6%E9%A8%93%E7%B7%A8%E3%80%91%E6%88%91%E6%84%9B%E7%BE%85%E7%B2%89%E7%A0%95%E8%8B%A5%E3%81%95%E3%81%A0%E3%83%91%E3%83%AF%E3%83%BC%E3%81%A0%E7%88%86%E7%99%BA%E3%81%A0.WEB-DL.Hulu.ja.srt",
+     "quote": "00:02:22 《約束するってばよ》 / 00:02:33 ぜってえ勝つ！ / 00:02:45 我愛羅粉砕！",
+     "shows": "Ep 48 re-shows the oath and goes on to the next match (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=List_of_Naruto_chapters_(Part_I)",
+     "quote": "| VolumeNumber=9 … #<li value=\"73\">{{nihongo|\"A Declaration of Defeat...?!\"|敗北宣言...!?|\"Haiboku sengen...?!\"}}</li> (nine entries, 73-81)",
+     "shows": "Volume 9 holds 73-81.",
+     "lineage": "en.wikipedia.org (List of Naruto chapters (Part I)), its MediaWiki API (wikitext), read 2026-12-19; the lineage our volume table was written from"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-8.ts",
+     "today": "not a page (a repo file; moved to scripts/ingest/history/apply-research-batch-8.ts, read: the row verbatim, 'listfist + animestoryguide charts agree throughout')"
+    },
+    {
+     "cite": "docs/changelog.md §12.25",
+     "today": "not a page (a § entry)"
+    },
+    {
+     "cite": "session scratchpad batch8/naruto.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": {
+    "episode": 47,
+    "chapter": 81,
+    "start_chapter": 80,
+    "chapters_adapted": "79 (closing pages, p.16-19: Neji shows Hinata her chakra points were sealed from the start, and his ultimatum), 80, 81 (p.1-8: Lee stops Naruto, Hinata is rushed to the medics, Naruto's oath on her blood)",
+    "volume": 9,
+    "source": "manual"
+   },
+   "reason_after": "Ep 47 adapts ch 79's last four pages, ch 80 and ch 81 to p.8 (Naruto's oath); 81's p.9 on are ep 48's (Narutopedia's field, the Hulu Japanese tracks, Weeb Central's ch 79 p.15-20 and ch 81 p.1 and p.8); volume 9 by the table.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 18,
+   "rule": "A3",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episode\":51,\"chapter\":89,\"volume\":10,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 51 ends on ch 89's last beat (Kakashi offering Ebisu as Naruto's teacher, 20:53-21:00), after 89's Kabuto escape (13:01-16:24) and the finals bracket (16:30-19:43); ep 52 re-shows that offer and goes on into ch 90. So END 89 holds bare (89 finished at ep 51) and volume 10 holds (en-WP 82-90). One written lineage plus my match of the track to Narutopedia's chapter pages: medium.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=A_Shadow_in_Darkness%3A_Danger_Approaches_Sasuke",
+     "quote": "|chapters=87, 88, 89",
+     "shows": "Narutopedia places 87-89 in ep 51.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S02E51.%E3%80%90%E4%B8%AD%E5%BF%8D%E8%A9%A6%E9%A8%93%E7%B7%A8%E3%80%91%E9%97%87%E3%81%AB%E3%81%86%E3%81%94%E3%82%81%E3%81%8F%E5%BD%B1%E3%82%B5%E3%82%B9%E3%82%B1%E3%81%AB%E8%BF%AB%E3%82%8B%E5%8D%B1%E6%A9%9F.WEB-DL.Hulu.ja.srt",
+     "quote": "00:14:00 お前は大蛇丸と つながってるのか？ … 00:17:36 ではイビキ 組み合わせを前へ … 00:20:53 うぅ… 誰だってばよ？",
+     "shows": "Kabuto in Sasuke's room, the bracket, the hand-over to a new teacher (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Naruto%27s_Wish%E2%80%A6%21%21",
+     "quote": "Intending to train Sasuke, Kakashi offers Ebisu as an alternative.",
+     "shows": "Ch 89 closes on the offer ep 51 ends on.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S02E52.%E3%80%90%E4%B8%AD%E5%BF%8D%E8%A9%A6%E9%A8%93%E7%B7%A8%E3%80%91%E3%82%A8%E3%83%93%E3%82%B9%E5%86%8D%E3%81%B3%E3%83%8F%E3%83%AC%E3%83%B3%E3%83%81%E3%81%AF%E7%A7%81%E3%81%8C%E8%A8%B1%E3%81%97%E3%81%BE%E3%81%9B%E3%82%93%E3%81%9E.WEB-DL.Hulu.ja.srt",
+     "quote": "00:02:23 あー！ お前は…！ / 00:02:25 むっつりスケベー！ … 00:04:13 お前は俺が教えた7班 3人の中で / 一番 基本ができてない",
+     "shows": "Ep 52 re-shows the offer, then ch 90's Kakashi on Naruto's basics (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-8.ts",
+     "today": "not a page (a repo file; moved to scripts/ingest/history/apply-research-batch-8.ts, read: the row verbatim, 'listfist + animestoryguide charts agree throughout')"
+    },
+    {
+     "cite": "docs/changelog.md §12.25",
+     "today": "not a page (a § entry)"
+    },
+    {
+     "cite": "session scratchpad batch8/naruto.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": {
+    "episode": 51,
+    "chapter": 89,
+    "volume": 10,
+    "source": "manual"
+   },
+   "reason_after": "Ep 51 ends on ch 89's last beat, Kakashi handing Naruto to Ebisu (Narutopedia's field, the Hulu Japanese tracks of eps 51-52); volume 10 by the table.",
+   "could_not_reach": []
+  },
+  {
+   "ask": 19,
+   "rule": "A3",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episode\":57,\"chapter\":96,\"volume\":11,\"source\":\"manual\"}",
+   "verdict": "change",
+   "finding": "Ep 57 opens on ch 96 (Gamabunta irritated at being summoned, Naruto on his head, carried to the hospital) and stops before Naruto wakes there (scan image 11, Shikamaru at the bedside: ep 58's opening), so 96 is open (C1) with about ten of its pages aired. Mid-episode (15:32) it also airs ch 95's p.6-12 for the first time, the Kazekage's orders to Baki's team ('...good job, Baki', folio 92, to Gaara's 'I know', p.12), seven pages the stored row does not name; they sit below the START, a back-jump (A41) to carry as rearranged. END 96 stands; the stored END alone reads 96 finished.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=He_Flies%21_He_Jumps%21_He_Lurks%21_Chief_Toad_Appears%21",
+     "quote": "|chapters=95, 96",
+     "shows": "Narutopedia places 95-96 in ep 57.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S03E57.%E3%80%90%E6%9C%A8%E3%83%8E%E8%91%89%E5%B4%A9%E3%81%97%E7%B7%A8%E3%80%91%E9%A3%9B%E3%82%93%E3%81%A0%E8%B7%B3%E3%81%AD%E3%81%9F%E6%BD%9C%E3%81%A3%E3%81%9F%E3%82%AC%E3%83%9E%E8%A6%AA%E5%88%86%E7%99%BB%E5%A0%B4.WEB-DL.Hulu.ja.srt",
+     "quote": "00:03:20 わりゃ ガキャア！ … 00:15:32 ご苦労だな バキよ … 00:20:32 四代目以来じゃけえの》",
+     "shows": "Gamabunta, the Kazekage's 'good job, Baki', Gamabunta's thought of the Fourth (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZY122YV4F5H4B2274ZP",
+     "quote": "ch 95, image 6, folio 92: 'Half a day earlier, in the Land of Wind... in the village of Sunagakure...' '...Good job, Baki.'; image 10, folio 96: 'The treaty of alliance itself is a threat to our very existence.'; image 12: 'Gaara, this mission... its success depends heavily on you...' 'I know.'",
+     "shows": "The Suna orders scene is ch 95's p.6-12.",
+     "lineage": "fan scan: uploader not named on the site (the pages carry Viz's English text), Weeb Central through batch26/wcget.py, read 2026-12-19; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md); each chapter matched by its title page or its events; a page is the chapter's story page, fixed from a printed folio where one is named"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZY12RCKKE7W7QKP6ZRP",
+     "quote": "ch 96, image 11: Naruto wakes in the hospital, Shikamaru: 'You finally woke up...' 'I heard you've been unconscious for three days.'",
+     "shows": "Ch 96's hospital scene, the line ep 58 opens on, is about p.11; no folio printed on the page.",
+     "lineage": "fan scan: uploader not named on the site (the pages carry Viz's English text), Weeb Central through batch26/wcget.py, read 2026-12-19; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md); each chapter matched by its title page or its events; a page is the chapter's story page, fixed from a printed folio where one is named"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S03E58.%E3%80%90%E6%9C%A8%E3%83%8E%E8%91%89%E5%B4%A9%E3%81%97%E7%B7%A8%E3%80%91%E3%81%97%E3%81%AE%E3%81%B3%E5%AF%84%E3%82%8B%E9%AD%94%E3%81%AE%E6%89%8B%E7%8B%99%E3%82%8F%E3%82%8C%E3%81%9F%E7%97%85%E5%AE%A4.WEB-DL.Hulu.ja.srt",
+     "quote": "00:02:41 こいつ よく寝るなあ / 死んでんじゃねえの？",
+     "shows": "Ep 58 opens on Naruto asleep in hospital (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S03E56.%E3%80%90%E6%9C%A8%E3%83%8E%E8%91%89%E5%B4%A9%E3%81%97%E7%B7%A8%E3%80%91%E7%94%9F%E3%81%8B%E6%AD%BB%E3%81%8B%E5%85%8D%E8%A8%B1%E7%9A%86%E4%BC%9D%E3%81%AF%E5%91%BD%E6%87%B8%E3%81%91.WEB-DL.Hulu.ja.srt",
+     "quote": "00:20:39 口寄せの術！ / 00:20:56 うう… どこじゃ こらあっ！",
+     "shows": "Ep 56 ends on the summoning that closes ch 95 (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-8.ts",
+     "today": "not a page (a repo file; moved to scripts/ingest/history/apply-research-batch-8.ts, read: the row verbatim, 'listfist + animestoryguide charts agree throughout')"
+    },
+    {
+     "cite": "docs/changelog.md §12.25",
+     "today": "not a page (a § entry)"
+    },
+    {
+     "cite": "session scratchpad batch8/naruto.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": {
+    "episode": 57,
+    "chapter": 96,
+    "start_chapter": 96,
+    "chapters_adapted": "96 (its opening: Gamabunta, from Naruto on his head to the hospital), 95 (p.6-12: the Kazekage's orders to Baki's team in Sunagakure)",
+    "volume": 11,
+    "source": "manual"
+   },
+   "reason_after": "Ep 57 adapts ch 96's opening (Gamabunta to the hospital) and, mid-episode, ch 95's p.6-12 (the Kazekage's orders), a back-jump carried as rearranged; 96's hospital pages are ep 58's (Narutopedia's field, the Hulu Japanese tracks of eps 56-58, Weeb Central's ch 95 p.6-12 and ch 96's hospital page).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 20,
+   "rule": "A3",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episode\":62,\"chapter\":105,\"volume\":12,\"source\":\"manual\"}",
+   "verdict": "change",
+   "finding": "Ep 62 adapts ch 103 (the Anbu reviving Hinata, Naruto refusing fate, the Nine-Tails' chakra) and ch 104 (the clash, the hole, the uppercut, Naruto's words to Neji) and ends on Genma's 'Winner, Naruto Uzumaki' (20:50). Ch 105 opens (p.1, folio 107) on a wordless title shot of the arena and then the crowd's cheering (p.2), which is ep 63's opening (01:55 'や やったああああ～！'), with Hiashi's visit to Neji after it. So the END is 104, not 105: ch 105's share in ep 62 is at most its wordless title page. Narutopedia's field reads 103, 104; listfist (cross-check) 103-105.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=A_Failure%27s_True_Power",
+     "quote": "|chapters=103, 104",
+     "shows": "Narutopedia places 103-104 in ep 62.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Hit_it_or_Quit_it%3A_The_Final_Rounds_Get_Complicated%21",
+     "quote": "|chapters=105, 106",
+     "shows": "Narutopedia places 105 in ep 63.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S03E62.%E3%80%90%E6%9C%A8%E3%83%8E%E8%91%89%E5%B4%A9%E3%81%97%E7%B7%A8%E3%80%91.%E8%90%BD%E3%81%A1%E3%81%93%E3%81%BC%E3%82%8C%E3%81%AE%E5%BA%95%E5%8A%9B.WEB-DL.Hulu.ja.srt",
+     "quote": "00:06:54 (キバ) / 《ヒナタの顔に生気が戻った！》 … 00:20:29 お前は 俺と違って / 落ちこぼれじゃねぇんだから… / 00:20:50 勝者 うずまきナルト",
+     "shows": "Hinata revived, Naruto's last words to Neji, the winner called (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZY1RYWJ2HCFF9RZN4BK",
+     "quote": "ch 105, image 1, folio 107: 'Number 105: The Great Flight!!' over the arena, then a wordless panel of Genma between the two; image 2: 'Naruto won!' 'Yes!' and the crowd's 'What a great battle!!'",
+     "shows": "Ch 105's p.2 on, the cheering, is ep 63's opening.",
+     "lineage": "fan scan: uploader not named on the site (the pages carry Viz's English text), Weeb Central through batch26/wcget.py, read 2026-12-19; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md); each chapter matched by its title page or its events; a page is the chapter's story page, fixed from a printed folio where one is named"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S03E63.%E3%80%90%E6%9C%A8%E3%83%8E%E8%91%89%E5%B4%A9%E3%81%97%E7%B7%A8%E3%80%91.%E5%A4%B1%E6%A0%BC.%E3%82%AD%E3%82%B1%E3%83%B3.%E5%89%8D%E5%80%92%E3%81%97.%E6%B3%A2%E4%B9%B1%E5%90%AB%E3%81%BF%E3%81%AE%E5%A4%A7%E6%9C%AC%E9%81%B8.WEB-DL.Hulu.ja.srt",
+     "quote": "00:01:55 や やったああああ～！ … 00:05:37 あの日の 真実を伝えに来た",
+     "shows": "Ep 63 opens on the cheering and Hiashi's visit (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://listfist.com/list-of-naruto-episode-to-chapter-conversion",
+     "quote": "62 | A Failure's True Power | 103 | 104 | 105",
+     "shows": "An aggregator's dissent (cross-check only).",
+     "lineage": "listfist.com (a WordPress list blog: an aggregator, cross-check only under R3, never one of the two lineages), plain fetch after its robots file (User-agent: * / Crawl-Delay: 20), read 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-8.ts",
+     "today": "not a page (a repo file; moved to scripts/ingest/history/apply-research-batch-8.ts, read: the row verbatim, 'listfist + animestoryguide charts agree throughout')"
+    },
+    {
+     "cite": "docs/changelog.md §12.25",
+     "today": "not a page (a § entry)"
+    },
+    {
+     "cite": "session scratchpad batch8/naruto.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": {
+    "episode": 62,
+    "chapter": 104,
+    "start_chapter": 103,
+    "chapters_adapted": "103, 104",
+    "volume": 12,
+    "source": "manual"
+   },
+   "reason_after": "Ep 62 adapts chs 103-104, to Naruto's win over Neji; ch 105's cheering and Hiashi's visit open ep 63 (Narutopedia's fields, the Hulu Japanese tracks, Weeb Central's ch 105 p.1-2).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 21,
+   "rule": "A3",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episode\":67,\"chapter\":114,\"volume\":13,\"source\":\"manual\"}",
+   "verdict": "change",
+   "finding": "Ep 67 opens on Kakashi's 'we weren't late for nothing', the beat after ep 66's last (Naruto begging him to stop the match, ch 112's close), so its START is 113 (ch 112's tail is a re-shown scrap, A10); it adapts 113 (the Chidori) and 114 to the signal for the invasion (20:17 '合図だ'). Ch 114's last two pages ('Commence operation!!!', folio 123 on its p.19) open ep 68 (01:38 '作戦開始'). END 114 stands, but the stored END alone reads 114 finished; its list makes it open (C1). Narutopedia's field reads 112, 113, 114.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Late_for_the_Show%2C_but_Ready_to_Go%21_The_Ultimate_Secret_Technique_is_Born%21",
+     "quote": "|chapters=112, 113, 114",
+     "shows": "Narutopedia places 112-114 in ep 67.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S03E66.%E3%80%90%E6%9C%A8%E3%83%8E%E8%91%89%E5%B4%A9%E3%81%97%E7%B7%A8%E3%80%91.%E5%B5%90%E3%82%92%E5%91%BC%E3%81%B6%E7%94%B7.%E3%82%B5%E3%82%B9%E3%82%B1%E3%81%AE%E3%82%B2%E3%82%B8%E3%83%9E%E3%83%A6%E6%B5%81%E4%BD%93%E8%A1%93.WEB-DL.Hulu.ja.srt",
+     "quote": "00:19:21 先生 今すぐ / この試合を止めてくれってばよ",
+     "shows": "Ep 66 ends on Naruto's plea (ch 112's close) (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S03E67.%E3%80%90%E6%9C%A8%E3%83%8E%E8%91%89%E5%B4%A9%E3%81%97%E7%B7%A8%E3%80%91.%E3%81%A0%E3%81%A6%E3%81%AB%E9%81%85%E3%82%8C%E3%81%9F%E3%82%8F%E3%81%91%E3%81%98%E3%82%83%E3%81%AA%E3%81%84.%E7%A9%B6%E6%A5%B5%E5%A5%A5%E7%BE%A9%EF%BD%A5%E5%8D%83%E9%B3%A5%E8%AA%95%E7%94%9F.WEB-DL.Hulu.ja.srt",
+     "quote": "00:01:56 無駄に遅れてきたわけじゃないさ … 00:15:09 《まさか 我愛羅に傷が？》 … 00:20:17 合図だ",
+     "shows": "Ep 67: Kakashi's answer, Gaara wounded, the signal (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZY1XNTM2WRT6PHME424",
+     "quote": "ch 114, image 19 of 20, folio 123: 'Commence operation!!!'",
+     "shows": "The order that opens ep 68 is ch 114's p.19 (p.1 = folio 105); pp.19-20 are ep 68's.",
+     "lineage": "fan scan: uploader not named on the site (the pages carry Viz's English text), Weeb Central through batch26/wcget.py, read 2026-12-19; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md); each chapter matched by its title page or its events; a page is the chapter's story page, fixed from a printed folio where one is named"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S03E68.%E3%80%90%E6%9C%A8%E3%83%8E%E8%91%89%E5%B4%A9%E3%81%97%E7%B7%A8%E3%80%91.%E3%80%8E%E6%9C%A8%E3%83%8E%E8%91%89%E5%B4%A9%E3%81%97%E3%80%8F%E5%A7%8B%E5%8B%95.WEB-DL.Hulu.ja.srt",
+     "quote": "00:01:38 作戦開始",
+     "shows": "Ep 68 opens on the order (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-8.ts",
+     "today": "not a page (a repo file; moved to scripts/ingest/history/apply-research-batch-8.ts, read: the row verbatim, 'listfist + animestoryguide charts agree throughout')"
+    },
+    {
+     "cite": "docs/changelog.md §12.25",
+     "today": "not a page (a § entry)"
+    },
+    {
+     "cite": "session scratchpad batch8/naruto.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": {
+    "episode": 67,
+    "chapter": 114,
+    "start_chapter": 113,
+    "chapters_adapted": "113, 114 (p.1-18: Chidori wounds Gaara, the sleep genjutsu and the signal)",
+    "volume": 13,
+    "source": "manual"
+   },
+   "reason_after": "Ep 67 adapts ch 113 and ch 114 to p.18 (the signal); 114's p.19-20 ('Commence operation!!!') open ep 68 (Narutopedia's field, the Hulu Japanese tracks of eps 66-68, Weeb Central's ch 114 p.19 at folio 123).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 22,
+   "rule": "A3",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episode\":73,\"chapter\":124,\"volume\":14,\"source\":\"manual\"}",
+   "verdict": "keep",
+   "finding": "Ep 73 adapts ch 123 (the clones seal the First and Second, the sacrifices revealed) and ch 124 whole by its beats (the Kusanagi in the Third's back, the seal explained, Jiraiya's Yatai Kuzushi on the snakes at 09:16, Shino stepping in for Sasuke), then ch 125's opening, p.1-4 by my count (Kankurō's 'you all have no clue what true terror is' is p.3 on the scan and the track's 20:25; two more lines, 20:34-20:47, close the episode), which ep 74 picks up from. A trailing scrap of at most five pages that the next episode opens on does not move the END (A47; ep 74 is not anchored, so this rests on the rule's sense, and the count is mine), so END 124 holds bare and the walk's continue 125 is right. Narutopedia's field reads 123, 124, 125; listfist (cross-check) 123-124.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Forbidden_Secret_Technique%3A_Dead_Demon_Consuming_Seal%21",
+     "quote": "|chapters=123, 124, 125",
+     "shows": "Narutopedia places 123-125 in ep 73.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S03E73.%E3%80%90%E6%9C%A8%E3%83%8E%E8%91%89%E5%B4%A9%E3%81%97%E7%B7%A8%E3%80%91.%E7%A6%81%E8%A1%93%E5%A5%A5%E7%BE%A9%E3%80%8E%E5%B1%8D%E9%AC%BC%E5%B0%81%E5%B0%BD%E3%80%8F.WEB-DL.Hulu.ja.srt",
+     "quote": "00:09:16 忍法 口寄せ / 屋台崩しの術！ … 00:19:27 うちはサスケ お前は我愛羅を追え … 00:20:25 そろいも そろって / 何も分かってねえじゃーん",
+     "shows": "Jiraiya's summon, Shino sending Sasuke on, Kankurō's taunt (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=An_Eternal_Battle%E2%80%A6%21%21",
+     "quote": "Meanwhile, Jiraiya finally takes part in Konoha's defence, stopping the snakes rampaging through the village. … Shino appears and volunteers to fight Kankurō to give Sasuke a chance to catch up to Gaara again.",
+     "shows": "Ch 124's beats, all in ep 73.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZY1F49M0DGR9NBYJEBX",
+     "quote": "ch 125, image 3: Sasuke: 'Humph... I'll be done by then too.'; Kankurō: 'You all... have no clue what true terror is... You're all ignorant fools!'",
+     "shows": "Ep 73's last lines are ch 125's p.3-4.",
+     "lineage": "fan scan: uploader not named on the site (the pages carry Viz's English text), Weeb Central through batch26/wcget.py, read 2026-12-19; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md); each chapter matched by its title page or its events; a page is the chapter's story page, fixed from a printed folio where one is named"
+    },
+    {
+     "url": "https://listfist.com/list-of-naruto-episode-to-chapter-conversion",
+     "quote": "73 | Forbidden Secret Technique: Reaper Death Seal! | 123 | 124",
+     "shows": "An aggregator (cross-check only) gives 123-124.",
+     "lineage": "listfist.com (a WordPress list blog: an aggregator, cross-check only under R3, never one of the two lineages), plain fetch after its robots file (User-agent: * / Crawl-Delay: 20), read 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-8.ts",
+     "today": "not a page (a repo file; moved to scripts/ingest/history/apply-research-batch-8.ts, read: the row verbatim, 'listfist + animestoryguide charts agree throughout')"
+    },
+    {
+     "cite": "docs/changelog.md §12.25",
+     "today": "not a page (a § entry)"
+    },
+    {
+     "cite": "session scratchpad batch8/naruto.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": {
+    "episode": 73,
+    "chapter": 124,
+    "volume": 14,
+    "source": "manual"
+   },
+   "reason_after": "Ep 73 adapts chs 123-124 and ends a few pages into 125 (p.1-4), which ep 74 opens on; END 124 (Narutopedia's field, the Hulu Japanese track, Weeb Central's ch 125 p.3).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 23,
+   "rule": "A43",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episodes\":[52,53,54,55],\"kind\":\"partial\",\"chapters\":\"89-93\",\"asterisk_review\":\"pending (if unset)\"}",
+   "verdict": "change",
+   "finding": "The four episodes map exactly, one chapter each, so the zone-level partial over 89-93 is refuted (A3: exact per-episode adaptation becomes an anchor). Ep 52 adapts ch 90 (from Kakashi handing Naruto to Ebisu to Ebisu knocked out by the toad; its opening re-shows ch 89's last beat); ep 53 adapts ch 91 up to Jiraiya ending the day's training; ep 54 opens on 91's closing Dosu–Gaara scene (scan: still Jiraiya and Naruto on image 22 of 27, so the scene is at most five pages) and adapts ch 92 (Hayate killed by Baki, Jiraiya's two chakras and the summoning); ep 55 adapts ch 93 with original scenes around it. The only chapter split across these rows is 91 (eps 53/54); ch 89 is in none of them but as a re-show.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Ebisu_Returns%3A_Naruto%27s_Toughest_Training_Yet%21",
+     "quote": "|chapters=90",
+     "shows": "Narutopedia: ep 52 = 90.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Long_Time_No_See%3A_Jiraiya_Returns%21",
+     "quote": "|chapters=91",
+     "shows": "ep 53 = 91.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Summoning_Technique%3A_Wisdom_of_the_Toad_Sage%21",
+     "quote": "|chapters=91, 92",
+     "shows": "ep 54 = 91-92.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=A_Feeling_of_Yearning%2C_a_Flower_Full_of_Hope",
+     "quote": "|chapters=93",
+     "shows": "ep 55 = 93.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S02E52.%E3%80%90%E4%B8%AD%E5%BF%8D%E8%A9%A6%E9%A8%93%E7%B7%A8%E3%80%91%E3%82%A8%E3%83%93%E3%82%B9%E5%86%8D%E3%81%B3%E3%83%8F%E3%83%AC%E3%83%B3%E3%83%81%E3%81%AF%E7%A7%81%E3%81%8C%E8%A8%B1%E3%81%97%E3%81%BE%E3%81%9B%E3%82%93%E3%81%9E.WEB-DL.Hulu.ja.srt",
+     "quote": "00:02:20 私だ … 00:18:16 言い忘れましたが この湯は60度 … 00:20:25 こ… これは！",
+     "shows": "Ebisu's arrival, the hot-water walking, the toad (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S03E54.%E3%80%90%E6%9C%A8%E3%83%8E%E8%91%89%E5%B4%A9%E3%81%97%E7%B7%A8%E3%80%91%E3%82%A8%E3%83%AD%E4%BB%99%E4%BA%BA%E7%9B%B4%E4%BC%9D%E5%8F%A3%E5%AF%84%E3%81%9B%E3%81%AE%E8%A1%93%E3%81%A0%E3%81%A3%E3%81%A6%E3%81%B0%E3%82%88.WEB-DL.Hulu.ja.srt",
+     "quote": "00:02:47 君をここで / たたいておこうと思いまして … 00:03:30 満月には あいつの血が騒ぐ",
+     "shows": "Ep 54 opens on Dosu at Gaara (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Desiring_Apprenticeship%3F%21",
+     "quote": "Later, Dosu attempts to kill Gaara in order to increase his chances of fighting Sasuke.",
+     "shows": "Ch 91 closes on the scene ep 54 opens on.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZY157FFMBK09KTW5B55",
+     "quote": "ch 91, image 20 of 27: Jiraiya removes the seal, 'Just go over there and try walking on water one more time'; image 22: 'All right, it's getting late. Let's leave the fun for tomorrow...'",
+     "shows": "Ch 91's Jiraiya-Naruto scenes run to image 22 (the chapter opens volume 11, its front matter among the 27 images), so the Dosu scene is at most images 23-27.",
+     "lineage": "fan scan: uploader not named on the site (the pages carry Viz's English text), Weeb Central through batch26/wcget.py, read 2026-12-19; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md); each chapter matched by its title page or its events; a page is the chapter's story page, fixed from a printed folio where one is named"
+    },
+    {
+     "url": "https://listfist.com/list-of-naruto-episode-to-chapter-conversion",
+     "quote": "52 | … | 89 | 90 / 53 | … | 91 / 54 | … | 91 | 92 / 55 | … | 92 | 93",
+     "shows": "An aggregator (cross-check only) agrees but for 89 on ep 52 and 92 on ep 55.",
+     "lineage": "listfist.com (a WordPress list blog: an aggregator, cross-check only under R3, never one of the two lineages), plain fetch after its robots file (User-agent: * / Crawl-Delay: 20), read 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-8.ts",
+     "today": "not a page (a repo file; moved to scripts/ingest/history/apply-research-batch-8.ts, read: the row verbatim, 'listfist + animestoryguide charts agree throughout')"
+    },
+    {
+     "cite": "docs/changelog.md §12.25",
+     "today": "not a page (a § entry)"
+    },
+    {
+     "cite": "session scratchpad batch8/naruto.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": {
+    "episodes": [
+     53,
+     54
+    ],
+    "kind": "partial",
+    "chapters": "91",
+    "asterisk_review": "pending (if unset)"
+   },
+   "reason_after": "Ch 91 is split between ep 53 (to Jiraiya ending the day's training) and ep 54 (its closing Dosu–Gaara scene); eps 52-55 each adapt one chapter exactly (90, 91, 92, 93) and take anchors (Narutopedia's fields, the Hulu Japanese tracks, Weeb Central's ch 91 images 20-22).",
+   "could_not_reach": []
+  },
+  {
+   "ask": 24,
+   "rule": "A43",
+   "map": "applied/batch-8",
+   "value_stored": "{\"episodes\":[38],\"kind\":\"partial\",\"chapters\":\"65-67\",\"asterisk_review\":\"pending (if unset)\"}",
+   "verdict": "change",
+   "finding": "The endpoint the sources disagreed on (66 vs 67) is 67: ep 38 goes past Kakashi's warning into the match itself, Yoroi seizing Sasuke and draining his chakra (20:21 '何だ？ 急に体の力が…', scan images 12-13 of ch 67: 'Where did all my strength go?'), most of ch 67's first two thirds; ep 39 finishes it with the Lion Combo. It opens on ch 65's last five pages (p.15-19, the preliminaries and Kabuto's withdrawal) after re-showing ep 37's end, so under A10 its START is 66 and 65 stays in its list. The episode is anchorable (A3), so 'not anchored' no longer holds: the partial narrows to the two shared chapters and the row takes an anchor (repairs).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Narrowing_the_Field%3A_Sudden_Death_Elimination%21",
+     "quote": "|chapters=65, 66, 67",
+     "shows": "Narutopedia places 65-67 in ep 38.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S02E38.%E3%80%90%E4%B8%AD%E5%BF%8D%E8%A9%A6%E9%A8%93%E7%B7%A8%E3%80%91%E5%90%88%E6%A0%BC%E8%80%85%E4%BA%8C%E5%88%86%E3%81%AE%E4%B8%80%E3%82%A4%E3%82%AD%E3%83%8A%E3%83%AA%E8%A9%A6%E5%90%88%E3%81%A0%E3%81%A3%E3%81%A6%E3%81%B0%E3%82%88.WEB-DL.Hulu.ja.srt",
+     "quote": "00:02:30 それは本戦の出場をかけた / 第三の試験 予選です … 00:17:41 知ってたのか … 00:20:21 《何だ？ 急に体の力が…》 / 00:20:48 お前 俺の チャクラを…",
+     "shows": "The preliminaries, Kakashi's warning, the chakra drain (events only).",
+     "lineage": "subtitles: Hulu Japanese captions (WEB-DL), kitsunekko mirror (Ajatt-Tools) via raw.githubusercontent.com, Japanese, read 2026-12-19, the file read and not kept; not calibrated against a viewing of Sean's (none for this series), so medium at most; the episode's words only, never a wordless scene"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZY1P8V9DJ7C9NQ6M04Z",
+     "quote": "ch 67, image 12 of 20: 'Wh-why...? Where did all my strength go?'; image 13: Yoroi's grip on Sasuke's face, 'Heh heh...'",
+     "shows": "The drain ep 38 ends on is ch 67's image 12-13, well past five pages.",
+     "lineage": "fan scan: uploader not named on the site (the pages carry Viz's English text), Weeb Central through batch26/wcget.py, read 2026-12-19; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md); each chapter matched by its title page or its events; a page is the chapter's story page, fixed from a printed folio where one is named"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYZY1NBCNVH0XKMHXW7EN",
+     "quote": "ch 65, image 14, folio 41: Hayate introduces himself, 'Go ahead.'",
+     "shows": "Ch 65's p.15-19, after Hayate's arrival, are ep 38's.",
+     "lineage": "fan scan: uploader not named on the site (the pages carry Viz's English text), Weeb Central through batch26/wcget.py, read 2026-12-19; the site calibrated 2026-12-17 (SCAN-CALIBRATION.md); each chapter matched by its title page or its events; a page is the chapter's story page, fixed from a printed folio where one is named"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=A_Heretical_Ability%21%21",
+     "quote": "When the match starts Sasuke resorts to taijutsu, which gives Yoroi ample opportunity to grab Sasuke and absorb his chakra. … Sasuke uses his Lion Combo",
+     "shows": "Ch 67 runs from the warning through the drain to the Lion Combo.",
+     "lineage": "naruto.fandom.com (Narutopedia editors), its MediaWiki API (wikitext; a quote is the wikitext with its [[link]] brackets dropped), read 2026-12-19; the episode field and the chapter pages are one lineage"
+    },
+    {
+     "url": "https://listfist.com/list-of-naruto-episode-to-chapter-conversion",
+     "quote": "38 | Narrowing the Field: Sudden Death Elimination! | 65 | 66",
+     "shows": "An aggregator's dissent (cross-check only): 65-66.",
+     "lineage": "listfist.com (a WordPress list blog: an aggregator, cross-check only under R3, never one of the two lineages), plain fetch after its robots file (User-agent: * / Crawl-Delay: 20), read 2026-12-19"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/apply-research-batch-8.ts",
+     "today": "not a page (a repo file; moved to scripts/ingest/history/apply-research-batch-8.ts, read: the row verbatim, 'listfist + animestoryguide charts agree throughout')"
+    },
+    {
+     "cite": "docs/changelog.md §12.25",
+     "today": "not a page (a § entry)"
+    },
+    {
+     "cite": "session scratchpad batch8/naruto.json",
+     "today": "does not open (a session scratchpad file, not on disk)"
+    }
+   ],
+   "value_after": {
+    "episodes": [
+     38
+    ],
+    "kind": "partial",
+    "chapters": "65, 67",
+    "asterisk_review": "pending (if unset)"
+   },
+   "reason_after": "Ep 38 holds ch 65's closing pages (p.15-19), ch 66, and ch 67 through Yoroi draining Sasuke's chakra; it is anchored END 67, START 66 (Narutopedia's field, the Hulu Japanese tracks of eps 37-39, Weeb Central's ch 65 p.14 and ch 67 images 12-13).",
+   "could_not_reach": []
+  }
+ ],
+ "repairs": [
+  {
+   "episode": 38,
+   "field": "chapter_anchors (new row)",
+   "old": "no anchor (stored: mixed; annotation partial {65-67} 'not anchored')",
+   "new": {
+    "episode": 38,
+    "chapter": 67,
+    "start_chapter": 66,
+    "chapters_adapted": "65 (closing pages, p.15-19: Hayate announces the preliminaries; Kabuto withdraws), 66, 67 (its opening: Kakashi's warning, the match's start, Yoroi draining Sasuke's chakra)",
+    "volume": 8,
+    "source": "manual"
+   },
+   "why": "Forced by ask 24: the endpoint the annotation left open is settled (67), so the exact per-episode record becomes an anchor (A3); START 66 because ch 65's share is five pages (A10).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Narrowing_the_Field%3A_Sudden_Death_Elimination%21",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S02E38.%E3%80%90%E4%B8%AD%E5%BF%8D%E8%A9%A6%E9%A8%93%E7%B7%A8%E3%80%91%E5%90%88%E6%A0%BC%E8%80%85%E4%BA%8C%E5%88%86%E3%81%AE%E4%B8%80%E3%82%A4%E3%82%AD%E3%83%8A%E3%83%AA%E8%A9%A6%E5%90%88%E3%81%A0%E3%81%A3%E3%81%A6%E3%81%B0%E3%82%88.WEB-DL.Hulu.ja.srt",
+    "https://weebcentral.com/chapters/01J76XYZY1P8V9DJ7C9NQ6M04Z",
+    "https://weebcentral.com/chapters/01J76XYZY1NBCNVH0XKMHXW7EN"
+   ]
+  },
+  {
+   "episode": 52,
+   "field": "chapter_anchors (new row)",
+   "old": "no anchor (stored: mixed; annotation partial {89-93})",
+   "new": {
+    "episode": 52,
+    "chapter": 90,
+    "start_chapter": 90,
+    "chapters_adapted": "90",
+    "volume": 10,
+    "source": "manual"
+   },
+   "why": "Forced by ask 23: ep 52 adapts ch 90 (Kakashi hands Naruto to Ebisu, the hot-water walking, Ebisu knocked out by Jiraiya's toad); its opening re-shows ch 89's last beat (A10: a re-show is not a START).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Ebisu_Returns%3A_Naruto%27s_Toughest_Training_Yet%21",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S02E52.%E3%80%90%E4%B8%AD%E5%BF%8D%E8%A9%A6%E9%A8%93%E7%B7%A8%E3%80%91%E3%82%A8%E3%83%93%E3%82%B9%E5%86%8D%E3%81%B3%E3%83%8F%E3%83%AC%E3%83%B3%E3%83%81%E3%81%AF%E7%A7%81%E3%81%8C%E8%A8%B1%E3%81%97%E3%81%BE%E3%81%9B%E3%82%93%E3%81%9E.WEB-DL.Hulu.ja.srt",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Whaddabout_My_Training%3F%21"
+   ]
+  },
+  {
+   "episode": 53,
+   "field": "chapter_anchors (new row)",
+   "old": "no anchor (stored: mixed; annotation partial {89-93})",
+   "new": {
+    "episode": 53,
+    "chapter": 91,
+    "start_chapter": 91,
+    "chapters_adapted": "91 (its opening: Jiraiya takes Naruto on, removes the seal and ends the day's training)",
+    "volume": 11,
+    "source": "manual"
+   },
+   "why": "Forced by ask 23: ep 53 adapts ch 91 to the end of the day's training; 91's closing Dosu–Gaara scene is ep 54's, so 91 stays open (C1).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Long_Time_No_See%3A_Jiraiya_Returns%21",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S03E53.%E3%80%90%E6%9C%A8%E3%83%8E%E8%91%89%E5%B4%A9%E3%81%97%E7%B7%A8%E3%80%91%E3%81%82%E3%81%84%E3%82%84%E3%81%97%E3%81%B0%E3%82%89%E3%81%8F%E3%82%A8%E3%83%AD%E4%BB%99%E4%BA%BA%E7%99%BB%E5%A0%B4.WEB-DL.Hulu.ja.srt",
+    "https://weebcentral.com/chapters/01J76XYZY157FFMBK09KTW5B55"
+   ]
+  },
+  {
+   "episode": 54,
+   "field": "chapter_anchors (new row)",
+   "old": "no anchor (stored: mixed; annotation partial {89-93})",
+   "new": {
+    "episode": 54,
+    "chapter": 92,
+    "start_chapter": 92,
+    "chapters_adapted": "91 (closing scene: Dosu's attack on Gaara), 92",
+    "volume": 11,
+    "source": "manual"
+   },
+   "why": "Forced by ask 23: ep 54 opens on ch 91's closing scene (at most five pages by the scan, so not the START, A10) and adapts ch 92 (Hayate killed by Baki; Jiraiya's two chakras and the summoning contract).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The_Summoning_Technique%3A_Wisdom_of_the_Toad_Sage%21",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S03E54.%E3%80%90%E6%9C%A8%E3%83%8E%E8%91%89%E5%B4%A9%E3%81%97%E7%B7%A8%E3%80%91%E3%82%A8%E3%83%AD%E4%BB%99%E4%BA%BA%E7%9B%B4%E4%BC%9D%E5%8F%A3%E5%AF%84%E3%81%9B%E3%81%AE%E8%A1%93%E3%81%A0%E3%81%A3%E3%81%A6%E3%81%B0%E3%82%88.WEB-DL.Hulu.ja.srt",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Konoha_and_Oto_and_Suna_and%E2%80%A6%21%21",
+    "https://weebcentral.com/chapters/01J76XYZY157FFMBK09KTW5B55"
+   ]
+  },
+  {
+   "episode": 55,
+   "field": "chapter_anchors (new row)",
+   "old": "no anchor (stored: mixed; annotation partial {89-93})",
+   "new": {
+    "episode": 55,
+    "chapter": 93,
+    "start_chapter": 93,
+    "chapters_adapted": "93",
+    "volume": 11,
+    "source": "manual"
+   },
+   "why": "Forced by ask 23: ep 55 adapts ch 93 (Naruto's tadpoles, the jōnin preparing, Kakashi on the cliff with Sasuke, Lee's push-ups and Sakura's flower) with original scenes around it (Ino, Chōji, Neji, Team 8).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=A_Feeling_of_Yearning%2C_a_Flower_Full_of_Hope",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S03E55.%E3%80%90%E6%9C%A8%E3%83%8E%E8%91%89%E5%B4%A9%E3%81%97%E7%B7%A8%E3%80%91%E5%88%87%E3%81%AA%E3%81%84%E6%80%9D%E3%81%84%E9%A1%98%E3%81%84%E3%82%92%E8%BE%BC%E3%82%81%E3%81%9F%E4%B8%80%E8%BC%AA.WEB-DL.Hulu.ja.srt",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Passionate_Feelings%E2%80%A6_Everyone%21%21"
+   ]
+  },
+  {
+   "episode": 52,
+   "field": "episode_annotations partial {89-93}",
+   "old": "partial {89-93}: training-month eps ~1 ch each with anime-original padding; position maps loosely",
+   "new": "removed (ep 52 adapts ch 90 whole; no chapter of it is split)",
+   "why": "Forced by ask 23's change (the annotation narrows to eps 53-54, chapter 91).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Ebisu_Returns%3A_Naruto%27s_Toughest_Training_Yet%21",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S02E52.%E3%80%90%E4%B8%AD%E5%BF%8D%E8%A9%A6%E9%A8%93%E7%B7%A8%E3%80%91%E3%82%A8%E3%83%93%E3%82%B9%E5%86%8D%E3%81%B3%E3%83%8F%E3%83%AC%E3%83%B3%E3%83%81%E3%81%AF%E7%A7%81%E3%81%8C%E8%A8%B1%E3%81%97%E3%81%BE%E3%81%9B%E3%82%93%E3%81%9E.WEB-DL.Hulu.ja.srt"
+   ]
+  },
+  {
+   "episode": 55,
+   "field": "episode_annotations partial {89-93}",
+   "old": "partial {89-93}: training-month eps ~1 ch each with anime-original padding; position maps loosely",
+   "new": "removed (ep 55 adapts ch 93 whole; no chapter of it is split)",
+   "why": "Forced by ask 23's change.",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=A_Feeling_of_Yearning%2C_a_Flower_Full_of_Hope",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S03E55.%E3%80%90%E6%9C%A8%E3%83%8E%E8%91%89%E5%B4%A9%E3%81%97%E7%B7%A8%E3%80%91%E5%88%87%E3%81%AA%E3%81%84%E6%80%9D%E3%81%84%E9%A1%98%E3%81%84%E3%82%92%E8%BE%BC%E3%82%81%E3%81%9F%E4%B8%80%E8%BC%AA.WEB-DL.Hulu.ja.srt"
+   ]
+  },
+  {
+   "episode": 57,
+   "field": "episode_annotations (new)",
+   "old": "none",
+   "new": {
+    "episode": 57,
+    "kind": "rearranged",
+    "chapters": "95 (p.6-12)"
+   },
+   "why": "Forced by ask 19: ch 95's p.6-12 (the Kazekage's orders) air mid-episode below the START 96, a back-jump (A41) carried as rearranged.",
+   "sources": [
+    "https://weebcentral.com/chapters/01J76XYZY122YV4F5H4B2274ZP",
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.S03E57.%E3%80%90%E6%9C%A8%E3%83%8E%E8%91%89%E5%B4%A9%E3%81%97%E7%B7%A8%E3%80%91%E9%A3%9B%E3%82%93%E3%81%A0%E8%B7%B3%E3%81%AD%E3%81%9F%E6%BD%9C%E3%81%A3%E3%81%9F%E3%82%AC%E3%83%9E%E8%A6%AA%E5%88%86%E7%99%BB%E5%A0%B4.WEB-DL.Hulu.ja.srt"
+   ]
+  }
+ ],
+ "flags_for_sean": [
+  "listfist.com and www.animestoryguide.com were read for their robots files first and alone (2026-12-19): listfist 'User-agent: * / Crawl-Delay: 20', animestoryguide 'User-agent: * / Allow: / / LLM-Policy: /llms.txt'; neither closes the site, so their docs/read-from.md records ('not surveyed') can be written. listfist's Naruto conversion page was read once as a cross-check; animestoryguide's pages were not read.",
+  "The subtitle track is in reach for all of Naruto: the kitsunekko mirror's NARUTO folder (.kitsuinfo.json anilist_id 20) holds Hulu's Japanese captions for eps 1-220; it has no viewing of Sean's to be calibrated against, so every list that leans on it is medium.",
+  "Ep 107's stored continue 181 rests on ep 100's END-alone row (which the walk reads as holding 175-180); with ask 14's START and list, the walk re-derives it (naruto-b's rows).",
+  "Neighbor rows the sources place, no ask forcing them: ep 39 START 67 (ep 38 holds ch 67's first two thirds); ep 48 START 81 (p.9 on); ep 58 START 96 (its hospital pages); ep 63 START 105; ep 68 START 115 (ch 114's p.19-20 are a two-page lead, A10); ep 74 START 125 (p.5 on); eps 92 and 93 are canon with no anchor though their chapters are exact (92: 161 from the training week, 162, 163's opening; 93: 163's rest, 164, 165 p.1-14).",
+  "Ep 99's stored type (mixed) is in question: ja-WP bolds it as an anime-original story and its Japanese track holds none of ch 177's scenes (ask 10, not settled).",
+  "ja-WP also bolds ep 52 (Ebisu) and ep 59 as anime-original; ep 52 adapts ch 90 nonetheless (ask 23), so its stored mixed stands; ep 59 was not read.",
+  "Ask 14's sentence '179 (its Lee scenes, p.11-19 …)' is worded as a part on purpose: ch 179's opening pages (the Sound Four) air later, in ep 109, and a closing word would finish 179 at ep 100 (the known limit in lib/coverage.ts: a second half that airs before its first)."
+ ]
+}
