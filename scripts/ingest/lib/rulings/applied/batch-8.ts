@@ -38,13 +38,37 @@ const RM81_W1_OVERTAKEN: Record<string, string> = {
   "hunter-x-hunter-2011#partial#87": "OVERTAKEN by RM81 wave 1 (2026-12-20): now graft {197 (p.12-13)} on ep 87 (applied/rm81-w1.ts, hunter-x-hunter-2011 ask 16)",
   "hunter-x-hunter-2011#rearranged#96,97": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, hunter-x-hunter-2011 ask 17)",
 };
+// entries RM81 wave 2 re-read, marked in place (the batch's close, 2026-12-20; the record is applied/rm81-w2.ts):
+// the entry stays as the record of what this batch applied; no value, reason or day of it changes
+const RM81_W2_OVERTAKEN: Record<string, string> = {
+  "my-hero-academia#18": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-a ask 40)",
+  "my-hero-academia#21": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-a ask 41)",
+  "my-hero-academia#25": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-a ask 42)",
+  "my-hero-academia#29": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-a ask 43)",
+  "my-hero-academia#33": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-a ask 44)",
+  "my-hero-academia#37": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-a ask 45)",
+  "my-hero-academia#graft#32": "OVERTAKEN by RM81 wave 2 (2026-12-20): retired with nothing in its place (A45, my call 4) (applied/rm81-w2.ts, my-hero-academia-a ask 46)",
+  "my-hero-academia#rearranged#34,35,36,37": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-a ask 47)",
+  "my-hero-academia#rearranged#27,28": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-a ask 48)",
+  "naruto#37": "OVERTAKEN by RM81 wave 2 (2026-12-20): now ep 37 END 65 [64] {64, 65 (p.1-14 and the top of p.15: the Third Hokage's address on the exam's true purpose, to Hayate's arrival and his request before the exam)} (applied/rm81-w2.ts, naruto-a ask 16)",
+  "naruto#47": "OVERTAKEN by RM81 wave 2 (2026-12-20): now ep 47 END 81 [79] {79 (closing pages, p.16-19 from folio 138: Neji shows Hinata her chakra points were sealed from the start, and his ultimatum), 80, 81 (p.1-8, to folio 170: Lee stops Naruto, Hinata is rushed to the medics, Naruto's oath on her blood)} (applied/rm81-w2.ts, naruto-a ask 17)",
+  "naruto#51": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, naruto-a ask 18)",
+  "naruto#57": "OVERTAKEN by RM81 wave 2 (2026-12-20): now ep 57 END 96 [95] {95 (p.6-12: the Kazekage's orders to Baki's team in Sunagakure), 96 (its opening: Gamabunta, from Naruto on his head to the hospital)} (applied/rm81-w2.ts, naruto-a ask 19)",
+  "naruto#62": "OVERTAKEN by RM81 wave 2 (2026-12-20): now ep 62 END 104 [103] {103, 104} (applied/rm81-w2.ts, naruto-a ask 20)",
+  "naruto#67": "OVERTAKEN by RM81 wave 2 (2026-12-20): now ep 67 END 114 [113] {113, 114} (applied/rm81-w2.ts, naruto-a ask 21)",
+  "naruto#73": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, naruto-a ask 22)",
+  "naruto#partial#52,53,54,55": "OVERTAKEN by RM81 wave 2 (2026-12-20): now partial {91} on eps 53, 54 (applied/rm81-w2.ts, naruto-a ask 23)",
+  "naruto#partial#38": "OVERTAKEN by RM81 wave 2 (2026-12-20): now partial {65, 67} on ep 38 (applied/rm81-w2.ts, naruto-a ask 24)",
+};
 const anchor = (seriesId: string, episode: number, chapter: number, volume: number | null, reason: string, ruleId: 'A3' | 'A14' = 'A3', ruledBy: 'Sean' | 'session' = 'session'): RulingEntry => ({
   seriesId, ruleId, value: { episode, chapter, volume, source: 'manual' }, reason, ruledBy, ruledOn: ON, cite: cite(seriesId),
   ...(RM81_W1_OVERTAKEN[`${seriesId}#${episode}`] ? { retiresWhen: RM81_W1_OVERTAKEN[`${seriesId}#${episode}`] } : {}),
+  ...(RM81_W2_OVERTAKEN[`${seriesId}#${episode}`] ? { retiresWhen: RM81_W2_OVERTAKEN[`${seriesId}#${episode}`] } : {}),
 });
 const annotate = (seriesId: string, episodes: number[], kind: string, chapters: string | null, reason: string): RulingEntry => ({
   seriesId, ruleId: 'A43', value: { episodes, kind, chapters, asterisk_review: 'pending (if unset)' }, reason, ruledBy: 'session', ruledOn: ON, cite: cite(seriesId),
   ...(RM81_W1_OVERTAKEN[`${seriesId}#${kind}#${episodes.join(',')}`] ? { retiresWhen: RM81_W1_OVERTAKEN[`${seriesId}#${kind}#${episodes.join(',')}`] } : {}),
+  ...(RM81_W2_OVERTAKEN[`${seriesId}#${kind}#${episodes.join(',')}`] ? { retiresWhen: RM81_W2_OVERTAKEN[`${seriesId}#${kind}#${episodes.join(',')}`] } : {}),
 });
 
 export const ENTRIES: RulingEntry[] = [

@@ -1354,10 +1354,20 @@ export const ENTRIES: RulingEntry<EpisodeTypes>[] = [
     ruleId: 'T6',
     value: { 39: 'filler' },
     reason:
-      'Batch 21 wave 2 (verified R24, w2-flips.md), Sean ruled 2026-09-03 — settled by chapter accounting on two independent sources beyond AFL/AFG; confirmations are pinned so the type_source_disagreement class stops re-listing them (T6). 39 → filler confirmed (the 49.5 recap; graft sliver)',
+      "RM81 wave 2, my-hero-academia-a ask 67, kept: Ep 39 is anime-original around a recap (ja-WP アニメオリジナル, programming-cafe オリジナル, its subtitle track, read 2026-12-19); its one tie is the two-page ch 49.5 premise, a sliver: filler (T27, T28).",
     ruledBy: 'Sean',
-    ruledOn: '2026-09-03',
-    cite: ['scripts/ingest/research/batch21/WAVE2-RECOVERY.md', 'scripts/ingest/research/batch21/verify/w2-flips.md', 'scripts/ingest/research/batch21/out/my-hero-academia-w2.json'],
+    ruledOn: '2026-12-20',
+    cite: [
+      "scripts/ingest/research/rm81/out/my-hero-academia-a.json",
+      "scripts/ingest/research/rm81/verify/my-hero-academia-a.md",
+      "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2%20(%E3%82%A2%E3%83%8B%E3%83%A1)",
+      "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+      "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode%2039",
+      "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Boku%20no%20Hero%20Academia%203/%5BHorribleSubs%5D%20Boku%20no%20Hero%20Academia%20-%2039%20%5B1080p%5D%5BRetimed%20From%20Netflix%5D.srt",
+      'scripts/ingest/research/batch21/WAVE2-RECOVERY.md',
+      'scripts/ingest/research/batch21/verify/w2-flips.md',
+      'scripts/ingest/research/batch21/out/my-hero-academia-w2.json',
+    ],
   },
   {
     seriesId: 'my-hero-academia',

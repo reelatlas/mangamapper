@@ -8,11 +8,35 @@ import type { RulingEntry } from '../types';
 const ON = '2026-08-23';
 const SCRIPT = 'scripts/ingest/apply-research-batch-9.ts';
 const cite = (seriesId: string) => [SCRIPT, 'docs/changelog.md §12.26', `session scratchpad batch9/${seriesId}.json`];
+// entries RM81 wave 2 re-read, marked in place (the batch's close, 2026-12-20; the record is applied/rm81-w2.ts):
+// the entry stays as the record of what this batch applied; no value, reason or day of it changes
+const RM81_W2_OVERTAKEN: Record<string, string> = {
+  "my-hero-academia#122": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-c ask 49)",
+  "my-hero-academia#124": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-c ask 50)",
+  "my-hero-academia#126": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-c ask 51)",
+  "my-hero-academia#131": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-c ask 52)",
+  "my-hero-academia#133": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-c ask 53)",
+  "my-hero-academia#136": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-c ask 54)",
+  "my-hero-academia#rearranged#117,118": "OVERTAKEN by RM81 wave 2 (2026-12-20): now rearranged {267-270} on eps 117, 118 (applied/rm81-w2.ts, my-hero-academia-c ask 55)",
+  "my-hero-academia#graft#126": "OVERTAKEN by RM81 wave 2 (2026-12-20): now graft {220 (p.1-11)} on ep 126 (applied/rm81-w2.ts, my-hero-academia-c ask 56)",
+  "my-hero-academia#rearranged#127,128,129": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-c ask 57)",
+  "my-hero-academia#partial#134,135": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-c ask 58)",
+  "naruto#110": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, naruto-b ask 25)",
+  "naruto#114": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, naruto-b ask 26)",
+  "naruto#117": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, naruto-b ask 27)",
+  "naruto#124": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, naruto-b ask 28)",
+  "naruto#127": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept, its volume 24 as the row holds (applied/rm81-w2.ts, naruto-b ask 29)",
+  "naruto#132": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, naruto-b ask 30)",
+  "naruto#rearranged#107": "OVERTAKEN by RM81 wave 2 (2026-12-20): now rearranged {172 (p.11-12), 173-175, 184 (a part: Tsunade and Lee's surgery scene)} on ep 107 (applied/rm81-w2.ts, naruto-b ask 31)",
+  "naruto#partial#134,135": "OVERTAKEN by RM81 wave 2 (2026-12-20): now partial {238} on ep 135 (applied/rm81-w2.ts, naruto-b ask 32)",
+};
 const anchor = (seriesId: string, episode: number, chapter: number, volume: number | null, reason: string, ruleId: 'A3' | 'A14' = 'A3'): RulingEntry => ({
   seriesId, ruleId, value: { episode, chapter, volume, source: 'manual' }, reason, ruledBy: 'session', ruledOn: ON, cite: cite(seriesId),
+  ...(RM81_W2_OVERTAKEN[`${seriesId}#${episode}`] ? { retiresWhen: RM81_W2_OVERTAKEN[`${seriesId}#${episode}`] } : {}),
 });
 const annotate = (seriesId: string, episodes: number[], kind: string, chapters: string | null, reason: string): RulingEntry => ({
   seriesId, ruleId: 'A43', value: { episodes, kind, chapters, asterisk_review: 'pending (if unset)' }, reason, ruledBy: 'session', ruledOn: ON, cite: cite(seriesId),
+  ...(RM81_W2_OVERTAKEN[`${seriesId}#${kind}#${episodes.join(',')}`] ? { retiresWhen: RM81_W2_OVERTAKEN[`${seriesId}#${kind}#${episodes.join(',')}`] } : {}),
 });
 
 export const ENTRIES: RulingEntry[] = [

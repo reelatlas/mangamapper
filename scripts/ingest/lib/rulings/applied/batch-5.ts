@@ -34,8 +34,21 @@ const RM81_W1_OVERTAKEN: Record<string, string> = {
   "tokyo-ghoul#12": "OVERTAKEN by RM81 wave 1 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w1.ts, tokyo-ghoul ask 1)",
   "tokyo-ghoul#divergence#13,14,15,16,17,18,19,20,21,22,23,24": "OVERTAKEN by RM81 wave 1 (2026-12-20): now divergence {67-143} on eps 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 (applied/rm81-w1.ts, tokyo-ghoul ask 2)",
 };
-const anchor = (seriesId: string, episode: number, chapter: number, reason: string): RulingEntry => ({ seriesId, ruleId: 'A3', value: { episode, chapter, volume: null, source: 'manual' }, reason, ...base, ...(RM81_W1_OVERTAKEN[`${seriesId}#${episode}`] ? { retiresWhen: RM81_W1_OVERTAKEN[`${seriesId}#${episode}`] } : {}) });
-const annotate = (seriesId: string, episodes: number[], kind: string, chapters: string | null, reason: string): RulingEntry => ({ seriesId, ruleId: 'A43', value: { episodes, kind, chapters, asterisk_review: 'pending (if unset)' }, reason, ...base, ...(RM81_W1_OVERTAKEN[`${seriesId}#${kind}#${episodes.join(',')}`] ? { retiresWhen: RM81_W1_OVERTAKEN[`${seriesId}#${kind}#${episodes.join(',')}`] } : {}) });
+// entries RM81 wave 2 re-read, marked in place (the batch's close, 2026-12-20; the record is applied/rm81-w2.ts):
+// the entry stays as the record of what this batch applied; no value, reason or day of it changes
+const RM81_W2_OVERTAKEN: Record<string, string> = {
+  "my-hero-academia#38": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-a ask 33)",
+  "my-hero-academia#63": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-a ask 34)",
+  "my-hero-academia#88": "OVERTAKEN by RM81 wave 2 (2026-12-20): now ep 88 END 190 [187] {187-189, 190 (p.1-13), 192 (p.16-19), 193 (p.11-15)} (applied/rm81-w2.ts, my-hero-academia-b ask 35)",
+  "my-hero-academia#138": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-c ask 37)",
+  "my-hero-academia#159": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-c ask 38)",
+  "my-hero-academia#rearranged#113": "OVERTAKEN by RM81 wave 2 (2026-12-20): retired (A45, retired-annotations.ts) (applied/rm81-w2.ts, my-hero-academia-b ask 39)",
+  "naruto#80": "OVERTAKEN by RM81 wave 2 (2026-12-20): now ep 80 END 139 [138] {138, 139} (applied/rm81-w2.ts, naruto-a ask 13)",
+  "naruto#100": "OVERTAKEN by RM81 wave 2 (2026-12-20): now ep 100 END 180 [179] {179 (its Lee scenes, folio 158 on: Lee's memories of meeting Guy, and Guy's visit), 180} (applied/rm81-w2.ts, naruto-a ask 14)",
+  "naruto#135": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept, its volume 27 as the row holds (applied/rm81-w2.ts, naruto-b ask 15)",
+};
+const anchor = (seriesId: string, episode: number, chapter: number, reason: string): RulingEntry => ({ seriesId, ruleId: 'A3', value: { episode, chapter, volume: null, source: 'manual' }, reason, ...base, ...(RM81_W1_OVERTAKEN[`${seriesId}#${episode}`] ? { retiresWhen: RM81_W1_OVERTAKEN[`${seriesId}#${episode}`] } : {}), ...(RM81_W2_OVERTAKEN[`${seriesId}#${episode}`] ? { retiresWhen: RM81_W2_OVERTAKEN[`${seriesId}#${episode}`] } : {}) });
+const annotate = (seriesId: string, episodes: number[], kind: string, chapters: string | null, reason: string): RulingEntry => ({ seriesId, ruleId: 'A43', value: { episodes, kind, chapters, asterisk_review: 'pending (if unset)' }, reason, ...base, ...(RM81_W1_OVERTAKEN[`${seriesId}#${kind}#${episodes.join(',')}`] ? { retiresWhen: RM81_W1_OVERTAKEN[`${seriesId}#${kind}#${episodes.join(',')}`] } : {}), ...(RM81_W2_OVERTAKEN[`${seriesId}#${kind}#${episodes.join(',')}`] ? { retiresWhen: RM81_W2_OVERTAKEN[`${seriesId}#${kind}#${episodes.join(',')}`] } : {}) });
 const cont = (seriesId: string, continue_from_chapter: number, reason: string): RulingEntry => ({ seriesId, ruleId: 'C8', value: { continue_from_chapter }, reason, ...base, ...(RM81_W1_OVERTAKEN[`${seriesId}#continue#${continue_from_chapter}`] ? { retiresWhen: RM81_W1_OVERTAKEN[`${seriesId}#continue#${continue_from_chapter}`] } : {}) });
 
 export const ENTRIES: RulingEntry[] = [

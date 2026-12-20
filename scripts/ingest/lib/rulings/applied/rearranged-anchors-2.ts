@@ -8,9 +8,16 @@ import type { RulingEntry } from '../types';
 const ON = '2026-08-23';
 const SCRIPT = 'scripts/ingest/apply-rearranged-anchors-2.ts';
 
+// entries RM81 wave 2 re-read, marked in place (the batch's close, 2026-12-20; the record is applied/rm81-w2.ts):
+// the entry stays as the record of what this batch applied; no value, reason or day of it changes
+const RM81_W2_OVERTAKEN: Record<string, string> = {
+  "my-hero-academia#60": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept: START 113 stands (RM101); the verdict's 114 not landed (applied/rm81-w2.ts, my-hero-academia-a ask 59)",
+  "my-hero-academia#62": "OVERTAKEN by RM81 wave 2 (2026-12-20): now ep 62 END 122 [121] {115 (p.1-14), 121 (p.10-17), 122} (applied/rm81-w2.ts, my-hero-academia-a ask 60)",
+};
 const anchor = (seriesId: string, batch: string, episode: number, chapter: number, start_chapter: number, chapters_adapted: string, volume: number | null, reason: string): RulingEntry => ({
   seriesId, ruleId: 'A3', value: { episode, chapter, start_chapter, chapters_adapted, volume, source: 'manual' }, reason, ruledBy: 'session', ruledOn: ON,
   cite: [SCRIPT, 'docs/changelog.md §12.32', `${batch} verdict (${seriesId})`],
+  ...(RM81_W2_OVERTAKEN[`${seriesId}#${episode}`] ? { retiresWhen: RM81_W2_OVERTAKEN[`${seriesId}#${episode}`] } : {}),
 });
 const bl = (episode: number, chapter: number, start_chapter: number, chapters_adapted: string, volume: number | null, reason: string) =>
   anchor('black-lagoon', 'batch-10/12 (lagooncompany.fandom infoboxes)', episode, chapter, start_chapter, chapters_adapted, volume, reason);

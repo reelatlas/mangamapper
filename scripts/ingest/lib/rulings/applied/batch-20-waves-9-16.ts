@@ -588,8 +588,16 @@ const SC_POINTERS: RulingEntry<Pointer>[] = [
 // old row is deleted unless keepFrom (a mixed row where the other kind still
 // names real content).
 // ===========================================================================
+// entries RM81 wave 2 re-read, marked in place (the batch's close, 2026-12-20; the record is applied/rm81-w2.ts):
+// the entry stays as the record of what this batch applied; no value, reason or day of it changes
+const RM81_W2_OVERTAKEN: Record<string, string> = {
+  "my-hero-academia#recap#64": "OVERTAKEN by RM81 wave 2 (2026-12-20): kept as ruled, its reason re-read on today's sources (applied/rm81-w2.ts, my-hero-academia-a ask 72)",
+  "my-hero-academia#recap#160": "OVERTAKEN by RM81 wave 2 (2026-12-20): its abridged retired by A45 (retired-annotations.ts); keepFrom as stored (applied/rm81-w2.ts, my-hero-academia-c ask 74)",
+  "my-hero-academia#recap#39": "OVERTAKEN by RM81 wave 2 (2026-12-20): keepFrom read again false, as the record already holds since 2026-12-20 (applied/rm81-w2.ts, my-hero-academia-a ask 73)",
+};
 const recap = (seriesId: string, episode: number, from: string, chapters: string | null, keepFrom: boolean, why: string, verdict: string): RulingEntry<RecapMove> => ({
   seriesId, ruleId: 'T28', value: { episode, from, chapters, keepFrom }, reason: `${why}. THE RECAP CLAUSE (T28): weightless in the standing; the remainder decides the type`, ruledBy: 'session', ruledOn: D4, cite: [verdict, SRK, '§12.107'],
+  ...(RM81_W2_OVERTAKEN[`${seriesId}#recap#${episode}`] ? { retiresWhen: RM81_W2_OVERTAKEN[`${seriesId}#recap#${episode}`] } : {}),
 });
 const RK_MOVES: RulingEntry<RecapMove>[] = [
   recap('bleach', 266, 'partial', 'the arc so far (a recap bridge; new canon footage begins ep 267)', false, 'batch 8: "recap bridge" filed as an empty partial', 'scripts/ingest/history/apply-research-batch-8.ts'),
