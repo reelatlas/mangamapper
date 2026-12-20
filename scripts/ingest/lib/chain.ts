@@ -30,6 +30,8 @@ export const KIND_BY_FORMAT: Record<string, string> = {
   SPECIAL: 'special',
 };
 export const MAX_CHAIN = 15;
+// I23: how far, in episodes, a walked chain may land from its target and still fit it (the prequel-hijack fallback)
+export const FIT_TOLERANCE = 2;
 
 const mediaCache = new Map<number, AniListMedia>();
 export async function getMedia(id: number): Promise<AniListMedia | null> {
@@ -134,21 +136,28 @@ export async function walkChain(
   }
   const walked = await walkForward(head, targetEps, new Set([head.id]), ownedByOthers);
 
-  // PREQUEL edges can be chronological side stories, not series heads
-  // (AniList marks the MONSTERS ONA as One Piece's prequel — same class that
-  // once forced the berserk-2016 override). A chain entered partway is
-  // weighed against the forward-only walk from the matched entry itself, and
-  // the numbering that fits closer wins (the walked-back chain on a tie). The
-  // walk is weighed every time, not only when the walked-back chain is far
-  // off: a one-episode side story now walks on into the entry and lands
-  // within an episode of the target (2026-12-19).
+  // I23: PREQUEL edges can be chronological side stories, not series heads
+  // (AniList marks the MONSTERS ONA as One Piece's prequel; the Berserk
+  // Memorial Edition is the 2016 season's). A chain entered partway is weighed
+  // against the forward-only walk from the matched entry itself, which wins,
+  // unless ambiguous, when (i) it fits the target within FIT_TOLERANCE, or (ii)
+  // the works the walk back added come to FIT_TOLERANCE episodes or fewer (a
+  // side story inside the tolerance; the one test that holds at an unnumbered
+  // target, Infinity, where every chain is equally far off), or (iii) it fits
+  // closer. Otherwise the walked-back chain stands (Tokyo Ghoul entered at √A).
+  // What it costs: a genuine first part is dropped whenever the matched
+  // entry's own walk also fits, as before the walk forward kept the entry's
+  // sequels (RM81 wave 1, fix round 1, 2026-12-20).
   if (head.id !== start.id) {
     const walkedSum = walked.chain.reduce((s, m) => s + aired(m), 0);
+    const entryAt = walked.chain.findIndex((m) => m.id === start.id);
+    const addedBack = (entryAt < 0 ? walked.chain : walked.chain.slice(0, entryAt)).reduce((s, m) => s + aired(m), 0);
     const direct = await walkForward(start, targetEps, new Set([start.id]), ownedByOthers);
     const directSum = direct.chain.reduce((s, m) => s + aired(m), 0);
-    if (!direct.ambiguity && Math.abs(directSum - targetEps) < Math.abs(walkedSum - targetEps)) {
-      return direct;
-    }
+    const fits = Math.abs(directSum - targetEps) <= FIT_TOLERANCE;
+    const sideStory = addedBack <= FIT_TOLERANCE;
+    const closer = Math.abs(directSum - targetEps) < Math.abs(walkedSum - targetEps);
+    if (!direct.ambiguity && (fits || sideStory || closer)) return direct;
   }
   return walked;
 }
