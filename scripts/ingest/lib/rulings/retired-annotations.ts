@@ -197,6 +197,34 @@ export const ENTRIES: RulingEntry<RetiredAnnotation>[] = [
     ruledBy: 'Sean', ruledOn: '2026-12-20',
     cite: ['scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json', 'scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md', 'scripts/ingest/research/rm81/CURATION.md', 'docs/FINDINGS.md (eleventh pass, 2026-12-20)'],
   },
+  // ---- RM81 wave 2 (2026-12-20; verified R24; Sean ruled)
+  {
+    seriesId: 'naruto',
+    ruleId: 'A45',
+    value: { episodes: [52, 55], kind: 'partial' },
+    reason:
+      "Eps 52 and 55 carried batch 8's zone-level partial {89-93} ('training-month eps ~1 ch each with anime-original padding; position maps loosely'), set on eps 52-55 together. RM81 wave 2 finds the four map exactly, one chapter each (Narutopedia's fields 90; 91; 91, 92; 93, the Hulu Japanese tracks, the fan scan of ch 91), and take positions: ep 52 adapts ch 90 whole and ep 55 ch 93 whole, so no chapter of either is split. Retired on eps 52 and 55; the row on eps 53 and 54 is corrected to {91}, the one chapter split between them (rm81/apply-w2-naruto.ts).",
+    ruledBy: 'Sean', ruledOn: '2026-12-20',
+    cite: ['scripts/ingest/research/rm81/out/naruto-a.json', 'scripts/ingest/research/rm81/verify/naruto-a.md', 'scripts/ingest/research/rm81/CURATION-W2.md'],
+  },
+  {
+    seriesId: 'naruto',
+    ruleId: 'A45',
+    value: { episodes: [97], kind: 'graft' },
+    reason:
+      "Ep 97 carried batch 10's graft with no chapters ('all-filler hot-spring ep between chs 171 and 172'). RM81 wave 2 finds it anime-original end to end (ja-WP sets its title in bold, its mark for an anime-original story; Narutopedia's page has no chapters field; the Hulu Japanese track is the Akagi gang's story throughout). A graft is a moved scene from the source, and this one names none, so it records nothing; nothing is put in its place (my call 4 of 2026-12-20).",
+    ruledBy: 'Sean', ruledOn: '2026-12-20',
+    cite: ['scripts/ingest/research/rm81/out/naruto-a.json', 'scripts/ingest/research/rm81/verify/naruto-a.md', 'scripts/ingest/research/rm81/CURATION-W2.md'],
+  },
+  {
+    seriesId: 'naruto',
+    ruleId: 'A45',
+    value: { episodes: [134], kind: 'partial' },
+    reason:
+      "Ep 134 carried batch 9's partial {231-238} ('ep 134 ends mid-235; ep 135 re-opens in 235 → 238'), set on eps 134 and 135 together. RM81 wave 2 finds the split does not exist: ep 134 ends on ch 234's last beat (the Akatsuki member at the Valley) and ep 135 opens on ch 235's first (Naruto waking on Kakashi's back); Narutopedia's ep 134 field was corrected on 2026-12-04 to 232, 233, 234 (the Hulu Japanese tracks, the fan scan of ch 232). Ep 134 takes the position 232-234; the row on ep 135 is corrected to {238}, the chapter split with ep 220 (rm81/apply-w2-naruto.ts).",
+    ruledBy: 'Sean', ruledOn: '2026-12-20',
+    cite: ['scripts/ingest/research/rm81/out/naruto-b.json', 'scripts/ingest/research/rm81/verify/naruto-b.md', 'scripts/ingest/research/rm81/CURATION-W2.md'],
+  },
 ];
 const key = (seriesId: string, episode: number, kind: string) => `${seriesId}#${episode}#${kind}`;
 
