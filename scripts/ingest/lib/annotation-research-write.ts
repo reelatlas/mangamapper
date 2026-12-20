@@ -3,29 +3,34 @@
 // upsert replaces the stored fact; what it cannot do is hold the replacement to the row a dry run read. This file plans
 // and applies that, split as anchor-research-write.ts splits its plan and its apply:
 // - THE PLAN (planAnnotationCorrections) is pure. A correction names the stored row by series, episode and kind, the
-//   stored words it corrects (`untrue`, read in the row's chapters or its note), the chapters it leaves (the stored
-//   chapters when they stand) and the words it appends to the note after ' | ', never over it (the stored note keeps
-//   earlier rulings' words). Refused, each by name: no row of that kind (a correction never mints a fact: a new one is
+//   stored words of its note it corrects (`untrue`), the chapters it leaves (the stored chapters when they stand) and
+//   the words that go IN PLACE of the untrue ones, every other character of the note kept as stored (R33, my ruling of
+//   2026-12-20: words new evidence invalidates are not kept; where they came from is in the ruling's record, never the
+//   note), never a whole-note write. The decision is anchor-research-write.ts#replacementOf, the one both correction
+//   writers ask: `untrue` in the note exactly once, else refused naming the count (words found only in the chapters are
+//   not in the note: the chapters are set as the correction names them). Refused, each by name: no row of that kind (a correction never mints a fact: a new one is
 //   upsertAnnotation's), a ruling-origin row (the heal asserts it from lib/rulings/standing-annotations.ts on every run,
-//   so it changes in its map entry), two stored rows of one key, `untrue` no longer in the row, an empty append, a second
-//   correction of one row, and a new row the gate refuses (annotationProblem: a kind retired by A45, a shape rule). A row that already carries the words and
-//   the chapters stands, so a second run plans nothing. The row's kind, basis and origin are never changed here: a kind
+//   so it changes in its map entry), two stored rows of one key, `untrue` not in the note once, words that hold the
+//   untrue words or a note that holds both (replacementOf), an empty correction, a second correction of one row, and a
+//   new row the gate refuses (annotationProblem: a kind retired by A45, a shape rule). A row whose note no longer holds
+//   `untrue`, already holds the words and has the chapters stands, so a second run plans nothing. The row's kind, basis and origin are never changed here: a kind
 //   that must not stand is A45's retirement (lib/rulings/retired-annotations.ts), not a correction.
 //   A correction whose words speak of the position's sentence, START, END or continue names them (`restsOn`, required: an
 //   empty list is said, never defaulted); their values are read from the episode's chapter_anchors row (none: refused),
 //   held in the hash, and checked at the apply by a guarding read of that row filtered on every one of them, just before
 //   the annotation's own UPDATE. The two are two statements on two tables, so the guard narrows the window to the gap
 //   between them; it cannot close it (that takes a transaction, which the client has not). Words that hold a '|' are
-//   refused: a clause with the separator in it could never read as carried and would be appended on every run.
+//   refused: the separator is the note's between rulings' clauses. annotationCorrectionLines prints each plan's stored
+//   note and chapters and its planned ones.
 // - THE APPLY (applyAnnotationCorrections) is a compare-and-set: one UPDATE a row whose WHERE holds its chapters and
 //   note and its origin to the values the plan read (a NULL by IS), so a row changed since the dry run matches nothing and the run
 //   stops, naming the planned-against values. The gate is asked again at the apply, with the retirements as they stand.
 import { createHash } from 'node:crypto';
-import { appendClause, noteClauses, type RestsOn, type StoredNotes } from './anchor-research-write';
+import { replacementOf, type RestsOn, type StoredNotes } from './anchor-research-write';
 import { annotationProblem, type AnnotationKind, type AnnotationRow } from './annotations';
 
 export type StoredAnnotation = Required<Pick<AnnotationRow, 'series_id' | 'episode' | 'kind'>> & { chapters: string | null; note: string | null; basis: AnnotationRow['basis']; origin: AnnotationRow['origin'] };
-/** one correction: the row's key, the stored words it corrects, the chapters it leaves, the words it appends, and the
+/** one correction: the row's key, the stored words of its note it replaces, the chapters it leaves, the words in their place, and the
  * episode's position values its words rest on (required; [] when they rest on none) */
 export type AnnotationCorrection = { series_id: string; episode: number; kind: AnnotationKind; untrue: string; chapters: string | null; words: string; why: string; restsOn: readonly RestsOn[] };
 export type CorrectionPosition = {
@@ -52,8 +57,8 @@ export function planAnnotationCorrections(stored: readonly StoredAnnotation[], c
     if (seen.has(k)) { refused.push(`${at}: corrected twice; one correction a row`); continue; }
     seen.add(k);
     if (!Array.isArray(c.restsOn)) { refused.push(`${at}: restsOn is required; an empty list says the words rest on no position value`); continue; }
-    if (!c.words.trim() || !c.untrue.trim()) { refused.push(`${at}: a correction names the words it corrects and the words it appends`); continue; }
-    if (c.words.includes('|')) { refused.push(`${at}: the words hold a '|', the clause separator; such a clause never reads as carried and would be appended on every run`); continue; }
+    if (!c.words.trim() || !c.untrue.trim()) { refused.push(`${at}: a correction names the words it replaces and the words in their place`); continue; }
+    if (c.words.includes('|')) { refused.push(`${at}: the words hold a '|', the clause separator between rulings' words`); continue; }
     const found = stored.filter((s) => key(s.series_id, s.episode, s.kind) === k);
     if (found.length > 1) { refused.push(`${at}: ${found.length} stored rows of one key; the reader is wrong, nothing is picked between them`); continue; }
     const r = rows.get(k);
@@ -62,10 +67,11 @@ export function planAnnotationCorrections(stored: readonly StoredAnnotation[], c
     const pos = positionAt.get(`${c.series_id}#${c.episode}`);
     if (c.restsOn.length && !pos) { refused.push(`${at}: its words rest on ${c.restsOn.join(', ')}, and the episode has no chapter_anchors position to hold them`); continue; }
     const rests: Record<string, unknown> = Object.fromEntries(c.restsOn.map((f) => [f, pos?.[f] ?? null]));
-    const carried = noteClauses(r.note).includes(c.words.trim());
-    if (carried && r.chapters === c.chapters) { standing.push(`${at}: already carries the words and the chapters`); continue; }
-    if (!(r.chapters ?? '').includes(c.untrue) && !(r.note ?? '').includes(c.untrue)) { refused.push(`${at}: the stored row does not hold ${q(c.untrue)} today; read it again`); continue; }
-    const note = carried ? (r.note as string) : appendClause(r.note, c.words);
+    const r33 = replacementOf(r.note, c.untrue, c.words);
+    if ('stands' in r33 && r.chapters === c.chapters) { standing.push(`${at}: ${r33.stands}, and the chapters`); continue; }
+    if ('stands' in r33) { refused.push(`${at}: the stored note does not hold ${q(c.untrue)} today (found 0 times; it carries the words, and its chapters are ${q(r.chapters)}, not ${q(c.chapters)}); read it again`); continue; }
+    if ('refused' in r33) { refused.push(`${at}: ${r33.refused}`); continue; }
+    const note = r33.note;
     const row: AnnotationRow = { series_id: r.series_id, episode: r.episode, kind: r.kind, chapters: c.chapters, note, basis: r.basis ?? null, origin: r.origin ?? 'research' };
     const problem = annotationProblem(row);
     if (problem) { refused.push(`${at}: ${problem}`); continue; }
@@ -73,6 +79,15 @@ export function planAnnotationCorrections(stored: readonly StoredAnnotation[], c
   }
   const hash = createHash('sha256').update(JSON.stringify(positions.map((p) => ({ series_id: p.series_id, episode: p.episode, kind: p.kind, set: p.set, expect: p.expect, rests: p.rests })))).digest('hex').slice(0, 12);
   return { positions, standing, refused, hash };
+}
+
+/** the corrections' plan as printed: each row's stored chapters and note and its planned ones, then what stands and is refused */
+export function annotationCorrectionLines(plan: CorrectionPlan): string[] {
+  const out: string[] = [];
+  for (const p of plan.positions) out.push(`  ${p.series_id} ep ${p.episode} ${p.kind}: chapters ${q(p.expect.chapters)} -> ${q(p.set.chapters)}`, `    stored:  ${q(p.expect.note)}`, `    planned: ${q(p.set.note)}`);
+  for (const s of plan.standing) out.push(`  STANDS ${s}`);
+  for (const r of plan.refused) out.push(`  REFUSED ${r}`);
+  return out;
 }
 
 type Answer<T> = PromiseLike<{ data: T | null; error: { message: string } | null }>;

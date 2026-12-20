@@ -624,4 +624,37 @@ export const RULES: Rule[] = [
     status: 'live',
     see: ['R3', 'G50', 'G57', 'P8', 'P5'],
   },
+  {
+    // R, not P: it says what a researched correction does to the stored words it proves untrue (R25's correction of a
+    // stored fact, carried down to the note's words); P2 is where it lives, in the one decision both writers ask.
+    id: 'R33',
+    aliases: [
+      'a correction replaces the words evidence invalidates',
+      'untrue words replaced in place',
+      'replacementOf',
+      'RM81 replace untrue',
+    ],
+    family: 'R',
+    title: 'A correction replaces the words evidence invalidates',
+    statement:
+      'A researched correction of a stored note (an anchor\'s note or continue_note, an annotation\'s note) puts its words in place of the words it names as untrue, which the stored note must hold exactly once (else it is refused, naming the count), and keeps every other word of the note as stored; it is never a whole-note write and never an append beside the untrue words.',
+    why: 'My words, 2026-12-20: "if the stored words are wrong or no longer relevant, then we also dont need them right? the rule is keep the history if we know its correct or verfiable, or if we cant invalidate necsesarily, but if we have new evidence that invalidates it do we want to keep the hsitory? i guess we may reference wher it was came from so we know what is agood bad source but anyway if we have more accurate info i want to use that". Where the replaced words came from is kept in the ruling\'s record, never in the note.',
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-20',
+    origin: 'docs/restructure/2026-12-19-rm81/briefs/builder-replace-untrue.md (RM81 wave 1; my ruling of 2026-12-20)',
+    enforcement: [
+      { path: 'scripts/ingest/lib/anchor-research-write.ts', symbol: 'replacementOf' },
+      { path: 'scripts/ingest/lib/anchor-research-write.ts', symbol: 'planNoteAppends' },
+      { path: 'scripts/ingest/lib/annotation-research-write.ts', symbol: 'planAnnotationCorrections' },
+      { path: '.claude/skills/apply-batch/SKILL.md', symbol: 'A CORRECTION of stored words is never a whole-note write' },
+    ],
+    layer: 'writer',
+    auditClass: [],
+    witnesses: [
+      "planNoteAppends › R33: a note of several rulings' clauses keeps every other clause, word for word",
+      "planAnnotationCorrections › R33: untrue found twice is refused, naming the count",
+    ],
+    status: 'live',
+    see: ['R25', 'P2', 'P27'],
+  },
 ];
