@@ -80,6 +80,79 @@
   "title": "Naruto",
   "episodes": [
    {
+    "episode": 96,
+    "title": "Deadlock! Sannin Showdown!",
+    "type": "canon",
+    "start": 170,
+    "end": 171,
+    "sentence": "170, 171",
+    "tier": "manual",
+    "stored_continue": {
+     "value": null,
+     "kind": null,
+     "source": null,
+     "note": null
+    },
+    "walk": {
+     "value": 172,
+     "kind": "default",
+     "stored": false,
+     "note": "",
+     "cell": "170, 171"
+    },
+    "rec": {
+     "chapters": "170, 171",
+     "start": 170,
+     "end": 171,
+     "value": 172,
+     "kind": "Next chapter",
+     "note": "",
+     "backend": [
+      "START 170, END 171",
+      "Continue point: Next chapter"
+     ]
+    },
+    "rec_as_stored": null,
+    "rows": [
+     {
+      "chapter": 170,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 171,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": []
+   },
+   {
+    "episode": 97,
+    "title": "Kidnapped! Naruto's Hot Spring Adventure!",
+    "type": "filler",
+    "start": null,
+    "end": null,
+    "sentence": null,
+    "tier": null,
+    "stored_continue": null,
+    "walk": null,
+    "rec": null,
+    "rec_as_stored": null,
+    "rows": [],
+    "annotations": []
+   },
+   {
     "episode": 98,
     "title": "Tsunade's Warning: Ninja No More!",
     "type": "mixed",
@@ -143,6 +216,81 @@
       "reshown": false,
       "first_episode": null,
       "note": "p.1-7: Naruto's lunch with Iruka",
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": []
+   },
+   {
+    "episode": 99,
+    "title": "The Will of Fire Still Burns!",
+    "type": "mixed",
+    "start": null,
+    "end": null,
+    "sentence": null,
+    "tier": null,
+    "stored_continue": null,
+    "walk": null,
+    "rec": null,
+    "rec_as_stored": null,
+    "rows": [],
+    "annotations": [
+     "partial {177 (175, 176, 178 skipped)}"
+    ]
+   },
+   {
+    "episode": 100,
+    "title": "Sensei and Student: The Bond of the Shinobi",
+    "type": "mixed",
+    "start": 179,
+    "end": 180,
+    "sentence": "179 (its Lee scenes, folio 158 on: Lee's memories of meeting Guy, and Guy's visit), 180",
+    "tier": "manual",
+    "stored_continue": {
+     "value": 181,
+     "kind": "walk",
+     "source": "healer",
+     "note": "Skips ch 175-178, not adapted until ep 107-109"
+    },
+    "walk": {
+     "value": 181,
+     "kind": "default",
+     "stored": true,
+     "note": "Skips ch 175-178, not adapted until ep 107-109",
+     "cell": "179, 180"
+    },
+    "rec": {
+     "chapters": "179, 180",
+     "start": 179,
+     "end": 180,
+     "value": 179,
+     "kind": "Partially adapted",
+     "note": "Skips ch 175-178, not adapted until ep 107-109 · Ch 179 partially adapted",
+     "backend": [
+      "START 179, END 180",
+      "Continue point: Partially adapted"
+     ]
+    },
+    "rec_as_stored": null,
+    "rows": [
+     {
+      "chapter": 179,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "its Lee scenes, folio 158 on: Lee's memories of meeting Guy, and Guy's visit",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 180,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
       "by": "manual/researched"
      }
     ],

@@ -150,11 +150,16 @@
    "what": "The episode stops partway through a chapter, and a later episode goes on in it.",
    "series": "naruto",
    "episodes": [
-    98
+    96,
+    97,
+    98,
+    99,
+    100
    ],
    "changes": [
-    "Today only the last chapter is named; chapter 173, also left open, is not",
-    "Recommended: every chapter left open is named, and the continue point is the earliest of them"
+    "Today only the last chapter is named; chapter 173, also left open in episode 98, is not",
+    "Recommended: every chapter left open is named, and the continue point is the earliest of them",
+    "Episode 97 is filler and episode 99 has no position stored, so each shows a dash"
    ]
   },
   {
