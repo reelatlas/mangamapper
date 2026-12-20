@@ -402,6 +402,16 @@ export const ENTRIES: RulingEntry<ChapterSpace>[] = [
     cite: ['docs/restructure/2026-12-15-rm82/wave2/call-of-the-night-total.json', 'docs/restructure/2026-12-15-rm82/wave2/verify-G1.md', 'https://www.shogakukan.co.jp/books/09853196'],
   },
   {
+    seriesId: 'my-hero-academia',
+    ruleId: 'N35',
+    value: { chapters: 431 },
+    reason:
+      "The last numbered chapter is No. 431 'More', drawn new for volume 42 (2024-12-04, 38 pages) and numbered in it: programming-cafe's table (第42巻 完結 全431話; 431 | No.431 More), the fan wiki's Chapter 431 (volume 42) and en-WP's volume 42, which numbers 423 to 431, its last entry 'More'. N36: a numbered chapter of the main story printed only in a volume counts. AniList's 432 (the stored total) adds the Ultra Age fan book's 5-page Eri one-shot (AniList 218980), which the manga prints with no number (the fan wiki's 'Chapter 431.5' is its own page title): an extra, outside the total. No publisher page was read; the second read holds the flag with that note (verify/my-hero-academia-c.md, flag 2). Sean 2026-12-20: 431.",
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-20',
+    cite: ['scripts/ingest/research/rm81/out/my-hero-academia-c.json', 'scripts/ingest/research/rm81/verify/my-hero-academia-c.md', 'scripts/ingest/research/rm81/CURATION-W2.md', 'https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/', 'https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_431', 'https://en.wikipedia.org/w/api.php?action=parse&page=List_of_My_Hero_Academia_chapters&prop=wikitext&format=json'],
+  },
+  {
     seriesId: 'my-hero-academia-vigilantes',
     ruleId: 'N35',
     value: { chapters: 126 },

@@ -16,7 +16,8 @@
 //  - naruto-a ask 10 (ep 99, partial {177 (175, 176, 178 skipped)}): could not settle; a watch (any shot of ch 177)
 //  - the-promised-neverland-held ask 1 (ep 16): a watch (18:25-19:31: who is under the demon, what becomes of the
 //    shelter); nothing landed and the row stays as stored
-// Not an ask: My Hero Academia's chapter total 432 -> 431 (a chapter-space entry, N35, N36), waiting for my yes.
+// Not an ask: My Hero Academia's chapter total 432 -> 431 (a chapter-space entry, N35, N36): my yes of 2026-12-20,
+// the twelfth sitting; in chapter-spaces.ts (changelog §12.204).
 // Generated once at the close; a record, read by docs/rulings.md and the worklist, never a lookup.
 import type { RulingEntry } from '../types';
 
@@ -2466,6 +2467,7 @@ export const ENTRIES: RulingEntry[] = [
       "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
     ],
     supersedes: "held (wave 1) A47: ep 31 as stored (research/rm81/CURATION.md ▸ Held, listed; no ruling entry held it)",
+    retiresWhen: "OVERTAKEN 2026-12-20 (the twelfth sitting; changelog §12.204): the two closing pages are a glimpse and the END is 61 (applied/rm81-w2-glimpses.ts)",
   },
   {
     seriesId: "demon-slayer-kimetsu-no-yaiba",
@@ -2486,6 +2488,7 @@ export const ENTRIES: RulingEntry[] = [
       "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
     ],
     supersedes: "held (wave 1) A47: ep 32 as stored (research/rm81/CURATION.md ▸ Held, listed; no ruling entry held it)",
+    retiresWhen: "OVERTAKEN 2026-12-20 (the twelfth sitting; changelog §12.204): the two closing pages are a glimpse and the END is 63 (applied/rm81-w2-glimpses.ts)",
   },
   {
     seriesId: "demon-slayer-kimetsu-no-yaiba",
@@ -2506,5 +2509,6 @@ export const ENTRIES: RulingEntry[] = [
       "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/",
     ],
     supersedes: "held (wave 1) A47: ep 45 as stored (research/rm81/CURATION.md ▸ Held, listed; no ruling entry held it)",
+    retiresWhen: "OVERTAKEN 2026-12-20 (the twelfth sitting; changelog §12.204): the two closing pages are a glimpse and the END is 101 (applied/rm81-w2-glimpses.ts)",
   },
 ];

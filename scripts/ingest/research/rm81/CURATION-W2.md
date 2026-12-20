@@ -184,6 +184,11 @@ Each series went as one package through `w2-package.ts` (the dry runs: `dry/w2-<
    episodes after episode 98 adapted the rest of 172. By the rule as ruled it is the START; it is the one edge this
    wave moved that the curation's own line had kept.
 
+**Answered 2026-12-20, the twelfth sitting** (`docs/FINDINGS.md` ▸ Thirteenth pass; `docs/changelog.md` §12.204): call 1, the
+continue stays 195, and the earliest chapter left open becomes the rule at RM78 step 4; call 2, 431, applied; call 3, the
+two pages are a glimpse and the ENDs are 61, 63 (episode 32 with them) and 101, applied
+(`rulings-w2-demon-slayer-glimpses.ts`); call 4, START 172 stays, the row reads 172 to 175.
+
 ### Wave 3's list
 
 - Watches (the run sheet, section V): The Promised Neverland 16 (18:25-19:31), Naruto 99 (any shot of ch 177),
