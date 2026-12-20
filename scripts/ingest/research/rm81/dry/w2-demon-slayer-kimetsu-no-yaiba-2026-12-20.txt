@@ -1,0 +1,70 @@
+[rm81 w2 demon-slayer-kimetsu-no-yaiba] DRY RUN, nothing written
+
+2. each new list read through the walk (lib/coverage.ts#spanReadings) against its rows
+  ep 25 ch 50: rows #1 50 partially_adapted pp 14-21 "p.14-21"; the walk reads part from "50 (p.14-21)"
+  ep 25 ch 51: rows #2 51 partially_adapted pp 1-11 "p.1-11"; the walk reads part from "51 (p.1-11)"
+  ep 25 ch 53: rows #3 53 moved_scene pp 1-4 "p.1-4: Shinobu's check-up, pulled forward"; the walk reads never from "53 (p.1-4: Shinobu's check-up, pulled forward)"
+  ep 26 ch 51: rows #1 51 partially_adapted pp 12-19 "p.12-19"; the walk reads part from "51 (p.12-19)"
+  ep 26 ch 53: rows #3 53 partially_adapted pp 5-21 "the rest, p.5-21" (closes the chapter); the walk reads part, closing from "53 (the rest, p.5-21)"
+  ep 26 ch 54: rows #4 54 partially_adapted pp 1-4 "p.1-4"; the walk reads part from "54 (p.1-4)"
+  ep 31 ch 62: rows #3 62 partially_adapted pp 1-2 "p.1-2"; the walk reads part from "62 (p.1-2)"
+  ep 32 ch 62: rows #1 62 partially_adapted pp 3-19 "p.3-19"; the walk reads part from "62 (p.3-19)"
+  ep 32 ch 64: rows #3 64 partially_adapted pp 1-2 "p.1-2; the half-minute after the credits plays p.3's calls and the vow of a later page, which ep 33 adapts"; the walk reads part from "64 (p.1-2; the half-minute after the credits plays p.3's calls and the vow of a later page, which ep 33 adapts)"
+  ep 45 ch 102: rows #5 102 partially_adapted pp 1-2 "p.1-2"; the walk reads part from "102 (p.1-2)"
+
+3. the positions (lib/anchor-research-write.ts#planResearchedChanges; the edges read from the rows of step 5)
+  demon-slayer-kimetsu-no-yaiba ep 25 — stored: canon → proposed: + graft 53 (p.1-4): "RM81 wave 2 (2026-12-20, my call 3): Shinobu's check-up and the Hinokami Kagura / Flame Hashira talk, moved ahead of ch 51's close and ch 52 (ep 26's opening); first and only adapted here (ep 26 has p.5-21). The fan wiki's Episode 25 field and Chapter 53 page; the caption track 17:58-19:43"
+    why: RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101), call 3: a later scene pulled forward is named on the row and never sets the END
+  ep 25 — stored: canon; START 50, END 53, vol null [afg], "50-51, 53" → proposed: no type change
+    chapters_adapted: "50-51, 53" -> "50 (p.14-21), 51 (p.1-11), 53 (p.1-4: Shinobu's check-up, pulled forward)"
+    chapter: "53" -> "51"
+    source: "afg" -> "manual"
+    note: null -> "RM81 wave 2 (2026-12-20): the list page by page from the fan wiki's episode field, the pages and the caption track (out/demon-slayer-kimetsu-no-yaiba-held.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 50 holds on its rows; A47 END 51 holds on its rows; volume v· -> v· (no boundary row for the new END); tier afg -> manual (P8)
+  ep 26 — stored: canon; START 53, END 54, vol null [afg], "51-54" → proposed: no type change
+    chapters_adapted: "51-54" -> "51 (p.12-19), 52, 53 (the rest, p.5-21), 54 (p.1-4)"
+    start_chapter: "53" -> "51"
+    source: "afg" -> "manual"
+    note: null -> "RM81 wave 2 (2026-12-20): the list page by page from the fan wiki's episode field, the pages and the caption track (out/demon-slayer-kimetsu-no-yaiba-held.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 51 holds on its rows; A47 END 54 holds on its rows; tier afg -> manual (P8)
+  ep 31 — stored: canon; START 60, END 62, vol null [afg], "60-62" → proposed: no type change
+    chapters_adapted: "60-62" -> "60, 61, 62 (p.1-2)"
+    source: "afg" -> "manual"
+    note: null -> "RM81 wave 2 (2026-12-20): the list page by page from the fan wiki's episode field, the pages and the caption track (out/demon-slayer-kimetsu-no-yaiba-held.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 60 holds on its rows; A47 END 62 holds on its rows; tier afg -> manual (P8)
+  ep 32 — stored: canon; START 62, END 64, vol null [afg], "62-64" → proposed: no type change
+    chapters_adapted: "62-64" -> "62 (p.3-19), 63, 64 (p.1-2; the half-minute after the credits plays p.3's calls and the vow of a later page, which ep 33 adapts)"
+    source: "afg" -> "manual"
+    note: null -> "RM81 wave 2 (2026-12-20): the list page by page from the fan wiki's episode field, the pages and the caption track (out/demon-slayer-kimetsu-no-yaiba-held.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 62 holds on its rows; A47 END 64 holds on its rows; tier afg -> manual (P8)
+  ep 45 — stored: canon; START 98, END 102, vol null [afg], "98-102" → proposed: no type change
+    chapters_adapted: "98-102" -> "98, 99, 100, 101, 102 (p.1-2)"
+    source: "afg" -> "manual"
+    note: null -> "RM81 wave 2 (2026-12-20): the list page by page from the fan wiki's episode field, the pages and the caption track (out/demon-slayer-kimetsu-no-yaiba-held.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 98 holds on its rows; A47 END 102 holds on its rows; tier afg -> manual (P8)
+
+5. the chapter rows (lib/episode-chapters-write.ts#planWrite)
+  ep 25: replacement
+    stored: #1 50 partially_adapted [afg] · #2 51 whole [afg] · #3 53 partially_adapted [afg]
+    ruled:  #1 50 partially_adapted pp 14-21 "p.14-21" · #2 51 partially_adapted pp 1-11 "p.1-11" · #3 53 moved_scene pp 1-4 "p.1-4: Shinobu's check-up, pulled forward" [manual]
+    sources: 0 stored -> 5 (fandom episode, fandom episode, fandom chapters, kitsunekko-mirror episode, programming-cafe mapping)
+  ep 26: new
+    stored: no rows
+    ruled:  #1 51 partially_adapted pp 12-19 "p.12-19" · #2 52 whole · #3 53 partially_adapted pp 5-21 "the rest, p.5-21" · #4 54 partially_adapted pp 1-4 "p.1-4" [manual]
+    sources: 0 stored -> 9 (fandom episode, fandom episode, fandom chapters, weeb-central chapters, kitsunekko-mirror episode, kitsunekko-mirror episode, mangaupdates not said, programming-cafe mapping, another_site, no record not said)
+  ep 31: replacement
+    stored: #1 60 whole [afg] · #2 61 whole [afg] · #3 62 partially_adapted [afg]
+    ruled:  #1 60 whole · #2 61 whole · #3 62 partially_adapted pp 1-2 "p.1-2" [manual]
+    sources: 0 stored -> 8 (fandom episode, fandom episode, fandom chapters, weeb-central chapters, kitsunekko-mirror episode, programming-cafe mapping, another_site, no record not said, weeb-central chapters)
+  ep 32: replacement
+    stored: #1 62 partially_adapted [afg] · #2 63 whole [afg] · #3 64 whole [afg]
+    ruled:  #1 62 partially_adapted pp 3-19 "p.3-19" · #2 63 whole · #3 64 partially_adapted pp 1-2 "p.1-2; the half-minute after the credits plays p.3's calls and the vow of a later page, which ep 33 adapts" [manual]
+    sources: 0 stored -> 8 (fandom episode, fandom episode, fandom chapters, weeb-central chapters, kitsunekko-mirror episode, programming-cafe mapping, another_site, no record not said, weeb-central chapters)
+  ep 45: replacement
+    stored: #1 98 whole [afg] · #2 99 whole [afg] · #3 100 whole [afg] · #4 101 whole [afg] · #5 102 partially_adapted [afg]
+    ruled:  #1 98 whole · #2 99 whole · #3 100 whole · #4 101 whole · #5 102 partially_adapted pp 1-2 "p.1-2" [manual]
+    sources: 0 stored -> 8 (fandom episode, fandom episode, fandom chapters, weeb-central chapters, kitsunekko-mirror episode, programming-cafe mapping, another_site, no record not said, weeb-central chapters)
+
+[rm81 w2 demon-slayer-kimetsu-no-yaiba] plans: continues 0 (4f53cda18c2b); positions 8 (611648db0a54: 5 changed, 0 first, 1 annotations, 0 deletions); corrections 0 (4f53cda18c2b); notes 0 (4f53cda18c2b); rows 18 in 5 lists (c2428514c53b); 0 refused or held; package c5ce3ded7c6c
+
+To write it: --apply --expect-plan c5ce3ded7c6c

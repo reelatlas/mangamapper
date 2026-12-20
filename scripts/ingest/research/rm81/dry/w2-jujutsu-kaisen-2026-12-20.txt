@@ -1,0 +1,68 @@
+[rm81 w2 jujutsu-kaisen] DRY RUN, nothing written
+
+2. each new list read through the walk (lib/coverage.ts#spanReadings) against its rows
+  ep 26 ch 74: rows #2 74 moved_scene pp 11-11 "one panel, p.11: Shoko's reverse cursed technique, moved here; ep 28 adapts the chapter"; the walk reads never from "74 (one panel, p.11: Shoko's reverse cursed technique, moved here; ep 28 adapts the chapter)"
+  ep 32 ch 83: rows #1 83 partially_adapted pp 10-19 "p.10-19"; the walk reads part from "83 (p.10-19)"
+  ep 32 ch 85: rows #3 85 partially_adapted pp 20-22 "p.20-22"; the walk reads part from "85 (p.20-22)"
+  ep 32 ch 88: rows #6 88 moved_scene pp 8-10 "p.8-10, pulled forward: it airs before 84"; the walk reads never from "88 (p.8-10, pulled forward: it airs before 84)"
+  ep 37 ch 100: rows #1 100 partially_adapted pp 17-21 "the rest, p.17-21" (closes the chapter); the walk reads part, closing from "100 (the rest, p.17-21)"
+  ep 37 ch 101: rows #2 101 partially_adapted pp 9-19 "p.9-19"; the walk reads part from "101 (p.9-19)"
+  ep 37 ch 102: rows #3 102 partially_adapted pp 2-4 "p.2-4"; the walk reads part from "102 (p.2-4)"
+  ep 37 ch 106: rows #7 106 partially_adapted pp 1-7 "p.1-7"; the walk reads part from "106 (p.1-7)"
+
+3. the positions (lib/anchor-research-write.ts#planResearchedChanges; the edges read from the rows of step 5)
+  jujutsu-kaisen ep 26 — stored: canon → proposed: + graft 74 (p.11): "RM81 wave 2 (2026-12-20): one panel of ch 74, Shoko's explanation of reverse cursed technique, shown as a five-second flashback (the captions 04:56-05:01; the ch 74 scan, image 11); ch 74 is adapted whole in ep 28 (the fandom's ch 74 page; programming-cafe)"
+    why: RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101), held ask 1: a moved scene is named on the row (A12); a glimpse, it sets no position
+  jujutsu-kaisen ep 32 — stored: canon, annotations: partial → proposed: + rearranged 84-88: "RM81 wave 2 (2026-12-20, my call 3): the episode tells the Mei Mei team's thread (85 p.20-22, 86, 87, 88 p.8-10) before Gojo's platform scene (84), un-cross-cutting the manga; its storyline leaves off in ch 87, and 88's three pages are a later scene pulled forward (the fandom's field and summary; programming-cafe; the ch 88 scan, folios 176-178; the captions)"
+    why: RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101), call 3: the reorder is named on the row; the END is where the storyline leaves off (A8)
+  jujutsu-kaisen ep 26 — stored: canon, no position → proposed: "67, 74 (one panel, p.11: Shoko's reverse cursed technique, moved here; ep 28 adapts the chapter), 68, 69", START 67, END 69, vol 8 (derived)
+    gate: A1: a canon row takes a position
+    gate: A10 START 67 holds on its rows
+    gate: A47 END 69 holds on its rows
+    gate: volume v8 (the boundary table's for the END)
+    gate: tier manual (P8)
+    why: RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101), held ask 1: ep 26 adapts ch 67-69 whole, in order (the fandom's episode and chapter pages; programming-cafe's two tables; the captions at both ends); ep 25 ends on 66 and ep 27 opens on 70
+  jujutsu-kaisen ep 27 — stored: canon, no position → proposed: "70-72", START 70, END 72, vol 9 (derived)
+    gate: A1: a canon row takes a position
+    gate: A10 START 70 holds on its rows
+    gate: A47 END 72 holds on its rows
+    gate: volume v9 (the boundary table's for the END)
+    gate: tier manual (P8)
+    why: RM81 wave 2 (my rulings of 2026-12-20; the edges by RM101), held ask 2: ep 27 adapts ch 70-72 whole, in order (the fandom's episode and chapter pages; programming-cafe's two tables; the captions at both ends); its cold open re-shows ep 26's close; ep 28 opens on 73
+  ep 32 — stored: canon; START 83, END 88, vol 10 [afg], "83-88" → proposed: no type change
+    chapters_adapted: "83-88" -> "83 (p.10-19), 84, 85 (p.20-22), 86, 87, 88 (p.8-10, pulled forward: it airs before 84)"
+    chapter: "88" -> "87"
+    source: "afg" -> "manual"
+    note: null -> "RM81 wave 2 (2026-12-20): the list from the fandom's episode field, the pages and the caption track (out/jujutsu-kaisen-held.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 83 holds on its rows; A47 END 87 holds on its rows; volume v10 -> v10 (the boundary table's for the new END); tier afg -> manual (P8)
+  ep 37 — stored: canon; START 100, END 106, vol 12 [manual], "100 (p.17-21), 101 (p.9-19), 102 (p.2-4), 103-105, 106 (p.1-7)" → proposed: no type change
+    chapters_adapted: "100 (p.17-21), 101 (p.9-19), 102 (p.2-4), 103-105, 106 (p.1-7)" -> "100 (the rest, p.17-21), 101 (p.9-19), 102 (p.2-4), 103-105, 106 (p.1-7)"
+    note: "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Opens at ch 100 p.17 — first-run content, not a recap tail (ep 36 stopped at p.17), so start=100 despite the fragment structure. 101 p.9-13 is re-shown from another perspective (overlap with ep 36). 102 is a 3-page forward-graft (p.2-4); its bulk (p.5-21) airs in ep 38. Ends mid-106 (p.7). [high] <https://jujutsu-kaisen.fandom.com/wiki/Episode_37 ; https://jujutsu-kaisen.fandom.com/wiki/Chapter_100 ; https://jujutsu-kaisen.fandom.com/wiki/Chapter_102>" -> "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Opens at ch 100 p.17 — first-run content, not a recap tail (ep 36 stopped at p.17), so start=100 despite the fragment structure. 101 p.9-13 is re-shown from another perspective (overlap with ep 36). 102 is a 3-page forward-graft (p.2-4); its bulk (p.5-21) airs in ep 38. Ends mid-106 (p.7). [high] <https://jujutsu-kaisen.fandom.com/wiki/Episode_37 ; https://jujutsu-kaisen.fandom.com/wiki/Chapter_100 ; https://jujutsu-kaisen.fandom.com/wiki/Chapter_102> | RM81 wave 2 (2026-12-20): the list from the fandom's episode field, the pages and the caption track (out/jujutsu-kaisen-held.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)"
+    gates: A10 START 100 holds on its rows; A47 END 106 holds on its rows; tier manual -> manual
+
+4. words corrected (lib/annotation-research-write.ts#planAnnotationCorrections, lib/anchor-research-write.ts#planNoteAppends)
+  jujutsu-kaisen ep 44 note
+    stored:  "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Ch 133 p.1-3 (Yuji/Megumi/Nobara flashback) grafted between 126's ending and 127; the rest of 133 (p.3-19) airs in ep 46. Ends clean at 128; continue = 129 = end+1. bamsmackpow confirms the trio-flashback placement at event level. [high] <https://jujutsu-kaisen.fandom.com/wiki/Episode_44 ; https://jujutsu-kaisen.fandom.com/wiki/Chapter_133 ; https://www.animefillerguide.com/anime/jujutsu-kaisen/>"
+    planned: "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Ch 133 p.1-3 (Todo and Nitta on the B5 Fukutoshin platform at 11:09 P.M.) grafted between 126's ending and 127; the first-years' memory is ch 126's own first page (RM81 wave 2, held ask 5: the ch 133 and ch 126 scans, the fandom's ch 133 summary, the captions 06:38-07:16 and 00:08-01:35); the rest of 133 (p.3-19) airs in ep 46. Ends clean at 128; continue = 129 = end+1. bamsmackpow confirms the trio-flashback placement at event level. [high] <https://jujutsu-kaisen.fandom.com/wiki/Episode_44 ; https://jujutsu-kaisen.fandom.com/wiki/Chapter_133 ; https://www.animefillerguide.com/anime/jujutsu-kaisen/>"
+
+5. the chapter rows (lib/episode-chapters-write.ts#planWrite)
+  ep 26: new
+    stored: no rows
+    ruled:  #1 67 whole · #2 74 moved_scene pp 11-11 "one panel, p.11: Shoko's reverse cursed technique, moved here; ep 28 adapts the chapter" · #3 68 whole · #4 69 whole [manual]
+    sources: 0 stored -> 5 (fandom episode, fandom chapters, programming-cafe mapping, weeb-central chapters, kitsunekko-mirror episode)
+  ep 27: new
+    stored: no rows
+    ruled:  #1 70 whole · #2 71 whole · #3 72 whole [manual]
+    sources: 0 stored -> 4 (fandom episode, fandom chapters, programming-cafe mapping, kitsunekko-mirror episode)
+  ep 32: replacement
+    stored: #1 83 partially_adapted [afg] · #2 84 whole [afg] · #3 85 whole [afg] · #4 86 whole [afg] · #5 87 whole [afg] · #6 88 partially_adapted [afg]
+    ruled:  #1 83 partially_adapted pp 10-19 "p.10-19" · #2 84 whole · #3 85 partially_adapted pp 20-22 "p.20-22" · #4 86 whole · #5 87 whole · #6 88 moved_scene pp 8-10 "p.8-10, pulled forward: it airs before 84" [manual]
+    sources: 0 stored -> 7 (fandom episode, fandom chapters, fandom chapters, programming-cafe mapping, weeb-central chapters, kitsunekko-mirror episode, kitsunekko-mirror episode)
+  ep 37: replacement
+    stored: #1 100 partially_adapted pp 17-21 [manual] · #2 101 partially_adapted pp 9-19 [manual] · #3 102 partially_adapted pp 2-4 [manual] · #4 103 whole [manual] · #5 104 whole [manual] · #6 105 whole [manual] · #7 106 partially_adapted pp 1-7 [manual]
+    ruled:  #1 100 partially_adapted pp 17-21 "the rest, p.17-21" · #2 101 partially_adapted pp 9-19 "p.9-19" · #3 102 partially_adapted pp 2-4 "p.2-4" · #4 103 whole · #5 104 whole · #6 105 whole · #7 106 partially_adapted pp 1-7 "p.1-7" [manual]
+    sources: 6 stored -> 6 (fandom chapters, fandom episode, weeb-central chapters, kitsunekko-mirror episode, kitsunekko-mirror episode, programming-cafe mapping)
+
+[rm81 w2 jujutsu-kaisen] plans: continues 0 (4f53cda18c2b); positions 7 (453db9c5da40: 2 changed, 2 first, 2 annotations, 0 deletions); corrections 0 (4f53cda18c2b); notes 1 (250b9d04ad9a); rows 20 in 4 lists (feaf8a434b3c); 0 refused or held; package 1849162127d9
+
+To write it: --apply --expect-plan 1849162127d9

@@ -470,12 +470,12 @@ export const ENTRIES: RulingEntry<StandingAnnotation[]>[] = [
     seriesId: 'fullmetal-alchemist-brotherhood',
     ruleId: 'T26',
     value: [
-      { episodes: [1], kind: 'divergence', note: "Anime-original prologue (Isaac McDougal, the Freezing Alchemist); ja-WP: faithful except episode 1. Isaac's design came from Arakawa's rough illustration and she attended script meetings — commissioned, not declared." },
+      { episodes: [1], kind: 'divergence', note: "An anime-original story: the hunt for Isaac McDougal, the Freezing Alchemist, a character of the 2009 anime (fma.fandom's Episode 1 page: 'an anime-original story'; its Episode 2 page: 'the first episode which is canon to the manga'). ja-WP (its revision of 2026-10-31): the series mostly follows the manga outside episodes 1 and 27, a recap; in the manga an 'Isaac unit' appears by name only, and whether it is the character's basis is unknown. Not adopted (T26): Isaac's design was drawn from Arakawa's rough illustration (the official guidebook, via ja-WP); she attended script meetings several times (Nintendo DREAM 2009, via ja-WP), and for the first episodes attended the meetings and checked the storyboards and the scripts (Irie, ANN 2017-11-30). That is a check of the series' opening as a whole, its canon episodes included, not of this episode's story: not from the source, so filler, with the author's check named here." },
     ],
-    reason: "Batch 18 wave 3 (2026-08-26): filler + divergence; adoption laid out, not proposed.",
+    reason: "Batch 18 wave 3 (2026-08-26): filler + divergence; adoption laid out, not proposed. RM81 wave 2 (my call 1 of 2026-12-20): stays filler, the note giving the author's check; my words: \"technically filler ... because it's not directly from source, it's called filler, but then we can give some context to ... where the oversight was.\" The note's wording as the second read corrected it (verify/fullmetal-alchemist-brotherhood.md, notes 1 to 5).",
     ruledBy: 'Sean',
     ruledOn: '2026-08-26',
-    cite: ["scripts/ingest/research/batch18/out/fullmetal-alchemist-brotherhood.json"],
+    cite: ["scripts/ingest/research/batch18/out/fullmetal-alchemist-brotherhood.json", "scripts/ingest/research/rm81/out/fullmetal-alchemist-brotherhood.json"],
   },
   {
     seriesId: 'high-school-of-the-dead',

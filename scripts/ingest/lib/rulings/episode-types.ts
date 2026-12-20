@@ -799,10 +799,10 @@ export const ENTRIES: RulingEntry<EpisodeTypes>[] = [
     ruleId: 'T6',
     value: {"1": "filler"},
     reason:
-      "Batch 18 wave 3 (2026-08-26): the Isaac McDougal prologue is anime-original (ja-WP: faithful 'except episode 1'); Isaac's design came from Arakawa's rough illustration and she attended script meetings — commissioned, not declared (the kinnikuman discriminator) → filler + divergence, no adoption.",
+      "Batch 18 wave 3 (2026-08-26): the Isaac McDougal prologue is anime-original (ja-WP: faithful 'except episode 1'); Isaac's design came from Arakawa's rough illustration and she attended script meetings — commissioned, not declared (the kinnikuman discriminator) → filler + divergence, no adoption. RM81 wave 2 (my call 1 of 2026-12-20): read again and kept. Her check of the first episodes' storyboards and scripts (Irie, ANN 2017-11-30) covers the series' opening as a whole, its canon episodes included, so it is no supervision of this episode's story (T26); the pin also settles AFL's 'anime canon' label.",
     ruledBy: 'Sean',
     ruledOn: '2026-08-26',
-    cite: ["scripts/ingest/research/batch18/out/fullmetal-alchemist-brotherhood.json"],
+    cite: ["scripts/ingest/research/batch18/out/fullmetal-alchemist-brotherhood.json", "scripts/ingest/research/rm81/out/fullmetal-alchemist-brotherhood.json"],
   },
   {
     seriesId: 'high-school-of-the-dead',
