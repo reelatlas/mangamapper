@@ -1,0 +1,2413 @@
+[
+ {
+  "key": "plain",
+  "series": "demon-slayer-kimetsu-no-yaiba",
+  "title": "Demon Slayer: Kimetsu no Yaiba",
+  "episodes": [
+   {
+    "episode": 47,
+    "title": "A Sword from Over 300 Years Ago",
+    "type": "canon",
+    "start": 105,
+    "end": 107,
+    "sentence": "105-107",
+    "tier": "afg",
+    "stored_continue": {
+     "value": null,
+     "kind": null,
+     "source": null,
+     "note": null
+    },
+    "walk": {
+     "value": 108,
+     "kind": "default",
+     "stored": false,
+     "note": "",
+     "cell": "105-107"
+    },
+    "rows": [
+     {
+      "chapter": 105,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/derived"
+     },
+     {
+      "chapter": 106,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/derived"
+     },
+     {
+      "chapter": 107,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/derived"
+     }
+    ],
+    "annotations": []
+   }
+  ]
+ },
+ {
+  "key": "end-open",
+  "series": "naruto",
+  "title": "Naruto",
+  "episodes": [
+   {
+    "episode": 98,
+    "title": "Tsunade's Warning: Ninja No More!",
+    "type": "mixed",
+    "start": 172,
+    "end": 174,
+    "sentence": "172, 173 (its opening: Tsunade's examination of Lee and her verdict that he give up being a ninja), 174 (p.1-7: Naruto's lunch with Iruka)",
+    "tier": "manual",
+    "stored_continue": {
+     "value": 174,
+     "kind": "open",
+     "source": "healer",
+     "note": "Ch 174 partially adapted"
+    },
+    "walk": {
+     "value": 174,
+     "kind": "open",
+     "stored": true,
+     "note": "Ch 174 partially adapted",
+     "cell": "172-174"
+    },
+    "rows": [
+     {
+      "chapter": 172,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 173,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "its opening: Tsunade's examination of Lee and her verdict that he give up being a ninja",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 174,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": "p.1-7",
+      "reshown": false,
+      "first_episode": null,
+      "note": "p.1-7: Naruto's lunch with Iruka",
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": []
+   }
+  ]
+ },
+ {
+  "key": "start-part",
+  "series": "demon-slayer-kimetsu-no-yaiba",
+  "title": "Demon Slayer: Kimetsu no Yaiba",
+  "episodes": [
+   {
+    "episode": 25,
+    "title": "Tsuguko, Kanao Tsuyuri",
+    "type": "canon",
+    "start": 50,
+    "end": 51,
+    "sentence": "50 (p.14-21), 51 (p.1-11), 53 (p.1-4: Shinobu's check-up, pulled forward)",
+    "tier": "manual",
+    "stored_continue": {
+     "value": 51,
+     "kind": "open",
+     "source": "healer",
+     "note": "Ch 51 partially adapted"
+    },
+    "walk": {
+     "value": 51,
+     "kind": "open",
+     "stored": true,
+     "note": "Ch 51 partially adapted",
+     "cell": "50, 51"
+    },
+    "rows": [
+     {
+      "chapter": 50,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": "p.14-21",
+      "reshown": false,
+      "first_episode": null,
+      "note": "p.14-21",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 51,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": "p.1-11",
+      "reshown": false,
+      "first_episode": null,
+      "note": "p.1-11",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 53,
+      "extent": "moved_scene",
+      "weight": null,
+      "pages": "p.1-4",
+      "reshown": false,
+      "first_episode": null,
+      "note": "p.1-4: Shinobu's check-up, pulled forward",
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": [
+     "graft {53 (p.1-4)}"
+    ]
+   },
+   {
+    "episode": 26,
+    "title": "New Mission",
+    "type": "canon",
+    "start": 51,
+    "end": 54,
+    "sentence": "51 (p.12-19), 52, 53 (the rest, p.5-21), 54 (p.1-4)",
+    "tier": "manual",
+    "stored_continue": {
+     "value": 54,
+     "kind": "open",
+     "source": "healer",
+     "note": "Ch 54 partially adapted"
+    },
+    "walk": {
+     "value": 54,
+     "kind": "open",
+     "stored": true,
+     "note": "Ch 54 partially adapted",
+     "cell": "51-54"
+    },
+    "rows": [
+     {
+      "chapter": 51,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": "p.12-19",
+      "reshown": false,
+      "first_episode": null,
+      "note": "p.12-19",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 52,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 53,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": "p.5-21",
+      "reshown": false,
+      "first_episode": null,
+      "note": "the rest, p.5-21",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 54,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": "p.1-4",
+      "reshown": false,
+      "first_episode": null,
+      "note": "p.1-4",
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": []
+   }
+  ]
+ },
+ {
+  "key": "two-open",
+  "series": "fist-of-the-north-star",
+  "title": "Fist of the North Star",
+  "episodes": [
+   {
+    "episode": 144,
+    "title": "The North Star on the Brink of Death! Kaioh Reaches Out for the Celestial Emperor!!",
+    "type": "canon",
+    "start": 194,
+    "end": 196,
+    "sentence": "194 (the duel continues, Hyoh cuts out the struck pressure point; Kaioh unmasks before Lin and names himself Raoh's elder brother) - 195 (Kaioh calls Raoh a fool, admits HE sealed Hyoh's memory; Hyoh's scar burns and the Hokuto Soke aura rises) + ch 196's opening bedroom pages (Lin thrown onto Kaioh's bed, 'the last one alive will be evil') which ep 145 continues — A47 holds the END at 195",
+    "tier": "manual",
+    "stored_continue": {
+     "value": 195,
+     "kind": "open",
+     "source": "manual",
+     "note": "C2 parity = ep 145's START 195: F's 196 would skip ch 195's remaining fight pages that ep 145 shows (the f+g verifier: the no-skip choice) C1 — ep 144 ends mid-chapter. Ch 195 is finished; ch 196's opening pages (Lin thrown onto Kaioh's bed) close the episode and ep 145 resumes inside ch 196 with Hyoh's spirit and Lin finding the knife. Resume IN ch 196. batch 20 wave 10 (2026-09-02; Sean ruled)"
+    },
+    "walk": {
+     "value": 197,
+     "kind": "default",
+     "stored": false,
+     "note": "",
+     "cell": "194"
+    },
+    "rows": [
+     {
+      "chapter": 194,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 195,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 196,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": [
+     "graft {196 (the Jūkei flashback)}",
+     "partial {196}"
+    ]
+   },
+   {
+    "episode": 145,
+    "title": "Tearful Reunion of the Brothers! Kenshiro, I've Been Waiting for You!!",
+    "type": "canon",
+    "start": 195,
+    "end": 196,
+    "sentence": "195-196",
+    "tier": "manual",
+    "stored_continue": {
+     "value": null,
+     "kind": null,
+     "source": null,
+     "note": null
+    },
+    "walk": {
+     "value": 197,
+     "kind": "default",
+     "stored": false,
+     "note": "",
+     "cell": "195, 196"
+    },
+    "rows": [
+     {
+      "chapter": 195,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 196,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": [
+     "divergence {195-196}"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "shared-start",
+  "series": "saint-seiya-knights-of-the-zodiac",
+  "title": "Saint Seiya: Knights of the Zodiac",
+  "episodes": [
+   {
+    "episode": 39,
+    "title": "Speed of Light! The Fist Faster than the Speed of Sound",
+    "type": "canon",
+    "start": 28,
+    "end": 28,
+    "sentence": "28",
+    "tier": "manual",
+    "stored_continue": {
+     "value": 28,
+     "kind": "open",
+     "source": "healer",
+     "note": "Ch 28 partially adapted"
+    },
+    "walk": {
+     "value": 28,
+     "kind": "open",
+     "stored": true,
+     "note": "Ch 28 partially adapted",
+     "cell": "28"
+    },
+    "rows": [
+     {
+      "chapter": 28,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/worked_out"
+     }
+    ],
+    "annotations": []
+   },
+   {
+    "episode": 40,
+    "title": "Go! The Official Departure",
+    "type": "canon",
+    "start": 28,
+    "end": 28,
+    "sentence": "28",
+    "tier": "manual",
+    "stored_continue": {
+     "value": 28,
+     "kind": "open",
+     "source": "healer",
+     "note": "Ch 28 partially adapted"
+    },
+    "walk": {
+     "value": 28,
+     "kind": "open",
+     "stored": true,
+     "note": "Ch 28 partially adapted",
+     "cell": ""
+    },
+    "rows": [
+     {
+      "chapter": 28,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/worked_out"
+     }
+    ],
+    "annotations": [
+     "graft {28}"
+    ]
+   },
+   {
+    "episode": 41,
+    "title": "Great Sanctuary Battle! Athena's Greatest Crisis",
+    "type": "canon",
+    "start": 28,
+    "end": 29,
+    "sentence": "28, 29 (part: the arrival in Greece, Ptolemy's ambush and the arrow in Athena)",
+    "tier": "manual",
+    "stored_continue": {
+     "value": 29,
+     "kind": "open",
+     "source": "healer",
+     "note": "Ch 29 partially adapted"
+    },
+    "walk": {
+     "value": 29,
+     "kind": "open",
+     "stored": true,
+     "note": "Ch 29 partially adapted",
+     "cell": "29"
+    },
+    "rows": [
+     {
+      "chapter": 28,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/worked_out"
+     },
+     {
+      "chapter": 29,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/worked_out"
+     }
+    ],
+    "annotations": [
+     "graft {28}"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "shared-start",
+  "series": "dragon-ball-z",
+  "title": "Dragon Ball Z",
+  "episodes": [
+   {
+    "episode": 17,
+    "title": "Pendulum Room Peril",
+    "type": "mixed",
+    "start": 210,
+    "end": 210,
+    "sentence": "210 (p.1-4)",
+    "tier": "manual",
+    "stored_continue": {
+     "value": 210,
+     "kind": "open",
+     "source": "manual",
+     "note": "CONFIRMS the stored continue (210/parity). C1: the episode ends inside ch 210 — it shows p.1-4 of fourteen — and ep 18 picks the chapter up at p.5 (Kanzenshuu: ep 18 = 'Mostly Filler' + 'Chapter 210 (Pages 5-9)'). Parity with the anime: continue IN ch 210. batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)"
+    },
+    "walk": {
+     "value": 210,
+     "kind": "open",
+     "stored": true,
+     "note": "Ch 210 partially adapted",
+     "cell": "210"
+    },
+    "rows": [
+     {
+      "chapter": 210,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": "p.1-4",
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": [
+     "partial {210 (p.1-4)}"
+    ]
+   },
+   {
+    "episode": 18,
+    "title": "The End of Snake Way",
+    "type": "mixed",
+    "start": 210,
+    "end": 210,
+    "sentence": "210",
+    "tier": "afg",
+    "stored_continue": {
+     "value": 210,
+     "kind": "open",
+     "source": "healer",
+     "note": "Ch 210 partially adapted"
+    },
+    "walk": {
+     "value": 210,
+     "kind": "open",
+     "stored": true,
+     "note": "Ch 210 partially adapted",
+     "cell": "210"
+    },
+    "rows": [
+     {
+      "chapter": 210,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": "p.5-9",
+      "reshown": false,
+      "first_episode": null,
+      "note": "ep 17 note: reverse index p.1-4 / p.5-9 / p.10-End",
+      "by": "afg/derived"
+     }
+    ],
+    "annotations": []
+   },
+   {
+    "episode": 19,
+    "title": "Defying Gravity",
+    "type": "canon",
+    "start": 210,
+    "end": 211,
+    "sentence": "210-211",
+    "tier": "afg",
+    "stored_continue": {
+     "value": 211,
+     "kind": "open",
+     "source": "healer",
+     "note": "Ch 211 partially adapted"
+    },
+    "walk": {
+     "value": 211,
+     "kind": "open",
+     "stored": true,
+     "note": "Ch 211 partially adapted",
+     "cell": "210, 211"
+    },
+    "rows": [
+     {
+      "chapter": 210,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": "p.10 on",
+      "reshown": false,
+      "first_episode": null,
+      "note": "ep 17 note: p.10-End",
+      "by": "afg/derived"
+     },
+     {
+      "chapter": 211,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/derived"
+     }
+    ],
+    "annotations": []
+   }
+  ]
+ },
+ {
+  "key": "far-apart",
+  "series": "naruto",
+  "title": "Naruto",
+  "episodes": [
+   {
+    "episode": 107,
+    "title": "The Battle Begins: Naruto vs. Sasuke",
+    "type": "canon",
+    "start": 172,
+    "end": 175,
+    "sentence": "172 (p.11-12), 173 (the rest: Team 10's lunch, Sasuke's brooding, the Sound Four sent out), 174, 175, 184 (a part: Tsunade and Lee's surgery scene)",
+    "tier": "manual",
+    "stored_continue": {
+     "value": null,
+     "kind": null,
+     "source": null,
+     "note": null
+    },
+    "walk": {
+     "value": 176,
+     "kind": "default",
+     "stored": false,
+     "note": "",
+     "cell": "172-175"
+    },
+    "rows": [
+     {
+      "chapter": 172,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": "p.11-12",
+      "reshown": false,
+      "first_episode": null,
+      "note": "p.11-12",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 173,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "the rest: Team 10's lunch, Sasuke's brooding, the Sound Four sent out",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 174,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 175,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 184,
+      "extent": "moved_scene",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "a part: Tsunade and Lee's surgery scene",
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": [
+     "rearranged {172 (p.11-12), 173-175, 184 (a part: Tsunade and Lee's surgery scene)}"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "glimpse-end",
+  "series": "demon-slayer-kimetsu-no-yaiba",
+  "title": "Demon Slayer: Kimetsu no Yaiba",
+  "episodes": [
+   {
+    "episode": 31,
+    "title": "Move Forward!",
+    "type": "canon",
+    "start": 60,
+    "end": 61,
+    "sentence": "60, 61, 62 (p.1-2)",
+    "tier": "manual",
+    "stored_continue": {
+     "value": null,
+     "kind": null,
+     "source": null,
+     "note": null
+    },
+    "walk": {
+     "value": 62,
+     "kind": "default",
+     "stored": false,
+     "note": "",
+     "cell": "60, 61"
+    },
+    "rows": [
+     {
+      "chapter": 60,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 61,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 62,
+      "extent": "partially_adapted",
+      "weight": "glimpse",
+      "pages": "p.1-2",
+      "reshown": false,
+      "first_episode": null,
+      "note": "p.1-2: the title page and Enmu's scream, ten seconds before the credits; ep 32 replays it and adapts the chapter from p.3",
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": []
+   },
+   {
+    "episode": 32,
+    "title": "Akaza",
+    "type": "canon",
+    "start": 62,
+    "end": 63,
+    "sentence": "62 (p.3-19), 63, 64 (p.1-2; the half-minute after the credits plays p.3's calls and the vow of a later page, which ep 33 adapts)",
+    "tier": "manual",
+    "stored_continue": {
+     "value": null,
+     "kind": null,
+     "source": null,
+     "note": null
+    },
+    "walk": {
+     "value": 64,
+     "kind": "default",
+     "stored": false,
+     "note": "",
+     "cell": "62, 63"
+    },
+    "rows": [
+     {
+      "chapter": 62,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": "p.3-19",
+      "reshown": false,
+      "first_episode": null,
+      "note": "p.3-19",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 63,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 64,
+      "extent": "partially_adapted",
+      "weight": "glimpse",
+      "pages": "p.1-2",
+      "reshown": false,
+      "first_episode": null,
+      "note": "p.1-2: Akaza's \"Don't die yet, Kyojuro\" and the wounded Kyojuro, before the credits; ep 33 replays them and finishes the chapter from p.3. The half-minute after the credits plays p.3's calls and the vow of a later page, which ep 33 adapts",
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": []
+   }
+  ]
+ },
+ {
+  "key": "glimpse-else",
+  "series": "jujutsu-kaisen",
+  "title": "JUJUTSU KAISEN",
+  "episodes": [
+   {
+    "episode": 26,
+    "title": "Hidden Inventory, Part 2",
+    "type": "canon",
+    "start": 67,
+    "end": 69,
+    "sentence": "67, 74 (one panel, p.11: Shoko's reverse cursed technique, moved here; ep 28 adapts the chapter), 68, 69",
+    "tier": "manual",
+    "stored_continue": {
+     "value": null,
+     "kind": null,
+     "source": null,
+     "note": null
+    },
+    "walk": {
+     "value": 70,
+     "kind": "default",
+     "stored": false,
+     "note": "",
+     "cell": "67-69"
+    },
+    "rows": [
+     {
+      "chapter": 67,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 74,
+      "extent": "moved_scene",
+      "weight": "glimpse",
+      "pages": "p.11",
+      "reshown": false,
+      "first_episode": null,
+      "note": "one panel, p.11: Shoko's reverse cursed technique, moved here; ep 28 adapts the chapter",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 68,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 69,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": [
+     "graft {74 (p.11)}"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "glimpse-else",
+  "series": "d-gray-man",
+  "title": "D.Gray-man",
+  "episodes": [
+   {
+    "episode": 98,
+    "title": "The Power of Generals",
+    "type": "canon",
+    "start": 141,
+    "end": 143,
+    "sentence": "141, 142, 143 (+ a 1-page glimpse of ch 144)",
+    "tier": "manual",
+    "stored_continue": {
+     "value": 143,
+     "kind": "open",
+     "source": "manual",
+     "note": null
+    },
+    "walk": {
+     "value": 143,
+     "kind": "open",
+     "stored": true,
+     "note": "Ch 143 partially adapted",
+     "cell": "141-143"
+    },
+    "rows": [
+     {
+      "chapter": 141,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 142,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 143,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 144,
+      "extent": "partially_adapted",
+      "weight": "glimpse",
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "a 1-page glimpse",
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": [
+     "partial {141-144}"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "glimpse-else",
+  "series": "a-certain-scientific-railgun",
+  "title": "A Certain Scientific Railgun",
+  "episodes": [
+   {
+    "episode": 62,
+    "title": "Dragon Strike (Jaw of the Dragon King)",
+    "type": "canon",
+    "start": 67,
+    "end": 69,
+    "sentence": "67, 68 (glimpsed only: Misaki reaches the restrained Kouzaku), 69",
+    "tier": "manual",
+    "stored_continue": {
+     "value": null,
+     "kind": null,
+     "source": null,
+     "note": null
+    },
+    "walk": {
+     "value": 70,
+     "kind": "default",
+     "stored": false,
+     "note": "",
+     "cell": "67-69"
+    },
+    "rows": [
+     {
+      "chapter": 67,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 68,
+      "extent": "partially_adapted",
+      "weight": "glimpse",
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "glimpsed only: Misaki reaches the restrained Kouzaku",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 69,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": [
+     "rearranged {67-70}"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "reshown",
+  "series": "kingdom",
+  "title": "Kingdom",
+  "episodes": [
+   {
+    "episode": 81,
+    "title": "Two Battlefields",
+    "type": "canon",
+    "start": 272,
+    "end": 276,
+    "sentence": "272 (p.16-18), 273-275, 276 (to the tower reaching the wall)",
+    "tier": "manual",
+    "stored_continue": {
+     "value": 276,
+     "kind": "open",
+     "source": "healer",
+     "note": "Ch 276 partially adapted"
+    },
+    "walk": {
+     "value": 276,
+     "kind": "open",
+     "stored": true,
+     "note": "Ch 276 partially adapted",
+     "cell": "272-276"
+    },
+    "rows": [
+     {
+      "chapter": 272,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": "p.16-18",
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 273,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 274,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 275,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 276,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "to the tower reaching the wall",
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": [
+     "partial {276}"
+    ]
+   },
+   {
+    "episode": 82,
+    "title": "Rise of a Young General",
+    "type": "canon",
+    "start": 277,
+    "end": 280,
+    "sentence": "276 (tail, re-entered), 277-280",
+    "tier": "manual",
+    "stored_continue": {
+     "value": null,
+     "kind": null,
+     "source": null,
+     "note": null
+    },
+    "walk": {
+     "value": 281,
+     "kind": "default",
+     "stored": false,
+     "note": "",
+     "cell": "276-280"
+    },
+    "rows": [
+     {
+      "chapter": 276,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": null,
+      "reshown": true,
+      "first_episode": 81,
+      "note": "tail, re-entered",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 277,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 278,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 279,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 280,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": [
+     "partial {276}"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "reshown",
+  "series": "my-hero-academia",
+  "title": "My Hero Academia",
+  "episodes": [
+   {
+    "episode": 169,
+    "title": "The Girl Who Loves Smiles",
+    "type": "canon",
+    "start": 426,
+    "end": 429,
+    "sentence": "425 (p.13-14), 426 (p.13-14), 427-428, 429 (p.3, 5-14)",
+    "tier": "manual",
+    "stored_continue": {
+     "value": 429,
+     "kind": "open",
+     "source": "manual",
+     "note": null
+    },
+    "walk": {
+     "value": 429,
+     "kind": "open",
+     "stored": true,
+     "note": "Ch 429 partially adapted",
+     "cell": "425-429"
+    },
+    "rows": [
+     {
+      "chapter": 425,
+      "extent": "moved_scene",
+      "weight": null,
+      "pages": "p.13-14",
+      "reshown": true,
+      "first_episode": null,
+      "note": "two-page fragment replayed at ep 169's open",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 426,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": "p.13-14",
+      "reshown": false,
+      "first_episode": null,
+      "note": "426 p.14 absent from ep 168",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 427,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 428,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 429,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": "p.3",
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 429,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": "p.5-14",
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": [
+     "partial {429}",
+     "rearranged {425 (p.13-14), 426 (p.13-14)}"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "reshown",
+  "series": "kimi-ni-todoke-from-me-to-you",
+  "title": "Kimi ni Todoke: From Me to You",
+  "episodes": [
+   {
+    "episode": 39,
+    "title": "There's No Way I Would Hate You",
+    "type": "canon",
+    "start": 47,
+    "end": 53,
+    "sentence": "46 (reprise), 47-49, 52, 53 — 50-51 skipped",
+    "tier": "manual",
+    "stored_continue": {
+     "value": null,
+     "kind": null,
+     "source": null,
+     "note": null
+    },
+    "walk": {
+     "value": 54,
+     "kind": "default",
+     "stored": false,
+     "note": "",
+     "cell": "50, 51"
+    },
+    "rows": [
+     {
+      "chapter": 46,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": true,
+      "first_episode": null,
+      "note": "reprise; re-adapts 46 as a bridge",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 47,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 48,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 49,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 52,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "grafts 52-53 onto 49",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 53,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "grafts 52-53 onto 49",
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": [
+     "graft {46 + 47-49 + 52-53}",
+     "rearranged {46-75 (minus 50-51)}"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "moved-far",
+  "series": "bleach-thousand-year-blood-war",
+  "title": "BLEACH: Thousand-Year Blood War",
+  "episodes": [
+   {
+    "episode": 31,
+    "title": "AGAINST THE JUDGEMENT",
+    "type": "canon",
+    "start": 621,
+    "end": 624,
+    "sentence": "612-614 flashback pages + 621-624",
+    "tier": "manual",
+    "stored_continue": {
+     "value": null,
+     "kind": null,
+     "source": null,
+     "note": null
+    },
+    "walk": {
+     "value": 625,
+     "kind": "default",
+     "stored": false,
+     "note": "",
+     "cell": ""
+    },
+    "rows": [
+     {
+      "chapter": 612,
+      "extent": "moved_scene",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "flashback pages",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 613,
+      "extent": "moved_scene",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "flashback pages",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 614,
+      "extent": "moved_scene",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "flashback pages",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 621,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 622,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 623,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 624,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": []
+   }
+  ]
+ },
+ {
+  "key": "moved-far",
+  "series": "demon-slayer-kimetsu-no-yaiba",
+  "title": "Demon Slayer: Kimetsu no Yaiba",
+  "episodes": [
+   {
+    "episode": 25,
+    "title": "Tsuguko, Kanao Tsuyuri",
+    "type": "canon",
+    "start": 50,
+    "end": 51,
+    "sentence": "50 (p.14-21), 51 (p.1-11), 53 (p.1-4: Shinobu's check-up, pulled forward)",
+    "tier": "manual",
+    "stored_continue": {
+     "value": 51,
+     "kind": "open",
+     "source": "healer",
+     "note": "Ch 51 partially adapted"
+    },
+    "walk": {
+     "value": 51,
+     "kind": "open",
+     "stored": true,
+     "note": "Ch 51 partially adapted",
+     "cell": "50, 51"
+    },
+    "rows": [
+     {
+      "chapter": 50,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": "p.14-21",
+      "reshown": false,
+      "first_episode": null,
+      "note": "p.14-21",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 51,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": "p.1-11",
+      "reshown": false,
+      "first_episode": null,
+      "note": "p.1-11",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 53,
+      "extent": "moved_scene",
+      "weight": null,
+      "pages": "p.1-4",
+      "reshown": false,
+      "first_episode": null,
+      "note": "p.1-4: Shinobu's check-up, pulled forward",
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": [
+     "graft {53 (p.1-4)}"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "out-of-order",
+  "series": "beastars",
+  "title": "BEASTARS",
+  "episodes": [
+   {
+    "episode": 27,
+    "title": "An Old Dragon's Wrath",
+    "type": "canon",
+    "start": 114,
+    "end": 114,
+    "sentence": "114 (part), 125 (part), 102 (part), 103 (part), 104 (end), 106, 107 (start)",
+    "tier": "manual",
+    "stored_continue": {
+     "value": 114,
+     "kind": "open",
+     "source": "healer",
+     "note": "Skips ch 105, 108-113: 110 previously adapted in ep 26; 108, 109 not adapted until ep 28; 105, 111, 113 partly adapted in ep 26, 28; 112 not adapted in later ep · Ch 114 partially adapted"
+    },
+    "walk": {
+     "value": 114,
+     "kind": "open",
+     "stored": true,
+     "note": "Skips ch 105, 108-113: 110 previously adapted in ep 26; 108, 109 not adapted until ep 28; 105, 111, 113 partly adapted in ep 26, 28; 112 not adapted in later ep · Ch 114 partially adapted",
+     "cell": "102-104, 106, 107, 114"
+    },
+    "rows": [
+     {
+      "chapter": 114,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "part",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 125,
+      "extent": "moved_scene",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "part",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 102,
+      "extent": "moved_scene",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "part",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 103,
+      "extent": "moved_scene",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "part",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 104,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "end",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 106,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 107,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "start",
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": [
+     "rearranged {113-114 before 104-109; 103/111-112; 136}"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "shortened",
+  "series": "beastars",
+  "title": "BEASTARS",
+  "episodes": [
+   {
+    "episode": 47,
+    "title": "Blood In the Disco Ball",
+    "type": "canon",
+    "start": 172,
+    "end": 176,
+    "sentence": "181 (part), 156 (part), 172-176 (abridged)",
+    "tier": "manual",
+    "stored_continue": {
+     "value": 176,
+     "kind": "open",
+     "source": "healer",
+     "note": "Skips ch 157-171: 158, 162, 164, 167, 168 previously adapted in ep 41, 45, 46; 163 partly adapted in ep 45; 157, 159-161, 165, 166, 169-171 not adapted in later ep · Ch 176 partially adapted"
+    },
+    "walk": {
+     "value": 176,
+     "kind": "open",
+     "stored": true,
+     "note": "Skips ch 157-171: 158, 162, 164, 167, 168 previously adapted in ep 41, 45, 46; 163 partly adapted in ep 45; 157, 159-161, 165, 166, 169-171 not adapted in later ep · Ch 176 partially adapted",
+     "cell": "156, 172-176"
+    },
+    "rows": [
+     {
+      "chapter": 181,
+      "extent": "moved_scene",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "part; Melon's spots",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 156,
+      "extent": "moved_scene",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "part; Day-of-Depravity pyres",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 172,
+      "extent": "shortened",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "abridged",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 173,
+      "extent": "shortened",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "abridged",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 174,
+      "extent": "shortened",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "abridged",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 175,
+      "extent": "shortened",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "abridged",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 176,
+      "extent": "shortened",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "abridged",
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": [
+     "abridged {172-196}",
+     "rearranged {chs 172-176 abridged + 156/181 grafts}"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "shortened",
+  "series": "ajin-demi-human",
+  "title": "AJIN: Demi-Human",
+  "episodes": [
+   {
+    "episode": 1,
+    "title": "What's that stuff have to do with us?",
+    "type": "canon",
+    "start": 1,
+    "end": 1,
+    "sentence": "1 (minus torture panels)",
+    "tier": "manual",
+    "stored_continue": {
+     "value": null,
+     "kind": null,
+     "source": null,
+     "note": null
+    },
+    "walk": {
+     "value": 2,
+     "kind": "default",
+     "stored": false,
+     "note": "",
+     "cell": ""
+    },
+    "rows": [
+     {
+      "chapter": 1,
+      "extent": "shortened",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "minus torture panels",
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": []
+   }
+  ]
+ },
+ {
+  "key": "skips",
+  "series": "a-couple-of-cuckoos",
+  "title": "A Couple of Cuckoos",
+  "episodes": [
+   {
+    "episode": 24,
+    "title": "All That Matters Is That You Two Are Happy",
+    "type": "canon",
+    "start": 56,
+    "end": 60,
+    "sentence": "56, 59-60",
+    "tier": "afg",
+    "stored_continue": {
+     "value": 61,
+     "kind": "walk",
+     "source": "healer",
+     "note": "Skips ch 57, 58, not adapted until ep 25"
+    },
+    "walk": {
+     "value": 61,
+     "kind": "default",
+     "stored": true,
+     "note": "Skips ch 57, 58, not adapted until ep 25",
+     "cell": "56, 59, 60"
+    },
+    "rows": [
+     {
+      "chapter": 56,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/derived"
+     },
+     {
+      "chapter": 59,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/derived"
+     },
+     {
+      "chapter": 60,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/derived"
+     }
+    ],
+    "annotations": []
+   },
+   {
+    "episode": 25,
+    "title": "",
+    "type": "canon",
+    "start": 61,
+    "end": 61,
+    "sentence": "57-58, 61",
+    "tier": "afg",
+    "stored_continue": {
+     "value": 62,
+     "kind": "walk",
+     "source": "healer",
+     "note": "Skips ch 59, 60, previously adapted in ep 24"
+    },
+    "walk": {
+     "value": 62,
+     "kind": "default",
+     "stored": true,
+     "note": "Skips ch 59, 60, previously adapted in ep 24",
+     "cell": "57, 58, 61"
+    },
+    "rows": [],
+    "annotations": []
+   }
+  ]
+ },
+ {
+  "key": "skips",
+  "series": "07-ghost",
+  "title": "07-Ghost",
+  "episodes": [
+   {
+    "episode": 9,
+    "title": "The Color of His Soul Will Be Forever…",
+    "type": "canon",
+    "start": 7,
+    "end": 7,
+    "sentence": "7",
+    "tier": "afg",
+    "stored_continue": {
+     "value": 8,
+     "kind": "walk",
+     "source": "healer",
+     "note": "Skips ch 6, not adapted in later ep"
+    },
+    "walk": {
+     "value": 8,
+     "kind": "default",
+     "stored": true,
+     "note": "Skips ch 6, not adapted in later ep",
+     "cell": "7"
+    },
+    "rows": [
+     {
+      "chapter": 7,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/derived"
+     }
+    ],
+    "annotations": []
+   }
+  ]
+ },
+ {
+  "key": "skips",
+  "series": "golden-kamuy",
+  "title": "Golden Kamuy",
+  "episodes": [
+   {
+    "episode": 44,
+    "title": "Brown Bear Man",
+    "type": "canon",
+    "start": 217,
+    "end": 221,
+    "sentence": "217 (p.4, 9-17), 218-221",
+    "tier": "manual",
+    "stored_continue": {
+     "value": 222,
+     "kind": "walk",
+     "source": "healer",
+     "note": "Skips ch 216, partly adapted in ep 43"
+    },
+    "walk": {
+     "value": 222,
+     "kind": "default",
+     "stored": true,
+     "note": "Skips ch 216, partly adapted in ep 43",
+     "cell": "217-221"
+    },
+    "rows": [
+     {
+      "chapter": 217,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": "p.4",
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 217,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": "p.9-17",
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 218,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 219,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 220,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 221,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": []
+   }
+  ]
+ },
+ {
+  "key": "skips",
+  "series": "barakamon",
+  "title": "Barakamon",
+  "episodes": [
+   {
+    "episode": 2,
+    "title": "Annoying",
+    "type": "canon",
+    "start": 4,
+    "end": 16,
+    "sentence": "4, 6, 16",
+    "tier": "afg",
+    "stored_continue": {
+     "value": 17,
+     "kind": "walk",
+     "source": "healer",
+     "note": "Skips ch 3, 5, 7-15: 9 not adapted until ep 5; 3, 5, 7, 8, 10-15 not adapted in later ep"
+    },
+    "walk": {
+     "value": 17,
+     "kind": "default",
+     "stored": true,
+     "note": "Skips ch 3, 5, 7-15: 9 not adapted until ep 5; 3, 5, 7, 8, 10-15 not adapted in later ep",
+     "cell": "4, 6, 16"
+    },
+    "rows": [
+     {
+      "chapter": 4,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/derived"
+     },
+     {
+      "chapter": 6,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/derived"
+     },
+     {
+      "chapter": 16,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/derived"
+     }
+    ],
+    "annotations": []
+   }
+  ]
+ },
+ {
+  "key": "stepped",
+  "series": "black-butler",
+  "title": "Black Butler",
+  "episodes": [
+   {
+    "episode": 2,
+    "title": "His Butler, Strongest",
+    "type": "canon",
+    "start": 3,
+    "end": 4,
+    "sentence": "3-4",
+    "tier": "manual",
+    "stored_continue": {
+     "value": 5,
+     "kind": "walk",
+     "source": "healer",
+     "note": "Skips ch 2, not adapted until ep 3"
+    },
+    "walk": {
+     "value": 5,
+     "kind": "default",
+     "stored": true,
+     "note": "Skips ch 2, not adapted until ep 3",
+     "cell": "3, 4"
+    },
+    "rows": [
+     {
+      "chapter": 3,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 4,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": [
+     "rearranged {2-4}"
+    ]
+   },
+   {
+    "episode": 3,
+    "title": "His Butler, Omnipotent",
+    "type": "mixed",
+    "start": 2,
+    "end": 2,
+    "sentence": "2",
+    "tier": "manual",
+    "stored_continue": {
+     "value": 5,
+     "kind": "walk",
+     "source": "healer",
+     "note": "Ch 3, 4 previously adapted in ep 2"
+    },
+    "walk": {
+     "value": 5,
+     "kind": "walk",
+     "stored": true,
+     "note": "Ch 3, 4 previously adapted in ep 2",
+     "cell": "2"
+    },
+    "rows": [
+     {
+      "chapter": 2,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": [
+     "rearranged {2-4}"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "estimate",
+  "series": "a-couple-of-cuckoos",
+  "title": "A Couple of Cuckoos",
+  "episodes": [
+   {
+    "episode": 34,
+    "title": "",
+    "type": "canon",
+    "start": 100,
+    "end": 105,
+    "sentence": "100-105",
+    "tier": "afg",
+    "stored_continue": {
+     "value": 105,
+     "kind": "open",
+     "source": "healer",
+     "note": "Ch 105 partially adapted"
+    },
+    "walk": {
+     "value": 105,
+     "kind": "open",
+     "stored": true,
+     "note": "Ch 105 partially adapted",
+     "cell": "100-105"
+    },
+    "rows": [
+     {
+      "chapter": 100,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/derived"
+     },
+     {
+      "chapter": 101,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/derived"
+     },
+     {
+      "chapter": 102,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/derived"
+     },
+     {
+      "chapter": 103,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/derived"
+     },
+     {
+      "chapter": 104,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/worked_out"
+     },
+     {
+      "chapter": 105,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/worked_out"
+     }
+    ],
+    "annotations": []
+   },
+   {
+    "episode": 35,
+    "title": "",
+    "type": "canon",
+    "start": 105,
+    "end": 109,
+    "sentence": "104-109",
+    "tier": "afg",
+    "stored_continue": {
+     "value": null,
+     "kind": null,
+     "source": null,
+     "note": null
+    },
+    "walk": {
+     "value": 110,
+     "kind": "default",
+     "stored": false,
+     "note": "",
+     "cell": "104-109"
+    },
+    "rows": [
+     {
+      "chapter": 104,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/worked_out"
+     },
+     {
+      "chapter": 105,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/worked_out"
+     },
+     {
+      "chapter": 106,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/derived"
+     },
+     {
+      "chapter": 107,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/derived"
+     },
+     {
+      "chapter": 108,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/derived"
+     },
+     {
+      "chapter": 109,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/derived"
+     }
+    ],
+    "annotations": []
+   },
+   {
+    "episode": 36,
+    "title": "",
+    "type": "canon",
+    "start": 110,
+    "end": 112,
+    "sentence": "108, 110-112",
+    "tier": "afg",
+    "stored_continue": {
+     "value": 113,
+     "kind": "post_series",
+     "source": "healer",
+     "note": "Skips ch 109, previously adapted in ep 35"
+    },
+    "walk": {
+     "value": 113,
+     "kind": "post_series",
+     "stored": true,
+     "note": "Skips ch 109, previously adapted in ep 35",
+     "cell": "108, 110-112"
+    },
+    "rows": [
+     {
+      "chapter": 108,
+      "extent": "moved_scene",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/worked_out"
+     },
+     {
+      "chapter": 110,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/derived"
+     },
+     {
+      "chapter": 111,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/derived"
+     },
+     {
+      "chapter": 112,
+      "extent": "whole",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": null,
+      "by": "afg/derived"
+     }
+    ],
+    "annotations": []
+   }
+  ]
+ }
+]
