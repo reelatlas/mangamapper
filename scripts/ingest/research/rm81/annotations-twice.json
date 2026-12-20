@@ -1,0 +1,605 @@
+{
+ "read_on": "2026-12-20",
+ "what": "each (series, episode, kind) a verdict's annotations deliver more than once in one file: an upper bound on the facts a same-kind upsert replaced (the store keys series, episode, kind); not yet read against the stored rows",
+ "count": 89,
+ "by_series": {
+  "cardcaptor-sakura": [
+   {
+    "episode": 26,
+    "kind": "rearranged",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/cardcaptor-sakura.json"
+   }
+  ],
+  "claymore": [
+   {
+    "episode": 8,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/claymore.json"
+   }
+  ],
+  "dagashi-kashi": [
+   {
+    "episode": 3,
+    "kind": "rearranged",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/dagashi-kashi.json"
+   },
+   {
+    "episode": 5,
+    "kind": "rearranged",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/dagashi-kashi.json"
+   },
+   {
+    "episode": 6,
+    "kind": "rearranged",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/dagashi-kashi.json"
+   },
+   {
+    "episode": 8,
+    "kind": "rearranged",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/dagashi-kashi.json"
+   },
+   {
+    "episode": 9,
+    "kind": "rearranged",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/dagashi-kashi.json"
+   },
+   {
+    "episode": 12,
+    "kind": "rearranged",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/dagashi-kashi.json"
+   }
+  ],
+  "my-hero-academia": [
+   {
+    "episode": 113,
+    "kind": "partial",
+    "delivered": 3,
+    "file": "scripts/ingest/research/batch14/out/my-hero-academia-a.json"
+   },
+   {
+    "episode": 126,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/my-hero-academia-a.json"
+   },
+   {
+    "episode": 141,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/my-hero-academia-b.json"
+   },
+   {
+    "episode": 148,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/my-hero-academia-b.json"
+   },
+   {
+    "episode": 153,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/my-hero-academia-b.json"
+   },
+   {
+    "episode": 156,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/my-hero-academia-b.json"
+   },
+   {
+    "episode": 157,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/my-hero-academia-b.json"
+   }
+  ],
+  "reborn": [
+   {
+    "episode": 16,
+    "kind": "rearranged",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/reborn.json"
+   },
+   {
+    "episode": 17,
+    "kind": "rearranged",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/reborn.json"
+   }
+  ],
+  "rent-a-girlfriend": [
+   {
+    "episode": 49,
+    "kind": "rearranged",
+    "delivered": 3,
+    "file": "scripts/ingest/research/batch14/out/rent-a-girlfriend.json"
+   }
+  ],
+  "rurouni-kenshin": [
+   {
+    "episode": 43,
+    "kind": "rearranged",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/rurouni-kenshin.json"
+   }
+  ],
+  "the-heroic-legend-of-arslan": [
+   {
+    "episode": 13,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/the-heroic-legend-of-arslan.json"
+   },
+   {
+    "episode": 15,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/the-heroic-legend-of-arslan.json"
+   },
+   {
+    "episode": 16,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/the-heroic-legend-of-arslan.json"
+   },
+   {
+    "episode": 17,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/the-heroic-legend-of-arslan.json"
+   },
+   {
+    "episode": 18,
+    "kind": "divergence",
+    "delivered": 3,
+    "file": "scripts/ingest/research/batch14/out/the-heroic-legend-of-arslan.json"
+   },
+   {
+    "episode": 19,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/the-heroic-legend-of-arslan.json"
+   },
+   {
+    "episode": 20,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch14/out/the-heroic-legend-of-arslan.json"
+   }
+  ],
+  "bobobo-bo-bo-bobo": [
+   {
+    "episode": 3,
+    "kind": "rearranged",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch17/out/bobobo-bo-bo-bobo.json"
+   }
+  ],
+  "chrono-crusade": [
+   {
+    "episode": 6,
+    "kind": "graft",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch17/out/chrono-crusade.json"
+   },
+   {
+    "episode": 8,
+    "kind": "graft",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch17/out/chrono-crusade.json"
+   },
+   {
+    "episode": 21,
+    "kind": "graft",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch17/out/chrono-crusade.json"
+   }
+  ],
+  "d-gray-man": [
+   {
+    "episode": 103,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch17/out/d-gray-man.json"
+   },
+   {
+    "episode": 21,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/d-gray-man.json"
+   }
+  ],
+  "emma-a-victorian-romance": [
+   {
+    "episode": 19,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch17/out/emma-a-victorian-romance.json"
+   },
+   {
+    "episode": 20,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch17/out/emma-a-victorian-romance.json"
+   },
+   {
+    "episode": 22,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch17/out/emma-a-victorian-romance.json"
+   },
+   {
+    "episode": 23,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch17/out/emma-a-victorian-romance.json"
+   }
+  ],
+  "gantz": [
+   {
+    "episode": 1,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch17/out/gantz.json"
+   },
+   {
+    "episode": 17,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch17/out/gantz.json"
+   },
+   {
+    "episode": 21,
+    "kind": "abridged",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch17/out/gantz.json"
+   },
+   {
+    "episode": 26,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/gantz.json"
+   }
+  ],
+  "hayate-the-combat-butler": [
+   {
+    "episode": 4,
+    "kind": "rearranged",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch17/out/hayate-the-combat-butler.json"
+   },
+   {
+    "episode": 8,
+    "kind": "rearranged",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch17/out/hayate-the-combat-butler.json"
+   }
+  ],
+  "magic-knight-rayearth": [
+   {
+    "episode": 21,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch17/out/magic-knight-rayearth.json"
+   },
+   {
+    "episode": 49,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch17/out/magic-knight-rayearth.json"
+   }
+  ],
+  "sailor-moon": [
+   {
+    "episode": 133,
+    "kind": "rearranged",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch17/out/sailor-moon.json"
+   }
+  ],
+  "twin-star-exorcists": [
+   {
+    "episode": 20,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch17/out/twin-star-exorcists.json"
+   }
+  ],
+  "detective-conan": [
+   {
+    "episode": 584,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch19/out/detective-conan-513-584.json"
+   }
+  ],
+  "black-butler": [
+   {
+    "episode": 37,
+    "kind": "graft",
+    "delivered": 3,
+    "file": "scripts/ingest/research/batch20/out/black-butler-w16.json"
+   }
+  ],
+  "bleach": [
+   {
+    "episode": 190,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/bleach-w11a.json"
+   },
+   {
+    "episode": 193,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/bleach-w11a.json"
+   },
+   {
+    "episode": 159,
+    "kind": "rearranged",
+    "delivered": 3,
+    "file": "scripts/ingest/research/batch20/out/bleach.json"
+   },
+   {
+    "episode": 159,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/bleach.json"
+   },
+   {
+    "episode": 155,
+    "kind": "rearranged",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/bleach.json"
+   }
+  ],
+  "dragon-ball-super": [
+   {
+    "episode": 114,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/dragon-ball-super-w5b.json"
+   },
+   {
+    "episode": 115,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/dragon-ball-super-w5b.json"
+   },
+   {
+    "episode": 116,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/dragon-ball-super-w5b.json"
+   },
+   {
+    "episode": 127,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/dragon-ball-super-w5b.json"
+   },
+   {
+    "episode": 128,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/dragon-ball-super-w5b.json"
+   },
+   {
+    "episode": 129,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/dragon-ball-super-w5b.json"
+   },
+   {
+    "episode": 130,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/dragon-ball-super-w5b.json"
+   },
+   {
+    "episode": 131,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/dragon-ball-super-w5b.json"
+   }
+  ],
+  "dragon-quest-the-adventure-of-dai": [
+   {
+    "episode": 31,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w13c.json"
+   },
+   {
+    "episode": 35,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w13c.json"
+   },
+   {
+    "episode": 53,
+    "kind": "rearranged",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w13f.json"
+   },
+   {
+    "episode": 69,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14b.json"
+   },
+   {
+    "episode": 70,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14b.json"
+   },
+   {
+    "episode": 73,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14c.json"
+   },
+   {
+    "episode": 74,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14c.json"
+   },
+   {
+    "episode": 78,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14d.json"
+   },
+   {
+    "episode": 79,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14d.json"
+   },
+   {
+    "episode": 80,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14d.json"
+   },
+   {
+    "episode": 92,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14f.json"
+   },
+   {
+    "episode": 93,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14f.json"
+   }
+  ],
+  "kingdom": [
+   {
+    "episode": 104,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/kingdom-w11a.json"
+   }
+  ],
+  "kinnikuman": [
+   {
+    "episode": 47,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/kinnikuman-w3.json"
+   },
+   {
+    "episode": 44,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/kinnikuman-w3.json"
+   }
+  ],
+  "saint-seiya-knights-of-the-zodiac": [
+   {
+    "episode": 104,
+    "kind": "rearranged",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/saint-seiya-knights-of-the-zodiac.json"
+   }
+  ],
+  "the-beginning-after-the-end": [
+   {
+    "episode": 16,
+    "kind": "loose_parallel",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/the-beginning-after-the-end-w4.json"
+   }
+  ],
+  "yu-yu-hakusho-ghostfiles": [
+   {
+    "episode": 27,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/yu-yu-hakusho-ghostfiles.json"
+   },
+   {
+    "episode": 36,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch20/out/yu-yu-hakusho-ghostfiles.json"
+   }
+  ],
+  "beelzebub": [
+   {
+    "episode": 17,
+    "kind": "graft",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch21/out/beelzebub-w3.json"
+   },
+   {
+    "episode": 39,
+    "kind": "graft",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch21/out/beelzebub-w3.json"
+   }
+  ],
+  "the-promised-neverland": [
+   {
+    "episode": 20,
+    "kind": "loose_parallel",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch21/out/the-promised-neverland-w2.json"
+   },
+   {
+    "episode": 21,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch21/out/the-promised-neverland-w2.json"
+   },
+   {
+    "episode": 22,
+    "kind": "divergence",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch21/out/the-promised-neverland-w2.json"
+   }
+  ],
+  "eyeshield-21": [
+   {
+    "episode": 57,
+    "kind": "partial",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch23/out/eyeshield-21-w1.json"
+   }
+  ],
+  "re-zero-starting-life-in-another-world": [
+   {
+    "episode": 27,
+    "kind": "abridged",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch24/out/re-zero-starting-life-in-another-world-w2b.json"
+   }
+  ],
+  "naruto-shippuden": [
+   {
+    "episode": 13,
+    "kind": "rearranged",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch25/out/naruto-shippuden-w1a.json"
+   },
+   {
+    "episode": 21,
+    "kind": "rearranged",
+    "delivered": 2,
+    "file": "scripts/ingest/research/batch25/out/naruto-shippuden-w1b.json"
+   }
+  ]
+ }
+}
