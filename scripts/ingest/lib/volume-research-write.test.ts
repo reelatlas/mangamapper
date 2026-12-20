@@ -1,8 +1,8 @@
 // The writer of a manga's researched volume table (RM99 call 6): the checks a table passes, the stored rows it is held
 // to, the order-free hash, and the apply's compare-and-set over a fake client that holds the table's key (manga,
 // volume). Pure; no DB.
-import { describe, expect, it } from 'vitest';
-import { applyVolumeTablePlan, mangaFactsOf, planVolumeTables, volumeTableFlags, volumeTableHash, volumeTableLines, volumeTableMode, volumeTableProblems, type BoundaryClient, type RunLog, type SeriesTotals, type StoredBoundary, type VolumeTableInput } from './volume-research-write';
+import { describe, expect, it, vi } from 'vitest';
+import { applyVolumeTablePlan, mangaFactsOf, planVolumeTables, volumePatchProblems, volumeTableFlags, volumeTableHash, volumeTableLines, volumeTableMode, volumeTableProblems, type BoundaryClient, type RunLog, type SeriesTotals, type StoredBoundary, type VolumeTableInput } from './volume-research-write';
 import { ENTRIES, VOLUME_TABLES, mangaIdOfKey, type RuledVolume, type VolumeTable } from './rulings/volume-tables';
 import type { RulingEntry } from './rulings/types';
 
@@ -54,6 +54,82 @@ describe('planVolumeTables', () => {
     expect(planVolumeTables(input(), [entry(TWO), entry(TWO)]).refused).toEqual(['manga:7: ruled twice (an entry of 2026-12-19 already names it); one table a manga']);
     expect(planVolumeTables(input([], []), [entry(TWO)]).refused).toEqual(['manga:7: no series holds manga 7']);
     expect(planVolumeTables(input(), [entry(TWO, { cite: [] })]).refused).toEqual(["manga:7: the entry cites nothing: its first cite is every row's source_page"]);
+  });
+});
+
+// lib/anchors.ts (the Wikipedia writer's lib) imports lib/db.ts, which needs a database's env at import: the pure
+// functions are read with db stood in by the in-memory fake, which no case here calls
+vi.mock('./db', async () => (await import('./fixtures/fake-db')).fakeDbModule(() => { throw new Error('no db in this test'); }));
+const { boundariesBesideHeld, closeLastWikiVolume } = await import('./anchors');
+
+describe('a patch (patch: true): some volumes of a manga, beside its other rows (my call 5 of RM81 wave 1, 2026-12-20)', () => {
+  const patch = (volumes: RuledVolume[], o: Partial<RulingEntry<VolumeTable>> = {}) => entry([], { value: { volumes, patch: true }, ...o });
+  const wiki = (volume: number, chapter_start: number, chapter_end: number | null) => stored({ volume, chapter_start, chapter_end, source: 'wikipedia', source_page: 'List of X chapters' });
+  // a closed manga of five volumes, 30 chapters: Wikipedia holds v1, v2 and v5, the patch v3 and v4
+  const PAGE = [wiki(1, 1, 6), wiki(2, 7, 12), wiki(5, 25, 30)];
+  const MID: RuledVolume[] = [{ volume: 3, start: 13, end: 18 }, { volume: 4, start: 19, end: 24 }];
+  const S30 = series({ total_chapters: 30, total_volumes: 5 });
+  it('beside Wikipedia rows, plans its volumes as NEW research rows and reads the page rows without planning them', () => {
+    const plan = planVolumeTables(input(PAGE, [S30]), [patch(MID)]);
+    expect(plan.refused).toEqual([]);
+    expect(plan.rows.map((r) => [r.volume, r.action, r.set.chapter_start, r.set.chapter_end])).toEqual([[3, 'new', 13, 18], [4, 'new', 19, 24]]);
+    expect(volumeTableLines(plan).slice(0, 2)).toEqual(['manga:7 (s; closed, N35 total 30; a patch)', '  stored: v1 1-6 wikipedia · v2 7-12 wikipedia · v5 25-30 wikipedia']);
+    expect(volumeTableFlags(plan)).toBe(`--apply --expect-rows 2 --expect-plan ${plan.hash}`);
+  });
+  it('a stored research row at a patch volume stands or is REPLACED, as in a whole table', () => {
+    const plan = planVolumeTables(input([...PAGE, stored({ volume: 3, chapter_start: 13, chapter_end: 18 }), stored({ volume: 4, chapter_start: 19, chapter_end: 23 })], [S30]), [patch(MID)]);
+    expect(plan.refused).toEqual([]);
+    expect(plan.standing).toEqual(['manga:7 v3: 13-18 stands (research)']);
+    expect(plan.rows.map((r) => [r.volume, r.action])).toEqual([[4, 'replaced']]);
+  });
+  it('a patch volume a Wikipedia row holds is refused, the pair named', () => {
+    const plan = planVolumeTables(input(PAGE, [S30]), [patch([{ volume: 2, start: 7, end: 12 }, ...MID])]);
+    expect(plan.refused).toEqual(["manga:7: v2: the patch's 7-12 and the wikipedia row there (7-12, List of X chapters) are one volume; a patch names only volumes a page does not hold"]);
+    expect(plan.rows).toEqual([]);
+    expect(volumeTableFlags(plan)).toBeNull();
+  });
+  it('a partial table alone is planned: open on a running manga, closing at the N35 total on a closed one', () => {
+    const TAIL: RuledVolume[] = [{ volume: 28, start: 270, end: 279 }, { volume: 29, start: 280, end: null }];
+    const running = planVolumeTables(input([], [series({ total_chapters: null, total_volumes: null, manga_status: 'releasing' })]), [patch(TAIL)]);
+    expect(running.refused).toEqual([]);
+    expect(running.rows.map((r) => [r.volume, r.action, r.set.chapter_start, r.set.chapter_end])).toEqual([[28, 'new', 270, 279], [29, 'new', 280, null]]);
+    const closed = planVolumeTables(input([], [series({ total_chapters: 290 })]), [patch([TAIL[0], { volume: 29, start: 280, end: 290 }])]);
+    expect(closed.refused).toEqual([]);
+    expect(planVolumeTables(input([], [series({ total_chapters: 290 })]), [patch(TAIL)]).refused).toEqual(['manga:7: the manga is closed (T32): the patch names its last volume, v29, which ends at open, not at its N35 total 290']);
+  });
+  it('the N35 total is not read when a stored row stands after the patch', () => {
+    expect(volumePatchProblems(MID, PAGE, { total: 999, closed: true })).toEqual([]);
+  });
+  it.each<[string, RuledVolume[], string]>([
+    ['V9: an END short of the stored next volume', [{ volume: 3, start: 13, end: 18 }, { volume: 4, start: 19, end: 23 }], 'V9: v4 ends at 23 and v5 (wikipedia) starts at 25; a volume ends where the next begins'],
+    ['V9: an END past the stored next volume\'s START', [{ volume: 3, start: 13, end: 18 }, { volume: 4, start: 19, end: 25 }], 'V9: v4 ends at 25 and v5 (wikipedia) starts at 25; a volume ends where the next begins'],
+    ['V9: an open END before a stored volume', [{ volume: 3, start: 13, end: 18 }, { volume: 4, start: 19, end: null }], "v4: an open END before v5 (wikipedia); only the manga's last volume may be open (V9)"],
+    ['V1: a START not above the stored volume before', [{ volume: 3, start: 7, end: 18 }, { volume: 4, start: 19, end: 24 }], "V1: v3 starts at 7, not above v2 (wikipedia)'s 7"],
+    ['a volume named twice', [{ volume: 3, start: 13, end: 18 }, { volume: 3, start: 19, end: 24 }], 'v3 is named twice'],
+  ])('%s is refused', (_name, volumes, problem) => {
+    expect(volumePatchProblems(volumes, PAGE, { total: 30, closed: true })).toContain(problem);
+  });
+  it('across a volume no row holds, an END need only fall below the next row\'s START', () => {
+    const page = [wiki(1, 1, 6), wiki(5, 25, 30)];
+    expect(volumePatchProblems([{ volume: 3, start: 13, end: 18 }], page, { total: 30, closed: true })).toEqual([]);
+    expect(volumePatchProblems([{ volume: 3, start: 13, end: 25 }], page, { total: 30, closed: true })).toEqual(['V9: v3 ends at 25, not below v5 (wikipedia)\'s start 25']);
+  });
+  it('a research row at a volume the patch does not name still refuses the manga (this writer deletes nothing)', () => {
+    const plan = planVolumeTables(input([...PAGE, stored({ volume: 6, chapter_start: 31, chapter_end: 32 })], [S30]), [patch(MID)]);
+    expect(plan.refused).toEqual(['manga:7: a research row stands at v6 (31-32), a volume the table does not name; this writer deletes nothing']);
+  });
+  it('a whole table (no patch field) that does not start at v1 is refused, named a patch', () => {
+    expect(planVolumeTables(input([], [series({ total_chapters: 24 })]), [entry(MID)]).refused).toEqual(['manga:7: a whole table starts at v1, and this one starts at v3: a table of only some volumes is a patch (patch: true)']);
+  });
+  it("the Wikipedia writer's plan for the manga keeps the patch's volumes: no page row is inserted there, the last page volume closes nothing", () => {
+    const plan = planVolumeTables(input(PAGE, [S30]), [patch(MID)]);
+    const held = plan.rows.map((r) => ({ ...(r.set as StoredBoundary) }));
+    // volumes-backfill.ts's parsedRows for the page, which lists all five volumes (its v3 and v4 cut where the patch's are)
+    const parsed = [1, 2, 3, 4, 5].map((v, i) => ({ manga_anilist_id: 7, volume: v, chapter_start: [1, 7, 13, 19, 25][i], chapter_end: [6, 12, 18, 23, 30][i], source: 'wikipedia', source_page: 'List of X chapters' }));
+    const beside = boundariesBesideHeld(parsed, held);
+    expect(beside.insert.map((r) => r.volume)).toEqual([1, 2, 5]);
+    expect(beside.disagree.map((d) => [d.wiki.volume, d.held.source, d.held.chapter_end])).toEqual([[4, 'research', 24]]);
+    expect(closeLastWikiVolume({ volume: 5, chapterStart: 25, chapterEnd: 30 }, held)).toEqual({ chapterEnd: 30, conflicts: [] });
   });
 });
 

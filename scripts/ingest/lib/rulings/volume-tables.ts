@@ -8,10 +8,22 @@
 //
 // A volume's chapters are in the manga's ruled space (N35), its own printed numbering; `end` null is an open final
 // volume (V9), allowed only while the manga runs. Pure (no db import).
+//
+// A WHOLE TABLE or A PATCH, told apart by one field of the value, `patch` (my call 5 of RM81 wave 1, 2026-12-20):
+// - no `patch` field: a WHOLE TABLE, every volume of the manga from v1 with none skipped. The manga holds no row of
+//   another source (a Wikipedia row refuses it: a ruled table does not replace a page's table).
+// - `patch: true`: a PATCH, only some volumes of the manga, from any volume, numbers that may skip. It stands beside
+//   the manga's Wikipedia rows (or an AFG continua row) or with no row around it (a partial table alone), the pattern
+//   lib/anchors.ts#boundariesBesideHeld gives the continua (V7): each source holds its own volumes, and neither writer
+//   deletes the other's rows. A patch names no volume a Wikipedia row holds (the pair is refused, named), and its
+//   volumes are checked against the manga's other stored rows: their starts rise (V1), each ends where the next named
+//   or stored volume begins (V9), and the N35 total is read only when the patch names the manga's last volume (no
+//   stored row of a higher volume).
 import { toRecord, type RulingEntry } from './types';
 
 export type RuledVolume = { volume: number; start: number; end: number | null };
-export type VolumeTable = { volumes: RuledVolume[] };
+/** `patch: true` marks a patch (some volumes, beside the manga's other rows); without it the table is whole (the head) */
+export type VolumeTable = { volumes: RuledVolume[]; patch?: true };
 
 export const ENTRIES: RulingEntry<VolumeTable>[] = [
   {
