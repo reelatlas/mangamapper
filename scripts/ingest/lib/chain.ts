@@ -30,6 +30,8 @@ export const KIND_BY_FORMAT: Record<string, string> = {
   SPECIAL: 'special',
 };
 export const MAX_CHAIN = 15;
+// I23: how far, in episodes, a walked chain may land from its target and still fit it (the prequel-hijack fallback)
+export const FIT_TOLERANCE = 2;
 
 const mediaCache = new Map<number, AniListMedia>();
 export async function getMedia(id: number): Promise<AniListMedia | null> {
@@ -117,33 +119,45 @@ export async function walkChain(
   const start = await getMedia(startId);
   if (!start) return { chain: [], ambiguity: `start ${startId} unavailable` };
   let head = start;
-  const seen = new Set<number>([head.id]);
+  // `back` guards the walk back alone (a PREQUEL cycle). The walk forward from the head starts with its own set, as a
+  // walk entered at the head would: the back walk's ids are the works this chain is made of, and a forward walk that
+  // skipped them dropped every work from the entry on (I21; RM81 wave 1, the Tokyo Ghoul verifier, 2026-12-19:
+  // entered at √A 20850 the chain was 20605 alone).
+  const back = new Set<number>([head.id]);
   for (let i = 0; i < MAX_CHAIN; i++) {
     const prequels = edges(head, 'PREQUEL');
     if (!prequels.length) break;
     if (prequels.length > 1) return { chain: [], ambiguity: `multiple prequels at ${head.id}` };
-    if (seen.has(prequels[0].node.id) || ownedByOthers.has(prequels[0].node.id)) break;
+    if (back.has(prequels[0].node.id) || ownedByOthers.has(prequels[0].node.id)) break;
     const prev = await getMedia(prequels[0].node.id);
     if (!prev) break;
     head = prev;
-    seen.add(head.id);
+    back.add(head.id);
   }
-  const walked = await walkForward(head, targetEps, seen, ownedByOthers);
+  const walked = await walkForward(head, targetEps, new Set([head.id]), ownedByOthers);
 
-  // PREQUEL edges can be chronological side stories, not series heads
-  // (AniList marks the MONSTERS ONA as One Piece's prequel — same class that
-  // once forced the berserk-2016 override). If the walked-back chain lands
-  // far from the target, retry forward-only from the matched entry itself
-  // and keep whichever numbering actually fits.
+  // I23: PREQUEL edges can be chronological side stories, not series heads
+  // (AniList marks the MONSTERS ONA as One Piece's prequel; the Berserk
+  // Memorial Edition is the 2016 season's). A chain entered partway is weighed
+  // against the forward-only walk from the matched entry itself, which wins,
+  // unless ambiguous, when (i) it fits the target within FIT_TOLERANCE, or (ii)
+  // the works the walk back added come to FIT_TOLERANCE episodes or fewer (a
+  // side story inside the tolerance; the one test that holds at an unnumbered
+  // target, Infinity, where every chain is equally far off), or (iii) it fits
+  // closer. Otherwise the walked-back chain stands (Tokyo Ghoul entered at √A).
+  // What it costs: a genuine first part is dropped whenever the matched
+  // entry's own walk also fits, as before the walk forward kept the entry's
+  // sequels (RM81 wave 1, fix round 1, 2026-12-20).
   if (head.id !== start.id) {
     const walkedSum = walked.chain.reduce((s, m) => s + aired(m), 0);
-    if (walked.ambiguity || Math.abs(walkedSum - targetEps) > 2) {
-      const direct = await walkForward(start, targetEps, new Set([start.id]), ownedByOthers);
-      const directSum = direct.chain.reduce((s, m) => s + aired(m), 0);
-      if (!direct.ambiguity && Math.abs(directSum - targetEps) < Math.abs(walkedSum - targetEps)) {
-        return direct;
-      }
-    }
+    const entryAt = walked.chain.findIndex((m) => m.id === start.id);
+    const addedBack = (entryAt < 0 ? walked.chain : walked.chain.slice(0, entryAt)).reduce((s, m) => s + aired(m), 0);
+    const direct = await walkForward(start, targetEps, new Set([start.id]), ownedByOthers);
+    const directSum = direct.chain.reduce((s, m) => s + aired(m), 0);
+    const fits = Math.abs(directSum - targetEps) <= FIT_TOLERANCE;
+    const sideStory = addedBack <= FIT_TOLERANCE;
+    const closer = Math.abs(directSum - targetEps) < Math.abs(walkedSum - targetEps);
+    if (!direct.ambiguity && (fits || sideStory || closer)) return direct;
   }
   return walked;
 }

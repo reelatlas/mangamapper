@@ -2318,9 +2318,9 @@ The forward walk stops the moment the chain's aired sum covers the target number
 
 ### I23 · Prequel-hijack fallback
 
-AniList PREQUEL edges can be chronological side stories rather than series heads. When the chain walked back from a prequel lands more than 2 episodes from the target (or is ambiguous), the walk retries forward-only from the matched entry itself and keeps whichever chain fits the numbering better.
+AniList PREQUEL edges can be chronological side stories rather than series heads. Whenever the walk back moves the head off the matched entry, the chain walked back is weighed against the forward-only walk from the matched entry itself. The matched entry's own walk wins, unless it is ambiguous, when it fits the target within 2 episodes (FIT_TOLERANCE), or when the works the walk back added come to 2 episodes or fewer (a side story inside the tolerance, the one test that holds at an unnumbered target), or when it fits the numbering closer; otherwise the walked-back chain stands. What it costs: a genuine first part is dropped whenever the matched entry's own walk also fits.
 
-*Why:* AniList marks the MONSTERS ONA as One Piece's prequel; the same class once forced a hand-written berserk-2016 override chain, which the fallback replaced.
+*Why:* AniList marks the MONSTERS ONA as One Piece's prequel; the same class once forced a hand-written berserk-2016 override chain, which the fallback replaced. Amended 2026-12-20 (RM81 wave 1, fix round 1, the blind read of the walkChain fix): once the walk forward kept the matched entry's sequels, a walked-back chain that took in a 1-2 episode side story landed within 2 of the target and kept the side story at its head, at any target above the entry's own episodes and always at Infinity (lib/seed.ts); the old gate never tried the matched entry there. lib/chain-walk.test.ts holds each case.
 
 - ruled session 2026-08-24 (data-pipeline §10 row Prequel-hijack fallback; §12.14)
 - layer **writer**
@@ -2328,6 +2328,7 @@ AniList PREQUEL edges can be chronological side stories rather than series heads
 - **audit: none — automation backlog**
 - witnesses: one-piece, berserk-2016
 - aliases: prequel-hijack fallback, prequel side-story fallback, Berserk Memorial class, MONSTERS ONA
+- retired wording (P38): “lands more than 2 episodes from the target (or is ambiguous)”
 - see: I21, I22
 
 ### I24 · Stitch candidacy: AFL classifies MORE than aired
