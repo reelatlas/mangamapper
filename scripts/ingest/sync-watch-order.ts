@@ -59,7 +59,7 @@ async function main() {
         position: f.position,
         title: f.title ?? '(untitled)',
         air_date: f.air_date,
-        note: f.note,
+        note: rec?.note ?? f.note, // a ruled record's note stands in place of the staged row's (lib/rulings/watch-order-labels.ts)
         kind: derivedKind,
         chapter: rec?.chapter ?? null,
         volume: rec?.volume ?? null,

@@ -9,24 +9,33 @@
 // SURFACING IS PARKED (Sean 2026-08-24): MHA's labels ('170+1', '170+1.5')
 // were briefly live, then pulled — surfacing waits for the
 // specials/OVAs/movies STATUS design pass (the v2 reference point is N32).
-// Re-activate by setting label: '170+1' / '170+1.5' on the two MHA entries.
+// WHAT A LABEL IS (my call 2 of 2026-12-20, RM81 wave 2): a special shows its
+// makers' number, else its kind. 'No. 170+1: More' is the makers' own title, so
+// its label is '170+1'; the Eri special has no number from its makers and shows
+// 'Special'; '170+1.5' (ours, 2026-08-24) is retired, and 171.5 stays that
+// entry's sort position, never shown. The same reading covers every OVA and
+// film when surfacing is built (RM86). Re-activate by setting label: '170+1' on
+// the first MHA entry and label: 'Special' on the second.
 // RULED_LABELS is therefore derived EMPTY today — authoritative both ways.
+// A record may carry `note` (RM81 wave 2, 2026-12-20): the entry's prose where a
+// ruling corrects what the staged row says (ingest_fractionals.note, which no
+// writer rewrites); sync-watch-order writes the ruled note in its place.
 
 import type { RulingEntry } from './types';
 
 // A record may be KIND-ONLY (T29, batch 19 wave 2, 2026-08-27): the entry's
 // format — ova | special | movie | recap — cited from AniList's `format` /
 // en-WP, with the adaptation fields absent until an anchors lane rules them.
-export type WatchOrderRecord = { chapter?: number | null; volume?: number | null; chapters_adapted?: string | null; kind: string; anilistId?: number };
+export type WatchOrderRecord = { chapter?: number | null; volume?: number | null; chapters_adapted?: string | null; kind: string; anilistId?: number; note?: string };
 export type WatchOrderRuling = { position: number; label?: string; record?: WatchOrderRecord };
 
 export const ENTRIES: RulingEntry<WatchOrderRuling>[] = [
   {
     seriesId: 'my-hero-academia',
     ruleId: 'N31',
-    value: { position: 171, record: { chapter: 431, volume: 42, chapters_adapted: '431', kind: 'special' } },
+    value: { position: 171, record: { chapter: 431, volume: 42, chapters_adapted: '431', kind: 'special', note: "Adapts ch 431 'More' (vol 42). 'No. 170+1: More' is its makers' own title (AniList 204356's native title; animeanime.jp 2026-05-02, Dengeki Online 2026-04), so it shows as 170+1, not ep 171 (my call 2 of 2026-12-20). Order-only after the FINAL SEASON; counts stay 170." } },
     reason:
-      "'No. 170+1: More' (AniList 204356, 2026-05-02) adapts ch 431 (vol 42 bonus). Sean 2026-08-24: essential canon the community groups with the series, community-numbered 170+1 — order-only after the FINAL SEASON; counts stay 170. Label PARKED pending the specials/OVAs/movies STATUS design pass.",
+      "'No. 170+1: More' (AniList 204356, 2026-05-02) adapts ch 431 (vol 42 bonus). Sean 2026-08-24: essential canon the community groups with the series — order-only after the FINAL SEASON; counts stay 170. My call 2 of 2026-12-20 (RM81 wave 2): a special shows its makers' number, else its kind; '170+1' is the makers' own number (the title itself), so that is its label. Label PARKED pending the specials/OVAs/movies STATUS design pass.",
     ruledBy: 'Sean',
     ruledOn: '2026-08-24',
     retiresWhen: 'the STATUS design pass rules on surfacing — then the label is restored (N32)',
@@ -34,12 +43,13 @@ export const ENTRIES: RulingEntry<WatchOrderRuling>[] = [
   {
     seriesId: 'my-hero-academia',
     ruleId: 'N31',
-    value: { position: 171.5, record: { chapter: 431.5, volume: 42, chapters_adapted: '431.5', kind: 'special' } },
+    value: { position: 171.5, record: { chapter: null, volume: null, chapters_adapted: null, kind: 'special', note: "Adapts the unnumbered Special One-Shot (特別読切, 5 pages) printed in My Hero Academia: Ultra Age: The Final Fan Book (2025-05-02), with the street performance added; no chapter number or volume of the manga. It has no number from its makers and shows as a special (my call 2 of 2026-12-20); 171.5 is its sort position only. AniList 211711 (6 minutes), order-only; counts stay 170." } },
     reason:
-      "'I am a hero too' Eri special (AniList 211711, 2026-08-03) adapts ch 431.5 (vol 42). Sean's ruling: mangaMapper position 170+1.5, matching the manga's .5 bonus format — order-only after the FINAL SEASON; counts stay 170. Label PARKED pending the specials/OVAs/movies STATUS design pass.",
+      "'I am a hero too' Eri special (AniList 211711, SPECIAL, 6 minutes, 2026-08-03) adapts the unnumbered Special One-Shot (特別読切, 5 pages; AniList 218980, a ONE_SHOT filed as a side story of the manga) printed in My Hero Academia: Ultra Age: The Final Fan Book (2025-05-02), five months after volume 42 and in another book: no chapter number and no volume of the manga (N35, A44; the fandom's 'Chapter 431.5' is its own sort key, and volume 42 is refuted: en-WP's volume 42 runs 423 to 431). My call 2 of 2026-12-20 (RM81 wave 2): a special shows its makers' number, else its kind; this one has none and shows 'Special'; '170+1.5' (ours, 2026-08-24, for the manga's .5 format and the special's shorter length) is retired, and 171.5 stays its sort position, never shown. Order-only after the FINAL SEASON; counts stay 170. Label PARKED pending the specials/OVAs/movies STATUS design pass.",
     ruledBy: 'Sean',
     ruledOn: '2026-08-24',
     retiresWhen: 'the STATUS design pass rules on surfacing — then the label is restored (N32)',
+    cite: ['scripts/ingest/research/rm81/out/my-hero-academia-c.json', 'scripts/ingest/research/rm81/verify/my-hero-academia-c.md', 'scripts/ingest/research/rm81/CURATION-W2.md'],
   },
   // ---- batch 19 wave 2, lane B4 watch-order kinds (2026-08-27; Sean ruled B4-6):
   // 34 of the 37 order-only entries, each from a live AniList `format` query

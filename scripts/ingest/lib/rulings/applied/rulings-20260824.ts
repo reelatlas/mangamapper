@@ -72,5 +72,6 @@ export const ENTRIES: RulingEntry[] = [
     value: { position: 171.5, surface: '170+1.5', title: 'I am a hero too (Eri special)', air_date: '2026-08-03', anilist: 211711, adapts: 'ch 431.5', source: 'ruling', disposition: 'order_only' },
     reason: "adapts ch 431.5 (Ultra Age fan-book Eri one-shot). SURFACE as 170+1.5 — mangaMapper's own convention (no settled community number): the .5 matches the manga's bonus-chapter format and the special's shorter length. Order-only; counts stay 170. Per-series surface formats are a DATA fact (the note carries the label) — other series get their own rulings as they come up",
     ruledBy: 'Sean', ruledOn: D, cite: [SCRIPT, '§12.35'],
+    retiresWhen: "OVERTAKEN 2026-12-20 (RM81 wave 2, my call 2): the surface '170+1.5' and 'adapts ch 431.5' no longer stand: the special adapts the unnumbered Special One-Shot of the Ultra Age fan book (no chapter number, no volume: N35, A44) and shows as a special; position 171.5, the title, the air date, the AniList id and order-only stand. The live record: lib/rulings/watch-order-labels.ts.",
   },
 ];

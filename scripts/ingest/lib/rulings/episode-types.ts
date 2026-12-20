@@ -1360,6 +1360,16 @@ export const ENTRIES: RulingEntry<EpisodeTypes>[] = [
     cite: ['scripts/ingest/research/batch21/WAVE2-RECOVERY.md', 'scripts/ingest/research/batch21/verify/w2-flips.md', 'scripts/ingest/research/batch21/out/my-hero-academia-w2.json'],
   },
   {
+    seriesId: 'my-hero-academia',
+    ruleId: 'T6',
+    value: { 32: 'filler' },
+    reason:
+      "RM81 wave 2 (my call 4 of 2026-12-20; ask 46, verified R24): ep 32 'Everyone's Internships' is anime-original between ch 57 (ep 31) and ch 58, which opens ep 33 (ja-WP, en-WP, the fandom's empty adapted-from field, the eps 32-33 caption tracks). Its empty graft is retired (A45) with nothing in its place, since a note stays only where it says what 'filler' cannot; the confirmed type is pinned so AFL's 'anime canon' label stops listing it (T6).",
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-20',
+    cite: ['scripts/ingest/research/rm81/out/my-hero-academia-a.json', 'scripts/ingest/research/rm81/verify/my-hero-academia-a.md', 'scripts/ingest/research/rm81/CURATION-W2.md'],
+  },
+  {
     seriesId: 'naruto-shippuden',
     ruleId: 'T6',
     value: { 71: 'filler', 72: 'canon', 112: 'mixed', 176: 'filler', 178: 'filler', 181: 'filler', 417: 'mixed', 429: 'filler', 460: 'filler', 461: 'filler', 469: 'filler' },

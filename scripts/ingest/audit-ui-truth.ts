@@ -1319,9 +1319,11 @@ async function main() {
     classes.read_from_word_unused.push(...readFromWordsUnused(readFrom));
   }
 
+  // --full=<class>[,<class>]: that class's every line (a delta is explained from the lines, P17; the default shows the first 60)
+  const full = new Set((process.argv.find((a) => a.startsWith('--full='))?.slice('--full='.length) ?? '').split(',').filter(Boolean));
   for (const [k, v] of Object.entries(classes)) {
     console.log(`\n${k}: ${v.length}${censusKindMark(k)}`);
-    const first = shown[k]?.first ?? 60;
+    const first = full.has(k) ? v.length : (shown[k]?.first ?? 60);
     for (const line of shown[k]?.head ?? []) console.log('   ' + line);
     for (const id of v.slice(0, first)) console.log('   ' + id);
     if (v.length > first) console.log(`   …+${v.length - first} more`);
