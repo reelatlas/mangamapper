@@ -798,3 +798,12 @@ Tidied: 2026-12-19 at a5956b09, since the last (fixed 37, for Sean 0, logged 1; 
 - What I do now: a unit case's limit is the platform's setting, sized for the load the gate meets on this machine; a red gate on a timeout is still read beside `uptime` first, and a second one changes the setting, not the rerun.
 
 **Promoted:** `vite.config.ts` (`test.testTimeout`, its comment); the kit's H36 says a time-bound failure is run again on a quiet machine, and a repo whose unit cases import heavy code per case sizes its limit for a loaded one: kit: pending.
+
+### 2026-12-20: A paged read with a filter returned rows missed and repeated at the right total
+
+- The edge repair's read of how sure each chapter row is (`selectAll` over episode_chapters, `in('series_id', 174 ids)` and `not('episode', 'is', null)`, no order) returned 21,295 rows, the same total as an ordered read, but without Cardcaptor Sakura 9's rows: some rows came twice and some never. The total check (P32) passed, since a swap keeps the count. Its guard let a move through that rested on a converter's guess; the dry run's spot check caught it.
+- The same day, three whole-table reads with no filter came back whole: the risk is a filtered or index-driven read, where the planner's order differs page to page.
+- What I do now: a paged read that more than one page answers names a unique order; the repair's read was ordered by id before its apply, and the shared reader is RM102.
+
+**Promoted:** `scripts/ingest/research/rm101/apply-edges.ts` (its read, `order('id')`); `docs/PLAN.md` ▸ RM102 (the shared reader); the kit's pitfalls for PostgREST or Supabase, a paged read needs a unique order, kit: pending
+
