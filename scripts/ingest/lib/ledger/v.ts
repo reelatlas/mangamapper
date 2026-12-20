@@ -117,6 +117,7 @@ export const RULES: Rule[] = [
       { path: 'scripts/ingest/volumes-backfill.ts', symbol: 'main' },
       { path: 'scripts/ingest/lib/volume-research-write.ts', symbol: 'planVolumeTables' },
       { path: 'scripts/ingest/lib/volume-research-write.ts', symbol: 'volumeTableProblems' },
+      { path: 'scripts/ingest/lib/volume-research-write.ts', symbol: 'volumePatchProblems' },
       { path: 'scripts/ingest/lib/volume-research-write.ts', symbol: 'applyVolumeTablePlan' },
       { path: 'scripts/ingest/lib/rulings/volume-tables.ts', symbol: 'VOLUME_TABLES' },
     ],
