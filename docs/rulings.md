@@ -2,9 +2,9 @@
 
 > GENERATED from `scripts/ingest/lib/rulings/**` by `scripts/restructure/gen-rulings.ts` — do not edit by hand. A ruling is an INSTANCE of a rule (`docs/rules.md`); the map is the record, this is the index.
 
-- rulings: 2897 across 405 series/keys · by Sean: 1389 · UNRECORDED reasons: 9 · with a retire condition: 174
+- rulings: 2899 across 405 series/keys · by Sean: 1391 · UNRECORDED reasons: 9 · with a retire condition: 174
 
-- a ruling's tier is worked out from its day (`scripts/ingest/lib/rulings/tier.ts`, RM81), printed beside it: `revalidate` before 2026-12-01 (2837) · `reliable` from 2026-12-01 (51) · `more_reliable` from 2026-12-19 (9)
+- a ruling's tier is worked out from its day (`scripts/ingest/lib/rulings/tier.ts`, RM81), printed beside it: `revalidate` before 2026-12-01 (2837) · `reliable` from 2026-12-01 (51) · `more_reliable` from 2026-12-19 (11)
 
 ## Retire conditions (re-evaluate when…)
 
@@ -2456,10 +2456,11 @@
 | `R3` | {"episode":80,"kind":"abridged"} | single-source colour (hunterpedia's synopsis alone) — the verifier: droppable; dropped (R3) | session 2026-08-27 (`revalidate`) · scripts/ingest/research/batch20/out/hunter-x-hunter.json, scripts/ingest/research/batch20/verify/hunter-x-hunter.md, scripts/ingest/history/apply-wave2.ts, §12.80 |  |
 | `I43` | {"franchise":"hunter-x-hunter","title":"Hunter x Hunter","base":true} | Hunter x Hunter 1999 and the 2011 remake (the I17 'remake' witness); one IP. | Sean 2026-09-05 (`revalidate`) · signed by Sean 2026-09-05 ("Sign the 39 / 97 franchise table"), the 2026-09-05 franchise bootstrap (connected components of series_relations ∪ AniList story / PARENT / SAME_UNIVERSE edges between owned entries; scripts/ingest/research/discovery/PROPOSAL.md §2), docs/franchise-rulings.md "Final rulings" Hunter x Hunter |  |
 
-### hunter-x-hunter-2011 (18)
+### hunter-x-hunter-2011 (19)
 
 | rule | value | reason | ruled | retires when |
 |---|---|---|---|---|
+| `A45` | {"episodes":[87],"kind":"partial"} | Ep 87 carried batch 8's partial {197}. RM81 wave 1 finds ch 197 pp. 12-13 (the Queen's 250 meatballs a day and her son stirring) first and only adapted as ep 87's opener, ep 84 adapting pp. 1-11 and 14-15: a moved scene, which A12 rules a graft (the labels registry calls graft a moved scene), not a partial. Hunterpedia's ep 84 and 87 fields and Chapter 197, matched to the Netflix ja captions of ep 87, read 2026-12-19; it is replaced by graft {197 (p.12-13)} (rm81/apply-hunter-x-hunter-2011.ts). | Sean 2026-12-20 (`more_reliable`) · scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json, scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md, scripts/ingest/research/rm81/CURATION.md, docs/FINDINGS.md (eleventh pass, 2026-12-20) |  |
 | `R21` | {"file":"scripts/ingest/research/batch15/out/hunter-x-hunter-2011.json","anchors":1,"zoneAcks":0} | batch-15 verdict applied as-curated | session 2026-08-24 (`revalidate`) · scripts/ingest/research/batch15/out/hunter-x-hunter-2011.json |  |
 | `A3` | {"episode":99,"chapter":234,"volume":null,"source":"manual"} | hunterpedia ep 99 covers ch 232-234 (page-level reorder ±1) | session 2026-08-23 (`revalidate`) · scripts/ingest/apply-research-batch-5.ts |  |
 | `A3` | {"episode":110,"chapter":262,"volume":null,"source":"manual"} | hunterpedia ep 110: ch 261 + 262 to p19 | session 2026-08-23 (`revalidate`) · scripts/ingest/apply-research-batch-5.ts |  |
@@ -2544,10 +2545,11 @@
 |---|---|---|---|---|
 | `I24` | {"ids":[14719,20474,20799,21450,102883,131942,146722,190327,210482],"ruledExtent":"AFL page = the seven TV parts (190 rows). Steel Ball Run joins as parts 8-… | Assisted-batch explicit chain: the relation walker cannot derive it. Sean ruled JoJo ONE series (unheld 2026-08-22). AMENDED C2 (2026-09-07): Steel Ball Run's two stages appended as the ruled extension (see ruledExtent); a stray Monogatari sentence (Off & Monster Season 173533 — that series' own I24 entry carries the note) removed from this reason. | Sean 2026-08-22 (`revalidate`) · audit-discovery halo_airing + halo_sequel_unclaimed (2026-09-07), scripts/ingest/research/discovery/recap.ts --scope sequel,series --owner jojos-bizarre-adventure (2026-09-07), docs/changelog.md §12.148 | AFL lists Steel Ball Run (the page passes 190) — the extension becomes the walked chain |
 
-### jujutsu-kaisen (23)
+### jujutsu-kaisen (24)
 
 | rule | value | reason | ruled | retires when |
 |---|---|---|---|---|
+| `A45` | {"episodes":[30],"kind":"graft"} | Ep 30 carried batch 8's graft {64, 79-80}. RM81 wave 1 finds ch 64 adapted whole, out of order (season 1 stopped at 63 and season 2 opened on 65), before the mainline resumes at 79 p. 8: a reorder, not a moved scene, and 79-80 are the row's own span. Stored, the graft made the walk read ep 30 as finishing neither 64 nor 79. The fandom's episode and chapter pages and programming-cafe's table, read 2026-12-19; it is replaced by rearranged {64} (rm81/apply-jujutsu-kaisen.ts). | Sean 2026-12-20 (`more_reliable`) · scripts/ingest/research/rm81/out/jujutsu-kaisen.json, scripts/ingest/research/rm81/verify/jujutsu-kaisen.md, scripts/ingest/research/rm81/CURATION.md, docs/FINDINGS.md (eleventh pass, 2026-12-20) |  |
 | `R12` | {"episode":29,"field":"end_chapter"} | ep 29 adapts 79 p.2-8 (fandom fwd + ch-79 reverse map + AFG) — END = last chapter adapted, 7 pages is substantive | session 2026-08-24 (`revalidate`) · scripts/ingest/research/batch15/out/jujutsu-kaisen.json, scripts/ingest/apply-research-batch-15.ts#REPAIRS_APPROVED |  |
 | `R21` | {"file":"scripts/ingest/research/batch15/out/jujutsu-kaisen.json","anchors":6,"zoneAcks":0} | batch-15 verdict applied as-curated | session 2026-08-24 (`revalidate`) · scripts/ingest/research/batch15/out/jujutsu-kaisen.json |  |
 | `A3` | {"episode":29,"chapter":78,"volume":null,"source":"manual"} | Hidden Inventory/Premature Death end = ch 78; Shibuya opens 79 | session 2026-08-23 (`revalidate`) · scripts/ingest/apply-research-batch-5.ts |  |
