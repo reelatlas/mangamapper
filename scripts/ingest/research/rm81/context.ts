@@ -5,7 +5,7 @@
 // (docs/restructure/2026-12-19-rm81/WORKLIST.json) and the current statement of the rule it sits under. The series'
 // stored state is printed whole beside them (the batch-25 shape: every anchor, every annotation, every row, the
 // volume table, the open flags), read today. Verdicts per rm81/PROTOCOL.md.
-//   npx tsx --env-file=.env.ingest scripts/ingest/research/rm81/context.ts <outdir>
+//   npx tsx --env-file=.env.ingest scripts/ingest/research/rm81/context.ts <outdir> [wave]
 // Read-only on the database; writes only to <outdir> (the session's scratch folder: a context holds today's stored
 // state and is never committed).
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -18,14 +18,15 @@ import { tierOf } from '../../lib/rulings/tier';
 import { sourceKindOf } from '../../lib/rulings/source-kinds';
 
 const OUT = process.argv[2];
+const WAVE = process.argv[3] ? Number(process.argv[3]) : null;
 if (!OUT) {
-  console.error('usage: context.ts <outdir>');
+  console.error('usage: context.ts <outdir> [wave]');
   process.exit(2);
 }
 
 /** [series, wave]: wave 1 is the eight series with the most AniList popularity among those whose oldest-tier rulings
  * rest on nothing stronger than a fan wiki (the plan card of 2026-12-19); My Hero Academia and Naruto are wave 2,
- * each split by rule */
+ * each split by rule; Fullmetal Alchemist: Brotherhood, drawn for wave 1, went unread there and opens wave 2 */
 export const TARGETS: [string, number][] = [
   ['attack-on-titan', 1],
   ['jujutsu-kaisen', 1],
@@ -34,7 +35,9 @@ export const TARGETS: [string, number][] = [
   ['the-promised-neverland', 1],
   ['one-punch-man', 1],
   ['tokyo-ghoul', 1],
-  ['fullmetal-alchemist-brotherhood', 1],
+  ['fullmetal-alchemist-brotherhood', 2],
+  ['my-hero-academia', 2],
+  ['naruto', 2],
 ];
 
 type WorkRow = { map: string; seriesId: string; ruleId: string; ruledOn: string; cites: string[]; citeKinds: string[]; strongest: string; named_in_script: string[]; inReach: string };
@@ -59,6 +62,7 @@ async function main() {
   mkdirSync(OUT, { recursive: true });
   const index: string[] = [];
   for (const [id, wave] of TARGETS) {
+    if (WAVE !== null && wave !== WAVE) continue;
     const { data: s } = await db.from('series').select('*').eq('id', id).maybeSingle();
     if (!s) {
       console.log('MISSING', id);
