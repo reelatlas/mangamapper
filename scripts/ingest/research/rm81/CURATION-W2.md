@@ -41,7 +41,8 @@ All five ruled 2026-12-20; call 5 opened RM101 (the rules of August read again).
    carry the part kind `few_pages`. In this wave: My Hero Academia ep 61 START 118 → 117; Naruto eps 94 and 114
    unchanged. Built as one `/add-rule` piece before the wave's packages, the words for it put to me first (S70).
    My words: "That's how we should judge the start and end logic ... rethink if scrap is the most appropriate word,
-   and if we need it at all, or if we need to restructure."
+   and if we need it at all, or if we need to restructure." APPLIED catalog-wide 2026-12-20 (changelog §12.199): the
+   packages of this wave are built on the edges as they now stand, every `old` read after that repair.
 
 ## Watches (the run sheet, section V)
 
