@@ -30,14 +30,9 @@ export const ENTRIES: RulingEntry<number>[] = [
     ruledBy: 'session',
     ruledOn: '2026-08-24',
   },
-  {
-    seriesId: 'attack-on-titan',
-    ruleId: 'N7',
-    value: 165790,
-    reason: 'Final Chapters Kouhen = ep 89 (AFL-numbered); community-counted.',
-    ruledBy: 'session',
-    ruledOn: '2026-08-24',
-  },
+  // RM81 wave 1 (Sean, 2026-12-20; research/rm81/CURATION.md, ask 35): the entry 'attack-on-titan:165790' is removed.
+  // AniList 165790 is "365 Days to the Wedding" (2024), no component of this series; the Kouhen, ep 89, is 162314,
+  // reviewed below (research/rm81/verify/attack-on-titan-b.md). Its reason goes in the batch's record.
   {
     seriesId: 'hunter-x-hunter',
     ruleId: 'N7',
