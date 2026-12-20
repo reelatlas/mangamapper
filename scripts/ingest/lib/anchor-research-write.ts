@@ -676,26 +676,32 @@ export function seasonLines(input: ResearchInput, plan: ResearchPlan): string[] 
   return out;
 }
 
-// NOTE APPENDS AND CURATED DELETIONS (batch 26's follow-ups to wave 1, my rulings of 2026-12-16, call 47). Two shapes the
+// NOTE CORRECTIONS AND CURATED DELETIONS (batch 26's follow-ups to wave 1, my rulings of 2026-12-16, call 47; R33, 2026-12-20). Two shapes the
 // writer above has no path for, split the same way (a pure plan, a compare-and-set apply):
-// - A NOTE APPEND (planNoteAppends): a batch's words on a position's `note` or `continue_note` when nothing else of the
-//   row changes. The words go after ' | ', never over the stored words (apply-batch's trap: a whole-note write would drop
-//   earlier rulings' words and per-row markers); a note that ends in a bare separator gains no second one. Each append
-//   names the words of the stored note it corrects (`untrue`): a stored note that no longer holds them refuses it (the
-//   words were reworded since they were read), as does a position with no row, an empty append, a second append to one
-//   field of one position, and a position whose anchor the same apply deletes (apply-batch's regenesis trap: a write to
-//   a deleted row lands nothing). A note that already holds the words as one of its ' | ' clauses stands, so a second
-//   run plans nothing; words found only inside another clause ("ch 3" in "ch 30") are not carried. An append whose words
+// - A NOTE CORRECTION (planNoteAppends, the name it had when it appended): a batch's words on a position's `note` or
+//   `continue_note` when nothing else of the row changes. The words go IN PLACE of the stored words the correction
+//   names as untrue (`untrue`), and every other character of the note is kept as stored (R33, my ruling of 2026-12-20:
+//   words new evidence invalidates are not kept; where they came from is in the ruling's record, never the note). Never
+//   a whole-note write (apply-batch's trap: batch 24's would have dropped earlier rulings' words and per-row markers).
+//   The one decision is replacementOf, which both correction writers ask: `untrue` must be in the stored note exactly
+//   once (none: the words were reworded since they were read; two or more: refused, naming the count, since which one
+//   is meant cannot be told); words that hold the untrue words are refused (a second run would replace them again), as
+//   is a note that holds both (an earlier writer appended: the correction names the whole span as untrue). A note that
+//   no longer holds `untrue` and already holds the words as whole words stands, so a second run plans nothing; words
+//   found only inside a longer word ("ch 3" in "ch 30") are not carried. Refused too: a position with no row, an empty
+//   correction, a second correction of one field of one position, and a position whose anchor the same apply deletes
+//   (apply-batch's regenesis trap: a write to a deleted row lands nothing). A correction whose words
 //   speak of the position's sentence, START, END or continue names them (`restsOn`, required: an empty list is said,
 //   never defaulted): their values as read are held in the WHERE and the hash, so a row whose values moved since the dry
-//   run is not written. Words that hold a '|' are refused: a clause with the separator in it never reads as carried.
+//   run is not written. Words that hold a '|' are refused: the separator is the note's between rulings' clauses.
+//   noteAppendLines prints each plan's stored note and its planned one.
 //   A DERIVATION-TIER ROW (afg, mu, afg-continua; round 3, 2026-12-16): P8 moves a row to manual for a repaired VALUE, and
 //   a note is not one. Moving the row for a note would take its START, END and sentence off its source's re-derive, and
 //   leaving it would let that re-derive write over the note; so a note-only append there is REFUSED by name (the row's
 //   note is its source's; the fact belongs in a ruling map, or with a repaired value). Where the same run repairs a value
 //   on that row through planResearchedChanges, which moves it to manual (`moving`, from movedToManual), the append rides
 //   on that move: it is planned holding its note and the values it rests on, never the source, so it lands whichever of
-//   the two statements runs first, and two appends on that row both land.
+//   the two statements runs first, and two corrections on that row both land.
 // - A CURATED DELETION (planAnchorDeletions): A6's deletion map, the answer to an A1 hit. It deletes only a row typed
 //   filler (a canon or mixed row, an untyped one and any other word are refused: a deletion there is not A1's). An absent
 //   row stands. A curated continue on the row (C7) is named in the plan, since it goes with the row. The apply deletes
@@ -703,31 +709,53 @@ export function seasonLines(input: ResearchInput, plan: ResearchPlan): string[] 
 //   episode, is not this writer's: an anchor where no row stands is minted by no writer here.
 // Both applies match one row each by every column they hold to (a NULL by IS) and stop on the first that matches none.
 
-/** the note column a batch's words are appended to */
+/** the note column a batch's words correct */
 export type NoteField = 'note' | 'continue_note';
-/** the values an append's words may rest on */
+/** the values a correction's words may rest on */
 export type RestsOn = 'chapters_adapted' | 'start_chapter' | 'chapter' | 'continue_chapter';
-/** one append: `untrue` the stored words it corrects, `words` what it appends, `restsOn` the values its words speak of */
+/** one correction of a note: `untrue` the stored words it replaces, `words` what goes in their place, `restsOn` the values its words speak of */
 export type NoteAppend = { series_id: string; episode: number; field: NoteField; untrue: string; words: string; why: string; restsOn: readonly RestsOn[] };
 export type StoredNotes = { series_id: string; episode: number; note: string | null; continue_note: string | null; source: string; chapter: number; start_chapter: number | null; chapters_adapted: string | null; continue_chapter: number | null };
 export type NoteAppendPosition = { series_id: string; episode: number; field: NoteField; why: string; set: Record<string, string>; expect: Record<string, unknown> };
 export type NoteAppendPlan = { positions: NoteAppendPosition[]; standing: string[]; refused: string[]; hash: string };
 
-const SEPARATOR = ' | ';
-/** the note's ' | ' clauses, trimmed */
-export const noteClauses = (note: string | null): string[] => (note ?? '').split('|').map((c) => c.trim()).filter(Boolean);
-/** `words` appended after ' | ' (a trailing bare separator kept as the one) */
-export const appendClause = (note: string | null, words: string): string => {
-  if (!note || !note.trim()) return words;
-  const base = note.replace(/\s*(\|\s*)?$/, '');
-  return `${base}${SEPARATOR}${words}`;
+/** the times `words` stand in `text`, overlapping ones counted ("aa" stands twice in "aaa") */
+export const timesHeld = (text: string | null, words: string): number => {
+  let n = 0;
+  if (text && words) for (let i = text.indexOf(words); i >= 0; i = text.indexOf(words, i + 1)) n++;
+  return n;
 };
+const WORDISH = /[\p{L}\p{N}]/u;
+/** `words` stand in `text` as whole words, never inside a longer word or number ("ch 3" is not in "ch 30") */
+export const holdsWords = (text: string | null, words: string): boolean => {
+  if (!text || !words) return false;
+  const open = WORDISH.test(words[0]), close = WORDISH.test(words[words.length - 1]);
+  for (let i = text.indexOf(words); i >= 0; i = text.indexOf(words, i + 1)) {
+    const before = text[i - 1], after = text[i + words.length];
+    if (!(open && before && WORDISH.test(before)) && !(close && after && WORDISH.test(after))) return true;
+  }
+  return false;
+};
+/** a correction's answer: the note with the words in place of the untrue ones, a note that stands, or a refusal */
+export type Replacement = { note: string } | { stands: string } | { refused: string };
+/** R33: `words` IN PLACE of `untrue`, which the stored note must hold exactly once; every other character kept as
+ * stored. Both correction writers ask it (planNoteAppends, annotation-research-write.ts#planAnnotationCorrections) */
+export function replacementOf(note: string | null, untrue: string, words: string): Replacement {
+  const w = words.trim();
+  if (w.includes(untrue)) return { refused: `the words hold the untrue words ${q(untrue)}; a second run would find them again and replace them again` };
+  const n = timesHeld(note, untrue);
+  if (n === 0) return holdsWords(note, w) ? { stands: `already carries the words in place of ${q(untrue)}` } : { refused: `the stored note does not hold ${q(untrue)} today (found 0 times); read it again` };
+  if (n > 1) return { refused: `the stored note holds ${q(untrue)} ${n} times; a correction replaces words found once, so name enough of them to be found once` };
+  if (holdsWords(note, w)) return { refused: `the stored note holds both ${q(untrue)} and the words (an earlier append); name the whole span as untrue, so the words stand once` };
+  const at = (note as string).indexOf(untrue);
+  return { note: (note as string).slice(0, at) + w + (note as string).slice(at + untrue.length) };
+}
 
 /** the positions (`series#episode`) a researched plan moves from a derivation tier to manual (P8) */
 export const movedToManual = (plan: Pick<ResearchPlan, 'positions'>): Set<string> =>
   new Set(plan.positions.filter((p) => p.set.source === 'manual' && p.expect.source !== 'manual').map((p) => key(p.series_id, p.episode)));
 
-/** the appends' plan: pure. `deleting` names the positions (`series#episode`) the same apply deletes; `moving` those the
+/** the note corrections' plan: pure. `deleting` names the positions (`series#episode`) the same apply deletes; `moving` those the
  * same run's researched value repair moves to manual (movedToManual) */
 export function planNoteAppends(stored: readonly StoredNotes[], appends: readonly NoteAppend[], deleting: ReadonlySet<string> = new Set(), moving: ReadonlySet<string> = new Set()): NoteAppendPlan {
   const rows = new Map(stored.map((r) => [key(r.series_id, r.episode), r]));
@@ -737,24 +765,34 @@ export function planNoteAppends(stored: readonly StoredNotes[], appends: readonl
   for (const n of sorted) {
     const at = `${n.series_id} ep ${n.episode} ${n.field}`;
     const k = key(n.series_id, n.episode);
-    if (seen.has(`${k}#${n.field}`)) { refused.push(`${at}: appended to twice; one append a field`); continue; }
+    if (seen.has(`${k}#${n.field}`)) { refused.push(`${at}: corrected twice; one correction a field`); continue; }
     seen.add(`${k}#${n.field}`);
     if (!Array.isArray(n.restsOn)) { refused.push(`${at}: restsOn is required; an empty list says the words rest on no position value`); continue; }
-    if (!n.words.trim() || !n.untrue.trim()) { refused.push(`${at}: an append names the words it corrects and the words it adds`); continue; }
-    if (n.words.includes('|')) { refused.push(`${at}: the words hold a '|', the clause separator; such a clause never reads as carried and would be appended on every run`); continue; }
-    if (deleting.has(k)) { refused.push(`${at}: the same apply deletes this position's anchor; an append there lands nothing`); continue; }
+    if (!n.words.trim() || !n.untrue.trim()) { refused.push(`${at}: a correction names the words it replaces and the words in their place`); continue; }
+    if (n.words.includes('|')) { refused.push(`${at}: the words hold a '|', the clause separator between rulings' words`); continue; }
+    if (deleting.has(k)) { refused.push(`${at}: the same apply deletes this position's anchor; a correction there lands nothing`); continue; }
     const r = rows.get(k);
     if (!r) { refused.push(`${at}: no chapter_anchors position today`); continue; }
     const now = r[n.field];
     if ((EPISODE_CHAPTER_DERIVATION_WRITERS as readonly string[]).includes(r.source) && !moving.has(k)) { refused.push(`${at}: a ${r.source} row's note is its source's (P8 moves a row for a repaired value, never for a note); the fact belongs in a ruling map, or with a repaired value on this row`); continue; }
-    if (noteClauses(now).includes(n.words.trim())) { standing.push(`${at}: already carries the words`); continue; }
-    if (now == null || !now.includes(n.untrue)) { refused.push(`${at}: the stored words do not hold ${q(n.untrue)} today; read the note again`); continue; }
-    const set: Record<string, string> = { [n.field]: appendClause(now, n.words) };
+    const r33 = replacementOf(now, n.untrue, n.words);
+    if ('stands' in r33) { standing.push(`${at}: ${r33.stands}`); continue; }
+    if ('refused' in r33) { refused.push(`${at}: ${r33.refused}`); continue; }
+    const set: Record<string, string> = { [n.field]: r33.note };
     const expect: Record<string, unknown> = { [n.field]: now };
     for (const c of n.restsOn) expect[c] = r[c] ?? null;
     positions.push({ series_id: n.series_id, episode: n.episode, field: n.field, why: n.why, set, expect });
   }
   return { positions, standing, refused, hash: researchPlanHash(positions) };
+}
+
+/** the note corrections' plan as printed: each position's stored note and its planned one, then what stands and is refused */
+export function noteAppendLines(plan: NoteAppendPlan): string[] {
+  const out: string[] = [];
+  for (const p of plan.positions) out.push(`  ${p.series_id} ep ${p.episode} ${p.field}`, `    stored:  ${q(p.expect[p.field])}`, `    planned: ${q(p.set[p.field])}`);
+  for (const s of plan.standing) out.push(`  STANDS ${s}`);
+  for (const r of plan.refused) out.push(`  REFUSED ${r}`);
+  return out;
 }
 
 /** one curated deletion: A6's answer to an A1 hit; `expects` the sentence, START and END the ruling read (as written) */
@@ -802,14 +840,14 @@ const oneRow = async (what: string, answer: Answer<Record<string, unknown>[]>, e
   if (!data || data.length !== 1) throw new Error(`${what}: the row is not what the plan read (planned against ${JSON.stringify(expectOf)}). Nothing written there; ${done} written before it`);
 };
 
-/** the appends: one compare-and-set UPDATE a position, in plan order */
+/** the note corrections: one compare-and-set UPDATE a position, in plan order */
 export async function applyNoteAppends(o: { client: AnchorWriteClient; plan: NoteAppendPlan; log: (s: string) => void }): Promise<number> {
-  if (o.plan.refused.length) throw new Error(`${o.plan.refused.length} note appends refused: curate them and dry-run again. Nothing written`);
+  if (o.plan.refused.length) throw new Error(`${o.plan.refused.length} note corrections refused: curate them and dry-run again. Nothing written`);
   let done = 0;
   for (const p of o.plan.positions) {
     await oneRow(`${p.series_id} ep ${p.episode} ${p.field}`, casFilters(o.client.from('chapter_anchors').update(p.set), p).select('series_id, episode'), p.expect, done);
     done++;
-    o.log(`  appended ${p.series_id} ep ${p.episode} ${p.field}`);
+    o.log(`  corrected ${p.series_id} ep ${p.episode} ${p.field}`);
   }
   return done;
 }

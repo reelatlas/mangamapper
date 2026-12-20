@@ -2,9 +2,11 @@
 // round 3 made said where they are: `restsOn` is required (R05), a note-only append on a derivation-tier row is refused
 // and rides only on a value repair's move (P01-P05), a clause holding '|' is refused (C02). Then the round-3 cases:
 // annotation `restsOn`, the annotation whole-clause match, the lib's hand-over of a map (S01-S03), the two A45 entries.
-// Pure; no DB.
+// Since R33 (my ruling of 2026-12-20) a correction's words go in place of the untrue ones, which the note holds once:
+// P04, C01, C03-C06 say R33 in their titles, the stored annotation's note holds its untrue '2-4', and a note correction
+// logs 'corrected'. Pure; no DB.
 import { describe, expect, it } from 'vitest';
-import { appendClause, applyNoteAppends, movedToManual, noteClauses, planAnchorDeletions, planNoteAppends, planResearchedChanges, type DeletableAnchor, type NoteAppend, type RestsOn, type StoredNotes } from './anchor-research-write';
+import { applyNoteAppends, movedToManual, planAnchorDeletions, planNoteAppends, planResearchedChanges, type DeletableAnchor, type NoteAppend, type RestsOn, type StoredNotes } from './anchor-research-write';
 import { applyAnnotationCorrections, planAnnotationCorrections, type AnnotationCorrection, type StoredAnnotation } from './annotation-research-write';
 import { applyCorrections, correctionItemsOf, correctionsApplyFlags, planCorrections, readCorrectionInput, type CorrectionInput, type CorrectionItems, type MapItem } from './research-corrections';
 import { isAnnotationRetired } from './rulings/retired-annotations';
@@ -39,7 +41,7 @@ const W = 'batch 26 follow-up (2026-12-16, Sean ruled, call 47): END 4 → 3';
 const N = (o: Partial<StoredNotes> = {}): StoredNotes => ({ series_id: 's', episode: 2, note: 'batch 9: ends at ch 4', continue_note: 'opens at ch 5', source: 'manual', chapter: 3, start_chapter: 2, chapters_adapted: '2-3', continue_chapter: 4, ...o });
 const A = (o: Partial<NoteAppend> = {}): NoteAppend => ({ series_id: 's', episode: 2, field: 'note', untrue: 'ends at ch 4', words: W, why: 'w', restsOn: [], ...o });
 const anchor = (o: Partial<DeletableAnchor & StoredNotes> = {}): DeletableAnchor & StoredNotes => ({ ...N(), volume: 1, continue_kind: null, continue_source: 'manual', ...o } as DeletableAnchor & StoredNotes);
-const S = (o: Partial<StoredAnnotation> = {}): StoredAnnotation => ({ series_id: 's', episode: 2, kind: 'rearranged', chapters: '2-4', note: 'batch 10: vol-1 material moved', basis: null, origin: 'research', ...o });
+const S = (o: Partial<StoredAnnotation> = {}): StoredAnnotation => ({ series_id: 's', episode: 2, kind: 'rearranged', chapters: '2-4', note: 'batch 10: vol-1 material moved to 2-4', basis: null, origin: 'research', ...o });
 const C = (o: Partial<AnnotationCorrection> = {}): AnnotationCorrection => ({ series_id: 's', episode: 2, kind: 'rearranged', untrue: '2-4', chapters: '3-4', words: W, why: 'w', restsOn: [], ...o });
 const types = (t: Record<number, string | null>) => Object.entries(t).map(([n, type]) => ({ series_id: 's', number: Number(n), type }));
 const input = (o: Partial<CorrectionInput> = {}): CorrectionInput => ({ anchors: [anchor()], types: types({ 2: 'canon' }), annotations: [S(), S({ kind: 'graft' })], standing: [], ...o });
@@ -90,12 +92,12 @@ describe('a note append on a derivation-tier row (round 3: refused unless a valu
     const rows: Row[] = [{ ...st, source: 'manual' }]; // the repair's UPDATE ran first: the append still lands
     expect(await applyNoteAppends({ client: fake({ chapter_anchors: rows }).client, plan, log })).toBe(1);
   });
-  it('P04 note AND continue_note appended on one manual row: both land', async () => {
+  it('P04 R33: note AND continue_note corrected on one manual row: both land, each in place', async () => {
     const st = N();
     const plan = planNoteAppends([st], [A(), A({ field: 'continue_note', untrue: 'opens at ch 5' })]);
     const rows: Row[] = [{ ...st }];
     expect(await applyNoteAppends({ client: fake({ chapter_anchors: rows }).client, plan, log })).toBe(2);
-    expect(rows[0]).toMatchObject({ note: `batch 9: ends at ch 4 | ${W}`, continue_note: `opens at ch 5 | ${W}` });
+    expect(rows[0]).toMatchObject({ note: `batch 9: ${W}`, continue_note: W });
   });
   it('P05 note AND continue_note on a derivation-tier row a value repair moves: both land (nothing strands the second)', async () => {
     const st = N({ source: 'mu' });
@@ -105,32 +107,32 @@ describe('a note append on a derivation-tier row (round 3: refused unless a valu
   });
 });
 
-describe('whole-clause match and the separator', () => {
-  it('C01 words that are one stored clause stand; the same words inside a longer clause do not', () => {
-    expect(planNoteAppends([N({ note: `batch 9: ends at ch 4 | ${W}` })], [A()]).standing).toHaveLength(1);
-    expect(planNoteAppends([N({ note: `batch 9: ends at ch 4 | ${W} and more` })], [A()]).positions).toHaveLength(1);
+describe('whole-word match and the separator (R33: the words in place of the untrue ones)', () => {
+  it('C01 R33 (was: words that are one stored clause stand): the words in place stand; inside a longer word they do not', () => {
+    expect(planNoteAppends([N({ note: `batch 9: ${W}` })], [A()]).standing).toHaveLength(1);
+    expect(planNoteAppends([N({ note: `batch 9: ${W}s` })], [A()]).refused[0]).toContain('found 0 times');
   });
   it('C02 words that themselves hold a "|" are refused by name (they could never read as carried), notes and annotations', () => {
     const words = 'batch 26: see a | b';
     expect(planNoteAppends([N()], [A({ words })]).refused[0]).toMatch(/hold a '\|'/);
     expect(planAnnotationCorrections([S()], [C({ words })]).refused[0]).toMatch(/hold a '\|'/);
   });
-  it('C06 annotation side: words found only inside a longer clause are not carried, so they are appended', () => {
-    const p = planAnnotationCorrections([S({ note: `batch 10: vol-1 material moved | ${W} and more` })], [C()]);
-    expect(p.positions[0].set.note).toBe(`batch 10: vol-1 material moved | ${W} and more | ${W}`);
+  it('C06 R33 (was: appended): annotation side, the words go in place of the untrue ones and every other clause is kept', () => {
+    const p = planAnnotationCorrections([S({ note: 'batch 9: x | batch 10: vol-1 material moved to 2-4 | batch 12: 金牛宮 — more' })], [C()]);
+    expect(p.positions[0].set.note).toBe(`batch 9: x | batch 10: vol-1 material moved to ${W} | batch 12: 金牛宮 — more`);
+    expect(planAnnotationCorrections([S({ note: `batch 10: vol-1 material moved to 2-4 | ${W} and more` })], [C()]).refused[0]).toContain('holds both');
   });
-  it('C03 a trailing separator in any spacing gains exactly one', () => {
-    for (const tail of [' | ', ' |', '|', ' |  ']) expect(appendClause(`x${tail}`, 'w')).toBe('x | w');
-    expect(appendClause('x', 'w')).toBe('x | w'); expect(appendClause(null, 'w')).toBe('w'); expect(appendClause('   ', 'w')).toBe('w');
+  it('C03 R33 (was: a trailing separator gains exactly one): a trailing separator in any spacing is kept as stored', () => {
+    for (const tail of [' | ', ' |', '|', ' |  ']) expect(planNoteAppends([N({ note: `batch 9: ends at ch 4${tail}` })], [A()]).positions[0].set.note).toBe(`batch 9: ${W}${tail}`);
   });
-  it('C04 the stored words before the clause are kept character for character (only a trailing separator or space may go)', () => {
-    const note = "CONVERTED: open the book at ch 139 | was 140 [parity]: ";
-    expect(appendClause(note, 'w').startsWith('CONVERTED: open the book at ch 139 | was 140 [parity]:')).toBe(true);
-    expect(noteClauses(appendClause(note, 'w'))).toEqual(['CONVERTED: open the book at ch 139', 'was 140 [parity]:', 'w']);
+  it('C04 R33: the stored words around the untrue ones are kept character for character', () => {
+    const note = 'CONVERTED: open the book at ch 139 | was 140 [parity]: ends at ch 4 ';
+    expect(planNoteAppends([N({ note })], [A()]).positions[0].set.note).toBe(`CONVERTED: open the book at ch 139 | was 140 [parity]: ${W} `);
   });
-  it('C05 an annotation whose note carries the clause but has other chapters: chapters set, note untouched', () => {
-    const p = planAnnotationCorrections([S({ note: `batch 10: vol-1 material moved | ${W}` })], [C()]);
-    expect(p.positions[0].set).toEqual({ chapters: '3-4', note: `batch 10: vol-1 material moved | ${W}` });
+  it('C05 R33: untrue words only in the chapters, the note already carrying the words: the chapters are corrected, the note kept', () => {
+    const p = planAnnotationCorrections([S({ note: `batch 10: vol-1 material moved to ${W}` })], [C()]);
+    expect(p.refused).toEqual([]);
+    expect(p.positions.map((x) => x.set)).toEqual([{ chapters: '3-4', note: `batch 10: vol-1 material moved to ${W}` }]);
   });
 });
 
@@ -177,13 +179,13 @@ describe('planCorrections / applyCorrections', () => {
     for (const o of [{ retired: false }, { n: plan.changes + 1 }, { h: '000000000000' }]) { const t = fresh(); await expect(run(plan, t, o)).rejects.toThrow(/Nothing written/); expect(t.chapter_anchors[0].note).toBe('batch 9: ends at ch 4'); expect(t.episode_annotations[0].chapters).toBe('2-4'); }
     const bad = planCorrections(input(), items({ appends: [A({ episode: 99 })] })); const t = fresh(); await expect(run(bad, t)).rejects.toThrow(/refused/); expect(t.episode_annotations[0].chapters).toBe('2-4');
   });
-  it('X06 writes the annotations, then the notes, then the deletions; a retirement row is left for the heal', async () => {
+  it('X06 writes the annotations, then the notes, then the deletions; a retirement row is left for the heal (R33: a note logs corrected)', async () => {
     const inp = input({ anchors: [anchor(), anchor({ episode: 3 } as never)], types: types({ 2: 'canon', 3: 'filler' }) });
     const plan = planCorrections(inp, items({ deletions: [{ series_id: 's', episode: 3, rule: 'A1', why: 'w' }] }));
     const t = { chapter_anchors: [{ ...anchor() }, { ...anchor({ episode: 3 } as never) }] as Row[], episode_annotations: [{ ...S() }, { ...S({ kind: 'graft' }) }] as Row[] }; const lines: string[] = [];
     const got = await run(plan, t, { lines });
     expect(got).toEqual({ annotations: 1, notes: 1, deletions: 1, retirements: 1 });
-    expect(lines.map((l) => l.trim().split(' ')[0])).toEqual(['corrected', 'appended', 'deleted']);
+    expect(lines.map((l) => l.trim().split(' ')[0])).toEqual(['corrected', 'corrected', 'deleted']);
     expect(t.episode_annotations).toHaveLength(2);
   });
   it('X07 an append on a position the same plan deletes is refused, so nothing is written', () => {
