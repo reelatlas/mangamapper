@@ -1,7 +1,8 @@
 // What decides between a batch's word corrections (lib/research-corrections.ts, batch 26's follow-ups, round 2 of the
 // blind read, 2026-12-16): the apply held until every A45 entry is in the lib, the count-and-hash hold, a retirement
-// inside the hash, the standing-T26 collision, and the order of the writes. Pure; no DB: a fake client records every
-// statement.
+// inside the hash, the standing-T26 collision, and the order of the writes. The stored annotation's note holds its
+// correction's untrue '2-4', since R33 (my ruling of 2026-12-20) reads the untrue words in the note alone. Pure; no DB: a
+// fake client records every statement.
 import { describe, expect, it } from 'vitest';
 import type { DeletableAnchor, StoredNotes } from './anchor-research-write';
 import type { StoredAnnotation } from './annotation-research-write';
@@ -9,7 +10,7 @@ import { applyCorrections, correctionsApplyFlags, planCorrections, retirementsMi
 
 type Row = Record<string, unknown>;
 const anchor = (o: Partial<DeletableAnchor & StoredNotes> = {}): DeletableAnchor & StoredNotes => ({ series_id: 's', episode: 2, chapter: 3, start_chapter: 3, chapters_adapted: '3', volume: 1, source: 'manual', note: 'batch 9: ends at ch 4', continue_chapter: null, continue_kind: null, continue_note: null, continue_source: null, ...o });
-const ann = (o: Partial<StoredAnnotation> = {}): StoredAnnotation => ({ series_id: 's', episode: 2, kind: 'rearranged', chapters: '2-4', note: 'batch 10: moved', basis: null, origin: 'research', ...o });
+const ann = (o: Partial<StoredAnnotation> = {}): StoredAnnotation => ({ series_id: 's', episode: 2, kind: 'rearranged', chapters: '2-4', note: 'batch 10: moved to 2-4', basis: null, origin: 'research', ...o });
 const input = (o: Partial<CorrectionInput> = {}): CorrectionInput => ({
   anchors: [anchor(), anchor({ episode: 12 })],
   types: [{ series_id: 's', number: 2, type: 'canon' }, { series_id: 's', number: 12, type: 'filler' }],
