@@ -29,7 +29,7 @@ import { candidateLine, discoveryClasses, haloCandidates, isShortForm, loadDisco
 import { lastSitting, SITTINGS } from './lib/rulings/discovery';
 import { loadLatestRankings, seedCandidates, seedLine, type Seed } from './lib/rankings';
 import { holdsCensus, resolveDebt, resolveInputsOf, type ResolveHoldRow } from './lib/anilist-refresh';
-import { ENTRIES as RELATED_WORK_ENTRIES } from './lib/rulings/related-works';
+import { RELATED_WORKS_KEYED, rowIndex, rulingOrphans } from './lib/ruling-orphans';
 import { selectAll } from './lib/db';
 import { clusterDisorder, deriveWatchPosition, type ExtraBucket, pickAdoption, isoDate, ledgerBaseProblems, ledgerWorthy, matchRelatedTitle, relatedWorkStanding, extraKind } from './lib/related-works';
 import { relatedWorkRuling } from './lib/rulings/related-works';
@@ -124,8 +124,9 @@ async function main() {
   }
   // P24 (the 2026-09-06 consolidate): a related-work RULING whose (series, anilist id) matches no ledger row — a row retired by ownership, a
   // moved owner, a typo — is dead weight that would silently re-apply if the row ever returned; the three PoT chain entries were the witness
-  const rowKeys = new Set(allRows.filter((r: any) => r.anilist_id != null).map((r: any) => `${r.series_id}#${r.anilist_id}`));
-  const rulingOrphans = RELATED_WORK_ENTRIES.filter((e) => !rowKeys.has(`${e.seriesId}#${e.value.anilistId}`)).map((e) => `${e.seriesId} × anilist ${e.value.anilistId}: a ruling with no ledger row — retire the entry or restore the row (P24)`);
+  // (2026-12-19, RM81 wave 1: the match is lib/ruling-orphans.ts#rulingOrphans, written once for every map keyed on a row's identity — P9)
+  const relatedRows = rowIndex({ related_work: allRows.map((r: any) => ({ seriesId: r.series_id, key: r.anilist_id })) });
+  const rulingOrphanLines = rulingOrphans([RELATED_WORKS_KEYED], relatedRows).flatMap((o) => o.keys.map((id) => `${o.seriesId} × anilist ${id}: a ruling with no ledger row — retire the entry or restore the row (P24)`));
   // E2 — a positioned row whose base episode has no row
   const epNumbers = new Map<string, Set<number>>(); for (const [sid, eps] of epsBy) epNumbers.set(sid, new Set(eps.map((e) => e.number)));
   const ruledPosition = (sid: string, pos: number, anilistId: number | null) => RULED_RECORDS[sid]?.[pos] != null || RULED_LABELS[sid]?.[pos] != null || (anilistId != null && (relatedWorkRuling(sid, anilistId)?.position === pos || RULED_POSITION_BY_ANILIST[sid]?.[anilistId] === pos));
@@ -198,7 +199,7 @@ async function main() {
     seed_candidate: seeds.map(seedLine),
     anilist_resolve_debt: resolveDebtLines,
     anilist_resolve_held: resolveHeldLines,
-    related_work_ruling_orphan: rulingOrphans,
+    related_work_ruling_orphan: rulingOrphanLines,
     halo_airing: haloAiring.map(candidateLine),
     seed_airing: seedAiring.map(seedLine),
   };
