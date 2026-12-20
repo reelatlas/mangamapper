@@ -22,7 +22,7 @@ Your own folder is `/private/tmp/claude-501/s/818849672816/scratchpad/rm81/agent
 
 **The gate.** The Profile's `gate:` line, through the machine's gate slots, its output in your own file, the commit on its exit status, never behind a `;` or a pipe:
 
-`git add -A && (python3 -I ~/Projects/claude-kit/tooling/gate-slot.py -- sh -c "npx tsc -b --noEmit \&\& npm run lint \&\& npm test \&\& npm run build \&\& npm run ledger:check \&\& npm run palette:check \&\& npm run fields:check \&\& npm run e2e \&\& node scripts/kit-shape.mjs") > /private/tmp/claude-501/s/818849672816/scratchpad/rm81/agents/builder-held-volumes/gate.txt 2>&1 && git commit -m "<subject>" -m "<body>"`
+`git add -A && (python3 -I ~/Projects/claude-kit/tooling/gate-slot.py -- sh -c "npx tsc -b --noEmit && npm run lint && npm test && npm run build && npm run ledger:check && npm run palette:check && npm run fields:check && npm run e2e && node scripts/kit-shape.mjs") > /private/tmp/claude-501/s/818849672816/scratchpad/rm81/agents/builder-held-volumes/gate.txt 2>&1 && git commit -m "<subject>" -m "<body>"`
 
 A 5000 ms test timeout is read beside `uptime` as load first, and the gate run once more after a pause before a failure is taken as yours; report both runs.
 
