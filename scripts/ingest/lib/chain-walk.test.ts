@@ -36,6 +36,21 @@ const GRAPH: Node[] = [
   // the One Piece class: a one-episode ONA that AniList marks the long series' prequel (chain.ts's comment)
   { id: 9101, format: 'ONA', episodes: 1, edges: [{ rel: 'SEQUEL', id: 9102, format: 'TV' }] },
   { id: 9102, format: 'TV', episodes: 1150, edges: [{ rel: 'PREQUEL', id: 9101, format: 'ONA' }] },
+  // the fix round's cases (RM81 wave 1, the blind read, 2026-12-20): (a) a 1-episode side-story prequel, then a
+  // 24-episode main series
+  { id: 9201, format: 'ONA', episodes: 1, edges: [{ rel: 'SEQUEL', id: 9202, format: 'TV' }] },
+  { id: 9202, format: 'TV', episodes: 24, edges: [{ rel: 'PREQUEL', id: 9201, format: 'ONA' }] },
+  // (b) a 2-episode side story, then the same 24
+  { id: 9301, format: 'ONA', episodes: 2, edges: [{ rel: 'SEQUEL', id: 9302, format: 'TV' }] },
+  { id: 9302, format: 'TV', episodes: 24, edges: [{ rel: 'PREQUEL', id: 9301, format: 'ONA' }] },
+  // (c) the Berserk Memorial shape: a 13-episode prequel, then the 2016 and 2017 seasons of 12
+  { id: 9401, format: 'TV', episodes: 13, edges: [{ rel: 'SEQUEL', id: 9402, format: 'TV' }] },
+  { id: 9402, format: 'TV', episodes: 12, edges: [{ rel: 'PREQUEL', id: 9401, format: 'TV' }, { rel: 'SEQUEL', id: 9403, format: 'TV' }] },
+  { id: 9403, format: 'TV', episodes: 12, edges: [{ rel: 'PREQUEL', id: 9402, format: 'TV' }] },
+  // (e) a work another series owns between the head and the entry
+  { id: 9501, format: 'TV', episodes: 12, edges: [{ rel: 'SEQUEL', id: 9502, format: 'TV' }] },
+  { id: 9502, format: 'TV', episodes: 12, edges: [{ rel: 'PREQUEL', id: 9501, format: 'TV' }, { rel: 'SEQUEL', id: 9503, format: 'TV' }] },
+  { id: 9503, format: 'TV', episodes: 12, edges: [{ rel: 'PREQUEL', id: 9502, format: 'TV' }] },
 ];
 
 vi.mock('./db', async () => {
@@ -71,11 +86,43 @@ describe('walkChain: the same chain from any entry (I21; RM81 wave 1, 2026-12-19
   });
 
   it('the forward walk still stops once the target numbering is covered, entered partway', async () => {
-    expect(await ids(9002, 25)).toEqual({ ids: [9001, 9002], ambiguity: null });
+    expect(await ids(9002, 25, [9003])).toEqual({ ids: [9001, 9002], ambiguity: null });
+  });
+
+  it("what the fallback costs (I23): the matched entry's own walk that fits wins over a first part that fits exactly", async () => {
+    expect(await ids(9002, 25)).toEqual({ ids: [9002, 9003], ambiguity: null });
   });
 
   it("a side-story prequel one episode long never heads the chain: the matched entry's own walk fits closer", async () => {
     expect(await ids(9102, 1150)).toEqual({ ids: [9102], ambiguity: null });
+  });
+
+  it('(a) a 1-episode side story never heads a 24-episode series entered at the series, at target 25, 26 or 30', async () => {
+    for (const target of [25, 26, 30]) {
+      expect(await ids(9202, target)).toEqual({ ids: [9202], ambiguity: null });
+    }
+  });
+
+  it('(b) a 2-episode side story at target 25, a tie on distance, goes to the entry, not the walked chain', async () => {
+    expect(await ids(9302, 25)).toEqual({ ids: [9302], ambiguity: null });
+  });
+
+  it('(c) the Berserk Memorial shape entered at the 2016 season keeps the 2017 season at target 25 and 24', async () => {
+    for (const target of [25, 24]) {
+      expect(await ids(9402, target)).toEqual({ ids: [9402, 9403], ambiguity: null });
+    }
+  });
+
+  it('(d) at an unnumbered target (Infinity, lib/seed.ts) a side story never heads the chain, and a first season still does', async () => {
+    expect(await ids(9202, Number.POSITIVE_INFINITY)).toEqual({ ids: [9202], ambiguity: null });
+    expect(await ids(9102, Number.POSITIVE_INFINITY)).toEqual({ ids: [9102], ambiguity: null });
+    expect(await ids(20850, Number.POSITIVE_INFINITY, [100240, 102351])).toEqual({ ids: [20605, 20850], ambiguity: null });
+  });
+
+  it('(e) a work another series owns between the head and the entry stops the walk back at the entry', async () => {
+    for (const target of [12, 36]) {
+      expect(await ids(9503, target, [9502])).toEqual({ ids: [9503], ambiguity: null });
+    }
   });
 
   it('an unstaged start is an ambiguity, never a chain', async () => {
