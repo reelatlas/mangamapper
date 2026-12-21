@@ -289,3 +289,22 @@ all (`G50`). Each step names the rule it satisfies:
    A host moved from one record to another later leaves stored rows naming
    the old one; the event `resite-read-from.ts` re-points them (`--dry-run`,
    then `--apply --expect-rows N --expect-plan H`), changing only `site`.
+
+## Model policy
+
+Work is tiered by judgment density, not by task type:
+
+- **Rulings** (rule design, verdict curation, triage forks) — main session,
+  strongest available model. Tiny token cost, highest stakes.
+- **Research** (per-series source triangulation) — parallel subagents via the
+  `research-agent` definition. Cap concurrency at 6–8 so one limit event
+  cannot cost a whole fleet.
+- **Verification** — scripts first. Where a model is needed, prefer a
+  DIFFERENT model than produced the work.
+
+The main session is typically Fable while `research-agent` subagents are
+Opus — the session reviewing agent output already satisfies the cross-model
+property; `verdict-verifier` is the systematic adversarial sweep on top of
+that. Step 4 is not a formality: a verdict can be sound and still be answered
+with something other than what it proposed (`/apply-batch`, the curation
+principle).
