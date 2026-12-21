@@ -44,8 +44,17 @@
 //     jujutsu-kaisen 30's "Skips ch 65-78" between its 64 and its 79, outside START to END).
 //   - FINISHED (lines 19, 20, 22): at the first episode that holds the chapter whole or shortened, or the rest of it
 //     after a glimpse (line 5); else at the last episode that holds a part, when an earlier one showed story of it. A
-//     chapter shown once only, as a part, is not finished. No annotation re-reads a row, and A47's tail above the END
-//     is a sentence's reading only.
+//     chapter shown once only, as a part, is not finished. A47's tail above the END is a sentence's reading only.
+//   - READ OVER THE ROWS, an interim reading (C1, C2, T28; the dry run of 2026-12-20): the episode's `abridged` and
+//     `partial` annotations, with the precedence they have over a sentence (reReadByAnnotations, one code path), for
+//     what is finished and for the continue point: a `partial` over a row that says whole reads a part, open at the
+//     END and never finished by that row; an `abridged` over a row that says a part counts as adapted (never above
+//     the END: A47). The chapters list and the note still speak from the rows. NOT READ over the rows: the
+//     sentence's words; a `graft` or `recap` annotation (the rows say a scrap themselves, as a moved scene or
+//     re-shown; one over a row that says whole or a part is an open question); an annotation of another kind
+//     (rearranged, divergence); and any annotation over a row that is itself a scene, a glimpse or re-shown. The
+//     census class `annotation_against_row` lists each row an annotation contradicts, for research to settle; the
+//     precedence retires row by row as they agree.
 //   - The continue point (lines 7 to 11) is C1 and C2 as they stand: the END while the episode stops partway through
 //     it (its own part that is not the chapter's last, or the next episode starting on it, also where its own row says
 //     whole), else the next chapter no earlier episode finished. A chapter left open earlier in the episode, a scene,
@@ -329,7 +338,8 @@ export function readChapterRows(rows: readonly CoverageChapterRow[], inVolumes: 
 /** closes: a CLOSING share of the chapter here (C1, 2026-12-16): it finishes the chapter at this episode.
  * fromRows: the episode's rows said it (RM78 step 4), not its sentence. shows: story of the chapter is shown here, in
  * the list (whole or part) or as a moved scene; a scrap of a sentence, a glimpse and a re-showing show none */
-type Contribution = { episode: number; touch: Touch; isStart: boolean; isEnd: boolean; closes: boolean; share: boolean; fromRows: boolean; shows: boolean };
+/** reread: on the rows, an annotation and not the row says this touch (the interim precedence of 2026-12-20) */
+type Contribution = { episode: number; touch: Touch; isStart: boolean; isEnd: boolean; closes: boolean; share: boolean; fromRows: boolean; shows: boolean; reread: boolean };
 
 export type CoverageIndex = {
   /** the anchored canon / mixed rows in watch order */
@@ -422,15 +432,40 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
     if (own.length) { ownOf.set(r.episode, own); for (const x of own) if (x.kind === 'part') holdsPart(x.unit, r.episode); }
     else for (const [n, x] of spanReadings(r.chapters_adapted)) if (x.touch === 'part') holdsPart(n, r.episode);
   }
+  // annotations, in a FIXED precedence (never the query's row order — kinnikuman 33 carried abridged{95-120} AND
+  // partial{98} and flip-flopped between heals): `abridged` first, upgrading only what the row's own span lists (a
+  // block-level abridged{116-126} copied onto six rows must not credit every row with the whole block); then
+  // partial / graft / recap, which TOUCH the chapters they name and WIN — covered means finished, not touched, and an
+  // explicit partial on the END keeps it open. ONE re-reading for both feeds (P2): the span of a sentence's entries
+  // and the span of an episode's rows are re-read here. On a sentence all four kinds read, as they always did. On ROWS
+  // (`onRows`) only the two that say a SHARE read, `abridged` and `partial`: what a `graft` or a `recap` says, that the
+  // piece is a scrap, the rows say themselves as a moved scene or re-shown.
+  // OPEN QUESTION (RM78 step 4, for the session; the dry run of 2026-12-20): a `graft` or `recap` annotation over a row
+  // that says whole or a part is NOT read by the walk (saint-seiya 40: graft{28} beside its one part row of 28); the
+  // census class `annotation_against_row` lists it for research.
+  // Returns the chapters partial / graft / recap re-read
+  const reReadByAnnotations = (span: Map<number, Touch>, episode: number, onRows = false): Set<number> => {
+    const anns = [...(annByEp.get(episode) ?? [])].sort((x, y) => (ANNOTATION_TOUCH[x.kind] === 'whole' ? 0 : 1) - (ANNOTATION_TOUCH[y.kind] === 'whole' ? 0 : 1));
+    const annotated = new Set<number>();
+    for (const a of anns) {
+      const t = ANNOTATION_TOUCH[a.kind];
+      if (!t || (onRows && t === 'never')) continue;
+      for (const c of annotationChapters(a.chapters)) {
+        if (t === 'whole') { if (span.get(c) === 'part') span.set(c, 'whole'); }
+        else if (span.get(c) !== 'never') { span.set(c, t); annotated.add(c); }
+      }
+    }
+    return annotated;
+  };
   let prev: CoverageAnchor | null = null;
   for (const r of rows) {
     const end = Number(r.chapter);
     const own = ownOf.get(r.episode) ?? [];
     if (own.length) {
       // THE ROWS (RULES.md lines 1 to 5, 19, 20): each row says its own episode's share. No word of the sentence is
-      // read, no annotation re-reads a row (d-gray-man 98: partial{141-144} beside three whole rows), and a row above
-      // the END keeps what its extent says (a bigger piece from elsewhere is a part, a whole chapter told out of order
-      // is whole: lines 3 and 11), where A47 reads a sentence's chapter above the END as a tail.
+      // read, and a row above the END keeps what its extent says (a bigger piece from elsewhere is a part, a whole
+      // chapter told out of order is whole: lines 3 and 11), where A47 reads a sentence's chapter above the END as a
+      // tail. The episode's annotations then re-read the rows' span as they re-read a sentence's (below).
       const start = r.start_chapter == null ? null : Number(r.start_chapter);
       // line 5: the rest of a chapter after a glimpse counts as the whole chapter: a part that starts on the page after
       // an earlier episode's glimpse of it, where no earlier episode shows story of it (demon-slayer 32's 62, p.3-19
@@ -452,12 +487,34 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
       // OPEN QUESTION (RM78 step 4, for the session): should an edge no row names be in the chapters list at all?
       if (start != null && !span.has(start)) span.set(start, 'whole');
       if (!span.has(end)) span.set(end, 'whole');
+      // ANNOTATIONS OVER ROWS, AN INTERIM READING (C1, C2, T28; the session's decision on the dry run of 2026-12-20):
+      // an episode's `abridged` and `partial` annotations keep, over its rows, the precedence they have over its
+      // sentence, for what is FINISHED and for the continue point. A `partial` over a row that says whole reads the
+      // chapter as a part (the converter wrote a bare number as whole: angel-heart 1, naruto-shippuden 220): open at
+      // the END as C1 held it, and never finished by that row; an `abridged` over a row that says a part counts the
+      // chapter adapted (one-piece-log-fish-man-island-saga 1 to 11). Of 185 points the walk on rows alone would have
+      // moved to another chapter, 78 moved only on such a disagreement, and a row's `certainty` does not say which
+      // side read a page. Until research settles each row the annotation is the more specific stored fact, and the
+      // conservative reading for a reader; the census class `annotation_against_row` lists the disagreements row by
+      // row. The chapters list and the note still speak from the rows (rowFacts, rowsFacts).
+      const said = new Map(span);
+      const annotated = reReadByAnnotations(span, r.episode, true);
+      // A47 after the annotations, as on a sentence: an `abridged` annotation never finished a chapter above the END
+      // there (the upgrade was read back to a tail), so above the END the row keeps what it says (golden-kamuy 43: two
+      // pages of 216 past its END 215 under abridged{216} stay a part, and ep 44's skip of 216 reads "partly adapted")
+      for (const [c, t] of span) if (c > end && t === 'whole' && said.get(c) === 'part') span.set(c, 'part');
       readOf.set(r.episode, own);
       listedOf.set(r.episode, span);
       prev = r;
       for (const [c, touch] of span) {
-        const shows = touch !== 'never' || own.some((x) => x.unit === c && x.kind === 'scene');
-        byChapter.set(c, [...(byChapter.get(c) ?? []), { episode: r.episode, touch, isStart: c === start, isEnd: c === end, closes: false, share: shows && touch !== 'whole', fromRows: true, shows }]);
+        const scene = own.some((x) => x.unit === c && x.kind === 'scene');
+        const shows = touch !== 'never' || scene;
+        // a share in the rows' own words (a part, a scene): what a skip's "partly adapted in ep" names. A chapter only
+        // an annotation calls a part is not named one, as a sentence's bare chapter under a `partial` never was
+        const share = shows && touch !== 'whole' && (scene || own.some((x) => x.unit === c && x.kind === 'part'));
+        // re-read: the annotation, not the row, says this touch. A part so read is never the last part that finishes
+        const reread = annotated.has(c) && touch !== said.get(c);
+        byChapter.set(c, [...(byChapter.get(c) ?? []), { episode: r.episode, touch, isStart: c === start, isEnd: c === end, closes: false, share, fromRows: true, shows, reread }]);
       }
       continue;
     }
@@ -480,21 +537,7 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
     // itself (an afg row with no span, an END-only continua pin); only the span's own page range keeps an END open
     if (start != null && !span.has(start)) span.set(start, 'whole');
     if (!span.has(end)) span.set(end, 'whole');
-    // annotations, in a FIXED precedence (never the query's row order — kinnikuman 33 carried abridged{95-120} AND
-    // partial{98} and flip-flopped between heals): `abridged` first, upgrading only what the row's own span lists (a
-    // block-level abridged{116-126} copied onto six rows must not credit every row with the whole block); then
-    // partial / graft / recap, which TOUCH the chapters they name and WIN — covered means finished, not touched, and an
-    // explicit partial on the END keeps it open
-    const anns = [...(annByEp.get(r.episode) ?? [])].sort((x, y) => (ANNOTATION_TOUCH[x.kind] === 'whole' ? 0 : 1) - (ANNOTATION_TOUCH[y.kind] === 'whole' ? 0 : 1));
-    const annotated = new Set<number>();
-    for (const a of anns) {
-      const t = ANNOTATION_TOUCH[a.kind];
-      if (!t) continue;
-      for (const c of annotationChapters(a.chapters)) {
-        if (t === 'whole') { if (span.get(c) === 'part') span.set(c, 'whole'); }
-        else if (span.get(c) !== 'never') { span.set(c, t); annotated.add(c); }
-      }
-    }
+    const annotated = reReadByAnnotations(span, r.episode);
     // A47: the END is the last chapter the episode adapted substantively — a chapter listed ABOVE it is a tail the next
     // row owns, a teaser, an echo or a graft, never finished here (sailor-moon 46: '14 (daily-life reset echoed)')
     for (const [c, t] of span) if (c > end && t === 'whole') span.set(c, 'part');
@@ -504,7 +547,7 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
       // above the END (A47: never finished here)
       const closes = touch === 'part' && c <= end && !!readings.get(c)?.closes && readings.get(c)?.touch === 'part' && !annotated.has(c);
       const share = touch === 'part' && !!readings.get(c)?.share;
-      byChapter.set(c, [...(byChapter.get(c) ?? []), { episode: r.episode, touch, isStart: c === start, isEnd: c === end, closes, share, fromRows: false, shows: touch !== 'never' }]);
+      byChapter.set(c, [...(byChapter.get(c) ?? []), { episode: r.episode, touch, isStart: c === start, isEnd: c === end, closes, share, fromRows: false, shows: touch !== 'never', reread: false }]);
     }
   }
   for (const list of byChapter.values()) list.sort((x, y) => x.episode - y.episode);
@@ -522,7 +565,8 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
   for (const [c, list] of byChapter) {
     const parts = list.filter((k) => k.touch === 'part');
     const last = parts[parts.length - 1];
-    if (last?.fromRows && !list.some((k) => k.touch === 'whole') && list.some((k) => k.episode < last.episode && k.shows)) partsFinishAt.set(c, last.episode);
+    // a part an annotation read over a row that says whole finishes nothing: "never finished by that row"
+    if (last?.fromRows && !last.reread && !list.some((k) => k.touch === 'whole') && list.some((k) => k.episode < last.episode && k.shows)) partsFinishAt.set(c, last.episode);
   }
   /** the contribution finishes its chapter at its own episode, whatever comes later (an END's part that is no longer
    * open is finishedBy's, below) */
@@ -666,7 +710,9 @@ export function rowFacts(row: CoverageAnchor, index: CoverageIndex): RowFacts {
     // lines 1 to 3: every chapter the episode adapts whole, shortened or in part, in number order, wherever it stands
     // (a piece from outside START to END, or marked out of order, is in the list); a scene, a glimpse and a re-shown
     // chapter are 'never' and out of it
-    for (const [c, t] of listed) if (t !== 'never') cellSet.add(c);
+    // (the rows' own list: an annotation re-reads a share between whole and part, never a chapter out of it, and a
+    // chapter only an annotation names is a touch in the index and never in the list, as with a sentence)
+    for (const c of [...own.map((x) => x.unit), ...(start != null ? [start] : []), end]) if (listed.get(c) !== 'never') cellSet.add(c);
   } else if (hasList) {
     const stored = spanContributions(row.chapters_adapted);
     for (const c of [...stored.keys(), ...(start != null ? [start] : []), end]) if (c <= end && listed.get(c) !== 'never') cellSet.add(c);
@@ -727,7 +773,7 @@ export function rowFacts(row: CoverageAnchor, index: CoverageIndex): RowFacts {
   const steppedEps = new Set<number>();
   if (!open) for (let c = Math.floor(end) + 1; c < value; c++) { stepped.push(c); for (const e of index.finishedBy(c, ep)) if (!own || e !== ep) steppedEps.add(e); }
   const facts: RowFacts = { episode: ep, end, cell, skips, unclaimed, steppedOver: { chapters: stepped, episodes: [...steppedEps].sort((x, y) => x - y) }, partial: open ? end : null, value };
-  if (own) facts.rows = rowsFacts(own, index, ep, open ? end : null);
+  if (own) facts.rows = rowsFacts(own, listed, index, ep, open ? end : null);
   return facts;
 }
 
@@ -740,17 +786,23 @@ export function rowFacts(row: CoverageAnchor, index: CoverageIndex): RowFacts {
  * ENDs on this START as a part and this episode's own row says whole, line 22 would name the chapter a part here too.
  * The page I ruled on does not: a-certain-scientific-railgun 62 (START 67, its row whole, after ep 61's part of 67)
  * reads "Glimpse of ch 68" and nothing of 67. The whole row is left as it says, and finishes the chapter here */
-function rowsFacts(own: readonly ReadRow[], index: CoverageIndex, ep: number, openEnd: number | null): RowsFacts {
+function rowsFacts(own: readonly ReadRow[], listed: ReadonlyMap<number, Touch>, index: CoverageIndex, ep: number, openEnd: number | null): RowsFacts {
   const sorted = (xs: number[]): number[] => [...new Set(xs)].sort((x, y) => x - y);
   const unitsOf = (kind: RowKind): number[] => sorted(own.filter((x) => x.kind === kind).map((x) => x.unit));
   /** every row behind the phrase was worked out with no page read (line 17); a phrase no row is behind is not one */
   const estimate = (chapters: number[], behind: (x: ReadRow) => boolean): boolean => { const rs = own.filter((x) => chapters.includes(x.unit) && behind(x)); return rs.length > 0 && rs.every((x) => x.estimate); };
   const phrase = (kind: RowKind): RowPhrase | null => { const chapters = unitsOf(kind); return chapters.length ? { chapters, estimate: estimate(chapters, (x) => x.kind === kind) } : null; };
-  // a part: held as a part here and not also whole here (a chapter written twice keeps the stronger share)
-  const whole = new Set(own.filter((x) => x.touch === 'whole').map((x) => x.unit));
-  // an END no row names is the position's (named while open); one its rows hold only as a scrap is never a part
-  const heldAsStory = (c: number): boolean => { const here = own.filter((x) => x.unit === c); return !here.length || here.some(isStoryRow); };
-  const partial = sorted([...unitsOf('part').filter((c) => !whole.has(c)), ...(openEnd != null && heldAsStory(openEnd) ? [openEnd] : [])]);
+  // THE NOTE SPEAKS FROM THE ROWS (the session's decision on the dry run of 2026-12-20). `listed` is what the walk
+  // reads: the rows' strongest share, re-read by a `partial` or an `abridged` annotation for the index.
+  //   - a part: a chapter the episode's own ROW holds as a part (a chapter written twice keeps the stronger share),
+  //     and the END while the walk holds it open, as the note always said of an open END. A `partial` annotation
+  //     over rows that say whole does not make each chapter it names "partially adapted" (d-gray-man 98's
+  //     partial{141-144}: "Ch 143 partially adapted", the open END, and nothing of 141 and 142);
+  //   - a row that says a part under an `abridged` annotation counts as adapted: it is not named a part, and no phrase
+  //     says more (pinned);
+  //   - the END is not named while the rows hold it only as a scrap (line 16).
+  const reads = (c: number): Touch => listed.get(c) ?? 'never';
+  const partial = sorted([...unitsOf('part').filter((c) => reads(c) === 'part'), ...(openEnd != null && reads(openEnd) !== 'never' ? [openEnd] : [])]);
   const groups = new Map<number | null, number[]>();
   for (const c of partial) {
     // line 15: where its earlier PART stands further back than the last BEGUN_WINDOW canon or mixed episodes, the note

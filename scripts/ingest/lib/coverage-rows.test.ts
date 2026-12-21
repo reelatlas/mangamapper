@@ -430,11 +430,8 @@ describe('lines 19, 20 and 22: where a chapter is finished', () => {
     expect(w.index.finishedAt(11, 3)).toBe(false);
     expect(w.index.finishedAt(12, 3)).toBe(false);
   });
-  it('line 19: each row says its own episode\'s share: an annotation does not re-read a row (d-gray-man 98)', () => {
-    const w = walked([{ ep: 98, start: 141, end: 143, says: '141, 142, 143 (+ a 1-page glimpse of ch 144)', rows: [...run(141, 143), glimpse(144)] }], { annotations: [{ episode: 98, kind: 'partial', chapters: '141-144' }] });
-    expect(w.list(98)).toBe('141-143');
-    expect(w.point(98)).toEqual([144, 'default']);
-  });
+  // (the case that stood here, "an annotation does not re-read a row (d-gray-man 98)", is ruled the other way since the
+  // dry run of 2026-12-20: see "annotations over rows" at the foot, where d-gray-man 98 reads 143, open)
   it('line 20: shortened is the whole chapter told with material cut, and counts as adapted; partially adapted is one stretch of it', () => {
     const cut = walked([{ ep: 1, start: 1, end: 1, says: '1 (minus torture panels)', rows: [shortened(1)] }]);
     expect(cut.list(1)).toBe('1');
@@ -755,8 +752,7 @@ describe('the blind check of 2026-12-20: its faults, each a case', () => {
 // because an annotation and the END's row disagree (57: `partial` over a row the converter wrote whole from a bare
 // number; 20: `abridged` over a row that says a part). Until research settles each row, an episode's annotations keep
 // over its ROWS the precedence they have over its sentence (C1, C2, T28). The cases, written before the fix.
-// SKIPPED until "fix: annotations keep their precedence over an episode's rows"
-describe.skip('annotations over rows: the precedence they have over a sentence, an interim reading (the dry run of 2026-12-20)', () => {
+describe('annotations over rows: the precedence they have over a sentence, an interim reading (the dry run of 2026-12-20)', () => {
   const ann = (episode: number, kind: string, chapters: string | null) => ({ episode, kind, chapters });
   it('partial over a whole END row: the chapter is read as a part, the point stays the END, open, and that row never finishes it (angel-heart 1)', () => {
     const eps: Ep[] = [{ ep: 1, start: 1, end: 1, says: '1', rows: [ch(1)] }, { ep: 2, start: 2, end: 2, rows: [ch(2)] }, { ep: 3, start: 0, end: 0, rows: [ch(0)] }];
@@ -786,43 +782,69 @@ describe.skip('annotations over rows: the precedence they have over a sentence, 
     expect(walked(eps).point(1)).toEqual([3, 'open']);
   });
   it('abridged upgrades only a chapter the episode\'s rows hold as a part, and a partial on the same chapter wins (kinnikuman 33)', () => {
-    const w = walked([{ ep: 33, start: 95, end: 98, rows: [part(95), ch(96), part(98)] }], { annotations: [ann(33, 'partial', '98'), ann(33, 'abridged', '95-120')] });
+    const w = walked([{ ep: 33, start: 95, end: 98, rows: [part(95), ch(96), ch(97), part(98)] }], { annotations: [ann(33, 'partial', '98'), ann(33, 'abridged', '95-120')] });
     expect(w.index.finishedAt(95, 33)).toBe(true);
     expect(w.index.byChapter.has(110)).toBe(false); // the block's other chapters are not credited to this episode
     expect(w.point(33)).toEqual([98, 'open']);
     expect(w.note(33)).toBe('Ch 98 partially adapted');
   });
-  it('graft and recap: a row the annotation names is read as never, out of the list and finishing nothing; the note says nothing of it (pinned)', () => {
-    const graft = walked([{ ep: 1, start: 5, end: 6, rows: [ch(5), ch(6), ch(9)] }, { ep: 2, start: 7, end: 8, rows: run(7, 8) }], { annotations: [ann(1, 'graft', '9')] });
-    expect(graft.list(1)).toBe('5, 6');
-    expect(graft.index.finishedAt(9, 2)).toBe(false);
-    expect(graft.skipped(1)).toEqual([]);
-    expect(graft.note(1)).toBe('');
-    const recap = walked([{ ep: 1, start: 5, end: 6, rows: [part(4), ch(5), ch(6)] }], { annotations: [ann(1, 'recap', '4')] });
-    expect(recap.list(1)).toBe('5, 6');
-    expect(recap.note(1)).toBe('');
-  });
-  // PINNED, an open question for the session: the note then says nothing of a chapter the episode's own row holds
-  it('graft over the END\'s own row, the next episode starting on it: the point is the END, open (C1), the list is empty and the note is silent (saint-seiya 40)', () => {
+  it('abridged never finishes a chapter above the END, as on a sentence (A47): the row there keeps what it says (golden-kamuy 43 and 44)', () => {
     const w = walked([
+      { ep: 43, start: 214, end: 215, rows: [ch(214), ch(215), part(216, pages(15, 15)), part(216, pages(18, 18))] },
+      { ep: 44, start: 217, end: 221, rows: [part(217, pages(4, 4)), part(217, pages(9, 17)), ...run(218, 221)] },
+    ], { annotations: [ann(43, 'abridged', '216')] });
+    expect(w.index.finishedAt(216, 44)).toBe(false);
+    expect(w.note(43)).toBe('Ch 216 partially adapted');
+    expect(w.note(44)).toBe('Skips ch 216, partly adapted in ep 43 · Ch 217 partially adapted');
+  });
+  // PINNED, an open question for the session: on rows only `partial` and `abridged` read. A `graft` or `recap` annotation
+  // over a row that says whole or a part is NOT read by the walk; the census class annotation_against_row lists it
+  it('graft and recap are left to the rows: over a row that says whole or a part they re-read nothing (saint-seiya 40; kimi-ni-todoke 39)', () => {
+    const above: Ep[] = [{ ep: 1, start: 5, end: 6, rows: [ch(5), ch(6), ch(9)] }, { ep: 2, start: 7, end: 8, rows: run(7, 8) }];
+    const graft = walked(above, { annotations: [ann(1, 'graft', '9')] });
+    expect(graft.list(1)).toBe('5, 6, 9');
+    expect(graft.index.finishedAt(9, 1)).toBe(true);
+    expect(graft.of(1)).toEqual(walked(above).of(1));
+    const below: Ep[] = [{ ep: 1, start: 5, end: 6, rows: [part(4), ch(5), ch(6)] }];
+    const recap = walked(below, { annotations: [ann(1, 'recap', '4')] });
+    expect(recap.list(1)).toBe('4-6');
+    expect(recap.note(1)).toBe('Ch 4 partially adapted');
+    const seiya = walked([
       { ep: 39, start: 28, end: 28, rows: [part(28, workedOut)] },
       { ep: 40, start: 28, end: 28, rows: [part(28, workedOut)] },
       { ep: 41, start: 28, end: 29, rows: [part(28, workedOut), part(29, workedOut)] },
-    ], { annotations: [ann(40, 'graft', '28')] });
-    expect(w.point(40)).toEqual([28, 'open']);
-    expect(w.list(40)).toBe('');
-    expect(w.note(40)).toBe('');
-    expect(w.note(39)).toBe('Ch 28 partially adapted (best estimate)');
+    ], { annotations: [ann(40, 'graft', '28'), ann(41, 'graft', '28')] });
+    expect([seiya.list(40), seiya.point(40), seiya.note(40)]).toEqual(['28', [28, 'open'], 'Ch 28 partially adapted (best estimate)']);
+    expect([seiya.list(41), seiya.note(41)]).toEqual(['28, 29', 'Ch 28, 29 partially adapted (best estimate)']);
+    // an annotation that lists the whole episode as grafted takes no chapter out of its list
+    const kimi = walked([{ ep: 39, start: 47, end: 53, rows: [reshown(46, null), ...run(47, 49), ch(52), ch(53)] }], { annotations: [ann(39, 'graft', '46 + 47-49 + 52-53')] });
+    expect([kimi.list(39), kimi.note(39)]).toEqual(['47-49, 52, 53', 'Ch 46 re-shown · Skips ch 50, 51, not adapted in later ep']);
   });
-  it('an annotation naming a range where only the last chapter is the END: every whole row it names is read as a part (d-gray-man 98)', () => {
+  it('a sentence still reads all four kinds, as it always did: the same graft over an episode with no rows reads never', () => {
+    const w = walked([{ ep: 1, start: 5, end: 6, says: '5, 6, 9' }], { annotations: [ann(1, 'graft', '9')] });
+    expect(w.index.byChapter.get(9)?.map((k) => k.touch)).toEqual(['never']);
+    expect(walked([{ ep: 1, start: 5, end: 6, says: '4 (p.1-3), 5, 6' }], { annotations: [ann(1, 'recap', '4')] }).list(1)).toBe('5, 6');
+  });
+  it('an annotation naming a range where only the last chapter is the END: the index reads every whole row it names as a part; the note speaks from the rows and names the open END alone (d-gray-man 98)', () => {
     const eps: Ep[] = [{ ep: 98, start: 141, end: 143, says: '141, 142, 143 (+ a 1-page glimpse of ch 144)', rows: [...run(141, 143), glimpse(144)] }];
     const w = walked(eps, { annotations: [ann(98, 'partial', '141-144')] });
     expect(w.list(98)).toBe('141-143');
     expect(w.point(98)).toEqual([143, 'open']);
     expect([141, 142, 143].map((c) => w.index.finishedAt(c, 98))).toEqual([false, false, false]);
-    // the glimpse stays what its row says: a scrap is not re-read, as a sentence's never was
-    expect(w.note(98)).toBe('Ch 141-143 partially adapted · Glimpse of ch 144');
+    // not "Ch 141-143 partially adapted": no row says a part of 141 or 142. The glimpse stays what its row says
+    expect(w.note(98)).toBe('Ch 143 partially adapted · Glimpse of ch 144');
     expect(walked(eps).point(98)).toEqual([144, 'default']);
+  });
+  it('a range annotation whose inner chapters are whole rows names none of them a part; a chapter its own row holds as a part is named (beastars 34)', () => {
+    const next: Ep = { ep: 35, start: 136, end: 137, rows: run(136, 137) };
+    const partial = [ann(34, 'partial', '130-135')];
+    const whole = walked([{ ep: 34, start: 130, end: 135, rows: run(130, 135) }, next], { annotations: partial });
+    expect(whole.list(34)).toBe('130-135');
+    expect(whole.point(34)).toEqual([135, 'open']);
+    expect(whole.note(34)).toBe('Ch 135 partially adapted');
+    expect(whole.index.finishedAt(132, 35)).toBe(false); // the index holds what the annotation says of every chapter
+    const mixed = walked([{ ep: 34, start: 130, end: 135, rows: [ch(130), part(131), ...run(132, 135)] }, next], { annotations: partial });
+    expect(mixed.note(34)).toBe('Ch 131, 135 partially adapted');
   });
   it('an annotation on a chapter the episode has no row for: a touch in the index, as on a sentence, never in the list nor the note, and no skip', () => {
     const w = walked([{ ep: 1, start: 5, end: 6, rows: run(5, 6) }, { ep: 2, start: 7, end: 9, rows: [ch(7), ch(9)] }], { annotations: [ann(1, 'partial', '8')] });

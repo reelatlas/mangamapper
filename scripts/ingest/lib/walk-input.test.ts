@@ -135,8 +135,11 @@ describe('the walk built on the input (walkFromInput, readContinueRulingInput)',
     const fromRows = walkFromInput(input).indexes.get(A)!;
     const fromSentence = walkSeries(input.series, input.anchors, input.annotations, input.types).indexes.get(A)!;
     expect(fromRows.rowsOf(fromRows.rows[1])?.map((x) => [x.unit, x.kind])).toEqual([[3, 'part'], [4, 'whole']]);
-    expect(fromRows.finishedAt(3, 2)).toBe(false); // shown once, as a part
     expect(fromSentence.rowsOf(fromSentence.rows[1])).toBeNull();
+    // its row says a part of 3; alone it would finish nothing. The episode's `abridged` annotation counts it adapted,
+    // over the row as over the sentence (the interim precedence of 2026-12-20)
+    expect(fromRows.finishedAt(3, 2)).toBe(true);
+    expect(walkSeries(input.series, input.anchors, [], input.types, 'healer', { chapterRows: input.chapterRows }).indexes.get(A)!.finishedAt(3, 2)).toBe(false);
     expect(fromSentence.finishedAt(3, 2)).toBe(true); // a bare listing
   });
   it('a saved input walks as the input read: through JSON and back, every walk the same, the rows\' two free-text columns left out', async () => {

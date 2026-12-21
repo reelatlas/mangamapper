@@ -149,6 +149,12 @@ see docs/rules.md.
   when an earlier episode showed story of it; a lone part finishes nothing. `rowFacts` gives the
   chapters list and the facts of the rows (`RowsFacts`), and `continueNote`
   words them, one phrase a fact (`BEGUN_WINDOW` is the window of line 15).
+  An episode's `abridged` and `partial` annotations re-read its rows'
+  shares as they re-read a sentence's entries, for what is finished and for
+  the continue point (`reReadByAnnotations`, one code path; an interim
+  reading since the dry run of 2026-12-20, each disagreement listed by the
+  census class `annotation_against_row`); `graft` and `recap` are left to
+  the rows, and the chapters list and the note speak from the rows.
   Another work's rows are left out; a position counted in volumes (`T24`)
   reads its rows by volume. Line 12 (no hand-set point) is not applied here.
   The cases: `lib/coverage-rows.test.ts`, by line; the page's 41 answers:
