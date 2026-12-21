@@ -18,6 +18,8 @@ type Answers = { about: string; assume: Assume[]; episodes: Answer[] };
 /** the file scripts/restructure/rm78-step4-page-input.ts writes */
 type SavedInput = SavedWalkInput & { read_on: string; series_ids: string[] };
 
+// by the module's own folder: `new URL(\`./fixtures/${name}\`, import.meta.url)` with a name that is not a literal is not
+// resolved by Vite, and reads as a path from the disk's root (docs/LEARNINGS.md, 2026-12-20)
 const file = (name: string): string => join(import.meta.dirname, 'fixtures', name);
 const ANSWERS = 'rm78-step4-page-answers.json', INPUT = 'rm78-step4-page-input.json';
 const answers = JSON.parse(readFileSync(file(ANSWERS), 'utf8')) as Answers;
