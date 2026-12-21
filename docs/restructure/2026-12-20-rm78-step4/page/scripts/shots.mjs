@@ -29,10 +29,11 @@ for (const [w, h] of [[1280, 900], [390, 844]]) for (const theme of ['light', 'd
     ok(`${spec.cases.length} case panels`, await p.locator('section.panel[id^="case-"]').count() === spec.cases.length)
     ok('jump links', await p.locator('.jump a').count() === spec.cases.length)
     const text = norm(await p.evaluate(() => document.body.textContent))
-    const strings = [spec.title, spec.sub, spec.line, spec.rec_title, ...spec.rec_bullets, ...spec.legend.flat(), ...spec.cases.flatMap((c) => [c.name, c.what, ...c.changes, ...(c.draft ? [c.draft] : []), ...(c.assumed ? [c.assumed] : [])])]
+    const strings = [spec.title, spec.sub, spec.line, spec.rec_title, spec.rules_note, ...spec.legend.flat(), ...spec.cases.flatMap((c) => [c.name, c.what, ...c.changes, ...(c.draft ? [c.draft] : []), ...(c.assumed ? [c.assumed] : [])])]
     const miss = strings.filter((s) => !text.includes(norm(s)))
     ok('every word of the spec is on the page', miss.length === 0, JSON.stringify(miss.slice(0, 5)))
     ok('no unfilled count', !/\{[a-z_]+\}/.test(text))
+    ok('the rules table has every rule of RULES.md', await p.locator('#rules tbody tr').count() === readFileSync(join(page, '..', 'RULES.md'), 'utf8').split('\n').filter((l) => /^\| \d/.test(l)).length)
     ok('two tables a case, five columns each', await p.locator('section.panel[id^="case-"] table.reads').count() === spec.cases.length * 2 && await p.locator('section.panel[id^="case-"] table.reads thead th').count() === spec.cases.length * 10)
     ok('every table has a back end only column', await p.locator('section.panel[id^="case-"] table.reads thead th', { hasText: 'Back end only' }).count() === spec.cases.length * 2)
   }

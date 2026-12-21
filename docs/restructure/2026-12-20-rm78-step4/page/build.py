@@ -26,6 +26,9 @@ def run(script, out):
     return got
 
 spec = json.loads((HERE / 'spec.json').read_text())
+# the rules: the table of RULES.md, beside this folder, drawn as it is written (one home for them, S40)
+RULES = [[c.strip() for c in l.strip().strip('|').split('|')] for l in (HERE.parent / 'RULES.md').read_text().splitlines() if l.startswith('| ') and l[2:3].isdigit()]
+if len(RULES) < 10: sys.exit('RULES.md holds no table of rules')
 counts = run('counts.ts', 'counts.json')
 data = run('cases.ts', 'data.json')
 
@@ -131,7 +134,7 @@ t = (HERE / 'template.html').read_text()
 jump = ''.join(f'<a href="#case-{n}">{n}. {e(c["name"])}</a>' for n, c in enumerate(spec['cases'], 1))
 li = lambda xs: ''.join(f'<li>{e(fill(b))}</li>' for b in xs)
 for k, v in [('TITLE', e(spec['title'])), ('SUB', e(spec['sub'])), ('LINE', e(spec['line'])), ('BULLETS', li(spec['head_bullets'])),
-             ('RECTITLE', e(spec['rec_title'])), ('REC', li(spec['rec_bullets'])),
+             ('RECTITLE', e(spec['rec_title'])), ('RULES', table(['#', 'About', 'The rule', 'Today'], RULES)), ('RULESNOTE', e(spec['rules_note'])),
              ('FACTSTITLE', e(spec['facts_title'])), ('FACTS', table(spec['facts_head'], spec['facts'])),
              ('LEGEND', ''.join(f'<dt>{e(a)}</dt><dd>{e(b)}</dd>' for a, b in spec['legend'])), ('AFTER', li(spec['notes_after'])),
              ('JUMP', jump), ('CASES', '\n'.join(cases))]:

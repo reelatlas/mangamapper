@@ -9,16 +9,7 @@
   "The recommended tables are worked out from the rows by a sketch of the rules, so every example is real",
   "A column marked back end only is stored and not shown on screen"
  ],
- "rec_title": "What I recommend",
- "rec_bullets": [
-  "Chapters: every chapter the episode shows new story from, in number order; a moved scene's chapter is in the list",
-  "A glimpse and a re-shown chapter are not in the list; the note names them",
-  "Continue point: one chapter; the last chapter the episode reached where it stops partway through it, else the next chapter not yet adapted",
-  "A chapter left open earlier in the episode, a scene out of order and a skip never move the continue point; the note names them",
-  "Note: one fixed phrase for each fact, in chapter order, written by rule",
-  "The rest of a chapter after a glimpse counts as the whole chapter",
-  "Back end only for now: pages, START and END, the continue point's kind, the story weight, how sure a row is"
- ],
+ "rec_title": "The rules",
  "facts_title": "Each fact, and its note",
  "facts_head": [
   "Fact",
@@ -44,17 +35,17 @@
   ],
   [
    "How much",
-   "Partially adapted, left open",
-   "{pos_end_part} episodes end on one",
+   "Partially adapted",
+   "{partially_adapted} rows",
    "Only the last chapter: Ch 174 partially adapted",
-   "Every chapter left open: Ch 173, 174 partially adapted"
+   "Every part: Ch 173, 174 partially adapted"
   ],
   [
    "How much",
-   "Partially adapted, begun earlier",
-   "{pos_start_part} episodes start on one",
+   "Partially adapted, its other part far back",
+   "{chapters_split_far_apart} chapters",
    "None",
-   "Ch 51 begun in ep 25"
+   "Ch 172, 173 partially adapted, begun in ep 98"
   ],
   [
    "Shown before",
@@ -68,7 +59,7 @@
    "Moved scene",
    "{moved_scene} rows",
    "None",
-   "Scene from ch 184"
+   "Scene from ch 184; its chapter stays out of the list"
   ],
   [
    "Story weight",
@@ -158,8 +149,8 @@
     100
    ],
    "changes": [
-    "Today only the last chapter is named; chapter 173, also left open in episode 98, is not",
-    "Recommended: every chapter left open is named; the continue point stays the last chapter the episode reached",
+    "Today only the last chapter is named; chapter 173, also a part in episode 98, is not",
+    "Recommended: every part is named; the continue point stays the last chapter the episode reached",
     "Episode 97 is filler and episode 99 has no position stored, so each shows a dash"
    ]
   },
@@ -175,7 +166,8 @@
    ],
    "changes": [
     "Today nothing says an episode opens partway into a chapter",
-    "Recommended: \"begun in ep N\" says where its first part is"
+    "Recommended: each part is named, with no word on where it began when that is the episode before",
+    "The scene from chapter 53 is named and stays out of the list"
    ],
    "draft": "ch 7  partially adapted · finished here"
   },
@@ -211,7 +203,8 @@
    ],
    "changes": [
     "Today the continue point of episode 144 is set by hand at 195; the rule alone reads the list's prose and gives 197",
-    "Recommended: both chapters are named, and the continue point is the last one the episode reached, with nothing set by hand"
+    "Recommended: both chapters are named, and the continue point is the last one the episode reached, by the rule",
+    "My hand-set 195 retires (my ruling of 2026-12-20); it lands with the build, once wave 3 has read the two episodes"
    ],
    "assumed": "Assumed for the recommended table, until wave 3 reads the two episodes: chapter 195 is a part in both, and chapter 196 a part in both. As stored, chapter 195 is whole in both, which cannot be true."
   },
@@ -238,7 +231,7 @@
    ],
    "changes": [
     "Today each episode says only that the chapter is partially adapted, and Saint Seiya 40's list comes out empty",
-    "Recommended: each episode says whether the chapter is still open and where it began"
+    "Recommended: the same words, read from the rows, on every episode that holds a part"
    ]
   },
   {
@@ -251,8 +244,8 @@
     107
    ],
    "changes": [
-    "Today nothing says chapters 172 and 173 were begun nine episodes earlier, or that chapter 184 is a scene",
-    "Recommended: both are said, and the scene's chapter joins the list"
+    "Today nothing says chapters 172 and 173 are parts, or that chapter 184 is a scene",
+    "Recommended: both are said; \"begun in ep 98\" is kept because the first part is nine episodes back, not in the episode before"
    ]
   },
   {
@@ -295,7 +288,8 @@
     }
    ],
    "changes": [
-    "Recommended: the note names the glimpse, and its chapter stays out of the list"
+    "Recommended: the note names the glimpse, and its chapter stays out of the list",
+    "D.Gray-man 98 is set by hand at 143 today. The rule gives it with no hand: 144 if chapter 143 is whole there, as its row says, and 143 if it is a part, as the stored words suggest; wave 3 reads which"
    ]
   },
   {
@@ -347,8 +341,8 @@
    ],
    "changes": [
     "Today the scene is said nowhere, and Bleach 31's list comes out empty",
-    "Recommended, on my words of 2026-12-20: the scene's chapter is in the list, and the note says it is a scene",
-    "This changes one answer of 2026-12-16, where a moved scene showed only when the row was opened"
+    "Recommended: the note names the scene, and its chapter stays out of the list, as I answered on 2026-12-16",
+    "A bigger piece from elsewhere is a part, and a part is in the list"
    ],
    "draft": "ch 90  moved scene · a flashback"
   },
@@ -363,7 +357,7 @@
    ],
    "changes": [
     "The list, the skip note and the continue point stand as today",
-    "Recommended: chapter 79, also left open, is named in the note"
+    "Recommended: chapter 79, also a part, is named in the note"
    ],
    "draft": "ch 64  whole chapter"
   },
@@ -378,7 +372,7 @@
    ],
    "changes": [
     "The list stays in number order; the order on screen is not said",
-    "The hardest shape: scenes, a part begun earlier, skips and chapters left open in one note",
+    "The hardest shape: scenes, parts and skips in one note",
     "The continue point stays the last chapter in order; the scenes and the skips never move it"
    ]
   },
@@ -471,5 +465,6 @@
    ],
    "draft": "ch 104-105  partially adapted · best estimate"
   }
- ]
+ ],
+ "rules_note": "Each rule is one line. \"Today\" says whether it already stands as a rule with code and an audit, or is new."
 }
