@@ -203,3 +203,7 @@ two pages are a glimpse and the ENDs are 61, 63 (episode 32 with them) and 101, 
   (a converter's guess); Fist of the North Star 144's rows.
 - Whether the manga numbers "More" (drawn new for volume 42) as chapter 431: ruled 431 on three sources and the second read (changelog §12.204); what is left for a wave is a publisher's page, which none of them is.
 - Register records owed: heroaca.com (its archived page), listfist, animestoryguide, the My Hero Academia fandom's 402.
+- From my yes of 2026-12-20 to the tidy's two calls (`docs/FINDINGS.md` ▸ Tidy pass, 2026-12-20): tokyo-mew-mew 38 and
+  one-piece 195, the two sliver sign-offs that left my queue, read under the rules as they stand; and the rulings
+  that held a piece weightless because a later episode adapts its chapter properly (T28 as amended that day: no
+  reason by itself), listed by script from `lib/rulings/` before the wave.
