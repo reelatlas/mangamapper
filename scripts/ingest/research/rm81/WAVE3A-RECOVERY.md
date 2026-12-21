@@ -56,8 +56,56 @@ of the list's words or marks, none of a fact, and each fixed at curation:
 
 ## Checks
 
-(filled as the verifiers report: `verify/<file>.md`)
+Read on another model (`verdict-verifier`, Fable), each report in `verify/<file>.md`. Nine of eleven files are read.
+
+| file | report | result, in a line |
+|---|---|---|
+| d-gray-man-w3 | in | 12 rows: 4 hold, 4 with a note, 3 refuted (image numbers counted as pages; a flag against a correct stored value; ep 98's share is p.2 only), 1 not settled. The fact my call 8 waits on holds: ch 143 is a part in ep 98 |
+| naruto-shippuden-w3-a | in | 18 asks: 9 hold, 9 with a note, none refuted. Asks 4 and 17 land only with their neighbors (eps 161, 300); ep 55's stored 314 whole contradicts ask 1 |
+| naruto-shippuden-w3-b | in | 22 rows: 6 hold, 11 with a note, 3 refuted (`side_source` on two anchored rows would blank their position on screen; ep 372's END stays 632), 2 not settled |
+| kingdom-w3 | in | 14 rows: 3 hold, 8 with a note, 1 refuted (two annotations of one kind on ep 48), 1 not settled (ep 47's ch 81, a watch), 1 not read |
+| tokyo-ghoul-re-w3 | in | 4 rows: 2 hold, 1 with a note, 1 refuted as delivered (ep 20's continue point would fall to 144) |
+| detective-conan-w3 | in | 9 rows: 1 holds, 7 with a note, 1 refuted (the Magic Kaito annotation's kind and words) |
+| hajime-no-ippo-the-fighting-w3 | in | 8 rows: 5 with a note, 2 refuted (the facts under the question on ep 127; a flag), 1 not settled |
+| ajin-demi-human-w3 | in (its verifier wrote the report, then was stopped by the account's limit before its reply; the session has read its head only) | all three changes hold, none refuted; ep 19's two rows are marked out of order while its START and END rest on them, which does not land as written |
+| magic-knight-rayearth-w3 | in (the same) | the three anchors and both continue-point findings hold; refuted under ep 20: ch 15 opens about six pages earlier than the verdict says, so ep 20 does not hold it whole |
+| fist-of-the-north-star-w3 | OWED | its verifier was running when the account's Fable limit was reached (2026-12-21 about 11:40 UTC) |
+| tokyo-mew-mew-w3 | OWED | its verifier was stopped by the limit mid-read; no report |
+
+**The stop, 2026-12-21 about 11:40 UTC.** The account's Fable limit was reached (resets 2026-12-25 02:00 Pacific). Two
+verifiers were stopped by it. What is owed: the reports on Fist of the North Star and Tokyo Mew Mew; the session's full
+read of the Ajin and Rayearth reports (their heads are read); then the recap with its baseline tables. A stopped verifier's fetched pages
+are in the session's scratch folder (`rm81w3/verify/<name>/`), which a reboot may clear: a fresh verifier is briefed
+as the others were (the briefs are in this session's record; their shape: PROTOCOL.md, RULES.md, batch 26's source
+rules, the two contexts made again by `context.ts <dir> 3` and `context-w3.ts <dir> 3a`, what the mechanical scan
+found, the claims to test most damaging first, the shared clock folder, a budget of about 90 calls, the report in the
+reply). The verifier runs on another model than the author (R24): the research was Opus.
 
 ## Traps this wave paid for
 
-(filled at the landing)
+- **A position is not a unit: most faults were in how a change sits beside its neighbors.** Four verifier reports
+  found the page facts largely sound and the landing wrong: a moved END that turns the neighbor's stored START into a
+  wrong continue point (Naruto Shippuden 160 with 161), new rows that collide with the next episode's stored rows
+  (301 with 300), an annotation retired without the list's words made to close its chapter (Tokyo Ghoul:re 20). Wave
+  3b's asks are runs of neighboring episodes, and the landing check walks each proposed change over the stored rows.
+- **A verifier may not write a report file**, so its reply carries the report; the brief says so, and the session
+  saves it (the reply's text cut at each report's heading, by a script, never retyped).
+- **Image numbers are not page numbers** (D.Gray-man: a two-page spread shifted every page after it by one). Batch
+  26's protocol says so; three verdicts still counted images. The brief repeats it in a line.
+- **Absence of a line from a subtitle track is not absence of the page** (Kingdom 47, ch 81's last two pages; half of
+  one is wordless panels). A share that rests on it is a watch, not a change.
+- **The list reader drops a chapter number's fraction** (`lib/coverage.ts#spanReadings` reads "22.5" as ch 22,
+  whole; Ajin). Rows carry the fraction, so a position with rows is read right; a position with only a sentence is
+  not. A rule question (`/add-rule`), with RM106.
+- **`side_source` on an anchored row blanks its position on screen** (`src/data/catalog/assemble.ts` treats the kind
+  as off-source) and no gate refuses the write. A rule question (`/add-rule`), with RM106.
+- **Caption tracks exist where the worklist says "none known"** (a mirror of kitsunekko, matched on the AniList id:
+  all 500 episodes of Naruto Shippuden, every Fist of the North Star episode). None is calibrated against a viewing
+  of mine, which its register record asks before it is leaned on: every position that rests on one is medium.
+- **Register records owed**: `scans-hot.planeptune.us` (Kingdom and Hajime no Ippo page images; no record, so not
+  read); ConanWiki (its robots file bars this kind of reader outright; its record says only "a challenge").
+- **A request went out under a client name carrying this project's name** (one verifier, one request, a robots file
+  on raw.githubusercontent.com; it said so itself). Every brief says: a plain client name that names no project and
+  no person.
+- **Usage against the estimate**: research 3.64M tokens for eight agents (estimate about 3.6M); verifiers about 330k
+  each. Eleven files in ten verifier tasks is about 3.3M, so a wave of this size is about 7M, not 5.5M.
