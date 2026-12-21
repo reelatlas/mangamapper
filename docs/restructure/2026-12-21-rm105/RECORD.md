@@ -7,7 +7,7 @@ claim with its file and line, by a read-only worker that was not told a cause: `
 ## What exists today
 
 Seven series store an airing state behind what their staged seasons say. Read from the database 2026-12-21 about
-09:50 UTC (the staged AniList rows; "next" is the episode AniList says airs next, so one less has aired):
+09:15 UTC (the staged AniList rows; "next" is the episode AniList says airs next, so one less has aired):
 
 | series | status stored | aired stored | our last episode row | the season we hold with no range |
 |---|---|---|---|---|
