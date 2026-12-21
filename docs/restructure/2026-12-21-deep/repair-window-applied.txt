@@ -1,0 +1,9 @@
+another: start_date "2012-05-26" -> "2012-01-10" · end_date null -> "2012-03-27"· trending 9 -> 3
+   written
+assassination-classroom: start_date "2014-11-09" -> "2015-01-10"· trending 16 -> 4
+   written
+deadman-wonderland: start_date "2011-10-08" -> "2011-04-17" · end_date null -> "2011-07-03"· trending 2 -> 3
+   written
+no-game-no-life: start_date "2017-07-15" -> "2014-04-09" · end_date null -> "2014-06-25"· trending 5 -> 4
+   written
+[repair-window] 4 series read, 4 differ from what the writer would store, each written
