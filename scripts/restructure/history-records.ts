@@ -2,11 +2,18 @@
 // rulings live (P34: a script moves there "with its reasoning extracted first"; RM103 (m), 2026-12-20).
 // What it does NOT prove: that the record holds every ruling the script made. It proves a pointer exists and
 // resolves: a file under lib/rulings/ names the script, or the script's README row names a lib/rulings/ file that
-// exists or a changelog section §12.N that exists, or the row says, in the fixed phrase, that it holds none.
+// exists or a changelog section §12.N that exists, or the row says, in the fixed phrase, that it holds none, or
+// that its record is owed to a plan item. An owed record is a debt the census lists and fails nothing (kit T103:
+// the commit in hand cannot write a record no one has found); a row for a file not in history/ fails.
 // Pure: the census reads the files and hands their text in; the cases are in lib/history-records.test.ts.
 
 /** The fixed phrase a README row carries for a script that holds no rulings, followed by what the script is. */
 export const NO_RULINGS = 'no rulings:';
+
+/** The fixed phrase a README row carries for a script whose rulings have no typed record yet: the plan item that
+ *  owns the debt (`RM` and digits, then its letter if any), then what is known. */
+export const RECORD_OWED = 'record owed:';
+const OWED = /record owed:\s*RM\d+/;
 
 /** A file under scripts/ingest/lib/rulings/, its path written from scripts/ingest/ (`lib/rulings/applied/rm99.ts`). */
 export type RulingsFile = { path: string; text: string };
@@ -23,10 +30,11 @@ export type HistoryRecordInput = {
 };
 
 export type HistoryRecordResult = {
-  /** how each passing script passed, the first that holds: (a) named by a rulings file, (c) the phrase, (b) its
-   *  row's pointer resolves */
+  /** how each passing script passed, the first that holds: (a) named by a rulings file, (c) "no rulings:",
+   *  (d) "record owed:" with its plan item (a debt, listed, never a failure), (b) its row's pointer resolves */
   named: string[];
   none: string[];
+  owed: string[];
   pointer: string[];
   bad: { file: string; why: string }[];
 };
@@ -72,7 +80,7 @@ export function historyRecordCheck({ scripts, readme, rulings, changelog }: Hist
   const rows = readHistoryTable(readme);
   const sections = changelogSections(changelog);
   const paths = rulings.map((r) => r.path);
-  const result: HistoryRecordResult = { named: [], none: [], pointer: [], bad: [] };
+  const result: HistoryRecordResult = { named: [], none: [], owed: [], pointer: [], bad: [] };
   for (const file of [...scripts].sort()) {
     const cell = rows.get(file);
     if (cell === undefined) { result.bad.push({ file, why: 'no README row' }); continue; }
@@ -82,8 +90,11 @@ export function historyRecordCheck({ scripts, readme, rulings, changelog }: Hist
     if (missing.length) { result.bad.push({ file, why: `names ${missing.join(', ')}, which does not exist` }); continue; }
     if (namedBy(file, rulings)) result.named.push(file);
     else if (cell.includes(NO_RULINGS)) result.none.push(file);
+    else if (cell.includes(RECORD_OWED)) { if (OWED.test(cell)) result.owed.push(file); else result.bad.push({ file, why: `"${RECORD_OWED}" with no plan item (RM and digits) after it` }); }
     else if (files.length || secs.length) result.pointer.push(file);
     else result.bad.push({ file, why: 'no record' }); // no rulings file names it; its row names none and does not say the phrase
   }
+  const present = new Set(scripts);
+  for (const file of [...rows.keys()].sort()) if (!present.has(file)) result.bad.push({ file, why: 'a README row for a file not in history/' });
   return result;
 }
