@@ -1,8 +1,9 @@
 // RM78 step 4, the workshop's page (2026-12-20, round 2): a SKETCH of the recommended rules, run on the stored rows so
 // the page's examples are real. It is not the repo's walk and nothing reads it but this page: the build (step 3) writes
 // the rules into lib/ with their cases. What it sketches, each my words of 2026-12-20 or the recommendation put to me:
-//  - the chapters list: every chapter the episode shows new story from, a moved scene's chapter included; a glimpse
-//    and a re-shown chapter are not in it and are noted;
+//  - the chapters list: every chapter the episode adapts, whole, shortened or in part; a scene from another chapter, a
+//    glimpse and a re-shown chapter are not in it and are named in the note (my ruling of 2026-12-20, round 5, which is
+//    my answer of 2026-12-16 again: a bigger piece from elsewhere is a part, and a part is in the list);
 //  - the rest of a chapter after a glimpse counts as the whole chapter;
 //  - a chapter is finished at the first episode that holds it whole, else at the last episode that shows a new part
 //    of it (my answer of 2026-12-16), and a chapter shown only once, as a part, is never finished;
@@ -56,7 +57,6 @@ export function sketchSeries(rows: SRow[], ends: Map<number, number>, starts: Ma
   function episode(ep: number, today: { cell: string; note: string } | null): Rec | null {
     const rs = byEp.get(ep);
     if (!rs) return null;
-    const listed = uniq(rs.filter(story).map((r) => r.chapter));
     const inOrder = uniq(rs.filter((r) => story(r) && !moved(r)).map((r) => r.chapter));
     const start = inOrder.length ? inOrder[0] : null, end = inOrder.length ? inOrder[inOrder.length - 1] : null;
     const partHere = (c: number) => rs.some((r) => r.chapter === c && isPart(r)) && !rs.some((r) => r.chapter === c && isWhole(r));
@@ -89,13 +89,18 @@ export function sketchSeries(rows: SRow[], ends: Map<number, number>, starts: Ma
     // a glimpse
     const glimpses = uniq(rs.filter((r) => r.weight === 'glimpse' && !r.reshown).map((r) => r.chapter));
     if (glimpses.length) parts.push([glimpses[0], `Glimpse of ch ${formatNumbers(glimpses)}`]);
-    // a part begun in an earlier episode, finished here or still open
-    const group = (cs: number[]) => { const m = new Map<number, number[]>(); for (const c of cs) { const f = firstShown(c, ep)!; (m.get(f) ?? m.set(f, []).get(f)!).push(c); } return m; };
-    const begun = inOrder.filter((c) => partHere(c) && !open.includes(c) && firstShown(c, ep) != null);
-    for (const [f, cs] of group(begun)) parts.push([cs[0], `Ch ${formatNumbers(cs)} begun in ep ${f}${estimate(rowsOf(cs, isPart))}`]);
-    const openFirst = open.filter((c) => firstShown(c, ep) == null), openMid = open.filter((c) => firstShown(c, ep) != null);
-    if (openFirst.length) parts.push([openFirst[0], `Ch ${formatNumbers(openFirst)} partially adapted${estimate(rowsOf(openFirst, isPart))}`]);
-    for (const [f, cs] of group(openMid)) parts.push([cs[0], `Ch ${formatNumbers(cs)} partially adapted, begun in ep ${f}${estimate(rowsOf(cs, isPart))}`]);
+    // every chapter held as a part is named so, whether the episode leaves it open or finishes it (my ruling of
+    // 2026-12-20, round 5: "just let me know what was partially adapted"). Where its earlier part is not in the
+    // positioned episode just before, the note also says where it began, since the list above it does not show it
+    const before = [...ends.keys()].filter((e) => e < ep).sort((x, y) => y - x)[0] ?? null;
+    const lastShown = (c: number): number | null => { const eps = (byCh.get(c) ?? []).filter((r) => story(r) && r.episode < ep).map((r) => r.episode); return eps.length ? Math.max(...eps) : null; };
+    const partial = uniq([...inOrder.filter(partHere), ...open]);
+    const far = partial.filter((c) => lastShown(c) != null && lastShown(c) !== before);
+    const near = partial.filter((c) => !far.includes(c));
+    if (near.length) parts.push([near[0], `Ch ${formatNumbers(near)} partially adapted${estimate(rowsOf(near, isPart))}`]);
+    const byFirst = new Map<number, number[]>();
+    for (const c of far) { const f = firstShown(c, ep)!; (byFirst.get(f) ?? byFirst.set(f, []).get(f)!).push(c); }
+    for (const [f, cs] of byFirst) parts.push([cs[0], `Ch ${formatNumbers(cs)} partially adapted, begun in ep ${f}${estimate(rowsOf(cs, isPart))}`]);
     // cut down
     const short = uniq(rs.filter((r) => story(r) && !moved(r) && r.extent === 'shortened').map((r) => r.chapter));
     if (short.length) parts.push([short[0], `Ch ${formatNumbers(short)} shortened`]);
@@ -134,7 +139,7 @@ export function sketchSeries(rows: SRow[], ends: Map<number, number>, starts: Ma
       const bits = [r.pages_from != null ? `p.${r.pages_from}${r.pages_to == null ? ' on' : r.pages_to !== r.pages_from ? `-${r.pages_to}` : ''}` : null, afterGlimpse.has(r) ? 'the rest after a glimpse, read whole' : null, r.certainty === 'worked_out' ? 'worked out' : null].filter(Boolean);
       if (bits.length) backend.push(`Ch ${r.chapter}: ${bits.join(', ')}`);
     }
-    return { chapters: formatNumbers(listed), start, end, value, kind, note, backend };
+    return { chapters: formatNumbers(inOrder), start, end, value, kind, note, backend };
   }
   return { episode };
 }

@@ -325,12 +325,12 @@
      "cell": "50, 51"
     },
     "rec": {
-     "chapters": "50, 51, 53",
+     "chapters": "50, 51",
      "start": 50,
      "end": 51,
      "value": 51,
      "kind": "Partially adapted",
-     "note": "Ch 50 begun in ep 24 · Ch 51 partially adapted · Scene from ch 53",
+     "note": "Ch 50, 51 partially adapted · Scene from ch 53",
      "backend": [
       "START 50, END 51",
       "Continue point: Partially adapted",
@@ -403,7 +403,7 @@
      "end": 54,
      "value": 54,
      "kind": "Partially adapted",
-     "note": "Ch 51, 53 begun in ep 25 · Ch 54 partially adapted",
+     "note": "Ch 51, 53, 54 partially adapted",
      "backend": [
       "START 51, END 54",
       "Continue point: Partially adapted",
@@ -573,7 +573,7 @@
      "end": 196,
      "value": 197,
      "kind": "Next chapter",
-     "note": "Ch 195, 196 begun in ep 144",
+     "note": "Ch 195, 196 partially adapted",
      "backend": [
       "START 195, END 196",
       "Continue point: Next chapter"
@@ -700,7 +700,7 @@
      "end": 28,
      "value": 28,
      "kind": "Partially adapted",
-     "note": "Ch 28 partially adapted, begun in ep 39 (best estimate)",
+     "note": "Ch 28 partially adapted (best estimate)",
      "backend": [
       "START 28, END 28",
       "Continue point: Partially adapted",
@@ -751,7 +751,7 @@
      "end": 29,
      "value": 29,
      "kind": "Partially adapted",
-     "note": "Ch 28 begun in ep 39 (best estimate) · Ch 29 partially adapted (best estimate)",
+     "note": "Ch 28, 29 partially adapted (best estimate)",
      "backend": [
       "START 28, END 29",
       "Continue point: Partially adapted",
@@ -871,7 +871,7 @@
      "end": 210,
      "value": 210,
      "kind": "Partially adapted",
-     "note": "Ch 210 partially adapted, begun in ep 17",
+     "note": "Ch 210 partially adapted",
      "backend": [
       "START 210, END 210",
       "Continue point: Partially adapted",
@@ -920,7 +920,7 @@
      "end": 211,
      "value": 211,
      "kind": "Partially adapted",
-     "note": "Ch 210 begun in ep 17 · Ch 211 partially adapted",
+     "note": "Ch 210, 211 partially adapted",
      "backend": [
       "START 210, END 211",
       "Continue point: Partially adapted",
@@ -981,12 +981,12 @@
      "cell": "172-175"
     },
     "rec": {
-     "chapters": "172-175, 184",
+     "chapters": "172-175",
      "start": 172,
      "end": 175,
      "value": 176,
      "kind": "Next chapter",
-     "note": "Ch 172, 173 begun in ep 98 · Scene from ch 184",
+     "note": "Ch 172, 173 partially adapted, begun in ep 98 · Scene from ch 184",
      "backend": [
       "START 172, END 175",
       "Continue point: Next chapter",
@@ -1482,7 +1482,7 @@
      "end": 276,
      "value": 276,
      "kind": "Partially adapted",
-     "note": "Ch 272 begun in ep 80 · Ch 276 partially adapted",
+     "note": "Ch 272, 276 partially adapted",
      "backend": [
       "START 272, END 276",
       "Continue point: Partially adapted",
@@ -1670,7 +1670,7 @@
      "end": 429,
      "value": 429,
      "kind": "Partially adapted",
-     "note": "Ch 425 re-shown · Ch 426 begun in ep 168 · Ch 429 partially adapted",
+     "note": "Ch 425 re-shown · Ch 426, 429 partially adapted",
      "backend": [
       "START 426, END 429",
       "Continue point: Partially adapted",
@@ -1885,7 +1885,7 @@
      "cell": ""
     },
     "rec": {
-     "chapters": "612-614, 621-624",
+     "chapters": "621-624",
      "start": 621,
      "end": 624,
      "value": 625,
@@ -2000,12 +2000,12 @@
      "cell": "50, 51"
     },
     "rec": {
-     "chapters": "50, 51, 53",
+     "chapters": "50, 51",
      "start": 50,
      "end": 51,
      "value": 51,
      "kind": "Partially adapted",
-     "note": "Ch 50 begun in ep 24 · Ch 51 partially adapted · Scene from ch 53",
+     "note": "Ch 50, 51 partially adapted · Scene from ch 53",
      "backend": [
       "START 50, END 51",
       "Continue point: Partially adapted",
@@ -2159,12 +2159,12 @@
      "cell": "102-104, 106, 107, 114"
     },
     "rec": {
-     "chapters": "102-104, 106, 107, 114, 125",
+     "chapters": "104, 106, 107, 114",
      "start": 104,
      "end": 114,
      "value": 114,
      "kind": "Partially adapted",
-     "note": "Scenes from ch 102, 103, 125 · Ch 104 begun in ep 25 · Skips ch 105, 108-113: 110 previously adapted in ep 26; 108, 109 not adapted until ep 28; 105, 111, 113 partly adapted in ep 26, 28; 112 not adapted in later ep · Ch 107, 114 partially adapted",
+     "note": "Scenes from ch 102, 103, 125 · Ch 104 partially adapted, begun in ep 25 · Skips ch 105, 108-113: 110 previously adapted in ep 26; 108, 109 not adapted until ep 28; 105, 111, 113 partly adapted in ep 26, 28; 112 not adapted in later ep · Ch 107, 114 partially adapted",
      "backend": [
       "START 104, END 114",
       "Continue point: Partially adapted"
@@ -2276,7 +2276,7 @@
      "cell": "156, 172-176"
     },
     "rec": {
-     "chapters": "156, 172-176, 181",
+     "chapters": "172-176",
      "start": 172,
      "end": 176,
      "value": 176,
@@ -2610,7 +2610,7 @@
      "end": 221,
      "value": 222,
      "kind": "Next chapter",
-     "note": "Skips ch 216, partly adapted in ep 43 · Ch 217 begun in ep 43",
+     "note": "Skips ch 216, partly adapted in ep 43 · Ch 217 partially adapted",
      "backend": [
       "START 217, END 221",
       "Continue point: Next chapter",
@@ -3009,7 +3009,7 @@
      "end": 109,
      "value": 110,
      "kind": "Next chapter",
-     "note": "Ch 104, 105 begun in ep 34 (best estimate)",
+     "note": "Ch 104, 105 partially adapted (best estimate)",
      "backend": [
       "START 104, END 109",
       "Continue point: Next chapter",
@@ -3104,7 +3104,7 @@
      "cell": "108, 110-112"
     },
     "rec": {
-     "chapters": "108, 110-112",
+     "chapters": "110-112",
      "start": 110,
      "end": 112,
      "value": 113,
