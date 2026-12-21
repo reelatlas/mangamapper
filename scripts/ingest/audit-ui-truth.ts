@@ -12,7 +12,7 @@
 //   npx tsx --env-file=.env.ingest scripts/ingest/audit-ui-truth.ts
 
 import { selectAll } from './lib/db';
-import { anchorNotesRepeated, boundariesBeyondTotal, edgesOffRows, continueBehindUnmapped, countBySeries, jumpsAcrossUnmapped, listWithoutReadFromLine, lockSourceBlock, openFlagGroups, openFlagLine, positionlessUnexplained, readFromOffList, readFromOutsideRegister, readFromWordsUnused, researchedListsWithoutReadFrom, secondShowingsUnexplained, tableVolumeMismatch, walkTouchOffRows, type MangaSeries, type PositionChapterRow, type ReadFromCensusRow, type ReadingRow } from './lib/census-checks';
+import { anchorNotesRepeated, boundariesBeyondTotal, edgesOffRows, neighborShareWholeLine, neighborsShareWholeOf, shortShowingUnweightedLine, shortShowingsUnweighted, rowOutsideRunLine, rowsOutsideRunUnplaced, continueHandSet, annotationAgainstRowLine, annotationsAgainstRows, continueBehindUnmapped, countBySeries, jumpsAcrossUnmapped, listWithoutReadFromLine, lockSourceBlock, openFlagGroups, openFlagLine, positionlessUnexplained, readFromOffList, readFromOutsideRegister, readFromWordsUnused, researchedListsWithoutReadFrom, secondShowingsUnexplained, tableVolumeMismatch, walkTouchOffRows, type MangaSeries, type PositionChapterRow, type ReadFromCensusRow, type ReadingRow } from './lib/census-checks';
 import { censusKindLines, censusKindMark, censusKindSummary } from './lib/census-kinds';
 import { anchorsOnNoncanonRows, continueSourceWithoutKind, originalWithSourceStatus, seriesWithoutSourceStatus } from './lib/census-map';
 import { columns as labelColumns } from './lib/labels';
@@ -117,9 +117,12 @@ async function main() {
     return Math.min(row.total_volumes, Math.max(1, Math.ceil((chapter * row.total_volumes) / row.total_chapters)));
   };
 
+  // the lines a class prints above its rows, and how many rows it prints by default (60 unless set)
+  const shown: Record<string, { head: string[]; first: number }> = {};
   const classes: Record<string, string[]> = {
     label_outside_list: [],
     positionless_unexplained: [], continue_behind_unmapped: [], jump_across_unmapped: [], second_showing_unexplained: [], walk_touch_offrows: [],
+    neighbors_share_whole: [], short_showing_unweighted: [], row_outside_run_unplaced: [], continue_hand_set: [], annotation_against_row: [],
     researched_list_without_read_from: [], read_from_outside_register: [], read_from_off_list: [], read_from_word_unused: [],
     boundaries_wrong_page: [], boundaries_beyond_total: [],
     integrity_eps_beyond_total: [], integrity_total_beyond_eps: [], integrity_double_claimed: [],
@@ -773,6 +776,19 @@ async function main() {
       for (const a of walkInput.annotations) annBy.set(a.series_id, [...(annBy.get(a.series_id) ?? []), a]);
       // RM58 wave 4b (2026-12-13; lib/census-checks.ts): A44's display needs a note on every position-less row
       for (const [sid, eps] of Object.entries(ANCHOR_SUPPRESSED)) classes.positionless_unexplained.push(...positionlessUnexplained(sid, eps, annBy.get(sid) ?? []));
+      // RM78 step 4 piece 5 (RULES.md line 22, 2026-12-20; lib/census-checks.ts): a whole row on a chapter two neighbors
+      // share, over the walk's own index and rows (the dry run reads the same function)
+      classes.neighbors_share_whole.push(...neighborsShareWholeOf(indexes, walkInput.chapterRows).map(neighborShareWholeLine));
+      // RM78 step 4 piece 5 (RULES.md line 21): a short first showing with no weight, or a weight with no reason in words
+      classes.short_showing_unweighted.push(...shortShowingsUnweighted(walkInput.anchors, walkInput.chapterRows).map(shortShowingUnweightedLine));
+      // RM78 step 4 piece 5 (RULES.md line 23): a story row outside its position's START and END with no placement stored
+      classes.row_outside_run_unplaced.push(...rowsOutsideRunUnplaced(walkInput.anchors, walkInput.chapterRows).map(rowOutsideRunLine));
+      // RM78 step 4 piece 5 (RULES.md line 12): every hand-set point by the release plan's buckets, over this walk
+      const handSet = continueHandSet(walkInput, { walks, indexes });
+      classes.continue_hand_set.push(...handSet.lines);
+      shown.continue_hand_set = { head: handSet.head, first: handSet.named };
+      // T28 (RM78 step 4 piece 5): an annotation and its episode's story row that disagree on a chapter
+      classes.annotation_against_row.push(...annotationsAgainstRows(walkInput.anchors, walkInput.annotations, walkInput.chapterRows).map(annotationAgainstRowLine));
       // C2 (amended 2026-12-16; lib/census-checks.ts): the walk's reading of each sentence against its readings' rows
       const readingRows = await selectAll<ReadingRow & { series_id: string }>('episode_chapters', 'series_id, episode, chapter, volume, work, extent');
       const readingsBy = new Map<string, ReadingRow[]>();
@@ -1307,7 +1323,6 @@ async function main() {
 
   // R32 (my rulings of 2026-12-17, calls 77 and 80; RM96 piece 4; lib/census-checks.ts): where a researched list was
   // read. Both tables read whole once; the four classes read the same rows
-  const shown: Record<string, { head: string[]; first: number }> = {};
   {
     const chapterRows = await selectAll<PositionChapterRow>('episode_chapters', 'series_id, episode, watch_position, chapter, written_by, certainty');
     const readFrom = await selectAll<ReadFromCensusRow>('episode_chapters_read_from', 'series_id, episode, watch_position, chapter, tells, kind, site, url, archived, lineage, written_by');
