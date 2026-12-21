@@ -41,7 +41,8 @@ for (const path of process.argv.slice(2)) {
     const ep = stored.episode;
     if (r.verdict === 'change' && after) {
       const a = after.anchor ?? null;
-      const rows = after.rows ?? [];
+      // a row of another work (a novel, a side story: no chapter of this instrument) is not the list's and sets no edge
+      const rows = (after.rows ?? []).filter((x) => x.chapter != null);
       const story = rows.filter(isStory);
       if (a?.chapters_adapted) {
         const read = spanReadings(a.chapters_adapted);

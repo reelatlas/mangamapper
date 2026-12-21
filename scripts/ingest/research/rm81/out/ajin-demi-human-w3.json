@@ -1,0 +1,520 @@
+{
+ "series_id": "ajin-demi-human",
+ "asks_answered": [
+  1,
+  2,
+  3
+ ],
+ "summary": "Three changes, no keeps: ep 13's END is 23 (it closes on ch 23's opening video, a story-carrying part, and ep 14 starts in 23), which is what the hand value 23 said; ep 15 finishes ch 25 (shortened, its opening pages cut), so the rule's 26 is right and the hand value 25 [open] is not; ep 19 shows only ch 27's hospital frame, so the row's part stands and `abridged` narrows to 27.5. The strongest finding is that the walk's list reader does not read 22.5 or 27.5 at all.",
+ "rulings": [
+  {
+   "ask": 1,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":13,\"type\":\"mixed\",\"anchor\":{\"episode\":13,\"chapter\":22.5,\"start_chapter\":22,\"chapters_adapted\":\"22 (the weeding scene), 22.5 (freeing Kō from the trailer; the cliff jump into the sea), 23 (opening beat: the second-wave video)\",\"volume\":5,\"source\":\"manual\",\"continue_chapter\":23,\"continue_kind\":\"walk\",\"continue_source\":\"manual\",\"continue_note\":\"C1/C2 (batch 19, Sean 2026-08-26): ep 13 closes on ch 23's opening beat (Sato's second-wave video) and ep 14 starts at 23 — continue IN 23. Replaces the batch-12-era value 22 and its C3 'skip 23' note (that premise — S2 adapts nothing — was overturned in batch 18). Numbering: 22.5 is the fandom / scanlation unit (Kodansha FILE:22).\",\"note\":\"research-tier batch 19 wave 1 (2026-08-26, verified R24, Sean ruled): REPAIR END 21 → 22.5: the stored row was internally impossible (END 21 with START 22). AllYourAnime S1-13 is headed \\\"Chapters 22-22.5\\\" and closes on ch 23's video. NUMBERING: 22.5 / 27.5 are the fandom / scanlation unit the catalog uses (AniList 99, the stored ep-13 row); Kodansha prints them as FILE:22 / FILE:27 (1)/(2). [high] <scripts/ingest/research/batch19/out/ajin-demi-human.json ; scripts/ingest/research/batch19/verify/ajin-demi-human.md>\"},\"rows\":[{\"chapter\":22,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"the weeding scene\"},{\"chapter\":22.5,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"freeing Kō from the trailer; the cliff jump into the sea\"},{\"chapter\":23,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"opening beat: the second-wave video\"}],\"annotations\":[{\"kind\":\"graft\",\"basis\":null,\"chapters\":\"22-23 + later-manga material\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): village arc compressed into S1 end; Kō Nakano introduced early | batch 26 follow-up (2026-12-16, Sean ruled, call 47): 22-24 → 22-23: ch 24 is ep 14's; ep 13 has 22, 22.5 and ch 23's opening beat (batch 15's R12)\"}]}",
+   "verdict": "change",
+   "finding": "Ep 13 closes on its first showing of ch 23's opening, Sato's second-wave video (Netflix track 21:34-22:30), a story-carrying part, so under A47 the END is 23, not 22.5; ep 14 starts in 23 again (AllYourAnime: 'incorporates Chapter 23's opening'), so the pages support the hand value 23 [open], and the stored row that is wrong is the anchor's END. The rows stand as parts (22 the weeding scene; 22.5 freeing Kō and its closing jump, which finishes it; 23 the opening), now with weight and placement. Numbering: the Ajin wiki numbers the halves of the publisher's files as 22 / 22.5 and 27 / 27.5 (pages \"Chapter 22.5\", \"Chapter 27.5\"); Weeb Central labels the same pages \"File: 22\" (52 images) and \"File: 27\" (65 images, its first page headed \"File:27\"), one file each; AllYourAnime heads its walks \"Chapters 22-22.5\" and \"Chapters 27-27.5\"; ja-WP cites 巻話 (5巻23話). Every number here is in the stored anchors' space, the wiki's 22.5 / 27.5. read-list: '22: part (a share) <- \"22 (a part: the weeding scene)\"' / '23: part (a share) <- \"23 (opening: Sato's second-wave video)\"' (22.5 is not printed: read-list.ts does not read a fraction (lib/coverage.ts: \"NOT READ, so far: … a fraction\"): it prints 22.5 as 22 and 27.5 as 27, so its line for those chapters is the tool's, not the list's).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Ajin/%E4%BA%9C%E4%BA%BA.S01E13.%E4%BD%90%E8%97%A4%E3%81%95%E3%82%93%E3%80%81%E3%81%82%E3%82%93%E3%81%9F%E3%81%AE%E3%81%9B%E3%81%84%E3%81%A7%E3%83%A1%E3%83%81%E3%83%A3%E3%82%AF%E3%83%81%E3%83%A3%E3%81%A0.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "00:21:39 今日 私は 第２ウエーブの開始を決意した / 00:22:03 我々は この15名を暗殺する / 00:22:30 私が この国を統治する",
+     "shows": "the episode's last scene before the ending song is Sato's second-wave video, 21:34-22:30, right after the jump into the sea (21:27)",
+     "lineage": "subtitles: official captions (Netflix ja[cc] WEBRip), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, raw.githubusercontent.com, folder anilist_id 21341), Japanese, read 2026-12-21"
+    },
+    {
+     "url": "https://web.archive.org/web/20200927204003/http://www.allyouranime.net/ajin-animemanga-comparison-episode-13/",
+     "quote": "The anime then concludes on just a bit of content from Chapter 23, as Satou sits down for another terrorist video, warning everyone he’s beginning Wave 2 of his plan.",
+     "shows": "the episode's close is ch 23 material (the video)",
+     "lineage": "archive of www.allyouranime.net (AllYourAnime.net, Thomas Daniell's per-episode anime/manga comparison), captured 2020-09-27; page gone (the live host no longer resolves, batch 26 2026-12-16); read by a plain fetch through web.archive.org"
+    },
+    {
+     "url": "https://ajin.fandom.com/api.php?action=parse&page=Chapter%2023&prop=wikitext&format=json&formatversion=2",
+     "quote": "The chapter begins with [[Satō]] introducing the second was with an assassination list containing 11 different names",
+     "shows": "the video and its list are ch 23's opening (a statement about the chapter)",
+     "lineage": "the Ajin wiki (ajin.fandom.com), its chapter page read through api.php action=parse, 2026-12-21"
+    },
+    {
+     "url": "https://web.archive.org/web/20200217013515/http://www.allyouranime.net/ajin-animemanga-comparison-season-2-episode-1/",
+     "quote": "The anime then incorporates Chapter 23’s opening, as Satou lays out his plans for Phase 2, a targeted list of individuals who he’ll kill until the government gives into his demands. Anime viewers would already be familiar with this list, as Satou presented it at the end of the first season, as well as his plans for Phase 3.",
+     "shows": "ep 14 starts in ch 23 too, and ep 13 already showed the list and the Phase 3 plans",
+     "lineage": "archive of www.allyouranime.net (AllYourAnime.net, Thomas Daniell's per-episode anime/manga comparison), captured 2020-02-17; page gone (the live host no longer resolves, batch 26 2026-12-16); read by a plain fetch through web.archive.org"
+    },
+    {
+     "url": "https://web.archive.org/web/20200217013515/http://www.allyouranime.net/ajin-animemanga-comparison-season-2-episode-1/",
+     "quote": "The manga concludes Chapter 23 with Satou having killed the first man on his list, via a simple stabbing in his hotel room. Then we have Satou’s second video message about taking over the country. The anime’s version of this is saved for the end of the episode.",
+     "shows": "ch 23's closing video (the take-over) is ep 14's; ep 13's take-over line is that closing video's words folded into the opening",
+     "lineage": "archive of www.allyouranime.net (AllYourAnime.net, Thomas Daniell's per-episode anime/manga comparison), captured 2020-02-17; page gone (the live host no longer resolves, batch 26 2026-12-16); read by a plain fetch through web.archive.org"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Ajin%202/%5BKamigami%5D%20Ajin%20S2%20-%2001%20%5B1080p%20x265%20Ma10p%20AAC%5D.jp.ass",
+     "quote": "0:05:21 今日　私は第２ウェーブの開始を決意した / 0:05:47 私がこれから出す要求を政府がのまなければ",
+     "shows": "ep 14 plays the second-wave video again at 05:21, now with the demands: it starts in ch 23",
+     "lineage": "subtitles: Kamigami fansub (jp .ass), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, raw.githubusercontent.com, folder anilist_id 21799), Japanese, read 2026-12-21"
+    },
+    {
+     "url": "https://ajin.fandom.com/api.php?action=parse&page=Chapter%2022.5&prop=wikitext&format=json&formatversion=2",
+     "quote": "The chapter ended with the two jumping into the ocean together.",
+     "shows": "the jump into the sea is 22.5's last beat",
+     "lineage": "the Ajin wiki (ajin.fandom.com), its chapter page read through api.php action=parse, 2026-12-21"
+    },
+    {
+     "url": "https://web.archive.org/web/20200927204003/http://www.allyouranime.net/ajin-animemanga-comparison-episode-13/",
+     "quote": "The show finally returns to Manga content, with both Nagai and Kou jumping from the cliff side and out into the ocean.",
+     "shows": "the jump is adapted in ep 13",
+     "lineage": "archive of www.allyouranime.net (AllYourAnime.net, Thomas Daniell's per-episode anime/manga comparison), captured 2020-09-27; page gone (the live host no longer resolves, batch 26 2026-12-16); read by a plain fetch through web.archive.org"
+    },
+    {
+     "url": "https://web.archive.org/web/20200927204003/http://www.allyouranime.net/ajin-animemanga-comparison-episode-13/",
+     "quote": "Instead Nagai opens up the trailer and frees Kou. This scene is in the manga, with a bit more dialogue and annoyance from Nagai that it’s come to this.",
+     "shows": "freeing Kō is the other 22.5 scene in ep 13",
+     "lineage": "archive of www.allyouranime.net (AllYourAnime.net, Thomas Daniell's per-episode anime/manga comparison), captured 2020-09-27; page gone (the live host no longer resolves, batch 26 2026-12-16); read by a plain fetch through web.archive.org"
+    },
+    {
+     "url": "https://web.archive.org/web/20200927204003/http://www.allyouranime.net/ajin-animemanga-comparison-episode-13/",
+     "quote": "The anime very briefly alligns with the manga as Nagai and Yamanaka pluck weeds from the field.",
+     "shows": "the weeding scene is ep 13's share of ch 22",
+     "lineage": "archive of www.allyouranime.net (AllYourAnime.net, Thomas Daniell's per-episode anime/manga comparison), captured 2020-09-27; page gone (the live host no longer resolves, batch 26 2026-12-16); read by a plain fetch through web.archive.org"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Ajin/%E4%BA%9C%E4%BA%BA.S01E12.%E3%81%84%E3%82%84%E3%81%82%E3%80%81%E7%96%B2%E3%82%8C%E3%81%9F%E3%81%AD.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "00:22:00 （テレビ音声） こちらが情報提供の対象となる― / 00:22:16 あのガキ…",
+     "shows": "Kita's TV recognition closes ep 12, so ep 13's 00:27-00:57 is a re-showing",
+     "lineage": "subtitles: official captions (Netflix ja[cc] WEBRip), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, raw.githubusercontent.com, folder anilist_id 21341), Japanese, read 2026-12-21"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/batch19/out/ajin-demi-human.json",
+     "today": "not a page (a repo file)"
+    },
+    {
+     "cite": "scripts/ingest/research/batch19/verify/ajin-demi-human.md",
+     "today": "not a page (a repo file)"
+    },
+    {
+     "cite": "AllYourAnime S1-13 (batch 19's archive capture)",
+     "today": "opens and shows it (archive capture 2020-09-27): 'Ajin Episode 13/Chapters 22-22.5:' and the close on ch 23's video"
+    }
+   ],
+   "value_after": {
+    "episode": 13,
+    "type": "mixed",
+    "anchor": {
+     "episode": 13,
+     "chapter": 23,
+     "start_chapter": 22,
+     "chapters_adapted": "22 (a part: the weeding scene), 22.5 (closing: freeing Kō from the trailer; the cliff jump into the sea), 23 (opening: Sato's second-wave video)",
+     "volume": 5,
+     "source": "manual",
+     "continue_chapter": 23,
+     "continue_kind": "walk",
+     "continue_source": "manual",
+     "continue_note": "C1/C2 (batch 19, Sean 2026-08-26): ep 13 closes on ch 23's opening beat (Sato's second-wave video) and ep 14 starts at 23 — continue IN 23. Replaces the batch-12-era value 22 and its C3 'skip 23' note (that premise — S2 adapts nothing — was overturned in batch 18). Numbering: 22.5 is the fandom / scanlation unit (Kodansha FILE:22).",
+     "note": "research-tier batch 19 wave 1 (2026-08-26, verified R24, Sean ruled): REPAIR END 21 → 22.5: the stored row was internally impossible (END 21 with START 22). AllYourAnime S1-13 is headed \"Chapters 22-22.5\" and closes on ch 23's video. NUMBERING: 22.5 / 27.5 are the fandom / scanlation unit the catalog uses (AniList 99, the stored ep-13 row); Kodansha prints them as FILE:22 / FILE:27 (1)/(2). [high] <scripts/ingest/research/batch19/out/ajin-demi-human.json ; scripts/ingest/research/batch19/verify/ajin-demi-human.md>"
+    },
+    "rows": [
+     {
+      "chapter": 22,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "the weeding scene (Kei and Yamanaka in the field, track 05:52-06:35); the chapter's village meeting, Kita's shotgun and the Yamada hostage escape are replaced by the police assault; Kita's TV recognition in the cold open (00:27-00:57) is re-shown from ep 12's close"
+     },
+     {
+      "chapter": 22.5,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "freeing Kō (11:59-12:29) and the closing jump into the sea (21:23-21:27), the chapter's last beat (the wiki: 'The chapter ended with the two jumping into the ocean together'), so this part finishes it; the Yamanaka home, the neighbour's car and Kita's hostage taking are not in the episode"
+     },
+     {
+      "chapter": 23,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "main_story",
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "opening: Sato's second-wave video, 21:34-22:30 (about a minute, the episode's last scene before the credits): the list of 15 to be assassinated (the manga's 11), with the third-wave warning of the chapter's closing video folded in; it carries the story (it launches the second wave, season 2's premise), so it is a part and sets the END (A47); ep 14 starts in 23 too, re-showing the video at 05:21 with the demands"
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "graft",
+      "basis": null,
+      "chapters": "22-23 + later-manga material",
+      "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): village arc compressed into S1 end; Kō Nakano introduced early | batch 26 follow-up (2026-12-16, Sean ruled, call 47): 22-24 → 22-23: ch 24 is ep 14's; ep 13 has 22, 22.5 and ch 23's opening beat (batch 15's R12)"
+     }
+    ]
+   },
+   "reason_after": "Ep 13 adapts ch 22's weeding scene, 22.5's freeing of Kō and its closing jump, and closes on ch 23's opening (Sato's second-wave video, 21:34-22:30 on the Netflix track): END 23 under A47, continue 23 open since ep 14 starts in 23 (AllYourAnime S1-13 and S2-1 archives; the Ajin wiki's chapter 22.5 and 23 pages).",
+   "could_not_reach": [],
+   "for_sean": null,
+   "answers": [
+    {
+     "question": 1,
+     "answer": "The pages support 23. Ep 13's last scene is its first showing of ch 23's opening (the second-wave video, about a minute, a story-carrying part), and ep 14 starts in 23, so the END is 23 and the chapter is open; the stored row that is wrong is the anchor's END 22.5 (A47), not the hand value or the rows. 22.5 is finished here: its last beat, the jump into the sea, is in the episode."
+    }
+   ],
+   "continue_facts": "The last chapter ep 13 adapts in order is 23, of which it shows only the opening (the second-wave video), and ep 14 starts in it, so 23 is left open; 22.5 is finished here (its closing jump), and 22 is left open (only its weeding scene is shown, the rest replaced)."
+  },
+  {
+   "ask": 2,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":15,\"type\":\"canon\",\"anchor\":{\"episode\":15,\"chapter\":25,\"start_chapter\":25,\"chapters_adapted\":\"25 (+ Sakurai's airliner assassination: ch 23's off-page kill dramatised with ch 19-20's hijack material)\",\"volume\":6,\"source\":\"manual\",\"continue_chapter\":25,\"continue_kind\":\"open\",\"continue_source\":\"manual\",\"continue_note\":\"CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 25 — ch 25 is left open here; the anime skips ahead: ep 16 opens at ch 26 | was 26 [parity]: C2 parity: ep 16 starts at ch 26; ep 15 finishes ch 25.\",\"note\":\"research-tier batch 19 wave 1 (2026-08-26, verified R24, Sean ruled): Training / Ogura IBM test / gun range \\\"virtually one for one\\\" (AllYourAnime S2-2); airliner = graft (ja-WP 桜井和夫 5巻23話 → 第2期15話). Pre-credits mask/tickets block is anime-original. [high] <scripts/ingest/research/batch19/out/ajin-demi-human.json ; scripts/ingest/research/batch19/verify/ajin-demi-human.md>\"},\"rows\":[{\"chapter\":25,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":23,\"extent\":\"moved_scene\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"Sakurai's airliner assassination: off-page kill dramatised\"},{\"chapter\":19,\"extent\":\"moved_scene\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"hijack material\"},{\"chapter\":20,\"extent\":\"moved_scene\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"hijack material\"}],\"annotations\":[{\"kind\":\"divergence\",\"basis\":null,\"chapters\":null,\"note\":\"Season-wide, systematic divergence inside otherwise adapted episodes. The single biggest change is a renaming rather than a replacement: ja.wikipedia's plot summary states that the second-wave ambush target is 'フォージ安全の甲斐と李' in the manga and '武蔵重工の橋口' in the anime, and Kai and Li are written off in a news report at ep 17 (原作 9巻41話). Other systematic changes, all sourced from ja.wikipedia's per-character 原作/アニメ版 tables: the hit list carries 15 numbered names killed in order instead of 11 unnumbered ones (5巻23話); Tosaki is removed from the list; Wakai's death (7巻29話) is moved forward to ep 14 and Kishi's (5巻24話) to ep 16; the Health Minister is killed at ep 20 where the manga's ryotei ambush leaves him alive; the Anti-Ajin Special Force is legalised and deployed at eps 20-22 where the manga withholds it until the final wave ; Tosaki's fiancee Ai never dies (manga 10巻45話); Sato acquires 10+ extra anime-original Ajin followers (第2期21話).\"},{\"kind\":\"graft\",\"basis\":null,\"chapters\":\"23 (Kazuo Sakurai)\",\"note\":\"The airliner assassination re-uses manga material the anime had skipped: ja.wikipedia's 桜井和夫 entry notes that the method of smuggling the weapon aboard and the cabin conversation 'は、原作の第1ウェーブのグラント製薬への旅客機墜落テロの時と一部同じ描写がされている' — i.e. the manga's first-wave airliner attack on Grant Pharmaceutical (ch 19-20), which S1 ep 11 had replaced with a collapsing building (ja.wikipedia plot footnote, 第1期11話). AllYourAnime independently: 'aspects of his terrorist activity have been adapted from earlier chapters of the manga, specifically the plane terrorist attack that the show replaced with the bombing in the 1st season.'\"}]}",
+   "verdict": "change",
+   "finding": "Ep 15 tells ch 25 from the training to the bathroom talk that ends the chapter, cutting only its opening pages (Sato after his kill, the public's reactions), and ep 16 opens on ch 26's first scene (Kei and Ogura), so ch 25 is finished here and the pages support the rule's 26, not the hand value 25 [open]. The stored row that is wrong is ch 25's extent 'whole' (its opening is cut: shortened) and the list's words, which the walk read as a part; the moved scenes (19, 20, 23) stay out of the list and in the rows. read-list: '25: whole <- \"25 (shortened)\"'.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20200118111123/http://www.allyouranime.net/ajin-animemanga-comparison-season-2-episode-2/",
+     "quote": "Instead the manga merely shows us that Sato has killed his newest target, but he doesn’t look all that thrilled.",
+     "shows": "ch 25's opening (Sato after the kill) is not in ep 15 (a statement about the chapter's opening)",
+     "lineage": "archive of www.allyouranime.net (AllYourAnime.net, Thomas Daniell's per-episode anime/manga comparison), captured 2020-01-18; page gone (the live host no longer resolves, batch 26 2026-12-16); read by a plain fetch through web.archive.org"
+    },
+    {
+     "url": "https://web.archive.org/web/20200118111123/http://www.allyouranime.net/ajin-animemanga-comparison-season-2-episode-2/",
+     "quote": "The manga also gives us a few pages of society’s reactions to Sato’s efforts, from the political, to the social, to talk show TV. This is absent from the anime. The anime and manga then realign as we witness Nagai and Kou both receiving physical training to help bulk themselves up. The adaptation is virtually one for one here.",
+     "shows": "the cut is a few opening pages; the chapter's body starts at the training",
+     "lineage": "archive of www.allyouranime.net (AllYourAnime.net, Thomas Daniell's per-episode anime/manga comparison), captured 2020-01-18; page gone (the live host no longer resolves, batch 26 2026-12-16); read by a plain fetch through web.archive.org"
+    },
+    {
+     "url": "https://web.archive.org/web/20200118111123/http://www.allyouranime.net/ajin-animemanga-comparison-season-2-episode-2/",
+     "quote": "Kou follows Nagai to the bathroom and calls him out for what he did. This conversation, barring a few extra flashbacks, is pretty similar,",
+     "shows": "the bathroom talk is in ep 15",
+     "lineage": "archive of www.allyouranime.net (AllYourAnime.net, Thomas Daniell's per-episode anime/manga comparison), captured 2020-01-18; page gone (the live host no longer resolves, batch 26 2026-12-16); read by a plain fetch through web.archive.org"
+    },
+    {
+     "url": "https://ajin.fandom.com/api.php?action=parse&page=Chapter%2025&prop=wikitext&format=json&formatversion=2",
+     "quote": "Kei tells him no and that emotions only ever get in the way.",
+     "shows": "the bathroom talk (Kei's 'emotions get in the way') is ch 25's last beat, so ep 15 holds the chapter's end",
+     "lineage": "the Ajin wiki (ajin.fandom.com), its chapter page read through api.php action=parse, 2026-12-21"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Ajin%202/%E4%BA%9C%E4%BA%BA.S02E02.%E3%81%A9%E3%81%84%E3%81%A4%E3%82%82%E3%81%93%E3%81%84%E3%81%A4%E3%82%82%E3%83%90%E3%82%AB%E3%81%B0%E3%81%A3%E3%81%8B%E3%82%8A%E3%81%A0.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "00:19:57 余分な感情は 状況を悪化させるだけだ",
+     "shows": "ep 15 plays the chapter's closing line at 19:57; the rest of the episode (the news report, the IBM attacking Kei) is anime-original",
+     "lineage": "subtitles: official captions (Netflix ja[cc] WEBRip), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, raw.githubusercontent.com, folder anilist_id 21799), Japanese, read 2026-12-21"
+    },
+    {
+     "url": "https://web.archive.org/web/20200218065712/http://www.allyouranime.net/ajin-animemanga-comparison-season-2-episode-3/",
+     "quote": "Both the manga and the anime open with the same scene of Nagai talking with Dr. Ogura outside.",
+     "shows": "ep 16 starts on ch 26's first scene, not in ch 25",
+     "lineage": "archive of www.allyouranime.net (AllYourAnime.net, Thomas Daniell's per-episode anime/manga comparison), captured 2020-02-18; page gone (the live host no longer resolves, batch 26 2026-12-16); read by a plain fetch through web.archive.org"
+    },
+    {
+     "url": "https://ajin.fandom.com/api.php?action=parse&page=Chapter%2026&prop=wikitext&format=json&formatversion=2",
+     "quote": "The chapter begins with [[Kei Nagai|Kei]] discussing his [[IBM]] with [[Ikuya Ogura|Ogura]].",
+     "shows": "Kei and Ogura's talk is ch 26's opening",
+     "lineage": "the Ajin wiki (ajin.fandom.com), its chapter page read through api.php action=parse, 2026-12-21"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Ajin%202/%E4%BA%9C%E4%BA%BA.S02E03.%E4%BF%BA%E3%81%AF%E3%81%84%E3%81%A4%E3%81%A0%E3%81%A3%E3%81%A6%E6%80%96%E3%81%84.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "00:03:05 （圭） オグラさん / 00:03:07 （オグラ・イクヤ） たばこならやらんぞ",
+     "shows": "ep 16's first scene after its cold open (a re-showing of ep 15's close and the crash news) is the Ogura talk",
+     "lineage": "subtitles: official captions (Netflix ja[cc] WEBRip), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, raw.githubusercontent.com, folder anilist_id 21799), Japanese, read 2026-12-21"
+    },
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E4%BA%9C%E4%BA%BA_(%E6%BC%AB%E7%94%BB)&prop=wikitext&format=json&formatversion=2",
+     "quote": "出張のため羽田空港から那覇空港に向かう旅客機のファーストクラス内で佐藤のIBMによって殺害された<ref>第2期15話。</ref>。",
+     "shows": "the airliner kill is Sakurai's, ep 15; the manga's (5巻23話) is off-page: '同社の石丸竹雄が殺された翌日早朝に遺体となって発見される'",
+     "lineage": "ja.wikipedia 亜人 (漫画), wikitext through the MediaWiki API, read 2026-12-21"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/batch19/out/ajin-demi-human.json",
+     "today": "not a page (a repo file)"
+    },
+    {
+     "cite": "scripts/ingest/research/batch19/verify/ajin-demi-human.md",
+     "today": "not a page (a repo file)"
+    },
+    {
+     "cite": "AllYourAnime S2-2 ('virtually one for one')",
+     "today": "opens and shows it (archive capture 2020-01-18)"
+    },
+    {
+     "cite": "ja-WP 桜井和夫 5巻23話 → 第2期15話",
+     "today": "opens and shows it (read through the API)"
+    }
+   ],
+   "value_after": {
+    "episode": 15,
+    "type": "canon",
+    "anchor": {
+     "episode": 15,
+     "chapter": 25,
+     "start_chapter": 25,
+     "chapters_adapted": "25 (shortened)",
+     "volume": 6,
+     "source": "manual",
+     "continue_chapter": 25,
+     "continue_kind": "open",
+     "continue_source": "manual",
+     "continue_note": "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 25 — ch 25 is left open here; the anime skips ahead: ep 16 opens at ch 26 | was 26 [parity]: C2 parity: ep 16 starts at ch 26; ep 15 finishes ch 25.",
+     "note": "research-tier batch 19 wave 1 (2026-08-26, verified R24, Sean ruled): Training / Ogura IBM test / gun range \"virtually one for one\" (AllYourAnime S2-2); airliner = graft (ja-WP 桜井和夫 5巻23話 → 第2期15話). Pre-credits mask/tickets block is anime-original. [high] <scripts/ingest/research/batch19/out/ajin-demi-human.json ; scripts/ingest/research/batch19/verify/ajin-demi-human.md>"
+    },
+    "rows": [
+     {
+      "chapter": 25,
+      "extent": "shortened",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "told from the training through the Ogura IBM test and the gun-range scare to the bathroom talk that closes the chapter (track 05:51-19:57); cut: the opening pages of Sato after his latest kill and the public's reactions; the Tosaki/Shimomura report and the IBM scene altered"
+     },
+     {
+      "chapter": 23,
+      "extent": "moved_scene",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "out_of_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Sakurai's death, off-page in the manga (found dead the next morning, 5巻23話), dramatised as the airliner assassination (14:05-18:02)"
+     },
+     {
+      "chapter": 19,
+      "extent": "moved_scene",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "out_of_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "the first wave's airliner hijack material (smuggling the weapon aboard, the cabin talk), which S1 ep 11 replaced, re-used in the airliner scene"
+     },
+     {
+      "chapter": 20,
+      "extent": "moved_scene",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "out_of_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "the first wave's airliner hijack material, as ch 19"
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "divergence",
+      "basis": null,
+      "chapters": null,
+      "note": "Season-wide, systematic divergence inside otherwise adapted episodes. The single biggest change is a renaming rather than a replacement: ja.wikipedia's plot summary states that the second-wave ambush target is 'フォージ安全の甲斐と李' in the manga and '武蔵重工の橋口' in the anime, and Kai and Li are written off in a news report at ep 17 (原作 9巻41話). Other systematic changes, all sourced from ja.wikipedia's per-character 原作/アニメ版 tables: the hit list carries 15 numbered names killed in order instead of 11 unnumbered ones (5巻23話); Tosaki is removed from the list; Wakai's death (7巻29話) is moved forward to ep 14 and Kishi's (5巻24話) to ep 16; the Health Minister is killed at ep 20 where the manga's ryotei ambush leaves him alive; the Anti-Ajin Special Force is legalised and deployed at eps 20-22 where the manga withholds it until the final wave ; Tosaki's fiancee Ai never dies (manga 10巻45話); Sato acquires 10+ extra anime-original Ajin followers (第2期21話)."
+     },
+     {
+      "kind": "graft",
+      "basis": null,
+      "chapters": "23 (Kazuo Sakurai)",
+      "note": "The airliner assassination re-uses manga material the anime had skipped: ja.wikipedia's 桜井和夫 entry notes that the method of smuggling the weapon aboard and the cabin conversation 'は、原作の第1ウェーブのグラント製薬への旅客機墜落テロの時と一部同じ描写がされている' — i.e. the manga's first-wave airliner attack on Grant Pharmaceutical (ch 19-20), which S1 ep 11 had replaced with a collapsing building (ja.wikipedia plot footnote, 第1期11話). AllYourAnime independently: 'aspects of his terrorist activity have been adapted from earlier chapters of the manga, specifically the plane terrorist attack that the show replaced with the bombing in the 1st season.'"
+     }
+    ]
+   },
+   "reason_after": "Ep 15 tells ch 25 from the training to its closing bathroom talk, cutting the opening pages (AllYourAnime S2-2 archive; the Ajin wiki's chapter 25 page; the Netflix track), and ep 16 opens on ch 26 (AllYourAnime S2-3): ch 25 is shortened and finished here; the airliner scene is moved material from ch 23 (Sakurai, ja-WP) and ch 19-20.",
+   "could_not_reach": [],
+   "for_sean": null,
+   "answers": [
+    {
+     "question": 1,
+     "answer": "The pages support 26: ep 15 holds ch 25's closing scene (the bathroom talk) and ep 16 opens on ch 26's first scene, so nothing of 25 is left open; the hand value 25 [open] is wrong. The stored row that is wrong is ch 25's extent (whole; its opening pages are cut, so shortened) and the list's words, which read as a part."
+    }
+   ],
+   "continue_facts": "The last chapter ep 15 adapts in order is 25, which it finishes (its closing bathroom talk is here; only the opening pages are cut); it leaves no chapter open, and its scenes from 19, 20 and 23 are moved material that finishes nothing."
+  },
+  {
+   "ask": 3,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":19,\"type\":\"mixed\",\"anchor\":{\"episode\":19,\"chapter\":27.5,\"start_chapter\":27,\"chapters_adapted\":\"27 (hospital opening scene only), 27.5 (abridged)\",\"volume\":6,\"source\":\"manual\",\"continue_chapter\":29,\"continue_kind\":\"post_series\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 27.5 shortened · Ch 28 previously adapted in ep 16, 17\",\"note\":\"research-tier batch 19 wave 1 (2026-08-26, verified R24, Sean ruled): The episode's A-story is the Shimomura flashback: it opens on ch 27's hospital framing scene then plays 27.5 (waking healed; the plan to sell her) — ch 27's body (job, stepfather, money, assault) is cut (AYA S2-6 \\\"all exclusive to the manga\\\"; ja-WP 省略). START 27 under A10 (the block's leading scene; page count unverified → medium); END 27.5 (fandom unit; Kodansha FILE:27 (2)). [START medium, END high] <scripts/ingest/research/batch19/out/ajin-demi-human.json ; scripts/ingest/research/batch19/verify/ajin-demi-human.md>\"},\"rows\":[{\"chapter\":27,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"hospital opening scene only\"},{\"chapter\":27.5,\"extent\":\"shortened\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"abridged\"}],\"annotations\":[{\"kind\":\"abridged\",\"basis\":null,\"chapters\":\"27, 27.5\",\"note\":\"Ch 27/27.5 are severely truncated. ja.wikipedia's 下村泉 アニメ版 note enumerates the cuts and changes: '彼女の過去のエピソードは大幅に省略・変更されている。変更点は戸崎と初めて会った時に亜人の存在を知らないこと、実父は彼女が15歳の時に事故死したこと。省略されたのはバイト先・家庭内・学校での出来事や自殺未遂、義父の強姦未遂など'. AllYourAnime lists the same omissions (the convenience-store job, the drained bank account, the cheating boyfriend, the graveyard scene replaced with an apartment visit).\"},{\"kind\":\"divergence\",\"basis\":null,\"chapters\":null,\"note\":\"Season-wide, systematic divergence inside otherwise adapted episodes. The single biggest change is a renaming rather than a replacement: ja.wikipedia's plot summary states that the second-wave ambush target is 'フォージ安全の甲斐と李' in the manga and '武蔵重工の橋口' in the anime, and Kai and Li are written off in a news report at ep 17 (原作 9巻41話). Other systematic changes, all sourced from ja.wikipedia's per-character 原作/アニメ版 tables: the hit list carries 15 numbered names killed in order instead of 11 unnumbered ones (5巻23話); Tosaki is removed from the list; Wakai's death (7巻29話) is moved forward to ep 14 and Kishi's (5巻24話) to ep 16; the Health Minister is killed at ep 20 where the manga's ryotei ambush leaves him alive; the Anti-Ajin Special Force is legalised and deployed at eps 20-22 where the manga withholds it until the final wave ; Tosaki's fiancee Ai never dies (manga 10巻45話); Sato acquires 10+ extra anime-original Ajin followers (第2期21話).\"},{\"kind\":\"rearranged\",\"basis\":null,\"chapters\":\"28 before 27/27.5\",\"note\":\"The anime adapts ch 28 (Kotobuki and Kaito in juvenile hall) BEFORE ch 27/27.5 (Shimomura's origin): ep 16 pulls ch 28's opening forward, ep 17 adapts ch 28's body, and only ep 19 doubles back for ch 27/27.5. AllYourAnime states it twice — 'the anime skips a couple flashback chapters for Shimomura' (ep 16 article) and 'this means the anime jumps over chapters 27 and 27.5. Instead we open with content from Chapter 28' (ep 17 article), then 'it does utilize a few chapters that were initially skipped over' (ep 19 article). Ordering matters for anchors: the covered set across eps 16-19 is 26, 28, 27, 27.5, not a monotone run.\"}]}",
+   "verdict": "change",
+   "finding": "For ch 27 the row is right and the annotation is wrong: ep 19 shows only ch 27's hospital frame (scan images 4-9 of File 27; Netflix track 01:54-02:29) and none of its body, so ch 27 is a part, not abridged; the `abridged` annotation is narrowed to 27.5, which the episode tells start to end with cuts. The part carries the story (Tosaki's first visit, the frame of the origin), so it keeps START 27; END 27.5 stands. Numbering: the Ajin wiki numbers the halves of the publisher's files as 22 / 22.5 and 27 / 27.5 (pages \"Chapter 22.5\", \"Chapter 27.5\"); Weeb Central labels the same pages \"File: 22\" (52 images) and \"File: 27\" (65 images, its first page headed \"File:27\"), one file each; AllYourAnime heads its walks \"Chapters 22-22.5\" and \"Chapters 27-27.5\"; ja-WP cites 巻話 (5巻23話). Every number here is in the stored anchors' space, the wiki's 22.5 / 27.5. read-list: '27: whole <- \"27.5 (shortened)\"' (the 27 line is 27.5's: read-list.ts does not read a fraction (lib/coverage.ts: \"NOT READ, so far: … a fraction\"): it prints 22.5 as 22 and 27.5 as 27, so its line for those chapters is the tool's, not the list's).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://ajin.fandom.com/api.php?action=parse&page=Chapter%2027&prop=wikitext&format=json&formatversion=2",
+     "quote": "19 months earlier, [[Yū Tosaki]] visits a dying Izumi in the hospital informing her that she is an unconfirmed Ajin and that both her mother and step father have died.",
+     "shows": "the hospital visit is ch 27's (after its present-day opening); the summary then gives the body: the convenience store, the stepfather, the savings, Kazuki, the scissors and the assault",
+     "lineage": "the Ajin wiki (ajin.fandom.com), its chapter page read through api.php action=parse, 2026-12-21"
+    },
+    {
+     "url": "https://web.archive.org/web/20200118101608/http://www.allyouranime.net/ajin-animemanga-comparison-season-2-episode-6/",
+     "quote": "The manga conversely starts back far earlier. After beginning with a similar hospital scene, the manga visits in on Shimomura’s job, the issues she has with her mother giving her money to her bum useless step father, Etc.",
+     "shows": "the chapter opens with the hospital scene, then its body",
+     "lineage": "archive of www.allyouranime.net (AllYourAnime.net, Thomas Daniell's per-episode anime/manga comparison), captured 2020-01-18; page gone (the live host no longer resolves, batch 26 2026-12-16); read by a plain fetch through web.archive.org"
+    },
+    {
+     "url": "https://web.archive.org/web/20200118101608/http://www.allyouranime.net/ajin-animemanga-comparison-season-2-episode-6/",
+     "quote": "Again, all of this exclusive to the manga.",
+     "shows": "the body of ch 27 (the job, the savings, the cheating boyfriend) is not in ep 19",
+     "lineage": "archive of www.allyouranime.net (AllYourAnime.net, Thomas Daniell's per-episode anime/manga comparison), captured 2020-01-18; page gone (the live host no longer resolves, batch 26 2026-12-16); read by a plain fetch through web.archive.org"
+    },
+    {
+     "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E4%BA%9C%E4%BA%BA_(%E6%BC%AB%E7%94%BB)&prop=wikitext&format=json&formatversion=2",
+     "quote": "省略されたのはバイト先・家庭内・学校での出来事や自殺未遂、義父の強姦未遂など。",
+     "shows": "the job, home and school events, the suicide attempt and the stepfather's assault (ch 27's body, per the wiki's chapter page) are omitted",
+     "lineage": "ja.wikipedia 亜人 (漫画), wikitext through the MediaWiki API, read 2026-12-21"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYYGAWYB4BMQYZN41XQAA",
+     "quote": "19 months earlier / About two weeks after the Shinya Nakamura Incident … Miss Yoko Tainaka, I'm from the Demi-Human Control Commission … The commission registers such people as \"unconfirmed demi-humans.\"",
+     "shows": "images 1-10 read: 1-3 the present (the phone call, the 'File 27: Izumi Shimomura' title page, the veranda), 4-9 the hospital visit, which the episode's 01:54-02:29 matches line for line",
+     "lineage": "fan scan: official digital pages (uploader not named), Weeb Central (weebcentral.com, images official.lowee.us), read through batch26/wcget.py, 2026-12-21"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Ajin%202/%E4%BA%9C%E4%BA%BA.S02E06.%E9%A3%BC%E3%81%84%E7%8A%AC%E3%81%AF%E5%A4%A7%E5%A4%89%E3%81%A0%E3%81%AA.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "00:01:54 （戸崎優(とさきゆう)） 田井中陽子(たいなかようこ)さんですね？ / 00:02:25 君は“亜人未確定者”に 登録されているんだ / 00:02:59 あいつの体は金になるんや！",
+     "shows": "the episode goes from the hospital frame (01:54-02:29) straight to 27.5's waking and the plan to sell her (02:51)",
+     "lineage": "subtitles: official captions (Netflix ja[cc] WEBRip), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, raw.githubusercontent.com, folder anilist_id 21799), Japanese, read 2026-12-21"
+    },
+    {
+     "url": "https://ajin.fandom.com/api.php?action=parse&page=Chapter%2027.5&prop=wikitext&format=json&formatversion=2",
+     "quote": "Izumi wakes up to find her injuries completely healed. She opens the door slightly to see her [[Sawako Tainaka|mother]] and step father arguing about what to do with Izumi.",
+     "shows": "the waking and the argument open 27.5",
+     "lineage": "the Ajin wiki (ajin.fandom.com), its chapter page read through api.php action=parse, 2026-12-21"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Ajin%202/%E4%BA%9C%E4%BA%BA.S02E06.%E9%A3%BC%E3%81%84%E7%8A%AC%E3%81%AF%E5%A4%A7%E5%A4%89%E3%81%A0%E3%81%AA.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "00:12:24 じゃあ 実の父の姓“下村”と― / 00:12:30 母の旧姓の“泉”で",
+     "shows": "27.5's closing beat (the new name) is in ep 19, restaged: the chapter is told to its end",
+     "lineage": "subtitles: official captions (Netflix ja[cc] WEBRip), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, raw.githubusercontent.com, folder anilist_id 21799), Japanese, read 2026-12-21"
+    },
+    {
+     "url": "https://web.archive.org/web/20200118101608/http://www.allyouranime.net/ajin-animemanga-comparison-season-2-episode-6/",
+     "quote": "This scene is in place of the manga’s graveyard visit, where she bids goodbye to her old life and takes up her new name and job as Tosaki’s bodyguard.",
+     "shows": "the closing naming scene is restaged, not cut",
+     "lineage": "archive of www.allyouranime.net (AllYourAnime.net, Thomas Daniell's per-episode anime/manga comparison), captured 2020-01-18; page gone (the live host no longer resolves, batch 26 2026-12-16); read by a plain fetch through web.archive.org"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/batch19/out/ajin-demi-human.json",
+     "today": "not a page (a repo file)"
+    },
+    {
+     "cite": "scripts/ingest/research/batch19/verify/ajin-demi-human.md",
+     "today": "not a page (a repo file)"
+    },
+    {
+     "cite": "AllYourAnime S2-6 ('all exclusive to the manga')",
+     "today": "opens and shows it (archive capture 2020-01-18): its words are 'Again, all of this exclusive to the manga.'"
+    },
+    {
+     "cite": "ja-WP 下村泉 アニメ版 note",
+     "today": "opens and shows it (read through the API)"
+    }
+   ],
+   "value_after": {
+    "episode": 19,
+    "type": "mixed",
+    "anchor": {
+     "episode": 19,
+     "chapter": 27.5,
+     "start_chapter": 27,
+     "chapters_adapted": "27 (a part: Tosaki's first hospital visit), 27.5 (shortened)",
+     "volume": 6,
+     "source": "manual",
+     "continue_chapter": 29,
+     "continue_kind": "post_series",
+     "continue_source": "healer",
+     "continue_note": "Ch 27.5 shortened · Ch 28 previously adapted in ep 16, 17",
+     "note": "research-tier batch 19 wave 1 (2026-08-26, verified R24, Sean ruled): The episode's A-story is the Shimomura flashback: it opens on ch 27's hospital framing scene then plays 27.5 (waking healed; the plan to sell her) — ch 27's body (job, stepfather, money, assault) is cut (AYA S2-6 \"all exclusive to the manga\"; ja-WP 省略). START 27 under A10 (the block's leading scene; page count unverified → medium); END 27.5 (fandom unit; Kodansha FILE:27 (2)). [START medium, END high] <scripts/ingest/research/batch19/out/ajin-demi-human.json ; scripts/ingest/research/batch19/verify/ajin-demi-human.md>"
+    },
+    "rows": [
+     {
+      "chapter": 27,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "main_story",
+      "placement": "out_of_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "the hospital scene '19 months earlier' (scan images 4-9 of File 27, no printed folio read; track 01:54-02:29): Tosaki visits the dying Yoko Tainaka, names her stepfather and mother and tells her she is registered as an unconfirmed Ajin; about 35 seconds, it carries the story (the first meeting of Tosaki and Izumi, the frame of her origin); the chapter's present-day opening (images 1-3) and its body (the job, the stolen savings, the boyfriend, the suicide attempt, the stepfather's assault) are not in the episode; told after ch 28 (rearranged)"
+     },
+     {
+      "chapter": 27.5,
+      "extent": "shortened",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "out_of_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "told start to end with cuts (track 02:51-06:26 and 11:48-12:46): waking healed and overhearing the plan to sell her, leaving home, the hospital and the recorded call, her death and revival; the graveyard naming scene restaged in the apartment; cut: her nights with her IBM in the cold and the moment Tosaki sees she is an Ajin; told after ch 28 (rearranged)"
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "abridged",
+      "basis": null,
+      "chapters": "27.5",
+      "note": "Ch 27.5 is told start to end with cuts; ch 27 is not abridged but a part (its hospital frame only, its body cut: the Ajin wiki's chapter 27 page, AllYourAnime S2-6 'all of this exclusive to the manga'). ja.wikipedia's 下村泉 アニメ版 note enumerates the cuts and changes: '彼女の過去のエピソードは大幅に省略・変更されている。変更点は戸崎と初めて会った時に亜人の存在を知らないこと、実父は彼女が15歳の時に事故死したこと。省略されたのはバイト先・家庭内・学校での出来事や自殺未遂、義父の強姦未遂など'. AllYourAnime lists the same omissions (the convenience-store job, the drained bank account, the cheating boyfriend, the graveyard scene replaced with an apartment visit)."
+     },
+     {
+      "kind": "divergence",
+      "basis": null,
+      "chapters": null,
+      "note": "Season-wide, systematic divergence inside otherwise adapted episodes. The single biggest change is a renaming rather than a replacement: ja.wikipedia's plot summary states that the second-wave ambush target is 'フォージ安全の甲斐と李' in the manga and '武蔵重工の橋口' in the anime, and Kai and Li are written off in a news report at ep 17 (原作 9巻41話). Other systematic changes, all sourced from ja.wikipedia's per-character 原作/アニメ版 tables: the hit list carries 15 numbered names killed in order instead of 11 unnumbered ones (5巻23話); Tosaki is removed from the list; Wakai's death (7巻29話) is moved forward to ep 14 and Kishi's (5巻24話) to ep 16; the Health Minister is killed at ep 20 where the manga's ryotei ambush leaves him alive; the Anti-Ajin Special Force is legalised and deployed at eps 20-22 where the manga withholds it until the final wave ; Tosaki's fiancee Ai never dies (manga 10巻45話); Sato acquires 10+ extra anime-original Ajin followers (第2期21話)."
+     },
+     {
+      "kind": "rearranged",
+      "basis": null,
+      "chapters": "28 before 27/27.5",
+      "note": "The anime adapts ch 28 (Kotobuki and Kaito in juvenile hall) BEFORE ch 27/27.5 (Shimomura's origin): ep 16 pulls ch 28's opening forward, ep 17 adapts ch 28's body, and only ep 19 doubles back for ch 27/27.5. AllYourAnime states it twice — 'the anime skips a couple flashback chapters for Shimomura' (ep 16 article) and 'this means the anime jumps over chapters 27 and 27.5. Instead we open with content from Chapter 28' (ep 17 article), then 'it does utilize a few chapters that were initially skipped over' (ep 19 article). Ordering matters for anchors: the covered set across eps 16-19 is 26, 28, 27, 27.5, not a monotone run."
+     }
+    ]
+   },
+   "reason_after": "Ep 19 shows ch 27's hospital frame only (the Ajin wiki's chapter 27 page; AllYourAnime S2-6 archive; Weeb Central's File 27 images 4-9; the Netflix track) and tells 27.5 start to end with cuts: ch 27 a part at START, 27.5 shortened at END, `abridged` on 27.5 alone.",
+   "could_not_reach": [],
+   "for_sean": null,
+   "answers": [
+    {
+     "question": 1,
+     "answer": "A part: ep 19 shows only ch 27's hospital scene (scan images 4-9 of File 27, after the chapter's three present-day pages), and none of its body, so the row (partially_adapted) is right and the `abridged` annotation is put right: it names 27.5 alone, the chapter the episode tells start to end with cuts."
+    }
+   ],
+   "continue_facts": "The last chapter ep 19 adapts in its run is 27.5, which it finishes (its closing naming scene is here, restaged); it leaves ch 27 open (only its hospital frame is shown), and both are told after ch 28, which eps 16-17 adapted."
+  }
+ ],
+ "repairs": [],
+ "flags_for_sean": [
+  "read-list.ts / lib/coverage.ts#spanReadings does not read a fractional chapter: '22.5 (…)' prints as 22 whole and '27.5 (shortened)' as 27 whole, so on Ajin's lists the walk merges each half into its first half; the rows hold 22.5 and 27.5 as numbers, but any reading from the list words is wrong for these two (a rule question for you: teach the reader fractions, or rule how a half-file is numbered).",
+  "Ajin's 22.5 / 27.5 are the fan wiki's halves of the publisher's single files (Weeb Central's 'File: 22' is 52 images, 'File: 27' 65, its first page headed 'File:27'); the stored anchors use the wiki's space, and so does this verdict.",
+  "Ep 13 type mixed, ep 15 canon, ep 19 mixed: unchanged, not asked."
+ ]
+}

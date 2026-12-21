@@ -1,0 +1,1226 @@
+{
+ "series_id": "tokyo-mew-mew",
+ "asks_answered": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "rulings": [
+  {
+   "ask": 1,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":1,\"type\":\"canon\",\"anchor\":{\"episode\":1,\"chapter\":1,\"start_chapter\":1,\"chapters_adapted\":\"1\",\"volume\":1,\"source\":\"manual\",\"continue_chapter\":1,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 1 partially adapted\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Earthquake at the endangered-species exhibit through Ichigo's first transformation and the Ryou/Keiichiro reveal - fandom episode infobox states 'Ch. 1' and the Chapter 1 page states 'Ep. 1'. [high] <https://tokyomewmew.fandom.com/api.php?action=parse&page=Turning%20into%20a%20Cat%20%E2%80%93%20Justice%20Lies%20in%20a%20Girl%20in%20Love%20~Nya!&prop=wikitext&format=json ; https://tokyomewmew.fandom.com/api.php?action=parse&page=Chapter%201:%20In%20the%20Beginning&prop=wikitext&format=json ; https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters>\"},\"rows\":[{\"chapter\":1,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"1-10\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Eps 1-13 adapt chs 1-10 in order, but eps 5-6, 8-9 are wholly anime-original padding inserted between them (AFL types them filler and the fandom episode infoboxes record no manga counterpart).\"}]}",
+   "verdict": "change",
+   "finding": "The pages split ch 1 between eps 1 and 2: Ryou's explanation runs from p 46's last tier to p 49 (folio 46 read: 'What you fought wasn't a monster. It was a Chimera Animal'; folio 49: 'you're Mew Mew the biological weapon'), ep 1 ends with Ryou refusing to explain and Keiichirō introducing himself (ch 2 pp 54-55), and ep 2 opens on the explanation. So ch 1 is a part here, not whole, and the zone annotation retires. read-list: `1: part (a share)  <- \"1 (opening: to p.46, through the rat fight and Ryou's 'Quit whining like a baby!')\"`.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://weebcentral.com/series/01J76XYCBP7AC9DQY5YJG5X8N7/Tokyo-Mew-Mew (its 'Chapter 1', images 52, 54, 55, 56: https://official.lowee.us/manga/Tokyo-Mew-Mew/0001-NNN.png)",
+     "quote": "p 46: 'Quit whining like a baby!' ... 'What you fought wasn't a monster.' 'It was a Chimera Animal.'; p 48: 'The DNA was injected somewhere else.' 'Yeah, you've been infused with the DNA of the Iriomote wildcat!'; p 49: 'So starting today... you're Mew Mew the biological weapon. Protector of justice. Do your best!' 'WHAAAT?!'; image 56: 'Masha's Red Data File'",
+     "shows": "ch 1's explanation is pp 46-49, the chapter's last story pages (image 56 is an extra, image 57 the author's 'Howdy! I'm Ikumi!' page)",
+     "lineage": "fan scan: the Kodansha USA Tokyo Mew Mew Omnibus edition (no group or uploader named on the page), Weeb Central (images on official.lowee.us), read 2026-12-21 through batch26/wcget.py; page numbers are the omnibus edition's printed folios"
+    },
+    {
+     "url": "https://weebcentral.com/series/01J76XYCBP7AC9DQY5YJG5X8N7/Tokyo-Mew-Mew (its 'Chapter 2', images 1, 3, 4: https://official.lowee.us/manga/Tokyo-Mew-Mew/0002-NNN.png)",
+     "quote": "image 1: color chapter opener; p 54: 'I'll explain.' 'Follow me.'; p 55: 'Hello. How are you, princess?' 'I'm Keiichirō Akasaka.'",
+     "shows": "Keiichirō's arrival is ch 2's opening, pp 54-55",
+     "lineage": "fan scan: the Kodansha USA Tokyo Mew Mew Omnibus edition (no group or uploader named on the page), Weeb Central (images on official.lowee.us), read 2026-12-21 through batch26/wcget.py; page numbers are the omnibus edition's printed folios"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_episodes",
+     "quote": "Afterwards, Ryou refuses to explain what just occurred, so the newly arrived Keiichirou Akasaka offers to do so instead.",
+     "shows": "ep 1 closes before the explanation, on Keiichirō's arrival (events only)",
+     "lineage": "en.wikipedia, read through the MediaWiki API (action=parse, wikitext), 2026-12-21; the fandom's episode pages for eps 4, 10, 13 copy this text verbatim (one lineage)"
+    },
+    {
+     "url": "https://tokyomewmew.fandom.com/api.php?action=parse&page=Turning%20into%20a%20Cat%20%E2%80%93%20Justice%20Lies%20in%20a%20Girl%20in%20Love%20~Nya!&prop=wikitext&format=json",
+     "quote": "The man then refuses to explain what happened, and so, another came forward to introduced himself as Keiichiro Akasaka, and the other man: Ryou Shirogane.",
+     "shows": "the same close, in the fandom's own words (its ep 1 summary is not en-WP's text); its infobox 'chapter = Ch. 1'",
+     "lineage": "tokyomewmew.fandom, api.php action=parse, 2026-12-21"
+    },
+    {
+     "url": "https://tokyomewmew.fandom.com/api.php?action=parse&page=Chapter%201:%20In%20the%20Beginning&prop=wikitext&format=json",
+     "quote": "He explains to her was a Chimera Anima is, and his plan to infuse them with \"Red Data\" animals DNA ... He tells her that she's now a \"Mew Mew\", a biological weapon",
+     "shows": "a chapter summary placing the explanation in ch 1",
+     "lineage": "tokyomewmew.fandom chapter page (its Plot section), api.php, 2026-12-21"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://tokyomewmew.fandom.com/api.php?action=parse&page=Turning%20into%20a%20Cat%20%E2%80%93%20Justice%20Lies%20in%20a%20Girl%20in%20Love%20~Nya!&prop=wikitext&format=json",
+     "today": "opens and shows it (infobox 'Ch. 1'); its summary shows the episode ending on Keiichirō's introduction"
+    },
+    {
+     "cite": "https://tokyomewmew.fandom.com/api.php?action=parse&page=Chapter%201:%20In%20the%20Beginning&prop=wikitext&format=json",
+     "today": "opens and shows otherwise: 'anime = Ep. 1', but its plot ends ch 1 on Ryou's explanation, which ep 1 does not hold"
+    },
+    {
+     "cite": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters",
+     "today": "opens and shows it (vol 1 events; no chapter boundaries: Tokyopop merged chs 1-4)"
+    }
+   ],
+   "value_after": {
+    "episode": 1,
+    "type": "canon",
+    "anchor": {
+     "episode": 1,
+     "chapter": 1,
+     "start_chapter": 1,
+     "chapters_adapted": "1 (opening: to p.46, through the rat fight and Ryou's 'Quit whining like a baby!')",
+     "volume": 1,
+     "source": "manual",
+     "continue_chapter": 1,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 1 partially adapted",
+     "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Earthquake at the endangered-species exhibit through Ichigo's first transformation and the Ryou/Keiichiro reveal - fandom episode infobox states 'Ch. 1' and the Chapter 1 page states 'Ep. 1'. [high] <https://tokyomewmew.fandom.com/api.php?action=parse&page=Turning%20into%20a%20Cat%20%E2%80%93%20Justice%20Lies%20in%20a%20Girl%20in%20Love%20~Nya!&prop=wikitext&format=json ; https://tokyomewmew.fandom.com/api.php?action=parse&page=Chapter%201:%20In%20the%20Beginning&prop=wikitext&format=json ; https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters>"
+    },
+    "rows": [
+     {
+      "chapter": 1,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": 46,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Omnibus folios. Ep 1 tells ch 1 from its opening through the rat fight to p 46's 'Tell me! Why do I have to transform and fight a monster?!' / 'Quit whining like a baby!' (Ryou refusing to explain, en-WP's 'Ryou refuses to explain what just occurred'). The chapter's closing explanation, p 46's last tier to p 49 ('It was a Chimera Animal', the missed DNA test, the Iriomote wildcat, 'you're Mew Mew the biological weapon... Protector of justice. Do your best!'), is first told in ep 2. The other four girls at the exhibit (the fandom's ch 1 plot) are placed by no episode summary; none says cut. First story page not read."
+     },
+     {
+      "chapter": 2,
+      "extent": "partially_adapted",
+      "pages_from": 54,
+      "pages_to": 55,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "glimpse",
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Ch 2 pp 54-55, Ryou's 'I'll explain. Follow me.' and Keiichirō's 'Hello. How are you, princess? I'm Keiichirō Akasaka': ep 1's closing beat by both episode texts. Glimpse: two pages, a line of introduction before the credits; no event of the plot happens in them, and the explanation they lead into is ep 2's. Timing not read (no track, no viewing). The rest of ch 2 is ep 2's."
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "partial",
+      "basis": null,
+      "chapters": "1",
+      "note": "Ep 1 takes ch 1 to p 46 (omnibus folios): the closing explanation pp 46-49 is first told at the opening of ep 2. It closes on a glimpse of ch 2 pp 54-55 (Keiichirō introducing himself)."
+     }
+    ]
+   },
+   "reason_after": "Ep 1 adapts ch 1 to p 46 (the rat fight and Ryou's refusal) and glimpses ch 2 pp 54-55; ch 1's closing explanation pp 46-49 opens ep 2 (Weeb Central's omnibus scan, en-WP's and the fandom's ep 1 summaries).",
+   "could_not_reach": [],
+   "for_sean": null,
+   "answers": [
+    {
+     "question": 1,
+     "answer": "A part: ep 1 holds ch 1 to p 46, and its last pages (pp 46-49, Ryou's chimera-animal and DNA explanation) are first told in ep 2. The row is wrong (whole becomes partially_adapted to p 46); the zone annotation `partial {1-10}` is retired and replaced by `partial {1}`, which says the one fact."
+    }
+   ],
+   "continue_facts": "Ep 1 adapts ch 1 in order to p 46 and leaves it open: pp 46-49 are first shown in ep 2, which starts in ch 1; ch 2 is only glimpsed (pp 54-55)."
+  },
+  {
+   "ask": 2,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":2,\"type\":\"canon\",\"anchor\":{\"episode\":2,\"chapter\":2,\"start_chapter\":2,\"chapters_adapted\":\"2\",\"volume\":1,\"source\":\"manual\",\"continue_chapter\":2,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 2 partially adapted\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Mint recruited after her dog is infected - fandom episode infobox 'Ch. 2', Chapter 2 page reverse-maps to 'Ep. 2'. [high] <https://tokyomewmew.fandom.com/api.php?action=parse&page=A%20New%20Comrade%20%E2%80%93%20Justice%20Lies%20in%20a%20Real%20Lady%20~Nya!&prop=wikitext&format=json ; https://tokyomewmew.fandom.com/api.php?action=parse&page=Chapter%202:%20In%20the%20Beginning&prop=wikitext&format=json ; https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters>\"},\"rows\":[{\"chapter\":2,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"1-10\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Eps 1-13 adapt chs 1-10 in order, but eps 5-6, 8-9 are wholly anime-original padding inserted between them (AFL types them filler and the fandom episode infoboxes record no manga counterpart).\"}]}",
+   "verdict": "change",
+   "finding": "Ch 2 is whole here (the rest after ep 1's two-page glimpse), but ep 2 also opens on ch 1's closing explanation (pp 46-49), first told here and story-carrying, so START moves 2 to 1. Ch 2 runs pp 52-95 and ends on Mint at the café (pp 94-95), which is where ep 2 ends by both episode texts. read-list: `1: part (closes its chapter) (a share)  <- \"1 (the rest: p.46-49, Ryou's chimera-anima and DNA explanation)\"` / `2: whole  <- \"2\"`.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://weebcentral.com/series/01J76XYCBP7AC9DQY5YJG5X8N7/Tokyo-Mew-Mew (its 'Chapter 1', images 52, 54, 55: https://official.lowee.us/manga/Tokyo-Mew-Mew/0001-NNN.png)",
+     "quote": "p 46: 'It was a Chimera Animal.'; p 48: 'you've been infused with the DNA of the Iriomote wildcat!'; p 49: 'you're Mew Mew the biological weapon.'",
+     "shows": "ch 1's closing pages hold the explanation",
+     "lineage": "fan scan: the Kodansha USA Tokyo Mew Mew Omnibus edition (no group or uploader named on the page), Weeb Central (images on official.lowee.us), read 2026-12-21 through batch26/wcget.py; page numbers are the omnibus edition's printed folios"
+    },
+    {
+     "url": "https://weebcentral.com/series/01J76XYCBP7AC9DQY5YJG5X8N7/Tokyo-Mew-Mew (its 'Chapter 2', images 1, 3, 4, 40, 43, 44: https://official.lowee.us/manga/Tokyo-Mew-Mew/0002-NNN.png)",
+     "quote": "p 54: 'I'll explain.' 'Follow me.'; p 91: 'Ribbon...' '...Strawberry Check!' '...Mint Echo!'; p 94: 'I have no intention to... help someone despicable like you.' '...I hope.' '...get along.'",
+     "shows": "ch 2's opening and its close on Mint at the café",
+     "lineage": "fan scan: the Kodansha USA Tokyo Mew Mew Omnibus edition (no group or uploader named on the page), Weeb Central (images on official.lowee.us), read 2026-12-21 through batch26/wcget.py; page numbers are the omnibus edition's printed folios"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_episodes",
+     "quote": "Ryou and Keiichirou tell Ichigo that the creature she saw was a parasitic alien, called a chimera anima. To stop them, the Mew Project infused five girls with the DNA from specific endangered species ... Minto joins Ichigo in working at the café.",
+     "shows": "ep 2 opens on the explanation and ends on Minto joining (events only)",
+     "lineage": "en.wikipedia, read through the MediaWiki API (action=parse, wikitext), 2026-12-21; the fandom's episode pages for eps 4, 10, 13 copy this text verbatim (one lineage)"
+    },
+    {
+     "url": "https://web.archive.org/web/20070505234824/http://www.tv-aichi.co.jp:80/mewmew/kako/052/index02.html",
+     "quote": "謎の少年・白金綾と赤坂圭一郎から、自分がエイリアンを倒すためにミュウミュウに選ばれたと聞いたいちごは、ペットロボット「マシャ」と一緒に４人の仲間を探し始める。……みんとの飼い犬・ミッキーが凶暴化して、キメラアニマに！……みんとこそがミュウミュウの仲間だったのだ！！",
+     "shows": "ep 2: the explanation from Ryou and Keiichirō, the search, Mint's dog, Mint a Mew Mew (events only)",
+     "lineage": "archive of www.tv-aichi.co.jp (the broadcaster's back-number synopsis), captured 2007-05-05, page gone (the live address answers 404; tv-aichi.co.jp's robots file allows all); events only, no chapter numbers"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://tokyomewmew.fandom.com/api.php?action=parse&page=A%20New%20Comrade%20%E2%80%93%20Justice%20Lies%20in%20a%20Real%20Lady%20~Nya!&prop=wikitext&format=json",
+     "today": "not opened in this read; the fandom's chapter 2 page opened ('anime = Ep. 2')"
+    },
+    {
+     "cite": "https://tokyomewmew.fandom.com/api.php?action=parse&page=Chapter%202:%20In%20the%20Beginning&prop=wikitext&format=json",
+     "today": "opens and shows it ('anime = Ep. 2'), events only"
+    },
+    {
+     "cite": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters",
+     "today": "opens and shows it (vol 1 events)"
+    }
+   ],
+   "value_after": {
+    "episode": 2,
+    "type": "canon",
+    "anchor": {
+     "episode": 2,
+     "chapter": 2,
+     "start_chapter": 1,
+     "chapters_adapted": "1 (the rest: p.46-49, Ryou's chimera-anima and DNA explanation), 2",
+     "volume": 1,
+     "source": "manual",
+     "continue_chapter": 2,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 2 partially adapted",
+     "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Mint recruited after her dog is infected - fandom episode infobox 'Ch. 2', Chapter 2 page reverse-maps to 'Ep. 2'. [high] <https://tokyomewmew.fandom.com/api.php?action=parse&page=A%20New%20Comrade%20%E2%80%93%20Justice%20Lies%20in%20a%20Real%20Lady%20~Nya!&prop=wikitext&format=json ; https://tokyomewmew.fandom.com/api.php?action=parse&page=Chapter%202:%20In%20the%20Beginning&prop=wikitext&format=json ; https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters>"
+    },
+    "rows": [
+     {
+      "chapter": 1,
+      "extent": "partially_adapted",
+      "pages_from": 46,
+      "pages_to": 49,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "main_story",
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "First shown here: ch 1's closing explanation (p 46's last tier to p 49), which ep 1 stopped short of. It carries the story: what the chimera anima is, the missed DNA test, the Iriomote wildcat, 'you're Mew Mew the biological weapon'. The anime gives it to Ryou and Keiichirō together (en-WP; TV Aichi: 「謎の少年・白金綾と赤坂圭一郎から、自分がエイリアンを倒すためにミュウミュウに選ばれたと聞いた」). A part at any size, so it is the START (A10)."
+     },
+     {
+      "chapter": 2,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "The rest of ch 2 after ep 1's glimpse of pp 54-55 (RULES line 5). Pp 52-95 in the omnibus; read at 52-55, 91 (the fight with Mint's dog: 'Ribbon... Strawberry Check!' / '...Mint Echo!') and 94-95 (Mint at the café: 'I hope... get along'). Ends matched to ep 2's (the café and the search, Mint and her dog, Mint joining the café); not paged through. The anime has Masha find Mint where the chapter has her met through Masaya (en-WP vol 1)."
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "partial",
+      "basis": null,
+      "chapters": "1",
+      "note": "Ep 2 opens on ch 1's closing explanation (pp 46-49, omnibus folios), which ep 1 left out; with it ch 1 is finished."
+     }
+    ]
+   },
+   "reason_after": "Ep 2 opens on ch 1's closing explanation (pp 46-49) and adapts ch 2 through Mint joining the café (Weeb Central's omnibus scan; en-WP's ep 2 summary; TV Aichi's archived synopsis).",
+   "could_not_reach": [],
+   "for_sean": null,
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Whole is right for ch 2: ep 1 shows only its pp 54-55 as a glimpse, and ep 2 holds the rest to the chapter's close on Mint at the café (pp 94-95). The annotation is the error and retires; the episode's new fact is ch 1's closing part, which moves START to 1."
+    }
+   ],
+   "continue_facts": "Ep 2 finishes ch 1 (its last pages, pp 46-49) and adapts ch 2 whole in order, finishing it; nothing is left open."
+  },
+  {
+   "ask": 3,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":3,\"type\":\"canon\",\"anchor\":{\"episode\":3,\"chapter\":4,\"start_chapter\":3,\"chapters_adapted\":\"3-4\",\"volume\":1,\"source\":\"manual\",\"continue_chapter\":4,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 4 partially adapted\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Lettuce as the pool 'ghost' (ch 3) plus the tail of ch 4 - the episode ends on Quiche stealing Ichigo's first kiss, which closes volume 1. Fandom infobox 'Ch. 3-4'; Chapter 4 page reverse-maps to 'Ep. 3-4'. [high] <https://tokyomewmew.fandom.com/api.php?action=parse&page=Ghost%20Story%20from%20School:%20Finding%20the%20Ghost%27s%20True%20Identity%20~Nya!&prop=wikitext&format=json ; https://tokyomewmew.fandom.com/api.php?action=parse&page=Chapter%204:%20In%20the%20Beginning&prop=wikitext&format=json ; https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters>\"},\"rows\":[{\"chapter\":3,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":4,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"1-10\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Eps 1-13 adapt chs 1-10 in order, but eps 5-6, 8-9 are wholly anime-original padding inserted between them (AFL types them filler and the fandom episode infoboxes record no manga counterpart).\"}]}",
+   "verdict": "change",
+   "finding": "Ch 4 is split, and neither row is right: ch 3 (pp 96-128) ends on the reveal that the ghost is Lettuce, and ch 4 opens on Lettuce's fight and joining (pp 129-~146), which is ep 3's, then the zoo date (from p 147), which is ep 4's, then the kiss (pp 159-160), which ep 3 pulls forward. END 4 and START 3 stand; ch 4's row becomes a part. read-list: `3: whole  <- \"3\"` / `4: part (a share)  <- \"4 (opening: p.129-146, Lettuce's fight, joining and the café)\"`.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://weebcentral.com/series/01J76XYCBP7AC9DQY5YJG5X8N7/Tokyo-Mew-Mew (its 'Chapter 3', images 2, 33: https://official.lowee.us/manga/Tokyo-Mew-Mew/0003-NNN.png)",
+     "quote": "p 97: 'Are these \"Red Data\" animals?'; p 128: 'No... way.' 'Lettuce?'",
+     "shows": "ch 3's two ends: it closes on the ghost revealed as Lettuce",
+     "lineage": "fan scan: the Kodansha USA Tokyo Mew Mew Omnibus edition (no group or uploader named on the page), Weeb Central (images on official.lowee.us), read 2026-12-21 through batch26/wcget.py; page numbers are the omnibus edition's printed folios"
+    },
+    {
+     "url": "https://weebcentral.com/series/01J76XYCBP7AC9DQY5YJG5X8N7/Tokyo-Mew-Mew (its 'Chapter 4', images 1, 2, 6, 10, 14, 18, 31, 32, 33: https://official.lowee.us/manga/Tokyo-Mew-Mew/0004-NNN.png)",
+     "quote": "image 1: color chapter opener; p 135: 'Ribbon Lettuce Rush!' 'Stop, Lettuce!'; p 143: 'The finless porpoise' 'Lettuce.' 'I'm sorry! I'm sorry!'; p 147: 'I heard someone is trying to ruin our plan.' ... 'Wow, look at this! They're cute'; p 160: 'I'm Kish.' 'Thanks for the kiss!' 'To be continued in Volume 2.'",
+     "shows": "ch 4's order: Lettuce's fight and joining, the zoo date from p 147, the kiss at the close",
+     "lineage": "fan scan: the Kodansha USA Tokyo Mew Mew Omnibus edition (no group or uploader named on the page), Weeb Central (images on official.lowee.us), read 2026-12-21 through batch26/wcget.py; page numbers are the omnibus edition's printed folios"
+    },
+    {
+     "url": "https://web.archive.org/web/20050924071228/http://www.tv-aichi.co.jp:80/mewmew/kako/052/index03.html",
+     "quote": "……なんとお化けの正体はれたすだった。れたすはミュウレタスに変身し二人を攻撃し始める。 れたすは自分に自信をなくしていたのだが、二人の優しい言葉に救われ自分を取り戻し、ミュウミュウの新しい仲間になった。ホッとしたいちごのもとに謎の少年・キッシュが現れ、いちごに突然キスを！？",
+     "shows": "ep 3: the ghost is Lettuce, the fight, Lettuce joins, then Kish's kiss (events only)",
+     "lineage": "archive of www.tv-aichi.co.jp (the broadcaster's back-number synopsis), captured 2005-09-24, page gone (the live address answers 404; tv-aichi.co.jp's robots file allows all); events only, no chapter numbers"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_episodes",
+     "quote": "After a brief fight, Ichigo and Minto calm her by explaining her Mew powers and welcome her to the team. While Ichigo is walking home, an alien named Quiche appears, steals her first kiss, and introduces himself before disappearing again.",
+     "shows": "ep 3's close: Lettuce joins, then the kiss on the walk home (events only)",
+     "lineage": "en.wikipedia, read through the MediaWiki API (action=parse, wikitext), 2026-12-21; the fandom's episode pages for eps 4, 10, 13 copy this text verbatim (one lineage)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://tokyomewmew.fandom.com/api.php?action=parse&page=Ghost%20Story%20from%20School:%20Finding%20the%20Ghost%27s%20True%20Identity%20~Nya!&prop=wikitext&format=json",
+     "today": "not opened in this read"
+    },
+    {
+     "cite": "https://tokyomewmew.fandom.com/api.php?action=parse&page=Chapter%204:%20In%20the%20Beginning&prop=wikitext&format=json",
+     "today": "opens and shows it ('anime = Ep. 3–4'); its synopsis gives ch 4 only the date and the kiss, while the pages open ch 4 on Lettuce's fight"
+    },
+    {
+     "cite": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters",
+     "today": "opens and shows it (vol 1 events)"
+    }
+   ],
+   "value_after": {
+    "episode": 3,
+    "type": "canon",
+    "anchor": {
+     "episode": 3,
+     "chapter": 4,
+     "start_chapter": 3,
+     "chapters_adapted": "3, 4 (opening: p.129-146, Lettuce's fight, joining and the café)",
+     "volume": 1,
+     "source": "manual",
+     "continue_chapter": 4,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 4 partially adapted",
+     "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Lettuce as the pool 'ghost' (ch 3) plus the tail of ch 4 - the episode ends on Quiche stealing Ichigo's first kiss, which closes volume 1. Fandom infobox 'Ch. 3-4'; Chapter 4 page reverse-maps to 'Ep. 3-4'. [high] <https://tokyomewmew.fandom.com/api.php?action=parse&page=Ghost%20Story%20from%20School:%20Finding%20the%20Ghost%27s%20True%20Identity%20~Nya!&prop=wikitext&format=json ; https://tokyomewmew.fandom.com/api.php?action=parse&page=Chapter%204:%20In%20the%20Beginning&prop=wikitext&format=json ; https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters>"
+    },
+    "rows": [
+     {
+      "chapter": 3,
+      "extent": "whole",
+      "pages_from": 96,
+      "pages_to": 128,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Omnibus pp 96-128, both ends read: it opens (p 97) on Ichigo and Masaya over the Red Data photos, a scene placed by no episode summary (none says cut), and ends (p 128) on the 'ghost' revealed: 'No... way.' 'Lettuce?'. TV Aichi and en-WP carry the bullying, the night investigation of the school and the ghost being Lettuce. As stored, not paged through."
+     },
+     {
+      "chapter": 4,
+      "extent": "partially_adapted",
+      "pages_from": 129,
+      "pages_to": 146,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Ch 4 opens (color opener p 129) on Lettuce's pool fight ('Ribbon Lettuce Rush!' p 135; 'You can't hurt anyone no matter what the reason is' p 139) and her joining (Lettuce at the café, 'The finless porpoise' p 143); p 147 turns to the aliens and the zoo date, ep 4's. Pp 144-146 not read: the edge is bracketed by pp 143 and 147. The episode also shows the chapter's closing kiss, pp 159-160 ('I'm Kish.' 'Thanks for the kiss! To be continued in Volume 2.'), pulled forward ahead of the zoo date and restaged on her walk home: a scene of this chapter out of the source's order, a turning point (the antagonist's debut), not a further part of the list."
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "partial",
+      "basis": null,
+      "chapters": "4",
+      "note": "Ep 3 takes ch 4's opening (Lettuce's fight and joining, pp 129-146, omnibus folios) and its closing kiss (pp 159-160); the zoo date between them (pp 147-158) is ep 4's."
+     },
+     {
+      "kind": "rearranged",
+      "basis": null,
+      "chapters": "4",
+      "note": "Ch 4's closing kiss (pp 159-160) airs here, before the zoo date (pp 147-158) during which the chapter stages it; the anime moves the kiss to Ichigo's walk home and opens ep 4 on its aftermath."
+     }
+    ]
+   },
+   "reason_after": "Ep 3 adapts ch 3 and ch 4's opening (Lettuce's fight and joining, pp 129-146) and pulls forward ch 4's closing kiss; the zoo date is ep 4's (Weeb Central's omnibus scan; TV Aichi; en-WP).",
+   "could_not_reach": [],
+   "for_sean": null,
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Whole stands for ch 3 (pp 96-128, both ends read; its opening Red Data scene placed by no summary). The zone annotation is the error and retires."
+    },
+    {
+     "question": 2,
+     "answer": "A part: ep 3 holds ch 4's opening, pp 129-146 (Lettuce's fight, joining, the café), plus the chapter's closing kiss pp 159-160 as a scene pulled forward. The row is wrong (whole becomes partially_adapted)."
+    },
+    {
+     "question": 3,
+     "answer": "Ch 4 is split: ep 3 pp 129-146 (and the kiss, pp 159-160), ep 4 the zoo date from p 147 (ep 4's ch-4 rows run to the street-performer pages, which no ep-4 text places). Both edges are right; both rows are parts."
+    }
+   ],
+   "continue_facts": "Ep 3 finishes ch 3 and leaves ch 4 open after p 146 (its zoo date, pp 147-158, is ep 4's, which starts in ch 4); the kiss pages it pulls forward do not finish the chapter."
+  },
+  {
+   "ask": 4,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":4,\"type\":\"mixed\",\"anchor\":{\"episode\":4,\"chapter\":5,\"start_chapter\":4,\"chapters_adapted\":\"4-5 (front half of ch 5)\",\"volume\":2,\"source\":\"manual\",\"continue_chapter\":5,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 5 partially adapted\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Aftermath of the stolen kiss (ch 4) plus the front half of ch 5's park attack; ch 5's Pudding reveal is held back to ep 7. Fandom infobox 'Ch. 4-5'; Chapter 5 page reverse-maps to 'Ep. 4, ...'. [high] <https://tokyomewmew.fandom.com/api.php?action=parse&page=A%20Tearful%20Date%20%E2%80%93%20The%20Secret%20I%20Can%27t%20Tell%20Aoyama-kun%20~Nya!&prop=wikitext&format=json ; https://tokyomewmew.fandom.com/api.php?action=parse&page=Chapter%205:%20Three%20Plus%20Two&prop=wikitext&format=json ; https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters>\"},\"rows\":[{\"chapter\":4,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":5,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"1-10\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Eps 1-13 adapt chs 1-10 in order, but eps 5-6, 8-9 are wholly anime-original padding inserted between them (AFL types them filler and the fandom episode infoboxes record no manga counterpart).\"}]}",
+   "verdict": "change",
+   "finding": "Ch 4 is a part here: the zoo date from p 147, after ep 3 took the chapter's Lettuce half (pp 129-146) and its closing kiss. START 4, END 5 and the volume stand; ch 4's row becomes a part and the zone annotation retires. read-list: `4: part (a share)  <- \"4 (a part: the zoo date from p.147)\"` / `5: part (a share)  <- \"5 (a part: Kish's attack on the zoo and Masaya's scolding)\"`.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://weebcentral.com/series/01J76XYCBP7AC9DQY5YJG5X8N7/Tokyo-Mew-Mew (its 'Chapter 4', images 18, 22, 27, 29: https://official.lowee.us/manga/Tokyo-Mew-Mew/0004-NNN.png)",
+     "quote": "p 147: 'Wow, look at this! They're cute'; p 150: 'My hand... you're still holding it.' 'We may get separated again.'; p 158: 'You can pop out cat ears, na no da.'",
+     "shows": "ch 4's zoo date runs from p 147",
+     "lineage": "fan scan: the Kodansha USA Tokyo Mew Mew Omnibus edition (no group or uploader named on the page), Weeb Central (images on official.lowee.us), read 2026-12-21 through batch26/wcget.py; page numbers are the omnibus edition's printed folios"
+    },
+    {
+     "url": "https://weebcentral.com/series/01J76XYCBP7AC9DQY5YJG5X8N7/Tokyo-Mew-Mew (its 'Chapter 5', images 3: https://official.lowee.us/manga/Tokyo-Mew-Mew/0005-NNN.png)",
+     "quote": "'Story up to now ... One day, Ichigo goes to a zoo with Aoyama-kun and gets caught while in mid-transformation by a mysterious female street performer. On top of that, she suddenly gets kissed by a suspicious boy!'",
+     "shows": "the omnibus's own recap names ch 4's beats: the zoo date, the street performer, the kiss",
+     "lineage": "fan scan: the Kodansha USA Tokyo Mew Mew Omnibus edition (no group or uploader named on the page), Weeb Central (images on official.lowee.us), read 2026-12-21 through batch26/wcget.py; page numbers are the omnibus edition's printed folios"
+    },
+    {
+     "url": "https://web.archive.org/web/20070507032221/http://www.tv-aichi.co.jp:80/mewmew/kako/052/index04.html",
+     "quote": "キッシュにキスされてしまい、すっかりしょげているいちごは……いちごはデートで行くはずの動物園に……。しかも、そこには青山くんが！ こうなったら素直にデートを楽しむしかない！だがそこにキッシュが現れ、動物園を大混乱におとしいれる。",
+     "shows": "ep 4: the aftermath of the kiss, the zoo date, Kish's attack on the zoo (events only)",
+     "lineage": "archive of www.tv-aichi.co.jp (the broadcaster's back-number synopsis), captured 2007-05-07, page gone (the live address answers 404; tv-aichi.co.jp's robots file allows all); events only, no chapter numbers"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_episodes",
+     "quote": "Upset about her first kiss stolen, Ichigo avoids Aoyama ... Quiche attacks the park, turning a lion into a chimera anima ... When Ichigo finds Masaya, he scolds her for running away.",
+     "shows": "ep 4's beats (events only)",
+     "lineage": "en.wikipedia, read through the MediaWiki API (action=parse, wikitext), 2026-12-21; the fandom's episode pages for eps 4, 10, 13 copy this text verbatim (one lineage)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://tokyomewmew.fandom.com/api.php?action=parse&page=A%20Tearful%20Date%20%E2%80%93%20The%20Secret%20I%20Can%27t%20Tell%20Aoyama-kun%20~Nya!&prop=wikitext&format=json",
+     "today": "opens and shows it ('Ch. 4–5'); its summary is en-WP's text verbatim"
+    },
+    {
+     "cite": "https://tokyomewmew.fandom.com/api.php?action=parse&page=Chapter%205:%20Three%20Plus%20Two&prop=wikitext&format=json",
+     "today": "opens and shows it ('Ep. 4, ...'); its synopsis is a slice of en-WP's vol 2 summary"
+    },
+    {
+     "cite": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters",
+     "today": "opens and shows it (events only)"
+    }
+   ],
+   "value_after": {
+    "episode": 4,
+    "type": "mixed",
+    "anchor": {
+     "episode": 4,
+     "chapter": 5,
+     "start_chapter": 4,
+     "chapters_adapted": "4 (a part: the zoo date from p.147), 5 (a part: Kish's attack on the zoo and Masaya's scolding)",
+     "volume": 2,
+     "source": "manual",
+     "continue_chapter": 5,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 5 partially adapted",
+     "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Aftermath of the stolen kiss (ch 4) plus the front half of ch 5's park attack; ch 5's Pudding reveal is held back to ep 7. Fandom infobox 'Ch. 4-5'; Chapter 5 page reverse-maps to 'Ep. 4, ...'. [high] <https://tokyomewmew.fandom.com/api.php?action=parse&page=A%20Tearful%20Date%20%E2%80%93%20The%20Secret%20I%20Can%27t%20Tell%20Aoyama-kun%20~Nya!&prop=wikitext&format=json ; https://tokyomewmew.fandom.com/api.php?action=parse&page=Chapter%205:%20Three%20Plus%20Two&prop=wikitext&format=json ; https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters>"
+    },
+    "rows": [
+     {
+      "chapter": 4,
+      "extent": "partially_adapted",
+      "pages_from": 147,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Ch 4 from p 147: the aliens' 'I heard someone is trying to ruin our plan' and the zoo date ('Wow, look at this! They're cute' p 147; Masaya holding her hand, 'We may get separated again' p 150). TV Aichi: 「いちごはデートで行くはずの動物園に……。しかも、そこには青山くんが！」. The street performer seeing Ichigo's ears (pp 156-158 read: 'You can pop out cat ears, na no da') is placed by no ep-4 text. The kiss that closes the chapter (pp 159-160) aired in ep 3; this episode opens on its aftermath."
+     },
+     {
+      "chapter": 5,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "As stored (the front half): Kish's chimera animas at the zoo and Masaya's scolding. Ch 5 runs to omnibus p 217; its last pages (pp 215-217, the belled ribbon, 'Because you're my kitty') are ep 13's, Pudding's reveal ep 7's (as stored). Pages not read for this share."
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "partial",
+      "basis": null,
+      "chapters": "4-5",
+      "note": "Ep 4 takes ch 4's zoo date (from p 147, omnibus folios; Lettuce's half and the kiss were ep 3's) and ch 5's attack on the zoo and Masaya's scolding; ch 5's Pudding reveal is ep 7's and its closing ribbon (pp 215-217) ep 13's."
+     }
+    ]
+   },
+   "reason_after": "Ep 4 adapts ch 4's zoo date (from p 147) and ch 5's attack and Masaya's scolding (Weeb Central's omnibus scan; TV Aichi; en-WP).",
+   "could_not_reach": [],
+   "for_sean": null,
+   "answers": [
+    {
+     "question": 1,
+     "answer": "A part: ep 4 holds ch 4 from p 147 (the zoo date); its pp 129-146 and closing kiss were ep 3's. The row is wrong (whole becomes partially_adapted); the zone annotation retires."
+    },
+    {
+     "question": 2,
+     "answer": "Split: ep 3 holds pp 129-146 and the kiss (pp 159-160), ep 4 the zoo date from p 147. Both edges are right; both rows become parts."
+    }
+   ],
+   "continue_facts": "Ep 4 adapts ch 4's zoo date and ch 5's attack and scolding, and leaves ch 5 open (Pudding's reveal is ep 7's, the ribbon ep 13's); whether it finishes ch 4 depends on the street-performer pages (155-158), which no ep-4 text places."
+  },
+  {
+   "ask": 5,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":10,\"type\":\"canon\",\"anchor\":{\"episode\":10,\"chapter\":7,\"start_chapter\":7,\"chapters_adapted\":\"7\",\"volume\":2,\"source\":\"manual\",\"continue_chapter\":7,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 7 partially adapted\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Zakuro identified as the fifth Mew, transforms unaided and coldly refuses to join. Volume 2 (ch 5-9) breaks into exactly five narrative beats in the Wikipedia chapter-list summary and this is beat 3; ja.wikipedia flags ep 10 as manga-based. Derived split, not a stated per-chapter source. [medium] <https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters ; https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%83%9F%E3%83%A5%E3%82%A6%E3%83%9F%E3%83%A5%E3%82%A6 ; https://tokyomewmew.fandom.com/api.php?action=parse&page=The%20Last%20Member%20%E2%80%93%20The%20Legendary%20Lonely%20Wolf&prop=wikitext&format=json>\"},\"rows\":[{\"chapter\":7,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"1-10\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Eps 1-13 adapt chs 1-10 in order, but eps 5-6, 8-9 are wholly anime-original padding inserted between them (AFL types them filler and the fandom episode infoboxes record no manga counterpart).\"}]}",
+   "verdict": "change",
+   "finding": "The stored map is one chapter late: Zakuro's discovery, transformation and refusal are ch 6, whose last page (p 249) is her refusal; ch 7 opens (p 251) on the refusal's last lines and turns at p 252 to Mint's hurt, ep 11's opening. Ep 10 anchors 6 [6], not 7 [7]; the 'five beats' split in the stored note was derived, never read on pages. read-list: `6: part (closes its chapter) (a share)  <- \"6 (the rest: Zakuro's discovery through her refusal on the last page, p.249)\"`.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://weebcentral.com/series/01J76XYCBP7AC9DQY5YJG5X8N7/Tokyo-Mew-Mew (its 'Chapter 6', images 1, 2, 30, 32: https://official.lowee.us/manga/Tokyo-Mew-Mew/0006-NNN.png)",
+     "quote": "p 219: 'Aoyama-kun told me, meow!' '\"You're my kitty.\"'; p 247: 'We found you, na no da!' 'So you're the last teammate!'; p 249: 'You... get on my nerves.' 'We just found our last teammate but why?'",
+     "shows": "ch 6 opens on the ribbon's aftermath and closes on Zakuro's refusal",
+     "lineage": "fan scan: the Kodansha USA Tokyo Mew Mew Omnibus edition (no group or uploader named on the page), Weeb Central (images on official.lowee.us), read 2026-12-21 through batch26/wcget.py; page numbers are the omnibus edition's printed folios"
+    },
+    {
+     "url": "https://weebcentral.com/series/01J76XYCBP7AC9DQY5YJG5X8N7/Tokyo-Mew-Mew (its 'Chapter 7', images 1, 2, 3, 5: https://official.lowee.us/manga/Tokyo-Mew-Mew/0007-NNN.png)",
+     "quote": "image 1: color chapter opener; p 251: 'I don't intend to hang out with anyone.' 'I don't need friends.'; p 252: 'Mint... She's not her usual self.'; p 254: 'She's so depressed.' 'Poor Mint-onēchan, na no da.'",
+     "shows": "ch 7 opens on the refusal's last lines and turns to Mint",
+     "lineage": "fan scan: the Kodansha USA Tokyo Mew Mew Omnibus edition (no group or uploader named on the page), Weeb Central (images on official.lowee.us), read 2026-12-21 through batch26/wcget.py; page numbers are the omnibus edition's printed folios"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_episodes",
+     "quote": "That night, the girls find her praying at a church where she is attacked by a flock of crows infected by chimera animas. Before the girls acted, Zakuro transforms and defeats them all. Afterwards, the girls are shocked when she refuses to join them and stubbornly dismisses them as annoying.",
+     "shows": "ep 10 ends on the refusal (events only)",
+     "lineage": "en.wikipedia, read through the MediaWiki API (action=parse, wikitext), 2026-12-21; the fandom's episode pages for eps 4, 10, 13 copy this text verbatim (one lineage)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters",
+     "quote": "Later, girls identify the last Mew Mew, a model named Zakuro Fujiwara. When they go to meet her, they watch Zakuro transform without needing prompting and defeat some chimera animas. They introduce themselves, but she coldly refuses to join the others. Mint, who idolized her, is disappointed",
+     "shows": "the vol 2 order of the Zakuro beats (events only; no chapter boundary)",
+     "lineage": "en.wikipedia's volume summaries, read through the MediaWiki API, 2026-12-21; the fandom's chapter synopses are slices of the same text (one lineage); events only, no chapter boundary inside a volume"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters",
+     "today": "opens and shows it (vol 2 events, no chapter boundaries: Tokyopop merged chs 5-9)"
+    },
+    {
+     "cite": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%83%9F%E3%83%A5%E3%82%A6%E3%83%9F%E3%83%A5%E3%82%A6",
+     "today": "not opened in this read (it carries no per-episode chapter line; batch 20 found its bold marker unreliable both ways)"
+    },
+    {
+     "cite": "https://tokyomewmew.fandom.com/api.php?action=parse&page=The%20Last%20Member%20%E2%80%93%20The%20Legendary%20Lonely%20Wolf&prop=wikitext&format=json",
+     "today": "opens and shows otherwise: 'chapter = ...' (no chapter), summary en-WP's verbatim"
+    }
+   ],
+   "value_after": {
+    "episode": 10,
+    "type": "canon",
+    "anchor": {
+     "episode": 10,
+     "chapter": 6,
+     "start_chapter": 6,
+     "chapters_adapted": "6 (the rest: Zakuro's discovery through her refusal on the last page, p.249)",
+     "volume": 2,
+     "source": "manual",
+     "continue_chapter": 7,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 7 partially adapted",
+     "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Zakuro identified as the fifth Mew, transforms unaided and coldly refuses to join. Volume 2 (ch 5-9) breaks into exactly five narrative beats in the Wikipedia chapter-list summary and this is beat 3; ja.wikipedia flags ep 10 as manga-based. Derived split, not a stated per-chapter source. [medium] <https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters ; https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%83%9F%E3%83%A5%E3%82%A6%E3%83%9F%E3%83%A5%E3%82%A6 ; https://tokyomewmew.fandom.com/api.php?action=parse&page=The%20Last%20Member%20%E2%80%93%20The%20Legendary%20Lonely%20Wolf&prop=wikitext&format=json>"
+    },
+    "rows": [
+     {
+      "chapter": 6,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": 249,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Ch 6 runs omnibus pp 218-249: color opener p 218, then p 219 Ichigo's joy at ch 5's ribbon ('Aoyama-kun told me, meow!' / '\"You're my kitty.\"'), which no ep-10 text places (the ribbon itself is ep 13's), then the Zakuro story to the chapter's last page: p 247 'We found you, na no da!' / 'So you're the last teammate!', p 249 Zakuro's 'You... get on my nerves.' / 'We just found our last teammate but why?'. Ep 10 is that story (en-WP: the newspaper photo, the audition, the church, her transformation, her refusal). Pp 220-246 not read: the order of the middle rests on en-WP's vol 2 summary."
+     },
+     {
+      "chapter": 7,
+      "extent": "partially_adapted",
+      "pages_from": 251,
+      "pages_to": 251,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "glimpse",
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Ch 7's first story page (p 251): Zakuro's 'I don't intend to hang out with anyone.' / 'I don't need friends.', the last lines of the refusal ch 6's last page opens. Glimpse: one page closing the same scene; no new event (the refusal is already made on p 249). The rest of ch 7 (Mint's hurt from p 252) opens ep 11. If you weigh the line as carrying the refusal, END becomes 7 with ep 11 starting in 7 too; START is 6 either way."
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "partial",
+      "basis": null,
+      "chapters": "6",
+      "note": "Ep 10 takes ch 6 from Zakuro's discovery to its last page, p 249 (omnibus folios); the chapter's opening page (p 219, Ichigo's joy at ch 5's ribbon) is placed by no ep-10 text. It closes on a glimpse of ch 7's first page (p 251)."
+     }
+    ]
+   },
+   "reason_after": "Ep 10 adapts ch 6 from Zakuro's discovery to her refusal on its last page (p 249) and glimpses ch 7's first page (Weeb Central's omnibus scan; en-WP's episode and volume summaries).",
+   "could_not_reach": [],
+   "for_sean": null,
+   "answers": [
+    {
+     "question": 1,
+     "answer": "The question's chapter is the wrong one: ep 10 does not hold ch 7 beyond a one-page glimpse (p 251). It holds ch 6 as a part (from Zakuro's discovery to the last page; the opening page p 219 placed by no ep-10 text). The row ch 7 whole and the zone annotation are both wrong; the anchor moves 7 [7] to 6 [6]."
+    }
+   ],
+   "continue_facts": "Ep 10 adapts ch 6 in order to its last page (p 249), finishing it; ch 7 is only glimpsed (p 251), and ep 11 starts in it."
+  },
+  {
+   "ask": 6,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":11,\"type\":\"canon\",\"anchor\":{\"episode\":11,\"chapter\":8,\"start_chapter\":8,\"chapters_adapted\":\"8\",\"volume\":2,\"source\":\"manual\",\"continue_chapter\":8,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 8 partially adapted\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Studio battle with all five transformed, televised live, team introduces itself as 'Tokyo Mew Mew' - beat 4 of volume 2. ja.wikipedia flags ep 11 as manga-based. [medium] <https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters ; https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%83%9F%E3%83%A5%E3%82%A6%E3%83%9F%E3%83%A5%E3%82%A6 ; https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_episodes>\"},\"rows\":[{\"chapter\":8,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"1-10\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Eps 1-13 adapt chs 1-10 in order, but eps 5-6, 8-9 are wholly anime-original padding inserted between them (AFL types them filler and the fandom episode infoboxes record no manga counterpart).\"}]}",
+   "verdict": "change",
+   "finding": "Ch 8 is whole here and its row stands, but the episode opens on ch 7 (from p 252: Mint's hurt, the run to the TV station), which the stored map gave to ep 10; START moves 8 to 7, END stays 8. The zone annotation retires. read-list: `7: whole  <- \"7\"` / `8: whole  <- \"8\"`.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://weebcentral.com/series/01J76XYCBP7AC9DQY5YJG5X8N7/Tokyo-Mew-Mew (its 'Chapter 7', images 3, 5, 31, 32: https://official.lowee.us/manga/Tokyo-Mew-Mew/0007-NNN.png)",
+     "quote": "p 252: 'Mint... She's not her usual self.'; p 280: 'Zacro Fujiwara is at a TV station.' 'Oh no, Onēsama is in danger.'; p 281: 'Let's go over to Zacro-san... to our teammate!'",
+     "shows": "ch 7 is Mint's hurt through the run to the TV station",
+     "lineage": "fan scan: the Kodansha USA Tokyo Mew Mew Omnibus edition (no group or uploader named on the page), Weeb Central (images on official.lowee.us), read 2026-12-21 through batch26/wcget.py; page numbers are the omnibus edition's printed folios"
+    },
+    {
+     "url": "https://weebcentral.com/series/01J76XYCBP7AC9DQY5YJG5X8N7/Tokyo-Mew-Mew (its 'Chapter 8', images 1, 2, 35, 36: https://official.lowee.us/manga/Tokyo-Mew-Mew/0008-NNN.png)",
+     "quote": "p 285: 'So this is where Zacro-onēsama is.'; p 318: 'I don't like having friends.'; p 319: 'I'll think about it.' 'Finally!' 'We're finally together!'",
+     "shows": "ch 8 is the studio and Zakuro joining",
+     "lineage": "fan scan: the Kodansha USA Tokyo Mew Mew Omnibus edition (no group or uploader named on the page), Weeb Central (images on official.lowee.us), read 2026-12-21 through batch26/wcget.py; page numbers are the omnibus edition's printed folios"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_episodes",
+     "quote": "Minto is upset by Zakuro's rejection, and the others try to cheer her up. ... While shooting a television show, Zakuro is attacked by a chimera anima. ... After its defeat, Zakuro agrees to be a part of the team.",
+     "shows": "ep 11's beats run from Mint's hurt to Zakuro joining (events only)",
+     "lineage": "en.wikipedia, read through the MediaWiki API (action=parse, wikitext), 2026-12-21; the fandom's episode pages for eps 4, 10, 13 copy this text verbatim (one lineage)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters",
+     "quote": "Mint, who idolized her, is disappointed so the girls gather at her house to cheer her up. Quiche attacks Ichigo during the night, but the others drive him off. As he leaves, he says he is going to get the lone Zakuro, so the girls quickly go to the studio to protect her.",
+     "shows": "the vol 2 order (events only)",
+     "lineage": "en.wikipedia's volume summaries, read through the MediaWiki API, 2026-12-21; the fandom's chapter synopses are slices of the same text (one lineage); events only, no chapter boundary inside a volume"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters",
+     "today": "opens and shows it (vol 2 events)"
+    },
+    {
+     "cite": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%83%9F%E3%83%A5%E3%82%A6%E3%83%9F%E3%83%A5%E3%82%A6",
+     "today": "not opened in this read"
+    },
+    {
+     "cite": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_episodes",
+     "today": "opens and shows it"
+    }
+   ],
+   "value_after": {
+    "episode": 11,
+    "type": "canon",
+    "anchor": {
+     "episode": 11,
+     "chapter": 8,
+     "start_chapter": 7,
+     "chapters_adapted": "7, 8",
+     "volume": 2,
+     "source": "manual",
+     "continue_chapter": 8,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 8 partially adapted",
+     "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Studio battle with all five transformed, televised live, team introduces itself as 'Tokyo Mew Mew' - beat 4 of volume 2. ja.wikipedia flags ep 11 as manga-based. [medium] <https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters ; https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%83%9F%E3%83%A5%E3%82%A6%E3%83%9F%E3%83%A5%E3%82%A6 ; https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_episodes>"
+    },
+    "rows": [
+     {
+      "chapter": 7,
+      "extent": "whole",
+      "pages_from": 252,
+      "pages_to": 281,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "The rest of ch 7 after ep 10's glimpse of p 251 (RULES line 5): pp 252-281, read at 252 and 254 (Mint depressed at the café: 'She's so depressed.' 'Poor Mint-onēchan, na no da'), 280 ('Zacro Fujiwara is at a TV station.' 'Oh no, Onēsama is in danger.') and 281 ('Let's go over to Zacro-san... to our teammate!'). Ep 11's first half by en-WP (Minto upset, the others cheer her, Quiche goes for Zakuro); the anime restages Quiche's move as a deal with Zakuro and a trap. Not paged through."
+     },
+     {
+      "chapter": 8,
+      "extent": "whole",
+      "pages_from": 284,
+      "pages_to": 319,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Ch 8 pp 284-319, both ends read: it opens at the TV station ('So this is where Zacro-onēsama is', p 285) and closes on Zakuro's 'I don't like having friends' / 'I'll think about it.' and 'We're finally together!' (pp 318-319). Ep 11's second half (the studio battle, Zakuro agreeing to join, the live broadcast) by en-WP. Not paged through; as stored."
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "divergence",
+      "basis": null,
+      "chapters": "7",
+      "note": "In the volume summary Quiche attacks Ichigo at night and leaves saying he will get the lone Zakuro; ep 11 has him offer Zakuro a deal and trap Minto, Retasu and Bu-Ling in another dimension (en-WP's vol 2 and ep 11 summaries)."
+     }
+    ]
+   },
+   "reason_after": "Ep 11 adapts the rest of ch 7 (from p 252) and ch 8 whole, from Mint's hurt to Zakuro joining (Weeb Central's omnibus scan; en-WP's episode and volume summaries).",
+   "could_not_reach": [],
+   "for_sean": null,
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Whole is right for ch 8 (pp 284-319, both ends matched to the episode). The zone annotation is the error and retires; the episode also holds ch 7 from p 252, so START is 7."
+    }
+   ],
+   "continue_facts": "Ep 11 adapts ch 7 (from p 252) and ch 8 whole in order, finishing both; nothing is left open."
+  },
+  {
+   "ask": 7,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":13,\"type\":\"canon\",\"anchor\":{\"episode\":13,\"chapter\":10,\"start_chapter\":10,\"chapters_adapted\":\"10, plus the bell-ribbon beat grafted from ch 6\",\"volume\":3,\"source\":\"manual\",\"continue_chapter\":10,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Scene from ch 6 · Ch 10 partially adapted\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 10 'Shall We Dance?': Ichigo avoids Masaya, Pie and Tart are sent in, and Masaya explains why he called her 'Ichigo'. The episode also lands ch 6's belled cat ribbon, which the manga placed back in volume 2. ja.wikipedia flags ep 13 as manga-based. [medium] <https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters ; https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_episodes ; https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%83%9F%E3%83%A5%E3%82%A6%E3%83%9F%E3%83%A5%E3%82%A6>\"},\"rows\":[{\"chapter\":10,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":6,\"extent\":\"moved_scene\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"graft\",\"basis\":null,\"chapters\":\"6\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): The belled cat ribbon / 'all-time favourite kitty' beat from ch 6 is relocated from volume 2 to the closing scene of ep 13.\"},{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"1-10\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Eps 1-13 adapt chs 1-10 in order, but eps 5-6, 8-9 are wholly anime-original padding inserted between them (AFL types them filler and the fandom episode infoboxes record no manga counterpart).\"}]}",
+   "verdict": "change",
+   "finding": "Ch 10 is whole as stored (its two ends read, the closing kendo tournament matching ep 13's close); the zone annotation retires. The stored moved scene is in the wrong chapter: the ribbon is ch 5's last pages, so the row and the graft move from ch 6 to ch 5. read-list: `10: whole  <- \"10\"`.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://weebcentral.com/series/01J76XYCBP7AC9DQY5YJG5X8N7/Tokyo-Mew-Mew (its 'Chapter 10', images 1, 2, 35, 36, 37: https://official.lowee.us/manga/Tokyo-Mew-Mew/0010-NNN.png)",
+     "quote": "image 2: 'Tokyo Mew Mew Omnibus Volume 2'; last pages: 'Thanks... for coming to the tournament.' 'Best of luck... in the final.' 'Let's go to the gym now.'",
+     "shows": "ch 10 opens omnibus vol 2 and closes at the kendo tournament",
+     "lineage": "fan scan: the Kodansha USA Tokyo Mew Mew Omnibus edition (no group or uploader named on the page), Weeb Central (images on official.lowee.us), read 2026-12-21 through batch26/wcget.py; page numbers are the omnibus edition's printed folios"
+    },
+    {
+     "url": "https://weebcentral.com/series/01J76XYCBP7AC9DQY5YJG5X8N7/Tokyo-Mew-Mew (its 'Chapter 5', images 35, 36, 37: https://official.lowee.us/manga/Tokyo-Mew-Mew/0005-NNN.png)",
+     "quote": "'Because you're my kitty.' 'Just kidding.' 'Let's go home.' 'My first present from Aoyama-kun!' 'I'll never take it off... ever!'",
+     "shows": "the ribbon closes ch 5",
+     "lineage": "fan scan: the Kodansha USA Tokyo Mew Mew Omnibus edition (no group or uploader named on the page), Weeb Central (images on official.lowee.us), read 2026-12-21 through batch26/wcget.py; page numbers are the omnibus edition's printed folios"
+    },
+    {
+     "url": "https://weebcentral.com/series/01J76XYCBP7AC9DQY5YJG5X8N7/Tokyo-Mew-Mew (its 'Chapter 6', images 2: https://official.lowee.us/manga/Tokyo-Mew-Mew/0006-NNN.png)",
+     "quote": "'Aoyama-kun told me, meow!' '\"You're my kitty.\"'",
+     "shows": "ch 6 opens after the ribbon, on its aftermath",
+     "lineage": "fan scan: the Kodansha USA Tokyo Mew Mew Omnibus edition (no group or uploader named on the page), Weeb Central (images on official.lowee.us), read 2026-12-21 through batch26/wcget.py; page numbers are the omnibus edition's printed folios"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_episodes",
+     "quote": "Quiche retreats and Masaya apologizes to Mew Ichigo for calling her \"Ichigo\" ... Later, he thanks Ichigo for coming to cheer for him and ties a bell collar around her neck so she cannot run from him anymore.",
+     "shows": "ep 13's close: the tournament thanks and the bell collar (events only)",
+     "lineage": "en.wikipedia, read through the MediaWiki API (action=parse, wikitext), 2026-12-21; the fandom's episode pages for eps 4, 10, 13 copy this text verbatim (one lineage)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters",
+     "quote": "Ichigo reunites with Masaya who is angry at her because he could not find her and was worried. After she apologizes he notices she has lost her choker, so he ties a belled cat ribbon taken from a stray cat around her neck",
+     "shows": "the ribbon follows the reunion after the zoo attack, which is ch 5 (events only)",
+     "lineage": "en.wikipedia's volume summaries, read through the MediaWiki API, 2026-12-21; the fandom's chapter synopses are slices of the same text (one lineage); events only, no chapter boundary inside a volume"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters",
+     "today": "opens and shows it (vol 2 and vol 3 events)"
+    },
+    {
+     "cite": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_episodes",
+     "today": "opens and shows it"
+    },
+    {
+     "cite": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%83%9F%E3%83%A5%E3%82%A6%E3%83%9F%E3%83%A5%E3%82%A6",
+     "today": "not opened in this read"
+    }
+   ],
+   "value_after": {
+    "episode": 13,
+    "type": "canon",
+    "anchor": {
+     "episode": 13,
+     "chapter": 10,
+     "start_chapter": 10,
+     "chapters_adapted": "10",
+     "volume": 3,
+     "source": "manual",
+     "continue_chapter": 10,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Scene from ch 6 · Ch 10 partially adapted",
+     "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 10 'Shall We Dance?': Ichigo avoids Masaya, Pie and Tart are sent in, and Masaya explains why he called her 'Ichigo'. The episode also lands ch 6's belled cat ribbon, which the manga placed back in volume 2. ja.wikipedia flags ep 13 as manga-based. [medium] <https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters ; https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_episodes ; https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%83%9F%E3%83%A5%E3%82%A6%E3%83%9F%E3%83%A5%E3%82%A6>"
+    },
+    "rows": [
+     {
+      "chapter": 10,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Ch 10 opens omnibus volume 2 (its title page is WC's image 2) and closes at the kendo tournament: 'Ichigo!' 'Are you all right?' ... 'Thanks... for coming to the tournament.' / 'Best of luck... in the final.' 'Let's go to the gym now.' (its last three pages). Ep 13 ends the same way (en-WP: 'he thanks Ichigo for coming to cheer for him'); en-WP's vol 3 summary gives the chapter's beats in the episode's order (she avoids him, the attack, his 'Ichigo' explanation). The attacker is Pie in the chapter, Quiche in the episode. Ends read; not paged through; as stored."
+     },
+     {
+      "chapter": 5,
+      "extent": "moved_scene",
+      "pages_from": 215,
+      "pages_to": 217,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "main_story",
+      "placement": "out_of_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "The belled ribbon is ch 5's closing beat, not ch 6's: WC's 'Chapter 5' ends on 'Because you're my kitty.', 'Just kidding.' 'Let's go home.' and 'My first present from Aoyama-kun! I'll never take it off... ever!' (its last three images), and ch 6 opens on Ichigo's 'Aoyama-kun told me, meow!' / '\"You're my kitty.\"'. Pages 215-217 are worked out from the printed folio 247 on ch 6's image 30, no folio read on these pages (best estimate). Ep 13 ties the bell collar on her at its close (en-WP), eight episodes after ep 4 told the rest of the zoo day: a scene moved here, first shown here, carrying a story beat (his gift and its words), out of the source's order."
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "graft",
+      "basis": null,
+      "chapters": "5",
+      "note": "REPLACES the stored graft {6}: the belled ribbon and 'you're my kitty' close ch 5 (omnibus pp 215-217 by best estimate; ch 6 opens on Ichigo's joy at it), not ch 6. Ep 13 relocates it to its closing scene."
+     }
+    ]
+   },
+   "reason_after": "Ep 13 adapts ch 10 whole and moves ch 5's closing ribbon scene (pp 215-217) to its end (Weeb Central's omnibus scan; en-WP's episode and volume summaries).",
+   "could_not_reach": [],
+   "for_sean": null,
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Whole is right for ch 10 (both ends read and matched to ep 13). The zone annotation is the error and retires. Out of the ask's question: the moved scene is ch 5's, not ch 6's."
+    }
+   ],
+   "continue_facts": "Ep 13 adapts ch 10 whole in order, finishing it; ch 5's ribbon scene shown here is a moved scene and does not move the point."
+  },
+  {
+   "ask": 8,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":26,\"type\":\"canon\",\"anchor\":{\"episode\":26,\"chapter\":15,\"start_chapter\":15,\"chapters_adapted\":\"15\",\"volume\":4,\"source\":\"manual\",\"continue_chapter\":18,\"continue_kind\":\"walk\",\"continue_source\":\"manual\",\"continue_note\":\"CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 18 — ch 16-17 already adapted (eps 17-18); the anime jumps back: ep 27 opens at ch 16 | was 16 [parity]: C2 parity — ep 27 starts ch 16 (its confession scene). Same standing gap: ch 11 never adapted, chs 12-13 held back to ep 28. C3: a reader arriving at ch 16 finds its Blue Knight half already animated at ep 17.\",\"note\":\"research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Ch 15 'Tokyo Tower Tales' (fandom vol-4 page; en-WP prints 'Tokyo Power Tales', a typo) = the tower cocoon / waiburn battle end to end, closing on Ichigo late for Masaya — the hinge into ch 16. The 'two independent sources' are one lineage (the fandom vol synopses copy en-WP) → medium, per the verifier. [medium] <scripts/ingest/research/batch19/out/tokyo-mew-mew.json ; scripts/ingest/research/batch19/verify/b5b-x-seiya-mewmew.md>\"},\"rows\":[{\"chapter\":15,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"abridged\",\"basis\":null,\"chapters\":\"11\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 11 (TokyoPop 'Cruise Control' - Pie attacking a cruise ship) has no counterpart anywhere in the 52-episode run; no episode summary on en.wikipedia or the fandom wiki contains a ship attack. Treat it as permanently skipped.\"},{\"kind\":\"divergence\",\"basis\":null,\"chapters\":\"15\",\"note\":\"research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): The tower battle's resolution is rewritten: in ch 15 MINT senses the mew aqua at the top, flies up for it and gains a new power that clears the dust, and the five finish the waiburn together; the anime gives the finish to Ichigo with the anime-original Mew Aqua Rod and adds Quiche siphoning mew aqua into the alien dimension, partly revealing Deep Blue — a hook the manga does not have here.\"},{\"kind\":\"rearranged\",\"basis\":null,\"chapters\":\"12-17\",\"note\":\"research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): A41 SETTLED REORDER (Sean 2026-08-27): the anime front-loads ch 16's Blue Knight debut (ep 17) and ch 17 (ep 18), then backfills volume 4 and the vol-3 cat arc out of order — eps 25 → 14, 26 → 15, 27 → 16 (the confession pages, first-time), 28 → 12-13 — and later ch 19 at ep 38, ch 18 at ep 40; the END sequence is non-monotone by design (…17 → 16, 18 → 17, 25 → 14, 26 → 15, 27 → 16, 28 → 13, 36 → 21, 38 → 19, 40 → 18…). Ch 11 'Cruise Control' is never adapted. The verifier REFUTED demoting eps 17/18 to restore monotonicity: 28 → 13 is a back-jump regardless.\"}]}",
+   "verdict": "change",
+   "finding": "Neither value: ch 15 does not end where ep 26 does. The chapter closes on the rain reunion and Masaya's 'I love you' (pp 247-249), which ep 27 opens on, so ep 26 leaves ch 15 open and the rule, read from corrected rows, gives 15 (C1: the next episode starts in it). The hand-set 18 also rested on ch 16 being adapted by ep 17, which holds only its Blue Knight debut. The stored rows at fault are ep 26's ch 15 (whole, now a part) and ep 27's (no ch 15 row): see the repair. read-list: `15: part (a share)  <- \"15 (opening: the Tokyo Tower battle through Ichigo's rush to the meeting place, before the rain reunion at p.247)\"`.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://weebcentral.com/series/01J76XYCBP7AC9DQY5YJG5X8N7/Tokyo-Mew-Mew (its 'Chapter 16', images 1, 2, 37, 38, 39 (40 does not exist): https://official.lowee.us/manga/Tokyo-Mew-Mew/0016-NNN.png)",
+     "quote": "image 1: the Mews at Tokyo Tower in the dust (color opener); p 247: the hug; next: 'I've been waiting...' '...for you.'; last image: 'I love you.'",
+     "shows": "ch 15 opens on the tower and closes on the rain reunion and the confession",
+     "lineage": "fan scan: the Kodansha USA Tokyo Mew Mew Omnibus edition (no group or uploader named on the page), Weeb Central (images on official.lowee.us), read 2026-12-21 through batch26/wcget.py; page numbers are the omnibus edition's printed folios"
+    },
+    {
+     "url": "https://weebcentral.com/series/01J76XYCBP7AC9DQY5YJG5X8N7/Tokyo-Mew-Mew (its 'Chapter 15', images 3: https://official.lowee.us/manga/Tokyo-Mew-Mew/0015-NNN.png)",
+     "quote": "'To experiment...' 'This isn't a kiss.' 'It's not a kiss.'",
+     "shows": "title test: WC's 'Chapter 15' is our ch 14 'Kiss and Tell', so WC's 16 is our 15",
+     "lineage": "fan scan: the Kodansha USA Tokyo Mew Mew Omnibus edition (no group or uploader named on the page), Weeb Central (images on official.lowee.us), read 2026-12-21 through batch26/wcget.py; page numbers are the omnibus edition's printed folios"
+    },
+    {
+     "url": "https://web.archive.org/web/20041025031332/http://www.tv-aichi.co.jp:80/mewmew/kako/052/index26.html",
+     "quote": "……蒼の騎士が現れ、ミュウイチゴを救った！……誕生した新しい武器、ミュウアクアロッドで、キッシュたちを追い払ったミュウイチゴは、青山くんとの待ち合わせ場所に急ぐのだった。",
+     "shows": "ep 26 ends on Ichigo hurrying to the meeting place (events only)",
+     "lineage": "archive of www.tv-aichi.co.jp (the broadcaster's back-number synopsis), captured 2004-10-25, page gone (the live address answers 404; tv-aichi.co.jp's robots file allows all); events only, no chapter numbers"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_episodes",
+     "quote": "(ep 26) Ichigo returns to normal and rushes to their agreed upon meeting place. (ep 27) Hours late, Ichigo arrives at the meeting place. At first, she thinks Masaya has left, but he appears near her and tells her that he was waiting for her and that he loves her.",
+     "shows": "the reunion opens ep 27 (events only)",
+     "lineage": "en.wikipedia, read through the MediaWiki API (action=parse, wikitext), 2026-12-21; the fandom's episode pages for eps 4, 10, 13 copy this text verbatim (one lineage)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/batch19/out/tokyo-mew-mew.json",
+     "today": "not a page (a repo file): its ep-26 anchor rests on titles and volume summaries, never on pages"
+    },
+    {
+     "cite": "scripts/ingest/research/batch19/verify/b5b-x-seiya-mewmew.md",
+     "today": "not a page (a repo file)"
+    }
+   ],
+   "value_after": {
+    "episode": 26,
+    "type": "canon",
+    "anchor": {
+     "episode": 26,
+     "chapter": 15,
+     "start_chapter": 15,
+     "chapters_adapted": "15 (opening: the Tokyo Tower battle through Ichigo's rush to the meeting place, before the rain reunion at p.247)",
+     "volume": 4,
+     "source": "manual",
+     "continue_chapter": 18,
+     "continue_kind": "walk",
+     "continue_source": "manual",
+     "continue_note": "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 18 — ch 16-17 already adapted (eps 17-18); the anime jumps back: ep 27 opens at ch 16 | was 16 [parity]: C2 parity — ep 27 starts ch 16 (its confession scene). Same standing gap: ch 11 never adapted, chs 12-13 held back to ep 28. C3: a reader arriving at ch 16 finds its Blue Knight half already animated at ep 17.",
+     "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Ch 15 'Tokyo Tower Tales' (fandom vol-4 page; en-WP prints 'Tokyo Power Tales', a typo) = the tower cocoon / waiburn battle end to end, closing on Ichigo late for Masaya — the hinge into ch 16. The 'two independent sources' are one lineage (the fandom vol synopses copy en-WP) → medium, per the verifier. [medium] <scripts/ingest/research/batch19/out/tokyo-mew-mew.json ; scripts/ingest/research/batch19/verify/b5b-x-seiya-mewmew.md>"
+    },
+    "rows": [
+     {
+      "chapter": 15,
+      "extent": "partially_adapted",
+      "pages_from": 211,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Ch 15 (WC's 'Chapter 16'; omnibus 2 pp 211-249) opens on the Mews at Tokyo Tower in the dust and closes on the rain reunion: 'I've been waiting... for you.', the hug (p 247) and Masaya's 'I love you.' (p 249, the last image). Ep 26 runs the tower battle and ends as Ichigo rushes to the meeting place (TV Aichi: 「青山くんとの待ち合わせ場所に急ぐのだった」); ep 27 opens on the reunion (en-WP: 'he appears near her and tells her that he was waiting for her and that he loves her'). So this row is the chapter up to the reunion; where between the battle and p 247 the rush falls was not read."
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "abridged",
+      "basis": null,
+      "chapters": "11",
+      "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 11 (TokyoPop 'Cruise Control' - Pie attacking a cruise ship) has no counterpart anywhere in the 52-episode run; no episode summary on en.wikipedia or the fandom wiki contains a ship attack. Treat it as permanently skipped."
+     },
+     {
+      "kind": "divergence",
+      "basis": null,
+      "chapters": "15",
+      "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): The tower battle's resolution is rewritten: in ch 15 MINT senses the mew aqua at the top, flies up for it and gains a new power that clears the dust, and the five finish the waiburn together; the anime gives the finish to Ichigo with the anime-original Mew Aqua Rod and adds Quiche siphoning mew aqua into the alien dimension, partly revealing Deep Blue — a hook the manga does not have here."
+     },
+     {
+      "kind": "rearranged",
+      "basis": null,
+      "chapters": "12-17",
+      "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): A41 SETTLED REORDER (Sean 2026-08-27): the anime front-loads ch 16's Blue Knight debut (ep 17) and ch 17 (ep 18), then backfills volume 4 and the vol-3 cat arc out of order — eps 25 → 14, 26 → 15, 27 → 16 (the confession pages, first-time), 28 → 12-13 — and later ch 19 at ep 38, ch 18 at ep 40; the END sequence is non-monotone by design (…17 → 16, 18 → 17, 25 → 14, 26 → 15, 27 → 16, 28 → 13, 36 → 21, 38 → 19, 40 → 18…). Ch 11 'Cruise Control' is never adapted. The verifier REFUTED demoting eps 17/18 to restore monotonicity: 28 → 13 is a back-jump regardless."
+     },
+     {
+      "kind": "partial",
+      "basis": null,
+      "chapters": "15",
+      "note": "Ep 26 takes ch 15 to Ichigo's rush to the meeting place; the chapter's closing rain reunion (omnibus pp 247-249: 'I've been waiting... for you', the hug, 'I love you') opens ep 27."
+     }
+    ]
+   },
+   "reason_after": "Ep 26 adapts ch 15 from the tower battle to Ichigo's rush; the chapter's closing rain reunion and 'I love you' (pp 247-249) open ep 27 (Weeb Central's omnibus scan; TV Aichi's ep 26; en-WP's eps 26-27).",
+   "could_not_reach": [],
+   "for_sean": null,
+   "answers": [
+    {
+     "question": 1,
+     "answer": "The pages support neither 18 nor 16: ep 26 leaves ch 15 open (its closing reunion, pp 247-249, opens ep 27), so with the rows corrected the rule gives 15. Wrong stored rows: ep 26's ch 15 'whole' (a part) and ep 27's missing ch 15 part; the hand-set 18 also counted ch 16 as adapted at ep 17, which holds only its Blue Knight half."
+    }
+   ],
+   "continue_facts": "Ep 26 adapts ch 15 in order up to Ichigo's rush to the meeting and leaves it open: the closing reunion (pp 247-249) is first shown in ep 27, which starts in ch 15."
+  },
+  {
+   "ask": 9,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":38,\"type\":\"canon\",\"anchor\":{\"episode\":38,\"chapter\":20,\"start_chapter\":19,\"chapters_adapted\":\"19 (closing beats, pp 102-107: Kish carried off, 'He saw all of it', Masaya's 'I knew you were a Mew Mew'), 20 (pp 108-121: the title page, 'I'd play along' / 'I LOVE YOU' pp 118-119, 'our little secret' pp 120-121)\",\"volume\":5,\"source\":\"manual\",\"continue_chapter\":22,\"continue_kind\":\"walk\",\"continue_source\":\"manual\",\"continue_note\":\"CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 22 — ch 21 already adapted (ep 36); the anime jumps back: ep 40 opens at ch 18 | was 18 [parity]: research-tier batch 20 wave 4 (2026-08-28, the standing lies; verified R24, Sean ruled): UNCHANGED by the repair - the stored value is right and stays right. C2/C3 parity: the next episode carrying source pages is ep 40, which starts ch 18 'Rescue Mission' (stored anchor 40 -> 18 [18]); ep 39 is filler. With ep 38 the reader has seen chs 1-10, 12-17, 19 and 20's opening; ch 18 is the one remaining unseen chapter before the anime moves on, and it arrives at ep 40, so resume at 18 and skip forward past chs 19-21 on arrival (they are already animated at eps 36 / 38 / 41). The standing hole is unc\",\"note\":\"research-tier batch 20 wave 4 (2026-08-28, the standing lies; verified R24, Sean ruled): REPAIR 19 → 20 [20] v5 (Sean 2026-08-28): ep 38's payload straddles the chapter boundary — ch 19 pp 102-107 + ch 20 pp 108-121 on the TokyoPop vol-5 scan read on the leaves (folios 77/109/112/125 + the TOC fix the page formula; the verifier re-checked every quoted line) and TV Aichi's archived synopsis + en-WP's ep-38 summary ('He pretended not to know' = ch 20 p 118 only). Ch 20's pages are FIRST-TIME here (ep 36 carries the chapter's tail, pp ~135-147; ep 37 nothing) → the anchor + rearranged {19-20} under 'pages, not numbers'. START 20 under A10: ch 19's counterpart pages are three (103, 106-107), a leading fragment — the hxh-80 shape; 19 stays in chapters_adapted and the tie. [high] <scripts/ingest/research/batch20/out/tokyo-mew-mew-w4.json ; scripts/ingest/research/batch20/verify/tokyo-mew-mew-w4.md> | RM101 (2026-12-20): START and END read from the chapter rows, at any size (A10, A47 ruled again; my call 5 of RM81 wave 2)\"},\"rows\":[{\"chapter\":19,\"extent\":\"partially_adapted\",\"pages_from\":102,\"pages_to\":107,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":20,\"extent\":\"partially_adapted\",\"pages_from\":108,\"pages_to\":121,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"abridged\",\"basis\":null,\"chapters\":\"11\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 11 (TokyoPop 'Cruise Control' - Pie attacking a cruise ship) has no counterpart anywhere in the 52-episode run; no episode summary on en.wikipedia or the fandom wiki contains a ship attack. Treat it as permanently skipped.\"},{\"kind\":\"divergence\",\"basis\":null,\"chapters\":\"19\",\"note\":\"research-tier batch 20 wave 4 (2026-08-28, the standing lies; verified R24, Sean ruled): The reveal is relocated wholesale: in ch 19 Masaya learns the truth because Kish attacks their lunch date and Ichigo is forced to transform in front of him; the anime moves the confession to a hospital bedside (TV Aichi's synopsis: 'Kish's attack … Ichigo hospitalised … Masaya's confession … the two promise to keep it their secret') — the beats are ch 19's and ch 20's, the staging is the anime's.\"},{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"19-20\",\"note\":\"research-tier batch 20 wave 4 (2026-08-28, the standing lies; verified R24, Sean ruled): REPLACES the stored `partial {19}`. Ep 38 takes only the closing pages of ch 19 (pp 102-107) and only the opening scene of ch 20 (pp 108-121). Ch 19's body - the lunch date, Kish's attack and the forced mid-fight transformation, pp 76-101 - is not animated as written (see the divergence note); ch 20's remainder - Ichigo's 'that's not my only secret' cat explanation and the hug (pp 122-124), the aliens' 'Deep Blue will be awake soon' (p 125), the lunch epilogue (pp 126-127), the date with Ichigo's parents (pp 128-133) and the cat/Alto tail (pp ~134-147) - is either at ep 36 or nowhere. Neither synopsis places pp 122-127 in ep 38, so they are left uncited.\"},{\"kind\":\"rearranged\",\"basis\":null,\"chapters\":\"19-20\",\"note\":\"research-tier batch 20 wave 4 (2026-08-28, the standing lies; verified R24, Sean ruled): REPLACES the stored rearranged {19} (batch 19). A41 settled reorder, 'pages, not numbers': ch 20 is split across two episodes in REVERSE order — ep 36 carries its TAIL (pp ~135-147: cat-Ichigo, Tart, Alto, 'Ryou?!'; pp 128-133, the parents' date, are in no episode) and ep 38 its opening (pp 108-121), first-time; ep 38 also closes ch 19 (pp 102-107). The anchor is 20 [20].\"}]}",
+   "verdict": "change",
+   "finding": "The anchor stands (20 [19], v5): today's omnibus scan shows ch 19 closing on 'He saw everything', the kiss and 'I already knew... about you being a Mew Mew', and ch 20 opening on the confession and 'this is OUR secret', each matched to TV Aichi's and en-WP's ep 38. The change is to the rows only: ch 19's short piece carries the story (turning point) and both pieces stand out of order. On the continue the pages support the rule's 21 over the hand-set 22: ch 21's red-tide half (pp 22-38 in TokyoPop vol 6) is first shown at ep 41, so ep 36 did not finish ch 21.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://weebcentral.com/series/01J76XYCBP7AC9DQY5YJG5X8N7/Tokyo-Mew-Mew (its 'Chapter 21', images 28, 29, 30 (31-34 do not exist): https://official.lowee.us/manga/Tokyo-Mew-Mew/0021-NNN.png)",
+     "quote": "'He saw everything...' '...the fighting... my transformation... everything.' '...all over now.' ... 'I'm sorry.' 'I already knew...' 'I knew about it.' '...about you being a Mew Mew.'",
+     "shows": "ch 19's closing pages",
+     "lineage": "fan scan: the Kodansha USA Tokyo Mew Mew Omnibus edition (no group or uploader named on the page), Weeb Central (images on official.lowee.us), read 2026-12-21 through batch26/wcget.py; page numbers are the omnibus edition's printed folios"
+    },
+    {
+     "url": "https://weebcentral.com/series/01J76XYCBP7AC9DQY5YJG5X8N7/Tokyo-Mew-Mew (its 'Chapter 22', images 1, 2, 11, 12, 13, 14: https://official.lowee.us/manga/Tokyo-Mew-Mew/0022-NNN.png)",
+     "quote": "image 1: color opener; 'I already knew... about you being a Mew Mew.'; 'I'll pretend I know nothing about it. That's what I've decided.'; '...I still love you.'; 'Sorry to keep you in the dark.' ... 'From now on... this is OUR secret.'",
+     "shows": "ch 20's opening scene, lining up with batch 20's TokyoPop read (calibration)",
+     "lineage": "fan scan: the Kodansha USA Tokyo Mew Mew Omnibus edition (no group or uploader named on the page), Weeb Central (images on official.lowee.us), read 2026-12-21 through batch26/wcget.py; page numbers are the omnibus edition's printed folios"
+    },
+    {
+     "url": "https://web.archive.org/web/20051001061446/http://www.tv-aichi.co.jp:80/mewmew/kako/052/index38.html",
+     "quote": "だが目覚めた青山くんは、いちごの正体に前から気付いていたと話す。それでもなお好きだという青山くんの告白にうれし涙をながすいちご。これからは、２人の秘密にしようと約束するのだった。",
+     "shows": "ep 38: he knew, he still loves her, their secret (events only)",
+     "lineage": "archive of www.tv-aichi.co.jp (the broadcaster's back-number synopsis), captured 2005-10-01, page gone (the live address answers 404; tv-aichi.co.jp's robots file allows all); events only, no chapter numbers"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_episodes",
+     "quote": "Masaya tells her that he already knew, and that it does not bother him. He pretended not to know because it was what she seemed to want.",
+     "shows": "ep 38's beats from ch 19's close and ch 20's opening (events only)",
+     "lineage": "en.wikipedia, read through the MediaWiki API (action=parse, wikitext), 2026-12-21; the fandom's episode pages for eps 4, 10, 13 copy this text verbatim (one lineage)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/batch20/out/tokyo-mew-mew-w4.json",
+     "today": "not a page (a repo file); its page read is confirmed today on another edition's scan"
+    },
+    {
+     "cite": "scripts/ingest/research/batch20/verify/tokyo-mew-mew-w4.md",
+     "today": "not a page (a repo file)"
+    },
+    {
+     "cite": "https://web.archive.org/web/20051001061446/http://www.tv-aichi.co.jp:80/mewmew/kako/052/index38.html",
+     "today": "opens and shows it"
+    }
+   ],
+   "value_after": {
+    "episode": 38,
+    "type": "canon",
+    "anchor": {
+     "episode": 38,
+     "chapter": 20,
+     "start_chapter": 19,
+     "chapters_adapted": "19 (closing beats, pp 102-107: Kish carried off, 'He saw all of it', Masaya's 'I knew you were a Mew Mew'), 20 (pp 108-121: the title page, 'I'd play along' / 'I LOVE YOU' pp 118-119, 'our little secret' pp 120-121)",
+     "volume": 5,
+     "source": "manual",
+     "continue_chapter": 22,
+     "continue_kind": "walk",
+     "continue_source": "manual",
+     "continue_note": "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 22 — ch 21 already adapted (ep 36); the anime jumps back: ep 40 opens at ch 18 | was 18 [parity]: research-tier batch 20 wave 4 (2026-08-28, the standing lies; verified R24, Sean ruled): UNCHANGED by the repair - the stored value is right and stays right. C2/C3 parity: the next episode carrying source pages is ep 40, which starts ch 18 'Rescue Mission' (stored anchor 40 -> 18 [18]); ep 39 is filler. With ep 38 the reader has seen chs 1-10, 12-17, 19 and 20's opening; ch 18 is the one remaining unseen chapter before the anime moves on, and it arrives at ep 40, so resume at 18 and skip forward past chs 19-21 on arrival (they are already animated at eps 36 / 38 / 41). The standing hole is unc",
+     "note": "research-tier batch 20 wave 4 (2026-08-28, the standing lies; verified R24, Sean ruled): REPAIR 19 → 20 [20] v5 (Sean 2026-08-28): ep 38's payload straddles the chapter boundary — ch 19 pp 102-107 + ch 20 pp 108-121 on the TokyoPop vol-5 scan read on the leaves (folios 77/109/112/125 + the TOC fix the page formula; the verifier re-checked every quoted line) and TV Aichi's archived synopsis + en-WP's ep-38 summary ('He pretended not to know' = ch 20 p 118 only). Ch 20's pages are FIRST-TIME here (ep 36 carries the chapter's tail, pp ~135-147; ep 37 nothing) → the anchor + rearranged {19-20} under 'pages, not numbers'. START 20 under A10: ch 19's counterpart pages are three (103, 106-107), a leading fragment — the hxh-80 shape; 19 stays in chapters_adapted and the tie. [high] <scripts/ingest/research/batch20/out/tokyo-mew-mew-w4.json ; scripts/ingest/research/batch20/verify/tokyo-mew-mew-w4.md> | RM101 (2026-12-20): START and END read from the chapter rows, at any size (A10, A47 ruled again; my call 5 of RM81 wave 2)"
+    },
+    "rows": [
+     {
+      "chapter": 19,
+      "extent": "partially_adapted",
+      "pages_from": 102,
+      "pages_to": 107,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "turning_point",
+      "placement": "out_of_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Ch 19's closing pages (TokyoPop vol 5 pp 102-107, batch 20's folio read; read again today in the omnibus as WC 'Chapter 21' images 28-30, spreads, its last three): 'He saw everything... the fighting... my transformation... everything.' / '...all over now.', the kiss spread, and 'I'm sorry. I already knew... I knew about it... about you being a Mew Mew.' The weight: about six pages, and they carry the story: Masaya revealing he knew is the episode's title beat (「秘密の消えた夜」) and TV Aichi's (「いちごの正体に前から気付いていたと話す」), en-WP's ('Masaya tells her that he already knew'). A part at any size, so it is the START (A10). The chapter's body (the lunch-date attack and the forced transformation) is not animated as written. Out of order: it airs after ep 36 took ch 20's tail and ch 21's first half."
+     },
+     {
+      "chapter": 20,
+      "extent": "partially_adapted",
+      "pages_from": 108,
+      "pages_to": 121,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "out_of_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Ch 20's opening scene (TokyoPop vol 5 pp 108-121, batch 20's folio read; read again today in the omnibus, WC 'Chapter 22' images 1-2 and 11-14): 'I'll pretend I know nothing about it.' (en-WP: 'He pretended not to know'), '...I still love you.' (TV Aichi: 「それでもなお好きだという青山くんの告白」) and 'From now on... this is OUR secret.' (「２人の秘密にしよう」). First shown here; the chapter's tail was ep 36's."
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "abridged",
+      "basis": null,
+      "chapters": "11",
+      "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 11 (TokyoPop 'Cruise Control' - Pie attacking a cruise ship) has no counterpart anywhere in the 52-episode run; no episode summary on en.wikipedia or the fandom wiki contains a ship attack. Treat it as permanently skipped."
+     },
+     {
+      "kind": "divergence",
+      "basis": null,
+      "chapters": "19",
+      "note": "research-tier batch 20 wave 4 (2026-08-28, the standing lies; verified R24, Sean ruled): The reveal is relocated wholesale: in ch 19 Masaya learns the truth because Kish attacks their lunch date and Ichigo is forced to transform in front of him; the anime moves the confession to a hospital bedside (TV Aichi's synopsis: 'Kish's attack … Ichigo hospitalised … Masaya's confession … the two promise to keep it their secret') — the beats are ch 19's and ch 20's, the staging is the anime's."
+     },
+     {
+      "kind": "partial",
+      "basis": null,
+      "chapters": "19-20",
+      "note": "research-tier batch 20 wave 4 (2026-08-28, the standing lies; verified R24, Sean ruled): REPLACES the stored `partial {19}`. Ep 38 takes only the closing pages of ch 19 (pp 102-107) and only the opening scene of ch 20 (pp 108-121). Ch 19's body - the lunch date, Kish's attack and the forced mid-fight transformation, pp 76-101 - is not animated as written (see the divergence note); ch 20's remainder - Ichigo's 'that's not my only secret' cat explanation and the hug (pp 122-124), the aliens' 'Deep Blue will be awake soon' (p 125), the lunch epilogue (pp 126-127), the date with Ichigo's parents (pp 128-133) and the cat/Alto tail (pp ~134-147) - is either at ep 36 or nowhere. Neither synopsis places pp 122-127 in ep 38, so they are left uncited."
+     },
+     {
+      "kind": "rearranged",
+      "basis": null,
+      "chapters": "19-20",
+      "note": "research-tier batch 20 wave 4 (2026-08-28, the standing lies; verified R24, Sean ruled): REPLACES the stored rearranged {19} (batch 19). A41 settled reorder, 'pages, not numbers': ch 20 is split across two episodes in REVERSE order — ep 36 carries its TAIL (pp ~135-147: cat-Ichigo, Tart, Alto, 'Ryou?!'; pp 128-133, the parents' date, are in no episode) and ep 38 its opening (pp 108-121), first-time; ep 38 also closes ch 19 (pp 102-107). The anchor is 20 [20]."
+     }
+    ]
+   },
+   "reason_after": "Ep 38 adapts ch 19's closing pages (102-107, story-carrying, the START) and ch 20's opening scene (108-121), both out of order (Weeb Central's omnibus scan read today, batch 20's TokyoPop folio read; TV Aichi; en-WP).",
+   "could_not_reach": [
+    {
+     "before": "https://archive.org/details/manga_Tokyo_Mew_Mew (batch 20's cite)",
+     "refused": "https://archive.org/ (not requested: its record in docs/read-from.md reads 'lending only', a closed door)",
+     "would_show": "the TokyoPop vol 5 folios 102-121; read today on the omnibus edition instead"
+    }
+   ],
+   "for_sean": "Yours (a rule question): ch 20's head is first shown at ep 38 after its tail at ep 36, with pp 122-133 in no episode; say whether the walk treats ch 20 as finished at ep 36 or open after ep 38.",
+   "answers": [
+    {
+     "question": 1,
+     "answer": "The rule's 21 is what the pages support: ep 38 closes ch 19 (its last pages) and holds ch 20's opening, and ch 21 was not finished by ep 36 (its red-tide half is first shown at ep 41), so 22 is wrong. No stored row of ep 38 is wrong; the hand-set note's 'ch 21 already adapted (ep 36)' is. A question for the rule, yours: ch 20's pp 122-133 are placed by no episode, so whether the walk counts ch 20 finished at ep 36 (its tail) or open after ep 38 is the rule's reading, not the pages'."
+    },
+    {
+     "question": 2,
+     "answer": "The short piece is ch 19's closing pages, TokyoPop vol 5 pp 102-107 (three spreads in the omnibus): 'He saw everything', the kiss, and 'I already knew... about you being a Mew Mew'. Weight: it carries the story, a turning point: Masaya's 'I already knew' is the beat the episode is titled for and that both episode texts name. So it is a part and it is the START (19), as stored."
+    }
+   ],
+   "continue_facts": "Ep 38 finishes ch 19 (its last pages, out of order) and holds ch 20's opening (pp 108-121); ch 20's pp 122-133 are placed by no episode, and ch 21's red-tide half is still to come (ep 41)."
+  },
+  {
+   "ask": 10,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":40,\"type\":\"canon\",\"anchor\":{\"episode\":40,\"chapter\":18,\"start_chapter\":18,\"chapters_adapted\":\"18 (Rescue Mission — Pudding trapped under Tokyo Dome with Tart)\",\"volume\":5,\"source\":\"manual\",\"continue_chapter\":18,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 18 partially adapted\",\"note\":\"research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Batch 17's parked value, ruled in with the A41 regime (Sean 2026-08-27): ch 18 'Rescue Mission' — Pudding trapped under the Tokyo Dome with Tart, the candy, 'Taru-taru', the trees holding the dome up (batch-17 verdict, partial{18} on 40); the last of the vol-4/5 backfills, behind ep 36's ch 21. [medium] <scripts/ingest/research/batch19/out/tokyo-mew-mew.json ; scripts/ingest/research/batch19/verify/b5b-x-seiya-mewmew.md>\"},\"rows\":[{\"chapter\":18,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"abridged\",\"basis\":null,\"chapters\":\"11\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 11 (TokyoPop 'Cruise Control' - Pie attacking a cruise ship) has no counterpart anywhere in the 52-episode run; no episode summary on en.wikipedia or the fandom wiki contains a ship attack. Treat it as permanently skipped.\"},{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"18\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 18 'Rescue Mission' - Pudding trapped under the Tokyo Dome with Tart, the candy, 'Taru-taru', and the trees grown to hold the dome up. Backfill behind ep 36's ch 21, hence an annotation rather than an anchor.\"},{\"kind\":\"rearranged\",\"basis\":null,\"chapters\":\"18\",\"note\":\"research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): A41 settled reorder (Sean 2026-08-27): ch 18 'Rescue Mission' (Pudding under the Tokyo Dome with Tart) lands at ep 40, the last of the vol-4/5 backfills behind ep 36's ch 21 (batch 17's parked value, anchored).\"}]}",
+   "verdict": "change",
+   "finding": "The annotation is right and the row is wrong: ch 18 opens on the aliens' hostage plan and closes on Ichigo's 'Akasaka-san is Blue Knight?!', neither of which an ep-40 text carries, so ep 40 holds one stretch (the Dome story), a part. The partial annotation stays with a true note (its old reason, 'hence an annotation rather than an anchor', is stale), and a divergence is added. read-list: `18: part (a share)  <- \"18 (a part: Pudding and Tart under the Tokyo Dome, the candy, the Dome held up)\"`.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://weebcentral.com/series/01J76XYCBP7AC9DQY5YJG5X8N7/Tokyo-Mew-Mew (its 'Chapter 20', images 3, 5, 11, 37: https://official.lowee.us/manga/Tokyo-Mew-Mew/0020-NNN.png)",
+     "quote": "p 34: 'But not this time! They'll be useless if we take their members hostage!' 'Okay, I'll keep my eye on Pudding.'; 'Pudding is nowhere to be found...' 'We're going to Tokyo Dome.'; 'This is for you, Noda.' 'You can't kill me, Noda.'; last image: 'That wound on his left shoulder...' 'Blue Knight had the same.' '...Akasaka-san is Blue Knight?!'",
+     "shows": "ch 18's opening, middle and close",
+     "lineage": "fan scan: the Kodansha USA Tokyo Mew Mew Omnibus edition (no group or uploader named on the page), Weeb Central (images on official.lowee.us), read 2026-12-21 through batch26/wcget.py; page numbers are the omnibus edition's printed folios"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_episodes",
+     "quote": "Mew Pudding is happy, though, and tells Tart that since they are both trapped, they do not need to fight. She gives him some candy and starts calling him \"Taru-taru.\" ... Tart decides it would be boring if Bu-Ling died, so uses his powers to make trees grow around the Dome ... He yells at her and leaves, but smiles while looking at the candy she gave him.",
+     "shows": "ep 40's beats (events only)",
+     "lineage": "en.wikipedia, read through the MediaWiki API (action=parse, wikitext), 2026-12-21; the fandom's episode pages for eps 4, 10, 13 copy this text verbatim (one lineage)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_chapters",
+     "quote": "Pie and Tart capture Pudding and imprison her beneath the Tokyo Dome ... Pudding senses a mew aqua and activates it, causing large trees to grow around the dome ... Tart complains about his loss but laughs while looking at the candy Pudding gave him.",
+     "shows": "ch 18's beats (events only; vol 5 summary)",
+     "lineage": "en.wikipedia's volume summaries, read through the MediaWiki API, 2026-12-21; the fandom's chapter synopses are slices of the same text (one lineage); events only, no chapter boundary inside a volume"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "scripts/ingest/research/batch19/out/tokyo-mew-mew.json",
+     "today": "not a page (a repo file)"
+    },
+    {
+     "cite": "scripts/ingest/research/batch19/verify/b5b-x-seiya-mewmew.md",
+     "today": "not a page (a repo file)"
+    }
+   ],
+   "value_after": {
+    "episode": 40,
+    "type": "canon",
+    "anchor": {
+     "episode": 40,
+     "chapter": 18,
+     "start_chapter": 18,
+     "chapters_adapted": "18 (a part: Pudding and Tart under the Tokyo Dome, the candy, the Dome held up)",
+     "volume": 5,
+     "source": "manual",
+     "continue_chapter": 18,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 18 partially adapted",
+     "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Batch 17's parked value, ruled in with the A41 regime (Sean 2026-08-27): ch 18 'Rescue Mission' — Pudding trapped under the Tokyo Dome with Tart, the candy, 'Taru-taru', the trees holding the dome up (batch-17 verdict, partial{18} on 40); the last of the vol-4/5 backfills, behind ep 36's ch 21. [medium] <scripts/ingest/research/batch19/out/tokyo-mew-mew.json ; scripts/ingest/research/batch19/verify/b5b-x-seiya-mewmew.md>"
+    },
+    "rows": [
+     {
+      "chapter": 18,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "out_of_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Ch 18 (WC's 'Chapter 20', 37 images; omnibus 3 p 34 at its image 3) opens on the aliens' hostage plan ('they'll be useless if we take their members hostage!', 'I'll keep my eye on Pudding'), then 'Pudding is nowhere to be found' / 'We're going to Tokyo Dome', then Pudding and Tart ('This is for you, Noda', 'You can't kill me'), and closes on a different scene: 'That wound on his left shoulder... Blue Knight had the same.' / '...Akasaka-san is Blue Knight?!'. Ep 40 (en-WP) tells Pudding and Tart trapped under the Dome, the candy, 'Taru-taru', the Dome held up by trees, Tart smiling at the candy; its own opening (Bu-Ling at a performance) replaces the hostage plan, and no ep-40 text places the closing Keiichirō page. One stretch, not the chapter start to end. Out of order: after ep 36's ch 20-21."
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "abridged",
+      "basis": null,
+      "chapters": "11",
+      "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 11 (TokyoPop 'Cruise Control' - Pie attacking a cruise ship) has no counterpart anywhere in the 52-episode run; no episode summary on en.wikipedia or the fandom wiki contains a ship attack. Treat it as permanently skipped."
+     },
+     {
+      "kind": "rearranged",
+      "basis": null,
+      "chapters": "18",
+      "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): A41 settled reorder (Sean 2026-08-27): ch 18 'Rescue Mission' (Pudding under the Tokyo Dome with Tart) lands at ep 40, the last of the vol-4/5 backfills behind ep 36's ch 21 (batch 17's parked value, anchored)."
+     },
+     {
+      "kind": "partial",
+      "basis": null,
+      "chapters": "18",
+      "note": "REPLACES the batch-17 note ('hence an annotation rather than an anchor', no longer true: the row anchors). Ep 40 takes ch 18's Tokyo Dome story (Pudding and Tart, the candy, the Dome held up, Tart and the candy); the chapter's opening hostage plan is replaced by the anime's own set-up, and its closing page (Ichigo suspecting Keiichirō of being the Blue Knight from the wound on his shoulder) is placed by no ep-40 text."
+     },
+     {
+      "kind": "divergence",
+      "basis": null,
+      "chapters": "18",
+      "note": "In ch 18 Pudding senses a mew aqua and its trees hold the Dome up, and the Blue Knight shields Ichigo (en-WP vol 5); in ep 40 Tart grows the trees himself and teleports Bu-Ling out (en-WP ep 40)."
+     }
+    ]
+   },
+   "reason_after": "Ep 40 adapts a stretch of ch 18, Pudding and Tart under the Tokyo Dome; the chapter's hostage-plan opening and its closing Blue Knight suspicion are carried by no ep-40 text (Weeb Central's omnibus scan; en-WP's episode and volume summaries).",
+   "could_not_reach": [],
+   "for_sean": null,
+   "answers": [
+    {
+     "question": 1,
+     "answer": "A part: ch 18 opens on the aliens' hostage plan and closes on Ichigo suspecting Keiichirō is the Blue Knight, and ep 40 holds the Dome story between them. The row (whole) is wrong; the partial annotation is right in kind and gets a true note."
+    }
+   ],
+   "continue_facts": "Ep 40 holds a stretch of ch 18 out of order and does not show it finished: its closing page (Ichigo's 'Akasaka-san is Blue Knight?!') is placed by no ep-40 text, and no later episode is shown holding it."
+  }
+ ],
+ "repairs": [
+  {
+   "episode": 27,
+   "field": "start_chapter",
+   "old": "16",
+   "new": "15",
+   "why": "Forced by ask 8: ch 15 closes on the rain reunion and Masaya's 'I love you' (omnibus pp 247-249), and ep 27 opens on that reunion; the first-time closing part of ch 15 is ep 27's START (A10).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_episodes (ep 27: 'he appears near her and tells her that he was waiting for her and that he loves her')",
+    "https://weebcentral.com/series/01J76XYCBP7AC9DQY5YJG5X8N7/Tokyo-Mew-Mew ('Chapter 16' = our ch 15, its last images: 'I've been waiting... for you.', 'I love you.'; fan scan, read 2026-12-21)"
+   ]
+  },
+  {
+   "episode": 27,
+   "field": "chapters_adapted",
+   "old": "16 (the confession only; the first cat transformation restaged from ch 12)",
+   "new": "15 (the rest: the rain reunion from p.247), 16 (opening: the confession only)",
+   "why": "Forced by ask 8: adds ch 15's closing part (pp 247-249). The stored words also read ch 16 as never adapted (read-list: `16: never  <- \"16 (the confession only; the first cat transformation restaged from ch 12)\"`, the word 'restaged'); the new words read `15: part (closes its chapter)` / `16: part (a share)`. The restaged cat transformation belongs in the row's note, not the list. Whether ch 16 opens with Ichigo's own confession (the jacket over her ears) was not read on pages.",
+   "sources": [
+    "https://weebcentral.com/series/01J76XYCBP7AC9DQY5YJG5X8N7/Tokyo-Mew-Mew (fan scan, read 2026-12-21)",
+    "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_episodes"
+   ]
+  }
+ ],
+ "flags_for_sean": [
+  "fan scan only for every page cite (Weeb Central, the Kodansha USA omnibus; medium at most): the episode side is TV Aichi's archived synopses (eps 2, 3, 4, 26, 38) and en-WP; a second check of the chapter breaks (another edition's scan or your eye) is owed.",
+  "Ep 10's END 6 rests on weighing ch 7's first page (p 251, the refusal's last lines 'I don't need friends') a glimpse; weighed as carrying the refusal, END is 7 and ep 11 still starts in 7. Watch the last minute of ep 10 to settle it.",
+  "Ep 1's closing beat (ch 2 pp 54-55, Keiichirō introducing himself) is weighed a glimpse, unread on the episode's clock: watch ep 1's last minute.",
+  "Neighbor ep 7 (not an ask): the street performer seeing Ichigo's ears is ch 4 pp 156-158, and ep 7's title 「歩鈴登場、耳とシッポも芸のうち」 suggests it lands there; ep 7's stored '5 (back half)' would then take a ch-4 part. Ch 5's ribbon (pp 215-217) is ep 13's, so ch 5 is not finished at ep 7.",
+  "Neighbor ep 12 (not an ask): ch 8 ends on Zakuro joining (p 319), so ch 9 opens after the broadcast; ep 12's stored 9 [9] is consistent, unread.",
+  "Ep 4 is stored mixed (AFL mixed); every beat the two episode texts name is source (ch 4's zoo date, ch 5's attack and scolding). No original share is shown; a retype to canon is yours to weigh (T6).",
+  "The stored `abridged {11}` on eps 17-52 says ch 11 is never adapted: that is a skip, not a condensed adaptation (T28: abridged means condensed). Unread today.",
+  "archive.org's TokyoPop scans (batch 20's instrument) were not requested: its read-from record is 'lending only' (closed). Their folios for ep 38 were confirmed on the omnibus instead."
+ ],
+ "summary": "Ten positions, all changed, none kept or unsettled: the Kodansha omnibus scan on Weeb Central (calibrated on ep 38's ch 20 read held at high) shows the stored map of eps 1-13 and 26 rests on volume summaries, not chapter breaks. The strongest: ep 10 is ch 6 (Zakuro's discovery to her refusal on its last page), not ch 7, so ep 11 starts at ch 7; ch 1's explanation and ch 15's rain reunion each open the next episode (eps 2 and 27 start one chapter earlier); the zone `partial {1-10}` retires on all seven rows. Ep 13's ribbon is ch 5's, not ch 6's; ep 40's ch 18 is a part; ep 38's anchor stands, its ch-19 piece weighed a turning point."
+}

@@ -1,0 +1,730 @@
+{
+ "series_id": "d-gray-man",
+ "asks_answered": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "summary": "Five changed, one kept, none unsettled. The strongest finding: ch 143 is split p.1-2 (ep 98's close) / p.3-15 (ep 99, first shown there), so the rule gives 143 after ep 98 and ep 99 starts on 143; and ep 92 ends on ch 132's last page, so ch 133 is whole in ep 93 and not shared. The `abridged` on ch 78 (eps 65, 67) is retired: the chapter is split p.1-7 / from p.7's lower panels, with p.12 in ep 66.",
+ "rulings": [
+  {
+   "ask": 1,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":65,\"type\":\"canon\",\"anchor\":{\"episode\":65,\"chapter\":78,\"start_chapter\":77,\"chapters_adapted\":\"77, 78 (p1-7)\",\"volume\":9,\"source\":\"manual\",\"continue_chapter\":78,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 78 partially adapted\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Volume 9 opens at ch 77; ends 7 pages into ch 78. [high] <https://dgrayman.fandom.com/wiki/Episode_65 ; https://dgrayman.fandom.com/wiki/Chapter_77 ; https://dgrayman.fandom.com/wiki/Chapter_78>\"},\"rows\":[{\"chapter\":77,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":78,\"extent\":\"partially_adapted\",\"pages_from\":1,\"pages_to\":7,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"abridged\",\"basis\":null,\"chapters\":\"78\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch 78 is stretched over three episodes; ep 66 in particular is built out of roughly one page of it\"}]}",
+   "verdict": "change",
+   "finding": "Ch 78 is a part in ep 65, not abridged: the scan's p.1-7 are the Noah in the Ark (the Genesis telling, the Earl's farewell to this Ark, Road's orb on p.7's top panels), the material ep 65's summary walks, and p.7's lower panels onward (Chomesuke under the Earl's call) are ep 67's; the row (part, p.1-7) and the anchor stand. The `abridged` annotation (whole chapter told with cuts) is the wrong kind, and its own note says the chapter is \"stretched over three episodes\", the opposite; it is retired. read-list on the unchanged list: \"77: whole <- 77\" / \"78: part (a share) <- 78 (p1-7)\".",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://dgrayman.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_65",
+     "quote": "|chapter(s) = Chapter 77<br/>Chapter 78 (pages 1-7) ... In Edo, the Noahs walk through Noah's Ark and feel nostalgic ... We then get a quick recap of the story of Noah as told in Genesis ... We see Road cast a magic spell and get surrounded by an orb in a watery place.",
+     "shows": "the episode side: ep 65 holds ch 78 p.1-7 and its Noah-in-the-Ark scenes",
+     "lineage": "dgrayman.fandom.com, its api.php (action=query, revisions) read by the project request client, 2026-12-21; the wiki's episode infobox and long summary are one lineage with its chapter pages"
+    },
+    {
+     "url": "https://dgrayman.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_78",
+     "quote": "|episode(s) = [[Episode 65|65]], [[Episode 66|66]], [[Episode 67|67]] ... The Earl explains that the Noah's Ark they are in is the cradle of Mankind. He reminds them of the Great Flood ... Road on her side is beginning the download of the Ark. On the exorcist side, Chomesuke pains to resist the Earl's message.",
+     "shows": "the chapter is spread over three episodes; its first stretch is the Ark scene, then Chomesuke and the Earl's message",
+     "lineage": "dgrayman.fandom.com chapter page, its api.php read 2026-12-21 (one lineage with the episode pages)"
+    },
+    {
+     "url": "https://ww3.mangafreak.me/Read1_Dgray_Man_78",
+     "quote": "p.1 (image 1): \"THE 78TH NIGHT MESSAGE FROM THE JUDGE\"; p.7 (image 7): top panels Road's orb; lower panels \"DO YOU MEAN WHEN YOU SAY THE EARL IS CALLING ALL OF THE AKUMA IN JAPAN?!\" / \"HANG IN THERE, CHOMESUKE!!\"; p.8: \"I HAVE... TO GO TO THE EARL-SAMA\"",
+     "shows": "the chapter side: the Ark material ends on p.7's top panels and ep 67's Chomesuke material begins in p.7's lower panels. Matched by title (mangafreak \"Message From The Judge\" = the wiki's メッセージ フロム ジャッヂ); 17 images = the wiki's 17 pages, image 1 the title page, so p.N = image N (no printed folio read). Calibration: this row is held at high in the catalog (batch 17) and the scan lined up with it.",
+     "lineage": "fan scan: group not credited on the pages read, mangafreak.me (ww3.mangafreak.me/Read1_Dgray_Man_78, images.mangafreak.me), read 2026-12-21; images read: 1, 7, 8, 9, 11, 12, 13, 14"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=D.Gray-man_season_3",
+     "quote": "Tyki meets up with Jasdero and David who have been assigned to kill General Cross and travel together to meet the Earl. ... Meanwhile the Millennium Earl gathers his Noah in Edo.",
+     "shows": "events only: ep 65 ends with the Noah gathered, no Earl's call to the Akuma",
+     "lineage": "en.wikipedia.org (D.Gray-man season 3 / season 4, Episode list ShortSummary), its MediaWiki API, 2026-12-21; events only, no chapters named"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://dgrayman.fandom.com/wiki/Episode_65",
+     "today": "opens and shows it (read through api.php; the field reads \"Chapter 78 (pages 1-7)\")"
+    },
+    {
+     "cite": "https://dgrayman.fandom.com/wiki/Chapter_77",
+     "today": "opens and shows it (episode(s) = 65)"
+    },
+    {
+     "cite": "https://dgrayman.fandom.com/wiki/Chapter_78",
+     "today": "opens and shows it (episodes 65, 66, 67)"
+    }
+   ],
+   "value_after": {
+    "episode": 65,
+    "type": "canon",
+    "anchor": {
+     "episode": 65,
+     "chapter": 78,
+     "start_chapter": 77,
+     "chapters_adapted": "77, 78 (p1-7)",
+     "volume": 9,
+     "source": "manual",
+     "continue_chapter": 78,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 78 partially adapted",
+     "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Volume 9 opens at ch 77; ends 7 pages into ch 78. [high] <https://dgrayman.fandom.com/wiki/Episode_65 ; https://dgrayman.fandom.com/wiki/Chapter_77 ; https://dgrayman.fandom.com/wiki/Chapter_78>"
+    },
+    "rows": [
+     {
+      "chapter": 77,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     },
+     {
+      "chapter": 78,
+      "extent": "partially_adapted",
+      "pages_from": 1,
+      "pages_to": 7,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "Ch 78 is split over eps 65, 66 and 67: ep 65 holds p.1-7 (the Noah in the Ark, to Road's orb on p.7), per the dgrayman.fandom episode field and summary read against mangafreak's scan of ch 78; the abridged annotation named the wrong kind and is retired.",
+   "could_not_reach": [],
+   "answers": [
+    {
+     "question": 1,
+     "answer": "A part: p.1-7 (to Road's orb on p.7's top panels); the row is right and the `abridged` annotation is wrong, so the annotation is retired and the row stands."
+    }
+   ],
+   "continue_facts": "The last chapter ep 65 adapts in order is 78, a part (p.1-7) that does not finish it; ch 78 stays open (ep 67 takes it from p.7's lower panels to the end)."
+  },
+  {
+   "ask": 2,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":67,\"type\":\"canon\",\"anchor\":{\"episode\":67,\"chapter\":79,\"start_chapter\":78,\"chapters_adapted\":\"78 (p8 onward), 79\",\"volume\":9,\"source\":\"manual\",\"continue_chapter\":null,\"continue_kind\":null,\"continue_source\":null,\"continue_note\":null,\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 78 remainder + ch 79 'Battle-Edo + China'. [high] <https://dgrayman.fandom.com/wiki/Episode_67 ; https://dgrayman.fandom.com/wiki/Chapter_78 ; https://dgrayman.fandom.com/wiki/Chapter_79>\"},\"rows\":[{\"chapter\":78,\"extent\":\"partially_adapted\",\"pages_from\":8,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":79,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"abridged\",\"basis\":null,\"chapters\":\"78\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch 78 is stretched over three episodes; ep 66 in particular is built out of roughly one page of it\"}]}",
+   "verdict": "change",
+   "finding": "Ch 78 is the closing part in ep 67, not abridged: the scan shows Chomesuke breaking under the Earl's call from p.7's lower panels (p.8 \"I have... to go to the Earl-sama\"), the Akuma gathering and Jasdevi on p.11, the Earl's speech to Jasdevi and Skinn on p.13 and \"Attack the Generals as one\" on p.14, the beats ep 67's summary walks; p.12 (Tyki sends the Level 3) is ep 66's ending, placed by no summary of ep 67. So the row is a part from p.7 (not p.8) to the end, and `abridged` is retired. read-list: \"78: part (closes its chapter) (a share) <- 78 (from p.7)\" / \"79: whole <- 79\" (the stored \"78 (p8 onward)\" read \"part (a share)\" without closing).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://dgrayman.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_67",
+     "quote": "|chapter(s) = Chapter 78 (page 8 onward)<br>Chapter 79 ... Chomesuke tells them the signal from the Earl's message is extremely powerful and she can't resist. ... The Earl says he's going to help Jasdevi and Skinn with their missions. He says the search for the Heart is only just beginning. ... He orders all of Japan's Akumas to take down Generals Marian and Tiedoll.",
+     "shows": "the episode side: ep 67 holds the rest of ch 78 and ch 79",
+     "lineage": "dgrayman.fandom.com, its api.php (action=query, revisions) read by the project request client, 2026-12-21; the wiki's episode infobox and long summary are one lineage with its chapter pages"
+    },
+    {
+     "url": "https://dgrayman.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_66",
+     "quote": "Elsewhere in Noah's Ark, the Earl tells Tyki to believe Cell Roron that Allen is still alive, telling him not to underestimate Innocence, calling it evil. Tyki orders a Level 3 to go to China to find Allen.",
+     "shows": "the Tyki/Level 3 beat (scan p.12) closes ep 66",
+     "lineage": "dgrayman.fandom.com, its api.php (action=query, revisions) read by the project request client, 2026-12-21; the wiki's episode infobox and long summary are one lineage with its chapter pages"
+    },
+    {
+     "url": "https://ww3.mangafreak.me/Read1_Dgray_Man_78",
+     "quote": "p.8: \"I HAVE... TO GO TO THE EARL-SAMA... IN EDO\"; p.11: \"TIKI!! SINCE THERE'S NOTHING LEFT FOR YOU TO DO IN JAPAN, GO FINISH YOUR NEXT JOB!\"; p.12: \"YOU MUSTN'T UNDERESTIMATE THE INNOCENCE.\" / \"GO FLY OVER TO CHINA RIGHT NOW, USING THE 'BOX'.\"; p.13: \"BUT, JASDAVI AND SKIN-KUN, YOU MUSTN'T BE DEFEATED BY THE GENERALS ALL THE TIME\"; p.14: \"GO, MY AKUMA ARMY! ATTACK THE GENERALS AS ONE!!!!\"",
+     "shows": "the chapter side, pages placed; the count: 17 images = the wiki's 17 pages, image 1 the title page, no printed folio read",
+     "lineage": "fan scan: group not credited on the pages read, mangafreak.me (ww3.mangafreak.me/Read1_Dgray_Man_78, images.mangafreak.me), read 2026-12-21; images read: 1, 7, 8, 9, 11, 12, 13, 14"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=D.Gray-man_season_3",
+     "quote": "Chomesuke also parts from the group because the Earl's order is too strong for her to resist ... The Earl orders his Akuma army to kill General Cross and General Tiedoll.",
+     "shows": "events only: the Earl's call and the order against the Generals are ep 67's",
+     "lineage": "en.wikipedia.org (D.Gray-man season 3 / season 4, Episode list ShortSummary), its MediaWiki API, 2026-12-21; events only, no chapters named"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://dgrayman.fandom.com/wiki/Episode_67",
+     "today": "opens and shows it (field \"Chapter 78 (page 8 onward)\"; the scan puts the start in p.7's lower panels)"
+    },
+    {
+     "cite": "https://dgrayman.fandom.com/wiki/Chapter_78",
+     "today": "opens and shows it (episodes 65, 66, 67)"
+    },
+    {
+     "cite": "https://dgrayman.fandom.com/wiki/Chapter_79",
+     "today": "opens and shows it (episode(s) = 67)"
+    }
+   ],
+   "value_after": {
+    "episode": 67,
+    "type": "canon",
+    "anchor": {
+     "episode": 67,
+     "chapter": 79,
+     "start_chapter": 78,
+     "chapters_adapted": "78 (from p.7), 79",
+     "volume": 9,
+     "source": "manual",
+     "continue_chapter": null,
+     "continue_kind": null,
+     "continue_source": null,
+     "continue_note": null,
+     "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 78 remainder + ch 79 'Battle-Edo + China'. [high] <https://dgrayman.fandom.com/wiki/Episode_67 ; https://dgrayman.fandom.com/wiki/Chapter_78 ; https://dgrayman.fandom.com/wiki/Chapter_79>"
+    },
+    "rows": [
+     {
+      "chapter": 78,
+      "extent": "partially_adapted",
+      "pages_from": 7,
+      "pages_to": 17,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "from p.7's lower panels (Chomesuke under the Earl's call) to p.17, the closing share; p.7's top panels (Road's orb) are ep 65's; p.12 (the Earl's \"You mustn't underestimate the Innocence\", Tyki sends a Level 3 to China) was first shown in ep 66, and no summary of ep 67 places it"
+     },
+     {
+      "chapter": 79,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "Ep 67 takes ch 78 from p.7's lower panels to its end (ep 66 first showed p.12) and ch 79 whole, per the dgrayman.fandom episode fields and summaries read against mangafreak's scan of ch 78; abridged named the wrong kind and is retired.",
+   "could_not_reach": [],
+   "answers": [
+    {
+     "question": 1,
+     "answer": "A part, the closing one: from p.7's lower panels to p.17 (p.12 first shown in ep 66); the row is right in kind and its start moves from p.8 to p.7, and the `abridged` annotation is retired."
+    }
+   ],
+   "continue_facts": "The last chapter ep 67 adapts in order is 79, whole and finished; ch 78 is finished here by its closing share (from p.7), so nothing is left open."
+  },
+  {
+   "ask": 3,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":92,\"type\":\"canon\",\"anchor\":{\"episode\":92,\"chapter\":133,\"start_chapter\":130,\"chapters_adapted\":\"130 (p5-17), 131, 132, 133\",\"volume\":14,\"source\":\"manual\",\"continue_chapter\":133,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 130, 133 partially adapted\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 132 'The Pianist?!!' matches the episode title; ch 133 is shared with ep 93, so the exact hand-off inside ch 133 is not pinned. [medium] <https://dgrayman.fandom.com/wiki/Episode_92 ; https://dgrayman.fandom.com/wiki/Chapter_130 ; https://dgrayman.fandom.com/wiki/Chapter_131>\"},\"rows\":[{\"chapter\":130,\"extent\":\"partially_adapted\",\"pages_from\":5,\"pages_to\":17,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":131,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":132,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":133,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[]}",
+   "verdict": "change",
+   "finding": "Ch 133 is not split: every beat the two summaries name for ep 92's close is on ch 132's pages (p.9 Marie \"we'd just lost Daisya, and now you too\", Miranda \"if only I had done a better job\"; p.13 Lavi waking beside Chaozii as the tower returns; p.17 Kanda back, \"It's coming back!!\", the chapter's end), while ch 133 opens on Allen at the piano and the seal (\"This seal... why is it here...? That is the 'song'\") and ends on Kanda carrying Krory and \"Who are you calling a beansprout\", both ep 93's. So ep 92's END edge is the error: 133 -> 132, its 133 row dropped; the wiki field that lists 133 here is the only claim and its own summary places none of 133's beats. read-list: \"130: part (a share) <- 130 (p5-17)\" / \"131: whole <- 131\" / \"132: whole <- 132\".",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://dgrayman.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_92",
+     "quote": "Marie laments having lost Kanda in addition to Daisya. Bookman worries for Lavi, and Miranda berates herself for not trying harder. ... Lavi awakens near Chaozii and is surprised they survived. ... The library and Skinn's room both reappear, along with Krory and Kanda. Lavi is shocked that the Ark is reverting to the way it was before the download.",
+     "shows": "ep 92's closing beats (its field lists \"Chapter 133\", the claim this reading contradicts)",
+     "lineage": "dgrayman.fandom.com, its api.php (action=query, revisions) read by the project request client, 2026-12-21; the wiki's episode infobox and long summary are one lineage with its chapter pages"
+    },
+    {
+     "url": "https://dgrayman.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_93",
+     "quote": "As Timcanpy reveals the musical score to operate the Ark, Allen is surprised by the appearance of the score and the crest found in their center. He asks why 'those' letters are there, and the Shadow clarifies that they spell the lyrics to the song, while the melody itself \"exists inside\" Allen. ... He yells about Kanda's straight bangs, and Kanda angrily appears, carrying Krory. Lavi calls Allen a beansprout, and Allen retorts back; they hear his voice coming from the sky.",
+     "shows": "ch 133's opening and closing beats open and fill ep 93",
+     "lineage": "dgrayman.fandom.com, its api.php (action=query, revisions) read by the project request client, 2026-12-21; the wiki's episode infobox and long summary are one lineage with its chapter pages"
+    },
+    {
+     "url": "https://ww3.mangafreak.me/Read1_Dgray_Man_132",
+     "quote": "p.9: \"WE'D JUST LOST DAISYA, AND NOW YOU TOO...?\" / \"I... HAD DONE A BETTER JOB......!!\"; p.13: Lavi and Chaozii waking as the tower returns; p.17: \"THE ARK REGAINS ITS FORM...!!!\" / \"IT'S COMING BACK!!\" / 第132夜 おわり",
+     "shows": "ep 92's closing beats are ch 132 p.9-17, the chapter's end (17 images = the wiki's 17 pages; the end mark on image 17)",
+     "lineage": "fan scan: group not credited on the pages read, mangafreak.me (ww3.mangafreak.me/Read1_Dgray_Man_132, images.mangafreak.me), read 2026-12-21; images read: 9, 13, 17"
+    },
+    {
+     "url": "https://ww3.mangafreak.me/Read1_Dgray_Man_133",
+     "quote": "p.1: \"133RD NIGHT: ONCE EVERYBODY RETURNS\", \"SCANLATION BY MANGASHARE\", Allen at the piano: \"EVERYONE...!\"; p.2: \"THIS SEAL...\" / \"WHY IS IT HERE...?\" / \"THAT IS THE 'SONG'\" / \"AND AS FOR THE 'MELODY'...\"; p.17: \"YUU!!\" / \"WHO ARE YOU CALLING A BEANSPROUT, IDIOT LAVI?!!\"",
+     "shows": "ch 133's first two pages and last page are ep 93's beats; matched by title (みんなが帰ってきたら = \"Once Everybody Returns\")",
+     "lineage": "fan scan: MangaShare, mangafreak.me (ww3.mangafreak.me/Read1_Dgray_Man_133, images.mangafreak.me), read 2026-12-21; images read: 1, 2, 17"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=D.Gray-man_season_4",
+     "quote": "(ep 92) Meanwhile as Allen plays the white piano, the Ark begins to reform itself, reversing its destruction and reviving the Exorcists who perished within it. (ep 93) Allen manages to repair the Ark, so that it is reconstructed with all the Exorcists who perished within it coming back to life and reunited.",
+     "shows": "events only: ep 92 closes as the Ark starts to reform (ch 132's close), ep 93 holds the repair and reunion",
+     "lineage": "en.wikipedia.org (D.Gray-man season 3 / season 4, Episode list ShortSummary), its MediaWiki API, 2026-12-21; events only, no chapters named"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://dgrayman.fandom.com/wiki/Episode_92",
+     "today": "opens and shows otherwise: its field lists Chapter 133, but its summary's closing beats are ch 132's pages"
+    },
+    {
+     "cite": "https://dgrayman.fandom.com/wiki/Chapter_130",
+     "today": "opens and shows it (episodes 91 and 92)"
+    },
+    {
+     "cite": "https://dgrayman.fandom.com/wiki/Chapter_131",
+     "today": "opens and shows it (episode(s) = 92)"
+    }
+   ],
+   "value_after": {
+    "episode": 92,
+    "type": "canon",
+    "anchor": {
+     "episode": 92,
+     "chapter": 132,
+     "start_chapter": 130,
+     "chapters_adapted": "130 (p5-17), 131, 132",
+     "volume": 14,
+     "source": "manual",
+     "continue_chapter": 133,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 130, 133 partially adapted",
+     "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 132 'The Pianist?!!' matches the episode title; ch 133 is shared with ep 93, so the exact hand-off inside ch 133 is not pinned. [medium] <https://dgrayman.fandom.com/wiki/Episode_92 ; https://dgrayman.fandom.com/wiki/Chapter_130 ; https://dgrayman.fandom.com/wiki/Chapter_131>"
+    },
+    "rows": [
+     {
+      "chapter": 130,
+      "extent": "partially_adapted",
+      "pages_from": 5,
+      "pages_to": 17,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     },
+     {
+      "chapter": 131,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     },
+     {
+      "chapter": 132,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "Ep 92 ends on ch 132's last page (the Ark coming back), per the dgrayman.fandom and en-WP summaries read against mangafreak's scans of ch 132 and 133; ch 133 opens and fills ep 93, so ep 92 holds none of it.",
+   "could_not_reach": [],
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Not split: one edge is wrong, ep 92's END. Its closing beats are ch 132 p.9-17 (to the chapter's end mark), and ch 133 p.1-2 and p.17 are ep 93's, so ep 92 ends at 132 and ep 93 holds 133 whole."
+    }
+   ],
+   "continue_facts": "The last chapter ep 92 adapts in order is 132, whole and finished; nothing is left open (ch 133 begins in ep 93)."
+  },
+  {
+   "ask": 4,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":93,\"type\":\"canon\",\"anchor\":{\"episode\":93,\"chapter\":134,\"start_chapter\":133,\"chapters_adapted\":\"133, 134 (p1-10)\",\"volume\":14,\"source\":\"manual\",\"continue_chapter\":134,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 134 partially adapted\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 133 'Homecoming' is ep 94's title but is adapted here and in ep 92; stops mid ch 134. [high] <https://dgrayman.fandom.com/wiki/Episode_93 ; https://dgrayman.fandom.com/wiki/Chapter_133 ; https://dgrayman.fandom.com/wiki/Chapter_134>\"},\"rows\":[{\"chapter\":133,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":134,\"extent\":\"partially_adapted\",\"pages_from\":1,\"pages_to\":10,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[]}",
+   "verdict": "keep",
+   "finding": "The question's premise fails: ch 133 is not shared, ep 92 holds none of it (ask 3). Ch 133's first pages (Allen at the piano, the seal, \"That is the 'song'\") open ep 93 and its last page (Kanda carrying Krory, \"Who are you calling a beansprout\") is ep 93's, so its row stays whole; whole is as stored, pages 1, 2 and 17 read, not paged through.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://dgrayman.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_93",
+     "quote": "|chapter(s) = Chapter 133 Chapter 134 p1-10 ... As Timcanpy reveals the musical score to operate the Ark, Allen is surprised by the appearance of the score and the crest ... Kanda angrily appears, carrying Krory. Lavi calls Allen a beansprout, and Allen retorts back",
+     "shows": "ep 93 holds ch 133 and 134 p.1-10; its summary walks ch 133 from its seal to its last page",
+     "lineage": "dgrayman.fandom.com, its api.php (action=query, revisions) read by the project request client, 2026-12-21; the wiki's episode infobox and long summary are one lineage with its chapter pages"
+    },
+    {
+     "url": "https://ww3.mangafreak.me/Read1_Dgray_Man_133",
+     "quote": "p.2: \"THIS SEAL...\" / \"THAT IS THE 'SONG'\"; p.17: \"YUU!!\" / \"WHO ARE YOU CALLING A BEANSPROUT, IDIOT LAVI?!!\"",
+     "shows": "ch 133's opening and closing pages match ep 93's summary",
+     "lineage": "fan scan: MangaShare, mangafreak.me (ww3.mangafreak.me/Read1_Dgray_Man_133, images.mangafreak.me), read 2026-12-21; images read: 1, 2, 17"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=D.Gray-man_season_4",
+     "quote": "Allen manages to repair the Ark, so that it is reconstructed with all the Exorcists who perished within it coming back to life and reunited.",
+     "shows": "events only",
+     "lineage": "en.wikipedia.org (D.Gray-man season 3 / season 4, Episode list ShortSummary), its MediaWiki API, 2026-12-21; events only, no chapters named"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://dgrayman.fandom.com/wiki/Episode_93",
+     "today": "opens and shows it"
+    },
+    {
+     "cite": "https://dgrayman.fandom.com/wiki/Chapter_133",
+     "today": "opens and shows otherwise: it lists episodes 92 and 93, while its pages' beats are all ep 93's"
+    },
+    {
+     "cite": "https://dgrayman.fandom.com/wiki/Chapter_134",
+     "today": "opens and shows it (episodes 93 and 94)"
+    }
+   ],
+   "value_after": {
+    "episode": 93,
+    "type": "canon",
+    "anchor": {
+     "episode": 93,
+     "chapter": 134,
+     "start_chapter": 133,
+     "chapters_adapted": "133, 134 (p1-10)",
+     "volume": 14,
+     "source": "manual",
+     "continue_chapter": 134,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 134 partially adapted",
+     "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 133 'Homecoming' is ep 94's title but is adapted here and in ep 92; stops mid ch 134. [high] <https://dgrayman.fandom.com/wiki/Episode_93 ; https://dgrayman.fandom.com/wiki/Chapter_133 ; https://dgrayman.fandom.com/wiki/Chapter_134>"
+    },
+    "rows": [
+     {
+      "chapter": 133,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     },
+     {
+      "chapter": 134,
+      "extent": "partially_adapted",
+      "pages_from": 1,
+      "pages_to": 10,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "Ep 93 holds ch 133 whole (its first and last pages are ep 93's beats) and ch 134 p.1-10, per the dgrayman.fandom episode field and summary read against mangafreak's scan of ch 133; ep 92 ends at ch 132.",
+   "could_not_reach": [],
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Neither split: ep 92's edge is the wrong one (it ends at 132); ch 133 is whole in ep 93, its p.1-2 opening the episode and its p.17 in it."
+    }
+   ],
+   "continue_facts": "The last chapter ep 93 adapts in order is 134, a part (p.1-10) that leaves it open; ch 133 is finished here."
+  },
+  {
+   "ask": 5,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":98,\"type\":\"canon\",\"anchor\":{\"episode\":98,\"chapter\":143,\"start_chapter\":141,\"chapters_adapted\":\"141, 142, 143 (+ a 1-page glimpse of ch 144)\",\"volume\":15,\"source\":\"manual\",\"continue_chapter\":143,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 143 partially adapted · Glimpse of ch 144\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): The fandom episode infobox omits ch 141, but the ch 141 'Allies' page assigns itself to this episode and no other episode covers it (ep 97 ends at 140, ep 99 starts at 143) - so START is 141. Ch 143-144 are shared with ep 99, hence the continue point is set back to 143. [medium] <https://dgrayman.fandom.com/wiki/Episode_98 ; https://dgrayman.fandom.com/wiki/Chapter_141 ; https://dgrayman.fandom.com/wiki/Chapter_142>\"},\"rows\":[{\"chapter\":141,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":142,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":143,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":144,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":\"glimpse\",\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"a 1-page glimpse\"}],\"annotations\":[{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"141-144\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): episode infobox omits ch 141; the ch 141 page assigns itself here, and chs 143-144 are re-adapted properly in ep 99\"}]}",
+   "verdict": "change",
+   "finding": "Chs 141 and 142 are whole in ep 98 (each chapter's first and last pages are beats of ep 98's summary; the `partial` range 141-144 came from the infobox omitting 141), but ch 143 is not: ep 98 closes on its p.1-2 (Johnny sees Tapp taken; the gas and Marie's report \"All the Akuma activity has been stopped\"), and p.3-15 (Komui's order to destroy the egg, Lvellie's objection, Lulu Bell's water seizing Miranda, the Generals on the egg, Johnny thrown into the Giant's remains) are ep 99's. So 143 is a part shared with ep 99 and the rule gives 143; the 144 glimpse stays out of the list. read-list: \"141: whole\" / \"142: whole\" / \"143: part (a share) <- 143 (p.1-2)\".",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://dgrayman.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_98",
+     "quote": "|chapter(s) = Chapter 142 Chapter 143 <br> Chapter 144 p2 ... Johnny sees the Skulls moving into the gate, worried about Tup. He limps towards them. ... The Giant Akumas are all defeated, and a mist begins to fill the room. Marie manages to contact the command center, telling them the Akuma threat appears to have been eliminated.",
+     "shows": "ep 98's close is the gas and Marie's report; the field names 144 p.2 and omits 141",
+     "lineage": "dgrayman.fandom.com, its api.php (action=query, revisions) read by the project request client, 2026-12-21; the wiki's episode infobox and long summary are one lineage with its chapter pages"
+    },
+    {
+     "url": "https://dgrayman.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_99",
+     "quote": "Komui orders Marie to protect Miranda, and the Generals to destroy the egg, which Lvellie objects to. ... Marie hears a mysterious noise, only for fluid to erupt around Miranda, capturing her. ... Johnny tackles Tup ... sending him flying to the remains of a Giant Akuma.",
+     "shows": "ch 143 p.4-15's beats are ep 99's",
+     "lineage": "dgrayman.fandom.com, its api.php (action=query, revisions) read by the project request client, 2026-12-21; the wiki's episode infobox and long summary are one lineage with its chapter pages"
+    },
+    {
+     "url": "https://dgrayman.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_141",
+     "quote": "|title = Allies ... |pages = 15 |episode(s) = [[Episode 98|98]]",
+     "shows": "ch 141 assigned to ep 98 alone",
+     "lineage": "dgrayman.fandom.com chapter page, its api.php read 2026-12-21 (one lineage with the episode pages)"
+    },
+    {
+     "url": "https://dgrayman.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_143",
+     "quote": "|title = Line of Sight ... |pages = 15 |episode(s) = [[Episode 98|98]] and [[Episode 99|99]]",
+     "shows": "ch 143 is shared by eps 98 and 99",
+     "lineage": "dgrayman.fandom.com chapter page, its api.php read 2026-12-21 (one lineage with the episode pages)"
+    },
+    {
+     "url": "https://ww3.mangafreak.me/Read1_Dgray_Man_143",
+     "quote": "image 1 credits (Franky House Scanlations); p.1: \"TAPP IS... BEING TAKEN AWAY...\", \"WAIT, JOHNNY! WITH YOUR CONDITION\"; p.2: \"143RD NIGHT - A GLANCE\", \"THIS GAS IS TERRIBLE.\", \"COMMAND CENTER, DO YOU COPY? THIS IS NOISE MARIE IN LAB 5.\", \"ALL THE AKUMA ACTIVITY HAS BEEN STOPPED.\", \"AN OVERPOWERING VICTORY TO THE GENERALS...!!\"; p.4: \"MARIE, STAY BY MIRANDA'S SIDE AND GUARD HER.\" / \"DESTROY THE 'EGG'? WHAT DO YOU THINK YOU'RE SAYING.\"; p.7: \"WATER?\" \"MIRANDA!\" \"NOEL'S ORGANON!!\"; p.10: \"MADNESS DEDERUPA\" / \"DESTROY THE EGG, LAU SHI-MIN!\"; p.13 (printed folio 449): Johnny and Tapp; p.15: \"THE TRAGEDY REPEATS ITSELF...!?\" 第143夜 おわり",
+     "shows": "ch 143's pages placed: p.1-2 match ep 98's close, p.3-15 ep 99's beats; 16 images = credits + the wiki's 15 pages, the count fixed by the credit page, folio 449 on p.13 and the end mark on p.15",
+     "lineage": "fan scan: Franky House Scanlations, mangafreak.me (ww3.mangafreak.me/Read1_Dgray_Man_143, images.mangafreak.me), read 2026-12-21; images read: 1, 2, 3, 4, 5, 8, 11, 14, 16"
+    },
+    {
+     "url": "https://ww3.mangafreak.me/Read1_Dgray_Man_141",
+     "quote": "p.1: \"ARC GATE MOUTH, OPEN!\" \"THE 141ST NIGHT - ALLY\" (scanlation by MangaShare); last spread: \"POWER AGAINST POWER!! THE GENERALS HAVE JOINED THE BATTLE...!\"",
+     "shows": "ch 141's two ends are ep 98's beats (the egg into Gate 27 and the scientists turned; the Generals' arrival)",
+     "lineage": "fan scan: MangaShare, mangafreak.me (ww3.mangafreak.me/Read1_Dgray_Man_141, images.mangafreak.me), read 2026-12-21; images read: 1, 14, 15 (15 is a scanlator page)"
+    },
+    {
+     "url": "https://ww3.mangafreak.me/Read1_Dgray_Man_142",
+     "quote": "p.1: \"第142夜 Come on now\", \"THE EXORCISTS START THEIR COUNTERSTRIKE...!!!\"; p.15: \"DISPLAYING POWER IS SIMPLY 'JOYOUS'\" 第142夜 おわり; image 17: BinkTopia credits",
+     "shows": "ch 142's two ends are ep 98's beats (Socalo against the Giants)",
+     "lineage": "fan scan: BinkTopia, mangafreak.me (ww3.mangafreak.me/Read1_Dgray_Man_142, images.mangafreak.me), read 2026-12-21; images read: 2, 16, 17"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=D.Gray-man_season_4",
+     "quote": "(ep 98) The assembled Akuma transform into a group of giant Combined Akuma, but the Generals take them down with surprising efficiency. (ep 99) The Exorcists emerge victorious although many of the staff are dead or dying. Meanwhile the destroyed Akuma start to release poisonous gas. Komui orders the Egg destroyed but Rouvelier wants it kept.",
+     "shows": "events only: ch 143 p.3-4 (the poisonous gas, the order to destroy the egg) are ep 99's",
+     "lineage": "en.wikipedia.org (D.Gray-man season 3 / season 4, Episode list ShortSummary), its MediaWiki API, 2026-12-21; events only, no chapters named"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://dgrayman.fandom.com/wiki/Episode_98",
+     "today": "opens and shows it (field: Chapter 142, Chapter 143, Chapter 144 p2; 141 omitted)"
+    },
+    {
+     "cite": "https://dgrayman.fandom.com/wiki/Chapter_141",
+     "today": "opens and shows it (episode(s) = 98)"
+    },
+    {
+     "cite": "https://dgrayman.fandom.com/wiki/Chapter_142",
+     "today": "opens and shows it (episode(s) = 98)"
+    }
+   ],
+   "value_after": {
+    "episode": 98,
+    "type": "canon",
+    "anchor": {
+     "episode": 98,
+     "chapter": 143,
+     "start_chapter": 141,
+     "chapters_adapted": "141, 142, 143 (p.1-2)",
+     "volume": 15,
+     "source": "manual",
+     "continue_chapter": 143,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 143 partially adapted · Glimpse of ch 144",
+     "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): The fandom episode infobox omits ch 141, but the ch 141 'Allies' page assigns itself to this episode and no other episode covers it (ep 97 ends at 140, ep 99 starts at 143) - so START is 141. Ch 143-144 are shared with ep 99, hence the continue point is set back to 143. [medium] <https://dgrayman.fandom.com/wiki/Episode_98 ; https://dgrayman.fandom.com/wiki/Chapter_141 ; https://dgrayman.fandom.com/wiki/Chapter_142>"
+    },
+    "rows": [
+     {
+      "chapter": 141,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; story pages 1 and 14-15 (the last spread) read, not paged through: p.1 the Ark gate opening on the egg and the scientists turned, the last spread \"The Generals have joined the battle\", both in ep 98's summary"
+     },
+     {
+      "chapter": 142,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; story pages 1 and 15 read, not paged through: p.1 Socalo's counterstrike on the Giant, p.15 Socalo's \"Displaying power is simply joyous\" with the end mark, both in ep 98's summary"
+     },
+     {
+      "chapter": 143,
+      "extent": "partially_adapted",
+      "pages_from": 1,
+      "pages_to": 2,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "main_story",
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "opening: p.1 Johnny sees Tapp led to the gate (\"Tapp is being taken away\", \"Wait, Johnny! With your condition\"), p.2 the gas and Marie's radio report (\"All the Akuma activity has been stopped.\" \"An overpowering victory to the Generals\"), ep 98's close per its summary; weight: carries the story, two beats (Johnny's move toward the gate, the thread of ch 143 p.13-15 and ch 144; the battle's end and the poisonous gas ch 143 p.3 builds on); how long they play is not timed; p.1 may instead be ch 142's own Johnny page (not read); p.3-15 are ep 99's"
+     },
+     {
+      "chapter": 144,
+      "extent": "partially_adapted",
+      "pages_from": 2,
+      "pages_to": 2,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "glimpse",
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "a 1-page glimpse, on the dgrayman.fandom field alone (\"Chapter 144 p2\"): p.2 is Johnny seized by the arms from the Combined Akuma's remains (\"Human... human...\"), told in ep 99; no summary of ep 98 places it"
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "partial",
+      "basis": null,
+      "chapters": "143",
+      "note": "RM81 wave 3 (2026-12-21): ep 98 closes on ch 143 p.1-2 (Johnny sees Tapp led to the gate; the gas and Marie's report to the command center); ep 99 takes p.3-15. The 1-page glimpse of ch 144 (p.2) stays out of the list. Chs 141 and 142 are whole here (the stored range 141-144 came from the infobox omitting 141, not from a share)."
+     }
+    ]
+   },
+   "reason_after": "Ep 98 adapts chs 141 and 142 whole and closes on ch 143 p.1-2, with a 1-page glimpse of ch 144 (p.2) on the wiki field alone; ep 99 takes ch 143 p.3-15. Per the dgrayman.fandom episode and chapter pages and en-WP's summaries read against mangafreak's scans of chs 141 to 144.",
+   "could_not_reach": [],
+   "for_sean": "watch: the last minutes of ep 98, to time ch 143 p.1-2 (Johnny limping toward the Skulls at the gate; the gas filling Lab 5 and Marie's radio report that the Akuma are stopped). I weighed it as carrying the story (END 143); if it plays as a brief tag before the credits it is a glimpse and the END is 142. The continue is 143 either way.",
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Whole: ch 141's p.1 (the Ark gate opening on the egg, the scientists turned) and its last spread (the Generals join the battle) are both ep 98's beats, and the wiki assigns it to ep 98 alone; the row is right and the annotation no longer names it."
+    },
+    {
+     "question": 2,
+     "answer": "Whole: ch 142's p.1 (Socalo's counterstrike) and p.15 (Socalo's \"Displaying power is simply joyous\", the end mark) are ep 98's; the row is right and the annotation no longer names it."
+    },
+    {
+     "question": 3,
+     "answer": "A part: p.1-2 (Johnny sees Tapp led to the gate; the gas and Marie's report), ep 98's close; p.3-15 are ep 99's. The row is put right (whole -> part, p.1-2) and the annotation narrowed to 143."
+    },
+    {
+     "question": 4,
+     "answer": "Ch 143 is a part shared with ep 99, not whole in ep 98: ep 98 shows p.1-2, ep 99 p.3-15. So the rule gives 143; the glimpse of ch 144 (p.2) stays named and out of the list."
+    }
+   ],
+   "continue_facts": "The last chapter ep 98 adapts in order is 143, an opening part (p.1-2) that leaves it open for ep 99; chs 141 and 142 are finished here, and the glimpse of ch 144 moves nothing."
+  },
+  {
+   "ask": 6,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":99,\"type\":\"canon\",\"anchor\":{\"episode\":99,\"chapter\":144,\"start_chapter\":144,\"chapters_adapted\":\"143, 144\",\"volume\":15,\"source\":\"manual\",\"continue_chapter\":145,\"continue_kind\":\"walk\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 143 re-shown\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 144 'Black Star, Red Star'; both wiki families place 143-144 here. [high] <https://dgrayman.fandom.com/wiki/Episode_99 ; https://dgrayman.fandom.com/wiki/Chapter_143 ; https://dgrayman.fandom.com/wiki/Chapter_144> | RM101 (2026-12-20): START and END read from the chapter rows, at any size (A10, A47 ruled again; my call 5 of RM81 wave 2)\"},\"rows\":[{\"chapter\":143,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":true,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"ep 98 note: re-adapted properly in ep 99\"},{\"chapter\":144,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[]}",
+   "verdict": "change",
+   "finding": "Ep 99 is the first episode to show ch 143 p.3-15 (Komui's \"Marie, stay by Miranda's side\", the order to destroy the egg and Lvellie's \"Hold it right there\", Lulu Bell's water seizing Miranda, the Generals on the egg, Johnny thrown into the Giant's remains), all in its summaries and none in ep 98's; only p.1-2 were shown before, at ep 98's close, and ep 99 opens by telling them again. So its ch 143 row is not re-shown: it is the closing part, first shown here, and START moves 144 -> 143. read-list: \"143: part (closes its chapter) (a share) <- 143 (from p.3)\" / \"144: whole <- 144\".",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://dgrayman.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_99",
+     "quote": "|chapter(s) = Chapter 143 Chapter 144 ... The Generals continue to pummel the Akuma. Johnny moves to intercept Tup despite his injuries. The gas from the Akuma lowers visibility. Allen's left eye faintly notices an Akuma presence. Marie informs command that the Akuma have been stopped ... Komui orders Marie to protect Miranda, and the Generals to destroy the egg, which Lvellie objects to. ... Eerie arms emerge from the Giant Akuma's eye behind Johnny, grabbing him and pulling him in.",
+     "shows": "ep 99 opens on ch 143 p.1-3's beats and runs through p.15 into ch 144",
+     "lineage": "dgrayman.fandom.com, its api.php (action=query, revisions) read by the project request client, 2026-12-21; the wiki's episode infobox and long summary are one lineage with its chapter pages"
+    },
+    {
+     "url": "https://ww3.mangafreak.me/Read1_Dgray_Man_143",
+     "quote": "p.3: \"THE AKUMA WRECKAGE IS EMITTING A LARGE AMOUNT OF GAS.\" / \"ALTHOUGH MY LEFT EYE HAS BEEN WEAKENED, THERE'S A REACTION...?\"; p.4: \"MARIE, STAY BY MIRANDA'S SIDE AND GUARD HER.\" / \"HOLD IT RIGHT THERE, CHIEF MONITOR.\"; p.7: \"WATER?\" \"MIRANDA!\"; p.10: \"DESTROY THE EGG, LAU SHI-MIN!\"; p.15: \"THE TRAGEDY REPEATS ITSELF...!?\" 第143夜 おわり",
+     "shows": "ch 143 p.3-15, placed on ep 99's beats",
+     "lineage": "fan scan: Franky House Scanlations, mangafreak.me (ww3.mangafreak.me/Read1_Dgray_Man_143, images.mangafreak.me), read 2026-12-21; images read: 1, 2, 3, 4, 5, 8, 11, 14, 16"
+    },
+    {
+     "url": "https://ww3.mangafreak.me/Read1_Dgray_Man_144",
+     "quote": "p.1: \"144TH NIGHT: BLACK STAR, RED STAR\", \"IS THERE NO END TO THIS NIGHTMARE...?!\"; p.2: \"HUMAN... HUMAN...\" (Johnny seized); p.3: \"YOU'RE STILL ALI-\"",
+     "shows": "ch 144 opens on the Johnny beat that follows ch 143 p.15 in ep 99 (18 images, image 1 the title page)",
+     "lineage": "fan scan: group not credited on the pages read, mangafreak.me (ww3.mangafreak.me/Read1_Dgray_Man_144, images.mangafreak.me), read 2026-12-21; images read: 1, 2, 3"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=D.Gray-man_season_4",
+     "quote": "Meanwhile the destroyed Akuma start to release poisonous gas. Komui orders the Egg destroyed but Rouvelier wants it kept. Lulu Bell comes back transformed into a liquid form and forces Miranda to stop her time activation ... Johnny is then swallowed up by part of the only remaining Combined Akuma.",
+     "shows": "events only: the beats of ch 143 p.3-15 and ch 144 p.1-3 are ep 99's",
+     "lineage": "en.wikipedia.org (D.Gray-man season 3 / season 4, Episode list ShortSummary), its MediaWiki API, 2026-12-21; events only, no chapters named"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://dgrayman.fandom.com/wiki/Episode_99",
+     "today": "opens and shows it (Chapter 143, Chapter 144)"
+    },
+    {
+     "cite": "https://dgrayman.fandom.com/wiki/Chapter_143",
+     "today": "opens and shows it (episodes 98 and 99)"
+    },
+    {
+     "cite": "https://dgrayman.fandom.com/wiki/Chapter_144",
+     "today": "opens and shows it (episodes 98 and 99)"
+    }
+   ],
+   "value_after": {
+    "episode": 99,
+    "type": "canon",
+    "anchor": {
+     "episode": 99,
+     "chapter": 144,
+     "start_chapter": 143,
+     "chapters_adapted": "143 (from p.3), 144",
+     "volume": 15,
+     "source": "manual",
+     "continue_chapter": 145,
+     "continue_kind": "walk",
+     "continue_source": "healer",
+     "continue_note": "Ch 143 re-shown",
+     "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 144 'Black Star, Red Star'; both wiki families place 143-144 here. [high] <https://dgrayman.fandom.com/wiki/Episode_99 ; https://dgrayman.fandom.com/wiki/Chapter_143 ; https://dgrayman.fandom.com/wiki/Chapter_144> | RM101 (2026-12-20): START and END read from the chapter rows, at any size (A10, A47 ruled again; my call 5 of RM81 wave 2)"
+    },
+    "rows": [
+     {
+      "chapter": 143,
+      "extent": "partially_adapted",
+      "pages_from": 3,
+      "pages_to": 15,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "the rest, first shown here: p.3 the gas and Allen's eye, p.4 Komui's order to destroy the egg and Lvellie's objection, p.7 Lulu Bell's water seizing Miranda, p.10 the Generals on the egg, p.13-15 Johnny thrown into the Giant's remains; the episode opens by telling p.1-2 again (Johnny going after Tapp, the gas, Marie's report) after ep 98's close, whether with ep 98's footage not established"
+     },
+     {
+      "chapter": 144,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "Ep 99 first shows ch 143 p.3-15 (ep 98 closed on p.1-2, which ep 99 tells again at its open) and adapts ch 144, so its START is 143; per the dgrayman.fandom and en-WP summaries read against mangafreak's scans of chs 143 and 144.",
+   "could_not_reach": [],
+   "answers": [
+    {
+     "question": 1,
+     "answer": "First shown for most of it: p.3-15 appear first in ep 99, and only p.1-2 (Johnny going after Tapp, the gas, Marie's report) were shown before, at ep 98's close, and are told again at ep 99's open; the row is the closing part (from p.3), not re-shown."
+    }
+   ],
+   "continue_facts": "The last chapter ep 99 adapts in order is 144, held whole as stored and finished; ch 143 is finished here by its closing part (from p.3), so nothing is left open."
+  }
+ ],
+ "repairs": [],
+ "flags_for_sean": [
+  "fan scan only: every page split here rests on mangafreak.me scans (one group a chapter: Franky House for 143, MangaShare for 133 and 141, BinkTopia for 142, uncredited for 78, 132, 144) read against dgrayman.fandom's episode summaries and en-WP's; a second scan or your eye would confirm.",
+  "ep 66 (not an ask): its stored partial {78 (approx. p13 only)} names the wrong page by the scan's count: the Earl's \"You mustn't underestimate the Innocence\" and Tyki sending a Level 3 to China are p.12 (17 images = the wiki's 17 pages, image 1 the title page; p.13 is the Earl's speech to Jasdevi and Skinn, ep 67's). Its `abridged` {78} is the same wrong kind retired here on 65 and 67.",
+  "watch: ep 98's last minutes (Johnny limping toward the gate; the gas and Marie's report) to confirm ch 143 p.1-2 carries the story; a brief tag before the credits would make it a glimpse and move ep 98's END to 142 (the continue stays 143).",
+  "ep 98 (outside the asks): its summary opens on Lvellie criticizing Komui for arriving late; Komui and Lvellie close ch 140's cast list (ep 97). Whether ep 98 opens on ch 140's last page was not read.",
+  "the walk: the stored sentence \"78 (p8 onward)\" on ep 67 reads in read-list as a part that does not close its chapter; with ep 66's sliver, ch 78 may never have read as finished on the sentence side. \"78 (from p.7)\" closes it.",
+  "subtitles: no track in reach for these episodes. The kitsunekko mirror's D.Gray-man folder (anilist_id 1482) holds eps 1-6 only (Whisper AI); Subtitle Cat's search shows eps 1, 2 and 91 only. Weeb Central does not carry the series (searches by title and author answered \"No results found\"): not carried, not a refusal."
+ ]
+}

@@ -1,0 +1,1102 @@
+{
+ "series_id": "kingdom",
+ "asks_answered": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "summary": "All 7 positions change (0 kept, 0 not settled): the rows' words and parts are put right on the episodes' own tracks and Weeb Central's pages. The strongest: ep 49 holds nothing of ch 188 (ep 50 tells it) while ep 48 already opens ch 189's Sanyou launch, and ch 109 is shortened in ep 25 (its siege pages cut), not whole and not a part; eps 45-48's `graft` is a whole-chapter reorder (`rearranged`, rows out of order). Ep 37's hand-set continue 171 is wrong: ep 38 opens inside ch 170.",
+ "rulings": [
+  {
+   "ask": 1,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":25,\"type\":\"canon\",\"anchor\":{\"episode\":25,\"chapter\":112,\"start_chapter\":108,\"chapters_adapted\":\"108-112 (pcafe leaves 109 unmapped)\",\"volume\":11,\"source\":\"manual\",\"continue_chapter\":112,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 112 partially adapted (best estimate)\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): fandom trivia 108-112; pcafe 108, 110-112 — ch 109 possibly trimmed (see annotation). END=112 agreed. [high] <https://kingdom.fandom.com/wiki/Episode_25 ; https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/>\"},\"rows\":[{\"chapter\":108,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":109,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":110,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":111,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":112,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"worked_out\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"109\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): pcafe leaves ch 109 unmapped within ep25's 108-112 span (fandom includes it) — possibly trimmed\"}]}",
+   "verdict": "change",
+   "finding": "Ep 25 tells ch 109 from its first pages to its last with the Mayang siege pages cut: the boy's 'Dad, look at all the flags!' (109 p.2, folio 24) is ep 25's line at 0:53, Shin and En's climb (109 p.18, folio 40) is its 5:41-6:02, while the alarm on the wall (p.3), Duan Chi's vow (p.6) and Gongsun Long's attack signal (p.7) have no line in either track; so 109 is shortened, not whole and not a part, and the `partial{109}` annotation (built on pcafe's empty cell) is retired. The stored list words '108-112 (pcafe leaves 109 unmapped)' read 112 as whole against its own part row; 112's opening is ep 25's and its rest opens ep 26. read-list: 108: whole <- \"108\" | 109: whole <- \"109 (shortened: the Mayang alarm, Duan Chi's vow and Gongsun Long's attack signal cut)\" | 110: whole <- \"110-111\" | 111: whole <- \"110-111\" | 112: part (a share) <- \"112 (opening: Ou Ki proclaimed Supreme Commander, Sei sees Shin off)\".",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kingdom/%28Hi10%29%20Kingdom%20-%2025%20%28720p%29%20%28A-Destiny%29.ja-en.ass",
+     "quote": "0:00:53.10 JA （男の子） うわぁ… お父 旗がいっぱい！ / 0:05:41.22 EN Mr. Yaun. About how long's it been since I got pushed off this cliff? / 0:05:46.72 EN Probably about four months. / 0:05:53.66 EN Long live Lord Xin! Long live Lord Yuan!",
+     "shows": "the episode holds 109's p.2 beat and its last page's beat; between 0:58 and the OP the only words are the narrator's 'But in the midst of that great joy... an unprecedented crisis', and the next scene (3:19) is the emergency report at Kanyou",
+     "lineage": "subtitles: A-Destiny fansub (English) with a Japanese caption track in the same file, kitsunekko mirror on GitHub (raw.githubusercontent.com), English and Japanese, read 2026-12-21; this group's Kingdom track was calibrated on Kingdom 16 against Sean's viewing (SUB-SURVEY-2.md)"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYTQGGFPDBCWEDX0QE7R1",
+     "quote": "Chapter 109: The Devastation of Qin (image 1) / 'DAD, LOOK AT ALL THE FLAGS!' (image 2, folio 24) / 'WE'RE UNDER ATTACK!! ... CLOSE THE GATES!' (image 3, folio 25) / 'MAYANG WON'T FALL SO EASILY.' Duan Chi, Lord of Mayang (image 5) / General Gongsun Long: 'BEGIN.' (image 6) / 'HOW LONG HAS IT BEEN SINCE I GOT BOOTED OFF THAT CLIFF?' ... 'HOORAY FOR SIR XIN!' (image 17, folio 40)",
+     "shows": "images 1-6 and 17 read (story pp.1-7 and 18: folios 23-40, image 4 a wordless two-page spread of the Zhao army, pp.4-5); identifies the chapter by its printed title and fixes which pages are the siege",
+     "lineage": "fan scan: uploader not named, Weeb Central (images on hot.planeptune.us), read 2026-12-21 through batch26/wcget.py; Weeb Central calibrated 2026-12-17 (SCAN-CALIBRATION.md) and its Kingdom chapters matched by printed title"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_109",
+     "quote": "With the war against Han underway, the people of the city of Baou are seeing enemy flags. The gates are hereby closed ... Meanwhile at Kanyou the officials are being notified of this sudden attack ... Shin and En finished subjugating the training ground and are climbing back up.",
+     "shows": "the chapter's scene order: siege at Baou, then Kanyou's report and Sei's emergency conscription, then Shin and En's climb, matched against the track",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_25",
+     "quote": "This episode covers from 108th to 112th chapters of the Manga.",
+     "shows": "the chapter set 108-112",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/",
+     "quote": "第108話 三大天 | 1-25 / 第109話 趙の蹂躙 | (empty) / 第110話 将の力量 | 1-25 / 第111話 任命 | 1-25 / 第112話 戦友集結 | 1-25",
+     "shows": "108, 110-112 assigned to S1 ep 25; 109's cell is empty (silence, not a claim)",
+     "lineage": "programming-cafe.com's chapter-to-episode table (anicomi-kingdom-list), read by a plain fetch after its robots file alone, 2026-12-21"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kingdom/%28Hi10%29%20Kingdom%20-%2026%20%28720p%29%20%28A-Destiny%29.ja-en.ass",
+     "quote": "0:02:16.68 EN We'll now form Wu! ... 0:02:23.98 EN But Xin isn't even here yet! ... 0:02:34.52 EN Is everybody here?!",
+     "shows": "ep 26 goes on in 112 (the units forming, Shin's late arrival), so 112 is split between 25 and 26",
+     "lineage": "subtitles: A-Destiny fansub (English) with a Japanese caption track in the same file, kitsunekko mirror on GitHub (raw.githubusercontent.com), English and Japanese, read 2026-12-21; this group's Kingdom track was calibrated on Kingdom 16 against Sean's viewing (SUB-SURVEY-2.md)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://kingdom.fandom.com/wiki/Episode_25",
+     "today": "opens and shows it (read through api.php; the live page answers a challenge): 'This episode covers from 108th to 112th chapters'"
+    },
+    {
+     "cite": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/",
+     "today": "opens and shows it: 108, 110-112 -> 1-25, 109's cell empty"
+    }
+   ],
+   "value_after": {
+    "episode": 25,
+    "type": "canon",
+    "anchor": {
+     "episode": 25,
+     "chapter": 112,
+     "start_chapter": 108,
+     "chapters_adapted": "108, 109 (shortened: the Mayang alarm, Duan Chi's vow and Gongsun Long's attack signal cut), 110-111, 112 (opening: Ou Ki proclaimed Supreme Commander, Sei sees Shin off)",
+     "volume": 11,
+     "source": "manual",
+     "continue_chapter": 112,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 112 partially adapted (best estimate)",
+     "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): fandom trivia 108-112; pcafe 108, 110-112 — ch 109 possibly trimmed (see annotation). END=112 agreed. [high] <https://kingdom.fandom.com/wiki/Episode_25 ; https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/>"
+    },
+    "rows": [
+     {
+      "chapter": 108,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; not paged through. Its Han-campaign opening is the 0:08-0:46 narration; its strategist talk of the Three Great Heavens is spoken by Sei to Shin at 19:46-20:15; its closing summons of Hou Ken by King Tou Jou is carried by neither track (see flags)"
+     },
+     {
+      "chapter": 109,
+      "extent": "shortened",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "told from p.2 (the flags, 0:53) to p.18 (Shin and En's climb, 5:41-6:02); the alarm on the wall (p.3), Duan Chi's vow (p.6) and Gongsun Long's signal (p.7) carry lines neither track has; the wordless army spread (pp.4-5) may play under the 1:00-1:08 narration, which only an eye can say; the 110 farewells (5:09) are placed before 109's last page"
+     },
+     {
+      "chapter": 110,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; not paged through. Its farewells (5:09), the council's attack-and-defence debate (9:47-10:55) and the waiting recruits (21:32-22:50) are all in the track, the last moved to the episode's close"
+     },
+     {
+      "chapter": 111,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; not paged through. Ou Ki's postponed training (6:11), the throne room (11:08-13:27) and the private appointment with King Shou's message (13:44-16:54) are in the track"
+     },
+     {
+      "chapter": 112,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "its opening: the appointment proclaimed (17:09-17:56) and Sei's talk with Shin as he leaves (18:53-21:06); the units forming and Shin's arrival open ep 26 (2:16-2:34); pages not read"
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "Ep 25 adapts 108-112 with 109 shortened (its siege pages cut) and 112 split with ep 26: the A-Destiny ja-en track matched to Weeb Central's ch 109 pages (pp.1-7, 18) and the Kingdom Wiki's chapter summary; the wiki's 108-112 and pcafe's 108, 110-112 for the set.",
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Neither whole nor a part: ch 109 is shortened in ep 25, told from p.2 (the flags, 0:53) to p.18 (Shin and En's climb, 5:41) with the Mayang alarm, Duan Chi's vow and Gongsun Long's signal (pp.3, 6-7) cut. The row becomes `shortened` and the `partial{109}` annotation is retired: its only ground was pcafe's empty cell, which is silence."
+    }
+   ],
+   "continue_facts": "The last chapter ep 25 adapts in order is 112, of which it holds only the opening (the appointment proclaimed, Sei seeing Shin off); ep 26 goes on in 112, so 112 is left open; 108-111 are finished here.",
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 2,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":37,\"type\":\"canon\",\"anchor\":{\"episode\":37,\"chapter\":170,\"start_chapter\":167,\"chapters_adapted\":\"167-170 (170 part)\",\"volume\":16,\"source\":\"manual\",\"continue_chapter\":171,\"continue_kind\":\"walk\",\"continue_source\":\"manual\",\"continue_note\":\"CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 171 — ep 38's start is unknown | was 170 [parity]: \",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Both 167-170; ch 170 dual-listed in eps 37/38 — consistent with existing ep38->173 anchor (fandom ep38: 170-173; pcafe 171-173 + 170 tail). [high] <https://kingdom.fandom.com/wiki/Episode_37 ; https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/>\"},\"rows\":[{\"chapter\":167,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":168,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":169,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":170,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[]}",
+   "verdict": "change",
+   "finding": "Ep 37 ends on Ou Ki's answer 'The greatest general under the heavens!' (23:06-23:09), the middle of ch 170; ep 38 replays those lines (0:14-0:30) and then goes on in 170 with Tou's arrival and Shin taking Ou Ki onto his horse ('Like hell I'm gonna let you die! I'm gonna make sure I get you home!', 1:01-1:05) before ch 171's report to Ri Boku (3:11). So the rows are right (170 a part here, its close in ep 38), the rule's 170 [open] is what the pages support, and the hand-set 171 is wrong; the stored words '167-170 (170 part)' read 170 as whole and are fixed. read-list: 167, 168, 169: whole <- \"167-169\" | 170: part (a share) <- \"170 (a part: from Gi Ka's arrow to Ou Ki's answer, the Great General of the Heavens)\".",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kingdom/%28Hi10%29%20Kingdom%20-%2037%20%28720p%29%20%28A-Destiny%29.ja-en.ass",
+     "quote": "0:19:22.77 EN but what allowed it was none other than the arrow of I, Wei Jia. ... 0:21:59.84 EN A full general is... ... 0:23:06.85 EN Isn't it obvious? / 0:23:09.38 EN The greatest general under the heavens!",
+     "shows": "ep 37 runs 170 from Gi Ka's arrow through Ou Ki's speech on generals to his answer, then the ED",
+     "lineage": "subtitles: A-Destiny fansub (English) with a Japanese caption track in the same file, kitsunekko mirror on GitHub (raw.githubusercontent.com), English and Japanese, read 2026-12-21; this group's Kingdom track was calibrated on Kingdom 16 against Sean's viewing (SUB-SURVEY-2.md)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kingdom/%28Hi10%29%20Kingdom%20-%2038%20%28720p%29%20%28A-Destiny%29.ja-en.ass",
+     "quote": "0:00:30.25 EN The greatest general under the heavens! / 0:00:41.45 EN Wang Qi! ... 0:01:01.54 EN Xin! / 0:01:03.44 EN Like hell I'm gonna let you die! / 0:01:05.39 EN I'm gonna make sure I get you home! ... 0:03:11.69 EN Report! Report! / 0:03:14.64 EN Lord Pang Nuan has killed Wang Qi!",
+     "shows": "ep 38's cold open re-shows 170's answer, then shows its closing beats for the first time (Tou intervening, Shin onto Ou Ki's horse) before 171 begins after the OP",
+     "lineage": "subtitles: A-Destiny fansub (English) with a Japanese caption track in the same file, kitsunekko mirror on GitHub (raw.githubusercontent.com), English and Japanese, read 2026-12-21; this group's Kingdom track was calibrated on Kingdom 16 against Sean's viewing (SUB-SURVEY-2.md)"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_170",
+     "quote": "Hou Ken asks just what Ou Ki is as the General then smiles with the response of being the Great General of the Heavens. Hou Ken is about to launch a counterattack as then Tou intervenes. Ou ki is about to fall as Shin jumps on Ou Ki horse.",
+     "shows": "170's closing pages (Tou, Shin onto the horse, the escort orders) come after the answer, so they are ep 38's",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_171",
+     "quote": "A messenger brings Ri Boku the news that Gi Ka has been slain ... Shin still on Ou carrying Ou Ki to safety.",
+     "shows": "171 opens on the report to Ri Boku, ep 38's 3:11",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/",
+     "quote": "第169話 死線 | 1-37 / 第170話 天下の大将軍 | 1-37 1-38 / 第171話 将軍の景色 | 1-38",
+     "shows": "170 listed in both eps 37 and 38",
+     "lineage": "programming-cafe.com's chapter-to-episode table (anicomi-kingdom-list), read by a plain fetch after its robots file alone, 2026-12-21"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_38",
+     "quote": "|adapted from = [[Chapter 170]] to [[Chapter 173]]",
+     "shows": "the wiki's ep 38 starts in 170",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://kingdom.fandom.com/wiki/Episode_37",
+     "today": "opens and shows it (through api.php): 'This episode covers from 167th to 170th chapters'"
+    },
+    {
+     "cite": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/",
+     "today": "opens and shows it: 170 -> 1-37 and 1-38, 171-172 -> 1-38"
+    }
+   ],
+   "value_after": {
+    "episode": 37,
+    "type": "canon",
+    "anchor": {
+     "episode": 37,
+     "chapter": 170,
+     "start_chapter": 167,
+     "chapters_adapted": "167-169, 170 (a part: from Gi Ka's arrow to Ou Ki's answer, the Great General of the Heavens)",
+     "volume": 16,
+     "source": "manual",
+     "continue_chapter": 171,
+     "continue_kind": "walk",
+     "continue_source": "manual",
+     "continue_note": "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 171 — ep 38's start is unknown | was 170 [parity]: ",
+     "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Both 167-170; ch 170 dual-listed in eps 37/38 — consistent with existing ep38->173 anchor (fandom ep38: 170-173; pcafe 171-173 + 170 tail). [high] <https://kingdom.fandom.com/wiki/Episode_37 ; https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/>"
+    },
+    "rows": [
+     {
+      "chapter": 167,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; not paged through"
+     },
+     {
+      "chapter": 168,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; not paged through"
+     },
+     {
+      "chapter": 169,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; not paged through; its close (the arrow and Hou Ken's thrust) is in the track at 18:02-19:15"
+     },
+     {
+      "chapter": 170,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "from Gi Ka's arrow and Shin's revenge to Ou Ki's answer at 23:09; its closing pages (Tou's arrival, Shin carrying Ou Ki off) are ep 38's first new minutes (0:41-1:05); pages not read: the chapter's images sit on scans-hot.planeptune.us, which has no record and the shared tool does not reach"
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "Ep 37 holds 167-169 and 170 to Ou Ki's 'Great General of the Heavens' answer; ep 38's cold open goes on in 170 (Tou, Shin onto the horse) before 171: both A-Destiny tracks against the Kingdom Wiki's chapter summaries, pcafe's dual listing of 170 and the wiki's ep 38 field.",
+   "answers": [
+    {
+     "question": 1,
+     "answer": "The pages support the rule's 170 [open]: ep 37 stops inside 170 at Ou Ki's answer and ep 38 starts in 170 (Tou's arrival, Shin carrying Ou Ki off) before 171, so the hand-set 171 [walk] is wrong. The rows of ep 37 are right; the stored list words '167-170 (170 part)' read 170 as whole and are corrected, and ep 38's stored anchor lacks its START 170 (a repair below)."
+    }
+   ],
+   "continue_facts": "The last chapter ep 37 adapts is 170, held to Ou Ki's answer; it does not finish it, since ep 38 opens on 170's closing pages, so 170 is left open.",
+   "could_not_reach": [
+    {
+     "before": "https://weebcentral.com/chapters/01J76XYTQG848D45ZYKVTGKJS0",
+     "refused": "https://scans-hot.planeptune.us/manga/Kingdom/0170-012.png (not requested: the host has no record in docs/read-from.md and wcget.py does not reach it)",
+     "would_show": "the page on which Ou Ki answers Hou Ken, so 170's split between eps 37 and 38 could carry page numbers"
+    }
+   ],
+   "for_sean": null
+  },
+  {
+   "ask": 3,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":45,\"type\":\"canon\",\"anchor\":{\"episode\":45,\"chapter\":76,\"start_chapter\":75,\"chapters_adapted\":\"75-76\",\"volume\":8,\"source\":\"manual\",\"continue_chapter\":null,\"continue_kind\":null,\"continue_source\":null,\"continue_note\":null,\"note\":\"research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Escape-from-Zhao flashback graft: Chouhei aftermath, Sei's birth in Kantan, the merchants' rescue plan (75-76). Mainline position unchanged at 185. [high] <https://kingdom.fandom.com/wiki/Episode_45 ; https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/ ; https://kingdom.fandom.com/wiki/Season_2>\"},\"rows\":[{\"chapter\":75,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":76,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"graft\",\"basis\":null,\"chapters\":\"74-82\",\"note\":\"research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Sei's Kantan-childhood / Escape-from-Zhao flashback (vol 7-8), skipped by S1, is grafted into the Third Faction arc: 74 in ep44 (intro), 75-76 ep45, 77-79 ep46, 80-81 ep47, 82 wrap in ep48; mainline holds at ch 185 across eps 45-47 (subculview: 'Sei's Past 7巻74話〜8巻81話 -> S2 eps 7-9').\"}]}",
+   "verdict": "change",
+   "finding": "Ep 45 tells chs 75 and 76 start to end: Chouhei and Ou Ki killing Zhao Kuo, the 400,000 buried, Sei's birth in Handan, Dou Ken bargaining with Shi Ka (75); the mob and Shi Ka saving his arm, the starving boy and his mother, the moon talk, the escorts kneeling and the merchants taking the job (76), ending as Sei collapses, which is where 77 begins ('After collapsing, Ei Sei wakes up'). So both rows are right as whole; the `graft` annotation is the error: these chapters are told whole, out of the source's order, which is a reorder (`rearranged`, with `placement: out_of_order` on the rows), not a fragment grafted into an original plot. read-list: unchanged list \"75-76\" -> 75: whole, 76: whole.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kingdom%202nd%20Season/%28Hi10%29%20Kingdom%20S2%20-%2007%20%28720p%29%20%28A-Destiny%29%20%2868DD351E%29.ja-en.ass",
+     "quote": "0:00:05.96 EN 262 BCE. ... 0:01:17.16 EN I am the Supreme Commander of the State of Zhao, Zhao Kuo! ... 0:02:59.28 EN the State of Qin's prince was born in, of all places, the capital of the State of Zhao, Handan. ... 0:14:05.98 EN Stop! / 0:14:09.00 EN What you are doing is worse than what the people of Qin did. ... 0:18:04.56 EN \"The reason the moon is shining brighter than usual ... 0:21:41.15 EN I swear on my name, Black Marketeer Zi Xia, that I will deliver Lord Zheng to the State of Qin.",
+     "shows": "every beat of the wiki's 75 and 76 summaries, in order, and the episode closing where 76 closes",
+     "lineage": "subtitles: A-Destiny fansub (English) with a Japanese caption track in the same file, kitsunekko mirror on GitHub (raw.githubusercontent.com), English and Japanese, read 2026-12-21; this group's Kingdom track was calibrated on Kingdom 16 against Sean's viewing (SUB-SURVEY-2.md)"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_75",
+     "quote": "In 262 B.C, the states of Qin and Zhao clashed over the region of Joutou ... the enemy general is revealed to be Ou Ki ... He ordered that the entire 400,000 Zhao soldiers to be executed ... A few months later Ei Sei was born in Kantan",
+     "shows": "75's beats",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_76",
+     "quote": "Ei Sei gets an angry mob around him ... They are about to take his arm however as Shi Ka stops them ... Shi Ka talks to Ei Sei about the moon and her adoptive father ... The merchants are escaping with Ei Sei.",
+     "shows": "76's beats, ending with the escape under way",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_77",
+     "quote": "After collapsing, Ei Sei wakes up from his nightmare.",
+     "shows": "77 opens where ep 46 opens (0:10-1:32), so 76 closes in ep 45",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/",
+     "quote": "第75話 過去 | 2-7 / 第76話 闇商 | 2-7",
+     "shows": "75-76 assigned to S2 ep 7 (our ep 45) and nowhere else",
+     "lineage": "programming-cafe.com's chapter-to-episode table (anicomi-kingdom-list), read by a plain fetch after its robots file alone, 2026-12-21"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_45",
+     "quote": "|adapted from = [[Chapter 75]] to [[Chapter 76]]",
+     "shows": "the wiki's chapter set",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://kingdom.fandom.com/wiki/Episode_45",
+     "today": "opens and shows it (through api.php): 'adapted from = Chapter 75 to Chapter 76'"
+    },
+    {
+     "cite": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/",
+     "today": "opens and shows it: 75, 76 -> 2-7"
+    },
+    {
+     "cite": "https://kingdom.fandom.com/wiki/Season_2",
+     "today": "not read (the asks were settled on the episode and chapter pages)"
+    },
+    {
+     "cite": "subculview: 'Sei's Past 7巻74話〜8巻81話 -> S2 eps 7-9'",
+     "today": "not read: subculview.com's record is 'could not reach' (docs/read-from.md)"
+    }
+   ],
+   "value_after": {
+    "episode": 45,
+    "type": "canon",
+    "anchor": {
+     "episode": 45,
+     "chapter": 76,
+     "start_chapter": 75,
+     "chapters_adapted": "75-76",
+     "volume": 8,
+     "source": "manual",
+     "continue_chapter": null,
+     "continue_kind": null,
+     "continue_source": null,
+     "continue_note": null,
+     "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Escape-from-Zhao flashback graft: Chouhei aftermath, Sei's birth in Kantan, the merchants' rescue plan (75-76). Mainline position unchanged at 185. [high] <https://kingdom.fandom.com/wiki/Episode_45 ; https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/ ; https://kingdom.fandom.com/wiki/Season_2>"
+    },
+    "rows": [
+     {
+      "chapter": 75,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "out_of_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; every beat of the chapter summary is in the track (0:05-11:28), not paged through; told in S2 inside the ch 185 zone"
+     },
+     {
+      "chapter": 76,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "out_of_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; every beat of the chapter summary is in the track (12:06-21:41), ending as Sei collapses where 77 opens; not paged through"
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "rearranged",
+      "basis": null,
+      "chapters": "75-76",
+      "note": "Sei's Kantan childhood and escape from Zhao (chs 74-82, vol 7-8), skipped by S1 at ep 22, told whole and in its own order inside the Third Faction arc: 74 in ep 44, 75-76 ep 45, 77-79 (to Shi Ka's embrace) ep 46, 79 (the rest)-81 ep 47, 82's opening frame (Sei's senses returning, p.3) in ep 48; the mainline stands at ch 185 across eps 45-47. Read 2026-12-21 against the A-Destiny tracks and Weeb Central's pages of 79, 81, 82."
+     }
+    ]
+   },
+   "reason_after": "Ep 45 tells 75-76 whole, out of the source's order (the S1-skipped flashback): the A-Destiny track against the Kingdom Wiki's chapter summaries, pcafe's 75-76 -> S2 ep 7 and the wiki's ep 45 field.",
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Whole, as the row says: ep 45 tells 75 from the Chouhei narration (0:05) to Dou Ken's bargain with Shi Ka (11:28) with every beat of the chapter summary. The `graft` annotation is replaced by `rearranged{75-76}`, and the row carries `placement: out_of_order`."
+    },
+    {
+     "question": 2,
+     "answer": "Whole, as the row says: ep 45 tells 76 from the mob (12:06) to the merchants taking the job (21:41), ending where 77 opens. The `graft` annotation is replaced as in question 1."
+    }
+   ],
+   "continue_facts": "The last chapter ep 45 adapts is 76, and it finishes it (the merchants take the job, Sei collapses); 75 and 76 are told out of order, so the mainline frontier stays at ep 44's 185.",
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 4,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":46,\"type\":\"canon\",\"anchor\":{\"episode\":46,\"chapter\":79,\"start_chapter\":77,\"chapters_adapted\":\"77-79\",\"volume\":8,\"source\":\"manual\",\"continue_chapter\":79,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 79 partially adapted (best estimate)\",\"note\":\"research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Flashback continues: checkpoints, Shi Ka and Sei (77-79). pcafe puts 80 here as well; fandom gives 80 to ep47 - end 79 per fandom. [medium] <https://kingdom.fandom.com/wiki/Episode_46 ; https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/ ; https://kingdom.fandom.com/wiki/Season_2>\"},\"rows\":[{\"chapter\":77,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"skipped by S1, grafted in\"},{\"chapter\":78,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"skipped by S1, grafted in\"},{\"chapter\":79,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"worked_out\",\"written_by\":\"manual\",\"note\":\"skipped by S1, grafted in\"}],\"annotations\":[{\"kind\":\"graft\",\"basis\":null,\"chapters\":\"74-82\",\"note\":\"research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Sei's Kantan-childhood / Escape-from-Zhao flashback (vol 7-8), skipped by S1, is grafted into the Third Faction arc: 74 in ep44 (intro), 75-76 ep45, 77-79 ep46, 80-81 ep47, 82 wrap in ep48; mainline holds at ch 185 across eps 45-47 (subculview: 'Sei's Past 7巻74話〜8巻81話 -> S2 eps 7-9').\"}]}",
+   "verdict": "change",
+   "finding": "Ep 46 tells 77 (Sei waking on the cart, the five gates, the first checkpoints) and 78 (Shi Ka's worry about his numbness, the last checkpoint on the fourth day, the gate shutting behind them, Sei leaping off the cart and stabbing himself, his story of Chouhei's hatred) in full and in order, then 79 from the three imperial messengers at the last checkpoint ('Three gold flags', 18:57) to Shi Ka's embrace (21:40); 79's next pages (Shi Ka carrying him back, p.8; the dust cloud, p.10) are ep 47's. So 77 and 78 are whole as their rows say, the `graft` annotation is replaced by `rearranged`, and the stored words '77-79' read 79 as whole against its part row. read-list: 77, 78: whole <- \"77-78\" | 79: part (a share) <- \"79 (a part, to the embrace before p.8: from the imperial messengers at the last checkpoint to Shi Ka's embrace)\".",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kingdom%202nd%20Season/%28Hi10%29%20Kingdom%20S2%20-%2008%20%28720p%29%20%28A-Destiny%29%20%2882E97339%29.ja-en.ass",
+     "quote": "0:01:28.91 EN Are you awake? ... 0:02:36.49 EN There are five gates on this road before we escape the State of Zhao. ... 0:10:27.00 EN Four days have passed since Zi Xia and the others left Handan. ... 0:12:16.73 EN Close the gate! Close the gate! ... 0:16:28.58 EN There's no pain! ... 0:18:57.23 EN Three gold flags. ... 0:20:52.36 EN I'm the only one in front of you! ... 0:21:40.51 EN This is the first time... I've been hugged by someone like this.",
+     "shows": "77 and 78 beat for beat, then 79's opening to the embrace, which ends the episode",
+     "lineage": "subtitles: A-Destiny fansub (English) with a Japanese caption track in the same file, kitsunekko mirror on GitHub (raw.githubusercontent.com), English and Japanese, read 2026-12-21; this group's Kingdom track was calibrated on Kingdom 16 against Sean's viewing (SUB-SURVEY-2.md)"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_78",
+     "quote": "Finally, they reached the last checkpoint ... As they pass the final checkpoint, the gate shuts down behind them ... Ei Sei then stabs himself and claims to not feel anything at all.",
+     "shows": "78's beats, all in ep 46",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_79",
+     "quote": "three messengers with yellow flags are arriving ... Shi Ka huges him, a feeling Ei Sei never experienced before. Ei Sei felt to sleep and Shi Ka carries him back to the others. Suddenly they see the Zhao Cavalry army in pursuit.",
+     "shows": "79's order: messengers, ghosts, embrace (ep 46), then the carrying back and the pursuit (ep 47)",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYTQG4MZCNT3MRFBN3FFH",
+     "quote": "'WHAT THE HELL IS TAKING HER SO LONG?!' ... 'SORRY FOR THE WAIT.' 'HEY, IS THE KID ALL RIGHT?' 'HE'S FINE.' (image 8) / 'A DUST CLOUD! THERE'S A DUST CLOUD TO OUR REAR!!' ... 'WE'LL HAVE TO FIGHT ON THE RUN!' (image 10, folio 87)",
+     "shows": "images 8 and 10 read (story pp.8 and 10; folio 87 on image 10, no spread before it): p.8 is ep 47's 0:50-1:05 and p.10 its 2:04-2:18, so ep 46's share of 79 ends on the embrace, before p.8",
+     "lineage": "fan scan: uploader not named, Weeb Central (images on hot.planeptune.us), read 2026-12-21 through batch26/wcget.py; Weeb Central calibrated 2026-12-17 (SCAN-CALIBRATION.md) and its Kingdom chapters matched by printed title"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/",
+     "quote": "第77話 関所抜け | 2-8 / 第78話 孤独 | 2-8 / 第79話 亡霊 | 2-8 / 第80話 訣別 | 2-8 2-9",
+     "shows": "77-79 in S2 ep 8 (our 46); pcafe also lists 80 there, which ep 46's track does not bear out (no line of the Red Pine Lake rendezvous)",
+     "lineage": "programming-cafe.com's chapter-to-episode table (anicomi-kingdom-list), read by a plain fetch after its robots file alone, 2026-12-21"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_46",
+     "quote": "|adapted from = [[Chapter 77]] to [[Chapter 79]] ... |adapted from = [[Chapter 187]] to [[Chapter 189]], and [[Chapter 190]]",
+     "shows": "77-79; the page also carries ep 49's field verbatim, a copy defect",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://kingdom.fandom.com/wiki/Episode_46",
+     "today": "opens and shows otherwise in part (through api.php): its field reads 77 to 79, and a second 'adapted from' line is ep 49's (187 to 189, and 190)"
+    },
+    {
+     "cite": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/",
+     "today": "opens and shows it: 77-79 -> 2-8, 80 -> 2-8 and 2-9"
+    },
+    {
+     "cite": "https://kingdom.fandom.com/wiki/Season_2",
+     "today": "not read"
+    }
+   ],
+   "value_after": {
+    "episode": 46,
+    "type": "canon",
+    "anchor": {
+     "episode": 46,
+     "chapter": 79,
+     "start_chapter": 77,
+     "chapters_adapted": "77-78, 79 (a part, to the embrace before p.8: from the imperial messengers at the last checkpoint to Shi Ka's embrace)",
+     "volume": 8,
+     "source": "manual",
+     "continue_chapter": 79,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 79 partially adapted (best estimate)",
+     "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Flashback continues: checkpoints, Shi Ka and Sei (77-79). pcafe puts 80 here as well; fandom gives 80 to ep47 - end 79 per fandom. [medium] <https://kingdom.fandom.com/wiki/Episode_46 ; https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/ ; https://kingdom.fandom.com/wiki/Season_2>"
+    },
+    "rows": [
+     {
+      "chapter": 77,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "out_of_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; its beats are in the track (0:10-9:50), not paged through"
+     },
+     {
+      "chapter": 78,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "out_of_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; its beats are in the track (9:55-18:50), not paged through"
+     },
+     {
+      "chapter": 79,
+      "extent": "partially_adapted",
+      "pages_from": 1,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "out_of_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "from the three imperial messengers at the last checkpoint (18:57) to Shi Ka's embrace (21:40); p.8 (read) is ep 47's 0:50, so the share ends before p.8; the embrace's own page was not read"
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "rearranged",
+      "basis": null,
+      "chapters": "77-79",
+      "note": "Sei's Kantan childhood and escape from Zhao (chs 74-82, vol 7-8), skipped by S1 at ep 22, told whole and in its own order inside the Third Faction arc: 74 in ep 44, 75-76 ep 45, 77-79 (to Shi Ka's embrace) ep 46, 79 (the rest)-81 ep 47, 82's opening frame (Sei's senses returning, p.3) in ep 48; the mainline stands at ch 185 across eps 45-47. Read 2026-12-21 against the A-Destiny tracks and Weeb Central's pages of 79, 81, 82."
+     }
+    ]
+   },
+   "reason_after": "Ep 46 holds 77-78 whole and 79 to Shi Ka's embrace, out of the source's order: the A-Destiny track against the Kingdom Wiki's chapter summaries and Weeb Central's ch 79 pp.8 and 10; pcafe and the wiki for the set.",
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Whole, as the row says: Sei waking on the cart, the five gates and the first checkpoints (0:10-9:50) are 77's beats in order. The `graft` annotation is replaced by `rearranged{77-79}` and the row is marked out of order."
+    },
+    {
+     "question": 2,
+     "answer": "Whole, as the row says: Shi Ka's worry, the last checkpoint, the gate shutting, the leap from the cart and the self-stabbing with Sei's story (9:55-18:50) are 78's beats in order. The annotation is replaced as in question 1."
+    }
+   ],
+   "continue_facts": "The last chapter ep 46 adapts is 79, held to Shi Ka's embrace; it does not finish it (ep 47 goes on from p.8), so 79 is left open; the mainline stays at ep 44's 185.",
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 5,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":47,\"type\":\"canon\",\"anchor\":{\"episode\":47,\"chapter\":81,\"start_chapter\":79,\"chapters_adapted\":\"79 (tail), 80-81\",\"volume\":8,\"source\":\"manual\",\"continue_chapter\":83,\"continue_kind\":\"walk\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 79 partially adapted · Ch 82 previously adapted in ep 22\",\"note\":\"research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Shi Ka's death, Sei reaches Qin (80-81); graft ends. Both sources put 81 here. [high] <https://kingdom.fandom.com/wiki/Episode_47 ; https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/ ; https://kingdom.fandom.com/wiki/Season_2> | RM101 (2026-12-20): START and END read from the chapter rows, at any size (A10, A47 ruled again; my call 5 of RM81 wave 2)\"},\"rows\":[{\"chapter\":79,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":80,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"skipped by S1, grafted in\"},{\"chapter\":81,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"skipped by S1, grafted in\"}],\"annotations\":[{\"kind\":\"graft\",\"basis\":null,\"chapters\":\"74-82\",\"note\":\"research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Sei's Kantan-childhood / Escape-from-Zhao flashback (vol 7-8), skipped by S1, is grafted into the Third Faction arc: 74 in ep44 (intro), 75-76 ep45, 77-79 ep46, 80-81 ep47, 82 wrap in ep48; mainline holds at ch 185 across eps 45-47 (subculview: 'Sei's Past 7巻74話〜8巻81話 -> S2 eps 7-9').\"}]}",
+   "verdict": "change",
+   "finding": "Ep 47 re-shows the embrace (0:21-0:29) and goes on in 79 (Shi Ka carrying Sei back, p.8 at 0:50; the dust cloud, p.10 at 2:04; Ya Men's death at 4:43), tells 80 whole (Shou Bun Kun's men waiting at the border 5:16, Sei's shadow and his resolve 5:45-8:22, the arrows, Dao Jian's death, Shi Ka giving him the reins 12:45) and 81 from Jiang Zhang's sacrifice (13:24) to Shi Ka's death (21:41). Ch 81's last two pages (folios 131-132: 'You can see it now', 'The capital of Qin. Xianyang.') carry lines that neither ep 47's nor ep 48's track has, and ep 48's opening narration is ch 82 p.3's words (folio 135), so 81 here is a part, to p.17. read-list: 79: part (a share) <- \"79 (a part, from p.8: Shi Ka carries Sei back, the pursuit, Ya Men's death)\" | 80: whole <- \"80\" | 81: part (a share) <- \"81 (p.1-17: from Jiang Zhang's sacrifice to Shi Ka's death)\".",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kingdom%202nd%20Season/%28Hi10%29%20Kingdom%20S2%20-%2009%20%28720p%29%20%28A-Destiny%29%20%28078B94B0%29.ja-en.ass",
+     "quote": "0:00:56.04 EN Sorry for the wait. ... 0:02:04.76 EN A sand cloud! ... 0:04:57.12 EN So long! / 0:05:00.15 EN Ya Men! ... 0:05:16.32 EN Any sign of them?! ... 0:08:03.00 EN I will go to the State of Qin and become king! ... 0:12:48.71 EN Hold on to the reins tightly. ... 0:13:47.05 EN Zi Xia! Stay alive as long as you can! ... 0:21:19.94 EN Your eyes are... so beautiful... / 0:21:41.69 EN Zi Xia!",
+     "shows": "79's rest, 80 beat for beat, 81 to Shi Ka's death; no line of the arrival at Xianyang",
+     "lineage": "subtitles: A-Destiny fansub (English) with a Japanese caption track in the same file, kitsunekko mirror on GitHub (raw.githubusercontent.com), English and Japanese, read 2026-12-21; this group's Kingdom track was calibrated on Kingdom 16 against Sean's viewing (SUB-SURVEY-2.md)"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYTQG4MZCNT3MRFBN3FFH",
+     "quote": "'WHAT THE HELL IS TAKING HER SO LONG?!' ... 'SORRY FOR THE WAIT.' 'HEY, IS THE KID ALL RIGHT?' 'HE'S FINE.' (image 8) / 'A DUST CLOUD! THERE'S A DUST CLOUD TO OUR REAR!!' ... 'WE'LL HAVE TO FIGHT ON THE RUN!' (image 10, folio 87)",
+     "shows": "images 8 and 10 read (story pp.8 and 10; folio 87 on image 10, no spread before it): p.8 is ep 47's 0:50-1:05 and p.10 its 2:04-2:18, so ep 46's share of 79 ends on the embrace, before p.8",
+     "lineage": "fan scan: uploader not named, Weeb Central (images on hot.planeptune.us), read 2026-12-21 through batch26/wcget.py; Weeb Central calibrated 2026-12-17 (SCAN-CALIBRATION.md) and its Kingdom chapters matched by printed title"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYTQG3B5H0FB0WWY3C0N9",
+     "quote": "'YOU CAN SEE IT NOW.' 'INDEED.' 'IS THAT...?' (image 18, folio 131) / 'THE CAPITAL OF QIN. XIANYANG.' 'At the age of nine, Zheng set foot in his homeland for the first time.' (image 19, folio 132)",
+     "shows": "images 18-19 read: 81's last two story pages (19 images, no spread) are the arrival at Xianyang",
+     "lineage": "fan scan: uploader not named, Weeb Central (images on hot.planeptune.us), read 2026-12-21 through batch26/wcget.py; Weeb Central calibrated 2026-12-17 (SCAN-CALIBRATION.md) and its Kingdom chapters matched by printed title"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYTQGKPQJNF4SYCDJ85TH",
+     "quote": "'WHEN ZI XIA PASSED AWAY, AND I CROSSED THE BORDER WITH LORD CHANGWEN AND HIS MEN, A SHARP PAIN RAN THROUGH MY ARM.' 'I COULD FEEL PAIN AGAIN.' (image 3, folio 135; image 1 the title page 'Chapter 82: Hundred-Man Commander', image 2 a blank volume page)",
+     "shows": "ep 48's opening narration (1:04-1:23) is ch 82 p.3, not 81's last pages",
+     "lineage": "fan scan: uploader not named, Weeb Central (images on hot.planeptune.us), read 2026-12-21 through batch26/wcget.py; Weeb Central calibrated 2026-12-17 (SCAN-CALIBRATION.md) and its Kingdom chapters matched by printed title"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_80",
+     "quote": "At the Qin and Zhao borders near the Red Pine Lake, Shou Bun Kun along with Heki are waiting ... Sei resolves himself and tells his ego that he will become king ... Shi Ka ... gives him the ropes of the horses.",
+     "shows": "80's beats, all in ep 47",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_81",
+     "quote": "Kou Shou sacrifice himself too ... Shi Ka about to die tells Ei Sei some last words about being a king. Shou Bun Kun escorts Ei Sei back to Kanyou and Ei Sei sees the city for the first time.",
+     "shows": "81's order, ending on the arrival",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/",
+     "quote": "第80話 訣別 | 2-8 2-9 / 第81話 別離 | 2-9 / 第82話 百将 | 1-22",
+     "shows": "80-81 in S2 ep 9 (our 47); 82 given to S1 ep 22 only",
+     "lineage": "programming-cafe.com's chapter-to-episode table (anicomi-kingdom-list), read by a plain fetch after its robots file alone, 2026-12-21"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_47",
+     "quote": "|adapted from = [[Chapter 79]] to [[Chapter 81]]",
+     "shows": "the wiki's set",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://kingdom.fandom.com/wiki/Episode_47",
+     "today": "opens and shows it (through api.php): 'adapted from = Chapter 79 to Chapter 81'"
+    },
+    {
+     "cite": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/",
+     "today": "opens and shows it: 80 -> 2-8 and 2-9, 81 -> 2-9"
+    },
+    {
+     "cite": "https://kingdom.fandom.com/wiki/Season_2",
+     "today": "not read"
+    }
+   ],
+   "value_after": {
+    "episode": 47,
+    "type": "canon",
+    "anchor": {
+     "episode": 47,
+     "chapter": 81,
+     "start_chapter": 79,
+     "chapters_adapted": "79 (a part, from p.8: Shi Ka carries Sei back, the pursuit, Ya Men's death), 80, 81 (p.1-17: from Jiang Zhang's sacrifice to Shi Ka's death)",
+     "volume": 8,
+     "source": "manual",
+     "continue_chapter": 83,
+     "continue_kind": "walk",
+     "continue_source": "healer",
+     "continue_note": "Ch 79 partially adapted · Ch 82 previously adapted in ep 22",
+     "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Shi Ka's death, Sei reaches Qin (80-81); graft ends. Both sources put 81 here. [high] <https://kingdom.fandom.com/wiki/Episode_47 ; https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/ ; https://kingdom.fandom.com/wiki/Season_2> | RM101 (2026-12-20): START and END read from the chapter rows, at any size (A10, A47 ruled again; my call 5 of RM81 wave 2)"
+    },
+    "rows": [
+     {
+      "chapter": 79,
+      "extent": "partially_adapted",
+      "pages_from": 8,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "out_of_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "re-shows the embrace (0:21-0:29, first shown in ep 46), then Shi Ka's vow (0:40) and from p.8 (read, 0:50) through the pursuit (p.10 read, 2:04) to Ya Men's death (4:43-5:09), the chapter's close"
+     },
+     {
+      "chapter": 80,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "out_of_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "every beat of the chapter summary is in the track (5:16-12:55), not paged through; pcafe's second listing of 80 in ep 46 is not borne out by ep 46's track"
+     },
+     {
+      "chapter": 81,
+      "extent": "partially_adapted",
+      "pages_from": 1,
+      "pages_to": 17,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "out_of_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "from Jiang Zhang's sacrifice (13:24) to Shi Ka's death (21:41); its p.18-19 (folios 131-132, the cart reaching Xianyang) carry lines neither ep 47's nor ep 48's track has; whether their wordless panels play at ep 47's close or under ep 48's opening narration only an eye can say"
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "rearranged",
+      "basis": null,
+      "chapters": "79-81",
+      "note": "Sei's Kantan childhood and escape from Zhao (chs 74-82, vol 7-8), skipped by S1 at ep 22, told whole and in its own order inside the Third Faction arc: 74 in ep 44, 75-76 ep 45, 77-79 (to Shi Ka's embrace) ep 46, 79 (the rest)-81 ep 47, 82's opening frame (Sei's senses returning, p.3) in ep 48; the mainline stands at ch 185 across eps 45-47. Read 2026-12-21 against the A-Destiny tracks and Weeb Central's pages of 79, 81, 82."
+     }
+    ]
+   },
+   "reason_after": "Ep 47 holds 79 from p.8, 80 whole and 81 to p.17 (Shi Ka's death), out of the source's order: the A-Destiny tracks of eps 47-48 against Weeb Central's pages of 79, 81 and 82 and the Kingdom Wiki's chapter summaries; pcafe and the wiki for the set.",
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Whole, as the row says: the rendezvous party waiting at the border, Sei's shadow and resolve, the arrows, Dao Jian's death and Shi Ka handing him the reins (5:16-12:55) are 80's beats in order. The `graft` annotation is replaced by `rearranged`."
+    },
+    {
+     "question": 2,
+     "answer": "A part, not whole: ep 47 holds 81 p.1-17 (Jiang Zhang's sacrifice to Shi Ka's death); the chapter's last two pages (the arrival at Xianyang, folios 131-132) are carried by neither ep 47's nor ep 48's track, and ep 48 opens on ch 82 p.3's narration instead. The row becomes `partially_adapted` p.1-17 and the annotation is replaced as in question 1."
+    }
+   ],
+   "continue_facts": "The last chapter ep 47 adapts is 81, to p.17 (Shi Ka's death); its last two pages (the arrival at Xianyang) are shown by no source, so 81 is left open by its rows; ep 48 opens on 82's frame (p.3), not on 81.",
+   "could_not_reach": [],
+   "for_sean": "watch: Kingdom ep 47's last seconds after 21:41 and ep 48's 1:04-1:23, for the cart reaching Xianyang's walls (81 p.18-19); if those panels play, 81 is whole in ep 47 (or its close is ep 48's), and the row's pages_to moves to 19."
+  },
+  {
+   "ask": 6,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":48,\"type\":\"canon\",\"anchor\":{\"episode\":48,\"chapter\":187,\"start_chapter\":185,\"chapters_adapted\":\"82 (wrap), 185 (tail), 186-187\",\"volume\":18,\"source\":\"manual\",\"continue_chapter\":187,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Scene from ch 82 · Ch 185, 187 partially adapted\",\"note\":\"research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Back to the mainline: Kou stays with Sei, Mou Gou's Sanyou campaign marches, harem allies with Ryo Fui (185-187). pcafe assigns only 186 here (187 -> ep49) and, oddly, 189 -> ep48 (armies-assemble opening); fandom's '82' = closing of Sei's story. [medium] <https://kingdom.fandom.com/wiki/Episode_48 ; https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/> | RM101 (2026-12-20): START and END read from the chapter rows, at any size (A10, A47 ruled again; my call 5 of RM81 wave 2)\"},\"rows\":[{\"chapter\":82,\"extent\":\"moved_scene\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"wrap of the grafted 74-82 flashback\"},{\"chapter\":185,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":186,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":187,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"graft\",\"basis\":null,\"chapters\":\"74-82\",\"note\":\"research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Sei's Kantan-childhood / Escape-from-Zhao flashback (vol 7-8), skipped by S1, is grafted into the Third Faction arc: 74 in ep44 (intro), 75-76 ep45, 77-79 ep46, 80-81 ep47, 82 wrap in ep48; mainline holds at ch 185 across eps 45-47 (subculview: 'Sei's Past 7巻74話〜8巻81話 -> S2 eps 7-9').\"},{\"kind\":\"rearranged\",\"basis\":null,\"chapters\":\"185-191\",\"note\":\"research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): palace thread (Kou/You, Queen Mother-Ryo Fui, 185-188) interleaved with the Sanyou opening (189-191): sources split 188/189 across eps 48-50 (fandom 48: 185-187, 49: 187-190, 50: 189-191; pcafe 186->48, 187->49, 188->50, 189->48 (sic), 190-191->50).\"}]}",
+   "verdict": "change",
+   "finding": "Ep 48 ends on 187's opening: You, on her morning round, finds Kou bleeding in the corridor (20:56-21:39), the chapter's first beat ('Kou falls to the ground after being stabbed and crawling. You finds her'); ep 49 opens (after a narrated recap) on Ryo Fui telling his guard to keep the night secret (1:15), 187's next beat, so 187 is split, its opening here and the rest in ep 49. The pages also show what the stored rows miss: 189's opening (the Sanyou campaign under Mou Gou, the Hi Shin Unit before his army, Ou Hon's warning and Shin's retort, 5:08-8:55) plays here ahead of the palace thread, as pcafe lists it, and the 1:04-1:48 frame is ch 82 p.3 (Weeb Central folio 135), a scene that stays out of the list. read-list: 185: part (a share) <- \"185 (a part: from the harem's answer to Kou seeing the Queen Mother with Ryo Fui)\" | 186: whole <- \"186\" | 187: part (a share) <- \"187 (opening: Kou found collapsed by You)\".",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kingdom%202nd%20Season/%28Hi10%29%20Kingdom%20S2%20-%2010%20%28720p%29%20%28A-Destiny%29%20%284A06DEDD%29.ja-en.ass",
+     "quote": "0:01:04.26 EN After Zi Xia passed away... / 0:01:06.78 EN When I crossed the state border with Changwenjun and entered the State of Qin... ... 0:05:19.82 EN in order to attack Shanyang, a region of the State of Wei, ... 0:07:29.71 EN The war that is about to begin / 0:07:32.12 EN is on a completely different scale from those small skirmishes. ... 0:10:06.20 EN The heads of the Liao, Fan, and Jie families have just arrived. ... 0:13:12.43 EN Chancellor Lü! ... 0:16:45.64 EN Jewel of Handan... ... 0:21:18.82 EN Xiang! / 0:21:27.26 EN Blood... / 0:21:28.45 EN Xiang! Wake up!",
+     "shows": "82's frame, 189's opening, 185's tail, 186 and 187's opening, in that order",
+     "lineage": "subtitles: A-Destiny fansub (English) with a Japanese caption track in the same file, kitsunekko mirror on GitHub (raw.githubusercontent.com), English and Japanese, read 2026-12-21; this group's Kingdom track was calibrated on Kingdom 16 against Sean's viewing (SUB-SURVEY-2.md)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kingdom%202nd%20Season/%28Hi10%29%20Kingdom%20S2%20-%2011%20%28720p%29%20%28A-Destiny%29%20%28AA22CB84%29.ja-en.ass",
+     "quote": "0:01:19.00 EN No one knows about this affair besides you. / 0:01:22.70 EN It should go without saying, but keep this between us.",
+     "shows": "ep 49's first scene after its recap is 187's second beat, so ep 48's share of 187 is its opening only",
+     "lineage": "subtitles: A-Destiny fansub (English) with a Japanese caption track in the same file, kitsunekko mirror on GitHub (raw.githubusercontent.com), English and Japanese, read 2026-12-21; this group's Kingdom track was calibrated on Kingdom 16 against Sean's viewing (SUB-SURVEY-2.md)"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_187",
+     "quote": "Kou falls to the ground after being stabbed and crawling. You finds her and tries to wake her. Ryo Fui tells a guard that apart from him nobody knows of what happened and that he should keep it that way.",
+     "shows": "187's first two beats, split between eps 48 and 49",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_189",
+     "quote": "This is the 5th year of Ei Sei reign. Qin levied a humongous army of 250.000 aiming to push into the Sanyou region of Wei ... Ou Hon tells Shin that he has one advice for him ... He finishes with stating that the greatest general under the heavens will be him.",
+     "shows": "189's opening, ep 48's 5:08-8:55",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_185",
+     "quote": "A few days later a messenger of the Royal Harem arrives at one of Ei Sei estates. The answer was given yes. The heads of the three great families of Han, Kai and Ryou had personally shown up ... Suddenly she sees the Queen Mother with someone else. He is being revealed to be Ryo Fui.",
+     "shows": "185's tail, ep 48's 9:08-13:12 (its body is ep 44's 13:31-21:01)",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYTQGKPQJNF4SYCDJ85TH",
+     "quote": "'WHEN ZI XIA PASSED AWAY, AND I CROSSED THE BORDER WITH LORD CHANGWEN AND HIS MEN, A SHARP PAIN RAN THROUGH MY ARM.' 'I COULD FEEL PAIN AGAIN.' 'THE HUMAN BODY IS A CURIOUS THING.' (image 3, folio 135)",
+     "shows": "ep 48's 1:04-1:23 is ch 82 p.3, the flashback's frame",
+     "lineage": "fan scan: uploader not named, Weeb Central (images on hot.planeptune.us), read 2026-12-21 through batch26/wcget.py; Weeb Central calibrated 2026-12-17 (SCAN-CALIBRATION.md) and its Kingdom chapters matched by printed title"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/",
+     "quote": "第185話 母子 | 2-6 / 第186話 美姫の面影 | 2-10 2-11 / 第187話 向、伝える | 2-11 / 第189話 揃い踏み | 2-10 2-11",
+     "shows": "189 listed for S2 ep 10 (our 48) as well as ep 11; 187 only for ep 11 (a single assignment)",
+     "lineage": "programming-cafe.com's chapter-to-episode table (anicomi-kingdom-list), read by a plain fetch after its robots file alone, 2026-12-21"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_48",
+     "quote": "|adapted from = [[Chapter 82]], [[Chapter 185]] to [[Chapter 187]]",
+     "shows": "the wiki's set (it omits 189's opening)",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://kingdom.fandom.com/wiki/Episode_48",
+     "today": "opens and shows it (through api.php): 'adapted from = Chapter 82, Chapter 185 to Chapter 187'"
+    },
+    {
+     "cite": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/",
+     "today": "opens and shows otherwise than the stored note: pcafe lists 186 for eps 48 and 49, 187 for 49, and 189 for 48 and 49 (the stored '189 -> ep48 (sic)' is no error: 189's opening is in ep 48)"
+    }
+   ],
+   "value_after": {
+    "episode": 48,
+    "type": "canon",
+    "anchor": {
+     "episode": 48,
+     "chapter": 187,
+     "start_chapter": 185,
+     "chapters_adapted": "185 (a part: from the harem's answer to Kou seeing the Queen Mother with Ryo Fui), 186, 187 (opening: Kou found collapsed by You)",
+     "volume": 18,
+     "source": "manual",
+     "continue_chapter": 187,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Scene from ch 82 · Ch 185, 187 partially adapted",
+     "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Back to the mainline: Kou stays with Sei, Mou Gou's Sanyou campaign marches, harem allies with Ryo Fui (185-187). pcafe assigns only 186 here (187 -> ep49) and, oddly, 189 -> ep48 (armies-assemble opening); fandom's '82' = closing of Sei's story. [medium] <https://kingdom.fandom.com/wiki/Episode_48 ; https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/> | RM101 (2026-12-20): START and END read from the chapter rows, at any size (A10, A47 ruled again; my call 5 of RM81 wave 2)"
+    },
+    "rows": [
+     {
+      "chapter": 82,
+      "extent": "moved_scene",
+      "pages_from": 3,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "main_story",
+      "placement": "out_of_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "the flashback's frame: Sei telling Kou his senses came back once he crossed into Qin (p.3, folio 135, read) and that he never told the story before (1:04-1:48, about 45 seconds, after ep 47's Shi Ka death re-shown at 0:01-0:52); it carries the flashback's close; first shown here (ep 22 tells 82 from the armour shopping on); size past p.3 not read"
+     },
+     {
+      "chapter": 189,
+      "extent": "moved_scene",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "main_story",
+      "placement": "out_of_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "189's opening pulled ahead of the palace thread: the Sanyou campaign under Mou Gou, the Hi Shin Unit before his army, Ou Hon's warning and Shin's retort (5:08-8:55, about 3m47s); it carries the story; its pages sit on scans-hot.planeptune.us (not reached), so its size is unread and by the size ruling it stays a moved scene; ep 49 holds the rest"
+     },
+     {
+      "chapter": 185,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "its tail: the Three Great Families come as the harem's yes (9:08-11:09) and Kou sees the Queen Mother meet Ryo Fui (11:25-13:12); its body is ep 44's"
+     },
+     {
+      "chapter": 186,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; its beats (the pact, the test of Sei, Kou overhearing, the room of pleasures, the Jewel of Handan story) are all in the track (13:18-20:25), not paged through"
+     },
+     {
+      "chapter": 187,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "main_story",
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "its opening: You finds the wounded Kou in the corridor at dawn (20:56-21:39, about 45 seconds, the episode's closing beat); Ryo Fui's order to his guard opens ep 49; pages not read (scans-hot.planeptune.us not reached)"
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "rearranged",
+      "basis": null,
+      "chapters": "82",
+      "note": "Sei's Kantan childhood and escape from Zhao (chs 74-82, vol 7-8), skipped by S1 at ep 22, told whole and in its own order inside the Third Faction arc: 74 in ep 44, 75-76 ep 45, 77-79 (to Shi Ka's embrace) ep 46, 79 (the rest)-81 ep 47, 82's opening frame (Sei's senses returning, p.3) in ep 48; the mainline stands at ch 185 across eps 45-47. Read 2026-12-21 against the A-Destiny tracks and Weeb Central's pages of 79, 81, 82."
+     },
+     {
+      "kind": "rearranged",
+      "basis": null,
+      "chapters": "185-191",
+      "note": "Palace thread (185-188) interleaved with the Sanyou opening (189-191), read 2026-12-21 on the A-Destiny tracks of eps 48-50: ep 48 pulls 189's opening (the campaign launched, Ou Hon's warning, Shin's retort) ahead of 185 (the harem's answer, Kou seeing the Queen Mother with Ryo Fui), 186 and 187's opening (You finds Kou); ep 49 holds 187's rest, 189's rest (the Kourou reorganization, Mou Ten, Kyou Kai's night) and 190's opening (the east-wall arrow trap); ep 50 re-shows that trap, goes on in 190 and then tells 188 (Ri Shi and the rumors). pcafe: 186 -> 2-10 and 2-11, 187 -> 2-11, 188 -> 2-12, 189 -> 2-10 and 2-11, 190 -> 2-12."
+     }
+    ]
+   },
+   "reason_after": "Ep 48 holds 185's tail, 186 and 187's opening, with 189's opening pulled ahead and 82's frame as scenes: the A-Destiny tracks of eps 48-49 against the Kingdom Wiki's chapter summaries, Weeb Central's ch 82 p.3 and pcafe's listing of 186 and 189 for this episode.",
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Split: ep 48 holds 187's opening (You finds Kou bleeding, 20:56-21:39) and ep 49 the rest from Ryo Fui's order to his guard (1:15) to Sei's resolve (10:23); neither edge is wrong, the two whole rows are. Pages are not given: 187's images sit on scans-hot.planeptune.us, which the shared tool does not reach."
+    }
+   ],
+   "continue_facts": "The last chapter of ep 48's main run is 187, held only in its opening (You finds Kou); ep 49 goes on in 187, so 187 is left open; 189's opening and 82's frame are scenes and do not move it.",
+   "could_not_reach": [
+    {
+     "before": "https://weebcentral.com/chapters/01J76XYTQGHC7SR4AWF2B93GWM",
+     "refused": "https://scans-hot.planeptune.us/manga/Kingdom/0187-001.png (not requested: no record, outside wcget.py's hosts)",
+     "would_show": "187's first pages, where You finds Kou, to give the split between eps 48 and 49 its page"
+    },
+    {
+     "before": "https://weebcentral.com/chapters/01J76XYTQG0H2AJYTVND1QQATY",
+     "refused": "https://scans-hot.planeptune.us/manga/Kingdom/0189-001.png (not requested, as above)",
+     "would_show": "how many pages 189's opening (to Shin's retort to Ou Hon) runs: over five makes it a part in ep 48's list"
+    }
+   ],
+   "for_sean": null
+  },
+  {
+   "ask": 7,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":49,\"type\":\"canon\",\"anchor\":{\"episode\":49,\"chapter\":190,\"start_chapter\":187,\"chapters_adapted\":\"187-189, 190 (head)\",\"volume\":18,\"source\":\"manual\",\"continue_chapter\":190,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 190 partially adapted\",\"note\":\"research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Ep title 揃い踏み = ch189; Kou's fever / You (187-188 palace thread), the three young units held in reserve (189), siege opens (190 head - pcafe assigns 190 to ep50). [medium] <https://kingdom.fandom.com/wiki/Episode_49 ; https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/ ; https://en.wikipedia.org/wiki/Kingdom_season_2>\"},\"rows\":[{\"chapter\":187,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":188,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":189,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":190,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"rearranged\",\"basis\":null,\"chapters\":\"185-191\",\"note\":\"research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): palace thread (Kou/You, Queen Mother-Ryo Fui, 185-188) interleaved with the Sanyou opening (189-191): sources split 188/189 across eps 48-50 (fandom 48: 185-187, 49: 187-190, 50: 189-191; pcafe 186->48, 187->49, 188->50, 189->48 (sic), 190-191->50).\"}]}",
+   "verdict": "change",
+   "finding": "Ep 49 holds 187 from Ryo Fui's order to his guard (1:15) through Kou's report and Sei's 'Lü Buwei... You have just made a major misstep!' (10:23), then 189 from the Kourou reorganization (10:34) through Mou Ten's introduction and Kyou Kai's night to the arrival at Kourou, and 190's opening, the east-wall sortie into the arrow trap (19:10-21:36). It holds nothing of 188: Ri Shi and the rumors, the King's faction's diversion and Sei's charge against Ryo Fui play in ep 50 (4:09-8:49) after it re-shows the arrow trap, as pcafe assigns 188 to S2 ep 12. So 187 is split with ep 48 (its rest here), the stored row for 188 goes and 189 becomes a part. read-list: 187: part (a share) <- \"187 (a part: from Ryo Fui's order to his guard to Sei's resolve)\" | 189: part (a share) <- \"189 (a part: from the Kourou reorganization to Kyou Kai's night)\" | 190: part (a share) <- \"190 (opening: the east-wall sortie into the arrow trap)\".",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kingdom%202nd%20Season/%28Hi10%29%20Kingdom%20S2%20-%2011%20%28720p%29%20%28A-Destiny%29%20%28AA22CB84%29.ja-en.ass",
+     "quote": "0:01:19.00 EN No one knows about this affair besides you. ... 0:07:29.02 EN The queen dowager and Chancellor Lü Buwei... / 0:07:33.03 EN have formed a secret connection! ... 0:10:23.36 EN You have just made a major misstep! / 0:10:34.75 EN Meanwhile, the State of Qin Army was approaching the first castle, Gaolang ... 0:13:07.84 EN Well, anyhow, my name's Meng Tian. ... 0:18:02.28 EN I will achieve my revenge with these hands! ... 0:21:19.52 EN Fire! ... 0:21:29.50 EN Th-The enemy was hiding a huge army of bowmen behind the wall!",
+     "shows": "187's rest, 189's rest and 190's opening, in order, with no line of 188",
+     "lineage": "subtitles: A-Destiny fansub (English) with a Japanese caption track in the same file, kitsunekko mirror on GitHub (raw.githubusercontent.com), English and Japanese, read 2026-12-21; this group's Kingdom track was calibrated on Kingdom 16 against Sean's viewing (SUB-SURVEY-2.md)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kingdom%202nd%20Season/%28Hi10%29%20Kingdom%20S2%20-%2012%20%28720p%29%20%28A-Destiny%29%20%285ED94829%29.ja-en.ass",
+     "quote": "0:00:43.15 EN Fire! ... 0:00:53.71 EN As I thought. / 0:00:56.36 EN Yup, there was a trap. ... 0:04:22.69 EN L-Lord Li Si! / 0:04:24.40 EN Ah, it's nothing. / 0:04:26.43 EN Nothing but baseless rumors. ... 0:08:32.47 EN Why are the heads of the Three Princely Houses here?!",
+     "shows": "ep 50 re-shows 190's arrow trap, then tells 188 (Ri Shi and the rumors)",
+     "lineage": "subtitles: A-Destiny fansub (English) with a Japanese caption track in the same file, kitsunekko mirror on GitHub (raw.githubusercontent.com), English and Japanese, read 2026-12-21; this group's Kingdom track was calibrated on Kingdom 16 against Sean's viewing (SUB-SURVEY-2.md)"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_188",
+     "quote": "Ri Shi hears some rumors flying around about Ryo Fui meeting with the Queen Mother ... The Ryo Fui Faction is shocked to see the three great families.",
+     "shows": "188's beats are ep 50's 4:09-8:49",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_190",
+     "quote": "The report comes in that the eastern wall almost fallen and needs one more push ... The order is given to send in the reserve troops ... Suddenly it's raining arrows down to the Qin soldiers. ... Three days passed.",
+     "shows": "190's opening (to the arrows) is ep 49's close; 'Three days passed' is ep 50's 2:48",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_189",
+     "quote": "The next day, Qin approaches the first city Kourou City and Mou Gou begins reorganizing his troops ... the troops were divided into four armies ... On of Gaku Ka Unit soldiers calls his commander, Mou Ten.",
+     "shows": "189's rest, ep 49's 10:34-15:32",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    },
+    {
+     "url": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/",
+     "quote": "第187話 向、伝える | 2-11 / 第188話 奇貨居くべし | 2-12 / 第189話 揃い踏み | 2-10 2-11 / 第190話 攻城 | 2-12",
+     "shows": "188 assigned to S2 ep 12 (our 50), not ep 49; 189 split between 48 and 49",
+     "lineage": "programming-cafe.com's chapter-to-episode table (anicomi-kingdom-list), read by a plain fetch after its robots file alone, 2026-12-21"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_49",
+     "quote": "|adapted from = [[Chapter 187]] to [[Chapter 189]], and [[Chapter 190]]",
+     "shows": "the wiki's range covers 188 by its span only",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php action=query (revisions content), read 2026-12-21; its live pages answer a challenge and were not opened"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://kingdom.fandom.com/wiki/Episode_49",
+     "today": "opens and shows it (through api.php): 'adapted from = Chapter 187 to Chapter 189, and Chapter 190'"
+    },
+    {
+     "cite": "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/",
+     "today": "opens and shows it: 187 -> 2-11, 188 -> 2-12, 189 -> 2-10 and 2-11, 190 -> 2-12"
+    },
+    {
+     "cite": "https://en.wikipedia.org/wiki/Kingdom_season_2",
+     "today": "not read"
+    }
+   ],
+   "value_after": {
+    "episode": 49,
+    "type": "canon",
+    "anchor": {
+     "episode": 49,
+     "chapter": 190,
+     "start_chapter": 187,
+     "chapters_adapted": "187 (a part: from Ryo Fui's order to his guard to Sei's resolve), 189 (a part: from the Kourou reorganization to Kyou Kai's night), 190 (opening: the east-wall sortie into the arrow trap)",
+     "volume": 18,
+     "source": "manual",
+     "continue_chapter": 190,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 190 partially adapted",
+     "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Ep title 揃い踏み = ch189; Kou's fever / You (187-188 palace thread), the three young units held in reserve (189), siege opens (190 head - pcafe assigns 190 to ep50). [medium] <https://kingdom.fandom.com/wiki/Episode_49 ; https://programming-cafe.com/amazon/primevideo/anime/anicomi-kingdom-list/ ; https://en.wikipedia.org/wiki/Kingdom_season_2>"
+    },
+    "rows": [
+     {
+      "chapter": 187,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "from Ryo Fui's order to his guard (1:15) through the doctors, You's plea to Sei, Kou's report and Sei's resolve (10:23), the chapter's close; its opening (You finding Kou) is ep 48's"
+     },
+     {
+      "chapter": 189,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "from the Kourou reorganization (10:34) through the reserve armies, Mou Ten's introduction (11:30-15:32), Kyou Kai's night (16:13-18:07) and the arrival at Kourou (18:19); its opening (the campaign launched, Ou Hon's warning) is ep 48's"
+     },
+     {
+      "chapter": 190,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "its opening: the reserve sent to the east wall and the hidden archers' volley (19:10-21:36); ep 50 re-shows it and goes on from 'the third day'"
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "rearranged",
+      "basis": null,
+      "chapters": "185-191",
+      "note": "Palace thread (185-188) interleaved with the Sanyou opening (189-191), read 2026-12-21 on the A-Destiny tracks of eps 48-50: ep 48 pulls 189's opening (the campaign launched, Ou Hon's warning, Shin's retort) ahead of 185 (the harem's answer, Kou seeing the Queen Mother with Ryo Fui), 186 and 187's opening (You finds Kou); ep 49 holds 187's rest, 189's rest (the Kourou reorganization, Mou Ten, Kyou Kai's night) and 190's opening (the east-wall arrow trap); ep 50 re-shows that trap, goes on in 190 and then tells 188 (Ri Shi and the rumors). pcafe: 186 -> 2-10 and 2-11, 187 -> 2-11, 188 -> 2-12, 189 -> 2-10 and 2-11, 190 -> 2-12."
+     }
+    ]
+   },
+   "reason_after": "Ep 49 holds 187's rest, 189's rest and 190's opening, and nothing of 188, which ep 50 tells: the A-Destiny tracks of eps 48-50 against the Kingdom Wiki's chapter summaries and pcafe's 188 -> S2 ep 12.",
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Split: ep 49 holds 187 from Ryo Fui's order to his guard (1:15) to Sei's resolve (10:23), the chapter's rest; ep 48 holds its opening (You finds Kou). The whole row here is wrong; neither edge is. Pages not given: the chapter's images are on a host the shared tool does not reach."
+    }
+   ],
+   "continue_facts": "The last chapter ep 49 adapts is 190, held in its opening (the arrow trap at the east wall); ep 50 goes on in 190, so 190 is left open; 188 is not in this episode (ep 50 tells it), so it is a chapter the walk steps past here and ep 50 adapts.",
+   "could_not_reach": [],
+   "for_sean": null
+  }
+ ],
+ "repairs": [
+  {
+   "episode": 38,
+   "field": "start_chapter",
+   "old": "null (the stored ep 38 anchor holds END 173 and no START)",
+   "new": "170",
+   "why": "forced by ask 2: ep 38's cold open, after re-showing ch 170's 'greatest general under the heavens' lines, goes on in 170 (Tou's arrival, Shin carrying Ou Ki off on his horse, 0:41-1:05) before 171's report to Ri Boku at 3:11; pcafe lists 170 for 1-37 and 1-38 and the wiki's ep 38 field starts at 170",
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Kingdom/%28Hi10%29%20Kingdom%20-%2038%20%28720p%29%20%28A-Destiny%29.ja-en.ass",
+     "quote": "0:00:30.25 EN The greatest general under the heavens! / 0:00:41.45 EN Wang Qi! ... 0:01:03.44 EN Like hell I'm gonna let you die! / 0:01:05.39 EN I'm gonna make sure I get you home!",
+     "shows": "ep 38's first new minutes are 170's closing beats",
+     "lineage": "subtitles: A-Destiny fansub with a Japanese caption track, kitsunekko mirror on GitHub (raw.githubusercontent.com), English and Japanese, read 2026-12-21"
+    },
+    {
+     "url": "https://kingdom.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_38",
+     "quote": "|adapted from = [[Chapter 170]] to [[Chapter 173]]",
+     "shows": "the wiki's ep 38 starts in 170",
+     "lineage": "the Kingdom Wiki (kingdom.fandom.com), its api.php, read 2026-12-21"
+    }
+   ]
+  }
+ ],
+ "flags_for_sean": [
+  "Ep 22's stored list '71-73, 82' reads 82 as whole, but 82's opening frame (p.3, Sei's senses returning, Weeb Central folio 135) is ep 48's 1:04-1:48; ep 22 tells 82 from the armour shopping on. Not asked: a part on ep 22 is the likely fix.",
+  "Ep 44 carries the same `graft{74-82}` block annotation; by this verdict's reading of eps 45-48 it is a whole-chapter reorder (`rearranged`), not a graft. Not asked.",
+  "Ep 50's stored list holds '189 (tail)': by the tracks, 189's rest is ep 49's and ep 50 holds 190 (from the re-shown trap) and 188; its row for 189 looks wrong. Not asked.",
+  "Ep 25's ch 108 is kept whole as stored, but its closing pages (Hou Ken summoned by King Tou Jou, with dialogue) are carried by neither ep 25 track, and ep 26 reveals Hou Ken by a report at court (13:04); 108 may be a part. Its pages were not read.",
+  "Ch 109's massacre beat (Man Goku killing Mayang's people) is only reported in ep 25's council (8:20); which page it is on, and whether ep 26 shows it, was not read.",
+  "Weeb Central now serves some Kingdom chapters (170, 187, 189) from scans-hot.planeptune.us, a host with no record in docs/read-from.md and outside wcget.py; a survey of it (robots file first and alone) would let those pages be read.",
+  "kingdom.fandom's Episode 46 page carries a second 'adapted from' line that is ep 49's verbatim (187 to 189, and 190): a copy defect of the Episode 78 kind.",
+  "Every list here rests on fan tracks and a fan scan (each capped at medium), with the Kingdom Wiki and pcafe for the chapter sets; no row is high."
+ ]
+}

@@ -1,0 +1,809 @@
+{
+  "series_id": "detective-conan",
+  "asks_answered": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "summary": "Five positions, five changes: ep 219 keeps 299-302 whole and its graft is split into recap{156} and the Magic Kaito graft; ep 240 holds 296 and only 297's opening (ep 241 gets 297's rest and 298), so neither 300 nor 303 but 297 is open; ep 525 finishes 637 (the rule's 641 holds) but holds the rest of 636, which ep 524 only opened. The strongest finding is the 510/511 seam: 638's last page is ep 510's last scene, so 638 is whole there, ep 511 starts at 639, and the two grafts and both partial{638} are retired.",
+  "rulings": [
+    {
+      "ask": 1,
+      "rule": "position",
+      "map": "positions (wave 3)",
+      "value_stored": "{\"episode\":219,\"type\":\"canon\",\"anchor\":{\"episode\":219,\"chapter\":302,\"start_chapter\":299,\"chapters_adapted\":\"299-302\",\"volume\":30,\"source\":\"manual\",\"continue_chapter\":303,\"continue_kind\":\"walk\",\"continue_source\":\"healer\",\"continue_note\":\"Skips ch 287-298: 296-298 not adapted until ep 240; 287-295 not adapted in later ep\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): DCW manga-source V30 F4-V30 F7 = ch 299-302 (en-WP: vol 30 starts at ch 296). END from DCW per-episode split inside a multi-episode case (ja.WP gives only the case span 156-156). [high] <https://www.detectiveconanworld.com/wiki/Season_6 ; https://en.wikipedia.org/wiki/List_of_Case_Closed_volumes_(21%E2%80%9340) ; https://ja.wikipedia.org/wiki/%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7>\"},\"rows\":[{\"chapter\":299,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":300,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":301,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":302,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"graft\",\"basis\":null,\"chapters\":\"156, 299-302 (+ Magic Kaito V4 C3-4)\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): 2-hour Kaitou Kid special: grafts a recap of file 156 and Magic Kaito volume 4 chapters 3-4 onto the new material in files 299-302. Anchor uses the mainline 299-302 only.\"}]}",
+      "verdict": "change",
+      "finding": "The rows are right and the annotation is wrong: the Sunset Mansion case, Files 299-302, is told start to end inside ep 219 (its first scene, the drive to the mansion, and File 302's last line, Kogoro waking at the gas station, both play in the track at 32:43 and 92:07), and both DCW and ja-WP give the case to this one episode, so 299-302 stay whole and the graft must stop naming them. What the episode adds beside the case is a re-shown opening of ep 76 (File 156, a recap) and the Magic Kaito clock-tower heist (another work), so the graft is split into recap{156} and a graft naming only the Magic Kaito chapters. read-list: 299: whole <- \"299-302\"; 300: whole; 301: whole; 302: whole (list unchanged).",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://www.detectiveconanworld.com/wiki/api.php?action=query&titles=Episode_219&redirects=1&prop=revisions&rvprop=content&rvslots=main&format=json",
+          "quote": "| manga              = [[Magic Kaito Volume 4#Black Star|Magic Kaito Volume 4: Chapters 3-4 (23-24)]] <br> [[Volume 30#Kaitou Kid and the Murder|Volume 30: Files 4-7 (299-302)]]",
+          "shows": "the episode adapts Conan Files 299-302 and Magic Kaito vol 4 ch 3-4; its 'Manga to anime changes' lists only Magic Kaito changes and the re-shown ep-76 opening",
+          "lineage": "Detective Conan World (fan wiki), MediaWiki API, read 2026-12-21"
+        },
+        {
+          "url": "https://www.detectiveconanworld.com/wiki/api.php?action=query&titles=Volume_30&redirects=1&prop=revisions&rvprop=content&rvslots=main&format=json",
+          "quote": "=== Sunset Mansion Case === {{ref anime|219|The Gathering of the Detectives! Shinichi Kudo vs. Kaitou Kid}} ... ==== File 299 - The Meeting ==== ... ==== File 302 - Sting ==== ... Meanwhile, Ran wonders about the whereabouts of her father, who is seen waking up at a gas station.",
+          "shows": "the whole case (299-302) is ep 219's; per-file summaries give the case's first and last beats, matched to the track",
+          "lineage": "Detective Conan World (fan wiki), MediaWiki API, read 2026-12-21"
+        },
+        {
+          "url": "https://ja.wikipedia.org/w/api.php?action=query&titles=%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7&prop=revisions&rvprop=content&rvslots=main&format=json",
+          "quote": "|1月8日||219||PART8<br />Vol.7||集められた名探偵! 工藤新一VS怪盗キッド ... 『[[まじっく快斗]]』No.21（第4巻）...<br />File.156、299 - 302<br />（第16巻・第30巻）",
+          "shows": "a second lineage: ep 219 = Magic Kaito No.21 + File.156 and 299-302; ep 76 row: 'File.156 - 159（第16巻）'",
+          "lineage": "Japanese Wikipedia, 名探偵コナンのアニメエピソード一覧, MediaWiki API (revision 2026-12-20T10:04:35Z), read 2026-12-21"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20010108.html",
+          "quote": "『黄昏の館』の晩餐会に招待された小五郎、蘭、コナンは、小五郎の他に５人の名探偵が招待されていたことを知る。探偵が次々と殺されていく中で、コナンは館の謎と怪盗キッドを暗示させる招待主を突き止めようとする。",
+          "shows": "events only (the licensor's synopsis names no chapter): the Sunset Mansion case is this episode's story",
+          "lineage": "Yomiuri TV (licensor), plain fetch, read 2026-12-21; no robots file (404)"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Meitantei%20Conan/%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3.S06E01.%E7%AC%AC219%E8%A9%B1.%E3%80%8C%E9%9B%86%E3%82%81%E3%82%89%E3%82%8C%E3%81%9F%E5%90%8D%E6%8E%A2%E5%81%B5%EF%BC%81%E5%B7%A5%E8%97%A4%E6%96%B0%E4%B8%80%EF%BC%B6%EF%BC%B3%E6%80%AA%E7%9B%97%E3%82%AD%E3%83%83%E3%83%89%E3%80%8D.WEBRip.Amazon.ja-jp%5Bsdh%5D.srt",
+          "quote": "32:43 僕たちが これから行く “黄昏(たそがれ)の館”って ... 90:24 “黄昏”とは空が黄金色に輝く 夕暮れ時のこと ... 91:56 ねえ そんなことより 本物のお父さんは どこなの？ ... 92:07 （小五郎）アハハッ ここ",
+          "shows": "the episode's own words: the case's opening and its last beat (File 302's closing line) both play in ep 219; 00:36-01:00 replays the Black Star opening of ep 76; 01:56-25:39 is the clock-tower heist",
+          "lineage": "subtitles: Amazon WEBRip ja-jp [sdh] track, kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror on GitHub, folder 'Meitantei Conan', .kitsuinfo.json anilist_id 235 = our AniList id), Japanese, read 2026-12-21 through raw.githubusercontent.com; not yet calibrated against a viewing of Sean's"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "https://www.detectiveconanworld.com/wiki/Season_6",
+          "today": "opens and shows otherwise (read through the API: the season table lists ep 219 'The Gathering of the Detectives! Shinichi Kudo vs. Kaitou Kid (2 Hour Special)' with its date but carries no manga-source column; the per-episode manga field lives on the episode page, read instead)"
+        },
+        {
+          "cite": "https://en.wikipedia.org/wiki/List_of_Case_Closed_volumes_(21%E2%80%9340)",
+          "today": "opens and shows it (vol 30 = {{numbered list|start=296 ...}}: 296-306, 299 'Condemnation' to 302 'Sting')"
+        },
+        {
+          "cite": "https://ja.wikipedia.org/wiki/%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7",
+          "today": "opens and shows otherwise (the stored note's 'ja.WP gives only the case span 156-156' is a misreading: the row reads 'File.156、299 - 302', File 156 being the re-shown ep-76 opening)"
+        }
+      ],
+      "value_after": {
+        "anchor": {
+          "episode": 219,
+          "chapter": 302,
+          "start_chapter": 299,
+          "chapters_adapted": "299-302",
+          "volume": 30,
+          "source": "manual",
+          "continue_chapter": 303,
+          "continue_kind": "walk",
+          "continue_source": "healer",
+          "continue_note": "Skips ch 287-298: 296-298 not adapted until ep 240; 287-295 not adapted in later ep",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): DCW manga-source V30 F4-V30 F7 = ch 299-302 (en-WP: vol 30 starts at ch 296). END from DCW per-episode split inside a multi-episode case (ja.WP gives only the case span 156-156). [high] <https://www.detectiveconanworld.com/wiki/Season_6 ; https://en.wikipedia.org/wiki/List_of_Case_Closed_volumes_(21%E2%80%9340) ; https://ja.wikipedia.org/wiki/%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7>"
+        },
+        "rows": [
+          {
+            "chapter": 156,
+            "extent": "moved_scene",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": true,
+            "first_episode": 76,
+            "story_weight": null,
+            "placement": "out_of_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "re-shown: the cold open replays the opening of ep 76 (File 156, the Black Star notice; DCW: 'it begins by playing the opening scene of episode 76 from Kaito's and Aoko's perspective'), track 00:36-01:00; ep 76 = File.156-159 (ja-WP). Recap, out of the list"
+          },
+          {
+            "chapter": 299,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "the Sunset Mansion case opens here (DCW File 299: the drive, the invitation, Senma's hitchhike); track 27:55 / 32:43"
+          },
+          {
+            "chapter": 300,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          },
+          {
+            "chapter": 301,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          },
+          {
+            "chapter": 302,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "the case closes here: Kid and Senma, the golden walls, Kogoro waking at the gas station = DCW File 302's last lines; track 89:09-92:07"
+          }
+        ],
+        "annotations": [
+          {
+            "kind": "recap",
+            "basis": null,
+            "chapters": "156",
+            "note": "RM81 wave 3 (2026-12-21): the cold open replays the opening of ep 76 (File 156, first adapted in ep 76 = File.156-159 per ja-WP); DCW 'Manga to anime changes': 'it begins by playing the opening scene of episode 76 from Kaito's and Aoko's perspective, followed by quick shots of Kaitou Kid's notice from that episode and the Black Star itself'. Weightless (T28)."
+          },
+          {
+            "kind": "graft",
+            "basis": null,
+            "chapters": "Magic Kaito vol 4 (ja-WP: 作品No.21; DCW: Chapters 3-4 (23-24), 'Black Star'), not in Conan's chapter space",
+            "note": "RM81 wave 3 (2026-12-21): the clock-tower heist (track 01:56-25:39) adapts Aoyama's other manga, Magic Kaito (ja-WP 原作: 『まじっく快斗』No.21（第4巻）; DCW manga field: Magic Kaito Volume 4: Chapters 3-4 (23-24)). Conan files 299-302 are the episode's own run, start to end, and are no longer named here (they were, wrongly, in batch 17's graft). Kind kept as stored; see flags_for_sean."
+          }
+        ]
+      },
+      "reason_after": "Ep 219 tells the Sunset Mansion case, Files 299-302, whole and in order (DCW's manga field and Volume 30 page, ja-WP's 原作 'File.156、299 - 302', the Amazon ja track's first and last beats); File 156 is a re-shown ep-76 opening (recap) and the clock-tower heist is Magic Kaito vol 4, another work, so the graft names only that.",
+      "could_not_reach": [],
+      "answers": [
+        {
+          "question": 1,
+          "answer": "Whole: File 299 opens the Sunset Mansion case (the drive, the invitation, Senma), which first plays at 32:43; no other episode holds it. The row stands; the graft stops naming 299."
+        },
+        {
+          "question": 2,
+          "answer": "Whole: 300 sits inside the case ep 219 tells start to end (DCW and ja-WP give the case to this episode alone). The row stands; the graft stops naming 300."
+        },
+        {
+          "question": 3,
+          "answer": "Whole, on the same reading as 300. The row stands; the graft stops naming 301."
+        },
+        {
+          "question": 4,
+          "answer": "Whole: File 302's last beats (Kid frees Senma, the golden mansion, Kogoro waking at the gas station) play at 89:09-92:07 before the preview. The row stands; the graft stops naming 302 and now names only the Magic Kaito chapters, with File 156 moved to a recap."
+        }
+      ],
+      "continue_facts": "The last chapter ep 219 adapts in order is 302, finished; 299-302 are all whole, nothing is left open, and File 156 is only re-shown."
+    },
+    {
+      "ask": 2,
+      "rule": "position",
+      "map": "positions (wave 3)",
+      "value_stored": "{\"episode\":240,\"type\":\"canon\",\"anchor\":{\"episode\":240,\"chapter\":298,\"start_chapter\":296,\"chapters_adapted\":\"296-298\",\"volume\":30,\"source\":\"manual\",\"continue_chapter\":300,\"continue_kind\":\"walk\",\"continue_source\":\"manual\",\"continue_note\":\"CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 300 — ch 299 already adapted (ep 219); the anime skips ahead: ep 250 opens at ch 322 | was 303 [parity]: C5 (Sean 2026-09-04, back-jump exit): chs 299-302 already adapted by earlier episodes (ep 219) — not a skip.\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): DCW manga-source V30 F1-V30 F3 = ch 296-298 (en-WP: vol 30 starts at ch 296). END = last file of the case, attested by both DCW (per-episode) and ja.WP (per-case). [high] <https://www.detectiveconanworld.com/wiki/Season_6 ; https://en.wikipedia.org/wiki/List_of_Case_Closed_volumes_(21%E2%80%9340) ; https://ja.wikipedia.org/wiki/%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7>\"},\"rows\":[{\"chapter\":296,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":297,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":298,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"rearranged\",\"basis\":null,\"chapters\":\"296-298 after 307\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): reorder regime (chunk 2, verifier-confirmed): 201 of 631 manga episodes start below the running-max chapter — the adaptation freely interleaves backlog cases; every continue point carries both the parity value and the monotonic alternative (out/detective-conan.json) | this episode's record sits below ep 228 (ch 307) — reorder, rendered as stored\"}]}",
+      "verdict": "change",
+      "finding": "Ep 240 is Part 1 of a two-part case and does not hold 298: it adapts File 296 and only the opening of 297 (Megure's reprimand through Sato's 'this is murder', track 17:36-22:04, matched to DCW's File 297 summary), and ep 241 (Part 2) opens on Sato's reconstruction and closes on File 298's last scene (Yumi, Sato and Takagi), so neither stored continue is right: the pages put the reader at 297, still open. The wrong row is ep 240's own 298 (and its 297 called whole), with ep 241 holding no rows at all; the repair gives ep 241 297 (the rest) and 298. read-list: 296: whole <- \"296\"; 297: part (a share) <- \"297 (opening: ...)\".",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://www.detectiveconanworld.com/wiki/api.php?action=query&titles=Volume_30&redirects=1&prop=revisions&rvprop=content&rvslots=main&format=json",
+          "quote": "==== File 297 - The Open Closed Room ==== Takagi endures Megure's ire as he is blasted over the phone for his grave mistake. Kogoro and Sato debate the sergeants fate ... Takagi receives a call from Yumi ... Conan finds the knife beside the body pointing in a strange direction, and the coagulation of only some of the blood in the toilet. From these two clues, Sato deduces that Ogura has been murdered.",
+          "shows": "the chapter side: what opens File 297 (the beats ep 240 ends on) and that the case's deduction and aftermath are File 298 ('Time Trap'); the case header reads {{ref anime|240-241|The Shinkansen Transport Case}}",
+          "lineage": "Detective Conan World (fan wiki), MediaWiki API, read 2026-12-21"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Meitantei%20Conan/%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3.S06E22.%E7%AC%AC240%E8%A9%B1.%E3%80%8C%E6%96%B0%E5%B9%B9%E7%B7%9A%E8%AD%B7%E9%80%81%E4%BA%8B%E4%BB%B6%28%E5%89%8D%E7%B7%A8%29%E3%80%8D.WEBRip.Amazon.ja-jp%5Bsdh%5D.srt",
+          "quote": "16:53 もう死んでる ... 17:36 （目暮十三(めぐれ じゅうぞう)）何？ 17:38 護送中の被疑者に自殺された？ 17:42 バカ者！ ... 19:11 （由美） あっ 高木君？　私よ 由美 ... 21:24 （佐藤）ヘパリン ... 22:02 殺人事件",
+          "shows": "the episode side: ep 240 ends on Sato's 'murder' finding, File 297's opening; the lines after the credits (23:49-24:11) are the next-episode preview",
+          "lineage": "subtitles: Amazon WEBRip ja-jp [sdh] track, kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror on GitHub, folder 'Meitantei Conan', .kitsuinfo.json anilist_id 235 = our AniList id), Japanese, read 2026-12-21 through raw.githubusercontent.com; not yet calibrated against a viewing of Sean's"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Meitantei%20Conan/%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3.S06E23.%E7%AC%AC241%E8%A9%B1.%E3%80%8C%E6%96%B0%E5%B9%B9%E7%B7%9A%E8%AD%B7%E9%80%81%E4%BA%8B%E4%BB%B6%28%E5%BE%8C%E7%B7%A8%29%E3%80%8D.WEBRip.Amazon.ja-jp%5Bsdh%5D.srt",
+          "quote": "01:44 （コナン）大阪から帰る 新幹線の中 俺たちは— ... 02:28 （佐藤美和子(みわこ)） そう　これは立派な殺人事件だわ 02:35 まず犯人は 後ろの車両のトイレで 爆弾騒ぎを起こし— ... 21:27 （佐藤）減給よ 減給 ... 22:03 好きなの？　高木君のこと",
+          "shows": "ep 241 opens with a narrated recap of Part 1, then Sato's reconstruction (the rest of File 297), and ends on File 298's closing scenes (the pay cut, Sato asking Yumi about Takagi)",
+          "lineage": "subtitles: Amazon WEBRip ja-jp [sdh] track, kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror on GitHub, folder 'Meitantei Conan', .kitsuinfo.json anilist_id 235 = our AniList id), Japanese, read 2026-12-21 through raw.githubusercontent.com; not yet calibrated against a viewing of Sean's"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20010702.html",
+          "quote": "小倉をトイレの外で待っていると、突然うめき声が聞こえ慌ててドアを開ける。そこには自殺を図る小倉の姿があった。",
+          "shows": "events only: the licensor's Part 1 synopsis stops on the apparent suicide",
+          "lineage": "Yomiuri TV (licensor), plain fetch, read 2026-12-21"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20010709.html",
+          "quote": "新幹線で護送中に被疑者の麻薬密売人・小倉が死亡したのは、自殺に見せかけた殺人事件だと佐藤刑事は断定した。爆弾騒ぎを起こして、その隙に被疑者を前の車輌のトイレに行かせ、自殺の偽装をさせる。その指示を出せた可能性のある乗客は３人。",
+          "shows": "events only: Part 2 opens on Sato's reconstruction and the three suspects",
+          "lineage": "Yomiuri TV (licensor), plain fetch, read 2026-12-21"
+        },
+        {
+          "url": "https://ja.wikipedia.org/w/api.php?action=query&titles=%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7&prop=revisions&rvprop=content&rvslots=main&format=json",
+          "quote": "|7月2日||240||新幹線護送事件（前編）||rowspan=\"2\" colspan=\"3\" style=\"text-align:center;\"|佐藤真人||rowspan=\"2\"|青野厚司||rowspan=\"2\"|File.296 - 298<br />（第30巻）",
+          "shows": "the case span 296-298 is a rowspan over eps 240 AND 241 (a case, not ep 240's own share)",
+          "lineage": "Japanese Wikipedia, MediaWiki API (revision 2026-12-20T10:04:35Z), read 2026-12-21"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "https://www.detectiveconanworld.com/wiki/Season_6",
+          "today": "opens and shows otherwise (the season table lists eps 240 and 241 as Part 1 and Part 2 of one case; no per-episode manga split; the episode page's field 'Volume 30: Files 1-3 (296-298)' is the case's, shared by both parts)"
+        },
+        {
+          "cite": "https://en.wikipedia.org/wiki/List_of_Case_Closed_volumes_(21%E2%80%9340)",
+          "today": "opens and shows it (vol 30 starts at 296)"
+        },
+        {
+          "cite": "https://ja.wikipedia.org/wiki/%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7",
+          "today": "opens and shows otherwise (File.296 - 298 is a rowspan over 240-241; the stored note read it as ep 240's alone)"
+        }
+      ],
+      "value_after": {
+        "anchor": {
+          "episode": 240,
+          "chapter": 297,
+          "start_chapter": 296,
+          "chapters_adapted": "296, 297 (opening: Megure's reprimand by phone through Sato's finding that the suicide is murder)",
+          "volume": 30,
+          "source": "manual",
+          "continue_chapter": 300,
+          "continue_kind": "walk",
+          "continue_source": "manual",
+          "continue_note": "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 300 — ch 299 already adapted (ep 219); the anime skips ahead: ep 250 opens at ch 322 | was 303 [parity]: C5 (Sean 2026-09-04, back-jump exit): chs 299-302 already adapted by earlier episodes (ep 219) — not a skip.",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): DCW manga-source V30 F1-V30 F3 = ch 296-298 (en-WP: vol 30 starts at ch 296). END = last file of the case, attested by both DCW (per-episode) and ja.WP (per-case). [high] <https://www.detectiveconanworld.com/wiki/Season_6 ; https://en.wikipedia.org/wiki/List_of_Case_Closed_volumes_(21%E2%80%9340) ; https://ja.wikipedia.org/wiki/%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7>"
+        },
+        "rows": [
+          {
+            "chapter": 296,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "the train, the fake bomb, Ogura's 'suicide' and death (DCW File 296 ends 'they find Ogura dead'); the anime adds the opening phone-call scenes (DCW 'Manga to anime changes'); track to 16:53"
+          },
+          {
+            "chapter": 297,
+            "extent": "partially_adapted",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "opening only: Megure's reprimand, the dismissal talk, Yumi's call, the knife grip, the uncoagulated blood, heparin, Sato's 'murder' (DCW File 297's first two paragraphs); track 17:36-22:04, about 4.5 minutes; carries the story (the case turns from suicide to murder). The rest is ep 241's"
+          }
+        ],
+        "annotations": [
+          {
+            "kind": "rearranged",
+            "basis": null,
+            "chapters": "296-297 after 307",
+            "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): reorder regime (chunk 2, verifier-confirmed): 201 of 631 manga episodes start below the running-max chapter — the adaptation freely interleaves backlog cases; every continue point carries both the parity value and the monotonic alternative (out/detective-conan.json) | this episode's record sits below ep 228 (ch 307) — reorder, rendered as stored | RM81 wave 3 (2026-12-21): the case's span is now split, 296-297 (opening) here and 297 (the rest)-298 in ep 241"
+          }
+        ]
+      },
+      "reason_after": "Ep 240 (Part 1) adapts File 296 and the opening of 297, to Sato's murder finding (Amazon ja track 17:36-22:04 matched to DCW's File 297 summary; ytv's Part 1 and Part 2 synopses); 297's rest and 298 are ep 241's, and ja-WP's File.296 - 298 is a rowspan over both parts.",
+      "could_not_reach": [],
+      "answers": [
+        {
+          "question": 1,
+          "answer": "Neither 300 nor 303: ep 240 ends inside File 297 (its opening only), and ep 241 finishes 297 and 298, so the rows read from the pages give 297, open (C1). The wrong stored rows are ep 240's 297 (whole) and 298, and ep 241's missing anchor; with them put right the rule gives 297 after ep 240 and 303 after ep 241 (299-302 being ep 219's)."
+        }
+      ],
+      "continue_facts": "The last chapter ep 240 adapts in order is 297, which it does not finish (only its opening, to Sato's murder finding); ep 241 finishes 297 and 298."
+    },
+    {
+      "ask": 3,
+      "rule": "position",
+      "map": "positions (wave 3)",
+      "value_stored": "{\"episode\":510,\"type\":\"canon\",\"anchor\":{\"episode\":510,\"chapter\":638,\"start_chapter\":624,\"chapters_adapted\":\"624 (conclusion of the 622-624 arson case), 638 (opening of the 638-640 paper-airplane case)\",\"volume\":61,\"source\":\"manual\",\"continue_chapter\":638,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Skips ch 625-637: 625-630, 635-637 not adapted until ep 513, 514, 524, 525, 530; 631-634 not adapted in later ep · Ch 638 partially adapted\",\"note\":\"research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Two-block episode: the A-part closes the Red/White/Yellow case ep 509 began (ytv k20080728: the diary decode, the culprit, Subaru moving into the Kudo house = file 624 新たな隣人); the B-part ('後日') opens the paper-airplane case and ends on the SOS decode = file 638 紙飛行機. DCW Season 13 / Volumes 60-61 ('First Half' / 'Latter Half'); ja-WP's 原作 column is a ROWSPAN giving ep 510 both blocks (the batch-17 'sources disagree' note was a rowspan misreading). START 624 vs 623 unresolvable (DCW 623 is partly ep 509's) → medium; END 638 is RIGHT per ytv (verifier), not merely conservative. [medium] <scripts/ingest/research/batch19/out/detective-conan.json ; scripts/ingest/research/batch19/verify/b5a-conan-eyeshield-kinnikuman.md>\"},\"rows\":[{\"chapter\":624,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"conclusion of the 622-624 arson case\"},{\"chapter\":638,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"opening of the 638-640 paper-airplane case\"}],\"annotations\":[{\"kind\":\"graft\",\"basis\":null,\"chapters\":\"624, 638\",\"note\":\"research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Two-block episode: A-part concludes the 622-624 Red/White/Yellow arson case begun in ep 509; B-part opens the 638-640 paper-airplane case finished in ep 511. DCW and ja-WP AGREE (the batch-17 'sources disagree' note was a rowspan misreading: ep 509's 'File.622 - 624' cell has rowspan=2 over ep 510's first physical row; ep 510's second row opens 'File.638 - 640' rowspan=2 over 511; DCW Volume 60/61 label the cases First Half / Latter Half). The title コナンvsW暗号ミステリー names the two codes, one per half.\"},{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"638\",\"note\":\"research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): File 638 straddles the 510/511 boundary: ep 510's B-part ends on the SOS decode and ep 511's ytv synopsis re-opens on it. Listed in chapters_adapted on both rows; only ep 510's first-time coverage moves position.\"}]}",
+      "verdict": "change",
+      "finding": "The row is right and the graft wrong for 624: File 623's last page is ep 509's closing line ('Time to nab the yellow arsonist!' = 509 track 22:13), so ep 510 replays that beat and then tells all of 624 (the decode, Makabe's confession, Okiya moving in), and START 624 holds. Neither block is a graft (both are the cases' own in-order runs), and the stored partial{638} is wrong too: 638's last page is ep 510's last scene (22:14) and ep 511 opens, after a narrated recap, on 639, so 638 is whole here and the graft and both partial annotations are retired. read-list: 624: whole <- \"624\"; 638: whole <- \"638\".",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://official.lowee.us/manga/Detective-Conan/0623-016.png",
+          "quote": "(File 623, image 16 of 16, its last page) \"Kaito called him Kuroshiro-kun.\" ... \"...is gonna settle this here and now!\" \"Time to nab the yellow arsonist!\"",
+          "shows": "623 ends on the challenge ep 509 ends on; 624 (image 1: title page 'FILE 5: THE NEW NEIGHBOR') follows, so ep 510's deduction is 624's",
+          "lineage": "fan scan: uploader not named on the page (an English print-edition scan, vol-relative 'FILE N' title pages), weebcentral.com (images on official.lowee.us) through batch26/wcget.py, read 2026-12-21; calibrated on File 297, whose title page reads 'FILE 2: THE OPEN LOCKED ROOM' = en-WP's vol-30 second chapter 296+1 = DCW 'File 297 - The Open Closed Room'"
+        },
+        {
+          "url": "https://official.lowee.us/manga/Detective-Conan/0638-016.png",
+          "quote": "(File 638, image 16 of 16, its last page) \"...is an S.O.S.\" ... \"The paper airplane is an S.O.S.!\" ... \"...I'd like you to show them to me right away.\" \"...images of any of the other paper airplanes...\"",
+          "shows": "638's last page is ep 510's last scene; 639's image 1 is the title page 'FILE 9: MESSAGE'; 638: paged through, images 1-16 read",
+          "lineage": "fan scan: uploader not named on the page (an English print-edition scan, vol-relative 'FILE N' title pages), weebcentral.com (images on official.lowee.us) through batch26/wcget.py, read 2026-12-21; calibrated on File 297, whose title page reads 'FILE 2: THE OPEN LOCKED ROOM' = en-WP's vol-30 second chapter 296+1 = DCW 'File 297 - The Open Closed Room'"
+        },
+        {
+          "url": "https://www.detectiveconanworld.com/wiki/api.php?action=query&titles=Volume_60&redirects=1&prop=revisions&rvprop=content&rvslots=main&format=json",
+          "quote": "=== Red, White, and Yellow Case === {{ref anime|509-510|...|l2=Conan vs. Double Code Mystery (First Half)}} ... ==== File 623 - Kuroshiro-kun ==== ==== File 624 - A New Neighbor ==== The arsonist is '''Ginya Makabe'''. Due to his flat being completely burned down, Subaru Okiya is offered by Conan to live at Shinichi's house",
+          "shows": "the chapter side: 624 holds the culprit and Okiya's move; 623 is titled for the Kuroshiro reveal, which plays in ep 509 (track 21:20)",
+          "lineage": "Detective Conan World (fan wiki), MediaWiki API, read 2026-12-21"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Meitantei%20Conan/%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3.S13E19.%E7%AC%AC509%E8%A9%B1.%E3%80%8C%E8%B5%A4%E7%99%BD%E9%BB%84%E8%89%B2%E3%81%A8%E6%8E%A2%E5%81%B5%E5%9B%A3%E3%80%8D.WEBRip.Amazon.ja-jp%5Bsdh%5D.srt",
+          "quote": "21:20 （コナン）クロシ？ （刑事）クロシロ君 ... 22:04 クロシロ君としては… 22:07 この場で シロクロはっきりさせて やろうじゃねえか ... 22:13 黄色い放火犯かってことをな",
+          "shows": "ep 509 ends on File 623's last page",
+          "lineage": "subtitles: Amazon WEBRip ja-jp [sdh] track, kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror on GitHub, folder 'Meitantei Conan', .kitsuinfo.json anilist_id 235 = our AniList id), Japanese, read 2026-12-21 through raw.githubusercontent.com; not yet calibrated against a viewing of Sean's"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Meitantei%20Conan/%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3.S13E20.%E7%AC%AC510%E8%A9%B1.%E3%80%8C%E3%82%B3%E3%83%8A%E3%83%B3%EF%BD%96%EF%BD%93%EF%BC%B7%E6%9A%97%E5%8F%B7%E3%83%9F%E3%82%B9%E3%83%86%E3%83%AA%E3%83%BC%E3%80%8D.WEBRip.Amazon.ja-jp%5Bsdh%5D.srt",
+          "quote": "02:23 クロシロ君としては… ... 06:44 真壁さん　あんたが 黄色い人ってわけさ ... 11:22 じゃあ 新一(しんいち)兄ちゃんの家 使う？ ... 21:56 ＳＯＳだと ... 22:11 （コナン） 別の紙飛行機の画像を… 22:14 （沖矢） 速やかに見せていただきたい",
+          "shows": "ep 510 replays 623's last beat, tells 624, then 638 to its last page",
+          "lineage": "subtitles: Amazon WEBRip ja-jp [sdh] track, kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror on GitHub, folder 'Meitantei Conan', .kitsuinfo.json anilist_id 235 = our AniList id), Japanese, read 2026-12-21 through raw.githubusercontent.com; not yet calibrated against a viewing of Sean's"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20080728.html",
+          "quote": "そしてコナンは犯人である黄色い人と呼ばれる人物を推理する･･･。この後、元太らが阿笠博士の話をしていると、沖矢が博士に会いたいと頼んでくる。... 後日、コナン、光彦らは昼休みに紙飛行機のニュースについて話す。... コナン（新一）も沖矢もすぐに紙飛行機が意味するものはSOSと推理し、２人の推理対決が始まる…。",
+          "shows": "events only: the A-part deduction and Okiya's move, then the B-part to the SOS decode",
+          "lineage": "Yomiuri TV (licensor), plain fetch, read 2026-12-21"
+        },
+        {
+          "url": "https://ja.wikipedia.org/w/api.php?action=query&titles=%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7&prop=revisions&rvprop=content&rvslots=main&format=json",
+          "quote": "|7月14日||509|| ... 赤白黄色と探偵団 ... ||rowspan=\"2\"|File.622 - 624<br />（第60巻） ... |rowspan=\"2\"|File.638 - 640<br />（第61巻）",
+          "shows": "case spans as rowspans (622-624 over 509 and 510's first half; 638-640 over 510's second half and 511), no per-episode split",
+          "lineage": "Japanese Wikipedia, MediaWiki API (revision 2026-12-20T10:04:35Z), read 2026-12-21"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "scripts/ingest/research/batch19/out/detective-conan.json",
+          "today": "not a page (a repo file): its ep-510 anchor said 'Exact file boundary inside 622-624 (623 vs 624) and inside 638-640 (638 vs part of 639) is not attested by any source'; both boundaries are now read on the pages"
+        },
+        {
+          "cite": "scripts/ingest/research/batch19/verify/b5a-conan-eyeshield-kinnikuman.md",
+          "today": "not a page (a repo file)"
+        }
+      ],
+      "value_after": {
+        "anchor": {
+          "episode": 510,
+          "chapter": 638,
+          "start_chapter": 624,
+          "chapters_adapted": "624, 638",
+          "volume": 61,
+          "source": "manual",
+          "continue_chapter": 638,
+          "continue_kind": "open",
+          "continue_source": "healer",
+          "continue_note": "Skips ch 625-637: 625-630, 635-637 not adapted until ep 513, 514, 524, 525, 530; 631-634 not adapted in later ep · Ch 638 partially adapted",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Two-block episode: the A-part closes the Red/White/Yellow case ep 509 began (ytv k20080728: the diary decode, the culprit, Subaru moving into the Kudo house = file 624 新たな隣人); the B-part ('後日') opens the paper-airplane case and ends on the SOS decode = file 638 紙飛行機. DCW Season 13 / Volumes 60-61 ('First Half' / 'Latter Half'); ja-WP's 原作 column is a ROWSPAN giving ep 510 both blocks (the batch-17 'sources disagree' note was a rowspan misreading). START 624 vs 623 unresolvable (DCW 623 is partly ep 509's) → medium; END 638 is RIGHT per ytv (verifier), not merely conservative. [medium] <scripts/ingest/research/batch19/out/detective-conan.json ; scripts/ingest/research/batch19/verify/b5a-conan-eyeshield-kinnikuman.md>"
+        },
+        "rows": [
+          {
+            "chapter": 622,
+            "extent": "moved_scene",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": true,
+            "first_episode": 509,
+            "story_weight": null,
+            "placement": "out_of_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "re-shown: the opening narration retells ep 509 (track 01:42-02:16)"
+          },
+          {
+            "chapter": 623,
+            "extent": "moved_scene",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": true,
+            "first_episode": 509,
+            "story_weight": null,
+            "placement": "out_of_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "re-shown: 623's last page ('...is gonna settle this here and now! Time to nab the yellow arsonist!') replays at 02:23-02:33, ep 509's last line (509 track 22:04-22:13)"
+          },
+          {
+            "chapter": 624,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "the A-part, File 624 'The New Neighbor': the diary decode, the culprit Makabe, Okiya moving into the Kudo house; track 02:44-12:13. Whether the file's last wordless panel (Okiya drinking bourbon alone) plays in the 11-second gap at 12:13-12:24 the track cannot say"
+          },
+          {
+            "chapter": 638,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "the B-part, File 638 'Paper Airplane': the paper-airplane news, Ran and Sonoko meet Okiya, the contest, both decode SOS; track 12:24-22:14 (638's first story page, image 2, is Conan's 'Sheesh... arsons, kidnappings, hit-and-runs' = 12:27); the episode's last scene is 638's last page (image 16: 'The paper airplane is an S.O.S.!' / '...I'd like you to show them to me right away'); paged through, images 1-16 read"
+          }
+        ],
+        "annotations": [
+          {
+            "kind": "recap",
+            "basis": null,
+            "chapters": "622-623",
+            "note": "RM81 wave 3 (2026-12-21): the opening narration (01:42-02:16) retells ep 509 and 02:23-02:33 replays ep 509's last line, 623's last page. Weightless (T28)."
+          }
+        ]
+      },
+      "reason_after": "Ep 510 replays 623's last page (ep 509's closing line), tells File 624 whole and then File 638 to its last page (Weeb Central scan of 623 p.16 and 638 p.16, matched to the Amazon ja tracks of eps 509-511; DCW Volume 60/61; ytv k20080728); the two blocks are the cases' own runs, not grafts, and 638 is not straddled.",
+      "could_not_reach": [],
+      "answers": [
+        {
+          "question": 1,
+          "answer": "Whole: 623 ends ep 509 (its last page is 509's last line), so ep 510's A-part, after a 10-second replay of that line, is File 624 from the decode to Okiya's move, and the row stands. The graft is what is wrong and is retired, together with the partial{638}: 638 is whole in this episode too."
+        }
+      ],
+      "continue_facts": "The last chapter ep 510 adapts in order is 638, which it finishes (its last page is the episode's last scene); 624 is finished as well, and nothing is left open."
+    },
+    {
+      "ask": 4,
+      "rule": "position",
+      "map": "positions (wave 3)",
+      "value_stored": "{\"episode\":511,\"type\":\"canon\",\"anchor\":{\"episode\":511,\"chapter\":640,\"start_chapter\":638,\"chapters_adapted\":\"638-640 (638 straddled with ep 510's B-part)\",\"volume\":61,\"source\":\"manual\",\"continue_chapter\":641,\"continue_kind\":\"walk\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 638 partially adapted\",\"note\":\"research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Ep 511 finishes the paper-airplane case: ytv k20080804 re-opens on the SOS decode (the tail of 638), then the antenna mark (639 メッセージ) and the squid plane / rescue (640 レスキュー). DCW V61 F8~10; ja-WP File.638-640; the 漫画エピソード一覧 footnote (前編 aired as ep 510's B-part). [high] <scripts/ingest/research/batch19/out/detective-conan.json ; scripts/ingest/research/batch19/verify/b5a-conan-eyeshield-kinnikuman.md>\"},\"rows\":[{\"chapter\":638,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"638 straddled with ep 510's B-part\"},{\"chapter\":639,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":640,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"graft\",\"basis\":null,\"chapters\":\"638-640\",\"note\":\"research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Corrected from the batch-17 text (which listed both of ep 510's blocks on this row): ep 511 is the paper-airplane case's own conclusion (638-640), 638 straddled with ep 510's B-part. Kept as the record of the two-block 510/511 shape.\"},{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"638\",\"note\":\"research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): File 638 straddles the 510/511 boundary: ep 510's B-part ends on the SOS decode and ep 511's ytv synopsis re-opens on it. Listed in chapters_adapted on both rows; only ep 510's first-time coverage moves position.\"}]}",
+      "verdict": "change",
+      "finding": "639 and 640 are whole here and the graft is wrong: ep 511 is the paper-airplane case's own conclusion, from 639's first scene to 640's epilogue, and neither file plays in ep 510 or later. Its START is 639, not 638: 638's last page is ep 510's last scene, and ep 511 only retells 638 in a narrated recap (01:42-02:43) before Sonoko's 'another kind of paper airplane?' picks up at 639. So 638 leaves the list, and the graft and partial annotations are retired. read-list: 639: whole <- \"639-640\"; 640: whole <- \"639-640\".",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://official.lowee.us/manga/Detective-Conan/0638-016.png",
+          "quote": "(File 638, its last page) \"...I'd like you to show them to me right away.\" \"...images of any of the other paper airplanes...\"",
+          "shows": "638 closes on the request ep 510 closes on; 639 image 1 is the title page 'FILE 9: MESSAGE', so 511's continuation (other airplanes, the Morse reading) is 639's",
+          "lineage": "fan scan: uploader not named on the page (an English print-edition scan, vol-relative 'FILE N' title pages), weebcentral.com (images on official.lowee.us) through batch26/wcget.py, read 2026-12-21; calibrated on File 297, whose title page reads 'FILE 2: THE OPEN LOCKED ROOM' = en-WP's vol-30 second chapter 296+1 = DCW 'File 297 - The Open Closed Room'"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Meitantei%20Conan/%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3.S13E21.%E7%AC%AC511%E8%A9%B1.%E3%80%8C%E6%8E%A8%E7%90%86%E5%AF%BE%E6%B1%BA%EF%BC%81%E6%96%B0%E4%B8%80%EF%BD%96%EF%BD%93%E6%B2%96%E7%9F%A2%E6%98%B4%E3%80%8D.WEBRip.Amazon.ja-jp%5Bsdh%5D.srt",
+          "quote": "01:42 （コナン）黒の組織の 新たなメンバーが動きだした ... 02:22 最近 巷(ちまた)を騒がせている 紙飛行機野郎 ... 02:53 （鈴木(すずき)園子） 別の種類の紙飛行機？ ... 07:20 電波がゼロ ... 15:10 代田社長が捕らわれているのは 恐らく 米花タワーマンション ... 23:25 前に掃除に行った時にはなかった お酒の瓶が",
+          "shows": "ep 511 opens on a narrated recap, then runs from 639's first beat to 640's epilogue (the bourbon bottle)",
+          "lineage": "subtitles: Amazon WEBRip ja-jp [sdh] track, kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror on GitHub, folder 'Meitantei Conan', .kitsuinfo.json anilist_id 235 = our AniList id), Japanese, read 2026-12-21 through raw.githubusercontent.com; not yet calibrated against a viewing of Sean's"
+        },
+        {
+          "url": "https://www.detectiveconanworld.com/wiki/api.php?action=query&titles=Volume_61&redirects=1&prop=revisions&rvprop=content&rvslots=main&format=json",
+          "quote": "=== Paper Airplane Case === {{ref anime|510-511|...|l1=Conan vs. Double Code Mystery (Latter Half)|...|l2=Deduction Showdown! Shinichi vs. Subaru Okiya}} ==== File 638 - Paper Airplane ==== ... ==== File 639 - Message ==== ==== File 640 - Rescue ==== ... * Okiya is shown suspiciously drinking bourbon in the Kudou house. * Shinichi worries about Ran's safety and rants to the police over the phone.",
+          "shows": "the case's files and its last beats (640's), which play at the end of ep 511",
+          "lineage": "Detective Conan World (fan wiki), MediaWiki API, read 2026-12-21"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20080804.html",
+          "quote": "そして授業中のコナンに蘭から次のメールが届く。メールに貼付された昨日の紙飛行機は一昨日のモノとは模様が異なり、コナンは新しい模様を携帯のアンテナマークと解読。... 紙飛行機には和文のモールス符号で「べ」と記されていた。... 蘭は単身そこに向かうのだが･･･",
+          "shows": "events only: the antenna mark, the squid plane and the rescue are ep 511's",
+          "lineage": "Yomiuri TV (licensor), plain fetch, read 2026-12-21"
+        },
+        {
+          "url": "https://ja.wikipedia.org/w/api.php?action=query&titles=%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7&prop=revisions&rvprop=content&rvslots=main&format=json",
+          "quote": "|rowspan=\"2\"|File.638 - 640<br />（第61巻） ... |8月4日||511||推理対決! 新一VS沖矢昴",
+          "shows": "case span 638-640 as a rowspan over 510's second half and 511",
+          "lineage": "Japanese Wikipedia, MediaWiki API (revision 2026-12-20T10:04:35Z), read 2026-12-21"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "scripts/ingest/research/batch19/out/detective-conan.json",
+          "today": "not a page (a repo file): its 'ytv synopsis re-opens on the SOS decode (the tail of 638)' read the recap as new 638 pages"
+        },
+        {
+          "cite": "scripts/ingest/research/batch19/verify/b5a-conan-eyeshield-kinnikuman.md",
+          "today": "not a page (a repo file)"
+        }
+      ],
+      "value_after": {
+        "anchor": {
+          "episode": 511,
+          "chapter": 640,
+          "start_chapter": 639,
+          "chapters_adapted": "639-640",
+          "volume": 61,
+          "source": "manual",
+          "continue_chapter": 641,
+          "continue_kind": "walk",
+          "continue_source": "healer",
+          "continue_note": "Ch 638 partially adapted",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Ep 511 finishes the paper-airplane case: ytv k20080804 re-opens on the SOS decode (the tail of 638), then the antenna mark (639 メッセージ) and the squid plane / rescue (640 レスキュー). DCW V61 F8~10; ja-WP File.638-640; the 漫画エピソード一覧 footnote (前編 aired as ep 510's B-part). [high] <scripts/ingest/research/batch19/out/detective-conan.json ; scripts/ingest/research/batch19/verify/b5a-conan-eyeshield-kinnikuman.md>"
+        },
+        "rows": [
+          {
+            "chapter": 624,
+            "extent": "moved_scene",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": true,
+            "first_episode": 510,
+            "story_weight": null,
+            "placement": "out_of_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "re-shown: the opening narration retells Okiya's move (track 01:55-02:16)"
+          },
+          {
+            "chapter": 638,
+            "extent": "moved_scene",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": true,
+            "first_episode": 510,
+            "story_weight": null,
+            "placement": "out_of_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "re-shown: the opening narration retells the paper-airplane news and the SOS (track 02:22-02:43); 638's own pages all played in ep 510"
+          },
+          {
+            "chapter": 639,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "from Sonoko's 'another kind of paper airplane?' (02:53), straight after 638's last page, through the antenna mark and the 'zero signal' reading (07:20); as stored, not paged through"
+          },
+          {
+            "chapter": 640,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "the squid plane, Beika Tower Mansion, Ran's rescue, Shinichi shouting at the police, the bourbon bottle (DCW File 640 'Major events'); track to 23:25; as stored, not paged through"
+          }
+        ],
+        "annotations": [
+          {
+            "kind": "recap",
+            "basis": null,
+            "chapters": "624, 638",
+            "note": "RM81 wave 3 (2026-12-21): the opening narration (01:42-02:43) retells ep 510 (Okiya's move, the paper airplanes, the SOS). Weightless (T28)."
+          }
+        ]
+      },
+      "reason_after": "Ep 511 tells Files 639-640 start to end after a narrated recap of ep 510 (Amazon ja track; Weeb Central scan: 638's last page is ep 510's last scene, 639 follows; DCW Volume 61; ytv k20080804); 638 is not straddled, so its partial and the graft are retired.",
+      "could_not_reach": [],
+      "answers": [
+        {
+          "question": 1,
+          "answer": "Whole: 639 is the first file ep 511 tells (from Sonoko's 'another kind of paper airplane?' at 02:53, through the antenna mark and 'zero signal'), and no other episode holds it. The row stands; the graft is retired."
+        },
+        {
+          "question": 2,
+          "answer": "Whole: 640 (the squid plane, the Beika Tower Mansion, the rescue, the bourbon bottle) closes the case in this episode. The row stands; the graft is retired, and 638's row here becomes a re-shown recap, not a part."
+        }
+      ],
+      "continue_facts": "The last chapter ep 511 adapts in order is 640, which it finishes; 639 is finished too and nothing is left open (638 is only retold in the recap)."
+    },
+    {
+      "ask": 5,
+      "rule": "position",
+      "map": "positions (wave 3)",
+      "value_stored": "{\"episode\":525,\"type\":\"canon\",\"anchor\":{\"episode\":525,\"chapter\":637,\"start_chapter\":637,\"chapters_adapted\":\"637 (the static-electricity trick — the case's last file)\",\"volume\":61,\"source\":\"manual\",\"continue_chapter\":637,\"continue_kind\":\"open\",\"continue_source\":\"manual\",\"continue_note\":\"CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 637 — ch 637 is left open here; the anime jumps back: ep 530 opens at ch 625 | was 625 [parity]: Pair of the ep-524 value under strict A4: ep 525 finishes the sports-car arson case (637); every chapter below 625 animated; 625-627 waits until eps 530-531. C3 skip on arrival: 628-640, 646-654.\",\"note\":\"research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): STRICT A4 pair of the 524 ruling: ep 525 carries file 637 バチバチ (ytv k20090216: the trick and the culprit), the last file of the sports-car arson case DCW spans over 524-525. Not in the wave's row list — anchored so the case's end is a per-episode value, not a convention. [high] <scripts/ingest/research/batch19/out/detective-conan.json ; scripts/ingest/research/batch19/verify/b5a-conan-eyeshield-kinnikuman.md>\"},\"rows\":[{\"chapter\":637,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"the static-electricity trick, the case's last file\"}],\"annotations\":[]}",
+      "verdict": "change",
+      "finding": "Ep 525 finishes 637, so the hand value (637, open) is wrong and the rule's 641 is what the pages support (638-640 are finished by eps 510-511, 641 waits for ep 526). But the rows are also wrong one file earlier: File 636 is split between the two parts. Ep 524 ends on 636's opening (Conan's reading of Ginbayashi's contradiction, 524 track 17:27-22:16), and ep 525 opens, after a recap, on the rest of 636 (the friends' testimony through Haibara's car door, 02:54-09:30) before telling 637 whole. read-list: 636: part (closes its chapter) <- \"636 (the rest: ...)\"; 637: whole <- \"637\".",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://www.detectiveconanworld.com/wiki/api.php?action=query&titles=Volume_61&redirects=1&prop=revisions&rvprop=content&rvslots=main&format=json",
+          "quote": "==== File 636 - Cause of Fire ==== Ginbayashi overhears Conan’s words ... Meanwhile, Yuminaga asks Sudo and Ginbayashi’s friends about their activities before Sudo’s death, and learns that all of them were playing a game ... The breakthrough turns out to be right around the corner. Haibara, who wants to get in the car and leave, nicely asks Conan to open the door for her. ... ==== File 637 - Crackle ==== Conan tells Yuminaga in secret that he has come up with a plan",
+          "shows": "the chapter side: 636 runs from Ginbayashi's alternative explanation to the static insight; 637 from the plan to the confession and the water barrel",
+          "lineage": "Detective Conan World (fan wiki), MediaWiki API, read 2026-12-21"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20090209.html",
+          "quote": "すると、恵奈は豪貴が空き箱を車から外に捨てたと推理。... コナンは辻褄の合わない発言をする恵奈を犯人と睨み、トリックはわからないが、タバコが出火原因ではないと考えていた…。",
+          "shows": "events only: Part 1 ends on Conan reading Ginbayashi's contradiction, which is 636's opening",
+          "lineage": "Yomiuri TV (licensor), plain fetch, read 2026-12-21"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20090216.html",
+          "quote": "弓長警部は別荘にいた恵奈らに事情聴取を行い、豪貴が別荘に来た時、何をしていたかを確認。皆は王様ゲームをしていたと口を揃え ... その時、哀は車のドアを開けて欲しいとコナンに頼む。この哀の言葉をヒントにコナンは、恵奈が仕掛けたトリックを見破る…。",
+          "shows": "events only: Part 2 opens on the questioning, 636's later beats",
+          "lineage": "Yomiuri TV (licensor), plain fetch, read 2026-12-21"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Meitantei%20Conan/%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3.S14E04.%E7%AC%AC524%E8%A9%B1.%E3%80%8C%E6%86%8E%E3%81%97%E3%81%BF%E3%81%AE%E9%9D%92%E3%81%84%E7%81%AB%E8%8A%B1%28%E5%89%8D%E7%B7%A8%29%E3%80%8D.WEBRip.Amazon.ja-jp%5Bsdh%5D.srt",
+          "quote": "17:27 最後の１本だったから ... 21:32 つじつまが合わねえ彼女の言葉が 犯人のものだったら 筋が通る ... 22:16 ガレージの中に 火をつけるトリックが",
+          "shows": "ep 524 ends inside 636 (its opening)",
+          "lineage": "subtitles: Amazon WEBRip ja-jp [sdh] track, kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror on GitHub, folder 'Meitantei Conan', .kitsuinfo.json anilist_id 235 = our AniList id), Japanese, read 2026-12-21 through raw.githubusercontent.com; not yet calibrated against a viewing of Sean's"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Meitantei%20Conan/%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3.S14E05.%E7%AC%AC525%E8%A9%B1.%E3%80%8C%E6%86%8E%E3%81%97%E3%81%BF%E3%81%AE%E9%9D%92%E3%81%84%E7%81%AB%E8%8A%B1%28%E5%BE%8C%E7%B7%A8%29%E3%80%8D.WEBRip.Amazon.ja-jp%5Bsdh%5D.srt",
+          "quote": "02:56 （弓長(ゆみなが)）じゃあ まあ タバコの件は置いといて ... 03:12 （男性）王様ゲームっすよ ... 08:21 悪いけど ドア 開けてくれる？ ... 15:50 静電気で火花が… ... 21:03 さっきのメールで ある人に頼んでおいたから",
+          "shows": "ep 525 tells the rest of 636, then 637 to its last line",
+          "lineage": "subtitles: Amazon WEBRip ja-jp [sdh] track, kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror on GitHub, folder 'Meitantei Conan', .kitsuinfo.json anilist_id 235 = our AniList id), Japanese, read 2026-12-21 through raw.githubusercontent.com; not yet calibrated against a viewing of Sean's"
+        },
+        {
+          "url": "https://ja.wikipedia.org/w/api.php?action=query&titles=%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7&prop=revisions&rvprop=content&rvslots=main&format=json",
+          "quote": "|2月9日||524|| ... 憎しみの青い火花（前編）|| ... ||rowspan=\"2\"|File.635 - 637、654終盤<br />（第61巻・第63巻）",
+          "shows": "case span over 524-525 as a rowspan, no per-episode split",
+          "lineage": "Japanese Wikipedia, MediaWiki API (revision 2026-12-20T10:04:35Z), read 2026-12-21"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "scripts/ingest/research/batch19/out/detective-conan.json",
+          "today": "not a page (a repo file): its ep-524 anchor took 635-636 whole for Part 1 by the case-span convention"
+        },
+        {
+          "cite": "scripts/ingest/research/batch19/verify/b5a-conan-eyeshield-kinnikuman.md",
+          "today": "not a page (a repo file)"
+        }
+      ],
+      "value_after": {
+        "anchor": {
+          "episode": 525,
+          "chapter": 637,
+          "start_chapter": 636,
+          "chapters_adapted": "636 (the rest: Yuminaga's questioning of the friends through Haibara's car door and the static-electricity insight), 637",
+          "volume": 61,
+          "source": "manual",
+          "continue_chapter": 637,
+          "continue_kind": "open",
+          "continue_source": "manual",
+          "continue_note": "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 637 — ch 637 is left open here; the anime jumps back: ep 530 opens at ch 625 | was 625 [parity]: Pair of the ep-524 value under strict A4: ep 525 finishes the sports-car arson case (637); every chapter below 625 animated; 625-627 waits until eps 530-531. C3 skip on arrival: 628-640, 646-654.",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): STRICT A4 pair of the 524 ruling: ep 525 carries file 637 バチバチ (ytv k20090216: the trick and the culprit), the last file of the sports-car arson case DCW spans over 524-525. Not in the wave's row list — anchored so the case's end is a per-episode value, not a convention. [high] <scripts/ingest/research/batch19/out/detective-conan.json ; scripts/ingest/research/batch19/verify/b5a-conan-eyeshield-kinnikuman.md>"
+        },
+        "rows": [
+          {
+            "chapter": 635,
+            "extent": "moved_scene",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": true,
+            "first_episode": 524,
+            "story_weight": null,
+            "placement": "out_of_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "re-shown: the cold-open narration retells ep 524 (track 00:02-00:57)"
+          },
+          {
+            "chapter": 636,
+            "extent": "partially_adapted",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "the rest of File 636: Yuminaga's questioning (the King's Game, the barrel spilled three weeks running, the two fights over the sweater, the car and the stop for water), the case closed, Haibara asking Conan to open the car door, the static-electricity insight; track 02:54-09:30. Its opening (Ginbayashi's empty-pack theory, Conan's reading of her contradiction) is ep 524's"
+          },
+          {
+            "chapter": 637,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "File 637 'Crackle': the ride in Agasa's Beetle, the staged spill, Ginbayashi's slip, the trick and her motive, the barrel of water; track 09:39-21:03"
+          }
+        ],
+        "annotations": [
+          {
+            "kind": "recap",
+            "basis": null,
+            "chapters": "635-636",
+            "note": "RM81 wave 3 (2026-12-21): the cold-open narration (00:02-00:57) retells ep 524. Weightless (T28)."
+          }
+        ]
+      },
+      "reason_after": "Ep 525 tells the rest of File 636 (the friends' testimony to the static insight) and 637 whole, finishing the case (DCW's per-file summaries matched to the Amazon ja tracks of eps 524-525 and ytv k20090209 / k20090216); the opening of 636 is ep 524's.",
+      "could_not_reach": [],
+      "answers": [
+        {
+          "question": 1,
+          "answer": "641, the rule's value: ep 525 finishes 637 (Ginbayashi's confession and the water barrel play to 21:03), and 638-640 were finished by eps 510-511, so nothing holds the reader at 637. The stored rows that are wrong are 636's: ep 524's row says whole where it holds only 636's opening, and ep 525's rows leave out the rest of 636 (now START 636). The repair below puts ep 524's row right."
+        }
+      ],
+      "continue_facts": "The last chapter ep 525 adapts in order is 637, which it finishes; it also finishes 636 (whose opening was ep 524's), and leaves nothing open."
+    }
+  ],
+  "repairs": [
+    {
+      "episode": 241,
+      "field": "anchor (none stored) and rows",
+      "old": "no anchor, no chapter rows",
+      "new": {
+        "anchor": {
+          "episode": 241,
+          "chapter": 298,
+          "start_chapter": 297,
+          "chapters_adapted": "297 (the rest: Sato's reconstruction of the faked suicide, the three suspects and their newspapers), 298",
+          "volume": 30
+        },
+        "rows": [
+          {
+            "chapter": 296,
+            "extent": "moved_scene",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": true,
+            "first_episode": 240,
+            "story_weight": null,
+            "placement": "out_of_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "re-shown: the narrated recap of Part 1 (track 01:44-02:10)"
+          },
+          {
+            "chapter": 297,
+            "extent": "partially_adapted",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "the rest of File 297: Sato's reconstruction (the fake bomb, the faked suicide), the three suspects, the newspapers and coffee; track 02:28 on"
+          },
+          {
+            "chapter": 298,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "File 298 'Time Trap': the deduction, Akashi's capture, the pay cut, Sato and Yumi, Takagi; track to 23:43"
+          }
+        ]
+      },
+      "why": "Forced by ask 2: ep 240's rows no longer hold 297's rest and 298, which play in ep 241 (Part 2); without these rows the walk would read them as never adapted.",
+      "sources": [
+        "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Meitantei%20Conan/%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3.S06E23.%E7%AC%AC241%E8%A9%B1.%E3%80%8C%E6%96%B0%E5%B9%B9%E7%B7%9A%E8%AD%B7%E9%80%81%E4%BA%8B%E4%BB%B6%28%E5%BE%8C%E7%B7%A8%29%E3%80%8D.WEBRip.Amazon.ja-jp%5Bsdh%5D.srt",
+        "https://www.ytv.co.jp/conan/archive/k20010709.html",
+        "https://www.detectiveconanworld.com/wiki/api.php?action=query&titles=Volume_30&redirects=1&prop=revisions&rvprop=content&rvslots=main&format=json"
+      ]
+    },
+    {
+      "episode": 524,
+      "field": "rows[636].extent and chapters_adapted",
+      "old": "636 whole; chapters_adapted \"654 (closing pages, grafted cold open — A12: neither START nor END), 635-636\"",
+      "new": "636 partially_adapted (opening: Ginbayashi's empty-pack theory and Conan's reading of her contradiction; track 17:27-22:16); chapters_adapted \"654 (closing pages, grafted cold open — A12: neither START nor END), 635, 636 (opening: Ginbayashi's empty-pack theory and Conan's reading of her contradiction)\"",
+      "why": "Forced by ask 5: the rest of 636 plays in ep 525, so ep 524 holds only 636's opening; read-list: 635: whole; 636: part (a share); 654: never.",
+      "sources": [
+        "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Meitantei%20Conan/%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3.S14E04.%E7%AC%AC524%E8%A9%B1.%E3%80%8C%E6%86%8E%E3%81%97%E3%81%BF%E3%81%AE%E9%9D%92%E3%81%84%E7%81%AB%E8%8A%B1%28%E5%89%8D%E7%B7%A8%29%E3%80%8D.WEBRip.Amazon.ja-jp%5Bsdh%5D.srt",
+        "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Meitantei%20Conan/%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3.S14E05.%E7%AC%AC525%E8%A9%B1.%E3%80%8C%E6%86%8E%E3%81%97%E3%81%BF%E3%81%AE%E9%9D%92%E3%81%84%E7%81%AB%E8%8A%B1%28%E5%BE%8C%E7%B7%A8%29%E3%80%8D.WEBRip.Amazon.ja-jp%5Bsdh%5D.srt",
+        "https://www.ytv.co.jp/conan/archive/k20090209.html",
+        "https://www.detectiveconanworld.com/wiki/api.php?action=query&titles=Volume_61&redirects=1&prop=revisions&rvprop=content&rvslots=main&format=json"
+      ]
+    }
+  ],
+  "flags_for_sean": [
+    "ep 219: the Magic Kaito clock-tower half (track 01:56-25:39, about a quarter of the 92 minutes) adapts Aoyama's other manga, a separate catalog series (magic-kaito, related as a side story); its annotation kind on a Conan row (graft as stored, or chain_source / side_source under I41 and T26) is your call. Delivered as graft, with Conan's own 299-302 taken out of it.",
+    "ep 509 ('Red, White, Yellow, and the Detective Boys') carries no anchor: its pages are Files 622-623 whole (623's last page is its closing line, Weeb Central scan matched to the Amazon ja track at 22:13).",
+    "fan scan only for two page placements (Weeb Central, uploader not named): 623 ends ep 509, and 638 ends ep 510 with 639 opening ep 511. Each is matched to the Amazon ja track and to DCW's chapter titles; a second check (another scan, or a page by hand) is owed.",
+    "ep 524's chapters_adapted names 654's closing pages, a moved scene, inside the list; RULES.md line 2 keeps a moved scene out of the list. The repair above changes only 636's share there.",
+    "The kitsunekko mirror's Amazon ja tracks for Detective Conan (anilist_id 235) were read here without the two-line calibration against a viewing of yours that the subtitle rule asks; every list resting on them is held at medium."
+  ]
+}
