@@ -4380,7 +4380,7 @@ One-shot apply scripts move to history/ with their reasoning extracted first; th
 
 - ruled Sean 2026-08-26 (docs/restructure-plan.md §7 D-5; §3 T2.5; DRIFT-LIST §E.5)
 - layer **process**
-- enforced: [history/README.md](../scripts/ingest/history/README.md) · [scripts/restructure/system-census.ts](../scripts/restructure/system-census.ts) · [rosters.ts#ROSTERED](../scripts/ingest/rosters.ts)
+- enforced: [history/README.md](../scripts/ingest/history/README.md) · [scripts/restructure/system-census.ts](../scripts/restructure/system-census.ts) · [scripts/restructure/history-records.ts#historyRecordCheck](../scripts/restructure/history-records.ts) · [rosters.ts#ROSTERED](../scripts/ingest/rosters.ts)
 - **audit: none — automation backlog**
 - witnesses: fist-of-the-blue-sky, dr-stone
 - aliases: history/, historical apply scripts non-runnable, history non-runnable, T2.5, D-5
