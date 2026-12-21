@@ -174,6 +174,7 @@ describe('the shape: rows where an episode has them, its sentence where it has n
 describe('lines 1 to 3: the chapters list', () => {
   it('line 1: every chapter the episode adapts, whole, shortened or in part, in number order, whatever the rows\' order', () => {
     const w = walked([{ ep: 1, start: 104, end: 107, says: '104', rows: [part(107), part(104), ch(106), shortened(105)] }]);
+    expect(w.of(1).facts.cell).toEqual([104, 105, 106, 107]); // the list itself: formatNumbers would sort any order
     expect(w.list(1)).toBe('104-107');
   });
   it('line 2: a scene from another chapter, a glimpse and a re-shown chapter stay out of the list', () => {
@@ -235,9 +236,15 @@ describe('lines 1 to 3: the chapters list', () => {
 
 describe('lines 4 and 5: a glimpse, and the rest of a chapter after one', () => {
   it('line 4: a glimpse never finishes its chapter and never opens it (demon-slayer 31)', () => {
-    const w = walked([{ ep: 31, start: 60, end: 61, rows: [ch(60), ch(61), glimpse(62, pages(1, 2))] }, { ep: 32, start: 63, end: 64, rows: run(63, 64) }]);
+    const before: Ep = { ep: 30, start: 58, end: 59, rows: run(58, 59) };
+    const seen: Ep = { ep: 31, start: 60, end: 61, rows: [ch(60), ch(61), glimpse(62, pages(1, 2))] };
+    // the glimpse is no showing of story: a later lone part of 62 finishes nothing, so an episode that goes back to 57
+    // stops on 62 (were the glimpse a part, ep 32's would be the last of two and the point would read 65)
+    const later = walked([before, seen, { ep: 32, start: 63, end: 64, rows: [part(62), ...run(63, 64)] }, { ep: 33, start: 57, end: 57, rows: [ch(57)] }]);
+    expect(later.point(33)).toEqual([62, 'walk']);
+    const w = walked([seen, { ep: 32, start: 63, end: 64, rows: run(63, 64) }]);
     expect(w.list(31)).toBe('60, 61');
-    expect(w.point(31)).toEqual([62, 'default']);
+    expect(w.of(31).kind).toBe('default');
     expect(w.index.finishedAt(62, 32)).toBe(false);
     expect(w.of(32).facts.skips).toEqual([{ chapter: 62, outcome: 'never', episodes: [] }]);
   });
@@ -642,5 +649,96 @@ describe('lines 13 to 18: the note, one phrase a fact', () => {
     expect(w.note(1)).toBe('Vol 1 partially adapted');
     expect(w.note(2)).toBe('Vol 1 partially adapted');
     expect(w.note(3)).toBe('Vol 3 shortened · Scene from vol 5');
+  });
+});
+
+// THE BLIND CHECK of 2026-12-20 (a checker on another model read the walk against RULES.md, and the page's 41 answers
+// were run on the stored input): its faults, each a case, written before its fix. A case still skipped names the fix
+// that un-skips it.
+describe('the blind check of 2026-12-20: its faults, each a case', () => {
+  // SKIPPED until "fix: skips are counted over the chapters list"
+  it.skip('line 18: skips are counted over the episode\'s chapters list, a piece outside START to END among it (jujutsu-kaisen 30)', () => {
+    const w = walked([
+      { ep: 24, start: 62, end: 63, rows: run(62, 63) },
+      { ep: 25, start: 65, end: 67, rows: run(65, 67) },
+      { ep: 26, start: 68, end: 70, rows: run(68, 70) },
+      { ep: 27, start: 71, end: 73, rows: run(71, 73) },
+      { ep: 28, start: 74, end: 76, rows: run(74, 76) },
+      { ep: 29, start: 77, end: 78, rows: run(77, 78) },
+      { ep: 30, start: 79, end: 80, says: '64, 79 (p.8-21), 80 (p.1-13)', rows: [ch(64), part(79, pages(8, 21)), part(80, pages(1, 13))] },
+    ]);
+    expect(w.list(30)).toBe('64, 79, 80');
+    expect(w.point(30)).toEqual([80, 'open']);
+    expect(w.note(30)).toBe('Skips ch 65-78, previously adapted in ep 25-29 · Ch 79, 80 partially adapted');
+  });
+  // SKIPPED until "fix: skips are counted over the chapters list"
+  it.skip('line 18: a stored START its rows contradict takes no skip away (beastars 27: START and END both 114)', () => {
+    const w = walked([{ ep: 27, start: 114, end: 114, rows: [part(114), scene(125), scene(102), scene(103), part(104), ch(106), part(107)] }]);
+    expect(w.list(27)).toBe('104, 106, 107, 114');
+    expect(w.point(27)).toEqual([114, 'open']);
+    expect(w.note(27)).toBe('Scenes from ch 102, 103, 125 · Ch 104, 107, 114 partially adapted · Skips ch 105, 108-113, not adapted in later ep');
+  });
+  // SKIPPED until "fix: where a chapter is finished"
+  it.skip('line 5: a part after a glimpse is the rest only where no later episode holds a part of the chapter: a middle stretch stays a part', () => {
+    const glimpsed: Ep = { ep: 1, start: 10, end: 10, rows: [ch(10), glimpse(11, pages(1, 2))] };
+    const middle: Ep = { ep: 2, start: 11, end: 11, rows: [part(11, pages(3, 10))] };
+    const rows = walked([glimpsed, middle, { ep: 3, start: 12, end: 12, rows: [ch(12), part(11, pages(11, 20))] }]);
+    expect(rows.index.finishedAt(11, 2)).toBe(false);
+    expect(rows.point(2)).toEqual([11, 'open']);
+    expect(rows.note(2)).toBe('Ch 11 partially adapted');
+    expect(rows.index.finishedAt(11, 3)).toBe(true); // the last of two parts
+    // the later part named by a waiting list's words
+    const words = walked([glimpsed, middle, { ep: 3, start: 12, end: 12, says: '12, 11 (p.11-20)' }]);
+    expect(words.index.finishedAt(11, 2)).toBe(false);
+    expect(words.point(2)).toEqual([11, 'open']);
+  });
+  // SKIPPED until "fix: where a chapter is finished"
+  it.skip('line 19: parts in two episodes and whole in a later one: finished at the first episode that holds it whole, not at the last part', () => {
+    const w = walked([
+      { ep: 1, start: 10, end: 10, rows: [part(10)] },
+      { ep: 3, start: 10, end: 10, rows: [part(10)] },
+      { ep: 4, start: 9, end: 9, rows: [ch(9)] },
+      { ep: 5, start: 10, end: 11, rows: [ch(10), ch(11)] },
+    ]);
+    expect([1, 3, 4].map((e) => w.index.finishedAt(10, e))).toEqual([false, false, false]);
+    expect(w.index.finishedBy(10, 5)).toEqual([5]);
+    expect(w.point(3)).toEqual([10, 'open']);
+    expect(w.point(4)).toEqual([10, 'default']);
+  });
+  // SKIPPED until "fix: the note names a part once and truly"
+  it.skip('line 22: the later neighbor holds a part too: its own row that says whole is named a part, and finishes the chapter there', () => {
+    const w = walked([{ ep: 1, start: 10, end: 11, rows: [ch(10), part(11)] }, { ep: 2, start: 11, end: 12, rows: [ch(11), ch(12)] }]);
+    expect(w.note(1)).toBe('Ch 11 partially adapted');
+    expect(w.note(2)).toBe('Ch 11 partially adapted');
+    expect(w.index.finishedAt(11, 1)).toBe(false);
+    expect(w.index.finishedAt(11, 2)).toBe(true);
+    expect(w.point(2)).toEqual([13, 'default']);
+    const bothWhole = walked([{ ep: 1, start: 10, end: 11, rows: run(10, 11) }, { ep: 2, start: 11, end: 12, rows: run(11, 12) }]);
+    expect([bothWhole.note(1), bothWhole.note(2)]).toEqual(['Ch 11 partially adapted', 'Ch 11 partially adapted']);
+  });
+  // SKIPPED until "fix: the note names a part once and truly"
+  it.skip('line 15: "begun in ep N" names an earlier part only: where the earlier episode held the chapter whole, the part has no "begun in"', () => {
+    const w = walked([
+      { ep: 1, start: 1, end: 1, rows: [ch(1)] },
+      ...[2, 3, 4, 5, 6, 7].map((ep): Ep => ({ ep, start: 199 + ep, end: 199 + ep, rows: [ch(199 + ep)] })),
+      { ep: 8, start: 207, end: 207, rows: [part(1), ch(207)] },
+    ]);
+    expect(w.note(8)).toBe('Ch 1 partially adapted');
+  });
+  // SKIPPED until "fix: the note names a part once and truly"
+  it.skip('line 16: a chapter the episode\'s rows hold only as re-shown, a glimpse or a scene is never also named "partially adapted", at an END the next episode starts on either', () => {
+    const w = walked([
+      { ep: 1, start: 1, end: 3, rows: run(1, 3) },
+      { ep: 2, start: 4, end: 5, rows: [ch(4), reshown(5, null)] },
+      { ep: 3, start: 5, end: 6, rows: [glimpse(5), ch(6)] },
+      { ep: 4, start: 7, end: 8, rows: [ch(7), scene(8)] },
+      { ep: 5, start: 8, end: 9, rows: run(8, 9) },
+    ]);
+    expect(w.note(2)).toBe('Ch 5 re-shown');
+    // the point is what C1 gives: the stored END contradicts its rows, which is the edge classes' to list
+    expect(w.point(2)).toEqual([5, 'open']);
+    expect(w.note(3)).toBe('Glimpse of ch 5');
+    expect(w.note(4)).toBe('Scene from ch 8');
+    expect(w.point(4)).toEqual([8, 'open']);
   });
 });
