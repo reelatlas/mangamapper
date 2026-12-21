@@ -9,8 +9,8 @@
 // The file's shape is lib/walk-input.ts#saveWalkInput's, which the test reads back through savedWalkInput: every column
 // the reader reads but two of a chapter row, `note` and `verdict` (free text the walk never reads).
 //   INGEST_DRY_RUN=1 npx tsx --env-file=.env.ingest scripts/restructure/rm78-step4-page-input.ts
-// Then: npx vitest run scripts/ingest/lib/coverage-rows-page.test.ts (its 41 cases run once the file is there), and
-// commit the file with the result.
+// Then: npx vitest run scripts/ingest/lib/coverage-rows-page.test.ts, and commit the file with the result. The file is
+// in the repo since 2026-12-20; the test fails without it.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { selectAll } from '../ingest/lib/db';
