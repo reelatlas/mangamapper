@@ -94,15 +94,15 @@ census asserts nothing here is on a roster.
 | rm81-rulings-w2-jujutsu-kaisen.ts | history — RM81 wave 2 (P34, 2026-12-20; §12.202; rulings in lib/rulings/applied/rm81-w2.ts) |
 | rm81-rulings-w2-my-hero-academia.ts | history — RM81 wave 2 (P34, 2026-12-20; §12.202; rulings in lib/rulings/applied/rm81-w2.ts) |
 | rm81-rulings-w2-naruto.ts | history — RM81 wave 2 (P34, 2026-12-20; §12.202; rulings in lib/rulings/applied/rm81-w2.ts) |
-| rm101-apply-continues.ts | history — RM101's nine continues (P34, 2026-12-20; §12.200; no applied record: the changelog is the record) |
-| rm101-apply-edges.ts | history — RM101's edges (P34, 2026-12-20; §12.199; no applied record: the changelog is the record) |
-| rm101-rulings-continues.ts | history — RM101's nine continues (P34, 2026-12-20; §12.200; no applied record: the changelog is the record) |
-| rm99-apply-my-dress-up-darling.ts | history — RM99 calls 95 to 97 (P34, 2026-12-20; §12.194; the rulings in their live maps, no applied record) |
-| rm99-apply-ouran.ts | history — RM99 calls 95 to 97 (P34, 2026-12-20; §12.194; the rulings in their live maps, no applied record) |
-| rm99-apply-soul-eater-not.ts | history — RM99 calls 95 to 97 (P34, 2026-12-20; §12.194; the rulings in their live maps, no applied record) |
-| rm99-rulings-my-dress-up-darling.ts | history — RM99 calls 95 to 97 (P34, 2026-12-20; §12.194; the rulings in their live maps, no applied record) |
-| rm99-rulings-ouran.ts | history — RM99 calls 95 to 97 (P34, 2026-12-20; §12.194; the rulings in their live maps, no applied record) |
-| rm99-rulings-soul-eater-not.ts | history — RM99 calls 95 to 97 (P34, 2026-12-20; §12.194; the rulings in their live maps, no applied record) |
+| rm101-apply-continues.ts | history — RM101's nine continues (P34, 2026-12-20; §12.200; rulings in lib/rulings/applied/rm101.ts) |
+| rm101-apply-edges.ts | history — RM101's edges (P34, 2026-12-20; §12.199; a rule's repair, not a series' ruling: the changelog and research/rm101/dry/ are the record) |
+| rm101-rulings-continues.ts | history — RM101's nine continues (P34, 2026-12-20; §12.200; rulings in lib/rulings/applied/rm101.ts) |
+| rm99-apply-my-dress-up-darling.ts | history — RM99 calls 95 to 97 (P34, 2026-12-20; §12.194; rulings in lib/rulings/applied/rm99.ts, the types and the total in their live maps) |
+| rm99-apply-ouran.ts | history — RM99 calls 95 to 97 (P34, 2026-12-20; §12.194; rulings in lib/rulings/applied/rm99.ts, the types and the total in their live maps) |
+| rm99-apply-soul-eater-not.ts | history — RM99 calls 95 to 97 (P34, 2026-12-20; §12.194; rulings in lib/rulings/applied/rm99.ts, the types and the total in their live maps) |
+| rm99-rulings-my-dress-up-darling.ts | history — RM99 calls 95 to 97 (P34, 2026-12-20; §12.194; rulings in lib/rulings/applied/rm99.ts, the types and the total in their live maps) |
+| rm99-rulings-ouran.ts | history — RM99 calls 95 to 97 (P34, 2026-12-20; §12.194; rulings in lib/rulings/applied/rm99.ts, the types and the total in their live maps) |
+| rm99-rulings-soul-eater-not.ts | history — RM99 calls 95 to 97 (P34, 2026-12-20; §12.194; rulings in lib/rulings/applied/rm99.ts, the types and the total in their live maps) |
 | batch23-apply-w1.ts | history — batch 23 (P34, 2026-12-20; §12.160; rulings in lib/rulings/applied/batch-23.ts) |
 | batch24-apply-rok-interim.ts | history — batch 24 (P34, 2026-12-20; §12.155, §12.157, §12.158; rulings in lib/rulings/applied/batch-24.ts) |
 | batch24-apply-w1.ts | history — batch 24 (P34, 2026-12-20; §12.155, §12.157, §12.158; rulings in lib/rulings/applied/batch-24.ts) |

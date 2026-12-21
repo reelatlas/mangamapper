@@ -51,15 +51,15 @@ git's record of the rename, which `lib/rulings/worklist.ts#movedTo` reads first.
 | rm81/rulings-w2-naruto.ts | history/rm81-rulings-w2-naruto.ts | the same |
 | rm81/apply-w2-demon-slayer-glimpses.ts | history/rm81-apply-w2-demon-slayer-glimpses.ts | the three glimpses applied, §12.204; `applied/rm81-w2-glimpses.ts` |
 | rm81/rulings-w2-demon-slayer-glimpses.ts | history/rm81-rulings-w2-demon-slayer-glimpses.ts | the same; `applied/rm81-w2-glimpses.ts` cites it by path |
-| rm101/apply-edges.ts | history/rm101-apply-edges.ts | RM101's first case applied, §12.199 (package `1ca6fb91be6d`; a second dry run plans 0); one package of one day, its note fixed to 2026-12-20. No applied record exists for RM101: the changelog is the evidence |
-| rm101/apply-continues.ts | history/rm101-apply-continues.ts | the nine releases applied, §12.200 (plan `f6d50f1ed2c6`, `continue_offwalk_curated` 17 to 8) |
-| rm101/rulings-continues.ts | history/rm101-rulings-continues.ts | the same; only its apply imports it |
-| rm99/apply-soul-eater-not.ts | history/rm99-apply-soul-eater-not.ts | applied at `7ce5babcaa02`, §12.194 |
-| rm99/apply-my-dress-up-darling.ts | history/rm99-apply-my-dress-up-darling.ts | applied at `8ea819b33bd1`, §12.194 |
-| rm99/apply-ouran.ts | history/rm99-apply-ouran.ts | applied at `6034ee0297d4`, §12.194 |
-| rm99/rulings-soul-eater-not.ts | history/rm99-rulings-soul-eater-not.ts | the same package; only its apply imports it |
-| rm99/rulings-my-dress-up-darling.ts | history/rm99-rulings-my-dress-up-darling.ts | the same |
-| rm99/rulings-ouran.ts | history/rm99-rulings-ouran.ts | the same; `applied/batch-10.ts` cites it as what overtook batch 10's entries |
+| rm101/apply-edges.ts | history/rm101-apply-edges.ts | RM101's first case applied, §12.199 (package `1ca6fb91be6d`; a second dry run plans 0); one package of one day, its note fixed to 2026-12-20. No applied record: the edges are a rule's repair across 68 series, derived from each position's rows, not a ruling of a series, so §12.199 and `research/rm101/dry/apply-edges-2026-12-20.txt` are the record (the holds it left: `lib/rulings/edge-holds.ts`) |
+| rm101/apply-continues.ts | history/rm101-apply-continues.ts | the nine releases applied, §12.200 (plan `f6d50f1ed2c6`, `continue_offwalk_curated` 17 to 8); extracted to `applied/rm101.ts` (2026-12-20, after the move) |
+| rm101/rulings-continues.ts | history/rm101-rulings-continues.ts | the same; only its apply imports it; its nine releases extracted to `applied/rm101.ts` |
+| rm99/apply-soul-eater-not.ts | history/rm99-apply-soul-eater-not.ts | applied at `7ce5babcaa02`, §12.194; extracted to `applied/rm99.ts` (2026-12-20, after the move) |
+| rm99/apply-my-dress-up-darling.ts | history/rm99-apply-my-dress-up-darling.ts | applied at `8ea819b33bd1`, §12.194; extracted to `applied/rm99.ts` (2026-12-20, after the move) |
+| rm99/apply-ouran.ts | history/rm99-apply-ouran.ts | applied at `6034ee0297d4`, §12.194; extracted to `applied/rm99.ts` (2026-12-20, after the move) |
+| rm99/rulings-soul-eater-not.ts | history/rm99-rulings-soul-eater-not.ts | the same package; only its apply imports it; extracted to `applied/rm99.ts` (2026-12-20, after the move) |
+| rm99/rulings-my-dress-up-darling.ts | history/rm99-rulings-my-dress-up-darling.ts | the same; extracted to `applied/rm99.ts` (2026-12-20, after the move) |
+| rm99/rulings-ouran.ts | history/rm99-rulings-ouran.ts | the same; `applied/batch-10.ts` cites it as what overtook batch 10's entries; extracted to `applied/rm99.ts` (2026-12-20, after the move) |
 | batch23/apply-w1.ts | history/batch23-apply-w1.ts | applied, §12.160; `applied/batch-23.ts` cites it and says it "moves to history under P34 when the batch closes". Closed: batch 23 ran one wave, planned no other (`PROTOCOL.md`), and batches 25 and 26 have opened since |
 | batch24/apply-w1.ts | history/batch24-apply-w1.ts | applied, §12.155; `applied/batch-24.ts` cites it with the same words. Closed as batch 23 is: its two waves and the interim applied, no wave after |
 | batch24/apply-w2.ts | history/batch24-apply-w2.ts | applied, §12.157; `applied/batch-24.ts` (WAVE 2) |
