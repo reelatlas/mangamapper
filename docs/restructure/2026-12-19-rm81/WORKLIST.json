@@ -34,11 +34,11 @@
   "none"
  ],
  "counts": {
-  "rows": 3153,
+  "rows": 3178,
   "byTier": {
    "revalidate": 2802,
    "reliable": 51,
-   "more_reliable": 300
+   "more_reliable": 325
   },
   "byMap": {
    "afg-chart-suppressed": 1,
@@ -75,14 +75,17 @@
    "applied/rearranged-anchors": 47,
    "applied/rearranged-anchors-2": 24,
    "applied/rearranged-anchors-3": 9,
+   "applied/rm101": 9,
    "applied/rm81-w1": 107,
    "applied/rm81-w2": 135,
+   "applied/rm81-w2-glimpses": 3,
+   "applied/rm99": 12,
    "applied/rulings-20260824": 8,
    "applied/rulings-20260825-mashle": 5,
    "applied/rulings-20260825b": 8,
    "applied/start-chapters": 27,
    "arcs": 1,
-   "chapter-spaces": 57,
+   "chapter-spaces": 58,
    "community-counts": 8,
    "continua-suppressed": 3,
    "curated-continues": 2,
@@ -114,7 +117,7 @@
    "wiki-pages": 4
   },
   "byStrongest": {
-   "subtitle_track": 276,
+   "subtitle_track": 280,
    "scan_reader": 200,
    "licensor": 330,
    "episode_writeup": 112,
@@ -122,7 +125,7 @@
    "a_fan_wiki": 93,
    "anilist": 14,
    "another_site": 2,
-   "none": 1761
+   "none": 1782
   },
   "byTierAndStrongest": {
    "revalidate": {
@@ -144,18 +147,18 @@
     "none": 2
    },
    "more_reliable": {
-    "subtitle_track": 273,
+    "subtitle_track": 277,
     "scan_reader": 2,
     "licensor": 23,
-    "none": 2
+    "none": 23
    }
   },
   "byInReach": {
-   "subtitle track": 2410,
-   "none known": 743
+   "subtitle track": 2426,
+   "none known": 752
   },
-  "withNamedInScript": 288,
-  "scriptOnly": 84,
+  "withNamedInScript": 298,
+  "scriptOnly": 94,
   "byTierAndSource": {
    "revalidate": {
     "verdict kinds": 1045,
@@ -168,9 +171,9 @@
     "none": 2
    },
    "more_reliable": {
-    "verdict kinds": 298,
-    "script only": 0,
-    "none": 2
+    "verdict kinds": 302,
+    "script only": 10,
+    "none": 13
    }
   }
  },
@@ -20117,7 +20120,7 @@
    "tier": "revalidate",
    "cites": [
     "scripts/ingest/research/batch22/verify/w3-rok.md",
-    "scripts/ingest/research/batch24/apply-rok-interim.ts"
+    "scripts/ingest/history/batch24-apply-rok-interim.ts"
    ],
    "citeKinds": [
     "verdict: no URL a record names",
@@ -67231,6 +67234,495 @@
    "inReach": "subtitle track"
   },
   {
+   "map": "applied/rm101",
+   "seriesId": "black-butler",
+   "ruleId": "C2",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/history/rm101-rulings-continues.ts",
+    "scripts/ingest/history/rm101-apply-continues.ts",
+    "docs/changelog.md §12.200"
+   ],
+   "citeKinds": [
+    "repo file",
+    "repo file",
+    "record"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm101",
+   "seriesId": "bleach",
+   "ruleId": "C2",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/history/rm101-rulings-continues.ts",
+    "scripts/ingest/history/rm101-apply-continues.ts",
+    "docs/changelog.md §12.200"
+   ],
+   "citeKinds": [
+    "repo file",
+    "repo file",
+    "record"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm101",
+   "seriesId": "d-gray-man",
+   "ruleId": "C2",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/history/rm101-rulings-continues.ts",
+    "scripts/ingest/history/rm101-apply-continues.ts",
+    "docs/changelog.md §12.200"
+   ],
+   "citeKinds": [
+    "repo file",
+    "repo file",
+    "record"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm101",
+   "seriesId": "fist-of-the-north-star",
+   "ruleId": "C2",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/history/rm101-rulings-continues.ts",
+    "scripts/ingest/history/rm101-apply-continues.ts",
+    "docs/changelog.md §12.200"
+   ],
+   "citeKinds": [
+    "repo file",
+    "repo file",
+    "record"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm101",
+   "seriesId": "hajime-no-ippo-the-fighting",
+   "ruleId": "C2",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/history/rm101-rulings-continues.ts",
+    "scripts/ingest/history/rm101-apply-continues.ts",
+    "docs/changelog.md §12.200"
+   ],
+   "citeKinds": [
+    "repo file",
+    "repo file",
+    "record"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm101",
+   "seriesId": "naruto-shippuden",
+   "ruleId": "C2",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/history/rm101-rulings-continues.ts",
+    "scripts/ingest/history/rm101-apply-continues.ts",
+    "docs/changelog.md §12.200"
+   ],
+   "citeKinds": [
+    "repo file",
+    "repo file",
+    "record"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm101",
+   "seriesId": "platinum-end",
+   "ruleId": "C2",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/history/rm101-rulings-continues.ts",
+    "scripts/ingest/history/rm101-apply-continues.ts",
+    "docs/changelog.md §12.200"
+   ],
+   "citeKinds": [
+    "repo file",
+    "repo file",
+    "record"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm101",
+   "seriesId": "record-of-ragnarok",
+   "ruleId": "C2",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/history/rm101-rulings-continues.ts",
+    "scripts/ingest/history/rm101-apply-continues.ts",
+    "docs/changelog.md §12.200"
+   ],
+   "citeKinds": [
+    "repo file",
+    "repo file",
+    "record"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm101",
+   "seriesId": "yowamushi-pedal",
+   "ruleId": "C2",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/history/rm101-rulings-continues.ts",
+    "scripts/ingest/history/rm101-apply-continues.ts",
+    "docs/changelog.md §12.200"
+   ],
+   "citeKinds": [
+    "repo file",
+    "repo file",
+    "record"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm99",
+   "seriesId": "my-dress-up-darling",
+   "ruleId": "A1",
+   "ruledOn": "2026-12-19",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/history/rm99-rulings-my-dress-up-darling.ts",
+    "scripts/ingest/history/rm99-apply-my-dress-up-darling.ts",
+    "docs/changelog.md §12.194"
+   ],
+   "citeKinds": [
+    "repo file",
+    "repo file",
+    "record"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [
+    "subtitle_track",
+    "scan_reader",
+    "a_fan_wiki",
+    "another_site",
+    "no record"
+   ],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm99",
+   "seriesId": "my-dress-up-darling",
+   "ruleId": "A41",
+   "ruledOn": "2026-12-19",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/history/rm99-rulings-my-dress-up-darling.ts",
+    "scripts/ingest/history/rm99-apply-my-dress-up-darling.ts",
+    "docs/changelog.md §12.194"
+   ],
+   "citeKinds": [
+    "repo file",
+    "repo file",
+    "record"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [
+    "subtitle_track",
+    "scan_reader",
+    "a_fan_wiki",
+    "another_site",
+    "no record"
+   ],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm99",
+   "seriesId": "my-dress-up-darling",
+   "ruleId": "P10",
+   "ruledOn": "2026-12-19",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/history/rm99-rulings-my-dress-up-darling.ts",
+    "scripts/ingest/history/rm99-apply-my-dress-up-darling.ts",
+    "docs/changelog.md §12.194"
+   ],
+   "citeKinds": [
+    "repo file",
+    "repo file",
+    "record"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [
+    "subtitle_track",
+    "scan_reader",
+    "a_fan_wiki",
+    "another_site",
+    "no record"
+   ],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm99",
+   "seriesId": "my-dress-up-darling",
+   "ruleId": "P10",
+   "ruledOn": "2026-12-19",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/history/rm99-rulings-my-dress-up-darling.ts",
+    "scripts/ingest/history/rm99-apply-my-dress-up-darling.ts",
+    "docs/changelog.md §12.194"
+   ],
+   "citeKinds": [
+    "repo file",
+    "repo file",
+    "record"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [
+    "subtitle_track",
+    "scan_reader",
+    "a_fan_wiki",
+    "another_site",
+    "no record"
+   ],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm99",
+   "seriesId": "my-dress-up-darling",
+   "ruleId": "P10",
+   "ruledOn": "2026-12-19",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/history/rm99-rulings-my-dress-up-darling.ts",
+    "scripts/ingest/history/rm99-apply-my-dress-up-darling.ts",
+    "docs/changelog.md §12.194"
+   ],
+   "citeKinds": [
+    "repo file",
+    "repo file",
+    "record"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [
+    "subtitle_track",
+    "scan_reader",
+    "a_fan_wiki",
+    "another_site",
+    "no record"
+   ],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm99",
+   "seriesId": "my-dress-up-darling",
+   "ruleId": "T28",
+   "ruledOn": "2026-12-19",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/history/rm99-rulings-my-dress-up-darling.ts",
+    "scripts/ingest/history/rm99-apply-my-dress-up-darling.ts",
+    "docs/changelog.md §12.194"
+   ],
+   "citeKinds": [
+    "repo file",
+    "repo file",
+    "record"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [
+    "subtitle_track",
+    "scan_reader",
+    "a_fan_wiki",
+    "another_site",
+    "no record"
+   ],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm99",
+   "seriesId": "ouran-high-school-host-club",
+   "ruleId": "A6",
+   "ruledOn": "2026-12-19",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/history/rm99-rulings-ouran.ts",
+    "scripts/ingest/history/rm99-apply-ouran.ts",
+    "docs/changelog.md §12.194"
+   ],
+   "citeKinds": [
+    "repo file",
+    "repo file",
+    "record"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm99",
+   "seriesId": "ouran-high-school-host-club",
+   "ruleId": "P10",
+   "ruledOn": "2026-12-19",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/history/rm99-rulings-ouran.ts",
+    "scripts/ingest/history/rm99-apply-ouran.ts",
+    "docs/changelog.md §12.194"
+   ],
+   "citeKinds": [
+    "repo file",
+    "repo file",
+    "record"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [],
+   "inReach": "subtitle track"
+  },
+  {
+   "map": "applied/rm99",
+   "seriesId": "soul-eater-not",
+   "ruleId": "C2",
+   "ruledOn": "2026-12-19",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/history/rm99-rulings-soul-eater-not.ts",
+    "scripts/ingest/history/rm99-apply-soul-eater-not.ts",
+    "docs/changelog.md §12.194"
+   ],
+   "citeKinds": [
+    "repo file",
+    "repo file",
+    "record"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [
+    "scan_reader",
+    "another_site"
+   ],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm99",
+   "seriesId": "soul-eater-not",
+   "ruleId": "N35",
+   "ruledOn": "2026-12-19",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/history/rm99-rulings-soul-eater-not.ts",
+    "scripts/ingest/history/rm99-apply-soul-eater-not.ts",
+    "docs/changelog.md §12.194"
+   ],
+   "citeKinds": [
+    "repo file",
+    "repo file",
+    "record"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [
+    "scan_reader",
+    "another_site"
+   ],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm99",
+   "seriesId": "soul-eater-not",
+   "ruleId": "N36",
+   "ruledOn": "2026-12-19",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/history/rm99-rulings-soul-eater-not.ts",
+    "scripts/ingest/history/rm99-apply-soul-eater-not.ts",
+    "docs/changelog.md §12.194"
+   ],
+   "citeKinds": [
+    "repo file",
+    "repo file",
+    "record"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [
+    "scan_reader",
+    "another_site"
+   ],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm99",
+   "seriesId": "soul-eater-not",
+   "ruleId": "P10",
+   "ruledOn": "2026-12-19",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/history/rm99-rulings-soul-eater-not.ts",
+    "scripts/ingest/history/rm99-apply-soul-eater-not.ts",
+    "docs/changelog.md §12.194"
+   ],
+   "citeKinds": [
+    "repo file",
+    "repo file",
+    "record"
+   ],
+   "moved": [],
+   "strongest": "none",
+   "named_in_script": [
+    "scan_reader",
+    "another_site"
+   ],
+   "inReach": "none known"
+  },
+  {
    "map": "override-chains",
    "seriesId": "my-hero-academia",
    "ruleId": "I27",
@@ -74166,6 +74658,120 @@
     "verdict: scan_reader, wikipedia, a_fan_wiki, another_site",
     "kitsunekko-mirror (subtitle_track)",
     "fandom (a_fan_wiki)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w2-glimpses",
+   "seriesId": "demon-slayer-kimetsu-no-yaiba",
+   "ruleId": "A47",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/demon-slayer-kimetsu-no-yaiba-held.json",
+    "scripts/ingest/research/rm81/verify/held-three.md",
+    "scripts/ingest/history/rm81-rulings-w2-demon-slayer-glimpses.ts",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_31",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_32",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_62",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, a_fan_wiki, mangaupdates, another_site",
+    "verdict: no URL a record names",
+    "repo file",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w2-glimpses",
+   "seriesId": "demon-slayer-kimetsu-no-yaiba",
+   "ruleId": "A47",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/demon-slayer-kimetsu-no-yaiba-held.json",
+    "scripts/ingest/research/rm81/verify/held-three.md",
+    "scripts/ingest/history/rm81-rulings-w2-demon-slayer-glimpses.ts",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_32",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_33",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_64",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, a_fan_wiki, mangaupdates, another_site",
+    "verdict: no URL a record names",
+    "repo file",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "applied/rm81-w2-glimpses",
+   "seriesId": "demon-slayer-kimetsu-no-yaiba",
+   "ruleId": "A47",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/demon-slayer-kimetsu-no-yaiba-held.json",
+    "scripts/ingest/research/rm81/verify/held-three.md",
+    "scripts/ingest/history/rm81-rulings-w2-demon-slayer-glimpses.ts",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_45",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_46",
+    "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_102",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-kimetsu-list/"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, scan_reader, a_fan_wiki, mangaupdates, another_site",
+    "verdict: no URL a record names",
+    "repo file",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "fandom (a_fan_wiki)",
+    "programming-cafe (another_site)"
+   ],
+   "moved": [],
+   "strongest": "subtitle_track",
+   "named_in_script": [],
+   "inReach": "none known"
+  },
+  {
+   "map": "chapter-spaces",
+   "seriesId": "my-hero-academia",
+   "ruleId": "N35",
+   "ruledOn": "2026-12-20",
+   "tier": "more_reliable",
+   "cites": [
+    "scripts/ingest/research/rm81/out/my-hero-academia-c.json",
+    "scripts/ingest/research/rm81/verify/my-hero-academia-c.md",
+    "scripts/ingest/research/rm81/CURATION-W2.md",
+    "https://programming-cafe.com/amazon/primevideo/anime/anicomi-heroaca-list/",
+    "https://myheroacademia.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_431",
+    "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_My_Hero_Academia_chapters&prop=wikitext&format=json"
+   ],
+   "citeKinds": [
+    "verdict: subtitle_track, wikipedia, a_fan_wiki, anilist, another_site",
+    "verdict: a_fan_wiki, anilist",
+    "verdict: no URL a record names",
+    "programming-cafe (another_site)",
+    "fandom (a_fan_wiki)",
+    "wikipedia (wikipedia)"
    ],
    "moved": [],
    "strongest": "subtitle_track",
