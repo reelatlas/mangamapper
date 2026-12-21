@@ -986,7 +986,7 @@
      "end": 175,
      "value": 176,
      "kind": "Next chapter",
-     "note": "Ch 172, 173 partially adapted, begun in ep 98 · Scene from ch 184",
+     "note": "Ch 172, 173 partially adapted · Scene from ch 184",
      "backend": [
       "START 172, END 175",
       "Continue point: Next chapter",
@@ -1048,6 +1048,74 @@
     ],
     "annotations": [
      "rearranged {172 (p.11-12), 173-175, 184 (a part: Tsunade and Lee's surgery scene)}"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "far-apart",
+  "series": "naruto-shippuden",
+  "title": "Naruto: Shippuden",
+  "episodes": [
+   {
+    "episode": 112,
+    "title": "A Place to Return To",
+    "type": "mixed",
+    "start": 317,
+    "end": 318,
+    "sentence": "317 (Akatsuki thread only: Deidara and Tobi arrive at the lake for the Three-Tails, Tobi flees in fright and Deidara has to intervene), 318 (Akatsuki thread only: the Three-Tails knocked out with C1 and towed to the Akatsuki base on two clay birds)",
+    "tier": "manual",
+    "stored_continue": {
+     "value": 320,
+     "kind": "walk",
+     "source": "manual",
+     "note": "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 320 — ch 319 already adapted (ep 74); the anime skips ahead: ep 113 opens at ch 343 | was 343 [parity]: C2 parity with the anime. The reader's forward position is unchanged by this episode: ep 90 already ended on ch 343 and its stored continue is 343/parity, and ep 113 ('The Serpent's Pupil') opens on ch 343 (AFG 343, 344; Narutopedia 343, 344). Ep 112's own coverage is a BACKWARD, first-time pass over chs 317-318's Akatsuki thread — reading it does not move the frontier, and chs 319-342 were read long ago (eps 74-89). So: resume at ch 343. WARNING for the apply layer (the same hazard wave 1 named): the healer sets a parity continue to the NEXT ANCHORED row's START, and the next anchored row aft"
+    },
+    "walk": {
+     "value": 320,
+     "kind": "walk",
+     "stored": true,
+     "note": "Ch 319 previously adapted in ep 74",
+     "cell": "317, 318"
+    },
+    "rec": {
+     "chapters": "317, 318",
+     "start": 317,
+     "end": 318,
+     "value": 320,
+     "kind": "Next new chapter",
+     "note": "Ch 317, 318 partially adapted, begun in ep 56 · Ch 319 previously adapted in ep 74",
+     "backend": [
+      "START 317, END 318",
+      "Continue point: Next new chapter"
+     ]
+    },
+    "rec_as_stored": null,
+    "rows": [
+     {
+      "chapter": 317,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "Akatsuki thread only: Deidara and Tobi at the lake for the Three-Tails",
+      "by": "manual/researched"
+     },
+     {
+      "chapter": 318,
+      "extent": "partially_adapted",
+      "weight": null,
+      "pages": null,
+      "reshown": false,
+      "first_episode": null,
+      "note": "Akatsuki thread only: the Three-Tails knocked out with C1 and towed away",
+      "by": "manual/researched"
+     }
+    ],
+    "annotations": [
+     "partial {317-318 (Akatsuki thread only: Deidara summons the Three-Tails with detonating clay, Tobi fails the assignment, C1 flips and knocks the turtle out, and it is towed to the Akatsuki base on two clay birds)}",
+     "rearranged {317-318 (held back 56 episodes: ep 74 had already reached ch 319 and ep 90 ch 343)}"
     ]
    }
   ]
@@ -2164,7 +2232,7 @@
      "end": 114,
      "value": 114,
      "kind": "Partially adapted",
-     "note": "Scenes from ch 102, 103, 125 · Ch 104 partially adapted, begun in ep 25 · Skips ch 105, 108-113: 110 previously adapted in ep 26; 108, 109 not adapted until ep 28; 105, 111, 113 partly adapted in ep 26, 28; 112 not adapted in later ep · Ch 107, 114 partially adapted",
+     "note": "Scenes from ch 102, 103, 125 · Ch 104, 107, 114 partially adapted · Skips ch 105, 108-113: 110 previously adapted in ep 26; 108, 109 not adapted until ep 28; 105, 111, 113 partly adapted in ep 26, 28; 112 not adapted in later ep",
      "backend": [
       "START 104, END 114",
       "Continue point: Partially adapted"
