@@ -120,14 +120,24 @@ describe('readWalkInput: the walk reads five tables, through the paged reader', 
 });
 
 describe('the walk built on the input (walkFromInput, readContinueRulingInput)', () => {
-  it('walkFromInput is walkSeries on the input, scope for scope', async () => {
+  it('walkFromInput is walkSeries on the input, scope for scope, its rows carried in', async () => {
     const { read } = fakeReader(tables());
     const input = await readWalkInput(read, null);
     for (const scope of ['healer', 'audit'] as const) {
-      const a = walkFromInput(input, scope), b = walkSeries(input.series, input.anchors, input.annotations, input.types, scope);
+      const a = walkFromInput(input, scope), b = walkSeries(input.series, input.anchors, input.annotations, input.types, scope, { chapterRows: input.chapterRows });
       expect([...a.walks]).toEqual([...b.walks]);
       expect([...a.indexes.keys()]).toEqual([...b.indexes.keys()]);
     }
+  });
+  it('the walk reads the rows it is handed (RM78 step 4): alpha ep 2 holds chapter 3 as a part on its row, bare in its sentence', async () => {
+    const { read } = fakeReader(tables());
+    const input = await readWalkInput(read, null);
+    const fromRows = walkFromInput(input).indexes.get(A)!;
+    const fromSentence = walkSeries(input.series, input.anchors, input.annotations, input.types).indexes.get(A)!;
+    expect(fromRows.rowsOf(fromRows.rows[1])?.map((x) => [x.unit, x.kind])).toEqual([[3, 'part'], [4, 'whole']]);
+    expect(fromRows.finishedAt(3, 2)).toBe(false); // shown once, as a part
+    expect(fromSentence.rowsOf(fromSentence.rows[1])).toBeNull();
+    expect(fromSentence.finishedAt(3, 2)).toBe(true); // a bare listing
   });
   it('readContinueRulingInput returns its shape as before, gaining the rows', async () => {
     const { read, calls } = fakeReader(tables());

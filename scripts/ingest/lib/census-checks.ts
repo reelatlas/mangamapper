@@ -181,7 +181,12 @@ export type ReadingRow = { episode: number | null; chapter: number | null; volum
  * and are left out, as the walk leaves them; a fractional chapter is read at its whole number, as the walk reads it;
  * a row counted in volumes (no chapter) is read at its volume. A film's rows (watch_position) have no sentence here.
  * One line a disagreement, the words the walk read quoted: what is left is the size of RM78 step 4 (the walk reading
- * the rows), never a reason to widen the walk's words past the wording rules. */
+ * the rows), never a reason to widen the walk's words past the wording rules.
+ * SINCE RM78 step 4 piece 3 (2026-12-20) the walk reads the rows on exactly these episodes, so the left side is no
+ * longer the walk's reading: the class lists where an episode's SENTENCE, read by the wording rules, says another
+ * share of a chapter than its rows do (the rows by their extent alone: a re-shown row or a glimpse still reads as its
+ * extent here). Its standing (kept as the measure of the sentence against the rows, renamed, or retired when the
+ * sentence is written from the rows) is the session's to rule with the ledger piece. */
 export function walkTouchOffRows(seriesId: string, sentences: { episode: number; chapters_adapted: string | null }[], rows: ReadingRow[]): string[] {
   const byEp = new Map<number, ReadingRow[]>();
   for (const r of rows) if (r.episode != null && r.work == null) byEp.set(Number(r.episode), [...(byEp.get(Number(r.episode)) ?? []), r]);

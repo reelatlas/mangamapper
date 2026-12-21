@@ -30,7 +30,32 @@
 // naruto-shippuden 142 "Taka half" and tokyo-mew-mew 41, both partial rows). An unanchored row contributes nothing: unknown is never finished (A14). Watch order is the episode
 // number. Volume-space owners (T24) walk in volumes with the same code. Pure; ONE derivation for the healer, the
 // audit and the apply (P2); unit-tested on the rows that ruled it.
+//
+// THE ROWS (RM78 step 4, my rulings of 2026-12-20: docs/restructure/2026-12-20-rm78-step4/RULES.md, its 24 lines; the
+// cases: coverage-rows.test.ts, named by line). The table episode_chapters holds one row a chapter an episode touches,
+// and the rows are the truth: an episode that has rows is read from them (readChapterRows), and everything above about
+// a sentence's words is what remains for an episode that has none yet. Both feed the ONE index: a chapter's showings
+// across a series come from rows where an episode has them and from its sentence where it does not.
+//   - The chapters list (lines 1 to 3): every chapter the episode adapts whole, shortened or in part, in number order,
+//     wherever it stands (a piece from outside START to END, or one marked out of order, is in it); a moved scene, a
+//     glimpse and a re-shown chapter are out of it, and the note names them.
+//   - START and END stay the stored ones (line 6): the walk derives and moves neither. The MAIN RUN is the story rows
+//     between them that are not marked out of order (lib/episode-edges.ts#isMainRunRow): skips are counted on it.
+//   - FINISHED (lines 19, 20, 22): at the first episode that holds the chapter whole or shortened, or the rest of it
+//     after a glimpse (line 5); else at the last episode that holds a part, when an earlier one showed story of it. A
+//     chapter shown once only, as a part, is not finished. No annotation re-reads a row, and A47's tail above the END
+//     is a sentence's reading only.
+//   - The continue point (lines 7 to 11) is C1 and C2 as they stand: the END while the episode stops partway through
+//     it (its own part that is not the chapter's last, or the next episode starting on it, also where its own row says
+//     whole), else the next chapter no earlier episode finished. A chapter left open earlier in the episode, a scene,
+//     a glimpse, a chapter out of order and a skip never move it.
+//   - The note is worded as it was (continueNote), its skips and stepped-over chapters worked out from the rows; the
+//     phrases of lines 13 to 17 are the next piece.
+// Line 12 (no continue point set by hand) is not applied here: a hand-set row is walked like any other, and
+// curatedStandsByRuling and the healer's rule stand until the dry run is read.
 import { allSegments, volumeUnit } from './list-segments';
+import { isMainRunRow, isStoryRow, sentenceInVolumes, type EdgeRow } from './episode-edges';
+import { isEpisodeChapterExtent, type EpisodeChapterExtent } from './episode-chapters';
 
 export type CoverageAnchor = {
   episode: number;
@@ -225,8 +250,86 @@ export function annotationChapters(chapters: string | null | undefined): number[
   return [...out].sort((x, y) => x - y);
 }
 
-/** closes: a CLOSING share of the chapter here (C1, 2026-12-16): it finishes the chapter at this episode */
-type Contribution = { episode: number; touch: Touch; isStart: boolean; isEnd: boolean; closes: boolean; share: boolean };
+/** a row of episode_chapters as the walk reads it (RM78 step 4, 2026-12-20): lib/walk-input.ts#readWalkInput hands the
+ * stored rows, an episode's in its list's order */
+export type CoverageChapterRow = {
+  chapter: number | string | null;
+  volume: number | null;
+  work: string | null;
+  extent: string;
+  story_weight?: string | null;
+  /** absent or empty: not read yet */
+  placement?: string | null;
+  reshown: boolean;
+  first_episode: number | null;
+  pages_from: number | null;
+  pages_to: number | null;
+  certainty?: string | null;
+};
+
+/** what ONE row says of its unit, as the walk reads it (RULES.md lines 1 to 5, 19 and 20):
+ *   - `whole`: the chapter adapted whole, or the rest of it after a glimpse (line 5); `shortened`: told start to end
+ *     with material cut, which counts as adapted (line 20). Both finish the chapter at this episode;
+ *   - `part`: one stretch of the chapter (partially_adapted), or, on a position counted in volumes (T24), a unit
+ *     inside the volume. It touches the chapter;
+ *   - `scene` (a moved scene), `glimpse` (a brief first showing that carries no story) and `reshown` (shown before):
+ *     out of the chapters list, never finishing nor opening a chapter; the note names them (lines 2 and 4).
+ * Re-shown outranks a glimpse, a glimpse a moved scene: a re-shown moved scene is re-shown (my-hero-academia 169's
+ * 425), a moved scene of one panel is a glimpse (jujutsu-kaisen 26's 74). */
+export type RowKind = 'whole' | 'shortened' | 'part' | 'scene' | 'glimpse' | 'reshown';
+export type ReadRow = EdgeRow & {
+  /** the chapter by its own number, as the edges read a row's (lib/episode-edges.ts#edgeRowsOf): 27.5 is not 27, so a
+   * bonus chapter told whole never finishes the chapter it follows. (A sentence's "27.5" is read at 27, above: the
+   * words' limit, not the rows'.) On a position in volumes, the volume */
+  unit: number;
+  extent: EpisodeChapterExtent;
+  kind: RowKind;
+  touch: Touch;
+  /** the row's part was read whole: it starts on the page after an earlier glimpse of the chapter (line 5) */
+  afterGlimpse: boolean;
+  first_episode: number | null;
+  pages_from: number | null;
+  pages_to: number | null;
+  /** worked out with no page read (certainty worked_out): the note says "(best estimate)" (line 17) */
+  estimate: boolean;
+};
+
+const numberOrNull = (v: unknown): number | null => (v == null || v === '' || !Number.isFinite(Number(v)) ? null : Number(v));
+
+/** an episode's own rows as the walk reads them, in their list's order: another work's rows are not this series'
+ * chapters and are left out, as the census leaves them (lib/census-checks.ts#walkTouchOffRows), and so is a row that
+ * names no unit on the position's scale (a volume alone on a position counted in chapters, T24) or holds a word
+ * outside the extents. `inVolumes`: the position is counted in volumes (T24), so the unit is the volume and a row that
+ * also names a chapter is a unit inside it, a part of the volume as a sentence's 'v16 ch 1-3' is (spanReadings) */
+export function readChapterRows(rows: readonly CoverageChapterRow[], inVolumes: boolean): ReadRow[] {
+  const out: ReadRow[] = [];
+  for (const r of rows) {
+    if (r.work != null || !isEpisodeChapterExtent(r.extent)) continue;
+    const chapter = numberOrNull(r.chapter), volume = numberOrNull(r.volume);
+    const unit = inVolumes ? volume : chapter;
+    if (unit == null) continue;
+    const inside = inVolumes && chapter != null;
+    const kind: RowKind = r.reshown ? 'reshown'
+      : r.story_weight === 'glimpse' ? 'glimpse'
+      : r.extent === 'moved_scene' ? 'scene'
+      : inside || r.extent === 'partially_adapted' ? 'part'
+      : r.extent === 'shortened' ? 'shortened' : 'whole';
+    out.push({
+      unit, extent: r.extent, reshown: !!r.reshown, story_weight: r.story_weight ?? null, placement: r.placement ?? null, kind,
+      touch: kind === 'whole' || kind === 'shortened' ? 'whole' : kind === 'part' ? 'part' : 'never', afterGlimpse: false,
+      first_episode: numberOrNull(r.first_episode),
+      // a page is of the chapter: on a unit inside a volume it says nothing of the volume's pages
+      pages_from: inside ? null : numberOrNull(r.pages_from), pages_to: inside ? null : numberOrNull(r.pages_to),
+      estimate: r.certainty === 'worked_out',
+    });
+  }
+  return out;
+}
+
+/** closes: a CLOSING share of the chapter here (C1, 2026-12-16): it finishes the chapter at this episode.
+ * fromRows: the episode's rows said it (RM78 step 4), not its sentence. shows: story of the chapter is shown here, in
+ * the list (whole or part) or as a moved scene; a scrap of a sentence, a glimpse and a re-showing show none */
+type Contribution = { episode: number; touch: Touch; isStart: boolean; isEnd: boolean; closes: boolean; share: boolean; fromRows: boolean; shows: boolean };
 
 export type CoverageIndex = {
   /** the anchored canon / mixed rows in watch order */
@@ -253,6 +356,11 @@ export type CoverageIndex = {
   unmappedBetween: (from: number, to: number) => number[];
   /** the anchored canon / mixed row before `episode` (null at the start) */
   prevRow: (episode: number) => CoverageAnchor | null;
+  /** the row's own rows of episode_chapters as the walk read them (RM78 step 4), in their list's order; null where
+   * the episode has none and its sentence was read */
+  rowsOf: (row: CoverageAnchor) => readonly ReadRow[] | null;
+  /** finished by a row BEFORE `episode` in watch order (RULES.md line 10: "stepping past chapters an earlier episode adapted") */
+  finishedBefore: (chapter: number, episode: number) => boolean;
 };
 
 const ANNOTATION_TOUCH: Record<string, Touch | undefined> = { abridged: 'whole', partial: 'part', graft: 'never', recap: 'never' };
@@ -260,6 +368,13 @@ const ANNOTATION_TOUCH: Record<string, Touch | undefined> = { abridged: 'whole',
 export type CoverageOpts = {
   /** the episodes ruled position-less for this series (A44, ANCHOR_SUPPRESSED): never "not mapped" */
   suppressed?: readonly number[];
+  /** the series' rows of episode_chapters by episode, each episode's in its list's order (RM78 step 4, 2026-12-20;
+   * lib/walk-input.ts#readWalkInput). An episode that has rows is read from them; one that has none keeps the reading
+   * of its sentence. Both feed the one index */
+  chapterRows?: ReadonlyMap<number, readonly CoverageChapterRow[]>;
+  /** the series' unit (T24): where an episode has rows and no sentence to say which scale its position is on, a
+   * series that counts in volumes reads them in volumes */
+  unit?: 'ch' | 'vol';
 };
 
 /** build the coverage index for ONE series: `typeOf` reads the episode's type (undefined = no row → treated as canon, the AFL-lag case).
@@ -288,11 +403,48 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
   const listedOf = new Map<number, Map<number, Touch>>();
   const derivedStart = new Map<number, number>();
   const byChapter = new Map<number, Contribution[]>();
+  // RM78 step 4 (2026-12-20): an episode that has rows is read from them
+  const readOf = new Map<number, ReadRow[]>();
+  const glimpsed = new Map<number, { pages_to: number | null }[]>();
   let prev: CoverageAnchor | null = null;
   for (const r of rows) {
+    const end = Number(r.chapter);
+    const stored = opts.chapterRows?.get(Number(r.episode));
+    const own = stored?.length ? readChapterRows(stored, String(r.chapters_adapted ?? '').trim() ? sentenceInVolumes(r.chapters_adapted) : opts.unit === 'vol') : [];
+    if (own.length) {
+      // THE ROWS (RULES.md lines 1 to 5, 19, 20): each row says its own episode's share. No word of the sentence is
+      // read, no annotation re-reads a row (d-gray-man 98: partial{141-144} beside three whole rows), and a row above
+      // the END keeps what its extent says (a bigger piece from elsewhere is a part, a whole chapter told out of order
+      // is whole: lines 3 and 11), where A47 reads a sentence's chapter above the END as a tail.
+      const start = r.start_chapter == null ? null : Number(r.start_chapter);
+      // line 5: the rest of a chapter after a glimpse counts as the whole chapter: a part that starts on the page after
+      // an earlier episode's glimpse of it, where no earlier episode shows story of it (demon-slayer 32's 62, p.3-19
+      // after ep 31's p.1-2). The rows are walked in watch order, so byChapter holds the earlier episodes alone here
+      for (const x of own) {
+        if (x.kind !== 'part' || x.pages_from == null || (byChapter.get(x.unit) ?? []).some((k) => k.shows)) continue;
+        if ((glimpsed.get(x.unit) ?? []).some((g) => g.pages_to != null && g.pages_to + 1 === x.pages_from)) { x.afterGlimpse = true; x.kind = 'whole'; x.touch = 'whole'; }
+      }
+      for (const x of own) if (x.kind === 'glimpse') glimpsed.set(x.unit, [...(glimpsed.get(x.unit) ?? []), { pages_to: x.pages_to }]);
+      const span = new Map<number, Touch>();
+      for (const x of own) span.set(x.unit, strongestTouch([span.get(x.unit) ?? 'never', x.touch]));
+      // START and END stay the stored ones (line 6: the anchor writer's, held to the rows by lib/episode-edges.ts and
+      // the census's start_off_rows / end_off_rows / edge_beyond_rows): the walk derives and moves neither. An edge NO
+      // row names is read as the position it is, whole, as on a row with no list (A10 / A47 judged it); one a row names
+      // only as a scene, a glimpse or a re-showing stays what the row says.
+      // OPEN QUESTION (RM78 step 4, for the session): should an edge no row names be in the chapters list at all?
+      if (start != null && !span.has(start)) span.set(start, 'whole');
+      if (!span.has(end)) span.set(end, 'whole');
+      readOf.set(r.episode, own);
+      listedOf.set(r.episode, span);
+      prev = r;
+      for (const [c, touch] of span) {
+        const shows = touch !== 'never' || own.some((x) => x.unit === c && x.kind === 'scene');
+        byChapter.set(c, [...(byChapter.get(c) ?? []), { episode: r.episode, touch, isStart: c === start, isEnd: c === end, closes: false, share: shows && touch !== 'whole', fromRows: true, shows }]);
+      }
+      continue;
+    }
     const readings = spanReadings(r.chapters_adapted);
     const span = new Map([...readings].map(([n, x]) => [n, x.touch]));
-    const end = Number(r.chapter);
     let start = r.start_chapter == null ? null : Number(r.start_chapter);
     // D (RM58, Sean 2026-12-13: "a row that stores its last chapter alone — both use the one working"): a row that
     // stores its END alone (no START, no list) holds from the chapter after the previous canon / mixed row's END up
@@ -334,10 +486,29 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
       // above the END (A47: never finished here)
       const closes = touch === 'part' && c <= end && !!readings.get(c)?.closes && readings.get(c)?.touch === 'part' && !annotated.has(c);
       const share = touch === 'part' && !!readings.get(c)?.share;
-      byChapter.set(c, [...(byChapter.get(c) ?? []), { episode: r.episode, touch, isStart: c === start, isEnd: c === end, closes, share }]);
+      byChapter.set(c, [...(byChapter.get(c) ?? []), { episode: r.episode, touch, isStart: c === start, isEnd: c === end, closes, share, fromRows: false, shows: touch !== 'never' }]);
     }
   }
   for (const list of byChapter.values()) list.sort((x, y) => x.episode - y.episode);
+  // FINISHED ON THE ROWS (RULES.md lines 19, 20 and 22; RM78 step 4, 2026-12-20). A chapter is finished at the first
+  // episode that holds it whole or shortened (shortened counts as adapted), else at the LAST episode that holds a part
+  // of it, when an earlier episode showed story of it: another part (two or more episodes hold parts) or a scene moved
+  // ahead (demon-slayer 26's 53, after ep 25's p.1-4). A chapter shown once only, as a part, is not finished by that
+  // part (my words of 2026-12-20, round 4: "if the chapter ended on something that was partially adapted, then the
+  // continue point can start from that same chapter"). An episode without rows counts as a showing through its
+  // sentence's reading, so a chapter a waiting list names later is never finished by one partial row (step 3's record),
+  // and the last part finishes on the rows only: a sentence's part finishes by its own words, as before (START, a
+  // closing share, an END no longer open).
+  const partsFinishAt = new Map<number, number>();
+  for (const [c, list] of byChapter) {
+    const parts = list.filter((k) => k.touch === 'part');
+    const last = parts[parts.length - 1];
+    if (last?.fromRows && list.some((k) => k.episode < last.episode && k.shows)) partsFinishAt.set(c, last.episode);
+  }
+  /** the contribution finishes its chapter at its own episode, whatever comes later (an END's part that is no longer
+   * open is finishedBy's, below) */
+  const settles = (c: number, k: Contribution): boolean =>
+    k.touch === 'whole' || (k.fromRows ? k.touch === 'part' && partsFinishAt.get(c) === k.episode : k.isStart || k.closes);
   const nextRow = (episode: number): CoverageAnchor | null => rows.find((r) => r.episode > episode) ?? null;
   const rowOf = new Map(rows.map((r) => [r.episode, r]));
   const endOpenAt = (row: CoverageAnchor, episode: number): boolean => {
@@ -347,32 +518,45 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
     if (g && g.start_chapter != null && Number(g.start_chapter) === end && g.episode > episode) return true;
     // (b) the span marks the END page-partial and no other row at or before `episode` finishes it
     const own = listedOf.get(row.episode)?.get(end);
-    // (C1, 2026-12-16) a CLOSING share of the END here, or at or before `episode` elsewhere, leaves nothing pending
+    // (C1, 2026-12-16) a CLOSING share of the END here, or at or before `episode` elsewhere, leaves nothing pending.
+    // On the rows (lines 8 and 9): the END's part is open unless it is the chapter's last part (settles)
     if (own === 'part') {
-      if ((byChapter.get(end) ?? []).some((k) => k.episode === row.episode && k.closes)) return false;
+      if ((byChapter.get(end) ?? []).some((k) => k.episode === row.episode && (k.closes || (k.fromRows && settles(end, k))))) return false;
       const others = (byChapter.get(end) ?? []).filter((k) => k.episode !== row.episode && k.episode <= episode);
-      return !others.some((k) => k.touch === 'whole' || k.isStart || k.closes);
+      return !others.some((k) => settles(end, k));
     }
     return false;
   };
-  const finishedBy = (chapter: number, episode: number): number[] =>
+  /** the contributions at or before `episode` that finish `chapter` by then */
+  const finishers = (chapter: number, episode: number): Contribution[] =>
     (byChapter.get(chapter) ?? []).filter((k) => {
       if (k.episode > episode) return false;
-      if (k.touch === 'whole' || k.isStart || k.closes) return true;
-      if (k.isEnd) { const r = rowOf.get(k.episode); return !!r && !endOpenAt(r, episode); }
+      if (settles(chapter, k)) return true;
+      if (!k.fromRows && k.isEnd) { const r = rowOf.get(k.episode); return !!r && !endOpenAt(r, episode); }
       return false;
-    }).map((k) => k.episode);
-  const finishedAt = (chapter: number, episode: number): boolean => finishedBy(chapter, episode).length > 0;
+    });
+  const finishedBy = (chapter: number, episode: number): number[] => {
+    const out = new Set<number>();
+    for (const k of finishers(chapter, episode)) {
+      out.add(k.episode);
+      // a chapter finished by its last part was adapted by every episode that showed a share of it before (line 18:
+      // "chapters stepped over name the episodes that adapted them"): dragon-ball-z 210 is eps 17, 18 and 19
+      if (k.fromRows && k.touch === 'part') for (const e of byChapter.get(chapter) ?? []) if (e.episode < k.episode && e.shows && e.touch !== 'whole') out.add(e.episode);
+    }
+    return [...out].sort((x, y) => x - y);
+  };
+  const finishedAt = (chapter: number, episode: number): boolean => finishers(chapter, episode).length > 0;
+  const finishedBefore = (chapter: number, episode: number): boolean => finishers(chapter, episode).some((k) => k.episode < episode);
   const finishedLaterBy = (chapter: number, episode: number): number | null => {
     for (const k of byChapter.get(chapter) ?? []) {
       if (k.episode <= episode) continue;
-      if (k.touch === 'whole' || k.isStart || k.isEnd || k.closes) return k.episode;
+      if (settles(chapter, k) || (!k.fromRows && k.isEnd)) return k.episode;
     }
     return null;
   };
   const prevRow = (episode: number): CoverageAnchor | null => { let p: CoverageAnchor | null = null; for (const r of rows) { if (r.episode >= episode) break; p = r; } return p; };
   const startOf = (row: CoverageAnchor): number | null => (row.start_chapter != null ? Number(row.start_chapter) : derivedStart.get(row.episode) ?? null);
-  return { rows, byChapter, nextRow, finishedAt, finishedBy, endOpenAt, finishedLaterBy, listed: (row) => listedOf.get(row.episode) ?? new Map(), startOf, notMapped, unmappedBetween, prevRow };
+  return { rows, byChapter, nextRow, finishedAt, finishedBy, endOpenAt, finishedLaterBy, listed: (row) => listedOf.get(row.episode) ?? new Map(), startOf, notMapped, unmappedBetween, prevRow, rowsOf: (row) => readOf.get(row.episode) ?? null, finishedBefore };
 }
 
 export type SkipOutcome = 'previous' | 'later' | 'partly' | 'never';
@@ -411,15 +595,26 @@ export type RowFacts = {
  *     itself shows (even as a scrap) is not a skip. An episode names its own skips every time, also where an earlier
  *     episode named the same chapter (Kenichi 53 names 147 again).
  *   - the value: the END while it is open, else END + 1 stepping over every chapter finished at or before this
- *     episode; a skip never moves it. */
+ *     episode; a skip never moves it.
+ * ON THE ROWS (RM78 step 4, 2026-12-20; RULES.md lines 1 to 3, 10, 11), where the episode has rows: the cell is every
+ * chapter its rows hold whole, shortened or in part, in number order, wherever it stands; the skips are counted on the
+ * main run (the cell's chapters between the stored START and END that are not marked out of order), so a piece from
+ * elsewhere claims no skip; the value steps past what an EARLIER episode finished. */
 export function rowFacts(row: CoverageAnchor, index: CoverageIndex): RowFacts {
   const ep = row.episode;
   const end = Number(row.chapter);
   const listed = index.listed(row);
   const start = index.startOf(row);
-  const hasList = !!String(row.chapters_adapted ?? '').trim();
+  // RM78 step 4 (2026-12-20): the episode's own rows, where it has them; its sentence is then not read
+  const own = index.rowsOf(row);
+  const hasList = !!own || !!String(row.chapters_adapted ?? '').trim();
   const cellSet = new Set<number>();
-  if (hasList) {
+  if (own) {
+    // lines 1 to 3: every chapter the episode adapts whole, shortened or in part, in number order, wherever it stands
+    // (a piece from outside START to END, or marked out of order, is in the list); a scene, a glimpse and a re-shown
+    // chapter are 'never' and out of it
+    for (const [c, t] of listed) if (t !== 'never') cellSet.add(c);
+  } else if (hasList) {
     const stored = spanContributions(row.chapters_adapted);
     for (const c of [...stored.keys(), ...(start != null ? [start] : []), end]) if (c <= end && listed.get(c) !== 'never') cellSet.add(c);
   } else if (start != null) {
@@ -427,6 +622,12 @@ export function rowFacts(row: CoverageAnchor, index: CoverageIndex): RowFacts {
     cellSet.add(end);
   } else cellSet.add(end);
   const cell = [...cellSet].sort((x, y) => x - y);
+  // the MAIN RUN the skips are counted on (lines 6 and 11): on the rows, the list's chapters between the stored START
+  // and END that are not marked out of order (lib/episode-edges.ts#isMainRunRow), with an edge no row names; a chapter
+  // out of order never claims the chapters between it and the run as skipped. A sentence's list is its own run
+  const run = own
+    ? cell.filter((c) => { const here = own.filter((x) => x.unit === c && isStoryRow(x)); return !here.length || here.some((x) => isMainRunRow(x, start, end)); })
+    : cell;
   const outcomeOf = (c: number): Skip => {
     const before = index.finishedBy(c, ep).filter((e) => e !== ep);
     if (before.length) return { chapter: c, outcome: 'previous', episodes: [...new Set(before)].sort((x, y) => x - y) };
@@ -439,16 +640,16 @@ export function rowFacts(row: CoverageAnchor, index: CoverageIndex): RowFacts {
     return parts.length ? { chapter: c, outcome: 'partly', episodes: [...new Set(parts)].sort((x, y) => x - y) } : { chapter: c, outcome: 'never', episodes: [] };
   };
   const skips: Skip[] = [], unclaimed: Skip[] = [];
-  // (1) the gaps inside the cell
-  for (let k = 1; k < cell.length; k++) {
-    if (cell[k] - cell[k - 1] > 100) continue;
-    for (let c = Math.floor(cell[k - 1]) + 1; c < cell[k]; c++) if (!listed.has(c)) skips.push(outcomeOf(c));
+  // (1) the gaps inside the cell (on the rows: inside the main run)
+  for (let k = 1; k < run.length; k++) {
+    if (run[k] - run[k - 1] > 100) continue;
+    for (let c = Math.floor(run[k - 1]) + 1; c < run[k]; c++) if (!listed.has(c)) skips.push(outcomeOf(c));
   }
   // (2) the jump into the row, past the furthest END any earlier row reached
   const earlier = index.rows.filter((r) => r.episode < ep);
   if (earlier.length && (row.start_chapter != null || hasList)) {
     const top = Math.max(...earlier.map((r) => Number(r.chapter)));
-    const first = cell[0];
+    const first = run[0];
     if (first - top <= 100) {
       const prev = index.prevRow(ep);
       const across = prev != null && index.unmappedBetween(prev.episode, ep).length > 0;
@@ -461,12 +662,18 @@ export function rowFacts(row: CoverageAnchor, index: CoverageIndex): RowFacts {
   skips.sort((x, y) => x.chapter - y.chapter);
   // the value: from the next INTEGER unit (a fractional END, ajin 19 → 27.5, continues at 28, never 28.5)
   const open = index.endOpenAt(row, ep);
+  // On the rows, a chapter above the END that THIS episode's own row finishes (a whole chapter told out of order, a row
+  // past a stored END) never moves its point: the walk steps past what an EARLIER episode adapted (lines 10 and 11). A
+  // sentence never finishes a chapter above its END (A47), so its test is the one it always was.
+  // OPEN QUESTION (RM78 step 4, for the session): END 107 and a whole row for 108 in the same episode reads 108, the
+  // chapter the viewer has just seen whole; line 10's "not yet adapted" alone would read 109.
+  const past = (c: number): boolean => (own ? index.finishedBefore(c, ep) : index.finishedAt(c, ep));
   let walk = Math.floor(end) + 1;
-  while (walk <= end + 500 && index.finishedAt(walk, ep)) walk++;
+  while (walk <= end + 500 && past(walk)) walk++;
   const value = open ? end : walk;
   const stepped: number[] = [];
   const steppedEps = new Set<number>();
-  if (!open) for (let c = Math.floor(end) + 1; c < value; c++) { stepped.push(c); for (const e of index.finishedBy(c, ep)) steppedEps.add(e); }
+  if (!open) for (let c = Math.floor(end) + 1; c < value; c++) { stepped.push(c); for (const e of index.finishedBy(c, ep)) if (!own || e !== ep) steppedEps.add(e); }
   return { episode: ep, end, cell, skips, unclaimed, steppedOver: { chapters: stepped, episodes: [...steppedEps].sort((x, y) => x - y) }, partial: open ? end : null, value };
 }
 
@@ -500,8 +707,9 @@ const outcomePhrase = (o: SkipOutcome, xs: Skip[]): string => {
  *     ep 33, 34; 85 not adapted until ep 36; 80, 84, 86-133 not adapted in later ep";
  *   - stepped over: "Ch 40-44 previously adapted in ep 15, 16" (no "Skips");
  *   - the END open: "Ch 46 partially adapted".
- * Only what the row's columns cannot show; '' when there is nothing to say. The words for a scrap ("End of ch",
- * "Scene from ch") are not ruled yet and are not written. */
+ * Only what the row's columns cannot show; '' when there is nothing to say.
+ * The words for a scrap ("End of ch", "Scene from ch") are not written yet: RM78 step 4's next piece words what the
+ * rows say (RULES.md lines 13 to 17). */
 export function continueNote(f: Pick<RowFacts, 'skips' | 'steppedOver' | 'partial'>, unit: 'ch' | 'vol' = 'ch'): string {
   const Unit = unit === 'ch' ? 'Ch' : 'Vol';
   const parts: [number, string][] = [];

@@ -132,8 +132,23 @@ see docs/rules.md.
   it by `lib/continues.ts#walkFromInput` (`walkSeries`), in a scope
   (`walkedInScope`: `healer`, `audit`) with `suppressA44` (off only for the
   conversion EVENT). The plan (`readContinueRulingInput`), the coverage
-  healer, the census and `convert-curated-continues.ts` read through it. The
-  rows are carried into `walkSeries`, not read by the walk yet.
+  healer, the census and `convert-curated-continues.ts` read through it.
+- **The walk reads the rows (`C1`, `C2`; RM78 step 4 piece 3,
+  my rulings of 2026-12-20,
+  `docs/restructure/2026-12-20-rm78-step4/RULES.md`).**
+  `lib/coverage.ts#buildCoverage` takes a series' rows of `episode_chapters`
+  (`chapterRows`): an episode that has rows is read from them
+  (`readChapterRows`: whole, shortened, part, scene, glimpse, re-shown), one
+  that has none from its sentence, and both feed the one index. START and
+  END stay the stored ones; skips are counted on the main run
+  (`lib/episode-edges.ts#isMainRunRow`). A chapter is finished at its first
+  whole or shortened row, else at its last part when an earlier episode
+  showed story of it; a lone part finishes nothing. `rowFacts` gives the
+  chapters list, the skips and the continue point; the note is worded as it
+  was.
+  Another work's rows are left out; a position counted in volumes (`T24`)
+  reads its rows by volume. Line 12 (no hand-set point) is not applied here.
+  The cases: `lib/coverage-rows.test.ts`, by line.
 - **The apply flags (`P2`, `P15`; RM100 (b), RM103 (b), 2026-12-20).**
   `lib/apply-flags.ts#readApplyFlags`: `--dry-run`, or `--apply` with the
   expectations a caller names (`--expect-rows`, `--expect-lists`,

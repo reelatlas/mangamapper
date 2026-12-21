@@ -19,6 +19,9 @@ export type EdgeRow = {
   extent: EpisodeChapterExtent;
   reshown: boolean;
   story_weight?: string | null;
+  /** in order or out of order, apart from the extent (RULES.md line 23); empty where nobody has read it yet. The walk
+   * reads it (isMainRunRow); edgeRowsOf does not carry it and the edges do not read it yet */
+  placement?: string | null;
 };
 
 /** a stored row of episode_chapters as the edges read it */
@@ -27,6 +30,10 @@ export type EdgeSourceRow = { series_id: string; episode: number | null; chapter
 /** a position's key in the maps of rows: the anchor writer's own (lib/anchor-research-write.ts) */
 export const edgeKey = (seriesId: string, episode: number): string => `${seriesId}#${episode}`;
 
+/** T24: a position whose sentence names a volume first is counted in volumes (a light novel's positions carry volume
+ * numbers). The one test the edges (edgeRowsOf) and the walk (lib/coverage.ts#buildCoverage) read a position's rows by */
+export const sentenceInVolumes = (sentence: string | null | undefined): boolean => volumeUnit(leadingSegment(sentence ?? '')) != null;
+
 /** each position's rows as edge rows, keyed by edgeKey, in the order given (read them by seq). A position whose
  * sentence names a volume first (T24: a light novel's positions carry volume numbers) is counted in volumes */
 export const edgeRowsOf = (rows: readonly EdgeSourceRow[], sentences: ReadonlyMap<string, string | null>): Map<string, EdgeRow[]> => {
@@ -34,7 +41,7 @@ export const edgeRowsOf = (rows: readonly EdgeSourceRow[], sentences: ReadonlyMa
   for (const r of rows) {
     if (r.episode == null) continue;
     const k = edgeKey(r.series_id, r.episode);
-    const inVolumes = volumeUnit(leadingSegment(sentences.get(k) ?? '')) != null;
+    const inVolumes = sentenceInVolumes(sentences.get(k));
     const unit = inVolumes ? r.volume : r.chapter == null ? null : Number(r.chapter);
     (out.get(k) ?? out.set(k, []).get(k)!).push({ unit, extent: r.extent, reshown: r.reshown, story_weight: r.story_weight ?? null });
   }
@@ -44,6 +51,13 @@ export const edgeRowsOf = (rows: readonly EdgeSourceRow[], sentences: ReadonlyMa
 /** a row that can set an edge: a first showing of story, from the source's main line as this episode places it */
 export const isStoryRow = (r: EdgeRow): boolean =>
   r.unit != null && !r.reshown && r.extent !== 'moved_scene' && r.story_weight !== 'glimpse';
+
+/** a row of the episode's MAIN RUN (RM78 step 4, RULES.md lines 6 and 11, 2026-12-20): a story row between the stored
+ * START and END that is not marked out of order. A whole, shortened or partial row outside them, or marked out of
+ * order, is a piece from elsewhere in the source: in the chapters list, never in the run the skips are counted on
+ * (lib/coverage.ts#rowFacts). A position that stores its END alone has no lower bound */
+export const isMainRunRow = (r: EdgeRow, start: number | null, end: number): boolean =>
+  isStoryRow(r) && r.placement !== 'out_of_order' && Number(r.unit) <= end && (start == null || Number(r.unit) >= start);
 
 export type StartVerdict = {
   start: number;
