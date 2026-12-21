@@ -1,7 +1,7 @@
 // Applied rulings — RM81, after wave 2: Demon Slayer's three closing glimpses (P10; my call 3 of the Twelfth pass,
 // answered 2026-12-20, the twelfth sitting; docs/FINDINGS.md ▸ Thirteenth pass; docs/changelog.md §12.204). Each entry
 // overtakes the wave-2 entry for its episode in applied/rm81-w2.ts, marked there in place. The package:
-// research/rm81/rulings-w2-demon-slayer-glimpses.ts (8b2989bf7683). A position's value holds its edges, list, volume
+// history/rm81-rulings-w2-demon-slayer-glimpses.ts (8b2989bf7683). A position's value holds its edges, list, volume
 // and tier, and the chapter stored as a glimpse on its row; its continue is the healer's (C2).
 // A record, read by docs/rulings.md, never a lookup.
 import type { RulingEntry } from '../types';
@@ -18,7 +18,7 @@ export const ENTRIES: RulingEntry[] = [
     cite: [
       "scripts/ingest/research/rm81/out/demon-slayer-kimetsu-no-yaiba-held.json",
       "scripts/ingest/research/rm81/verify/held-three.md",
-      "scripts/ingest/research/rm81/rulings-w2-demon-slayer-glimpses.ts",
+      "scripts/ingest/history/rm81-rulings-w2-demon-slayer-glimpses.ts",
       "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_31",
       "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_32",
       "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_62",
@@ -37,7 +37,7 @@ export const ENTRIES: RulingEntry[] = [
     cite: [
       "scripts/ingest/research/rm81/out/demon-slayer-kimetsu-no-yaiba-held.json",
       "scripts/ingest/research/rm81/verify/held-three.md",
-      "scripts/ingest/research/rm81/rulings-w2-demon-slayer-glimpses.ts",
+      "scripts/ingest/history/rm81-rulings-w2-demon-slayer-glimpses.ts",
       "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_32",
       "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_33",
       "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_64",
@@ -56,7 +56,7 @@ export const ENTRIES: RulingEntry[] = [
     cite: [
       "scripts/ingest/research/rm81/out/demon-slayer-kimetsu-no-yaiba-held.json",
       "scripts/ingest/research/rm81/verify/held-three.md",
-      "scripts/ingest/research/rm81/rulings-w2-demon-slayer-glimpses.ts",
+      "scripts/ingest/history/rm81-rulings-w2-demon-slayer-glimpses.ts",
       "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_45",
       "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_46",
       "https://kimetsu-no-yaiba.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_102",

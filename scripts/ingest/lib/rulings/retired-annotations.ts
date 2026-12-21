@@ -184,7 +184,7 @@ export const ENTRIES: RulingEntry<RetiredAnnotation>[] = [
     ruleId: 'A45',
     value: { episodes: [30], kind: 'graft' },
     reason:
-      "Ep 30 carried batch 8's graft {64, 79-80}. RM81 wave 1 finds ch 64 adapted whole, out of order (season 1 stopped at 63 and season 2 opened on 65), before the mainline resumes at 79 p. 8: a reorder, not a moved scene, and 79-80 are the row's own span. Stored, the graft made the walk read ep 30 as finishing neither 64 nor 79. The fandom's episode and chapter pages and programming-cafe's table, read 2026-12-19; it is replaced by rearranged {64} (rm81/apply-jujutsu-kaisen.ts).",
+      "Ep 30 carried batch 8's graft {64, 79-80}. RM81 wave 1 finds ch 64 adapted whole, out of order (season 1 stopped at 63 and season 2 opened on 65), before the mainline resumes at 79 p. 8: a reorder, not a moved scene, and 79-80 are the row's own span. Stored, the graft made the walk read ep 30 as finishing neither 64 nor 79. The fandom's episode and chapter pages and programming-cafe's table, read 2026-12-19; it is replaced by rearranged {64} (history/rm81-apply-jujutsu-kaisen.ts).",
     ruledBy: 'Sean', ruledOn: '2026-12-20',
     cite: ['scripts/ingest/research/rm81/out/jujutsu-kaisen.json', 'scripts/ingest/research/rm81/verify/jujutsu-kaisen.md', 'scripts/ingest/research/rm81/CURATION.md', 'docs/FINDINGS.md (eleventh pass, 2026-12-20)'],
   },
@@ -193,7 +193,7 @@ export const ENTRIES: RulingEntry<RetiredAnnotation>[] = [
     ruleId: 'A45',
     value: { episodes: [87], kind: 'partial' },
     reason:
-      "Ep 87 carried batch 8's partial {197}. RM81 wave 1 finds ch 197 pp. 12-13 (the Queen's 250 meatballs a day and her son stirring) first and only adapted as ep 87's opener, ep 84 adapting pp. 1-11 and 14-15: a moved scene, which A12 rules a graft (the labels registry calls graft a moved scene), not a partial. Hunterpedia's ep 84 and 87 fields and Chapter 197, matched to the Netflix ja captions of ep 87, read 2026-12-19; it is replaced by graft {197 (p.12-13)} (rm81/apply-hunter-x-hunter-2011.ts).",
+      "Ep 87 carried batch 8's partial {197}. RM81 wave 1 finds ch 197 pp. 12-13 (the Queen's 250 meatballs a day and her son stirring) first and only adapted as ep 87's opener, ep 84 adapting pp. 1-11 and 14-15: a moved scene, which A12 rules a graft (the labels registry calls graft a moved scene), not a partial. Hunterpedia's ep 84 and 87 fields and Chapter 197, matched to the Netflix ja captions of ep 87, read 2026-12-19; it is replaced by graft {197 (p.12-13)} (history/rm81-apply-hunter-x-hunter-2011.ts).",
     ruledBy: 'Sean', ruledOn: '2026-12-20',
     cite: ['scripts/ingest/research/rm81/out/hunter-x-hunter-2011.json', 'scripts/ingest/research/rm81/verify/hunter-x-hunter-2011.md', 'scripts/ingest/research/rm81/CURATION.md', 'docs/FINDINGS.md (eleventh pass, 2026-12-20)'],
   },
@@ -203,7 +203,7 @@ export const ENTRIES: RulingEntry<RetiredAnnotation>[] = [
     ruleId: 'A45',
     value: { episodes: [52, 55], kind: 'partial' },
     reason:
-      "Eps 52 and 55 carried batch 8's zone-level partial {89-93} ('training-month eps ~1 ch each with anime-original padding; position maps loosely'), set on eps 52-55 together. RM81 wave 2 finds the four map exactly, one chapter each (Narutopedia's fields 90; 91; 91, 92; 93, the Hulu Japanese tracks, the fan scan of ch 91), and take positions: ep 52 adapts ch 90 whole and ep 55 ch 93 whole, so no chapter of either is split. Retired on eps 52 and 55; the row on eps 53 and 54 is corrected to {91}, the one chapter split between them (rm81/apply-w2-naruto.ts).",
+      "Eps 52 and 55 carried batch 8's zone-level partial {89-93} ('training-month eps ~1 ch each with anime-original padding; position maps loosely'), set on eps 52-55 together. RM81 wave 2 finds the four map exactly, one chapter each (Narutopedia's fields 90; 91; 91, 92; 93, the Hulu Japanese tracks, the fan scan of ch 91), and take positions: ep 52 adapts ch 90 whole and ep 55 ch 93 whole, so no chapter of either is split. Retired on eps 52 and 55; the row on eps 53 and 54 is corrected to {91}, the one chapter split between them (history/rm81-apply-w2-naruto.ts).",
     ruledBy: 'Sean', ruledOn: '2026-12-20',
     cite: ['scripts/ingest/research/rm81/out/naruto-a.json', 'scripts/ingest/research/rm81/verify/naruto-a.md', 'scripts/ingest/research/rm81/CURATION-W2.md'],
   },
@@ -221,11 +221,11 @@ export const ENTRIES: RulingEntry<RetiredAnnotation>[] = [
     ruleId: 'A45',
     value: { episodes: [134], kind: 'partial' },
     reason:
-      "Ep 134 carried batch 9's partial {231-238} ('ep 134 ends mid-235; ep 135 re-opens in 235 → 238'), set on eps 134 and 135 together. RM81 wave 2 finds the split does not exist: ep 134 ends on ch 234's last beat (the Akatsuki member at the Valley) and ep 135 opens on ch 235's first (Naruto waking on Kakashi's back); Narutopedia's ep 134 field was corrected on 2026-12-04 to 232, 233, 234 (the Hulu Japanese tracks, the fan scan of ch 232). Ep 134 takes the position 232-234; the row on ep 135 is corrected to {238}, the chapter split with ep 220 (rm81/apply-w2-naruto.ts).",
+      "Ep 134 carried batch 9's partial {231-238} ('ep 134 ends mid-235; ep 135 re-opens in 235 → 238'), set on eps 134 and 135 together. RM81 wave 2 finds the split does not exist: ep 134 ends on ch 234's last beat (the Akatsuki member at the Valley) and ep 135 opens on ch 235's first (Naruto waking on Kakashi's back); Narutopedia's ep 134 field was corrected on 2026-12-04 to 232, 233, 234 (the Hulu Japanese tracks, the fan scan of ch 232). Ep 134 takes the position 232-234; the row on ep 135 is corrected to {238}, the chapter split with ep 220 (history/rm81-apply-w2-naruto.ts).",
     ruledBy: 'Sean', ruledOn: '2026-12-20',
     cite: ['scripts/ingest/research/rm81/out/naruto-b.json', 'scripts/ingest/research/rm81/verify/naruto-b.md', 'scripts/ingest/research/rm81/CURATION-W2.md'],
   },
-  // ---- RM81 wave 2, My Hero Academia (my calls of 2026-12-20; rm81/rulings-w2-my-hero-academia.ts, the same commit)
+  // ---- RM81 wave 2, My Hero Academia (my calls of 2026-12-20; history/rm81-rulings-w2-my-hero-academia.ts, the same commit)
   {
     seriesId: 'my-hero-academia',
     ruleId: 'A45',
