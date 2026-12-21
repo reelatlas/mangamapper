@@ -123,7 +123,7 @@ How is the material handled? · `treated` · Any number
 | As written | `as_written` | Follows the chapter as it is | agreed (labels page) |  |
 | Whole chapter | `whole_chapter` | The episode adapts the whole chapter: shown as the bare number, never as a tag | in use (RM78) | `episode_chapters.extent` `whole` |
 | Out of order | `out_of_order` | The source's events in another order | in use (labels page) | `episode_annotations.kind` `rearranged`; `episode_chapters.placement` `out_of_order` |
-| In order | `in_order` | The source's events in their own order | in use (RM78) | `episode_chapters.placement` `in_order` |
+| In order | `in_order` | The source's events in the order the source tells them | in use (RM78) | `episode_chapters.placement` `in_order` |
 | Shortened | `shortened` | Chapters cut down | in use (labels page) | `episode_annotations.kind` `abridged`; `episode_chapters.extent` `shortened` |
 | Partially adapted | `partially_adapted` | Only part of the chapter, or of the chapters, it covers | in use (labels page) | `episode_annotations.kind` `partial`; `episode_chapters.extent` `partially_adapted` |
 | A few pages | `few_pages` | Five pages or fewer at an episode's edge, owned by the neighboring episode — A10 and A47 ruled again 2026-12-20: no page count decides an edge | retired (RM78) | `episode_chapters.extent` `few_pages` |

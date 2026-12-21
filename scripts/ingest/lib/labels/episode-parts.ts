@@ -104,7 +104,7 @@ export const EPISODE_PARTS: LabelQuestion[] = [
           { table: 'episode_chapters', column: 'placement', key: 'out_of_order', who: 'rule' },
         ],
       },
-      { key: 'in_order', label: 'In order', means: 'The source\'s events in their own order', status: 'in_use', agreedAt: 'RM78',
+      { key: 'in_order', label: 'In order', means: 'The source\'s events in the order the source tells them', status: 'in_use', agreedAt: 'RM78',
         stored: [
           { table: 'episode_chapters', column: 'placement', key: 'in_order', who: 'rule' },
         ],

@@ -19,7 +19,8 @@
 // unchanged, P2, so the dry run of every point that would move reads the same plan); this script executes its steps in
 // order and prints them.
 import { db, selectAll, DRY_RUN } from './lib/db';
-import { walkFromInput } from './lib/continues';
+import { updateContinue, walkFromInput } from './lib/continues';
+import type { AnchorWriteClient } from './lib/anchor-research-write';
 import { planHealerContinues, type HealerStep } from './lib/continue-plans';
 import { readWalkInput } from './lib/walk-input';
 
@@ -53,9 +54,9 @@ async function main() {
     if (line == null) continue;
     lines.push(line);
     if (DRY) continue;
-    if (st.action === 'restamp') { await db.from('chapter_anchors').update(st.set!).eq('series_id', st.series_id).eq('episode', st.episode); continue; }
-    const { error } = await db.from('chapter_anchors').update(st.set!).eq('series_id', st.series_id).eq('episode', st.episode);
-    if (error) throw new Error(`${st.series_id} ep${st.episode}: ${error.message}`);
+    // the one update of a continue (lib/continues.ts#updateContinue, P2); a restamp's error now stops the run too, as a
+    // write's always did
+    if (!(await updateContinue(db as unknown as AnchorWriteClient, st, st.set!))) throw new Error(`${st.series_id} ep${st.episode}: no row matched the update (the row is gone since the read)`);
   }
   flush();
   const { written, cleared, restamped, curatedOff, clearedOffWalk } = plan.counts;
