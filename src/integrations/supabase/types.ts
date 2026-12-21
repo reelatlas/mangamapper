@@ -162,6 +162,7 @@ export type Database = {
           note: string | null
           pages_from: number | null
           pages_to: number | null
+          placement: string | null
           reshown: boolean
           seq: number
           series_id: string
@@ -186,6 +187,7 @@ export type Database = {
           note?: string | null
           pages_from?: number | null
           pages_to?: number | null
+          placement?: string | null
           reshown?: boolean
           seq: number
           series_id: string
@@ -209,6 +211,7 @@ export type Database = {
           note?: string | null
           pages_from?: number | null
           pages_to?: number | null
+          placement?: string | null
           reshown?: boolean
           seq?: number
           series_id?: string

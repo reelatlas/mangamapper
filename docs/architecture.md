@@ -152,6 +152,21 @@ see docs/rules.md.
   `lib/coverage-rows-page.test.ts`, on an input saved by
   `scripts/restructure/rm78-step4-page-input.ts`
   (`lib/walk-input.ts#saveWalkInput`).
+- **What would be written to a continue point (`C2`, `C7`; RM78 step 4
+  piece 6, 2026-12-20).** `lib/continue-plans.ts#planHealerContinues` is the
+  coverage healer's decision, row by row, over `readWalkInput`'s input and its
+  walk in the healer's scope: a typed step a row it reaches (`write`, `clear`,
+  `restamp` or `leave`, with the reason, the row as read and the one UPDATE).
+  `heal-coverage-continues.ts` executes the steps in order and prints them.
+  `planContinueReleases` sorts every hand-set point (`continue_source`
+  `manual`) against the same walk (`RULES.md` line 12): `equal` (the
+  value is the walk's by `continueValueAgrees`; what the healer writes once
+  it is released), `stands_by_ruling` (`curatedStandsByRuling`, which
+  ruling), `differs` (both values, kinds and notes, START, END, the
+  sentence and the walk's facts), `not_walked` (why, where the code knows).
+  `lib/dry-continues.ts` makes the two into one plan, sorted and hashed, and
+  writes its two files' texts (`dryContinuesReport`), which the read-only
+  `dry-continues.ts` writes to disk (`docs/runbook.md`).
 - **The apply flags (`P2`, `P15`; RM100 (b), RM103 (b), 2026-12-20).**
   `lib/apply-flags.ts#readApplyFlags`: `--dry-run`, or `--apply` with the
   expectations a caller names (`--expect-rows`, `--expect-lists`,
