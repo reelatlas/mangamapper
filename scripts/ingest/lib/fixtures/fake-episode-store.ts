@@ -27,10 +27,13 @@ const samePosition = (p: Positioned) => (r: Positioned) => r.series_id === p.ser
  * is refused. `failRpcAt` fails that call; `shortCount` makes the server count more rows than it pages; `answer`
  * rewrites the function's answer; `beforeRpc` and `afterRpc` change the table around each call. RM96: `sources` the
  * stored read-from rows; `afterSourcesRpc` changes them after each call; `answerAlone` rewrites the alone function's
- * answer */
+ * answer. RM103: `orders` holds each walk's ORDER BY columns as sent; `noCount` answers with no count; `skew` cuts every
+ * page after the first that many rows early, as a server whose order shifted between two pages would (one row read
+ * twice, another never, at the right total) */
 export function fakeStore(rows: StoredEpisodeChapterRow[] = [], o: {
   failRpcAt?: number; shortCount?: number; answer?: (a: unknown[]) => unknown; beforeRpc?: (t: HeldRow[], next: () => number) => void; afterRpc?: (t: HeldRow[]) => void;
   sources?: Omit<HeldReadFrom, 'id'>[]; afterSourcesRpc?: (s: HeldReadFrom[]) => void; answerAlone?: (a: Record<string, unknown>) => unknown;
+  noCount?: boolean; skew?: number;
 } = {}) {
   let id = 1000, sid = 5000;
   const next = () => ++id, nextSource = () => ++sid;
@@ -40,17 +43,20 @@ export function fakeStore(rows: StoredEpisodeChapterRow[] = [], o: {
   const aloneCalls: SentAlone[] = [];
   const reads: (string[] | 'all')[] = [];
   const sourceReads: (string[] | 'all')[] = [];
+  const orders: string[][] = [];
   const select = <T extends Positioned & { id: number }>(all: () => T[], log: (string[] | 'all')[]) => (columns: string) => {
     let ids: string[] | null = null;
+    const ordered: string[] = [];
     const q = {
       in: (_c: 'series_id', v: string[]) => { ids = v; return q; },
-      order: () => q,
+      order: (c: string) => { ordered.push(c); return q; },
       range: (from: number, to: number) => {
-        if (from === 0) log.push(ids ?? 'all');
+        if (from === 0) { log.push(ids ?? 'all'); orders.push(ordered); }
         const got = all().filter((r) => ids === null || ids.includes(r.series_id)).sort(order);
         const cols = columns.split(', ');
-        const page = got.slice(from, to + 1).map((r) => Object.fromEntries(cols.map((c) => [c, r[c as keyof T]])) as unknown as T);
-        return Promise.resolve({ data: page, count: got.length + (o.shortCount ?? 0), error: null });
+        const cut = from > 0 ? (o.skew ?? 0) : 0;
+        const page = got.slice(from - cut, to + 1 - cut).map((r) => Object.fromEntries(cols.map((c) => [c, r[c as keyof T]])) as unknown as T);
+        return Promise.resolve({ data: page, count: o.noCount ? null : got.length + (o.shortCount ?? 0), error: null });
       },
     };
     return q;
@@ -107,5 +113,5 @@ export function fakeStore(rows: StoredEpisodeChapterRow[] = [], o: {
       return Promise.resolve({ data: o.answer ? o.answer(answer) : answer, error: null });
     },
   } as unknown as PositionClient;
-  return { client, calls, aloneCalls, reads, sourceReads, table: () => table, sources: () => sources };
+  return { client, calls, aloneCalls, reads, sourceReads, orders, table: () => table, sources: () => sources };
 }

@@ -57,8 +57,9 @@ export type Page<T> = { data: T[] | null; error: { message: string } | null; cou
 /** walks `page(from, to, first)` until a short page. Completeness is an outcome (P32): the first page asks the exact
  *  count and the walk throws when it read another number; and where every row carries the table's key, a key read
  *  twice throws (RM102: two pages cut from two different orders). A select that leaves a key column out is not
- *  checked for repeats; its order still ends in the key. */
-export async function walkPages<T>(table: string, key: readonly string[], page: (from: number, to: number, first: boolean) => PromiseLike<Page<T>>, pageSize = 1000): Promise<T[]> {
+ *  checked for repeats; its order still ends in the key. `countRequired` (RM103): a first page that comes back with no
+ *  count is refused, since then nothing proves the walk whole; without it, such a walk is returned unchecked. */
+export async function walkPages<T>(table: string, key: readonly string[], page: (from: number, to: number, first: boolean) => PromiseLike<Page<T>>, pageSize = 1000, options: { countRequired?: boolean } = {}): Promise<T[]> {
   const out: T[] = [];
   const seen = new Set<string>();
   let expected: number | null = null;
@@ -66,6 +67,7 @@ export async function walkPages<T>(table: string, key: readonly string[], page: 
     const { data, error, count } = await page(from, from + pageSize - 1, from === 0);
     if (error) throw new Error(`selectAll(${table}): ${error.message}`);
     if (from === 0 && typeof count === 'number') expected = count;
+    if (from === 0 && expected == null && options.countRequired) throw new Error(`selectAll(${table}): the server gave no count, so the walk cannot be proven whole (P32)`);
     for (const row of data ?? []) {
       const r = row as Record<string, unknown> | null;
       if (r && typeof r === 'object' && key.every((c) => Object.prototype.hasOwnProperty.call(r, c))) {
