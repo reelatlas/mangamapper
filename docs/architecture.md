@@ -146,6 +146,9 @@ see docs/rules.md.
   it is released), `stands_by_ruling` (`curatedStandsByRuling`, which
   ruling), `differs` (both values, kinds and notes, START, END, the
   sentence and the walk's facts), `not_walked` (why, where the code knows).
+  `lib/dry-continues.ts` makes the two into one plan, sorted and hashed, and
+  writes its two files' texts (`dryContinuesReport`), which the read-only
+  `dry-continues.ts` writes to disk (`docs/runbook.md`).
 - **The apply flags (`P2`, `P15`; RM100 (b), RM103 (b), 2026-12-20).**
   `lib/apply-flags.ts#readApplyFlags`: `--dry-run`, or `--apply` with the
   expectations a caller names (`--expect-rows`, `--expect-lists`,

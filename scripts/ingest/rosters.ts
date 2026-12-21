@@ -115,6 +115,7 @@ export const CENSUS: RosterEntry[] = [
   { file: 'audit-afg-structure.ts', when: 'standard', dryRun: 'read-only', note: 'AFG page ↔ canonical structure cross-check; --register by hand (I3–I5)' },
   { file: 'audit-discovery.ts', when: 'standard', dryRun: 'read-only', note: 'the DISCOVERY census (I42): the halo buckets, the proposals (never written), the sitting trigger, stale rulings' },
   { file: 'wiki-title-verify.ts', when: 'event', trigger: 'before declaring a wiki numbering shift', note: 'title alignment at offsets −1/0/+1' },
+  { file: 'dry-continues.ts', when: 'event', trigger: "RM78 step 4 piece 6: by the session, once the walk reads the rows, before any continue point is released or re-healed, and again after any change to the walk or the note; --out <dir> (default docs/restructure/2026-12-20-rm78-step4/build/dry/), --series a,b to narrow", dryRun: 'read-only', note: "every continue point and note that would move (C2, C7; RULES.md line 12): the coverage healer's plan (lib/continue-plans.ts#planHealerContinues, every step but a leave) and every hand-set point sorted equal / differs / stands_by_ruling / not_walked (planContinueReleases), as dry-continues.json and dry-continues.md with the plan's hash; writes files only, never the database, and has no apply mode" },
 ];
 
 export const LIB_SUPPORT: string[] = ['build-functions.ts', 'deploy-functions.ts', 'parser-check.ts', 'rosters.ts', 'run-roster.ts', 'lib-hash.ts'];
