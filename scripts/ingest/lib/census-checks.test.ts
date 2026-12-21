@@ -4,7 +4,7 @@
 // case's own, the clock is never read.
 import { describe, expect, it } from 'vitest';
 import { AUDIT } from './fixtures/audit-source';
-import { walkTouchOffRows, edgesOffRows, neighborShareWholeLine, neighborsShareWhole, neighborsShareWholeOf, type ReadingRow, type RuleRow, type RulePosition } from './census-checks';
+import { walkTouchOffRows, edgesOffRows, neighborShareWholeLine, neighborsShareWhole, neighborsShareWholeOf, shortShowingUnweightedLine, shortShowingsUnweighted, type ReadingRow, type RuleRow, type RulePosition } from './census-checks';
 import { edgeKey, type EdgeRow } from './episode-edges';
 import { anchorNotesRepeated, asteriskPendingTargets, boundariesBeyondTotal, lockSourceBlock, continueBehindUnmapped, jumpsAcrossUnmapped, openFlagGroups, openFlagLine, positionlessUnexplained, secondShowingsUnexplained, tableVolumeMismatch, unmappedStretches, type BoundaryRow, type MangaSeries } from './census-checks';
 import { buildCoverage, rowFacts, type CoverageAnchor } from './coverage';
@@ -434,5 +434,43 @@ describe('neighbors_share_whole (RULES.md line 22, 2026-12-20): two neighbors th
     expect(CENSUS_CLASS_KINDS.neighbors_share_whole).toBe('queue');
     expect(AUDIT).toMatch(/neighbors_share_whole: \[\]/);
     expect(AUDIT).toMatch(/classes\.neighbors_share_whole\.push\(\.\.\.neighborsShareWholeOf\(indexes, walkInput\.chapterRows\)/);
+  });
+});
+
+describe('short_showing_unweighted (RULES.md line 21, 2026-12-20): every short first showing carries its weight, with the reason in words', () => {
+  const series = (...rows: RuleRow[]) => new Map([['s', byEp(...rows)]]);
+  const short = (episode: number, chapter: number | null, more: Partial<RuleRow> = {}) => rr(episode, chapter, 'partially_adapted', { pages_from: 4, pages_to: 5, ...more });
+  it('lists a part or a moved scene of one or two pages with no weight, and where its chapter stands', () => {
+    const out = shortShowingsUnweighted([pos(1, 3, 6)], series(short(1, 3), short(1, 6, { pages_from: 2, pages_to: 2 }), rr(1, 4, 'moved_scene', { pages_from: 9, pages_to: 10 }), short(1, 9)));
+    expect(out.map((f) => `${f.chapter} ${f.extent} ${f.pages} ${f.where} ${f.reason}`)).toEqual([
+      '3 partially_adapted p.4-5 at START no_weight', '6 partially_adapted p.2 at END no_weight', '4 moved_scene p.9-10 inside no_weight', '9 partially_adapted p.4-5 outside no_weight',
+    ]);
+    expect(shortShowingUnweightedLine(out[0])).toBe('s: ep 1 ch 3 partially_adapted p.4-5 (at START): a short first showing with no weight (turning point, carries the story, glimpse) — RULES.md line 21; research fills it');
+  });
+  it('not listed: three pages, a page with no end, no pages, a span that runs backward, a re-shown row, a whole row, a weight with its reason', () => {
+    expect(shortShowingsUnweighted([pos(1, 3, 6)], series(
+      short(1, 3, { pages_to: 6 }), short(1, 4, { pages_to: null }), short(1, 5, { pages_from: null, pages_to: null }), short(1, 5, { pages_from: 5, pages_to: 4 }),
+      short(1, 4, { reshown: true }), rr(1, 5, 'whole', { pages_from: 1, pages_to: 1 }), short(1, 6, { story_weight: 'turning_point', note: 'the duel turns here' }),
+    ))).toEqual([]);
+  });
+  it('a weight with no reason in words is listed as the second reason, on any row; an empty note is blank text too', () => {
+    const out = shortShowingsUnweighted([pos(1, 3, 6)], series(short(1, 4, { story_weight: 'glimpse' }), rr(1, 5, 'whole', { story_weight: 'main_story', note: '  ' })));
+    expect(out.map((f) => `${f.chapter} ${f.reason} ${f.story_weight}`)).toEqual(['4 weight_without_reason glimpse', '5 weight_without_reason main_story']);
+    expect(shortShowingUnweightedLine(out[1])).toBe('s: ep 1 ch 5 whole (inside): weight main_story and no reason in words (the note is empty) — RULES.md line 21');
+  });
+  it('a fractional chapter, a T24 volume position, another work, an episode with no position, a one-chapter position', () => {
+    const out = shortShowingsUnweighted([pos(1, 3, 6), pos(2, 2, 3, 'Vol 2-3'), pos(4, 8, 8)], series(
+      short(1, 5.5), short(2, 21, { volume: 3 }), short(1, 2, { work: 'side-story' }), short(3, 7), short(4, 8),
+    ));
+    expect(out.map((f) => `${f.episode} ${f.chapter} ${f.where}`)).toEqual(['1 5.5 inside', '1 2 another work', '2 21 at END', '3 7 no position', '4 8 at START and END']);
+  });
+  it('a series with one position and an episode with no rows list nothing; numbers stored as text are numbers', () => {
+    expect(shortShowingsUnweighted([pos(1, 3, 6)], new Map([['s', new Map()]]))).toEqual([]);
+    expect(shortShowingsUnweighted([pos(1, 3, 6)], series(short(1, 3, { pages_from: '4' as unknown as number, pages_to: '5' as unknown as number })))).toHaveLength(1);
+  });
+  it('the census prints it as a queue over the walk\'s own rows', () => {
+    expect(CENSUS_CLASS_KINDS.short_showing_unweighted).toBe('queue');
+    expect(AUDIT).toMatch(/short_showing_unweighted: \[\]/);
+    expect(AUDIT).toMatch(/classes\.short_showing_unweighted\.push\(\.\.\.shortShowingsUnweighted\(walkInput\.anchors, walkInput\.chapterRows\)/);
   });
 });
