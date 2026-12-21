@@ -106,14 +106,17 @@ export function positionlessUnexplained(seriesId: string, suppressed: readonly n
 }
 
 /** the stretches episodes not mapped may hold: between the last mapped row before a run of them and the first after it,
- * above the one's END and below the other's START (its first chapter where no START is stored) */
+ * above the one's END and below the other's START (its first chapter where no START is stored). Where the row after
+ * stores no START and its chapters list is EMPTY (on the rows a list can be: every row a scene, a glimpse or re-shown;
+ * RM78 step 4, the blind check of 2026-12-20), its stored END is the bound: the honest stand-in for a position that
+ * names nothing lower, so the stretch is counted and never dropped by a comparison with nothing (P5) */
 export function unmappedStretches(index: CoverageIndex): { from: number; to: number; episodes: number[]; lo: number; hi: number }[] {
   const out: { from: number; to: number; episodes: number[]; lo: number; hi: number }[] = [];
   for (let k = 1; k < index.rows.length; k++) {
     const a = index.rows[k - 1], b = index.rows[k];
     const episodes = index.unmappedBetween(a.episode, b.episode);
     if (!episodes.length) continue;
-    out.push({ from: a.episode, to: b.episode, episodes, lo: Number(a.chapter), hi: index.startOf(b) ?? rowFacts(b, index).cell[0] });
+    out.push({ from: a.episode, to: b.episode, episodes, lo: Number(a.chapter), hi: index.startOf(b) ?? rowFacts(b, index).cell[0] ?? Number(b.chapter) });
   }
   return out;
 }

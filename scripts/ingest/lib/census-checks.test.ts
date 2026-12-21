@@ -145,8 +145,8 @@ describe('the continue listings (RM58 wave 4b, 2026-12-13)', () => {
     ]);
   });
 
-  // SKIPPED until "fix: a stretch bounded by the stored END" (RM78 step 4; the blind check of 2026-12-20)
-  it.skip('unmappedStretches: a position with no START whose rows leave its chapters list empty is bounded by its stored END, never dropped (P5)', () => {
+  // RM78 step 4; the blind check of 2026-12-20
+  it('unmappedStretches: a position with no START whose rows leave its chapters list empty is bounded by its stored END, never dropped (P5)', () => {
     // ep 4 stores its END alone and its one row is a glimpse of that chapter: its list is empty
     const rows = anchors([[1, 1, 5, '1-5'], [4, null, 20, null], [5, 3, 3, '3']]);
     const glimpse = { chapter: 20, volume: null, work: null, extent: 'partially_adapted', story_weight: 'glimpse', reshown: false, first_episode: null, pages_from: null, pages_to: null };
