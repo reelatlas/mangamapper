@@ -20,7 +20,7 @@ export const RULES: Rule[] = [
     family: 'P',
     title: 'The data cycle, seven steps run in order',
     statement:
-      'All data work runs the seven steps in order — plan (work-list recomputed from disk, wave sized 6–8), research (research-agent subagents under the batch protocol), verify (a different model than authored), rule (Sean decides), apply (/apply-batch), consolidate (/consolidate, deep when a rule changed), capture (route every learning to a durable home). No step is skipped because the work seems small; each step ends by naming the next.',
+      'All data work runs the seven steps in order — plan (work-list recomputed from disk, wave sized 6–8), research (research-agent subagents under the batch protocol), verify (verdict-verifier, an independent read on the model that fits the role), rule (Sean decides), apply (/apply-batch), consolidate (/consolidate, deep when a rule changed), capture (route every learning to a durable home). No step is skipped because the work seems small; each step ends by naming the next.',
     why: 'The skipped step is where drift enters — batch 17 was recovered from a spend-limit kill only because its artifacts and checkpoints existed.',
     ruledBy: 'Sean',
     ruledOn: '2026-08-24',

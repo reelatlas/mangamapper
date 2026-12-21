@@ -346,8 +346,9 @@ Work is tiered by judgment density, not by task type:
 - **Research** (per-series source triangulation) — parallel subagents via the
   `research-agent` definition. Cap concurrency at 6–8 so one limit event
   cannot cost a whole fleet.
-- **Verification** — scripts first. Where a model is needed, prefer a
-  DIFFERENT model than produced the work.
+- **Verification** — scripts first. Where a model is needed, an independent
+  read in a fresh context, on whichever model fits the role best at the time
+  (`R23` as amended 2026-12-21: it need not differ from the author's).
 
 The main session is typically Fable while `research-agent` subagents are
 Opus — the session reviewing agent output already satisfies the cross-model

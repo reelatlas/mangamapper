@@ -288,7 +288,7 @@
 - `R20` Research never index-joins a chart — join on title or date — aka `A-4`, `never index-join`, `title-join rule`, `index-join rule`, `join on title`
 - `R21` Verdict: one JSON per series, exact shape, data not prose — aka `verdict JSON shape`, `one JSON per series`, `verdict deliverable`, `protocol preamble`
 - `R22` Agent scope: one target, read-only, own scratchpad — aka `research-agent contract`, `per-task scratchpad`, `agent is read-only`
-- `R23` Weight-bearing verdicts get cross-model verification — aka `verification tier`, `verify pass`, `verifier on weight-bearing verdicts`, `cross-model verification`, `verify pool`
+- `R23` Weight-bearing verdicts get an independent verification — aka `verification tier`, `verify pass`, `verifier on weight-bearing verdicts`, `cross-model verification`, `verify pool`
 - `R24` Verifier: a skeptic who hunts by damage and reports evidence — aka `verdict-verifier contract`, `verifier hunt order`, `verifier report format`, `skeptic not second author`
 - `R25` Every landed verdict gets a mechanical self-consistency scan — aka `contradiction scan`, `verdict self-consistency`, `summary-vs-rows scan`
 - `R26` Orphaned verdicts get the scan plus one extra look — aka `orphaned-verdict review`, `verification debt`
@@ -3912,11 +3912,11 @@ A research agent researches ONE target and produces ONE verdict. It reads the ba
 - aliases: research-agent contract, per-task scratchpad, agent is read-only
 - see: R21, R12
 
-### R23 · Weight-bearing verdicts get cross-model verification
+### R23 · Weight-bearing verdicts get an independent verification
 
-A verdict that carries unusual weight — a whole-series structure claim, a reorder regime, a repair contradicting stored data, a re-anchor proposal — is run through `verdict-verifier` on a DIFFERENT model than authored it before it is applied. Same-model re-reading does not satisfy this.
+A verdict that carries unusual weight — a whole-series structure claim, a reorder regime, a repair contradicting stored data, a re-anchor proposal — is run through `verdict-verifier` before it is applied: an independent read, in a fresh context that holds none of the author's notes, with the sources fetched again. The verifier runs on whichever model fits the role best at the time; it need not differ from the author's.
 
-*Why:* Models fail differently; the Fable-over-Opus pass caught ranma's aired-number re-anchor (R20) that a same-model second pass had not.
+*Why:* The Fable-over-Opus pass caught ranma's aired-number re-anchor (R20) that a second pass by the author's own model had not. Amended 2026-12-21 (Sean, RM81 wave 3a): the clause that the verifier be another model than the author is removed. The account's limit on one model stopped a wave's verifiers mid-landing, and what had found that wave's faults was the verifier's independence (a fresh context, an adversarial brief, every quote fetched again, the walk run over the proposed rows), not the model's name. Sean: "the verifier can be whatever is the best model for the role, I rather do it that than gate anything that doesn't have a measurable net benefit. If we start running into errors we can adjust logic or rule". The trigger to look again: a fault that reaches the data past a verifier on the author's model, which a second model then catches.
 
 - ruled Sean 2026-08-24 (research-batch skill §5 "Verification tier"; CHUNK1-RECOVERY §7 verifier candidates; CLAUDE.md model policy)
 - layer **process**
@@ -3924,6 +3924,7 @@ A verdict that carries unusual weight — a whole-series structure claim, a reor
 - **audit: none — automation backlog**
 - witnesses: ranma-1-2, sket-dance, a-certain-scientific-railgun, mashle-magic-and-muscles
 - aliases: verification tier, verify pass, verifier on weight-bearing verdicts, cross-model verification, verify pool
+- retired wording (P38): “DIFFERENT model than authored it” · “Same-model re-reading does not satisfy this.”
 - see: R24, R25, R20
 
 ### R24 · Verifier: a skeptic who hunts by damage and reports evidence
@@ -4067,7 +4068,7 @@ A researched correction of a stored note (an anchor's note or continue_note, an 
 
 ### P1 · The data cycle, seven steps run in order
 
-All data work runs the seven steps in order — plan (work-list recomputed from disk, wave sized 6–8), research (research-agent subagents under the batch protocol), verify (a different model than authored), rule (Sean decides), apply (/apply-batch), consolidate (/consolidate, deep when a rule changed), capture (route every learning to a durable home). No step is skipped because the work seems small; each step ends by naming the next.
+All data work runs the seven steps in order — plan (work-list recomputed from disk, wave sized 6–8), research (research-agent subagents under the batch protocol), verify (verdict-verifier, an independent read on the model that fits the role), rule (Sean decides), apply (/apply-batch), consolidate (/consolidate, deep when a rule changed), capture (route every learning to a durable home). No step is skipped because the work seems small; each step ends by naming the next.
 
 *Why:* The skipped step is where drift enters — batch 17 was recovered from a spend-limit kill only because its artifacts and checkpoints existed.
 
