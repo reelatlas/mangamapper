@@ -829,7 +829,7 @@ export async function applyReadFromPlan(o: {
 // function refuses a list with no rows). This is the second, narrow path: a pure plan beside what is stored, a hash, the
 // dry run's count and hash held, one call of empty_episode_chapters (20261219200000), a read-back. The hold: at plan time
 // the episode is typed filler, or the same apply deletes its chapter_anchors position (`deleting`, `series#episode`, as
-// planNoteAppends takes it: A1, A6); its rows are of one writer, never a derivation writer's (P8: afg, afg-continua, mu
+// planNoteCorrections takes it: A1, A6); its rows are of one writer, never a derivation writer's (P8: afg, afg-continua, mu
 // re-derive their own); each emptying carries its `why` and its `ruling` (the file and entry that say so); and the plan
 // holds every row and source it read, by id and every column, so the call removes exactly those or nothing
 

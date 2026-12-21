@@ -70,7 +70,7 @@
 // - the untrue words in ep 61's and ep 109's notes, which w2-package.ts can now correct on a position the plan changes.
 // Left for wave 3: ep 113 (whether 258 p.14, 16-17 is a teaser pulled forward, END 257, and its 240 rows).
 import type { AnnotationCorrection } from '../lib/annotation-research-write';
-import type { NewAnnotation, NoteAppend } from '../lib/anchor-research-write';
+import type { NewAnnotation, NoteCorrection } from '../lib/anchor-research-write';
 import type { Mark, Verdict, W2List, W2Package } from '../research/rm81/w2-package';
 import { makeRows, position, readVerdict, sourcesOf } from '../research/rm81/w2-package';
 
@@ -139,7 +139,7 @@ const CORRECTIONS: AnnotationCorrection[] = [
 ];
 
 // ───────────────────────────── the notes' untrue words ─────────────────────────────
-const NOTES: NoteAppend[] = [
+const NOTES: NoteCorrection[] = [
   { series_id: S, episode: 61, field: 'note', untrue: 'majority holds END at 120', words: "its END is 121: ch 121 p.1-9 (All Might tells Bakugo the truth) close the episode (RM81 wave 2, ask 24: the fandom's episode and chapter pages, programming-cafe, the caption track)", why: `${CALL} (ask 24): the note's END no longer stands`, restsOn: ['chapter'] },
   { series_id: S, episode: 109, field: 'note', untrue: '-> start 225 per the first-full-chapter rule', words: "-> START 224: its ten pages are first shown here (RM81 wave 2, ask 62; a START is read at any size since 2026-12-20)", why: `${CALL} (ask 62): the note's START no longer stands`, restsOn: ['start_chapter'] },
 ];
@@ -181,7 +181,7 @@ export const PACKAGE: W2Package = {
   ],
   annotations: ANNOTATIONS,
   corrections: CORRECTIONS,
-  noteAppends: NOTES,
+  noteCorrections: NOTES,
   lists: [
     list(VA, 18, EP18, { repairs: [18] }),
     list(VA, 21, EP21, { repairs: [21] }),

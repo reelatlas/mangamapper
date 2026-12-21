@@ -3964,9 +3964,9 @@ A researched correction of a stored note (an anchor's note or continue_note, an 
 
 - ruled Sean 2026-12-20 (docs/restructure/2026-12-19-rm81/briefs/builder-replace-untrue.md (RM81 wave 1; my ruling of 2026-12-20))
 - layer **writer**
-- enforced: [lib/anchor-research-write.ts#replacementOf](../scripts/ingest/lib/anchor-research-write.ts) · [lib/anchor-research-write.ts#planNoteAppends](../scripts/ingest/lib/anchor-research-write.ts) · [lib/annotation-research-write.ts#planAnnotationCorrections](../scripts/ingest/lib/annotation-research-write.ts) · [.claude/skills/apply-batch/SKILL.md#A CORRECTION of stored words is never a whole-note write](../.claude/skills/apply-batch/SKILL.md)
+- enforced: [lib/anchor-research-write.ts#replacementOf](../scripts/ingest/lib/anchor-research-write.ts) · [lib/anchor-research-write.ts#planNoteCorrections](../scripts/ingest/lib/anchor-research-write.ts) · [lib/annotation-research-write.ts#planAnnotationCorrections](../scripts/ingest/lib/annotation-research-write.ts) · [.claude/skills/apply-batch/SKILL.md#A CORRECTION of stored words is never a whole-note write](../.claude/skills/apply-batch/SKILL.md)
 - **audit: none — automation backlog**
-- witnesses: planNoteAppends › R33: a note of several rulings' clauses keeps every other clause, word for word, planAnnotationCorrections › R33: untrue found twice is refused, naming the count
+- witnesses: planNoteCorrections › R33: a note of several rulings' clauses keeps every other clause, word for word, planAnnotationCorrections › R33: untrue found twice is refused, naming the count
 - aliases: a correction replaces the words evidence invalidates, untrue words replaced in place, replacementOf, RM81 replace untrue
 - see: R25, P2, P27
 
