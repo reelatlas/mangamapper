@@ -245,6 +245,20 @@ its database client is the read-only one (it sets `INGEST_DRY_RUN=1` before
 `lib/db.ts` loads). The session runs it before any hand-set point is
 released, and again after any change to the walk or the note.
 
+On my yes of 2026-12-20 to that dry run's call 3, an event entry of the HEAL
+roster releases the hand-set points that equal the rule (`RULES.md` line 12):
+`release-hand-continues.ts` writes every `equal` row, and only those, what the
+coverage healer writes once it is released (the walk's value, kind and note
+with `continue_source` `healer`, or all four cleared where the walk stores
+nothing; `lib/continue-release.ts#planHandContinueRelease`), one
+compare-and-set update a row through `lib/continues.ts#updateContinue` (the
+one update of a stored continue, which the healer and the ruling applies use
+too). A row changed since the read is refused and reported, never overwritten;
+the rows that differ, stand by a ruling or are not walked are listed as left
+and never touched (`C7`). `--dry-run` prints every release, stored value first,
+every row left and the apply line; `--apply --expect-rows N --expect-plan H`
+writes them, then reads again and plans once more: 0 is the proof it converged.
+
 Research batches since batch 18 apply through the standing ruling maps and
 `npm run heal` — there is no `apply-research-batch-N.ts` any more
 (each batch's own `research/batch<N>/validate.ts` is its landing gate, batch
