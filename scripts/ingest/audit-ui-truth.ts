@@ -30,9 +30,9 @@ import { orphanRecords } from './lib/row-presence';
 import { STANDING_ANNOTATIONS } from './lib/rulings/standing-annotations';
 import { AIR_DATE_OVERRIDES } from './lib/rulings/air-dates';
 import { EPISODE_TITLE_OVERRIDES } from './lib/rulings/episode-titles';
-import { continueUnprovenanced, curatedOverwritten, displayTotal, isCuratedContinue } from './lib/continues';
-import { buildCoverage, curatedListedOffWalk, healerLeftoverOffWalk, healerRowSettled, walkContinue, type CoverageAnchor, type CoverageAnnotation } from './lib/coverage';
-import { sourceKindOf } from './lib/rulings/source-kinds';
+import { continueUnprovenanced, curatedOverwritten, displayTotal, isCuratedContinue, walkFromInput, walkKey } from './lib/continues';
+import { curatedListedOffWalk, healerLeftoverOffWalk, healerRowSettled, type CoverageAnchor, type CoverageAnnotation } from './lib/coverage';
+import { readWalkInput } from './lib/walk-input';
 import { isDerivationWriter } from './lib/episode-chapters';
 import { MU_PIN_WITHHELD_NOTE } from './lib/mu-frontier';
 import { STUCK_AFTER_MS } from './lib/anilist-refresh';
@@ -765,13 +765,12 @@ async function main() {
     // and reason are printed beside the stored ones. C3's skip-on-arrival check is retired with C3 (2026-12-13): the
     // point never sits below chapters the same episode lists.
     {
-      const annos = await selectAll<CoverageAnnotation & { series_id: string }>('episode_annotations', 'series_id, episode, kind, chapters');
+      // C2: the walk's one reader (lib/walk-input.ts) and its one build (lib/continues.ts#walkFromInput), in the audit's
+      // scope (every series not loose), A44's suppressed rows passed (RM78 step 4 piece 1)
+      const walkInput = await readWalkInput(selectAll, null);
+      const { walks, indexes } = walkFromInput(walkInput, 'audit');
       const annBy = new Map<string, CoverageAnnotation[]>();
-      for (const a of annos) annBy.set(a.series_id, [...(annBy.get(a.series_id) ?? []), a]);
-      const tOf = new Map<string, string>(episodes.map((e) => [`${e.series_id}#${e.number}`, e.type]));
-      const looseIds = new Set(series.filter((s: any) => s.mapping_mode === 'loose').map((s: any) => s.id));
-      const statusOf = new Map(series.map((s: any) => [s.id, s.status]));
-      const unitOf = new Map(series.map((s: any) => [s.id, sourceKindOf(s.source_type)?.unit === 'volume' ? 'vol' : 'ch']));
+      for (const a of walkInput.annotations) annBy.set(a.series_id, [...(annBy.get(a.series_id) ?? []), a]);
       // RM58 wave 4b (2026-12-13; lib/census-checks.ts): A44's display needs a note on every position-less row
       for (const [sid, eps] of Object.entries(ANCHOR_SUPPRESSED)) classes.positionless_unexplained.push(...positionlessUnexplained(sid, eps, annBy.get(sid) ?? []));
       // C2 (amended 2026-12-16; lib/census-checks.ts): the walk's reading of each sentence against its readings' rows
@@ -779,20 +778,23 @@ async function main() {
       const readingsBy = new Map<string, ReadingRow[]>();
       for (const r of readingRows) readingsBy.set(r.series_id, [...(readingsBy.get(r.series_id) ?? []), r]);
       for (const [sid, rs] of [...readingsBy].sort(([x], [y]) => x.localeCompare(y))) classes.walk_touch_offrows.push(...walkTouchOffRows(sid, bySeries.get(sid) ?? [], rs));
-      for (const [sid, list] of bySeries) {
-        if (looseIds.has(sid)) {
+      const anchorsOf = new Map<string, CoverageAnchor[]>();
+      for (const a of walkInput.anchors) anchorsOf.set(a.series_id, [...(anchorsOf.get(a.series_id) ?? []), a]);
+      for (const s of walkInput.series) {
+        const sid = s.id;
+        if (s.mapping_mode === 'loose') {
           // C7 where no walk is made (lib/coverage.ts#healerLeftoverOffWalk): a healer value left on a loose series is the healer's to clear
-          for (const row of list as CoverageAnchor[]) if (healerLeftoverOffWalk(row)) classes.continue_offwalk_healer.push(`${sid}: ep ${row.episode}→ch${row.chapter} healer continue ${row.continue_chapter ?? '(none)'} [${row.continue_kind ?? 'no kind'}] on a loose series, which is not walked — run heal-coverage-continues`);
+          for (const row of anchorsOf.get(sid) ?? []) if (healerLeftoverOffWalk(row)) classes.continue_offwalk_healer.push(`${sid}: ep ${row.episode}→ch${row.chapter} healer continue ${row.continue_chapter ?? '(none)'} [${row.continue_kind ?? 'no kind'}] on a loose series, which is not walked — run heal-coverage-continues`);
           continue;
         }
-        const index = buildCoverage(list as CoverageAnchor[], annBy.get(sid) ?? [], (n) => tOf.get(`${sid}#${n}`), { suppressed: ANCHOR_SUPPRESSED[sid] ?? [] });
+        const index = indexes.get(sid);
+        if (!index) continue; // no position on the series
         // RM58 wave 4b (2026-12-13; lib/census-checks.ts): what the continue rules cannot settle from the rows we hold
         classes.continue_behind_unmapped.push(...continueBehindUnmapped(sid, index));
         classes.jump_across_unmapped.push(...jumpsAcrossUnmapped(sid, index));
         classes.second_showing_unexplained.push(...secondShowingsUnexplained(sid, index, annBy.get(sid) ?? []));
-        const last = index.rows[index.rows.length - 1];
         for (const row of index.rows) {
-          const w = walkContinue(row, index, { finale: statusOf.get(sid) === 'finished' && row === last, unit: unitOf.get(sid) as 'ch' | 'vol' });
+          const w = walks.get(walkKey(sid, row.episode))!;
           const curated = isCuratedContinue(row) || row.continue_source === 'source';
           if (curated) {
             const notes: string[] = [];
