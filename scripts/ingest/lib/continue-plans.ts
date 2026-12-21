@@ -182,6 +182,16 @@ export type ReleasePlan = {
   };
 };
 
+/** the words a reason a row was not walked is said in: the dry run's page and the census read these (RM78 step 4
+ * piece 5, moved here from lib/dry-continues.ts so the two say it in one set of words) */
+export const NOT_WALKED_WORDS: Readonly<Record<NotWalkedWhy, string>> = {
+  no_series_row: 'no series row', series_loose: 'a loose series (A40)', mapping_mode_empty: 'mapping mode empty',
+  no_instrument: 'no instrument (T25)', a44_suppressed: 'position-less by A44', no_end: 'no END stored',
+  not_canon_or_mixed: 'not a canon or mixed episode', unknown: 'the walk made none; the reason is not known',
+};
+/** the words the ruling a hand-set point stands by is said in */
+export const RULING_WORDS: Readonly<Record<NonNullable<ReleaseRow['ruling']>, string>> = { 'named-c1': 'a named C1', 'finale-above-unknown': 'a finale above an unknown', ruled: 'ruled in CURATED_CONTINUES' };
+
 const numOrNull = (v: unknown): number | null => (v == null || !Number.isFinite(Number(v)) ? null : Number(v));
 /** series ids by code point, then episode: the one order every report row is in (no locale) */
 export const byPosition = (a: { series_id: string; episode: number }, b: { series_id: string; episode: number }): number =>
