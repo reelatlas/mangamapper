@@ -3,7 +3,7 @@
 // reader pages through lib/paged-read.ts#walkPages with the table's key (tableKey), as lib/db.ts#selectAll does, so a
 // table it may not page, a short walk and a key read twice are refused here as there. No clock, no database.
 import { describe, expect, it } from 'vitest';
-import { groupChapterRows, readWalkInput, WALK_CHAPTER_ROW_COLUMNS, type WalkChapterRow } from './walk-input';
+import { groupChapterRows, readWalkInput, saveWalkInput, savedWalkInput, WALK_CHAPTER_ROW_COLUMNS, type WalkChapterRow } from './walk-input';
 import { EPISODE_CHAPTER_COLUMNS } from './episode-chapters';
 import { tableKey, walkPages } from './paged-read';
 import { readContinueRulingInput, walkFromInput, walkSeries } from './continues';
@@ -138,6 +138,19 @@ describe('the walk built on the input (walkFromInput, readContinueRulingInput)',
     expect(fromRows.finishedAt(3, 2)).toBe(false); // shown once, as a part
     expect(fromSentence.rowsOf(fromSentence.rows[1])).toBeNull();
     expect(fromSentence.finishedAt(3, 2)).toBe(true); // a bare listing
+  });
+  it('a saved input walks as the input read: through JSON and back, every walk the same, the rows\' two free-text columns left out', async () => {
+    const t = tables();
+    (t.episode_chapters[0] as Row).note = 'a note of the row';
+    (t.episode_chapters[0] as Row).verdict = 'batch/verdict.json';
+    const input = await readWalkInput(fakeReader(t).read, null);
+    const saved = JSON.parse(JSON.stringify(saveWalkInput(input))) as ReturnType<typeof saveWalkInput>;
+    expect(saved.chapter_rows.map((r) => r.id).sort()).toEqual([3, 4, 5, 6, 8]); // the film's row (7) is not the walk's
+    expect(saved.chapter_rows.every((r) => !('note' in r) && !('verdict' in r))).toBe(true);
+    expect(Object.keys(saved.chapter_rows[0]).sort()).toEqual(WALK_CHAPTER_ROW_COLUMNS.filter((c) => c !== 'note' && c !== 'verdict').sort());
+    const back = savedWalkInput(saved);
+    expect([...back.chapterRows.get(A)!.get(2)!.map((r) => [r.seq, r.chapter, r.extent])]).toEqual([[1, 3, 'partially_adapted'], [2, 4, 'whole']]);
+    for (const scope of ['healer', 'audit'] as const) expect([...walkFromInput(back, scope).walks]).toEqual([...walkFromInput(input, scope).walks]);
   });
   it('readContinueRulingInput returns its shape as before, gaining the rows', async () => {
     const { read, calls } = fakeReader(tables());
