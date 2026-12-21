@@ -813,4 +813,27 @@ export const RULES: Rule[] = [
     status: 'live',
     see: ['P20', 'P32', 'P33', 'P40'],
   },
+  {
+    id: 'P43',
+    aliases: ['no hand values', 'the work pauses and the rule is looked at first', 'where a hand value seems needed', 'RULES line 24'],
+    family: 'P',
+    title: 'No hand values: the rule is looked at first',
+    statement:
+      'Where a hand value seems needed, or two rules or two stored facts disagree, the work pauses and the rule is looked at first: a rule that captures the case, an adjustment to a rule, or a named exception that Sean grants. A hand-set value that differs from its rule is never overwritten and never released: the row or the rule is put right.',
+    why: '877 continue points were set by hand; at the dry run of 2026-12-20, 831 equaled the rule and were released, and 29 differed. The same day, an annotation and a row disagreed on 498 chapters and the rows alone moved 78 continue points, 57 past a chapter research had called partly adapted: the rule was looked at before anything was written.',
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-20',
+    origin: 'docs/restructure/2026-12-20-rm78-step4/RULES.md lines 12 and 24 (my rulings of 2026-12-20, the workshop\'s rounds: RECORD.md beside it); built 2026-12-20, RM78 step 4',
+    enforcement: [
+      { path: 'docs/restructure/2026-12-20-rm78-step4/RULES.md' },
+      { path: 'scripts/ingest/lib/continue-release.ts', symbol: 'planHandContinueRelease' },
+      { path: 'scripts/ingest/lib/census-checks.ts', symbol: 'continueHandSet' },
+      { path: 'scripts/ingest/lib/census-checks.ts', symbol: 'annotationsAgainstRows' },
+    ],
+    layer: 'process',
+    auditClass: ['continue_hand_set', 'annotation_against_row'],
+    witnesses: ['fist-of-the-north-star', 'd-gray-man'],
+    status: 'live',
+    see: ['P9', 'P10', 'C7', 'C2'],
+  },
 ];

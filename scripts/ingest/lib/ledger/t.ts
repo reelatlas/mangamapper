@@ -770,4 +770,26 @@ export const RULES: Rule[] = [
     status: 'live',
     see: ['T22', 'T25', 'G41', 'P8', 'P6'],
   },
+  {
+    id: 'T33',
+    aliases: ['a short showing carries its weight', 'short_showing_unweighted', 'weight with the reason in words', 'RULES line 21'],
+    family: 'T',
+    title: 'Every short first showing carries its weight and its reason',
+    statement:
+      'Every short first showing, a part or a moved scene of one or two pages, carries its story weight (turning point, carries the story, glimpse) on its row, with the reason in words in the row\'s note. A weight with no reason, and a short showing with no weight, are listed for research.',
+    why: 'Whether a piece of one or two pages sets an edge rests on its weight, never on its size (A10, A47, T28 as amended 2026-12-20): Demon Slayer 31, 32 and 45 ended a chapter back on a glimpse. At the build 6 rows held a weight and 258 short showings held none.',
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-20',
+    origin: 'docs/restructure/2026-12-20-rm78-step4/RULES.md line 21 (my rulings of 2026-12-20, the workshop\'s rounds: RECORD.md beside it); built 2026-12-20, RM78 step 4',
+    enforcement: [
+      { path: 'scripts/ingest/lib/census-checks.ts', symbol: 'shortShowingsUnweighted' },
+      { path: 'scripts/ingest/audit-ui-truth.ts', symbol: 'short_showing_unweighted' },
+      { path: 'scripts/ingest/lib/episode-chapters.ts', symbol: 'EPISODE_CHAPTER_STORY_WEIGHTS' },
+    ],
+    layer: 'writer',
+    auditClass: ['short_showing_unweighted'],
+    witnesses: ['demon-slayer-kimetsu-no-yaiba'],
+    status: 'live',
+    see: ['T28', 'A10', 'A47'],
+  },
 ];
