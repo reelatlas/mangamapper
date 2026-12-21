@@ -524,9 +524,8 @@ export const RULES: Rule[] = [
     ruledOn: '2026-08-23',
     origin: 'data-pipeline §10 "LN instrument ruling"; §12.16 / §12.23 Q3; apply-research-batch-7.ts comment',
     enforcement: [
-      { path: 'scripts/ingest/lib/sliver.ts', symbol: 'volumeUnit' },
-      { path: 'scripts/ingest/lib/sliver.ts', symbol: 'sliverStart' },
-      { path: 'scripts/ingest/lib/sliver.ts', symbol: 'sliverEnd' },
+      { path: 'scripts/ingest/lib/list-segments.ts', symbol: 'volumeUnit' },
+      { path: 'scripts/ingest/lib/episode-edges.ts', symbol: 'edgeRowsOf' },
       { path: 'scripts/ingest/lib/rulings/chapter-spaces.ts' },
       { path: 'scripts/ingest/lib/rulings/applied/batch-24.ts' },
     ],

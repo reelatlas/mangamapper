@@ -3,7 +3,11 @@
 // so the census (start_off_rows, end_off_rows) reads the difference as ruled, never stale (P5). The one ground today is
 // evidence, not size: a share that only one source credits is a row of the list and not yet a first showing two sources
 // agree on (my ruling of 2026-09-03, R3 before A47: "a tail's existence needs two sources before its size is a
-// question"). An entry whose stored edge is no longer its value is listed (P24): re-rule or retire it.
+// question"). What the code does today: a hold only keeps its edge off the census's queue (lib/census-checks.ts
+// #edgesOffRows, while the stored edge equals the hold's value) and off the edge repair's moves. An entry whose stored
+// edge is no longer its value is NOT listed (P24 asks it): no census class or ruling-orphan map reads these entries
+// (lib/ruling-orphans.ts#ROW_KEYED_MAPS holds none), so that listing is not built; until it is, re-rule or retire an
+// entry by hand when its edge moves.
 import { type RulingEntry } from './types';
 
 export type EdgeHold = { episode: number; edge: 'start' | 'end'; value: number; rows_say: number };

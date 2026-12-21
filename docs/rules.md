@@ -1443,7 +1443,7 @@ Light-novel-sourced series (source_type light_novel — the 86 / Re:Zero class) 
 
 - ruled Sean 2026-08-23 (data-pipeline §10 "LN instrument ruling"; §12.16 / §12.23 Q3; apply-research-batch-7.ts comment)
 - layer **both**
-- enforced: [lib/sliver.ts#volumeUnit](../scripts/ingest/lib/sliver.ts) · [lib/sliver.ts#sliverStart](../scripts/ingest/lib/sliver.ts) · [lib/sliver.ts#sliverEnd](../scripts/ingest/lib/sliver.ts) · [lib/rulings/chapter-spaces.ts](../scripts/ingest/lib/rulings/chapter-spaces.ts) · [lib/rulings/applied/batch-24.ts](../scripts/ingest/lib/rulings/applied/batch-24.ts)
+- enforced: [lib/list-segments.ts#volumeUnit](../scripts/ingest/lib/list-segments.ts) · [lib/episode-edges.ts#edgeRowsOf](../scripts/ingest/lib/episode-edges.ts) · [lib/rulings/chapter-spaces.ts](../scripts/ingest/lib/rulings/chapter-spaces.ts) · [lib/rulings/applied/batch-24.ts](../scripts/ingest/lib/rulings/applied/batch-24.ts)
 - audit: `start_off_rows`, `end_off_rows`
 - witnesses: re-zero-starting-life-in-another-world, 86-eighty-six, sword-art-online, overlord
 - aliases: LN instrument ruling, LN class, light-novel instrument, Queue 3 LN ruling, LN volume-space instrument
