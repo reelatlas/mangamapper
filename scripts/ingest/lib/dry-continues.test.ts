@@ -6,15 +6,19 @@ import { walkFromInput } from './continues';
 import { planContinueReleases, planHealerContinues, type ContinueCols } from './continue-plans';
 import { dryContinuesPlan, dryContinuesReport, dryContinuesSummary, DRY_CONTINUES_OUT, healerMoves, readDryContinuesArgs, REPORT_ROWS } from './dry-continues';
 import { groupChapterRows, type WalkAnchor, type WalkChapterRow, type WalkInput, type WalkSeriesRow } from './walk-input';
-import { neighborsShareWholeOf } from './census-checks';
+import { annotationsAgainstRows, neighborsShareWholeOf } from './census-checks';
 
 type Cont = Partial<Pick<WalkAnchor, 'continue_chapter' | 'continue_kind' | 'continue_note' | 'continue_source'>>;
 const anchor = (series_id: string, episode: number, start: number, chapter: number, list: string, c: Cont = {}): WalkAnchor =>
   ({ series_id, episode, chapter, start_chapter: start, chapters_adapted: list, continue_chapter: null, continue_kind: null, continue_note: null, continue_source: null, source: 'manual', ...c });
 const seriesRow = (id: string, o: Partial<WalkSeriesRow> = {}): WalkSeriesRow => ({ id, status: 'releasing', mapping_mode: 'chapter', source_type: 'manga', total_chapters: null, latest_known_chapters: null, ...o });
+const lists = (input: WalkInput, walked: ReturnType<typeof walkFromInput>) => ({
+  neighbors_share_whole: neighborsShareWholeOf(walked.indexes, input.chapterRows),
+  annotation_against_row: annotationsAgainstRows(input.anchors, input.annotations, input.chapterRows),
+});
 const report = (input: WalkInput, scope: string[] | null = null) => {
   const walked = walkFromInput(input, 'healer');
-  return dryContinuesPlan(planHealerContinues(input, walked), planContinueReleases(input, walked), scope, neighborsShareWholeOf(walked.indexes, input.chapterRows));
+  return dryContinuesPlan(planHealerContinues(input, walked), planContinueReleases(input, walked), scope, lists(input, walked));
 };
 
 // b: ep 3's END 9 is open (ep 4 starts on it); a: three hand-set points and a healer value the walk does not store
@@ -43,7 +47,7 @@ describe('dryContinuesPlan: the healer\'s writes and every hand-set point, sorte
   it('the counts', () => {
     expect(plan.counts).toEqual({
       hand_set: 3, equal: 1, equal_note_changes: 1, equal_kind_changes: 1, equal_value_cleared: 1, differs: 1, stands_by_ruling: 0, not_walked: 1, hand_set_without_value: 0,
-      healer_values_move: 1, healer_kinds_move: 1, healer_notes_move: 1, cleared: 2, cleared_not_walked: 1, gains: 0, restamped: 0, neighbors_share_whole: 0,
+      healer_values_move: 1, healer_kinds_move: 1, healer_notes_move: 1, cleared: 2, cleared_not_walked: 1, gains: 0, restamped: 0, neighbors_share_whole: 0, annotation_against_row: 0, annotation_against_row_at_end: 0,
     });
   });
   it('the hash is twelve hex digits and moves with the plan, never with the order rows were read in', () => {
@@ -76,7 +80,7 @@ describe('dryContinuesReport: the two files', () => {
   it('the page: the counts first, then each kind as a table; a pipe in a note is escaped', () => {
     expect(md.split('\n').slice(0, 12)).toEqual([
       '# Continue points and notes that would move', '',
-      'The dry run of RM78 step 4 piece 6: every continue point and note the coverage healer would write, every hand-set point read against the rule (`RULES.md` line 12), and every row a rule would put right where two neighboring episodes share a chapter (line 22). Nothing was written to the database.', '',
+      'The dry run of RM78 step 4 piece 6: every continue point and note the coverage healer would write, every hand-set point read against the rule (`RULES.md` line 12), every row a rule would put right where two neighboring episodes share a chapter (line 22), and every chapter an annotation and its row disagree on (T28). Nothing was written to the database.', '',
       `- Plan: \`${plan.hash}\``, '- Scope: every series', '- Made by: `scripts/ingest/dry-continues.ts`; every row is in `dry-continues.json`', '',
       '## Counts', '', '| What | Rows |', '|---|---|',
     ]);
@@ -168,12 +172,12 @@ describe('the rows a rule would put right (RULES.md line 22, 2026-12-20; RM78 st
     expect(dryContinuesReport(report(shared))).toEqual({ json, md });
     const reread = { ...shared, chapterRows: groupChapterRows([...[...shared.chapterRows.values()].flatMap((m) => [...m.values()].flat())].reverse()) };
     expect(report(reread).hash).toBe(plan.hash);
-    expect(dryContinuesPlan(planHealerContinues(shared, walkFromInput(shared)), planContinueReleases(shared, walkFromInput(shared)), null, [...plan.neighbors_share_whole].reverse())).toEqual(plan);
+    expect(dryContinuesPlan(planHealerContinues(shared, walkFromInput(shared)), planContinueReleases(shared, walkFromInput(shared)), null, { neighbors_share_whole: [...plan.neighbors_share_whole].reverse(), annotation_against_row: [] })).toEqual(plan);
     const parted = { ...shared, chapterRows: groupChapterRows([...shared.chapterRows.get('d-series')!.values()].flat().map((r) => (r.episode === 2 ? { ...r, extent: 'partially_adapted' as const } : r)).concat([...shared.chapterRows.get('e-series')!.values()].flat())) };
     expect(report(parted).hash).not.toBe(plan.hash);
     expect(report(parted).counts.neighbors_share_whole).toBe(2);
     const walked = walkFromInput(shared);
-    const without = dryContinuesPlan(planHealerContinues(shared, walked), planContinueReleases(shared, walked), null, plan.neighbors_share_whole.slice(1));
+    const without = dryContinuesPlan(planHealerContinues(shared, walked), planContinueReleases(shared, walked), null, { neighbors_share_whole: plan.neighbors_share_whole.slice(1), annotation_against_row: [] });
     expect([without.healer, without.release]).toEqual([plan.healer, plan.release]);
     expect(without.hash).not.toBe(plan.hash); // the rows of line 22 alone move the hash
   });
@@ -181,9 +185,48 @@ describe('the rows a rule would put right (RULES.md line 22, 2026-12-20; RM78 st
     const n = REPORT_ROWS + 3;
     const many = { ...plan.neighbors_share_whole[0] };
     const rows = Array.from({ length: n }, (_, i) => ({ ...many, series_id: 'm', episode: i + 1 }));
-    const p = dryContinuesPlan(planHealerContinues(fixture, walkFromInput(fixture)), planContinueReleases(fixture, walkFromInput(fixture)), null, rows);
+    const p = dryContinuesPlan(planHealerContinues(fixture, walkFromInput(fixture)), planContinueReleases(fixture, walkFromInput(fixture)), null, { neighbors_share_whole: rows, annotation_against_row: [] });
     const page = dryContinuesReport(p).md.split('## Rows a rule would put right (line 22)')[1];
     expect(page.split('\n').filter((l) => l.startsWith('| m |'))).toHaveLength(REPORT_ROWS);
     expect(page).toContain('3 more in `dry-continues.json`.');
+  });
+});
+
+describe('where an annotation and a row disagree (T28, 2026-12-20; RM78 step 4 piece 5)', () => {
+  let id = 1000;
+  const chapterRow = (series_id: string, episode: number, chapter: number, extent: WalkChapterRow['extent'], certainty: WalkChapterRow['certainty'] = 'researched'): WalkChapterRow =>
+    ({ id: ++id, series_id, episode, watch_position: null, seq: chapter, work: null, volume: null, chapter, extent, pages_from: null, pages_to: null, reshown: false, first_episode: null, note: null, written_by: 'manual', source_kind: null, certainty, verdict: null, story_weight: null, placement: null });
+  // g: ep 1's END 5 is annotated partial and its row says whole; ep 2 is annotated abridged over 7, its row a part
+  const input: WalkInput = {
+    ...fixture,
+    series: [...fixture.series, seriesRow('g-series')],
+    anchors: [...fixture.anchors, anchor('g-series', 1, 1, 5, '1-5'), anchor('g-series', 2, 6, 8, '6-8')],
+    annotations: [{ series_id: 'g-series', episode: 2, kind: 'abridged', chapters: '7' }, { series_id: 'g-series', episode: 1, kind: 'partial', chapters: '5' }],
+    chapterRows: groupChapterRows([chapterRow('g-series', 1, 4, 'whole'), chapterRow('g-series', 1, 5, 'whole', 'worked_out'), chapterRow('g-series', 2, 6, 'whole'), chapterRow('g-series', 2, 7, 'partially_adapted'), chapterRow('g-series', 2, 8, 'whole')]),
+  };
+  const plan = report(input);
+  const { json, md } = dryContinuesReport(plan);
+  it('the rows, from the census\'s own function on the dry run\'s input, sorted; the count and how many at an END', () => {
+    expect(plan.annotation_against_row.map((r) => `${r.series_id} ${r.episode} ch ${r.chapter} ${r.annotation} ${r.says} ${r.where}`)).toEqual(['g-series 1 ch 5 partial whole at END', 'g-series 2 ch 7 abridged a part inside']);
+    expect([plan.counts.annotation_against_row, plan.counts.annotation_against_row_at_end]).toEqual([2, 1]);
+    expect(JSON.parse(json).annotation_against_row).toHaveLength(2);
+  });
+  it('the page: two count rows and its own section, after line 22\'s', () => {
+    expect(md).toContain('| Where an annotation and a row disagree (T28) | 2 |\n| Of them, at the END | 1 |');
+    const section = md.split('## Where an annotation and a row disagree (2)\n\n')[1];
+    expect(section.split('\n').slice(0, 6)).toEqual([
+      'At the END: 1.', '', '| Series | Episode | Chapter | Where | The annotation | The row |', '|---|---|---|---|---|---|',
+      '| g-series | 1 | 5 | at END | partial | whole (whole, worked_out) |', '| g-series | 2 | 7 | inside | abridged | a part (partially_adapted, researched) |',
+    ]);
+    expect(md.indexOf('## Rows a rule would put right (line 22)')).toBeLessThan(md.indexOf('## Where an annotation and a row disagree'));
+    expect(dryContinuesSummary(plan)[3]).toBe('  T28: 2 chapters an annotation and its row disagree on (1 at the END)');
+    expect(dryContinuesReport(report(fixture)).md).toContain('## Where an annotation and a row disagree (0)\n\nNone.');
+  });
+  it('the same bytes on a second run and from annotations read in another order; the rows alone move the hash', () => {
+    expect(dryContinuesReport(report({ ...input, annotations: [...input.annotations].reverse() }))).toEqual({ json, md });
+    const walked = walkFromInput(input);
+    const without = dryContinuesPlan(planHealerContinues(input, walked), planContinueReleases(input, walked), null, { ...lists(input, walked), annotation_against_row: plan.annotation_against_row.slice(1) });
+    expect([without.healer, without.release, without.neighbors_share_whole]).toEqual([plan.healer, plan.release, plan.neighbors_share_whole]);
+    expect(without.hash).not.toBe(plan.hash);
   });
 });

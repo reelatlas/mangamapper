@@ -4,7 +4,8 @@
 // (lib/continues.ts#walkFromInput), plans what the coverage healer would write (lib/continue-plans.ts#planHealerContinues,
 // the plan heal-coverage-continues.ts executes) and sorts every hand-set point against the rule
 // (planContinueReleases), lists the rows a rule would put right by RULES.md line 22 (lib/census-checks.ts#
-// neighborsShareWholeOf, RM78 step 4 piece 5), and writes two files (lib/dry-continues.ts#dryContinuesReport): dry-continues.json, every
+// neighborsShareWholeOf, RM78 step 4 piece 5) and where an annotation and its row disagree (annotationsAgainstRows,
+// T28), and writes two files (lib/dry-continues.ts#dryContinuesReport): dry-continues.json, every
 // row, and dry-continues.md, the counts and the first 40 rows of each kind. It writes nothing to the database, ever:
 // it has no apply mode, a flag it does not know is refused by name, and its client is lib/db.ts's read-only one
 // (INGEST_DRY_RUN=1 is set before lib/db.ts loads, so a write would be refused at the client, RM67). A read that fails
@@ -16,7 +17,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { DRY_RUN_ENV } from './lib/dry-run';
 import { walkFromInput } from './lib/continues';
-import { neighborsShareWholeOf } from './lib/census-checks';
+import { annotationsAgainstRows, neighborsShareWholeOf } from './lib/census-checks';
 import { planContinueReleases, planHealerContinues } from './lib/continue-plans';
 import { dryContinuesPlan, dryContinuesReport, dryContinuesSummary, readDryContinuesArgs } from './lib/dry-continues';
 import { readWalkInput } from './lib/walk-input';
@@ -32,7 +33,10 @@ async function main() {
   const input = await readWalkInput(selectAll, args.series);
   if (args.series) for (const id of args.series) if (!input.series.some((s) => s.id === id)) console.error(`${NAME} ${id}: no such series`);
   const walked = walkFromInput(input, 'healer');
-  const plan = dryContinuesPlan(planHealerContinues(input, walked), planContinueReleases(input, walked), args.series, neighborsShareWholeOf(walked.indexes, input.chapterRows));
+  const plan = dryContinuesPlan(planHealerContinues(input, walked), planContinueReleases(input, walked), args.series, {
+    neighbors_share_whole: neighborsShareWholeOf(walked.indexes, input.chapterRows),
+    annotation_against_row: annotationsAgainstRows(input.anchors, input.annotations, input.chapterRows),
+  });
   const { json, md } = dryContinuesReport(plan);
   mkdirSync(args.out, { recursive: true });
   writeFileSync(join(args.out, 'dry-continues.json'), json);
