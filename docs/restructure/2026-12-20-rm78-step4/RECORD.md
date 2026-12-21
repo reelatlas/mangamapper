@@ -74,7 +74,7 @@ Resume: the build (step 3) on my go to its plan card (the section "Step 3, the b
 | 6. Demon Slayer 32's two pages | Keep them a glimpse. The other choice: a part, END back to 64 | my yes (round 4; confirmed after the read-back) |
 
 
-## Step 3, the build: its plan card (put to me 2026-12-20, the thirteenth sitting; awaiting my go)
+## Step 3, the build: its plan card (put to me 2026-12-20, the thirteenth sitting; my go the same day: "3 yes looks good and ready to porceed as you recommend")
 
 What the code holds today, from a read-only survey of it (`build/SURVEY.md`, every claim with its file and line; one
 figure read from the database the same day: 877 continue points are `continue_source = 'manual'`, 3,143 `healer`,
@@ -112,5 +112,5 @@ checker before the list comes to me; two rules disagreeing on a case pauses the 
 
 | my call | the recommendation first, then the other choice | where it stands |
 |---|---|---|
-| 12. The column's words. What exists: the label "Out of order", stored today only as an episode's `rearranged` annotation; my ruling's words were "in order or out of place" | One name for one idea: the column is `placement`, its values `in_order` and `out_of_order` under the label that exists, empty where no one has read it yet. The other choice: `out_of_place`, a second label beside "Out of order" | open, mine |
-| 13. The screen | The build changes the stored data and the notes; the opened row that shows an episode's chapters, continue point and note is a piece of its own after the dry run, a mock first. The other choice: the build draws them in the same piece | open, mine |
+| 12. The column's words. What exists: the label "Out of order", stored today only as an episode's `rearranged` annotation; my ruling's words were "in order or out of place" | One name for one idea: the column is `placement`, its values `in_order` and `out_of_order` under the label that exists, empty where no one has read it yet. The other choice: `out_of_place`, a second label beside "Out of order" | RULED 2026-12-20, the recommendation (my words: "for the calls 1 yes as recommended") |
+| 13. The screen | The build changes the stored data and the notes; the opened row that shows an episode's chapters, continue point and note is a piece of its own after the dry run, a mock first. The other choice: the build draws them in the same piece | RULED 2026-12-20, the recommendation ("2 yes as you recommend") |

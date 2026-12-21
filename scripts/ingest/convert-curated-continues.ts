@@ -16,9 +16,9 @@
 // are kept); continue_source stays 'manual' (the ruling converts, it does not re-derive). Dry-run first (P40).
 //   npx tsx --env-file=.env.ingest scripts/ingest/convert-curated-continues.ts [--dry-run] [seriesId ...]
 import { db, selectAll, DRY_RUN } from './lib/db';
-import { seriesHasInstrument, sourceKindOf } from './lib/rulings/source-kinds';
-import { buildCoverage, continueValueAgrees, curatedStandsByRuling, kindFor, walkContinue, type CoverageAnchor, type CoverageAnnotation } from './lib/coverage';
-import { isCuratedContinue } from './lib/continues';
+import { continueValueAgrees, curatedStandsByRuling, kindFor } from './lib/coverage';
+import { isCuratedContinue, walkedInScope, walkFromInput, walkKey } from './lib/continues';
+import { readWalkInput } from './lib/walk-input';
 import { ruledContinue } from './lib/rulings/curated-continues';
 
 const DRY = DRY_RUN;
@@ -27,8 +27,6 @@ const TAG = 'CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor)';
 const WALK_PREFIX = /^C2 walk \(2026-09-07\): /;
 
 async function main() {
-  const seriesRows = await selectAll<{ id: string; status: string; source_type: string | null }>('series', 'id, status, source_type', (q) => q.neq('mapping_mode', 'loose'));
-  const targets = seriesRows.filter((s) => (ONLY.length ? ONLY.includes(s.id) : true)).filter((s) => seriesHasInstrument(s.source_type));
   const counts = { hole: 0, clamp: 0, keptC1: 0, keptFinale: 0, keptRuled: 0, other: 0 };
   // REPAIR (the first run, 2026-09-07 late): its notes led with the walk's prefix and read as healer notes on manual rows
   // (ruling_violation 179) — reshape them to lead with the TAG; idempotent (a reshaped note no longer matches)
@@ -55,19 +53,19 @@ async function main() {
     }
     if (bad.length) console.log(`  kind 'default' → 'walk' on ${bad.length} converted row(s): ${bad.map((r) => `${r.series_id} ${r.episode}`).join(', ')}${DRY ? ' (dry run)' : ''}`);
   }
+  // C2: the walk's one reader (lib/walk-input.ts) and its one build (lib/continues.ts#walkFromInput), in the healer's
+  // scope (walkedInScope); this EVENT walked without A44's suppressed rows and is kept as it ran (suppressA44 false).
+  // Read after the two repairs above, which write the notes and kinds the walk's curated rows are read by
+  const input = await readWalkInput(selectAll, ONLY.length ? ONLY : null);
+  const { walks, indexes } = walkFromInput(input, 'healer', { suppressA44: false });
+  const targets = input.series.filter((s) => walkedInScope(s, 'healer'));
   const rows: string[] = [];
   for (const s of targets) {
-    const anchors = await selectAll<CoverageAnchor>('chapter_anchors', 'episode, chapter, start_chapter, chapters_adapted, continue_chapter, continue_kind, continue_note, continue_source, source', (q) => q.eq('series_id', s.id).order('episode'));
-    if (!anchors.length) continue;
-    const eps = await selectAll<{ number: number; type: string }>('episodes', 'number, type', (q) => q.eq('series_id', s.id));
-    const typeOf = new Map(eps.map((e) => [Number(e.number), e.type]));
-    const ann = await selectAll<CoverageAnnotation>('episode_annotations', 'episode, kind, chapters', (q) => q.eq('series_id', s.id));
-    const index = buildCoverage(anchors, ann, (n) => typeOf.get(n));
-    const unit = sourceKindOf(s.source_type)?.unit === 'volume' ? 'vol' : 'ch';
-    const last = index.rows[index.rows.length - 1];
+    const index = indexes.get(s.id);
+    if (!index) continue; // no position on the series
     for (const row of index.rows) {
       if (!(isCuratedContinue(row) || row.continue_source === 'source')) continue;
-      const w = walkContinue(row, index, { finale: s.status === 'finished' && row === last, unit });
+      const w = walks.get(walkKey(s.id, row.episode))!;
       if (continueValueAgrees(row, w)) continue;
       const stored = Number(row.continue_chapter), end = Number(row.chapter);
       const stands = curatedStandsByRuling(row, w, index, ruledContinue(s.id, row.episode));

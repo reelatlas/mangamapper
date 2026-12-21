@@ -19,6 +19,7 @@ import { seriesHasInstrument, sourceKindOf } from './rulings/source-kinds';
 import { buildCoverage, curatedListedOffWalk, healerRowSettled, kindFor, STORED_CONTINUE_KINDS, walkContinue, type CoverageAnchor, type CoverageAnnotation, type CoverageIndex, type StoredContinueKind, type WalkResult } from './coverage';
 import { ruledContinue } from './rulings/curated-continues';
 import { casFilters, type AnchorWriteClient, type Reader } from './anchor-research-write';
+import { readWalkInput, type WalkChapterRows, type WalkInput } from './walk-input';
 
 export type ContinueSource = 'manual' | 'healer' | 'source';
 
@@ -240,11 +241,29 @@ export function curatedOffWalkKeys(input: Pick<ContinueRulingInput, 'rows' | 'wa
 }
 
 type RulingSeries = { id: string; status: string | null; mapping_mode: string | null; source_type: string | null };
-/** every anchored canon / mixed row's walk, with each series' index. `healer` walks what heal-coverage-continues walks (its
- * read `mapping_mode <> 'loose'` leaves an empty mode out, as SQL does; a series with no instrument skipped, T25);
- * `audit` what audit-ui-truth's continue classes walk (every series not loose). A44's suppressed rows; the finale on a
- * finished series' last row; the series' unit. Pure */
-export function walkSeries(series: readonly RulingSeries[], anchors: readonly (CoverageAnchor & { series_id: string })[], annotations: readonly (CoverageAnnotation & { series_id: string })[], types: readonly { series_id: string; number: number; type: string | null }[], scope: 'healer' | 'audit' = 'healer'): { walks: Map<string, WalkResult>; indexes: Map<string, CoverageIndex> } {
+/** the walk's key for a row: `series#episode` */
+export const walkKey = rkey;
+/** which of the four places' walks: `healer` walks what heal-coverage-continues walks (its read `mapping_mode <> 'loose'`
+ * leaves an empty mode out, as SQL does; a series with no instrument skipped, T25), as do the plan
+ * (readContinueRulingInput's default) and the conversion EVENT; `audit` what audit-ui-truth's continue classes walk
+ * (every series not loose, an empty mode and no instrument included) */
+export type WalkScope = 'healer' | 'audit';
+/** a series the walk walks in `scope` (it walks one only where it holds a position, walkSeries) */
+export const walkedInScope = (s: Pick<RulingSeries, 'mapping_mode' | 'source_type'>, scope: WalkScope): boolean =>
+  s.mapping_mode !== 'loose' && (scope === 'audit' || (s.mapping_mode != null && seriesHasInstrument(s.source_type)));
+export type WalkSeriesOptions = {
+  /** A44: the rows ANCHOR_SUPPRESSED rules position-less are passed to buildCoverage (`suppressed`), so an episode there
+   * is never read as not mapped. On by default; off only for convert-curated-continues.ts, the EVENT of 2026-09-07,
+   * which walked without them and is kept as it ran (a difference listed for RM100 (a), never unified here) */
+  suppressA44?: boolean;
+  /** the rows of episode_chapters (lib/walk-input.ts#readWalkInput), carried for RM78 step 4's next piece: the walk does
+   * not read them yet */
+  chapterRows?: WalkChapterRows;
+};
+/** every anchored canon / mixed row's walk, with each series' index, in `scope` (walkedInScope). A44's suppressed rows
+ * (options.suppressA44); the finale on a finished series' last row; the series' unit. Pure */
+export function walkSeries(series: readonly RulingSeries[], anchors: readonly (CoverageAnchor & { series_id: string })[], annotations: readonly (CoverageAnnotation & { series_id: string })[], types: readonly { series_id: string; number: number; type: string | null }[], scope: WalkScope = 'healer', options: WalkSeriesOptions = {}): { walks: Map<string, WalkResult>; indexes: Map<string, CoverageIndex> } {
+  const suppressA44 = options.suppressA44 ?? true;
   const walks = new Map<string, WalkResult>(), indexes = new Map<string, CoverageIndex>();
   const bySeries = new Map<string, (CoverageAnchor & { series_id: string })[]>();
   for (const a of anchors) bySeries.set(a.series_id, [...(bySeries.get(a.series_id) ?? []), a]);
@@ -252,11 +271,10 @@ export function walkSeries(series: readonly RulingSeries[], anchors: readonly (C
   for (const a of annotations) annBy.set(a.series_id, [...(annBy.get(a.series_id) ?? []), a]);
   const typeOf = new Map(types.map((t) => [rkey(t.series_id, Number(t.number)), t.type ?? undefined]));
   for (const s of series) {
-    if (s.mapping_mode === 'loose') continue;
-    if (scope === 'healer' && (s.mapping_mode == null || !seriesHasInstrument(s.source_type))) continue;
+    if (!walkedInScope(s, scope)) continue;
     const list = [...(bySeries.get(s.id) ?? [])].sort((a, b) => a.episode - b.episode);
     if (!list.length) continue;
-    const index = buildCoverage(list, annBy.get(s.id) ?? [], (n) => typeOf.get(rkey(s.id, n)), { suppressed: ANCHOR_SUPPRESSED[s.id] ?? [] });
+    const index = buildCoverage(list, annBy.get(s.id) ?? [], (n) => typeOf.get(rkey(s.id, n)), suppressA44 ? { suppressed: ANCHOR_SUPPRESSED[s.id] ?? [] } : {});
     indexes.set(s.id, index);
     const unit = sourceKindOf(s.source_type)?.unit === 'volume' ? 'vol' : 'ch';
     const last = index.rows[index.rows.length - 1];
@@ -266,18 +284,17 @@ export function walkSeries(series: readonly RulingSeries[], anchors: readonly (C
 }
 /** the healer's walks alone */
 export const walksOf = (...a: Parameters<typeof walkSeries>): Map<string, WalkResult> => walkSeries(...a).walks;
+/** the walk of what lib/walk-input.ts#readWalkInput read, its rows carried in */
+export const walkFromInput = (input: WalkInput, scope: WalkScope = 'healer', options: Omit<WalkSeriesOptions, 'chapterRows'> = {}): { walks: Map<string, WalkResult>; indexes: Map<string, CoverageIndex> } =>
+  walkSeries(input.series, input.anchors, input.annotations, input.types, scope, { ...options, chapterRows: input.chapterRows });
 
 /** the rows and walks a plan reads, for the series named (every series when `seriesIds` is null), through the caller's
- * reader (lib/db.ts#selectAll in a script), walked in `scope` */
-export async function readContinueRulingInput(read: Reader, seriesIds: readonly string[] | null, scope: 'healer' | 'audit' = 'healer'): Promise<ContinueRulingInput & { types: NonNullable<ContinueRulingInput['types']> }> {
-  const ids = seriesIds ? [...new Set(seriesIds)].sort() : null;
-  const only = <Q>(x: Q, col: string): Q => (ids ? (x as unknown as { in(c: string, v: readonly string[]): Q }).in(col, ids) : x);
-  const series = await read<RulingSeries & { total_chapters: number | null; latest_known_chapters: number | null }>('series', 'id, status, mapping_mode, source_type, total_chapters, latest_known_chapters', (x) => only(x, 'id').order('id'));
-  const rows = await read<ContinueRulingRow & CoverageAnchor & { source: string | null }>('chapter_anchors', 'series_id, episode, chapter, start_chapter, chapters_adapted, continue_chapter, continue_kind, continue_note, continue_source, source', (x) => only(x, 'series_id').order('series_id').order('episode'));
-  const types = await read<{ series_id: string; number: number; type: string | null }>('episodes', 'series_id, number, type', (x) => only(x, 'series_id').order('series_id').order('number'));
-  const annotations = await read<CoverageAnnotation & { series_id: string }>('episode_annotations', 'series_id, episode, kind, chapters', (x) => only(x, 'series_id').order('series_id').order('episode'));
-  const { walks, indexes } = walkSeries(series, rows, annotations, types, scope);
-  return { rows, walks, indexes, types, totals: new Map(series.map((s) => [s.id, displayTotal(s.total_chapters, s.latest_known_chapters)])) };
+ * reader (lib/db.ts#selectAll in a script), walked in `scope`: lib/walk-input.ts#readWalkInput, then walkFromInput.
+ * `chapterRows` are the rows of episode_chapters the walk will read (RM78 step 4) */
+export async function readContinueRulingInput(read: Reader, seriesIds: readonly string[] | null, scope: WalkScope = 'healer'): Promise<ContinueRulingInput & { types: NonNullable<ContinueRulingInput['types']>; chapterRows: WalkChapterRows }> {
+  const input = await readWalkInput(read, seriesIds);
+  const { walks, indexes } = walkFromInput(input, scope);
+  return { rows: input.anchors, walks, indexes, types: input.types, chapterRows: input.chapterRows, totals: new Map(input.series.map((s) => [s.id, displayTotal(s.total_chapters, s.latest_known_chapters)])) };
 }
 
 /** the apply: held to the dry run's count and hash, then one compare-and-set UPDATE a position, in plan order. Throws
