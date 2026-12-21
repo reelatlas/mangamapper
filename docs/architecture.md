@@ -189,6 +189,15 @@ see docs/rules.md.
   columns; every other row left with why. `applyHandContinueRelease` writes
   it, a row changed since the read refused and reported, never overwritten
   (`release-hand-continues.ts`, an event).
+- **The repair of the rows line 22 names (`P8`; RM78 step 4, 2026-12-20, my
+  yes to the dry run's call 6).** `lib/neighbors-share-repair.ts#
+  planNeighborShareRepairs` reads `neighborsShareWholeOf`'s rows, the stored
+  rows and sources: a `whole` row whose neighbor's row says a part becomes a
+  position's list re-sent whole (that row `partially_adapted`, `worked_out`;
+  the sources as stored) for the one row writer; the other three shapes are
+  left for research, and a list the writer's own checks, `P8` or the
+  re-shown gate would refuse is left with what it refuses
+  (`repair-neighbors-share-whole.ts`, an event).
 - **The apply flags (`P2`, `P15`; RM100 (b), RM103 (b), 2026-12-20).**
   `lib/apply-flags.ts#readApplyFlags`: `--dry-run`, or `--apply` with the
   expectations a caller names (`--expect-rows`, `--expect-lists`,
