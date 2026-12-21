@@ -646,7 +646,7 @@ describe('round 3 (2026-12-16): a share bounded at both ends, the closing halves
   it('a letter written onto the number is touched, never closing (beastars 18: 66b and 69b air before their first halves)', () => {
     expect(rd('65b, 66b, 67, 68a, 69b', 69)).toBe('part'); expect(rd('65b, 66b, 67, 68a, 69b', 65)).toBe('part');
   });
-  it('begun and beginning are opening words (gintama 357, a few_pages row)', () => {
+  it('begun and beginning are opening words (gintama 357: 648 a part)', () => {
     expect(rd('643(1/2), 644-647, 648(beginning)', 648)).toBe('part');
     expect(rd('13 (begun)', 13)).toBe('part');
   });

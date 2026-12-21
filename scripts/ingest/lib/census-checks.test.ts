@@ -220,7 +220,7 @@ describe('walk_touch_offrows: the walk\'s reading of a sentence against its read
     ])).toEqual(['x: ep 3 ch 11 the walk reads never, the rows say whole — not in the sentence']);
   });
   it('two rows of one chapter read as the stronger, as the walk keeps the stronger of a chapter written twice', () => {
-    expect(walkTouchOffRows('x', [{ episode: 5, chapters_adapted: '95 (p.1-3), 94-96' }], [r(5, 95, 'few_pages'), r(5, 94, 'whole'), r(5, 95, 'whole'), r(5, 96, 'whole')])).toEqual([]);
+    expect(walkTouchOffRows('x', [{ episode: 5, chapters_adapted: '95 (p.1-3), 94-96' }], [r(5, 95, 'partially_adapted'), r(5, 94, 'whole'), r(5, 95, 'whole'), r(5, 96, 'whole')])).toEqual([]);
   });
   it('a fractional chapter is read at its whole number, as the walk reads it', () => {
     expect(walkTouchOffRows('x', [{ episode: 6, chapters_adapted: '10, 10.5' }], [r(6, 10, 'whole'), r(6, 10.5, 'whole')])).toEqual([]);
