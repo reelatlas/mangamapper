@@ -103,16 +103,7 @@ because the work "seems small" — the skipped step is where the drift enters.
 | 6 | **Consolidate** | `/consolidate` (`deep` when a rule change invalidates prior per-series decisions, `P21`) |
 | 7 | **Capture** | route every learning to its home (`P29`) — see the five kinds above |
 
-The main session is typically Fable while `research-agent` subagents are
-Opus — the session reviewing agent output already satisfies the cross-model
-property; `verdict-verifier` is the systematic adversarial sweep on top of
-that. Step 4 is not a formality: a verdict can be sound and still be answered
-with something other than what it proposed (`/apply-batch`, the curation
-principle).
-
-**Capture (`P29`) — the direction of travel is judgment → gate → audit
-(`P30`).** A rule that reaches an audit class stops costing model attention
-forever; a learning with no durable home is re-learned at full price.
+**Capture (`P29`, `P30`):** judgment, then a gate, then an audit; every learning goes to its home.
 
 ## Workflows (skills — invoke, don't reconstruct)
 
@@ -128,15 +119,7 @@ forever; a learning with no durable home is re-learned at full price.
 
 ## Model policy
 
-Work is tiered by judgment density, not by task type:
-
-- **Rulings** (rule design, verdict curation, triage forks) — main session,
-  strongest available model. Tiny token cost, highest stakes.
-- **Research** (per-series source triangulation) — parallel subagents via the
-  `research-agent` definition. Cap concurrency at 6–8 so one limit event
-  cannot cost a whole fleet.
-- **Verification** — scripts first. Where a model is needed, prefer a
-  DIFFERENT model than produced the work.
+Work is tiered by judgment density, not by task type: `docs/runbook.md` ▸ Model policy.
 
 Artifacts are the handoff (`P11`). A verdict JSON, a context file, a ledger
 record — these survive model switches and account switches; conversation
