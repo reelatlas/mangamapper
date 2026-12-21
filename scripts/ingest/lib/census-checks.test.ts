@@ -4,10 +4,10 @@
 // case's own, the clock is never read.
 import { describe, expect, it } from 'vitest';
 import { AUDIT } from './fixtures/audit-source';
-import { walkTouchOffRows, edgesOffRows, neighborShareWholeLine, neighborsShareWhole, neighborsShareWholeOf, shortShowingUnweightedLine, shortShowingsUnweighted, rowOutsideRunLine, rowsOutsideRunUnplaced, continueHandSet, type ReadingRow, type RuleRow, type RulePosition } from './census-checks';
+import { walkTouchOffRows, edgesOffRows, neighborShareWholeLine, neighborsShareWhole, neighborsShareWholeOf, shortShowingUnweightedLine, shortShowingsUnweighted, rowOutsideRunLine, rowsOutsideRunUnplaced, continueHandSet, annotationAgainstRowLine, annotationsAgainstRows, type ReadingRow, type RuleRow, type RulePosition } from './census-checks';
 import { edgeKey, type EdgeRow } from './episode-edges';
 import { anchorNotesRepeated, asteriskPendingTargets, boundariesBeyondTotal, lockSourceBlock, continueBehindUnmapped, jumpsAcrossUnmapped, openFlagGroups, openFlagLine, positionlessUnexplained, secondShowingsUnexplained, tableVolumeMismatch, unmappedStretches, type BoundaryRow, type MangaSeries } from './census-checks';
-import { buildCoverage, rowFacts, type CoverageAnchor } from './coverage';
+import { annotationChapters, buildCoverage, rowFacts, type CoverageAnchor } from './coverage';
 import { walkFromInput } from './continues';
 import { planContinueReleases } from './continue-plans';
 import type { WalkAnchor, WalkInput, WalkSeriesRow } from './walk-input';
@@ -560,5 +560,51 @@ describe('continue_hand_set (RULES.md line 12, 2026-12-20): no continue point is
     expect(AUDIT).toMatch(/const handSet = continueHandSet\(walkInput, \{ walks, indexes \}\);/);
     expect(AUDIT).toMatch(/shown\.continue_hand_set = \{ head: handSet\.head, first: handSet\.named \};/);
     expect(AUDIT.indexOf('const shown:')).toBeLessThan(AUDIT.indexOf('shown.continue_hand_set'));
+  });
+});
+
+describe('annotation_against_row (T28; RM78 step 4 piece 5, 2026-12-20): an annotation and its row that disagree', () => {
+  const ann = (episode: number, kind: string, chapters: string | null) => ({ series_id: 's', episode, kind, chapters });
+  const series = (...rows: RuleRow[]) => new Map([['s', byEp(...rows)]]);
+  const certain = { certainty: 'researched' as const };
+  it('a partial, graft or recap over a whole or shortened row, an abridged over a part, with the certainty and where it stands', () => {
+    const out = annotationsAgainstRows([pos(1, 3, 6)], [ann(1, 'partial', '6'), ann(1, 'graft', '4'), ann(1, 'recap', '3'), ann(1, 'abridged', '5')],
+      series(rr(1, 3, 'shortened', certain), rr(1, 4, 'whole', certain), rr(1, 5, 'partially_adapted', certain), rr(1, 6, 'whole', { certainty: 'worked_out' })));
+    expect(out.map((f) => `${f.chapter} ${f.annotation} ${f.extent} ${f.certainty} ${f.where}`)).toEqual([
+      '3 recap shortened researched at START', '4 graft whole researched inside', '5 abridged partially_adapted researched inside', '6 partial whole worked_out at END',
+    ]);
+    expect(annotationAgainstRowLine(out[3])).toBe('s: ep 1 ch 6 (at END) says partial, row says whole (whole, worked_out) — research settles the row (T28)');
+    expect(annotationAgainstRowLine(out[2])).toBe('s: ep 1 ch 5 (inside) says abridged, row says a part (partially_adapted, researched) — research settles the row (T28)');
+  });
+  it('reads the annotation\'s chapters by the walk\'s own reader: a range, a bonus unit and a page fact', () => {
+    const out = annotationsAgainstRows([pos(1, 3, 8)], [ann(1, 'partial', 'B5, 4-6 (pp.1-3)')], series(rr(1, 4), rr(1, 5), rr(1, 6), rr(1, 7)));
+    expect(out.map((f) => f.chapter)).toEqual([4, 5, 6]);
+  });
+  it('not listed: agreement, no row for the chapter, a re-shown, glimpse or moved-scene row, another work\'s row, another kind, an episode with no rows', () => {
+    expect(annotationsAgainstRows([pos(1, 3, 6), pos(2, 7, 9)], [
+      ann(1, 'partial', '3'), ann(1, 'abridged', '4'), ann(1, 'partial', '9'), ann(1, 'partial', '5'), ann(1, 'recap', '6'), ann(1, 'graft', '2'),
+      ann(1, 'rearranged', '4'), ann(1, 'filler', '4'), ann(2, 'partial', '8'),
+    ], series(
+      rr(1, 3, 'partially_adapted'), rr(1, 4, 'whole'), rr(1, 5, 'whole', { reshown: true }), rr(1, 5, 'whole', { story_weight: 'glimpse' }), rr(1, 6, 'moved_scene'),
+      rr(1, 2, 'whole', { work: 'side-story' }),
+    ))).toEqual([]);
+  });
+  it('a fractional chapter, a T24 volume position, two annotations of one kind on one chapter count once, a series with one position', () => {
+    expect(annotationsAgainstRows([pos(1, 1, 3, 'Vol 1-3')], [ann(1, 'partial', '3')], series(rr(1, null, 'whole', { volume: 3 })))).toMatchObject([{ chapter: 3, unit: 'vol', says: 'whole', where: 'at END' }]);
+    // a row naming a chapter inside the volume is a part of it, as the walk reads it: partial agrees, abridged does not
+    const inside = series(rr(1, 30, 'whole', { volume: 3 }));
+    expect(annotationsAgainstRows([pos(1, 1, 3, 'Vol 1-3')], [ann(1, 'partial', '3')], inside)).toEqual([]);
+    expect(annotationsAgainstRows([pos(1, 1, 3, 'Vol 1-3')], [ann(1, 'abridged', '3')], inside)).toMatchObject([{ extent: 'whole', says: 'a part' }]);
+    expect(annotationsAgainstRows([pos(1, 3, 6)], [ann(1, 'partial', '5'), ann(1, 'partial', '5')], series(rr(1, 5)))).toHaveLength(1);
+    // the walk's reader names 5 for '5.5' (annotationChapters), and a row of 5.5 is its own unit: no conflict at 5.5
+    expect(annotationChapters('5.5')).toEqual([5]);
+    expect(annotationsAgainstRows([pos(1, 3, 6)], [ann(1, 'partial', '5.5')], series(rr(1, 5.5)))).toEqual([]);
+    expect(annotationsAgainstRows([pos(1, 3, 6)], [ann(1, 'partial', '5.5')], series(rr(1, 5)))).toMatchObject([{ chapter: 5, says: 'whole' }]);
+    expect(annotationsAgainstRows([], [ann(1, 'partial', '5')], series(rr(1, 5)))).toMatchObject([{ where: 'no position' }]);
+  });
+  it('the census prints it as a queue over the walk\'s own annotations and rows', () => {
+    expect(CENSUS_CLASS_KINDS.annotation_against_row).toBe('queue');
+    expect(AUDIT).toMatch(/annotation_against_row: \[\]/);
+    expect(AUDIT).toMatch(/classes\.annotation_against_row\.push\(\.\.\.annotationsAgainstRows\(walkInput\.anchors, walkInput\.annotations, walkInput\.chapterRows\)/);
   });
 });
