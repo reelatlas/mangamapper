@@ -701,7 +701,7 @@ export type NoteAppendPosition = { series_id: string; episode: number; field: No
 export type NoteAppendPlan = { positions: NoteAppendPosition[]; standing: string[]; refused: string[]; hash: string };
 
 /** the times `words` stand in `text`, overlapping ones counted ("aa" stands twice in "aaa") */
-export const timesHeld = (text: string | null, words: string): number => {
+const timesHeld = (text: string | null, words: string): number => {
   let n = 0;
   if (text && words) for (let i = text.indexOf(words); i >= 0; i = text.indexOf(words, i + 1)) n++;
   return n;

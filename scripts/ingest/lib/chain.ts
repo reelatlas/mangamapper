@@ -31,7 +31,7 @@ export const KIND_BY_FORMAT: Record<string, string> = {
 };
 export const MAX_CHAIN = 15;
 // I23: how far, in episodes, a walked chain may land from its target and still fit it (the prequel-hijack fallback)
-export const FIT_TOLERANCE = 2;
+const FIT_TOLERANCE = 2;
 
 const mediaCache = new Map<number, AniListMedia>();
 export async function getMedia(id: number): Promise<AniListMedia | null> {

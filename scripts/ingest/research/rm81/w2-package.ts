@@ -280,7 +280,6 @@ export async function runPackage(pkg: W2Package): Promise<void> {
     say(`    ruled:  ${p.list.rows.map(rowWords).join(' · ')} [manual]`);
     say(`    sources: ${p.storedReadFrom.length} stored -> ${p.list.read_from!.length} (${p.list.read_from!.map((r) => `${r.site ?? `${r.kind}, no record`} ${r.tells ?? 'not said'}`).join(', ')})`);
   }
-  for (const f of (wplan as unknown as { faults?: string[] }).faults ?? []) { refused++; say(`  FAULT ${f}`); }
   for (const r of wplan.refusedByP8 ?? []) say(`  REFUSED P8 ${r.list.series_id} ep ${r.list.episode}`);
   for (const r of wplan.reshownOverAPart) say(`  REFUSED ${r}`);
   refused += unplaced + (wplan.refusedByP8?.length ?? 0) + wplan.reshownOverAPart.length;

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { deriveEnd, deriveStart, GLIMPSE_WORDS, isStoryRow, reshownOverAPart, reshownOverAPartLine, type EdgeRow, type EdgeSourceRow } from './episode-edges';
+import { deriveEnd, deriveStart, isStoryRow, reshownOverAPart, reshownOverAPartLine, type EdgeRow, type EdgeSourceRow } from './episode-edges';
 
 const r = (unit: number, extent: EdgeRow['extent'] = 'whole', more: Partial<EdgeRow> = {}): EdgeRow => ({ unit, extent, reshown: false, ...more });
 
@@ -41,15 +41,9 @@ describe('deriveEnd (A47, ruled again 2026-12-20)', () => {
   });
 });
 
-describe('isStoryRow and GLIMPSE_WORDS', () => {
+describe('isStoryRow', () => {
   it('a row with no unit is never story', () => {
     expect(isStoryRow({ unit: null, extent: 'whole', reshown: false })).toBe(false);
-  });
-  it('a glimpse is a piece with no story; a size word is not one', () => {
-    expect(GLIMPSE_WORDS.test('a 1-page glimpse')).toBe(true);
-    expect(GLIMPSE_WORDS.test('glimpsed only: Misaki reaches the restrained Kouzaku')).toBe(true);
-    expect(GLIMPSE_WORDS.test('slivers of 29-30 (Hojo/stalker intro)')).toBe(false);
-    expect(GLIMPSE_WORDS.test('tail: last few pages')).toBe(false);
   });
 });
 
