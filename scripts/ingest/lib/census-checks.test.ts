@@ -4,10 +4,13 @@
 // case's own, the clock is never read.
 import { describe, expect, it } from 'vitest';
 import { AUDIT } from './fixtures/audit-source';
-import { walkTouchOffRows, edgesOffRows, neighborShareWholeLine, neighborsShareWhole, neighborsShareWholeOf, shortShowingUnweightedLine, shortShowingsUnweighted, rowOutsideRunLine, rowsOutsideRunUnplaced, type ReadingRow, type RuleRow, type RulePosition } from './census-checks';
+import { walkTouchOffRows, edgesOffRows, neighborShareWholeLine, neighborsShareWhole, neighborsShareWholeOf, shortShowingUnweightedLine, shortShowingsUnweighted, rowOutsideRunLine, rowsOutsideRunUnplaced, continueHandSet, type ReadingRow, type RuleRow, type RulePosition } from './census-checks';
 import { edgeKey, type EdgeRow } from './episode-edges';
 import { anchorNotesRepeated, asteriskPendingTargets, boundariesBeyondTotal, lockSourceBlock, continueBehindUnmapped, jumpsAcrossUnmapped, openFlagGroups, openFlagLine, positionlessUnexplained, secondShowingsUnexplained, tableVolumeMismatch, unmappedStretches, type BoundaryRow, type MangaSeries } from './census-checks';
 import { buildCoverage, rowFacts, type CoverageAnchor } from './coverage';
+import { walkFromInput } from './continues';
+import { planContinueReleases } from './continue-plans';
+import type { WalkAnchor, WalkInput, WalkSeriesRow } from './walk-input';
 import { CENSUS_CLASS_KINDS } from './census-kinds';
 import { countBySeries, listWithoutReadFromLine, readFromOffList, readFromOutsideReason, readFromOutsideRegister, readFromWordsUnused, researchedListsWithoutReadFrom, type PositionChapterRow, type ReadFromCensusRow } from './census-checks';
 import { EPISODE_CHAPTER_SOURCE_KINDS, READ_FROM_TELLS } from './episode-chapters';
@@ -503,5 +506,59 @@ describe('row_outside_run_unplaced (RULES.md line 23, 2026-12-20): in order or o
     expect(AUDIT).toMatch(/row_outside_run_unplaced: \[\]/);
     expect(AUDIT).toMatch(/classes\.row_outside_run_unplaced\.push\(\.\.\.rowsOutsideRunUnplaced\(walkInput\.anchors, walkInput\.chapterRows\)/);
     expect(AUDIT).toMatch(/classes\.edge_beyond_rows\.push\(\.\.\.edges\.edge_beyond_rows\)/);
+  });
+});
+
+describe('continue_hand_set (RULES.md line 12, 2026-12-20): no continue point is set by hand', () => {
+  type Cont = Partial<Pick<WalkAnchor, 'continue_chapter' | 'continue_kind' | 'continue_note' | 'continue_source'>>;
+  const wa = (series_id: string, episode: number, start: number | null, chapter: number | null, list: string, c: Cont = {}): WalkAnchor =>
+    ({ series_id, episode, chapter: chapter as number, start_chapter: start, chapters_adapted: list, continue_chapter: null, continue_kind: null, continue_note: null, continue_source: null, source: 'manual', ...c });
+  const sr = (id: string, o: Partial<WalkSeriesRow> = {}): WalkSeriesRow => ({ id, status: 'releasing', mapping_mode: 'chapter', source_type: 'manga', total_chapters: null, latest_known_chapters: null, ...o });
+  const hand = (chapter: number, note: string | null = null): Cont => ({ continue_chapter: chapter, continue_kind: 'walk', continue_note: note, continue_source: 'manual' });
+  const input: WalkInput = {
+    series: [sr('b'), sr('a'), sr('loose', { mapping_mode: 'loose' }), sr('modeless', { mapping_mode: null }), sr('ln', { source_type: 'light_novel' }), sr('one')],
+    anchors: [
+      wa('a', 1, 1, 3, '1-3', hand(4)), wa('a', 2, 4, 6, '4-6', hand(9)), wa('a', 3, 7, 9, '7-9', hand(9, 'C1: ends mid-chapter')), wa('a', 4, 10, 12, '10-12'),
+      wa('a', 5, null, null, '', hand(13)),
+      wa('b', 1, 1, 3, '1-3', hand(4)), wa('b', 2, 4, 6, '4-6', { continue_chapter: 7, continue_kind: 'walk', continue_source: 'healer' }),
+      wa('loose', 1, 1, 3, '1-3', hand(4)), wa('modeless', 1, 1, 3, '1-3', hand(4)),
+      wa('ln', 1, 1, 2, 'Vol 1-2', hand(3)), wa('one', 1, 1, 3, '1-3'),
+    ],
+    types: [], annotations: [], chapterRows: new Map(),
+  };
+  const out = continueHandSet(input, walkFromInput(input, 'audit'));
+  it('counts every hand-set row by the release plan\'s buckets: the same as the dry run\'s walk in the healer\'s scope', () => {
+    expect(out.counts).toEqual(planContinueReleases(input, walkFromInput(input, 'healer')).counts);
+    expect([out.counts.manual, out.counts.equal, out.counts.differs, out.counts.stands_by_ruling, out.counts.not_walked]).toEqual([8, 3, 1, 1, 3]);
+    expect(out.lines).toHaveLength(out.counts.manual);
+  });
+  it('names the rows not equal first, by bucket then position, and the equal ones after them; the head says the breakdown', () => {
+    expect(out.named).toBe(5);
+    expect(out.lines.slice(0, 5)).toEqual([
+      'a: ep 2 hand-set 9 [walk] differs: the walk says 7 [default] (END + 1, not stored) — the rows or the rule are put right (RULES.md line 12)',
+      'a: ep 3 hand-set 9 [walk] stands by a named C1: the walk says 10 [default] (END + 1, not stored) — a named question once the equal ones are released (RULES.md line 12)',
+      'a: ep 5 hand-set 13 [walk] not walked: no END stored (RULES.md line 12)',
+      'loose: ep 1 hand-set 4 [walk] not walked: a loose series (A40) (RULES.md line 12)',
+      'modeless: ep 1 hand-set 4 [walk] not walked: mapping mode empty (RULES.md line 12)',
+    ]);
+    expect(out.lines.slice(5)).toEqual([
+      'a: ep 1 hand-set 4 [walk] equal to the walk: released, the healer owns it (RULES.md line 12)',
+      'b: ep 1 hand-set 4 [walk] equal to the walk: released, the healer owns it (RULES.md line 12)',
+      'ln: ep 1 hand-set vol 3 [walk] equal to the walk: released, the healer owns it (RULES.md line 12)',
+    ]);
+    expect(out.head[0]).toBe('hand-set 8: equal 3, differs 1, stands by a ruling 1, not walked 3 (the release plan, lib/continue-plans.ts#planContinueReleases)');
+  });
+  it('a row ruled in the curated map stands by it; no hand-set row lists nothing', () => {
+    const ruled = continueHandSet(input, walkFromInput(input, 'audit'), (s, e) => (s === 'a' && e === 2 ? { episode: 2, chapter: 9, kind: 'walk' } : undefined));
+    expect([ruled.counts.differs, ruled.counts.stands_by_ruling]).toEqual([0, 2]);
+    const none = { ...input, anchors: input.anchors.filter((a) => a.continue_source !== 'manual') };
+    expect(continueHandSet(none, walkFromInput(none, 'audit'))).toMatchObject({ lines: [], named: 0, counts: { manual: 0 } });
+  });
+  it('the census prints it as a listing over its own walk, its head above, the rows not equal by default', () => {
+    expect(CENSUS_CLASS_KINDS.continue_hand_set).toBe('listing');
+    expect(AUDIT).toMatch(/continue_hand_set: \[\]/);
+    expect(AUDIT).toMatch(/const handSet = continueHandSet\(walkInput, \{ walks, indexes \}\);/);
+    expect(AUDIT).toMatch(/shown\.continue_hand_set = \{ head: handSet\.head, first: handSet\.named \};/);
+    expect(AUDIT.indexOf('const shown:')).toBeLessThan(AUDIT.indexOf('shown.continue_hand_set'));
   });
 });
