@@ -65,6 +65,7 @@ describe('an episode with a position and no rows keeps today\'s reading of its s
     expect(w.list(22)).toBe('41-43');
     expect(w.point(22)).toEqual([43, 'open']);
     expect(w.note(22)).toBe('Ch 43 partially adapted');
+    expect(w.index.rowsOf(w.index.rows[0])).toBeNull();
   });
   it('line 13: it gets today\'s note, unchanged: the open END alone, never a part earlier in its list', () => {
     const w = walked([{ ep: 17, start: 29, end: 30, says: '29 (pp.25-50), 30' }, { ep: 18, start: 31, end: 34, says: '31, 34 (pp.1-27)' }]);
@@ -74,13 +75,11 @@ describe('an episode with a position and no rows keeps today\'s reading of its s
 });
 
 // PIECE 3 (lines 1 to 11, 19, 20, 22): the list, where a chapter is finished, the continue point
-// SKIPPED AT THIS COMMIT, the six blocks below: the walk does not read the rows yet (lib/continues.ts#walkSeries carries
-// them and lib/coverage.ts knows nothing of them), so each case would fail. "feat: the walk reads the rows" (RM78 step 4
-// piece 3) builds it and un-skips them.
-describe.skip('the shape: rows where an episode has them, its sentence where it has none, one index', () => {
+describe('the shape: rows where an episode has them, its sentence where it has none, one index', () => {
   it('an episode with rows is read from them, whatever its sentence says', () => {
     const w = walked([{ ep: 22, start: 41, end: 43, says: '41, 42, 43 (pp.1-15, 22-43)', rows: [ch(41), ch(42), ch(43)] }, { ep: 23, start: 44, end: 45, rows: run(44, 45) }]);
     expect(w.point(22)).toEqual([44, 'default']);
+    expect(w.index.rowsOf(w.index.rows[0])?.map((x) => [x.unit, x.kind])).toEqual([[41, 'whole'], [42, 'whole'], [43, 'whole']]);
   });
   it('an episode without rows between two with rows: its sentence feeds the same index (mixed feeding)', () => {
     const w = walked([
@@ -171,7 +170,7 @@ describe.skip('the shape: rows where an episode has them, its sentence where it 
   });
 });
 
-describe.skip('lines 1 to 3: the chapters list', () => {
+describe('lines 1 to 3: the chapters list', () => {
   it('line 1: every chapter the episode adapts, whole, shortened or in part, in number order, whatever the rows\' order', () => {
     const w = walked([{ ep: 1, start: 104, end: 107, says: '104', rows: [part(107), part(104), ch(106), shortened(105)] }]);
     expect(w.list(1)).toBe('104-107');
@@ -233,7 +232,7 @@ describe.skip('lines 1 to 3: the chapters list', () => {
   });
 });
 
-describe.skip('lines 4 and 5: a glimpse, and the rest of a chapter after one', () => {
+describe('lines 4 and 5: a glimpse, and the rest of a chapter after one', () => {
   it('line 4: a glimpse never finishes its chapter and never opens it (demon-slayer 31)', () => {
     const w = walked([{ ep: 31, start: 60, end: 61, rows: [ch(60), ch(61), glimpse(62, pages(1, 2))] }, { ep: 32, start: 63, end: 64, rows: run(63, 64) }]);
     expect(w.list(31)).toBe('60, 61');
@@ -263,6 +262,7 @@ describe.skip('lines 4 and 5: a glimpse, and the rest of a chapter after one', (
   it('line 5: a part that does not start on the page after the glimpse stays a part', () => {
     const w = walked([{ ep: 1, start: 10, end: 10, rows: [ch(10), glimpse(11, pages(1, 2))] }, { ep: 2, start: 11, end: 12, rows: [part(11, pages(4, 19)), ch(12)] }]);
     expect(w.index.finishedAt(11, 2)).toBe(false);
+    expect(w.index.rowsOf(w.index.rows[1])?.[0]).toMatchObject({ unit: 11, kind: 'part', afterGlimpse: false });
   });
   it('line 5: a glimpse with no pages stored, or a part with none, is never read as the rest', () => {
     const noGlimpsePages = walked([{ ep: 1, start: 10, end: 10, rows: [ch(10), glimpse(11)] }, { ep: 2, start: 11, end: 12, rows: [part(11, pages(3, 19)), ch(12)] }]);
@@ -272,7 +272,7 @@ describe.skip('lines 4 and 5: a glimpse, and the rest of a chapter after one', (
   });
 });
 
-describe.skip('line 6: START and END stay the stored ones', () => {
+describe('line 6: START and END stay the stored ones', () => {
   it('line 6: the walk derives and moves no edge: a story row past the stored END leaves the END, and the point, where they are', () => {
     const w = walked([{ ep: 1, start: 104, end: 107, rows: run(104, 108) }]);
     expect(w.of(1).end).toBe(107);
@@ -292,7 +292,7 @@ describe.skip('line 6: START and END stay the stored ones', () => {
   });
 });
 
-describe.skip('lines 7 to 11: the continue point (C1 and C2 as they stand, read from the rows)', () => {
+describe('lines 7 to 11: the continue point (C1 and C2 as they stand, read from the rows)', () => {
   it('line 7: where the episode stops partway through its last chapter, the point is that chapter (shown once, as a part, at the END)', () => {
     const w = walked([{ ep: 30, start: 79, end: 80, rows: [ch(64), part(79, pages(8, 21)), part(80, pages(1, 13))] }]);
     expect(w.point(30)).toEqual([80, 'open']);
@@ -373,7 +373,7 @@ describe.skip('lines 7 to 11: the continue point (C1 and C2 as they stand, read 
   });
 });
 
-describe.skip('lines 19, 20 and 22: where a chapter is finished', () => {
+describe('lines 19, 20 and 22: where a chapter is finished', () => {
   it('line 19: a part in one episode and whole in another: finished at the first episode that holds it whole', () => {
     const w = walked([{ ep: 1, start: 10, end: 10, rows: [part(10)] }, { ep: 2, start: 10, end: 11, rows: [ch(10), ch(11)] }, { ep: 9, start: 20, end: 20, rows: [part(11), ch(20)] }]);
     expect(w.index.finishedAt(10, 1)).toBe(false);

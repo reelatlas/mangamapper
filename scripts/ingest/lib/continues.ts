@@ -256,8 +256,9 @@ export type WalkSeriesOptions = {
    * is never read as not mapped. On by default; off only for convert-curated-continues.ts, the EVENT of 2026-09-07,
    * which walked without them and is kept as it ran (a difference listed for RM100 (a), never unified here) */
   suppressA44?: boolean;
-  /** the rows of episode_chapters (lib/walk-input.ts#readWalkInput), carried for RM78 step 4's next piece: the walk does
-   * not read them yet */
+  /** the rows of episode_chapters (lib/walk-input.ts#readWalkInput). RM78 step 4 (2026-12-20): an episode that has rows
+   * is read from them (lib/coverage.ts#buildCoverage), one that has none from its sentence; with none handed, every
+   * episode is read from its sentence */
   chapterRows?: WalkChapterRows;
 };
 /** every anchored canon / mixed row's walk, with each series' index, in `scope` (walkedInScope). A44's suppressed rows
@@ -274,9 +275,9 @@ export function walkSeries(series: readonly RulingSeries[], anchors: readonly (C
     if (!walkedInScope(s, scope)) continue;
     const list = [...(bySeries.get(s.id) ?? [])].sort((a, b) => a.episode - b.episode);
     if (!list.length) continue;
-    const index = buildCoverage(list, annBy.get(s.id) ?? [], (n) => typeOf.get(rkey(s.id, n)), suppressA44 ? { suppressed: ANCHOR_SUPPRESSED[s.id] ?? [] } : {});
-    indexes.set(s.id, index);
     const unit = sourceKindOf(s.source_type)?.unit === 'volume' ? 'vol' : 'ch';
+    const index = buildCoverage(list, annBy.get(s.id) ?? [], (n) => typeOf.get(rkey(s.id, n)), { ...(suppressA44 ? { suppressed: ANCHOR_SUPPRESSED[s.id] ?? [] } : {}), chapterRows: options.chapterRows?.get(s.id), unit });
+    indexes.set(s.id, index);
     const last = index.rows[index.rows.length - 1];
     for (const row of index.rows) walks.set(rkey(s.id, row.episode), walkContinue(row, index, { finale: s.status === 'finished' && row === last, unit }));
   }

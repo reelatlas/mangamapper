@@ -7,8 +7,8 @@
 // lib/continues.ts#walkSeries, each in its own scope (the scope is walkSeries', never the reader's: the reader reads
 // every series it is asked for, whatever its mapping_mode or instrument).
 // The rows of episode_chapters are read and grouped (by series, then episode, in their list's order) and carried into
-// walkSeries; the walk does not read them yet. RM78 step 4's next piece makes it read them in place of the sentence,
-// so that change is made in lib/coverage.ts and walkSeries alone.
+// walkSeries. Since RM78 step 4 piece 3 (2026-12-20) the walk reads them: an episode that has rows is read from its
+// rows, one that has none from its sentence (lib/coverage.ts#buildCoverage).
 // Every read goes through the caller's `read` (lib/db.ts#selectAll in a script: the paged read of P32, ordered by
 // the table's key, lib/paged-read.ts#TABLE_KEYS, RM102), never a hand-rolled range loop; a test hands a fake.
 import { EPISODE_CHAPTER_COLUMNS, type StoredEpisodeChapterRow } from './episode-chapters';
