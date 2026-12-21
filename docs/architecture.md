@@ -122,6 +122,17 @@ see docs/rules.md.
 - **The one paged walk (`P32`, §12.201).** `lib/paged-read.ts#walkPages`: every
   paged read ends its order with the table's primary key (`TABLE_KEYS`) and
   refuses a key read twice; `lib/db.ts#selectAll` pages through it.
+- **The apply flags (`P2`, `P15`; RM100 (b), RM103 (b), 2026-12-20).**
+  `lib/apply-flags.ts#readApplyFlags`: `--dry-run`, or `--apply` with the
+  expectations a caller names (`--expect-rows`, `--expect-lists`,
+  `--expect-positions`, `--expect-changes` as counts, `--expect-plan` as a
+  hash); both or neither refused, a count whole digits with no leading zero,
+  a hash twelve hex digits. Each caller keeps its own refusal words and reads
+  its own extra flags (`--replace`, `--after`): `episode-chapters-write.ts`
+  (`readFlags`, `readListFlags`, `readEmptyingFlags`),
+  `volume-research-write.ts#volumeTableMode`, `resite-read-from.ts`,
+  `backfill-read-from.ts`, `research/batch26/w1-common.ts#readMode`,
+  `research/rm81/w2-package.ts`. The copies in `history/` stay as written.
 - **The display's point model (A18, the START clause 2026-09-05).**
   `src/lib/mapping.ts` interpolates only BETWEEN anchor points of one regime;
   a point is off-trend when its END sits below the running maximum, AND a
