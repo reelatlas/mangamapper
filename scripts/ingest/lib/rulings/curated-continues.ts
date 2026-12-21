@@ -28,12 +28,14 @@ export const ENTRIES: RulingEntry<CuratedContinueRuling>[] = [
     ruledBy: 'Sean',
     ruledOn: '2026-12-16',
     cite: ['scripts/ingest/research/batch26/rulings-w5-continues.ts', 'scripts/ingest/research/batch26/dry/apply-w5-continues-2026-12-16.txt'],
-    retiresWhen: 'RM78 step 4 reads the words after a span and the walk says 410 here: then the row is released to the walk (lib/continues.ts#planContinueRulings) and this entry retired',
+    retiresWhen: 'RETIRED 2026-12-21 (the deep consolidate, P24): its condition is met. RM78 step 4 reads the rows (changelog §12.205), the walk says 410 [walk] here, and the row was released to it on 2026-12-21 (stored 410 [walk], healer). The condition as written: RM78 step 4 reads the words after a span and the walk says 410 here, then the row is released to the walk and this entry retired',
   },
 ];
 
 export const CURATED_CONTINUES: Record<string, Record<number, CuratedContinueRuling>> = {};
-for (const e of ENTRIES) (CURATED_CONTINUES[e.seriesId] ??= {})[e.value.episode] = e.value;
+/** an entry whose retiring condition was met stays above as the record and leaves the lookup: the row is the walk's (P24) */
+const live = (e: RulingEntry<CuratedContinueRuling>): boolean => !/^RETIRED\b/.test(e.retiresWhen ?? '');
+for (const e of ENTRIES.filter(live)) (CURATED_CONTINUES[e.seriesId] ??= {})[e.value.episode] = e.value;
 
 /** the ruled curated continue for a row, if any */
 export const ruledContinue = (seriesId: string, episode: number): CuratedContinueRuling | undefined => CURATED_CONTINUES[seriesId]?.[episode];
