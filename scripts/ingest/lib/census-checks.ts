@@ -460,3 +460,68 @@ export function neighborsShareWholeOf(indexes: ReadonlyMap<string, Pick<Coverage
 const NEIGHBOR_SAYS_WORDS: Record<NeighborSays, string> = { part: 'holds a part of it', whole: 'holds it whole too', 'no row': 'has no row of it' };
 export const neighborShareWholeLine = (f: NeighborShareWhole): string =>
   `${f.series_id}: ep ${f.episode} ${f.unit} ${f.chapter} stored ${f.extent}, and the episode ${f.side === 'ends_on_it' ? `ends on it; ep ${f.other_episode} starts on it` : `starts on it; ep ${f.other_episode} ends on it`} and ${NEIGHBOR_SAYS_WORDS[f.other_says]} — two neighbors that share a chapter each hold a part of it (RULES.md line 22)`;
+
+/** where a row's chapter stands in its position: its stored START, its END (both, on a one-chapter position), between
+ * them, outside them; or what keeps it from standing anywhere (another work's chapter, no position with an END, a row
+ * that names no unit of the position's) */
+export type RowWhere = 'at START' | 'at END' | 'at START and END' | 'inside' | 'outside' | 'another work' | 'no position' | 'no unit';
+const positionKeyOf = (seriesId: string, episode: number): string => `${seriesId}#${Number(episode)}`;
+const whereOf = (r: RuleRow, p: RulePosition | undefined): RowWhere => {
+  if (r.work != null && String(r.work).trim() !== '') return 'another work';
+  const end = finite(p?.chapter);
+  if (!p || end == null) return 'no position';
+  const u = ruleEdgeRow(r, sentenceInVolumes(p.chapters_adapted)).unit, start = finite(p.start_chapter);
+  if (u == null) return 'no unit';
+  if (u === start && u === end) return 'at START and END';
+  if (u === start) return 'at START';
+  if (u === end) return 'at END';
+  return u < end && (start == null || u > start) ? 'inside' : 'outside';
+};
+const pagesText = (from: number, to: number): string => (from === to ? `p.${from}` : `p.${from}-${to}`);
+const blank = (v: unknown): boolean => v == null || String(v).trim() === '';
+
+/** short_showing_unweighted (RULES.md line 21, ruled 2026-12-20): one row, and which of the two reasons */
+export type ShortShowingUnweighted = {
+  series_id: string; episode: number; chapter: number | null; volume: number | null; work: string | null;
+  extent: string; pages: string | null; story_weight: string | null;
+  /** no_weight: a short first showing with no weight; weight_without_reason: a weight with no reason in words (no note) */
+  reason: 'no_weight' | 'weight_without_reason';
+  where: RowWhere;
+};
+
+/** short_showing_unweighted (RULES.md line 21: "Every short first showing carries its weight (turning point, carries
+ * the story, glimpse) with the reason in words"; a queue, research fills it). Two reasons on one class:
+ * (1) no_weight: a first showing (not re-shown), partially_adapted or moved_scene, whose pages are stored and span one
+ *     or two (pages_to - pages_from + 1 <= 2; a row with pages_from and no pages_to, or with no pages, is not short by
+ *     this test, nor one whose span runs backward), and whose story_weight is empty;
+ * (2) weight_without_reason: any row whose story_weight is set and whose note is empty.
+ * Each with where its chapter stands in its position (`at START`, `at END`, `inside`, and the words for the rest:
+ * RowWhere). By series id (code point), then episode, then the row's list order */
+export function shortShowingsUnweighted(positions: readonly RulePosition[], rows: RuleRowsBySeries): ShortShowingUnweighted[] {
+  const at = new Map(positions.map((p) => [positionKeyOf(p.series_id, p.episode), p]));
+  const out: ShortShowingUnweighted[] = [];
+  for (const sid of [...rows.keys()].sort(byCodePoint)) {
+    const bySeries = rows.get(sid)!;
+    for (const ep of [...bySeries.keys()].sort((x, y) => x - y)) {
+      for (const r of bySeries.get(ep)!) {
+        const from = finite(r.pages_from), to = finite(r.pages_to);
+        const short = !r.reshown && (r.extent === 'partially_adapted' || r.extent === 'moved_scene') && from != null && to != null && to >= from && to - from + 1 <= 2;
+        const reason = short && blank(r.story_weight) ? 'no_weight' : !blank(r.story_weight) && blank(r.note) ? 'weight_without_reason' : null;
+        if (!reason) continue;
+        out.push({
+          series_id: sid, episode: Number(ep), chapter: finite(r.chapter), volume: finite(r.volume), work: blank(r.work) ? null : r.work,
+          extent: r.extent, pages: from != null && to != null && to >= from ? pagesText(from, to) : from != null ? `p.${from}-` : null,
+          story_weight: blank(r.story_weight) ? null : r.story_weight, reason, where: whereOf(r, at.get(positionKeyOf(sid, ep))),
+        });
+      }
+    }
+  }
+  return out;
+}
+
+const rowUnitText = (f: { work: string | null; chapter: number | null; volume: number | null }): string =>
+  `${f.work ? `${f.work} ` : ''}${f.chapter != null ? `ch ${f.chapter}` : f.volume != null ? `vol ${f.volume}` : 'no chapter'}`;
+export const shortShowingUnweightedLine = (f: ShortShowingUnweighted): string =>
+  f.reason === 'no_weight'
+    ? `${f.series_id}: ep ${f.episode} ${rowUnitText(f)} ${f.extent} ${f.pages} (${f.where}): a short first showing with no weight (turning point, carries the story, glimpse) — RULES.md line 21; research fills it`
+    : `${f.series_id}: ep ${f.episode} ${rowUnitText(f)} ${f.extent}${f.pages ? ` ${f.pages}` : ''} (${f.where}): weight ${f.story_weight} and no reason in words (the note is empty) — RULES.md line 21`;
