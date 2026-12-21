@@ -12,7 +12,7 @@
 //   npx tsx --env-file=.env.ingest scripts/ingest/audit-ui-truth.ts
 
 import { selectAll } from './lib/db';
-import { anchorNotesRepeated, boundariesBeyondTotal, edgesOffRows, continueBehindUnmapped, countBySeries, jumpsAcrossUnmapped, listWithoutReadFromLine, lockSourceBlock, openFlagGroups, openFlagLine, positionlessUnexplained, readFromOffList, readFromOutsideRegister, readFromWordsUnused, researchedListsWithoutReadFrom, secondShowingsUnexplained, tableVolumeMismatch, walkTouchOffRows, type MangaSeries, type PositionChapterRow, type ReadFromCensusRow, type ReadingRow } from './lib/census-checks';
+import { anchorNotesRepeated, boundariesBeyondTotal, edgesOffRows, neighborShareWholeLine, neighborsShareWholeOf, continueBehindUnmapped, countBySeries, jumpsAcrossUnmapped, listWithoutReadFromLine, lockSourceBlock, openFlagGroups, openFlagLine, positionlessUnexplained, readFromOffList, readFromOutsideRegister, readFromWordsUnused, researchedListsWithoutReadFrom, secondShowingsUnexplained, tableVolumeMismatch, walkTouchOffRows, type MangaSeries, type PositionChapterRow, type ReadFromCensusRow, type ReadingRow } from './lib/census-checks';
 import { censusKindLines, censusKindMark, censusKindSummary } from './lib/census-kinds';
 import { anchorsOnNoncanonRows, continueSourceWithoutKind, originalWithSourceStatus, seriesWithoutSourceStatus } from './lib/census-map';
 import { columns as labelColumns } from './lib/labels';
@@ -120,6 +120,7 @@ async function main() {
   const classes: Record<string, string[]> = {
     label_outside_list: [],
     positionless_unexplained: [], continue_behind_unmapped: [], jump_across_unmapped: [], second_showing_unexplained: [], walk_touch_offrows: [],
+    neighbors_share_whole: [],
     researched_list_without_read_from: [], read_from_outside_register: [], read_from_off_list: [], read_from_word_unused: [],
     boundaries_wrong_page: [], boundaries_beyond_total: [],
     integrity_eps_beyond_total: [], integrity_total_beyond_eps: [], integrity_double_claimed: [],
@@ -773,6 +774,9 @@ async function main() {
       for (const a of walkInput.annotations) annBy.set(a.series_id, [...(annBy.get(a.series_id) ?? []), a]);
       // RM58 wave 4b (2026-12-13; lib/census-checks.ts): A44's display needs a note on every position-less row
       for (const [sid, eps] of Object.entries(ANCHOR_SUPPRESSED)) classes.positionless_unexplained.push(...positionlessUnexplained(sid, eps, annBy.get(sid) ?? []));
+      // RM78 step 4 piece 5 (RULES.md line 22, 2026-12-20; lib/census-checks.ts): a whole row on a chapter two neighbors
+      // share, over the walk's own index and rows (the dry run reads the same function)
+      classes.neighbors_share_whole.push(...neighborsShareWholeOf(indexes, walkInput.chapterRows).map(neighborShareWholeLine));
       // C2 (amended 2026-12-16; lib/census-checks.ts): the walk's reading of each sentence against its readings' rows
       const readingRows = await selectAll<ReadingRow & { series_id: string }>('episode_chapters', 'series_id, episode, chapter, volume, work, extent');
       const readingsBy = new Map<string, ReadingRow[]>();

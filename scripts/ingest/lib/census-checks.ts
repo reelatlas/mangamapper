@@ -8,11 +8,11 @@
 import { isSourceClosed } from './rulings/source-kinds';
 import { repeatedSegment } from './note-text';
 import { EXTENT_TOUCH, formatNumbers, rowFacts, SAYS_WHAT_IT_ADAPTS, spanReadings, strongestTouch, walkContinue, type CoverageAnchor, type CoverageAnnotation, type CoverageIndex, type Touch } from './coverage';
-import { EPISODE_CHAPTER_SOURCE_KINDS, READ_FROM_TELLS, isEpisodeChapterExtent, isResearchWriter, type EpisodeChapterWriter } from './episode-chapters';
+import { EPISODE_CHAPTER_SOURCE_KINDS, READ_FROM_TELLS, isEpisodeChapterExtent, isResearchWriter, type EpisodeChapterWriter, type StoredEpisodeChapterRow } from './episode-chapters';
 import { positionKey, sourceFaultsAgainstRows } from './episode-chapters-write';
 import { SITES, kindOfLineage, siteOf } from './read-from';
 import { hostOfEntry } from './read-from/coverage';
-import { deriveEnd, deriveStart, edgeKey, type EdgeRow } from './episode-edges';
+import { deriveEnd, deriveStart, edgeKey, isStoryRow, sentenceInVolumes, type EdgeRow } from './episode-edges';
 
 export type BoundaryRow = { manga_anilist_id: number; volume: number; chapter_start: number; chapter_end: number | null; source: string; source_page: string | null };
 export type MangaSeries = { id: string; total_chapters: number | null; manga_status: string | null };
@@ -373,3 +373,90 @@ export function edgesOffRows(
   }
   return out;
 }
+
+// RM78 step 4 piece 5 (the rules I ruled on 2026-12-20, docs/restructure/2026-12-20-rm78-step4/RULES.md): audits of
+// what already stands. Each lists stored rows a rule of that day forbids or leaves unanswered, over the rows the walk's
+// one reader read (lib/walk-input.ts#readWalkInput: every stored column, an episode's rows in their list's order) and
+// the positions beside them; none writes anything, and a census or a dry run reads the same function (P2). A row is
+// read in its position's unit as the edges read it (lib/episode-edges.ts#edgeRowsOf: a position whose sentence names a
+// volume first is counted in volumes, T24); a row of another work names no chapter of the series and is never read as
+// one. Numbers are read as numbers, and a value that is no number is no value (P6: never NaN).
+
+/** a stored row of episode_chapters as these classes read it */
+export type RuleRow = Pick<StoredEpisodeChapterRow, 'series_id' | 'episode' | 'work' | 'volume' | 'chapter' | 'extent' | 'reshown' | 'story_weight' | 'placement' | 'pages_from' | 'pages_to' | 'note'>;
+/** the rows by series, then episode, in their list's order (lib/walk-input.ts#WalkChapterRows is one) */
+export type RuleRowsBySeries = ReadonlyMap<string, ReadonlyMap<number, readonly RuleRow[]>>;
+/** a stored position as these classes read it: its END (`chapter`), its START and its sentence */
+export type RulePosition = { series_id: string; episode: number; chapter: number | null; start_chapter: number | null; chapters_adapted: string | null };
+
+const finite = (v: unknown): number | null => (v === null || v === undefined || v === '' || !Number.isFinite(Number(v)) ? null : Number(v));
+/** a difference of two stored numbers, a fractional chapter's float error rounded away (10.1 - 10 is 0.1) */
+const apart = (a: number, b: number): number => Math.round((a - b) * 1000) / 1000;
+/** a row as an edge row in its position's unit; another work's row names no unit of the series */
+const ruleEdgeRow = (r: RuleRow, inVolumes: boolean): EdgeRow => ({
+  unit: r.work != null && String(r.work).trim() !== '' ? null : finite(inVolumes ? r.volume : r.chapter),
+  extent: r.extent, reshown: !!r.reshown, story_weight: r.story_weight ?? null, ...(r.placement ? { placement: r.placement } : {}),
+});
+const unitWord = (inVolumes: boolean): 'ch' | 'vol' => (inVolumes ? 'vol' : 'ch');
+const byCodePoint = (a: string, b: string): number => (a < b ? -1 : a > b ? 1 : 0);
+
+export type NeighborSays = 'part' | 'whole' | 'no row';
+/** neighbors_share_whole (RULES.md line 22, ruled 2026-12-20): one row a rule would put right */
+export type NeighborShareWhole = {
+  series_id: string; episode: number;
+  /** the shared chapter (or volume, T24): the earlier position's END and the later one's START */
+  chapter: number; unit: 'ch' | 'vol';
+  /** the extent stored on the row */
+  extent: 'whole' | 'shortened';
+  /** the row's episode ends on the chapter (the earlier) or starts on it (the later) */
+  side: 'ends_on_it' | 'starts_on_it';
+  other_episode: number;
+  /** what the other episode's story rows of the chapter say: a part, whole (whole or shortened), or no story row */
+  other_says: NeighborSays;
+};
+
+/** what an episode's story rows of one unit say: whole wins over a part, as the walk keeps the stronger touch */
+const saysOf = (rows: readonly EdgeRow[]): NeighborSays =>
+  rows.some((r) => r.extent === 'whole' || r.extent === 'shortened') ? 'whole' : rows.some((r) => r.extent === 'partially_adapted') ? 'part' : 'no row';
+
+/** neighbors_share_whole (RULES.md line 22: "Two neighboring episodes that share a chapter each hold a part of it; a
+ * row that says whole there is put right"; a queue, a repair by rule that waits for my yes). Over one series' walk
+ * index: each position with an END and the next one (index.nextRow: the next anchored canon or mixed row), where the
+ * earlier one's stored END is the later one's stored START, numbers as numbers. Every STORY row of either episode for
+ * that chapter (lib/episode-edges.ts#isStoryRow: not re-shown, not a glimpse, not a moved scene) whose extent is
+ * whole or shortened is listed, with its side and what the other side's story rows say. Not listed: a pair whose
+ * positions are counted in different units (one in volumes, T24, the other in chapters), and another work's rows (they
+ * name no chapter of the series). An episode with no rows lists nothing of its own; the other side reads `no row` */
+export function neighborsShareWhole(seriesId: string, index: Pick<CoverageIndex, 'rows' | 'nextRow'>, rows: ReadonlyMap<number, readonly RuleRow[]> | undefined): NeighborShareWhole[] {
+  const out: NeighborShareWhole[] = [];
+  for (const a of index.rows) {
+    const b = index.nextRow(a.episode);
+    if (!b) continue;
+    const end = finite(a.chapter), start = finite(b.start_chapter);
+    if (end == null || start == null || end !== start) continue;
+    const inVolumes = sentenceInVolumes(a.chapters_adapted);
+    if (inVolumes !== sentenceInVolumes(b.chapters_adapted)) continue; // two units: no chapter is shared
+    const storyAt = (episode: number) => (rows?.get(Number(episode)) ?? []).map((r) => ruleEdgeRow(r, inVolumes)).filter((r) => isStoryRow(r) && r.unit === end);
+    const sides = [{ at: a, other: b, side: 'ends_on_it' as const }, { at: b, other: a, side: 'starts_on_it' as const }];
+    for (const s of sides) {
+      const otherSays = saysOf(storyAt(s.other.episode));
+      for (const r of storyAt(s.at.episode)) {
+        if (r.extent !== 'whole' && r.extent !== 'shortened') continue;
+        out.push({ series_id: seriesId, episode: Number(s.at.episode), chapter: end, unit: unitWord(inVolumes), extent: r.extent, side: s.side, other_episode: Number(s.other.episode), other_says: otherSays });
+      }
+    }
+  }
+  return out;
+}
+
+/** the rows a rule would put right by line 22, over every walked series: by series id (code point), then episode, then
+ * chapter, the earlier side first */
+export function neighborsShareWholeOf(indexes: ReadonlyMap<string, Pick<CoverageIndex, 'rows' | 'nextRow'>>, rows: RuleRowsBySeries): NeighborShareWhole[] {
+  const out: NeighborShareWhole[] = [];
+  for (const [sid, index] of indexes) out.push(...neighborsShareWhole(sid, index, rows.get(sid)));
+  return out.sort((x, y) => byCodePoint(x.series_id, y.series_id) || x.episode - y.episode || x.chapter - y.chapter || (x.side === y.side ? 0 : x.side === 'ends_on_it' ? -1 : 1));
+}
+
+const NEIGHBOR_SAYS_WORDS: Record<NeighborSays, string> = { part: 'holds a part of it', whole: 'holds it whole too', 'no row': 'has no row of it' };
+export const neighborShareWholeLine = (f: NeighborShareWhole): string =>
+  `${f.series_id}: ep ${f.episode} ${f.unit} ${f.chapter} stored ${f.extent}, and the episode ${f.side === 'ends_on_it' ? `ends on it; ep ${f.other_episode} starts on it` : `starts on it; ep ${f.other_episode} ends on it`} and ${NEIGHBOR_SAYS_WORDS[f.other_says]} — two neighbors that share a chapter each hold a part of it (RULES.md line 22)`;

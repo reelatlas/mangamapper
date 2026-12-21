@@ -91,6 +91,10 @@ export const CENSUS_CLASS_KINDS: Record<string, CensusClassKind> = {
   // C2 (amended 2026-12-16): the walk's reading of a sentence against its readings' rows (RM78), the size of RM78 step 4
   // (the walk reading the rows); nothing moves on it: a listing
   walk_touch_offrows: 'listing',
+  // RM78 step 4 piece 5 (RULES.md line 22, ruled 2026-12-20): a whole or shortened story row on a chapter two
+  // neighboring episodes share (the earlier's END is the later's START), each of which holds only a part of it: a repair
+  // by rule that waits for my yes: a queue
+  neighbors_share_whole: 'queue',
   // R32 (my rulings of 2026-12-17, calls 77 and 80; RM96 piece 4): where a researched list was read. The lists written
   // before the research writer's gate are worked off by the back-fill and by research, never held at zero by a writer
   // today: a queue. A source the register does not know waits on a record or a repair: a listing. A source the writer
