@@ -190,26 +190,28 @@ describe('lines 1 to 3: the chapters list', () => {
     expect(w.index.startOf(w.index.rows[0])).toBe(276);
     expect(w.point(82)).toEqual([281, 'default']);
   });
-  it('line 3: a whole row outside START to END is in the list, finishes its chapter, claims no skip and never moves the point', () => {
+  it('line 3: a whole row outside START to END is in the list and finishes its chapter; its gap is skipped chapters like any other; it never moves the point', () => {
     const w = walked([
       { ep: 1, start: 100, end: 103, rows: run(100, 103) },
-      { ep: 2, start: 104, end: 107, rows: [...run(104, 107), ch(150), ch(60)] },
+      { ep: 2, start: 104, end: 107, rows: [...run(104, 107), ch(150)] },
       { ep: 3, start: 149, end: 149, rows: [ch(149)] },
     ]);
-    expect(w.list(2)).toBe('60, 104-107, 150');
+    expect(w.list(2)).toBe('104-107, 150');
     expect(w.of(2).end).toBe(107); // a whole row far outside the run does not pull an edge
     expect(w.index.finishedAt(150, 2)).toBe(true);
-    expect(w.index.finishedAt(60, 2)).toBe(true);
-    expect(w.skipped(2)).toEqual([]);
+    // the skips are counted over the list, as the walk always counted them over a sentence's (jujutsu-kaisen 30 on the page)
+    expect(w.skipped(2)).toEqual(Array.from({ length: 42 }, (_, k) => 108 + k));
+    expect(w.of(2).facts.skips[41]).toEqual({ chapter: 149, outcome: 'later', episodes: [3] });
     expect(w.point(2)).toEqual([108, 'default']);
     // a later episode steps past the chapter that row finished
     expect(w.point(3)).toEqual([151, 'walk']);
   });
-  it('line 3: a bigger piece from elsewhere is a part, and a part is in the list: it touches its chapter and never moves the point', () => {
+  it('line 3: a bigger piece from elsewhere is a part, and a part is in the list: it touches its chapter, its gap is skipped chapters, and it never moves the point', () => {
     const w = walked([{ ep: 1, start: 100, end: 103, rows: run(100, 103) }, { ep: 2, start: 104, end: 107, rows: [part(60), ...run(104, 107)] }]);
     expect(w.list(2)).toBe('60, 104-107');
     expect(w.index.finishedAt(60, 2)).toBe(false);
-    expect(w.skipped(2)).toEqual([]);
+    expect(w.skipped(2)).toEqual(Array.from({ length: 43 }, (_, k) => 61 + k));
+    expect(w.of(2).facts.skips[42]).toEqual({ chapter: 103, outcome: 'previous', episodes: [1] });
     expect(w.point(2)).toEqual([108, 'default']);
   });
   it('line 3: a row marked out_of_order inside START to END is in the list and finishes its chapter; the point and the skips are as without the mark', () => {
@@ -223,14 +225,19 @@ describe('lines 1 to 3: the chapters list', () => {
       expect(w.point(1)).toEqual([111, 'default']);
     }
   });
-  it('line 3: a chapter far out of order in the list: marked, it claims no skip up to the run; a position with its END alone has no lower bound, so unmarked it does', () => {
+  it('line 3: a chapter far out of order in the list: marked out_of_order or not read yet, its gap is counted the same (pinned, an open question for the session)', () => {
     const marked = walked([{ ep: 1, end: 107, rows: [ch(60, 'whole', outOfOrder), ...run(104, 107)] }]);
-    expect(marked.list(1)).toBe('60, 104-107');
-    expect(marked.skipped(1)).toEqual([]);
-    expect(marked.point(1)).toEqual([108, 'default']);
     const unread = walked([{ ep: 1, end: 107, rows: [ch(60), ...run(104, 107)] }]);
-    expect(unread.skipped(1)).toHaveLength(43); // 61 to 103: nobody has read where the piece stands
-    expect(unread.point(1)).toEqual([108, 'default']);
+    for (const w of [marked, unread]) {
+      expect(w.list(1)).toBe('60, 104-107');
+      expect(w.skipped(1)).toHaveLength(43); // 61 to 103
+      expect(w.point(1)).toEqual([108, 'default']);
+    }
+  });
+  it('line 3: two chapters of the list more than 100 apart are another numbering: no skip between them, as on a sentence', () => {
+    const w = walked([{ ep: 1, start: 589, end: 589, rows: [ch(1), ch(589)] }]);
+    expect(w.list(1)).toBe('1, 589');
+    expect(w.skipped(1)).toEqual([]);
   });
 });
 
@@ -480,7 +487,7 @@ describe('lines 13 to 18: the note, one phrase a fact', () => {
   });
   it('line 14: a part outside START to END is named too, and a chapter held as a part and whole in one episode is not', () => {
     const w = walked([{ ep: 1, start: 100, end: 103, rows: run(100, 103) }, { ep: 2, start: 104, end: 107, rows: [part(60), part(105), ...run(104, 107)] }]);
-    expect(w.note(2)).toBe('Ch 60 partially adapted');
+    expect(w.note(2)).toBe('Ch 60 partially adapted · Skips ch 61-103: 100-103 previously adapted in ep 1; 61-99 not adapted in later ep');
   });
   it('lines 14 and 22: the END the next episode starts on is named a part, also where its own row says whole (dragon-ball-z 19)', () => {
     const w = walked([
@@ -508,43 +515,44 @@ describe('lines 13 to 18: the note, one phrase a fact', () => {
     expect(w.note(3)).toBe('Ch 11 partially adapted');
   });
 
-  // the series of line 15: ep 1 holds chapter 2 as a part; 2 and 5 are filler; `later` holds the next part
+  // the series of line 15: ep 1 holds chapter 2 as a part; 2 and 5 are filler; `later` holds the next part. The later
+  // chapters stand more than 100 past chapter 2 (another numbering to the skips), so the part claims no skip between
   const begun = (later: Ep[], between: Ep[] = []): Ep[] => [
     { ep: 1, start: 1, end: 2, rows: [ch(1), part(2)] },
     { ep: 2, type: 'filler' },
-    { ep: 3, start: 3, end: 4, rows: run(3, 4) },
-    { ep: 4, start: 5, end: 6, rows: run(5, 6) },
+    { ep: 3, start: 203, end: 204, rows: run(203, 204) },
+    { ep: 4, start: 205, end: 206, rows: run(205, 206) },
     { ep: 5, type: 'filler' },
-    { ep: 6, start: 7, end: 8, type: 'mixed', rows: run(7, 8) },
+    { ep: 6, start: 207, end: 208, type: 'mixed', rows: run(207, 208) },
     ...between,
     ...later,
   ];
-  const seven: Ep = { ep: 7, start: 9, end: 10, rows: run(9, 10) };
+  const seven: Ep = { ep: 7, start: 209, end: 210, rows: run(209, 210) };
   it('line 15: the window is one named constant, five canon or mixed episodes', () => {
     expect(BEGUN_WINDOW).toBe(5);
   });
   it('line 15: the earlier part five canon or mixed episodes back, filler between not counted: the note does not say where it began', () => {
-    const w = walked(begun([{ ep: 8, start: 11, end: 12, rows: [part(2), ...run(11, 12)] }], [seven]));
+    const w = walked(begun([{ ep: 8, start: 211, end: 212, rows: [part(2), ...run(211, 212)] }], [seven]));
     expect(w.index.toldBetween(1, 8)).toBe(4); // 3, 4, 6, 7: ep 1 is the fifth back
     expect(w.note(8)).toBe('Ch 2 partially adapted');
   });
   it('line 15: six back: "begun in ep N", the first episode that showed it (naruto-shippuden 112: "Ch 317, 318 partially adapted, begun in ep 56")', () => {
-    const w = walked(begun([{ ep: 9, start: 13, end: 14, rows: [part(2), ...run(13, 14)] }], [seven, { ep: 8, start: 11, end: 12, rows: run(11, 12) }]));
+    const w = walked(begun([{ ep: 9, start: 213, end: 214, rows: [part(2), ...run(213, 214)] }], [seven, { ep: 8, start: 211, end: 212, rows: run(211, 212) }]));
     expect(w.index.toldBetween(1, 9)).toBe(5);
     expect(w.note(9)).toBe('Ch 2 partially adapted, begun in ep 1');
-    const two = walked(begun([{ ep: 9, start: 13, end: 14, rows: [part(1), part(2), ...run(13, 14)] }], [seven, { ep: 8, start: 11, end: 12, rows: run(11, 12) }]));
+    const two = walked(begun([{ ep: 9, start: 213, end: 214, rows: [part(1), part(2), ...run(213, 214)] }], [seven, { ep: 8, start: 211, end: 212, rows: run(211, 212) }]));
     expect(two.note(9)).toBe('Ch 1, 2 partially adapted, begun in ep 1');
   });
   it('line 15: a canon or mixed episode with no position counts as one of the five; a filler one never does', () => {
-    const unplaced = walked(begun([{ ep: 9, start: 11, end: 12, rows: [part(2), ...run(11, 12)] }], [seven, { ep: 8, type: 'mixed' }]));
+    const unplaced = walked(begun([{ ep: 9, start: 211, end: 212, rows: [part(2), ...run(211, 212)] }], [seven, { ep: 8, type: 'mixed' }]));
     expect(unplaced.index.toldBetween(1, 9)).toBe(5); // 3, 4, 6, 7 and 8, which holds no position
     expect(unplaced.note(9)).toBe('Ch 2 partially adapted, begun in ep 1');
-    const filler = walked(begun([{ ep: 9, start: 11, end: 12, rows: [part(2), ...run(11, 12)] }], [seven, { ep: 8, type: 'filler' }]));
+    const filler = walked(begun([{ ep: 9, start: 211, end: 212, rows: [part(2), ...run(211, 212)] }], [seven, { ep: 8, type: 'filler' }]));
     expect(filler.note(9)).toBe('Ch 2 partially adapted');
   });
   it('line 15: a part begun far back and one begun in the episode before are two phrases', () => {
-    const w = walked(begun([{ ep: 9, start: 12, end: 14, rows: [part(2), part(12), ...run(13, 14)] }], [seven, { ep: 8, start: 11, end: 12, rows: [ch(11), part(12)] }]));
-    expect(w.note(9)).toBe('Ch 2 partially adapted, begun in ep 1 · Ch 12 partially adapted');
+    const w = walked(begun([{ ep: 9, start: 212, end: 214, rows: [part(2), part(212), ...run(213, 214)] }], [seven, { ep: 8, start: 211, end: 212, rows: [ch(211), part(212)] }]));
+    expect(w.note(9)).toBe('Ch 2 partially adapted, begun in ep 1 · Ch 212 partially adapted');
   });
   it('line 16: "Scene from ch 184", and "Scenes from ch …" for more than one (naruto 107; bleach-thousand-year-blood-war 31)', () => {
     const naruto = walked([
@@ -598,7 +606,7 @@ describe('lines 13 to 18: the note, one phrase a fact', () => {
     expect(mixed.note(41)).toBe('Ch 3 re-shown (best estimate) · Ch 27 shortened (best estimate) · Ch 28, 29 partially adapted · Glimpse of ch 31 (best estimate)');
   });
   it('line 17: it follows "begun in ep N"', () => {
-    const w = walked(begun([{ ep: 9, start: 13, end: 14, rows: [part(2, workedOut), ...run(13, 14)] }], [seven, { ep: 8, start: 11, end: 12, rows: run(11, 12) }]));
+    const w = walked(begun([{ ep: 9, start: 213, end: 214, rows: [part(2, workedOut), ...run(213, 214)] }], [seven, { ep: 8, start: 211, end: 212, rows: run(211, 212) }]));
     expect(w.note(9)).toBe('Ch 2 partially adapted, begun in ep 1 (best estimate)');
   });
   it('line 18: a skip says what became of each chapter, worked out from the rows and, for an episode without rows, its sentence (a-couple-of-cuckoos 24 and 25; black-butler 2 and 3)', () => {
@@ -656,8 +664,7 @@ describe('lines 13 to 18: the note, one phrase a fact', () => {
 // were run on the stored input): its faults, each a case, written before its fix. A case still skipped names the fix
 // that un-skips it.
 describe('the blind check of 2026-12-20: its faults, each a case', () => {
-  // SKIPPED until "fix: skips are counted over the chapters list"
-  it.skip('line 18: skips are counted over the episode\'s chapters list, a piece outside START to END among it (jujutsu-kaisen 30)', () => {
+  it('line 18: skips are counted over the episode\'s chapters list, a piece outside START to END among it (jujutsu-kaisen 30)', () => {
     const w = walked([
       { ep: 24, start: 62, end: 63, rows: run(62, 63) },
       { ep: 25, start: 65, end: 67, rows: run(65, 67) },
@@ -671,8 +678,7 @@ describe('the blind check of 2026-12-20: its faults, each a case', () => {
     expect(w.point(30)).toEqual([80, 'open']);
     expect(w.note(30)).toBe('Skips ch 65-78, previously adapted in ep 25-29 · Ch 79, 80 partially adapted');
   });
-  // SKIPPED until "fix: skips are counted over the chapters list"
-  it.skip('line 18: a stored START its rows contradict takes no skip away (beastars 27: START and END both 114)', () => {
+  it('line 18: a stored START its rows contradict takes no skip away (beastars 27: START and END both 114)', () => {
     const w = walked([{ ep: 27, start: 114, end: 114, rows: [part(114), scene(125), scene(102), scene(103), part(104), ch(106), part(107)] }]);
     expect(w.list(27)).toBe('104, 106, 107, 114');
     expect(w.point(27)).toEqual([114, 'open']);

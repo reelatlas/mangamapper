@@ -39,8 +39,9 @@
 //   - The chapters list (lines 1 to 3): every chapter the episode adapts whole, shortened or in part, in number order,
 //     wherever it stands (a piece from outside START to END, or one marked out of order, is in it); a moved scene, a
 //     glimpse and a re-shown chapter are out of it, and the note names them.
-//   - START and END stay the stored ones (line 6): the walk derives and moves neither. The MAIN RUN is the story rows
-//     between them that are not marked out of order (lib/episode-edges.ts#isMainRunRow): skips are counted on it.
+//   - START and END stay the stored ones (line 6): the walk derives and moves neither. Skips are counted over the
+//     chapters list, as they always were over a sentence's (the blind check of 2026-12-20: the page I ruled on reads
+//     jujutsu-kaisen 30's "Skips ch 65-78" between its 64 and its 79, outside START to END).
 //   - FINISHED (lines 19, 20, 22): at the first episode that holds the chapter whole or shortened, or the rest of it
 //     after a glimpse (line 5); else at the last episode that holds a part, when an earlier one showed story of it. A
 //     chapter shown once only, as a part, is not finished. No annotation re-reads a row, and A47's tail above the END
@@ -53,7 +54,7 @@
 // Line 12 (no continue point set by hand) is not applied here: a hand-set row is walked like any other, and
 // curatedStandsByRuling and the healer's rule stand until the dry run is read.
 import { allSegments, volumeUnit } from './list-segments';
-import { isMainRunRow, isStoryRow, sentenceInVolumes, type EdgeRow } from './episode-edges';
+import { isStoryRow, sentenceInVolumes, type EdgeRow } from './episode-edges';
 import { isEpisodeChapterExtent, type EpisodeChapterExtent } from './episode-chapters';
 
 export type CoverageAnchor = {
@@ -634,9 +635,9 @@ export const BEGUN_WINDOW = 5;
  *   - the value: the END while it is open, else END + 1 stepping over every chapter finished at or before this
  *     episode; a skip never moves it.
  * ON THE ROWS (RM78 step 4, 2026-12-20; RULES.md lines 1 to 3, 10, 11), where the episode has rows: the cell is every
- * chapter its rows hold whole, shortened or in part, in number order, wherever it stands; the skips are counted on the
- * main run (the cell's chapters between the stored START and END that are not marked out of order), so a piece from
- * elsewhere claims no skip; the value steps past what an EARLIER episode finished. */
+ * chapter its rows hold whole, shortened or in part, in number order, wherever it stands; the skips are counted over
+ * that cell by (1) and (2) as over a sentence's, a piece from outside START to END among it; the value steps past what
+ * an EARLIER episode finished. */
 export function rowFacts(row: CoverageAnchor, index: CoverageIndex): RowFacts {
   const ep = row.episode;
   const end = Number(row.chapter);
@@ -659,12 +660,11 @@ export function rowFacts(row: CoverageAnchor, index: CoverageIndex): RowFacts {
     cellSet.add(end);
   } else cellSet.add(end);
   const cell = [...cellSet].sort((x, y) => x - y);
-  // the MAIN RUN the skips are counted on (lines 6 and 11): on the rows, the list's chapters between the stored START
-  // and END that are not marked out of order (lib/episode-edges.ts#isMainRunRow), with an edge no row names; a chapter
-  // out of order never claims the chapters between it and the run as skipped. A sentence's list is its own run
-  const run = own
-    ? cell.filter((c) => { const here = own.filter((x) => x.unit === c && isStoryRow(x)); return !here.length || here.some((x) => isMainRunRow(x, start, end)); })
-    : cell;
+  // The skips are counted over the chapters list, on the rows as on a sentence (the blind check of 2026-12-20, the
+  // session's decision: the page I ruled on is the rule, and a count kept to the stored START and END dropped
+  // jujutsu-kaisen 30's and beastars 27's skips).
+  // OPEN QUESTION (RM78 step 4, for the session): a row marked `out_of_order` is in the list and the gap up to it is
+  // counted like any other; nothing ruled says a marked piece claims no skip.
   const outcomeOf = (c: number): Skip => {
     const before = index.finishedBy(c, ep).filter((e) => e !== ep);
     if (before.length) return { chapter: c, outcome: 'previous', episodes: [...new Set(before)].sort((x, y) => x - y) };
@@ -677,16 +677,16 @@ export function rowFacts(row: CoverageAnchor, index: CoverageIndex): RowFacts {
     return parts.length ? { chapter: c, outcome: 'partly', episodes: [...new Set(parts)].sort((x, y) => x - y) } : { chapter: c, outcome: 'never', episodes: [] };
   };
   const skips: Skip[] = [], unclaimed: Skip[] = [];
-  // (1) the gaps inside the cell (on the rows: inside the main run)
-  for (let k = 1; k < run.length; k++) {
-    if (run[k] - run[k - 1] > 100) continue;
-    for (let c = Math.floor(run[k - 1]) + 1; c < run[k]; c++) if (!listed.has(c)) skips.push(outcomeOf(c));
+  // (1) the gaps inside the cell
+  for (let k = 1; k < cell.length; k++) {
+    if (cell[k] - cell[k - 1] > 100) continue;
+    for (let c = Math.floor(cell[k - 1]) + 1; c < cell[k]; c++) if (!listed.has(c)) skips.push(outcomeOf(c));
   }
   // (2) the jump into the row, past the furthest END any earlier row reached
   const earlier = index.rows.filter((r) => r.episode < ep);
   if (earlier.length && (row.start_chapter != null || hasList)) {
     const top = Math.max(...earlier.map((r) => Number(r.chapter)));
-    const first = run[0];
+    const first = cell[0];
     if (first - top <= 100) {
       const prev = index.prevRow(ep);
       const across = prev != null && index.unmappedBetween(prev.episode, ep).length > 0;
