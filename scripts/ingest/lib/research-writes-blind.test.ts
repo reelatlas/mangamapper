@@ -5,7 +5,7 @@
 // in place of the untrue ones, which the note holds once (cases 04-06, 08, 13, 16, 38, 46, 50 say R33 in their titles,
 // and the stored annotation's note holds its untrue '2-4'). Each `it` states what holds. Pure; no DB.
 import { describe, expect, it } from 'vitest';
-import { applyAnchorDeletions, applyNoteAppends, planAnchorDeletions, planNoteAppends, type DeletableAnchor, type NoteAppend, type StoredNotes } from './anchor-research-write';
+import { applyAnchorDeletions, applyNoteCorrections, planAnchorDeletions, planNoteCorrections, type DeletableAnchor, type NoteCorrection, type StoredNotes } from './anchor-research-write';
 import { applyAnnotationCorrections, planAnnotationCorrections, type AnnotationCorrection, type StoredAnnotation } from './annotation-research-write';
 import { ENTRIES as RETIRED } from './rulings/retired-annotations';
 
@@ -32,54 +32,54 @@ function fake(rows: Row[]) {
 const log = () => {};
 const W = 'batch 26 follow-up (2026-12-16, Sean ruled, call 47): it ends inside ch 3';
 const N = (o: Partial<StoredNotes> = {}): StoredNotes => ({ series_id: 's', episode: 2, note: 'batch 9: ends at ch 4', continue_note: null, source: 'manual', chapter: 3, start_chapter: 3, chapters_adapted: '3', continue_chapter: null, ...o });
-const A = (o: Partial<NoteAppend> = {}): NoteAppend => ({ series_id: 's', episode: 2, field: 'note', untrue: 'ends at ch 4', words: W, why: 'w', restsOn: [], ...o });
+const A = (o: Partial<NoteCorrection> = {}): NoteCorrection => ({ series_id: 's', episode: 2, field: 'note', untrue: 'ends at ch 4', words: W, why: 'w', restsOn: [], ...o });
 const anchor = (o: Partial<DeletableAnchor> = {}): DeletableAnchor => ({ series_id: 's', episode: 12, chapter: 14, start_chapter: 1, chapters_adapted: '1-14', volume: 6, source: 'manual', note: 'n', continue_chapter: 14, continue_kind: null, continue_note: null, continue_source: 'manual', ...o });
 const types = (t: Record<number, string | null>, sid = 's') => Object.entries(t).map(([n, type]) => ({ series_id: sid, number: Number(n), type }));
 const D = [{ series_id: 's', episode: 12, rule: 'A1' as const, why: 'w' }];
 const S = (o: Partial<StoredAnnotation> = {}): StoredAnnotation => ({ series_id: 's', episode: 9, kind: 'rearranged', chapters: '2-4', note: 'batch 10: vol-1 material moved to 2-4', basis: null, origin: 'research', ...o });
 const C = (o: Partial<AnnotationCorrection> = {}): AnnotationCorrection => ({ series_id: 's', episode: 9, kind: 'rearranged', untrue: '2-4', chapters: '3-4', words: W, why: 'w', restsOn: [], ...o });
 
-describe('note appends: the plan', () => {
-  it('01 a stale row (the corrected words reworded) is refused', () => { expect(planNoteAppends([N({ note: 'batch 9: ends at chapter four' })], [A()]).refused).toHaveLength(1); });
-  it('02 a missing row is refused, never minted', () => { const p = planNoteAppends([], [A()]); expect(p.positions).toEqual([]); expect(p.refused).toHaveLength(1); });
-  it('03 an empty stored note ("") is refused', () => { expect(planNoteAppends([N({ note: '' })], [A()]).refused).toHaveLength(1); });
+describe('note corrections: the plan', () => {
+  it('01 a stale row (the corrected words reworded) is refused', () => { expect(planNoteCorrections([N({ note: 'batch 9: ends at chapter four' })], [A()]).refused).toHaveLength(1); });
+  it('02 a missing row is refused, never minted', () => { const p = planNoteCorrections([], [A()]); expect(p.positions).toEqual([]); expect(p.refused).toHaveLength(1); });
+  it('03 an empty stored note ("") is refused', () => { expect(planNoteCorrections([N({ note: '' })], [A()]).refused).toHaveLength(1); });
   it('04 R33: a 20,000-character note keeps every other character, nothing cut', () => {
     const long = 'x'.repeat(20000) + ' ends at ch 4';
-    const p = planNoteAppends([N({ note: long })], [A()]);
+    const p = planNoteCorrections([N({ note: long })], [A()]);
     expect(p.positions[0].set.note).toBe(`${'x'.repeat(20000)} ${W}`);
     expect(p.positions[0].set.note.length).toBe(long.length - 'ends at ch 4'.length + W.length);
   });
   it('05 R33 (was: gains one separator, not two): a stored note that ends in " | " keeps it as stored, and gains none', () => {
-    const p = planNoteAppends([N({ note: 'batch 9: ends at ch 4 | ' })], [A()]);
+    const p = planNoteCorrections([N({ note: 'batch 9: ends at ch 4 | ' })], [A()]);
     expect(p.positions[0].set.note).toBe(`batch 9: ${W} | `);
   });
   it('06 R33 (was: a note carrying the clause beside the untrue words stands): the words in place stand; both held is refused', () => {
-    const p = planNoteAppends([N({ note: `batch 9: ${W}` })], [A()]); expect(p.positions).toEqual([]); expect(p.standing).toHaveLength(1);
-    expect(planNoteAppends([N({ note: `batch 9: ends at ch 4 | ${W}` })], [A()]).refused[0]).toContain('holds both');
+    const p = planNoteCorrections([N({ note: `batch 9: ${W}` })], [A()]); expect(p.positions).toEqual([]); expect(p.standing).toHaveLength(1);
+    expect(planNoteCorrections([N({ note: `batch 9: ends at ch 4 | ${W}` })], [A()]).refused[0]).toContain('holds both');
   });
   it('07 short words found INSIDE other stored words are not "already carried"', () => {
-    // the stored note holds 'ch 30'; the append's words are 'ch 3' — never appended, yet it must not read as standing
-    const p = planNoteAppends([N({ note: 'batch 9: ends at ch 4; see ch 30' })], [A({ words: 'ch 3' })]);
+    // the stored note holds 'ch 30'; the correction's words are 'ch 3' — never written, yet it must not read as standing
+    const p = planNoteCorrections([N({ note: 'batch 9: ends at ch 4; see ch 30' })], [A({ words: 'ch 3' })]);
     expect(p.standing).toEqual([]);
   });
   it('08 Japanese and typographic dashes are held and kept exactly', () => {
     const note = "ep title ビッグバン！金牛宮の戦闘 is exactly the stored ch 29 title 金牛宮の戦闘 | space migration −1 (phantom ch 30 removed)";
-    const p = planNoteAppends([N({ note })], [A({ untrue: 'is exactly the stored ch 29 title 金牛宮の戦闘', words: 'batch 26: 金牛宮の戦闘 is ch 30’s title — Deluxe' })]);
+    const p = planNoteCorrections([N({ note })], [A({ untrue: 'is exactly the stored ch 29 title 金牛宮の戦闘', words: 'batch 26: 金牛宮の戦闘 is ch 30’s title — Deluxe' })]);
     expect(p.refused).toEqual([]);
     expect(p.positions[0].set.note).toBe('ep title ビッグバン！金牛宮の戦闘 batch 26: 金牛宮の戦闘 is ch 30’s title — Deluxe | space migration −1 (phantom ch 30 removed)'); // R33: in place
     expect(p.positions[0].expect.note).toBe(note);
   });
   it('09 a decomposed (NFD) stored note against composed (NFC) `untrue` refuses rather than guesses', () => {
-    const p = planNoteAppends([N({ note: 'tankōbon version ends at ch 4'.normalize('NFD') })], [A({ untrue: 'tankōbon version' })]);
+    const p = planNoteCorrections([N({ note: 'tankōbon version ends at ch 4'.normalize('NFD') })], [A({ untrue: 'tankōbon version' })]);
     expect(p.positions).toEqual([]);
   });
-  it('10 `untrue` held in the OTHER note field is refused', () => { expect(planNoteAppends([N({ continue_note: null })], [A({ field: 'continue_note' })]).refused).toHaveLength(1); });
-  it('11 note and continue_note of one position are two appends, each its own field', () => {
-    const p = planNoteAppends([N({ continue_note: 'opens at ch 5' })], [A(), A({ field: 'continue_note', untrue: 'opens at ch 5' })]);
+  it('10 `untrue` held in the OTHER note field is refused', () => { expect(planNoteCorrections([N({ continue_note: null })], [A({ field: 'continue_note' })]).refused).toHaveLength(1); });
+  it('11 note and continue_note of one position are two corrections, each its own field', () => {
+    const p = planNoteCorrections([N({ continue_note: 'opens at ch 5' })], [A(), A({ field: 'continue_note', untrue: 'opens at ch 5' })]);
     expect(p.positions.map((x) => Object.keys(x.set))).toEqual([['continue_note'], ['note']]);
   });
   it('12 the hash moves on one character of the words, on the field, on the stored note; not on input order', () => {
-    const h = (stored: StoredNotes[], a: NoteAppend[]) => planNoteAppends(stored, a).hash;
+    const h = (stored: StoredNotes[], a: NoteCorrection[]) => planNoteCorrections(stored, a).hash;
     const base = h([N()], [A()]);
     expect(h([N()], [A({ words: W.replace('ch 3', 'ch 2') })])).not.toBe(base);
     expect(h([N({ note: 'batch 9: ends at ch 4.' })], [A()])).not.toBe(base);
@@ -87,56 +87,56 @@ describe('note appends: the plan', () => {
     const two = [A(), A({ episode: 3 })], st = [N(), N({ episode: 3 })];
     expect(h(st, two)).toBe(h(st, [...two].reverse()));
   });
-  it('13 P8: an append to a derivation-tier row (afg) is moved to manual or refused, never left for the re-derive', () => {
+  it('13 P8: a note correction to a derivation-tier row (afg) is moved to manual or refused, never left for the re-derive', () => {
     // round 3: refused (a note is not a repaired value; the conservative answer); a manual row is planned, no source set
-    for (const source of ['afg', 'mu', 'afg-continua']) expect(planNoteAppends([N({ source })], [A()]).refused).toHaveLength(1);
-    expect(planNoteAppends([N({ source: 'manual' })], [A()]).positions[0].set).toEqual({ note: `batch 9: ${W}` }); // R33: in place
+    for (const source of ['afg', 'mu', 'afg-continua']) expect(planNoteCorrections([N({ source })], [A()]).refused).toHaveLength(1);
+    expect(planNoteCorrections([N({ source: 'manual' })], [A()]).positions[0].set).toEqual({ note: `batch 9: ${W}` }); // R33: in place
   });
-  it('14 whitespace-only words or untrue are refused', () => { expect(planNoteAppends([N()], [A({ untrue: '  ' })]).refused).toHaveLength(1); expect(planNoteAppends([N()], [A({ words: '\n' })]).refused).toHaveLength(1); });
-  it('15 same episode number in another series is not touched', () => { const p = planNoteAppends([N({ series_id: 't' })], [A()]); expect(p.positions).toEqual([]); });
+  it('14 whitespace-only words or untrue are refused', () => { expect(planNoteCorrections([N()], [A({ untrue: '  ' })]).refused).toHaveLength(1); expect(planNoteCorrections([N()], [A({ words: '\n' })]).refused).toHaveLength(1); });
+  it('15 same episode number in another series is not touched', () => { const p = planNoteCorrections([N({ series_id: 't' })], [A()]); expect(p.positions).toEqual([]); });
 });
 
-describe('note appends: the apply', () => {
+describe('note corrections: the apply', () => {
   it('16 R33: a second apply of the same plan writes nothing and the words are not placed twice', async () => {
-    const rows: Row[] = [{ ...N() }]; const plan = planNoteAppends([N()], [A()]); const f = fake(rows);
-    await applyNoteAppends({ client: f.client, plan, log });
-    await expect(applyNoteAppends({ client: f.client, plan, log })).rejects.toThrow();
+    const rows: Row[] = [{ ...N() }]; const plan = planNoteCorrections([N()], [A()]); const f = fake(rows);
+    await applyNoteCorrections({ client: f.client, plan, log });
+    await expect(applyNoteCorrections({ client: f.client, plan, log })).rejects.toThrow();
     expect(rows[0].note).toBe(`batch 9: ${W}`);
   });
   it('17 a plan made again after the apply plans nothing', async () => {
-    const rows: Row[] = [{ ...N() }]; await applyNoteAppends({ client: fake(rows).client, plan: planNoteAppends([N()], [A()]), log });
-    const again = planNoteAppends(rows as StoredNotes[], [A()]);
+    const rows: Row[] = [{ ...N() }]; await applyNoteCorrections({ client: fake(rows).client, plan: planNoteCorrections([N()], [A()]), log });
+    const again = planNoteCorrections(rows as StoredNotes[], [A()]);
     expect(again.positions).toEqual([]); expect(again.refused).toEqual([]); expect(again.standing).toHaveLength(1);
   });
-  it('18 the row gone: stops, writes nothing', async () => { await expect(applyNoteAppends({ client: fake([]).client, plan: planNoteAppends([N()], [A()]), log })).rejects.toThrow(/not what the plan read/); });
+  it('18 the row gone: stops, writes nothing', async () => { await expect(applyNoteCorrections({ client: fake([]).client, plan: planNoteCorrections([N()], [A()]), log })).rejects.toThrow(/not what the plan read/); });
   it('19 the WHERE holds series, episode and the note as read', async () => {
-    const f = fake([{ ...N() }]); await applyNoteAppends({ client: f.client, plan: planNoteAppends([N()], [A()]), log });
+    const f = fake([{ ...N() }]); await applyNoteCorrections({ client: f.client, plan: planNoteCorrections([N()], [A()]), log });
     expect(f.statements[0].where.sort()).toEqual(['episode', 'note', 'series_id']); expect(Object.keys(f.statements[0].set!)).toEqual(['note']);
   });
   it('20 another series with the same episode and the same note is not written', async () => {
-    const rows: Row[] = [{ ...N({ series_id: 't' }) }, { ...N() }]; await applyNoteAppends({ client: fake(rows).client, plan: planNoteAppends([N()], [A()]), log });
+    const rows: Row[] = [{ ...N({ series_id: 't' }) }, { ...N() }]; await applyNoteCorrections({ client: fake(rows).client, plan: planNoteCorrections([N()], [A()]), log });
     expect(rows[0].note).toBe('batch 9: ends at ch 4');
   });
   it('21 two positions, the second stale: the first is written, the second not, and the error says so', async () => {
     const rows: Row[] = [{ ...N() }, { ...N({ episode: 3, note: 'changed' }) }];
-    const plan = planNoteAppends([N(), N({ episode: 3 })], [A(), A({ episode: 3 })]);
-    await expect(applyNoteAppends({ client: fake(rows).client, plan, log })).rejects.toThrow(/1 written before it/);
+    const plan = planNoteCorrections([N(), N({ episode: 3 })], [A(), A({ episode: 3 })]);
+    await expect(applyNoteCorrections({ client: fake(rows).client, plan, log })).rejects.toThrow(/1 written before it/);
     expect(rows[1].note).toBe('changed');
   });
-  it('22 the words speak of the sentence: an append is not written when the sentence or END changed since the plan', async () => {
+  it('22 the words speak of the sentence: a note correction is not written when the sentence or END changed since the plan', async () => {
     // the plan read the row with sentence '3' / END 3; before the apply another writer puts END back to 4. Lifted: the
-    // entry names what its words rest on (an append that names nothing holds its note only, case 19)
+    // entry names what its words rest on (a note correction that names nothing holds its note only, case 19)
     const stored = N({ chapter: 3, chapters_adapted: '3' });
-    const plan = planNoteAppends([stored], [A({ words: 'batch 26: END 4 → 3', restsOn: ['chapters_adapted', 'chapter'] })]);
+    const plan = planNoteCorrections([stored], [A({ words: 'batch 26: END 4 → 3', restsOn: ['chapters_adapted', 'chapter'] })]);
     expect(plan.positions[0].expect).toEqual({ note: 'batch 9: ends at ch 4', chapters_adapted: '3', chapter: 3 });
-    expect(plan.hash).not.toBe(planNoteAppends([N({ chapter: 4 })], [A({ words: 'batch 26: END 4 → 3', restsOn: ['chapters_adapted', 'chapter'] })]).hash);
+    expect(plan.hash).not.toBe(planNoteCorrections([N({ chapter: 4 })], [A({ words: 'batch 26: END 4 → 3', restsOn: ['chapters_adapted', 'chapter'] })]).hash);
     const rows: Row[] = [{ ...stored, chapter: 4, chapters_adapted: '3-4' }];
-    await applyNoteAppends({ client: fake(rows).client, plan, log }).catch(() => {});
+    await applyNoteCorrections({ client: fake(rows).client, plan, log }).catch(() => {});
     expect(rows[0].note).toBe('batch 9: ends at ch 4');
   });
   it('23 a plan carrying a refusal writes nothing at all', async () => {
-    const rows: Row[] = [{ ...N() }]; const plan = planNoteAppends([N()], [A(), A({ episode: 9 })]);
-    await expect(applyNoteAppends({ client: fake(rows).client, plan, log })).rejects.toThrow(/refused/); expect(rows[0].note).toBe('batch 9: ends at ch 4');
+    const rows: Row[] = [{ ...N() }]; const plan = planNoteCorrections([N()], [A(), A({ episode: 9 })]);
+    await expect(applyNoteCorrections({ client: fake(rows).client, plan, log })).rejects.toThrow(/refused/); expect(rows[0].note).toBe('batch 9: ends at ch 4');
   });
 });
 
@@ -191,7 +191,7 @@ describe('deletions', () => {
     expect(plan.refused).toEqual(['s ep 12: deleted twice']);
     await expect(applyAnchorDeletions({ client: fake(rows).client, plan, log })).rejects.toThrow(/refused/); expect(rows).toHaveLength(1);
   });
-  it('36 an append to the deleted position is refused by the note plan', () => { expect(planNoteAppends([N({ episode: 12 })], [A({ episode: 12 })], new Set(['s#12'])).refused).toHaveLength(1); });
+  it('36 a note correction to the deleted position is refused by the note plan', () => { expect(planNoteCorrections([N({ episode: 12 })], [A({ episode: 12 })], new Set(['s#12'])).refused).toHaveLength(1); });
 });
 
 describe('annotation corrections', () => {
@@ -226,7 +226,7 @@ describe('annotation corrections', () => {
     const p = planAnnotationCorrections([S({ note: 'first: 2-4' }), S({ note: 'second: 2-4' })], [C()]);
     expect(p.positions).toEqual([]);
   });
-  it('45 a note that carries the words while the chapters differ: the words are not appended a second time', () => {
+  it('45 a note that carries the words while the chapters differ: the words are not written a second time', () => {
     const p = planAnnotationCorrections([S({ note: `batch 10: vol-1 material moved | ${W}` })], [C()]);
     const note = p.positions[0]?.set.note ?? '';
     expect(note.split(W).length - 1).toBeLessThanOrEqual(1);

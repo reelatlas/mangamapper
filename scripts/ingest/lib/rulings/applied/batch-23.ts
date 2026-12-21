@@ -1,7 +1,7 @@
 // Applied rulings — research batch 23, wave 1 (2026-09-07): THE REFUTED-PIN WAVE — record-of-ragnarok's round-grain
 // map on pages (12, 18-41), eyeshield-21 54-57, sailor-moon 73-77, beelzebub 59; Sean's rulings with Cursor 2026-09-07
 // (WAVE1-RECOVERY.md; the three verifier reports in verify/). One RulingEntry per curated DECISION in the apply script
-// (scripts/ingest/research/batch23/apply-w1.ts — moves to scripts/ingest/history/ under P34 when the batch closes). What
+// (scripts/ingest/history/batch23-apply-w1.ts, moved there under P34 at the batch's close, 2026-12-20). What
 // the script folded "as delivered" from the verdict files is NOT repeated here — the verdict JSONs are the record. The
 // pins and maps live in their own files — pointers only: T6 (episode-types.ts: sailor-moon 75-77 filler, eyeshield 55-57,
 // RoK 18-41), A44 (anchor-suppressed.ts: sailor-moon [74]), N35 (chapter-spaces.ts: sailor-moon + crystal, 60 acts).

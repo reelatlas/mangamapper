@@ -1,5 +1,5 @@
 // The one writer of a researched change to a position's stored sentence (chapters_adapted), START or END (P2; batch 26
-// wave 1, RM89, 2026-12-16). Batch scripts wrote these rows themselves until now (research/batch24/apply-w1.ts:87), the
+// wave 1, RM89, 2026-12-16). Batch scripts wrote these rows themselves until now (history/batch24-apply-w1.ts:87), the
 // drift P2 names; a batch script now states its ruled changes and calls this. Split as episode-chapters-write.ts splits
 // planWrite and applyPlan:
 // - THE PLAN (planResearchedChanges) is pure. Each change is held to the value its verdict read: a stored value that is
@@ -659,7 +659,7 @@ export function seasonLines(input: ResearchInput, plan: ResearchPlan): string[] 
 
 // NOTE CORRECTIONS AND CURATED DELETIONS (batch 26's follow-ups to wave 1, my rulings of 2026-12-16, call 47; R33, 2026-12-20). Two shapes the
 // writer above has no path for, split the same way (a pure plan, a compare-and-set apply):
-// - A NOTE CORRECTION (planNoteAppends, the name it had when it appended): a batch's words on a position's `note` or
+// - A NOTE CORRECTION (planNoteCorrections): a batch's words on a position's `note` or
 //   `continue_note` when nothing else of the row changes. The words go IN PLACE of the stored words the correction
 //   names as untrue (`untrue`), and every other character of the note is kept as stored (R33, my ruling of 2026-12-20:
 //   words new evidence invalidates are not kept; where they came from is in the ruling's record, never the note). Never
@@ -675,12 +675,12 @@ export function seasonLines(input: ResearchInput, plan: ResearchPlan): string[] 
 //   speak of the position's sentence, START, END or continue names them (`restsOn`, required: an empty list is said,
 //   never defaulted): their values as read are held in the WHERE and the hash, so a row whose values moved since the dry
 //   run is not written. Words that hold a '|' are refused: the separator is the note's between rulings' clauses.
-//   noteAppendLines prints each plan's stored note and its planned one.
+//   noteCorrectionLines prints each plan's stored note and its planned one.
 //   A DERIVATION-TIER ROW (afg, mu, afg-continua; round 3, 2026-12-16): P8 moves a row to manual for a repaired VALUE, and
 //   a note is not one. Moving the row for a note would take its START, END and sentence off its source's re-derive, and
-//   leaving it would let that re-derive write over the note; so a note-only append there is REFUSED by name (the row's
+//   leaving it would let that re-derive write over the note; so a note-only correction there is REFUSED by name (the row's
 //   note is its source's; the fact belongs in a ruling map, or with a repaired value). Where the same run repairs a value
-//   on that row through planResearchedChanges, which moves it to manual (`moving`, from movedToManual), the append rides
+//   on that row through planResearchedChanges, which moves it to manual (`moving`, from movedToManual), the correction rides
 //   on that move: it is planned holding its note and the values it rests on, never the source, so it lands whichever of
 //   the two statements runs first, and two corrections on that row both land.
 // - A CURATED DELETION (planAnchorDeletions): A6's deletion map, the answer to an A1 hit. It deletes only a row typed
@@ -695,10 +695,10 @@ export type NoteField = 'note' | 'continue_note';
 /** the values a correction's words may rest on */
 export type RestsOn = 'chapters_adapted' | 'start_chapter' | 'chapter' | 'continue_chapter';
 /** one correction of a note: `untrue` the stored words it replaces, `words` what goes in their place, `restsOn` the values its words speak of */
-export type NoteAppend = { series_id: string; episode: number; field: NoteField; untrue: string; words: string; why: string; restsOn: readonly RestsOn[] };
+export type NoteCorrection = { series_id: string; episode: number; field: NoteField; untrue: string; words: string; why: string; restsOn: readonly RestsOn[] };
 export type StoredNotes = { series_id: string; episode: number; note: string | null; continue_note: string | null; source: string; chapter: number; start_chapter: number | null; chapters_adapted: string | null; continue_chapter: number | null };
-export type NoteAppendPosition = { series_id: string; episode: number; field: NoteField; why: string; set: Record<string, string>; expect: Record<string, unknown> };
-export type NoteAppendPlan = { positions: NoteAppendPosition[]; standing: string[]; refused: string[]; hash: string };
+export type NoteCorrectionPosition = { series_id: string; episode: number; field: NoteField; why: string; set: Record<string, string>; expect: Record<string, unknown> };
+export type NoteCorrectionPlan = { positions: NoteCorrectionPosition[]; standing: string[]; refused: string[]; hash: string };
 
 /** the times `words` stand in `text`, overlapping ones counted ("aa" stands twice in "aaa") */
 const timesHeld = (text: string | null, words: string): number => {
@@ -720,7 +720,7 @@ export const holdsWords = (text: string | null, words: string): boolean => {
 /** a correction's answer: the note with the words in place of the untrue ones, a note that stands, or a refusal */
 export type Replacement = { note: string } | { stands: string } | { refused: string };
 /** R33: `words` IN PLACE of `untrue`, which the stored note must hold exactly once; every other character kept as
- * stored. Both correction writers ask it (planNoteAppends, annotation-research-write.ts#planAnnotationCorrections) */
+ * stored. Both correction writers ask it (planNoteCorrections, annotation-research-write.ts#planAnnotationCorrections) */
 export function replacementOf(note: string | null, untrue: string, words: string): Replacement {
   const w = words.trim();
   if (w.includes(untrue)) return { refused: `the words hold the untrue words ${q(untrue)}; a second run would find them again and replace them again` };
@@ -738,11 +738,11 @@ export const movedToManual = (plan: Pick<ResearchPlan, 'positions'>): Set<string
 
 /** the note corrections' plan: pure. `deleting` names the positions (`series#episode`) the same apply deletes; `moving` those the
  * same run's researched value repair moves to manual (movedToManual) */
-export function planNoteAppends(stored: readonly StoredNotes[], appends: readonly NoteAppend[], deleting: ReadonlySet<string> = new Set(), moving: ReadonlySet<string> = new Set()): NoteAppendPlan {
+export function planNoteCorrections(stored: readonly StoredNotes[], corrections: readonly NoteCorrection[], deleting: ReadonlySet<string> = new Set(), moving: ReadonlySet<string> = new Set()): NoteCorrectionPlan {
   const rows = new Map(stored.map((r) => [key(r.series_id, r.episode), r]));
-  const positions: NoteAppendPosition[] = [], standing: string[] = [], refused: string[] = [];
+  const positions: NoteCorrectionPosition[] = [], standing: string[] = [], refused: string[] = [];
   const seen = new Set<string>();
-  const sorted = [...appends].sort((a, b) => a.series_id.localeCompare(b.series_id) || a.episode - b.episode || a.field.localeCompare(b.field));
+  const sorted = [...corrections].sort((a, b) => a.series_id.localeCompare(b.series_id) || a.episode - b.episode || a.field.localeCompare(b.field));
   for (const n of sorted) {
     const at = `${n.series_id} ep ${n.episode} ${n.field}`;
     const k = key(n.series_id, n.episode);
@@ -768,7 +768,7 @@ export function planNoteAppends(stored: readonly StoredNotes[], appends: readonl
 }
 
 /** the note corrections' plan as printed: each position's stored note and its planned one, then what stands and is refused */
-export function noteAppendLines(plan: NoteAppendPlan): string[] {
+export function noteCorrectionLines(plan: NoteCorrectionPlan): string[] {
   const out: string[] = [];
   for (const p of plan.positions) out.push(`  ${p.series_id} ep ${p.episode} ${p.field}`, `    stored:  ${q(p.expect[p.field])}`, `    planned: ${q(p.set[p.field])}`);
   for (const s of plan.standing) out.push(`  STANDS ${s}`);
@@ -822,7 +822,7 @@ const oneRow = async (what: string, answer: Answer<Record<string, unknown>[]>, e
 };
 
 /** the note corrections: one compare-and-set UPDATE a position, in plan order */
-export async function applyNoteAppends(o: { client: AnchorWriteClient; plan: NoteAppendPlan; log: (s: string) => void }): Promise<number> {
+export async function applyNoteCorrections(o: { client: AnchorWriteClient; plan: NoteCorrectionPlan; log: (s: string) => void }): Promise<number> {
   if (o.plan.refused.length) throw new Error(`${o.plan.refused.length} note corrections refused: curate them and dry-run again. Nothing written`);
   let done = 0;
   for (const p of o.plan.positions) {
