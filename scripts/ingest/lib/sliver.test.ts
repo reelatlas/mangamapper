@@ -1,16 +1,18 @@
-// A10 — the sliver rule, proven on the records that ruled it (2026-08-26,
-// batch 19 E3). Pure; no DB.
+// Retired (history scripts only, P34): A10's and A47's sliver derivation as it stood until 2026-12-20, when
+// lib/episode-edges.ts replaced it, proven on the records that ruled it (2026-08-26, batch 19 E3). The cases stay
+// while the applied history scripts import it. Pure; no DB.
 import { describe, expect, it } from 'vitest';
-import { sliverStart, sliverEnd, statedPages, volumeUnit } from './sliver';
+import { sliverStart, sliverEnd, statedPages } from './sliver';
+import { volumeUnit } from './list-segments';
 
-describe('sliverStart (A10)', () => {
+describe('retired (history scripts only): sliverStart (A10 until 2026-12-20)', () => {
   it('MHA ep 170: an 8-page leading partial of the preceding chapter IS the start', () => {
     const v = sliverStart('429 (p.3-4, 14-19), 430-432', 430);
     expect(v.start).toBe(429);
     expect(v.reason).toBe('substantive');
     expect(v.pages).toBe(8);
   });
-  it('a ≤5-page tail is scraps — the start stands (oshi-no-ko 26: 84 p.17-18)', () => {
+  it('retired (history scripts only): a ≤5-page tail was scraps — the start stood (oshi-no-ko 26: 84 p.17-18)', () => {
     const v = sliverStart('84 (p.17-18), 85-88', 85);
     expect(v.start).toBe(85);
     expect(v.reason).toBe('scraps');
@@ -52,7 +54,7 @@ describe('statedPages', () => {
   });
 });
 
-describe('sliverEnd (A47 — the END-side twin, Sean 2026-09-02)', () => {
+describe('retired (history scripts only): sliverEnd (A47 — the END-side twin, Sean 2026-09-02, until 2026-12-20)', () => {
   it('one-piece-log ep 10: a 2-page tail of 618 that ep 11 starts on is ep 11\'s — END 617', () => {
     const v = sliverEnd('616 (pp. 2-17), 617 (pp. 2-17), 618 (pp. 3-4)', 618, 618);
     expect(v.end).toBe(617);

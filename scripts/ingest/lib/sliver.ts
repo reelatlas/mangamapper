@@ -1,9 +1,10 @@
 // RETIRED AS A LIVE RULE 2026-12-20 (RM101's first case; my call 5 of RM81 wave 2): sliverStart, sliverEnd and
 // statedPages decided an edge by a page count, and no writer or census reads them now; START and END are worked out
 // from a position's chapter rows (lib/episode-edges.ts). They stay only for the applied scripts under history/ and
-// research/batch19-24 that import them (P34: never run again), and go when those leave the type check. The segment
-// readers below them (leadingSegment, trailingSegment, allSegments, volumeUnit) are live: the converter and the edges
-// read them.
+// research/batch19-24 that import them (P34: never run again), and go when those leave the type check. Nothing here
+// is live: the segment readers the converter, the walk and the edges read (leadingSegment, allSegments, volumeUnit)
+// moved to lib/list-segments.ts the same day, and this file imports them from there; trailingSegment stays, read only
+// by sliverEnd.
 //
 // Sliver rule (A10, Sean 2026-08-23 s2 — MHA ep 170; lifted into lib for
 // batch 19 E3 / drift item A-6, 2026-08-26). START is the FIRST CHAPTER
@@ -15,10 +16,13 @@
 // flashback), 130 (remainder)" keeps 130). Batches 14 and 17 carried this
 // normalization as duplicated apply-script code; the 27 batch-8/9 starts
 // seeded under the earlier MAJORITY rule were never re-normalized (A-6).
-// This is now the ONE derivation (P2): apply scripts normalize through it,
-// the census proves standing rows with it (start_sliver_mismatch), and a
-// START with no chapters_adapted record is listed as unprovable
-// (start_without_span). Pure; unit-tested.
+// This was the ONE derivation (P2) until 2026-12-20: apply scripts normalized
+// through it, the census proved standing rows with it (start_sliver_mismatch),
+// and a START with no chapters_adapted record was listed as unprovable
+// (start_without_span). lib/episode-edges.ts replaced it on 2026-12-20.
+// Pure; unit-tested.
+
+import { allSegments, leadingSegment, volumeUnit } from './list-segments';
 
 export type SliverVerdict = {
   /** the START the rule derives (equals `start` when nothing moves) */
@@ -35,18 +39,6 @@ export type SliverVerdict = {
 
 const WORDY = /half|most|bulk|remainder|rest of|majority|through/i;
 const SCRAPPY = /sliver|teaser|cold[- ]open|fragment|panel|scrap|recap|flashback|montage|preview|replay/i;
-
-/** T24 (2026-09-07, the re-zero landing): a segment written in VOLUME space — 'v20 ch 7 (…)', 'v22 ch 2-ch 4', 'v21 prologue' — names its
- * volume; on a novel owner end_chapter / start_chapter carry volume numbers, so the sliver parsers compare on the volume and never read
- * the chapter or range inside it as a page count. null for a chapter-space segment. */
-export const volumeUnit = (segment: string): number | null => {
-  const m = segment.match(/^v(?:ol\.?|olume)?\s*(\d+)\b/i);
-  return m ? Number(m[1]) : null;
-};
-
-/** the first comma-separated segment of a chapters_adapted record (commas inside parentheses do not split) */
-export const leadingSegment = (chaptersAdapted: string | null | undefined): string =>
-  String(chaptersAdapted ?? '').split(/,(?![^()]*\))/)[0]?.trim() ?? '';
 
 /** pages a leading segment states: summed ranges, else a count of single page numbers; 0 when it states none */
 export const statedPages = (lead: string): number => {
@@ -79,9 +71,9 @@ export const sliverStart = (chaptersAdapted: string | null | undefined, start: n
 // annotation names it). Without a next episode (a finale) the tail stands:
 // there is no one to own it, and the reader continues IN it (C1). Only a
 // tail of exactly `end` moves; a record whose trailing segment already sits
-// beyond END is normalized already. Pure; unit-tested; the apply layer
-// normalizes through it and the census proves standing rows
-// (end_sliver_mismatch).
+// beyond END is normalized already. Pure; unit-tested; until 2026-12-20 the
+// apply layer normalized through it and the census proved standing rows
+// (end_sliver_mismatch); lib/episode-edges.ts replaced it on 2026-12-20.
 export type EndSliverVerdict = {
   /** the END the rule derives (equals `end` when nothing moves) */
   end: number;
@@ -93,10 +85,6 @@ export type EndSliverVerdict = {
   pages: number;
   reason: 'no-tail' | 'tail-not-end' | 'sole-segment' | 'no-next' | 'next-not-on-end' | 'substantive' | 'owned-tail';
 };
-
-/** every comma- or semicolon-separated segment of a chapters_adapted record (separators inside parentheses do not split; ' · ' also separates) */
-export const allSegments = (chaptersAdapted: string | null | undefined): string[] =>
-  String(chaptersAdapted ?? '').split(/[,;](?![^()]*\))|\s·\s/).map((x) => x.trim()).filter(Boolean);
 
 /** the last comma-separated segment of a chapters_adapted record (commas inside parentheses do not split) */
 export const trailingSegment = (chaptersAdapted: string | null | undefined): string => {

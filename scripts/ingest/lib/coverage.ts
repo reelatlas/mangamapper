@@ -30,7 +30,7 @@
 // naruto-shippuden 142 "Taka half" and tokyo-mew-mew 41, both partial rows). An unanchored row contributes nothing: unknown is never finished (A14). Watch order is the episode
 // number. Volume-space owners (T24) walk in volumes with the same code. Pure; ONE derivation for the healer, the
 // audit and the apply (P2); unit-tested on the rows that ruled it.
-import { allSegments, volumeUnit } from './sliver';
+import { allSegments, volumeUnit } from './list-segments';
 
 export type CoverageAnchor = {
   episode: number;
