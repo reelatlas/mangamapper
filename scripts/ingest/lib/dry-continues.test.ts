@@ -5,7 +5,8 @@ import { describe, expect, it } from 'vitest';
 import { walkFromInput } from './continues';
 import { planContinueReleases, planHealerContinues, type ContinueCols } from './continue-plans';
 import { dryContinuesPlan, dryContinuesReport, dryContinuesSummary, DRY_CONTINUES_OUT, healerMoves, readDryContinuesArgs, REPORT_ROWS } from './dry-continues';
-import type { WalkAnchor, WalkInput, WalkSeriesRow } from './walk-input';
+import { groupChapterRows, type WalkAnchor, type WalkChapterRow, type WalkInput, type WalkSeriesRow } from './walk-input';
+import { neighborsShareWholeOf } from './census-checks';
 
 type Cont = Partial<Pick<WalkAnchor, 'continue_chapter' | 'continue_kind' | 'continue_note' | 'continue_source'>>;
 const anchor = (series_id: string, episode: number, start: number, chapter: number, list: string, c: Cont = {}): WalkAnchor =>
@@ -13,7 +14,7 @@ const anchor = (series_id: string, episode: number, start: number, chapter: numb
 const seriesRow = (id: string, o: Partial<WalkSeriesRow> = {}): WalkSeriesRow => ({ id, status: 'releasing', mapping_mode: 'chapter', source_type: 'manga', total_chapters: null, latest_known_chapters: null, ...o });
 const report = (input: WalkInput, scope: string[] | null = null) => {
   const walked = walkFromInput(input, 'healer');
-  return dryContinuesPlan(planHealerContinues(input, walked), planContinueReleases(input, walked), scope);
+  return dryContinuesPlan(planHealerContinues(input, walked), planContinueReleases(input, walked), scope, neighborsShareWholeOf(walked.indexes, input.chapterRows));
 };
 
 // b: ep 3's END 9 is open (ep 4 starts on it); a: three hand-set points and a healer value the walk does not store
@@ -42,7 +43,7 @@ describe('dryContinuesPlan: the healer\'s writes and every hand-set point, sorte
   it('the counts', () => {
     expect(plan.counts).toEqual({
       hand_set: 3, equal: 1, equal_note_changes: 1, equal_kind_changes: 1, equal_value_cleared: 1, differs: 1, stands_by_ruling: 0, not_walked: 1, hand_set_without_value: 0,
-      healer_values_move: 1, healer_kinds_move: 1, healer_notes_move: 1, cleared: 2, cleared_not_walked: 1, gains: 0, restamped: 0,
+      healer_values_move: 1, healer_kinds_move: 1, healer_notes_move: 1, cleared: 2, cleared_not_walked: 1, gains: 0, restamped: 0, neighbors_share_whole: 0,
     });
   });
   it('the hash is twelve hex digits and moves with the plan, never with the order rows were read in', () => {
@@ -75,7 +76,7 @@ describe('dryContinuesReport: the two files', () => {
   it('the page: the counts first, then each kind as a table; a pipe in a note is escaped', () => {
     expect(md.split('\n').slice(0, 12)).toEqual([
       '# Continue points and notes that would move', '',
-      'The dry run of RM78 step 4 piece 6: every continue point and note the coverage healer would write, and every hand-set point read against the rule (`RULES.md` line 12). Nothing was written to the database.', '',
+      'The dry run of RM78 step 4 piece 6: every continue point and note the coverage healer would write, every hand-set point read against the rule (`RULES.md` line 12), and every row a rule would put right where two neighboring episodes share a chapter (line 22). Nothing was written to the database.', '',
       `- Plan: \`${plan.hash}\``, '- Scope: every series', '- Made by: `scripts/ingest/dry-continues.ts`; every row is in `dry-continues.json`', '',
       '## Counts', '', '| What | Rows |', '|---|---|',
     ]);
@@ -126,5 +127,59 @@ describe('readDryContinuesArgs: --out and --series, nothing else', () => {
     expect(readDryContinuesArgs(['--out'])).toEqual({ refused: '--out needs a folder' });
     expect(readDryContinuesArgs(['--series', '--out', 'x'])).toEqual({ refused: '--series needs a comma-separated list of series ids' });
     expect(readDryContinuesArgs(['--series', ' , '])).toEqual({ refused: '--series needs a comma-separated list of series ids' });
+  });
+});
+
+describe('the rows a rule would put right (RULES.md line 22, 2026-12-20; RM78 step 4 piece 5)', () => {
+  let id = 0;
+  const chapterRow = (series_id: string, episode: number, chapter: number, extent: WalkChapterRow['extent'], more: Partial<WalkChapterRow> = {}): WalkChapterRow =>
+    ({ id: ++id, series_id, episode, watch_position: null, seq: chapter, work: null, volume: null, chapter, extent, pages_from: null, pages_to: null, reshown: false, first_episode: null, note: null, written_by: 'manual', source_kind: null, certainty: 'researched', verdict: null, story_weight: null, placement: null, ...more });
+  // d: ep 1 ends on 3 and ep 2 starts on 3, both stored whole; e: ep 1 ends on 5 whole, ep 2 holds a part of 5
+  const shared: WalkInput = {
+    ...fixture,
+    series: [...fixture.series, seriesRow('e-series'), seriesRow('d-series')],
+    anchors: [...fixture.anchors, anchor('e-series', 1, 1, 5, '1-5'), anchor('e-series', 2, 5, 8, '5-8'), anchor('d-series', 1, 1, 3, '1-3'), anchor('d-series', 2, 3, 6, '3-6')],
+    chapterRows: groupChapterRows([
+      chapterRow('e-series', 2, 5, 'partially_adapted'), chapterRow('e-series', 2, 6, 'whole'), chapterRow('e-series', 1, 4, 'whole'), chapterRow('e-series', 1, 5, 'whole'),
+      chapterRow('d-series', 2, 3, 'whole'), chapterRow('d-series', 1, 3, 'shortened'), chapterRow('d-series', 1, 2, 'whole'),
+    ]),
+  };
+  const plan = report(shared);
+  const { json, md } = dryContinuesReport(plan);
+  it('the rows, from the census\'s own function on the dry run\'s walk, sorted by series, episode, chapter', () => {
+    expect(plan.neighbors_share_whole.map((r) => `${r.series_id} ${r.episode} ch ${r.chapter} ${r.extent} ${r.side} ep ${r.other_episode} ${r.other_says}`)).toEqual([
+      'd-series 1 ch 3 shortened ends_on_it ep 2 whole', 'd-series 2 ch 3 whole starts_on_it ep 1 whole', 'e-series 1 ch 5 whole ends_on_it ep 2 part',
+    ]);
+    expect(plan.counts.neighbors_share_whole).toBe(3);
+    expect(JSON.parse(json).neighbors_share_whole).toHaveLength(3);
+  });
+  it('the page: a count row and its own section, after the continue points', () => {
+    expect(md).toContain('| Rows a rule would put right (line 22) | 3 |');
+    const section = md.split('## Rows a rule would put right (line 22) (3)\n\n')[1];
+    expect(section.split('\n').slice(0, 5)).toEqual([
+      '| Series | Episode | Chapter | Stored | Side | The other side |', '|---|---|---|---|---|---|',
+      '| d-series | 1 | 3 | shortened | ends on it | ep 2: whole |', '| d-series | 2 | 3 | whole | starts on it | ep 1: whole |', '| e-series | 1 | 5 | whole | ends on it | ep 2: part |',
+    ]);
+    expect(md.indexOf('## Hand-set kinds restamped (C6)')).toBeLessThan(md.indexOf('## Rows a rule would put right (line 22)'));
+    expect(dryContinuesSummary(plan)[2]).toBe('  line 22: 3 rows a rule would put right (a whole row on a chapter two neighbors share)');
+    expect(dryContinuesReport(report(fixture)).md).toContain('## Rows a rule would put right (line 22) (0)\n\nNone.');
+  });
+  it('the same bytes on a second run; the hash holds the rows, never the order they were read in', () => {
+    expect(dryContinuesReport(report(shared))).toEqual({ json, md });
+    const reread = { ...shared, chapterRows: groupChapterRows([...[...shared.chapterRows.values()].flatMap((m) => [...m.values()].flat())].reverse()) };
+    expect(report(reread).hash).toBe(plan.hash);
+    expect(dryContinuesPlan(planHealerContinues(shared, walkFromInput(shared)), planContinueReleases(shared, walkFromInput(shared)), null, [...plan.neighbors_share_whole].reverse())).toEqual(plan);
+    const parted = { ...shared, chapterRows: groupChapterRows([...shared.chapterRows.get('d-series')!.values()].flat().map((r) => (r.episode === 2 ? { ...r, extent: 'partially_adapted' as const } : r)).concat([...shared.chapterRows.get('e-series')!.values()].flat())) };
+    expect(report(parted).hash).not.toBe(plan.hash);
+    expect(report(parted).counts.neighbors_share_whole).toBe(2);
+  });
+  it('past 40 rows: the first 40, and how many more are in the JSON', () => {
+    const n = REPORT_ROWS + 3;
+    const many = { ...plan.neighbors_share_whole[0] };
+    const rows = Array.from({ length: n }, (_, i) => ({ ...many, series_id: 'm', episode: i + 1 }));
+    const p = dryContinuesPlan(planHealerContinues(fixture, walkFromInput(fixture)), planContinueReleases(fixture, walkFromInput(fixture)), null, rows);
+    const page = dryContinuesReport(p).md.split('## Rows a rule would put right (line 22)')[1];
+    expect(page.split('\n').filter((l) => l.startsWith('| m |'))).toHaveLength(REPORT_ROWS);
+    expect(page).toContain('3 more in `dry-continues.json`.');
   });
 });

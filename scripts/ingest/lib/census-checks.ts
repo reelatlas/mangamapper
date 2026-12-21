@@ -458,8 +458,12 @@ export function neighborsShareWhole(seriesId: string, index: Pick<CoverageIndex,
 export function neighborsShareWholeOf(indexes: ReadonlyMap<string, Pick<CoverageIndex, 'rows' | 'nextRow'>>, rows: RuleRowsBySeries): NeighborShareWhole[] {
   const out: NeighborShareWhole[] = [];
   for (const [sid, index] of indexes) out.push(...neighborsShareWhole(sid, index, rows.get(sid)));
-  return out.sort((x, y) => byCodePoint(x.series_id, y.series_id) || x.episode - y.episode || x.chapter - y.chapter || (x.side === y.side ? 0 : x.side === 'ends_on_it' ? -1 : 1));
+  return out.sort(neighborShareWholeOrder);
 }
+/** the one order the rows of line 22 are in, in the census and the dry run: series id (code point), episode, chapter,
+ * the earlier side first */
+export const neighborShareWholeOrder = (x: NeighborShareWhole, y: NeighborShareWhole): number =>
+  byCodePoint(x.series_id, y.series_id) || x.episode - y.episode || x.chapter - y.chapter || (x.side === y.side ? 0 : x.side === 'ends_on_it' ? -1 : 1);
 
 const NEIGHBOR_SAYS_WORDS: Record<NeighborSays, string> = { part: 'holds a part of it', whole: 'holds it whole too', 'no row': 'has no row of it' };
 export const neighborShareWholeLine = (f: NeighborShareWhole): string =>

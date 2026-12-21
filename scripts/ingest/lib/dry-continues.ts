@@ -1,13 +1,16 @@
 // C2 / C7 — the dry run of every continue point and note that would move (RM78 step 4 piece 6, 2026-12-20; RULES.md
 // line 12, my ruling of 2026-12-20: no continue point is set by hand). Before anything is written, I read what would
 // move: the coverage healer's plan (lib/continue-plans.ts#planHealerContinues, every step but a leave) and the release
-// plan of every hand-set point (planContinueReleases, every row), in one plan with its counts and its hash, and the two
-// files scripts/ingest/dry-continues.ts writes from it: dry-continues.json (every row) and dry-continues.md (the
+// plan of every hand-set point (planContinueReleases, every row), and, since RM78 step 4 piece 5, the rows a rule would
+// put right by RULES.md line 22 (lib/census-checks.ts#neighborsShareWholeOf: a whole or shortened row on a chapter two
+// neighboring episodes share, the census's neighbors_share_whole read on the same input), in one plan with its counts
+// and its hash, and the two files scripts/ingest/dry-continues.ts writes from it: dry-continues.json (every row) and dry-continues.md (the
 // counts, then the first REPORT_ROWS rows of each kind). Deterministic: rows by series id (code point), then episode;
 // no timestamp in either file; the plan's hash (twelve hex digits of a sha256 over the sorted plan, as
 // lib/continues.ts#planContinueRulings hashes its plan) in both, so two runs on the same data write the same bytes.
 // Pure: no read, no write, no clock. There is no apply here: a flag the script does not know is refused by name.
 import { createHash } from 'node:crypto';
+import { neighborShareWholeOrder, type NeighborShareWhole } from './census-checks';
 import { byPosition, NOT_WALKED_WORDS, RULING_WORDS, type ContinueCols, type HealerAction, type HealerPlan, type HealerReason, type ReleasePlan, type ReleaseRow } from './continue-plans';
 
 /** where the files go unless --out names another folder */
@@ -24,8 +27,10 @@ export type DryCounts = {
   differs: number; stands_by_ruling: number; not_walked: number; hand_set_without_value: number;
   healer_values_move: number; healer_kinds_move: number; healer_notes_move: number;
   cleared: number; cleared_not_walked: number; gains: number; restamped: number;
+  /** RULES.md line 22: the rows a rule would put right */
+  neighbors_share_whole: number;
 };
-export type DryContinuesPlan = { scope: string[] | null; hash: string; counts: DryCounts; healer: DryHealerRow[]; release: ReleaseRow[] };
+export type DryContinuesPlan = { scope: string[] | null; hash: string; counts: DryCounts; healer: DryHealerRow[]; release: ReleaseRow[]; neighbors_share_whole: NeighborShareWhole[] };
 
 /** what a step moves, read from the row as read and the UPDATE */
 export function healerMoves(stored: ContinueCols, action: Exclude<HealerAction, 'leave'>, next: ContinueCols): HealerMove[] {
@@ -39,8 +44,9 @@ export function healerMoves(stored: ContinueCols, action: Exclude<HealerAction, 
   return out;
 }
 
-/** the one plan the two files are written from: the healer's steps that write, the release plan's rows, both sorted */
-export function dryContinuesPlan(healer: HealerPlan, release: ReleasePlan, scope: readonly string[] | null): DryContinuesPlan {
+/** the one plan the two files are written from: the healer's steps that write, the release plan's rows, and the rows
+ * line 22 would put right (neighborsShareWholeOf over the same walk and rows), each sorted */
+export function dryContinuesPlan(healer: HealerPlan, release: ReleasePlan, scope: readonly string[] | null, neighbors: readonly NeighborShareWhole[]): DryContinuesPlan {
   const rows: DryHealerRow[] = [];
   for (const st of healer.steps) {
     if (st.action === 'leave' || !st.set) continue;
@@ -49,6 +55,7 @@ export function dryContinuesPlan(healer: HealerPlan, release: ReleasePlan, scope
   }
   rows.sort(byPosition);
   const rel = [...release.rows].sort(byPosition);
+  const put = [...neighbors].sort(neighborShareWholeOrder);
   const has = (m: HealerMove) => rows.filter((r) => r.moves.includes(m)).length;
   const c = release.counts;
   const counts: DryCounts = {
@@ -56,10 +63,11 @@ export function dryContinuesPlan(healer: HealerPlan, release: ReleasePlan, scope
     differs: c.differs, stands_by_ruling: c.stands_by_ruling, not_walked: c.not_walked, hand_set_without_value: c.manual_without_value,
     healer_values_move: has('value'), healer_kinds_move: has('kind'), healer_notes_move: has('note'),
     cleared: has('cleared'), cleared_not_walked: rows.filter((r) => r.reason === 'series_loose' || r.reason === 'series_no_instrument').length, gains: has('gains'), restamped: has('restamped'),
+    neighbors_share_whole: put.length,
   };
   const sc = scope ? [...new Set(scope)].sort() : null;
-  const hash = createHash('sha256').update(JSON.stringify({ scope: sc, healer: rows, release: rel })).digest('hex').slice(0, 12);
-  return { scope: sc, hash, counts, healer: rows, release: rel };
+  const hash = createHash('sha256').update(JSON.stringify({ scope: sc, healer: rows, release: rel, neighbors_share_whole: put })).digest('hex').slice(0, 12);
+  return { scope: sc, hash, counts, healer: rows, release: rel, neighbors_share_whole: put };
 }
 
 
@@ -113,11 +121,12 @@ export function dryContinuesReport(plan: DryContinuesPlan): { json: string; md: 
     ['Of them, on series not walked', c.cleared_not_walked],
     ['Rows that would gain a point', c.gains],
     ['Hand-set kinds restamped (C6)', c.restamped],
+    ['Rows a rule would put right (line 22)', c.neighbors_share_whole],
   ];
   const out: string[] = [
     '# Continue points and notes that would move',
     '',
-    'The dry run of RM78 step 4 piece 6: every continue point and note the coverage healer would write, and every hand-set point read against the rule (`RULES.md` line 12). Nothing was written to the database.',
+    'The dry run of RM78 step 4 piece 6: every continue point and note the coverage healer would write, every hand-set point read against the rule (`RULES.md` line 12), and every row a rule would put right where two neighboring episodes share a chapter (line 22). Nothing was written to the database.',
     '',
     `- Plan: \`${plan.hash}\``,
     `- Scope: ${plan.scope ? `the series ${plan.scope.join(', ')}` : 'every series'}`,
@@ -135,6 +144,15 @@ export function dryContinuesReport(plan: DryContinuesPlan): { json: string; md: 
     out.push('| Series | Episode | Stored | New |', '|---|---|---|---|');
     for (const r of s.rows.slice(0, REPORT_ROWS)) out.push(`| ${cell(r.series_id)} | ${r.episode} | ${cell(r.stored)} | ${cell(r.next)} |`);
     if (s.rows.length > REPORT_ROWS) out.push('', `${s.rows.length - REPORT_ROWS} more in \`dry-continues.json\`.`);
+  }
+  // RULES.md line 22: two neighbors that share a chapter each hold a part of it; a row that says whole there is put right
+  const put = plan.neighbors_share_whole;
+  out.push('', `## Rows a rule would put right (line 22) (${put.length})`, '');
+  if (!put.length) out.push('None.');
+  else {
+    out.push('| Series | Episode | Chapter | Stored | Side | The other side |', '|---|---|---|---|---|---|');
+    for (const r of put.slice(0, REPORT_ROWS)) out.push(`| ${cell(r.series_id)} | ${r.episode} | ${r.unit === 'vol' ? `vol ${r.chapter}` : r.chapter} | ${r.extent} | ${r.side === 'ends_on_it' ? 'ends on it' : 'starts on it'} | ep ${r.other_episode}: ${r.other_says} |`);
+    if (put.length > REPORT_ROWS) out.push('', `${put.length - REPORT_ROWS} more in \`dry-continues.json\`.`);
   }
   return { json, md: `${out.join('\n')}\n` };
 }
@@ -163,5 +181,6 @@ export function readDryContinuesArgs(argv: readonly string[]): { out: string; se
 export const dryContinuesSummary = (plan: DryContinuesPlan): string[] => [
   `[dry-continues] plan ${plan.hash}${plan.scope ? ` (the series ${plan.scope.join(', ')})` : ''}`,
   `  hand-set ${plan.counts.hand_set}: equal ${plan.counts.equal} (notes that would change ${plan.counts.equal_note_changes}), differing ${plan.counts.differs}, standing by a ruling ${plan.counts.stands_by_ruling}, not walked ${plan.counts.not_walked}`,
+  `  line 22: ${plan.counts.neighbors_share_whole} rows a rule would put right (a whole row on a chapter two neighbors share)`,
   `  healer: values ${plan.counts.healer_values_move}, kinds ${plan.counts.healer_kinds_move}, notes ${plan.counts.healer_notes_move} would move; ${plan.counts.cleared} cleared (${plan.counts.cleared_not_walked} on series not walked), ${plan.counts.gains} gain a point, ${plan.counts.restamped} hand-set kinds restamped`,
 ];
