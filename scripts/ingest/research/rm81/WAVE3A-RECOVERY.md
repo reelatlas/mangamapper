@@ -56,7 +56,7 @@ of the list's words or marks, none of a fact, and each fixed at curation:
 
 ## Checks
 
-Read on another model (`verdict-verifier`, Fable), each report in `verify/<file>.md`. Nine of eleven files are read.
+Read on another model (`verdict-verifier`, Fable), each report in `verify/<file>.md`. Ten of eleven files are read.
 
 | file | report | result, in a line |
 |---|---|---|
@@ -69,11 +69,11 @@ Read on another model (`verdict-verifier`, Fable), each report in `verify/<file>
 | hajime-no-ippo-the-fighting-w3 | in | 8 rows: 5 with a note, 2 refuted (the facts under the question on ep 127; a flag), 1 not settled |
 | ajin-demi-human-w3 | in (its verifier wrote the report, then was stopped by the account's limit before its reply; the session has read its head only) | all three changes hold, none refuted; ep 19's two rows are marked out of order while its START and END rest on them, which does not land as written |
 | magic-knight-rayearth-w3 | in (the same) | the three anchors and both continue-point findings hold; refuted under ep 20: ch 15 opens about six pages earlier than the verdict says, so ep 20 does not hold it whole |
-| fist-of-the-north-star-w3 | OWED | its verifier was running when the account's Fable limit was reached (2026-12-21 about 10:35 UTC) |
+| fist-of-the-north-star-w3 | in (it finished after the stop, at about 10:50 UTC) | 9 rows: 1 holds, 5 with a note, 2 refuted (ep 87: ch 111 is a part there, its pp.3-8 are ep 88's; ep 140: the END is 189, not 190), 1 not settled (ep 86, as the verdict has it). Ep 144: every page claim holds; END 195 reverses my call 7's expected 196 and rests on the same out-of-order test ep 140 fails, so the two come to me as one question (its note 1) |
 | tokyo-mew-mew-w3 | OWED | its verifier was stopped by the limit mid-read; no report |
 
 **The stop, 2026-12-21 about 10:35 UTC.** The account's Fable limit was reached (resets 2026-12-25 02:00 Pacific). Two
-verifiers were stopped by it. What is owed: the reports on Fist of the North Star and Tokyo Mew Mew; the session's full
+verifiers were stopped by it. What is owed: the report on Tokyo Mew Mew (Fist of the North Star's verifier finished on its own after the stop); the session's full
 read of the Ajin and Rayearth reports (their heads are read); then the recap with its baseline tables. A stopped verifier's fetched pages
 are in the session's scratch folder (`rm81w3/verify/<name>/`), which a reboot may clear: a fresh verifier is briefed
 as the others were (the briefs are in this session's record; their shape: PROTOCOL.md, RULES.md, batch 26's source
@@ -104,8 +104,9 @@ reply). The verifier runs on another model than the author (R24): the research w
   of mine, which its register record asks before it is leaned on: every position that rests on one is medium.
 - **Register records owed**: `scans-hot.planeptune.us` (Kingdom and Hajime no Ippo page images; no record, so not
   read); ConanWiki (its robots file bars this kind of reader outright; its record says only "a challenge").
-- **A request went out under a client name carrying this project's name** (one verifier, one request, a robots file
-  on raw.githubusercontent.com; it said so itself). Every brief says: a plain client name that names no project and
-  no person.
+- **Requests went out under a client name carrying this project's name** (two verifiers said so themselves: the
+  name is the repo's own fetch tooling's, `mangamapper-research/1.0`; and one verifier did not call the wiki's API
+  because the repo's request helper sends my contact address). Which name and what contact the repo's tools send to
+  an outside site is mine to rule; until then a brief says: a plain client name that names no project and no person.
 - **Usage against the estimate**: research 3.64M tokens for eight agents (estimate about 3.6M); verifiers about 330k
   each. Eleven files in ten verifier tasks is about 3.3M, so a wave of this size is about 7M, not 5.5M.
