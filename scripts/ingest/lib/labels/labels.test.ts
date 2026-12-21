@@ -253,7 +253,7 @@ describe('resolveStored', () => {
     expect(isKnown('episode_chapters', 'placement', 'out_of_place')).toBe(false);
     const treated = question('treated')!.values.map((v) => v.key);
     expect(treated.indexOf('in_order')).toBe(treated.indexOf('out_of_order') + 1);
-    expect(valueOf('treated', 'in_order')).toMatchObject({ label: 'In order', means: "The source's events in their own order", status: 'in_use', agreedAt: 'RM78' });
+    expect(valueOf('treated', 'in_order')).toMatchObject({ label: 'In order', means: "The source's events in the order the source tells them", status: 'in_use', agreedAt: 'RM78' });
     expect(valueOf('treated', 'out_of_order')).toMatchObject({ label: 'Out of order', means: "The source's events in another order", agreedAt: 'labels page' });
   });
 
