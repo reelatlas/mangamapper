@@ -148,7 +148,10 @@ see docs/rules.md.
   words them, one phrase a fact (`BEGUN_WINDOW` is the window of line 15).
   Another work's rows are left out; a position counted in volumes (`T24`)
   reads its rows by volume. Line 12 (no hand-set point) is not applied here.
-  The cases: `lib/coverage-rows.test.ts`, by line.
+  The cases: `lib/coverage-rows.test.ts`, by line; the page's 41 answers:
+  `lib/coverage-rows-page.test.ts`, on an input saved by
+  `scripts/restructure/rm78-step4-page-input.ts`
+  (`lib/walk-input.ts#saveWalkInput`).
 - **The apply flags (`P2`, `P15`; RM100 (b), RM103 (b), 2026-12-20).**
   `lib/apply-flags.ts#readApplyFlags`: `--dry-run`, or `--apply` with the
   expectations a caller names (`--expect-rows`, `--expect-lists`,

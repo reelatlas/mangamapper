@@ -78,3 +78,24 @@ export async function readWalkInput(read: Reader, seriesIds: readonly string[] |
   const rows = await read<WalkChapterRow>('episode_chapters', cols(WALK_CHAPTER_ROW_COLUMNS), (q: Query) => only(q, 'series_id').not('episode', 'is', null).order('series_id').order('episode').order('seq'));
   return { series, anchors, types, annotations, chapterRows: groupChapterRows(rows) };
 }
+
+/** the walk's input as one value a JSON file holds: a test may not read the database, so a known-answer test walks what
+ * a session saved (RM78 step 4: scripts/restructure/rm78-step4-page-input.ts writes it, coverage-rows-page.test.ts
+ * walks it). Every column the reader read, but two of a chapter row: `note` and `verdict`, free text of a row the walk
+ * never reads, which would be most of the file */
+export type SavedChapterRow = Omit<WalkChapterRow, 'note' | 'verdict'>;
+export type SavedWalkInput = { series: WalkSeriesRow[]; anchors: WalkAnchor[]; types: WalkEpisodeType[]; annotations: WalkAnnotation[]; chapter_rows: SavedChapterRow[] };
+
+/** the input to save: its rows flat, in the reader's order (series, episode, seq) */
+export function saveWalkInput(input: WalkInput): SavedWalkInput {
+  const chapter_rows = [...input.chapterRows.values()].flatMap((byEpisode) => [...byEpisode.values()].flat()).map((r) => {
+    const { note: _note, verdict: _verdict, ...kept } = r;
+    return kept;
+  });
+  return { series: [...input.series], anchors: [...input.anchors], types: [...input.types], annotations: [...input.annotations], chapter_rows };
+}
+
+/** the input a saved file holds, its rows grouped as the reader groups them; the two columns left out read empty */
+export function savedWalkInput(saved: SavedWalkInput): WalkInput {
+  return { series: saved.series, anchors: saved.anchors, types: saved.types, annotations: saved.annotations, chapterRows: groupChapterRows(saved.chapter_rows.map((r) => ({ ...r, note: null, verdict: null }))) };
+}
