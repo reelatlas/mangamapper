@@ -140,6 +140,12 @@ see docs/rules.md.
   walk in the healer's scope: a typed step a row it reaches (`write`, `clear`,
   `restamp` or `leave`, with the reason, the row as read and the one UPDATE).
   `heal-coverage-continues.ts` executes the steps in order and prints them.
+  `planContinueReleases` sorts every hand-set point (`continue_source`
+  `manual`) against the same walk (`RULES.md` line 12): `equal` (the
+  value is the walk's by `continueValueAgrees`; what the healer writes once
+  it is released), `stands_by_ruling` (`curatedStandsByRuling`, which
+  ruling), `differs` (both values, kinds and notes, START, END, the
+  sentence and the walk's facts), `not_walked` (why, where the code knows).
 - **The apply flags (`P2`, `P15`; RM100 (b), RM103 (b), 2026-12-20).**
   `lib/apply-flags.ts#readApplyFlags`: `--dry-run`, or `--apply` with the
   expectations a caller names (`--expect-rows`, `--expect-lists`,
