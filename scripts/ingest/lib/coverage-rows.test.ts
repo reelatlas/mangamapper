@@ -750,3 +750,109 @@ describe('the blind check of 2026-12-20: its faults, each a case', () => {
     expect(w.point(4)).toEqual([8, 'open']);
   });
 });
+
+// THE DRY RUN of 2026-12-20: of 185 continue points the walk on rows would move to another chapter, 78 moved only
+// because an annotation and the END's row disagree (57: `partial` over a row the converter wrote whole from a bare
+// number; 20: `abridged` over a row that says a part). Until research settles each row, an episode's annotations keep
+// over its ROWS the precedence they have over its sentence (C1, C2, T28). The cases, written before the fix.
+// SKIPPED until "fix: annotations keep their precedence over an episode's rows"
+describe.skip('annotations over rows: the precedence they have over a sentence, an interim reading (the dry run of 2026-12-20)', () => {
+  const ann = (episode: number, kind: string, chapters: string | null) => ({ episode, kind, chapters });
+  it('partial over a whole END row: the chapter is read as a part, the point stays the END, open, and that row never finishes it (angel-heart 1)', () => {
+    const eps: Ep[] = [{ ep: 1, start: 1, end: 1, says: '1', rows: [ch(1)] }, { ep: 2, start: 2, end: 2, rows: [ch(2)] }, { ep: 3, start: 0, end: 0, rows: [ch(0)] }];
+    const w = walked(eps, { annotations: [ann(1, 'partial', '1')] });
+    expect(w.point(1)).toEqual([1, 'open']);
+    expect(w.list(1)).toBe('1');
+    expect(w.note(1)).toBe('Ch 1 partially adapted');
+    expect(w.index.finishedAt(1, 3)).toBe(false);
+    expect(w.point(3)).toEqual([1, 'default']); // a later episode that goes back stops on it
+    // without the annotation the row's whole is read
+    expect(walked(eps).point(1)).toEqual([2, 'default']);
+  });
+  it('partial over a whole END row is never the last part that finishes: an earlier episode\'s part does not close it', () => {
+    const eps: Ep[] = [{ ep: 1, start: 4, end: 4, rows: [ch(4), part(5)] }, { ep: 2, start: 5, end: 5, rows: [ch(5)] }];
+    const w = walked(eps, { annotations: [ann(2, 'partial', '5')] });
+    expect(w.index.finishedAt(5, 2)).toBe(false);
+    expect(w.point(2)).toEqual([5, 'open']);
+    expect(w.note(2)).toBe('Ch 5 partially adapted');
+  });
+  it('abridged over a part END row: the chapter counts as adapted, the point is the next chapter, and it is not named a part (one-piece-log-fish-man-island-saga 1)', () => {
+    const eps: Ep[] = [{ ep: 1, start: 1, end: 3, rows: [ch(1), ch(2), part(3)] }, { ep: 2, start: 4, end: 4, rows: [ch(4)] }];
+    const w = walked(eps, { annotations: [ann(1, 'abridged', '1-3')] });
+    expect(w.index.finishedAt(3, 1)).toBe(true);
+    expect(w.point(1)).toEqual([4, 'default']);
+    expect(w.list(1)).toBe('1-3');
+    expect(w.note(1)).toBe('');
+    expect(walked(eps).point(1)).toEqual([3, 'open']);
+  });
+  it('abridged upgrades only a chapter the episode\'s rows hold as a part, and a partial on the same chapter wins (kinnikuman 33)', () => {
+    const w = walked([{ ep: 33, start: 95, end: 98, rows: [part(95), ch(96), part(98)] }], { annotations: [ann(33, 'partial', '98'), ann(33, 'abridged', '95-120')] });
+    expect(w.index.finishedAt(95, 33)).toBe(true);
+    expect(w.index.byChapter.has(110)).toBe(false); // the block's other chapters are not credited to this episode
+    expect(w.point(33)).toEqual([98, 'open']);
+    expect(w.note(33)).toBe('Ch 98 partially adapted');
+  });
+  it('graft and recap: a row the annotation names is read as never, out of the list and finishing nothing; the note says nothing of it (pinned)', () => {
+    const graft = walked([{ ep: 1, start: 5, end: 6, rows: [ch(5), ch(6), ch(9)] }, { ep: 2, start: 7, end: 8, rows: run(7, 8) }], { annotations: [ann(1, 'graft', '9')] });
+    expect(graft.list(1)).toBe('5, 6');
+    expect(graft.index.finishedAt(9, 2)).toBe(false);
+    expect(graft.skipped(1)).toEqual([]);
+    expect(graft.note(1)).toBe('');
+    const recap = walked([{ ep: 1, start: 5, end: 6, rows: [part(4), ch(5), ch(6)] }], { annotations: [ann(1, 'recap', '4')] });
+    expect(recap.list(1)).toBe('5, 6');
+    expect(recap.note(1)).toBe('');
+  });
+  // PINNED, an open question for the session: the note then says nothing of a chapter the episode's own row holds
+  it('graft over the END\'s own row, the next episode starting on it: the point is the END, open (C1), the list is empty and the note is silent (saint-seiya 40)', () => {
+    const w = walked([
+      { ep: 39, start: 28, end: 28, rows: [part(28, workedOut)] },
+      { ep: 40, start: 28, end: 28, rows: [part(28, workedOut)] },
+      { ep: 41, start: 28, end: 29, rows: [part(28, workedOut), part(29, workedOut)] },
+    ], { annotations: [ann(40, 'graft', '28')] });
+    expect(w.point(40)).toEqual([28, 'open']);
+    expect(w.list(40)).toBe('');
+    expect(w.note(40)).toBe('');
+    expect(w.note(39)).toBe('Ch 28 partially adapted (best estimate)');
+  });
+  it('an annotation naming a range where only the last chapter is the END: every whole row it names is read as a part (d-gray-man 98)', () => {
+    const eps: Ep[] = [{ ep: 98, start: 141, end: 143, says: '141, 142, 143 (+ a 1-page glimpse of ch 144)', rows: [...run(141, 143), glimpse(144)] }];
+    const w = walked(eps, { annotations: [ann(98, 'partial', '141-144')] });
+    expect(w.list(98)).toBe('141-143');
+    expect(w.point(98)).toEqual([143, 'open']);
+    expect([141, 142, 143].map((c) => w.index.finishedAt(c, 98))).toEqual([false, false, false]);
+    // the glimpse stays what its row says: a scrap is not re-read, as a sentence's never was
+    expect(w.note(98)).toBe('Ch 141-143 partially adapted · Glimpse of ch 144');
+    expect(walked(eps).point(98)).toEqual([144, 'default']);
+  });
+  it('an annotation on a chapter the episode has no row for: a touch in the index, as on a sentence, never in the list nor the note, and no skip', () => {
+    const w = walked([{ ep: 1, start: 5, end: 6, rows: run(5, 6) }, { ep: 2, start: 7, end: 9, rows: [ch(7), ch(9)] }], { annotations: [ann(1, 'partial', '8')] });
+    expect(w.list(1)).toBe('5, 6');
+    expect(w.note(1)).toBe('');
+    expect(w.point(1)).toEqual([7, 'default']);
+    expect(w.index.finishedAt(8, 2)).toBe(false);
+    expect(w.index.byChapter.get(8)?.map((k) => [k.episode, k.touch])).toEqual([[1, 'part']]);
+    // ep 2 skips 8: no row of any episode says a part of it, so it is not named "partly adapted", as on a sentence
+    expect(w.of(2).facts.skips).toEqual([{ chapter: 8, outcome: 'never', episodes: [] }]);
+  });
+  it('an annotation and a row that agree change nothing: partial over a part row (which may still be the last part that finishes), abridged over a whole or shortened row, any of them over a scrap', () => {
+    const cases: [Ep[], ReturnType<typeof ann>[]][] = [
+      [[{ ep: 80, start: 270, end: 272, rows: [ch(270), ch(271), part(272)] }, { ep: 81, start: 272, end: 276, rows: [part(272), ...run(273, 275), part(276)] }, { ep: 82, start: 277, end: 280, rows: [reshown(276, 81, { extent: 'partially_adapted' }), ...run(277, 280)] }],
+        [ann(81, 'partial', '276'), ann(82, 'partial', '276')]],
+      [[{ ep: 17, start: 210, end: 210, rows: [part(210, pages(1, 4))] }, { ep: 18, start: 210, end: 210, rows: [part(210, pages(5, 9))] }, { ep: 19, start: 210, end: 211, rows: [part(210, pages(10, null)), ch(211)] }],
+        [ann(17, 'partial', '210 (p.1-4)'), ann(19, 'partial', '210')]],
+      [[{ ep: 47, start: 172, end: 176, rows: [scene(181), scene(156), ...[172, 173, 174, 175, 176].map((c) => shortened(c))] }, { ep: 48, start: 177, end: 178, rows: run(177, 178) }],
+        [ann(47, 'abridged', '172-196'), ann(47, 'graft', '156'), ann(47, 'recap', '181')]],
+      [[{ ep: 26, start: 67, end: 69, rows: [ch(67), scene(74, { story_weight: 'glimpse' }), ch(68), ch(69)] }], [ann(26, 'graft', '74 (p.11)'), ann(26, 'partial', '74')]],
+    ];
+    for (const [eps, annotations] of cases) {
+      const marked = walked(eps, { annotations }), plain = walked(eps);
+      for (const e of eps) expect(marked.of(e.ep), `ep ${e.ep}`).toEqual(plain.of(e.ep));
+    }
+    // the agreeing part is still the last part: dragon-ball-z 210 is finished at ep 19
+    expect(walked(cases[1][0], { annotations: cases[1][1] }).index.finishedBy(210, 19)).toEqual([17, 18, 19]);
+  });
+  it('an annotation kind that is no reading of a share (rearranged, divergence) re-reads nothing', () => {
+    const eps: Ep[] = [{ ep: 1, start: 1, end: 2, rows: [ch(1), part(2)] }];
+    expect(walked(eps, { annotations: [ann(1, 'rearranged', '1-2'), ann(1, 'divergence', '2')] }).of(1)).toEqual(walked(eps).of(1));
+  });
+});
