@@ -1,8 +1,8 @@
 # Labels — the words that classify an episode, a series and a related work
 
-> GENERATED from `scripts/ingest/lib/labels/*.ts` by `scripts/restructure/gen-labels.ts` — do not edit by hand. A word is added, renamed or retired in its record; `labels.test.ts` holds the records to the baseline of 2026-12-20-glimpse (RM58).
+> GENERATED from `scripts/ingest/lib/labels/*.ts` by `scripts/restructure/gen-labels.ts` — do not edit by hand. A word is added, renamed or retired in its record; `labels.test.ts` holds the records to the baseline of 2026-12-20-placement (RM58).
 
-- questions: 29 · values: 136 (in use 90 · agreed 41 · retired 5) · stored words on a value: 158 · stored words on no value: 17
+- questions: 29 · values: 137 (in use 91 · agreed 41 · retired 5) · stored words on a value: 160 · stored words on no value: 18
 
 ## An episode, and a related work
 
@@ -122,7 +122,8 @@ How is the material handled? · `treated` · Any number
 |---|---|---|---|---|
 | As written | `as_written` | Follows the chapter as it is | agreed (labels page) |  |
 | Whole chapter | `whole_chapter` | The episode adapts the whole chapter: shown as the bare number, never as a tag | in use (RM78) | `episode_chapters.extent` `whole` |
-| Out of order | `out_of_order` | The source's events in another order | in use (labels page) | `episode_annotations.kind` `rearranged` |
+| Out of order | `out_of_order` | The source's events in another order | in use (labels page) | `episode_annotations.kind` `rearranged`; `episode_chapters.placement` `out_of_order` |
+| In order | `in_order` | The source's events in their own order | in use (RM78) | `episode_chapters.placement` `in_order` |
 | Shortened | `shortened` | Chapters cut down | in use (labels page) | `episode_annotations.kind` `abridged`; `episode_chapters.extent` `shortened` |
 | Partially adapted | `partially_adapted` | Only part of the chapter, or of the chapters, it covers | in use (labels page) | `episode_annotations.kind` `partial`; `episode_chapters.extent` `partially_adapted` |
 | A few pages | `few_pages` | Five pages or fewer at an episode's edge, owned by the neighboring episode — A10 and A47 ruled again 2026-12-20: no page count decides an edge | retired (RM78) | `episode_chapters.extent` `few_pages` |
@@ -436,3 +437,4 @@ A column left empty on purpose, and AniList's own relation words, kept as AniLis
 | `episode_chapters.reshown` | `false` | left empty |  |
 | `episode_chapters.source_kind` | nothing set | left empty | Where the row was read is not stored yet |
 | `episode_chapters.story_weight` | nothing set | left empty | Not said |
+| `episode_chapters.placement` | nothing set | left empty | Not read yet |

@@ -284,3 +284,19 @@ begin
   perform t.refused('a story_weight outside the list is refused by the table', jsonb_build_array(t.l('u', 92, '[]', jsonb_build_array(t.r(7, 'manual', '{"story_weight": "sliver"}')))), 'episode_chapters_story_weight_check');
   perform t.refused('few_pages is refused as an extent', jsonb_build_array(t.l('u', 93, '[]', jsonb_build_array(t.r(7, 'manual', '{"extent": "few_pages", "pages_from": 1, "pages_to": 3}')))), 'episode_chapters_extent_check');
 end $$;
+
+-- RM78 step 4, piece 2 (my ruling of 2026-12-20, RULES.md line 23; 20261220200000): placement is one of the row's columns,
+-- its two words held by the table's check; a row that leaves it out is written empty, never a default
+do $$
+declare a jsonb;
+begin
+  a := public.replace_episode_chapters(jsonb_build_array(t.l('u', 94, '[]', jsonb_build_array(t.r(7, 'manual'), t.r(8, 'manual', '{"placement": "in_order"}'), t.r(9, 'manual', '{"extent": "moved_scene", "placement": "out_of_order"}'), t.r(10, 'manual', '{"placement": null}')))));
+  perform t.say('placement: a row carries in_order or out_of_order, written and read back; left out or null is empty', (select string_agg(coalesce(placement, '-'), ',' order by seq) from public.episode_chapters where series_id = 'u' and episode = 94) = '-,in_order,out_of_order,-');
+  perform t.refused('placement: a word outside the two is refused by the table', jsonb_build_array(t.l('u', 95, '[]', jsonb_build_array(t.r(7, 'manual', '{"placement": "out_of_place"}')))), 'episode_chapters_placement_check');
+  perform t.refused('placement: a row naming a column the table lacks is still refused', jsonb_build_array(t.l('u', 95, '[]', jsonb_build_array(t.r(7, 'manual', '{"placement_note": "x"}')))), 'a row is not an object of the table''s own columns');
+  -- the contradiction (moved_scene in_order) is the writer's to refuse (lib/episode-chapters-write.ts#tableFaults), not the table's
+  a := public.replace_episode_chapters(jsonb_build_array(t.l('u', 95, '[]', jsonb_build_array(t.r(7, 'manual', '{"extent": "moved_scene", "placement": "in_order"}')))));
+  perform t.say('placement: the table itself takes moved_scene in_order (the lib refuses it before any call)', (select placement from public.episode_chapters where series_id = 'u' and episode = 95) = 'in_order');
+  a := public.replace_episode_chapters(jsonb_build_array(t.l('u', 94, t.ids('u', 94), jsonb_build_array(t.r(7, 'manual', '{"placement": "out_of_order"}')))));
+  perform t.say('placement: a list replaced whole takes its rows'' placement', (select string_agg(coalesce(placement, '-'), ',' order by seq) from public.episode_chapters where series_id = 'u' and episode = 94) = 'out_of_order');
+end $$;

@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { LABELS_BASELINE, LABEL_QUESTIONS, OUTSIDE, columns, isKnown, question, resolveStored, strongestWho, valueOf } from './index';
-import { EPISODE_CHAPTER_CERTAINTIES, EPISODE_CHAPTER_EXTENTS, EPISODE_CHAPTER_SOURCE_KINDS, EPISODE_CHAPTER_WRITERS } from '../episode-chapters';
+import { EPISODE_CHAPTER_CERTAINTIES, EPISODE_CHAPTER_EXTENTS, EPISODE_CHAPTER_PLACEMENTS, EPISODE_CHAPTER_SOURCE_KINDS, EPISODE_CHAPTER_WRITERS } from '../episode-chapters';
 
 // vitest runs from the repo root (vite.config.ts); the test environment's import.meta.url is not a file URL
 const BASE = resolve(process.cwd(), 'scripts/ingest/lib/labels/baseline', LABELS_BASELINE);
@@ -244,6 +244,19 @@ describe('resolveStored', () => {
     expect(valueOf('story_weight', 'glimpse')).toMatchObject({ label: 'Glimpse', status: 'in_use', agreedAt: 'RM101' });
   });
 
+  // RM78 step 4 (my ruling of 2026-12-20, RULES.md line 23): episode_chapters.placement, apart from the extent
+  it("reads episode_chapters' placement: out_of_order where rearranged lands, in_order as In order after it, nothing set as left empty", () => {
+    expect(resolveStored('episode_chapters', 'placement', 'out_of_order')).toEqual(resolveStored('episode_annotations', 'kind', 'rearranged'));
+    expect(resolveStored('episode_chapters', 'placement', 'out_of_order')).toEqual({ kind: 'lands', targets: [{ question: 'treated', value: 'out_of_order' }], who: 'rule' });
+    expect(resolveStored('episode_chapters', 'placement', 'in_order')).toEqual({ kind: 'lands', targets: [{ question: 'treated', value: 'in_order' }], who: 'rule' });
+    expect(resolveStored('episode_chapters', 'placement', null)).toEqual({ kind: 'left_empty' });
+    expect(isKnown('episode_chapters', 'placement', 'out_of_place')).toBe(false);
+    const treated = question('treated')!.values.map((v) => v.key);
+    expect(treated.indexOf('in_order')).toBe(treated.indexOf('out_of_order') + 1);
+    expect(valueOf('treated', 'in_order')).toMatchObject({ label: 'In order', means: "The source's events in their own order", status: 'in_use', agreedAt: 'RM78' });
+    expect(valueOf('treated', 'out_of_order')).toMatchObject({ label: 'Out of order', means: "The source's events in another order", agreedAt: 'labels page' });
+  });
+
   it('lands partially_adapted where the note partial lands: one idea, one name', () => {
     expect(resolveStored('episode_chapters', 'extent', 'partially_adapted')).toEqual(resolveStored('episode_annotations', 'kind', 'partial'));
     expect(resolveStored('episode_chapters', 'extent', 'shortened')).toEqual(resolveStored('episode_annotations', 'kind', 'abridged'));
@@ -281,7 +294,7 @@ describe('resolveStored', () => {
   });
 
   it("knows every word lib/episode-chapters.ts allows, for its column: a word added without a label fails here", () => {
-    const lists = { extent: EPISODE_CHAPTER_EXTENTS, written_by: EPISODE_CHAPTER_WRITERS, source_kind: EPISODE_CHAPTER_SOURCE_KINDS, certainty: EPISODE_CHAPTER_CERTAINTIES };
+    const lists = { extent: EPISODE_CHAPTER_EXTENTS, placement: EPISODE_CHAPTER_PLACEMENTS, written_by: EPISODE_CHAPTER_WRITERS, source_kind: EPISODE_CHAPTER_SOURCE_KINDS, certainty: EPISODE_CHAPTER_CERTAINTIES };
     for (const [column, words] of Object.entries(lists)) {
       for (const w of words) expect(resolveStored('episode_chapters', column, w).kind, `${column}=${w}`).toBe('lands');
     }
