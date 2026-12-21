@@ -645,7 +645,7 @@ export const RULES: Rule[] = [
     ruledBy: 'Sean',
     ruledOn: '2026-08-26',
     origin: 'docs/restructure-plan.md §7 D-5; §3 T2.5; DRIFT-LIST §E.5',
-    enforcement: [{ path: 'scripts/ingest/history/README.md' }, { path: 'scripts/restructure/system-census.ts' }, { path: 'scripts/ingest/rosters.ts', symbol: 'ROSTERED' }],
+    enforcement: [{ path: 'scripts/ingest/history/README.md' }, { path: 'scripts/restructure/system-census.ts' }, { path: 'scripts/restructure/history-records.ts', symbol: 'historyRecordCheck' }, { path: 'scripts/ingest/rosters.ts', symbol: 'ROSTERED' }],
     layer: 'process',
     witnesses: ['fist-of-the-blue-sky', 'dr-stone'],
     status: 'live',
