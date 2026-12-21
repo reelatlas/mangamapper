@@ -1073,8 +1073,7 @@ function secondRoundProof(
     return null;
   };
 
-  // rule 28's rows are parts since 2026-12-20 (few_pages retired, RM101) and counted under r27; its count stays, at 0
-  const r28 = 0;
+  // rule 28's rows are parts since 2026-12-20 (few_pages retired, RM101) and are counted under r27
   let rows = 0, expected = 0, order = 0, wholeBad = 0, anyBad = 0, outside = 0, r27 = 0, r29 = 0, rangeBad = 0, twice = 0, stray = 0, overlap = 0, worded = 0, changed = 0;
   for (const s of all) for (const l of s.lists) {
     if (l.wait || !l.second) continue;
@@ -1154,14 +1153,13 @@ function secondRoundProof(
     { name: 'second round: whole rows any other sentence names anywhere, but with that excuse from a plain sentence (held also by rule 27, 28 and 29 by hand, the stray, outside and words-or-filler checks) = 0', tag: 'anywhere2', left: anyBad, right: 0 },
     { name: 'converted lists with a chapter outside their stored START to END (rule 30: second-round lists; a derived list by any whole number above END, decision D; a researched row by its whole part, but a few pages or a moved scene) = 0', tag: 'outside2', left: outside, right: 0 },
     { name: 'rule 27 by hand: second-round rows partially_adapted on the edge by rank (decision C) of neighbors sharing one or two, or on identical neighbors, and nowhere else = 0', tag: 'r27', left: r27, right: 0 },
-    { name: 'rule 28 by hand: second-round rows few_pages where a researched START or END leaves out the chapter its neighbor agrees on (decision E), and nowhere else = 0', tag: 'r28', left: r28, right: 0 },
     { name: 'rule 29 by hand: second-round rows moved_scene where an earlier position holds the chapter inside its own run and no rule above sizes it, and nowhere else = 0', tag: 'r29', left: r29, right: 0 },
     { name: 'rule 27 and decision F: second-round lists in a pair whose sized edge leaves a researched START to END = 0', tag: 'range27', left: rangeBad, right: 0 },
     { name: 'rule 31: second-round lists with two rows of one chapter, or researched lists naming a number twice = 0', tag: 'twice', left: twice, right: 0 },
     { name: 'rule 33: second-round derived whole rows below the previous position’s highest that no earlier position holds inside its run = 0', tag: 'stray', left: stray, right: 0 },
     { name: 'rule 33: second-round lists sharing three chapters or more with a neighbor, not identical = 0', tag: 'overlap', left: overlap, right: 0 },
     { name: 'second-round lists converted with a chapter a sentence with words or a filler row names = 0', tag: 'worded', left: worded, right: 0 },
-    { name: 'decision I: rows whose written_by, source_kind or certainty is not the position’s own by hand (worked_out exactly on a rule’s partially_adapted, few_pages or moved_scene row; on a first-round list on its partially_adapted row) = 0', tag: 'provenance', left: provenance, right: 0 },
+    { name: 'decision I: rows whose written_by, source_kind or certainty is not the position’s own by hand (worked_out exactly on a rule’s partially_adapted or moved_scene row; on a first-round list on its partially_adapted row) = 0', tag: 'provenance', left: provenance, right: 0 },
     ...(extra.first ? [{ name: `first-round lists whose rows the second round changed, row for row (of ${firstLists}) = 0`, tag: 'firstSame', left: changed, right: 0 }] : []),
   ];
   return { rows, checks: checks.map(({ tag, ...c }) => ({ ...c, ok: c.left === c.right, offenders: offenders.get(tag) ?? [] })) };

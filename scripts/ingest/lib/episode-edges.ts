@@ -144,8 +144,3 @@ export const reshownOverAPartLine = (f: ReshownOverAPart): string => {
 // A position whose list has no rows yet (303 of 4,611 researched lists, 2026-12-20) keeps its stored edges: no words
 // are read in the rows' place (3 of the 282 STARTs A10 held sit there, listed in the record of 2026-12-20). Its rows
 // come with RM78 step 4 or its research.
-
-/** the words that mark a row a glimpse when a list is read: a brief piece that carries no story. Size words ("sliver", "a few
- * pages", "fragment") are not among them: in the research of 2026-08 to 2026-12 they named a size, and a small first
- * showing of story counts (my call 5 of 2026-12-20) */
-export const GLIMPSE_WORDS = /\bglimpsed?\b|\bcameo\b|single panel|one panel|reaction shot/i;
