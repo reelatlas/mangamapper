@@ -1,0 +1,152 @@
+{
+ "title": "The dry run: what reading the rows would change",
+ "sub": "RM78 step 4 · nothing is written until I say yes",
+ "line": "Every continue point and note the rule would write, beside what is stored today.",
+ "head_bullets": [
+  "{moves} continue points move the reader",
+  "{equal} of {hand_set} hand-set points equal the rule",
+  "{differs} hand-set points differ from the rule",
+  "{notes_change} notes change and {notes_appear} appear",
+  "{best_estimate} of {notes_written} notes written carry \"(best estimate)\""
+ ],
+ "calls_title": "My calls",
+ "calls_recommended": "Recommended:",
+ "calls_otherwise": "Otherwise:",
+ "calls": [
+  {
+   "call": "Write the {moves} continue points that move the reader",
+   "recommended": "Yes, once the groups below read right",
+   "otherwise": "Hold them, and the reader keeps today's chapter"
+  },
+  {
+   "call": "Release the {equal} hand-set points that equal the rule",
+   "recommended": "Yes: the rule gives the same chapter from here on",
+   "otherwise": "They stay hand-set, with their hand notes"
+  },
+  {
+   "call": "Keep the {differs} hand-set points that differ from the rule",
+   "recommended": "Keep them hand-set until each is read",
+   "otherwise": "The rule's chapter replaces the hand value"
+  }
+ ],
+ "counts_title": "Counts",
+ "counts_note": "Each count as the dry run's own report prints it, on today's walk and on the walk that reads the rows.",
+ "counts_head": ["What", "Today's walk", "Reading the rows"],
+ "count_labels": {
+  "hand_set": "Hand-set points",
+  "equal": "Equal to the rule, released",
+  "equal_note_changes": "Of them, notes that would change",
+  "equal_kind_changes": "Of them, kinds that would change",
+  "equal_value_cleared": "Of them, cleared (the display derives END + 1)",
+  "differs": "Differing from the rule",
+  "stands_by_ruling": "Standing by a ruling",
+  "not_walked": "Not walked",
+  "hand_set_without_value": "Hand-set markers with no value",
+  "healer_values_move": "Healer values that would move",
+  "healer_kinds_move": "Healer kinds that would move",
+  "healer_notes_move": "Healer notes that would move",
+  "cleared": "Rows that would be cleared",
+  "cleared_not_walked": "Of them, on series not walked",
+  "gains": "Rows that would gain a point",
+  "restamped": "Hand-set kinds restamped (C6)"
+ },
+ "counts_computed": [
+  ["moves", "Healer-owned points that move the reader"],
+  ["notes_appear_all", "Notes that appear where none was stored"],
+  ["best_estimate_share", "Notes carrying \"(best estimate)\" of all notes written"]
+ ],
+ "share": "{a} of {b}",
+ "moves_title": "Continue points that would move",
+ "moves_note": "The healer's steps that send the reader to another chapter. Where nothing is stored, the reader goes to the plain next chapter, END + 1.",
+ "groups": [
+  {"key": "a", "title": "Held open today, would move to a later chapter"},
+  {"key": "b", "title": "A later chapter today, would be held open on the episode's last chapter"},
+  {"key": "c", "title": "Would step further"},
+  {"key": "d", "title": "Would step less far"},
+  {"key": "e", "title": "Any other move"}
+ ],
+ "head5": ["Ep", "Chapters", "Continue point", "Note", "Back end only"],
+ "hand_title": "Hand-set points",
+ "hand_note": "The {hand_set} points set by hand, each read against the rule.",
+ "hand_groups": [
+  {"key": "differs", "title": "Differ from the rule", "note": "The stored value and hand note, against the rule's value and note."},
+  {"key": "stands_by_ruling", "title": "Stand by a ruling", "note": "The rule would give another chapter; a ruling keeps the stored one."},
+  {"key": "not_walked", "title": "Not walked", "note": "The rule does not run on these, so the stored point stands."},
+  {"key": "equal", "title": "Equal to the rule", "note": "The rule gives the same chapter, so the point is released to the healer."}
+ ],
+ "equal_counts_head": ["Of the points equal to the rule", "Points"],
+ "equal_counts": [
+  ["equal_note_changes", "Notes that would change"],
+  ["equal_kind_changes", "Kinds that would change"],
+  ["equal_value_cleared", "Values cleared: the plain next chapter needs no stored point"]
+ ],
+ "equal_first": "The first {n} rows whose note changes",
+ "equal_more": "The other rows",
+ "ruling_words": {
+  "named-c1": "A named mid-chapter ending",
+  "finale-above-unknown": "A finale above an unknown total",
+  "ruled": "An entry in the ruled map",
+  "curated_entry": "An entry in the ruled map"
+ },
+ "why_words": {
+  "no_series_row": "No series row is stored",
+  "series_loose": "The series is mapped loosely, so the rule does not walk it",
+  "mapping_mode_empty": "The series has no mapping mode",
+  "no_instrument": "The series has no instrument to walk",
+  "a44_suppressed": "The episode is kept without a position",
+  "no_end": "The episode stores no last chapter",
+  "not_canon_or_mixed": "The episode is not canon or mixed",
+  "unknown": "The rule made no point, and the reason is not known"
+ },
+ "notes_title": "Notes",
+ "notes_note": "Healer notes that change where the reader's chapter does not move. A note is read phrase by phrase.",
+ "notes_head": ["What changes", "Notes that gain it", "Notes that lose it", "Notes where it is reworded"],
+ "notes_only_estimate": "Notes that only gain \"(best estimate)\"",
+ "notes_gone": "Notes cleared",
+ "notes_other": "Notes changed in another way",
+ "note_kinds": [
+  {"key": "part", "title": "Part: \"partially adapted\""},
+  {"key": "part_begun", "title": "Part: \"partially adapted, begun in ep\""},
+  {"key": "scene", "title": "Scene"},
+  {"key": "glimpse", "title": "Glimpse"},
+  {"key": "re_shown", "title": "Re-shown"},
+  {"key": "shortened", "title": "Shortened"},
+  {"key": "skips", "title": "Skips"},
+  {"key": "stepped", "title": "Stepped over: \"previously adapted in ep\""},
+  {"key": "other", "title": "Any other phrase"}
+ ],
+ "notes_head3": ["Ep", "Note today", "Note to be written"],
+ "notes_first": "{n} examples",
+ "notes_more": "The other rows",
+ "appear_title": "Notes that appear where none was stored",
+ "appear_note": "Healer notes written where none was stored and the reader's chapter does not move.",
+ "appear_head": ["What the new note says", "Notes"],
+ "appear_estimate": "Carry \"(best estimate)\"",
+ "cleared_title": "Points that would be cleared",
+ "cleared_note": "The stored point is cleared, and the reader goes to the plain next chapter.",
+ "put_right_title": "Rows a rule would put right",
+ "put_right_note": "Rows on either side of a shared chapter that a rule would set right.",
+ "put_right_head": ["Ep", "Chapter", "How much", "Side of the shared chapter", "Back end only"],
+ "foot": "Plans {before_hash} (today's walk) and {after_hash} (reading the rows) · 2026-12-20 · built from before.json, after.json, episodes.json and edges.json · nothing was written to the database",
+ "words": {
+  "none": "None",
+  "next_chapter": "(next chapter)",
+  "plain_next": "plain next chapter",
+  "moves_reader": "Moves the reader",
+  "ep": "ep {n}",
+  "position": "Position {start}–{end}",
+  "no_position": "No position stored",
+  "kind": "Kind: {from} → {to}",
+  "next_starts": "Next episode {n} starts on ch {x}",
+  "first_in": "first in ep {n}",
+  "pages": "pages {from}–{to}",
+  "worked_out": "Worked out",
+  "reshown": "Re-shown",
+  "glimpse": "Glimpse",
+  "ruling": "Stands by: {what}",
+  "why": "Not walked: {what}",
+  "unit": {"ch": "Ch", "vol": "Vol"},
+  "extent": {"whole": "", "shortened": "Shortened", "partially_adapted": "Partially adapted", "moved_scene": "Moved scene"},
+  "kinds": {"open": "Partially adapted", "default": "Next chapter", "walk": "Next new chapter", "post_series": "Last episode", "none": "None"}
+ }
+}
