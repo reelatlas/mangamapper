@@ -15,6 +15,7 @@ import { isParallelSeries } from './rulings/source-relations';
 import { toRuledChapter } from './rulings/chapter-spaces';
 import { volumeForChapter, type VolumeBound } from './volumes';
 import { EPISODE_CHAPTER_DERIVATION_WRITERS } from './episode-chapters';
+import { AFG_CHAPTER_SPACE_NOTE, AFG_MISALIGNED_NOTE, conditionOf } from './flag-identity';
 
 // THE VOLUME AT WRITE (2026-09-06, the consolidate after wave 6): heal-anchor-volumes re-derived 1385 volumes in one day — one-piece's
 // 1029 AFG anchors alone — because the anchor writers left `volume` NULL and the daily AFG refresh re-wrote them null, so the healer
@@ -723,15 +724,12 @@ export const anchorsHeldDetail = (seriesId: string, held: readonly AnchorDrop[])
   note: `the AFG re-derive would remove ${held.length} stored afg anchor(s); kept as stored until ruled — each named with the filter that dropped it (A48)`,
 });
 
-export const AFG_MISALIGNED_NOTE = 'AFG numbering misaligned — anchors withheld';
-export const AFG_CHAPTER_SPACE_NOTE = "AFG chapters exceed this series' own manga space — franchise-continuous numbering suspected; anchors withheld";
+export { AFG_MISALIGNED_NOTE, AFG_CHAPTER_SPACE_NOTE };
 
 /** What a sync truly tested this run: `false` = tested and does not hold, `true` = holds, `null` = not tested (a gate
  *  skipped: no totals for the chapter space). Only `false` resolves a flag (round 2, item 2). */
 export type AfgTested = { misaligned: boolean | null; chapterSpace: boolean | null; held: readonly AnchorDrop[] | null; continuaApplied?: boolean };
 type FlagRow = { id: number; kind: string; status?: string; detail: Record<string, unknown> | null };
-const conditionOf = (d: Record<string, unknown>) =>
-  d.condition ?? (d.note === AFG_MISALIGNED_NOTE ? 'afg_numbering_misaligned' : d.note === AFG_CHAPTER_SPACE_NOTE ? 'afg_chapter_space' : null);
 const sameEpisodes = (f: FlagRow, eps: readonly number[]) => Array.isArray(f.detail?.episodes) && (f.detail.episodes as unknown[]).map(Number).join(',') === eps.join(',');
 
 /** G1 (amended 2026-12-12): the open flags whose own condition was tested again and no longer holds. A flag whose
@@ -794,7 +792,9 @@ export async function fileHeldFlag(runId: number, afgSlug: string, seriesId: str
 }
 
 /** fileFlagOnce keyed on the flag's own condition, not only its kind (round 2): an open flag of the same key and kind
- *  but another condition (a continua count_mismatch on a slug that is also the series id) no longer hides this one. */
+ *  but another condition (a continua count_mismatch on a slug that is also the series id) no longer hides this one.
+ *  The condition is read by lib/flag-identity.ts#conditionOf, the one the cleanup reads too (G3): an open flag filed
+ *  before the `condition` key is known by its note, so its finding is not filed a second time. */
 export async function fileFlagByCondition(runId: number, key: string, source: string, kind: FlagKind, detail: Record<string, unknown> & { condition: string }): Promise<boolean> {
   const open = (await readFlags(key, source, kind)).filter((f) => (f.status ?? 'open') === 'open' && conditionOf(f.detail ?? {}) === detail.condition);
   if (open.length) return false;

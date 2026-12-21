@@ -202,7 +202,7 @@
 
 **G — Gates & freshness (sources)** (51)
 - `G1` The flag rule: nothing suspicious auto-applies — aka `flag rule`, `the flag rule`, `the confirm queue`, `nothing suspicious ever auto-applies`
-- `G3` Recurring conditions flag once; only Sean dismisses — aka `fileFlagOnce`, `once-per-open-kind`
+- `G3` Recurring conditions flag once; only Sean dismisses — aka `fileFlagOnce`, `once-per-open-kind`, `fileFlagByCondition`, `flag identity`, `one finding one flag`, `flag_dismissed_again`
 - `G4` Permanent conditions leave the open queue *(planned)* — aka `dismissed_permanent`, `permanent-flag disposition`, `A-8`
 - `G5` Authority tiers: who writes canonical, who only flags — aka `reliability tiers`, `priority of authority`, `authoritative sources write canonical`
 - `G6` AFL table and Quick List must agree, else held — aka `Table/QuickList integrity`, `parse_integrity (AFL)`
@@ -2786,15 +2786,17 @@ Anything suspicious a writer meets — a parse-integrity failure, a taxonomy con
 
 ### G3 · Recurring conditions flag once; only Sean dismisses
 
-A recurring condition files a flag only when no OPEN flag of the same kind already exists for the series key (fileFlagOnce keys on series_key + kind); fileFlag always inserts. Cleanup dedupes exact-duplicate open flags keeping the oldest and never dismisses a unique flag.
+A recurring condition files a flag only when no OPEN flag of the same finding already stands, and what makes two flags one finding is ONE derivation (lib/flag-identity.ts) that the writers and the cleanup both read. A flag that names its condition is one finding with an open flag of the same series key, source, kind and condition (fileFlagByCondition; a flag filed before the condition key is known by its note). A flag with no condition is one finding with an open flag of the same series key and kind (fileFlagOnce). An event (anchors removed, anchors replaced) is never a copy, and fileFlag always inserts. The cleanup dismisses only copies, keeping the oldest, and never dismisses a unique flag.
 
-*Why:* An unclassified show stays unclassified every weekly run; without the once-gate the queue fills with copies of one condition. Note the key is (series_key, kind) only — two different count_mismatch conditions on one series collapse into one open flag.
+*Why:* An unclassified show stays unclassified every weekly run; without the once-gate the queue fills with copies of one condition. For a flag with no condition the key is (series_key, kind) only: two different count_mismatch conditions on one series collapse into one open flag, and an open flag that names a condition still stops fileFlagOnce from filing a second of its kind. Amended 2026-12-21 (the deep consolidate after §12.205): from 2026-12-13 the continua writer filed once per CONDITION (fileFlagByCondition) while the cleanup still dismissed per KIND, so on six series a finding whose key and kind already held an open flag of another condition (hells-paradise: the continua against the manual anchor at ep 25, behind the MangaUpdates flag 686) was filed by every heal and dismissed by the same heal, 28 times each, and never stood in the open queue; on five more the open flag predated the condition key, the writer did not know its own flag, and filed a copy each run (324 copies in all, flags up to 1493). The heal's dry run showed none of it: the two writers that file run only for real, so the tell was the cleanup dismissing in a real run what its dry run had not seen.
 
 - ruled session 2026-08-22 (lib/db.ts fileFlagOnce comment; data-pipeline §11 cleanup-flags.ts)
 - layer **writer**
-- enforced: [lib/db.ts#fileFlagOnce](../scripts/ingest/lib/db.ts) · [cleanup-flags.ts](../scripts/ingest/cleanup-flags.ts)
-- **audit: none — automation backlog**
-- aliases: fileFlagOnce, once-per-open-kind
+- enforced: [lib/db.ts#fileFlagOnce](../scripts/ingest/lib/db.ts) · [lib/flag-identity.ts#flagIdentity](../scripts/ingest/lib/flag-identity.ts) · [lib/flag-identity.ts#conditionOf](../scripts/ingest/lib/flag-identity.ts) · [lib/anchors.ts#fileFlagByCondition](../scripts/ingest/lib/anchors.ts) · [cleanup-flags.ts](../scripts/ingest/cleanup-flags.ts) · [lib/census-checks.ts#flagsDismissedAgain](../scripts/ingest/lib/census-checks.ts)
+- audit: `flag_dismissed_again`
+- witnesses: hells-paradise, solo-leveling
+- aliases: fileFlagOnce, once-per-open-kind, fileFlagByCondition, flag identity, one finding one flag, flag_dismissed_again
+- retired wording (P38): “Cleanup dedupes exact-duplicate open flags keeping the oldest” · “fileFlagOnce keys on series_key + kind”
 - see: G1
 
 ### G4 · Permanent conditions leave the open queue *(planned)*
@@ -5124,6 +5126,7 @@ Where a hand value seems needed, or two rules or two stored facts disagree, the 
 - fan threads first-class → `R5`
 - fandom + accounting beats AFL → `T4`
 - fandom via API → `R6`
+- fileFlagByCondition → `G3`
 - fileFlagOnce → `G3`
 - fill-only → `G45`
 - filler = zero canon → `T2`
@@ -5142,7 +5145,9 @@ Where a hand value seems needed, or two rules or two stored facts disagree, the 
 - first-chapter ruling → `A13`
 - five-minute ONA → `I48`
 - fix the writer, never the data → `P18`
+- flag identity → `G3`
 - flag rule → `G1`
+- flag_dismissed_again → `G3`
 - flags must be mapped → `T15`
 - flags_for_sean → `R17`
 - floor rule → `N1`
@@ -5469,6 +5474,7 @@ Where a hand value seems needed, or two rules or two stored facts disagree, the 
 - one AniList id per AFL slug → `I9`
 - one continuous story = ONE series → `I15`
 - one display, one space → `N22`
+- one finding one flag → `G3`
 - one JSON per series → `R21`
 - one row per work → `I46`
 - one story = one series → `I15`
@@ -6089,5 +6095,5 @@ Where a hand value seems needed, or two rules or two stored facts disagree, the 
 ## Scoreboard
 
 - rules: 307 (live 292, planned 7, superseded 8)
-- live data rules with no audit class (the automation backlog): 83
+- live data rules with no audit class (the automation backlog): 82
 - by layer: writer 159 · display 23 · both 37 · process 88

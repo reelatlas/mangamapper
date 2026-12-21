@@ -63,6 +63,9 @@ export const CENSUS_CLASS_KINDS: Record<string, CensusClassKind> = {
   pending_airing_no_anchor: 'listing', pending_finished_no_totals: 'listing', pending_no_canon: 'listing',
   // G1 / RM58 call 8: the open flag queue by source and kind, with the oldest of each
   flags_open: 'queue',
+  // G3 (2026-12-21): one finding dismissed twice or more since the mark: a writer files what a closer dismisses. Stored
+  // data a gate should have prevented
+  flag_dismissed_again: 'violation',
   // RM58 wave 4b (2026-12-13), the classes the mapping of stored labels found (lib/census-map.ts). C6 / C7: a continue's
   // source with no kind is a writer's fault the coverage healer repairs on its next pass (C7): a violation
   continue_source_without_kind: 'violation',

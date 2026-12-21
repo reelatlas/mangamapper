@@ -419,6 +419,11 @@ describe('round 2, item 9: the boundary fix closes no inverted range, keeps its 
     expect(await fileFlagByCondition(1, 'manga:77', 'wikipedia', 'count_mismatch', { condition: 'boundary_disagrees' })).toBe(false);
     expect(openFlags(h.fake)).toHaveLength(2);
   });
+  it('G3: an open flag filed before the condition key is known by its note, so its finding is not filed again (solo-leveling 1106, read 2026-12-21)', async () => {
+    h.fake = world({ ingest_flags: [{ id: 1106, series_key: 'solo-leveling', source: 'afg', kind: 'count_mismatch', status: 'open', detail: { note: 'continua frontier disagrees with the manual anchor at ep 25 — cross-check finding, manual kept', manual: 110, episode: 25, afgContinua: 108 } }] });
+    expect(await fileFlagByCondition(1, 'solo-leveling', 'afg', 'count_mismatch', { condition: 'continua_disagrees_curated', manual: 110, episode: 25, afgContinua: 108 })).toBe(false);
+    expect(openFlags(h.fake)).toHaveLength(1);
+  });
   it('the healer relabels only a page-less wikipedia row equal to a staged continua of that manga', () => {
     const b = (volume: number, chapter_start: number, chapter_end: number | null, source = 'wikipedia', source_page: string | null = null) => ({ manga_anilist_id: 77, volume, chapter_start, chapter_end, source, source_page });
     const staged = [{ mangaAnilistId: 77, continua: { continueVolume: 30, volumeStart: 265, volumeEnd: 275 } }];
