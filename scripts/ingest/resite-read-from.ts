@@ -24,19 +24,18 @@ import { db, finishRun, selectAll, startRun } from './lib/db';
 import { READ_FROM_COLUMNS } from './lib/episode-chapters';
 import { applyReadFromPlan, planReadFromWrite, positionKey, positionText, readStored, readStoredReadFrom, type HeldReadFrom, type PositionClient } from './lib/episode-chapters-write';
 import { apartLine, byRecords, planResite, repointLine, resiteReadBack } from './lib/read-from/resite';
+import { readApplyFlags } from './lib/apply-flags';
 
 const NAME = 'resite-read-from';
 
 type Mode = { mode: 'dry' } | { mode: 'apply'; rows: number; plan: string } | { refused: string };
-/** --dry-run, or --apply --expect-rows N --expect-plan H */
+/** --dry-run, or --apply --expect-rows N --expect-plan H (the shared rules: lib/apply-flags.ts) */
 function readFlags(argv: readonly string[]): Mode {
-  const dry = argv.includes('--dry-run'), apply = argv.includes('--apply');
-  if (dry === apply) return { refused: 'give --dry-run (writes nothing) or --apply --expect-rows N --expect-plan H' };
-  if (dry) return { mode: 'dry' };
-  const at = (f: string) => { const i = argv.indexOf(f); return i >= 0 ? argv[i + 1] ?? '' : ''; };
-  const n = at('--expect-rows'), h = at('--expect-plan');
-  if (!/^\d+$/.test(n) || !/^[0-9a-f]{12}$/.test(h)) return { refused: '--apply needs --expect-rows N and --expect-plan H (twelve hex digits), as the dry run printed them' };
-  return { mode: 'apply', rows: Number(n), plan: h };
+  const f = readApplyFlags(argv, { '--expect-rows': 'count', '--expect-plan': 'hash' }, {
+    both: 'give --dry-run (writes nothing) or --apply --expect-rows N --expect-plan H',
+    missing: '--apply needs --expect-rows N and --expect-plan H (twelve hex digits), as the dry run printed them',
+  });
+  return 'expect' in f ? { mode: 'apply', rows: f.expect['--expect-rows'], plan: f.expect['--expect-plan'] } : f;
 }
 
 const line = (s = '') => console.log(s);

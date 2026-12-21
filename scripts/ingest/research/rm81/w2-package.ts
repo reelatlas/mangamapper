@@ -16,6 +16,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { db, finishRun, selectAll, startRun } from '../../lib/db';
 import { boundsFor } from '../../lib/anchors';
+import { readApplyFlags } from '../../lib/apply-flags';
 import {
   annotationLines, applyNoteCorrections, applyResearchedPlan, deletionLines, firstPositionLines, movedToManual, noteCorrectionLines, planNoteCorrections, planResearchedChanges, readResearchInput,
   type AnchorClient, type AnchorDeletion, type AnchorWriteClient, type FirstPosition, type NewAnnotation, type NoteCorrection, type ResearchChange, type StoredNotes,
@@ -117,13 +118,13 @@ export const position = (series: string, episode: number, why: string, f: { star
 const q = (v: unknown) => (v == null ? 'null' : JSON.stringify(String(v)));
 const say = (s = '') => console.log(s);
 type Mode = { mode: 'dry' | 'apply'; after: boolean; expectPlan?: string } | { refused: string };
+/** --dry-run, or --apply --expect-plan H, with --after either way (the shared rules: lib/apply-flags.ts; a plan hash
+ * is twelve hex digits there, where this copy took any word) */
 function readMode(argv: readonly string[]): Mode {
-  const dry = argv.includes('--dry-run'), apply = argv.includes('--apply'), after = argv.includes('--after');
-  if (dry === apply) return { refused: 'exactly one of --dry-run and --apply' };
-  if (dry) return { mode: 'dry', after };
-  const i = argv.indexOf('--expect-plan');
-  const h = i >= 0 ? argv[i + 1] : undefined;
-  return h ? { mode: 'apply', after, expectPlan: h } : { refused: '--apply needs --expect-plan H from the dry run' };
+  const after = argv.includes('--after');
+  const f = readApplyFlags(argv, { '--expect-plan': 'hash' }, { both: 'exactly one of --dry-run and --apply', missing: '--apply needs --expect-plan H from the dry run' });
+  if ('refused' in f) return f;
+  return f.mode === 'dry' ? { mode: 'dry', after } : { mode: 'apply', after, expectPlan: f.expect['--expect-plan'] };
 }
 
 /** the walk's reading of each new sentence against the rows written with it: one line a share, and the faults */
