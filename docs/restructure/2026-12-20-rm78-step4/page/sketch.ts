@@ -22,7 +22,11 @@ const story = (r: SRow) => !r.reshown && r.weight !== 'glimpse';
 const moved = (r: SRow) => r.extent === 'moved_scene';
 const wholeExtent = (r: SRow) => r.extent === 'whole' || r.extent === 'shortened';
 
-export function sketchSeries(rows: SRow[], ends: Map<number, number>, starts: Map<number, number> = new Map()) {
+/** how many canon or mixed episodes back a part's earlier part may stand before the note says where it began (my
+ *  number of 2026-12-20: "within the last like 5 episodes that are either ... mixed or ... have any canon") */
+export const BEGUN_WINDOW = 5;
+
+export function sketchSeries(rows: SRow[], ends: Map<number, number>, starts: Map<number, number> = new Map(), story_episodes: number[] = [...ends.keys()]) {
   const byEp = new Map<number, SRow[]>();
   for (const r of rows) (byEp.get(r.episode) ?? byEp.set(r.episode, []).get(r.episode)!).push(r);
   const byCh = new Map<number, SRow[]>();
@@ -90,12 +94,13 @@ export function sketchSeries(rows: SRow[], ends: Map<number, number>, starts: Ma
     const glimpses = uniq(rs.filter((r) => r.weight === 'glimpse' && !r.reshown).map((r) => r.chapter));
     if (glimpses.length) parts.push([glimpses[0], `Glimpse of ch ${formatNumbers(glimpses)}`]);
     // every chapter held as a part is named so, whether the episode leaves it open or finishes it (my ruling of
-    // 2026-12-20, round 5: "just let me know what was partially adapted"). Where its earlier part is not in the
-    // positioned episode just before, the note also says where it began, since the list above it does not show it
-    const before = [...ends.keys()].filter((e) => e < ep).sort((x, y) => y - x)[0] ?? null;
+    // 2026-12-20, round 5: "just let me know what was partially adapted"). Where its earlier part stands further back
+    // than the last five canon or mixed episodes (filler is not counted: round 6), the note also says where it began,
+    // since the rows just above it do not show it
+    const recent = new Set(story_episodes.filter((e) => e < ep).sort((x, y) => y - x).slice(0, BEGUN_WINDOW));
     const lastShown = (c: number): number | null => { const eps = (byCh.get(c) ?? []).filter((r) => story(r) && r.episode < ep).map((r) => r.episode); return eps.length ? Math.max(...eps) : null; };
     const partial = uniq([...inOrder.filter(partHere), ...open]);
-    const far = partial.filter((c) => lastShown(c) != null && lastShown(c) !== before);
+    const far = partial.filter((c) => lastShown(c) != null && !recent.has(lastShown(c)!));
     const near = partial.filter((c) => !far.includes(c));
     if (near.length) parts.push([near[0], `Ch ${formatNumbers(near)} partially adapted${estimate(rowsOf(near, isPart))}`]);
     const byFirst = new Map<number, number[]>();

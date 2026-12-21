@@ -244,8 +244,16 @@
     107
    ],
    "changes": [
-    "Today nothing says chapters 172 and 173 are parts, or that chapter 184 is a scene",
-    "Recommended: both are said; \"begun in ep 98\" is kept because the first part is nine episodes back, not in the episode before"
+    "Today nothing says chapters 172 and 173 are parts in Naruto 107, or that chapter 184 is a scene",
+    "Recommended: each part is named. Where its earlier part stands more than five canon or mixed episodes back, the note says where it began; filler is not counted, so Naruto 107 does not, its earlier part being two such episodes back"
+   ],
+   "also": [
+    {
+     "series": "naruto-shippuden",
+     "episodes": [
+      112
+     ]
+    }
    ]
   },
   {

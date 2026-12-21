@@ -29,7 +29,8 @@ async function main() {
     });
     const ends = new Map(cin.rows.filter((r) => r.series_id === series && r.chapter != null).map((r) => [r.episode, Number(r.chapter)] as [number, number]));
     const starts = new Map(cin.rows.filter((r) => r.series_id === series && r.start_chapter != null).map((r) => [r.episode, Number(r.start_chapter)] as [number, number]));
-    return sketchSeries(mine, ends, starts);
+    const told = eps.filter((x) => x.series_id === series && (x.type === 'canon' || x.type === 'mixed')).map((x) => x.number as number);
+    return sketchSeries(mine, ends, starts, told);
   };
   const out = picks.map((p) => ({
     key: p.key, series: p.series, title: titles.find((t) => t.id === p.series)?.title ?? p.series,
