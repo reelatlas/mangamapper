@@ -97,7 +97,7 @@ because the work "seems small" — the skipped step is where the drift enters.
 |---|---|---|
 | 1 | **Plan** | main session. Work-list recomputed FROM DISK (`P11`), wave sized 6–8 (`P12`) |
 | 2 | **Research** | `/research-batch` → `research-agent` subagents (Opus) |
-| 3 | **Verify** | `verdict-verifier` — a DIFFERENT model than authored it (`R24`) |
+| 3 | **Verify** | `verdict-verifier` — an independent read, on the model that fits the role (`R23`, `R24`) |
 | 4 | **Rule** | **Sean decides.** Curated maps encode his rulings, not a model's |
 | 5 | **Apply** | `/apply-batch` — dry-run, apply, re-resolve, heal, verify, census (`P15`–`P19`) |
 | 6 | **Consolidate** | `/consolidate` (`deep` when a rule change invalidates prior per-series decisions, `P21`) |

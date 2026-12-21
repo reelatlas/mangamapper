@@ -79,7 +79,7 @@ are in the session's scratch folder (`rm81w3/verify/<name>/`), which a reboot ma
 as the others were (the briefs are in this session's record; their shape: PROTOCOL.md, RULES.md, batch 26's source
 rules, the two contexts made again by `context.ts <dir> 3` and `context-w3.ts <dir> 3a`, what the mechanical scan
 found, the claims to test most damaging first, the shared clock folder, a budget of about 90 calls, the report in the
-reply). The verifier runs on another model than the author (R24): the research was Opus.
+reply). The verifier runs on whichever model fits the role (R23 as amended 2026-12-21, my ruling of that evening): Opus may read Tokyo Mew Mew's verdict.
 
 ## Traps this wave paid for
 

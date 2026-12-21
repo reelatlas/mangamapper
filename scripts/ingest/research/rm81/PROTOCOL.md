@@ -206,6 +206,7 @@ episode can settle says so, "watch", in `for_sean`). `retire` is not an answer f
 
 ## Verification (R23, R24)
 
-`verdict-verifier` on another model than the author, over every verdict that carries a `change` or a `retire`, in
+`verdict-verifier` (an independent read, on whichever model fits the role: R23 as amended 2026-12-21, my ruling of
+that day, changed here on it), over every verdict that carries a `change` or a `retire`, in
 halves as verdicts land (the research-batch skill's trap). A file of `keep` and `could_not_settle` only is read by
 the session against its sources' quotes, and sampled.
