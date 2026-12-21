@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><!--TITLE--></title>
+<meta name="claude:search" content="A working page for an anime-to-manga chapter catalog: a dry run of a rule change, every continue point and note it would write beside what is stored today. Folded tables by kind of change, a counts table, the hand-set points read against the rule, and a light and dark theme switch.">
+<!--PAGE-KIT-->
+<style>
+[hidden] { display: none !important; }
+.points { display: flex; flex-direction: column; gap: var(--spacing-gap-tight); margin: 0; padding-left: calc(var(--spacing) * 5); font: var(--text-small--font); }
+.calls { display: flex; flex-direction: column; gap: var(--spacing-gap-row); margin: 0; padding-left: calc(var(--spacing) * 5); font: var(--text-small--font); }
+.calls p { margin: 0; }
+.calls .call { font: var(--text-label--font); }
+.where { margin: 0; color: var(--soft); font: var(--text-small--font); overflow-wrap: anywhere; }
+.said { margin: 0; font: var(--text-small--font); }
+.line { display: flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-gap-tight) var(--spacing-gap-row); line-height: var(--size-line-room); }
+.rc { height: auto; max-width: 100%; flex-wrap: wrap; row-gap: 0; padding-block: var(--spacing-gap-tight); line-height: var(--size-line); white-space: normal; }
+.rt { white-space: nowrap; }
+.rc b { color: var(--ink); font-weight: var(--font-weight-semibold); font-variant-numeric: tabular-nums; }
+.pg { color: var(--soft); }
+.reads { table-layout: auto; min-width: calc(var(--spacing) * 150); }
+.reads.narrow { min-width: calc(var(--spacing) * 90); }
+.reads thead th { overflow-wrap: normal; white-space: nowrap; }
+.reads td, .reads th { width: auto; overflow-wrap: break-word; vertical-align: top; white-space: normal; }
+.reads .be { color: var(--soft); }
+.reads .be p { margin: 0; }
+.reads .ty { color: var(--soft); font: var(--text-small--font); }
+.reads tbody th { min-width: calc(var(--spacing) * 32); }
+.reads .moved { font-weight: var(--font-weight-semibold); }
+.reads .from, .reads .to { margin: 0; }
+.reads .from { color: var(--soft); }
+.reads .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rows-fold summary { cursor: pointer; font: var(--text-label--font); }
+.rows-fold summary:focus-visible { outline: var(--border-ring) solid var(--ring); outline-offset: var(--spacing-gap-tight); }
+.rows-fold[open] > summary { margin-bottom: var(--spacing-gap-row); }
+.rows-fold > .fold-body { display: flex; flex-direction: column; gap: var(--spacing-gap-row); min-width: 0; }
+.rows-fold .rows-fold { padding-left: calc(var(--spacing) * 4); }
+.foot { margin: 0; color: var(--soft); font: var(--text-small--font); overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="head">
+    <div class="head-text">
+      <h1><!--TITLE--></h1>
+      <p class="sub"><!--SUB--></p>
+      <p class="note"><!--LINE--></p>
+    </div>
+    <div class="switch" role="radiogroup" aria-label="Theme">
+      <label><input type="radio" name="theme" value="system" checked>System</label>
+      <label><input type="radio" name="theme" value="light">Light</label>
+      <label><input type="radio" name="theme" value="dark">Dark</label>
+    </div>
+  </header>
+  <section class="panel" aria-label="About this page">
+    <ul class="points" id="bullets"><!--BULLETS--></ul>
+  </section>
+<!--SECTIONS-->
+  <p class="foot" id="foot"><!--FOOT--></p>
+</main>
+</body>
+</html>
