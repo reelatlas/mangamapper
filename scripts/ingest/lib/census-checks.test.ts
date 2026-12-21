@@ -7,7 +7,7 @@ import { AUDIT } from './fixtures/audit-source';
 import { walkTouchOffRows, edgesOffRows, type ReadingRow } from './census-checks';
 import { edgeKey, type EdgeRow } from './episode-edges';
 import { anchorNotesRepeated, asteriskPendingTargets, boundariesBeyondTotal, lockSourceBlock, continueBehindUnmapped, jumpsAcrossUnmapped, openFlagGroups, openFlagLine, positionlessUnexplained, secondShowingsUnexplained, tableVolumeMismatch, unmappedStretches, type BoundaryRow, type MangaSeries } from './census-checks';
-import { buildCoverage, type CoverageAnchor } from './coverage';
+import { buildCoverage, rowFacts, type CoverageAnchor } from './coverage';
 import { CENSUS_CLASS_KINDS } from './census-kinds';
 import { countBySeries, listWithoutReadFromLine, readFromOffList, readFromOutsideReason, readFromOutsideRegister, readFromWordsUnused, researchedListsWithoutReadFrom, type PositionChapterRow, type ReadFromCensusRow } from './census-checks';
 import { EPISODE_CHAPTER_SOURCE_KINDS, READ_FROM_TELLS } from './episode-chapters';
@@ -145,6 +145,16 @@ describe('the continue listings (RM58 wave 4b, 2026-12-13)', () => {
     ]);
   });
 
+  // SKIPPED until "fix: a stretch bounded by the stored END" (RM78 step 4; the blind check of 2026-12-20)
+  it.skip('unmappedStretches: a position with no START whose rows leave its chapters list empty is bounded by its stored END, never dropped (P5)', () => {
+    // ep 4 stores its END alone and its one row is a glimpse of that chapter: its list is empty
+    const rows = anchors([[1, 1, 5, '1-5'], [4, null, 20, null], [5, 3, 3, '3']]);
+    const glimpse = { chapter: 20, volume: null, work: null, extent: 'partially_adapted', story_weight: 'glimpse', reshown: false, first_episode: null, pages_from: null, pages_to: null };
+    const idx = buildCoverage(rows, [], () => 'canon', { chapterRows: new Map([[4, [glimpse]]]) });
+    expect(rowFacts(rows[1], idx).cell).toEqual([]);
+    expect(unmappedStretches(idx)).toEqual([{ from: 1, to: 4, episodes: [2, 3], lo: 5, hi: 20 }]);
+    expect(continueBehindUnmapped('s', idx)).toEqual(['s: ep 5 reads 6, inside ch 6-19 that ep 2, 3 (not mapped) may hold — map them, then the point is sure']);
+  });
   it('continue_behind_unmapped: Kenichi 55 reads 110, inside 106-143 that 40-50 may hold; 39 (before them) is not listed', () => {
     expect(unmappedStretches(index)).toEqual([{ from: 39, to: 51, episodes: [40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50], lo: 105, hi: 144 }]);
     expect(continueBehindUnmapped('kenichi', index)).toEqual(['kenichi: ep 55 reads 110, inside ch 106-143 that ep 40-50 (not mapped) may hold — map them, then the point is sure']);

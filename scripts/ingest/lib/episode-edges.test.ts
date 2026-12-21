@@ -41,6 +41,26 @@ describe('deriveEnd (A47, ruled again 2026-12-20)', () => {
   });
 });
 
+// RULES.md line 23 (RM78 step 4; the blind check of 2026-12-20): a row marked out of order is no row an edge rests on.
+// SKIPPED until "fix: the edges read placement"
+describe.skip('placement: a row marked out_of_order never sets START or END, as a moved scene never does', () => {
+  const marked = { placement: 'out_of_order' };
+  it('deriveEnd: a whole chapter told out of order just past END never moves it; in order, or not read yet, it does', () => {
+    expect(deriveEnd([r(50), r(51), r(52, 'whole', marked)], 51)).toMatchObject({ end: 51, reason: 'holds', beyond: null });
+    expect(deriveEnd([r(50), r(51), r(52, 'whole', { placement: 'in_order' })], 51)).toMatchObject({ end: 52, reason: 'first-showing-after' });
+    expect(deriveEnd([r(50), r(51), r(52)], 51)).toMatchObject({ end: 52, reason: 'first-showing-after' });
+  });
+  it('deriveEnd: a stored END whose own row is marked moves back to the story row before it; a marked row far past END is not reported', () => {
+    expect(deriveEnd([r(138), r(139, 'whole', marked)], 139)).toMatchObject({ end: 138, reason: 'end-not-shown' });
+    expect(deriveEnd([r(195), r(199), r(205, 'partially_adapted', marked)], 199)).toMatchObject({ end: 199, reason: 'holds', beyond: null });
+  });
+  it('deriveStart: a marked row before START never moves it nor is reported; a stored START whose own row is marked moves to the next', () => {
+    expect(deriveStart([r(72, 'whole', marked), r(73), r(74)], 73)).toMatchObject({ start: 73, reason: 'holds', beyond: null });
+    expect(deriveStart([r(60, 'whole', marked), r(73), r(74)], 73)).toMatchObject({ start: 73, reason: 'holds', beyond: null });
+    expect(deriveStart([r(258, 'whole', marked), r(259), r(260)], 258)).toMatchObject({ start: 259, reason: 'start-not-shown' });
+  });
+});
+
 describe('edgeRowsOf (T24: a position whose sentence leads with a volume is counted in volumes)', () => {
   const src = (episode: number | null, chapter: number | string | null, volume: number | null, o: Partial<EdgeSourceRow> = {}): EdgeSourceRow => ({ series_id: 's', episode, chapter, volume, extent: 'whole', reshown: false, ...o });
   it('the unit is the volume where the sentence leads with one, the chapter where it does not (re-zero 51 beside a chapter-space position)', () => {
