@@ -2,7 +2,7 @@
 // call 65 on 2026-12-17. A copy of apply-w1-followups.ts with its map swapped: what decides is the lib's, where a test reaches it
 // (lib/research-corrections.ts: the plan of every part, the A45 hold, the T26 collision, the count and the hash, the
 // order of the writes); this script reads the rows, hands the map's items over and prints the recap:
-//   an anchor's note or continue_note   lib/anchor-research-write.ts#planNoteAppends (appended after ' | ', never
+//   an anchor's note or continue_note   lib/anchor-research-write.ts#planNoteCorrections (appended after ' | ', never
 //                                       written over; held to the stored words it corrects and the values it rests on;
 //                                       P8 on a derivation-tier row)
 //   an annotation's chapters and note   lib/annotation-research-write.ts (the same kind; held to the row as read; a

@@ -34,7 +34,7 @@
 // - volumes: never typed (the boundary table's at a new END, else the stored one).
 // - the verdicts' "walk" continues (the healer derives them, C2, C6).
 import type { AnnotationCorrection } from '../lib/annotation-research-write';
-import type { FirstPosition, NoteAppend } from '../lib/anchor-research-write';
+import type { FirstPosition, NoteCorrection } from '../lib/anchor-research-write';
 import type { Mark, Verdict, W2List, W2Package } from '../research/rm81/w2-package';
 import { makeRows, position, readVerdict, sourcesOf } from '../research/rm81/w2-package';
 
@@ -106,7 +106,7 @@ const CORRECTIONS: AnnotationCorrection[] = [
   fix(135, 'partial', 'ep 134 ends mid-235; ep 135 re-opens in 235 → 238', '238', "ch 238 is split between ep 135 (Sasuke at Orochimaru's base, the Akatsuki meeting) and ep 220 (the Konoha farewell and Naruto's departure); ep 134 ends on ch 234's last beat", 'ask 32: no chapter is split between eps 134 and 135; ch 238 is'),
 ];
 
-const NOTES: NoteAppend[] = [
+const NOTES: NoteCorrection[] = [
   { series_id: S, episode: 80, field: 'note', untrue: "(Hiruzen's funeral is 138)", words: "(the Third Hokage's funeral is ch 139; RM81 wave 2, ask 13: Narutopedia's chapter page and the Hulu Japanese track)", why: `${CALL}, ask 13: the funeral is ch 139, which is why ep 80 ends on 139`, restsOn: ['chapter'] },
   { series_id: S, episode: 94, field: 'note', untrue: 'majority of 165 here', words: "ch 165's closing pages here, from p.14's last tier; p.1-13 are ep 93's (RM81 wave 2, ask 4 and its second read)", why: `${CALL}, ask 4: the note's share of 165 no longer stands`, restsOn: ['start_chapter'] },
 ];
@@ -114,7 +114,7 @@ const NOTES: NoteAppend[] = [
 export const PACKAGE: W2Package = {
   series: S, name: 'naruto', verdict: VA.path,
   note: "RM81 wave 2 (2026-12-20): the list from Narutopedia's episode field, the Hulu Japanese track and the fan scan's pages (out/naruto-a.json, out/naruto-b.json); START and END read from its rows (A10, A47 as ruled 2026-12-20)",
-  noteAppends: NOTES,
+  noteCorrections: NOTES,
   changes: [
     ...position(S, 37, `${CALL}, ask 16: ep 37 adapts ch 64 and ch 65 to p.14 and the top of p.15 (its opening poem re-shows ep 36's close, not a row)`, { start: [null, '64'], sentence: [null, EP37] }),
     ...position(S, 47, `${CALL}, ask 17: ep 47 opens on ch 79's closing pages (p.16-19, first shown here: START 79 by RM101 rule 1) and ends on Naruto's oath, ch 81 p.8`, { start: [null, '79'], sentence: [null, EP47] }),
