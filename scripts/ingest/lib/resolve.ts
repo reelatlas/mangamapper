@@ -296,7 +296,11 @@ export function stitchedVolatileUpdate(i: StitchedVolatileInput) {
   const status = chainStatus(statuses);
   // the WINDOW is volatile too (2026-09-04, the fist-of-the-blue-sky 1987 catch): the head's start, the tail's end when
   // finished, P6-windowed — before this, a stitched series' dates were written once at stitch time and never re-derived
-  const startDate = fuzzyDate(media[0].startDate);
+  // The head is the row's own media (i.head, G61), the one chain.ts#aggregate takes its start from: the first ranged
+  // component is not always it. A ruled episode-0 extra stands first in season order and may have aired after the series
+  // (Another's prequel OVA of 2012-05-26 ahead of the TV run of 2012-01-10): read as the head, its day was stored as the
+  // series' start and the P6 guard then dropped the true end (four series, found 2026-12-21). No head staged: the first.
+  const startDate = fuzzyDate((i.head ?? media[0]).startDate);
   const endDate = status === 'finished' ? windowedEnd(startDate, fuzzyDate(media[media.length - 1].endDate)) : null;
   return {
     ...volatile,
@@ -314,22 +318,25 @@ export function stitchedVolatileUpdate(i: StitchedVolatileInput) {
   };
 }
 
-export async function refreshStitchedVolatile(seriesId: string) {
+/** What refreshStitchedVolatile would write for a series, and the components it read: the reads and the pure patch,
+ * with no write, so a repair shows its change before it makes it. Null where the writer writes nothing: no ranged
+ * component, no row, or no staged media. */
+export async function planStitchedVolatile(seriesId: string): Promise<{ patch: ReturnType<typeof stitchedVolatileUpdate>; componentIds: number[] } | null> {
   // order-only components (null episode range — Kizu movies, Psycho-Pass
   // films) hold watch-order positions and NEVER count toward aired/totals
   const comps = await selectAll<{ anilist_id: number; season_order: number }>('series_components', 'anilist_id, season_order', (q) =>
     q.eq('series_id', seriesId).not('episode_start', 'is', null).order('season_order'),
   );
-  if (!comps.length) return;
+  if (!comps.length) return null;
   const { data: row, error: eRow } = await db.from('series').select('anilist_id, manga_anilist_id, total_chapters, total_volumes').eq('id', seriesId).maybeSingle();
   if (eRow) throw new Error(`refreshStitchedVolatile read (${seriesId}): ${eRow.message}`);
-  if (!row) return;
+  if (!row) return null;
   const media: AniListMedia[] = [];
   for (const c of comps) {
     const { data } = await db.from('ingest_anilist_media').select('raw').eq('anilist_id', c.anilist_id).maybeSingle();
     if (data) media.push(data.raw as AniListMedia);
   }
-  if (!media.length) return;
+  if (!media.length) return null;
   // G61: the head is the row's anilist_id. aggregate stores head.id there and picks the manga from head.relations.edges
   // (resolveSeries: the AFL page's media, whose id it stores), so the head's staged edges are the ones that hold the
   // node manga_anilist_id names. It is usually the first ranged component; read from staging when it is not.
@@ -344,12 +351,15 @@ export async function refreshStitchedVolatile(seriesId: string) {
     .eq('series_id', seriesId)
     .order('number', { ascending: false })
     .limit(1);
-  const { error } = await db
-    .from('series')
-    .update(stitchedVolatileUpdate({ seriesId, media, head, mangaAnilistId: row.manga_anilist_id, stored: { total_chapters: row.total_chapters, total_volumes: row.total_volumes }, scope: await readScope(seriesId), topEpisode: topEp?.[0]?.number ?? 0, now: new Date().toISOString() }))
-    .eq('id', seriesId);
+  return { patch: stitchedVolatileUpdate({ seriesId, media, head, mangaAnilistId: row.manga_anilist_id, stored: { total_chapters: row.total_chapters, total_volumes: row.total_volumes }, scope: await readScope(seriesId), topEpisode: topEp?.[0]?.number ?? 0, now: new Date().toISOString() }), componentIds: comps.map((c) => c.anilist_id) };
+}
+
+export async function refreshStitchedVolatile(seriesId: string) {
+  const plan = await planStitchedVolatile(seriesId);
+  if (!plan) return;
+  const { error } = await db.from('series').update(plan.patch).eq('id', seriesId);
   if (error) throw new Error(`refreshStitchedVolatile write (${seriesId}): ${error.message}`);
-  await stampResolved(comps.map((c) => c.anilist_id)); // G58: the volatile fields were derived from these components as staged now
+  await stampResolved(plan.componentIds); // G58: the volatile fields were derived from these components as staged now
 }
 
 /** G61: the totals patch a refresh writer spreads. A field carries the derived total when it is a number, or null when

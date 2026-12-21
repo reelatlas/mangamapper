@@ -43,6 +43,19 @@ describe('stitchedVolatileUpdate: the patch carries the source status and the to
     expect('manga_start_volume' in u || 'manga_start_chapter' in u).toBe(false);
   });
 
+  it("takes the window's start from the head, not from the first component in order: Another's episode-0 OVA aired after its TV run", () => {
+    // series_components of 'another' as stored 2026-12-21: season_order 1 the OVA 11701 (2012-05-26), 2 the TV run 11111
+    const dated = (id: number, start: [number, number, number], end: [number, number, number]) =>
+      ({ ...media(id), startDate: { year: start[0], month: start[1], day: start[2] }, endDate: { year: end[0], month: end[1], day: end[2] } }) as AniListMedia;
+    const ova = dated(11701, [2012, 5, 26], [2012, 5, 26]);
+    const tv = dated(11111, [2012, 1, 10], [2012, 3, 27]);
+    expect(stitchedVolatileUpdate(input({ media: [ova, tv], head: tv }))).toMatchObject({ start_date: '2012-01-10', end_date: '2012-03-27' });
+    // no head staged: the first component, as before
+    expect(stitchedVolatileUpdate(input({ media: [ova, tv], head: null }))).toMatchObject({ start_date: '2012-05-26', end_date: null });
+    // a head that is the first component reads as it always did
+    expect(stitchedVolatileUpdate(input({ media: [tv, ova], head: tv }))).toMatchObject({ start_date: '2012-01-10', end_date: '2012-05-26' });
+  });
+
   it("reads CANCELLED as 'discontinued' and RELEASING as 'publishing'", () => {
     expect(stitchedVolatileUpdate(input({ head: media(1, { manga: 'CANCELLED' }) })).manga_status).toBe('discontinued');
     expect(stitchedVolatileUpdate(input({ head: media(1, { manga: 'RELEASING' }) })).manga_status).toBe('publishing');
