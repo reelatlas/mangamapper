@@ -362,7 +362,23 @@ describe('step 3: the plan (the dry run)', () => {
     expect(store.reads.map((r) => (r === 'all' ? r : r.length))).toEqual([40, 5]);
     expect(await readStored(store.client, 'all')).toHaveLength(1544);
     expect(store.reads.at(-1)).toBe('all');
-    await expect(readStored(fakeStore(stored, { shortCount: 1 }).client, ids)).rejects.toThrow('episode_chapters read: 1539 rows read, the server counted 1540 (P32): refused');
+    await expect(readStored(fakeStore(stored, { shortCount: 1 }).client, ids)).rejects.toThrow('selectAll(episode_chapters): walk incomplete — 1539 rows read, server count 1540 (P32)');
+  });
+  it('RM103: reads in one walk whose order ends on the key; refuses a page with no count, and a row read twice', async () => {
+    const stored = at('s', 1, Array.from({ length: 1500 }, (_, i) => i + 1));
+    const store = fakeStore(stored, { sources: [storedSrc('s', 1, src('licensor', 'https://a/1'))] });
+    await readStored(store.client, ['s']);
+    await readStored(store.client, 'all');
+    await readStoredReadFrom(store.client, ['s']);
+    expect(store.orders).toEqual([
+      ['series_id', 'episode', 'watch_position', 'seq', 'id'],
+      ['series_id', 'episode', 'watch_position', 'seq', 'id'],
+      ['series_id', 'episode', 'watch_position', 'id'],
+    ]);
+    await expect(readStored(fakeStore(stored, { noCount: true }).client, ['s'])).rejects.toThrow('selectAll(episode_chapters): the server gave no count, so the walk cannot be proven whole (P32)');
+    await expect(readStoredReadFrom(fakeStore([], { sources: [storedSrc('s', 1, src('licensor', 'https://a/1'))], noCount: true }).client, ['s'])).rejects.toThrow('selectAll(episode_chapters_read_from): the server gave no count, so the walk cannot be proven whole (P32)');
+    // the fault of 2026-12-20: the second page cut from a shifted order, 1500 rows read for a count of 1500
+    await expect(readStored(fakeStore(stored, { skew: 1 }).client, ['s'])).rejects.toThrow(/selectAll\(episode_chapters\): the row id = \[\d+\] was read twice .*RM102/);
   });
   it("refuses a caller's mistake before anything is read, a value not of its column too", async () => {
     const store = fakeStore();
@@ -753,7 +769,7 @@ describe('RM96: sources with a list of rows', () => {
   it('reads the stored sources paged against the exact count, as the rows are read', async () => {
     const many = Array.from({ length: 1200 }, (_, i) => storedSrc('s', 1, src('licensor', `https://a/${i}`)));
     expect(await readStoredReadFrom(fakeStore([], { sources: many }).client, ['s'])).toHaveLength(1200);
-    await expect(readStoredReadFrom(fakeStore([], { sources: many, shortCount: 1 }).client, ['s'])).rejects.toThrow('episode_chapters_read_from read: 1200 rows read, the server counted 1201 (P32): refused');
+    await expect(readStoredReadFrom(fakeStore([], { sources: many, shortCount: 1 }).client, ['s'])).rejects.toThrow('selectAll(episode_chapters_read_from): walk incomplete — 1200 rows read, server count 1201 (P32)');
   });
 });
 

@@ -26,6 +26,12 @@ describe('walkPages (RM102, P32)', () => {
     const noKey = async (from: number, _to: number, first: boolean) => ({ data: ([[{ v: 'x' }, { v: 'x' }], [{ v: 'x' }]] as { v: string }[][])[from / 2] ?? [], error: null, count: first ? 3 : undefined });
     expect(await walkPages('t', ['id'], noKey, 2)).toHaveLength(3);
   });
+  it('countRequired refuses a first page with no count; without it the walk returns unchecked (RM103)', async () => {
+    const pages = [[{ id: 1 }, { id: 2 }], [{ id: 3 }]];
+    await expect(walkPages('t', ['id'], pager(pages, null), 2, { countRequired: true })).rejects.toThrow('selectAll(t): the server gave no count, so the walk cannot be proven whole (P32)');
+    expect(await walkPages('t', ['id'], pager(pages, null), 2)).toHaveLength(3);
+    expect(await walkPages('t', ['id'], pager(pages, 3), 2, { countRequired: true })).toHaveLength(3);
+  });
   it('carries the server error', async () => {
     await expect(walkPages('t', ['id'], async () => ({ data: null, error: { message: 'boom' } }))).rejects.toThrow('selectAll(t): boom');
   });
