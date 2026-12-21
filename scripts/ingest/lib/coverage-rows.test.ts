@@ -684,8 +684,7 @@ describe('the blind check of 2026-12-20: its faults, each a case', () => {
     expect(w.point(27)).toEqual([114, 'open']);
     expect(w.note(27)).toBe('Scenes from ch 102, 103, 125 · Ch 104, 107, 114 partially adapted · Skips ch 105, 108-113, not adapted in later ep');
   });
-  // SKIPPED until "fix: where a chapter is finished"
-  it.skip('line 5: a part after a glimpse is the rest only where no later episode holds a part of the chapter: a middle stretch stays a part', () => {
+  it('line 5: a part after a glimpse is the rest only where no later episode holds a part of the chapter: a middle stretch stays a part', () => {
     const glimpsed: Ep = { ep: 1, start: 10, end: 10, rows: [ch(10), glimpse(11, pages(1, 2))] };
     const middle: Ep = { ep: 2, start: 11, end: 11, rows: [part(11, pages(3, 10))] };
     const rows = walked([glimpsed, middle, { ep: 3, start: 12, end: 12, rows: [ch(12), part(11, pages(11, 20))] }]);
@@ -698,8 +697,7 @@ describe('the blind check of 2026-12-20: its faults, each a case', () => {
     expect(words.index.finishedAt(11, 2)).toBe(false);
     expect(words.point(2)).toEqual([11, 'open']);
   });
-  // SKIPPED until "fix: where a chapter is finished"
-  it.skip('line 19: parts in two episodes and whole in a later one: finished at the first episode that holds it whole, not at the last part', () => {
+  it('line 19: parts in two episodes and whole in a later one: finished at the first episode that holds it whole, not at the last part', () => {
     const w = walked([
       { ep: 1, start: 10, end: 10, rows: [part(10)] },
       { ep: 3, start: 10, end: 10, rows: [part(10)] },

@@ -410,11 +410,21 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
   // RM78 step 4 (2026-12-20): an episode that has rows is read from them
   const readOf = new Map<number, ReadRow[]>();
   const glimpsed = new Map<number, { pages_to: number | null }[]>();
+  // every episode's own rows first, and the episodes that hold a first-time PART of each chapter, by a row or, for an
+  // episode without rows, by its sentence's words: line 5 asks what comes LATER
+  const ownOf = new Map<number, ReadRow[]>();
+  const partEpisodes = new Map<number, number[]>();
+  const holdsPart = (unit: number, episode: number): void => { partEpisodes.set(unit, [...(partEpisodes.get(unit) ?? []), episode]); };
+  for (const r of rows) {
+    const stored = opts.chapterRows?.get(Number(r.episode));
+    const own = stored?.length ? readChapterRows(stored, String(r.chapters_adapted ?? '').trim() ? sentenceInVolumes(r.chapters_adapted) : opts.unit === 'vol') : [];
+    if (own.length) { ownOf.set(r.episode, own); for (const x of own) if (x.kind === 'part') holdsPart(x.unit, r.episode); }
+    else for (const [n, x] of spanReadings(r.chapters_adapted)) if (x.touch === 'part') holdsPart(n, r.episode);
+  }
   let prev: CoverageAnchor | null = null;
   for (const r of rows) {
     const end = Number(r.chapter);
-    const stored = opts.chapterRows?.get(Number(r.episode));
-    const own = stored?.length ? readChapterRows(stored, String(r.chapters_adapted ?? '').trim() ? sentenceInVolumes(r.chapters_adapted) : opts.unit === 'vol') : [];
+    const own = ownOf.get(r.episode) ?? [];
     if (own.length) {
       // THE ROWS (RULES.md lines 1 to 5, 19, 20): each row says its own episode's share. No word of the sentence is
       // read, no annotation re-reads a row (d-gray-man 98: partial{141-144} beside three whole rows), and a row above
@@ -423,9 +433,12 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
       const start = r.start_chapter == null ? null : Number(r.start_chapter);
       // line 5: the rest of a chapter after a glimpse counts as the whole chapter: a part that starts on the page after
       // an earlier episode's glimpse of it, where no earlier episode shows story of it (demon-slayer 32's 62, p.3-19
-      // after ep 31's p.1-2). The rows are walked in watch order, so byChapter holds the earlier episodes alone here
+      // after ep 31's p.1-2) and no LATER episode holds a first-time part of it: with one, this is a middle stretch
+      // and not the rest (the blind check of 2026-12-20: p.1-2 glimpsed, p.3-10 here, p.11-20 an episode later). The
+      // rows are walked in watch order, so byChapter holds the earlier episodes alone here
       for (const x of own) {
         if (x.kind !== 'part' || x.pages_from == null || (byChapter.get(x.unit) ?? []).some((k) => k.shows)) continue;
+        if ((partEpisodes.get(x.unit) ?? []).some((e) => e > r.episode)) continue;
         if ((glimpsed.get(x.unit) ?? []).some((g) => g.pages_to != null && g.pages_to + 1 === x.pages_from)) { x.afterGlimpse = true; x.kind = 'whole'; x.touch = 'whole'; }
       }
       for (const x of own) if (x.kind === 'glimpse') glimpsed.set(x.unit, [...(glimpsed.get(x.unit) ?? []), { pages_to: x.pages_to }]);
@@ -495,8 +508,9 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
   }
   for (const list of byChapter.values()) list.sort((x, y) => x.episode - y.episode);
   // FINISHED ON THE ROWS (RULES.md lines 19, 20 and 22; RM78 step 4, 2026-12-20). A chapter is finished at the first
-  // episode that holds it whole or shortened (shortened counts as adapted), else at the LAST episode that holds a part
-  // of it, when an earlier episode showed story of it: another part (two or more episodes hold parts) or a scene moved
+  // episode that holds it whole or shortened (shortened counts as adapted), else (where NO episode holds it whole: the
+  // blind check of 2026-12-20; parts at episodes 1 and 3 and whole at 5 is finished at 5) at the LAST episode that
+  // holds a part of it, when an earlier episode showed story of it: another part (two or more episodes hold parts) or a scene moved
   // ahead (demon-slayer 26's 53, after ep 25's p.1-4). A chapter shown once only, as a part, is not finished by that
   // part (my words of 2026-12-20, round 4: "if the chapter ended on something that was partially adapted, then the
   // continue point can start from that same chapter"). An episode without rows counts as a showing through its
@@ -507,7 +521,7 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
   for (const [c, list] of byChapter) {
     const parts = list.filter((k) => k.touch === 'part');
     const last = parts[parts.length - 1];
-    if (last?.fromRows && list.some((k) => k.episode < last.episode && k.shows)) partsFinishAt.set(c, last.episode);
+    if (last?.fromRows && !list.some((k) => k.touch === 'whole') && list.some((k) => k.episode < last.episode && k.shows)) partsFinishAt.set(c, last.episode);
   }
   /** the contribution finishes its chapter at its own episode, whatever comes later (an END's part that is no longer
    * open is finishedBy's, below) */
