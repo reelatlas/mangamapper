@@ -717,6 +717,8 @@ Deployed after the tidy's lib changes: `npm run deploy:functions` at 2026-12-21 
 
 Checked: the gate and the system census on the merged tree (2,509 unit tests, 34 browser tests, the edge bundles' hash current); the roster (58 scripts, none unlisted). Not read back: the database, for the counts two docs give differently (the open-flag backlog, 399 in the state and 359 in the plan; `permanence_candidate`, 51 and 53), which stand as written with their days; the census by class was last run at §12.204 and not again after the tidy, whose changes write no row.
 
+The runs, for the kit's depth log (owed: no card was opened with `tooling/depth.py` at the start): light depth, estimated about 45 minutes and taking about 100 with the gates; the code reader 265k tokens, 84 calls, 9 minutes; the docs reader 198k, 67 calls, 8 minutes; the kit-rulings worker 116k, 44 calls, 6 minutes; the code builder 135k, 49 calls, 26 minutes; the docs builder 156k, 75 calls, 20 minutes; no rerun, one fix skipped by the code builder with its reason (the second paged walk), one deviation by the docs builder (a ledger pointer kept a paragraph in `CLAUDE.md`).
+
 ### My calls from the tidy
 
 | my call | the recommendation first, then the other choice | where it stands |
