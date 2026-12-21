@@ -95,9 +95,18 @@ export const EPISODE_PARTS: LabelQuestion[] = [
           { table: 'episode_chapters', column: 'extent', key: 'whole', who: 'rule' },
         ],
       },
+      // RM78 step 4 (my ruling of 2026-12-20, RULES.md line 23): episode_chapters.placement says whether a piece is in the
+      // source's order, apart from its extent (20261220200000). out_of_order lands here, where rearranged does: one idea,
+      // one name; in_order is the value after it; nothing set (not read yet) is left empty (outside.ts)
       { key: 'out_of_order', label: 'Out of order', means: 'The source\'s events in another order', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'episode_annotations', column: 'kind', key: 'rearranged', who: 'rule' },
+          { table: 'episode_chapters', column: 'placement', key: 'out_of_order', who: 'rule' },
+        ],
+      },
+      { key: 'in_order', label: 'In order', means: 'The source\'s events in their own order', status: 'in_use', agreedAt: 'RM78',
+        stored: [
+          { table: 'episode_chapters', column: 'placement', key: 'in_order', who: 'rule' },
         ],
       },
       { key: 'shortened', label: 'Shortened', means: 'Chapters cut down', status: 'in_use', agreedAt: 'labels page',

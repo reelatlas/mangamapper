@@ -124,3 +124,19 @@ begin
   perform t.say('empty: only the service role may call it', has_function_privilege('service_role', 'public.empty_episode_chapters(jsonb)', 'execute')
     and not has_function_privilege('anon', 'public.empty_episode_chapters(jsonb)', 'execute') and not has_function_privilege('authenticated', 'public.empty_episode_chapters(jsonb)', 'execute'));
 end $$;
+
+-- RM78 step 4, piece 2 (20261220200000): placement is among the columns a held row names and is compared by
+do $$
+declare held jsonb;
+begin
+  perform t.put('e', 70, 'manual', 1, 2);
+  update public.episode_chapters set placement = 'out_of_order' where series_id = 'e' and episode = 70 and seq = 2;
+  held := t.held('e', 70);
+  perform t.say('empty: a held row names placement', (held->'rows'->1) ? 'placement' and held->'rows'->1->>'placement' = 'out_of_order' and (held->'rows'->0->'placement') = 'null'::jsonb);
+  perform t.refused_empty('empty: a held row without placement', jsonb_build_array(jsonb_set(held, '{rows,0}', (held->'rows'->0) - 'placement')), 'a row read is not an object of its id and every column');
+  perform t.refused_empty('empty: a held row of another placement', jsonb_build_array(jsonb_set(held, '{rows,1,placement}', '"in_order"')), 'a row stored is not the row the caller read');
+  perform t.refused_empty('empty: a held row read empty where placement is set', jsonb_build_array(jsonb_set(held, '{rows,1,placement}', 'null')), 'a row stored is not the row the caller read');
+  perform t.say('empty: after the refusals the position holds its rows', t.count('e', 70) = '2 rows, 0 sources');
+  perform public.empty_episode_chapters(jsonb_build_array(held));
+  perform t.say('empty: a position whose rows carry placement, emptied as read', t.count('e', 70) = '0 rows, 0 sources');
+end $$;

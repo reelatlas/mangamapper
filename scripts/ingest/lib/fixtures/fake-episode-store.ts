@@ -6,7 +6,7 @@
 // chapter of the rows and of their writer; not given, the position's stored sources removed, held the same way), and does what replace_episode_chapters_read_from does
 // (20261217100200: one position's sources alone, held to `chapter_rows` and `replaces`, refused where the position
 // holds no row, where a source is not a chapter of its rows or not of their writer).
-import type { StoredEpisodeChapterRow } from '../episode-chapters';
+import { EPISODE_CHAPTER_COLUMNS_LEFT_OUT_EMPTY, type StoredEpisodeChapterRow } from '../episode-chapters';
 import type { HeldReadFrom, HeldRow, PositionClient } from '../episode-chapters-write';
 type Positioned = { series_id: string; episode: number | null; watch_position: number | null };
 const order = (a: Positioned & { seq?: number; id: number }, b: Positioned & { seq?: number; id: number }) =>
@@ -37,7 +37,9 @@ export function fakeStore(rows: StoredEpisodeChapterRow[] = [], o: {
 } = {}) {
   let id = 1000, sid = 5000;
   const next = () => ++id, nextSource = () => ++sid;
-  let table: HeldRow[] = rows.map((r) => ({ ...r, id: next() }));
+  // a stored row holds every column, as the table does: a column a row may leave out (placement, RM78 step 4) is empty
+  const leftOut = Object.fromEntries(EPISODE_CHAPTER_COLUMNS_LEFT_OUT_EMPTY.map((c) => [c, null]));
+  let table: HeldRow[] = rows.map((r) => ({ ...leftOut, ...r, id: next() }));
   let sources: HeldReadFrom[] = (o.sources ?? []).map((r) => ({ ...r, id: nextSource() }));
   const calls: { lists: Sent[] }[] = [];
   const aloneCalls: SentAlone[] = [];
@@ -93,7 +95,7 @@ export function fakeStore(rows: StoredEpisodeChapterRow[] = [], o: {
         const here = samePosition(l);
         const gone = after.filter(here).map((r) => r.id).sort((a, b) => a - b);
         if (JSON.stringify(gone) !== JSON.stringify([...l.replaces].sort((a, b) => a - b))) return Promise.resolve({ data: null, error: { message: `list ${n + 1}: the rows stored were ids ${gone}, the caller planned against ids ${l.replaces}` } });
-        after = [...after.filter((r) => !here(r)), ...l.rows.map((r, i) => ({ ...(r as object), series_id: l.series_id, episode: l.episode, watch_position: l.watch_position, seq: i + 1, id: next() }) as HeldRow)];
+        after = [...after.filter((r) => !here(r)), ...l.rows.map((r, i) => ({ ...leftOut, ...(r as object), series_id: l.series_id, episode: l.episode, watch_position: l.watch_position, seq: i + 1, id: next() }) as HeldRow)];
         const said: Record<string, unknown> = { series_id: l.series_id, episode: l.episode, watch_position: l.watch_position, deleted: gone.length, inserted: l.rows.length };
         if (l.read_from !== undefined) {
           const bad = againstRows(l.read_from, after.filter(here), "list's");
