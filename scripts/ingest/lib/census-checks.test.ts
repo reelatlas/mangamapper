@@ -4,7 +4,7 @@
 // case's own, the clock is never read.
 import { describe, expect, it } from 'vitest';
 import { AUDIT } from './fixtures/audit-source';
-import { walkTouchOffRows, edgesOffRows, neighborShareWholeLine, neighborsShareWhole, neighborsShareWholeOf, shortShowingUnweightedLine, shortShowingsUnweighted, type ReadingRow, type RuleRow, type RulePosition } from './census-checks';
+import { walkTouchOffRows, edgesOffRows, neighborShareWholeLine, neighborsShareWhole, neighborsShareWholeOf, shortShowingUnweightedLine, shortShowingsUnweighted, rowOutsideRunLine, rowsOutsideRunUnplaced, type ReadingRow, type RuleRow, type RulePosition } from './census-checks';
 import { edgeKey, type EdgeRow } from './episode-edges';
 import { anchorNotesRepeated, asteriskPendingTargets, boundariesBeyondTotal, lockSourceBlock, continueBehindUnmapped, jumpsAcrossUnmapped, openFlagGroups, openFlagLine, positionlessUnexplained, secondShowingsUnexplained, tableVolumeMismatch, unmappedStretches, type BoundaryRow, type MangaSeries } from './census-checks';
 import { buildCoverage, rowFacts, type CoverageAnchor } from './coverage';
@@ -472,5 +472,36 @@ describe('short_showing_unweighted (RULES.md line 21, 2026-12-20): every short f
     expect(CENSUS_CLASS_KINDS.short_showing_unweighted).toBe('queue');
     expect(AUDIT).toMatch(/short_showing_unweighted: \[\]/);
     expect(AUDIT).toMatch(/classes\.short_showing_unweighted\.push\(\.\.\.shortShowingsUnweighted\(walkInput\.anchors, walkInput\.chapterRows\)/);
+  });
+});
+
+describe('row_outside_run_unplaced (RULES.md line 23, 2026-12-20): in order or out of place is stored apart from the extent', () => {
+  const series = (...rows: RuleRow[]) => new Map([['s', byEp(...rows)]]);
+  it('lists a whole, shortened or partial story row below START or above END with no placement, and how far out; one chapter out is listed', () => {
+    const out = rowsOutsideRunUnplaced([pos(1, 5, 8)], series(rr(1, 4), rr(1, 2, 'shortened'), rr(1, 5), rr(1, 8), rr(1, 9, 'partially_adapted')));
+    expect(out.map((f) => `${f.chapter} ${f.extent} ${f.side} ${f.by}`)).toEqual(['4 whole below START 1', '2 shortened below START 3', '9 partially_adapted above END 1']);
+    expect(rowOutsideRunLine(out[0])).toBe('s: ep 1 ch 4 whole, 1 below START ch 5, and no placement stored — in order or out of place is stored apart from its extent (RULES.md line 23)');
+  });
+  it('not listed: a placement stored (either word), a moved scene, a re-shown row, a glimpse, another work\'s row, a row inside', () => {
+    expect(rowsOutsideRunUnplaced([pos(1, 5, 8)], series(
+      rr(1, 2, 'whole', { placement: 'out_of_order' }), rr(1, 3, 'whole', { placement: 'in_order' }), rr(1, 2, 'moved_scene'), rr(1, 2, 'whole', { reshown: true }),
+      rr(1, 9, 'partially_adapted', { story_weight: 'glimpse' }), rr(1, 2, 'whole', { work: 'side-story' }), rr(1, 6), rr(1, 7, 'partially_adapted'),
+    ))).toEqual([]);
+  });
+  it('a position with no START is judged by its END alone; one with no END, or no rows, lists nothing; a series with one position', () => {
+    expect(rowsOutsideRunUnplaced([pos(1, null, 8)], series(rr(1, 1), rr(1, 9))).map((f) => `${f.chapter} ${f.side}`)).toEqual(['9 above END']);
+    expect(rowsOutsideRunUnplaced([pos(1, 5, null)], series(rr(1, 1)))).toEqual([]);
+    expect(rowsOutsideRunUnplaced([pos(1, 5, 8), pos(2, 9, 10)], series(rr(1, 9)))).toHaveLength(1);
+  });
+  it('a fractional chapter is read as a number, its distance without float error; a T24 volume position is read in volumes', () => {
+    expect(rowsOutsideRunUnplaced([pos(1, 5, 10)], series(rr(1, 10.1), rr(1, 4.5))).map((f) => `${f.chapter} ${f.side} ${f.by}`)).toEqual(['10.1 above END 0.1', '4.5 below START 0.5']);
+    const out = rowsOutsideRunUnplaced([pos(1, 2, 3, 'Vol 2-3')], series(rr(1, 40, 'whole', { volume: 4 }), rr(1, 25, 'whole', { volume: 3 })));
+    expect(out.map((f) => `${f.unit} ${f.chapter} ${f.side} ${f.by}`)).toEqual(['vol 4 above END 1']);
+  });
+  it('the census prints it as a queue over the walk\'s own rows; edge_beyond_rows stays as it was', () => {
+    expect(CENSUS_CLASS_KINDS.row_outside_run_unplaced).toBe('queue');
+    expect(AUDIT).toMatch(/row_outside_run_unplaced: \[\]/);
+    expect(AUDIT).toMatch(/classes\.row_outside_run_unplaced\.push\(\.\.\.rowsOutsideRunUnplaced\(walkInput\.anchors, walkInput\.chapterRows\)/);
+    expect(AUDIT).toMatch(/classes\.edge_beyond_rows\.push\(\.\.\.edges\.edge_beyond_rows\)/);
   });
 });
