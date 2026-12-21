@@ -1,5 +1,5 @@
 // The one writer of a researched change to a position's stored sentence (chapters_adapted), START or END (P2; batch 26
-// wave 1, RM89, 2026-12-16). Batch scripts wrote these rows themselves until now (research/batch24/apply-w1.ts:87), the
+// wave 1, RM89, 2026-12-16). Batch scripts wrote these rows themselves until now (history/batch24-apply-w1.ts:87), the
 // drift P2 names; a batch script now states its ruled changes and calls this. Split as episode-chapters-write.ts splits
 // planWrite and applyPlan:
 // - THE PLAN (planResearchedChanges) is pure. Each change is held to the value its verdict read: a stored value that is

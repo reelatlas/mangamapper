@@ -2,7 +2,7 @@
 // One entry for each of wave 2's settled asks: my rulings of the oldest tier on Fullmetal Alchemist: Brotherhood, My Hero
 // Academia and Naruto, and wave 1's held positions, read again against today's rules and today's sources (docs/PLAN.md
 // RM81), ruled 2026-12-20 as research/rm81/CURATION-W2.md (my five calls; its "Read again under RM101" over any line
-// resting on the five pages) and the packages research/rm81/rulings-w2-<series>.ts landed them over the verdicts in
+// resting on the five pages) and the packages history/rm81-rulings-w2-<series>.ts landed them over the verdicts in
 // research/rm81/out/ and the second reads in research/rm81/verify/. A keep holds its value with today's reason and
 // sources; a change holds the value as it landed, its reason saying in a clause where that is not the verdict's; a retire
 // holds { retired: true }, the retired value in its reason. A position's value holds its edges, list, volume and tier;

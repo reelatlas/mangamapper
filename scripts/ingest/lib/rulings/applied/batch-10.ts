@@ -263,7 +263,7 @@ const RM81_W2_OVERTAKEN: Record<string, string> = {
 // ---- entry builders (the ruleId is the rule each instance APPLIES)
 // a position (its anchor and its continue) a later ruling overtook, keyed sid#episode → the retire line, marked in place
 const POSITIONS_OVERTAKEN: Record<string, string> = {
-  'ouran-high-school-host-club#26': "OVERTAKEN 2026-12-19 (RM99 call 97, Sean ruled; research/rm99/rulings-ouran.ts, written by apply-ouran.ts) — episode 26 is filler and adapts no chapter (verdicts/ouran-high-school-host-club.json F1): its position, its rows 34-36 (episodes 22 and 23's) and the hand-set reading point of 37 (F2: two content-farm pages and a misread MangaUpdates line) are removed; a loose series keeps no stored reading point until its episodes are mapped",
+  'ouran-high-school-host-club#26': "OVERTAKEN 2026-12-19 (RM99 call 97, Sean ruled; history/rm99-rulings-ouran.ts, written by history/rm99-apply-ouran.ts) — episode 26 is filler and adapts no chapter (verdicts/ouran-high-school-host-club.json F1): its position, its rows 34-36 (episodes 22 and 23's) and the hand-set reading point of 37 (F2: two content-farm pages and a misread MangaUpdates line) are removed; a loose series keeps no stored reading point until its episodes are mapped",
 };
 const anchorEntry = ([sid, ep, ch, start, adapted, vol, note]: AnchorRow): RulingEntry => {
   const repair = note.startsWith('REPAIR');
