@@ -121,6 +121,78 @@ the page that refused), the tool calls used, the file written.
   below): jujutsu-kaisen-held; hunter-x-hunter-2011-held, demon-slayer-kimetsu-no-yaiba-held and
   the-promised-neverland-held in one task, a file each.
 
+- **Wave 3a** (2026-12-21), eight agents, positions ("Positions (wave 3)", below): naruto-shippuden in two by episode
+  run (`validate.py`'s `SPLITS`: -w3-a its asks 1 to 18, eps 72 to 302; -w3-b its asks 19 to 34, eps 323 to 478);
+  fist-of-the-north-star; d-gray-man; tokyo-mew-mew; detective-conan and hajime-no-ippo-the-fighting in one task, a
+  file each; ajin-demi-human and magic-knight-rayearth in one task; kingdom and tokyo-ghoul-re in one task. The
+  series where a ruling of mine waits on the wave and where a continue point set by hand differs from the rule.
+
+## Positions (wave 3, added 2026-12-21 before the wave: a task shape of its own)
+
+A position is one episode of a series: its type, its anchor (START, END, the chapters list, the volume), its chapter
+rows and its annotations. Since 2026-12-20 the rows are the truth: the chapters list, START, END, the continue point
+and the note an episode shows are worked out from its rows by rule (`docs/restructure/2026-12-20-rm78-step4/RULES.md`,
+24 lines, read in full). The asks of wave 3 are the positions where a rule cannot yet read the rows alone, each
+recomputed from the rows as stored the day the context was made (`context-w3.ts`). Its context is `<series>-w3.md`:
+each ask's value is the position whole as stored today, and under it the questions on it, numbered. The series' whole
+stored state is `<series>.md` beside it; its rulings are printed there as context, never as asks, and they are claims.
+
+The four kinds of question:
+
+- `annotation_against_row`: an annotation of the episode (`partial`, `graft`, `recap`, `abridged`) and the chapter's
+  row disagree on the chapter's share. One of them is wrong, or both. Until the row is settled the annotation decides
+  the continue point, so a wrong one sends a reader to the wrong chapter.
+- `continue_hand_set`: the continue point was set by hand and the rule, read from the rows, gives another chapter. No
+  continue point is set by hand any more (RULES.md line 12): you do NOT deliver a continue point. You deliver the rows
+  as the pages show them, and say in `continue_facts` what the episode finishes and what it leaves open; the rule
+  then gives the value. Where the rows are right and the rule's value still looks wrong to you, say so in `for_sean`:
+  that is a question about the rule, and it is mine.
+- `neighbors_share_whole`: two neighboring episodes meet on one chapter and a row says the episode holds it whole.
+  Either the chapter is split between them (each row a part, with its pages) or one of the two edges is wrong.
+- `named`: a question written by hand, with where it came from.
+
+For each position, read what the episode adapts: every chapter it shows, and for each one how much, which pages, in
+what order, shown for the first time or shown before. Read the neighbors as far as the questions reach (a chapter's
+share in one episode is settled with its share in the next). Then deliver, for the position:
+
+- `keep`: the position as stored is what the pages show, rows, anchor and annotations all. `value_after` is the stored
+  value, character for character. A question's premise may simply be wrong; say which.
+- `change`: `value_after` is the position as it should stand, in the same shape, whole:
+  - `anchor`: `chapter` (END), `start_chapter` (START), `chapters_adapted` and `volume`. The list in batch 26's words
+    (a bare number is the whole chapter; a share carries its pages, "171 (p.1-9)", or says "opening:", "a part:",
+    "the rest"), in chapter order, holding every chapter the episode adapts whole, shortened or in part, and nothing
+    else: a scene from another chapter, a glimpse and a re-shown chapter stay out of it (RULES.md lines 1 to 3).
+    Leave the anchor's other fields (`source`, the four `continue_` fields, `note`) as stored: the apply does not read
+    them from you.
+  - `rows`: one row for every chapter the episode shows, the listed ones and the ones kept out of the list:
+    `chapter`; `extent` (`whole`, `shortened`, `partially_adapted`, `moved_scene`; shortened is the whole chapter told
+    start to end with material cut, partially adapted is one stretch of it, RULES.md line 20); `pages_from` and
+    `pages_to` where a source gives them (story pages, never image numbers); `reshown` with `first_episode` where the
+    material was shown before; `story_weight` on every short first showing (`turning_point`, `main_story`,
+    `side_story`, `glimpse`) with the reason in the row's `note` (what the pages are, how long they play, whether a
+    story beat happens in them; RULES.md lines 4 and 21); `placement` (`in_order` or `out_of_order`: whether the piece
+    stands where the source tells it, stored apart from how much of the chapter it is, RULES.md line 23; null where
+    you did not read it). Leave `certainty` and `written_by` out or as stored.
+  - `annotations`: the episode's annotations as they should stand; one left out is retired, and `finding` says why.
+- `could_not_settle`: what would settle it; a position only an eye on the episode can settle says "watch" in `for_sean`.
+
+`retire` is not an answer for a position. Beside the fields of a ruling, a position's entry carries:
+
+- `answers`: one entry a question, `{ "question": 1, "answer": "<one or two sentences: what the pages show>" }`, every
+  question answered, in order.
+- `continue_facts`: one sentence: the last chapter the episode adapts in order, whether it finishes it, and any chapter
+  it leaves open.
+
+Before you deliver a changed list, read it the way the walk will: `npx tsx scripts/ingest/research/rm81/read-list.ts
+"<the list>"` prints each chapter's touch. A chapter your rows call a part that prints `whole`, or the reverse, is a
+list whose words are wrong: fix the words. Paste the tool's lines for every changed list into `finding`.
+
+`rule` is `position` and `map` is `positions (wave 3)`, as the context prints them. The output file is
+`out/<series>-w3.json` (a split task: `out/<series>-w3-a.json`, `-b`), its `series_id` the series', its
+`asks_answered` the asks your task names. An agent given two series writes two files and reads each series' sources
+on their own: nothing read for one is evidence for the other.
+
+
 ## Held positions (wave 2, added 2026-12-20 before the wave: a task shape, the output unchanged)
 
 A held position is a row wave 1 read and could not land (`CURATION.md` ▸ "Held, listed"). Its context is

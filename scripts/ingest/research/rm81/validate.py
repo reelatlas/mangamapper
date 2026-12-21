@@ -26,10 +26,24 @@ SPLITS = {
     'my-hero-academia-c': [28, 29, 32, 37, 38, *range(49, 59), 65, 66, 68, 69, 70, 71, 74, 76],
     'naruto-a': [*range(1, 11), 13, 14, *range(16, 25)],
     'naruto-b': [11, 12, 15, *range(25, 46)],
+    # wave 3a's positions (PROTOCOL.md ▸ Waves): Naruto Shippuden by episode run, eps 72-302 and 323-478
+    'naruto-shippuden-w3-a': [*range(1, 19)],
+    'naruto-shippuden-w3-b': [*range(19, 35)],
 }
 
 
+QUESTIONS = {}  # (series, ask) -> its questions, read from a wave 3 context
+
+
 def asks_of(ctxname):
+    if ctxname.endswith('-w3'):
+        text = open(os.path.join(ctxdir, f'{ctxname}.md'), encoding='utf-8').read()
+        for block in re.split(r'^### Ask ', text, flags=re.M)[1:]:
+            QUESTIONS[(ctxname[:-3], int(block.split(':', 1)[0]))] = re.findall(r'^- question \d+: ', block, flags=re.M)
+    return _asks_of(ctxname)
+
+
+def _asks_of(ctxname):
     text = open(os.path.join(ctxdir, f'{ctxname}.md'), encoding='utf-8').read()
     return {int(n): (rule, json.loads(v)) for n, rule, v in ASK.findall(text)}
 
@@ -63,7 +77,10 @@ for path in files:
     series = d.get('series_id')
     if not series or not os.path.exists(os.path.join(ctxdir, f'{series}.md')):
         faults.append(f'{name}: series_id {series!r} has no context'); continue
-    asks = asks_of(name if name.endswith('-held') else series)
+    w3 = '-w3' in name
+    if w3 and not os.path.exists(os.path.join(ctxdir, f'{series}-w3.md')):
+        faults.append(f'{name}: series {series!r} has no wave 3 context'); continue
+    asks = asks_of(f'{series}-w3' if w3 else name if name.endswith('-held') else series)
     want = task_asks(name, asks)
     got = [r.get('ask') for r in d.get('rulings', [])]
     if d.get('asks_answered') != want:
@@ -86,6 +103,27 @@ for path in files:
             faults.append(f'{name} ask {n}: a keep whose value_after differs from the stored value')
         if v == 'change' and (after is None or after == stored):
             faults.append(f'{name} ask {n}: a change with no new value')
+        if w3:
+            if v == 'retire':
+                faults.append(f'{name} ask {n}: retire is not an answer for a position')
+            asked = len(QUESTIONS.get((series, n), []))
+            if [a.get('question') for a in (r.get('answers') or [])] != list(range(1, asked + 1)):
+                faults.append(f'{name} ask {n}: answers do not cover its {asked} question(s), in order')
+            if not (r.get('continue_facts') or '').strip() and v != 'could_not_settle':
+                faults.append(f'{name} ask {n}: no continue_facts')
+            if v == 'change' and isinstance(after, dict):
+                rows = after.get('rows') or []
+                bad = [x.get('extent') for x in rows if x.get('extent') not in ('whole', 'shortened', 'partially_adapted', 'moved_scene')]
+                if bad:
+                    faults.append(f'{name} ask {n}: a row extent outside the list: {bad}')
+                if any(x.get('placement') not in (None, 'in_order', 'out_of_order') for x in rows):
+                    faults.append(f'{name} ask {n}: a placement outside the list')
+                if any(x.get('story_weight') not in (None, 'turning_point', 'main_story', 'side_story', 'glimpse') for x in rows):
+                    faults.append(f'{name} ask {n}: a story weight outside the list')
+                if any(x.get('story_weight') and not (x.get('note') or '').strip() for x in rows):
+                    faults.append(f'{name} ask {n}: a story weight with no reason in the row\'s note')
+                if not isinstance(after.get('anchor'), dict) and rows:
+                    faults.append(f'{name} ask {n}: rows with no anchor')
         if v == 'retire' and not (r.get('retire_why') or '').strip():
             faults.append(f'{name} ask {n}: a retire with no retire_why')
         if v == 'could_not_settle' and not (r.get('for_sean') or '').strip():

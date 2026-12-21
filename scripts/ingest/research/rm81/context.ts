@@ -38,6 +38,18 @@ export const TARGETS: [string, number][] = [
   ['fullmetal-alchemist-brotherhood', 2],
   ['my-hero-academia', 2],
   ['naruto', 2],
+  // wave 3 (2026-12-21): the series of wave 3a's positions (context-w3.ts, W3_TARGETS). Here their contexts are the
+  // series' whole stored state, read beside <series>-w3.md: their rulings are printed as context, not as asks
+  ['naruto-shippuden', 3],
+  ['fist-of-the-north-star', 3],
+  ['d-gray-man', 3],
+  ['tokyo-mew-mew', 3],
+  ['detective-conan', 3],
+  ['hajime-no-ippo-the-fighting', 3],
+  ['ajin-demi-human', 3],
+  ['magic-knight-rayearth', 3],
+  ['kingdom', 3],
+  ['tokyo-ghoul-re', 3],
 ];
 
 /** wave 1's held positions (rm81/CURATION.md ▸ "Held, listed"), read again in wave 2: each is an ask whose value is
@@ -126,9 +138,11 @@ async function main() {
     }
     const kind = sourceKindOf(s.source_type);
     const L: string[] = [];
-    L.push(`# ${s.title} (series_id: ${id}): RM81 wave ${wave}, my earlier rulings read again`);
+    L.push(`# ${s.title} (series_id: ${id}): RM81 wave ${wave}, ${wave >= 3 ? 'the series as stored' : 'my earlier rulings read again'}`);
     L.push('');
-    L.push(`The asks are the ${asks.length} rulings below, numbered. Answer each by rm81/PROTOCOL.md. Every stored value and every ruling here is OUR claim; any of them may be the error.`);
+    L.push(wave >= 3
+      ? `This file is the series' whole stored state, read beside ${id}-w3.md, which holds your asks (positions). The ${asks.length} rulings below are context in this wave, NOT asks: each is a claim of ours ruled through 2026-11, never proof. Every stored value here is OUR claim; any of them may be the error.`
+      : `The asks are the ${asks.length} rulings below, numbered. Answer each by rm81/PROTOCOL.md. Every stored value and every ruling here is OUR claim; any of them may be the error.`);
     L.push('');
     L.push('## The source and its chapter space');
     L.push(`source kind = ${s.source_type ?? 'UNRULED'} (${kind?.noun ?? '?'}; instrument unit = ${kind?.unit ?? '?'}); manga link AniList ${s.manga_anilist_id ?? 'NONE'} (status ${s.manga_status}); total_chapters=${s.total_chapters} latest_known=${s.latest_known_chapters} total_volumes=${s.total_volumes}; mapping_mode=${s.mapping_mode}`);
@@ -137,13 +151,13 @@ async function main() {
     L.push(`status=${s.status} aired_episodes=${s.aired_episodes} total_episodes=${s.total_episodes}; AniList anime id=${s.anilist_id} (MAL ${s.mal_id}); AFL slug ${s.afl_slug ?? 'none'}`);
     L.push(`Components (season_order: anilist_id episodes [kind] label): ${comps.map((c) => `${c.season_order}: ${c.anilist_id} ${c.episode_start ?? 'null'}-${c.episode_end ?? 'null'} [${c.kind}] ${c.label ?? ''}`).join('; ') || 'none'}`);
     L.push('');
-    L.push(`## The asks: ${asks.length} rulings ruled through 2026-11 (tier revalidate)`);
+    L.push(wave >= 3 ? `## Rulings ruled through 2026-11 (tier revalidate), ${asks.length}: context in wave 3, not asks` : `## The asks: ${asks.length} rulings ruled through 2026-11 (tier revalidate)`);
     const rules = new Set<string>();
     asks.forEach(({ r, w }, i) => {
       const rec = rule(r.ruleId);
       if (rec) rules.add(rec.id);
       L.push('');
-      L.push(`### Ask ${i + 1}: ${r.ruleId}${rec && rec.id !== r.ruleId ? ` (${rec.id})` : ''}, map ${w?.map ?? '(not matched to a worklist row)'}, ruled ${r.ruledOn} by ${r.ruledBy}`);
+      L.push(`### ${wave >= 3 ? 'Ruling' : 'Ask'} ${i + 1}: ${r.ruleId}${rec && rec.id !== r.ruleId ? ` (${rec.id})` : ''}, map ${w?.map ?? '(not matched to a worklist row)'}, ruled ${r.ruledOn} by ${r.ruledBy}`);
       L.push(`- value: ${JSON.stringify(r.value)}`);
       L.push(`- reason: ${r.reason}`);
       if (r.cite?.length) L.push(`- cites: ${r.cite.map((c) => `\`${c}\``).join('; ')}`);
