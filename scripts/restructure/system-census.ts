@@ -13,6 +13,9 @@
 //   9. the Read-from register over the repo's files (R32; read-from-census.ts): the verdicts' hosts with no record, the
 //      first 30, and the closed doors due to look again today, each listed and never a failure; the register's own
 //      check (checkSites), which fails the census
+//  10. history records (P34; history-records.ts): every scripts/ingest/history/*.ts is named by a file under lib/rulings/,
+//      or its README row names a lib/rulings/ file or a §12.N that exists, or says "no rulings:"; never that the
+//      record holds every ruling the script made
 //   npx tsx scripts/restructure/system-census.ts [--today=YYYY-MM-DD]   (the day the doors are read for; else the machine's own day)
 import { spawnSync } from 'node:child_process';
 import { readdirSync, readFileSync, existsSync, statSync } from 'node:fs';
@@ -21,6 +24,7 @@ import { rosterCheck } from '../ingest/rosters';
 import { libHash } from '../ingest/lib-hash';
 import { readFromFileChecks } from './read-from-census';
 import { verdictCoverage } from './verdict-sources';
+import { historyRecordCheck, type RulingsFile } from './history-records';
 
 const ROOT = process.cwd();
 const fails: string[] = [];
@@ -113,6 +117,25 @@ for (const [label, script, out] of [['rules.md', 'scripts/restructure/gen-docs.t
     for (const line of r.lines) console.log(line);
     if (r.failed) fails.push('read-from register');
   }
+}
+
+// 10. history records (P34): every history script says where its rulings live.
+// It does NOT prove the record holds every ruling the script made: it proves a pointer exists and resolves
+// (a rulings file names the script, or its README row names a rulings file or a §12.N that exists, or "no rulings:").
+{
+  const ingest = join(ROOT, 'scripts/ingest');
+  const rulings: RulingsFile[] = [];
+  const walk = (rel: string) => { for (const f of readdirSync(join(ingest, rel))) { const r = `${rel}/${f}`; if (statSync(join(ingest, r)).isDirectory()) walk(r); else if (f.endsWith('.ts') && !f.endsWith('.test.ts')) rulings.push({ path: r, text: readFileSync(join(ingest, r), 'utf8') }); } };
+  walk('lib/rulings');
+  const r = historyRecordCheck({
+    scripts: readdirSync(join(ingest, 'history')).filter((f) => f.endsWith('.ts')),
+    readme: readFileSync(join(ingest, 'history/README.md'), 'utf8'),
+    rulings,
+    changelog: readFileSync(join(ROOT, 'docs/changelog.md'), 'utf8'),
+  });
+  const total = r.named.length + r.pointer.length + r.none.length + r.bad.length;
+  console.log(`  ${r.bad.length ? 'FAIL' : 'ok  '} history records: ${total} scripts — ${r.named.length} named by lib/rulings/, ${r.none.length} "no rulings:", ${r.pointer.length} by their README row's pointer${r.bad.length ? `; ${r.bad.length} FAIL: ${r.bad.map((b) => `${b.file} (${b.why})`).join(', ')}` : ''}`);
+  if (r.bad.length) fails.push('history records');
 }
 
 console.log(fails.length ? `[system-census] ${fails.length} check(s) FAILED: ${fails.join(', ')}` : '[system-census] OK');
