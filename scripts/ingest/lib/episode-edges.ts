@@ -11,7 +11,7 @@
 // scene not marked, an omake read as a chapter, a wrong edge), and is reported, never moved.
 
 import type { EpisodeChapterExtent } from './episode-chapters';
-import { leadingSegment, volumeUnit } from './sliver';
+import { leadingSegment, volumeUnit } from './list-segments';
 
 export type EdgeRow = {
   /** the unit the edge is measured in: the chapter, or on a series in volume space (T24) the volume; null when the row names none */

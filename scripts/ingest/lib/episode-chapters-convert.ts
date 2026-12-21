@@ -2,7 +2,7 @@
 // lists of today's sentences (chapter_anchors.chapters_adapted) turned into episode_chapters rows. Pure: one series'
 // positions and facts in, each list converted whole or waiting whole for step 3 with ONE reason; the script
 // scripts/ingest/convert-episode-chapters.ts reads and writes (P2). The sentence is split by the one splitter today's
-// readers use, lib/sliver.ts#allSegments; nothing here splits it a third way.
+// readers use, lib/list-segments.ts#allSegments; nothing here splits it a third way.
 //
 // A LIST IS WRITTEN WHOLE, OR IT WAITS WHOLE. A worded entry can become more or fewer rows than its span (a chapter in
 // two stretches of pages is two rows), so no place in a list can be kept for it; step 2 writes only the lists whose
@@ -22,7 +22,7 @@
 //   its neighbor cannot be counted: the previous or the next position with a sentence, only filler between, holds ANY entry whose chapters cannot be read (one that cannot be counted, one written oddly, a worded
 //      entry whose span cannot be read), whatever its own reason, so a chapter it shares with this list could not be
 //      seen (rounds 3 and 4). A worded neighbor whose span reads needs no such rule: 1f reads its span
-import { allSegments } from './sliver';
+import { allSegments } from './list-segments';
 import { WIDEST_RANGE } from './coverage';
 import { sourceKindOf } from './rulings/source-kinds';
 import {
