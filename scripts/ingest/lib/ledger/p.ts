@@ -239,7 +239,7 @@ export const RULES: Rule[] = [
     origin: 'data-pipeline §12.43/§12.44; research-batch skill §3; CLAUDE.md model policy',
     enforcement: [
       { path: '.claude/skills/research-batch/SKILL.md', symbol: 'Dispatch a wave — 6 to 8 agents, no more' },
-      { path: 'CLAUDE.md', symbol: 'cap' },
+      { path: 'docs/runbook.md', symbol: 'Cap concurrency' },
     ],
     layer: 'process',
     witnesses: ['detective-conan'],
@@ -664,7 +664,7 @@ export const RULES: Rule[] = [
     origin: 'docs/restructure-plan.md §2 principle 8',
     enforcement: [
       { path: 'docs/restructure/restructure-plan.md', symbol: 'Cross-model check the frames' },
-      { path: 'CLAUDE.md', symbol: 'Model policy' },
+      { path: 'docs/runbook.md', symbol: 'Model policy' },
     ],
     layer: 'process',
     status: 'live',
