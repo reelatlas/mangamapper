@@ -363,4 +363,11 @@ describe('edgesOffRows: A10 and A47 on the rows (2026-12-20, RM101)', () => {
     expect(edgesOffRows([an(1, 5, 6)], rows, (_s, _e, edge) => (edge === 'end' ? { value: 6 } : undefined)).end_off_rows).toEqual([]);
     expect(edgesOffRows([an(1, 5, 6, 'afg')], rows).end_off_rows).toEqual([]);
   });
+  it('RULES.md line 23 (RM78 step 4; the blind check of 2026-12-20): a row marked out_of_order is listed by no edge class; unmarked, the same row is', () => {
+    const marked = { placement: 'out_of_order' };
+    const at = (more: Partial<EdgeRow>) => new Map([[edgeKey('s', 1), [er(5), er(6), er(7, 'whole', more)]], [edgeKey('s', 2), [er(3, 'whole', more), er(8), er(9), er(20, 'partially_adapted', more)]]]);
+    expect(edgesOffRows([an(1, 5, 6), an(2, 8, 9)], at(marked))).toEqual({ start_off_rows: [], end_off_rows: [], edge_beyond_rows: [], edges_without_rows: [] });
+    const unread = edgesOffRows([an(1, 5, 6), an(2, 8, 9)], at({}));
+    expect([unread.end_off_rows.length, unread.edge_beyond_rows.length]).toEqual([1, 2]);
+  });
 });

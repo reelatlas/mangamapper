@@ -118,7 +118,10 @@ see docs/rules.md.
   `deriveStart` and `deriveEnd` work out a position's START and END from its
   `episode_chapters` rows, and `reshownOverAPart` lists a row stored re-shown
   over an earlier part. The anchor writer, the row writer and the census read
-  it; an edge held by hand is an entry in `lib/rulings/edge-holds.ts`.
+  it; an edge held by hand is an entry in `lib/rulings/edge-holds.ts`. A row
+  marked `placement: out_of_order` is no row an edge rests on
+  (`isEdgeRow`, RULES.md line 23 of RM78 step 4, 2026-12-20): both readers
+  select the mark, and no stored row carries it yet.
 - **The one paged walk (`P32`, §12.201).** `lib/paged-read.ts#walkPages`: every
   paged read ends its order with the table's primary key (`TABLE_KEYS`) and
   refuses a key read twice; `lib/db.ts#selectAll` pages through it.
@@ -142,8 +145,8 @@ see docs/rules.md.
   that has none from its sentence, and both feed the one index. START and
   END stay the stored ones; skips are counted over the chapters list, as
   over a sentence's. A chapter is finished at its first
-  whole or shortened row, else at its last part when an earlier episode
-  showed story of it; a lone part finishes nothing. `rowFacts` gives the
+  whole or shortened row; where no episode holds it whole, at its last part
+  when an earlier episode showed story of it; a lone part finishes nothing. `rowFacts` gives the
   chapters list and the facts of the rows (`RowsFacts`), and `continueNote`
   words them, one phrase a fact (`BEGUN_WINDOW` is the window of line 15).
   Another work's rows are left out; a position counted in volumes (`T24`)

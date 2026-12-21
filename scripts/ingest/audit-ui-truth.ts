@@ -848,7 +848,7 @@ async function main() {
     // lib/episode-edges.ts), a ruled hold read so it is never listed (lib/rulings/edge-holds.ts). Listing classes, never
     // flips. They replace start_sliver_mismatch, end_sliver_mismatch and start_without_span (the five pages, retired).
     {
-      const stored = await selectAll<any>('episode_chapters', 'series_id, episode, seq, work, chapter, volume, extent, reshown, story_weight, pages_from, pages_to', (q) => q.order('series_id').order('episode').order('seq')); // every row: a watch position's rows are read by the re-shown check, and skipped by edgeRowsOf
+      const stored = await selectAll<any>('episode_chapters', 'series_id, episode, seq, work, chapter, volume, extent, reshown, story_weight, placement, pages_from, pages_to', (q) => q.order('series_id').order('episode').order('seq')); // every row: a watch position's rows are read by the re-shown check, and skipped by edgeRowsOf
       const edges = edgesOffRows(anchors, edgeRowsOf(stored, new Map(anchors.map((a: any) => [edgeKey(a.series_id, a.episode), a.chapters_adapted]))), edgeHold);
       classes.start_off_rows.push(...edges.start_off_rows);
       classes.end_off_rows.push(...edges.end_off_rows);
