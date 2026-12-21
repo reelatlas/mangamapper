@@ -1,0 +1,2080 @@
+{
+ "series_id": "naruto-shippuden",
+ "asks_answered": [
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34
+ ],
+ "summary": "Of 16 positions, 15 change and 1 is kept (ep 426, which holds ch 677 whole); none is left unsettled. The strongest change: the batch-8 blanket partial{610-631} is retired on eps 365-372 (the per-episode rows exist and show 616-620, 622, 624, 628, 629 and 631 whole), and every shared seam chapter (561, 590, 621, 623, 625, 630, 666, 678, 679, 696, 698) is now a part on both sides, with START moves on ep 340 (590→591) and ep 451 (677→678) and an END move on ep 372 (632→631) where the edge piece is a glimpse or re-shown. All rest on Narutopedia read against the episodes' Hulu ja subtitle tracks and printed pages, so every verdict is medium.",
+ "rulings": [
+  {
+   "ask": 19,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":323,\"type\":\"canon\",\"anchor\":{\"episode\":323,\"chapter\":563,\"start_chapter\":561,\"chapters_adapted\":\"561-563\",\"volume\":59,\"source\":\"afg\",\"continue_chapter\":null,\"continue_kind\":null,\"continue_source\":null,\"continue_note\":null,\"note\":null},\"rows\":[{\"chapter\":561,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"derived\",\"written_by\":\"afg\",\"note\":null},{\"chapter\":562,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"derived\",\"written_by\":\"afg\",\"note\":null},{\"chapter\":563,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"derived\",\"written_by\":\"afg\",\"note\":null}],\"annotations\":[]}",
+   "verdict": "change",
+   "finding": "Ch 561 is split between eps 322 and 323: ep 322 closes on Nativity of a World of Trees and Dodai's 'I guess this is it for us' (20:44-20:52), the top tier of the chapter's p.14 (folio 114; the chapter runs folios 101-117), and ep 323, after re-showing that setup (00:02-00:32), opens its own share on the same page with Naruto out of chakra and Kurama's 'let me lend you strength' (00:39-00:48) and plays the chapter to its last line, Ōnoki's 'a chance at reclamation' (02:37-02:41), before 562 and 563. So ep 323's 561 row is a part (pp.14-17), not whole, and its START 561 stands; ep 322, which has no rows, holds pp.1-14 (a repair below). read-list: 561: part (a share)  <- \"561 (p.14-17: Kurama lends Naruto chakra, the Big Ball Rasengan barrage that stops the forest, Ōnoki's resolve to pick himself up)\" | 562: whole  <- \"562\" | 563: whole  <- \"563\"",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=ask&query=%5B%5BConcept%3AEpisodes%20of%20Naruto%20Shippuden%5D%5D%5B%5BEpisode%20number%3A%3A%3E320%5D%5D%5B%5BEpisode%20number%3A%3A%3C480%5D%5D%7C%3FEpisode%20number%7C%3FManga%20Chapter%7Csort%3DEpisode%20number%7Climit%3D200&format=json",
+     "quote": "\"Madara Uchiha (episode)\" … \"Manga Chapter\":[560,561] … \"The Five Kage Assemble\" … \"Manga Chapter\":[561,562,563]",
+     "shows": "Narutopedia lists ch 561 in both eps 322 and 323 (a shared chapter)",
+     "lineage": "Narutopedia (naruto.fandom.com), its Semantic MediaWiki API (action=ask, the episodes' Manga Chapter property), read 2026-12-21; the same lineage as its episode and chapter pages"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=The%20Power%20of%20That%20Name&prop=wikitext&format=json",
+     "quote": "Madara uses Hashirama's [[Wood Release Secret Technique: Nativity of a World of Trees]] to attack the remaining Allied Forces. The Nine-Tails gives Naruto some of its chakra without any of its will … He proclaims that it's finally time to pick himself off the ground and that there's no opponent more worthy than Madara Uchiha.",
+     "shows": "Ch 561 runs through the Nativity, then the Nine-Tails lending chakra, then Ōnoki's closing resolve: the order of the split",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"The Power of That Name\")"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=Madara%20Uchiha%20%28episode%29&prop=wikitext&format=json",
+     "quote": "He then proceeds to test [[Hashirama]]'s cells inside of him by using the [[Wood Release Secret Technique: Nativity of a World of Trees]]",
+     "shows": "Ep 322 ends on the Nativity",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (episode page \"Madara Uchiha (episode)\")"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=The%20Five%20Kage%20Assemble&prop=wikitext&format=json",
+     "quote": "Naruto [[Big Ball Spiralling Serial Zone Spheres|uses it]] to stop Madara's [[Wood Release Secret Technique: Nativity of a World of Trees|onslaught]] … Naruto then confronts Tobi by headbutting him, in an attempt to break his mask.",
+     "shows": "Ep 323 opens on Kurama's chakra and the Big Ball Rasengan and ends on 563's close",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (episode page \"The Five Kage Assemble\")"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S16E02.%E7%AC%AC322%E8%A9%B1.%E3%81%86%E3%81%A1%E3%81%AF%E3%83%9E%E3%83%80%E3%83%A9.WEB-DL.Hulu.ja.srt",
+     "quote": "20:44 木遁樹海降誕！ | 20:52 どうやらここまでのようだ…",
+     "shows": "Ep 322's last scene is the Nativity and Dodai's line (p.14 top tier); what follows at 22:38 is the next-episode preview",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S16E03.%E7%AC%AC323%E8%A9%B1.%E4%BA%94%E5%BD%B1%E9%9B%86%E7%B5%90%E2%80%A6.WEB-DL.Hulu.ja.srt",
+     "quote": "00:48 ナルト今回は力を貸してやる | 01:54 大玉螺旋帯連丸！ | 02:37 フッやっと己を拾う場が来た",
+     "shows": "Ep 323's own 561 share: Kurama's offer, the Big Ball Rasengan barrage, Ōnoki's closing line",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://hot.planeptune.us/manga/Naruto/0561-012.png",
+     "quote": "NARUTO... LET ME LEND YOU STRENGTH. … (folio) 114",
+     "shows": "Image 12 carries folio 114 = story p.14 (image 2 carries folio 102, image 1 the title page \"Number 561: Power of a Name\" = folio 101); its top tier is \"I GUESS THIS IS IT FOR US...\" / \"HE CAN DO WOOD STYLE?\" (ep 322), the rest Kurama's offer (ep 323)",
+     "lineage": "fan scan: uploader not named on the pages (Viz English volume edition, printed folios), weebcentral.com images on hot.planeptune.us through batch26/wcget.py, read 2026-12-21; the chapter identified by its printed title page; Weeb Central's Naruto scans were read and lined up in RM81 wave 2 (naruto-b); medium at most"
+    },
+    {
+     "url": "https://hot.planeptune.us/manga/Naruto/0561-014.png",
+     "quote": "HUMPH... I HAVE A CHANCE AT RECLAMATION. … (folio) 116",
+     "shows": "Image 14 is the two-page spread pp.16-17 (folio 116 printed), the chapter's close: in ep 323",
+     "lineage": "fan scan: uploader not named on the pages (Viz English volume edition, printed folios), weebcentral.com images on hot.planeptune.us through batch26/wcget.py, read 2026-12-21; the chapter identified by its printed title page; Weeb Central's Naruto scans were read and lined up in RM81 wave 2 (naruto-b); medium at most"
+    }
+   ],
+   "cites_read": [],
+   "value_after": {
+    "episode": 323,
+    "type": "canon",
+    "anchor": {
+     "episode": 323,
+     "chapter": 563,
+     "start_chapter": 561,
+     "chapters_adapted": "561 (p.14-17: Kurama lends Naruto chakra, the Big Ball Rasengan barrage that stops the forest, Ōnoki's resolve to pick himself up), 562, 563",
+     "volume": 59,
+     "source": "afg",
+     "continue_chapter": null,
+     "continue_kind": null,
+     "continue_source": null,
+     "continue_note": null,
+     "note": null
+    },
+    "rows": [
+     {
+      "chapter": 561,
+      "extent": "partially_adapted",
+      "pages_from": 14,
+      "pages_to": 17,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "main_story",
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "the closing pages: Kurama lends Naruto chakra, the Big Ball Rasengan barrage stops the Wood Release forest, Ōnoki's resolve (00:39-02:41, ~2 minutes); carries the story (Kurama's first help given of its own will); pp.1-14 top are ep 322's, and ep 323's 00:02-00:32 re-shows the Nativity panels from ep 322"
+     },
+     {
+      "chapter": 562,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Ōnoki takes on Madara and Mū, the Heavenly Transfer gamble, Mei sent by Flying Thunder God, the Kage arrive; every beat of Narutopedia's chapter summary is in its episode summary; not paged through"
+     },
+     {
+      "chapter": 563,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "to Naruto headbutting Tobi, the chapter's last beat; not paged through"
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "Ch 561 is split pp.1-14 (ep 322) / pp.14-17 (ep 323) on the Hulu ja track of both episodes against the printed pages (folios 101-117); Narutopedia lists 561 in both.",
+   "could_not_reach": [],
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Split, and both edges are right: ep 322 holds 561 pp.1-14 (to Nativity of a World of Trees and Dodai's line at the top of p.14, 20:44-20:52) and ep 323 holds p.14 from Naruto's 'I don't have much chakra left' through p.17 (00:39-02:41). Ep 323's row was wrong to say whole; ep 322 has no rows, so its share is a repair."
+    }
+   ],
+   "continue_facts": "Ep 323 finishes 561 (it holds the chapter's last pages), adapts 562 and 563 whole and ends on 563's last beat (Naruto headbutts Tobi); it leaves nothing open (Narutopedia's ep 324 = 564).",
+   "for_sean": null,
+   "retire_why": null
+  },
+  {
+   "ask": 20,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":340,\"type\":\"canon\",\"anchor\":{\"episode\":340,\"chapter\":592,\"start_chapter\":590,\"chapters_adapted\":\"589-592\",\"volume\":62,\"source\":\"afg\",\"continue_chapter\":592,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 592 partially adapted (best estimate)\",\"note\":null},\"rows\":[{\"chapter\":589,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"derived\",\"written_by\":\"afg\",\"note\":null},{\"chapter\":590,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"derived\",\"written_by\":\"afg\",\"note\":null},{\"chapter\":591,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"derived\",\"written_by\":\"afg\",\"note\":null},{\"chapter\":592,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"worked_out\",\"written_by\":\"afg\",\"note\":null}],\"annotations\":[]}",
+   "verdict": "change",
+   "finding": "Ch 590 is split: its title page p.1 (Naruto's 'This is it!', Tobi's 'Curse Kabuto... he's failed', Naruto and Guy's 'we're still fighting') is ep 340's (10:28-10:43), and pp.2 to the end (the Mizukage's 'this is the end', Madara's Susanoo fading, Itachi's memories, 'I will love you always') are ep 339's (12:05-20:55). Ep 340's 590 page and its one ch-589 line (Naruto and B thanking Itachi, 03:18-03:27) are glimpses, about a page and a few seconds each, reactions with no story beat, so the episode's START is 591, not 590, and its row '589 whole' is wrong; the episode adapts 591 whole and 592 up to Tobi bringing out the Benihisago (ep 341 opens on 592's Anko and scroll pages). read-list: 591: whole  <- \"591\" | 592: part (a share)  <- \"592 (opening: Sasuke, shaken by Itachi's words, is found by Suigetsu and Jūgo, Madara declines to show his perfect Susanoo again, Naruto taunts Tobi, who brings out the Benihisago and the Kohaku no Jōhei)\"",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=ask&query=%5B%5BConcept%3AEpisodes%20of%20Naruto%20Shippuden%5D%5D%5B%5BEpisode%20number%3A%3A%3E320%5D%5D%5B%5BEpisode%20number%3A%3A%3C480%5D%5D%7C%3FEpisode%20number%7C%3FManga%20Chapter%7Csort%3DEpisode%20number%7Climit%3D200&format=json",
+     "quote": "\"I Will Love You Always\" … \"Manga Chapter\":[588,589,590] … \"Impure World Reincarnation: Release!\" … \"Manga Chapter\":[589,590,591,592]",
+     "shows": "Narutopedia lists 589 and 590 in both eps 339 and 340",
+     "lineage": "Narutopedia (naruto.fandom.com), its Semantic MediaWiki API (action=ask, the episodes' Manga Chapter property), read 2026-12-21; the same lineage as its episode and chapter pages"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=I%20Will%20Love%20You%20Forever&prop=wikitext&format=json",
+     "quote": "As the battle between [[Tobi]] and [[Naruto]] ensues, Naruto charges at him, stating that his opponents were in front of him as Tobi contemplates the fact that [[Kabuto]] had seemingly been defeated.",
+     "shows": "Ch 590 opens on the Naruto-vs-Tobi beat, before the Kage front and Itachi's memories",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"I Will Love You Forever\")"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=Impure%20World%20Reincarnation%20Technique%3A%20Release&prop=wikitext&format=json",
+     "quote": "Upon seeing this, a battered [[Naruto]] and [[B]] thanks Itachi and uses it as motivation to wrap things up with [[Tobi]] as well.",
+     "shows": "The ch-589 beat ep 340 shows",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"Impure World Reincarnation Technique: Release\")"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=Risk&prop=wikitext&format=json",
+     "quote": "On different battlefields, all the other reincarnated shinobi's souls are being released, as the five [[Kage]] realise what was happening",
+     "shows": "Ch 591 is the battlefield releases, Dan and Madara's contract release: ep 340's body",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"Risk\")"
+    },
+    {
+     "url": "https://hot.planeptune.us/manga/Naruto/0590-001.png",
+     "quote": "THIS IS IT! … CURSE KABUTO... HE'S FAILED... … HEY, WHAT YOU LOOKING AT?! … WE'RE STILL FIGHTING!! … Number 590: I Will Love You Always",
+     "shows": "Image 1 of ch 590, its title page = story p.1: the whole of ep 340's 590 share",
+     "lineage": "fan scan: uploader not named on the pages (Viz English volume edition, printed folios), weebcentral.com images on hot.planeptune.us through batch26/wcget.py, read 2026-12-21; the chapter identified by its printed title page; Weeb Central's Naruto scans were read and lined up in RM81 wave 2 (naruto-b); medium at most"
+    },
+    {
+     "url": "https://hot.planeptune.us/manga/Naruto/0590-002.png",
+     "quote": "LORD TSUCHIKAGE... IT'S UNFORTUNATE, BUT I THINK THIS IS THE END... … SHUT UP, MIZUKAGE!!",
+     "shows": "Image 2 = p.2 (no spread before it): the Kage front, which is ep 339's 12:05-12:12",
+     "lineage": "fan scan: uploader not named on the pages (Viz English volume edition, printed folios), weebcentral.com images on hot.planeptune.us through batch26/wcget.py, read 2026-12-21; the chapter identified by its printed title page; Weeb Central's Naruto scans were read and lined up in RM81 wave 2 (naruto-b); medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S16E19.%E7%AC%AC339%E8%A9%B1.%E3%81%8A%E5%89%8D%E3%82%92%E3%81%9A%E3%81%A3%E3%81%A8%E6%84%9B%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B.WEB-DL.Hulu.ja.srt",
+     "quote": "12:07 残念だけどここまでのようです | 12:10 黙れ水影！ | 13:24 全ての真実を見せよう | 20:55 俺はお前をずっと愛している",
+     "shows": "Ep 339 holds 590 from p.2 through Itachi's last line",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S16E20.%E7%AC%AC340%E8%A9%B1.%E7%A9%A2%E5%9C%9F%E8%BB%A2%E7%94%9F%EF%BD%A5%E8%A7%A3.WEB-DL.Hulu.ja.srt",
+     "quote": "03:21 どうやらイタチが上手くやったようだ | 03:27 《ありがとうイタチ》 | 10:28 《カブトめ失敗したか》 | 10:36 お前の相手はこの俺だ！",
+     "shows": "Ep 340's 589 line and its 590 p.1, each seconds long",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S16E20.%E7%AC%AC340%E8%A9%B1.%E7%A9%A2%E5%9C%9F%E8%BB%A2%E7%94%9F%EF%BD%A5%E8%A7%A3.WEB-DL.Hulu.ja.srt",
+     "quote": "05:57 結界を解いてくれチョウザ | 16:20 術者に言っておけ | 16:22 禁術を不用意に使うべきではないとな",
+     "shows": "Ep 340's body is ch 591 (Dan freed, Madara's parting words on kinjutsu)",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S16E21.%E7%AC%AC341%E8%A9%B1.%E5%BE%A9%E6%B4%BB.%E5%A4%A7%E8%9B%87%E4%B8%B8.WEB-DL.Hulu.ja.srt",
+     "quote": "01:52 生きているな | 03:30 大蛇丸だ",
+     "shows": "Ep 341 opens on 592's remaining pages (Anko alive, the scroll, Orochimaru)",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    }
+   ],
+   "cites_read": [],
+   "value_after": {
+    "episode": 340,
+    "type": "canon",
+    "anchor": {
+     "episode": 340,
+     "chapter": 592,
+     "start_chapter": 591,
+     "chapters_adapted": "591, 592 (opening: Sasuke, shaken by Itachi's words, is found by Suigetsu and Jūgo, Madara declines to show his perfect Susanoo again, Naruto taunts Tobi, who brings out the Benihisago and the Kohaku no Jōhei)",
+     "volume": 62,
+     "source": "afg",
+     "continue_chapter": 592,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 592 partially adapted (best estimate)",
+     "note": null
+    },
+    "rows": [
+     {
+      "chapter": 589,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "glimpse",
+      "placement": "out_of_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Naruto and B see the jinchūriki souls go and thank Itachi (Narutopedia's ch-589 line), 03:18-03:27, about ten seconds after 591's opening battlefield releases; a reaction line, no story beat happens in it; the rest of 589 is ep 339's"
+     },
+     {
+      "chapter": 590,
+      "extent": "partially_adapted",
+      "pages_from": 1,
+      "pages_to": 1,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "glimpse",
+      "placement": "out_of_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "p.1, the title page: Naruto's 'This is it!', Tobi's aside that Kabuto has failed, Naruto and Guy calling him back to the fight; 10:28-10:43, about fifteen seconds, reactions only, played after 591's Dan scenes; pp.2 to the end are ep 339's, and 09:05 replays Itachi's last line from ep 339"
+     },
+     {
+      "chapter": 591,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "the battlefield releases (expanded with Pakura, Deidara, Chiyo), Dan's spirit and Tsunade, Madara severs the contract (16:26); every beat of the chapter summary is in the episode; not paged through"
+     },
+     {
+      "chapter": 592,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "opening, through Tobi bringing out the Benihisago and the Kohaku no Jōhei; Anko found alive, Madara still living and the scroll open ep 341"
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "Ch 590 p.1 is ep 340's, pp.2-end ep 339's, on the printed pages read against both episodes' Hulu ja tracks; ep 340's 589 and 590 pieces are glimpses, so its START is 591.",
+   "could_not_reach": [],
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Split: 590 p.1 (the title page, ~15 seconds at 10:28-10:43) is ep 340's and pp.2 to the end (12:05-20:55) are ep 339's, which closes on the chapter's last line. Ep 340's piece is a glimpse, so the wrong edge is ep 340's START: it is 591, not 590; ep 339 has no rows, so its share is a repair."
+    }
+   ],
+   "continue_facts": "Ep 340 finishes 591 and stops partway through 592 (ep 341 opens on 592's Anko and scroll pages), so 592 is left open; its 589 and 590 glimpses finish and open nothing, and 590 is finished by ep 339's closing share.",
+   "for_sean": null,
+   "retire_why": null
+  },
+  {
+   "ask": 21,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":365,\"type\":\"canon\",\"anchor\":{\"episode\":365,\"chapter\":618,\"start_chapter\":616,\"chapters_adapted\":\"616-618\",\"volume\":65,\"source\":\"afg\",\"continue_chapter\":618,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 618 partially adapted\",\"note\":null},\"rows\":[{\"chapter\":616,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"derived\",\"written_by\":\"afg\",\"note\":null},{\"chapter\":617,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"derived\",\"written_by\":\"afg\",\"note\":null},{\"chapter\":618,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"derived\",\"written_by\":\"afg\",\"note\":null}],\"annotations\":[{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"610-631\",\"note\":\"research-tier batch 8 (2026-08-23, agent-verified 2+ sources): post-Ten-Tails stretch heavily padded; interpolation soft\"}]}",
+   "verdict": "change",
+   "finding": "Ep 365 adapts 616, 617 and 618 whole: it opens on 616's first beat (Taka and Orochimaru reaching Konoha and sensing Naruto's chakra, 01:41-02:04) and closes on 618's last (the four Hokage reincarnated, 20:29-20:40), with ep 366 opening on 619; Narutopedia lists the three chapters in this episode alone. The rows are right and the annotation is wrong: the batch-8 zone note partial{610-631} ('post-Ten-Tails stretch heavily padded; interpolation soft', ruled 2026-08-23 under A43/A3 as zone-level knowledge) is retired on this episode: it was written before the per-episode records existed, A3 says zone-level knowledge stays an annotation only until an exact record replaces it, and today the exact rows exist; read as a partial it calls every chapter of 610-631 a part and holds continues open on chapters the episode adapts whole. No list changes.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=ask&query=%5B%5BConcept%3AEpisodes%20of%20Naruto%20Shippuden%5D%5D%5B%5BEpisode%20number%3A%3A%3E320%5D%5D%5B%5BEpisode%20number%3A%3A%3C480%5D%5D%7C%3FEpisode%20number%7C%3FManga%20Chapter%7Csort%3DEpisode%20number%7Climit%3D200&format=json",
+     "quote": "\"The Invisible Dancers (episode)\" … \"Manga Chapter\":[616,617,618] … \"The All-Knowing\" … \"Manga Chapter\":[619,620,621] … \"Hashirama and Madara (episode)\" … \"Manga Chapter\":[621,622,623] … \"Warring States Period (episode)\" … \"Manga Chapter\":[623,624,625] … \"My True Dream\" … \"Manga Chapter\":[625,626,648]",
+     "shows": "Each of 616-620, 622 and 624 is listed in one episode only; 621, 623 and 625 are each listed in two neighbors",
+     "lineage": "Narutopedia (naruto.fandom.com), its Semantic MediaWiki API (action=ask, the episodes' Manga Chapter property), read 2026-12-21; the same lineage as its episode and chapter pages"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=The%20Invisible%20Dancers&prop=wikitext&format=json",
+     "quote": "[[Taka]] and [[Orochimaru]] arrive in [[Konohagakure]] as they continue their journey to their destination",
+     "shows": "616's first beat",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"The Invisible Dancers\")"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=The%20Ones%20Who%20Know%20Everything&prop=wikitext&format=json",
+     "quote": "the deceased [[First Hokage|First]], [[Second Hokage|Second]], [[Third Hokage|Third]] and [[Fourth Hokage]].",
+     "shows": "618's last beat",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"The Ones Who Know Everything\")"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S18E04.%E7%AC%AC365%E8%A9%B1.%E5%BF%8D%E3%81%B3%E8%88%9E%E3%81%86%E8%80%85%E3%81%9F%E3%81%A1.WEB-DL.Hulu.ja.srt",
+     "quote": "01:56 行くぞさっさと案内しろ 大蛇丸 | 02:30 うまくワシのチャクラを変化させ 渡せたなナルト | 20:29 穢土転生の術",
+     "shows": "Ep 365 runs from 616's opening (Taka at Konoha, the chakra shroud) to 618's close (the Hokage summoned); 22:38 on is the preview of ep 366",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S18E05.%E7%AC%AC366%E8%A9%B1.%E5%85%A8%E3%81%A6%E3%82%92%E7%9F%A5%E3%82%8B%E8%80%85%E3%81%9F%E3%81%A1.WEB-DL.Hulu.ja.srt",
+     "quote": "01:34 これが初代火影… | 02:39 四代目火影です",
+     "shows": "Ep 366 opens on 619 (the Hokage take in their surroundings)",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    }
+   ],
+   "cites_read": [],
+   "value_after": {
+    "episode": 365,
+    "type": "canon",
+    "anchor": {
+     "episode": 365,
+     "chapter": 618,
+     "start_chapter": 616,
+     "chapters_adapted": "616-618",
+     "volume": 65,
+     "source": "afg",
+     "continue_chapter": 618,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 618 partially adapted",
+     "note": null
+    },
+    "rows": [
+     {
+      "chapter": 616,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "derived",
+      "written_by": "afg",
+      "note": "from Taka reaching Konoha to Naruto keeping the real Neji in his heart; as stored; not paged through"
+     },
+     {
+      "chapter": 617,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "derived",
+      "written_by": "afg",
+      "note": "from Lee's memories of Neji to Orochimaru and Taka reaching their destination; as stored; not paged through; ep 371's 00:05-00:25 re-shows its last lines"
+     },
+     {
+      "chapter": 618,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "derived",
+      "written_by": "afg",
+      "note": "from the Mask Storage Temple to the four Hokage reincarnated; as stored; not paged through"
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "Ep 365 = 616-618 whole on Narutopedia's fields and summaries read against the episode's Hulu ja track (616's first beat at 01:41, 618's last at 20:29-20:40, ep 366 opening on 619).",
+   "could_not_reach": [],
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Whole: ep 365 opens on 616's first beat (Taka and Orochimaru reaching Konoha, 01:41-02:04) and plays the chapter through; the row is right and the blanket partial{610-631} is retired."
+    },
+    {
+     "question": 2,
+     "answer": "Whole: 617 from Lee's memories of Neji through Lee's kick, Naruto's Rasenshuriken and Taka's arrival; no neighbor lists it. The row is right; the annotation goes."
+    },
+    {
+     "question": 3,
+     "answer": "Whole: 618 from the Mask Storage Temple to the four Hokage reincarnated (20:29-20:40), the chapter's last beat; ep 366 opens on 619. The row is right; the annotation goes."
+    }
+   ],
+   "continue_facts": "Ep 365 adapts 616-618 whole and ends on 618's last beat (the four Hokage reincarnated); it leaves nothing open (ep 366 opens on 619).",
+   "for_sean": null,
+   "retire_why": null
+  },
+  {
+   "ask": 22,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":366,\"type\":\"canon\",\"anchor\":{\"episode\":366,\"chapter\":621,\"start_chapter\":619,\"chapters_adapted\":\"619-621\",\"volume\":65,\"source\":\"afg\",\"continue_chapter\":621,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 621 partially adapted (best estimate)\",\"note\":null},\"rows\":[{\"chapter\":619,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"derived\",\"written_by\":\"afg\",\"note\":null},{\"chapter\":620,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"derived\",\"written_by\":\"afg\",\"note\":null},{\"chapter\":621,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"worked_out\",\"written_by\":\"afg\",\"note\":null}],\"annotations\":[{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"610-631\",\"note\":\"research-tier batch 8 (2026-08-23, agent-verified 2+ sources): post-Ten-Tails stretch heavily padded; interpolation soft\"}]}",
+   "verdict": "change",
+   "finding": "Ep 366 adapts 619 and 620 whole (from the Hokage taking in their surroundings to Hashirama beginning his story) and the first part of 621 (the Valley of the End battle through Hashirama's True Several Thousand Hands, 19:06-20:59); 621's closing memory of the first meeting by the river opens ep 367 (00:31-00:53), the 22:37 block being the next-episode preview. The rows are right; the annotation is retired (the batch-8 zone note partial{610-631} ('post-Ten-Tails stretch heavily padded; interpolation soft', ruled 2026-08-23 under A43/A3 as zone-level knowledge) is retired on this episode: it was written before the per-episode records existed, A3 says zone-level knowledge stays an annotation only until an exact record replaces it, and today the exact rows exist; read as a partial it calls every chapter of 610-631 a part and holds continues open on chapters the episode adapts whole), and the list's '619-621' wrongly read 621 whole. read-list: 619: whole  <- \"619\" | 620: whole  <- \"620\" | 621: part (a share)  <- \"621 (part: the Valley of the End battle, from the Susanoo-clad Nine-Tails through Hashirama's Sage Art: Wood Release: True Several Thousand Hands)\"",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=ask&query=%5B%5BConcept%3AEpisodes%20of%20Naruto%20Shippuden%5D%5D%5B%5BEpisode%20number%3A%3A%3E320%5D%5D%5B%5BEpisode%20number%3A%3A%3C480%5D%5D%7C%3FEpisode%20number%7C%3FManga%20Chapter%7Csort%3DEpisode%20number%7Climit%3D200&format=json",
+     "quote": "\"The Invisible Dancers (episode)\" … \"Manga Chapter\":[616,617,618] … \"The All-Knowing\" … \"Manga Chapter\":[619,620,621] … \"Hashirama and Madara (episode)\" … \"Manga Chapter\":[621,622,623] … \"Warring States Period (episode)\" … \"Manga Chapter\":[623,624,625] … \"My True Dream\" … \"Manga Chapter\":[625,626,648]",
+     "shows": "Each of 616-620, 622 and 624 is listed in one episode only; 621, 623 and 625 are each listed in two neighbors",
+     "lineage": "Narutopedia (naruto.fandom.com), its Semantic MediaWiki API (action=ask, the episodes' Manga Chapter property), read 2026-12-21; the same lineage as its episode and chapter pages"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=A%20Clan%20Possessed%20by%20Evil&prop=wikitext&format=json",
+     "quote": "As the newly reincarnated [[Hokage]] adjust to their circumstance",
+     "shows": "619's first beat",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"A Clan Possessed by Evil\")"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=Hashirama%20Senju%20%28chapter%29&prop=wikitext&format=json",
+     "quote": "round and begins the retelling of the story of his confrontation with Madara at the [[Valley of the End]]",
+     "shows": "620's last beat: Hashirama begins his story",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"Hashirama Senju (chapter)\")"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=Hashirama%20and%20Madara&prop=wikitext&format=json",
+     "quote": "ama noted that he was currently Madara's rival in stone skipping, at which he was winning.",
+     "shows": "621 closes on the first-meeting memory",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"Hashirama and Madara\")"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S18E05.%E7%AC%AC366%E8%A9%B1.%E5%85%A8%E3%81%A6%E3%82%92%E7%9F%A5%E3%82%8B%E8%80%85%E3%81%9F%E3%81%A1.WEB-DL.Hulu.ja.srt",
+     "quote": "02:41 ほお！四代目とな！ | 19:32 《口寄せ五重羅生門！》 | 20:47 木遁真数千手！",
+     "shows": "Ep 366 runs from 619's opening to 621's battle (True Several Thousand Hands at 20:47)",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S18E06.%E7%AC%AC367%E8%A9%B1.%E6%9F%B1%E9%96%93%E3%81%A8%E3%83%9E%E3%83%80%E3%83%A9.WEB-DL.Hulu.ja.srt",
+     "quote": "00:44 今この時点では 水切りのライバルってとこか | 00:53 うちはマダラとの 初めての出会いだった⟩",
+     "shows": "Ep 367 opens on 621's closing memory",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    }
+   ],
+   "cites_read": [],
+   "value_after": {
+    "episode": 366,
+    "type": "canon",
+    "anchor": {
+     "episode": 366,
+     "chapter": 621,
+     "start_chapter": 619,
+     "chapters_adapted": "619, 620, 621 (part: the Valley of the End battle, from the Susanoo-clad Nine-Tails through Hashirama's Sage Art: Wood Release: True Several Thousand Hands)",
+     "volume": 65,
+     "source": "afg",
+     "continue_chapter": 621,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 621 partially adapted (best estimate)",
+     "note": null
+    },
+    "rows": [
+     {
+      "chapter": 619,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "derived",
+      "written_by": "afg",
+      "note": "as stored; not paged through"
+     },
+     {
+      "chapter": 620,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "derived",
+      "written_by": "afg",
+      "note": "to Hashirama beginning his story; as stored; not paged through"
+     },
+     {
+      "chapter": 621,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "worked_out",
+      "written_by": "afg",
+      "note": "the Valley of the End battle, from the Susanoo-clad Nine-Tails through Hashirama's True Several Thousand Hands (to 20:59); its closing memory of the first meeting opens ep 367"
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "619 and 620 are whole in ep 366 and 621 is split with ep 367, on Narutopedia's fields and chapter summaries read against both episodes' Hulu ja tracks.",
+   "could_not_reach": [],
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Whole: 619 from the Hokage taking in their surroundings (01:34-02:41) through Sasuke's two questions; no neighbor lists it. The row is right; the blanket partial goes."
+    },
+    {
+     "question": 2,
+     "answer": "Whole: 620 from Sasuke's declaration through Hashirama sitting down to tell his story; no neighbor lists it. The row is right; the annotation goes."
+    }
+   ],
+   "continue_facts": "Ep 366 adapts 619 and 620 whole and stops partway through 621 (Hashirama's True Several Thousand Hands); ep 367 opens in 621, so it is left open.",
+   "for_sean": null,
+   "retire_why": null
+  },
+  {
+   "ask": 23,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":367,\"type\":\"canon\",\"anchor\":{\"episode\":367,\"chapter\":623,\"start_chapter\":621,\"chapters_adapted\":\"621-623\",\"volume\":65,\"source\":\"afg\",\"continue_chapter\":623,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 621, 623 partially adapted (best estimate)\",\"note\":null},\"rows\":[{\"chapter\":621,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"worked_out\",\"written_by\":\"afg\",\"note\":null},{\"chapter\":622,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"derived\",\"written_by\":\"afg\",\"note\":null},{\"chapter\":623,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"worked_out\",\"written_by\":\"afg\",\"note\":null}],\"annotations\":[{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"610-631\",\"note\":\"research-tier batch 8 (2026-08-23, agent-verified 2+ sources): post-Ten-Tails stretch heavily padded; interpolation soft\"}]}",
+   "verdict": "change",
+   "finding": "Ep 367 opens on 621's closing memory (the first meeting by the river, 00:21-00:53), adapts 622 whole (from the two boys' talk and the body in the river to Madara's words of comfort) and ends partway into 623 on Butsuma's order (19:21-20:59), which ep 368 continues. 622 is whole, the row is right and the annotation is retired (the batch-8 zone note partial{610-631} ('post-Ten-Tails stretch heavily padded; interpolation soft', ruled 2026-08-23 under A43/A3 as zone-level knowledge) is retired on this episode: it was written before the per-episode records existed, A3 says zone-level knowledge stays an annotation only until an exact record replaces it, and today the exact rows exist; read as a partial it calls every chapter of 610-631 a part and holds continues open on chapters the episode adapts whole); the list's '621-623' read both edge chapters whole. read-list: 621: part (closes its chapter) (a share)  <- \"621 (the rest: Hashirama's memory of meeting Madara by the river, 'rival in stone skipping')\" | 622: whole  <- \"622\" | 623: part (a share)  <- \"623 (opening: the friendship by the river through Butsuma's order to tail Madara and kill him if found out)\"",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=ask&query=%5B%5BConcept%3AEpisodes%20of%20Naruto%20Shippuden%5D%5D%5B%5BEpisode%20number%3A%3A%3E320%5D%5D%5B%5BEpisode%20number%3A%3A%3C480%5D%5D%7C%3FEpisode%20number%7C%3FManga%20Chapter%7Csort%3DEpisode%20number%7Climit%3D200&format=json",
+     "quote": "\"The Invisible Dancers (episode)\" … \"Manga Chapter\":[616,617,618] … \"The All-Knowing\" … \"Manga Chapter\":[619,620,621] … \"Hashirama and Madara (episode)\" … \"Manga Chapter\":[621,622,623] … \"Warring States Period (episode)\" … \"Manga Chapter\":[623,624,625] … \"My True Dream\" … \"Manga Chapter\":[625,626,648]",
+     "shows": "Each of 616-620, 622 and 624 is listed in one episode only; 621, 623 and 625 are each listed in two neighbors",
+     "lineage": "Narutopedia (naruto.fandom.com), its Semantic MediaWiki API (action=ask, the episodes' Manga Chapter property), read 2026-12-21; the same lineage as its episode and chapter pages"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=Reached&prop=wikitext&format=json",
+     "quote": "continue their conversation by the riverside, the banter between them is cut short when a body washes up near them.",
+     "shows": "622's first beat",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"Reached\")"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=Reached&prop=wikitext&format=json",
+     "quote": "the two talk about the death of their relatives and Madara offers words of comfort about a better future.",
+     "shows": "622's last beat",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"Reached\")"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=One%20View&prop=wikitext&format=json",
+     "quote": "Coaxing his son, Butsuma told Hashirama that he was to gather intelligence on the young man and report to them",
+     "shows": "623 runs on past Butsuma's order to the river meeting and the fathers' arrival",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"One View\")"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S18E06.%E7%AC%AC367%E8%A9%B1.%E6%9F%B1%E9%96%93%E3%81%A8%E3%83%9E%E3%83%80%E3%83%A9.WEB-DL.Hulu.ja.srt",
+     "quote": "02:34 名は柱間 | 19:52 あの少年をワシが調べた | 20:59 殺せ！",
+     "shows": "Ep 367: 621's memory, then 622, ending on Butsuma's order",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S18E07.%E7%AC%AC368%E8%A9%B1.%E6%88%A6%E5%9B%BD%E6%99%82%E4%BB%A3.WEB-DL.Hulu.ja.srt",
+     "quote": "02:23 返事は？ | 04:04 千手仏間",
+     "shows": "Ep 368 opens inside 623 (the order accepted) and reaches the fathers' arrival",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    }
+   ],
+   "cites_read": [],
+   "value_after": {
+    "episode": 367,
+    "type": "canon",
+    "anchor": {
+     "episode": 367,
+     "chapter": 623,
+     "start_chapter": 621,
+     "chapters_adapted": "621 (the rest: Hashirama's memory of meeting Madara by the river, 'rival in stone skipping'), 622, 623 (opening: the friendship by the river through Butsuma's order to tail Madara and kill him if found out)",
+     "volume": 65,
+     "source": "afg",
+     "continue_chapter": 623,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 621, 623 partially adapted (best estimate)",
+     "note": null
+    },
+    "rows": [
+     {
+      "chapter": 621,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "main_story",
+      "placement": "in_order",
+      "certainty": "worked_out",
+      "written_by": "afg",
+      "note": "the chapter's closing memory: Hashirama meets Madara by the river, 'rival in stone skipping' (00:21-00:53, about thirty seconds after a re-shown 00:00-00:20 of ep 366's clash); it carries the story: the opening scene of the flashback eps 367-369 tell; its last part, so it finishes 621"
+     },
+     {
+      "chapter": 622,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "derived",
+      "written_by": "afg",
+      "note": "as stored; not paged through"
+     },
+     {
+      "chapter": 623,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "worked_out",
+      "written_by": "afg",
+      "note": "opening: the friendship by the river through Butsuma's order (20:59); the warning stones and the fathers' arrival open ep 368"
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "622 is whole in ep 367; 621 and 623 are split with eps 366 and 368, on Narutopedia's fields and chapter summaries read against the three episodes' Hulu ja tracks.",
+   "could_not_reach": [],
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Whole: 622 from the boys' riverside talk and the body in the river through Madara's words of comfort; no neighbor lists it. The row is right; the blanket partial goes."
+    }
+   ],
+   "continue_facts": "Ep 367 finishes 621, adapts 622 whole and stops partway through 623 (Butsuma's order); ep 368 opens in 623, so it is left open.",
+   "for_sean": null,
+   "retire_why": null
+  },
+  {
+   "ask": 24,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":368,\"type\":\"canon\",\"anchor\":{\"episode\":368,\"chapter\":625,\"start_chapter\":623,\"chapters_adapted\":\"623-625\",\"volume\":65,\"source\":\"afg\",\"continue_chapter\":625,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 623, 625 partially adapted (best estimate)\",\"note\":null},\"rows\":[{\"chapter\":623,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"worked_out\",\"written_by\":\"afg\",\"note\":null},{\"chapter\":624,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"derived\",\"written_by\":\"afg\",\"note\":null},{\"chapter\":625,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"worked_out\",\"written_by\":\"afg\",\"note\":null}],\"annotations\":[{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"610-631\",\"note\":\"research-tier batch 8 (2026-08-23, agent-verified 2+ sources): post-Ten-Tails stretch heavily padded; interpolation soft\"}]}",
+   "verdict": "change",
+   "finding": "Ep 368 picks 623 up at Butsuma's order (01:46-04:11, through the fathers' arrival), adapts 624 whole (the attack on the brothers, Madara's Sharingan, Izuna's death, the Eternal Mangekyō, 'kill yourself or your brother') and ends partway into 625 on the truce and the founding (19:14-20:57); ep 369 opens on 625's cliff talk. 624 is whole, the row is right and the annotation is retired (the batch-8 zone note partial{610-631} ('post-Ten-Tails stretch heavily padded; interpolation soft', ruled 2026-08-23 under A43/A3 as zone-level knowledge) is retired on this episode: it was written before the per-episode records existed, A3 says zone-level knowledge stays an annotation only until an exact record replaces it, and today the exact rows exist; read as a partial it calls every chapter of 610-631 a part and holds continues open on chapters the episode adapts whole). read-list: 623: part (closes its chapter) (a share)  <- \"623 (the rest: Hashirama torn by the order, the warning stones across the river, the Senju and Uchiha fathers and brothers arrive)\" | 624: whole  <- \"624\" | 625: part (a share)  <- \"625 (opening: Hashirama chooses to take his own life, Madara stops him, the truce and the village begun)\"",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=ask&query=%5B%5BConcept%3AEpisodes%20of%20Naruto%20Shippuden%5D%5D%5B%5BEpisode%20number%3A%3A%3E320%5D%5D%5B%5BEpisode%20number%3A%3A%3C480%5D%5D%7C%3FEpisode%20number%7C%3FManga%20Chapter%7Csort%3DEpisode%20number%7Climit%3D200&format=json",
+     "quote": "\"The Invisible Dancers (episode)\" … \"Manga Chapter\":[616,617,618] … \"The All-Knowing\" … \"Manga Chapter\":[619,620,621] … \"Hashirama and Madara (episode)\" … \"Manga Chapter\":[621,622,623] … \"Warring States Period (episode)\" … \"Manga Chapter\":[623,624,625] … \"My True Dream\" … \"Manga Chapter\":[625,626,648]",
+     "shows": "Each of 616-620, 622 and 624 is listed in one episode only; 621, 623 and 625 are each listed in two neighbors",
+     "lineage": "Narutopedia (naruto.fandom.com), its Semantic MediaWiki API (action=ask, the episodes' Manga Chapter property), read 2026-12-21; the same lineage as its episode and chapter pages"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=Draw&prop=wikitext&format=json",
+     "quote": "Knowing full-well that their power was more or less evenly matched",
+     "shows": "624's first beat",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"Draw\")"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=Draw&prop=wikitext&format=json",
+     "quote": "the only way to regain this was if Hashirama were to kill himself or his brother.",
+     "shows": "624's last beat",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"Draw\")"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=The%20Real%20Dream&prop=wikitext&format=json",
+     "quote": "[[Hashirama]] — having come to a decision — th",
+     "shows": "625 opens on Hashirama's decision, then the truce, the cliff, the name, Tobirama, the Naka Shrine",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"The Real Dream\")"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S18E07.%E7%AC%AC368%E8%A9%B1.%E6%88%A6%E5%9B%BD%E6%99%82%E4%BB%A3.WEB-DL.Hulu.ja.srt",
+     "quote": "04:04 千手仏間 | 19:14 ありがとうマダラ… | 20:57 俺たちは里作りを始めた⟩",
+     "shows": "Ep 368: 623's rest, 624, and 625 up to the founding",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=My%20True%20Dream&prop=wikitext&format=json",
+     "quote": "On the cliff where they once talked about their dream as children",
+     "shows": "Ep 369 carries 625's cliff talk",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (episode page \"My True Dream\")"
+    }
+   ],
+   "cites_read": [],
+   "value_after": {
+    "episode": 368,
+    "type": "canon",
+    "anchor": {
+     "episode": 368,
+     "chapter": 625,
+     "start_chapter": 623,
+     "chapters_adapted": "623 (the rest: Hashirama torn by the order, the warning stones across the river, the Senju and Uchiha fathers and brothers arrive), 624, 625 (opening: Hashirama chooses to take his own life, Madara stops him, the truce and the village begun)",
+     "volume": 65,
+     "source": "afg",
+     "continue_chapter": 625,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 623, 625 partially adapted (best estimate)",
+     "note": null
+    },
+    "rows": [
+     {
+      "chapter": 623,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "worked_out",
+      "written_by": "afg",
+      "note": "the rest: from Butsuma's order to the four meeting at the river; its last part, so it finishes 623"
+     },
+     {
+      "chapter": 624,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "derived",
+      "written_by": "afg",
+      "note": "as stored; not paged through"
+     },
+     {
+      "chapter": 625,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "worked_out",
+      "written_by": "afg",
+      "note": "opening: Hashirama's decision, Madara stops him, the truce (to 20:57); the cliff talk, the name and Madara's departure are ep 369's"
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "624 is whole in ep 368; 623 and 625 are split with eps 367 and 369, on Narutopedia's fields and chapter summaries read against the Hulu ja tracks.",
+   "could_not_reach": [],
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Whole: 624 from the fathers' attack on the brothers through Madara's 'kill yourself or your brother' terms, and ep 368 goes on into 625; no neighbor lists 624. The row is right; the blanket partial goes."
+    }
+   ],
+   "continue_facts": "Ep 368 finishes 623, adapts 624 whole and stops partway through 625 (the truce and the founding); ep 369 opens in 625, so it is left open.",
+   "for_sean": null,
+   "retire_why": null
+  },
+  {
+   "ask": 25,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":371,\"type\":\"canon\",\"anchor\":{\"episode\":371,\"chapter\":630,\"start_chapter\":628,\"chapters_adapted\":\"628-630\",\"volume\":66,\"source\":\"afg\",\"continue_chapter\":630,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 630 partially adapted (best estimate)\",\"note\":null},\"rows\":[{\"chapter\":628,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"derived\",\"written_by\":\"afg\",\"note\":null},{\"chapter\":629,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"derived\",\"written_by\":\"afg\",\"note\":null},{\"chapter\":630,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"worked_out\",\"written_by\":\"afg\",\"note\":null}],\"annotations\":[{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"610-631\",\"note\":\"research-tier batch 8 (2026-08-23, agent-verified 2+ sources): post-Ten-Tails stretch heavily padded; interpolation soft\"}]}",
+   "verdict": "change",
+   "finding": "Ep 371 adapts 628 and 629 whole, from 628's first beat (the Alliance under Obito's and Madara's fire, Chōji's 'without Naruto's cloak', 02:02-02:28) through 629's last (Obito's windhole, 19:06-19:24), and the opening of 630 (Obito's dream of Rin and Kakashi's refusal, then the Ten-Tails changing, 19:42-20:57); ep 372 picks 630 up there. Its 00:05-00:25 re-shows 617's last lines from ep 365. The rows for 628 and 629 are right and the annotation is retired (the batch-8 zone note partial{610-631} ('post-Ten-Tails stretch heavily padded; interpolation soft', ruled 2026-08-23 under A43/A3 as zone-level knowledge) is retired on this episode: it was written before the per-episode records existed, A3 says zone-level knowledge stays an annotation only until an exact record replaces it, and today the exact rows exist; read as a partial it calls every chapter of 610-631 a part and holds continues open on chapters the episode adapts whole); the list's '628-630' read 630 whole. read-list: 628: whole  <- \"628\" | 629: whole  <- \"629\" | 630: part (a share)  <- \"630 (opening: Obito offers Kakashi a dream world with Rin and Kakashi refuses it; the Ten-Tails begins to change again)\"",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=ask&query=%5B%5BConcept%3AEpisodes%20of%20Naruto%20Shippuden%5D%5D%5B%5BEpisode%20number%3A%3A%3E320%5D%5D%5B%5BEpisode%20number%3A%3A%3C480%5D%5D%7C%3FEpisode%20number%7C%3FManga%20Chapter%7Csort%3DEpisode%20number%7Climit%3D200&format=json",
+     "quote": "\"Hole\" … \"Manga Chapter\":[628,629,630] … \"Something to Fill the Hole\" … \"Manga Chapter\":[630,631,632] … \"Team 7, Assemble!\" … \"Manga Chapter\":[632,633]",
+     "shows": "628, 629 and 631 are listed in one episode only; 630 and 632 in two neighbors",
+     "lineage": "Narutopedia (naruto.fandom.com), its Semantic MediaWiki API (action=ask, the episodes' Manga Chapter property), read 2026-12-21; the same lineage as its episode and chapter pages"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=Now%20and%20Hereafter&prop=wikitext&format=json",
+     "quote": "As the situation on the battlefield gets dire",
+     "shows": "628's first beat",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"Now and Hereafter\")"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=Windhole&prop=wikitext&format=json",
+     "quote": "shows Kakashi that there was no heart in his chest, just a windhole which was caused by the hell of this world.",
+     "shows": "629's last beat",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"Windhole\")"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=What%20Can%20Fill%20a%20Hole&prop=wikitext&format=json",
+     "quote": "Further elaborating his point, [[Obito]] offers [[Kakashi]] consolation",
+     "shows": "630 opens on Obito's offer",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"What Can Fill a Hole\")"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S18E10.%E7%AC%AC371%E8%A9%B1.%E9%A2%A8%E7%A9%B4.WEB-DL.Hulu.ja.srt",
+     "quote": "00:12 切られたくもねーんだよ！ | 02:04 火遁爆風乱舞！ | 19:18 この風穴はこの地獄の世界に 開けられたものだ | 20:22 生きていたリンの思いまで 消すなよ！ | 20:57 また変化してるぞ…",
+     "shows": "Ep 371: a re-shown 617 line, then 628 from its first attack, 629 to the windhole, 630's opening",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S18E11.%E7%AC%AC372%E8%A9%B1.%E5%9F%8B%E3%82%81%E3%82%8B%E3%82%82%E3%81%AE.WEB-DL.Hulu.ja.srt",
+     "quote": "02:13 ありゃただの攻撃形態だ | 02:19 最終変化一歩手前だ",
+     "shows": "Ep 372 picks 630 up at Gyūki's warning",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    }
+   ],
+   "cites_read": [],
+   "value_after": {
+    "episode": 371,
+    "type": "canon",
+    "anchor": {
+     "episode": 371,
+     "chapter": 630,
+     "start_chapter": 628,
+     "chapters_adapted": "628, 629, 630 (opening: Obito offers Kakashi a dream world with Rin and Kakashi refuses it; the Ten-Tails begins to change again)",
+     "volume": 66,
+     "source": "afg",
+     "continue_chapter": 630,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 630 partially adapted (best estimate)",
+     "note": null
+    },
+    "rows": [
+     {
+      "chapter": 617,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": true,
+      "first_episode": 365,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "00:05-00:25 replays Naruto's last line of 617 to Obito, first shown in ep 365"
+     },
+     {
+      "chapter": 628,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "derived",
+      "written_by": "afg",
+      "note": "as stored; not paged through"
+     },
+     {
+      "chapter": 629,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "derived",
+      "written_by": "afg",
+      "note": "as stored; not paged through"
+     },
+     {
+      "chapter": 630,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "worked_out",
+      "written_by": "afg",
+      "note": "opening: Obito's dream of Rin and Kakashi's refusal, the Ten-Tails changing (to 20:57); the Alliance's earth walls, Kakashi's 'worse than trash' answer and Minato's arrival are ep 372's"
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "628 and 629 are whole in ep 371 and 630 is split with ep 372, on Narutopedia's fields and chapter summaries read against both Hulu ja tracks.",
+   "could_not_reach": [],
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Whole: 628 from its first beat (the fire attacks, Chōji's line, 02:02-02:28) through the Tenpenchii's onset; no neighbor lists it. The row is right; the blanket partial goes."
+    },
+    {
+     "question": 2,
+     "answer": "Whole: 629 from the Tenpenchii's aftermath through Obito's windhole (19:06-19:24), and 630 follows at 19:42; no neighbor lists 629. The row is right; the annotation goes."
+    }
+   ],
+   "continue_facts": "Ep 371 adapts 628 and 629 whole and stops partway through 630 (Kakashi's refusal and the Ten-Tails' change); ep 372 opens in 630, so it is left open.",
+   "for_sean": null,
+   "retire_why": null
+  },
+  {
+   "ask": 26,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":372,\"type\":\"canon\",\"anchor\":{\"episode\":372,\"chapter\":632,\"start_chapter\":630,\"chapters_adapted\":\"630-632\",\"volume\":66,\"source\":\"afg\",\"continue_chapter\":633,\"continue_kind\":\"walk\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 630 partially adapted (best estimate)\",\"note\":null},\"rows\":[{\"chapter\":630,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"worked_out\",\"written_by\":\"afg\",\"note\":null},{\"chapter\":631,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"derived\",\"written_by\":\"afg\",\"note\":null},{\"chapter\":632,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"derived\",\"written_by\":\"afg\",\"note\":null}],\"annotations\":[{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"610-631\",\"note\":\"research-tier batch 8 (2026-08-23, agent-verified 2+ sources): post-Ten-Tails stretch heavily padded; interpolation soft\"}]}",
+   "verdict": "change",
+   "finding": "Ep 372 holds the rest of 630 (from Gyūki's warning at 02:08 through Minato's arrival) and 631 whole (Minato's introduction through Naruto's 'Team 7 is back', 20:00-20:03), then closes on a glimpse of 632's opening, the Rookie Nine's banter at Sasuke's return (20:13-21:01, under a minute, reactions with no story beat), which ep 373 re-shows at 02:54 and goes on from. 631 is whole, the row is right and the annotation is retired (the batch-8 zone note partial{610-631} ('post-Ten-Tails stretch heavily padded; interpolation soft', ruled 2026-08-23 under A43/A3 as zone-level knowledge) is retired on this episode: it was written before the per-episode records existed, A3 says zone-level knowledge stays an annotation only until an exact record replaces it, and today the exact rows exist; read as a partial it calls every chapter of 610-631 a part and holds continues open on chapters the episode adapts whole); but the row '632 whole' is wrong, and with 632 a glimpse the END is 631, not 632. read-list: 630: part (closes its chapter) (a share)  <- \"630 (the rest: Gyūki's warning, Shikamaru's earth-wall plan, Kakashi's 'worse than trash' answer in Kamui's dimension, Minato's arrival)\" | 631: whole  <- \"631\"",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=ask&query=%5B%5BConcept%3AEpisodes%20of%20Naruto%20Shippuden%5D%5D%5B%5BEpisode%20number%3A%3A%3E320%5D%5D%5B%5BEpisode%20number%3A%3A%3C480%5D%5D%7C%3FEpisode%20number%7C%3FManga%20Chapter%7Csort%3DEpisode%20number%7Climit%3D200&format=json",
+     "quote": "\"Hole\" … \"Manga Chapter\":[628,629,630] … \"Something to Fill the Hole\" … \"Manga Chapter\":[630,631,632] … \"Team 7, Assemble!\" … \"Manga Chapter\":[632,633]",
+     "shows": "628, 629 and 631 are listed in one episode only; 630 and 632 in two neighbors",
+     "lineage": "Narutopedia (naruto.fandom.com), its Semantic MediaWiki API (action=ask, the episodes' Manga Chapter property), read 2026-12-21; the same lineage as its episode and chapter pages"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=Team%207%20%28chapter%29&prop=wikitext&format=json",
+     "quote": "This prompts Naruto to note that [[Team Kakashi|Team 7]] had been reborn as the three look on, prepared to fight.",
+     "shows": "631's last beat",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"Team 7 (chapter)\")"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=Fighting%20Together&prop=wikitext&format=json",
+     "quote": "With the arrival of [[Sasuke]], despite everyone not fully acknowledging him, the reformed [[Rookie Nine]] prepare themsel",
+     "shows": "632 opens on the Rookie Nine at Sasuke's return, then goes on to the Tailed Beast Ball, the five clones and Sakura",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"Fighting Together\")"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S18E11.%E7%AC%AC372%E8%A9%B1.%E5%9F%8B%E3%82%81%E3%82%8B%E3%82%82%E3%81%AE.WEB-DL.Hulu.ja.srt",
+     "quote": "02:08 また変化してるぞ | 17:36 火影になる | 20:03 ここに復活だってばよ！ | 20:26 同期が全員そろうのって 久しぶりだよね | 21:01 見せてやるってばよー！",
+     "shows": "Ep 372: 630's rest, 631 to its last line, then 632's opening banter",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S18E12.%E7%AC%AC373%E8%A9%B1.%E7%AC%AC%E4%B8%83%E7%8F%AD%E3%80%81%E9%9B%86%E7%B5%90.WEB-DL.Hulu.ja.srt",
+     "quote": "02:54 な～んか懐かしい絵じゃない？ | 03:06 同期が全員そろうのって 久しぶりだよね",
+     "shows": "Ep 373 re-shows that banter and continues 632",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://hot.planeptune.us/manga/Naruto/0632-001.png",
+     "quote": "Number 632: A United Front",
+     "shows": "Image 1 of ch 632 is its wordless colour title spread (Team 7 standing together); the Rookie Nine's banter that closes ep 372 comes after it",
+     "lineage": "fan scan: uploader not named on the pages (Viz English volume edition, printed folios), weebcentral.com images on hot.planeptune.us through batch26/wcget.py, read 2026-12-21; the chapter identified by its printed title page; Weeb Central's Naruto scans were read and lined up in RM81 wave 2 (naruto-b); medium at most"
+    }
+   ],
+   "cites_read": [],
+   "value_after": {
+    "episode": 372,
+    "type": "canon",
+    "anchor": {
+     "episode": 372,
+     "chapter": 631,
+     "start_chapter": 630,
+     "chapters_adapted": "630 (the rest: Gyūki's warning, Shikamaru's earth-wall plan, Kakashi's 'worse than trash' answer in Kamui's dimension, Minato's arrival), 631",
+     "volume": 66,
+     "source": "afg",
+     "continue_chapter": 633,
+     "continue_kind": "walk",
+     "continue_source": "healer",
+     "continue_note": "Ch 630 partially adapted (best estimate)",
+     "note": null
+    },
+    "rows": [
+     {
+      "chapter": 630,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "worked_out",
+      "written_by": "afg",
+      "note": "the rest: from Gyūki's warning (02:08) through Minato's arrival; its last part, so it finishes 630"
+     },
+     {
+      "chapter": 631,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "derived",
+      "written_by": "afg",
+      "note": "Minato's introduction through 'Team 7 is back' (20:03); as stored; not paged through"
+     },
+     {
+      "chapter": 632,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "glimpse",
+      "placement": "in_order",
+      "certainty": "worked_out",
+      "written_by": "afg",
+      "note": "the opening banter: Ino, Shikamaru, Kiba's 'I'll be Hokage', Shino and Hinata react to Sasuke (20:13-21:01, under a minute before the credits); reactions, no story beat; ep 373 re-shows it at 02:54 and adapts 632"
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "631 is whole in ep 372, which also finishes 630 and closes on a glimpse of 632's opening that ep 373 re-shows and continues; Narutopedia's fields and chapter summaries against both Hulu ja tracks.",
+   "could_not_reach": [],
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Whole: 631 from Minato introducing himself to Sakura through Naruto's 'Team 7 is back' (20:00-20:03); no neighbor lists it. The row is right; the blanket partial goes. The same reading shows the episode's 632 is a closing glimpse, so its END is 631."
+    }
+   ],
+   "continue_facts": "Ep 372 finishes 630 and adapts 631 whole; it shows only a glimpse of 632's opening, which ep 373 re-shows and adapts, so nothing is left open and 632 is not yet adapted.",
+   "for_sean": null,
+   "retire_why": null
+  },
+  {
+   "ask": 27,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":391,\"type\":\"canon\",\"anchor\":{\"episode\":391,\"chapter\":657,\"start_chapter\":656,\"chapters_adapted\":\"656 (remainder: Yin-Kurama assures Minato that Obito will survive, Obito's Samsara of Heavenly Life resolve, Black Zetsu seizes his body, Madara fully revived), 657\",\"volume\":68,\"source\":\"manual\",\"continue_chapter\":657,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 656, 657 partially adapted\",\"note\":\"A4/A10: START = ch 656's middle (Kurama's line to Minato) — the pages ep 388 did not take; the episode's first line ('Madara is subjugated by Hashirama after Naruto's earlier attack failed to deal damage') is a one-sentence recap of ep 388's beat, not a re-adaptation, so it does not move the START back. END = ch 657's last page ('Madara eyes his target to the tailed beasts, determined to hunt them down'). Narutopedia ep-391 chapters=656, 657; both chapter pages' beat order matches the episode's; en-WP's summary runs 656-middle → 657-end. Clean END boundary → no continue (ep 392 opens on 658). \"},\"rows\":[{\"chapter\":656,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"remainder\"},{\"chapter\":657,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"656, 657\",\"note\":\"Picks ch 656 up mid-chapter (Yin-Kurama's assurance to Minato) after the ep 388 / 389-390 break and finishes it, then adapts 657 whole. The opening line about Hashirama having subjugated Madara is a one-sentence recap of ep 388's beat, not a re-adaptation. [batch 20 wave 11 (2026-09-02; Sean ruled)]\"}]}",
+   "verdict": "change",
+   "finding": "Ch 657 is whole in ep 391: the episode plays it from Sasuke's Amaterasu through Madara turning on the tailed beasts ('next I'll take you, you beasts!', 20:49-20:55), the chapter's last line, which ep 392 re-shows (00:01-00:33) before opening 658; Narutopedia lists 657 in ep 391 alone. The row is right and the annotation is wrong: its own note says '657 whole', but its chapters field '656, 657' names 657 as a part; it narrows to 656, the chapter the episode picks up mid-way. No list changes.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=ask&query=%5B%5BConcept%3AEpisodes%20of%20Naruto%20Shippuden%5D%5D%5B%5BEpisode%20number%3A%3A%3E320%5D%5D%5B%5BEpisode%20number%3A%3A%3C480%5D%5D%7C%3FEpisode%20number%7C%3FManga%20Chapter%7Csort%3DEpisode%20number%7Climit%3D200&format=json",
+     "quote": "\"Madara Uchiha Arises\" … \"Manga Chapter\":[656,657] … \"The Hidden Heart (episode)\" … \"Manga Chapter\":[658,659,660]",
+     "shows": "657 is listed in ep 391 only",
+     "lineage": "Narutopedia (naruto.fandom.com), its Semantic MediaWiki API (action=ask, the episodes' Manga Chapter property), read 2026-12-21; the same lineage as its episode and chapter pages"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=Madara%20Uchiha%20is%20Back&prop=wikitext&format=json",
+     "quote": "dara soon sets his unseeing gaze upon the [[tailed beast]]s, determined to hunt them down.",
+     "shows": "657's last beat",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"Madara Uchiha is Back\")"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=Madara%20Uchiha%20Arises&prop=wikitext&format=json",
+     "quote": "Overpowering his opponents, Madara eyes his target to the [[tailed beasts]], determined to hunt them down.",
+     "shows": "Ep 391 ends on that beat",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (episode page \"Madara Uchiha Arises\")"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S19E14.%E7%AC%AC391%E8%A9%B1.%E3%81%86%E3%81%A1%E3%81%AF%E3%83%9E%E3%83%80%E3%83%A9%E3%80%81%E7%AB%8B%E3%81%A4.WEB-DL.Hulu.ja.srt",
+     "quote": "20:49 さあ次はお前らをいただくぞ | 20:55 畜生ども！",
+     "shows": "Ep 391 closes on 657's last line",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S19E15.%E7%AC%AC392%E8%A9%B1.%E8%A3%8F%E3%81%AE%E5%BF%83.WEB-DL.Hulu.ja.srt",
+     "quote": "00:29 次はお前らをいただくぞ | 00:33 畜生ども！",
+     "shows": "Ep 392 re-shows it before 658",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "Narutopedia ep-391 chapters=656, 657 (the anchor note)",
+     "today": "opens and shows it"
+    }
+   ],
+   "value_after": {
+    "episode": 391,
+    "type": "canon",
+    "anchor": {
+     "episode": 391,
+     "chapter": 657,
+     "start_chapter": 656,
+     "chapters_adapted": "656 (remainder: Yin-Kurama assures Minato that Obito will survive, Obito's Samsara of Heavenly Life resolve, Black Zetsu seizes his body, Madara fully revived), 657",
+     "volume": 68,
+     "source": "manual",
+     "continue_chapter": 657,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 656, 657 partially adapted",
+     "note": "A4/A10: START = ch 656's middle (Kurama's line to Minato) — the pages ep 388 did not take; the episode's first line ('Madara is subjugated by Hashirama after Naruto's earlier attack failed to deal damage') is a one-sentence recap of ep 388's beat, not a re-adaptation, so it does not move the START back. END = ch 657's last page ('Madara eyes his target to the tailed beasts, determined to hunt them down'). Narutopedia ep-391 chapters=656, 657; both chapter pages' beat order matches the episode's; en-WP's summary runs 656-middle → 657-end. Clean END boundary → no continue (ep 392 opens on 658). "
+    },
+    "rows": [
+     {
+      "chapter": 656,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "remainder"
+     },
+     {
+      "chapter": 657,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "partial",
+      "basis": null,
+      "chapters": "656",
+      "note": "Picks ch 656 up mid-chapter (Yin-Kurama's assurance to Minato) after the ep 388 / 389-390 break and finishes it, then adapts 657 whole. The opening line about Hashirama having subjugated Madara is a one-sentence recap of ep 388's beat, not a re-adaptation. [batch 20 wave 11 (2026-09-02; Sean ruled)]"
+     }
+    ]
+   },
+   "reason_after": "Ep 391 picks 656 up mid-chapter and adapts 657 whole to its last line (re-shown at ep 392's open); the partial annotation names 656 only.",
+   "could_not_reach": [],
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Whole: 657 from Sasuke's Amaterasu to Madara's 'next I'll take you, you beasts!' (20:49-20:55), its last line, re-shown at ep 392's 00:01-00:33. The row is right; the annotation's chapters narrow to 656."
+    }
+   ],
+   "continue_facts": "Ep 391 finishes 656 (its remainder) and adapts 657 whole to its last line; it leaves nothing open (ep 392 opens on 658).",
+   "for_sean": null,
+   "retire_why": null
+  },
+  {
+   "ask": 28,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":415,\"type\":\"mixed\",\"anchor\":{\"episode\":415,\"chapter\":666,\"start_chapter\":665,\"chapters_adapted\":\"665-666\",\"volume\":69,\"source\":\"manual\",\"continue_chapter\":666,\"continue_kind\":\"open\",\"continue_source\":\"manual\",\"continue_note\":\"[C1] OUTSIDE THE ASK, but it follows necessarily from the ep-417 finding and the row is wrong without it. C1: ep 415 stops INSIDE ch 666 — after Obito extracts fragments of Shukaku's and Gyūki's chakra, orders Kakashi to teleport Naruto and Sakura away, is stopped by Madara's orb, and Kakashi rallies to his side. Ch 666's remaining pages are animated at the end of ep 417 (eps 416-417 are the inserted anime-original Team Minato flashback). Resume IN ch 666. batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): mixed but agreed. listfist + narutopedia\"},\"rows\":[{\"chapter\":665,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":666,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[]}",
+   "verdict": "change",
+   "finding": "The ruling's value holds, but the rows contradict it: ep 415 adapts 665 whole and ch 666 only up to Kakashi standing at Obito's side (10:41-13:08), then turns to the anime-original Obito-and-Kakashi childhood flashback (13:13 on) that eps 416-417 continue; 666's closing third (the paired Kamui, Sakura letting Obito begin the transfer, Guy saving Kakashi, Minato's thanks) is first shown at the end of ep 417 (16:55-20:45). With 666 stored whole the rule reads 667; with the row a part that is not the chapter's last part, it reads 666 itself, so no hand value is needed once the row says it. read-list: 665: whole  <- \"665\" | 666: never  <- \"666 (opening: Kakashi and Minato see Obito himself again, Madara's hand phases through him, Obito tears away fragments of Shukaku's and Gyūki's chakra, Naruto is sent to Kamui's dimension, Madara's orb stops Obito, Kakashi at his side)\"",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=ask&query=%5B%5BConcept%3AEpisodes%20of%20Naruto%20Shippuden%5D%5D%5B%5BEpisode%20number%3A%3A%3E320%5D%5D%5B%5BEpisode%20number%3A%3A%3C480%5D%5D%7C%3FEpisode%20number%7C%3FManga%20Chapter%7Csort%3DEpisode%20number%7Climit%3D200&format=json",
+     "quote": "\"The Two Mangeky … \"Manga Chapter\":[665,666] … \"You'll Be My Backup\" … \"Manga Chapter\":[666]",
+     "shows": "Narutopedia lists 666 in both eps 415 and 417",
+     "lineage": "Narutopedia (naruto.fandom.com), its Semantic MediaWiki API (action=ask, the episodes' Manga Chapter property), read 2026-12-21; the same lineage as its episode and chapter pages"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=Two%20Mangeky%C5%8D&prop=wikitext&format=json",
+     "quote": "Ordering Kakashi to teleport [[Naruto]] to the [[other dimension]], Obito tries to go there himself but Madara manages to stop him",
+     "shows": "666's first part (through Madara's orb stopping Obito), where Narutopedia's own summary section ends",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"Two Mangekyō\")"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=Two%20Mangeky%C5%8D&prop=wikitext&format=json",
+     "quote": "As Kakashi rallies to Obito's side, the latter declares that the legend could now witness the power of a paired [[Sharingan]].",
+     "shows": "666's closing third begins here",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"Two Mangekyō\")"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S21E02.%E7%AC%AC415%E8%A9%B1.%E4%BA%8C%E3%81%A4%E3%81%AE%E4%B8%87%E8%8F%AF%E9%8F%A1.WEB-DL.Hulu.ja.srt",
+     "quote": "10:42 《お前やっと自分を…》 | 11:44 カカシ！ ナルトを時空間へ運べ | 12:52 ナルトは運んだ | 13:13 オビト リンちゃんが迎えにきたぞよ",
+     "shows": "Ep 415's 666 share ends at Kakashi's banter beside Obito; the flashback starts at 13:13",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S21E04.%E7%AC%AC417%E8%A9%B1.%E3%81%8A%E5%89%8D%E3%81%AF%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97%E3%81%A0.WEB-DL.Hulu.ja.srt",
+     "quote": "16:55 今回は俺がメイン お前がバックアップだ | 19:53 神威 | 20:43 《カカシを助けてくれて ありがとう》",
+     "shows": "Ep 417's close is 666's closing third, through Minato's thanks to Guy",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://hot.planeptune.us/manga/Naruto/0666-010.png",
+     "quote": "YOU'RE LATE YET AGAIN! YOU! … A SHINOBI'S GOTTA FOLLOW RULES!! … ONCE MY SHARINGAN ARE AWAKENED, THEY WON'T BE SILENT!! … (folio) 164",
+     "shows": "Image 10 of ch 666 (folio 164) is the chapter's own Team Minato memory, which ep 417 plays at 17:46-18:18: inside 666's closing share, after ep 415's cut",
+     "lineage": "fan scan: uploader not named on the pages (Viz English volume edition, printed folios), weebcentral.com images on hot.planeptune.us through batch26/wcget.py, read 2026-12-21; the chapter identified by its printed title page; Weeb Central's Naruto scans were read and lined up in RM81 wave 2 (naruto-b); medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S21E04.%E7%AC%AC417%E8%A9%B1.%E3%81%8A%E5%89%8D%E3%81%AF%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97%E3%81%A0.WEB-DL.Hulu.ja.srt",
+     "quote": "17:47 またまた遅刻だよお前は | 18:02 忍なら決まりを守れ",
+     "shows": "The same panels on ep 417's track",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    }
+   ],
+   "cites_read": [],
+   "value_after": {
+    "episode": 415,
+    "type": "mixed",
+    "anchor": {
+     "episode": 415,
+     "chapter": 666,
+     "start_chapter": 665,
+     "chapters_adapted": "665, 666 (opening: Kakashi and Minato see Obito himself again, Madara's hand phases through him, Obito tears away fragments of Shukaku's and Gyūki's chakra, Naruto is sent to Kamui's dimension, Madara's orb stops Obito, Kakashi at his side)",
+     "volume": 69,
+     "source": "manual",
+     "continue_chapter": 666,
+     "continue_kind": "open",
+     "continue_source": "manual",
+     "continue_note": "[C1] OUTSIDE THE ASK, but it follows necessarily from the ep-417 finding and the row is wrong without it. C1: ep 415 stops INSIDE ch 666 — after Obito extracts fragments of Shukaku's and Gyūki's chakra, orders Kakashi to teleport Naruto and Sakura away, is stopped by Madara's orb, and Kakashi rallies to his side. Ch 666's remaining pages are animated at the end of ep 417 (eps 416-417 are the inserted anime-original Team Minato flashback). Resume IN ch 666. batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)",
+     "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): mixed but agreed. listfist + narutopedia"
+    },
+    "rows": [
+     {
+      "chapter": 665,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Zetsu brings the eye, Obito turns on Madara, \"I am Obito Uchiha\"; as stored; not paged through"
+     },
+     {
+      "chapter": 666,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "opening, to Kakashi at Obito's side (10:41-13:08); the closing third is first shown at the end of ep 417 (16:55-20:45)"
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "Ep 415 stops inside ch 666 at Kakashi rallying to Obito; 666's closing third is ep 417's. Narutopedia's chapter summary and both episodes' Hulu ja tracks; with the 666 row a part, the rule gives 666 (C1) and the hand value is not needed.",
+   "could_not_reach": [],
+   "for_sean": "Ep 417 (stored mixed, partial{666 closing third}) has no anchor and no rows today: batch 21's anchor 666 [666] for it did not land, so the walk cannot see 666 finish there; delivering 417's row (666, closing third) would close it.",
+   "answers": [
+    {
+     "question": 1,
+     "answer": "It holds on the pages, not on the rows: ep 415 stops inside 666 (its last 666 beat is Kakashi beside Obito, 13:08) and 666's closing third is ep 417's (16:55-20:45). The stored row '666 whole' is wrong; written as a part, the rule reads 666 itself."
+    }
+   ],
+   "continue_facts": "Ep 415 adapts 665 whole and stops partway through 666 (Kakashi at Obito's side); the chapter's closing third is first shown at the end of ep 417, so 666 is left open.",
+   "retire_why": null
+  },
+  {
+   "ask": 29,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":426,\"type\":\"mixed\",\"anchor\":{\"episode\":426,\"chapter\":677,\"start_chapter\":677,\"chapters_adapted\":\"677\",\"volume\":70,\"source\":\"manual\",\"continue_chapter\":677,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 677 partially adapted\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Infinite Tsukuyomi cast; 427-450 dream filler follows — MEDIUM. listfist + narutopedia\"},\"rows\":[{\"chapter\":677,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[]}",
+   "verdict": "keep",
+   "finding": "Ch 677 is not split: ep 426 carries all of it, from Tobi ending the fight and releasing Yamato (03:43-03:52) and Naruto shattering the meteorites (05:08) through the Infinite Tsukuyomi, Nativity of the God Tree (08:44), Sasuke keeping Naruto inside his Susanoo and Black Zetsu wondering at it (09:39-10:16) and the untouched Hokage, to Minato in Konoha (20:59); the rest of the episode is Yamato's dream. Ep 451's 677 material is two of those beats re-told (Sasuke's 'not now, Naruto' at 00:17, Black Zetsu at 03:00), so the edge that is wrong is ep 451's START, not this row.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=ask&query=%5B%5BConcept%3AEpisodes%20of%20Naruto%20Shippuden%5D%5D%5B%5BEpisode%20number%3A%3A%3E320%5D%5D%5B%5BEpisode%20number%3A%3A%3C480%5D%5D%7C%3FEpisode%20number%7C%3FManga%20Chapter%7Csort%3DEpisode%20number%7Climit%3D200&format=json",
+     "quote": "\"The Infinite Tsukuyomi\" … \"Manga Chapter\":[677] … \"Birth and Death\" … \"Manga Chapter\":[677,678]",
+     "shows": "Narutopedia lists 677 in eps 426 and 451",
+     "lineage": "Narutopedia (naruto.fandom.com), its Semantic MediaWiki API (action=ask, the episodes' Manga Chapter property), read 2026-12-21; the same lineage as its episode and chapter pages"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=Infinite%20Tsukuyomi%20%28chapter%29&prop=wikitext&format=json",
+     "quote": "Sasuke stops him telling Naruto that the only reason they too hadn't fallen prey to the technique",
+     "shows": "677 includes Sasuke holding Naruto in the Susanoo and Black Zetsu outside it, then Minato in Konoha",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"Infinite Tsukuyomi (chapter)\")"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S21E13.%E7%AC%AC426%E8%A9%B1.%E7%84%A1%E9%99%90%E6%9C%88%E8%AA%AD.WEB-DL.Hulu.ja.srt",
+     "quote": "03:46 もうやーめた | 08:44 神樹界降誕！ | 09:47 あの須佐能乎 光を通していないのか？ | 10:05 俺の眼で作ったスサノオがなければ お前も奴の幻術に縛られるぞ",
+     "shows": "Ep 426 shows 677's beats in order, the Susanoo shield and Black Zetsu included",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S23E01.%E7%AC%AC451%E8%A9%B1.%E7%94%9F%E3%81%BE%E3%82%8C%E3%82%8B%E5%91%BD%E3%80%81%E6%AD%BB%E3%81%AC%E5%91%BD.WEB-DL.Hulu.ja.srt",
+     "quote": "00:22 俺の目で作った須佐能乎がなければ お前もやつの幻術に縛られるぞ！ | 03:04 須佐能乎で光を遮って… | 03:09 外は今どうなってるの？",
+     "shows": "Ep 451 re-tells those two beats, then opens 678 with Sakura's question",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "listfist + narutopedia (batch 12 note)",
+     "today": "Narutopedia opens and shows 677 for ep 426; ListFist not read (not surveyed)"
+    }
+   ],
+   "value_after": {
+    "episode": 426,
+    "type": "mixed",
+    "anchor": {
+     "episode": 426,
+     "chapter": 677,
+     "start_chapter": 677,
+     "chapters_adapted": "677",
+     "volume": 70,
+     "source": "manual",
+     "continue_chapter": 677,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 677 partially adapted",
+     "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Infinite Tsukuyomi cast; 427-450 dream filler follows — MEDIUM. listfist + narutopedia"
+    },
+    "rows": [
+     {
+      "chapter": 677,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "Ep 426 adapts 677 whole (Narutopedia's chapter summary against the episode's Hulu ja track); ep 451 re-tells two of its beats before opening 678.",
+   "could_not_reach": [],
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Not split: ep 426 holds 677 whole (to Minato in Konoha), and ep 451's 677 is re-told material (00:17-00:22, 03:00-03:04); the wrong edge is ep 451's START 677, which moves to 678."
+    }
+   ],
+   "continue_facts": "Ep 426 adapts 677 whole and ends on its last beat (Minato in Konoha); it leaves nothing open, and ep 451 opens 678.",
+   "for_sean": null,
+   "retire_why": null
+  },
+  {
+   "ask": 30,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":451,\"type\":\"mixed\",\"anchor\":{\"episode\":451,\"chapter\":678,\"start_chapter\":677,\"chapters_adapted\":\"677-678 + Itachi Shinden novel v1\",\"volume\":70,\"source\":\"manual\",\"continue_chapter\":678,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 678 partially adapted\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): graft: manga frame around novel — MEDIUM. listfist + narutopedia\"},\"rows\":[{\"chapter\":677,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":678,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":null,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"graft\",\"basis\":null,\"chapters\":\"677-679 + Itachi Shinden novels\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): novel adaptation grafted; 452-457 novel-only\"}]}",
+   "verdict": "change",
+   "finding": "Ep 451 re-tells two ch-677 beats first animated in ep 426 (Sasuke keeping Naruto in the Susanoo, 00:17-00:22; Black Zetsu at the Susanoo, 03:00-03:04), then adapts the opening of 678, Team 7 inside the Susanoo through the dreamscapes (03:09-09:15, the scan's image 9 of the chapter is Gaara's dream at 08:59-09:15), and gives the rest of the episode to the Itachi Shinden novel; 678's remainder, from the moonlight fading to Black Zetsu's stab (image 11 = ep 458's 10:29-10:50), is ep 458's, and ep 455 holds only a ten-second frame of Team 7 waiting (00:04-00:14). So 677 is re-shown here, not a part, the START is 678, 678 is a part, and the graft naming 677-679 is replaced by the novel's side_source and a recap of 677. read-list: 678: part (a share)  <- \"678 (opening: Team 7 inside the Susanoo, Sakura's question, Sasuke silences her and Kakashi, Kakashi gives Sasuke the lead, Sasuke explains the Infinite Tsukuyomi, the dreamscapes) + Itachi Shinden novel v1\"",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=ask&query=%5B%5BConcept%3AEpisodes%20of%20Naruto%20Shippuden%5D%5D%5B%5BEpisode%20number%3A%3A%3E320%5D%5D%5B%5BEpisode%20number%3A%3A%3C480%5D%5D%7C%3FEpisode%20number%7C%3FManga%20Chapter%7Csort%3DEpisode%20number%7Climit%3D200&format=json",
+     "quote": "\"Birth and Death\" … \"Manga Chapter\":[677,678] … \"Moonlit Night\" … \"Manga Chapter\":[678] … \"Truth (episode 458)\" … \"Manga Chapter\":[678,679] … \"She of the Beginning\" … \"Manga Chapter\":[679,680,681]",
+     "shows": "Narutopedia lists 678 in eps 451, 455 and 458, and 679 in 458 and 459",
+     "lineage": "Narutopedia (naruto.fandom.com), its Semantic MediaWiki API (action=ask, the episodes' Manga Chapter property), read 2026-12-21; the same lineage as its episode and chapter pages"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=My%20Will%20Is&prop=wikitext&format=json",
+     "quote": "outside [[Susanoo]]'s protection, but [[Sasuke]] dismisses her, stating that she would be of no help either way.",
+     "shows": "678 opens on Team 7 inside the Susanoo",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"My Will Is\")"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=My%20Will%20Is&prop=wikitext&format=json",
+     "quote": "which the glow from the [[moon]] fades allowing Team 7 to emerge from Susanoo's protection",
+     "shows": "678's second part begins when the glow fades",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"My Will Is\")"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S23E01.%E7%AC%AC451%E8%A9%B1.%E7%94%9F%E3%81%BE%E3%82%8C%E3%82%8B%E5%91%BD%E3%80%81%E6%AD%BB%E3%81%AC%E5%91%BD.WEB-DL.Hulu.ja.srt",
+     "quote": "00:22 俺の目で作った須佐能乎がなければ お前もやつの幻術に縛られるぞ！ | 03:09 外は今どうなってるの？ | 04:38 夢の中だ | 09:02 お友達が遊びに来てますよ",
+     "shows": "Ep 451: 677 re-told, then 678 from Sakura's question through the dreamscapes",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S21E13.%E7%AC%AC426%E8%A9%B1.%E7%84%A1%E9%99%90%E6%9C%88%E8%AA%AD.WEB-DL.Hulu.ja.srt",
+     "quote": "10:05 俺の眼で作ったスサノオがなければ お前も奴の幻術に縛られるぞ",
+     "shows": "The same 677 beat as first animated in ep 426",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://hot.planeptune.us/manga/Naruto/0678-009.png",
+     "quote": "LORD GAARA, YOUR FRIEND IS HERE TO SEE YOU. … DON'T STAY OUT TOO LATE, GAARA. … OKAY.",
+     "shows": "Image 9 of ch 678 is Gaara's dream, ep 451's 08:59-09:15; no folio printed on it",
+     "lineage": "fan scan: uploader not named on the pages (Viz English volume edition, printed folios), weebcentral.com images on hot.planeptune.us through batch26/wcget.py, read 2026-12-21; the chapter identified by its printed title page; Weeb Central's Naruto scans were read and lined up in RM81 wave 2 (naruto-b); medium at most"
+    },
+    {
+     "url": "https://hot.planeptune.us/manga/Naruto/0678-011.png",
+     "quote": "LOOKS LIKE THAT BLACK GUY'S UNAFFECTED! … RINNEGAN GENJUTSU CAN BE DEALT WITH USING RINNEGAN... PROBABLY. … ALL THAT'S LEFT IS TO GET RID OF YOU GUYS.",
+     "shows": "Image 11 is ep 458's 10:29-10:50; no folio printed on it",
+     "lineage": "fan scan: uploader not named on the pages (Viz English volume edition, printed folios), weebcentral.com images on hot.planeptune.us through batch26/wcget.py, read 2026-12-21; the chapter identified by its printed title page; Weeb Central's Naruto scans were read and lined up in RM81 wave 2 (naruto-b); medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S23E05.%E7%AC%AC455%E8%A9%B1.%E6%9C%88%E5%A4%9C.WEB-DL.Hulu.ja.srt",
+     "quote": "00:04 まだ光は収まらねえのかよ！ | 00:14 無限月読が収まるまでは 外に出られん",
+     "shows": "Ep 455's ch-678 tie: a ten-second frame of Team 7 waiting",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "listfist + narutopedia (batch 12 note)",
+     "today": "Narutopedia opens and lists 677, 678 for ep 451; its summary shows 677's beats re-told; ListFist not read (not surveyed)"
+    }
+   ],
+   "value_after": {
+    "episode": 451,
+    "type": "mixed",
+    "anchor": {
+     "episode": 451,
+     "chapter": 678,
+     "start_chapter": 678,
+     "chapters_adapted": "678 (opening: Team 7 inside the Susanoo, Sakura's question, Sasuke silences her and Kakashi, Kakashi gives Sasuke the lead, Sasuke explains the Infinite Tsukuyomi, the dreamscapes) + Itachi Shinden novel v1",
+     "volume": 70,
+     "source": "manual",
+     "continue_chapter": 678,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 678 partially adapted",
+     "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): graft: manga frame around novel — MEDIUM. listfist + narutopedia"
+    },
+    "rows": [
+     {
+      "chapter": 677,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": true,
+      "first_episode": 426,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "re-told: Sasuke keeping Naruto inside the Susanoo (00:17-00:22) and Black Zetsu at the Susanoo (03:00-03:04), both first animated in ep 426 (09:39-10:16)"
+     },
+     {
+      "chapter": 678,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "opening: Team 7 inside the Susanoo through the dreamscapes (03:09-09:15; the scan's image 9 is Gaara's dream); from the moonlight fading to Black Zetsu's stab is ep 458's"
+     },
+     {
+      "chapter": null,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "recap",
+      "basis": null,
+      "chapters": "677",
+      "note": "weight: none (T28 recap clause): Sasuke's 'not now, Naruto' inside the Susanoo and Black Zetsu at the Susanoo are re-told from ep 426, which adapts 677 whole"
+     },
+     {
+      "kind": "side_source",
+      "basis": null,
+      "chapters": "Itachi Shinden: the licensed novel (Takashi Yano, ill. Kishimoto)",
+      "note": "The episode's Itachi memories adapt the Itachi Shinden novel, as on eps 452-457 (the same label as their side_source rows); the row's standing rests on its ch-678 share, so it stays mixed (T26: a chapter anchor is a weight-bearing tie). Replaces the batch-12 group graft{677-679 + Itachi Shinden novels}, whose chapters this episode does not hold as written."
+     }
+    ]
+   },
+   "reason_after": "Ep 451 = 677 re-told + 678's opening (Team 7 in the Susanoo, the dreams) + the Itachi Shinden novel; the rest of 678 is ep 458's. Narutopedia, the Hulu ja tracks of eps 426, 451, 455 and 458, and the chapter's printed pages.",
+   "could_not_reach": [],
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Neither whole nor a part: ep 451's 677 is re-told (00:17-00:22, 03:00-03:04) from ep 426, which adapts the chapter whole; the row is re-shown and the graft's 677 goes (recap{677} instead)."
+    },
+    {
+     "question": 2,
+     "answer": "A part: 678's opening, Team 7 inside the Susanoo through the dreamscapes (03:09-09:15); its rest is ep 458's (10:14-15:13). The row's 'whole' is wrong; the graft is replaced."
+    },
+    {
+     "question": 3,
+     "answer": "Not split with ep 426: 426 holds 677 whole and 451 re-tells two of its beats, so this episode's START moves from 677 to 678."
+    },
+    {
+     "question": 4,
+     "answer": "Split, with ep 458 rather than 455: 451 holds 678's opening and 458 its rest; ep 455's tie is a ten-second waiting frame (00:04-00:14) that carries no 678 beat. So 451's 678 is a part that is not the last one."
+    }
+   ],
+   "continue_facts": "Ep 451 stops partway through 678 (after the dreamscapes) and gives the rest of the episode to the Itachi Shinden novel; 678 is left open until ep 458 finishes it.",
+   "for_sean": null,
+   "retire_why": null
+  },
+  {
+   "ask": 31,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":458,\"type\":\"mixed\",\"anchor\":{\"episode\":458,\"chapter\":679,\"start_chapter\":678,\"chapters_adapted\":\"678-679 + Itachi Shinden novel v2\",\"volume\":70,\"source\":\"manual\",\"continue_chapter\":679,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 679 partially adapted\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Kaguya emerges — MEDIUM. listfist + narutopedia\"},\"rows\":[{\"chapter\":678,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":679,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":null,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"graft\",\"basis\":null,\"chapters\":\"677-679 + Itachi Shinden novels\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): novel adaptation grafted; 452-457 novel-only\"}]}",
+   "verdict": "change",
+   "finding": "Ep 458 holds the rest of 678, from the moonlight fading and Team 7 leaving the Susanoo (10:14-10:50; the scan's image 11) through Madara's 'saviour' speech to Black Zetsu's stab and 'my will is Kaguya' (15:13), and the opening of 679, the chakra drawn into Madara, Naruto and Sasuke caught, Black Zetsu on the White Zetsu, to Kaguya's revival (15:58-20:57); its first ten minutes are the Itachi Shinden novel (with Itachi's last line from ep 339 replayed at 09:09-09:19). Ep 459 re-shows that 679 close (01:45-02:54) and takes the rest from 04:50. Both rows saying whole are wrong, and the graft naming 677-679 is replaced by the novel's side_source. read-list: 678: part (closes its chapter) (a share)  <- \"678 (the rest: the moonlight fades and Team 7 leaves the Susanoo, Madara's 'saviour' speech, Black Zetsu stabs him and names Kaguya)\" | 679: part (a share)  <- \"679 (opening: the chakra of the dreamers drawn into Madara, Naruto and Sasuke caught, Black Zetsu on the White Zetsu, Kaguya revived) + Itachi Shinden novel v2\"",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=ask&query=%5B%5BConcept%3AEpisodes%20of%20Naruto%20Shippuden%5D%5D%5B%5BEpisode%20number%3A%3A%3E320%5D%5D%5B%5BEpisode%20number%3A%3A%3C480%5D%5D%7C%3FEpisode%20number%7C%3FManga%20Chapter%7Csort%3DEpisode%20number%7Climit%3D200&format=json",
+     "quote": "\"Birth and Death\" … \"Manga Chapter\":[677,678] … \"Moonlit Night\" … \"Manga Chapter\":[678] … \"Truth (episode 458)\" … \"Manga Chapter\":[678,679] … \"She of the Beginning\" … \"Manga Chapter\":[679,680,681]",
+     "shows": "Narutopedia lists 678 in eps 451, 455 and 458, and 679 in 458 and 459",
+     "lineage": "Narutopedia (naruto.fandom.com), its Semantic MediaWiki API (action=ask, the episodes' Manga Chapter property), read 2026-12-21; the same lineage as its episode and chapter pages"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=The%20Incipient&prop=wikitext&format=json",
+     "quote": "Sensing both Sasuke's and Naruto's chakra, she grabs them and sends them hurling to the ground.",
+     "shows": "679 goes on past Kaguya's revival: the part ep 459 holds",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"The Incipient\")"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=Truth%20%28episode%20458%29&prop=wikitext&format=json",
+     "quote": "before the swelling stops and Madara is replaced by the reborn Kaguya.",
+     "shows": "Ep 458 ends on Kaguya's revival",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (episode page \"Truth (episode 458)\")"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S23E08.%E7%AC%AC458%E8%A9%B1.%E7%9C%9F.%E3%81%BE%E3%81%93%E3%81%A8.WEB-DL.Hulu.ja.srt",
+     "quote": "10:24 やはり光を通さなかったか | 15:13 カグヤだ | 16:54 無限月読に 捕まってるヤツらのものだろう | 18:37 それが白ゼツだ | 20:57 大筒木カグヤ",
+     "shows": "Ep 458: 678's rest from the fading light to \"Kaguya\", then 679 to Kaguya's revival",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S23E08.%E7%AC%AC458%E8%A9%B1.%E7%9C%9F.%E3%81%BE%E3%81%93%E3%81%A8.WEB-DL.Hulu.ja.srt",
+     "quote": "09:19 俺はお前をずっと愛している",
+     "shows": "A replay of Itachi's last line (first animated in ep 339) inside the novel material",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S24E01.%E7%AC%AC459%E8%A9%B1.%E3%81%AF%E3%81%98%E3%81%BE%E3%82%8A%E3%81%AE%E3%82%82%E3%81%AE.WEB-DL.Hulu.ja.srt",
+     "quote": "01:57 これ十尾どころじゃねえぞ！ チャクラ | 02:54 大筒木カグヤ | 05:51 いや…これが インドラとアシュラか",
+     "shows": "Ep 459 re-shows 458's 679 close, then the rest of 679",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://hot.planeptune.us/manga/Naruto/0678-011.png",
+     "quote": "FINALLY... … LOOKS LIKE THAT BLACK GUY'S UNAFFECTED! … SASUKE! HOW DO WE WAKE EVERYONE UP FROM THE GENJUTSU?!",
+     "shows": "Image 11 of ch 678 = ep 458's 10:29-10:44; no folio printed on it",
+     "lineage": "fan scan: uploader not named on the pages (Viz English volume edition, printed folios), weebcentral.com images on hot.planeptune.us through batch26/wcget.py, read 2026-12-21; the chapter identified by its printed title page; Weeb Central's Naruto scans were read and lined up in RM81 wave 2 (naruto-b); medium at most"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "listfist + narutopedia (batch 12 note)",
+     "today": "Narutopedia opens and lists 678, 679 for ep 458; ListFist not read (not surveyed)"
+    }
+   ],
+   "value_after": {
+    "episode": 458,
+    "type": "mixed",
+    "anchor": {
+     "episode": 458,
+     "chapter": 679,
+     "start_chapter": 678,
+     "chapters_adapted": "678 (the rest: the moonlight fades and Team 7 leaves the Susanoo, Madara's 'saviour' speech, Black Zetsu stabs him and names Kaguya), 679 (opening: the chakra of the dreamers drawn into Madara, Naruto and Sasuke caught, Black Zetsu on the White Zetsu, Kaguya revived) + Itachi Shinden novel v2",
+     "volume": 70,
+     "source": "manual",
+     "continue_chapter": 679,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 679 partially adapted",
+     "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Kaguya emerges — MEDIUM. listfist + narutopedia"
+    },
+    "rows": [
+     {
+      "chapter": 590,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": true,
+      "first_episode": 339,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Itachi's last line, 'I will love you always', replayed inside the novel material (09:09-09:19)"
+     },
+     {
+      "chapter": 678,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "the rest: from the moonlight fading (10:14) through Black Zetsu's stab and 'my will is Kaguya' (15:13); its last part, so it finishes 678"
+     },
+     {
+      "chapter": 679,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "opening: the chakra drawn into Madara through Kaguya's revival (15:58-20:57); Kaguya flinging Naruto and Sasuke, the Byakugan and the lava dimension are ep 459's"
+     },
+     {
+      "chapter": null,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "side_source",
+      "basis": null,
+      "chapters": "Itachi Shinden: the licensed novel (Takashi Yano, ill. Kishimoto)",
+      "note": "The episode's Itachi memories adapt the Itachi Shinden novel, as on eps 452-457 (the same label as their side_source rows); the row's standing rests on its ch-678 share, so it stays mixed (T26: a chapter anchor is a weight-bearing tie). Replaces the batch-12 group graft{677-679 + Itachi Shinden novels}, whose chapters this episode does not hold as written."
+     }
+    ]
+   },
+   "reason_after": "Ep 458 = the Itachi Shinden novel + the rest of 678 + 679's opening to Kaguya's revival; Narutopedia, the Hulu ja tracks of eps 451, 458 and 459, and the chapter's printed pages.",
+   "could_not_reach": [],
+   "answers": [
+    {
+     "question": 1,
+     "answer": "A part, the last one: 678 from the moonlight fading (10:14) to Black Zetsu's stab (15:13); its opening is ep 451's. So 458 finishes 678; the row's 'whole' is wrong."
+    },
+    {
+     "question": 2,
+     "answer": "A part: 679's opening to Kaguya's revival (15:58-20:57); its rest is ep 459's (04:50 on). The row's 'whole' is wrong; the graft is replaced."
+    },
+    {
+     "question": 3,
+     "answer": "Split, but with ep 451, not 455: ep 455 holds a ten-second waiting frame (00:04-00:14) and no 678 beat, while 451 holds the opening and 458 the rest."
+    },
+    {
+     "question": 4,
+     "answer": "Split: 458 holds 679 through Kaguya's revival, and ep 459 re-shows that close (01:45-02:54) before adapting the rest from 04:50; neither episode holds it whole."
+    }
+   ],
+   "continue_facts": "Ep 458 finishes 678 and stops partway through 679 (Kaguya's revival); ep 459 opens in 679, so it is left open.",
+   "for_sean": null,
+   "retire_why": null
+  },
+  {
+   "ask": 32,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":459,\"type\":\"canon\",\"anchor\":{\"episode\":459,\"chapter\":681,\"start_chapter\":679,\"chapters_adapted\":\"679-681\",\"volume\":71,\"source\":\"manual\",\"continue_chapter\":681,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 681 partially adapted\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Kaguya's emergence; 681 stretches through 462. listfist + narutopedia\"},\"rows\":[{\"chapter\":679,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":680,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":681,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"rearranged\",\"basis\":null,\"chapters\":\"679-681\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): ch 681 stretched across four eps\"}]}",
+   "verdict": "change",
+   "finding": "Ch 679 is split: ep 458 holds it through Kaguya's revival, and ep 459 re-shows that close (01:45-02:54) and adapts the rest, Kaguya flinging Naruto and Sasuke aside, her Byakugan reading Indra and Asura, the move to the lava dimension (04:50 on), then 680 whole and 681's opening. Both rows saying whole are wrong at this seam. read-list: 679: part (closes its chapter) (a share)  <- \"679 (the rest: Kaguya flings Naruto and Sasuke aside, reads Indra and Asura in them with her Byakugan, and moves everyone to the lava dimension)\" | 680: whole  <- \"680\" | 681: part (a share)  <- \"681 (opening: Sasuke's Susanoo fails against her, the Truth-Seeking Ball foothold, Kaguya behind them, Black Zetsu covers them and begins his account)\"",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=ask&query=%5B%5BConcept%3AEpisodes%20of%20Naruto%20Shippuden%5D%5D%5B%5BEpisode%20number%3A%3A%3E320%5D%5D%5B%5BEpisode%20number%3A%3A%3C480%5D%5D%7C%3FEpisode%20number%7C%3FManga%20Chapter%7Csort%3DEpisode%20number%7Climit%3D200&format=json",
+     "quote": "\"Birth and Death\" … \"Manga Chapter\":[677,678] … \"Moonlit Night\" … \"Manga Chapter\":[678] … \"Truth (episode 458)\" … \"Manga Chapter\":[678,679] … \"She of the Beginning\" … \"Manga Chapter\":[679,680,681]",
+     "shows": "Narutopedia lists 678 in eps 451, 455 and 458, and 679 in 458 and 459",
+     "lineage": "Narutopedia (naruto.fandom.com), its Semantic MediaWiki API (action=ask, the episodes' Manga Chapter property), read 2026-12-21; the same lineage as its episode and chapter pages"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=The%20Incipient&prop=wikitext&format=json",
+     "quote": "Sensing both Sasuke's and Naruto's chakra, she grabs them and sends them hurling to the ground.",
+     "shows": "679's part after the revival",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"The Incipient\")"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=She%20of%20the%20Beginning&prop=wikitext&format=json",
+     "quote": "powers in [[Sasuke]] and [[Naruto]], and flings them away with her hair. She confirms with her [[Byakugan]] that they are reincarnations of [[Asura]] and [[Indra]].",
+     "shows": "Ep 459's own 679 share",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (episode page \"She of the Beginning\")"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S24E01.%E7%AC%AC459%E8%A9%B1.%E3%81%AF%E3%81%98%E3%81%BE%E3%82%8A%E3%81%AE%E3%82%82%E3%81%AE.WEB-DL.Hulu.ja.srt",
+     "quote": "02:54 大筒木カグヤ | 05:13 サスケ！ | 05:51 いや…これが インドラとアシュラか",
+     "shows": "Ep 459: 458's close re-shown, then the rest of 679",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S23E08.%E7%AC%AC458%E8%A9%B1.%E7%9C%9F.%E3%81%BE%E3%81%93%E3%81%A8.WEB-DL.Hulu.ja.srt",
+     "quote": "20:57 大筒木カグヤ",
+     "shows": "Ep 458 ends on Kaguya's revival",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://hot.planeptune.us/manga/Naruto/0679-012.png",
+     "quote": "SASUKE! NARUTO! … THEN IT WAS HAGOROMO WHO GAVE THEM THE JUTSU... … THIS CHAKRA... IT'S FAR GREATER THAN MADARA'S. … (folio) 204",
+     "shows": "Image 12 of ch 679 (folio 204) is ep 459's 05:22-06:33: the part after Kaguya's revival",
+     "lineage": "fan scan: uploader not named on the pages (Viz English volume edition, printed folios), weebcentral.com images on hot.planeptune.us through batch26/wcget.py, read 2026-12-21; the chapter identified by its printed title page; Weeb Central's Naruto scans were read and lined up in RM81 wave 2 (naruto-b); medium at most"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "listfist + narutopedia (batch 12 note)",
+     "today": "Narutopedia opens and lists 679, 680, 681 for ep 459; ListFist not read (not surveyed)"
+    }
+   ],
+   "value_after": {
+    "episode": 459,
+    "type": "canon",
+    "anchor": {
+     "episode": 459,
+     "chapter": 681,
+     "start_chapter": 679,
+     "chapters_adapted": "679 (the rest: Kaguya flings Naruto and Sasuke aside, reads Indra and Asura in them with her Byakugan, and moves everyone to the lava dimension), 680, 681 (opening: Sasuke's Susanoo fails against her, the Truth-Seeking Ball foothold, Kaguya behind them, Black Zetsu covers them and begins his account)",
+     "volume": 71,
+     "source": "manual",
+     "continue_chapter": 681,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 681 partially adapted",
+     "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Kaguya's emergence; 681 stretches through 462. listfist + narutopedia"
+    },
+    "rows": [
+     {
+      "chapter": 679,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "the rest: from Kaguya flinging Naruto and Sasuke aside (04:50) to the lava dimension; its opening to Kaguya's revival is ep 458's and is re-shown here at 01:45-02:54; its last part, so it finishes 679"
+     },
+     {
+      "chapter": 680,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; not paged through"
+     },
+     {
+      "chapter": 681,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "opening, to Black Zetsu beginning his account; finished by eps 462-463 (eps 460-461 hold only the narration frame)"
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "rearranged",
+      "basis": null,
+      "chapters": "679-681",
+      "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): ch 681 stretched across four eps"
+     }
+    ]
+   },
+   "reason_after": "679 is split eps 458 / 459 at Kaguya's revival (Narutopedia's chapter summary and the Hulu ja tracks of both episodes); ep 459 then adapts 680 whole and 681's opening.",
+   "could_not_reach": [],
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Split: ep 458 holds 679 through Kaguya's revival (15:58-20:57) and ep 459 the rest (from 04:50), after re-showing 458's close at 01:45-02:54. Both rows were wrong to say whole."
+    }
+   ],
+   "continue_facts": "Ep 459 finishes 679, adapts 680 whole and stops partway through 681 (Black Zetsu begins his account); 681 is left open.",
+   "for_sean": null,
+   "retire_why": null
+  },
+  {
+   "ask": 33,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":477,\"type\":\"canon\",\"anchor\":{\"episode\":477,\"chapter\":698,\"start_chapter\":696,\"chapters_adapted\":\"696-698\",\"volume\":72,\"source\":\"manual\",\"continue_chapter\":698,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 696, 698 partially adapted\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): final battle conclusion. listfist + narutopedia\"},\"rows\":[{\"chapter\":696,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":697,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":698,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[]}",
+   "verdict": "change",
+   "finding": "Ch 698 is split: ep 477 holds its opening, from Naruto's uppercut counter (Kurama's 'a good counter', 16:00-16:04) through Kurama giving Naruto its last chakra to the Chidori and Rasengan colliding (20:05-20:10), and ep 478 holds the rest, Naruto and Sasuke on the ground talking, the night and the morning, Sasuke's 'I lose', the arms, after re-telling the collision in a few seconds (00:01-00:08); the scan's image 8 of the chapter is already the lying-down talk ('Why do you go that far?'). Ep 477 also finishes 696 (from Sasuke channelling the beasts' chakra, 01:48) and adapts 697 whole. read-list: 696: part (closes its chapter) (a share)  <- \"696 (the rest: Sasuke channels the tailed beasts' chakra into his Susanoo, Naruto's Tailed Beast clones fused into one avatar, the exchange of attacks)\" | 697: whole  <- \"697\" | 698: part (a share)  <- \"698 (opening: Naruto's uppercut counter, Kurama's last chakra, Sasuke's black-flame Chidori against Naruto's Rasengan, the collision)\"",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=ask&query=%5B%5BConcept%3AEpisodes%20of%20Naruto%20Shippuden%5D%5D%5B%5BEpisode%20number%3A%3A%3E320%5D%5D%5B%5BEpisode%20number%3A%3A%3C480%5D%5D%7C%3FEpisode%20number%7C%3FManga%20Chapter%7Csort%3DEpisode%20number%7Climit%3D200&format=json",
+     "quote": "\"The Final Battle\" … \"Manga Chapter\":[694,695,696] … \"Naruto and Sasuke\" … \"Manga Chapter\":[696,697,698] … \"The Unison Sign\" … \"Manga Chapter\":[698,699] … \"Naruto Uzumaki!! (episode)\" … \"Manga Chapter\":[699,700]",
+     "shows": "Narutopedia lists 696 in eps 476-477, 698 in 477-478 and 699 in 478-479",
+     "lineage": "Narutopedia (naruto.fandom.com), its Semantic MediaWiki API (action=ask, the episodes' Manga Chapter property), read 2026-12-21; the same lineage as its episode and chapter pages"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=Naruto%20and%20Sasuke%205&prop=wikitext&format=json",
+     "quote": "r with an uppercut, sending Sasuke crashing into the mountain side. While [[Kurama]] speaks with Naruto",
+     "shows": "698 opens on the uppercut; the collision follows, then the two on the ground",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"Naruto and Sasuke 5\")"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=Naruto%20and%20Sasuke&prop=wikitext&format=json",
+     "quote": "Kurama fist-bumps Naruto, giving him the last of its chakra",
+     "shows": "Ep 477 runs to the last clash",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (episode page \"Naruto and Sasuke\")"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S24E19.%E7%AC%AC477%E8%A9%B1.%E3%83%8A%E3%83%AB%E3%83%88%E3%81%A8%E3%82%B5%E3%82%B9%E3%82%B1.WEB-DL.Hulu.ja.srt",
+     "quote": "01:50 分散してあったチャクラを 一つに融合してやがる | 15:40 友よ！ | 16:02 いいカウンターだったぞ！ | 17:31 ワシの残ったチャクラを ありったけ渡す | 20:10 ウワアアアー！",
+     "shows": "Ep 477: 696's rest from the channelling, 697 to Sasuke's farewell, 698's opening to the collision; 22:37 on is the preview of 478",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S24E20.%E7%AC%AC478%E8%A9%B1.%E5%92%8C%E8%A7%A3%E3%81%AE%E5%8D%B0.WEB-DL.Hulu.ja.srt",
+     "quote": "00:04 今度こそ消え去れ！→ | 03:06 死んだ…？ | 18:36 負けだ…",
+     "shows": "Ep 478 re-tells the collision, then 698's rest",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://hot.planeptune.us/manga/Naruto/0698-008.png",
+     "quote": "WHY DO YOU GO THAT FAR...? … YOU'VE NEVER ATTEMPTED TO CUT ME OFF... … I'M THE ONLY ONE WHO CAN HANDLE ALL THAT HATE!",
+     "shows": "Image 8 of ch 698 is the lying-down talk: ep 478's material; no folio printed on it",
+     "lineage": "fan scan: uploader not named on the pages (Viz English volume edition, printed folios), weebcentral.com images on hot.planeptune.us through batch26/wcget.py, read 2026-12-21; the chapter identified by its printed title page; Weeb Central's Naruto scans were read and lined up in RM81 wave 2 (naruto-b); medium at most"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "listfist + narutopedia (batch 12 note)",
+     "today": "Narutopedia opens and lists 696, 697, 698 for ep 477; ListFist not read (not surveyed)"
+    }
+   ],
+   "value_after": {
+    "episode": 477,
+    "type": "canon",
+    "anchor": {
+     "episode": 477,
+     "chapter": 698,
+     "start_chapter": 696,
+     "chapters_adapted": "696 (the rest: Sasuke channels the tailed beasts' chakra into his Susanoo, Naruto's Tailed Beast clones fused into one avatar, the exchange of attacks), 697, 698 (opening: Naruto's uppercut counter, Kurama's last chakra, Sasuke's black-flame Chidori against Naruto's Rasengan, the collision)",
+     "volume": 72,
+     "source": "manual",
+     "continue_chapter": 698,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 696, 698 partially adapted",
+     "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): final battle conclusion. listfist + narutopedia"
+    },
+    "rows": [
+     {
+      "chapter": 696,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "the rest: from Sasuke channelling the tailed beasts' chakra into his Susanoo (01:48) to the exchange of attacks; its opening is ep 476's; its last part, so it finishes 696"
+     },
+     {
+      "chapter": 697,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "the clash's aftermath through Sasuke's farewell, 'my only friend' (15:40); as stored; not paged through"
+     },
+     {
+      "chapter": 698,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "opening: the uppercut counter (16:00) through the Chidori and Rasengan colliding (20:10); the rest, before the scan's image 8, is ep 478's"
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "698 is split eps 477 / 478 at the collision (Narutopedia's chapter summary, both Hulu ja tracks, the chapter's printed pages); ep 477 also finishes 696 and adapts 697 whole.",
+   "could_not_reach": [],
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Split: ep 477 holds 698's opening to the collision (16:00-20:10) and ep 478 the rest (the talk on the ground through Sasuke's defeat), re-telling the collision at 00:01-00:08. Both rows were wrong to say whole; the pages are not given because no folio was read on the chapter's pages."
+    }
+   ],
+   "continue_facts": "Ep 477 finishes 696, adapts 697 whole and stops partway through 698 (the collision); ep 478 opens in 698, so it is left open.",
+   "for_sean": null,
+   "retire_why": null
+  },
+  {
+   "ask": 34,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":478,\"type\":\"mixed\",\"anchor\":{\"episode\":478,\"chapter\":699,\"start_chapter\":698,\"chapters_adapted\":\"698-699 (699 partial)\",\"volume\":72,\"source\":\"manual\",\"continue_chapter\":699,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 699 partially adapted\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): ends mid-699; 479 finishes ch 699 — ch 700 is never adapted by Shippuden (batch 20 wave 2, verified: Narutopedia + ja-WP 原作の第699話まで; Boruto ep 24 carries 700) — MEDIUM. listfist + narutopedia\"},\"rows\":[{\"chapter\":698,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":699,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[]}",
+   "verdict": "change",
+   "finding": "Ch 698 is split: ep 477 holds its opening to the Chidori and Rasengan colliding (20:05-20:10) and ep 478 the rest, after re-telling the collision in a few seconds (00:01-00:08): the two in a limbo-like talk (03:06-05:30), awake at night ('Why do you go that far?', the scan's image 8 of the chapter), the morning and Sasuke's 'I lose' (18:32-18:36), the ruined arms. Ch 699 opens on a wordless title page (the two lying on the statues' hands forming the Unison Sign) and its p.2-on (Sakura and Kakashi arriving, Sakura healing them) is ep 479's (01:45 on); ep 478's track carries no ch-699 line (its 22:29-23:02 block is the preview of ep 479), so its 699 can be at most that one wordless page, a glimpse, and its END is 698, not 699. read-list: 698: part (closes its chapter) (a share)  <- \"698 (the rest: Naruto and Sasuke on the ground after the collision, their talk, the night and the morning, Sasuke's 'I lose', the ruined arms)\"",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/api.php?action=ask&query=%5B%5BConcept%3AEpisodes%20of%20Naruto%20Shippuden%5D%5D%5B%5BEpisode%20number%3A%3A%3E320%5D%5D%5B%5BEpisode%20number%3A%3A%3C480%5D%5D%7C%3FEpisode%20number%7C%3FManga%20Chapter%7Csort%3DEpisode%20number%7Climit%3D200&format=json",
+     "quote": "\"The Final Battle\" … \"Manga Chapter\":[694,695,696] … \"Naruto and Sasuke\" … \"Manga Chapter\":[696,697,698] … \"The Unison Sign\" … \"Manga Chapter\":[698,699] … \"Naruto Uzumaki!! (episode)\" … \"Manga Chapter\":[699,700]",
+     "shows": "Narutopedia lists 696 in eps 476-477, 698 in 477-478 and 699 in 478-479",
+     "lineage": "Narutopedia (naruto.fandom.com), its Semantic MediaWiki API (action=ask, the episodes' Manga Chapter property), read 2026-12-21; the same lineage as its episode and chapter pages"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=Naruto%20and%20Sasuke%205&prop=wikitext&format=json",
+     "quote": "r with an uppercut, sending Sasuke crashing into the mountain side. While [[Kurama]] speaks with Naruto",
+     "shows": "698 opens on the uppercut and the clash (ep 477), then the two on the ground (ep 478)",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"Naruto and Sasuke 5\")"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=The%20Seal%20of%20Reconciliation&prop=wikitext&format=json",
+     "quote": "both lie defeated on what appears to be the statues' hands forming a seal of reconciliation. Meanwhile, [[Sakura]] and [[Kakashi]] arrive at the [[Valley of the End]]",
+     "shows": "699 opens on the statues'-hands image",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (chapter page \"The Seal of Reconciliation\")"
+    },
+    {
+     "url": "https://naruto.fandom.com/api.php?action=parse&page=The%20Unison%20Sign&prop=wikitext&format=json",
+     "quote": "Naruto and Sasuke remain there, with their dominant arms destroyed and bleeding.",
+     "shows": "Ep 478 ends on 698's last beat",
+     "lineage": "Narutopedia (naruto.fandom.com), its MediaWiki API (action=parse prop=wikitext), read 2026-12-21 (episode page \"The Unison Sign\")"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S24E20.%E7%AC%AC478%E8%A9%B1.%E5%92%8C%E8%A7%A3%E3%81%AE%E5%8D%B0.WEB-DL.Hulu.ja.srt",
+     "quote": "00:04 今度こそ消え去れ！→ | 03:06 死んだ…？ | 18:32 俺の… | 18:36 負けだ…",
+     "shows": "Ep 478: the collision re-told, then 698's rest to Sasuke's defeat",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S24E21.%E7%AC%AC479%E8%A9%B1.%E3%81%86%E3%81%9A%E3%81%BE%E3%81%8D%E3%83%8A%E3%83%AB%E3%83%88.WEB-DL.Hulu.ja.srt",
+     "quote": "01:45 いた！ | 02:33 すまなかった… | 05:54 お前の苦しみや思いが→",
+     "shows": "Ep 479 opens on 699's Sakura arrival; the lines of 478's 22:29 block are 479's 05:52-07:05, so that block is a preview",
+     "lineage": "subtitles: Hulu ja track (WEB-DL.Hulu.ja.srt), kitsunekko mirror on GitHub (Ajatt-Tools/kitsunekko-mirror, folder \"NARUTO. Shippuuden\", .kitsuinfo.json anilist_id 1735), read through api.github.com and raw.githubusercontent.com, Japanese, read 2026-12-21; not calibrated against a viewing of Sean's, so medium at most"
+    },
+    {
+     "url": "https://hot.planeptune.us/manga/Naruto/0698-008.png",
+     "quote": "WHY DO YOU GO THAT FAR...? … YOU'VE NEVER ATTEMPTED TO CUT ME OFF...",
+     "shows": "Image 8 of ch 698 is the lying-down talk: ep 478's material; no folio printed on it",
+     "lineage": "fan scan: uploader not named on the pages (Viz English volume edition, printed folios), weebcentral.com images on hot.planeptune.us through batch26/wcget.py, read 2026-12-21; the chapter identified by its printed title page; Weeb Central's Naruto scans were read and lined up in RM81 wave 2 (naruto-b); medium at most"
+    },
+    {
+     "url": "https://hot.planeptune.us/manga/Naruto/0699-001.png",
+     "quote": "Number 699: Unison Sign",
+     "shows": "Image 1 of ch 699, its title page: three wordless panels pulling back from Naruto and Sasuke lying on the statues' hands forming the Unison Sign",
+     "lineage": "fan scan: uploader not named on the pages (Viz English volume edition, printed folios), weebcentral.com images on hot.planeptune.us through batch26/wcget.py, read 2026-12-21; the chapter identified by its printed title page; Weeb Central's Naruto scans were read and lined up in RM81 wave 2 (naruto-b); medium at most"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "listfist + narutopedia (batch 12 note)",
+     "today": "Narutopedia opens and lists 698, 699 for ep 478; ListFist not read (not surveyed)"
+    }
+   ],
+   "value_after": {
+    "episode": 478,
+    "type": "mixed",
+    "anchor": {
+     "episode": 478,
+     "chapter": 698,
+     "start_chapter": 698,
+     "chapters_adapted": "698 (the rest: Naruto and Sasuke on the ground after the collision, their talk, the night and the morning, Sasuke's 'I lose', the ruined arms)",
+     "volume": 72,
+     "source": "manual",
+     "continue_chapter": 699,
+     "continue_kind": "open",
+     "continue_source": "healer",
+     "continue_note": "Ch 699 partially adapted",
+     "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): ends mid-699; 479 finishes ch 699 — ch 700 is never adapted by Shippuden (batch 20 wave 2, verified: Narutopedia + ja-WP 原作の第699話まで; Boruto ep 24 carries 700) — MEDIUM. listfist + narutopedia"
+    },
+    "rows": [
+     {
+      "chapter": 698,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "the rest: from the two on the ground after the collision (re-told at 00:01-00:08) through Sasuke's 'I lose' and the ruined arms; its opening to the collision is ep 477's; its last part, so it finishes 698"
+     },
+     {
+      "chapter": 699,
+      "extent": "partially_adapted",
+      "pages_from": 1,
+      "pages_to": 1,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "glimpse",
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "at most p.1, the wordless title page (the two on the statues' hands forming the Unison Sign): Narutopedia's field is the one source placing 699 here, and a wordless image cannot show on the track; one page, no line, no story beat; p.2 on (Sakura and Kakashi arrive) is ep 479's"
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "698 is split eps 477 / 478 at the collision, and ep 478's 699 is at most the wordless title page (a glimpse); Narutopedia, both episodes' Hulu ja tracks and ep 479's, and the printed pages.",
+   "could_not_reach": [],
+   "for_sean": "Watch the last minute of ep 478 (after 20:16, before the credits): does it show the pull-back of Naruto and Sasuke lying on the statues' hands forming the Unison Sign (ch 699 p.1)? If not, the 699 row goes; either way the END is 698.",
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Split: 698's opening to the collision is ep 477's (16:00-20:10) and its rest is ep 478's, which re-tells the collision at 00:01-00:08; both rows were wrong to say whole. The same reading moves ep 478's END from 699 to 698, since its 699 is at most a wordless title page."
+    }
+   ],
+   "continue_facts": "Ep 478 finishes 698 (the chapter's last part) and holds at most a glimpse of 699's title page; 699 is not adapted until ep 479, so nothing is left open.",
+   "retire_why": null
+  }
+ ],
+ "repairs": [
+  {
+   "episode": 322,
+   "field": "rows (and the anchor's start_chapter, chapters_adapted)",
+   "old": "no rows; anchor END 561, start_chapter null, chapters_adapted null",
+   "new": "rows: 560 whole (Narutopedia's field; not paged through); 561 partially_adapted pp.1-14 (the meteorites, the HQ, Madara's failed summons, through Nativity of a World of Trees and Dodai's 'I guess this is it for us' at the top of p.14). Anchor: start_chapter 560, chapters_adapted \"560, 561 (p.1-14: the meteorites, Madara's failed summons, through Nativity of a World of Trees)\"; END 561 unchanged",
+   "why": "Ask 19 forces it: ch 561 is split between eps 322 and 323, and ep 322 holds the larger, opening share; with no rows the walk cannot see it.",
+   "sources": [
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S16E02.%E7%AC%AC322%E8%A9%B1.%E3%81%86%E3%81%A1%E3%81%AF%E3%83%9E%E3%83%80%E3%83%A9.WEB-DL.Hulu.ja.srt",
+    "https://hot.planeptune.us/manga/Naruto/0561-012.png",
+    "https://naruto.fandom.com/api.php?action=parse&page=Madara%20Uchiha%20%28episode%29&prop=wikitext&format=json"
+   ]
+  },
+  {
+   "episode": 339,
+   "field": "rows (and the anchor's start_chapter, chapters_adapted)",
+   "old": "no rows; anchor END 590, start_chapter null, chapters_adapted null",
+   "new": "rows: 589 partially_adapted (from the five Kage against Madara's perfect Susanoo through Itachi's release and his turn back toward Sasuke; Naruto and B's thanks to Itachi is ep 340's glimpse); 590 partially_adapted p.2 to the chapter's last page (the Mizukage's 'this is the end', Madara's Susanoo fading, Itachi's memories, 'I will love you always'). Ep 339's 588 share (Narutopedia lists 588) is not read here. END 590 unchanged",
+   "why": "Ask 20 forces it: ch 590 is split p.1 (ep 340) / p.2-end (ep 339), and ep 339 holds the chapter's last part; with no rows the walk cannot see it.",
+   "sources": [
+    "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/NARUTO.%20Shippuuden/NARUTO%EF%BC%8D%E3%83%8A%E3%83%AB%E3%83%88%EF%BC%8D.%E7%96%BE%E9%A2%A8%E4%BC%9D.S16E19.%E7%AC%AC339%E8%A9%B1.%E3%81%8A%E5%89%8D%E3%82%92%E3%81%9A%E3%81%A3%E3%81%A8%E6%84%9B%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B.WEB-DL.Hulu.ja.srt",
+    "https://hot.planeptune.us/manga/Naruto/0590-002.png",
+    "https://naruto.fandom.com/api.php?action=parse&page=I%20Will%20Love%20You%20Forever&prop=wikitext&format=json"
+   ]
+  }
+ ],
+ "flags_for_sean": [
+  "The same batch-8 blanket partial{610-631} (ruling 70, A43) also sits on eps 364, 369 and 370, outside these asks: retire it there with eps 365-372, or it keeps reading whole chapters as parts.",
+  "Ep 417 (stored mixed, partial{666 closing third}) has no anchor and no rows: batch 21's anchor 666 [666] for it did not land; its row (666, closing third, 16:55-20:45) would let the walk see 666 finish.",
+  "Ep 455's stored anchor 678 [678] rests on a ten-second frame of Team 7 waiting inside the Susanoo (00:04-00:14 on its Hulu ja track), which carries no ch-678 beat that eps 451 or 458 do not; it reads as a glimpse, which would make it position-less and put its mixed type in question. Outside these asks.",
+  "Ep 373 has no rows (anchor END 633 only): it re-shows ep 372's 632 banter (02:54-03:30) and then adapts 632 and 633; its START should read 632.",
+  "Ep 340's START move (590→591) rests on weighing two short first showings as glimpses: ch 589's 'thanks, Itachi' line (03:18-03:27) and ch 590's title page p.1 (10:28-10:43, reactions only). A verifier should read those two weights; the 589 row two chapters before START may list as edge_beyond_rows.",
+  "The group graft{677-679 + Itachi Shinden novels} (ruling 48) is replaced on eps 451 and 458 by side_source{Itachi Shinden…} (and recap{677} on 451); eps 452-457 keep their own refined graft + side_source rows, not touched here.",
+  "Ep 459's rearranged{679-681} note ('ch 681 stretched across four eps') is out of date since ruling 101 narrowed it to 459/462; kept as stored, as no ask reaches it.",
+  "Ep 478's ch-699 share is not settled by words: its Hulu ja track carries no ch-699 line (its 22:29-23:02 block is the preview of ep 479, whose 05:52-07:05 has the same lines), and Narutopedia's field alone lists 699 there; see ask 34.",
+  "Every verdict here is medium: the subtitle track is a fan site's copy of a Hulu track not yet calibrated against your viewing, the pages are a fan scan, and Narutopedia is the one source that states chapters (en-WP's later summaries share its wording)."
+ ]
+}

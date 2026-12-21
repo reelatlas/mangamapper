@@ -1,0 +1,1189 @@
+{
+  "series_id": "fist-of-the-north-star",
+  "asks_answered": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "summary": "Eight positions: 3 kept (eps 22, 113, 114: the rows stand and the rule's continue, not the hand value, is what the sources support), 4 changed (ep 54: chs 78 and 79 are parts; ep 87: it holds both of Shuren's chapters, START 111; ep 140: ch 189 is a part; ep 144: END 195, ch 195 a part and the closing bed scene ch 195's p.16), 1 not settled (ep 86: its only manga content is a glimpse of ch 111's opening, which makes it filler under T28 against ruling 8). The strongest finding is ep 144 on the pages: ep 145 adapts ch 195's aura-to-Shachi's-strike pages, so ep 144's END is 195 and the rule's point 195, not the 196 call 7 expected from the assumed rows.",
+  "rulings": [
+    {
+      "ask": 1,
+      "rule": "position",
+      "map": "positions (wave 3)",
+      "value_stored": "{\"episode\":22,\"type\":\"mixed\",\"anchor\":{\"episode\":22,\"chapter\":10,\"start_chapter\":6,\"chapters_adapted\":\"6, 8-10 (ch 7 = Mr. Heart, already animated in ep 4)\",\"volume\":2,\"source\":\"manual\",\"continue_chapter\":21,\"continue_kind\":\"walk\",\"continue_source\":\"manual\",\"continue_note\":\"CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 21 — ch 11-20 already adapted (eps 6-8, 11-12); the anime skips ahead: ep 23 opens at ch 26 | was 26 [parity]: research-tier batch 20 wave 3 (2026-08-27, narrow follow-ups; verified R24, Sean ruled): With Shin's death the anime has now covered ch 1-25 (out of order: ch 11-16 in eps 6-8, ch 17-25 in eps 11-13) — read on at ch 26, which ep 23 opens (C2) | C5 (Sean 2026-09-04, back-jump exit): chs 11-25 already adapted by earlier episodes (eps 6-13) — not a skip.\",\"note\":\"research-tier batch 20 wave 3 (2026-08-27, narrow follow-ups; verified R24, Sean ruled): The finale finally plays the Southern Cross showdown: the year-later reunion (ch 6), the fight, the Yuria doll and Shin's fall (ch 8-10) — END 10 is certain, START 6 is the reunion beat restaged in the ruined palace (A4/A12; see the rearranged annotation) [medium] <scripts/ingest/research/batch20/out/fist-of-the-north-star.json ; scripts/ingest/research/batch20/verify/fist-of-the-north-star.md>\"},\"rows\":[{\"chapter\":6,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":8,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":9,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":10,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"rearranged\",\"basis\":null,\"chapters\":\"6, 8-10\",\"note\":\"research-tier batch 20 wave 3 (2026-08-27, narrow follow-ups; verified R24, Sean ruled): The Shin showdown is held back 17 episodes: ch 6 and 8-10 are animated only in the Part 1 finale, after 10 filler episodes built out of KING's anime-original army.\"}]}",
+      "verdict": "keep",
+      "finding": "Ep 22 plays the Southern Cross showdown whole: Ken reaches Shin and the unresponsive Yuria (ch 6, restaged in the burnt palace), the fight, the doll and Shin's fall (ch 8-10); Mr. Heart (ch 7) is rightly absent, killed in ep 4 (hokutosite: 「原作ではシンの前にハートが登場するが、アニメでは既に死んでいるためなし」; RQ87: 'the battle between Kenshiro and Shin happens right after Heart is defeated in the manga'). Chs 11-25 were finished by eps 6-8 and 11-13 as their stored rows stand (ep 12 holds 21-22 whole, ep 13 closes 25), and ep 23's track opens on the Fang Clan raid of ch 26's arc, so the rule's 26 is what the sources support and the hand value 21 points at chapters ep 12 already showed. The rows stand as stored (ch 6 whole as stored, not paged through).",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Hokuto%20no%20Ken/%E5%8C%97%E6%96%97%E3%81%AE%E6%8B%B3.S01E22.%E7%AC%AC22%E8%A9%B1.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "ユリアは もう お前のことなど忘れたとさ",
+          "shows": "09:41, with 14:46 「死に顔までも 美しい」 and 15:49 「北斗十字斬(じゅうじざん)！」, the episode's own words: Shin shows Ken the unresponsive Yuria, the doll is struck, the Hokuto Juji Zan ends the fight (ch 6, 8-10's events)",
+          "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), the kitsunekko mirror on GitHub (raw.githubusercontent.com, its folder matched on anilist_id 967), ja, read 2026-12-21; official captions, not yet calibrated against a viewing of Sean's, so a list resting on it alone is capped at medium"
+        },
+        {
+          "url": "https://hokutosite.sakura.ne.jp/sakuhin/gensaku/hokuto/022.html",
+          "quote": "原作ではシンの前にハートが登場するが、アニメでは既に死んでいるためなし",
+          "shows": "Heart's chapter (7), which the manga sets before Shin, is not in this episode; the page's synopsis runs from the reunion to Shin's leap",
+          "lineage": "hokutosite (a Japanese fan site's episode-by-episode manga comparison), its robots file read first (404), the page by a plain fetch, Shift-JIS converted, read 2026-12-21"
+        },
+        {
+          "url": "https://rq87.flyingomelette.com/HNK/1/22/a.html",
+          "quote": "As noted back in episode 4, the battle between Kenshiro and Shin happens right after Heart is defeated in the manga.",
+          "shows": "the same fact from a second editorship; its synopsis ends on Shin jumping from his fortress and his grave",
+          "lineage": "RQ87 (rq87.flyingomelette.com, an English fan site's episode guide with a Manga Differences list), its robots file read first (open, crawl-delay 10), the page by a plain fetch, read 2026-12-21; another editorship than hokutosite"
+        },
+        {
+          "url": "https://hokuto.fandom.com/api.php?action=parse&page=HnK_Chapter_7&prop=wikitext&format=json",
+          "quote": "*[[Heart]] {{Death}}",
+          "shows": "ch 7 is Heart's death chapter (animated in ep 4), so ch 7 is the only chapter of 6-10 not in ep 22",
+          "lineage": "hokuto.fandom (the chapter page's cast in order of appearance and page count), read through the MediaWiki API by scripts/ingest/lib/request.ts, 2026-12-21"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Hokuto%20no%20Ken/%E5%8C%97%E6%96%97%E3%81%AE%E6%8B%B3.S02E01.%E7%AC%AC23%E8%A9%B1.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "これだけたくさんの食料を 持って帰りゃあ―",
+          "shows": "03:40, then 04:07 「牙一族(きばいちぞく)だ」: ep 23 opens on the Fang Clan raid, the Mamiya-village arc that starts at ch 26 (ep 23's stored START)",
+          "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), the kitsunekko mirror on GitHub (raw.githubusercontent.com, its folder matched on anilist_id 967), ja, read 2026-12-21; official captions, not yet calibrated against a viewing of Sean's, so a list resting on it alone is capped at medium"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "scripts/ingest/research/batch20/out/fist-of-the-north-star.json",
+          "today": "not a page (a repo file)"
+        },
+        {
+          "cite": "scripts/ingest/research/batch20/verify/fist-of-the-north-star.md",
+          "today": "not a page (a repo file)"
+        }
+      ],
+      "value_after": {
+        "episode": 22,
+        "type": "mixed",
+        "anchor": {
+          "episode": 22,
+          "chapter": 10,
+          "start_chapter": 6,
+          "chapters_adapted": "6, 8-10 (ch 7 = Mr. Heart, already animated in ep 4)",
+          "volume": 2,
+          "source": "manual",
+          "continue_chapter": 21,
+          "continue_kind": "walk",
+          "continue_source": "manual",
+          "continue_note": "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 21 — ch 11-20 already adapted (eps 6-8, 11-12); the anime skips ahead: ep 23 opens at ch 26 | was 26 [parity]: research-tier batch 20 wave 3 (2026-08-27, narrow follow-ups; verified R24, Sean ruled): With Shin's death the anime has now covered ch 1-25 (out of order: ch 11-16 in eps 6-8, ch 17-25 in eps 11-13) — read on at ch 26, which ep 23 opens (C2) | C5 (Sean 2026-09-04, back-jump exit): chs 11-25 already adapted by earlier episodes (eps 6-13) — not a skip.",
+          "note": "research-tier batch 20 wave 3 (2026-08-27, narrow follow-ups; verified R24, Sean ruled): The finale finally plays the Southern Cross showdown: the year-later reunion (ch 6), the fight, the Yuria doll and Shin's fall (ch 8-10) — END 10 is certain, START 6 is the reunion beat restaged in the ruined palace (A4/A12; see the rearranged annotation) [medium] <scripts/ingest/research/batch20/out/fist-of-the-north-star.json ; scripts/ingest/research/batch20/verify/fist-of-the-north-star.md>"
+        },
+        "rows": [
+          {
+            "chapter": 6,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          },
+          {
+            "chapter": 8,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          },
+          {
+            "chapter": 9,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          },
+          {
+            "chapter": 10,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          }
+        ],
+        "annotations": [
+          {
+            "kind": "rearranged",
+            "basis": null,
+            "chapters": "6, 8-10",
+            "note": "research-tier batch 20 wave 3 (2026-08-27, narrow follow-ups; verified R24, Sean ruled): The Shin showdown is held back 17 episodes: ch 6 and 8-10 are animated only in the Part 1 finale, after 10 filler episodes built out of KING's anime-original army."
+          }
+        ]
+      },
+      "reason_after": "Ep 22 adapts chs 6 and 8-10 (the Southern Cross showdown; ch 7 is ep 4's): the Netflix Japanese track, hokutosite's and RQ87's manga comparisons for ep 22, hokuto.fandom's chapter casts. Its continue is the rule's: chs 11-25 are finished by eps 6-8 and 11-13.",
+      "could_not_reach": [],
+      "answers": [
+        {
+          "question": 1,
+          "answer": "The rule's 26. Ep 22 ends on Shin's fall, ch 10, and every chapter from 11 to 25 is finished by eps 6-8 and 11-13 as their rows stand; the hand note's own premise ('ch 11-20 already adapted … open the book at ch 21') misses ep 12's chs 21-22 and ep 13's 23-25, and its older parity text already read 26. No stored row of ep 22 is wrong."
+        }
+      ],
+      "continue_facts": "The last chapter ep 22 adapts in order is 10 (Shin's leap from his tower), which it finishes; chs 11-25 were finished earlier (eps 6-8, 11-13), so it leaves nothing open between 10 and 26."
+    },
+    {
+      "ask": 2,
+      "rule": "position",
+      "map": "positions (wave 3)",
+      "value_stored": "{\"episode\":54,\"type\":\"mixed\",\"anchor\":{\"episode\":54,\"chapter\":79,\"start_chapter\":78,\"chapters_adapted\":\"78 (Komaku's report to Yuda) - 79 (Toki's Shinreidai and Rei's white-haired revival)\",\"volume\":9,\"source\":\"manual\",\"continue_chapter\":79,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 79 partially adapted\",\"note\":\" [https://hokuto.fandom.com/wiki/Komaku ; https://hokuto.fandom.com/wiki/HnK_Chapter_79] batch 20 wave 6 (2026-08-28; verified R24, Sean ruled)\"},\"rows\":[{\"chapter\":78,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"Komaku's report to Yuda\"},{\"chapter\":79,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"Toki's Shinreidai and Rei's white-haired revival\"}],\"annotations\":[{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"78-79\",\"note\":\"Half the episode is the manga's Shinreidai sequence (Toki's offer, the poison as the alternative, Rei's agony and white-haired revival) and Komaku's report to Yuda; the other half — Nova's jeep, Komaku's raid on the village, Gogyan and Shikaba, Mamiya learning of the death star from Rei instead of Yuda — is anime-original. [batch 20 wave 6 (2026-08-28; verified R24, Sean ruled)]\"}]}",
+      "verdict": "change",
+      "finding": "Both chapters are parts in ep 54, so the annotation is right and the rows are wrong. From ch 78 the episode holds only Komaku's report to Yuda, restaged with other content (hokutosite: 「コマクがユダに報告するシーン（内容は異なる）と、レイが心霊台で白髪になるシーン以外は全てアニメオリジナル」); from ch 79 the Shinreidai and Rei's white-haired revival, but not Yuda's entry into the village and the seizure of Mamiya, which the manga runs during the Shinreidai (RQ87: 'In the manga, Yuda has entered the village and captures Mamiya whilst Toki strikes Rei's pressure point'; hokuto.fandom's ch 79 cast carries Yuda) and which ep 55 opens on. read-list: 78: part (a share) <- \"78 (a part: Komaku's report to Yuda)\" | 79: part (a share) <- \"79 (a part: Toki's Shinreidai and Rei's white-haired revival)\".",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://hokutosite.sakura.ne.jp/sakuhin/gensaku/hokuto/054.html",
+          "quote": "マクがユダに報告するシーン（内容は異なる）と、レイが心霊台で白髪になるシーン以外は全てアニメオリジナル",
+          "shows": "ep 54's only manga material is Komaku's report (content changed) and the Shinreidai/white hair (the page's own text begins the line with a dropped コ)",
+          "lineage": "hokutosite (a Japanese fan site's episode-by-episode manga comparison), its robots file read first (404), the page by a plain fetch, Shift-JIS converted, read 2026-12-21"
+        },
+        {
+          "url": "https://hokutosite.sakura.ne.jp/sakuhin/gensaku/hokuto/054.html",
+          "quote": "・原作ではレイが心霊台を突かれているときにユダがやってくるが、アニメではコマクの部隊だけでユダは来ず。",
+          "shows": "the manga's Yuda arrival during the Shinreidai is not in ep 54",
+          "lineage": "hokutosite (a Japanese fan site's episode-by-episode manga comparison), its robots file read first (404), the page by a plain fetch, Shift-JIS converted, read 2026-12-21"
+        },
+        {
+          "url": "https://rq87.flyingomelette.com/HNK/1/54/a.html",
+          "quote": "In the manga, Yuda has entered the village and captures Mamiya whilst Toki strikes Rei's pressure point. For the anime, Yuda's men have not entered the village yet when Toki strikes it.",
+          "shows": "the Shinreidai chapter's Yuda pages are not in ep 54 (a second editorship); 'In the manga, Yuda finds out from Komaku that Mamiya can see the star of death' sizes ch 78's report as the one scene shared, its content changed",
+          "lineage": "RQ87 (rq87.flyingomelette.com, an English fan site's episode guide with a Manga Differences list), its robots file read first (open, crawl-delay 10), the page by a plain fetch, read 2026-12-21; another editorship than hokutosite"
+        },
+        {
+          "url": "https://rq87.flyingomelette.com/HNK/1/55/a.html",
+          "quote": "Yuda and most of his gang enter the village and capture Mamiya.",
+          "shows": "ep 55's synopsis opens on the seizure the manga plays during the Shinreidai",
+          "lineage": "RQ87 (rq87.flyingomelette.com, an English fan site's episode guide with a Manga Differences list), its robots file read first (open, crawl-delay 10), the page by a plain fetch, read 2026-12-21; another editorship than hokutosite"
+        },
+        {
+          "url": "https://hokuto.fandom.com/api.php?action=parse&page=HnK_Chapter_79&prop=wikitext&format=json",
+          "quote": "*[[Yuda]]",
+          "shows": "ch 79 carries Yuda (cast: Rei, Mamiya, Yuda, Kenshiro, Lin, Toki, Airi, Bat), so its pages are not only the Shinreidai",
+          "lineage": "hokuto.fandom (the chapter page's cast in order of appearance and page count), read through the MediaWiki API by scripts/ingest/lib/request.ts, 2026-12-21"
+        },
+        {
+          "url": "https://hokuto.fandom.com/api.php?action=parse&page=HnK_Chapter_78&prop=wikitext&format=json",
+          "quote": "*[[Komaku]] {{1st}}",
+          "shows": "ch 78 holds Dagar's death (ep 53's graft) and Komaku's first appearance beside more",
+          "lineage": "hokuto.fandom (the chapter page's cast in order of appearance and page count), read through the MediaWiki API by scripts/ingest/lib/request.ts, 2026-12-21"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Hokuto%20no%20Ken/%E5%8C%97%E6%96%97%E3%81%AE%E6%8B%B3.S02E32.%E7%AC%AC54%E8%A9%B1.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "はい 村へ戻ったようで",
+          "shows": "05:41 (Komaku's report), with 11:18 「秘孔 心霊台(しんれいだい)」 and 19:43 「レイの髪の毛が 真っ白だ」, the episode's own words: the report scene (its content: Ken and Rei are back), the Shinreidai, Rei's white hair; Yuda stays in his fortress",
+          "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), the kitsunekko mirror on GitHub (raw.githubusercontent.com, its folder matched on anilist_id 967), ja, read 2026-12-21; official captions, not yet calibrated against a viewing of Sean's, so a list resting on it alone is capped at medium"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "https://hokuto.fandom.com/wiki/Komaku",
+          "today": "not read: a fandom live page (the record allows api.php only); its chapter pages were read through the API instead"
+        },
+        {
+          "cite": "https://hokuto.fandom.com/wiki/HnK_Chapter_79",
+          "today": "read as https://hokuto.fandom.com/api.php?action=parse&page=HnK_Chapter_79: opens and shows the cast with Yuda, no summary"
+        }
+      ],
+      "value_after": {
+        "episode": 54,
+        "type": "mixed",
+        "anchor": {
+          "episode": 54,
+          "chapter": 79,
+          "start_chapter": 78,
+          "chapters_adapted": "78 (a part: Komaku's report to Yuda), 79 (a part: Toki's Shinreidai and Rei's white-haired revival)",
+          "volume": 9,
+          "source": "manual",
+          "continue_chapter": 79,
+          "continue_kind": "open",
+          "continue_source": "healer",
+          "continue_note": "Ch 79 partially adapted",
+          "note": " [https://hokuto.fandom.com/wiki/Komaku ; https://hokuto.fandom.com/wiki/HnK_Chapter_79] batch 20 wave 6 (2026-08-28; verified R24, Sean ruled)"
+        },
+        "rows": [
+          {
+            "chapter": 78,
+            "extent": "partially_adapted",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": "main_story",
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "Komaku's report to Yuda, about a minute (05:09-06:04 of the Netflix track): Yuda at his mirror, Komaku reports, Yuda orders Mamiya taken. Restaged with other content: in the manga Komaku reports that Mamiya can see the death omen star and Yuda goes to the village himself (hokutosite 「内容は異なる」; RQ87). A short first showing that sets up the episode's raid, so it carries the story: main_story. Ch 78's Dagar/Yuda scene was ep 53's graft; its other pages are placed by no source I read."
+          },
+          {
+            "chapter": 79,
+            "extent": "partially_adapted",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "Toki strikes the Shinreidai (11:18 「秘孔 心霊台」), Rei's agony and his white-haired return (19:43 「レイの髪の毛が 真っ白だ」). Not here: Yuda entering the village and seizing Mamiya, which the manga runs during the Shinreidai (RQ87 54, hokutosite 54); ep 55 opens on it."
+          }
+        ],
+        "annotations": [
+          {
+            "kind": "partial",
+            "basis": null,
+            "chapters": "78-79",
+            "note": "Half the episode is the manga's Shinreidai sequence (Toki's offer, the poison as the alternative, Rei's agony and white-haired revival) and Komaku's report to Yuda; the other half — Nova's jeep, Komaku's raid on the village, Gogyan and Shikaba, Mamiya learning of the death star from Rei instead of Yuda — is anime-original. [batch 20 wave 6 (2026-08-28; verified R24, Sean ruled)]"
+          }
+        ]
+      },
+      "reason_after": "Ep 54 holds a part of ch 78 (Komaku's report, restaged) and a part of ch 79 (the Shinreidai and Rei's white hair; Yuda's raid is ep 55's): hokutosite's and RQ87's comparisons for eps 54-55, the Netflix track, hokuto.fandom's casts.",
+      "could_not_reach": [],
+      "answers": [
+        {
+          "question": 1,
+          "answer": "A part. Ep 54 holds only Komaku's report to Yuda from ch 78, about a minute, restaged with other content (the manga's report is that Mamiya sees the death omen star); ch 78's Dagar scene was ep 53's graft. The row is put right (whole to partially_adapted, main_story with its reason); the partial annotation stands. No source I read gives page numbers."
+        },
+        {
+          "question": 2,
+          "answer": "A part. Ep 54 holds ch 79's Shinreidai and Rei's white-haired revival, not Yuda's entry and the seizure of Mamiya that the manga runs during the Shinreidai (RQ87 54, hokutosite 54); ep 55 opens on that seizure. The row is put right (whole to partially_adapted); the annotation stands."
+        }
+      ],
+      "continue_facts": "The last chapter ep 54 adapts in order is 79, which it leaves open: Yuda's arrival and the capture of Mamiya, in ch 79 by the fandom cast and both comparison sites, open ep 55; ch 78 is left open too (its Dagar scene was ep 53's graft, its other pages unplaced)."
+    },
+    {
+      "ask": 3,
+      "rule": "position",
+      "map": "positions (wave 3)",
+      "value_stored": "{\"episode\":86,\"type\":\"mixed\",\"anchor\":{\"episode\":86,\"chapter\":111,\"start_chapter\":111,\"chapters_adapted\":\"111\",\"volume\":13,\"source\":\"manual\",\"continue_chapter\":111,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 111 partially adapted\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 111 'The Light that Summons Hokuto!' - Shuren vowing revenge for Huey and burning his own castle. Shuren is Manga (ch. 111-112) / Anime (ep. 86-87). The Morgan half of the episode is anime-original (Morgan: Anime (ep. 86) only). [medium] <https://hokuto.fandom.com/api.php?action=parse&page=Shuren&prop=wikitext&format=json ; https://hokuto.fandom.com/api.php?action=parse&page=Morgan&prop=wikitext&format=json ; https://en.wikipedia.org/wiki/List_of_Fist_of_the_North_Star_episodes>\"},\"rows\":[{\"chapter\":111,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"111-112\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Shuren's entire manga presence is two chapters (111-112); the anime gives him two episodes and fills ep 86's other half with the anime-original Morgan, chief of Ken-Oh's vanguard.\"}]}",
+      "verdict": "could_not_settle",
+      "finding": "Ch 111 is not whole in ep 86: the episode's one manga beat is ch 111's title page, Raoh naming the Five Chariot Stars and wondering which moves next (the scan's first image 'THE FIVE CHARIOT STARS ARE WIND, CLOUD, FLAME, MOUNTAIN, AND OCEAN.' and the right page of its second, 'WILL IT BE THE MOUNTAIN OR THE FLAME THAT RISES NEXT?' = the track's 05:08-05:14 「五車の星とはすなわち 風 雲 炎 山 海」「次に動くは山か炎か」), about 25 seconds that carry no story event: a glimpse. Everything else, Shuren's sortie and burning castle included, is anime-original on two editorships (RQ87 86: 'This episode is filler, and was not in the manga.'; hokutosite 86: 「拳王が、「次に動くは・・・」と考えるシーン以外全てオリジナル」), and Shuren's manga debut is his self-introduction to Raoh, which ep 87 plays (RQ87 87). A glimpse earns neither type nor anchor (T28), so the position the pages describe is filler + graft{111} with no anchor, which contradicts ruling 8 (T6, 2026-08-25: ep 86 mixed); that call is Sean's, so the position is not settled here.",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://weebcentral.com/chapters/01J76XZ6HRPZFTAPQGNZ14D2BW",
+          "quote": "WILL IT BE THE MOUNTAIN OR THE FLAME THAT RISES NEXT?",
+          "shows": "ch 111's opening pages under its title ('CHAPTER 111: THE LIGHT THAT SUMMONS HOKUTO!'): Raoh on Kokuoh naming the Five Chariot Stars ('THE FIVE CHARIOT STARS ARE WIND, CLOUD, FLAME, MOUNTAIN, AND OCEAN.') and asking which rises next, the beat ep 86 shows; the spread's left page (Fudo carrying Bat) is ep 87's",
+          "lineage": "fan scan: the English release Weeb Central serves (official.lowee.us, image 1 and 2 (the second a two-page spread)), weebcentral.com through batch26/wcget.py, read 2026-12-21; chapter matched by its printed title page and the volume folios (image N = story page N, fixed by folios 120 = ch 194 image 17 and 126 = ch 195 image 4)"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Hokuto%20no%20Ken/%E5%8C%97%E6%96%97%E3%81%AE%E6%8B%B3.S04E04.%E7%AC%AC86%E8%A9%B1.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "次に動くは山か炎か",
+          "shows": "05:14 (with 05:08 「五車の星とはすなわち 風 雲 炎 山 海」): the same beat, the episode's only manga line; Shuren's sortie (02:34-04:22) and the Morgan story (05:49 to the end) surround it",
+          "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), the kitsunekko mirror on GitHub (raw.githubusercontent.com, its folder matched on anilist_id 967), ja, read 2026-12-21; official captions, not yet calibrated against a viewing of Sean's, so a list resting on it alone is capped at medium"
+        },
+        {
+          "url": "https://rq87.flyingomelette.com/HNK/1/86/a.html",
+          "quote": "This episode is filler, and was not in the manga.",
+          "shows": "ep 86's Shuren scenes and the Morgan story are not in the manga",
+          "lineage": "RQ87 (rq87.flyingomelette.com, an English fan site's episode guide with a Manga Differences list), its robots file read first (open, crawl-delay 10), the page by a plain fetch, read 2026-12-21; another editorship than hokutosite"
+        },
+        {
+          "url": "https://hokutosite.sakura.ne.jp/sakuhin/gensaku/hokuto/086.html",
+          "quote": "・拳王が、「次に動くは・・・」と考えるシーン以外全てオリジナル",
+          "shows": "the one manga scene is Raoh's musing; all else original (a second editorship)",
+          "lineage": "hokutosite (a Japanese fan site's episode-by-episode manga comparison), its robots file read first (404), the page by a plain fetch, Shift-JIS converted, read 2026-12-21"
+        },
+        {
+          "url": "https://rq87.flyingomelette.com/HNK/1/87/a.html",
+          "quote": "Shuren makes his debut when introducing himself to Raoh in the manga. In the anime, they had a filler episode with a new debut scene for him (see the previous episode).",
+          "shows": "ch 111's Shuren pages are ep 87's; ep 86's Shuren scenes are the anime's own",
+          "lineage": "RQ87 (rq87.flyingomelette.com, an English fan site's episode guide with a Manga Differences list), its robots file read first (open, crawl-delay 10), the page by a plain fetch, read 2026-12-21; another editorship than hokutosite"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "https://hokuto.fandom.com/api.php?action=parse&page=Shuren&prop=wikitext&format=json",
+          "today": "not read again (the chapter pages 110-113 were read through the API: ch 111 carries Shuren {{1st}} after Raoh, Kenshiro, Lin, Fudoh, Bat)"
+        },
+        {
+          "cite": "https://hokuto.fandom.com/api.php?action=parse&page=Morgan&prop=wikitext&format=json",
+          "today": "not read again"
+        },
+        {
+          "cite": "https://en.wikipedia.org/wiki/List_of_Fist_of_the_North_Star_episodes",
+          "today": "not read this wave"
+        }
+      ],
+      "value_after": null,
+      "reason_after": "Ep 86's only manga content is ch 111's opening page (Raoh's Five Chariot Stars musing), a glimpse: the scan's opening images, the Netflix track, RQ87 86-87 and hokutosite 86.",
+      "could_not_reach": [],
+      "answers": [
+        {
+          "question": 1,
+          "answer": "A part, and only a glimpse: ch 111's opening (Raoh's Five Chariot Stars musing, about 25 seconds, no story event). The row is wrong (whole), and so is the partial annotation's premise that the Shuren half of ep 86 is ch 111 ('fills ep 86's other half with the anime-original Morgan'): RQ87 and hokutosite put ep 86's Shuren scenes outside the manga, and ep 87 plays ch 111 from Raoh's march on. The rows as the pages show them: 111 partially_adapted, its opening (no folio read, so no page numbers), glimpse, in_order. With no story row the episode has no START or END, so the anchor goes, and the type follows T28 (filler + graft{111 (the opening)}), which is ruling 8's to change."
+        }
+      ],
+      "continue_facts": "Ep 86 adapts no chapter as a story row: its one manga beat, ch 111's opening, is a glimpse, which neither opens nor finishes a chapter; ch 111 is adapted by ep 87.",
+      "for_sean": "Ruling 8 (T6, 2026-08-25) types ep 86 mixed; the scan, the track, RQ87 ('This episode is filler, and was not in the manga') and hokutosite (all original but Raoh's musing) show its only manga content is a glimpse of ch 111's opening. Under T28 that is filler + graft{111 (the opening)} with no anchor; on your word the position becomes: type filler, anchor removed, rows [111 partially_adapted (its opening), glimpse, in_order], partial{111-112} retired from ep 86, graft{111 (the opening): Raoh's Five Chariot Stars musing, ch 111 is adapted by ep 87} added."
+    },
+    {
+      "ask": 4,
+      "rule": "position",
+      "map": "positions (wave 3)",
+      "value_stored": "{\"episode\":87,\"type\":\"canon\",\"anchor\":{\"episode\":87,\"chapter\":112,\"start_chapter\":112,\"chapters_adapted\":\"112\",\"volume\":13,\"source\":\"manual\",\"continue_chapter\":112,\"continue_kind\":\"open\",\"continue_source\":\"healer\",\"continue_note\":\"Ch 112 partially adapted\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 112 'The Flames of Devotion!' - Shuren's self-immolating last strike and death (his manga range ends at 112, anime at ep 87). Ep 87 also brings Fudo on screen, whose Anime range starts at ep 87 against a ch 110 manga debut. [high] <https://hokuto.fandom.com/api.php?action=parse&page=Shuren&prop=wikitext&format=json ; https://en.wikipedia.org/wiki/List_of_Fist_of_the_North_Star_chapters ; https://en.wikipedia.org/wiki/List_of_Fist_of_the_North_Star_episodes>\"},\"rows\":[{\"chapter\":112,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"111-112\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Shuren's entire manga presence is two chapters (111-112); the anime gives him two episodes and fills ep 86's other half with the anime-original Morgan, chief of Ken-Oh's vanguard.\"}]}",
+      "verdict": "change",
+      "finding": "Ep 87 holds both of Shuren's chapters, not ch 112 alone: its track runs Raoh's march, Shuren's self-introduction to Raoh (06:06 「炎のシュレン！」, his manga debut per RQ87 87, which is ch 111 by hokuto.fandom's cast 'Shuren {{1st}}'), 'the mountain has gone to Kenshiro' (06:46), then Shuren's death (20:13-21:06), ch 112, and it closes on ch 111's early town page (Fudo carrying Bat, 21:38-21:50; the scan's second image). Ch 111's only pages outside it are its opening (Raoh's musing), ep 86's glimpse, so ch 111 counts whole here; the START moves 112 to 111 and the partial{111-112} annotation, whose premise is that ep 86 holds ch 111's Shuren half, is retired from this row. Ch 110's Fudo-rescue scene airs here for the first time, out of place (a moved scene, no edge). read-list: 111: whole <- \"111-112\" | 112: whole <- \"111-112\".",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Hokuto%20no%20Ken/%E5%8C%97%E6%96%97%E3%81%AE%E6%8B%B3.S04E05.%E7%AC%AC87%E8%A9%B1.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "炎のシュレン！",
+          "shows": "06:06: Shuren introduces himself to Raoh (ch 111), then 06:46 「山はケンシロウに向かった」 and Fudo's rescue (07:15-14:12)",
+          "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), the kitsunekko mirror on GitHub (raw.githubusercontent.com, its folder matched on anilist_id 967), ja, read 2026-12-21; official captions, not yet calibrated against a viewing of Sean's, so a list resting on it alone is capped at medium"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Hokuto%20no%20Ken/%E5%8C%97%E6%96%97%E3%81%AE%E6%8B%B3.S04E05.%E7%AC%AC87%E8%A9%B1.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "炎が燃え尽きました",
+          "shows": "21:06: Shuren's death closes (ch 112); Fudo then lifts Bat (21:38-21:50), ch 111's early town page played last",
+          "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), the kitsunekko mirror on GitHub (raw.githubusercontent.com, its folder matched on anilist_id 967), ja, read 2026-12-21; official captions, not yet calibrated against a viewing of Sean's, so a list resting on it alone is capped at medium"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Hokuto%20no%20Ken/%E5%8C%97%E6%96%97%E3%81%AE%E6%8B%B3.S04E05.%E7%AC%AC87%E8%A9%B1.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "いいんだよ 俺は子供じゃねえんだからさ",
+          "shows": "21:45: Bat protests being carried, the line of ch 111's town page ('PUT ME DOWN! I AIN'T A KID NO MORE!')",
+          "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), the kitsunekko mirror on GitHub (raw.githubusercontent.com, its folder matched on anilist_id 967), ja, read 2026-12-21; official captions, not yet calibrated against a viewing of Sean's, so a list resting on it alone is capped at medium"
+        },
+        {
+          "url": "https://weebcentral.com/chapters/01J76XZ6HRPZFTAPQGNZ14D2BW",
+          "quote": "H-HEY! PUT ME DOWN! I AIN'T A KID NO MORE!",
+          "shows": "the spread's left page: Ken's group in a town with Fudo carrying Bat, ch 111's early pages; its right page is Raoh's 'WILL IT BE THE MOUNTAIN OR THE FLAME THAT RISES NEXT?'",
+          "lineage": "fan scan: the English release Weeb Central serves (official.lowee.us, image 2 (a two-page spread)), weebcentral.com through batch26/wcget.py, read 2026-12-21; chapter matched by its printed title page and the volume folios (image N = story page N, fixed by folios 120 = ch 194 image 17 and 126 = ch 195 image 4)"
+        },
+        {
+          "url": "https://rq87.flyingomelette.com/HNK/1/87/a.html",
+          "quote": "Shuren makes his debut when introducing himself to Raoh in the manga.",
+          "shows": "the debut chapter (111) is played in ep 87",
+          "lineage": "RQ87 (rq87.flyingomelette.com, an English fan site's episode guide with a Manga Differences list), its robots file read first (open, crawl-delay 10), the page by a plain fetch, read 2026-12-21; another editorship than hokutosite"
+        },
+        {
+          "url": "https://rq87.flyingomelette.com/HNK/1/87/a.html",
+          "quote": "After the Ryuga arc ends in the manga, the next chapter starts with the scene where Fudou is under attack by punks. Kenshiro saves him, unaware that Huey has seen it all.",
+          "shows": "the Fudo rescue in ep 87 is ch 110's opening, moved",
+          "lineage": "RQ87 (rq87.flyingomelette.com, an English fan site's episode guide with a Manga Differences list), its robots file read first (open, crawl-delay 10), the page by a plain fetch, read 2026-12-21; another editorship than hokutosite"
+        },
+        {
+          "url": "https://hokutosite.sakura.ne.jp/sakuhin/gensaku/hokuto/087.html",
+          "quote": "・拳王部隊がフドウを見つけてイジめるまでの過程のシーン追加",
+          "shows": "the Fudo scene is the manga's, with an added lead-up (a second editorship)",
+          "lineage": "hokutosite (a Japanese fan site's episode-by-episode manga comparison), its robots file read first (404), the page by a plain fetch, Shift-JIS converted, read 2026-12-21"
+        },
+        {
+          "url": "https://hokuto.fandom.com/api.php?action=parse&page=HnK_Chapter_111&prop=wikitext&format=json",
+          "quote": "*[[Shuren]] {{1st}}",
+          "shows": "Shuren's first appearance is ch 111 (after Raoh, Kokuoh, Kenshiro, Lin, Fudoh, Bat in its cast)",
+          "lineage": "hokuto.fandom (the chapter page's cast in order of appearance and page count), read through the MediaWiki API by scripts/ingest/lib/request.ts, 2026-12-21"
+        },
+        {
+          "url": "https://hokuto.fandom.com/api.php?action=parse&page=HnK_Chapter_112&prop=wikitext&format=json",
+          "quote": "*[[Shuren]] {{Death}}",
+          "shows": "Shuren dies in ch 112; its cast closes on Fudoh, Kenshiro, Lin, Bat",
+          "lineage": "hokuto.fandom (the chapter page's cast in order of appearance and page count), read through the MediaWiki API by scripts/ingest/lib/request.ts, 2026-12-21"
+        },
+        {
+          "url": "https://weebcentral.com/chapters/01J76XZ6HRPZFTAPQGNZ14D2BW",
+          "quote": "CHAPTER 111: THE LIGHT THAT SUMMONS HOKUTO!",
+          "shows": "the chapter's title page, Raoh's musing on it: the one page of ch 111 ep 86 shows",
+          "lineage": "fan scan: the English release Weeb Central serves (official.lowee.us, image 1), weebcentral.com through batch26/wcget.py, read 2026-12-21; chapter matched by its printed title page and the volume folios (image N = story page N, fixed by folios 120 = ch 194 image 17 and 126 = ch 195 image 4)"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "https://hokuto.fandom.com/api.php?action=parse&page=Shuren&prop=wikitext&format=json",
+          "today": "not read again (the chapter pages 111-112 were read through the API)"
+        },
+        {
+          "cite": "https://en.wikipedia.org/wiki/List_of_Fist_of_the_North_Star_chapters",
+          "today": "not read this wave"
+        },
+        {
+          "cite": "https://en.wikipedia.org/wiki/List_of_Fist_of_the_North_Star_episodes",
+          "today": "not read this wave"
+        }
+      ],
+      "value_after": {
+        "episode": 87,
+        "type": "canon",
+        "anchor": {
+          "episode": 87,
+          "chapter": 112,
+          "start_chapter": 111,
+          "chapters_adapted": "111-112",
+          "volume": 13,
+          "source": "manual",
+          "continue_chapter": 112,
+          "continue_kind": "open",
+          "continue_source": "healer",
+          "continue_note": "Ch 112 partially adapted",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 112 'The Flames of Devotion!' - Shuren's self-immolating last strike and death (his manga range ends at 112, anime at ep 87). Ep 87 also brings Fudo on screen, whose Anime range starts at ep 87 against a ch 110 manga debut. [high] <https://hokuto.fandom.com/api.php?action=parse&page=Shuren&prop=wikitext&format=json ; https://en.wikipedia.org/wiki/List_of_Fist_of_the_North_Star_chapters ; https://en.wikipedia.org/wiki/List_of_Fist_of_the_North_Star_episodes>"
+        },
+        "rows": [
+          {
+            "chapter": 110,
+            "extent": "moved_scene",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "out_of_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "Fudo set on by soldiers and saved by Kenshiro (07:15-14:12), ch 110's opening scene in the manga (RQ87 87: 'the next chapter starts with the scene where Fudou is under attack by punks. Kenshiro saves him'), played here after Huey's death and Shuren's debut: its first showing (eps 84-85 do not show Fudo), restaged (Ken-Oh's soldiers for the punks; hokutosite lists the added lead-up). A scene-sized piece out of place: it sets no edge."
+          },
+          {
+            "chapter": 111,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "Raoh's march under the fire arrows, Shuren's self-introduction to Raoh (his manga debut), 'the mountain has gone to Kenshiro'; the chapter's early town page with Fudo carrying Bat ('PUT ME DOWN! I AIN'T A KID NO MORE!', the left page of the scan's second image) is played last, after Shuren's death (21:38-21:50). Ch 111's opening (Raoh's Five Chariot Stars musing, the first image and the right page of the second) was ep 86's glimpse; the rest of a chapter after a glimpse counts as the whole chapter (RULES.md line 5). Not paged through."
+          },
+          {
+            "chapter": 112,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "Shuren's flame fist, his self-immolating last strike and death, the star's fall: told start to end with changes (the Last General's 'another star has fallen' given to Rihaku and Tou; Raoh's line on Shuren setting himself alight cut; RQ87 87). Not paged through."
+          }
+        ],
+        "annotations": [
+          {
+            "kind": "rearranged",
+            "basis": null,
+            "chapters": "110-111",
+            "note": "RM81 wave 3 (2026-12-21): ch 111's town page with Fudo carrying Bat ('PUT ME DOWN! I AIN'T A KID NO MORE!'), which the manga plays before Shuren's debut, closes the episode after Shuren's death; and ch 110's opening scene (Fudo attacked and saved by Kenshiro, unaware that Huey is watching) is held back past Huey's death (eps 84-85) and played here after Shuren's debut, restaged with Ken-Oh's soldiers for the manga's punks (RQ87 87; hokutosite 87 '拳王部隊がフドウを見つけてイジめるまでの過程のシーン追加')."
+          },
+          {
+            "kind": "divergence",
+            "basis": null,
+            "chapters": "111-112",
+            "note": "RM81 wave 3 (2026-12-21): a gust (Huey's curse) strikes Raoh's army before Shuren appears and a dog steals the soldiers' food (added); the soldier stabbing a screaming comrade and Raoh's line that Shuren has set himself alight are cut; the Last General's 'another star has fallen' is given to Rihaku and Tou; the talk of the General choosing Kenshiro over Raoh is cut (RQ87 87; hokutosite 87)."
+          }
+        ]
+      },
+      "reason_after": "Ep 87 adapts ch 111 (Shuren's debut before Raoh) and ch 112 (his death), with ch 110's Fudo rescue moved in: the Netflix track, RQ87 87, hokutosite 87, hokuto.fandom's casts and the scan's ch 111 opening.",
+      "could_not_reach": [],
+      "answers": [
+        {
+          "question": 1,
+          "answer": "Whole, with the START at 111. Ep 87 plays ch 111 from Raoh's march through Shuren's debut to the Fudo scenes, and ch 112 to Shuren's death, then closes on ch 111's early town page (Fudo carrying Bat) out of order; ch 111's opening (Raoh's musing) was ep 86's glimpse, so ch 111 counts whole here. The annotation is the wrong one and is retired from ep 87 (its premise, that ep 86 holds ch 111's Shuren half, is refuted by RQ87 and hokutosite); the row for 112 stands, a row for 111 is added, and ch 110's Fudo scene is a moved scene."
+        }
+      ],
+      "continue_facts": "The last chapter ep 87 adapts in order is 112, which it finishes (Shuren's death and the star's fall); ch 111 is finished here too (its town page closes the episode out of order), and ch 110's Fudo scene is a moved scene that neither opens nor finishes anything."
+    },
+    {
+      "ask": 5,
+      "rule": "position",
+      "map": "positions (wave 3)",
+      "value_stored": "{\"episode\":113,\"type\":\"canon\",\"anchor\":{\"episode\":113,\"chapter\":142,\"start_chapter\":140,\"chapters_adapted\":\"140-142 (ch 142 to Geira's death only; its closing pages — bounty hunters going after Asuka, Ein racing home to save her, and Ein meeting Kenshiro's army with her — are held back, and arrive at ep 117)\",\"volume\":16,\"source\":\"manual\",\"continue_chapter\":143,\"continue_kind\":\"walk\",\"continue_source\":\"manual\",\"continue_note\":\"CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 143 — the anime skips ahead: ep 114 opens at ch 145 | was 145 [parity]: C2/C3 parity at ep 114's START. Ep 113 stops at Geira's death inside ch 142; the rest of ch 142 and all of ch 143-144 (Ein rescuing Asuka, Ein joining the Hokuto Army, the prison raid with Ren and Beron) are animated later, at ep 117 — hokuto.fandom's index puts Asuka, Ren and Beron on ep 117. Skip ahead to ch 145 now and pick 142's tail through 144 up when ep 117 plays them. batch 20 wave 10 (2026-09-02; Sean ruled)\",\"note\":\"ch 142's tail is RESTAGED at ep 117 (not animated first-time there) — verifier wording fix. A4/A10. hokuto.fandom's index: Ein 'Manga (ch. 140-160), Anime (ep. 113-122)', Geira 'Manga (ch. 140-142), Anime (ep. 113)', Buzori 'Manga (ch. 141), Anime (ep. 113)' — 140, 141 and 142 all land on this row, and Geira dies in ch 142 as he does here. Both comparison sites name the same omission at the end: RQ87 'When Ein leaves in the manga … his village is being attacked by bandits … This doesn't happen in the anime'; hokutosite 'アインがゲイラ郡都を去った後、賞金首がアスカをねらってくるというシーン削除'. Asuka's own index entry ('Manga (c\"},\"rows\":[{\"chapter\":140,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":141,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":142,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"to Geira's death only; closing pages held back to ep 117\"}],\"annotations\":[{\"kind\":\"divergence\",\"basis\":null,\"chapters\":\"140-142\",\"note\":\"Ein and Geira are adapted in order, with an added Yuria flashback and pearl-necklace scene at the base, an added convoy report before Ken leaves, an added Jako assassination order, and Ein's manga farewell replaced by a goodbye to Bat and Lin. The chapter's remaining pages (bounty hunters targeting Asuka; Ein saving her) are cut here and reach the screen at ep 117. [batch 20 wave 10 (2026-09-02; Sean ruled)]\"}]}",
+      "verdict": "keep",
+      "finding": "Ep 113 stops at Geira's death inside ch 142: the chapter's closing pages (Goru's and Asuka's first appearances, the bounty hunter coming for Asuka, Ein riding home to save her) are not in it (RQ87 113; hokutosite 113 「アインがゲイラ郡都を去った後、賞金首がアスカをねらってくるというシーン削除。」; hokuto.fandom's ch 142 cast closes 'Goru {{1st}}', 'Asuka {{1st}}' after Geira's death). Ep 117 restages that scene with the outcome reversed (hokutosite 117: 「原作では失敗するが、アニメでは成功する。」), so no later row finishes ch 142 here. The rows stand as stored, and the rule's 142 [open] is what the sources support; the hand 143 would send a reader past ch 142's unseen close.",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://rq87.flyingomelette.com/HNK/1/113/a.html",
+          "quote": "When Ein leaves in the manga, he doesn't get that far when he sees someone who tells him something terrible has happened -his village is being attacked by bandits. There is then an additional scene where Ein races home, just in time to save his woman and kill the bad guys.",
+          "shows": "ch 142's close (the Asuka pages) is not in ep 113 ('This doesn't happen in the anime')",
+          "lineage": "RQ87 (rq87.flyingomelette.com, an English fan site's episode guide with a Manga Differences list), its robots file read first (open, crawl-delay 10), the page by a plain fetch, read 2026-12-21; another editorship than hokutosite"
+        },
+        {
+          "url": "https://hokutosite.sakura.ne.jp/sakuhin/gensaku/hokuto/113.html",
+          "quote": "・アインがゲイラ郡都を去った後、賞金首がアスカをねらってくるというシーン削除。",
+          "shows": "the same cut, a second editorship",
+          "lineage": "hokutosite (a Japanese fan site's episode-by-episode manga comparison), its robots file read first (404), the page by a plain fetch, Shift-JIS converted, read 2026-12-21"
+        },
+        {
+          "url": "https://hokutosite.sakura.ne.jp/sakuhin/gensaku/hokuto/117.html",
+          "quote": "・原作でアスカを拐おうとした賞金首が、ベロンに雇われた賞金稼ぎに変更。原作では失敗するが、アニメでは成功する。",
+          "shows": "ep 117's Asuka abduction restages ch 142's bounty-hunter scene with its outcome reversed",
+          "lineage": "hokutosite (a Japanese fan site's episode-by-episode manga comparison), its robots file read first (404), the page by a plain fetch, Shift-JIS converted, read 2026-12-21"
+        },
+        {
+          "url": "https://hokuto.fandom.com/api.php?action=parse&page=HnK_Chapter_142&prop=wikitext&format=json",
+          "quote": "*[[Asuka]] {{1st}}",
+          "shows": "Asuka's first appearance is ch 142, after Geira's death in its cast order",
+          "lineage": "hokuto.fandom (the chapter page's cast in order of appearance and page count), read through the MediaWiki API by scripts/ingest/lib/request.ts, 2026-12-21"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Hokuto%20no%20Ken%202/%E5%8C%97%E6%96%97%E3%81%AE%E6%8B%B3.S05E04.%E7%AC%AC113%E8%A9%B1.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "あべえええっ",
+          "shows": "20:32, Geira's death cry; the track then and ends on Ein's goodbye to Bat and Lin (an anime addition both sites list)",
+          "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), the kitsunekko mirror on GitHub (raw.githubusercontent.com, its folder matched on anilist_id 1356), ja, read 2026-12-21; official captions, not yet calibrated against a viewing of Sean's, so a list resting on it alone is capped at medium"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "hokuto.fandom's index (Ein, Geira, Buzori)",
+          "today": "not read again: the character pages were not fetched; the chapter pages 140-142 were, through the API, and their casts agree"
+        },
+        {
+          "cite": "RQ87 'When Ein leaves in the manga …'",
+          "today": "opens and shows it (rq87.flyingomelette.com/HNK/1/113/a.html)"
+        },
+        {
+          "cite": "hokutosite 'アインがゲイラ郡都を去った後、賞金首がアスカをねらってくるというシーン削除'",
+          "today": "opens and shows it (hokutosite.sakura.ne.jp/sakuhin/gensaku/hokuto/113.html)"
+        }
+      ],
+      "value_after": {
+        "episode": 113,
+        "type": "canon",
+        "anchor": {
+          "episode": 113,
+          "chapter": 142,
+          "start_chapter": 140,
+          "chapters_adapted": "140-142 (ch 142 to Geira's death only; its closing pages — bounty hunters going after Asuka, Ein racing home to save her, and Ein meeting Kenshiro's army with her — are held back, and arrive at ep 117)",
+          "volume": 16,
+          "source": "manual",
+          "continue_chapter": 143,
+          "continue_kind": "walk",
+          "continue_source": "manual",
+          "continue_note": "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 143 — the anime skips ahead: ep 114 opens at ch 145 | was 145 [parity]: C2/C3 parity at ep 114's START. Ep 113 stops at Geira's death inside ch 142; the rest of ch 142 and all of ch 143-144 (Ein rescuing Asuka, Ein joining the Hokuto Army, the prison raid with Ren and Beron) are animated later, at ep 117 — hokuto.fandom's index puts Asuka, Ren and Beron on ep 117. Skip ahead to ch 145 now and pick 142's tail through 144 up when ep 117 plays them. batch 20 wave 10 (2026-09-02; Sean ruled)",
+          "note": "ch 142's tail is RESTAGED at ep 117 (not animated first-time there) — verifier wording fix. A4/A10. hokuto.fandom's index: Ein 'Manga (ch. 140-160), Anime (ep. 113-122)', Geira 'Manga (ch. 140-142), Anime (ep. 113)', Buzori 'Manga (ch. 141), Anime (ep. 113)' — 140, 141 and 142 all land on this row, and Geira dies in ch 142 as he does here. Both comparison sites name the same omission at the end: RQ87 'When Ein leaves in the manga … his village is being attacked by bandits … This doesn't happen in the anime'; hokutosite 'アインがゲイラ郡都を去った後、賞金首がアスカをねらってくるというシーン削除'. Asuka's own index entry ('Manga (c"
+        },
+        "rows": [
+          {
+            "chapter": 140,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          },
+          {
+            "chapter": 141,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          },
+          {
+            "chapter": 142,
+            "extent": "partially_adapted",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "to Geira's death only; closing pages held back to ep 117"
+          }
+        ],
+        "annotations": [
+          {
+            "kind": "divergence",
+            "basis": null,
+            "chapters": "140-142",
+            "note": "Ein and Geira are adapted in order, with an added Yuria flashback and pearl-necklace scene at the base, an added convoy report before Ken leaves, an added Jako assassination order, and Ein's manga farewell replaced by a goodbye to Bat and Lin. The chapter's remaining pages (bounty hunters targeting Asuka; Ein saving her) are cut here and reach the screen at ep 117. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+          }
+        ]
+      },
+      "reason_after": "Ep 113 adapts 140, 141 and ch 142 to Geira's death; ch 142's Asuka close is cut (RQ87 113, hokutosite 113) and restaged at ep 117 (hokutosite 117), so the chapter is open after this episode.",
+      "could_not_reach": [],
+      "answers": [
+        {
+          "question": 1,
+          "answer": "The rule's 142 [open]. Ep 113 ends at Geira's death, a part of ch 142 that is not the chapter's last: its close (Goru, Asuka, the bounty hunter, Ein's rescue) is cut here and restaged, outcome reversed, at ep 117, so a reader who stops after ep 113 opens the book in ch 142. No stored row of ep 113 is wrong; the hand value 143 is."
+        }
+      ],
+      "continue_facts": "The last chapter ep 113 adapts in order is 142, which it leaves open at Geira's death: the chapter's closing Asuka pages are not shown here (ep 117 restages them with the outcome reversed)."
+    },
+    {
+      "ask": 6,
+      "rule": "position",
+      "map": "positions (wave 3)",
+      "value_stored": "{\"episode\":114,\"type\":\"canon\",\"anchor\":{\"episode\":114,\"chapter\":149,\"start_chapter\":145,\"chapters_adapted\":\"145-149, all partial and all restaged: the Harn brothers freed from their concrete block (145, freed by Bat and the Hokuto Army instead of Ein and Kenshiro, at a captured county capital instead of the A-class rebel prison), Kenshiro at Mamiya's village and the elder's death (146, told in the manga as a flashback of Falco's kill, restaged here as Solia killing him in the present), and the whole Kenshiro vs Solia duel to Solia's death (147-149). Falco's own thread through 146-149 is held back for eps 115-116\",\"volume\":17,\"source\":\"manual\",\"continue_chapter\":150,\"continue_kind\":\"walk\",\"continue_source\":\"manual\",\"continue_note\":\"CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 150 — the anime jumps back: ep 115 opens at ch 145 | was 145 [parity]: C2 parity = ep 115's START (B read the seam on Falco's {1st} cast entry: ch 145; the verifier agreed) — the delivered 146 was A's guess at the handoff C2 parity after a reorder, and it points BACKWARDS (the d-gray-man 5 -> 2 precedent): ep 114 played only the Kenshiro/Solia half of ch 145-149, and eps 115-116 go back to pick up Falco's half of the same chapters — his assault on the Hokuto Army and his confrontation with Bat and Lin. Resume at ch 146 and skip the Solia pages of 147-149 you have already seen. Depends on ep 115's START, which is the neighbouring sub-block's row; see flags. batch\",\"note\":\"A4 + `rearranged`: the anime UN-CROSS-CUTS Hara's two parallel threads (the bleach 152-159 shape), so this row's END runs ahead of ep 115's and ep 115 back-jumps. Chapter identification is exact on hokuto.fandom's index — Mamiya 'Manga (ch. 26-82, 146, 160 …), Anime (ep. 23-58, 65, 114)' (ch 146 <-> ep 114 on the nose), Solia 'Manga (ch. 147-149), Anime (ep. 114)', Buzz Harn 'Manga (ch. 145-148), Anime (ep. 114-116)', Gil Harn 'Manga (ch. 145-160), Anime (ep. 114-116)'. hokutosite states the same three manga events for the row and their displacement: 'ケンがマミヤの村訪問、ハーン兄弟救出、ケンvsソリアといった原作のイベントがあるもの\"},\"rows\":[{\"chapter\":145,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"restaged\"},{\"chapter\":146,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"restaged\"},{\"chapter\":147,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"restaged\"},{\"chapter\":148,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"restaged\"},{\"chapter\":149,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"restaged\"}],\"annotations\":[{\"kind\":\"divergence\",\"basis\":null,\"chapters\":\"145-149\",\"note\":\"Every one of the three adapted sequences is restaged. The Harn brothers are freed by Bat and a Hokuto Army man at the last western county capital instead of by Kenshiro and Ein under the A-class rebel prison, and the concrete block is dragged away instead of split (so the brothers never tell Kenshiro about Falco). Kenshiro reaches Mamiya's village because he sees smoke on the march, not to leave Asuka there (Asuka has not been introduced yet in the anime), the village is attacked to lure him out, and the elder is killed on screen by Solia rather than in a Falco flashback; Mamiya and Airi pray at Rei's grave instead of the elder's. Solia fights Kenshiro at the village instead of on the road to Bat and Lin, Falco is never mentioned (no lost-eye story, no life-offered-to-Falco line), and the destroyed arm is switched from left to right. The four-generals coda (Boltz, Taiga, Shoki as Gento masters) is anime-original — Boltz and Taiga exist only in the anime, and Shoki is not a Gento Kō Ken user in the manga. [batch 20 wave 10 (2026-09-02; Sean ruled)]\"},{\"kind\":\"rearranged\",\"basis\":null,\"chapters\":\"145-149\",\"note\":\"Toei un-cross-cuts the manga: Hara alternates Kenshiro-vs-Solia with Falco-vs-the-Hokuto-Army across ch 145-149, and the anime plays the Kenshiro thread whole in this episode, leaving Falco's thread for eps 115-116. Consequence: ep 114's END (149) runs ahead of ep 115's START, and ep 115 back-jumps — one END advance and one START regression, both `rearranged`. hokutosite marks the change at exactly this row: '今回から帝都編は、原作と比べてえらくイベントの順番がかわります'. [batch 20 wave 10 (2026-09-02; Sean ruled)]\"}]}",
+      "verdict": "keep",
+      "finding": "Ep 114 plays the Kenshiro half of chs 145-149 (the Harn brothers freed, restaged with Bat; Mamiya's village and the elder's death, restaged with Solia; the Solia duel to his death), as hokutosite's list states (「ケンがマミヤの村訪問、ハーン兄弟救出、ケンvsソリアといった原作のイベントがあるものの、その目的、場所、時期などが原作と大きく異なる。」), and leaves Falco's half of the same chapters to eps 115-116. Ch 149 opens on Solia's death (hokuto.fandom's cast leads 'Solia {{Death}}') and goes on to Falco's thread, which ep 116 plays, so ch 149 is a part here that is not its last: the rule's 149 [open] is what the sources support, and the hand 150 would skip Falco's pages a reader has not seen. The rows stand as stored.",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://hokutosite.sakura.ne.jp/sakuhin/gensaku/hokuto/114.html",
+          "quote": "ケンがマミヤの村訪問、ハーン兄弟救出、ケンvsソリアといった原作のイベントがあるものの、その目的、場所、時期などが原作と大きく異なる。",
+          "shows": "the three manga sequences of ep 114, each restaged",
+          "lineage": "hokutosite (a Japanese fan site's episode-by-episode manga comparison), its robots file read first (404), the page by a plain fetch, Shift-JIS converted, read 2026-12-21"
+        },
+        {
+          "url": "https://hokutosite.sakura.ne.jp/sakuhin/gensaku/hokuto/114.html",
+          "quote": "・長老を殺したのが、ファルコからソリアに変更。",
+          "shows": "ch 146's elder-killing is moved to Solia here; Falco's own pages of the chapter stay for eps 115-116",
+          "lineage": "hokutosite (a Japanese fan site's episode-by-episode manga comparison), its robots file read first (404), the page by a plain fetch, Shift-JIS converted, read 2026-12-21"
+        },
+        {
+          "url": "https://hokuto.fandom.com/api.php?action=parse&page=HnK_Chapter_149&prop=wikitext&format=json",
+          "quote": "*[[Solia]] {{Death}}",
+          "shows": "ch 149 opens on Solia's death and its cast then runs Falco, Gil Harn, Ein, Lin, Rihaku, Bat: the Falco thread",
+          "lineage": "hokuto.fandom (the chapter page's cast in order of appearance and page count), read through the MediaWiki API by scripts/ingest/lib/request.ts, 2026-12-21"
+        },
+        {
+          "url": "https://hokuto.fandom.com/api.php?action=parse&page=HnK_Chapter_147&prop=wikitext&format=json",
+          "quote": "*[[Solia]] {{1st}}",
+          "shows": "Solia first appears in ch 147, beside Falco and the Hokuto Army in the same chapter",
+          "lineage": "hokuto.fandom (the chapter page's cast in order of appearance and page count), read through the MediaWiki API by scripts/ingest/lib/request.ts, 2026-12-21"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Hokuto%20no%20Ken%202/%E5%8C%97%E6%96%97%E3%81%AE%E6%8B%B3.S05E05.%E7%AC%AC114%E8%A9%B1.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "これよりは天帝の時代 我が元斗皇拳(げんとこうけん)の時代だ",
+          "shows": "Solia at Mamiya's village (08:07), the episode's own words for the restaged elder killing",
+          "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), the kitsunekko mirror on GitHub (raw.githubusercontent.com, its folder matched on anilist_id 1356), ja, read 2026-12-21; official captions, not yet calibrated against a viewing of Sean's, so a list resting on it alone is capped at medium"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "hokuto.fandom's index (Mamiya, Solia, Buzz Harn, Gil Harn)",
+          "today": "not read again: the character pages were not fetched; the chapter pages 145-149 were, through the API, and their casts agree"
+        },
+        {
+          "cite": "hokutosite 'ケンがマミヤの村訪問、ハーン兄弟救出、ケンvsソリアといった原作のイベントがあるもの'",
+          "today": "opens and shows it (hokutosite.sakura.ne.jp/sakuhin/gensaku/hokuto/114.html)"
+        }
+      ],
+      "value_after": {
+        "episode": 114,
+        "type": "canon",
+        "anchor": {
+          "episode": 114,
+          "chapter": 149,
+          "start_chapter": 145,
+          "chapters_adapted": "145-149, all partial and all restaged: the Harn brothers freed from their concrete block (145, freed by Bat and the Hokuto Army instead of Ein and Kenshiro, at a captured county capital instead of the A-class rebel prison), Kenshiro at Mamiya's village and the elder's death (146, told in the manga as a flashback of Falco's kill, restaged here as Solia killing him in the present), and the whole Kenshiro vs Solia duel to Solia's death (147-149). Falco's own thread through 146-149 is held back for eps 115-116",
+          "volume": 17,
+          "source": "manual",
+          "continue_chapter": 150,
+          "continue_kind": "walk",
+          "continue_source": "manual",
+          "continue_note": "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 150 — the anime jumps back: ep 115 opens at ch 145 | was 145 [parity]: C2 parity = ep 115's START (B read the seam on Falco's {1st} cast entry: ch 145; the verifier agreed) — the delivered 146 was A's guess at the handoff C2 parity after a reorder, and it points BACKWARDS (the d-gray-man 5 -> 2 precedent): ep 114 played only the Kenshiro/Solia half of ch 145-149, and eps 115-116 go back to pick up Falco's half of the same chapters — his assault on the Hokuto Army and his confrontation with Bat and Lin. Resume at ch 146 and skip the Solia pages of 147-149 you have already seen. Depends on ep 115's START, which is the neighbouring sub-block's row; see flags. batch",
+          "note": "A4 + `rearranged`: the anime UN-CROSS-CUTS Hara's two parallel threads (the bleach 152-159 shape), so this row's END runs ahead of ep 115's and ep 115 back-jumps. Chapter identification is exact on hokuto.fandom's index — Mamiya 'Manga (ch. 26-82, 146, 160 …), Anime (ep. 23-58, 65, 114)' (ch 146 <-> ep 114 on the nose), Solia 'Manga (ch. 147-149), Anime (ep. 114)', Buzz Harn 'Manga (ch. 145-148), Anime (ep. 114-116)', Gil Harn 'Manga (ch. 145-160), Anime (ep. 114-116)'. hokutosite states the same three manga events for the row and their displacement: 'ケンがマミヤの村訪問、ハーン兄弟救出、ケンvsソリアといった原作のイベントがあるもの"
+        },
+        "rows": [
+          {
+            "chapter": 145,
+            "extent": "partially_adapted",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "restaged"
+          },
+          {
+            "chapter": 146,
+            "extent": "partially_adapted",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "restaged"
+          },
+          {
+            "chapter": 147,
+            "extent": "partially_adapted",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "restaged"
+          },
+          {
+            "chapter": 148,
+            "extent": "partially_adapted",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "restaged"
+          },
+          {
+            "chapter": 149,
+            "extent": "partially_adapted",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "restaged"
+          }
+        ],
+        "annotations": [
+          {
+            "kind": "divergence",
+            "basis": null,
+            "chapters": "145-149",
+            "note": "Every one of the three adapted sequences is restaged. The Harn brothers are freed by Bat and a Hokuto Army man at the last western county capital instead of by Kenshiro and Ein under the A-class rebel prison, and the concrete block is dragged away instead of split (so the brothers never tell Kenshiro about Falco). Kenshiro reaches Mamiya's village because he sees smoke on the march, not to leave Asuka there (Asuka has not been introduced yet in the anime), the village is attacked to lure him out, and the elder is killed on screen by Solia rather than in a Falco flashback; Mamiya and Airi pray at Rei's grave instead of the elder's. Solia fights Kenshiro at the village instead of on the road to Bat and Lin, Falco is never mentioned (no lost-eye story, no life-offered-to-Falco line), and the destroyed arm is switched from left to right. The four-generals coda (Boltz, Taiga, Shoki as Gento masters) is anime-original — Boltz and Taiga exist only in the anime, and Shoki is not a Gento Kō Ken user in the manga. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+          },
+          {
+            "kind": "rearranged",
+            "basis": null,
+            "chapters": "145-149",
+            "note": "Toei un-cross-cuts the manga: Hara alternates Kenshiro-vs-Solia with Falco-vs-the-Hokuto-Army across ch 145-149, and the anime plays the Kenshiro thread whole in this episode, leaving Falco's thread for eps 115-116. Consequence: ep 114's END (149) runs ahead of ep 115's START, and ep 115 back-jumps — one END advance and one START regression, both `rearranged`. hokutosite marks the change at exactly this row: '今回から帝都編は、原作と比べてえらくイベントの順番がかわります'. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+          }
+        ]
+      },
+      "reason_after": "Ep 114 plays the Kenshiro thread of chs 145-149 (hokutosite 114's list; the Netflix track; hokuto.fandom's casts) and leaves Falco's thread to eps 115-116, so every one of its chapters is a part and ch 149 is open after it.",
+      "could_not_reach": [],
+      "answers": [
+        {
+          "question": 1,
+          "answer": "The rule's 149 [open]. Ep 114 ends on Solia's death, ch 149's opening; the rest of ch 149 (Falco's thread, the mortar blast and 涙枯れし猛将) is ep 116's, so ch 149 is open after ep 114, and chs 145-148 are open too, which never moves the point. No stored row is wrong; the hand value 150 is."
+        }
+      ],
+      "continue_facts": "The last chapter ep 114 adapts in order is 149, of which it shows only the opening (Solia's death): Falco's thread through chs 145-149 is left open for eps 115-116, and chs 143-144 are skipped until ep 117."
+    },
+    {
+      "ask": 7,
+      "rule": "position",
+      "map": "positions (wave 3)",
+      "value_stored": "{\"episode\":140,\"type\":\"mixed\",\"anchor\":{\"episode\":140,\"chapter\":190,\"start_chapter\":189,\"chapters_adapted\":\"189 (the shelter by the falls; Kaioh enters Sayaka's room and kills her) + 190 (opening only: Kenshiro wakes, reverses the waterfall, and Shachi names Kaioh's death as his one wish) — the ch-190 opening is played BEFORE the ch-189 murder\",\"volume\":22,\"source\":\"manual\",\"continue_chapter\":191,\"continue_kind\":\"walk\",\"continue_source\":\"manual\",\"continue_note\":\"CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 191 — the anime jumps back: ep 141 opens at ch 189 | was 189 [parity]: Parity with the anime (C2/C3, the d-gray-man shape — parity even when it points backwards). Ep 140 animated ch 189's murder of Sayaka and then jumped ahead to ch 190's opening (Kenshiro's revival); the half of ch 189 it left behind — Hyoh reaching the castle, Sayaka's body, Kaioh's lie — is what ep 141 plays next. Resume at ch 189 and read straight through 190; ch 189's opening pages (Kaioh killing Sayaka) and ch 190's first pages are already animated. batch 20 wave 10 (2026-09-02; Sean ruled)\",\"note\":\"A4 (furthest mainline chapter adapted). Sayaka is a ch-189-only character in BOTH independent indexes (hokuto.fandom 'Manga (ch. 189), Anime (ep. 139-140)'; hokutosite '登場：原作（189話）TVアニメ版（139～140話）'), which fixes her murder at ch 189. The tent/waterfall sequence straddles the 189/190 line — hokuto.fandom's cast lists put Shachi+Leia+Kenshiro at the END of ch 189 and at the START of ch 190, and the revival plus Shachi's 'my wish is Kaioh's life' exchange (both animated here, RQ87 + hokutosite) are ch 190's opening pages under either reading of the straddle, so the END reaches 190. A47 does not f\"},\"rows\":[{\"chapter\":189,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":190,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"divergence\",\"basis\":null,\"chapters\":\"189-190\",\"note\":\"Apart from the revival/waterfall and Sayaka's murder the episode is anime-original (hokutosite: 'ケンが復活して滝を逆流させるのと、サヤカが殺されるシーン以外はほぼアニメオリジナル'): Coyote's hut replaces the manga's tent and Leia, the general Cain and his assault are invented (both hokuto.fandom and hokutosite list Cain and Coyote as anime-only), Lin witnesses the murder and Sayaka shields her, and Kaioh's first blow is given an invented pressure-point rationale. [batch 20 wave 10f] [batch 20 wave 10 (2026-09-02; Sean ruled)]\"},{\"kind\":\"rearranged\",\"basis\":null,\"chapters\":\"189-190\",\"note\":\"The two threads are swapped: ch 190's opening (Kenshiro waking, the reversed waterfall, Shachi naming Kaioh's death as his wish) is played FIRST and ch 189's murder of Sayaka second, where the manga runs murder → Hyoh's discovery → revival. [batch 20 wave 10f] [batch 20 wave 10 (2026-09-02; Sean ruled)]\"}]}",
+      "verdict": "change",
+      "finding": "Ch 189 is shared with ep 141, so its row here is a part, not whole: ep 141 opens on ch 189's Hyoh-discovers-Sayaka's-body scene, which the manga plays before the revival (RQ87 141: 'The scene where Hyoh finds out that Sayaka has died happens before Kenshiro revives in the manga. The anime has this the other way around.'). Ch 190's opening (the waterfall) is here and its rest (the cremation, Gyoko) in ep 141, so the rule's 190 [open] is what the sources support and the hand 191 would skip ch 190's Gyoko pages. The stored list's '+' hid ch 190 from the reader (it read only '189: part'); the words are fixed. read-list: 189: part (a share) <- \"189 (a part: the shelter by the falls; Kaioh enters Sayaka's room and kills her)\" | 190: part (a share) <- \"190 (opening: Kenshiro wakes, reverses the waterfall, and Shachi names Kaioh's death as his one wish)\".",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://rq87.flyingomelette.com/HNK/1/141/a.html",
+          "quote": "The scene where Hyoh finds out that Sayaka has died happens before Kenshiro revives in the manga. The anime has this the other way around.",
+          "shows": "ch 189's discovery scene is ep 141's, so ep 140 holds only a part of ch 189",
+          "lineage": "RQ87 (rq87.flyingomelette.com, an English fan site's episode guide with a Manga Differences list), its robots file read first (open, crawl-delay 10), the page by a plain fetch, read 2026-12-21; another editorship than hokutosite"
+        },
+        {
+          "url": "https://rq87.flyingomelette.com/HNK/1/140/a.html",
+          "quote": "In the manga, Sayaka makes her first appearance when Kaioh enters her room, and then kills her.",
+          "shows": "the ch 189 murder is ep 140's",
+          "lineage": "RQ87 (rq87.flyingomelette.com, an English fan site's episode guide with a Manga Differences list), its robots file read first (open, crawl-delay 10), the page by a plain fetch, read 2026-12-21; another editorship than hokutosite"
+        },
+        {
+          "url": "https://rq87.flyingomelette.com/HNK/1/140/a.html",
+          "quote": "However, when they go to check on Kenshiro, they see he is up, standing in front of the waterfall. Kenshiro uses his aura to make the water flow the opposite way.",
+          "shows": "the waterfall revival (ch 190's opening) is ep 140's",
+          "lineage": "RQ87 (rq87.flyingomelette.com, an English fan site's episode guide with a Manga Differences list), its robots file read first (open, crawl-delay 10), the page by a plain fetch, read 2026-12-21; another editorship than hokutosite"
+        },
+        {
+          "url": "https://hokuto.fandom.com/api.php?action=parse&page=HnK_Chapter_189&prop=wikitext&format=json",
+          "quote": "*[[Sayaka]] {{1st}} {{Death}}",
+          "shows": "ch 189 carries Sayaka's first appearance and death beside Hyoh, Shachi, Leia and Kenshiro",
+          "lineage": "hokuto.fandom (the chapter page's cast in order of appearance and page count), read through the MediaWiki API by scripts/ingest/lib/request.ts, 2026-12-21"
+        },
+        {
+          "url": "https://hokuto.fandom.com/api.php?action=parse&page=HnK_Chapter_190&prop=wikitext&format=json",
+          "quote": "*[[Gyōko]] {{1st}} {{Death}}",
+          "shows": "ch 190 runs on to Gyoko's death (ep 141's), so ep 140 holds its opening only",
+          "lineage": "hokuto.fandom (the chapter page's cast in order of appearance and page count), read through the MediaWiki API by scripts/ingest/lib/request.ts, 2026-12-21"
+        },
+        {
+          "url": "https://hokutosite.sakura.ne.jp/sakuhin/gensaku/hokuto/140.html",
+          "quote": "ケンが復活して滝を逆流させるのと、サヤカが殺されるシーン以外はほぼアニメオリジナル",
+          "shows": "ep 140's manga content is the revival/waterfall (ch 190's opening) and Sayaka's murder (ch 189), a second editorship",
+          "lineage": "hokutosite (a Japanese fan site's episode-by-episode manga comparison), its robots file read first (404), the page by a plain fetch, Shift-JIS converted, read 2026-12-21"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Hokuto%20no%20Ken%202/%E5%8C%97%E6%96%97%E3%81%AE%E6%8B%B3.S06E18.%E7%AC%AC140%E8%A9%B1.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "滝が逆流している",
+          "shows": "13:17: the waterfall reversed; Sayaka's murder follows after 16:40, Hyoh's arrival is only announced (16:16)",
+          "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), the kitsunekko mirror on GitHub (raw.githubusercontent.com, its folder matched on anilist_id 1356), ja, read 2026-12-21; official captions, not yet calibrated against a viewing of Sean's, so a list resting on it alone is capped at medium"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Hokuto%20no%20Ken%202/%E5%8C%97%E6%96%97%E3%81%AE%E6%8B%B3.S06E19.%E7%AC%AC141%E8%A9%B1.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "サヤカ 安らかに眠るがよい",
+          "shows": "05:15: ep 141's track opens on Hyoh and Sayaka's body: ch 189's later pages",
+          "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), the kitsunekko mirror on GitHub (raw.githubusercontent.com, its folder matched on anilist_id 1356), ja, read 2026-12-21; official captions, not yet calibrated against a viewing of Sean's, so a list resting on it alone is capped at medium"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "https://hokuto.fandom.com/api.php?action=parse&page=HnK_Chapter_189&prop=wikitext&format=json",
+          "today": "opens and shows it (Sayaka {{1st}} {{Death}})"
+        },
+        {
+          "cite": "https://rq87.flyingomelette.com/HNK/1/140/a.html",
+          "today": "opens and shows it"
+        },
+        {
+          "cite": "https://hokutosite.sakura.ne.jp/sakuhin/gensaku/hokuto/140.html",
+          "today": "opens (not re-read for this ask beyond its page fetch)"
+        },
+        {
+          "cite": "http://hokutosite.com/chara/hokuto/syura/sayaka.html",
+          "today": "not read this wave"
+        }
+      ],
+      "value_after": {
+        "episode": 140,
+        "type": "mixed",
+        "anchor": {
+          "episode": 140,
+          "chapter": 190,
+          "start_chapter": 189,
+          "chapters_adapted": "189 (a part: the shelter by the falls; Kaioh enters Sayaka's room and kills her), 190 (opening: Kenshiro wakes, reverses the waterfall, and Shachi names Kaioh's death as his one wish)",
+          "volume": 22,
+          "source": "manual",
+          "continue_chapter": 191,
+          "continue_kind": "walk",
+          "continue_source": "manual",
+          "continue_note": "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 191 — the anime jumps back: ep 141 opens at ch 189 | was 189 [parity]: Parity with the anime (C2/C3, the d-gray-man shape — parity even when it points backwards). Ep 140 animated ch 189's murder of Sayaka and then jumped ahead to ch 190's opening (Kenshiro's revival); the half of ch 189 it left behind — Hyoh reaching the castle, Sayaka's body, Kaioh's lie — is what ep 141 plays next. Resume at ch 189 and read straight through 190; ch 189's opening pages (Kaioh killing Sayaka) and ch 190's first pages are already animated. batch 20 wave 10 (2026-09-02; Sean ruled)",
+          "note": "A4 (furthest mainline chapter adapted). Sayaka is a ch-189-only character in BOTH independent indexes (hokuto.fandom 'Manga (ch. 189), Anime (ep. 139-140)'; hokutosite '登場：原作（189話）TVアニメ版（139～140話）'), which fixes her murder at ch 189. The tent/waterfall sequence straddles the 189/190 line — hokuto.fandom's cast lists put Shachi+Leia+Kenshiro at the END of ch 189 and at the START of ch 190, and the revival plus Shachi's 'my wish is Kaioh's life' exchange (both animated here, RQ87 + hokutosite) are ch 190's opening pages under either reading of the straddle, so the END reaches 190. A47 does not f"
+        },
+        "rows": [
+          {
+            "chapter": 189,
+            "extent": "partially_adapted",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "Sayaka's murder (Kaioh enters her room) and the shelter by the falls. Not here: Hyoh reaching the castle, shown her body and told Kenshiro killed her, which the manga plays before the revival and ep 141 plays first (RQ87 141)."
+          },
+          {
+            "chapter": 190,
+            "extent": "partially_adapted",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "out_of_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "The opening: Kenshiro wakes and reverses the waterfall (13:17 「滝が逆流している」), Shachi names Kaioh's life as his wish (14:44); played before ch 189's murder (the stored rearranged annotation). The cremation and Gyoko are ep 141's."
+          }
+        ],
+        "annotations": [
+          {
+            "kind": "divergence",
+            "basis": null,
+            "chapters": "189-190",
+            "note": "Apart from the revival/waterfall and Sayaka's murder the episode is anime-original (hokutosite: 'ケンが復活して滝を逆流させるのと、サヤカが殺されるシーン以外はほぼアニメオリジナル'): Coyote's hut replaces the manga's tent and Leia, the general Cain and his assault are invented (both hokuto.fandom and hokutosite list Cain and Coyote as anime-only), Lin witnesses the murder and Sayaka shields her, and Kaioh's first blow is given an invented pressure-point rationale. [batch 20 wave 10f] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+          },
+          {
+            "kind": "rearranged",
+            "basis": null,
+            "chapters": "189-190",
+            "note": "The two threads are swapped: ch 190's opening (Kenshiro waking, the reversed waterfall, Shachi naming Kaioh's death as his wish) is played FIRST and ch 189's murder of Sayaka second, where the manga runs murder → Hyoh's discovery → revival. [batch 20 wave 10f] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+          }
+        ]
+      },
+      "reason_after": "Ep 140 holds a part of ch 189 (the murder and the shelter) and ch 190's opening (the revival); ep 141 holds ch 189's discovery scene and the rest of 190 (RQ87 140-141, hokuto.fandom's casts, the Netflix tracks).",
+      "could_not_reach": [],
+      "answers": [
+        {
+          "question": 1,
+          "answer": "The rule's 190 [open]. Ep 140 shows ch 190's opening only (the waterfall, Shachi's wish); the cremation and Gyoko are ep 141's, so a reader opens the book in 190. The stored row that is wrong is ch 189's: ep 141 plays ch 189's discovery scene for the first time, so ch 189 is a part in each episode (partially_adapted here)."
+        }
+      ],
+      "continue_facts": "The last chapter ep 140 adapts in order is 190, which it leaves open after its opening (the revival); ch 189 is left open too (Hyoh's discovery of Sayaka's body is ep 141's)."
+    },
+    {
+      "ask": 8,
+      "rule": "position",
+      "map": "positions (wave 3)",
+      "value_stored": "{\"episode\":144,\"type\":\"canon\",\"anchor\":{\"episode\":144,\"chapter\":196,\"start_chapter\":194,\"chapters_adapted\":\"194 (the duel continues, Hyoh cuts out the struck pressure point; Kaioh unmasks before Lin and names himself Raoh's elder brother) - 195 (Kaioh calls Raoh a fool, admits HE sealed Hyoh's memory; Hyoh's scar burns and the Hokuto Soke aura rises) + ch 196's opening bedroom pages (Lin thrown onto Kaioh's bed, 'the last one alive will be evil') which ep 145 continues — A47 holds the END at 195\",\"volume\":22,\"source\":\"manual\",\"continue_chapter\":195,\"continue_kind\":\"open\",\"continue_source\":\"manual\",\"continue_note\":\"C2 parity = ep 145's START 195: F's 196 would skip ch 195's remaining fight pages that ep 145 shows (the f+g verifier: the no-skip choice) C1 — ep 144 ends mid-chapter. Ch 195 is finished; ch 196's opening pages (Lin thrown onto Kaioh's bed) close the episode and ep 145 resumes inside ch 196 with Hyoh's spirit and Lin finding the knife. Resume IN ch 196. batch 20 wave 10 (2026-09-02; Sean ruled)\",\"note\":\"A4/A47. RQ87: 'This episode follows the manga almost identically' — the only changes hokutosite lists are the blade-to-fingers change on the pressure point, a little extra combat, the cut of Kaioh's 'I invented the Raoh legend' speech, and the throne room replacing the bedroom for the memory-seal reveal. Ch 194 is the chapter where Kaioh appears {{Full}} (unmasked) beside Lin with Raoh mentioned; ch 195 'The Fool!!' (愚か者!!) is Kaioh's judgement of Raoh, its cast running Kaioh/Lin then Shachi/Hyoh/Kenshiro/Kuroyasha. The closing bedroom beat carries Kaioh's ch-196 line quoted on hokuto.fandom's | RM101 (2026-12-20): START and END read from the chapter rows, at any size (A10, A47 ruled again; my call 5 of RM81 wave 2)\"},\"rows\":[{\"chapter\":194,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":195,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":196,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"graft\",\"basis\":null,\"chapters\":\"196 (the Jūkei flashback)\",\"note\":\"The Jūkei flashback sits LAST in ch 196's cast (at the reunion) and RQ87 states the relocation on both episode pages — ep 144 grafts it forward; END stays 195 (Kaioh's \\\"Raoh was a fool\\\" speech is ch 195's title beat). Added at curation (the f+g verifier). [batch 20 wave 10 (2026-09-02; Sean ruled)]\"},{\"kind\":\"partial\",\"basis\":null,\"chapters\":\"196\",\"note\":\"A47: the episode's closing bedroom scene (Lin thrown onto the bed, Kaioh's 'the last one alive will be evil', the new-century child) is ch 196's opening, which ep 145 continues without re-showing; the END stays at 195 and the tail is recorded here. Kaioh's line is cited to HnK Chapter 196 on hokuto.fandom's Kaioh page. [batch 20 wave 10f] [batch 20 wave 10 (2026-09-02; Sean ruled)]\"}]}",
+      "verdict": "change",
+      "finding": "Read on the pages (fan scan) against the Netflix track: ep 144 holds ch 194 to the unmasking, ch 195 only in part (pp.1-2 the unmasking speech, p.17 the fool speech, p.16 Lin thrown onto the bed as the closing beat, and the first panel of p.4's war-god aura), and ch 196's bedroom opener (pp.1-3, 'EVIL!') with the memory-seal flashback from p.8 pulled forward out of order. So the stored rows are wrong twice: ch 195 is not whole (pp.4-15 and 18-19, the aura to Shachi's strike and Hyoh stopping his knife, are ep 145's), and the closing bedroom beat is ch 195's p.16, not ch 196's opening. With the ch 196 piece out of order (no edge), the END reads 195 and, ch 195 open (ep 145 starts in it), the rule gives 195. read-list: 194: whole <- \"194\" | 195: part (a share) <- \"195 (a part: pp.1-2, 16-17, …)\" | 196: part (a share) <- \"196 (a part: pp.1-3 and from p.8, Kaioh's 'evil' speech and the memory-seal story, played early)\".",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://weebcentral.com/chapters/01JGY0N1QWAXN4D6X749R63XXN",
+          "quote": "RIN! OUR CHILD WILL BE THE START OF A NEW CHAPTER IN HISTORY!",
+          "shows": "ch 195 p.16: Lin thrown onto the bed ('THIS DAY WILL SEE THE END OF KENSHIRO AND HYO'S BLOODLINE!'), ep 144's closing beat; ch 196 had not begun",
+          "lineage": "fan scan: the English release Weeb Central serves (official.lowee.us, image 15 (folio 138)), weebcentral.com through batch26/wcget.py, read 2026-12-21; chapter matched by its printed title page and the volume folios (image N = story page N, fixed by folios 120 = ch 194 image 17 and 126 = ch 195 image 4)"
+        },
+        {
+          "url": "https://weebcentral.com/chapters/01JGY0N1QWAXN4D6X749R63XXN",
+          "quote": "COMPASSION... LOVE... ONLY A FOOL BELIEVES IN THOSE THINGS!",
+          "shows": "ch 195 p.17: the fool speech and Lin's 'IN THE END, VICTORY GOES TO THE FOOLS WHO FIGHT FOR LOVE!' (ep 144 12:35-13:13)",
+          "lineage": "fan scan: the English release Weeb Central serves (official.lowee.us, image 16 (folio 139)), weebcentral.com through batch26/wcget.py, read 2026-12-21; chapter matched by its printed title page and the volume folios (image N = story page N, fixed by folios 120 = ch 194 image 17 and 126 = ch 195 image 4)"
+        },
+        {
+          "url": "https://weebcentral.com/chapters/01JGY0N1QWAXN4D6X749R63XXN",
+          "quote": "...IS MY PATHETIC AND FOOLISH YOUNGER BROTHER!",
+          "shows": "ch 195 p.2: Kaioh unmasked names Raoh his younger brother (ep 144 11:16-11:36); p.3 is the Raoh-legend speech ('I CREATED THE LEGEND OF RAOH MYSELF!'), cut",
+          "lineage": "fan scan: the English release Weeb Central serves (official.lowee.us, image 2), weebcentral.com through batch26/wcget.py, read 2026-12-21; chapter matched by its printed title page and the volume folios (image N = story page N, fixed by folios 120 = ch 194 image 17 and 126 = ch 195 image 4)"
+        },
+        {
+          "url": "https://weebcentral.com/chapters/01JGY0N1QWAXN4D6X749R63XXN",
+          "quote": "FORGIVE ME, KEN!",
+          "shows": "ch 195 pp.4-15: the war-god aura ('IT'S CRYING IN SADNESS!'), the Hokuto Soke fist, Joma Kosho, Manju Maon Ken, Shachi's strike from behind: ep 145 02:36-15:58",
+          "lineage": "fan scan: the English release Weeb Central serves (official.lowee.us, image 4 (folio 126) to 14 (folio 137)), weebcentral.com through batch26/wcget.py, read 2026-12-21; chapter matched by its printed title page and the volume folios (image N = story page N, fixed by folios 120 = ch 194 image 17 and 126 = ch 195 image 4)"
+        },
+        {
+          "url": "https://weebcentral.com/chapters/01JGY0N1QWAXN4D6X749R63XXN",
+          "quote": "I'M A FOOL! I'LL MAKE AMENDS WITH DEATH!",
+          "shows": "ch 195 pp.18-19: Shachi's apology and Hyoh stopping his knife ('NO. THIS IS HOW IT'S SUPPOSED TO BE...'): ep 145 16:06-16:49",
+          "lineage": "fan scan: the English release Weeb Central serves (official.lowee.us, image 17 (folio 140) and 18), weebcentral.com through batch26/wcget.py, read 2026-12-21; chapter matched by its printed title page and the volume folios (image N = story page N, fixed by folios 120 = ch 194 image 17 and 126 = ch 195 image 4)"
+        },
+        {
+          "url": "https://weebcentral.com/chapters/01JGY0N1QW4CTB9QTBRSB51XA2",
+          "quote": "EVIL!",
+          "shows": "ch 196 pp.1-3: the bedroom opener ('THERE WILL ONLY BE ONE THING LEFT...'), ep 144 13:15-13:35 (「最後の勝者になるのは… 底知れぬ悪」)",
+          "lineage": "fan scan: the English release Weeb Central serves (official.lowee.us, image 1 and 2 (the title spread)), weebcentral.com through batch26/wcget.py, read 2026-12-21; chapter matched by its printed title page and the volume folios (image N = story page N, fixed by folios 120 = ch 194 image 17 and 126 = ch 195 image 4)"
+        },
+        {
+          "url": "https://weebcentral.com/chapters/01JGY0N1QW4CTB9QTBRSB51XA2",
+          "quote": "IT WAS KAIOH!",
+          "shows": "ch 196 pp.7-9: Hyoh tells Ken it was Kaioh who took his memory, over the training flashback ('IF HE DIES AN ACCIDENTAL DEATH IN TRAINING, WHO COULD BLAME ME?!'), which ep 144 plays at 14:02-14:58 as Kaioh's confession",
+          "lineage": "fan scan: the English release Weeb Central serves (official.lowee.us, image 6 to 8 (folios 149-151)), weebcentral.com through batch26/wcget.py, read 2026-12-21; chapter matched by its printed title page and the volume folios (image N = story page N, fixed by folios 120 = ch 194 image 17 and 126 = ch 195 image 4)"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Hokuto%20no%20Ken%202/%E5%8C%97%E6%96%97%E3%81%AE%E6%8B%B3.S06E22.%E7%AC%AC144%E8%A9%B1.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "新世紀創造主の子を 産むのだ",
+          "shows": "21:49, the closing line over Lin on the bed (ch 195 p.16); 13:23 「底知れぬ悪」 (ch 196 p.1-3); 14:50 「乱取り中の事故ならば 誰も文句は言えまい」 (ch 196 p.9)",
+          "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), the kitsunekko mirror on GitHub (raw.githubusercontent.com, its folder matched on anilist_id 1356), ja, read 2026-12-21; official captions, not yet calibrated against a viewing of Sean's, so a list resting on it alone is capped at medium"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Hokuto%20no%20Ken%202/%E5%8C%97%E6%96%97%E3%81%AE%E6%8B%B3.S06E23.%E7%AC%AC145%E8%A9%B1.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "いや ない 初めて聞く名だ",
+          "shows": "18:10: 'No, first time I've heard the name' (ch 196 p.6); ep 145 also holds ch 195 pp.4-15, 18-19 and the reunion",
+          "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), the kitsunekko mirror on GitHub (raw.githubusercontent.com, its folder matched on anilist_id 1356), ja, read 2026-12-21; official captions, not yet calibrated against a viewing of Sean's, so a list resting on it alone is capped at medium"
+        },
+        {
+          "url": "https://hokutosite.sakura.ne.jp/sakuhin/gensaku/hokuto/144.html",
+          "quote": "・カイオウがヒョウが記憶を奪った時の事を語るのが、原作では寝室だが、アニメでは玉座の前。",
+          "shows": "the memory-seal story is relocated; a second editorship on the episode side",
+          "lineage": "hokutosite (a Japanese fan site's episode-by-episode manga comparison), its robots file read first (404), the page by a plain fetch, Shift-JIS converted, read 2026-12-21"
+        },
+        {
+          "url": "https://rq87.flyingomelette.com/HNK/1/144/a.html",
+          "quote": "the flashback scene with Kaioh, Hyoh and Jukei isn't shown until later on in the manga.",
+          "shows": "the flashback is pulled forward from later in the manga (ch 196)",
+          "lineage": "RQ87 (rq87.flyingomelette.com, an English fan site's episode guide with a Manga Differences list), its robots file read first (open, crawl-delay 10), the page by a plain fetch, read 2026-12-21; another editorship than hokutosite"
+        },
+        {
+          "url": "https://weebcentral.com/chapters/01JGY0N1QW1RSF5FNPQFE87HVV",
+          "quote": "IF YOU DON'T WANT TO BEAR MY CHILD, THEN TAKE THAT!",
+          "shows": "ch 197 pp.5-6: the knife scene, ep 145's 09:41-10:45 (「俺の子を 産みたくなければ かまわぬ」), so ep 145 holds a moved ch 197 scene and ep 144 none",
+          "lineage": "fan scan: the English release Weeb Central serves (official.lowee.us, image 4 and 5 (folios 167-168)), weebcentral.com through batch26/wcget.py, read 2026-12-21; chapter matched by its printed title page and the volume folios (image N = story page N, fixed by folios 120 = ch 194 image 17 and 126 = ch 195 image 4)"
+        },
+        {
+          "url": "https://weebcentral.com/chapters/01JGY0N1QW4CTB9QTBRSB51XA2",
+          "quote": "HYO...MY BROTHER!",
+          "shows": "ch 196's reunion pages, ep 145's close (21:34 「兄さん…」)",
+          "lineage": "fan scan: the English release Weeb Central serves (official.lowee.us, image 17 and 18 (folios 160-161)), weebcentral.com through batch26/wcget.py, read 2026-12-21; chapter matched by its printed title page and the volume folios (image N = story page N, fixed by folios 120 = ch 194 image 17 and 126 = ch 195 image 4)"
+        },
+        {
+          "url": "https://hokuto.fandom.com/api.php?action=parse&page=HnK_Chapter_196&prop=wikitext&format=json",
+          "quote": "*[[Jūkei]] {{Flash}}",
+          "shows": "ch 196's cast closes on the Jukei flashback; it opens Kaioh, Lin (the bedroom)",
+          "lineage": "hokuto.fandom (the chapter page's cast in order of appearance and page count), read through the MediaWiki API by scripts/ingest/lib/request.ts, 2026-12-21"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "https://hokuto.fandom.com/api.php?action=parse&page=HnK_Chapter_194&prop=wikitext&format=json",
+          "today": "opens and shows the cast (Kaioh {{Full}}, Lin, Sayaka {{Mo}}, Raoh {{Mo}}), no summary"
+        },
+        {
+          "cite": "https://hokuto.fandom.com/api.php?action=parse&page=HnK_Chapter_195&prop=wikitext&format=json",
+          "today": "opens and shows the cast and 18 pages; the scan runs to folio 142 (20 pages from its title page), so the count is the fandom's own"
+        },
+        {
+          "cite": "https://hokuto.fandom.com/api.php?action=parse&page=Kaioh&prop=wikitext&format=json",
+          "today": "not read again; its ch-196 line is on the scan (ch 196 pp.1-3)"
+        },
+        {
+          "cite": "https://rq87.flyingomelette.com/HNK/1/144/a.html",
+          "today": "opens and shows otherwise in part: 'This episode follows the manga almost identically' is its whole judgment; the flashback line holds"
+        },
+        {
+          "cite": "https://hokutosite.sakura.ne.jp/sakuhin/gensaku/hokuto/144.html",
+          "today": "opens and shows it"
+        }
+      ],
+      "value_after": {
+        "episode": 144,
+        "type": "canon",
+        "anchor": {
+          "episode": 144,
+          "chapter": 195,
+          "start_chapter": 194,
+          "chapters_adapted": "194, 195 (a part: pp.1-2, 16-17, Kaioh unmasked as Raoh's elder brother, the fool speech and Lin thrown onto the bed), 196 (a part: pp.1-3 and from p.8, Kaioh's 'evil' speech and the memory-seal story, played early)",
+          "volume": 22,
+          "source": "manual",
+          "continue_chapter": 195,
+          "continue_kind": "open",
+          "continue_source": "manual",
+          "continue_note": "C2 parity = ep 145's START 195: F's 196 would skip ch 195's remaining fight pages that ep 145 shows (the f+g verifier: the no-skip choice) C1 — ep 144 ends mid-chapter. Ch 195 is finished; ch 196's opening pages (Lin thrown onto Kaioh's bed) close the episode and ep 145 resumes inside ch 196 with Hyoh's spirit and Lin finding the knife. Resume IN ch 196. batch 20 wave 10 (2026-09-02; Sean ruled)",
+          "note": "A4/A47. RQ87: 'This episode follows the manga almost identically' — the only changes hokutosite lists are the blade-to-fingers change on the pressure point, a little extra combat, the cut of Kaioh's 'I invented the Raoh legend' speech, and the throne room replacing the bedroom for the memory-seal reveal. Ch 194 is the chapter where Kaioh appears {{Full}} (unmasked) beside Lin with Raoh mentioned; ch 195 'The Fool!!' (愚か者!!) is Kaioh's judgement of Raoh, its cast running Kaioh/Lin then Shachi/Hyoh/Kenshiro/Kuroyasha. The closing bedroom beat carries Kaioh's ch-196 line quoted on hokuto.fandom's | RM101 (2026-12-20): START and END read from the chapter rows, at any size (A10, A47 ruled again; my call 5 of RM81 wave 2)"
+        },
+        "rows": [
+          {
+            "chapter": 194,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "As stored; pages 17-19 read (folio 120: the demonic aura recedes and Kaioh unmasks before Lin, 10:28-11:07), not paged through. Its fight pages (the pressure point cut out, the distorted space, Hyoh's doubt over Sayaka, 'Sayaka {{Mo}}' in the fandom cast) are played around Kaioh's scenes."
+          },
+          {
+            "chapter": 195,
+            "extent": "partially_adapted",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "pp.1-2 (the title page; Kaioh: 'I resemble Raoh that much, do I?… my pathetic and foolish younger brother', 11:16-11:36), p.17 (the fool speech: 'COMPASSION… LOVE… ONLY A FOOL BELIEVES IN THOSE THINGS!' / Lin: victory goes to those who fight for love, 12:35-13:13) and p.16 (Lin thrown onto the bed, 'RIN! OUR CHILD WILL BE THE START OF A NEW CHAPTER IN HISTORY!', the closing beat 21:44-21:57; hokutosite 「寝台へと放り投げられたリンに、カイオウの手が迫る」), with the first panel of p.4 (the war-god aura rising behind Hyoh, about 15 seconds at 20:57-21:13, which ep 145 plays in full). p.3 (Kaioh's Raoh-legend speech) is cut (hokutosite). pp.4-15 and 18-19 are ep 145's. Page numbers are the chapter's story pages from its title page (ch 195 p.1 = folio 123, ch 196 p.1 = folio 143), fixed by the folios printed on the scan (ch 195 images 4/8/13/14/15/16/17 = folios 126/130/136/137/138/139/140; image 12 is a two-page spread; ch 196 image 2 is the two-page title spread, images 3-6 = folios 146-149)."
+          },
+          {
+            "chapter": 196,
+            "extent": "partially_adapted",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "out_of_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "pp.1-3 (the bedroom title spread: 'THERE WILL ONLY BE ONE THING LEFT… EVIL!', 13:15-13:35) and the memory-seal flashback Hyoh tells Kenshiro from p.8 (the training bout, folios 150-151: 'IF HE DIES AN ACCIDENTAL DEATH IN TRAINING, WHO COULD BLAME ME?!' = 14:45-14:58, run on through Jukei stopping Kaioh and the sealing to 17:35; RQ87 144 and 145 place this flashback later in the manga, the fandom cast's 'Jūkei {{Flash}}'), here told by Kaioh to Lin in the throne room (hokutosite 「原作では寝室だが、アニメでは玉座の前」). Played before ch 195's pp.4 and 16, which close the episode: out of order, so it sets no edge. Pages 1-3 and 8-9 read; the flashback's later pages placed by RQ87 and the cast, not read; together more than five pages, so a part, not a scene."
+          }
+        ],
+        "annotations": [
+          {
+            "kind": "rearranged",
+            "basis": null,
+            "chapters": "195-196",
+            "note": "RM81 wave 3 (2026-12-21): the episode runs Kaioh's thread ahead of the duel and reorders it: ch 195's pp.1-2 (the unmasking) and p.17 (the fool speech) lead into ch 196's bedroom opener (pp.1-3, 'EVIL!') and the memory-seal flashback, which the manga gives to Hyoh at ch 196 p.8 after Shachi's strike; ch 195's p.16 (Lin thrown onto the bed, the child) is held for the closing beat. The duel's ch 195 pages (4-15, 18-19) are ep 145's. Pages read on the scan (fan scan, Weeb Central); the episode side on the Netflix track, RQ87 144 and hokutosite 144."
+          },
+          {
+            "kind": "divergence",
+            "basis": null,
+            "chapters": "194-196",
+            "note": "RM81 wave 3 (2026-12-21), hokutosite 144's list: Hyoh cuts out the struck point with his fingers, not a blade; some combat added; Kaioh's speech that he made the Raoh legend himself (ch 195 p.3) cut; the memory-seal story told before the throne, not in the bedroom (and by Kaioh, where the manga's teller is Hyoh); Hyoh shielding Kaioh from Jukei's blows added; Lin keeps her clothes on the bed."
+          }
+        ]
+      },
+      "reason_after": "Ep 144 adapts ch 194, a part of ch 195 (pp.1-2, 16-17) and ch 196's bedroom opener and flashback out of order: the fan scan's pages read against the Netflix track, RQ87 144-145, hokutosite 144 and hokuto.fandom's casts.",
+      "could_not_reach": [],
+      "answers": [
+        {
+          "question": 1,
+          "answer": "The rule's 195 [open], read from the rows the pages give. Ep 144's storyline leaves off in ch 195 (Lin thrown onto the bed, p.16, and the war-god aura's first panel, p.4) and ep 145 starts in ch 195 and finishes it; ch 196's pieces are played early, out of order, and set no edge, so the END is 195, not 196. The hand value 195 and the rule now agree; the stored rows that were wrong are ch 195 (whole → a part) and ch 196 (its piece is the bedroom opener and the flashback, not the closing beat)."
+        },
+        {
+          "question": 2,
+          "answer": "By pages. Ep 144: ch 195 pp.1-2, 17, 16 (and p.4's first panel); ch 196 pp.1-3 and the flashback from p.8; nothing of ch 197. Ep 145: ch 195 pp.4-15 and 18-19 (the aura through Hyoh stopping Shachi's knife), ch 196 pp.4-7 (the memory restored, Sayaka, 'IT WAS KAIOH!'), the flashback re-shown from ep 144 (18:52-19:07) and the reunion (folios 160-161, 'HYO...MY BROTHER!'); and the knife scene it plays mid-duel (09:41-10:45, 'IF YOU DON'T WANT TO BEAR MY CHILD, THEN TAKE THAT!… DIE!') is ch 197's (its pp.5-6, folios 167-168, after the title spread), a scene pulled forward, which ep 146 re-shows before going on in ch 197; nothing else of ch 197 is in ep 144 or 145. So call 7's '196 with chs 195 and 196 partially adapted' rested on the assumed rows: the pages put the END at 195 and the rule's point at 195."
+        }
+      ],
+      "continue_facts": "The last chapter ep 144 adapts in order is 195, which it leaves open: pp.4-15 and 18-19 are ep 145's, and ep 145 starts in it; ch 196's pp.1-3 and flashback are shown early, out of order, and neither open nor finish it."
+    }
+  ],
+  "repairs": [
+    {
+      "episode": 145,
+      "field": "chapters_adapted",
+      "old": "195-196",
+      "new": "195 (the rest: pp.4-15 and 18-19, the war-god aura to Hyoh stopping Shachi's knife), 196 (the rest: from p.4, Hyoh's memory restored to the reunion)",
+      "why": "Forced by ask 8, question 2 (what eps 144 and 145 adapt of chs 195-197, by pages): ep 144 shows ch 195's pp.1-2 and 16-17 and ch 196's pp.1-3 and flashback, so ep 145 holds the rest of each, not both whole; its rows follow: 195 partially_adapted (the rest), 196 partially_adapted (the rest); and a ch 197 row, moved_scene, out_of_order, its first showing: the knife scene (ch 197 pp.5-6, folios 167-168), played between ch 195's p.9 and p.10, a scene that sets no edge (the f+g verifier's reading that the knife is ch 196's opener is refuted by the pages). START 195 and END 196 stand.",
+      "sources": [
+        {
+          "url": "https://weebcentral.com/chapters/01JGY0N1QWAXN4D6X749R63XXN",
+          "quote": "IT'S CRYING IN SADNESS!",
+          "shows": "ch 195 p.4 opens ep 145 (02:36-03:22); pp.4-15 and 18-19 follow in it",
+          "lineage": "fan scan: the English release Weeb Central serves (official.lowee.us, image 4 (folio 126) to 18), weebcentral.com through batch26/wcget.py, read 2026-12-21; chapter matched by its printed title page and the volume folios (image N = story page N, fixed by folios 120 = ch 194 image 17 and 126 = ch 195 image 4)"
+        },
+        {
+          "url": "https://weebcentral.com/chapters/01JGY0N1QW4CTB9QTBRSB51XA2",
+          "quote": "DID YOU KILL A WOMAN NAMED SAYAKA?",
+          "shows": "ch 196 pp.4-7 are ep 145's 17:01-18:43",
+          "lineage": "fan scan: the English release Weeb Central serves (official.lowee.us, image 3 to 6 (folios 146-149)), weebcentral.com through batch26/wcget.py, read 2026-12-21; chapter matched by its printed title page and the volume folios (image N = story page N, fixed by folios 120 = ch 194 image 17 and 126 = ch 195 image 4)"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Hokuto%20no%20Ken%202/%E5%8C%97%E6%96%97%E3%81%AE%E6%8B%B3.S06E23.%E7%AC%AC145%E8%A9%B1.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "闘神のオーラが泣いている",
+          "shows": "03:22: ch 195 p.4's 'IT'S CRYING IN SADNESS!'",
+          "lineage": "subtitles: Netflix Japanese closed captions (WEBRip ja[cc]), the kitsunekko mirror on GitHub (raw.githubusercontent.com, its folder matched on anilist_id 1356), ja, read 2026-12-21; official captions, not yet calibrated against a viewing of Sean's, so a list resting on it alone is capped at medium"
+        }
+      ]
+    }
+  ],
+  "flags_for_sean": [
+    "ep 86 type: ruling 8 (T6, 2026-08-25) holds it mixed, but its only manga content is a glimpse of ch 111's opening (the scan; RQ87 86 'This episode is filler, and was not in the manga'; hokutosite 86): under T28 it is filler + graft{111} with no anchor. Ask 3's for_sean has the position that follows.",
+    "ep 55 START (stored 80): ep 55 opens on Yuda entering the village and seizing Mamiya (RQ87 55), which the manga runs during the Shinreidai (RQ87 54, hokutosite 54), and hokuto.fandom's ch 79 cast carries Yuda: ep 55 most likely starts in ch 79 (a part), not 80. No page of ch 79 was read; outside the asks.",
+    "eps 84-85 ('110 (first half)' / '110 (second half)'): ch 110 opens on Fudo attacked and saved by Kenshiro (RQ87 87), a scene neither track shows; it airs first in ep 87. So the 84/85 halves do not start at ch 110's first page. Outside the asks.",
+    "ep 117: ch 142's closing Asuka pages are restaged there with the outcome reversed (hokutosite 117), and ep 117's list holds no ch 142 row, so the walk never finishes ch 142; harmless today (the point flows forward from ep 114's 149), named in case the rule is meant to see a restaged tail.",
+    "subtitle track: every ask leans on the Netflix Japanese captions from the kitsunekko mirror; they are official captions but not yet calibrated on two lines against your viewing (batch 26 protocol), which a verifier or you can do on any minute quoted here.",
+    "fan scan only: the page numbers of asks 3, 4 and 8 and of the ep 145 repair rest on one release on Weeb Central (official.lowee.us), matched by title page (chs 111, 195, 196, 197 against hokuto.fandom's titles) and folios; a second check (another release, or your eye on the pages named) is owed.",
+    "batch 20's f+g verifier read the ep 145 knife scene as ch 196's bedroom opener; the scan shows ch 196's opener is Kaioh's 'EVIL!' speech (ep 144's) and the knife is ch 197 pp.5-6 (folios 167-168). Ep 146's stored START 197 stands; ep 146 re-shows the knife and goes on in ch 197."
+  ]
+}

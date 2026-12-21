@@ -1,0 +1,806 @@
+{
+ "series_id": "tokyo-ghoul-re",
+ "asks_answered": [
+  1,
+  2,
+  3
+ ],
+ "summary": "1 kept, 2 changed, 0 not settled. The rows of eps 18-20 stand on the Tokyo Ghoul Wiki's page map, matched at their edges and key scenes to Netflix's Japanese captions; the change on eps 19 and 20 retires the batch-9 `abridged{121-164}` block annotation, whose own words are a list of skipped chapters, so every one of the fifteen part-versus-shortened questions resolves to 'a part, as the row says'. Ep 18's rows give the rule's 121; the hand-set 118 rests on 118 p.9-16, which no episode shows, a question for the rule.",
+ "rulings": [
+  {
+   "ask": 1,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":18,\"type\":\"canon\",\"anchor\":{\"episode\":18,\"chapter\":118,\"start_chapter\":100,\"chapters_adapted\":\"100, 103 (p.10-18), 105-106, 107 (p.1-4), 108 (p.16-18), 109-110, 111 (p.12-18), 112, 114 (p.1-5), 117 (p.17-18), 118 (p.1-8)\",\"volume\":11,\"source\":\"manual\",\"continue_chapter\":118,\"continue_kind\":\"open\",\"continue_source\":\"manual\",\"continue_note\":\"CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): Skips ch 101, 102, 104, 113, 115, 116: 102 previously adapted in ep 17; 101, 104, 113, 115, 116 not adapted in later ep · Ch 118 partially adapted | was 101 [hole]: CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 101 — this episode skipped ch 101, 104, 113, 115-116 (unread) — never adapted so far; already seen here: ch 103, 105-112, 114, 117-118 — skip on arrival; the anime skips ahead: ep 19 opens at ch 121 | was 121 [parity]: C5 (Sean 2026-09-04, back-jump exit): chs 119-120 already adapted by earlier episodes (ep 17) — not a skip.\",\"note\":\"research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): HOLE resolved: backfills 100 (Furuta appointed CCG head = ch 100 'The Red Hands') and the Clown-siege run 105-112, plus Mutsuki's breakdown = 114 p.1-5 ('Dear': 'I love him', stabbing Uta's Sasaki-form — matches ep summary exactly; fandom trivia wikilink [[113|114]] typo resolved to 114, AFG also lists 114). Final scene = Furuta's speech presenting Oggai = ch 118 'Good Speech' p.1-8; END=118 honest and non-monotonic vs ep 17's 120. 104, 113, 115 adapted nowhere. [high] <https://tokyoghoul.fandom.com/wiki/Re:_Episode_18 ; https://animefillerguide.com/2020/05/tokyo-ghoul-filler-list.html ; https://en.wikipedia.org/wiki/Tokyo_Ghoul:re_(TV_series)>\"},\"rows\":[{\"chapter\":100,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":103,\"extent\":\"partially_adapted\",\"pages_from\":10,\"pages_to\":18,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":105,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":106,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":107,\"extent\":\"partially_adapted\",\"pages_from\":1,\"pages_to\":4,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":108,\"extent\":\"partially_adapted\",\"pages_from\":16,\"pages_to\":18,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":109,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":110,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":111,\"extent\":\"partially_adapted\",\"pages_from\":12,\"pages_to\":18,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":112,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":114,\"extent\":\"partially_adapted\",\"pages_from\":1,\"pages_to\":5,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":117,\"extent\":\"partially_adapted\",\"pages_from\":17,\"pages_to\":18,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":118,\"extent\":\"partially_adapted\",\"pages_from\":1,\"pages_to\":8,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"rearranged\",\"basis\":null,\"chapters\":\"99-120\",\"note\":\"research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Skip set corrected: 104, 113 AND 115 are adapted in no episode (stored annotation said only 104/115). Both fandom and animefillerguide omit 113 from every episode; ep 18 uses 114 p.1-5 (fandom trivia's [[Chapter 113|Chapter 114]] wikilink is a link-target typo — ch 114 'Dear' p.1-5 content matches ep 18's Mutsuki scenes, ch 113 'I Am' Matsuri/Nico scenes were cut per ep 18's listed anime/manga differences).\"}]}",
+   "verdict": "keep",
+   "finding": "Ep 18 ends on Furuta's party speech presenting the Oggai, the decapitations and 'さあ パーティーの始まりだ' (20:05-22:06), ch 118's opening (the wiki's 118 p.1-8); 118's last pages (Akira waking, p.17-18) were ep 17's, and no episode's page list holds 118 p.9-16 (the :re talk of the news, Takizawa and Kaneki on the roof; ep 17's only Takizawa scene is the Akira fever scene of 116). Ep 19 opens on 121's Akira-Amon talk, and 119-120 were ep 17's. So the rows stand as stored and, read as the rule reads them, give 121 [walk]; the hand-set 118 [open] is a different reading of the same rows (that 118 p.9-16 is still unread), which is a question about the rule, not the rows.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Tokyo%20Ghoul.re%202/%E6%9D%B1%E4%BA%AC%E5%96%B0%E7%A8%AE%E3%83%88%E3%83%BC%E3%82%AD%E3%83%A7%E3%83%BC%E3%82%B0%E3%83%BC%E3%83%AB.S03E18.%E8%B5%AB%E8%B5%AB%E3%81%9F%E3%82%8B%20FACE.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "00:20:46 えー 局長でーす / 00:20:48 今日はＣＣＧの 新たな戦力をご紹介しまーす / 00:21:00 （旧多）彼らの名は“オッガイ” 新しいクインクス部隊です ... 00:21:11 ピース･オブ･デス！ ... 00:21:41 我々の目標は東京完塞 ... 00:21:53 さあ パーティーの始まりだ！",
+     "shows": "the episode's last scene is 118's opening: the new director's party, the Oggai, the executions and the speech",
+     "lineage": "subtitles: Netflix Japanese closed captions (ja[cc]), as served by the kitsunekko mirror on GitHub (raw.githubusercontent.com), Japanese, read 2026-12-21; not calibrated against a viewing of Sean's (no calibration exists for this series)"
+    },
+    {
+     "url": "https://tokyoghoul.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Re%3A%20Chapter%20118",
+     "quote": "Kichimura introduces himself as the bureau director and presents the new armed forces to the CCG, a group of Oggai children ... At :re, Shuu Tsukiyama ... talk about the news of the CCG having disposed of the One-Eyed King ... On the top of a building, Seidou Takizawa joins Ken Kaneki ... Akira Mado wakes up",
+     "shows": "118's order: the speech (ep 18), the :re talk and the rooftop (in no episode's list), Akira waking (ep 17's p.17-18)",
+     "lineage": "the Tokyo Ghoul Wiki (tokyoghoul.fandom.com), its api.php action=query, read 2026-12-21; its episode trivia and chapter pages are one lineage, and the stored page lists were copied from its trivia"
+    },
+    {
+     "url": "https://tokyoghoul.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Re%3A%20Episode%2018",
+     "quote": "[[Re: Chapter 117]] (Pages 17-18) / [[Re: Chapter 118]] (Pages 1-8)",
+     "shows": "the page map the rows carry",
+     "lineage": "the Tokyo Ghoul Wiki (tokyoghoul.fandom.com), its api.php action=query, read 2026-12-21; its episode trivia and chapter pages are one lineage, and the stored page lists were copied from its trivia"
+    },
+    {
+     "url": "https://tokyoghoul.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Re%3A%20Episode%2017",
+     "quote": "[[Re: Chapter 118]] (Pages 17-18) / [[Re: Chapter 119]] / [[Re: Chapter 120]]",
+     "shows": "118's closing pages and 119-120 were ep 17's",
+     "lineage": "the Tokyo Ghoul Wiki (tokyoghoul.fandom.com), its api.php action=query, read 2026-12-21; its episode trivia and chapter pages are one lineage, and the stored page lists were copied from its trivia"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Tokyo%20Ghoul.re%202/%E6%9D%B1%E4%BA%AC%E5%96%B0%E7%A8%AE%E3%83%88%E3%83%BC%E3%82%AD%E3%83%A7%E3%83%BC%E3%82%B0%E3%83%BC%E3%83%AB.S03E19.%E7%B4%B2%20proof.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "00:00:07 （亜門(あもん)）暁(あきら) ... 00:00:36 （亜門）どこにでも行ける ... 00:01:16 次は よけるなよ",
+     "shows": "ep 19 opens on 121's second scene (Akira and Amon), so nothing of 118 follows ep 18",
+     "lineage": "subtitles: Netflix Japanese closed captions (ja[cc]), as served by the kitsunekko mirror on GitHub (raw.githubusercontent.com), Japanese, read 2026-12-21; not calibrated against a viewing of Sean's (no calibration exists for this series)"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://tokyoghoul.fandom.com/wiki/Re:_Episode_18",
+     "today": "opens and shows it (through api.php): the page list the rows hold, with 114 written as a piped link [[Re: Chapter 113|Re: Chapter 114]]"
+    },
+    {
+     "cite": "https://animefillerguide.com/2020/05/tokyo-ghoul-filler-list.html",
+     "today": "not read (the shared clock was taken by the wave's scan reads; its chapter column is a reading-position header in any case)"
+    },
+    {
+     "cite": "https://en.wikipedia.org/wiki/Tokyo_Ghoul:re_(TV_series)",
+     "today": "not read"
+    }
+   ],
+   "value_after": {
+    "episode": 18,
+    "type": "canon",
+    "anchor": {
+     "episode": 18,
+     "chapter": 118,
+     "start_chapter": 100,
+     "chapters_adapted": "100, 103 (p.10-18), 105-106, 107 (p.1-4), 108 (p.16-18), 109-110, 111 (p.12-18), 112, 114 (p.1-5), 117 (p.17-18), 118 (p.1-8)",
+     "volume": 11,
+     "source": "manual",
+     "continue_chapter": 118,
+     "continue_kind": "open",
+     "continue_source": "manual",
+     "continue_note": "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): Skips ch 101, 102, 104, 113, 115, 116: 102 previously adapted in ep 17; 101, 104, 113, 115, 116 not adapted in later ep · Ch 118 partially adapted | was 101 [hole]: CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 101 — this episode skipped ch 101, 104, 113, 115-116 (unread) — never adapted so far; already seen here: ch 103, 105-112, 114, 117-118 — skip on arrival; the anime skips ahead: ep 19 opens at ch 121 | was 121 [parity]: C5 (Sean 2026-09-04, back-jump exit): chs 119-120 already adapted by earlier episodes (ep 17) — not a skip.",
+     "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): HOLE resolved: backfills 100 (Furuta appointed CCG head = ch 100 'The Red Hands') and the Clown-siege run 105-112, plus Mutsuki's breakdown = 114 p.1-5 ('Dear': 'I love him', stabbing Uta's Sasaki-form — matches ep summary exactly; fandom trivia wikilink [[113|114]] typo resolved to 114, AFG also lists 114). Final scene = Furuta's speech presenting Oggai = ch 118 'Good Speech' p.1-8; END=118 honest and non-monotonic vs ep 17's 120. 104, 113, 115 adapted nowhere. [high] <https://tokyoghoul.fandom.com/wiki/Re:_Episode_18 ; https://animefillerguide.com/2020/05/tokyo-ghoul-filler-list.html ; https://en.wikipedia.org/wiki/Tokyo_Ghoul:re_(TV_series)>"
+    },
+    "rows": [
+     {
+      "chapter": 100,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     },
+     {
+      "chapter": 103,
+      "extent": "partially_adapted",
+      "pages_from": 10,
+      "pages_to": 18,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     },
+     {
+      "chapter": 105,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     },
+     {
+      "chapter": 106,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     },
+     {
+      "chapter": 107,
+      "extent": "partially_adapted",
+      "pages_from": 1,
+      "pages_to": 4,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     },
+     {
+      "chapter": 108,
+      "extent": "partially_adapted",
+      "pages_from": 16,
+      "pages_to": 18,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     },
+     {
+      "chapter": 109,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     },
+     {
+      "chapter": 110,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     },
+     {
+      "chapter": 111,
+      "extent": "partially_adapted",
+      "pages_from": 12,
+      "pages_to": 18,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     },
+     {
+      "chapter": 112,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     },
+     {
+      "chapter": 114,
+      "extent": "partially_adapted",
+      "pages_from": 1,
+      "pages_to": 5,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     },
+     {
+      "chapter": 117,
+      "extent": "partially_adapted",
+      "pages_from": 17,
+      "pages_to": 18,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     },
+     {
+      "chapter": 118,
+      "extent": "partially_adapted",
+      "pages_from": 1,
+      "pages_to": 8,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": null,
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": null
+     }
+    ],
+    "annotations": [
+     {
+      "kind": "rearranged",
+      "basis": null,
+      "chapters": "99-120",
+      "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Skip set corrected: 104, 113 AND 115 are adapted in no episode (stored annotation said only 104/115). Both fandom and animefillerguide omit 113 from every episode; ep 18 uses 114 p.1-5 (fandom trivia's [[Chapter 113|Chapter 114]] wikilink is a link-target typo — ch 114 'Dear' p.1-5 content matches ep 18's Mutsuki scenes, ch 113 'I Am' Matsuri/Nico scenes were cut per ep 18's listed anime/manga differences)."
+     }
+    ]
+   },
+   "reason_after": "Ep 18 holds the Clown-siege run with 118 p.1-8 (Furuta's speech) as its last scene: the wiki's page map, matched at its edges to the Netflix Japanese captions of eps 17-19 (ep 18's close is the speech, ep 19 opens on 121).",
+   "answers": [
+    {
+     "question": 1,
+     "answer": "The rows are right and the rule's 121 [walk] is what they give: ep 18 ends inside 118 on Furuta's speech (p.1-8), 118's closing p.17-18 and 119-120 were ep 17's, and ep 19 opens on 121; no stored row is wrong. The hand-set 118 [open] rests on 118 p.9-16, which no episode's list holds; whether a chapter whose middle pages no episode shows counts finished at its last part is the rule's question (for_sean)."
+    }
+   ],
+   "continue_facts": "The last chapter ep 18 adapts in order is 118, p.1-8 (Furuta's speech); 118's p.17-18 were shown in ep 17 and its p.9-16 in no episode, 119-120 were ep 17's, and ep 19 opens on 121.",
+   "could_not_reach": [],
+   "for_sean": "Ch 118 p.9-16 (the :re talk of the news, Takizawa and Kaneki on the roof) is in no episode's list: the walk counts 118 finished at ep 18 (its last part shown) and gives 121; the hand-set 118 says open the book in 118. Which the rule should do when a chapter's middle is never adapted is your call (RULES.md lines 9, 19)."
+  },
+  {
+   "ask": 2,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":19,\"type\":\"canon\",\"anchor\":{\"episode\":19,\"chapter\":132,\"start_chapter\":121,\"chapters_adapted\":\"121 (p.7-11, 18), 122-125, 126 (p.1-5, 17-19), 128 (p.16-19), 129 (p.4-6, 18), 130 (p.2-10), 131 (p.16-18), 132\",\"volume\":12,\"source\":\"manual\",\"continue_chapter\":133,\"continue_kind\":\"walk\",\"continue_source\":\"healer\",\"continue_note\":\"Skips ch 127, not adapted in later ep\",\"note\":\"research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): HOLE resolved: opens on the 121 fragment (121 p.1-6 adapted nowhere; ep 18's stored continue→121 confirmed), full run 122-125 (Touka/Kaneki, ch 125 pinned by MAL manga readers), then abridged fragments of 126-131 (127 skipped: Takeomi-Yoriko wedding aftermath compressed) and 132 full — marriage decision + underground ghoul wedding = the episode's culminating content. Closing Furuta/Clowns prep stinger not clearly attributable to a listed chapter (fandom: scenes merged/added for anime). [high] <https://tokyoghoul.fandom.com/wiki/Re:_Episode_19 ; https://animefillerguide.com/2020/05/tokyo-ghoul-filler-list.html ; https://en.wikipedia.org/wiki/Tokyo_Ghoul:re_(TV_series)>\"},\"rows\":[{\"chapter\":121,\"extent\":\"partially_adapted\",\"pages_from\":7,\"pages_to\":11,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":121,\"extent\":\"partially_adapted\",\"pages_from\":18,\"pages_to\":18,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":122,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":123,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":124,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":125,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":126,\"extent\":\"partially_adapted\",\"pages_from\":1,\"pages_to\":5,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":126,\"extent\":\"partially_adapted\",\"pages_from\":17,\"pages_to\":19,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":128,\"extent\":\"partially_adapted\",\"pages_from\":16,\"pages_to\":19,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":129,\"extent\":\"partially_adapted\",\"pages_from\":4,\"pages_to\":6,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":129,\"extent\":\"partially_adapted\",\"pages_from\":18,\"pages_to\":18,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":130,\"extent\":\"partially_adapted\",\"pages_from\":2,\"pages_to\":10,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":131,\"extent\":\"partially_adapted\",\"pages_from\":16,\"pages_to\":18,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":132,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"abridged\",\"basis\":null,\"chapters\":\"121-164\",\"note\":\"research-tier batch 9 (2026-08-23, agent-verified 2+ sources): whole chapters cut inside linear runs (127, 140-142, 145, 147, 154, 161)\"}]}",
+   "verdict": "change",
+   "finding": "The rows are right and the annotation is not: ep 19 holds 121 in two short shares (the Akira-Amon kiss, its cold open; Touka's question, 3:31) and 126 in two (the wedding's close; Touka's ring, 13:09), matched to the wiki's chapter summaries, and 131's share is the pregnancy reveal (17:50). The `abridged{121-164}` annotation's own words are a skip list (127, 140-142, ...), which the rows already show as gaps, so it is retired and the rows stand with their placement and weights added. read-list (list unchanged): 121: part <- \"121 (p.7-11, 18)\" | 122-125: whole | 126: part | 128: part | 129: part | 130: part | 131: part | 132: whole.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Tokyo%20Ghoul.re%202/%E6%9D%B1%E4%BA%AC%E5%96%B0%E7%A8%AE%E3%83%88%E3%83%BC%E3%82%AD%E3%83%A7%E3%83%BC%E3%82%B0%E3%83%BC%E3%83%AB.S03E19.%E7%B4%B2%20proof.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "00:01:16 次は よけるなよ ... 00:03:31 （董香(とうか)）あんた 童貞？ ... 00:13:10 父さんと母さんの / 00:13:15 宝物だから あんたにあげる ... 00:17:50 子ども できた",
+     "shows": "the beats of 121 p.7-11 and p.18, 126 p.17-19 and 131 p.16-18 in the episode",
+     "lineage": "subtitles: Netflix Japanese closed captions (ja[cc]), as served by the kitsunekko mirror on GitHub (raw.githubusercontent.com), Japanese, read 2026-12-21; not calibrated against a viewing of Sean's (no calibration exists for this series)"
+    },
+    {
+     "url": "https://tokyoghoul.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Re%3A%20Chapter%20121",
+     "quote": "Akira then meets Koutarou Amon ... That induces a kiss between the once co-partners in work ... Touka dyes her hair back to its original color ... she inquires about his virginity",
+     "shows": "121's order: Akira-Kaneki first (not in the episode), Akira-Amon, then Touka's question last",
+     "lineage": "the Tokyo Ghoul Wiki (tokyoghoul.fandom.com), its api.php action=query, read 2026-12-21; its episode trivia and chapter pages are one lineage, and the stored page lists were copied from its trivia"
+    },
+    {
+     "url": "https://tokyoghoul.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Re%3A%20Chapter%20126",
+     "quote": "Yoriko then tosses her bouquet ... Later, Urie speaks with Mutsuki ... before she tosses him a ring hanging on a cord. He reads the names \"Arata\" and \"Hikari\" engraved in it",
+     "shows": "126's middle (bouquet, Urie and Mutsuki) and its close (the ring)",
+     "lineage": "the Tokyo Ghoul Wiki (tokyoghoul.fandom.com), its api.php action=query, read 2026-12-21; its episode trivia and chapter pages are one lineage, and the stored page lists were copied from its trivia"
+    },
+    {
+     "url": "https://tokyoghoul.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Re%3A%20Episode%2019",
+     "quote": "[[Re: Chapter 121]] (Pages 7-11, 18) ... [[Re: Chapter 126]] (Pages 1-5, 17-19) ... The scene where Misato accidentally catches a bouquet thrown by the bride is cut. ... A conservation between Mutsuki and Urie about Ken Kaneki is cut.",
+     "shows": "the page map the rows carry, and the cuts inside 126",
+     "lineage": "the Tokyo Ghoul Wiki (tokyoghoul.fandom.com), its api.php action=query, read 2026-12-21; its episode trivia and chapter pages are one lineage, and the stored page lists were copied from its trivia"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://tokyoghoul.fandom.com/wiki/Re:_Episode_19",
+     "today": "opens and shows it (through api.php): the page list the rows hold"
+    },
+    {
+     "cite": "https://animefillerguide.com/2020/05/tokyo-ghoul-filler-list.html",
+     "today": "not read"
+    },
+    {
+     "cite": "https://en.wikipedia.org/wiki/Tokyo_Ghoul:re_(TV_series)",
+     "today": "not read"
+    }
+   ],
+   "value_after": {
+    "episode": 19,
+    "type": "canon",
+    "anchor": {
+     "episode": 19,
+     "chapter": 132,
+     "start_chapter": 121,
+     "chapters_adapted": "121 (p.7-11, 18), 122-125, 126 (p.1-5, 17-19), 128 (p.16-19), 129 (p.4-6, 18), 130 (p.2-10), 131 (p.16-18), 132",
+     "volume": 12,
+     "source": "manual",
+     "continue_chapter": 133,
+     "continue_kind": "walk",
+     "continue_source": "healer",
+     "continue_note": "Skips ch 127, not adapted in later ep",
+     "note": "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): HOLE resolved: opens on the 121 fragment (121 p.1-6 adapted nowhere; ep 18's stored continue→121 confirmed), full run 122-125 (Touka/Kaneki, ch 125 pinned by MAL manga readers), then abridged fragments of 126-131 (127 skipped: Takeomi-Yoriko wedding aftermath compressed) and 132 full — marriage decision + underground ghoul wedding = the episode's culminating content. Closing Furuta/Clowns prep stinger not clearly attributable to a listed chapter (fandom: scenes merged/added for anime). [high] <https://tokyoghoul.fandom.com/wiki/Re:_Episode_19 ; https://animefillerguide.com/2020/05/tokyo-ghoul-filler-list.html ; https://en.wikipedia.org/wiki/Tokyo_Ghoul:re_(TV_series)>"
+    },
+    "rows": [
+     {
+      "chapter": 121,
+      "extent": "partially_adapted",
+      "pages_from": 7,
+      "pages_to": 11,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Akira and Amon's talk and kiss, the episode's cold open (0:07-1:16 「次は よけるなよ」); its opening scene (Akira with Kaneki, p.1-6) is in no episode's list"
+     },
+     {
+      "chapter": 121,
+      "extent": "partially_adapted",
+      "pages_from": 18,
+      "pages_to": 18,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "main_story",
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Touka's 'あんた 童貞？' (3:31-3:58, about 30 seconds), the chapter's last page in the wiki's summary; it opens the confession thread the episode turns on"
+     },
+     {
+      "chapter": 122,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; not paged through"
+     },
+     {
+      "chapter": 123,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; not paged through"
+     },
+     {
+      "chapter": 124,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; not paged through"
+     },
+     {
+      "chapter": 125,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; not paged through"
+     },
+     {
+      "chapter": 126,
+      "extent": "partially_adapted",
+      "pages_from": 1,
+      "pages_to": 5,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored on the wiki's page map: the wedding's close (cheers at 12:35); the bouquet and Urie and Mutsuki's talk, which the wiki lists as cut, are not in the track"
+     },
+     {
+      "chapter": 126,
+      "extent": "partially_adapted",
+      "pages_from": 17,
+      "pages_to": 19,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "main_story",
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Touka gives Kaneki her parents' ring and they head back to the 24th ward (13:09-13:32, about 25 seconds), 126's last scene in the wiki's summary"
+     },
+     {
+      "chapter": 128,
+      "extent": "partially_adapted",
+      "pages_from": 16,
+      "pages_to": 19,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored, on the wiki's page map; not matched beat by beat to the track"
+     },
+     {
+      "chapter": 129,
+      "extent": "partially_adapted",
+      "pages_from": 4,
+      "pages_to": 6,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored, on the wiki's page map; not matched beat by beat to the track"
+     },
+     {
+      "chapter": 129,
+      "extent": "partially_adapted",
+      "pages_from": 18,
+      "pages_to": 18,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored, on the wiki's page map: 129's last page, Touka forcing down the burger for her child; its weight is unread (pages not read, the beat has no line to find in the track)"
+     },
+     {
+      "chapter": 130,
+      "extent": "partially_adapted",
+      "pages_from": 2,
+      "pages_to": 10,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored, on the wiki's page map; not matched beat by beat to the track"
+     },
+     {
+      "chapter": 131,
+      "extent": "partially_adapted",
+      "pages_from": 16,
+      "pages_to": 18,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "turning_point",
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Touka tells Kaneki she is pregnant (17:50 「子ども できた」), 131's last scene in the wiki's summary"
+     },
+     {
+      "chapter": 132,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; the decision to marry and the underground wedding"
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "Ep 19 holds 121-132 in page-level shares (the wiki's page map, matched at 121, 126 and 131 to the Netflix Japanese captions); the batch-9 `abridged` block annotation is a misread skip list and is retired.",
+   "answers": [
+    {
+     "question": 1,
+     "answer": "A part, as the row says: ep 19 holds 121's Akira-Amon scene (p.7-11, its cold open 0:07-1:16) and not its opening Akira-Kaneki scene; the `abridged` annotation, which reads 121 as told whole with cuts, is retired."
+    },
+    {
+     "question": 2,
+     "answer": "A part, as the row says: 121's last page, Touka's 'are you a virgin?' (3:31), is a second short share of the chapter; weight main_story. The annotation is retired as in question 1."
+    },
+    {
+     "question": 3,
+     "answer": "A part, as the row says (the wiki's p.1-5, the wedding's close at 12:35); the bouquet and the Urie-Mutsuki talk between it and p.17 are absent from the track and the wiki lists them as cut, so 126 is two parts, not shortened. The annotation is retired."
+    },
+    {
+     "question": 4,
+     "answer": "A part, as the row says: Touka giving Kaneki her parents' ring (13:09-13:32), the chapter's last scene; weight main_story. The annotation is retired."
+    },
+    {
+     "question": 5,
+     "answer": "A part, as the row says (p.16-19, the wiki's page map); no source read today sizes it otherwise, and the `abridged` annotation, the only claim it is told whole, is a skip list misread, so it is retired."
+    },
+    {
+     "question": 6,
+     "answer": "A part, as the row says (p.4-6, the wiki's page map); no source read today sizes it otherwise, and the `abridged` annotation, the only claim it is told whole, is a skip list misread, so it is retired."
+    },
+    {
+     "question": 7,
+     "answer": "A part, as the row says (p.18, the wiki's page map); no source read today sizes it otherwise, and the `abridged` annotation, the only claim it is told whole, is a skip list misread, so it is retired."
+    },
+    {
+     "question": 8,
+     "answer": "A part, as the row says (p.2-10, the wiki's page map); no source read today sizes it otherwise, and the `abridged` annotation, the only claim it is told whole, is a skip list misread, so it is retired."
+    },
+    {
+     "question": 9,
+     "answer": "A part, as the row says: Touka's pregnancy reveal (17:50), the chapter's close; the children's story-time, Kaneki with Hajime and the telomere talk are not in the track. The annotation is retired."
+    }
+   ],
+   "continue_facts": "The last chapter ep 19 adapts is 132, whole (the decision to marry and the underground wedding); 127 is jumped over and adapted in no episode.",
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "ask": 3,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":20,\"type\":\"canon\",\"anchor\":{\"episode\":20,\"chapter\":144,\"start_chapter\":133,\"chapters_adapted\":\"133-134, 135 (p.8-11), 136-137, 138 (p.18-19), 139 (p.11-16), 143 (p.5-11), 144 (p.6, 13-19)\",\"volume\":13,\"source\":\"manual\",\"continue_chapter\":145,\"continue_kind\":\"walk\",\"continue_source\":\"healer\",\"continue_note\":\"Skips ch 140-142, not adapted in later ep\",\"note\":\"research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): HOLE resolved: wedding-banquet invasion (133) through the Goat Wipeout Op; 140-142 fully skipped (Roma/Shikorae past, Urie hallucination cut per fandom differences list). Final scene = Kaneki devouring the Oggai and Dragon erupting across Tokyo = ch 144 'A' p.13-19 exactly (fandom ch-144 summary ends on it). END=144 is running-order-true. [high] <https://tokyoghoul.fandom.com/wiki/Re:_Episode_20 ; https://animefillerguide.com/2020/05/tokyo-ghoul-filler-list.html ; https://en.wikipedia.org/wiki/Tokyo_Ghoul:re_(TV_series)>\"},\"rows\":[{\"chapter\":133,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":134,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":135,\"extent\":\"partially_adapted\",\"pages_from\":8,\"pages_to\":11,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":136,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":137,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":138,\"extent\":\"partially_adapted\",\"pages_from\":18,\"pages_to\":19,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":139,\"extent\":\"partially_adapted\",\"pages_from\":11,\"pages_to\":16,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":143,\"extent\":\"partially_adapted\",\"pages_from\":5,\"pages_to\":11,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":144,\"extent\":\"partially_adapted\",\"pages_from\":6,\"pages_to\":6,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":144,\"extent\":\"partially_adapted\",\"pages_from\":13,\"pages_to\":19,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"abridged\",\"basis\":null,\"chapters\":\"121-164\",\"note\":\"research-tier batch 9 (2026-08-23, agent-verified 2+ sources): whole chapters cut inside linear runs (127, 140-142, 145, 147, 154, 161)\"}]}",
+   "verdict": "change",
+   "finding": "The rows are right and the annotation is not: ep 20's 139 share is Squad 0 against Ui (its 7:17 orders match the chapter's), its 144 share runs from Kaneki's selves to the Dragon and Furuta's 「かわいい かわいい 僕の竜」 (19:28-22:10), and 135's and 138's shares sit beside cuts the wiki lists (Roma's past; Kichimura's escape). The `abridged{121-164}` annotation is retired for the reason given on ep 19, and the rows stand with placement and weights added. read-list (list unchanged): 133-134: whole | 135: part | 136-137: whole | 138: part | 139: part | 143: part | 144: part <- \"144 (p.6, 13-19)\".",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Tokyo%20Ghoul.re%202/%E6%9D%B1%E4%BA%AC%E5%96%B0%E7%A8%AE%E3%83%88%E3%83%BC%E3%82%AD%E3%83%A7%E3%83%BC%E3%82%B0%E3%83%BC%E3%83%AB.S03E20.%E3%82%81%E3%81%96%E3%82%81%E3%81%9F%E5%AD%90%20incarnation.WEBRip.Netflix.ja%5Bcc%5D.srt",
+     "quote": "00:07:14 （宇井(うい)）いきますよ / 00:07:17 （平子(ひらこ)）シオ リは左を ユは右 ... 00:19:50 （白髪の金木）ひかない 前に進む / 00:19:55 ムカデみたいに ... 00:21:25 フハハハハ… 僕の勝ちだ ... 00:22:10 かわいい かわいい 僕の竜",
+     "shows": "139's Squad 0 scene and 144's close in the episode",
+     "lineage": "subtitles: Netflix Japanese closed captions (ja[cc]), as served by the kitsunekko mirror on GitHub (raw.githubusercontent.com), Japanese, read 2026-12-21; not calibrated against a viewing of Sean's (no calibration exists for this series)"
+    },
+    {
+     "url": "https://tokyoghoul.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Re%3A%20Chapter%20139",
+     "quote": "Tooru is engaging Yomo with his knives ... Ui strikes at squad 0 and Hirako blocks while giving orders for Shio and Rikai to attack Hajime and for Yusa to attack Ui.",
+     "shows": "139's two scenes, the first not in the episode",
+     "lineage": "the Tokyo Ghoul Wiki (tokyoghoul.fandom.com), its api.php action=query, read 2026-12-21; its episode trivia and chapter pages are one lineage, and the stored page lists were copied from its trivia"
+    },
+    {
+     "url": "https://tokyoghoul.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Re%3A%20Chapter%20144",
+     "quote": "In an illusion, the fight between Ken Kaneki and Juuzou Suzuya ... is reimagined as a tournament fight ... The scene changes to Haise greeting Juuzou ... The scene changes again to inside Kaneki's mind",
+     "shows": "144's order, its opening illusions before the mind-scene",
+     "lineage": "the Tokyo Ghoul Wiki (tokyoghoul.fandom.com), its api.php action=query, read 2026-12-21; its episode trivia and chapter pages are one lineage, and the stored page lists were copied from its trivia"
+    },
+    {
+     "url": "https://tokyoghoul.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Re%3A%20Chapter%20138",
+     "quote": "Scarecrow holds up a writing pad written, \"I am Hideyoshi Nagachika. Lend me your strength, Urie.\"",
+     "shows": "138's closing page",
+     "lineage": "the Tokyo Ghoul Wiki (tokyoghoul.fandom.com), its api.php action=query, read 2026-12-21; its episode trivia and chapter pages are one lineage, and the stored page lists were copied from its trivia"
+    },
+    {
+     "url": "https://tokyoghoul.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Re%3A%20Episode%2020",
+     "quote": "[[Re: Chapter 135]] (Pages 8-11) ... [[Re: Chapter 144]] (Page 6, Pages 13-19) ... Roma and Shikorae's past is cut. ... Yomo never faces off with Mutsuki and Shinsanpei.",
+     "shows": "the page map the rows carry, and the cuts",
+     "lineage": "the Tokyo Ghoul Wiki (tokyoghoul.fandom.com), its api.php action=query, read 2026-12-21; its episode trivia and chapter pages are one lineage, and the stored page lists were copied from its trivia"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://tokyoghoul.fandom.com/wiki/Re:_Episode_20",
+     "today": "opens and shows it (through api.php): the page list the rows hold; its 'ch-144 summary ends on it' (the stored note) holds"
+    },
+    {
+     "cite": "https://animefillerguide.com/2020/05/tokyo-ghoul-filler-list.html",
+     "today": "not read"
+    },
+    {
+     "cite": "https://en.wikipedia.org/wiki/Tokyo_Ghoul:re_(TV_series)",
+     "today": "not read"
+    }
+   ],
+   "value_after": {
+    "episode": 20,
+    "type": "canon",
+    "anchor": {
+     "episode": 20,
+     "chapter": 144,
+     "start_chapter": 133,
+     "chapters_adapted": "133-134, 135 (p.8-11), 136-137, 138 (p.18-19), 139 (p.11-16), 143 (p.5-11), 144 (p.6, 13-19)",
+     "volume": 13,
+     "source": "manual",
+     "continue_chapter": 145,
+     "continue_kind": "walk",
+     "continue_source": "healer",
+     "continue_note": "Skips ch 140-142, not adapted in later ep",
+     "note": "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): HOLE resolved: wedding-banquet invasion (133) through the Goat Wipeout Op; 140-142 fully skipped (Roma/Shikorae past, Urie hallucination cut per fandom differences list). Final scene = Kaneki devouring the Oggai and Dragon erupting across Tokyo = ch 144 'A' p.13-19 exactly (fandom ch-144 summary ends on it). END=144 is running-order-true. [high] <https://tokyoghoul.fandom.com/wiki/Re:_Episode_20 ; https://animefillerguide.com/2020/05/tokyo-ghoul-filler-list.html ; https://en.wikipedia.org/wiki/Tokyo_Ghoul:re_(TV_series)>"
+    },
+    "rows": [
+     {
+      "chapter": 133,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; not paged through"
+     },
+     {
+      "chapter": 134,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; not paged through"
+     },
+     {
+      "chapter": 135,
+      "extent": "partially_adapted",
+      "pages_from": 8,
+      "pages_to": 11,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored on the wiki's page map: the fight in Kichimura's office (Roma and Shikorae against Urie and Kuroiwa, 5:31-6:41); Roma's backstory, which the wiki lists as cut, is not in the track"
+     },
+     {
+      "chapter": 136,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; not paged through"
+     },
+     {
+      "chapter": 137,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored; not paged through"
+     },
+     {
+      "chapter": 138,
+      "extent": "partially_adapted",
+      "pages_from": 18,
+      "pages_to": 19,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "main_story",
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Hide (Scarecrow) asking Urie for his strength, 138's last scene in the wiki's summary; in the episode beside Marude's arrival"
+     },
+     {
+      "chapter": 139,
+      "extent": "partially_adapted",
+      "pages_from": 11,
+      "pages_to": 16,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Squad 0 against Ui and Hajime: 7:14-7:32 「シオ リは左を ユは右」 is the wiki's 'Hirako gives orders for Shio and Rikai to attack Hajime and for Yusa to attack Ui'; 139's opening (Mutsuki against Yomo) is not in the episode"
+     },
+     {
+      "chapter": 143,
+      "extent": "partially_adapted",
+      "pages_from": 5,
+      "pages_to": 11,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored, on the wiki's page map; not matched beat by beat to the track"
+     },
+     {
+      "chapter": 144,
+      "extent": "partially_adapted",
+      "pages_from": 6,
+      "pages_to": 6,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "as stored, on the wiki's page map: one page inside Kaneki's mind-scene; its weight is unread (pages not read)"
+     },
+     {
+      "chapter": 144,
+      "extent": "partially_adapted",
+      "pages_from": 13,
+      "pages_to": 19,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "turning_point",
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "Kaneki's selves telling him to crawl on 'like a centipede', his cries for Touka and the Dragon's eruption to Furuta's 「かわいい かわいい 僕の竜」 (19:28-22:10), the chapter's close"
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "Ep 20 holds 133-144 in page-level shares (the wiki's page map, matched at 139 and 144 to the Netflix Japanese captions); 140-142 are skipped; the batch-9 `abridged` block annotation is a misread skip list and is retired.",
+   "answers": [
+    {
+     "question": 1,
+     "answer": "A part, as the row says (p.8-11, the office fight with Roma and Shikorae); Roma's backstory, the chapter's bulk, is not in the track and the wiki lists it as cut, so 135 is not shortened-whole. The `abridged` annotation is retired."
+    },
+    {
+     "question": 2,
+     "answer": "A part, as the row says: 138's last scene, Hide asking Urie for his strength; Kichimura's escape from Marude's guns and Matsuri's pursuit are not in the track. Weight main_story; the annotation is retired."
+    },
+    {
+     "question": 3,
+     "answer": "A part, as the row says: Squad 0 against Ui and Hajime (7:14-7:32 matches the chapter's orders to Shio, Rikai and Yusa); 139's opening, Mutsuki against Yomo, is not in the episode (the wiki lists it as cut). The annotation is retired."
+    },
+    {
+     "question": 4,
+     "answer": "A part, as the row says (p.5-11, the wiki's page map); no source read today sizes it otherwise. The annotation is retired."
+    },
+    {
+     "question": 5,
+     "answer": "A part, as the row says: one page of the mind-scene (the wiki's page map); its weight is unread. The annotation is retired."
+    },
+    {
+     "question": 6,
+     "answer": "A part, as the row says: from Kaneki's selves urging him to crawl on to the Dragon's eruption and Furuta's 'my lovely dragon' (19:28-22:10), the chapter's close; the tournament illusion and Haise killing Suzuya that open the chapter are not in the track. Weight turning_point; the annotation is retired."
+    }
+   ],
+   "continue_facts": "The last chapter ep 20 adapts is 144, its p.13-19 (the Dragon's eruption, the chapter's last page), which finishes it; 140-142 are jumped over and adapted in no episode.",
+   "could_not_reach": [],
+   "for_sean": null
+  }
+ ],
+ "repairs": [],
+ "flags_for_sean": [
+  "Eps 21 and 22 carry the same `abridged{121-164}` annotation retired here on eps 19-20; by the same reading it should go there too. Not asked.",
+  "All page numbers on eps 18-20 rest on one lineage, the Tokyo Ghoul Wiki's trivia (our stored lists are its copy); the captions confirm scenes, not pages. No scan reader for Tokyo Ghoul:re was surveyed in this run; reading the split pages (121, 126, 129, 144) on one would make the rows two-lineage.",
+  "Ch 118 p.9-16 and 121 p.1-6 are in no episode's list; whether a chapter with an unadapted middle or opening counts finished at its last part is the rule question raised on ep 18."
+ ]
+}

@@ -1,0 +1,539 @@
+{
+  "series_id": "hajime-no-ippo-the-fighting",
+  "asks_answered": [
+    1,
+    2,
+    3
+  ],
+  "summary": "Three positions, three changes, all at medium on one written lineage (ippo.fandom) plus the Netflix ja tracks. Ep 101 tells 415 start to end with only p.3 cut (shortened, finished), so the hand value 416 is what the pages give. Ep 103's 427-430 stay whole and its graft names only the moved pieces. The strongest finding is in ep 127: 412 (17 pages, all shown) is whole, 410's p.13-16 is its closing part, and neither 415 nor 558 holds after the finale; the walk lands at 417, a rule question put to Sean.",
+  "rulings": [
+    {
+      "ask": 1,
+      "rule": "position",
+      "map": "positions (wave 3)",
+      "value_stored": "{\"episode\":101,\"type\":\"canon\",\"anchor\":{\"episode\":101,\"chapter\":415,\"start_chapter\":397,\"chapters_adapted\":\"397-398, 415 (p.1-2, 4-19)\",\"volume\":46,\"source\":\"manual\",\"continue_chapter\":416,\"continue_kind\":\"walk\",\"continue_source\":\"manual\",\"continue_note\":\"CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor):  | was 399 [hole]: CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 399 — this episode skipped ch 399-414 (unread) — never adapted so far; the anime skips ahead: ep 102 opens at ch 416 | was 416 [parity]:\",\"note\":\"research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): S2 ep25. Coronation + sperm speech (397 'My Coronation'), bronze statue arrives (398 'Champion Commemoration Sale'), then JUMPS to 415 'The Itagaki Household' (Itagaki's KO of Baraki Haseo, family pun dinner, 'glo-bu' gag). Ch 399 dropped; 400-414 (Post-War Arc) deferred to eps 124-127. END = 415 (Submarine Wars Arc opener), volume 46 (407-415). [high] <https://ippo.fandom.com/wiki/Episode_25_(Season_2) ; https://ippo.fandom.com/wiki/Chapter_415 ; https://www.animefillerguide.com/anime/hajime-no-ippo/>\"},\"rows\":[{\"chapter\":397,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":398,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":415,\"extent\":\"partially_adapted\",\"pages_from\":1,\"pages_to\":2,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":415,\"extent\":\"partially_adapted\",\"pages_from\":4,\"pages_to\":19,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"abridged\",\"basis\":null,\"chapters\":\"399\",\"note\":\"research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 399 'Delicious Moment' (Hawk retired / Takamura's eye epilogue) is not adapted in any episode: fandom chapter page has no anime field and afg lists 397, 398, 415 for ep 101\"},{\"kind\":\"graft\",\"basis\":null,\"chapters\":\"415\",\"note\":\"research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Submarine Wars Arc opener (ch 415) grafted onto the Battle of Hawk finale: episode goes 397-398 -> 415; existing 'rearranged 400-414' annotation on eps 101/102/124-127 stands\"},{\"kind\":\"rearranged\",\"basis\":null,\"chapters\":\"400-414\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Post-War Arc skipped; adapted out of order as the final eps 124-127\"}]}",
+      "verdict": "change",
+      "finding": "The pages support the hand value, 416. Ep 101 tells ch 415 from its first page to its last beat (Itagaki's KO through the wig-pun ending at 21:42), leaving out only p.3, so 415 is shortened and finished, not two open parts. With the two part rows made one shortened row, the rule gives 416, where ep 102 opens. The graft{415} is retired (415 is the next block in order, which ep 102 continues at 416, not a scene moved from elsewhere), and so is abridged{399}: its own note says 399 is not adapted, a skip the rule names from the rows. read-list: 397: whole <- \"397-398\"; 398: whole; 415: whole <- \"415 (shortened)\".",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://ippo.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_415",
+          "quote": "|page = 20 ... |episode = [[Episode 25 (Season 2)|Round 25]] ([[Hajime no Ippo: New Challenger|Season 2]]) (p.1-2, 4-19) ... Takamura then challenges Itagaki's father to a pun battle. When Takamura goes back to the gym, he can't contain his laughter after losing to a wig pun.",
+          "shows": "415 has 20 pages; ep 101 shows all but p.3; the chapter's last beat is the wig pun",
+          "lineage": "the Hajime no Ippo wiki (ippo.fandom.com), MediaWiki API, read 2026-12-21; its episode pages and chapter pages are one lineage"
+        },
+        {
+          "url": "https://ippo.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_25_(Season_2)",
+          "quote": "|manga = [[Chapter 397|Round 397]] (p.1-19)<br>[[Chapter 398|Round 398]] (p.1-19)<br>[[Chapter 415|Round 415]] (p.1-2, 4-19)",
+          "shows": "the episode's chapters; the wiki's lists give a chapter told in full as 'p.1-19' (397's own box: page = 19)",
+          "lineage": "the Hajime no Ippo wiki (ippo.fandom.com), MediaWiki API, read 2026-12-21; its episode pages and chapter pages are one lineage"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Hajime%20no%20Ippo.%20New%20Challenger/%E3%81%AF%E3%81%98%E3%82%81%E3%81%AE%E4%B8%80%E6%AD%A9.S02E25.%E9%8A%85%E5%83%8F%E3%82%92%E3%81%A9%E3%81%86%E3%81%9E.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "13:00 （レフェリー）ダウン！ ... 14:47 妹の菜々子です ... 16:07 あの… 聞き間違いかな 今 “いたがきます”って ... 21:29 “君の勝つら”って ... 21:42 （鷹村）カツラで勝つら アーハハッ",
+          "shows": "the episode side: 415 runs from Itagaki's KO to the wig pun, the chapter's last beat, just before the credits",
+          "lineage": "subtitles: Netflix WEBRip ja [cc] track, kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror on GitHub, folder 'Hajime no Ippo. New Challenger', .kitsuinfo.json anilist_id 5258 = our component), Japanese, read 2026-12-21 through raw.githubusercontent.com; not yet calibrated against a viewing of Sean's"
+        },
+        {
+          "url": "https://ippo.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_399",
+          "quote": "|page = 20 ... After an interview, a reporter tells [[Takamura]] that [[Hawk]] is retired ... (no episode field)",
+          "shows": "399 carries no episode field on the wiki (silence, not a finding); the stored abridged{399} note itself says it is not adapted",
+          "lineage": "the Hajime no Ippo wiki (ippo.fandom.com), MediaWiki API, read 2026-12-21; its episode pages and chapter pages are one lineage"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "https://ippo.fandom.com/wiki/Episode_25_(Season_2)",
+          "today": "opens and shows it (read through the API: 397 p.1-19, 398 p.1-19, 415 p.1-2, 4-19)"
+        },
+        {
+          "cite": "https://ippo.fandom.com/wiki/Chapter_415",
+          "today": "opens and shows it (page = 20; episode Round 25 Season 2, p.1-2, 4-19)"
+        },
+        {
+          "cite": "https://www.animefillerguide.com/anime/hajime-no-ippo/",
+          "today": "opens and shows it (read 2026-12-21 through batch26/wcget.py: ep 101 '397, 398, 415'; ep 103 '418, 419, 425, 426, 427, 428, 429, 430, 503, 504'; ep 127 'A Vow for Honor! (*) | 410, 411, 412, 413, 414'; after the anime 'start reading from Chapter 558'): chapter sets with no pages, a viewing guide's column, never a share"
+        }
+      ],
+      "value_after": {
+        "anchor": {
+          "episode": 101,
+          "chapter": 415,
+          "start_chapter": 397,
+          "chapters_adapted": "397-398, 415 (shortened)",
+          "volume": 46,
+          "source": "manual",
+          "continue_chapter": 416,
+          "continue_kind": "walk",
+          "continue_source": "manual",
+          "continue_note": "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor):  | was 399 [hole]: CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 399 — this episode skipped ch 399-414 (unread) — never adapted so far; the anime skips ahead: ep 102 opens at ch 416 | was 416 [parity]:",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): S2 ep25. Coronation + sperm speech (397 'My Coronation'), bronze statue arrives (398 'Champion Commemoration Sale'), then JUMPS to 415 'The Itagaki Household' (Itagaki's KO of Baraki Haseo, family pun dinner, 'glo-bu' gag). Ch 399 dropped; 400-414 (Post-War Arc) deferred to eps 124-127. END = 415 (Submarine Wars Arc opener), volume 46 (407-415). [high] <https://ippo.fandom.com/wiki/Episode_25_(Season_2) ; https://ippo.fandom.com/wiki/Chapter_415 ; https://www.animefillerguide.com/anime/hajime-no-ippo/>"
+        },
+        "rows": [
+          {
+            "chapter": 397,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          },
+          {
+            "chapter": 398,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          },
+          {
+            "chapter": 415,
+            "extent": "shortened",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "told start to end with one page not shown: the wiki lists 'p.1-2, 4-19' of a 20-page chapter (its full chapters read 'p.1-19'); from Itagaki's KO at Korakuen (track 12:48) to the chapter's last beat, Takamura returning from the pun duel beaten by the wig pun (21:42). Two stored part rows (p.1-2, p.4-19) become this one row"
+          }
+        ],
+        "annotations": [
+          {
+            "kind": "rearranged",
+            "basis": null,
+            "chapters": "400-414",
+            "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Post-War Arc skipped; adapted out of order as the final eps 124-127"
+          }
+        ]
+      },
+      "reason_after": "Ep 101 adapts 397-398 and 415, telling 415 start to end with p.3 left out (ippo.fandom's Chapter 415 and Episode 25 (Season 2), the Netflix ja track's last beat), so 415 is shortened and finished and the walk opens at 416, where ep 102 begins.",
+      "could_not_reach": [],
+      "answers": [
+        {
+          "question": 1,
+          "answer": "416, the hand value: 415 is told from its first page to its last beat with only p.3 missing, so it is shortened and finished, and ep 102 opens on 416. The wrong stored rows are ep 101's two 415 part rows (p.1-2 and p.4-19), which become one shortened row; the rule then gives 416 and no hand value is needed."
+        }
+      ],
+      "continue_facts": "The last chapter ep 101 adapts in order is 415, which it finishes (shortened, p.3 cut); it skips 399-414, and leaves nothing open."
+    },
+    {
+      "ask": 2,
+      "rule": "position",
+      "map": "positions (wave 3)",
+      "value_stored": "{\"episode\":103,\"type\":\"canon\",\"anchor\":{\"episode\":103,\"chapter\":430,\"start_chapter\":425,\"chapters_adapted\":\"418 (p.7-8), 419 (p.11-14), 425 (p.5-11), 426 (p.3, 10-19), 427-430, 503 (p.16-19), 504 (p.2-16)\",\"volume\":48,\"source\":\"manual\",\"continue_chapter\":431,\"continue_kind\":\"walk\",\"continue_source\":\"healer\",\"continue_note\":\"Scenes from ch 418, 419, 503 · Skips ch 421-424, 431-502: 431-439, 498-502 not adapted until ep 104, 115; 497 partly adapted in ep 115; 421-424, 440-496 not adapted in later ep · Ch 425, 426, 504 partially adapted\",\"note\":\"research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Rising opener stitch confirmed at page level: recap slivers of 418-419 (already adapted in ep 102), restart mid-ch 425 (p.1-4 never adapted), 427-430 full (Ippo vs Kojima), flash-forward 503-504 (adapted again in ep 115 zone). END = 430 (last mainline; vol 48 = 425-433), continue = 431 = ep 104 start. Chapters 421-424 skipped entirely (see annotation_updates). Fandom forward + reverse maps and afg (418-419, 425-430, 503-504) agree. [high] <https://ippo.fandom.com/wiki/Episode_1_(Season_3) ; https://www.animefillerguide.com/anime/hajime-no-ippo/ ; https://ippo.fandom.com/wiki/Chapter_425>\"},\"rows\":[{\"chapter\":418,\"extent\":\"moved_scene\",\"pages_from\":7,\"pages_to\":8,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":419,\"extent\":\"moved_scene\",\"pages_from\":11,\"pages_to\":14,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":425,\"extent\":\"partially_adapted\",\"pages_from\":5,\"pages_to\":11,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":426,\"extent\":\"partially_adapted\",\"pages_from\":3,\"pages_to\":3,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":426,\"extent\":\"partially_adapted\",\"pages_from\":10,\"pages_to\":19,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":427,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":428,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":429,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":430,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":503,\"extent\":\"moved_scene\",\"pages_from\":16,\"pages_to\":19,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":504,\"extent\":\"partially_adapted\",\"pages_from\":2,\"pages_to\":16,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"abridged\",\"basis\":null,\"chapters\":\"421-424\",\"note\":\"research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): new fact from the reverse-map walk: chapters 421-424 (vol 47) are 'Not Adapted into the Anime' per their fandom chapter pages — the Rising opener jumps from ep 102's end (420) to 425 p.5. Reader following ep 102's stored continue→421 reads 421-424 before ep 103's new content.\"},{\"kind\":\"graft\",\"basis\":null,\"chapters\":\"418-419 + 425-430 + 503-504\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Rising opener stitches recap + restart + flash-forward\"}]}",
+      "verdict": "change",
+      "finding": "The rows are right and the graft is wrong for 427-430: the wiki's episode page and each chapter's own page list 427, 428, 429 and 430 as 'p.1-19' in Rising ep 1, its form for a chapter told in full, and the track runs the Shimabukuro title fight from the opening bell (15:05) to 430's close, Shimabukuro's 'welcome to the bottom of the sea' (21:20). So the four rows stay whole, and the graft names only the moved pieces (418, 419, 503, 504). The abridged{421-424} is retired: it records chapters the wiki says were never adapted, a skip the rule names from the rows. read-list (list unchanged): 427: whole <- \"427-430\"; 428: whole; 429: whole; 430: whole.",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://ippo.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_1_(Season_3)",
+          "quote": "|manga = [[Chapter 418|Round 418]] (p.7-8)<br>[[Chapter 419|Round 419]] (p.11-14)<br>[[Chapter 425|Round 425]] (p.5-11)<br>[[Chapter 426|Round 426]] (p.3, 10-19)<br>[[Chapter 427|Round 427]] (p.1-19)<br>[[Chapter 428|Round 428]] (p.1-19)<br>[[Chapter 429|Round 429]] (p.1-19)<br>[[Chapter 430|Round 430]] (p.1-19)<br>[[Chapter 503|Round 503]] (p.16-19)<br>[[Chapter 504|Round 504]] (p.2-16)",
+          "shows": "427-430 in full in Rising ep 1; the moved pieces are 418, 419, 503, 504",
+          "lineage": "the Hajime no Ippo wiki (ippo.fandom.com), MediaWiki API, read 2026-12-21; its episode pages and chapter pages are one lineage"
+        },
+        {
+          "url": "https://ippo.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_430",
+          "quote": "|page = 20 ... |episode = [[Episode 1 (Season 3)|Round 1]] ([[Hajime no Ippo: Rising|Season 3]]) (p.1-19) ... From round three to round five, both fighters exchange punches at close range. At round five, Ippo lands an uppercut ... [[Kamogawa]] and [[Yagi]] then notices Ippo's face is turning purple from cyanosis.",
+          "shows": "430's own page gives Rising ep 1 'p.1-19' and its last beat; 427, 428 and 429 read the same (page = 20, Round 1 Season 3, p.1-19)",
+          "lineage": "the Hajime no Ippo wiki (ippo.fandom.com), MediaWiki API, read 2026-12-21; its episode pages and chapter pages are one lineage"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Hajime%20no%20Ippo.%20Rising/%E3%81%AF%E3%81%98%E3%82%81%E3%81%AE%E4%B8%80%E6%AD%A9.S03E01.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "15:05 （ゴング） （実況）切って落とされた！ ... 17:27 （実況） ガゼルパンチをきっかけに ... 18:39 （ゴング） （実況）ここでゴング ... 19:21 （実況）さあ 第２ラウンド ... 21:20 （島袋）ようこそ 海の底へ",
+          "shows": "the episode side: the fight from the first bell through the rounds 427-430 cover, to 430's closing image",
+          "lineage": "subtitles: Netflix WEBRip ja [cc] track, kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror on GitHub, folder 'Hajime no Ippo. Rising', .kitsuinfo.json anilist_id 19647 = our component), Japanese, read 2026-12-21 through raw.githubusercontent.com; not yet calibrated against a viewing of Sean's"
+        },
+        {
+          "url": "https://ippo.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_421",
+          "quote": "|page = 20 ... |episode = ''Not Adapted into the Anime''",
+          "shows": "the wiki's own statement for 421 (the stored abridged{421-424} rests on the same pages)",
+          "lineage": "the Hajime no Ippo wiki (ippo.fandom.com), MediaWiki API, read 2026-12-21; its episode pages and chapter pages are one lineage"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "https://ippo.fandom.com/wiki/Episode_1_(Season_3)",
+          "today": "opens and shows it (read through the API; the list as stored, 427-430 each p.1-19)"
+        },
+        {
+          "cite": "https://www.animefillerguide.com/anime/hajime-no-ippo/",
+          "today": "opens and shows it (read 2026-12-21 through batch26/wcget.py: ep 101 '397, 398, 415'; ep 103 '418, 419, 425, 426, 427, 428, 429, 430, 503, 504'; ep 127 'A Vow for Honor! (*) | 410, 411, 412, 413, 414'; after the anime 'start reading from Chapter 558'): chapter sets with no pages, a viewing guide's column, never a share"
+        },
+        {
+          "cite": "https://ippo.fandom.com/wiki/Chapter_425",
+          "today": "not read again today (the episode page's 425 (p.5-11) is the stored row; not the question)"
+        }
+      ],
+      "value_after": {
+        "anchor": {
+          "episode": 103,
+          "chapter": 430,
+          "start_chapter": 425,
+          "chapters_adapted": "418 (p.7-8), 419 (p.11-14), 425 (p.5-11), 426 (p.3, 10-19), 427-430, 503 (p.16-19), 504 (p.2-16)",
+          "volume": 48,
+          "source": "manual",
+          "continue_chapter": 431,
+          "continue_kind": "walk",
+          "continue_source": "healer",
+          "continue_note": "Scenes from ch 418, 419, 503 · Skips ch 421-424, 431-502: 431-439, 498-502 not adapted until ep 104, 115; 497 partly adapted in ep 115; 421-424, 440-496 not adapted in later ep · Ch 425, 426, 504 partially adapted",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Rising opener stitch confirmed at page level: recap slivers of 418-419 (already adapted in ep 102), restart mid-ch 425 (p.1-4 never adapted), 427-430 full (Ippo vs Kojima), flash-forward 503-504 (adapted again in ep 115 zone). END = 430 (last mainline; vol 48 = 425-433), continue = 431 = ep 104 start. Chapters 421-424 skipped entirely (see annotation_updates). Fandom forward + reverse maps and afg (418-419, 425-430, 503-504) agree. [high] <https://ippo.fandom.com/wiki/Episode_1_(Season_3) ; https://www.animefillerguide.com/anime/hajime-no-ippo/ ; https://ippo.fandom.com/wiki/Chapter_425>"
+        },
+        "rows": [
+          {
+            "chapter": 418,
+            "extent": "moved_scene",
+            "pages_from": 7,
+            "pages_to": 8,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          },
+          {
+            "chapter": 419,
+            "extent": "moved_scene",
+            "pages_from": 11,
+            "pages_to": 14,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          },
+          {
+            "chapter": 425,
+            "extent": "partially_adapted",
+            "pages_from": 5,
+            "pages_to": 11,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          },
+          {
+            "chapter": 426,
+            "extent": "partially_adapted",
+            "pages_from": 3,
+            "pages_to": 3,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          },
+          {
+            "chapter": 426,
+            "extent": "partially_adapted",
+            "pages_from": 10,
+            "pages_to": 19,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          },
+          {
+            "chapter": 427,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          },
+          {
+            "chapter": 428,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          },
+          {
+            "chapter": 429,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          },
+          {
+            "chapter": 430,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          },
+          {
+            "chapter": 503,
+            "extent": "moved_scene",
+            "pages_from": 16,
+            "pages_to": 19,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          },
+          {
+            "chapter": 504,
+            "extent": "partially_adapted",
+            "pages_from": 2,
+            "pages_to": 16,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": null,
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          }
+        ],
+        "annotations": [
+          {
+            "kind": "graft",
+            "basis": null,
+            "chapters": "418-419, 503-504",
+            "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Rising opener stitches recap + restart + flash-forward | RM81 wave 3 (2026-12-21): the moved pieces are 418 (p.7-8), 419 (p.11-14) and the flash-forward 503 (p.16-19), 504 (p.2-16); 425-430 are the episode's own in-order run (the restart mid-425 and the Shimabukuro fight) and are no longer named here"
+          }
+        ]
+      },
+      "reason_after": "Rising ep 1 tells 427-430 in full (ippo.fandom's episode page and the four chapter pages, 'p.1-19' each; the Netflix ja track's fight from the first bell to 430's close); the graft names only the moved pieces 418, 419, 503 and 504.",
+      "could_not_reach": [],
+      "answers": [
+        {
+          "question": 1,
+          "answer": "Whole: 427 opens the fight's reach battle and is listed p.1-19 (in full) for this episode by both the episode page and its own page; the row stands and the graft stops naming it."
+        },
+        {
+          "question": 2,
+          "answer": "Whole, on the same reading (428's page: Round 1 Season 3, p.1-19); the row stands and the graft stops naming it."
+        },
+        {
+          "question": 3,
+          "answer": "Whole, on the same reading (429's page: p.1-19); the row stands and the graft stops naming it."
+        },
+        {
+          "question": 4,
+          "answer": "Whole: 430's last beat (the fight 'at the bottom of the sea', Ippo's cyanosis) is the track's 21:20, and its page gives p.1-19; the row stands and the graft now names only 418-419 and 503-504."
+        }
+      ],
+      "continue_facts": "The last chapter ep 103 adapts in order is 430, which it finishes; 425 and 426 are parts (425 p.1-4 never shown), and the flash-forward 503-504 sits above the END as moved pieces that do not move the continue."
+    },
+    {
+      "ask": 3,
+      "rule": "position",
+      "map": "positions (wave 3)",
+      "value_stored": "{\"episode\":127,\"type\":\"canon\",\"anchor\":{\"episode\":127,\"chapter\":414,\"start_chapter\":410,\"chapters_adapted\":\"410 (p.13-16), 411, 412 (p.1-17), 413-414\",\"volume\":46,\"source\":\"manual\",\"continue_chapter\":558,\"continue_kind\":\"post_series\",\"continue_source\":\"manual\",\"continue_note\":\"C5 (Sean 2026-09-04, back-jump exit): chs 415-420, 425-439, 497-504, 542-551, 557 already adapted by earlier episodes (eps 101-123) — not a skip; chs 421-424, 440-496, 505-541, 552-556 not adapted by any anchored row (a gap in the anchors is not proof the anime skipped them).\",\"note\":\"research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Not a batch-15 target; full record supplied to back the ep-127 repair. Rising ep 25 'Vow' closes the Post-War Arc: opens on the 4-page tail of 410 (majority rule → start 411), ends at 414 = arc/series end. Honest mainline resume = 558 (stored continue_from_chapter and afg agree: 'continue at Chapter 558, Volume 61'). Fandom forward + reverse and afg (410-414) agree. Vol 46 = 407-415. (Ep 25 page has a wikitext link typo [[Chapter 406|Round 410]] — content is clearly ch 410.) [high] <https://ippo.fandom.com/wiki/Episode_25_(Season_3) ; https://www.animefillerguide.com/anime/hajime-no-ippo/ ; https://ippo.fandom.com/wiki/Chapter_410> | RM101 (2026-12-20): START and END read from the chapter rows, at any size (A10, A47 ruled again; my call 5 of RM81 wave 2)\"},\"rows\":[{\"chapter\":410,\"extent\":\"partially_adapted\",\"pages_from\":13,\"pages_to\":16,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":411,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":412,\"extent\":\"partially_adapted\",\"pages_from\":1,\"pages_to\":17,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":413,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":414,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"rearranged\",\"basis\":null,\"chapters\":\"400-414\",\"note\":\"research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): series-ending block = the earlier Post-War Arc — resume after 127 = 558\"}]}",
+      "verdict": "change",
+      "finding": "Two of ep 127's rows are wrong by the wiki's own page counts: 412 has 17 pages and the episode shows p.1-17, so it is whole, and 410 has 16 pages and ep 127 shows p.13-16 after ep 126's p.1-12, so it is the closing part that finishes 410. The finale finishes 414 and leaves nothing open. Neither continue holds on the pages: 415 falls once ep 101's 415 is read shortened (ask 1), and 558 is not the first unfinished chapter, since ep 102 shows 417 only to p.15 of 16 and the wiki says 421 was never adapted. read-list: 410: part (closes its chapter) <- \"410 (the rest: p.13-16)\"; 411: whole; 412: whole; 413: whole; 414: whole.",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://ippo.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_25_(Season_3)",
+          "quote": "|manga = [[Chapter 406|Round 410]] (p.13-16)<br>[[Chapter 411|Round 411]] (p.1-19)<br>[[Chapter 412|Round 412]] (p.1-17)<br>[[Chapter 413|Round 413]] (p.1-19)<br>[[Chapter 414|Round 414]] (p.1-19)",
+          "shows": "the finale's chapters with pages (the 410 link target is a typo, its label is Round 410)",
+          "lineage": "the Hajime no Ippo wiki (ippo.fandom.com), MediaWiki API, read 2026-12-21; its episode pages and chapter pages are one lineage"
+        },
+        {
+          "url": "https://ippo.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_412",
+          "quote": "|page = 17 ... |episode = [[Episode 25 (Season 3)|Round 25]] ([[Hajime no Ippo: Rising|Season 3]]) (p.1-17)",
+          "shows": "412 is 17 pages and all 17 play in ep 127",
+          "lineage": "the Hajime no Ippo wiki (ippo.fandom.com), MediaWiki API, read 2026-12-21; its episode pages and chapter pages are one lineage"
+        },
+        {
+          "url": "https://ippo.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_410",
+          "quote": "|page = 16 ... |episode = [[Episode 24 (Season 3)|Round 24]] ([[Hajime no Ippo: Rising|Season 3]]) (p. 1-12)<br>[[Episode 25 (Season 3)|Round 25]] ([[Hajime no Ippo: Rising|Season 3]]) (p. 13-16)",
+          "shows": "410 is 16 pages, split 1-12 / 13-16 between eps 126 and 127: ep 127 holds its closing part",
+          "lineage": "the Hajime no Ippo wiki (ippo.fandom.com), MediaWiki API, read 2026-12-21; its episode pages and chapter pages are one lineage"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ajatt-Tools/kitsunekko-mirror/main/subtitles/anime_tv/Hajime%20no%20Ippo.%20Rising/%E3%81%AF%E3%81%98%E3%82%81%E3%81%AE%E4%B8%80%E6%AD%A9.S03E25.WEBRip.Netflix.ja%5Bcc%5D.srt",
+          "quote": "02:17 気合い… 入れてやる… だニ ... 12:36 わああっ 勝った！　ホントかよ ... 17:23 けど 種をまくよ ... 20:20 名前は 幕之内(まくのうち)一歩 ... 21:04 （一歩）果たせるといいですね",
+          "shows": "the episode side: from Nekota's punch (410's closing beat) through the win and the station farewell to the present-day close of 414",
+          "lineage": "subtitles: Netflix WEBRip ja [cc] track, kitsunekko mirror (Ajatt-Tools/kitsunekko-mirror on GitHub, folder 'Hajime no Ippo. Rising', .kitsuinfo.json anilist_id 19647 = our component), Japanese, read 2026-12-21 through raw.githubusercontent.com; not yet calibrated against a viewing of Sean's"
+        },
+        {
+          "url": "https://ippo.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_417",
+          "quote": "|page = 16 ... |episode = [[Episode 26 (Season 2)|Round 26]] ([[Hajime no Ippo: New Challenger|Season 2]])",
+          "shows": "417 has 16 pages; ep 102's own page lists it 'p.1-15' (Episode_26_(Season_2): [[Chapter 417|Round 417]] (p.1-15)), so its last page is unshown",
+          "lineage": "the Hajime no Ippo wiki (ippo.fandom.com), MediaWiki API, read 2026-12-21; its episode pages and chapter pages are one lineage"
+        },
+        {
+          "url": "https://ippo.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_421",
+          "quote": "|episode = ''Not Adapted into the Anime''",
+          "shows": "421 was never adapted (the wiki's words)",
+          "lineage": "the Hajime no Ippo wiki (ippo.fandom.com), MediaWiki API, read 2026-12-21; its episode pages and chapter pages are one lineage"
+        }
+      ],
+      "cites_read": [
+        {
+          "cite": "https://ippo.fandom.com/wiki/Episode_25_(Season_3)",
+          "today": "opens and shows it (read through the API; 410 p.13-16 under a [[Chapter 406|Round 410]] link typo, 411, 412 p.1-17, 413, 414)"
+        },
+        {
+          "cite": "https://www.animefillerguide.com/anime/hajime-no-ippo/",
+          "today": "opens and shows it (read 2026-12-21 through batch26/wcget.py: ep 101 '397, 398, 415'; ep 103 '418, 419, 425, 426, 427, 428, 429, 430, 503, 504'; ep 127 'A Vow for Honor! (*) | 410, 411, 412, 413, 414'; after the anime 'start reading from Chapter 558'): chapter sets with no pages, a viewing guide's column, never a share"
+        },
+        {
+          "cite": "https://ippo.fandom.com/wiki/Chapter_410",
+          "today": "opens and shows it (page = 16; Round 24 p.1-12, Round 25 p.13-16)"
+        }
+      ],
+      "value_after": {
+        "anchor": {
+          "episode": 127,
+          "chapter": 414,
+          "start_chapter": 410,
+          "chapters_adapted": "410 (the rest: p.13-16), 411-414",
+          "volume": 46,
+          "source": "manual",
+          "continue_chapter": 558,
+          "continue_kind": "post_series",
+          "continue_source": "manual",
+          "continue_note": "C5 (Sean 2026-09-04, back-jump exit): chs 415-420, 425-439, 497-504, 542-551, 557 already adapted by earlier episodes (eps 101-123) — not a skip; chs 421-424, 440-496, 505-541, 552-556 not adapted by any anchored row (a gap in the anchors is not proof the anime skipped them).",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Not a batch-15 target; full record supplied to back the ep-127 repair. Rising ep 25 'Vow' closes the Post-War Arc: opens on the 4-page tail of 410 (majority rule → start 411), ends at 414 = arc/series end. Honest mainline resume = 558 (stored continue_from_chapter and afg agree: 'continue at Chapter 558, Volume 61'). Fandom forward + reverse and afg (410-414) agree. Vol 46 = 407-415. (Ep 25 page has a wikitext link typo [[Chapter 406|Round 410]] — content is clearly ch 410.) [high] <https://ippo.fandom.com/wiki/Episode_25_(Season_3) ; https://www.animefillerguide.com/anime/hajime-no-ippo/ ; https://ippo.fandom.com/wiki/Chapter_410> | RM101 (2026-12-20): START and END read from the chapter rows, at any size (A10, A47 ruled again; my call 5 of RM81 wave 2)"
+        },
+        "rows": [
+          {
+            "chapter": 410,
+            "extent": "partially_adapted",
+            "pages_from": 13,
+            "pages_to": 16,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "the closing part: Nekota's punch to Kamogawa before round seven; 410 has 16 pages and ep 126 holds p.1-12, so this part finishes it"
+          },
+          {
+            "chapter": 411,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          },
+          {
+            "chapter": 412,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "the wiki lists p.1-17 and 412 has 17 pages: the whole chapter (the stored row called it a part)"
+          },
+          {
+            "chapter": 413,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": null
+          },
+          {
+            "chapter": 414,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "story_weight": null,
+            "placement": "in_order",
+            "certainty": "researched",
+            "written_by": "manual",
+            "note": "to the present-day close: Ippo and Aoki moved by Kamogawa's story (track to 21:04)"
+          }
+        ],
+        "annotations": [
+          {
+            "kind": "rearranged",
+            "basis": null,
+            "chapters": "400-414",
+            "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): series-ending block = the earlier Post-War Arc — resume after 127 = 558"
+          }
+        ]
+      },
+      "reason_after": "The finale tells the rest of 410 (p.13-16 of 16, finishing it), 411-414 whole, 412 being all 17 of its pages (ippo.fandom's episode and chapter pages; the Netflix ja track from Nekota's punch to 414's present-day close).",
+      "could_not_reach": [],
+      "for_sean": "A question about the rule (C5 vs the C2 walk): after the finale the walk reads the first unfinished chapter after 414. With ep 101's 415 read shortened, and ep 102's 416 read whole (see flags), that is 417, which ep 102 showed only to p.15 of 16. Chapters 421-424 were never adapted at all. The hand value 558 is C5's frontier exit, one past the last chapter the run reached (557). Which a reader who finished the anime should be sent to, 417 (the walk) or 558 (the frontier), is yours.",
+      "answers": [
+        {
+          "question": 1,
+          "answer": "Neither, on the pages. Ep 127 finishes 414, and also finishes 410 (its closing p.13-16) and 412 (all 17 pages), so the post-series walk starts at 415. 415 is shortened and finished in ep 101 (ask 1), and 416 is listed p.1-19 in ep 102, the wiki's form for a chapter in full, so the walk stops at 417, whose p.16 no episode shows. 558 skips 417-424 (421-424 never adapted, per the wiki). The wrong stored rows are ep 127's 410 (a part, but its closing one) and 412 (a part, but whole); ep 101's 415 and ep 102's 416 are put in ask 1 and the flags."
+        }
+      ],
+      "continue_facts": "The last chapter ep 127 adapts in order is 414, which it finishes; it also finishes 410 (its closing part) and 412 (whole), and leaves nothing open; as the series finale it hands the walk to post_series from 415."
+    }
+  ],
+  "repairs": [],
+  "flags_for_sean": [
+    "ep 102 (not an ask): its stored row '416 (p.1-19)' is partially_adapted, but 416 has 20 pages and the wiki writes 'p.1-19' for every chapter it gives in full (397, 411, 414, 427-430), so the row should read whole. Its 418 also disagrees inside the wiki: the episode page has p.1-5, 16-17, the chapter page p.1-5, 16-19. With 416 whole, the post-series walk after ep 127 lands at 417 (p.16 of 16 unshown).",
+    "ep 103 (not a question): the stored note calls 418 (p.7-8) and 419 (p.11-14) 'recap slivers ... already adapted in ep 102', but ep 102's lists hold 418 p.1-5, 16-17/19 and 419 p.16-19. These are pages ep 102 did not show, first showings in a cold-open flashback, kept as moved scenes in the graft.",
+    "ep 101: track 12:03-12:22 (Kimura: Aoki was told to sell the statues at 50,000 yen each) may be a sliver of ch 399 (Aoki selling the 300 statues in Shinjuku); no page places it, so 399 stays unrowed. A lead, not a finding.",
+    "The Netflix ja tracks for New Challenger (anilist 5258) and Rising (anilist 19647) were read without the two-line calibration against a viewing of yours that the subtitle rule asks; all three positions rest on one written lineage (ippo.fandom) plus those tracks, and are held at medium."
+  ]
+}

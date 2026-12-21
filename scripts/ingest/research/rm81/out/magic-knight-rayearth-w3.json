@@ -1,0 +1,387 @@
+{
+ "series_id": "magic-knight-rayearth",
+ "asks_answered": [
+  1,
+  2,
+  3
+ ],
+ "summary": "Three changes at medium, no keeps: ep 3 leaves ch 6 open (its closing ambush is ep 4's), so the rule's 6 holds and the hand value 7 does not; ep 10 leaves ch 11 open (its closing apology and parting are not in the episode) and holds only ch 10's closing pages, so the rule's 11 holds and ch 10's 'whole' does not; ep 20 adapts ch 15 alone, so its rows 11-15 and the season-wide abridged note go. The chapter boundaries rest on one fan scan (Weeb Central's Dark Horse omnibus) read against the Nakayoshi page counts, the episodes on Bandai Channel and en-WP.",
+ "rulings": [
+  {
+   "ask": 1,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":3,\"type\":\"mixed\",\"anchor\":{\"episode\":3,\"chapter\":6,\"start_chapter\":5,\"chapters_adapted\":\"5 (closing pages) - 6 (partial)\",\"volume\":2,\"source\":\"manual\",\"continue_chapter\":7,\"continue_kind\":\"walk\",\"continue_source\":\"manual\",\"continue_note\":\"CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 7 — the anime skips ahead: ep 10 opens at ch 10 | was 6 [parity]: \",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Volume 1/2 boundary falls inside this episode: vol 1 ends with Ferio saving the girls from a monster in the Forest of Silence (ep 3 cold open), vol 2 opens with Hikaru thanking him and Fuu negotiating him as their escort (ep 3 body). Kodansha's own digital edition puts vol 1 at ch 1-5(+5b) and vol 2 at ch 6-10, so the episode closes part-way into ch 6. The rock/monster sequence that ends the episode is anime-original. [medium] <https://www.omoi.com/series/magic-knight-rayearth/volumes ; https://magicknightrayearth.fandom.com/api.php?action=parse&page=Volume_1&prop=wikitext&format=json ; https://magicknightrayearth.fandom.com/api.php?action=parse&page=Volume_2&prop=wikitext&format=json> | RM101 (2026-12-20): START and END read from the chapter rows, at any size (A10, A47 ruled again; my call 5 of RM81 wave 2)\"},\"rows\":[{\"chapter\":5,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"closing pages\"},{\"chapter\":6,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"partial\"}],\"annotations\":[]}",
+   "verdict": "change",
+   "finding": "Ep 3 holds vol 1's closing pages (ch 5: Ferio's rescue) and ch 6's opening (the thanks and Ferio's escort), and stops before the chapter's closing pages, Alcyone's ambush, which is ep 4's (Bandai Channel and en-WP for the episodes; the scan shows the ambush on ch 6's last pages, folio 265, against the record's 45-page ch 6), so ch 6 is left open and the pages support the rule's 6 [open], not the hand value 7; the rows are right, now with words, weight and placement. Space: the stored anchors and the volume table (V6: 1-5, 6-10, 11-15) are the Nakayoshi serialization numbering; the Nakayoshi record's page counts (ch 1-5: 207, 6-10: 209, 11-15: 212) fit the wiki's tankobon page counts (vol 1: 206, vol 2: 208), so each volume holds five chapters and every number here is in that space; Weeb Central carries the Dark Horse omnibus as \"Volume 1.1-1.3\" (one tankobon each), chapters unnumbered on the page, so each chapter was placed by its events and by page counts against the folios read. read-list: '5: part (closes its chapter) (a share) <- \"5 (closing pages: Ferio saves the girls from the forest monster)\"' / '6: part (a share) <- \"6 (opening: Hikaru thanks Ferio; his escort out of the Forest of Silence)\"'. The chapter side rests on one fan scan and page counts: medium.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.b-ch.com/titles/4420/003",
+     "quote": "森の中で魔物に襲われた時、フェリオと名乗る剣士に助けられた。光達は感謝するが、風だけは彼を怪しむ。",
+     "shows": "ep 3 holds Ferio's rescue and the thanks (events only, no chapter named)",
+     "lineage": "Bandai Channel (b-ch.com, the licensor's streaming store), the episode synopsis in the served HTML, read by a plain fetch (robots file 404, read first and alone), 2026-12-21"
+    },
+    {
+     "url": "https://www.b-ch.com/titles/4420/004",
+     "quote": "伝説の泉エテルナまであと少しに迫ったところで、光達はアルシオーネの待ち伏せにあってしまう。海は負傷し、一人で挑んだ光も追い詰められていく。",
+     "shows": "Alcyone's ambush and Umi's wound are ep 4's (events only)",
+     "lineage": "Bandai Channel (b-ch.com, the licensor's streaming store), the episode synopsis in the served HTML, read by a plain fetch (robots file 404, read first and alone), 2026-12-21"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Magic_Knight_Rayearth_episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "At the end of the day, they are out of the forest, and thank Ferio for his help. Ferio then gives Fuu the gift that Princess Emeraude gave him.",
+     "shows": "ep 3 ends at the forest's exit with Ferio's parting gift (events only)",
+     "lineage": "en.wikipedia List of Magic Knight Rayearth episodes, ShortSummary through the MediaWiki API, read 2026-12-21"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Magic_Knight_Rayearth_episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "Hikaru runs to Umi, only to be challenge by Alcyone, who was the one who injured Umi with her Ice Arrows.",
+     "shows": "ep 4 holds the ambush (events only)",
+     "lineage": "en.wikipedia List of Magic Knight Rayearth episodes, ShortSummary through the MediaWiki API, read 2026-12-21"
+    },
+    {
+     "url": "https://magicknightrayearth.fandom.com/api.php?action=parse&page=Volume_1&prop=wikitext&format=json&formatversion=2",
+     "quote": "The first volume ends with the girls being saved from a large monster in the Forest of Silence by [[Ferio|a mysterious scarred man]].",
+     "shows": "Ferio's rescue is vol 1's (ch 5's) closing beat",
+     "lineage": "the Magic Knight Rayearth wiki (magicknightrayearth.fandom.com), its Volume page through api.php action=parse, read 2026-12-21"
+    },
+    {
+     "url": "https://magicknightrayearth.fandom.com/api.php?action=parse&page=Volume_2&prop=wikitext&format=json&formatversion=2",
+     "quote": "They reach the exit and are immediately attacked by [[Alcyone]], who greatly injures Umi.",
+     "shows": "vol 2 opens on the thanks and the escort, then the ambush at the exit",
+     "lineage": "the Magic Knight Rayearth wiki (magicknightrayearth.fandom.com), its Volume page through api.php action=parse, read 2026-12-21"
+    },
+    {
+     "url": "https://shidouhikaru15.wordpress.com/2021/08/12/rayearth-in-nakayoshi-magazine/",
+     "quote": "Chapter 6: 45 pages (3 color pages included)",
+     "shows": "ch 6's length, which puts the scan's ambush pages at its close",
+     "lineage": "shidouhikaru15.wordpress.com \"Rayearth in Nakayoshi Magazine\" (a fan's issue-by-issue serialization record, chapter page counts), read by a plain fetch after its robots file, 2026-12-21"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYXA6YE215N5BF36T3P4T",
+     "quote": "Thanks for lending us a hand! … Who are you? / Ho, ho, ho! You've certainly kept me waiting… / How dare you hurt Umi!",
+     "shows": "Volume 1.2 (vol 2) image 5: the thanks, vol 2's opening; images 40, 43 and 46 (folio 265): Alcyone's ambush and Umi's wound, about 40 pages in, the last pages of the 45-page ch 6",
+     "lineage": "fan scan: Dark Horse omnibus pages (English; uploader not named), Weeb Central (weebcentral.com, images official.lowee.us), read through batch26/wcget.py, 2026-12-21; chapters matched by events against the wiki's volume summaries and the Nakayoshi page counts, the pages carry the omnibus folio, never a chapter number; the site calibrated in batch 26 (SCAN-CALIBRATION.md), not again on this series"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://www.omoi.com/series/magic-knight-rayearth/volumes",
+     "today": "not read this wave (a storefront re-cut, the numbering V6 set aside)"
+    },
+    {
+     "cite": "https://magicknightrayearth.fandom.com/api.php?action=parse&page=Volume_1&prop=wikitext&format=json",
+     "today": "opens and shows it: vol 1 ends with Ferio's rescue; 'it takes places in episodes 1, 2 and 3'"
+    },
+    {
+     "cite": "https://magicknightrayearth.fandom.com/api.php?action=parse&page=Volume_2&prop=wikitext&format=json",
+     "today": "opens and shows it: vol 2 opens with Hikaru thanking Ferio; 'This volume corresponds with Anime episodes 3 to 10'"
+    }
+   ],
+   "value_after": {
+    "episode": 3,
+    "type": "mixed",
+    "anchor": {
+     "episode": 3,
+     "chapter": 6,
+     "start_chapter": 5,
+     "chapters_adapted": "5 (closing pages: Ferio saves the girls from the forest monster), 6 (opening: Hikaru thanks Ferio; his escort out of the Forest of Silence)",
+     "volume": 2,
+     "source": "manual",
+     "continue_chapter": 7,
+     "continue_kind": "walk",
+     "continue_source": "manual",
+     "continue_note": "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 7 — the anime skips ahead: ep 10 opens at ch 10 | was 6 [parity]: ",
+     "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Volume 1/2 boundary falls inside this episode: vol 1 ends with Ferio saving the girls from a monster in the Forest of Silence (ep 3 cold open), vol 2 opens with Hikaru thanking him and Fuu negotiating him as their escort (ep 3 body). Kodansha's own digital edition puts vol 1 at ch 1-5(+5b) and vol 2 at ch 6-10, so the episode closes part-way into ch 6. The rock/monster sequence that ends the episode is anime-original. [medium] <https://www.omoi.com/series/magic-knight-rayearth/volumes ; https://magicknightrayearth.fandom.com/api.php?action=parse&page=Volume_1&prop=wikitext&format=json ; https://magicknightrayearth.fandom.com/api.php?action=parse&page=Volume_2&prop=wikitext&format=json> | RM101 (2026-12-20): START and END read from the chapter rows, at any size (A10, A47 ruled again; my call 5 of RM81 wave 2)"
+    },
+    "rows": [
+     {
+      "chapter": 5,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": "main_story",
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "closing pages: Ferio's first appearance, saving the girls from a monster in the Forest of Silence (the volume's last beat); it carries the story (it brings Ferio in); how long it plays is not read (no track)"
+     },
+     {
+      "chapter": 6,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "opening: Hikaru thanks Ferio, Fuu's distrust, his escort to the forest's exit (vol 2's opening pages, scan image 5); not in ep 3: the chapter's closing pages, Alcyone's ambush at the forest's edge (scan images 40-46, folios to 265), which ep 4 adapts; the rock monster that ends the episode is anime-original; Ferio's parting gift to Fuu, which the manga tells after the Alcyone battle, is told early here (its chapter not established)"
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "Ep 3 adapts ch 5's closing pages (Ferio's rescue) and ch 6's opening (the escort out of the forest); ch 6's closing ambush is ep 4's (Bandai Channel ep 3/4; en-WP; the wiki's volume pages; Weeb Central's vol 2 images 5-46 against the Nakayoshi page counts), so ch 6 is open after ep 3.",
+   "could_not_reach": [],
+   "for_sean": "Ep 4 (canon) holds no anchor although it adapts ch 6's closing pages (Alcyone's ambush) and more of vol 2: until it does, the walk reads ep 3's 6 [open] as the point for ep 4 too.",
+   "answers": [
+    {
+     "question": 1,
+     "answer": "The pages support 6 [open]: ep 3 holds ch 6's opening (the thanks and the escort out of the forest) and not its closing pages, Alcyone's ambush, which ep 4 adapts; the hand value 7 is wrong, and the rows (5 closing part, 6 part) are right."
+    }
+   ],
+   "continue_facts": "The last chapter ep 3 adapts in order is 6, of which it shows only the opening (the escort out of the Forest of Silence), so 6 is left open; ch 5 is finished here (its closing rescue)."
+  },
+  {
+   "ask": 2,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":10,\"type\":\"canon\",\"anchor\":{\"episode\":10,\"chapter\":11,\"start_chapter\":10,\"chapters_adapted\":\"10 - 11 (partial)\",\"volume\":3,\"source\":\"manual\",\"continue_chapter\":12,\"continue_kind\":\"walk\",\"continue_source\":\"manual\",\"continue_note\":\"CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 12 — ep 20's start is unknown | was 11 [parity]: \",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Volume 2/3 boundary falls inside this episode: vol 2 ends with Ascot appearing to kill the Magic Knights at the sea shrine, vol 3 opens with Ascot attacking Hikaru and Fuu while Umi faces Selece — both are in ep 10 (Wikipedia summary: girls reach the lake, Umi is cut off before the blue dragon, 'Ascot then arrives with another one of his monsters'). Kodansha's digital edition puts vol 2 at ch 6-10 and vol 3 at ch 11-14, so the episode closes part-way into ch 11. [medium] <https://www.omoi.com/series/magic-knight-rayearth/volumes ; https://magicknightrayearth.fandom.com/api.php?action=parse&page=Volume_2&prop=wikitext&format=json ; https://magicknightrayearth.fandom.com/api.php?action=parse&page=Volume_3&prop=wikitext&format=json>\"},\"rows\":[{\"chapter\":10,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":11,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":\"partial\"}],\"annotations\":[]}",
+   "verdict": "change",
+   "finding": "Ep 10 opens at the sea shrine (vol 2's closing pages: the journey there and Ascot's arrival) and tells ch 11 from Ascot's attack through Selece's verdict, but not ch 11's closing pages, Ascot's apology and the girls leaving him behind (scan folio 464), since in the episode Ascot runs away mid-fight (en-WP); so ch 11 is left open and the pages support the rule's 11 [open], not the hand value 12. The stored row that is wrong is ch 10's 'whole': the chapter's earlier pages (the armor's change, scan images 150-153, then Presea's forging) are eps 5-6's material, so in ep 10 it is its closing part. Space: the stored anchors and the volume table (V6: 1-5, 6-10, 11-15) are the Nakayoshi serialization numbering; the Nakayoshi record's page counts (ch 1-5: 207, 6-10: 209, 11-15: 212) fit the wiki's tankobon page counts (vol 1: 206, vol 2: 208), so each volume holds five chapters and every number here is in that space; Weeb Central carries the Dark Horse omnibus as \"Volume 1.1-1.3\" (one tankobon each), chapters unnumbered on the page, so each chapter was placed by its events and by page counts against the folios read. read-list: '10: part (closes its chapter) (a share) <- \"10 (closing pages: the journey to the sea shrine; Ascot appears)\"' / '11: part (a share) <- \"11 (a part: Ascot's attack and Umi's test before Selece)\"'. The chapter side rests on one fan scan and page counts: medium.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.b-ch.com/titles/4420/010",
+     "quote": "ついに海中の神殿で、魔神セレスと出会った海。セレスは海に魔神をまとうにふさわしい証、心の強さを示すように告げる。その時、外で待つ光と風に魔獣が襲ってきた。",
+     "shows": "ep 10 is set at the sea shrine: Selece's test and the monster's attack (events only)",
+     "lineage": "Bandai Channel (b-ch.com, the licensor's streaming store), the episode synopsis in the served HTML, read by a plain fetch (robots file 404, read first and alone), 2026-12-21"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Magic_Knight_Rayearth_episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "Ascot then arrives with another one of his monsters, and battle the Hikaru and Fuu.",
+     "shows": "Ascot's arrival, vol 2's closing beat, is in ep 10 (events only)",
+     "lineage": "en.wikipedia List of Magic Knight Rayearth episodes, ShortSummary through the MediaWiki API, read 2026-12-21"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Magic_Knight_Rayearth_episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "Ascot runs away, while Hikaru and Fuu fight it off.",
+     "shows": "in ep 10 Ascot leaves the fight, so the manga's reconciliation and parting at the shrine is not told here (events only)",
+     "lineage": "en.wikipedia List of Magic Knight Rayearth episodes, ShortSummary through the MediaWiki API, read 2026-12-21"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Magic_Knight_Rayearth_episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "Only when she becomes a true Magic Knights, will she be ready to dawn him in battle.",
+     "shows": "Selece's verdict is in ep 10 (events only)",
+     "lineage": "en.wikipedia List of Magic Knight Rayearth episodes, ShortSummary through the MediaWiki API, read 2026-12-21"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Magic_Knight_Rayearth_episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "Presea starts to make their new weapons in another room when they hear the monster.",
+     "shows": "Presea's forging (vol 2's last chapter, before the journey to the shrine) is ep 6's",
+     "lineage": "en.wikipedia List of Magic Knight Rayearth episodes, ShortSummary through the MediaWiki API, read 2026-12-21"
+    },
+    {
+     "url": "https://magicknightrayearth.fandom.com/api.php?action=parse&page=Volume_2&prop=wikitext&format=json&formatversion=2",
+     "quote": "The second volume ends with a new minion of Zagato's, [[Ascot]], appearing to kill the Magic Knights.",
+     "shows": "Ascot's appearance is ch 10's closing beat, after Presea's forging and the flight to the shrine",
+     "lineage": "the Magic Knight Rayearth wiki (magicknightrayearth.fandom.com), its Volume page through api.php action=parse, read 2026-12-21"
+    },
+    {
+     "url": "https://magicknightrayearth.fandom.com/api.php?action=parse&page=Volume_3&prop=wikitext&format=json&formatversion=2",
+     "quote": "Umi notices her friends in trouble and rushes to their defense, ultimately convincing Ascot to stop fighting because he is hurting her and his own friends, showing him the error of his ways.",
+     "shows": "ch 11 (vol 3's opening) ends on Ascot's change of heart",
+     "lineage": "the Magic Knight Rayearth wiki (magicknightrayearth.fandom.com), its Volume page through api.php action=parse, read 2026-12-21"
+    },
+    {
+     "url": "https://shidouhikaru15.wordpress.com/2021/08/12/rayearth-in-nakayoshi-magazine/",
+     "quote": "Chapter 10: 40 pages (1 color page included)",
+     "shows": "ch 10 is vol 2's last 40 pages, which puts the scan's armor-change pages (images 150-153 of 187) at its start",
+     "lineage": "shidouhikaru15.wordpress.com \"Rayearth in Nakayoshi Magazine\" (a fan's issue-by-issue serialization record, chapter page counts), read by a plain fetch after its robots file, 2026-12-21"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYXA6RH15TAS17ZHKHWME",
+     "quote": "I will return to you when you have become a true Magic Knight. / …I'm sorry. / I hope Ascot's gonna be okay. … it was his choice to stay.",
+     "shows": "Volume 1.3 (vol 3) image 43: Selece's verdict; image 45: Ascot's apology; image 47 (folio 464): the girls leave the shrine without him, ch 11's close",
+     "lineage": "fan scan: Dark Horse omnibus pages (English; uploader not named), Weeb Central (weebcentral.com, images official.lowee.us), read through batch26/wcget.py, 2026-12-21; chapters matched by events against the wiki's volume summaries and the Nakayoshi page counts, the pages carry the omnibus folio, never a chapter number; the site calibrated in batch 26 (SCAN-CALIBRATION.md), not again on this series"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYXA6YE215N5BF36T3P4T",
+     "quote": "Our armor?! / We're floating!",
+     "shows": "Volume 1.2 images 150 and 153: the armor's change after the Escudo, at the start of vol 2's last 40 pages",
+     "lineage": "fan scan: Dark Horse omnibus pages (English; uploader not named), Weeb Central (weebcentral.com, images official.lowee.us), read through batch26/wcget.py, 2026-12-21; chapters matched by events against the wiki's volume summaries and the Nakayoshi page counts, the pages carry the omnibus folio, never a chapter number; the site calibrated in batch 26 (SCAN-CALIBRATION.md), not again on this series"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://www.omoi.com/series/magic-knight-rayearth/volumes",
+     "today": "not read this wave (a storefront re-cut, the numbering V6 set aside)"
+    },
+    {
+     "cite": "https://magicknightrayearth.fandom.com/api.php?action=parse&page=Volume_2&prop=wikitext&format=json",
+     "today": "opens and shows it: vol 2 ends with Ascot appearing"
+    },
+    {
+     "cite": "https://magicknightrayearth.fandom.com/api.php?action=parse&page=Volume_3&prop=wikitext&format=json",
+     "today": "opens and shows it: vol 3 opens with Ascot attacking Hikaru and Fuu; 'corresponds to 10 to 20 episodes'"
+    }
+   ],
+   "value_after": {
+    "episode": 10,
+    "type": "canon",
+    "anchor": {
+     "episode": 10,
+     "chapter": 11,
+     "start_chapter": 10,
+     "chapters_adapted": "10 (closing pages: the journey to the sea shrine; Ascot appears), 11 (a part: Ascot's attack and Umi's test before Selece)",
+     "volume": 3,
+     "source": "manual",
+     "continue_chapter": 12,
+     "continue_kind": "walk",
+     "continue_source": "manual",
+     "continue_note": "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 12 — ep 20's start is unknown | was 11 [parity]: ",
+     "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Volume 2/3 boundary falls inside this episode: vol 2 ends with Ascot appearing to kill the Magic Knights at the sea shrine, vol 3 opens with Ascot attacking Hikaru and Fuu while Umi faces Selece — both are in ep 10 (Wikipedia summary: girls reach the lake, Umi is cut off before the blue dragon, 'Ascot then arrives with another one of his monsters'). Kodansha's digital edition puts vol 2 at ch 6-10 and vol 3 at ch 11-14, so the episode closes part-way into ch 11. [medium] <https://www.omoi.com/series/magic-knight-rayearth/volumes ; https://magicknightrayearth.fandom.com/api.php?action=parse&page=Volume_2&prop=wikitext&format=json ; https://magicknightrayearth.fandom.com/api.php?action=parse&page=Volume_3&prop=wikitext&format=json>"
+    },
+    "rows": [
+     {
+      "chapter": 10,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "closing pages: the journey under the water to the sea shrine, Umi drawn off, Ascot appearing with his monster (vol 2's last beat); the chapter's earlier pages (the armor's change after the Escudo, scan images 150-153, and Presea's forging) are eps 5-6's material, not this episode's"
+     },
+     {
+      "chapter": 11,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "from the opening to Selece's verdict: Ascot's monster attacks Hikaru and Fuu while Umi faces Selece's test, Umi runs to her friends, Selece accepts her heart but says she is not yet ready, the armor grows (scan images 41-43); not in ep 10: the chapter's closing pages, Ascot's apology and the girls leaving him at the shrine (images 45-47, folio 464), since in the episode Ascot runs away mid-fight; his change of heart is retold in ep 13"
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "Ep 10 adapts ch 10's closing pages (the shrine, Ascot's arrival) and ch 11 up to Selece's verdict; ch 11's closing pages (Ascot's apology and the parting) are not in the episode, where Ascot runs away (Bandai Channel ep 10; en-WP; the wiki's volume pages; Weeb Central's vol 2-3 images against the Nakayoshi page counts), so ch 11 is open after ep 10.",
+   "could_not_reach": [],
+   "for_sean": "Eps 5, 6 and 12 (canon, mixed, mixed) hold no anchor though they adapt vol 2's Escudo and forging pages (ch 9-10) and ch 12's Caldina: the walk cannot see that ch 10's opening is adapted before ep 10.",
+   "answers": [
+    {
+     "question": 1,
+     "answer": "The pages support 11 [open]: ep 10 tells ch 11 to Selece's verdict but not its closing pages (Ascot's apology and the girls leaving the shrine), so ch 11 is not finished; the hand value 12 is wrong. The stored row that is wrong is ch 10's 'whole': ep 10 holds only its closing pages."
+    }
+   ],
+   "continue_facts": "The last chapter ep 10 adapts in order is 11, which it leaves open (its closing pages, Ascot's apology and the parting at the shrine, are not in the episode); ch 10 is finished here (its closing pages), its earlier pages being eps 5-6's material."
+  },
+  {
+   "ask": 3,
+   "rule": "position",
+   "map": "positions (wave 3)",
+   "value_stored": "{\"episode\":20,\"type\":\"canon\",\"anchor\":{\"episode\":20,\"chapter\":15,\"start_chapter\":null,\"chapters_adapted\":\"11-15 (vol 3)\",\"volume\":3,\"source\":\"manual\",\"continue_chapter\":16,\"continue_kind\":\"post_series\",\"continue_source\":\"healer\",\"continue_note\":null,\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Sean's numbering ruling 2026-08-25: MKR I runs chs 1-15 in SERIALIZATION numbering (Nakayoshi issue-by-issue record, date math, MU's own Vol 3 Chap 15, pt-br MangaDex — verifier-confirmed); the digital storefront's '...5b...14' labels are a re-cut artifact. S1 finale ends the manga at ch 15. [high] <https://shidouhikaru15.wordpress.com/2021/08/12/rayearth-in-nakayoshi-magazine/ ; https://en.wikipedia.org/wiki/List_of_Magic_Knight_Rayearth_episodes>\"},\"rows\":[{\"chapter\":11,\"extent\":\"partially_adapted\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":12,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":13,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":14,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null},{\"chapter\":15,\"extent\":\"whole\",\"pages_from\":null,\"pages_to\":null,\"reshown\":false,\"first_episode\":null,\"story_weight\":null,\"placement\":null,\"certainty\":\"researched\",\"written_by\":\"manual\",\"note\":null}],\"annotations\":[{\"kind\":\"abridged\",\"basis\":null,\"chapters\":\"1-14\",\"note\":\"research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Season 1 compresses all three MKR I volumes into ~11 adapting episodes and pads with 6 filler episodes (7, 8, 9, 11, 14, 17) plus the anime-original antagonist Inouva; Ferio recurs throughout the anime but vanishes from the manga after the Forest of Silence until part 2.\"}]}",
+   "verdict": "change",
+   "finding": "Ep 20 adapts ch 15 alone, the final chapter: it opens after Zagato's defeat (Bandai Channel 'ついにザガートを倒した光達はエメロードの元へと急ぐ'), which the scan shows is ch 15's opening splash (image 164, before folio 592), and ends at Tokyo Tower, the chapter's and the manga's close; ch 11 is in no part of this episode (ep 10 holds its adapted part), so neither the row (a part) nor the annotation (abridged) is right for ch 11 here: the rows 11-15 and START null are a volume gloss, and the season-wide `abridged {1-14}` names chapters ep 20 does not adapt, so it is retired from ep 20 (its copy on ep 1 stands, not asked). Space: the stored anchors and the volume table (V6: 1-5, 6-10, 11-15) are the Nakayoshi serialization numbering; the Nakayoshi record's page counts (ch 1-5: 207, 6-10: 209, 11-15: 212) fit the wiki's tankobon page counts (vol 1: 206, vol 2: 208), so each volume holds five chapters and every number here is in that space; Weeb Central carries the Dark Horse omnibus as \"Volume 1.1-1.3\" (one tankobon each), chapters unnumbered on the page, so each chapter was placed by its events and by page counts against the folios read. read-list: '15: whole <- \"15\"'. The chapter's start rests on one fan scan: medium.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.b-ch.com/titles/4420/020",
+     "quote": "ついにザガートを倒した光達はエメロードの元へと急ぐ。",
+     "shows": "ep 20 opens after Zagato's defeat (events only)",
+     "lineage": "Bandai Channel (b-ch.com, the licensor's streaming store), the episode synopsis in the served HTML, read by a plain fetch (robots file 404, read first and alone), 2026-12-21"
+    },
+    {
+     "url": "https://www.b-ch.com/titles/4420/019",
+     "quote": "だが黒き魔神に乗り込み、魔法騎士達を阻止せんとするザガートが立ちはだかる。",
+     "shows": "the battle with Zagato is ep 19's (events only)",
+     "lineage": "Bandai Channel (b-ch.com, the licensor's streaming store), the episode synopsis in the served HTML, read by a plain fetch (robots file 404, read first and alone), 2026-12-21"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Magic_Knight_Rayearth_episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "Back in the Tokyo Tower, everyone is now relieved that the huge light has passed.",
+     "shows": "ep 20 ends at Tokyo Tower (events only)",
+     "lineage": "en.wikipedia List of Magic Knight Rayearth episodes, ShortSummary through the MediaWiki API, read 2026-12-21"
+    },
+    {
+     "url": "https://magicknightrayearth.fandom.com/api.php?action=parse&page=Volume_3&prop=wikitext&format=json&formatversion=2",
+     "quote": "The third volume ends with all three girls appearing back in Tokyo Tower, with Hikaru crying out \"it's not fair,\" regretting what they have just done.",
+     "shows": "the return to Tokyo Tower is the manga's last beat",
+     "lineage": "the Magic Knight Rayearth wiki (magicknightrayearth.fandom.com), its Volume page through api.php action=parse, read 2026-12-21"
+    },
+    {
+     "url": "https://shidouhikaru15.wordpress.com/2021/08/12/rayearth-in-nakayoshi-magazine/",
+     "quote": "Chapter 15 (final chapter): 48 pages (3 color pages included)",
+     "shows": "ch 15 is the final chapter, 48 pages",
+     "lineage": "shidouhikaru15.wordpress.com \"Rayearth in Nakayoshi Magazine\" (a fan's issue-by-issue serialization record, chapter page counts), read by a plain fetch after its robots file, 2026-12-21"
+    },
+    {
+     "url": "https://weebcentral.com/chapters/01J76XYXA6RH15TAS17ZHKHWME",
+     "quote": "…We've defeated Zagato. / There's only one more task… …and then we can go home! / Let's bust Princess Emeraude out of the castle! / …You're Princess Emeraude?!? / My beloved Zagato…?!",
+     "shows": "Volume 1.3 images 163-171: after Zagato's defeat a full-page splash (image 164) opens the last stretch, the flight to the castle (folio 592) and the meeting with the grown Emeraude, who cries out at Zagato's death, the order ep 20 tells; about 48 images remain to the volume's end",
+     "lineage": "fan scan: Dark Horse omnibus pages (English; uploader not named), Weeb Central (weebcentral.com, images official.lowee.us), read through batch26/wcget.py, 2026-12-21; chapters matched by events against the wiki's volume summaries and the Nakayoshi page counts, the pages carry the omnibus folio, never a chapter number; the site calibrated in batch 26 (SCAN-CALIBRATION.md), not again on this series"
+    }
+   ],
+   "cites_read": [
+    {
+     "cite": "https://shidouhikaru15.wordpress.com/2021/08/12/rayearth-in-nakayoshi-magazine/",
+     "today": "opens and shows it: 15 chapters, ch 15 the final, 48 pages"
+    },
+    {
+     "cite": "https://en.wikipedia.org/wiki/List_of_Magic_Knight_Rayearth_episodes",
+     "today": "opens and shows it (read through the API): ep 20 from the inner sanctum to Tokyo Tower"
+    }
+   ],
+   "value_after": {
+    "episode": 20,
+    "type": "canon",
+    "anchor": {
+     "episode": 20,
+     "chapter": 15,
+     "start_chapter": 15,
+     "chapters_adapted": "15",
+     "volume": 3,
+     "source": "manual",
+     "continue_chapter": 16,
+     "continue_kind": "post_series",
+     "continue_source": "healer",
+     "continue_note": null,
+     "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Sean's numbering ruling 2026-08-25: MKR I runs chs 1-15 in SERIALIZATION numbering (Nakayoshi issue-by-issue record, date math, MU's own Vol 3 Chap 15, pt-br MangaDex — verifier-confirmed); the digital storefront's '...5b...14' labels are a re-cut artifact. S1 finale ends the manga at ch 15. [high] <https://shidouhikaru15.wordpress.com/2021/08/12/rayearth-in-nakayoshi-magazine/ ; https://en.wikipedia.org/wiki/List_of_Magic_Knight_Rayearth_episodes>"
+    },
+    "rows": [
+     {
+      "chapter": 15,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "story_weight": null,
+      "placement": "in_order",
+      "certainty": "researched",
+      "written_by": "manual",
+      "note": "the final chapter, unsized (the episode's only chapter, my call 45): from the opening splash after Zagato's defeat ('There's only one more task', scan image 164) and the flight to the castle (folio 592), the meeting with the grown Emeraude and her rage at Zagato's death (images 166-171), the truth, her death, to the return to Tokyo Tower; the chapter is not paged through; ch 11-14 are eps 10-19's and not in this episode"
+     }
+    ],
+    "annotations": []
+   },
+   "reason_after": "Ep 20 adapts ch 15, the final chapter, from its opening after Zagato's defeat to the return to Tokyo Tower (Bandai Channel ep 19/20; en-WP; the wiki's Volume 3 page; the Nakayoshi record; Weeb Central's vol 3 images 163-171): START 15, END 15; the season-wide abridged note does not belong on ep 20.",
+   "could_not_reach": [],
+   "for_sean": "Ep 19 (canon) holds no anchor though it adapts ch 14's close (the battle with Zagato, his defeat on the page before ch 15's splash); and ep 1's copy of the season-wide `abridged {1-14}` reads to the walk as ep 1 holding ch 1-14 shortened, the same fault this ask removes from ep 20.",
+   "answers": [
+    {
+     "question": 1,
+     "answer": "Neither: ep 20 shows nothing of ch 11 (ep 10 holds its adapted part). It adapts ch 15 alone, from the chapter's opening after Zagato's defeat to its end at Tokyo Tower, so the rows become one row, 15 whole (unsized, its only chapter), START 15, and the season-wide `abridged {1-14}` is retired from ep 20."
+    }
+   ],
+   "continue_facts": "The last chapter ep 20 adapts is 15, the manga's final chapter, which it finishes (its closing return to Tokyo Tower is here); it leaves no chapter open."
+  }
+ ],
+ "repairs": [],
+ "flags_for_sean": [
+  "fan scan only: every chapter boundary in this file (ch 6's close at the ambush, ch 10's start at the armor's change, ch 11's close at the parting, ch 15's start at the splash) rests on Weeb Central's omnibus pages read against the Nakayoshi page counts; a second check (another scan, an official page, or you) is owed.",
+  "The Nakayoshi record's page counts fit V6's 5/5/5 volume table (ch 1-5: 207 pages against vol 1's 206; ch 6-10: 209 against vol 2's 208): a page in favour of the ruling, against open flag #960's 14-chapter reading.",
+  "Eps 4, 5, 6, 12, 13, 15, 16, 18 and 19 (canon or mixed) hold no anchor; with the boundaries read here (ch 6 split 3/4, ch 10 split 5-6/10, ch 11's close never adapted on the page, ch 14's close (Zagato's defeat) = ep 19, ch 15 = ep 20) most of season 1 could be anchored from Weeb Central's omnibus in one sweep."
+ ]
+}
