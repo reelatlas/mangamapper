@@ -16,10 +16,15 @@ Every file here has a row, and the row says where its rulings live: a file
 under `lib/rulings/` (written `lib/rulings/applied/<name>.ts`) or a changelog
 section (`§12.N`). A script that holds no rulings of its own (an audit, a
 restore, a healer, a tool) says so with the fixed phrase `no rulings:`
-followed by what it is. The system census's `history records` check holds
-every file to one of these, or to a file under `lib/rulings/` that names it,
-and fails on a row whose pointer resolves to nothing (P34, 2026-12-20). It
-proves the pointer, not that the record holds every ruling the script made.
+followed by what it is. A script whose rulings have no typed record yet
+says so with the fixed phrase `record owed:` followed by the plan item that
+owns the debt (`RM103 (p)`) and what is known: the census lists it on an
+`info` line and fails nothing (kit T103). The system census's
+`history records` check holds every file to one of these, or to a file
+under `lib/rulings/` that names it, and fails on a file with no row, a row
+whose pointer resolves to nothing, or a row for a file not here (P34,
+2026-12-20). It proves the pointer, not that the record holds every ruling
+the script made.
 
 | file | class (T0 triage) |
 |---|---|
@@ -49,15 +54,15 @@ proves the pointer, not that the record holds every ruling the script made.
 | apply-rulings-20260825-mashle.ts | history |
 | apply-rulings-20260825b.ts | history |
 | apply-start-chapters.ts | history |
-| assisted-prep.ts | history |
-| canon-tier-2.ts | history |
-| canon-tier.ts | history |
-| cleanup.ts | history |
-| fix-mismatch.ts | history |
-| merge.ts | history |
+| assisted-prep.ts | history — record owed: RM103 (p) — six manual match overrides (SET_MATCH) and four exclusions (EXCLUDE) verified by AniList lookups (2026-08-22); today database rows only (source_map rows and dispositions) |
+| canon-tier-2.ts | history — record owed: RM103 (p) — canon-tier round 2 (Sean's sign-off 2026-08-23, "apply all B"): Kinnikuman's cutoff at ep 119 → continue ch 274, City Hunter and Elemental Gelade as loose adaptations; the file itself and its database rows |
+| canon-tier.ts | history — record owed: RM103 (p) — the canon-tier creations (Sean's ruling 2026-08-23: manga-sourced shows with no per-episode chart enter the catalog); the header says the file itself is the ruling record |
+| cleanup.ts | history — record owed: RM103 (p) — the cleanup pass on Sean's rulings of 2026-08-22 (films and OVAs out of v1, duplicate AFL pages, empty series, baseline components); the file itself and its database rows |
+| fix-mismatch.ts | history — record owed: RM103 (p) — the AFL alias-corruption repair (2026-08-22) and three un-exclusions (jojo, monster, x), their reasons in a comment in the file |
+| merge.ts | history — record owed: RM103 (p) — the multi-AFL-page merge (SAO + Alicization, one series); the ruling stands in docs/franchise-rulings.md, not under lib/rulings/ |
 | pilot.ts | dead — no rulings: the three-show pilot ingest (AFL → match → AniList → resolve), superseded by backfill.ts (T0 triage, docs/restructure/DRIFT-LIST.md) |
-| polish-ids.ts | history |
-| stabilize.ts | history |
+| polish-ids.ts | history — record owed: RM103 (p) — nine canonical-id re-keys (REKEY, 2026-08-22), no reasons given; the file itself and the database ids |
+| stabilize.ts | history — record owed: RM103 (p) — the post-recovery stabilization (2026-08-22): sparse-page holds, per-season duplicate pages, the School Days / School Rumble disentanglement; the file itself and its database rows |
 | wayback-recover2.ts | dead — no rulings: the Wayback recovery fetch (rendered snapshots, the episode count checked against AniList's), its input an out-of-repo scratch file (T0 triage, docs/restructure/DRIFT-LIST.md) |
 | a47-migrate.ts | history — batch 20 (P34, 2026-09-04; rulings in lib/rulings/applied/batch-20-waves-*.ts) |
 | apply-wave1.ts | history — batch 20 (P34, 2026-09-04; rulings in lib/rulings/applied/batch-20-waves-*.ts) |
