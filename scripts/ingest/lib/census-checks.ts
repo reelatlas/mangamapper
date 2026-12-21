@@ -91,6 +91,34 @@ export function openFlagGroups(flags: OpenFlag[]): FlagGroup[] {
 
 export const openFlagLine = (g: FlagGroup): string => `${g.source} ${g.kind}: ${g.count} open, oldest ${g.oldest.slice(0, 10)} (flag #${g.oldestId})`;
 
+export type DismissedFlag = { id: number; series_key: string; source: string; kind: string; detail: Record<string, unknown> | null };
+
+/** The dated mark of flag_dismissed_again (G3, 2026-12-21): the last flag the heal filed and dismissed while its writer
+ *  keyed on the condition and its cleanup on the kind (324 copies, ids up to 1493, from 2026-12-13). The class reads
+ *  the flags filed after it; nothing releases what stands below. */
+export const FLAG_DISMISSED_AGAIN_MARK = 1493;
+
+/** flag_dismissed_again (G3, 2026-12-21): one finding dismissed twice or more since the mark. A finding is read here
+ *  from the stored columns alone (series key, source, kind, and the detail's condition or, without one, its note as
+ *  written), never through lib/flag-identity.ts, the derivation the writer and the cleanup share: a fault in it would
+ *  be read the same way twice, and a check that reads the way the mistake did proves nothing. Two dismissals mean a writer files what a closer dismisses, run after run: the
+ *  writer and the cleanup disagree on what a copy is, or a condition that stands was closed by hand and filed again
+ *  (G4's permanent disposition). */
+export function flagsDismissedAgain(dismissed: readonly DismissedFlag[]): string[] {
+  const by = new Map<string, number[]>();
+  for (const f of dismissed) {
+    if (f.id <= FLAG_DISMISSED_AGAIN_MARK) continue;
+    const d = f.detail ?? {};
+    const what = typeof d.condition === 'string' && d.condition ? d.condition : typeof d.note === 'string' ? d.note : '';
+    const k = [f.series_key, f.source, f.kind, what].join(' | ');
+    by.set(k, [...(by.get(k) ?? []), f.id]);
+  }
+  return [...by.entries()]
+    .filter(([, ids]) => ids.length >= 2)
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([k, ids]) => `${k.slice(0, 160)}: dismissed ${ids.length} times since flag #${FLAG_DISMISSED_AGAIN_MARK} (flags ${ids.sort((x, y) => x - y).join(', ')}) — a writer files what a closer dismisses (G3): read lib/flag-identity.ts against the two`);
+}
+
 /** The asterisk workflow (A43, Sean 2026-08-23): an annotated series with no review state is put on the sign-off queue
  * as 'pending'. The ids heal-asterisk-review.ts writes; the census only reads (RM58 call 12). */
 export function asteriskPendingTargets(series: { id: string; asterisk_review: string | null }[], annotated: Set<string>): string[] {

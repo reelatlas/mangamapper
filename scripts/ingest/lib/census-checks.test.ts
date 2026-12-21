@@ -6,7 +6,7 @@ import { describe, expect, it } from 'vitest';
 import { AUDIT } from './fixtures/audit-source';
 import { walkTouchOffRows, edgesOffRows, neighborShareWholeLine, neighborsShareWhole, neighborsShareWholeOf, shortShowingUnweightedLine, shortShowingsUnweighted, rowOutsideRunLine, rowsOutsideRunUnplaced, continueHandSet, annotationAgainstRowLine, annotationsAgainstRows, type ReadingRow, type RuleRow, type RulePosition } from './census-checks';
 import { edgeKey, type EdgeRow } from './episode-edges';
-import { anchorNotesRepeated, asteriskPendingTargets, boundariesBeyondTotal, lockSourceBlock, continueBehindUnmapped, jumpsAcrossUnmapped, openFlagGroups, openFlagLine, positionlessUnexplained, secondShowingsUnexplained, tableVolumeMismatch, unmappedStretches, type BoundaryRow, type MangaSeries } from './census-checks';
+import { flagsDismissedAgain, FLAG_DISMISSED_AGAIN_MARK, anchorNotesRepeated, asteriskPendingTargets, boundariesBeyondTotal, lockSourceBlock, continueBehindUnmapped, jumpsAcrossUnmapped, openFlagGroups, openFlagLine, positionlessUnexplained, secondShowingsUnexplained, tableVolumeMismatch, unmappedStretches, type BoundaryRow, type MangaSeries } from './census-checks';
 import { annotationChapters, buildCoverage, rowFacts, type CoverageAnchor } from './coverage';
 import { walkFromInput } from './continues';
 import { planContinueReleases } from './continue-plans';
@@ -71,6 +71,35 @@ describe('anchorNotesRepeated (fix 6c: every anchor note)', () => {
   it('the census selects the note it checks', () => {
     const src = AUDIT;
     expect(src).toMatch(/selectAll<any>\('chapter_anchors', '[^']*\bnote'\)/);
+  });
+});
+
+describe('flagsDismissedAgain (G3: one finding dismissed twice since the mark)', () => {
+  const M = FLAG_DISMISSED_AGAIN_MARK;
+  const note = 'continua frontier disagrees with the manual anchor at ep 25 — cross-check finding, manual kept';
+  const f = (id: number, series_key: string, detail: Record<string, unknown> | null, source = 'afg', kind = 'count_mismatch') => ({ id, series_key, source, kind, detail });
+  it('lists the fault of 2026-12-21 the day it comes back: hells-paradise filed and dismissed by two heals', () => {
+    const lines = flagsDismissedAgain([f(M + 1, 'hells-paradise', { condition: 'continua_disagrees_curated', note }), f(M + 12, 'hells-paradise', { condition: 'continua_disagrees_curated', note })]);
+    expect(lines).toHaveLength(1);
+    expect(lines[0]).toContain('hells-paradise | afg | count_mismatch | continua_disagrees_curated: dismissed 2 times');
+    expect(lines[0]).toContain(`flags ${M + 1}, ${M + 12}`);
+  });
+  it('reads nothing at or below the mark: the 324 copies before it stand as history', () => {
+    expect(flagsDismissedAgain([f(M - 10, 'hells-paradise', { condition: 'continua_disagrees_curated' }), f(M, 'hells-paradise', { condition: 'continua_disagrees_curated' }), f(M + 1, 'hells-paradise', { condition: 'continua_disagrees_curated' })])).toEqual([]);
+  });
+  it('one dismissal is not a repeat; another condition, source, kind or series is another finding', () => {
+    expect(flagsDismissedAgain([
+      f(M + 1, 'witch-watch', { condition: 'continua_gap' }, 'afg', 'parse_integrity'),
+      f(M + 2, 'witch-watch', { condition: 'continua_heading' }, 'afg', 'parse_integrity'),
+      f(M + 3, 'witch-watch', { condition: 'continua_gap' }, 'wikipedia', 'parse_integrity'),
+      f(M + 4, 'witch-watch', { condition: 'continua_gap' }, 'afg', 'count_mismatch'),
+      f(M + 5, 'shy', { condition: 'continua_gap' }, 'afg', 'parse_integrity'),
+    ])).toEqual([]);
+  });
+  it('a flag with no condition is read by its note as written, and one with neither by its key, source and kind', () => {
+    expect(flagsDismissedAgain([f(M + 1, 'a', { note: 'n at ep 1' }), f(M + 2, 'a', { note: 'n at ep 2' })])).toEqual([]);
+    expect(flagsDismissedAgain([f(M + 1, 'a', { note: 'n at ep 1' }), f(M + 2, 'a', { note: 'n at ep 1' })])).toHaveLength(1);
+    expect(flagsDismissedAgain([f(M + 1, 'a', null), f(M + 2, 'a', { empty: true })])).toHaveLength(1);
   });
 });
 

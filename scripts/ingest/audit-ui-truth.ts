@@ -12,7 +12,7 @@
 //   npx tsx --env-file=.env.ingest scripts/ingest/audit-ui-truth.ts
 
 import { selectAll } from './lib/db';
-import { anchorNotesRepeated, boundariesBeyondTotal, edgesOffRows, neighborShareWholeLine, neighborsShareWholeOf, shortShowingUnweightedLine, shortShowingsUnweighted, rowOutsideRunLine, rowsOutsideRunUnplaced, continueHandSet, annotationAgainstRowLine, annotationsAgainstRows, continueBehindUnmapped, countBySeries, jumpsAcrossUnmapped, listWithoutReadFromLine, lockSourceBlock, openFlagGroups, openFlagLine, positionlessUnexplained, readFromOffList, readFromOutsideRegister, readFromWordsUnused, researchedListsWithoutReadFrom, secondShowingsUnexplained, tableVolumeMismatch, walkTouchOffRows, type MangaSeries, type PositionChapterRow, type ReadFromCensusRow, type ReadingRow } from './lib/census-checks';
+import { flagsDismissedAgain, FLAG_DISMISSED_AGAIN_MARK, type DismissedFlag, anchorNotesRepeated, boundariesBeyondTotal, edgesOffRows, neighborShareWholeLine, neighborsShareWholeOf, shortShowingUnweightedLine, shortShowingsUnweighted, rowOutsideRunLine, rowsOutsideRunUnplaced, continueHandSet, annotationAgainstRowLine, annotationsAgainstRows, continueBehindUnmapped, countBySeries, jumpsAcrossUnmapped, listWithoutReadFromLine, lockSourceBlock, openFlagGroups, openFlagLine, positionlessUnexplained, readFromOffList, readFromOutsideRegister, readFromWordsUnused, researchedListsWithoutReadFrom, secondShowingsUnexplained, tableVolumeMismatch, walkTouchOffRows, type MangaSeries, type PositionChapterRow, type ReadFromCensusRow, type ReadingRow } from './lib/census-checks';
 import { censusKindLines, censusKindMark, censusKindSummary } from './lib/census-kinds';
 import { anchorsOnNoncanonRows, continueSourceWithoutKind, originalWithSourceStatus, seriesWithoutSourceStatus } from './lib/census-map';
 import { columns as labelColumns } from './lib/labels';
@@ -138,7 +138,7 @@ async function main() {
     series_without_source_kind: [], original_with_source_status: [], series_without_source_status: [], source_status_drift: [], source_status_untold: [], source_totals_drift: [], names_origins_drift: [], no_source: [], no_instrument: [], ok_full: [], ok_no_volume: [], ok_loose: [], ok_parallel: [],
     source_relation_missing: [], parallel_has_anchor: [], arcs_not_partition: [], arc_row_conflict: [], correspondence_invalid: [], correspondence_incomplete: [],
     pending_airing_no_anchor: [], pending_finished_no_totals: [], pending_no_canon: [],
-    flags_open: [],
+    flags_open: [], flag_dismissed_again: [],
   };
   // G58: an ingest run still 'running' hours after it started was killed mid-invocation: the invocation never closed its run — the
   // outcome the budgeted edge must prevent; heal-stuck-runs marks the backlog, this class reads what is still open
@@ -1254,6 +1254,9 @@ async function main() {
   {
     const open = await selectAll<{ id: number; source: string; kind: string; created_at: string }>('ingest_flags', 'id, source, kind, created_at', (q) => q.eq('status', 'open'));
     classes.flags_open.push(...openFlagGroups(open).map(openFlagLine));
+    // G3 (2026-12-21): the flags dismissed since the mark, read from their stored columns
+    const dismissed = await selectAll<DismissedFlag>('ingest_flags', 'id, series_key, source, kind, detail', (q) => q.eq('status', 'dismissed').gt('id', FLAG_DISMISSED_AGAIN_MARK).order('id'));
+    classes.flag_dismissed_again.push(...flagsDismissedAgain(dismissed));
   }
   // P25 permanence (2026-08-26): the mechanical half of the lock criteria —
   // finished series (source finished too where an instrument exists) whose

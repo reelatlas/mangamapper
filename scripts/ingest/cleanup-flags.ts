@@ -1,22 +1,17 @@
-// Flag-queue hygiene (repeatable): dismiss exact-duplicate OPEN flags
-// (same series_key + kind), keeping the oldest as the canonical record.
-// Duplicates predate fileFlagOnce; every writer files once now, so this is
-// convergent. Rulings themselves stay human — this script never dismisses a
-// unique flag.
+// Flag-queue hygiene (repeatable, G3): dismiss the COPIES among the open flags, keeping the oldest of each as the
+// record. What makes two flags one finding is lib/flag-identity.ts, the derivation the writers file by (P2): a flag
+// with a condition is a copy only of an older open flag of the same series key, source, kind and condition; a flag
+// with none, of the same series key and kind (fileFlagOnce); an event (anchors removed, replaced) is never a copy.
+// Rulings themselves stay human: this script never dismisses a unique flag.
 //   npx tsx --env-file=.env.ingest scripts/ingest/cleanup-flags.ts [--dry-run]
-// --dry-run (RM58 fix 4): reads the open flags, prints the duplicates it would dismiss, writes nothing.
+// --dry-run (RM58 fix 4): reads the open flags, prints the copies it would dismiss, writes nothing.
 
 import { db, selectAll, DRY_RUN } from './lib/db';
+import { duplicateFlagIds, type FlagIdentityRow } from './lib/flag-identity';
 
 async function main() {
-  const data = await selectAll<{ id: number; series_key: string; kind: string }>('ingest_flags', 'id, series_key, kind', (q) => q.eq('status', 'open').order('id'));
-  const seen = new Map<string, number>();
-  const dupes: number[] = [];
-  for (const f of data) {
-    const key = `${f.series_key}::${f.kind}`;
-    if (seen.has(key)) dupes.push(f.id);
-    else seen.set(key, f.id);
-  }
+  const data = await selectAll<FlagIdentityRow & { id: number }>('ingest_flags', 'id, series_key, source, kind, detail', (q) => q.eq('status', 'open').order('id'));
+  const dupes = duplicateFlagIds(data);
   if (dupes.length && !DRY_RUN) {
     const { error } = await db
       .from('ingest_flags')
