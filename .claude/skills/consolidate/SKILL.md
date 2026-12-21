@@ -123,6 +123,13 @@ oldest-first puller: check `changed_at` vs `fetched_at` by day when a source
   over its last runs (`select note from ingest_runs where note like '<healer>%' order by started_at desc`); the fix is
   one derivation both writers read (`P2`), proven by the row's hash before, between and after the two.
 
+- **The flag cleanup's real line is read beside its dry line** (2026-12-21, `G3`): `afg-continua-apply.ts` and
+  `audit-manga-coverage.ts` have no dry run, so the flags they file exist only in a real heal, and `cleanup-flags.ts`
+  dismissing in a real run what its dry run did not see is a writer filing what the cleanup takes for a copy. From
+  2026-12-13 the continua writer filed once a condition and the cleanup dismissed once a kind: eleven flags filed and
+  dismissed by every heal, six of them findings that never stood in the open queue. What makes two flags one finding
+  is `lib/flag-identity.ts`, read by both; `flag_dismissed_again` is the outcome check and MUST be 0.
+
 - **An EVENT roster script runs only on its trigger, after you have READ it, `--dry-run` first** (`P40`): the full trap is in the apply-batch skill ▸ "Traps this pipeline has actually hit".
 
 Runs the HEAL roster's standard entries in order (`P20`; `npm run heal -- --list` prints them). Event
@@ -149,6 +156,12 @@ series (stale-zone healing).
 - `continue_offwalk_healer` MUST be 0 (the coverage healer has not run);
   `continue_offwalk_curated` is Sean's queue — a curated continue the walk
   disagrees with (`C2` amended 2026-09-07), listed with the proposed value.
+- **The census by class is kept with the pass, and the next pass diffs against it** (2026-12-21): the last file is
+  the newest `docs/restructure/*/census-by-class.txt`. `grep -hE '^[a-z_0-9]+: [0-9]+ +\[' <the census output> | sed -E
+  's/ +\[/ [/' | sort > docs/restructure/<this pass>/census-by-class.txt`, then `diff` the two: every line that moved is
+  a delta to explain, and a non-zero class in neither pass's record is read to its rows. Until this file existed the
+  comparison leaned on the counts a changelog entry happened to name, and `episode_date_off_window` stood at 3 through
+  several passes with no doc naming it (a series start stored from an episode-0 extra that aired after the series).
 - Compare every class to the previous census and explain each delta
   (`P17`). A class that moved without an explanation is an unshipped bug.
   **Read every NON-ZERO class, not only the watched ones** (2026-09-04:
