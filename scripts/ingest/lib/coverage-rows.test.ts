@@ -541,7 +541,8 @@ describe('lines 13 to 18: the note, one phrase a fact', () => {
     expect(w.index.toldBetween(1, 9)).toBe(5);
     expect(w.note(9)).toBe('Ch 2 partially adapted, begun in ep 1');
     const two = walked(begun([{ ep: 9, start: 213, end: 214, rows: [part(1), part(2), ...run(213, 214)] }], [seven, { ep: 8, start: 211, end: 212, rows: run(211, 212) }]));
-    expect(two.note(9)).toBe('Ch 1, 2 partially adapted, begun in ep 1');
+    // chapter 1 was held whole in ep 1: no part began there, so it is named without "begun in"
+    expect(two.note(9)).toBe('Ch 1 partially adapted · Ch 2 partially adapted, begun in ep 1');
   });
   it('line 15: a canon or mixed episode with no position counts as one of the five; a filler one never does', () => {
     const unplaced = walked(begun([{ ep: 9, start: 211, end: 212, rows: [part(2), ...run(211, 212)] }], [seven, { ep: 8, type: 'mixed' }]));
@@ -709,19 +710,23 @@ describe('the blind check of 2026-12-20: its faults, each a case', () => {
     expect(w.point(3)).toEqual([10, 'open']);
     expect(w.point(4)).toEqual([10, 'default']);
   });
-  // SKIPPED until "fix: the note names a part once and truly"
-  it.skip('line 22: the later neighbor holds a part too: its own row that says whole is named a part, and finishes the chapter there', () => {
-    const w = walked([{ ep: 1, start: 10, end: 11, rows: [ch(10), part(11)] }, { ep: 2, start: 11, end: 12, rows: [ch(11), ch(12)] }]);
-    expect(w.note(1)).toBe('Ch 11 partially adapted');
-    expect(w.note(2)).toBe('Ch 11 partially adapted');
-    expect(w.index.finishedAt(11, 1)).toBe(false);
-    expect(w.index.finishedAt(11, 2)).toBe(true);
-    expect(w.point(2)).toEqual([13, 'default']);
-    const bothWhole = walked([{ ep: 1, start: 10, end: 11, rows: run(10, 11) }, { ep: 2, start: 11, end: 12, rows: run(11, 12) }]);
-    expect([bothWhole.note(1), bothWhole.note(2)]).toEqual(['Ch 11 partially adapted', 'Ch 11 partially adapted']);
+  // PINNED, an open question for the session (line 22 against the page): the blind check asks that the later neighbor's
+  // whole row be named a part too. The page I ruled on says otherwise for exactly this shape, a-certain-scientific-railgun
+  // 61 and 62 (ep 61 ENDs on 67 as a part, ep 62 STARTs on 67 with a whole row, and its note is "Glimpse of ch 68"), so
+  // the whole row is left as it says
+  it('line 22: the later neighbor: its own whole row finishes the chapter there and is not named a part, as the page rules (a-certain-scientific-railgun 61 and 62)', () => {
+    const w = walked([
+      { ep: 61, start: 65, end: 67, rows: [part(65), ch(66), part(67)] },
+      { ep: 62, start: 67, end: 69, rows: [ch(67), glimpse(68), ch(69)] },
+    ]);
+    expect(w.point(61)).toEqual([67, 'open']);
+    expect(w.note(61)).toBe('Ch 65, 67 partially adapted');
+    expect(w.index.finishedAt(67, 61)).toBe(false);
+    expect(w.index.finishedAt(67, 62)).toBe(true);
+    expect(w.note(62)).toBe('Glimpse of ch 68');
+    expect(w.point(62)).toEqual([70, 'default']);
   });
-  // SKIPPED until "fix: the note names a part once and truly"
-  it.skip('line 15: "begun in ep N" names an earlier part only: where the earlier episode held the chapter whole, the part has no "begun in"', () => {
+  it('line 15: "begun in ep N" names an earlier part only: where the earlier episode held the chapter whole, the part has no "begun in"', () => {
     const w = walked([
       { ep: 1, start: 1, end: 1, rows: [ch(1)] },
       ...[2, 3, 4, 5, 6, 7].map((ep): Ep => ({ ep, start: 199 + ep, end: 199 + ep, rows: [ch(199 + ep)] })),
@@ -729,8 +734,7 @@ describe('the blind check of 2026-12-20: its faults, each a case', () => {
     ]);
     expect(w.note(8)).toBe('Ch 1 partially adapted');
   });
-  // SKIPPED until "fix: the note names a part once and truly"
-  it.skip('line 16: a chapter the episode\'s rows hold only as re-shown, a glimpse or a scene is never also named "partially adapted", at an END the next episode starts on either', () => {
+  it('line 16: a chapter the episode\'s rows hold only as re-shown, a glimpse or a scene is never also named "partially adapted", at an END the next episode starts on either', () => {
     const w = walked([
       { ep: 1, start: 1, end: 3, rows: run(1, 3) },
       { ep: 2, start: 4, end: 5, rows: [ch(4), reshown(5, null)] },

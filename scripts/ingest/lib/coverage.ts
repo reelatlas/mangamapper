@@ -361,8 +361,9 @@ export type CoverageIndex = {
   rowsOf: (row: CoverageAnchor) => readonly ReadRow[] | null;
   /** finished by a row BEFORE `episode` in watch order (RULES.md line 10: "stepping past chapters an earlier episode adapted") */
   finishedBefore: (chapter: number, episode: number) => boolean;
-  /** the episodes before `episode` that show story of `chapter` (in a list, or as a moved scene), in watch order */
-  shownBefore: (chapter: number, episode: number) => number[];
+  /** the episodes before `episode` that hold `chapter` as a PART (a row's, or a sentence's reading), in watch order:
+   * what "begun in ep N" names (RULES.md line 15; an episode that held it whole, or showed a scene of it, began no part) */
+  partsBefore: (chapter: number, episode: number) => number[];
   /** how many canon or mixed episodes stand strictly between two episodes; filler is not counted (RULES.md line 15) */
   toldBetween: (from: number, to: number) => number;
 };
@@ -572,7 +573,7 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
     }
     return null;
   };
-  const shownBefore = (chapter: number, episode: number): number[] => (byChapter.get(chapter) ?? []).filter((k) => k.episode < episode && k.shows).map((k) => k.episode);
+  const partsBefore = (chapter: number, episode: number): number[] => (byChapter.get(chapter) ?? []).filter((k) => k.episode < episode && k.touch === 'part').map((k) => k.episode);
   // an episode with no row in `episodes` that holds a position is treated as canon (the AFL-lag case, above); a
   // fractional episode is counted only where it holds a position (episodes are walked as integers)
   const told = (n: number): boolean => { const t = typeOf(n); return t === 'canon' || t === 'mixed' || (t === undefined && rowOf.has(n)); };
@@ -584,7 +585,7 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
   };
   const prevRow = (episode: number): CoverageAnchor | null => { let p: CoverageAnchor | null = null; for (const r of rows) { if (r.episode >= episode) break; p = r; } return p; };
   const startOf = (row: CoverageAnchor): number | null => (row.start_chapter != null ? Number(row.start_chapter) : derivedStart.get(row.episode) ?? null);
-  return { rows, byChapter, nextRow, finishedAt, finishedBy, endOpenAt, finishedLaterBy, listed: (row) => listedOf.get(row.episode) ?? new Map(), startOf, notMapped, unmappedBetween, prevRow, rowsOf: (row) => readOf.get(row.episode) ?? null, finishedBefore, shownBefore, toldBetween };
+  return { rows, byChapter, nextRow, finishedAt, finishedBy, endOpenAt, finishedLaterBy, listed: (row) => listedOf.get(row.episode) ?? new Map(), startOf, notMapped, unmappedBetween, prevRow, rowsOf: (row) => readOf.get(row.episode) ?? null, finishedBefore, partsBefore, toldBetween };
 }
 
 export type SkipOutcome = 'previous' | 'later' | 'partly' | 'never';
@@ -732,7 +733,13 @@ export function rowFacts(row: CoverageAnchor, index: CoverageIndex): RowFacts {
 
 /** lines 14 to 17: what an episode's rows say, for the note. `openEnd`: the END while it is open (C1), named a part
  * also where the episode's own row holds it whole and the next episode starts on it (line 22: each neighbor holds a
- * part, and a row that says whole there is put right) */
+ * part, and a row that says whole there is put right). It is not named where the episode's own rows hold that chapter
+ * only as re-shown, a glimpse or a scene (line 16, the blind check of 2026-12-20: never "Ch 5 re-shown · Ch 5
+ * partially adapted"; the stored END then contradicts its rows, which is the edge classes' to list).
+ * OPEN QUESTION (RM78 step 4, for the session; line 22 against the page): the LATER neighbor. Where the episode before
+ * ENDs on this START as a part and this episode's own row says whole, line 22 would name the chapter a part here too.
+ * The page I ruled on does not: a-certain-scientific-railgun 62 (START 67, its row whole, after ep 61's part of 67)
+ * reads "Glimpse of ch 68" and nothing of 67. The whole row is left as it says, and finishes the chapter here */
 function rowsFacts(own: readonly ReadRow[], index: CoverageIndex, ep: number, openEnd: number | null): RowsFacts {
   const sorted = (xs: number[]): number[] => [...new Set(xs)].sort((x, y) => x - y);
   const unitsOf = (kind: RowKind): number[] => sorted(own.filter((x) => x.kind === kind).map((x) => x.unit));
@@ -741,13 +748,16 @@ function rowsFacts(own: readonly ReadRow[], index: CoverageIndex, ep: number, op
   const phrase = (kind: RowKind): RowPhrase | null => { const chapters = unitsOf(kind); return chapters.length ? { chapters, estimate: estimate(chapters, (x) => x.kind === kind) } : null; };
   // a part: held as a part here and not also whole here (a chapter written twice keeps the stronger share)
   const whole = new Set(own.filter((x) => x.touch === 'whole').map((x) => x.unit));
-  const partial = sorted([...unitsOf('part').filter((c) => !whole.has(c)), ...(openEnd != null ? [openEnd] : [])]);
+  // an END no row names is the position's (named while open); one its rows hold only as a scrap is never a part
+  const heldAsStory = (c: number): boolean => { const here = own.filter((x) => x.unit === c); return !here.length || here.some(isStoryRow); };
+  const partial = sorted([...unitsOf('part').filter((c) => !whole.has(c)), ...(openEnd != null && heldAsStory(openEnd) ? [openEnd] : [])]);
   const groups = new Map<number | null, number[]>();
   for (const c of partial) {
-    // line 15: where its earlier part stands further back than the last BEGUN_WINDOW canon or mixed episodes, the note
-    // says where it began (the first episode that showed story of it): the rows just above do not show it
-    const shown = index.shownBefore(c, ep);
-    const begun = shown.length && index.toldBetween(shown[shown.length - 1], ep) >= BEGUN_WINDOW ? shown[0] : null;
+    // line 15: where its earlier PART stands further back than the last BEGUN_WINDOW canon or mixed episodes, the note
+    // says where it began (the first episode that held a part of it): the rows just above do not show it. An episode
+    // that held the chapter whole began no part (the blind check of 2026-12-20)
+    const earlier = index.partsBefore(c, ep);
+    const begun = earlier.length && index.toldBetween(earlier[earlier.length - 1], ep) >= BEGUN_WINDOW ? earlier[0] : null;
     groups.set(begun, [...(groups.get(begun) ?? []), c]);
   }
   const parts = [...groups].sort(([a], [b]) => (a ?? -Infinity) - (b ?? -Infinity)).map(([begun, chapters]) => ({ chapters, begun, estimate: estimate(chapters, isStoryRow) }));
