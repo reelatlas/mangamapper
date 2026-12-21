@@ -525,3 +525,46 @@ export const shortShowingUnweightedLine = (f: ShortShowingUnweighted): string =>
   f.reason === 'no_weight'
     ? `${f.series_id}: ep ${f.episode} ${rowUnitText(f)} ${f.extent} ${f.pages} (${f.where}): a short first showing with no weight (turning point, carries the story, glimpse) — RULES.md line 21; research fills it`
     : `${f.series_id}: ep ${f.episode} ${rowUnitText(f)} ${f.extent}${f.pages ? ` ${f.pages}` : ''} (${f.where}): weight ${f.story_weight} and no reason in words (the note is empty) — RULES.md line 21`;
+
+/** row_outside_run_unplaced (RULES.md line 23, ruled 2026-12-20): one row, and how far outside its position it stands */
+export type RowOutsideRun = {
+  series_id: string; episode: number;
+  /** the row's chapter (or volume, T24) */
+  chapter: number; unit: 'ch' | 'vol';
+  extent: 'whole' | 'shortened' | 'partially_adapted';
+  side: 'below START' | 'above END';
+  /** how far outside: START minus the chapter, or the chapter minus END */
+  by: number;
+  start: number | null; end: number;
+};
+
+/** row_outside_run_unplaced (RULES.md line 23: whether a piece is in order or out of place is stored apart from how
+ * much of its chapter it is; a queue). A story row (lib/episode-edges.ts#isStoryRow: not re-shown, not a glimpse) whose
+ * extent is whole, shortened or partially_adapted (a moved scene says its place in its extent), whose chapter lies
+ * below its position's stored START or above its stored END, and whose `placement` is empty: listed with how far
+ * outside it stands. A position with no START is judged by its END alone; one with no END, and one with no rows, lists
+ * nothing; another work's rows name no chapter of the series. Wider than edge_beyond_rows (two or more beyond an edge,
+ * lib/census-checks.ts#edgesOffRows), which stays as it is: a row one chapter outside is listed here. By series id
+ * (code point), then episode, then the row's list order */
+export function rowsOutsideRunUnplaced(positions: readonly RulePosition[], rows: RuleRowsBySeries): RowOutsideRun[] {
+  const out: RowOutsideRun[] = [];
+  const sorted = [...positions].sort((a, b) => byCodePoint(a.series_id, b.series_id) || Number(a.episode) - Number(b.episode));
+  for (const p of sorted) {
+    const end = finite(p.chapter), start = finite(p.start_chapter);
+    const own = rows.get(p.series_id)?.get(Number(p.episode));
+    if (end == null || !own?.length) continue;
+    const inVolumes = sentenceInVolumes(p.chapters_adapted);
+    for (const r of own) {
+      const e = ruleEdgeRow(r, inVolumes);
+      if (!isStoryRow(e) || !blank(r.placement)) continue;
+      if (r.extent !== 'whole' && r.extent !== 'shortened' && r.extent !== 'partially_adapted') continue;
+      const u = e.unit!;
+      const side = start != null && u < start ? 'below START' : u > end ? 'above END' : null;
+      if (!side) continue;
+      out.push({ series_id: p.series_id, episode: Number(p.episode), chapter: u, unit: unitWord(inVolumes), extent: r.extent, side, by: side === 'below START' ? apart(start!, u) : apart(u, end), start, end });
+    }
+  }
+  return out;
+}
+export const rowOutsideRunLine = (f: RowOutsideRun): string =>
+  `${f.series_id}: ep ${f.episode} ${f.unit} ${f.chapter} ${f.extent}, ${f.by} ${f.side} ${f.unit} ${f.side === 'below START' ? f.start : f.end}, and no placement stored — in order or out of place is stored apart from its extent (RULES.md line 23)`;

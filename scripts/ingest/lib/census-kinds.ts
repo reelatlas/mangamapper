@@ -98,6 +98,9 @@ export const CENSUS_CLASS_KINDS: Record<string, CensusClassKind> = {
   // RM78 step 4 piece 5 (RULES.md line 21, ruled 2026-12-20): a short first showing (a part or a moved scene of one or
   // two pages) with no weight, or a weight with no reason in words: research fills it: a queue
   short_showing_unweighted: 'queue',
+  // RM78 step 4 piece 5 (RULES.md line 23, ruled 2026-12-20): a whole, shortened or partial story row outside its
+  // position's START and END with no placement stored (wider than edge_beyond_rows: one chapter out is listed): a queue
+  row_outside_run_unplaced: 'queue',
   // R32 (my rulings of 2026-12-17, calls 77 and 80; RM96 piece 4): where a researched list was read. The lists written
   // before the research writer's gate are worked off by the back-fill and by research, never held at zero by a writer
   // today: a queue. A source the register does not know waits on a record or a repair: a listing. A source the writer
