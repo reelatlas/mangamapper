@@ -253,6 +253,9 @@ describe("step 3, builder Y (decision 14): a row the table would refuse is refus
     [{ work: '' }, 'work: empty words (null, or words)'],
     [{ note: ' ' }, 'note: empty words (null, or words)'],
     [{ verdict: '' }, 'verdict: empty words (null, or words)'],
+    // RM78 step 4 (my ruling of 2026-12-20, RULES.md line 23): placement's two words, and a moved scene never in order
+    [{ placement: 'out_of_place' }, 'placement: "out_of_place" is not one of in_order, out_of_order'],
+    [{ extent: 'moved_scene', placement: 'in_order' }, 'extent moved_scene with placement in_order contradicts itself: a moved scene is out of order by what it is (leave placement empty, or out_of_order)'],
   ] as const)('%j: %s', async (over, words) => {
     const store = fakeStore();
     const rows = at('s', 1, [1, 2]).map((r, i) => (i === 1 ? { ...r, ...over } : r)) as unknown as StoredEpisodeChapterRow[];
@@ -292,6 +295,52 @@ describe("step 3, builder Y (decision 14): a row the table would refuse is refus
       ...at('s', 5, [1], { ...manual, work: 'Gaiden', note: 'the duel', verdict: 'docs/r/s.json' }),
     ];
     expect(listFaults(listsOf(ok))).toEqual([]);
+  });
+});
+
+// RM78 step 4, piece 2 (my ruling of 2026-12-20, RULES.md line 23): placement, apart from how much of its chapter a piece is
+describe('RM78 step 4: placement, in order or out of order', () => {
+  const placed = (placement: unknown, over: Partial<StoredEpisodeChapterRow> = {}) => at('s', 1, [1], { ...over, placement } as Partial<StoredEpisodeChapterRow>);
+  it('takes either word, or empty, on any extent; a moved scene may be out of order or empty, never in order', () => {
+    for (const extent of ['whole', 'shortened', 'partially_adapted'] as const) {
+      for (const p of ['in_order', 'out_of_order', null]) expect(listFaults(listsOf(placed(p, { extent }))), `${extent} ${p}`).toEqual([]);
+    }
+    expect(listFaults(listsOf(placed('out_of_order', { extent: 'moved_scene' })))).toEqual([]);
+    expect(listFaults(listsOf(placed(null, { extent: 'moved_scene' })))).toEqual([]);
+    expect(listFaults(listsOf(placed('in_order', { extent: 'moved_scene' })))).toEqual([expect.stringContaining('row 1, extent moved_scene with placement in_order contradicts itself')]);
+  });
+  it('refuses a word of another kind, as any text column: a placement is text', () => {
+    expect(listFaults(listsOf(placed(true)))).toEqual(['s, episode 1: row 1, placement: true is not a text']);
+  });
+  it('a list sent without the column passes, and is written with placement empty (null), never a default', async () => {
+    const rows = at('s', 1, [1]);
+    expect('placement' in rows[0]).toBe(false);
+    expect(listFaults(listsOf(rows))).toEqual([]);
+    const store = fakeStore();
+    const plan = await planWrite(store.client, listsOf(rows));
+    await apply(store, plan).go();
+    expect(store.calls[0].lists[0].rows[0]).toMatchObject({ placement: null });
+    // the column left out is the column empty: the same plan, the same hash
+    expect(planLists(listsOf(rows), []).hash).toBe(planLists(listsOf(placed(null)), []).hash);
+  });
+  it('another column left out is still refused: only placement may be left out', () => {
+    const { story_weight: _, ...rest } = at('s', 1, [1])[0];
+    expect(listFaults([{ series_id: 's', episode: 1, watch_position: null, rows: [rest as StoredEpisodeChapterRow] }])).toEqual(['s, episode 1: row 1, story_weight: absent']);
+  });
+  it('passes placement through the plan, the compare, the hash and the call: a row changed only in placement is a changed row', async () => {
+    const stored = placed(null).map((r) => ({ ...r, id: 1 }));
+    const same = planLists(listsOf(placed(null)), stored);
+    expect(same.lists.map((p) => p.kind)).toEqual(['same']);
+    // left out over a stored empty is the same row
+    expect(planLists(listsOf(at('s', 1, [1])), stored).lists.map((p) => p.kind)).toEqual(['same']);
+    const moved = planLists(listsOf(placed('out_of_order')), stored);
+    expect(moved.lists.map((p) => p.kind)).toEqual(['replacement']);
+    expect(planLists(listsOf(placed('in_order')), stored).hash).not.toBe(moved.hash);
+    const store = fakeStore(placed(null));
+    const plan = await planWrite(store.client, listsOf(placed('out_of_order')));
+    expect(plan.counts).toEqual({ new: 0, same: 0, replacement: 1 });
+    await apply(store, plan, { replace: true }).go();
+    expect(store.calls[0].lists[0].rows[0]).toMatchObject({ placement: 'out_of_order', extent: 'whole' });
   });
 });
 
@@ -418,7 +467,7 @@ describe('step 3: the write (--apply)', () => {
     expect(await h.go()).toEqual({ lists: 250, rows: 500 });
     expect(store.calls.map((c) => c.lists.length)).toEqual([100, 100, 50]);
     expect(store.calls[0].lists[0]).toEqual({ series_id: 's', episode: 2, watch_position: null, replaces: [], rows: [expect.not.objectContaining({ seq: 1 }), expect.anything()] });
-    expect(Object.keys(store.calls[0].lists[0].rows[0])).toEqual(['work', 'volume', 'chapter', 'extent', 'pages_from', 'pages_to', 'reshown', 'first_episode', 'note', 'written_by', 'source_kind', 'certainty', 'verdict', 'story_weight']);
+    expect(Object.keys(store.calls[0].lists[0].rows[0])).toEqual(['work', 'volume', 'chapter', 'extent', 'pages_from', 'pages_to', 'reshown', 'first_episode', 'note', 'written_by', 'source_kind', 'certainty', 'verdict', 'story_weight', 'placement']);
     expect(store.table()).toHaveLength(501);
     expect(h.runs).toEqual([{ status: 'ok', changed: 500, note: 'ok note' }]);
   });
@@ -923,7 +972,7 @@ describe('RM96: the two migrations of the functions (their words; supabase/tests
   const ALONE = newestDefinition('replace_episode_chapters_read_from').sql.replace(/--.*$/gm, '');
   const REPLACE = MIGRATION.replace(/--.*$/gm, '');
   it('replace_episode_chapters keeps its one argument, and takes a list\'s read_from', () => {
-    expect(newestDefinition('replace_episode_chapters').file).toBe('20261220100000_episode_chapters_story_weight.sql');
+    expect(newestDefinition('replace_episode_chapters').file).toBe('20261220200000_episode_chapters_placement.sql');
     expect(REPLACE).toMatch(/l \? 'read_from' and \(jsonb_typeof\(l->'read_from'\) <> 'array' or jsonb_array_length\(l->'read_from'\) = 0\) then\s+raise exception/);
     expect(REPLACE).toMatch(/if l \? 'read_from' then\s+if exists[\s\S]*?with deleted as \(delete from public\.episode_chapters_read_from x where x\.series_id = s and x\.episode = e returning x\.id\)/);
     expect(REPLACE).toMatch(/jsonb_build_object\('read_from_deleted', cardinality\(sources_gone\), 'read_from_inserted', sources_made\) else '\{\}'::jsonb end/);
@@ -967,6 +1016,20 @@ describe('RM96: the two migrations of the functions (their words; supabase/tests
     expect(strip(of(NEW, 'empty_episode_chapters'))).toBe(strip(of('20261219200000_empty_episode_chapters.sql', 'empty_episode_chapters')));
     expect(of(NEW, 'replace_episode_chapters').match(/story_weight/g)).toHaveLength(3);
     expect(of(NEW, 'empty_episode_chapters').match(/story_weight/g)).toHaveLength(4);
+  });
+  it('20261220200000 makes replace_episode_chapters and empty_episode_chapters again, word for word but placement among the row\'s columns, last (RM78 step 4)', () => {
+    const dir = resolve(process.cwd(), 'supabase/migrations');
+    const of = (f: string, fn: string) => { const sql = readFileSync(resolve(dir, f), 'utf8'); const from = sql.indexOf(`create or replace function public.${fn}(`); return sql.slice(from, sql.indexOf('$$;', from) + 3); };
+    const tail = (f: string, fn: string) => { const sql = readFileSync(resolve(dir, f), 'utf8'); const from = sql.indexOf(`create or replace function public.${fn}(`); const end = sql.indexOf('$$;', from) + 3; return sql.slice(end, sql.indexOf('\n\n', end) === -1 ? undefined : sql.indexOf('\n\n', end)); };
+    const strip = (sql: string) => sql.replace(/--.*$/gm, '').replace(/,? ?'placement'|,? ?\b[cr]\.placement\b|, placement\b/g, '').replace(/\s+/g, ' ').trim();
+    const NEW = '20261220200000_episode_chapters_placement.sql', BEFORE = '20261220100000_episode_chapters_story_weight.sql';
+    for (const fn of ['replace_episode_chapters', 'empty_episode_chapters']) {
+      expect(strip(of(NEW, fn)), fn).toBe(strip(of(BEFORE, fn)));
+      // its revoke, grant and comment, as the precedent left them
+      expect(tail(NEW, fn), fn).toBe(tail(BEFORE, fn));
+    }
+    expect(of(NEW, 'replace_episode_chapters').match(/placement/g)).toHaveLength(3);
+    expect(of(NEW, 'empty_episode_chapters').match(/placement/g)).toHaveLength(4);
     expect(newestDefinition('empty_episode_chapters').file).toBe(NEW);
   });
   it.each([['replace_episode_chapters', MIGRATION], ['replace_episode_chapters_read_from', newestDefinition('replace_episode_chapters_read_from').sql]])("%s lets a source name only the table's own columns but its position, inserts every column, and holds archived, the chapter and the writer to the rows (fixes 4, 5, 7)", (_fn, sql) => {
@@ -1121,7 +1184,7 @@ describe('RM99: a position emptied, applied (applyEmptyings)', () => {
     expect(await e.go()).toEqual({ positions: 1, rows: 3, sources: 0 });
     expect(h.calls).toHaveLength(1);
     expect(h.calls[0].positions).toEqual([{ series_id: OURAN, episode: 26, rows: plan.positions[0].rows.map((r) => ({ id: r.id, ...Object.fromEntries(EPISODE_CHAPTER_COLUMNS.filter((c) => !['series_id', 'episode', 'watch_position'].includes(c)).map((c) => [c, r[c]])) })), read_from: [] }]);
-    expect(Object.keys(h.calls[0].positions[0].rows[0])).toEqual(['id', 'seq', 'work', 'volume', 'chapter', 'extent', 'pages_from', 'pages_to', 'reshown', 'first_episode', 'note', 'written_by', 'source_kind', 'certainty', 'verdict', 'story_weight']);
+    expect(Object.keys(h.calls[0].positions[0].rows[0])).toEqual(['id', 'seq', 'work', 'volume', 'chapter', 'extent', 'pages_from', 'pages_to', 'reshown', 'first_episode', 'note', 'written_by', 'source_kind', 'certainty', 'verdict', 'story_weight', 'placement']);
     expect(h.store.table().map((r) => [r.episode, r.chapter])).toEqual([[25, 33]]);
     expect(e.runs).toEqual([{ status: 'ok', changed: 3, note: 'emptied' }]);
     const again = await emptyPlan(h, [ruled(OURAN, 26)], { deleting: new Set([`${OURAN}#26`]), types: filler(OURAN, 26) });
@@ -1201,7 +1264,8 @@ describe('RM99: a position emptied, applied (applyEmptyings)', () => {
 });
 
 describe('RM99: the migration of empty_episode_chapters (its words; read before it is applied)', () => {
-  // the newest definition (20261220100000 since RM101: story_weight among the columns, held word for word to 20261219200000 above)
+  // the newest definition (20261220200000 since RM78 step 4: story_weight and placement among the columns, each move held
+  // word for word to the one before it above)
   const SQL = newestDefinition('empty_episode_chapters').sql.replace(/--.*$/gm, '');
   it("adds one function, with the caller's rights, an empty search path, the service role alone; no table changes", () => {
     expect(SQL.match(/create or replace function/g)).toHaveLength(1);
@@ -1220,7 +1284,7 @@ describe('RM99: the migration of empty_episode_chapters (its words; read before 
     expect(SQL).toMatch(/select f\.id from public\.episode_chapters_read_from f where f\.series_id = s and f\.episode = e for update\s+\) x;/);
     expect(SQL).toMatch(/if have <> want then\s+raise exception/);
     expect(SQL).toMatch(/if sources_have <> sources_want then\s+raise exception/);
-    expect(SQL).toMatch(/is distinct from \(r\.seq, r\.work, r\.volume, r\.chapter, r\.extent, r\.pages_from, r\.pages_to, r\.reshown, r\.first_episode, r\.note, r\.written_by, r\.source_kind, r\.certainty, r\.verdict, r\.story_weight\)/);
+    expect(SQL).toMatch(/is distinct from \(r\.seq, r\.work, r\.volume, r\.chapter, r\.extent, r\.pages_from, r\.pages_to, r\.reshown, r\.first_episode, r\.note, r\.written_by, r\.source_kind, r\.certainty, r\.verdict, r\.story_weight, r\.placement\)/);
     expect(SQL).toMatch(/is distinct from \(r\.chapter, r\.tells, r\.kind, r\.site, r\.url, r\.archived, r\.read_on, r\.lineage, r\.verdict, r\.written_by\)/);
     expect(SQL).toMatch(/written_by in \('afg', 'afg-continua', 'mu'\)\)\s+or exists/);
     expect(SQL).toMatch(/count\(distinct w\)[\s\S]*\) > 1 then\s+raise exception/);

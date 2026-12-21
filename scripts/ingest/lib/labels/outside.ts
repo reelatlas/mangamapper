@@ -23,4 +23,6 @@ export const OUTSIDE: StoredOutside[] = [
   { table: 'episode_chapters', column: 'reshown', key: 'false', kind: 'left_empty', who: 'rule' },
   { table: 'episode_chapters', column: 'source_kind', key: null, kind: 'left_empty', who: 'rule', how: 'Where the row was read is not stored yet' },
   { table: 'episode_chapters', column: 'story_weight', key: null, kind: 'left_empty', who: 'rule', how: 'Not said' },
+  // RM78 step 4 (2026-12-20): placement empty is an honest gap, nobody has read it yet; never read as in order
+  { table: 'episode_chapters', column: 'placement', key: null, kind: 'left_empty', who: 'rule', how: 'Not read yet' },
 ];

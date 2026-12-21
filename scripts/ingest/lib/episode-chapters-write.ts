@@ -30,6 +30,7 @@ import { tableKey, walkPages } from './paged-read';
 import {
   EPISODE_CHAPTER_CERTAINTIES,
   EPISODE_CHAPTER_COLUMNS,
+  EPISODE_CHAPTER_PLACEMENTS,
   EPISODE_CHAPTER_STORY_WEIGHTS,
   EPISODE_CHAPTER_COLUMN_KINDS,
   EPISODE_CHAPTER_EXTENTS,
@@ -39,6 +40,7 @@ import {
   READ_FROM_COLUMN_KINDS,
   READ_FROM_ENTRY_KEYS,
   READ_FROM_TELLS,
+  cellOf,
   columnFault,
   isDerivationWriter,
   isResearchWriter,
@@ -161,7 +163,7 @@ export function listsOf(rows: readonly StoredEpisodeChapterRow[]): PositionList[
 
 /** the integer column's bounds: a whole number from -2,147,483,648 up, below 2,147,483,648 */
 const INT_MIN = -(2 ** 31), INT_MAX = 2 ** 31;
-const WORDS = { written_by: EPISODE_CHAPTER_WRITERS, extent: EPISODE_CHAPTER_EXTENTS, story_weight: EPISODE_CHAPTER_STORY_WEIGHTS, certainty: EPISODE_CHAPTER_CERTAINTIES, source_kind: EPISODE_CHAPTER_SOURCE_KINDS } as const;
+const WORDS = { written_by: EPISODE_CHAPTER_WRITERS, extent: EPISODE_CHAPTER_EXTENTS, story_weight: EPISODE_CHAPTER_STORY_WEIGHTS, placement: EPISODE_CHAPTER_PLACEMENTS, certainty: EPISODE_CHAPTER_CERTAINTIES, source_kind: EPISODE_CHAPTER_SOURCE_KINDS } as const;
 /** what a text column cannot hold (the fix round on 98fd501d, decision 8): a NUL character, which Postgres text
  * refuses, or a lone surrogate, which is not well-formed Unicode */
 const LONE_SURROGATE = /[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(?<![\uD800-\uDBFF])[\uDC00-\uDFFF]/;
@@ -177,7 +179,9 @@ export function textFault(v: unknown): string | null {
  * own checks (a chapter or a volume; first_episode only with reshown; pages in order; work not empty), every integer
  * column inside the integer's bounds, note and verdict null or not empty, a series id, an episode of 0 or more, and no
  * text column (series_id, work, note, verdict) holding a NUL or a lone surrogate (textFault). So
- * nothing the function would refuse reaches it after earlier chunks were written */
+ * nothing the function would refuse reaches it after earlier chunks were written. One check is the lib's alone, not the
+ * table's (RM78 step 4, my ruling of 2026-12-20, RULES.md line 23): a moved scene is out of order by what it is, so a
+ * row with extent moved_scene never says placement in_order (it leaves placement empty or says out_of_order) */
 export function tableFaults(r: Record<string, unknown>): string[] {
   const out: string[] = [];
   for (const [c, words] of Object.entries(WORDS)) {
@@ -198,6 +202,7 @@ export function tableFaults(r: Record<string, unknown>): string[] {
     if (f) out.push(`${c}: ${f}`);
   }
   if (typeof r.episode === 'number' && r.episode < 0) out.push(`episode: ${r.episode} is below 0`);
+  if (r.extent === 'moved_scene' && r.placement === 'in_order') out.push('extent moved_scene with placement in_order contradicts itself: a moved scene is out of order by what it is (leave placement empty, or out_of_order)');
   return out;
 }
 
@@ -340,9 +345,10 @@ export function listFaults(lists: readonly PositionList[]): string[] {
   return faults;
 }
 
-/** two lists of rows equal column for column, in order (the key is not a column of the list) */
+/** two lists of rows equal column for column, in order (the key is not a column of the list); a column a row may leave
+ * out is read as written, null where it is left out (cellOf) */
 export const sameRows = (a: readonly StoredEpisodeChapterRow[], b: readonly StoredEpisodeChapterRow[]): boolean =>
-  a.length === b.length && a.every((r, i) => EPISODE_CHAPTER_COLUMNS.every((c) => r[c] === b[i][c]));
+  a.length === b.length && a.every((r, i) => EPISODE_CHAPTER_COLUMNS.every((c) => cellOf(r, c) === cellOf(b[i], c)));
 
 /** a source in a fixed form, every column of an entry in READ_FROM_ENTRY_KEYS' order (a stored row's position and key
  * left out) */
@@ -394,7 +400,7 @@ export function planHash(plans: readonly ListPlan[]): string {
   const sent = plans
     .filter((p) => p.kind !== 'same')
     .map((p) => {
-      const base = [positionKey(p.list), p.list.rows.map((r) => EPISODE_CHAPTER_COLUMNS.map((c) => r[c])), p.stored.map((r) => r.id).sort((a, b) => a - b)] as unknown[];
+      const base = [positionKey(p.list), p.list.rows.map((r) => EPISODE_CHAPTER_COLUMNS.map((c) => cellOf(r, c))), p.stored.map((r) => r.id).sort((a, b) => a - b)] as unknown[];
       const held = p.storedReadFrom.map((r) => r.id).sort((a, b) => a - b);
       if (p.list.read_from !== undefined) return [...base, sourcesInOrder(p.list.read_from), held];
       return held.length ? [...base, 'removes', held] : base;
@@ -583,6 +589,7 @@ const CHUNK_LISTS = 100;
 const rowPayload = (r: StoredEpisodeChapterRow) => ({
   work: r.work, volume: r.volume, chapter: r.chapter, extent: r.extent, pages_from: r.pages_from, pages_to: r.pages_to, reshown: r.reshown,
   first_episode: r.first_episode, note: r.note, written_by: r.written_by, source_kind: r.source_kind, certainty: r.certainty, verdict: r.verdict, story_weight: r.story_weight,
+  placement: cellOf(r, 'placement'),
 });
 /** a source as the functions take it: every column but the position's, in READ_FROM_ENTRY_KEYS' order (RM96) */
 const sourcePayload = (e: ReadFromEntry) => Object.fromEntries(READ_FROM_ENTRY_KEYS.map((k) => [k, e[k]]));
@@ -849,7 +856,7 @@ export type EmptyingPlan = {
 export type EmptyingOpts = { deleting: ReadonlySet<string>; types: readonly { series_id: string; number: number; type: string | null }[] };
 
 const anchorKey = (series_id: string, episode: number) => `${series_id}#${episode}`;
-const rowValues = (r: HeldRow) => [r.id, ...EPISODE_CHAPTER_COLUMNS.map((c) => r[c])];
+const rowValues = (r: HeldRow) => [r.id, ...EPISODE_CHAPTER_COLUMNS.map((c) => cellOf(r, c))];
 const heldSourceValues = (r: HeldReadFrom) => [r.id, ...sourceValues(r)];
 
 /** the emptyings' fingerprint: the positions in a fixed order, each with its why, its ruling, its rows (in seq order)
