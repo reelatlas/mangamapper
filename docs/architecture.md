@@ -134,6 +134,12 @@ see docs/rules.md.
   conversion EVENT). The plan (`readContinueRulingInput`), the coverage
   healer, the census and `convert-curated-continues.ts` read through it. The
   rows are carried into `walkSeries`, not read by the walk yet.
+- **What would be written to a continue point (`C2`, `C7`; RM78 step 4
+  piece 6, 2026-12-20).** `lib/continue-plans.ts#planHealerContinues` is the
+  coverage healer's decision, row by row, over `readWalkInput`'s input and its
+  walk in the healer's scope: a typed step a row it reaches (`write`, `clear`,
+  `restamp` or `leave`, with the reason, the row as read and the one UPDATE).
+  `heal-coverage-continues.ts` executes the steps in order and prints them.
 - **The apply flags (`P2`, `P15`; RM100 (b), RM103 (b), 2026-12-20).**
   `lib/apply-flags.ts#readApplyFlags`: `--dry-run`, or `--apply` with the
   expectations a caller names (`--expect-rows`, `--expect-lists`,
