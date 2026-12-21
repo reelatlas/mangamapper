@@ -3,8 +3,9 @@
 // fixtures/rm78-step4-page-answers.json). This walks the stored input of those series, the walk's own reader's
 // (lib/walk-input.ts#readWalkInput, saved by scripts/restructure/rm78-step4-page-input.ts into
 // fixtures/rm78-step4-page-input.json), and compares the three with the page's, an episode a case.
-// The input is read from the database by a session that holds its credentials. Until that file is committed the
-// comparison is NOT RUN, and its name says so; the answers' own shape is held either way. No database, no clock.
+// The input was read from the database by a session that holds its credentials (2026-12-20) and is committed beside
+// the answers. It is never skipped: with the file gone, the first case fails and says how it is made again. No
+// database, no clock.
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
@@ -48,11 +49,10 @@ describe('the page\'s answers (fixtures/rm78-step4-page-answers.json)', () => {
   });
 });
 
-describe.skipIf(!present)(
-  present
-    ? 'the walk on the stored rows gives the page\'s answers (RULES.md lines 1 to 20), an episode a case'
-    : `FIXTURE ABSENT, NOT CHECKED: the walk against the page's 41 answers. scripts/ingest/lib/fixtures/${INPUT} is not in the repo; a session with database credentials runs scripts/restructure/rm78-step4-page-input.ts and commits it`,
-  () => {
+describe('the walk on the stored rows gives the page\'s answers (RULES.md lines 1 to 20), an episode a case', () => {
+    it('the stored input is in the repo', () => {
+      expect(present, `scripts/ingest/lib/fixtures/${INPUT} is missing, so no answer can be checked: a session with database credentials makes it again (scripts/restructure/rm78-step4-page-input.ts)`).toBe(true);
+    });
     const walked = () => {
       const saved = JSON.parse(readFileSync(file(INPUT), 'utf8')) as SavedInput;
       // the rows the page assumed otherwise (said on the page: fist-of-the-north-star 144 and 145, until wave 3 reads them)
@@ -77,5 +77,4 @@ describe.skipIf(!present)(
       expect(w, 'the healer walks no row here').toBeDefined();
       expect({ chapters: formatNumbers(w!.facts.cell), value: w!.value, note: w!.note }).toEqual({ chapters: a.chapters, value: a.value, note: a.note });
     });
-  },
-);
+});
