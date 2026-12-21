@@ -122,6 +122,18 @@ see docs/rules.md.
 - **The one paged walk (`P32`, §12.201).** `lib/paged-read.ts#walkPages`: every
   paged read ends its order with the table's primary key (`TABLE_KEYS`) and
   refuses a key read twice; `lib/db.ts#selectAll` pages through it.
+- **The walk's one reader (`C2`; RM78 step 4 piece 1, 2026-12-20).**
+  `lib/walk-input.ts#readWalkInput` reads what the coverage walk is built
+  from, for a list of series or for all, each read through the caller's
+  paged reader with the series filter: `series`, `chapter_anchors`,
+  `episodes` (type), `episode_annotations`, and every column of
+  `episode_chapters` (`EPISODE_CHAPTER_COLUMNS` and `id`, an episode's rows
+  only), grouped by series then episode in `seq` order. The walk is built on
+  it by `lib/continues.ts#walkFromInput` (`walkSeries`), in a scope
+  (`walkedInScope`: `healer`, `audit`) with `suppressA44` (off only for the
+  conversion EVENT). The plan (`readContinueRulingInput`), the coverage
+  healer, the census and `convert-curated-continues.ts` read through it. The
+  rows are carried into `walkSeries`, not read by the walk yet.
 - **The apply flags (`P2`, `P15`; RM100 (b), RM103 (b), 2026-12-20).**
   `lib/apply-flags.ts#readApplyFlags`: `--dry-run`, or `--apply` with the
   expectations a caller names (`--expect-rows`, `--expect-lists`,
