@@ -16,29 +16,26 @@
 // Re-runnable; converges in one pass. --dry-run prints every change, the stored value first, without writing.
 //   npx tsx --env-file=.env.ingest scripts/ingest/heal-coverage-continues.ts [--dry-run] [seriesId ...]
 import { db, selectAll, DRY_RUN } from './lib/db';
-import { seriesHasInstrument, sourceKindOf } from './lib/rulings/source-kinds';
-import { ANCHOR_SUPPRESSED } from './lib/rulings/anchor-suppressed';
-import { buildCoverage, continueValueAgrees, healerLeftoverOffWalk, healerRowSettled, kindFor, walkContinue, type CoverageAnchor, type CoverageAnnotation } from './lib/coverage';
-import { isCuratedContinue, UNWRITTEN_CONTINUE_KINDS } from './lib/continues'; // the kinds a curated row may carry that the healer brings to the walk's own where the value agrees (C6)
+import { seriesHasInstrument } from './lib/rulings/source-kinds';
+import { continueValueAgrees, healerLeftoverOffWalk, healerRowSettled, kindFor } from './lib/coverage';
+import { isCuratedContinue, UNWRITTEN_CONTINUE_KINDS, walkedInScope, walkFromInput, walkKey } from './lib/continues'; // the kinds a curated row may carry that the healer brings to the walk's own where the value agrees (C6)
+import { readWalkInput } from './lib/walk-input';
 
 const DRY = DRY_RUN;
 const ONLY = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 const quote = (note: string | null | undefined): string => (note ? `"${String(note).slice(0, 150)}"` : '(no note)');
 
 async function main() {
-  const seriesRows = await selectAll<{ id: string; status: string; mapping_mode: string | null; source_type: string | null }>(
-    'series',
-    'id, status, mapping_mode, source_type',
-    (q) => q.neq('mapping_mode', 'loose'),
-  );
-  const targets = seriesRows.filter((s) => (ONLY.length ? ONLY.includes(s.id) : true)).filter((s) => seriesHasInstrument(s.source_type)); // T25
+  // C2: the walk's one reader (lib/walk-input.ts) and its one build (lib/continues.ts#walkFromInput), in the healer's
+  // scope (walkedInScope: not loose, a mode set, an instrument, T25), A44's suppressed rows passed (RM78 step 4 piece 1)
+  const input = await readWalkInput(selectAll, ONLY.length ? ONLY : null);
+  const { walks, indexes } = walkFromInput(input, 'healer');
+  const targets = input.series.filter((s) => walkedInScope(s, 'healer'));
   let written = 0, cleared = 0, restamped = 0, curatedOff = 0, rowsWalked = 0, clearedOffWalk = 0;
   // C7 where no walk is made: a loose series (A40) or one with no instrument (T25) keeps no healer value
-  const offWalk = (await selectAll<{ id: string; mapping_mode: string | null; source_type: string | null }>('series', 'id, mapping_mode, source_type'))
-    .filter((s) => (ONLY.length ? ONLY.includes(s.id) : true))
-    .filter((s) => s.mapping_mode === 'loose' || !seriesHasInstrument(s.source_type));
+  const offWalk = input.series.filter((s) => s.mapping_mode === 'loose' || !seriesHasInstrument(s.source_type));
   for (const s of offWalk) {
-    const rows = await selectAll<{ episode: number; continue_chapter: number | null; continue_kind: string | null; continue_note: string | null; continue_source: string | null }>('chapter_anchors', 'episode, continue_chapter, continue_kind, continue_note, continue_source', (q) => q.eq('series_id', s.id).order('episode'));
+    const rows = input.anchors.filter((a) => a.series_id === s.id); // in episode order, as read
     const lines: string[] = [];
     for (const row of rows) {
       if (!healerLeftoverOffWalk(row)) continue;
@@ -52,18 +49,12 @@ async function main() {
     if (lines.length) console.log(`== ${s.id}\n${lines.join('\n')}`);
   }
   for (const s of targets) {
-    const anchors = await selectAll<CoverageAnchor & { series_id: string }>('chapter_anchors', 'series_id, episode, chapter, start_chapter, chapters_adapted, continue_chapter, continue_kind, continue_note, continue_source, source', (q) => q.eq('series_id', s.id).order('episode'));
-    if (!anchors.length) continue;
-    const eps = await selectAll<{ number: number; type: string }>('episodes', 'number, type', (q) => q.eq('series_id', s.id));
-    const typeOf = new Map(eps.map((e) => [Number(e.number), e.type]));
-    const annotations = await selectAll<CoverageAnnotation>('episode_annotations', 'episode, kind, chapters', (q) => q.eq('series_id', s.id));
-    const index = buildCoverage(anchors, annotations, (n) => typeOf.get(n), { suppressed: ANCHOR_SUPPRESSED[s.id] ?? [] });
-    const unit = sourceKindOf(s.source_type)?.unit === 'volume' ? 'vol' : 'ch';
-    const last = index.rows[index.rows.length - 1];
+    const index = indexes.get(s.id);
+    if (!index) continue; // no position on the series
     const lines: string[] = [];
     for (const row of index.rows) {
       rowsWalked++;
-      const w = walkContinue(row, index, { finale: s.status === 'finished' && row === last, unit });
+      const w = walks.get(walkKey(s.id, row.episode))!;
       if (isCuratedContinue(row) || row.continue_source === 'source') {
         // C7: never the healer's to change; C6 (amended): a retired kind, or none, on an agreeing value is restamped
         if (row.continue_chapter != null && continueValueAgrees(row, w) && row.continue_kind !== kindFor(w) && (row.continue_kind == null || UNWRITTEN_CONTINUE_KINDS.has(row.continue_kind))) {
