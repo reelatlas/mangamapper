@@ -11,7 +11,8 @@ step moves the reader only when that chapter differs between `stored` and `next`
 """
 import html, json, math, pathlib, re, subprocess, sys
 HERE = pathlib.Path(__file__).resolve().parent
-PUT_RIGHT_KEY = 'put_right'   # the key of the rows a rule would put right, when after.json gains it
+PUT_RIGHT_KEY = 'neighbors_share_whole'   # the rows a rule would put right (RULES.md line 22): lib/dry-continues.ts writes them under this key
+AGAINST_KEY = 'annotation_against_row'   # where an annotation and a row disagree: the same file's key
 FIRST_EQUAL = 25              # the equal-to-the-rule rows shown before the nested fold
 EXAMPLES = 10                 # the examples a kind of note shows before the nested fold
 MAX_BYTES = 6_000_000         # past this, the remainders become a line naming after.json
@@ -22,7 +23,7 @@ spec, before, after = load('spec.json'), load('before.json'), load('after.json')
 episodes, edges = load('episodes.json'), load('edges.json')
 W = spec['words']
 EP = {(x['series_id'], x['episode']): x for x in episodes}
-TITLE = {x['series_id']: x['series'] for x in episodes}
+TITLE = {**json.loads((HERE / 'titles.json').read_text()), **{x['series_id']: x['series'] for x in episodes}}   # every series' title (scripts/titles.ts), an episode's own first
 g = lambda n: f'{float(n):g}'
 
 def edge(sid, n):
@@ -154,6 +155,11 @@ def backend(sid, n, start=None, end=None, extra=()):
         start, end = edge(sid, n)
     lines = [put(W['position'], {'start': g(start) if start is not None else '?', 'end': g(end)}) if end is not None else W['no_position']]
     lines += [l for l in extra if l]
+    if x and x['rows'] and end is not None:
+        told = [float(r['chapter']) for r in x['rows'] if r['chapter'] is not None and not r['reshown'] and r['weight'] != 'glimpse' and r['extent'] != 'moved_scene' and not r['work']]
+        lo = float(start) if start is not None else float(end)
+        if lo > float(end): lines.append(W['edge_inverted'])
+        elif any(c < lo or c > float(end) for c in told): lines.append(W['edge_question'])
     h = ''.join(f'<p>{e(l)}</p>' for l in lines)
     if x and x['rows']: h += '<div class="line">' + ''.join(chip(r) for r in x['rows']) + '</div>'
     if x and x['next_start'] is not None and x['end'] is not None and float(x['next_start']) == float(x['end']):
@@ -317,12 +323,23 @@ PR = after.get(PUT_RIGHT_KEY)
 if isinstance(PR, list):
     def pr_row(r):
         sid, n = r.get('series_id'), r.get('episode')
-        left = {k: v for k, v in r.items() if k not in ('series_id', 'episode', 'chapter', 'extent', 'side')}
-        extra = [f'{k}: {json.dumps(v, ensure_ascii=False)}' for k, v in left.items()]
-        ext = W['extent'].get(r.get('extent') or '', r.get('extent')) or r.get('extent') or W['none']
-        return f'<tr data-row>{epcell(sid, n)}<td>{e(g(r["chapter"]) if r.get("chapter") is not None else W["none"])}</td><td>{e(ext)}</td><td>{e(r.get("side") or W["none"])}</td>{backend(sid, n, extra=extra)}</tr>'
+        other = put(W['neighbor'], {'n': r.get('other_episode'), 'says': W['other_says'].get(r.get('other_says') or '', r.get('other_says'))})
+        ext = W['extent_said'].get(r.get('extent') or '', r.get('extent'))
+        return f'<tr data-row>{epcell(sid, n)}<td>{e(unit(r.get("unit")))} {e(g(r["chapter"]))}</td><td>{e(ext)}</td><td>{e(W["side"].get(r.get("side") or "", r.get("side")))}</td><td>{e(other)}</td></tr>'
     prs = sorted(PR, key=lambda r: (TITLE.get(r.get('series_id'), r.get('series_id') or '').lower(), r.get('series_id') or '', r.get('episode') or 0))
-    sections.append(panel('put-right', spec['put_right_title'], spec['put_right_note'], fold(spec['put_right_title'], len(prs), table(spec['put_right_head'], [pr_row(r) for r in prs]), 'put-right', False)))
+    sections.append(panel('put-right', spec['put_right_title'], fill(spec['put_right_note']), fold(spec['put_right_title'], len(prs), table(spec['put_right_head'], [pr_row(r) for r in prs]), 'put-right', False)))
+
+# 8. where an annotation and a row disagree, when the key is there: the ones at an END first, then the rest
+AG = after.get(AGAINST_KEY)
+if isinstance(AG, list):
+    def ag_row(r):
+        sid, n = r.get('series_id'), r.get('episode')
+        return f'<tr data-row>{epcell(sid, n)}<td>{e(unit(r.get("unit")))} {e(g(r["chapter"]))}</td><td>{e(W["annotation_says"].get(r.get("annotation") or "", r.get("annotation")))}</td><td>{e(W["extent_said"].get(r.get("extent") or "", r.get("extent")))}</td><td>{e(r.get("where") or W["none"])}</td></tr>'
+    ags = sorted(AG, key=lambda r: (TITLE.get(r.get('series_id'), r.get('series_id') or '').lower(), r.get('series_id') or '', r.get('episode') or 0, float(r.get('chapter') or 0)))
+    at_end = [r for r in ags if 'END' in (r.get('where') or '')]
+    rest = [r for r in ags if 'END' not in (r.get('where') or '')]
+    body = fold(spec['against_end'], len(at_end), table(spec['against_head'], [ag_row(r) for r in at_end]), 'against-end', False) + fold(spec['against_rest'], len(rest), table(spec['against_head'], [ag_row(r) for r in rest]), 'against-rest', False)
+    sections.append(panel('against', spec['against_title'], fill(spec['against_note']), body))
 
 # ---- the page
 t = (HERE / 'template.html').read_text()
