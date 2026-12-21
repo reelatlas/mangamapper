@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { deriveEnd, deriveStart, isStoryRow, reshownOverAPart, reshownOverAPartLine, type EdgeRow, type EdgeSourceRow } from './episode-edges';
+import { deriveEnd, deriveStart, edgeKey, edgeRowsOf, isStoryRow, reshownOverAPart, reshownOverAPartLine, type EdgeRow, type EdgeSourceRow } from './episode-edges';
 
 const r = (unit: number, extent: EdgeRow['extent'] = 'whole', more: Partial<EdgeRow> = {}): EdgeRow => ({ unit, extent, reshown: false, ...more });
 
@@ -38,6 +38,22 @@ describe('deriveEnd (A47, ruled again 2026-12-20)', () => {
   });
   it('a story row two chapters or more past END is reported, never moved', () => {
     expect(deriveEnd([r(195), r(199), r(205, 'partially_adapted')], 199)).toMatchObject({ end: 199, reason: 'holds', beyond: 205 });
+  });
+});
+
+describe('edgeRowsOf (T24: a position whose sentence leads with a volume is counted in volumes)', () => {
+  const src = (episode: number | null, chapter: number | string | null, volume: number | null, o: Partial<EdgeSourceRow> = {}): EdgeSourceRow => ({ series_id: 's', episode, chapter, volume, extent: 'whole', reshown: false, ...o });
+  it('the unit is the volume where the sentence leads with one, the chapter where it does not (re-zero 51 beside a chapter-space position)', () => {
+    const rows = [src(51, 7, 20, { extent: 'partially_adapted' }), src(51, 1, 21), src(52, '84', 9, { extent: 'partially_adapted' }), src(52, 85, 9, { story_weight: 'glimpse' })];
+    const got = edgeRowsOf(rows, new Map([[edgeKey('s', 51), "v20 ch 7 (from the proposal to the chapter's end), v21 prologue, v21 ch 1"], [edgeKey('s', 52), '84 (p.17-18), 85']]));
+    expect(got.get(edgeKey('s', 51))).toEqual([{ unit: 20, extent: 'partially_adapted', reshown: false, story_weight: null }, { unit: 21, extent: 'whole', reshown: false, story_weight: null }]);
+    expect(got.get(edgeKey('s', 52))).toEqual([{ unit: 84, extent: 'partially_adapted', reshown: false, story_weight: null }, { unit: 85, extent: 'whole', reshown: false, story_weight: 'glimpse' }]);
+  });
+  it('a watch position is not read; with no sentence a position is in chapters, and a row with no chapter has no unit', () => {
+    const got = edgeRowsOf([src(null, 3, 1), src(4, null, 2), src(5, 6, 1)], new Map());
+    expect([...got.keys()]).toEqual([edgeKey('s', 4), edgeKey('s', 5)]);
+    expect(got.get(edgeKey('s', 4))).toEqual([{ unit: null, extent: 'whole', reshown: false, story_weight: null }]);
+    expect(got.get(edgeKey('s', 5))?.map((x) => x.unit)).toEqual([6]);
   });
 });
 

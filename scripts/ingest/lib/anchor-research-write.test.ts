@@ -2,7 +2,7 @@
 // to, and the apply's compare-and-set, over a fake client that runs each UPDATE as one statement. Pure; no DB: lib/db.ts
 // is stood in for (lib/anchors.ts opens it on import), so the back-jump check is the repo's own isRearrangementAnchor.
 import { describe, expect, it, vi } from 'vitest';
-import { annotationLines, applyResearchedPlan, deletionLines, firstPositionLines, planResearchedChanges, positionItemsOf, readResearchInput, researchApplyFlags, researchPlanHash, seasonLines, type AnchorClient, type FirstPosition, type NewAnnotation, type PositionMapEntry, type ResearchChange, type ResearchInput, type ResearchOptions, type SeriesMark, type StoredAnchor } from './anchor-research-write';
+import { annotationLines, applyResearchedPlan, deletionLines, firstPositionLines, holdsWords, planResearchedChanges, positionItemsOf, readResearchInput, researchApplyFlags, researchPlanHash, seasonLines, type AnchorClient, type FirstPosition, type NewAnnotation, type PositionMapEntry, type ResearchChange, type ResearchInput, type ResearchOptions, type SeriesMark, type StoredAnchor } from './anchor-research-write';
 import { ENTRIES as STANDING, standingAnnotationHolds } from './rulings/standing-annotations';
 import { unruledLines } from '../research/batch26/w1-common';
 import { isRearrangementAnchor, REARRANGEMENT_KINDS } from './rearrangement';
@@ -713,5 +713,21 @@ describe('first positions', () => {
     expect(lines).toContain('  blood-blockade-battlefront ep 12: could_not_settle in the verdict; the map places the series by first_position on eps 1 and deletes ep 12, its values typed in the map and resting on their own source (out/blood-blockade-battlefront.json), which this check does not read');
     expect(lines.join('\n')).not.toMatch(/blood-blockade-battlefront ep 12: could_not_settle, not ruled/);
     expect(unruledLines([], [], 'apart')).toContain('  blood-blockade-battlefront ep 12: could_not_settle, not ruled');
+  });
+});
+
+describe('holdsWords (R33: the words a note already carries, as whole words)', () => {
+  it('"ch 3" is not held by "ch 30" or inside a longer word; it is held as whole words, past an earlier hit inside one', () => {
+    expect(holdsWords('ends at ch 30', 'ch 3')).toBe(false);
+    expect(holdsWords('epch 3 opens', 'ch 3')).toBe(false);
+    expect(holdsWords('ends at ch 3.', 'ch 3')).toBe(true);
+    expect(holdsWords('ch 30, then ch 3', 'ch 3')).toBe(true);
+  });
+  it('an edge of the words that is not a letter or a digit asks nothing of its neighbor', () => {
+    expect(holdsWords('x(p.3)y', '(p.3)')).toBe(true);
+  });
+  it('an empty note or empty words hold nothing', () => {
+    expect(holdsWords(null, 'ch 3')).toBe(false);
+    expect(holdsWords('ch 3', '')).toBe(false);
   });
 });
