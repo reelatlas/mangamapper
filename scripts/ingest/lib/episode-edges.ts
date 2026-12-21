@@ -54,8 +54,9 @@ export const isStoryRow = (r: EdgeRow): boolean =>
 
 /** a row of the episode's MAIN RUN (RM78 step 4, RULES.md lines 6 and 11, 2026-12-20): a story row between the stored
  * START and END that is not marked out of order. A whole, shortened or partial row outside them, or marked out of
- * order, is a piece from elsewhere in the source: in the chapters list, never in the run the skips are counted on
- * (lib/coverage.ts#rowFacts). A position that stores its END alone has no lower bound */
+ * order, is a piece from elsewhere in the source: in the chapters list all the same. A position that stores its END
+ * alone has no lower bound. (The walk's skips are counted over the whole list, not this run: the blind check of
+ * 2026-12-20, lib/coverage.ts#rowFacts.) */
 export const isMainRunRow = (r: EdgeRow, start: number | null, end: number): boolean =>
   isStoryRow(r) && r.placement !== 'out_of_order' && Number(r.unit) <= end && (start == null || Number(r.unit) >= start);
 

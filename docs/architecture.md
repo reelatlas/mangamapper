@@ -140,8 +140,8 @@ see docs/rules.md.
   (`chapterRows`): an episode that has rows is read from them
   (`readChapterRows`: whole, shortened, part, scene, glimpse, re-shown), one
   that has none from its sentence, and both feed the one index. START and
-  END stay the stored ones; skips are counted on the main run
-  (`lib/episode-edges.ts#isMainRunRow`). A chapter is finished at its first
+  END stay the stored ones; skips are counted over the chapters list, as
+  over a sentence's. A chapter is finished at its first
   whole or shortened row, else at its last part when an earlier episode
   showed story of it; a lone part finishes nothing. `rowFacts` gives the
   chapters list and the facts of the rows (`RowsFacts`), and `continueNote`
