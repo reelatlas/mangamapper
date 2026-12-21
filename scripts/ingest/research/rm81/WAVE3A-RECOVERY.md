@@ -1,6 +1,6 @@
 # RM81 wave 3a: recovery record
 
-Wave 3's first wave: positions, not rulings (`PROTOCOL.md` ▸ "Positions (wave 3)"). Sent 2026-12-21 about 09:35 UTC on
+Wave 3's first wave: positions, not rulings (`PROTOCOL.md` ▸ "Positions (wave 3)"). Sent 2026-12-21 about 09:10 UTC on
 my word of that morning ("ready to do the research pass"). Eight research agents (Opus, `research-agent`); each file
 that carries a change is then read by `verdict-verifier` on another model, in halves as the verdicts land. Nothing is
 written to the data before my rulings.
@@ -29,7 +29,7 @@ Contexts, made again every session (they hold the stored state of the day and ar
 Read from disk, never from memory: `ls scripts/ingest/research/rm81/out/ | grep w3` against the table above. A file
 missing after the agents have ended is sent again, its task pointed at its predecessor's scratch folder.
 
-All eleven files landed 2026-12-21 (the last at about 11:00 UTC). `validate.py` reports 0 faults on every file.
+All eleven files landed 2026-12-21 (the last at about 10:30 UTC). `validate.py` reports 0 faults on every file.
 
 | file | positions | keep | change | not settled | research tokens, tool calls, minutes |
 |---|---|---|---|---|---|
@@ -69,10 +69,10 @@ Read on another model (`verdict-verifier`, Fable), each report in `verify/<file>
 | hajime-no-ippo-the-fighting-w3 | in | 8 rows: 5 with a note, 2 refuted (the facts under the question on ep 127; a flag), 1 not settled |
 | ajin-demi-human-w3 | in (its verifier wrote the report, then was stopped by the account's limit before its reply; the session has read its head only) | all three changes hold, none refuted; ep 19's two rows are marked out of order while its START and END rest on them, which does not land as written |
 | magic-knight-rayearth-w3 | in (the same) | the three anchors and both continue-point findings hold; refuted under ep 20: ch 15 opens about six pages earlier than the verdict says, so ep 20 does not hold it whole |
-| fist-of-the-north-star-w3 | OWED | its verifier was running when the account's Fable limit was reached (2026-12-21 about 11:40 UTC) |
+| fist-of-the-north-star-w3 | OWED | its verifier was running when the account's Fable limit was reached (2026-12-21 about 10:35 UTC) |
 | tokyo-mew-mew-w3 | OWED | its verifier was stopped by the limit mid-read; no report |
 
-**The stop, 2026-12-21 about 11:40 UTC.** The account's Fable limit was reached (resets 2026-12-25 02:00 Pacific). Two
+**The stop, 2026-12-21 about 10:35 UTC.** The account's Fable limit was reached (resets 2026-12-25 02:00 Pacific). Two
 verifiers were stopped by it. What is owed: the reports on Fist of the North Star and Tokyo Mew Mew; the session's full
 read of the Ajin and Rayearth reports (their heads are read); then the recap with its baseline tables. A stopped verifier's fetched pages
 are in the session's scratch folder (`rm81w3/verify/<name>/`), which a reboot may clear: a fresh verifier is briefed
