@@ -28,7 +28,10 @@ type MapLine = { list: string; word: string; code: boolean; stored: string | nul
 
 const CALL = 'RM78';
 const ROWS = 15263; // the frozen read of episode_chapters the baseline holds (its extent lines add up to it)
-export const IN_ORDER: Value = ['In order', "The source's events in their own order", CALL];
+// its meaning line corrected the same day on my yes of 2026-12-20 (RM78 step 4; I asked for words nobody trips on): the
+// builder's "in their own order" could be read as the chapters list's number order; it now says whose order, beside
+// "Out of order" ("The source's events in another order"); the script rerun, as 2026-12-14's same-day edits were
+export const IN_ORDER: Value = ['In order', "The source's events in the order the source tells them", CALL];
 const fail = (why: string): never => { throw new Error(why); };
 /** the map's own format: Python's json.dumps, ", " and ": " between items */
 const py = (v: unknown): string =>

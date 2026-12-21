@@ -91,6 +91,24 @@ export const CENSUS_CLASS_KINDS: Record<string, CensusClassKind> = {
   // C2 (amended 2026-12-16): the walk's reading of a sentence against its readings' rows (RM78), the size of RM78 step 4
   // (the walk reading the rows); nothing moves on it: a listing
   walk_touch_offrows: 'listing',
+  // RM78 step 4 piece 5 (RULES.md line 22, ruled 2026-12-20): a whole or shortened story row on a chapter two
+  // neighboring episodes share (the earlier's END is the later's START), each of which holds only a part of it: a repair
+  // by rule that waits for my yes: a queue
+  neighbors_share_whole: 'queue',
+  // RM78 step 4 piece 5 (RULES.md line 21, ruled 2026-12-20): a short first showing (a part or a moved scene of one or
+  // two pages) with no weight, or a weight with no reason in words: research fills it: a queue
+  short_showing_unweighted: 'queue',
+  // RM78 step 4 piece 5 (RULES.md line 23, ruled 2026-12-20): a whole, shortened or partial story row outside its
+  // position's START and END with no placement stored (wider than edge_beyond_rows: one chapter out is listed): a queue
+  row_outside_run_unplaced: 'queue',
+  // RM78 step 4 piece 5 (RULES.md line 12, ruled 2026-12-20: no continue point is set by hand): every hand-set point,
+  // by the release plan's buckets. A listing while the release has not run; once the equal ones are released it
+  // becomes a queue of named questions (each row that differs or stands by a ruling is put to me)
+  continue_hand_set: 'listing',
+  // T28 (RM78 step 4 piece 5, 2026-12-20): an annotation and its episode's story row that disagree on a chapter (a
+  // partial, graft or recap over a row that says whole; an abridged over a row that says a part): research settles each
+  // row, and the count is the size of that work: a queue
+  annotation_against_row: 'queue',
   // R32 (my rulings of 2026-12-17, calls 77 and 80; RM96 piece 4): where a researched list was read. The lists written
   // before the research writer's gate are worked off by the back-fill and by research, never held at zero by a writer
   // today: a queue. A source the register does not know waits on a record or a repair: a listing. A source the writer

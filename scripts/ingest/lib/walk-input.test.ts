@@ -3,7 +3,7 @@
 // reader pages through lib/paged-read.ts#walkPages with the table's key (tableKey), as lib/db.ts#selectAll does, so a
 // table it may not page, a short walk and a key read twice are refused here as there. No clock, no database.
 import { describe, expect, it } from 'vitest';
-import { groupChapterRows, readWalkInput, WALK_CHAPTER_ROW_COLUMNS, type WalkChapterRow } from './walk-input';
+import { groupChapterRows, readWalkInput, saveWalkInput, savedWalkInput, WALK_CHAPTER_ROW_COLUMNS, type WalkChapterRow } from './walk-input';
 import { EPISODE_CHAPTER_COLUMNS } from './episode-chapters';
 import { tableKey, walkPages } from './paged-read';
 import { readContinueRulingInput, walkFromInput, walkSeries } from './continues';
@@ -120,14 +120,40 @@ describe('readWalkInput: the walk reads five tables, through the paged reader', 
 });
 
 describe('the walk built on the input (walkFromInput, readContinueRulingInput)', () => {
-  it('walkFromInput is walkSeries on the input, scope for scope', async () => {
+  it('walkFromInput is walkSeries on the input, scope for scope, its rows carried in', async () => {
     const { read } = fakeReader(tables());
     const input = await readWalkInput(read, null);
     for (const scope of ['healer', 'audit'] as const) {
-      const a = walkFromInput(input, scope), b = walkSeries(input.series, input.anchors, input.annotations, input.types, scope);
+      const a = walkFromInput(input, scope), b = walkSeries(input.series, input.anchors, input.annotations, input.types, scope, { chapterRows: input.chapterRows });
       expect([...a.walks]).toEqual([...b.walks]);
       expect([...a.indexes.keys()]).toEqual([...b.indexes.keys()]);
     }
+  });
+  it('the walk reads the rows it is handed (RM78 step 4): alpha ep 2 holds chapter 3 as a part on its row, bare in its sentence', async () => {
+    const { read } = fakeReader(tables());
+    const input = await readWalkInput(read, null);
+    const fromRows = walkFromInput(input).indexes.get(A)!;
+    const fromSentence = walkSeries(input.series, input.anchors, input.annotations, input.types).indexes.get(A)!;
+    expect(fromRows.rowsOf(fromRows.rows[1])?.map((x) => [x.unit, x.kind])).toEqual([[3, 'part'], [4, 'whole']]);
+    expect(fromSentence.rowsOf(fromSentence.rows[1])).toBeNull();
+    // its row says a part of 3; alone it would finish nothing. The episode's `abridged` annotation counts it adapted,
+    // over the row as over the sentence (the interim precedence of 2026-12-20)
+    expect(fromRows.finishedAt(3, 2)).toBe(true);
+    expect(walkSeries(input.series, input.anchors, [], input.types, 'healer', { chapterRows: input.chapterRows }).indexes.get(A)!.finishedAt(3, 2)).toBe(false);
+    expect(fromSentence.finishedAt(3, 2)).toBe(true); // a bare listing
+  });
+  it('a saved input walks as the input read: through JSON and back, every walk the same, the rows\' two free-text columns left out', async () => {
+    const t = tables();
+    (t.episode_chapters[0] as Row).note = 'a note of the row';
+    (t.episode_chapters[0] as Row).verdict = 'batch/verdict.json';
+    const input = await readWalkInput(fakeReader(t).read, null);
+    const saved = JSON.parse(JSON.stringify(saveWalkInput(input))) as ReturnType<typeof saveWalkInput>;
+    expect(saved.chapter_rows.map((r) => r.id).sort()).toEqual([3, 4, 5, 6, 8]); // the film's row (7) is not the walk's
+    expect(saved.chapter_rows.every((r) => !('note' in r) && !('verdict' in r))).toBe(true);
+    expect(Object.keys(saved.chapter_rows[0]).sort()).toEqual(WALK_CHAPTER_ROW_COLUMNS.filter((c) => c !== 'note' && c !== 'verdict').sort());
+    const back = savedWalkInput(saved);
+    expect([...back.chapterRows.get(A)!.get(2)!.map((r) => [r.seq, r.chapter, r.extent])]).toEqual([[1, 3, 'partially_adapted'], [2, 4, 'whole']]);
+    for (const scope of ['healer', 'audit'] as const) expect([...walkFromInput(back, scope).walks]).toEqual([...walkFromInput(input, scope).walks]);
   });
   it('readContinueRulingInput returns its shape as before, gaining the rows', async () => {
     const { read, calls } = fakeReader(tables());

@@ -207,3 +207,7 @@ two pages are a glimpse and the ENDs are 61, 63 (episode 32 with them) and 101, 
   one-piece 195, the two sliver sign-offs that left my queue, read under the rules as they stand; and the rulings
   that held a piece weightless because a later episode adapts its chapter properly (T28 as amended that day: no
   reason by itself), listed by script from `lib/rulings/` before the wave.
+- From the dry run of RM78 step 4 (2026-12-20; my answers to its calls 2, 4 and 6): the lists in `w3-lists/` beside this
+  file (`README.md` there: 498 chapters where an annotation and a row disagree, 29 hand-set continue points that
+  differ from the rule, 5 standing by a ruling, 88 neighbors sharing a chapter left by the repair), and
+  mashle-magic-and-muscles 24, whose stored START stands above its END.

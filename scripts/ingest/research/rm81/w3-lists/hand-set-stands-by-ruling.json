@@ -1,0 +1,87 @@
+[
+ {
+  "series_id": "detective-school-q",
+  "episode": 43,
+  "stored": {
+   "continue_chapter": 97,
+   "continue_kind": "post_series",
+   "continue_note": "C5 (Sean 2026-09-04, back-jump exit): chs 95-96 already adapted by earlier episodes (ep 40) — not a skip; chs 90-94 not adapted by any anchored row (a gap in the anchors is not proof the anime skipped them)."
+  },
+  "rule": {
+   "value": 90,
+   "kind": "post_series",
+   "stored": true,
+   "note": ""
+  },
+  "ruling": "finale-above-unknown",
+  "curated_entry": null
+ },
+ {
+  "series_id": "erased",
+  "episode": 11,
+  "stored": {
+   "continue_chapter": 35,
+   "continue_kind": "open",
+   "continue_note": "Resume at ch 35 「鍵 2004.04」 (Key). C1 + C5: the anime's last adaptation stops INSIDE an abridged ch 35 — ep 11 takes only Kumi Kitamaru's introduction from it and drops the chance meeting with Airi that sends Satoru into his second collapse, so a reader who starts at 36 loses the hinge of the manga's whole ending. Re-reading Kumi's introduction costs one short chapter and is the safe boundary. NEVER ANIMATED IN ANY FORM: ch 36 'Starting Point: May 2004' through ch 44 'Final Chapter' — the second one-year coma, waking in July 2005, finding Airi at the station and getting every memory back, the "
+  },
+  "rule": {
+   "value": 36,
+   "kind": "post_series",
+   "stored": true,
+   "note": "Ch 34, 35 shortened"
+  },
+  "ruling": "named-c1",
+  "curated_entry": null
+ },
+ {
+  "series_id": "kowloon-generic-romance",
+  "episode": 13,
+  "stored": {
+   "continue_chapter": 83,
+   "continue_kind": "post_series",
+   "continue_note": "C5 (Sean 2026-09-04, back-jump exit): chs 80-82 already adapted by earlier episodes (eps 11-12) — not a skip."
+  },
+  "rule": {
+   "value": 80,
+   "kind": "post_series",
+   "stored": true,
+   "note": ""
+  },
+  "ruling": "finale-above-unknown",
+  "curated_entry": null
+ },
+ {
+  "series_id": "naruto-shippuden",
+  "episode": 415,
+  "stored": {
+   "continue_chapter": 666,
+   "continue_kind": "open",
+   "continue_note": "[C1] OUTSIDE THE ASK, but it follows necessarily from the ep-417 finding and the row is wrong without it. C1: ep 415 stops INSIDE ch 666 — after Obito extracts fragments of Shukaku's and Gyūki's chakra, orders Kakashi to teleport Naruto and Sakura away, is stopped by Madara's orb, and Kakashi rallies to his side. Ch 666's remaining pages are animated at the end of ep 417 (eps 416-417 are the inserted anime-original Team Minato flashback). Resume IN ch 666. batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)"
+  },
+  "rule": {
+   "value": 667,
+   "kind": "default",
+   "stored": false,
+   "note": ""
+  },
+  "ruling": "named-c1",
+  "curated_entry": null
+ },
+ {
+  "series_id": "one-piece",
+  "episode": 94,
+  "stored": {
+   "continue_chapter": 158,
+   "continue_kind": "open",
+   "continue_note": "After ep 93 (mixed) the reader is INSIDE ch 158 having seen only p.2-3 and p.14-16; ep 94 starts on ch 158 p.4. C1 + C2 parity: continue at 158 and re-read the two crew pages already animated — they cost nothing and the middle of the chapter (Ace at the Spice Bean, Smoker, Luffy's rocket) is what ep 94 plays next. This matches the stored parity convention already recorded on the neighbouring rows. batch 21 wave 1 (2026-09-04; T4 contradictions by chapter accounting; Sean ruled)"
+  },
+  "rule": {
+   "value": 159,
+   "kind": "default",
+   "stored": true,
+   "note": "Ch 157, 158 partially adapted"
+  },
+  "ruling": "named-c1",
+  "curated_entry": null
+ }
+]

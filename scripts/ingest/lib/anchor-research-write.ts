@@ -437,7 +437,7 @@ export async function readResearchInput(read: Reader, seriesIds: readonly string
   const bounds = new Map<string, VolumeBound[]>();
   for (const s of series) bounds.set(s.id, await boundsOf(s.manga_anilist_id)); // the script passes lib/anchors.ts#boundsFor
   // each position's chapter rows, for A10 and A47 (lib/episode-edges.ts); counted in volumes where its sentence is (T24)
-  const stored = await read<EdgeSourceRow & { series_id: string; episode: number }>('episode_chapters', 'series_id, episode, seq, chapter, volume, extent, reshown, story_weight', (x) => x.in('series_id', ids).order('series_id').order('episode').order('seq'));
+  const stored = await read<EdgeSourceRow & { series_id: string; episode: number }>('episode_chapters', 'series_id, episode, seq, chapter, volume, extent, reshown, story_weight, placement', (x) => x.in('series_id', ids).order('series_id').order('episode').order('seq'));
   const rows = edgeRowsOf(stored.filter((r) => r.episode != null), new Map(anchors.map((a) => [key(a.series_id, a.episode), a.chapters_adapted])));
   return { anchors, types, bounds, annotations, rows };
 }
