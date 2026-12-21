@@ -133,7 +133,7 @@ see docs/rules.md.
   (`walkedInScope`: `healer`, `audit`) with `suppressA44` (off only for the
   conversion EVENT). The plan (`readContinueRulingInput`), the coverage
   healer, the census and `convert-curated-continues.ts` read through it.
-- **The walk reads the rows (`C1`, `C2`; RM78 step 4 piece 3,
+- **The walk reads the rows (`C1`, `C2`, `C6`; RM78 step 4 pieces 3 and 4,
   my rulings of 2026-12-20,
   `docs/restructure/2026-12-20-rm78-step4/RULES.md`).**
   `lib/coverage.ts#buildCoverage` takes a series' rows of `episode_chapters`
@@ -144,8 +144,8 @@ see docs/rules.md.
   (`lib/episode-edges.ts#isMainRunRow`). A chapter is finished at its first
   whole or shortened row, else at its last part when an earlier episode
   showed story of it; a lone part finishes nothing. `rowFacts` gives the
-  chapters list, the skips and the continue point; the note is worded as it
-  was.
+  chapters list and the facts of the rows (`RowsFacts`), and `continueNote`
+  words them, one phrase a fact (`BEGUN_WINDOW` is the window of line 15).
   Another work's rows are left out; a position counted in volumes (`T24`)
   reads its rows by volume. Line 12 (no hand-set point) is not applied here.
   The cases: `lib/coverage-rows.test.ts`, by line.

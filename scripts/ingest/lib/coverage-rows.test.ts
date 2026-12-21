@@ -7,7 +7,7 @@
 // clock.
 import { describe, expect, it } from 'vitest';
 import { walkKey, walkSeries } from './continues';
-import { formatNumbers, type CoverageIndex, type WalkResult } from './coverage';
+import { BEGUN_WINDOW, formatNumbers, type CoverageIndex, type WalkResult } from './coverage';
 import { groupChapterRows, type WalkChapterRow } from './walk-input';
 
 const S = 'a-series';
@@ -65,6 +65,7 @@ describe('an episode with a position and no rows keeps today\'s reading of its s
     expect(w.list(22)).toBe('41-43');
     expect(w.point(22)).toEqual([43, 'open']);
     expect(w.note(22)).toBe('Ch 43 partially adapted');
+    expect(w.of(22).facts.rows).toBeUndefined();
     expect(w.index.rowsOf(w.index.rows[0])).toBeNull();
   });
   it('line 13: it gets today\'s note, unchanged: the open END alone, never a part earlier in its list', () => {
@@ -437,9 +438,7 @@ describe('lines 19, 20 and 22: where a chapter is finished', () => {
 });
 
 // PIECE 4 (lines 13 to 18): every note written by rule from the rows
-// SKIPPED AT THIS COMMIT: the note is worded as it was (lib/coverage.ts#continueNote). "feat: the note by rule" (RM78
-// step 4 piece 4) builds lines 13 to 17 and un-skips this block.
-describe.skip('lines 13 to 18: the note, one phrase a fact', () => {
+describe('lines 13 to 18: the note, one phrase a fact', () => {
   it('line 13: one phrase a fact, ordered by the first chapter each names, joined by " · " (beastars 47)', () => {
     const w = walked([
       { ep: 46, start: 166, end: 168, rows: run(166, 168) },
@@ -514,18 +513,24 @@ describe.skip('lines 13 to 18: the note, one phrase a fact', () => {
     ...later,
   ];
   const seven: Ep = { ep: 7, start: 9, end: 10, rows: run(9, 10) };
+  it('line 15: the window is one named constant, five canon or mixed episodes', () => {
+    expect(BEGUN_WINDOW).toBe(5);
+  });
   it('line 15: the earlier part five canon or mixed episodes back, filler between not counted: the note does not say where it began', () => {
     const w = walked(begun([{ ep: 8, start: 11, end: 12, rows: [part(2), ...run(11, 12)] }], [seven]));
+    expect(w.index.toldBetween(1, 8)).toBe(4); // 3, 4, 6, 7: ep 1 is the fifth back
     expect(w.note(8)).toBe('Ch 2 partially adapted');
   });
   it('line 15: six back: "begun in ep N", the first episode that showed it (naruto-shippuden 112: "Ch 317, 318 partially adapted, begun in ep 56")', () => {
     const w = walked(begun([{ ep: 9, start: 13, end: 14, rows: [part(2), ...run(13, 14)] }], [seven, { ep: 8, start: 11, end: 12, rows: run(11, 12) }]));
+    expect(w.index.toldBetween(1, 9)).toBe(5);
     expect(w.note(9)).toBe('Ch 2 partially adapted, begun in ep 1');
     const two = walked(begun([{ ep: 9, start: 13, end: 14, rows: [part(1), part(2), ...run(13, 14)] }], [seven, { ep: 8, start: 11, end: 12, rows: run(11, 12) }]));
     expect(two.note(9)).toBe('Ch 1, 2 partially adapted, begun in ep 1');
   });
   it('line 15: a canon or mixed episode with no position counts as one of the five; a filler one never does', () => {
     const unplaced = walked(begun([{ ep: 9, start: 11, end: 12, rows: [part(2), ...run(11, 12)] }], [seven, { ep: 8, type: 'mixed' }]));
+    expect(unplaced.index.toldBetween(1, 9)).toBe(5); // 3, 4, 6, 7 and 8, which holds no position
     expect(unplaced.note(9)).toBe('Ch 2 partially adapted, begun in ep 1');
     const filler = walked(begun([{ ep: 9, start: 11, end: 12, rows: [part(2), ...run(11, 12)] }], [seven, { ep: 8, type: 'filler' }]));
     expect(filler.note(9)).toBe('Ch 2 partially adapted');

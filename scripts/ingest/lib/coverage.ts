@@ -49,8 +49,7 @@
 //     it (its own part that is not the chapter's last, or the next episode starting on it, also where its own row says
 //     whole), else the next chapter no earlier episode finished. A chapter left open earlier in the episode, a scene,
 //     a glimpse, a chapter out of order and a skip never move it.
-//   - The note is worded as it was (continueNote), its skips and stepped-over chapters worked out from the rows; the
-//     phrases of lines 13 to 17 are the next piece.
+//   - The note (lines 13 to 18): one phrase a fact of the rows (rowsFacts, continueNote).
 // Line 12 (no continue point set by hand) is not applied here: a hand-set row is walked like any other, and
 // curatedStandsByRuling and the healer's rule stand until the dry run is read.
 import { allSegments, volumeUnit } from './list-segments';
@@ -361,6 +360,10 @@ export type CoverageIndex = {
   rowsOf: (row: CoverageAnchor) => readonly ReadRow[] | null;
   /** finished by a row BEFORE `episode` in watch order (RULES.md line 10: "stepping past chapters an earlier episode adapted") */
   finishedBefore: (chapter: number, episode: number) => boolean;
+  /** the episodes before `episode` that show story of `chapter` (in a list, or as a moved scene), in watch order */
+  shownBefore: (chapter: number, episode: number) => number[];
+  /** how many canon or mixed episodes stand strictly between two episodes; filler is not counted (RULES.md line 15) */
+  toldBetween: (from: number, to: number) => number;
 };
 
 const ANNOTATION_TOUCH: Record<string, Touch | undefined> = { abridged: 'whole', partial: 'part', graft: 'never', recap: 'never' };
@@ -554,9 +557,19 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
     }
     return null;
   };
+  const shownBefore = (chapter: number, episode: number): number[] => (byChapter.get(chapter) ?? []).filter((k) => k.episode < episode && k.shows).map((k) => k.episode);
+  // an episode with no row in `episodes` that holds a position is treated as canon (the AFL-lag case, above); a
+  // fractional episode is counted only where it holds a position (episodes are walked as integers)
+  const told = (n: number): boolean => { const t = typeOf(n); return t === 'canon' || t === 'mixed' || (t === undefined && rowOf.has(n)); };
+  const toldBetween = (from: number, to: number): number => {
+    let n = 0;
+    for (let e = Math.floor(from) + 1; e < to; e++) if (told(e)) n++;
+    for (const r of rows) if (!Number.isInteger(r.episode) && r.episode > from && r.episode < to) n++;
+    return n;
+  };
   const prevRow = (episode: number): CoverageAnchor | null => { let p: CoverageAnchor | null = null; for (const r of rows) { if (r.episode >= episode) break; p = r; } return p; };
   const startOf = (row: CoverageAnchor): number | null => (row.start_chapter != null ? Number(row.start_chapter) : derivedStart.get(row.episode) ?? null);
-  return { rows, byChapter, nextRow, finishedAt, finishedBy, endOpenAt, finishedLaterBy, listed: (row) => listedOf.get(row.episode) ?? new Map(), startOf, notMapped, unmappedBetween, prevRow, rowsOf: (row) => readOf.get(row.episode) ?? null, finishedBefore };
+  return { rows, byChapter, nextRow, finishedAt, finishedBy, endOpenAt, finishedLaterBy, listed: (row) => listedOf.get(row.episode) ?? new Map(), startOf, notMapped, unmappedBetween, prevRow, rowsOf: (row) => readOf.get(row.episode) ?? null, finishedBefore, shownBefore, toldBetween };
 }
 
 export type SkipOutcome = 'previous' | 'later' | 'partly' | 'never';
@@ -581,7 +594,31 @@ export type RowFacts = {
   partial: number | null;
   /** the continue value (C2, amended 2026-12-13) */
   value: number;
+  /** what the episode's rows say, for the note (RULES.md lines 14 to 17); absent where the episode has no rows and its
+   * sentence was read */
+  rows?: RowsFacts;
 };
+
+/** the chapters one phrase of the note names, and whether every row behind it was worked out with no page read (line 17) */
+export type RowPhrase = { chapters: number[]; estimate: boolean };
+/** the facts of an episode's rows the note words, one phrase a fact (RULES.md lines 13 to 17) */
+export type RowsFacts = {
+  /** every chapter the episode holds as a part, whether it leaves it open or finishes it, and the END while it is open
+   * (line 14); `begun` names the episode its earlier part stands in where that is further back than BEGUN_WINDOW
+   * (line 15), else null. The near group first, then by `begun` */
+  parts: (RowPhrase & { begun: number | null })[];
+  /** scenes moved here from another chapter */
+  scenes: RowPhrase | null;
+  glimpses: RowPhrase | null;
+  /** chapters shown before, by the episode that first showed them (null: not stored) */
+  reshown: (RowPhrase & { from: number | null })[];
+  shortened: RowPhrase | null;
+};
+
+/** how many canon or mixed episodes back a part's earlier part may stand before the note says where it began (RULES.md
+ * line 15, my number of 2026-12-20: "within the last like 5 episodes that are either ... mixed or ... have any canon");
+ * filler is not counted */
+export const BEGUN_WINDOW = 5;
 
 /** C2 / C5 (amended 2026-12-13; Sean, RM58 wave 4b): the facts of ONE anchored canon / mixed row, from which the
  * value and the note are both read.
@@ -674,7 +711,36 @@ export function rowFacts(row: CoverageAnchor, index: CoverageIndex): RowFacts {
   const stepped: number[] = [];
   const steppedEps = new Set<number>();
   if (!open) for (let c = Math.floor(end) + 1; c < value; c++) { stepped.push(c); for (const e of index.finishedBy(c, ep)) if (!own || e !== ep) steppedEps.add(e); }
-  return { episode: ep, end, cell, skips, unclaimed, steppedOver: { chapters: stepped, episodes: [...steppedEps].sort((x, y) => x - y) }, partial: open ? end : null, value };
+  const facts: RowFacts = { episode: ep, end, cell, skips, unclaimed, steppedOver: { chapters: stepped, episodes: [...steppedEps].sort((x, y) => x - y) }, partial: open ? end : null, value };
+  if (own) facts.rows = rowsFacts(own, index, ep, open ? end : null);
+  return facts;
+}
+
+/** lines 14 to 17: what an episode's rows say, for the note. `openEnd`: the END while it is open (C1), named a part
+ * also where the episode's own row holds it whole and the next episode starts on it (line 22: each neighbor holds a
+ * part, and a row that says whole there is put right) */
+function rowsFacts(own: readonly ReadRow[], index: CoverageIndex, ep: number, openEnd: number | null): RowsFacts {
+  const sorted = (xs: number[]): number[] => [...new Set(xs)].sort((x, y) => x - y);
+  const unitsOf = (kind: RowKind): number[] => sorted(own.filter((x) => x.kind === kind).map((x) => x.unit));
+  /** every row behind the phrase was worked out with no page read (line 17); a phrase no row is behind is not one */
+  const estimate = (chapters: number[], behind: (x: ReadRow) => boolean): boolean => { const rs = own.filter((x) => chapters.includes(x.unit) && behind(x)); return rs.length > 0 && rs.every((x) => x.estimate); };
+  const phrase = (kind: RowKind): RowPhrase | null => { const chapters = unitsOf(kind); return chapters.length ? { chapters, estimate: estimate(chapters, (x) => x.kind === kind) } : null; };
+  // a part: held as a part here and not also whole here (a chapter written twice keeps the stronger share)
+  const whole = new Set(own.filter((x) => x.touch === 'whole').map((x) => x.unit));
+  const partial = sorted([...unitsOf('part').filter((c) => !whole.has(c)), ...(openEnd != null ? [openEnd] : [])]);
+  const groups = new Map<number | null, number[]>();
+  for (const c of partial) {
+    // line 15: where its earlier part stands further back than the last BEGUN_WINDOW canon or mixed episodes, the note
+    // says where it began (the first episode that showed story of it): the rows just above do not show it
+    const shown = index.shownBefore(c, ep);
+    const begun = shown.length && index.toldBetween(shown[shown.length - 1], ep) >= BEGUN_WINDOW ? shown[0] : null;
+    groups.set(begun, [...(groups.get(begun) ?? []), c]);
+  }
+  const parts = [...groups].sort(([a], [b]) => (a ?? -Infinity) - (b ?? -Infinity)).map(([begun, chapters]) => ({ chapters, begun, estimate: estimate(chapters, isStoryRow) }));
+  const from = new Map<number | null, number[]>();
+  for (const x of own) if (x.kind === 'reshown') from.set(x.first_episode, [...(from.get(x.first_episode) ?? []), x.unit]);
+  const reshown = [...from].map(([f, cs]) => ({ chapters: sorted(cs), from: f, estimate: estimate(cs, (x) => x.kind === 'reshown' && x.first_episode === f) }));
+  return { parts, scenes: phrase('scene'), glimpses: phrase('glimpse'), reshown, shortened: phrase('shortened') };
 }
 
 /** a list of chapters or episodes as the notes write it (RM58, Sean 2026-12-13): a pair is written out ("40, 41"), a
@@ -708,11 +774,28 @@ const outcomePhrase = (o: SkipOutcome, xs: Skip[]): string => {
  *   - stepped over: "Ch 40-44 previously adapted in ep 15, 16" (no "Skips");
  *   - the END open: "Ch 46 partially adapted".
  * Only what the row's columns cannot show; '' when there is nothing to say.
- * The words for a scrap ("End of ch", "Scene from ch") are not written yet: RM78 step 4's next piece words what the
- * rows say (RULES.md lines 13 to 17). */
-export function continueNote(f: Pick<RowFacts, 'skips' | 'steppedOver' | 'partial'>, unit: 'ch' | 'vol' = 'ch'): string {
+ * ON THE ROWS (RM78 step 4, RULES.md lines 13 to 18, my rulings of 2026-12-20), where the episode has rows (`rows`):
+ *   - a part: "Ch 173, 174 partially adapted", every chapter the episode holds as a part, whether it leaves it open or
+ *     finishes it, the open END among them (line 14);
+ *   - "Ch 317, 318 partially adapted, begun in ep 56" where the earlier part stands further back than BEGUN_WINDOW
+ *     canon or mixed episodes (line 15);
+ *   - "Scene from ch 184" / "Scenes from ch 612-614"; "Glimpse of ch 62"; "Ch 276 re-shown from ep 81" ("Ch 425
+ *     re-shown" where the first episode is not stored); "Ch 172-176 shortened" (line 16);
+ *   - " (best estimate)" after the words of a phrase whose every row was worked out with no page read (line 17);
+ *   - skips and chapters stepped over, worded as above, worked out from the rows (line 18).
+ * An episode with no rows gets the note it always did: a sentence's scrap is not worded. */
+export function continueNote(f: Pick<RowFacts, 'skips' | 'steppedOver' | 'partial' | 'rows'>, unit: 'ch' | 'vol' = 'ch'): string {
   const Unit = unit === 'ch' ? 'Ch' : 'Vol';
   const parts: [number, string][] = [];
+  if (f.rows) {
+    const R = f.rows;
+    const est = (p: RowPhrase): string => (p.estimate ? ' (best estimate)' : '');
+    if (R.scenes) parts.push([R.scenes.chapters[0], `${R.scenes.chapters.length > 1 ? 'Scenes' : 'Scene'} from ${unit} ${formatNumbers(R.scenes.chapters)}${est(R.scenes)}`]);
+    for (const g of R.reshown) parts.push([g.chapters[0], `${Unit} ${formatNumbers(g.chapters)} re-shown${g.from != null ? ` from ep ${g.from}` : ''}${est(g)}`]);
+    if (R.glimpses) parts.push([R.glimpses.chapters[0], `Glimpse of ${unit} ${formatNumbers(R.glimpses.chapters)}${est(R.glimpses)}`]);
+    for (const p of R.parts) parts.push([p.chapters[0], `${Unit} ${formatNumbers(p.chapters)} partially adapted${p.begun != null ? `, begun in ep ${p.begun}` : ''}${est(p)}`]);
+    if (R.shortened) parts.push([R.shortened.chapters[0], `${Unit} ${formatNumbers(R.shortened.chapters)} shortened${est(R.shortened)}`]);
+  }
   if (f.skips.length) {
     const groups = OUTCOME_ORDER.map((o) => [o, f.skips.filter((s) => s.outcome === o)] as const).filter(([, xs]) => xs.length);
     const all = formatNumbers(f.skips.map((s) => s.chapter));
@@ -722,7 +805,8 @@ export function continueNote(f: Pick<RowFacts, 'skips' | 'steppedOver' | 'partia
     parts.push([Math.min(...f.skips.map((s) => s.chapter)), text]);
   }
   if (f.steppedOver.chapters.length) parts.push([f.steppedOver.chapters[0], `${Unit} ${formatNumbers(f.steppedOver.chapters)} previously adapted in ep ${formatNumbers(f.steppedOver.episodes)}`]);
-  if (f.partial != null) parts.push([f.partial, `${Unit} ${f.partial} partially adapted`]);
+  // an episode with no rows: the END open, as before; on the rows it is among the parts above
+  if (!f.rows && f.partial != null) parts.push([f.partial, `${Unit} ${f.partial} partially adapted`]);
   return parts.map((p, i) => [p[0], i, p[1]] as const).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map((p) => p[2]).join(' · ').slice(0, 600);
 }
 
