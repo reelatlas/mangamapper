@@ -34,10 +34,12 @@ If you cannot name a witness, the rule is a hunch — go research first
 A predicate keyed on a stored value (a range, a total, a kind): read the
 ledger rule that writes that value first
 (`python3 -I ~/Projects/claude-kit/tooling/ids.py show mm:<id>`) and say
-what the value leaves out. The stored START to END leaves out the sliver at
-each edge on purpose (`A10`, `A47`), so "outside the stored range" took an
-episode's own boundary chapter for a moved scene, and 170 lists were read
-again (`docs/LEARNINGS.md`, 2026-12-16). The same before a brief hands a
+what the value leaves out. The stored START to END left out the sliver at
+each edge on purpose until 2026-12-20 (`A10`, `A47`), so "outside the stored
+range" took an episode's own boundary chapter for a moved scene, and 170
+lists were read again (`docs/LEARNINGS.md`, 2026-12-16). Since changelog
+§12.199 the edges take a part of any size; only a glimpse, a re-shown piece
+and a moved scene are left out. The same before a brief hands a
 judgment on a stored value to agents.
 
 ## 2. The gate — in `scripts/ingest/lib/`, never at a call site (`P2`)
