@@ -7,12 +7,16 @@
 
 import { isSourceClosed } from './rulings/source-kinds';
 import { repeatedSegment } from './note-text';
-import { EXTENT_TOUCH, formatNumbers, rowFacts, SAYS_WHAT_IT_ADAPTS, spanReadings, strongestTouch, walkContinue, type CoverageAnchor, type CoverageAnnotation, type CoverageIndex, type Touch } from './coverage';
+import { EXTENT_TOUCH, formatNumbers, rowFacts, SAYS_WHAT_IT_ADAPTS, spanReadings, strongestTouch, walkContinue, type CoverageAnchor, type CoverageAnnotation, type CoverageIndex, type Touch, type WalkResult } from './coverage';
 import { EPISODE_CHAPTER_SOURCE_KINDS, READ_FROM_TELLS, isEpisodeChapterExtent, isResearchWriter, type EpisodeChapterWriter, type StoredEpisodeChapterRow } from './episode-chapters';
 import { positionKey, sourceFaultsAgainstRows } from './episode-chapters-write';
 import { SITES, kindOfLineage, siteOf } from './read-from';
 import { hostOfEntry } from './read-from/coverage';
 import { deriveEnd, deriveStart, edgeKey, isStoryRow, sentenceInVolumes, type EdgeRow } from './episode-edges';
+import { NOT_WALKED_WORDS, planContinueReleases, RULING_WORDS, type ReleasePlan, type ReleaseRow } from './continue-plans';
+import { walkedInScope, walkKey } from './continues';
+import { ruledContinue, type CuratedContinueRuling } from './rulings/curated-continues';
+import type { WalkInput } from './walk-input';
 
 export type BoundaryRow = { manga_anilist_id: number; volume: number; chapter_start: number; chapter_end: number | null; source: string; source_page: string | null };
 export type MangaSeries = { id: string; total_chapters: number | null; manga_status: string | null };
@@ -568,3 +572,58 @@ export function rowsOutsideRunUnplaced(positions: readonly RulePosition[], rows:
 }
 export const rowOutsideRunLine = (f: RowOutsideRun): string =>
   `${f.series_id}: ep ${f.episode} ${f.unit} ${f.chapter} ${f.extent}, ${f.by} ${f.side} ${f.unit} ${f.side === 'below START' ? f.start : f.end}, and no placement stored — in order or out of place is stored apart from its extent (RULES.md line 23)`;
+
+/** continue_hand_set (RULES.md line 12, ruled 2026-12-20): the count, its buckets, and the lines the census prints */
+export type HandSetCensus = {
+  counts: ReleasePlan['counts'];
+  /** the lines printed above the rows: the count and its breakdown */
+  head: string[];
+  /** one line every hand-set row: the rows not equal first (differs, stands_by_ruling, not_walked, each by position),
+   * then the equal ones, so the class counts every hand-set row and its printed lines name only those not equal */
+  lines: string[];
+  /** how many lines name a row that is not equal: the lines the census prints by default */
+  named: number;
+};
+const handPoint = (r: ReleaseRow): string => (r.stored.continue_chapter == null ? 'no value' : `${r.unit === 'vol' ? 'vol ' : ''}${r.stored.continue_chapter} [${r.stored.continue_kind ?? 'no kind'}]`);
+const handWalk = (r: ReleaseRow): string => `${r.unit === 'vol' ? 'vol ' : ''}${r.walk!.value} [${r.walk!.kind}]${r.walk!.stored ? '' : ' (END + 1, not stored)'}`;
+export const handSetLine = (r: ReleaseRow): string => {
+  const at = `${r.series_id}: ep ${r.episode} hand-set ${handPoint(r)}`;
+  if (r.bucket === 'differs') return `${at} differs: the walk says ${handWalk(r)} — the rows or the rule are put right (RULES.md line 12)`;
+  if (r.bucket === 'stands_by_ruling') return `${at} stands by ${RULING_WORDS[r.ruling!]}: the walk says ${handWalk(r)} — a named question once the equal ones are released (RULES.md line 12)`;
+  if (r.bucket === 'not_walked') return `${at} not walked: ${NOT_WALKED_WORDS[r.why!]} (RULES.md line 12)`;
+  return `${at} equal to the walk: released, the healer owns it (RULES.md line 12)`;
+};
+
+/** continue_hand_set (RULES.md line 12: no continue point is set by hand; a listing while the release has not run).
+ * Every chapter_anchors row whose continue_source is `manual`, sorted by the release plan
+ * (lib/continue-plans.ts#planContinueReleases) into its buckets, equal, differs, stands_by_ruling and not_walked,
+ * over the audit's OWN walk: `audited` is walkFromInput(input, 'audit'), narrowed here to the series the healer walks
+ * (lib/continues.ts#walkedInScope 'healer'), since a series' walk is the same in either scope and the release plan is
+ * the healer's. No second walk, no second derivation: the buckets are the dry run's for the same input */
+export function continueHandSet(
+  input: Pick<WalkInput, 'series' | 'anchors' | 'types'>,
+  audited: { walks: ReadonlyMap<string, WalkResult>; indexes: ReadonlyMap<string, CoverageIndex> },
+  ruled: (seriesId: string, episode: number) => CuratedContinueRuling | undefined = ruledContinue,
+): HandSetCensus {
+  const inScope = new Set(input.series.filter((s) => walkedInScope(s, 'healer')).map((s) => s.id));
+  const walks = new Map<string, WalkResult>();
+  for (const a of input.anchors) {
+    if (!inScope.has(a.series_id)) continue;
+    const w = audited.walks.get(walkKey(a.series_id, a.episode));
+    if (w) walks.set(walkKey(a.series_id, a.episode), w);
+  }
+  const indexes = new Map([...audited.indexes].filter(([sid]) => inScope.has(sid)));
+  const plan = planContinueReleases(input, { walks, indexes }, ruled);
+  const notEqual = (['differs', 'stands_by_ruling', 'not_walked'] as const).flatMap((b) => plan.rows.filter((r) => r.bucket === b));
+  const equal = plan.rows.filter((r) => r.bucket === 'equal');
+  const c = plan.counts;
+  return {
+    counts: c,
+    head: [
+      `hand-set ${c.manual}: equal ${c.equal}, differs ${c.differs}, stands by a ruling ${c.stands_by_ruling}, not walked ${c.not_walked} (the release plan, lib/continue-plans.ts#planContinueReleases)`,
+      `the ${notEqual.length} not equal are named; the ${equal.length} equal follow them (--full=continue_hand_set)`,
+    ],
+    lines: [...notEqual, ...equal].map(handSetLine),
+    named: notEqual.length,
+  };
+}

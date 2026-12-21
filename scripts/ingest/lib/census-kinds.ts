@@ -101,6 +101,10 @@ export const CENSUS_CLASS_KINDS: Record<string, CensusClassKind> = {
   // RM78 step 4 piece 5 (RULES.md line 23, ruled 2026-12-20): a whole, shortened or partial story row outside its
   // position's START and END with no placement stored (wider than edge_beyond_rows: one chapter out is listed): a queue
   row_outside_run_unplaced: 'queue',
+  // RM78 step 4 piece 5 (RULES.md line 12, ruled 2026-12-20: no continue point is set by hand): every hand-set point,
+  // by the release plan's buckets. A listing while the release has not run; once the equal ones are released it
+  // becomes a queue of named questions (each row that differs or stands by a ruling is put to me)
+  continue_hand_set: 'listing',
   // R32 (my rulings of 2026-12-17, calls 77 and 80; RM96 piece 4): where a researched list was read. The lists written
   // before the research writer's gate are worked off by the back-fill and by research, never held at zero by a writer
   // today: a queue. A source the register does not know waits on a record or a repair: a listing. A source the writer

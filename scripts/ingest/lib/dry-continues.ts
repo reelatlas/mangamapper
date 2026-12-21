@@ -8,7 +8,7 @@
 // lib/continues.ts#planContinueRulings hashes its plan) in both, so two runs on the same data write the same bytes.
 // Pure: no read, no write, no clock. There is no apply here: a flag the script does not know is refused by name.
 import { createHash } from 'node:crypto';
-import { byPosition, type ContinueCols, type HealerAction, type HealerPlan, type HealerReason, type NotWalkedWhy, type ReleasePlan, type ReleaseRow } from './continue-plans';
+import { byPosition, NOT_WALKED_WORDS, RULING_WORDS, type ContinueCols, type HealerAction, type HealerPlan, type HealerReason, type ReleasePlan, type ReleaseRow } from './continue-plans';
 
 /** where the files go unless --out names another folder */
 export const DRY_CONTINUES_OUT = 'docs/restructure/2026-12-20-rm78-step4/build/dry';
@@ -62,12 +62,6 @@ export function dryContinuesPlan(healer: HealerPlan, release: ReleasePlan, scope
   return { scope: sc, hash, counts, healer: rows, release: rel };
 }
 
-const NOT_WALKED_WORDS: Record<NotWalkedWhy, string> = {
-  no_series_row: 'no series row', series_loose: 'a loose series (A40)', mapping_mode_empty: 'mapping mode empty',
-  no_instrument: 'no instrument (T25)', a44_suppressed: 'position-less by A44', no_end: 'no END stored',
-  not_canon_or_mixed: 'not a canon or mixed episode', unknown: 'the walk made none; the reason is not known',
-};
-const RULING_WORDS: Record<NonNullable<ReleaseRow['ruling']>, string> = { 'named-c1': 'a named C1', 'finale-above-unknown': 'a finale above an unknown', ruled: 'ruled in CURATED_CONTINUES' };
 
 const cell = (s: string): string => s.replace(/\r?\n/g, ' ').replace(/\|/g, '\\|');
 const num = (n: number | null, unit: 'ch' | 'vol' = 'ch'): string => (n == null ? 'none' : unit === 'vol' ? `vol ${n}` : String(n));
