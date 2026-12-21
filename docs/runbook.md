@@ -230,6 +230,21 @@ read): a sentence or a writer that is not the stored one today stops the run,
 both versions named, and the packets are made again. The readings are kept in
 the repo first, at the `--verdict` path, since each row names its file there.
 
+RM78 step 4 adds an event entry of the CENSUS roster, read-only.
+`dry-continues.ts` is the dry run of every continue point and note that
+would move (`C2`, `C7`; `RULES.md` line 12 of the step's workshop): what
+the coverage healer would write (`lib/continue-plans.ts#planHealerContinues`,
+the plan `heal-coverage-continues.ts` executes) and every hand-set point
+(`continue_source` `manual`) sorted equal, differing, standing by a ruling or
+not walked (`planContinueReleases`). It writes `dry-continues.json` (every
+row) and `dry-continues.md` (the counts, then the first 40 rows of each kind)
+to `--out <dir>` (default `docs/restructure/2026-12-20-rm78-step4/build/dry/`),
+`--series a,b` to narrow; the same data writes the same bytes, the plan's
+hash in both. It has no apply mode and refuses any other flag by name, and
+its database client is the read-only one (it sets `INGEST_DRY_RUN=1` before
+`lib/db.ts` loads). The session runs it before any hand-set point is
+released, and again after any change to the walk or the note.
+
 Research batches since batch 18 apply through the standing ruling maps and
 `npm run heal` — there is no `apply-research-batch-N.ts` any more
 (each batch's own `research/batch<N>/validate.ts` is its landing gate, batch
