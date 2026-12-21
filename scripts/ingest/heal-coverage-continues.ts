@@ -15,77 +15,50 @@
 //     never touched.
 // Re-runnable; converges in one pass. --dry-run prints every change, the stored value first, without writing.
 //   npx tsx --env-file=.env.ingest scripts/ingest/heal-coverage-continues.ts [--dry-run] [seriesId ...]
+// The decision, row by row, is lib/continue-plans.ts#planHealerContinues (RM78 step 4 piece 6, 2026-12-20: moved there
+// unchanged, P2, so the dry run of every point that would move reads the same plan); this script executes its steps in
+// order and prints them.
 import { db, selectAll, DRY_RUN } from './lib/db';
-import { seriesHasInstrument } from './lib/rulings/source-kinds';
-import { continueValueAgrees, healerLeftoverOffWalk, healerRowSettled, kindFor } from './lib/coverage';
-import { isCuratedContinue, UNWRITTEN_CONTINUE_KINDS, walkedInScope, walkFromInput, walkKey } from './lib/continues'; // the kinds a curated row may carry that the healer brings to the walk's own where the value agrees (C6)
+import { walkFromInput } from './lib/continues';
+import { planHealerContinues, type HealerStep } from './lib/continue-plans';
 import { readWalkInput } from './lib/walk-input';
 
 const DRY = DRY_RUN;
 const ONLY = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 const quote = (note: string | null | undefined): string => (note ? `"${String(note).slice(0, 150)}"` : '(no note)');
 
+/** the line a step prints; a leave prints none */
+function stepLine(st: HealerStep): string | null {
+  const row = st.stored, w = st.walk, set = st.set ?? {};
+  if (st.action === 'clear' && (st.reason === 'series_loose' || st.reason === 'series_no_instrument'))
+    return `  ep${st.episode}: healer continue ${row.continue_chapter ?? '(none)'} [${row.continue_kind ?? 'no kind'}] ${quote(row.continue_note)} CLEARED — the series is not walked (${st.reason === 'series_loose' ? 'loose, A40' : 'no instrument, T25'}), so no healer value stands (C7)`;
+  if (st.action === 'restamp') return `  ep${st.episode}: curated continue ${row.continue_chapter} — kind ${row.continue_kind ?? 'null'} → ${set.continue_kind} (C6 vocabulary; value and note kept)`;
+  if (st.action === 'clear') return `  ep${st.episode}: healer continue ${row.continue_chapter} [${row.continue_kind ?? 'no kind'}] ${quote(row.continue_note)} CLEARED — the walk says END + 1 = ${Math.floor(w!.end) + 1} with nothing to note (derived)`;
+  if (st.action === 'write') return `  ep${st.episode}: continue ${row.continue_chapter ?? '(none)'} [${row.continue_kind ?? 'no kind'}] ${quote(row.continue_note)} → ${w!.value} [${set.continue_kind}] ${quote(w!.note)}`;
+  return null;
+}
+
 async function main() {
   // C2: the walk's one reader (lib/walk-input.ts) and its one build (lib/continues.ts#walkFromInput), in the healer's
   // scope (walkedInScope: not loose, a mode set, an instrument, T25), A44's suppressed rows passed (RM78 step 4 piece 1)
   const input = await readWalkInput(selectAll, ONLY.length ? ONLY : null);
-  const { walks, indexes } = walkFromInput(input, 'healer');
-  const targets = input.series.filter((s) => walkedInScope(s, 'healer'));
-  let written = 0, cleared = 0, restamped = 0, curatedOff = 0, rowsWalked = 0, clearedOffWalk = 0;
-  // C7 where no walk is made: a loose series (A40) or one with no instrument (T25) keeps no healer value
-  const offWalk = input.series.filter((s) => s.mapping_mode === 'loose' || !seriesHasInstrument(s.source_type));
-  for (const s of offWalk) {
-    const rows = input.anchors.filter((a) => a.series_id === s.id); // in episode order, as read
-    const lines: string[] = [];
-    for (const row of rows) {
-      if (!healerLeftoverOffWalk(row)) continue;
-      lines.push(`  ep${row.episode}: healer continue ${row.continue_chapter ?? '(none)'} [${row.continue_kind ?? 'no kind'}] ${quote(row.continue_note)} CLEARED — the series is not walked (${s.mapping_mode === 'loose' ? 'loose, A40' : 'no instrument, T25'}), so no healer value stands (C7)`);
-      if (!DRY) {
-        const { error } = await db.from('chapter_anchors').update({ continue_chapter: null, continue_kind: null, continue_note: null, continue_source: null }).eq('series_id', s.id).eq('episode', row.episode);
-        if (error) throw new Error(`${s.id} ep${row.episode}: ${error.message}`);
-      }
-      clearedOffWalk++;
-    }
-    if (lines.length) console.log(`== ${s.id}\n${lines.join('\n')}`);
+  const plan = planHealerContinues(input, walkFromInput(input, 'healer'));
+  // a series' lines print once its steps are done, as before: the series not walked first, then the walked ones
+  let current: string | null = null;
+  let lines: string[] = [];
+  const flush = () => { if (current != null && lines.length) console.log(`== ${current}\n${lines.join('\n')}`); lines = []; };
+  for (const st of plan.steps) {
+    if (st.series_id !== current) { flush(); current = st.series_id; }
+    const line = stepLine(st);
+    if (line == null) continue;
+    lines.push(line);
+    if (DRY) continue;
+    if (st.action === 'restamp') { await db.from('chapter_anchors').update(st.set!).eq('series_id', st.series_id).eq('episode', st.episode); continue; }
+    const { error } = await db.from('chapter_anchors').update(st.set!).eq('series_id', st.series_id).eq('episode', st.episode);
+    if (error) throw new Error(`${st.series_id} ep${st.episode}: ${error.message}`);
   }
-  for (const s of targets) {
-    const index = indexes.get(s.id);
-    if (!index) continue; // no position on the series
-    const lines: string[] = [];
-    for (const row of index.rows) {
-      rowsWalked++;
-      const w = walks.get(walkKey(s.id, row.episode))!;
-      if (isCuratedContinue(row) || row.continue_source === 'source') {
-        // C7: never the healer's to change; C6 (amended): a retired kind, or none, on an agreeing value is restamped
-        if (row.continue_chapter != null && continueValueAgrees(row, w) && row.continue_kind !== kindFor(w) && (row.continue_kind == null || UNWRITTEN_CONTINUE_KINDS.has(row.continue_kind))) {
-          lines.push(`  ep${row.episode}: curated continue ${row.continue_chapter} — kind ${row.continue_kind ?? 'null'} → ${kindFor(w)} (C6 vocabulary; value and note kept)`);
-          if (!DRY) await db.from('chapter_anchors').update({ continue_kind: kindFor(w) }).eq('series_id', s.id).eq('episode', row.episode);
-          restamped++;
-        } else if (!continueValueAgrees(row, w)) curatedOff++;
-        continue;
-      }
-      if (healerRowSettled(row, w)) continue; // C2 / C7: where the walk stores nothing, no healer value stands (lib/coverage.ts)
-      if (!w.stored) {
-        if (row.continue_chapter == null) continue;
-        lines.push(`  ep${row.episode}: healer continue ${row.continue_chapter} [${row.continue_kind ?? 'no kind'}] ${quote(row.continue_note)} CLEARED — the walk says END + 1 = ${Math.floor(w.end) + 1} with nothing to note (derived)`);
-        if (!DRY) {
-          const { error } = await db.from('chapter_anchors').update({ continue_chapter: null, continue_kind: null, continue_note: null, continue_source: null }).eq('series_id', s.id).eq('episode', row.episode);
-          if (error) throw new Error(`${s.id} ep${row.episode}: ${error.message}`);
-        }
-        cleared++;
-        continue;
-      }
-      lines.push(`  ep${row.episode}: continue ${row.continue_chapter ?? '(none)'} [${row.continue_kind ?? 'no kind'}] ${quote(row.continue_note)} → ${w.value} [${kindFor(w)}] ${quote(w.note)}`);
-      if (!DRY) {
-        const { error } = await db.from('chapter_anchors')
-          .update({ continue_chapter: w.value, continue_kind: kindFor(w), continue_note: w.note || null, continue_source: 'healer' })
-          .eq('series_id', s.id).eq('episode', row.episode);
-        if (error) throw new Error(`${s.id} ep${row.episode}: ${error.message}`);
-      }
-      written++;
-    }
-    if (lines.length) console.log(`== ${s.id}\n${lines.join('\n')}`);
-  }
-  console.log(`\n[coverage] ${targets.length} series, ${rowsWalked} rows walked: written ${written}, cleared ${cleared}, kinds restamped ${restamped}; healer values cleared on series not walked ${clearedOffWalk}; curated rows off the walk (listed by the census, never touched) ${curatedOff}${DRY ? ' — DRY RUN, nothing written' : ''}`);
+  flush();
+  const { written, cleared, restamped, curatedOff, clearedOffWalk } = plan.counts;
+  console.log(`\n[coverage] ${plan.series} series, ${plan.rowsWalked} rows walked: written ${written}, cleared ${cleared}, kinds restamped ${restamped}; healer values cleared on series not walked ${clearedOffWalk}; curated rows off the walk (listed by the census, never touched) ${curatedOff}${DRY ? ' — DRY RUN, nothing written' : ''}`);
 }
 main().then(() => process.exit(0)).catch((e) => { console.error(e); process.exit(1); });
