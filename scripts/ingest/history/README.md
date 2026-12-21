@@ -12,6 +12,15 @@ to 123; dr-stone row 95 vs the order-only ruling). Rule P34. The
 `unpaged-selects` scanner and the rosters skip this directory; the system
 census asserts nothing here is on a roster.
 
+Every file here has a row, and the row says where its rulings live: a file
+under `lib/rulings/` (written `lib/rulings/applied/<name>.ts`) or a changelog
+section (`§12.N`). A script that holds no rulings of its own (an audit, a
+restore, a healer, a tool) says so with the fixed phrase `no rulings:`
+followed by what it is. The system census's `history records` check holds
+every file to one of these, or to a file under `lib/rulings/` that names it,
+and fails on a row whose pointer resolves to nothing (P34, 2026-12-20). It
+proves the pointer, not that the record holds every ruling the script made.
+
 | file | class (T0 triage) |
 |---|---|
 | apply-continue-points.ts | history |
@@ -46,10 +55,10 @@ census asserts nothing here is on a roster.
 | cleanup.ts | history |
 | fix-mismatch.ts | history |
 | merge.ts | history |
-| pilot.ts | dead |
+| pilot.ts | dead — no rulings: the three-show pilot ingest (AFL → match → AniList → resolve), superseded by backfill.ts (T0 triage, docs/restructure/DRIFT-LIST.md) |
 | polish-ids.ts | history |
 | stabilize.ts | history |
-| wayback-recover2.ts | dead |
+| wayback-recover2.ts | dead — no rulings: the Wayback recovery fetch (rendered snapshots, the episode count checked against AniList's), its input an out-of-repo scratch file (T0 triage, docs/restructure/DRIFT-LIST.md) |
 | a47-migrate.ts | history — batch 20 (P34, 2026-09-04; rulings in lib/rulings/applied/batch-20-waves-*.ts) |
 | apply-wave1.ts | history — batch 20 (P34, 2026-09-04; rulings in lib/rulings/applied/batch-20-waves-*.ts) |
 | apply-wave2.ts | history — batch 20 (P34, 2026-09-04; rulings in lib/rulings/applied/batch-20-waves-*.ts) |
@@ -107,3 +116,15 @@ census asserts nothing here is on a roster.
 | batch24-apply-rok-interim.ts | history — batch 24 (P34, 2026-12-20; §12.155, §12.157, §12.158; rulings in lib/rulings/applied/batch-24.ts) |
 | batch24-apply-w1.ts | history — batch 24 (P34, 2026-12-20; §12.155, §12.157, §12.158; rulings in lib/rulings/applied/batch-24.ts) |
 | batch24-apply-w2.ts | history — batch 24 (P34, 2026-12-20; §12.155, §12.157, §12.158; rulings in lib/rulings/applied/batch-24.ts) |
+| batch21-apply-wave1.ts | history — batch 21 wave 1, the STRONG AFL-vs-AFG type contradictions (P34, 2026-09-04; §12.110, closed §12.115; rulings in lib/rulings/applied/batch-21.ts) |
+| batch21-apply-wave2.ts | history — batch 21 wave 2, behind is not a basis (P34, 2026-09-04; §12.111, closed §12.115; rulings in lib/rulings/applied/batch-21.ts) |
+| batch21-apply-wave3.ts | history — batch 21 wave 3, the shippuden holes and the last STRONG type rows (P34, 2026-09-04; §12.113, closed §12.115; rulings in lib/rulings/applied/batch-21.ts) |
+| batch22-apply-wave1.ts | history — batch 22 wave 1, the Boruto chain rows (P34, 2026-09-05; §12.116, closed §12.121; rulings in lib/rulings/applied/batch-22.ts) |
+| batch22-apply-t26.ts | history — batch 22, the T26 sitting's research-origin label and note pass (P34, 2026-09-05; §12.117, closed §12.121; rulings in lib/rulings/applied/batch-22.ts, the sitting's pins and adoptions in their live maps) |
+| batch22-apply-wave2.ts | history — batch 22 wave 2, the narrow wave (P34, 2026-09-05; §12.118, closed §12.121; rulings in lib/rulings/applied/batch-22.ts) |
+| batch22-apply-wave3.ts | history — batch 22 wave 3, the hole wave (P34, 2026-09-05; §12.120, closed §12.121; rulings in lib/rulings/applied/batch-22.ts) |
+| apply-tennis-anchors.ts | history — the Tennis own-series sitting's 26 anchors (P34, 2026-09-06; §12.142, moved at §12.147): no curated overlay, the three verified verdicts are the record (research/discovery/out/the-prince-of-tennis__995 / 2752 / 4053.json); the series' mint in lib/rulings/discovery.ts |
+| audit-titles-RETIRED-2026-09-05.ts | retired, never run (P40, 2026-09-05; §12.125, §12.126): the staging title audit whose exclude() deleted six series; its manual exclusions in lib/rulings/title-exclusions.ts |
+| heal-parity-continues.ts | history — no rulings: the C2 parity-continue healer, superseded on 2026-09-07 by heal-coverage-continues.ts (§12.159); its rule is C2, in the ledger |
+| restore-anchors-2026-09-05.ts | history — no rulings: the 2026-09-05 incident's recovery step 5, a replay of the research tier from the verdict files with the overlays lib/rulings/applied/batch-17.ts, lib/rulings/applied/batch-20-waves-1-8.ts and lib/rulings/applied/batch-20-waves-9-16.ts record (§12.125) |
+| restore-source-map-2026-09-05.ts | history — no rulings: the 2026-09-05 incident's recovery step 1, the 31 source_map rows restored by rule (§12.125) |
