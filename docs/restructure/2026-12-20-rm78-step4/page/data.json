@@ -8,10 +8,7 @@
     "episode": 47,
     "title": "A Sword from Over 300 Years Ago",
     "type": "canon",
-    "start": 105,
-    "end": 107,
     "sentence": "105-107",
-    "tier": "afg",
     "stored_continue": {
      "value": null,
      "kind": null,
@@ -37,7 +34,6 @@
       "Continue point: Next chapter"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 105,
@@ -83,10 +79,7 @@
     "episode": 96,
     "title": "Deadlock! Sannin Showdown!",
     "type": "canon",
-    "start": 170,
-    "end": 171,
     "sentence": "170, 171",
-    "tier": "manual",
     "stored_continue": {
      "value": null,
      "kind": null,
@@ -112,7 +105,6 @@
       "Continue point: Next chapter"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 170,
@@ -141,14 +133,10 @@
     "episode": 97,
     "title": "Kidnapped! Naruto's Hot Spring Adventure!",
     "type": "filler",
-    "start": null,
-    "end": null,
     "sentence": null,
-    "tier": null,
     "stored_continue": null,
     "walk": null,
     "rec": null,
-    "rec_as_stored": null,
     "rows": [],
     "annotations": []
    },
@@ -156,10 +144,7 @@
     "episode": 98,
     "title": "Tsunade's Warning: Ninja No More!",
     "type": "mixed",
-    "start": 172,
-    "end": 174,
     "sentence": "172, 173 (its opening: Tsunade's examination of Lee and her verdict that he give up being a ninja), 174 (p.1-7: Naruto's lunch with Iruka)",
-    "tier": "manual",
     "stored_continue": {
      "value": 174,
      "kind": "open",
@@ -186,7 +171,6 @@
       "Ch 174: p.1-7"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 172,
@@ -225,14 +209,10 @@
     "episode": 99,
     "title": "The Will of Fire Still Burns!",
     "type": "mixed",
-    "start": null,
-    "end": null,
     "sentence": null,
-    "tier": null,
     "stored_continue": null,
     "walk": null,
     "rec": null,
-    "rec_as_stored": null,
     "rows": [],
     "annotations": [
      "partial {177 (175, 176, 178 skipped)}"
@@ -242,10 +222,7 @@
     "episode": 100,
     "title": "Sensei and Student: The Bond of the Shinobi",
     "type": "mixed",
-    "start": 179,
-    "end": 180,
     "sentence": "179 (its Lee scenes, folio 158 on: Lee's memories of meeting Guy, and Guy's visit), 180",
-    "tier": "manual",
     "stored_continue": {
      "value": 181,
      "kind": "walk",
@@ -271,7 +248,6 @@
       "Continue point: Next chapter"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 179,
@@ -307,10 +283,7 @@
     "episode": 25,
     "title": "Tsuguko, Kanao Tsuyuri",
     "type": "canon",
-    "start": 50,
-    "end": 51,
     "sentence": "50 (p.14-21), 51 (p.1-11), 53 (p.1-4: Shinobu's check-up, pulled forward)",
-    "tier": "manual",
     "stored_continue": {
      "value": 51,
      "kind": "open",
@@ -339,7 +312,6 @@
       "Ch 53: p.1-4"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 50,
@@ -380,10 +352,7 @@
     "episode": 26,
     "title": "New Mission",
     "type": "canon",
-    "start": 51,
-    "end": 54,
     "sentence": "51 (p.12-19), 52, 53 (the rest, p.5-21), 54 (p.1-4)",
-    "tier": "manual",
     "stored_continue": {
      "value": 54,
      "kind": "open",
@@ -412,7 +381,6 @@
       "Ch 54: p.1-4"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 51,
@@ -468,10 +436,7 @@
     "episode": 144,
     "title": "The North Star on the Brink of Death! Kaioh Reaches Out for the Celestial Emperor!!",
     "type": "canon",
-    "start": 194,
-    "end": 196,
     "sentence": "194 (the duel continues, Hyoh cuts out the struck pressure point; Kaioh unmasks before Lin and names himself Raoh's elder brother) - 195 (Kaioh calls Raoh a fool, admits HE sealed Hyoh's memory; Hyoh's scar burns and the Hokuto Soke aura rises) + ch 196's opening bedroom pages (Lin thrown onto Kaioh's bed, 'the last one alive will be evil') which ep 145 continues — A47 holds the END at 195",
-    "tier": "manual",
     "stored_continue": {
      "value": 195,
      "kind": "open",
@@ -492,18 +457,6 @@
      "value": 196,
      "kind": "Partially adapted",
      "note": "Ch 195, 196 partially adapted",
-     "backend": [
-      "START 194, END 196",
-      "Continue point: Partially adapted"
-     ]
-    },
-    "rec_as_stored": {
-     "chapters": "194-196",
-     "start": 194,
-     "end": 196,
-     "value": 196,
-     "kind": "Partially adapted",
-     "note": "Ch 196 partially adapted",
      "backend": [
       "START 194, END 196",
       "Continue point: Partially adapted"
@@ -550,10 +503,7 @@
     "episode": 145,
     "title": "Tearful Reunion of the Brothers! Kenshiro, I've Been Waiting for You!!",
     "type": "canon",
-    "start": 195,
-    "end": 196,
     "sentence": "195-196",
-    "tier": "manual",
     "stored_continue": {
      "value": null,
      "kind": null,
@@ -574,18 +524,6 @@
      "value": 197,
      "kind": "Next chapter",
      "note": "Ch 195, 196 partially adapted",
-     "backend": [
-      "START 195, END 196",
-      "Continue point: Next chapter"
-     ]
-    },
-    "rec_as_stored": {
-     "chapters": "195, 196",
-     "start": 195,
-     "end": 196,
-     "value": 197,
-     "kind": "Next chapter",
-     "note": "",
      "backend": [
       "START 195, END 196",
       "Continue point: Next chapter"
@@ -628,10 +566,7 @@
     "episode": 39,
     "title": "Speed of Light! The Fist Faster than the Speed of Sound",
     "type": "canon",
-    "start": 28,
-    "end": 28,
     "sentence": "28",
-    "tier": "manual",
     "stored_continue": {
      "value": 28,
      "kind": "open",
@@ -658,7 +593,6 @@
       "Ch 28: worked out"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 28,
@@ -677,10 +611,7 @@
     "episode": 40,
     "title": "Go! The Official Departure",
     "type": "canon",
-    "start": 28,
-    "end": 28,
     "sentence": "28",
-    "tier": "manual",
     "stored_continue": {
      "value": 28,
      "kind": "open",
@@ -707,7 +638,6 @@
       "Ch 28: worked out"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 28,
@@ -728,10 +658,7 @@
     "episode": 41,
     "title": "Great Sanctuary Battle! Athena's Greatest Crisis",
     "type": "canon",
-    "start": 28,
-    "end": 29,
     "sentence": "28, 29 (part: the arrival in Greece, Ptolemy's ambush and the arrow in Athena)",
-    "tier": "manual",
     "stored_continue": {
      "value": 29,
      "kind": "open",
@@ -759,7 +686,6 @@
       "Ch 29: worked out"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 28,
@@ -797,10 +723,7 @@
     "episode": 17,
     "title": "Pendulum Room Peril",
     "type": "mixed",
-    "start": 210,
-    "end": 210,
     "sentence": "210 (p.1-4)",
-    "tier": "manual",
     "stored_continue": {
      "value": 210,
      "kind": "open",
@@ -827,7 +750,6 @@
       "Ch 210: p.1-4"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 210,
@@ -848,10 +770,7 @@
     "episode": 18,
     "title": "The End of Snake Way",
     "type": "mixed",
-    "start": 210,
-    "end": 210,
     "sentence": "210",
-    "tier": "afg",
     "stored_continue": {
      "value": 210,
      "kind": "open",
@@ -878,7 +797,6 @@
       "Ch 210: p.5-9"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 210,
@@ -897,10 +815,7 @@
     "episode": 19,
     "title": "Defying Gravity",
     "type": "canon",
-    "start": 210,
-    "end": 211,
     "sentence": "210-211",
-    "tier": "afg",
     "stored_continue": {
      "value": 211,
      "kind": "open",
@@ -927,7 +842,6 @@
       "Ch 210: p.10 on"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 210,
@@ -963,10 +877,7 @@
     "episode": 107,
     "title": "The Battle Begins: Naruto vs. Sasuke",
     "type": "canon",
-    "start": 172,
-    "end": 175,
     "sentence": "172 (p.11-12), 173 (the rest: Team 10's lunch, Sasuke's brooding, the Sound Four sent out), 174, 175, 184 (a part: Tsunade and Lee's surgery scene)",
-    "tier": "manual",
     "stored_continue": {
      "value": null,
      "kind": null,
@@ -993,7 +904,6 @@
       "Ch 172: p.11-12"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 172,
@@ -1061,10 +971,7 @@
     "episode": 112,
     "title": "A Place to Return To",
     "type": "mixed",
-    "start": 317,
-    "end": 318,
     "sentence": "317 (Akatsuki thread only: Deidara and Tobi arrive at the lake for the Three-Tails, Tobi flees in fright and Deidara has to intervene), 318 (Akatsuki thread only: the Three-Tails knocked out with C1 and towed to the Akatsuki base on two clay birds)",
-    "tier": "manual",
     "stored_continue": {
      "value": 320,
      "kind": "walk",
@@ -1090,7 +997,6 @@
       "Continue point: Next new chapter"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 317,
@@ -1129,10 +1035,7 @@
     "episode": 31,
     "title": "Move Forward!",
     "type": "canon",
-    "start": 60,
-    "end": 61,
     "sentence": "60, 61, 62 (p.1-2)",
-    "tier": "manual",
     "stored_continue": {
      "value": null,
      "kind": null,
@@ -1159,7 +1062,6 @@
       "Ch 62: p.1-2"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 60,
@@ -1198,10 +1100,7 @@
     "episode": 32,
     "title": "Akaza",
     "type": "canon",
-    "start": 62,
-    "end": 63,
     "sentence": "62 (p.3-19), 63, 64 (p.1-2; the half-minute after the credits plays p.3's calls and the vow of a later page, which ep 33 adapts)",
-    "tier": "manual",
     "stored_continue": {
      "value": null,
      "kind": null,
@@ -1229,7 +1128,6 @@
       "Ch 64: p.1-2"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 62,
@@ -1275,10 +1173,7 @@
     "episode": 26,
     "title": "Hidden Inventory, Part 2",
     "type": "canon",
-    "start": 67,
-    "end": 69,
     "sentence": "67, 74 (one panel, p.11: Shoko's reverse cursed technique, moved here; ep 28 adapts the chapter), 68, 69",
-    "tier": "manual",
     "stored_continue": {
      "value": null,
      "kind": null,
@@ -1305,7 +1200,6 @@
       "Ch 74: p.11"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 67,
@@ -1363,10 +1257,7 @@
     "episode": 98,
     "title": "The Power of Generals",
     "type": "canon",
-    "start": 141,
-    "end": 143,
     "sentence": "141, 142, 143 (+ a 1-page glimpse of ch 144)",
-    "tier": "manual",
     "stored_continue": {
      "value": 143,
      "kind": "open",
@@ -1392,7 +1283,6 @@
       "Continue point: Next chapter"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 141,
@@ -1450,10 +1340,7 @@
     "episode": 62,
     "title": "Dragon Strike (Jaw of the Dragon King)",
     "type": "canon",
-    "start": 67,
-    "end": 69,
     "sentence": "67, 68 (glimpsed only: Misaki reaches the restrained Kouzaku), 69",
-    "tier": "manual",
     "stored_continue": {
      "value": null,
      "kind": null,
@@ -1479,7 +1366,6 @@
       "Continue point: Next chapter"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 67,
@@ -1527,10 +1413,7 @@
     "episode": 81,
     "title": "Two Battlefields",
     "type": "canon",
-    "start": 272,
-    "end": 276,
     "sentence": "272 (p.16-18), 273-275, 276 (to the tower reaching the wall)",
-    "tier": "manual",
     "stored_continue": {
      "value": 276,
      "kind": "open",
@@ -1557,7 +1440,6 @@
       "Ch 272: p.16-18"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 272,
@@ -1618,10 +1500,7 @@
     "episode": 82,
     "title": "Rise of a Young General",
     "type": "canon",
-    "start": 277,
-    "end": 280,
     "sentence": "276 (tail, re-entered), 277-280",
-    "tier": "manual",
     "stored_continue": {
      "value": null,
      "kind": null,
@@ -1647,7 +1526,6 @@
       "Continue point: Next chapter"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 276,
@@ -1715,10 +1593,7 @@
     "episode": 169,
     "title": "The Girl Who Loves Smiles",
     "type": "canon",
-    "start": 426,
-    "end": 429,
     "sentence": "425 (p.13-14), 426 (p.13-14), 427-428, 429 (p.3, 5-14)",
-    "tier": "manual",
     "stored_continue": {
      "value": 429,
      "kind": "open",
@@ -1748,7 +1623,6 @@
       "Ch 429: p.5-14"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 425,
@@ -1827,10 +1701,7 @@
     "episode": 39,
     "title": "There's No Way I Would Hate You",
     "type": "canon",
-    "start": 47,
-    "end": 53,
     "sentence": "46 (reprise), 47-49, 52, 53 — 50-51 skipped",
-    "tier": "manual",
     "stored_continue": {
      "value": null,
      "kind": null,
@@ -1856,7 +1727,6 @@
       "Continue point: Next chapter"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 46,
@@ -1935,10 +1805,7 @@
     "episode": 31,
     "title": "AGAINST THE JUDGEMENT",
     "type": "canon",
-    "start": 621,
-    "end": 624,
     "sentence": "612-614 flashback pages + 621-624",
-    "tier": "manual",
     "stored_continue": {
      "value": null,
      "kind": null,
@@ -1964,7 +1831,6 @@
       "Continue point: Next chapter"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 612,
@@ -2050,10 +1916,7 @@
     "episode": 25,
     "title": "Tsuguko, Kanao Tsuyuri",
     "type": "canon",
-    "start": 50,
-    "end": 51,
     "sentence": "50 (p.14-21), 51 (p.1-11), 53 (p.1-4: Shinobu's check-up, pulled forward)",
-    "tier": "manual",
     "stored_continue": {
      "value": 51,
      "kind": "open",
@@ -2082,7 +1945,6 @@
       "Ch 53: p.1-4"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 50,
@@ -2130,10 +1992,7 @@
     "episode": 30,
     "title": "It's Like That",
     "type": "canon",
-    "start": 79,
-    "end": 80,
     "sentence": "64, 79 (p.8-21), 80 (p.1-13)",
-    "tier": "manual",
     "stored_continue": {
      "value": 80,
      "kind": "open",
@@ -2161,7 +2020,6 @@
       "Ch 80: p.1-13"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 64,
@@ -2209,10 +2067,7 @@
     "episode": 27,
     "title": "An Old Dragon's Wrath",
     "type": "canon",
-    "start": 114,
-    "end": 114,
     "sentence": "114 (part), 125 (part), 102 (part), 103 (part), 104 (end), 106, 107 (start)",
-    "tier": "manual",
     "stored_continue": {
      "value": 114,
      "kind": "open",
@@ -2238,7 +2093,6 @@
       "Continue point: Partially adapted"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 114,
@@ -2326,10 +2180,7 @@
     "episode": 47,
     "title": "Blood In the Disco Ball",
     "type": "canon",
-    "start": 172,
-    "end": 176,
     "sentence": "181 (part), 156 (part), 172-176 (abridged)",
-    "tier": "manual",
     "stored_continue": {
      "value": 176,
      "kind": "open",
@@ -2355,7 +2206,6 @@
       "Continue point: Partially adapted"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 181,
@@ -2444,10 +2294,7 @@
     "episode": 1,
     "title": "What's that stuff have to do with us?",
     "type": "canon",
-    "start": 1,
-    "end": 1,
     "sentence": "1 (minus torture panels)",
-    "tier": "manual",
     "stored_continue": {
      "value": null,
      "kind": null,
@@ -2473,7 +2320,6 @@
       "Continue point: Next chapter"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 1,
@@ -2499,10 +2345,7 @@
     "episode": 24,
     "title": "All That Matters Is That You Two Are Happy",
     "type": "canon",
-    "start": 56,
-    "end": 60,
     "sentence": "56, 59-60",
-    "tier": "afg",
     "stored_continue": {
      "value": 61,
      "kind": "walk",
@@ -2528,7 +2371,6 @@
       "Continue point: Next chapter"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 56,
@@ -2567,10 +2409,7 @@
     "episode": 25,
     "title": "",
     "type": "canon",
-    "start": 61,
-    "end": 61,
     "sentence": "57-58, 61",
-    "tier": "afg",
     "stored_continue": {
      "value": 62,
      "kind": "walk",
@@ -2585,7 +2424,6 @@
      "cell": "57, 58, 61"
     },
     "rec": null,
-    "rec_as_stored": null,
     "rows": [],
     "annotations": []
    }
@@ -2600,10 +2438,7 @@
     "episode": 9,
     "title": "The Color of His Soul Will Be Forever…",
     "type": "canon",
-    "start": 7,
-    "end": 7,
     "sentence": "7",
-    "tier": "afg",
     "stored_continue": {
      "value": 8,
      "kind": "walk",
@@ -2629,7 +2464,6 @@
       "Continue point: Next chapter"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 7,
@@ -2655,10 +2489,7 @@
     "episode": 44,
     "title": "Brown Bear Man",
     "type": "canon",
-    "start": 217,
-    "end": 221,
     "sentence": "217 (p.4, 9-17), 218-221",
-    "tier": "manual",
     "stored_continue": {
      "value": 222,
      "kind": "walk",
@@ -2686,7 +2517,6 @@
       "Ch 217: p.9-17"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 217,
@@ -2762,10 +2592,7 @@
     "episode": 2,
     "title": "Annoying",
     "type": "canon",
-    "start": 4,
-    "end": 16,
     "sentence": "4, 6, 16",
-    "tier": "afg",
     "stored_continue": {
      "value": 17,
      "kind": "walk",
@@ -2791,7 +2618,6 @@
       "Continue point: Next chapter"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 4,
@@ -2837,10 +2663,7 @@
     "episode": 2,
     "title": "His Butler, Strongest",
     "type": "canon",
-    "start": 3,
-    "end": 4,
     "sentence": "3-4",
-    "tier": "manual",
     "stored_continue": {
      "value": 5,
      "kind": "walk",
@@ -2866,7 +2689,6 @@
       "Continue point: Next chapter"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 3,
@@ -2897,10 +2719,7 @@
     "episode": 3,
     "title": "His Butler, Omnipotent",
     "type": "mixed",
-    "start": 2,
-    "end": 2,
     "sentence": "2",
-    "tier": "manual",
     "stored_continue": {
      "value": 5,
      "kind": "walk",
@@ -2926,7 +2745,6 @@
       "Continue point: Next new chapter"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 2,
@@ -2954,10 +2772,7 @@
     "episode": 34,
     "title": "",
     "type": "canon",
-    "start": 100,
-    "end": 105,
     "sentence": "100-105",
-    "tier": "afg",
     "stored_continue": {
      "value": 105,
      "kind": "open",
@@ -2985,7 +2800,6 @@
       "Ch 105: worked out"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 100,
@@ -3054,10 +2868,7 @@
     "episode": 35,
     "title": "",
     "type": "canon",
-    "start": 105,
-    "end": 109,
     "sentence": "104-109",
-    "tier": "afg",
     "stored_continue": {
      "value": null,
      "kind": null,
@@ -3085,7 +2896,6 @@
       "Ch 105: worked out"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 104,
@@ -3154,10 +2964,7 @@
     "episode": 36,
     "title": "",
     "type": "canon",
-    "start": 110,
-    "end": 112,
     "sentence": "108, 110-112",
-    "tier": "afg",
     "stored_continue": {
      "value": 113,
      "kind": "post_series",
@@ -3184,7 +2991,6 @@
       "Ch 108: worked out"
      ]
     },
-    "rec_as_stored": null,
     "rows": [
      {
       "chapter": 108,

@@ -201,5 +201,5 @@ two pages are a glimpse and the ENDs are 61, 63 (episode 32 with them) and 101, 
   Shippuden 72 (312, 314), World Trigger 74 (124).
 - From §12.199: the 88 positions of `edge_beyond_rows`; Haikyu 27, Cardcaptor Sakura 9, The Seven Deadly Sins 37
   (a converter's guess); Fist of the North Star 144's rows.
-- Whether the manga numbers "More" (drawn new for volume 42) as chapter 431 (call 2 above rests on it).
+- Whether the manga numbers "More" (drawn new for volume 42) as chapter 431: ruled 431 on three sources and the second read (changelog §12.204); what is left for a wave is a publisher's page, which none of them is.
 - Register records owed: heroaca.com (its archived page), listfist, animestoryguide, the My Hero Academia fandom's 402.

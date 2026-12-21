@@ -1,4 +1,4 @@
-// RM78 step 4, the workshop's page (2026-12-20, round 2): a SKETCH of the recommended rules, run on the stored rows so
+// RM78 step 4, the workshop's page (2026-12-20; its rounds: ../RECORD.md): a SKETCH of the recommended rules, run on the stored rows so
 // the page's examples are real. It is not the repo's walk and nothing reads it but this page: the build (step 3) writes
 // the rules into lib/ with their cases. What it sketches, each my words of 2026-12-20 or the recommendation put to me:
 //  - the chapters list: every chapter the episode adapts, whole, shortened or in part; a scene from another chapter, a
@@ -10,7 +10,9 @@
 //  - the continue point: the episode's last chapter in order where it stops partway through it, else the next chapter
 //    not yet finished; a chapter left open earlier in the episode, a scene and a skip never move it (C1 and C2 as they
 //    stand; the "earliest chapter left open" of round 2 was reversed by me the same day);
-//  - the note: one phrase a fact, ordered by the first chapter each names, joined by " · ".
+//  - the note: one phrase a fact, ordered by the first chapter each names, joined by " · "; every part is named
+//    "partially adapted", and where it began is said only when its earlier part stands further back than the last
+//    BEGUN_WINDOW canon or mixed episodes (../RULES.md, lines 14 and 15).
 // What it does not do: a skip is taken from today's note where today's list agrees with the rows, and worked out only
 // from the rows otherwise (no rule for an episode not mapped between two rows).
 import { formatNumbers } from '../../../../scripts/ingest/lib/coverage';
