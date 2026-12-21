@@ -57,7 +57,7 @@ What the sketch gave at rounds 2 and 3, before round 4 (kept as the record of wh
 
 The recommended phrases, each written by rule from the rows: "Ch 173, 174 partially adapted" (every chapter left open); "Ch 51 begun in ep 25" (a part whose first part is in an earlier episode); "Ch 28 partially adapted, begun in ep 39" (both); "Glimpse of ch 62"; "Ch 276 re-shown from ep 81"; "Scene from ch 184"; "Ch 172-176 shortened"; "(best estimate)" after the words it qualifies; the skip and stepped-over notes as today.
 
-Resume: the build (step 3), its plan card first, then its dry run of every value and note that moves. No call is open (my yes of 2026-12-20 to every recommendation of round 6).
+Resume: the build (step 3) on my go to its plan card (the section "Step 3, the build" below, with calls 12 and 13), then its dry run of every value and note that moves. No call of the rounds is open (my yes of 2026-12-20 to every recommendation of round 6).
 
 | my call | the recommendation first, then the other choice | where it stands |
 |---|---|---|
@@ -73,3 +73,44 @@ Resume: the build (step 3), its plan card first, then its dry run of every value
 | 5. "(best estimate)" on screen | Shown in the note, as I answered on 2026-12-16. The other choice: back end only for the first pass | RULED 2026-12-20: shown in the note (my second word of round 6's message, after "not in the note" in its first half): a reader who knows better can tell us |
 | 6. Demon Slayer 32's two pages | Keep them a glimpse. The other choice: a part, END back to 64 | my yes (round 4; confirmed after the read-back) |
 
+
+## Step 3, the build: its plan card (put to me 2026-12-20, the thirteenth sitting; awaiting my go)
+
+What the code holds today, from a read-only survey of it (`build/SURVEY.md`, every claim with its file and line; one
+figure read from the database the same day: 877 continue points are `continue_source = 'manual'`, 3,143 `healer`,
+none `source`):
+
+- The walk and the note read only the hand-written sentence and the stored START and END (`lib/coverage.ts`). The
+  rows are read by gates and the census alone (`lib/episode-edges.ts`, `lib/census-checks.ts`).
+- The walk is built in four places, each with its own reads (`lib/continues.ts`, `heal-coverage-continues.ts`,
+  `audit-ui-truth.ts`, `convert-curated-continues.ts`).
+- No per-episode continue point or note reaches the app: it shows START to END and one continue point a series
+  (`src/data/catalog/supabaseSource.ts`, `assemble.ts`).
+- 725 positioned episodes have no rows.
+- A new column on `episode_chapters` re-makes both of its SQL functions (the precedent: migration `20261220100000`).
+- The page's sketch (`page/sketch.ts`, 152 lines, no tests) is a reference, not lib code; it never finishes a chapter
+  shown once as a part, where line 19 of `RULES.md` finishes it at its last part. The build follows `RULES.md`.
+- `edge-holds.ts` holds 3 entries; this record's call 11 says 5.
+
+The pieces, each a checkpoint (a row here, the state's pick-up line, committed and pushed):
+
+| # | piece | who | closes when |
+|---|---|---|---|
+| 1 | One reader for the walk's input (anchors, episodes, annotations, the series, and the rows, paged), used by the four places | a builder | the census by class reads the same before and after |
+| 2 | The column for in order or out of place: the migration, the writer, the labels, the tests | a builder, beside piece 1 | the gate; the migration applied and read back |
+| 3 | The walk reads the rows: the chapters list, where a chapter is finished, START and END, the continue point (lines 1 to 12, 19, 20, 22). An episode with no rows keeps today's reading. The page's 41 episodes with their ruled answers are its cases, written first | the session writes the cases; a builder on the session's model builds to them; a checker on another model reads the walk against `RULES.md` | every case passes; the checker's faults are cases too |
+| 4 | Every note written by rule (lines 13 to 18) | the same builder, after piece 3 | the same |
+| 5 | Each new line a ledger record with its gate and audit class (`/add-rule`): seven new records, and C2, C6, C7 amended; RM103 (f), a hold whose edge moved is listed | the session | `ledger:check`, the census classes read |
+| 6 | The dry run: every chapters list, continue point, note and edge that would move, by kind, with its count; each of the 877 hand-set points equal to the rule or different; nothing written | the session, a script | the list is in front of me |
+| 7 | On my yes: the apply, the heal, the census, the five bundles deployed, `/consolidate deep` (P21) | the session | read back |
+
+The estimate for pieces 1 to 6: about 5 hours, 25% of the session's window, 1.5M agent tokens (its basis: this
+sitting's two builders, 90k and 318k tokens for five small pieces; the walk's 267 test cases move).
+
+What would move the lineup: more than 300 of the 877 hand-set points differing from the rule adds a sampling
+checker before the list comes to me; two rules disagreeing on a case pauses the piece (`RULES.md` line 24).
+
+| my call | the recommendation first, then the other choice | where it stands |
+|---|---|---|
+| 12. The column's words. What exists: the label "Out of order", stored today only as an episode's `rearranged` annotation; my ruling's words were "in order or out of place" | One name for one idea: the column is `placement`, its values `in_order` and `out_of_order` under the label that exists, empty where no one has read it yet. The other choice: `out_of_place`, a second label beside "Out of order" | open, mine |
+| 13. The screen | The build changes the stored data and the notes; the opened row that shows an episode's chapters, continue point and note is a piece of its own after the dry run, a mock first. The other choice: the build draws them in the same piece | open, mine |
