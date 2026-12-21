@@ -10,7 +10,8 @@ const out = process.argv[2]
 if (!out) { console.error('usage: node scripts/shots.mjs <folder for the shots>'); process.exit(2) }
 const read = (n) => JSON.parse(readFileSync(join(dir, n), 'utf8'))
 const spec = read('spec.json'), before = read('before.json'), after = read('after.json'), edges = read('edges.json')
-const PUT_RIGHT_KEY = 'put_right'
+const PUT_RIGHT_KEY = 'neighbors_share_whole'
+const AGAINST_KEY = 'annotation_against_row'
 let failed = 0
 const ok = (n, c, x = '') => { if (!c) failed++; console.log(c ? 'PASS' : 'FAIL', n, x) }
 const norm = (s) => s.replace(/\s+/g, ' ').trim()
@@ -71,6 +72,11 @@ for (const k of kinds) if (touched[k]) expectSec[`note-${k}`] = touched[k]
 const appearKind = {}
 for (const k of kinds) { appearKind[k] = appear.filter((x) => byKind(x.nn).has(k)).length; if (appearKind[k]) expectSec[`appear-${k}`] = appearKind[k] }
 if (Array.isArray(after[PUT_RIGHT_KEY])) expectSec['put-right'] = after[PUT_RIGHT_KEY].length
+// the annotations against rows, split as the page splits them: at an END, and elsewhere (counted here from the file's own `where`)
+if (Array.isArray(after[AGAINST_KEY])) {
+  expectSec['against-end'] = after[AGAINST_KEY].filter((r) => /END/.test(r.where ?? '')).length
+  expectSec['against-rest'] = after[AGAINST_KEY].filter((r) => !/END/.test(r.where ?? '')).length
+}
 const computed = (plan) => {
   const L = looked(plan), wr = L.filter((x) => x.nn && x.nn !== x.sn)
   return { moves: fmt(L.filter((x) => x.was !== x.now).length), notes_appear_all: fmt(L.filter((x) => x.nn && !x.sn).length),
@@ -93,7 +99,8 @@ const words = [spec.title, spec.sub, spec.line, spec.calls_title, spec.counts_ti
   ...spec.note_kinds.filter((k) => touched[k.key] || appearKind[k.key]).map((k) => k.title),
   ...[...new Set(after.release.filter((r) => r.bucket === 'not_walked').map((r) => r.why))].map((w) => spec.why_words[w]),
   ...[...new Set(after.release.filter((r) => r.bucket === 'stands_by_ruling').map((r) => (r.curated_entry ? 'curated_entry' : r.ruling)))].map((w) => spec.ruling_words[w]),
-  ...(Array.isArray(after[PUT_RIGHT_KEY]) ? [spec.put_right_title, spec.put_right_note, ...spec.put_right_head] : [])]
+  ...(Array.isArray(after[PUT_RIGHT_KEY]) ? [spec.put_right_title, ...spec.put_right_head] : []),
+  ...(Array.isArray(after[AGAINST_KEY]) ? [spec.against_title, spec.against_end, spec.against_rest, ...spec.against_head] : [])]
 const pieces = words.flatMap((s) => s.split(/\{[a-z_]+\}/)).map(norm).filter(Boolean)
 
 const browser = await chromium.launch({ channel: 'chrome' })
