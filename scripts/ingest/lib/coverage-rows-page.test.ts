@@ -13,7 +13,8 @@ import { walkFromInput, walkKey } from './continues';
 import { formatNumbers } from './coverage';
 import { savedWalkInput, type SavedWalkInput, type WalkChapterRow } from './walk-input';
 
-type Answer = { case: string; series: string; episode: number; from: 'rec' | 'walk'; chapters: string; value: number; note: string };
+/** changed: the answer is no longer the page's own; the page's value and note are kept beside the reason */
+type Answer = { case: string; series: string; episode: number; from: 'rec' | 'walk'; chapters: string; value: number; note: string; changed?: { on: string; page: { value: number; note: string }; why: string } };
 type Assume = { series: string; episode: number; chapter: number; extent: WalkChapterRow['extent'] };
 type Answers = { about: string; assume: Assume[]; episodes: Answer[] };
 /** the file scripts/restructure/rm78-step4-page-input.ts writes */
@@ -42,6 +43,13 @@ describe('the page\'s answers (fixtures/rm78-step4-page-answers.json)', () => {
       seen.set(at(a), answer);
     }
     expect(seen.size).toBe(40);
+  });
+  it('one answer is no longer the page\'s own, and says why: d-gray-man 98, on my call 8 (the interim reading of its partial annotation)', () => {
+    const changed = answers.episodes.filter((a) => a.changed);
+    expect(changed.map(at)).toEqual(['d-gray-man#98']);
+    expect(changed[0].changed).toMatchObject({ on: '2026-12-20', page: { value: 144, note: 'Glimpse of ch 144' } });
+    expect(changed[0].changed!.why).toMatch(/call 8/);
+    expect([changed[0].value, changed[0].note]).toEqual([143, 'Ch 143 partially adapted · Glimpse of ch 144']);
   });
   it('every row the page assumed is of an episode it shows', () => {
     const shown = new Set(answers.episodes.map(at));
