@@ -1437,7 +1437,7 @@ Format (tv / ova / special / movie / recap) is orthogonal to canon standing: epi
 
 ### T24 · LN instrument ruling: volume-space for light novels
 
-Light-novel-sourced series (source_type light_novel — the 86 / Re:Zero class) get a VOLUME-space instrument — anchors, frontier and continue-from in LN volumes on the same machinery — never a fake manga position. Per-series behaviour research is logged as it lands; UI adaptation is decided in the UI pass. LANDED 2026-09-07 (batch 24 wave 1, the first novel-owner anchor set — re-zero 51-79): THE CONVENTION — end_chapter / start_chapter / volume carry the LN VOLUME number and chapters_adapted names the units inside it as 'vN ch M' (the printed table of contents; never the web-novel part numbering, never a comicalization chapter); the sliver parsers read that vocabulary (lib/sliver.ts#volumeUnit: a leading partial of the preceding volume counts unless its wording says scraps, a trailing volume segment moves the END only on scrap wording — chapters inside a volume are never pages); the space is an N35 entry whose chapters = the volume count (re-zero 45); a continue equal to the END is derived, never stored; a UI label for a volume position is the UI pass's.
+Light-novel-sourced series (source_type light_novel — the 86 / Re:Zero class) get a VOLUME-space instrument — anchors, frontier and continue-from in LN volumes on the same machinery — never a fake manga position. Per-series behaviour research is logged as it lands; UI adaptation is decided in the UI pass. LANDED 2026-09-07 (batch 24 wave 1, the first novel-owner anchor set — re-zero 51-79): THE CONVENTION — end_chapter / start_chapter / volume carry the LN VOLUME number and chapters_adapted names the units inside it as 'vN ch M' (the printed table of contents; never the web-novel part numbering, never a comicalization chapter); the sliver parsers read that vocabulary (lib/list-segments.ts#volumeUnit: a leading partial of the preceding volume counts unless its wording says scraps, a trailing volume segment moves the END only on scrap wording — chapters inside a volume are never pages); the space is an N35 entry whose chapters = the volume count (re-zero 45); a continue equal to the END is derived, never stored; a UI label for a volume position is the UI pass's.
 
 *Why:* Their adaptation edge is format NOVEL, so no manga instrument exists (34 series; §12.16 said 38). Ruled 2026-08-23, build pending; system-evolution names it the sibling of T4.0 source-first typing — 'canon TO WHAT source', with D-12's per-source instrument unit (chapter / volume / episode).
 
@@ -4113,7 +4113,7 @@ Dispatch 6 to 8 research-agents per wave, one agent per target, never more. Larg
 
 - ruled Sean 2026-08-24 (data-pipeline §12.43/§12.44; research-batch skill §3; CLAUDE.md model policy)
 - layer **process**
-- enforced: [.claude/skills/research-batch/SKILL.md#Dispatch a wave — 6 to 8 agents, no more](../.claude/skills/research-batch/SKILL.md) · [CLAUDE.md#cap](../CLAUDE.md)
+- enforced: [.claude/skills/research-batch/SKILL.md#Dispatch a wave — 6 to 8 agents, no more](../.claude/skills/research-batch/SKILL.md) · [docs/runbook.md#Cap concurrency](../docs/runbook.md)
 - **audit: none — automation backlog**
 - witnesses: detective-conan
 - aliases: wave cap, wave cap 6-8, 6–8 wave cap, two-chunk rule, a wave is the unit of loss
@@ -4394,7 +4394,7 @@ The spec-writer cannot see their own bad frame: a pass by a different model over
 
 - ruled Sean 2026-08-25 (docs/restructure-plan.md §2 principle 8)
 - layer **process**
-- enforced: [docs/restructure/restructure-plan.md#Cross-model check the frames](../docs/restructure/restructure-plan.md) · [CLAUDE.md#Model policy](../CLAUDE.md)
+- enforced: [docs/restructure/restructure-plan.md#Cross-model check the frames](../docs/restructure/restructure-plan.md) · [docs/runbook.md#Model policy](../docs/runbook.md)
 - **audit: none — automation backlog**
 - aliases: cross-model check the frames, frame check after T4.0, principle 8
 - see: R23, R24, P1
