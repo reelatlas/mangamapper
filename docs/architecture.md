@@ -118,7 +118,10 @@ see docs/rules.md.
   `deriveStart` and `deriveEnd` work out a position's START and END from its
   `episode_chapters` rows, and `reshownOverAPart` lists a row stored re-shown
   over an earlier part. The anchor writer, the row writer and the census read
-  it; an edge held by hand is an entry in `lib/rulings/edge-holds.ts`.
+  it; an edge held by hand is an entry in `lib/rulings/edge-holds.ts`. A row
+  marked `placement: out_of_order` is no row an edge rests on
+  (`isEdgeRow`, RULES.md line 23 of RM78 step 4, 2026-12-20): both readers
+  select the mark, and no stored row carries it yet.
 - **The one paged walk (`P32`, §12.201).** `lib/paged-read.ts#walkPages`: every
   paged read ends its order with the table's primary key (`TABLE_KEYS`) and
   refuses a key read twice; `lib/db.ts#selectAll` pages through it.
@@ -132,8 +135,32 @@ see docs/rules.md.
   it by `lib/continues.ts#walkFromInput` (`walkSeries`), in a scope
   (`walkedInScope`: `healer`, `audit`) with `suppressA44` (off only for the
   conversion EVENT). The plan (`readContinueRulingInput`), the coverage
-  healer, the census and `convert-curated-continues.ts` read through it. The
-  rows are carried into `walkSeries`, not read by the walk yet.
+  healer, the census and `convert-curated-continues.ts` read through it.
+- **The walk reads the rows (`C1`, `C2`, `C6`; RM78 step 4 pieces 3 and 4,
+  my rulings of 2026-12-20,
+  `docs/restructure/2026-12-20-rm78-step4/RULES.md`).**
+  `lib/coverage.ts#buildCoverage` takes a series' rows of `episode_chapters`
+  (`chapterRows`): an episode that has rows is read from them
+  (`readChapterRows`: whole, shortened, part, scene, glimpse, re-shown), one
+  that has none from its sentence, and both feed the one index. START and
+  END stay the stored ones; skips are counted over the chapters list, as
+  over a sentence's. A chapter is finished at its first
+  whole or shortened row; where no episode holds it whole, at its last part
+  when an earlier episode showed story of it; a lone part finishes nothing. `rowFacts` gives the
+  chapters list and the facts of the rows (`RowsFacts`), and `continueNote`
+  words them, one phrase a fact (`BEGUN_WINDOW` is the window of line 15).
+  An episode's `abridged` and `partial` annotations re-read its rows'
+  shares as they re-read a sentence's entries, for what is finished and for
+  the continue point (`reReadByAnnotations`, one code path; an interim
+  reading since the dry run of 2026-12-20, each disagreement listed by the
+  census class `annotation_against_row`); `graft` and `recap` are left to
+  the rows, and the chapters list and the note speak from the rows.
+  Another work's rows are left out; a position counted in volumes (`T24`)
+  reads its rows by volume. Line 12 (no hand-set point) is not applied here.
+  The cases: `lib/coverage-rows.test.ts`, by line; the page's 41 answers:
+  `lib/coverage-rows-page.test.ts`, on an input saved by
+  `scripts/restructure/rm78-step4-page-input.ts`
+  (`lib/walk-input.ts#saveWalkInput`).
 - **What would be written to a continue point (`C2`, `C7`; RM78 step 4
   piece 6, 2026-12-20).** `lib/continue-plans.ts#planHealerContinues` is the
   coverage healer's decision, row by row, over `readWalkInput`'s input and its
@@ -149,6 +176,28 @@ see docs/rules.md.
   `lib/dry-continues.ts` makes the two into one plan, sorted and hashed, and
   writes its two files' texts (`dryContinuesReport`), which the read-only
   `dry-continues.ts` writes to disk (`docs/runbook.md`).
+- **The one update of a stored continue, and the release (`C7`, `P2`; RM78
+  step 4, 2026-12-20, my yes to the dry run's call 3).**
+  `lib/continues.ts#updateContinue` is one UPDATE of `chapter_anchors` at a
+  position, held where given to every column as read (`casFilters`), its four
+  continue columns read back in the same statement; the healer's steps,
+  `applyContinueRulings` and the release write through it, and it decides
+  nothing (C7 is held by each caller's plan).
+  `lib/continue-release.ts#planHandContinueRelease` turns
+  `planContinueReleases` into the release: every `equal` row its
+  `after_release`, held to the sentence, START, END and the four continue
+  columns; every other row left with why. `applyHandContinueRelease` writes
+  it, a row changed since the read refused and reported, never overwritten
+  (`release-hand-continues.ts`, an event).
+- **The repair of the rows line 22 names (`P8`; RM78 step 4, 2026-12-20, my
+  yes to the dry run's call 6).** `lib/neighbors-share-repair.ts#
+  planNeighborShareRepairs` reads `neighborsShareWholeOf`'s rows, the stored
+  rows and sources: a `whole` row whose neighbor's row says a part becomes a
+  position's list re-sent whole (that row `partially_adapted`, `worked_out`;
+  the sources as stored) for the one row writer; the other three shapes are
+  left for research, and a list the writer's own checks, `P8` or the
+  re-shown gate would refuse is left with what it refuses
+  (`repair-neighbors-share-whole.ts`, an event).
 - **The apply flags (`P2`, `P15`; RM100 (b), RM103 (b), 2026-12-20).**
   `lib/apply-flags.ts#readApplyFlags`: `--dry-run`, or `--apply` with the
   expectations a caller names (`--expect-rows`, `--expect-lists`,

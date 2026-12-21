@@ -7,12 +7,16 @@
 
 import { isSourceClosed } from './rulings/source-kinds';
 import { repeatedSegment } from './note-text';
-import { EXTENT_TOUCH, formatNumbers, rowFacts, SAYS_WHAT_IT_ADAPTS, spanReadings, strongestTouch, walkContinue, type CoverageAnchor, type CoverageAnnotation, type CoverageIndex, type Touch } from './coverage';
-import { EPISODE_CHAPTER_SOURCE_KINDS, READ_FROM_TELLS, isEpisodeChapterExtent, isResearchWriter, type EpisodeChapterWriter } from './episode-chapters';
+import { annotationChapters, EXTENT_TOUCH, formatNumbers, readChapterRows, rowFacts, SAYS_WHAT_IT_ADAPTS, spanReadings, strongestTouch, walkContinue, type CoverageAnchor, type CoverageAnnotation, type CoverageIndex, type Touch, type WalkResult } from './coverage';
+import { EPISODE_CHAPTER_SOURCE_KINDS, READ_FROM_TELLS, isEpisodeChapterExtent, isResearchWriter, type EpisodeChapterWriter, type StoredEpisodeChapterRow } from './episode-chapters';
 import { positionKey, sourceFaultsAgainstRows } from './episode-chapters-write';
 import { SITES, kindOfLineage, siteOf } from './read-from';
 import { hostOfEntry } from './read-from/coverage';
-import { deriveEnd, deriveStart, edgeKey, type EdgeRow } from './episode-edges';
+import { deriveEnd, deriveStart, edgeKey, isStoryRow, sentenceInVolumes, type EdgeRow } from './episode-edges';
+import { NOT_WALKED_WORDS, planContinueReleases, RULING_WORDS, type ReleasePlan, type ReleaseRow } from './continue-plans';
+import { walkedInScope, walkKey } from './continues';
+import { ruledContinue, type CuratedContinueRuling } from './rulings/curated-continues';
+import type { WalkInput } from './walk-input';
 
 export type BoundaryRow = { manga_anilist_id: number; volume: number; chapter_start: number; chapter_end: number | null; source: string; source_page: string | null };
 export type MangaSeries = { id: string; total_chapters: number | null; manga_status: string | null };
@@ -106,14 +110,17 @@ export function positionlessUnexplained(seriesId: string, suppressed: readonly n
 }
 
 /** the stretches episodes not mapped may hold: between the last mapped row before a run of them and the first after it,
- * above the one's END and below the other's START (its first chapter where no START is stored) */
+ * above the one's END and below the other's START (its first chapter where no START is stored). Where the row after
+ * stores no START and its chapters list is EMPTY (on the rows a list can be: every row a scene, a glimpse or re-shown;
+ * RM78 step 4, the blind check of 2026-12-20), its stored END is the bound: the honest stand-in for a position that
+ * names nothing lower, so the stretch is counted and never dropped by a comparison with nothing (P5) */
 export function unmappedStretches(index: CoverageIndex): { from: number; to: number; episodes: number[]; lo: number; hi: number }[] {
   const out: { from: number; to: number; episodes: number[]; lo: number; hi: number }[] = [];
   for (let k = 1; k < index.rows.length; k++) {
     const a = index.rows[k - 1], b = index.rows[k];
     const episodes = index.unmappedBetween(a.episode, b.episode);
     if (!episodes.length) continue;
-    out.push({ from: a.episode, to: b.episode, episodes, lo: Number(a.chapter), hi: index.startOf(b) ?? rowFacts(b, index).cell[0] });
+    out.push({ from: a.episode, to: b.episode, episodes, lo: Number(a.chapter), hi: index.startOf(b) ?? rowFacts(b, index).cell[0] ?? Number(b.chapter) });
   }
   return out;
 }
@@ -181,7 +188,12 @@ export type ReadingRow = { episode: number | null; chapter: number | null; volum
  * and are left out, as the walk leaves them; a fractional chapter is read at its whole number, as the walk reads it;
  * a row counted in volumes (no chapter) is read at its volume. A film's rows (watch_position) have no sentence here.
  * One line a disagreement, the words the walk read quoted: what is left is the size of RM78 step 4 (the walk reading
- * the rows), never a reason to widen the walk's words past the wording rules. */
+ * the rows), never a reason to widen the walk's words past the wording rules.
+ * SINCE RM78 step 4 piece 3 (2026-12-20) the walk reads the rows on exactly these episodes, so the left side is no
+ * longer the walk's reading: the class lists where an episode's SENTENCE, read by the wording rules, says another
+ * share of a chapter than its rows do (the rows by their extent alone: a re-shown row or a glimpse still reads as its
+ * extent here). Its standing (kept as the measure of the sentence against the rows, renamed, or retired when the
+ * sentence is written from the rows) is the session's to rule with the ledger piece. */
 export function walkTouchOffRows(seriesId: string, sentences: { episode: number; chapters_adapted: string | null }[], rows: ReadingRow[]): string[] {
   const byEp = new Map<number, ReadingRow[]>();
   for (const r of rows) if (r.episode != null && r.work == null) byEp.set(Number(r.episode), [...(byEp.get(Number(r.episode)) ?? []), r]);
@@ -365,3 +377,318 @@ export function edgesOffRows(
   }
   return out;
 }
+
+// RM78 step 4 piece 5 (the rules I ruled on 2026-12-20, docs/restructure/2026-12-20-rm78-step4/RULES.md): audits of
+// what already stands. Each lists stored rows a rule of that day forbids or leaves unanswered, over the rows the walk's
+// one reader read (lib/walk-input.ts#readWalkInput: every stored column, an episode's rows in their list's order) and
+// the positions beside them; none writes anything, and a census or a dry run reads the same function (P2). A row is
+// read in its position's unit as the edges read it (lib/episode-edges.ts#edgeRowsOf: a position whose sentence names a
+// volume first is counted in volumes, T24); a row of another work names no chapter of the series and is never read as
+// one. Numbers are read as numbers, and a value that is no number is no value (P6: never NaN).
+
+/** a stored row of episode_chapters as these classes read it */
+export type RuleRow = Pick<StoredEpisodeChapterRow, 'series_id' | 'episode' | 'work' | 'volume' | 'chapter' | 'extent' | 'reshown' | 'story_weight' | 'placement' | 'pages_from' | 'pages_to' | 'note'> & Partial<Pick<StoredEpisodeChapterRow, 'certainty' | 'first_episode'>>;
+/** the rows by series, then episode, in their list's order (lib/walk-input.ts#WalkChapterRows is one) */
+export type RuleRowsBySeries = ReadonlyMap<string, ReadonlyMap<number, readonly RuleRow[]>>;
+/** a stored position as these classes read it: its END (`chapter`), its START and its sentence */
+export type RulePosition = { series_id: string; episode: number; chapter: number | null; start_chapter: number | null; chapters_adapted: string | null };
+
+const finite = (v: unknown): number | null => (v === null || v === undefined || v === '' || !Number.isFinite(Number(v)) ? null : Number(v));
+/** a difference of two stored numbers, a fractional chapter's float error rounded away (10.1 - 10 is 0.1) */
+const apart = (a: number, b: number): number => Math.round((a - b) * 1000) / 1000;
+/** a row as an edge row in its position's unit; another work's row names no unit of the series */
+const ruleEdgeRow = (r: RuleRow, inVolumes: boolean): EdgeRow => ({
+  unit: r.work != null && String(r.work).trim() !== '' ? null : finite(inVolumes ? r.volume : r.chapter),
+  extent: r.extent, reshown: !!r.reshown, story_weight: r.story_weight ?? null, ...(r.placement ? { placement: r.placement } : {}),
+});
+const unitWord = (inVolumes: boolean): 'ch' | 'vol' => (inVolumes ? 'vol' : 'ch');
+const byCodePoint = (a: string, b: string): number => (a < b ? -1 : a > b ? 1 : 0);
+
+export type NeighborSays = 'part' | 'whole' | 'no row';
+/** neighbors_share_whole (RULES.md line 22, ruled 2026-12-20): one row a rule would put right */
+export type NeighborShareWhole = {
+  series_id: string; episode: number;
+  /** the shared chapter (or volume, T24): the earlier position's END and the later one's START */
+  chapter: number; unit: 'ch' | 'vol';
+  /** the extent stored on the row */
+  extent: 'whole' | 'shortened';
+  /** the row's episode ends on the chapter (the earlier) or starts on it (the later) */
+  side: 'ends_on_it' | 'starts_on_it';
+  other_episode: number;
+  /** what the other episode's story rows of the chapter say: a part, whole (whole or shortened), or no story row */
+  other_says: NeighborSays;
+};
+
+/** what an episode's story rows of one unit say: whole wins over a part, as the walk keeps the stronger touch */
+const saysOf = (rows: readonly EdgeRow[]): NeighborSays =>
+  rows.some((r) => r.extent === 'whole' || r.extent === 'shortened') ? 'whole' : rows.some((r) => r.extent === 'partially_adapted') ? 'part' : 'no row';
+
+/** neighbors_share_whole (RULES.md line 22: "Two neighboring episodes that share a chapter each hold a part of it; a
+ * row that says whole there is put right"; a queue, a repair by rule that waits for my yes). Over one series' walk
+ * index: each position with an END and the next one (index.nextRow: the next anchored canon or mixed row), where the
+ * earlier one's stored END is the later one's stored START, numbers as numbers. Every STORY row of either episode for
+ * that chapter (lib/episode-edges.ts#isStoryRow: not re-shown, not a glimpse, not a moved scene) whose extent is
+ * whole or shortened is listed, with its side and what the other side's story rows say. Not listed: a pair whose
+ * positions are counted in different units (one in volumes, T24, the other in chapters), and another work's rows (they
+ * name no chapter of the series). An episode with no rows lists nothing of its own; the other side reads `no row` */
+export function neighborsShareWhole(seriesId: string, index: Pick<CoverageIndex, 'rows' | 'nextRow'>, rows: ReadonlyMap<number, readonly RuleRow[]> | undefined): NeighborShareWhole[] {
+  const out: NeighborShareWhole[] = [];
+  for (const a of index.rows) {
+    const b = index.nextRow(a.episode);
+    if (!b) continue;
+    const end = finite(a.chapter), start = finite(b.start_chapter);
+    if (end == null || start == null || end !== start) continue;
+    const inVolumes = sentenceInVolumes(a.chapters_adapted);
+    if (inVolumes !== sentenceInVolumes(b.chapters_adapted)) continue; // two units: no chapter is shared
+    const storyAt = (episode: number) => (rows?.get(Number(episode)) ?? []).map((r) => ruleEdgeRow(r, inVolumes)).filter((r) => isStoryRow(r) && r.unit === end);
+    const sides = [{ at: a, other: b, side: 'ends_on_it' as const }, { at: b, other: a, side: 'starts_on_it' as const }];
+    for (const s of sides) {
+      const otherSays = saysOf(storyAt(s.other.episode));
+      for (const r of storyAt(s.at.episode)) {
+        if (r.extent !== 'whole' && r.extent !== 'shortened') continue;
+        out.push({ series_id: seriesId, episode: Number(s.at.episode), chapter: end, unit: unitWord(inVolumes), extent: r.extent, side: s.side, other_episode: Number(s.other.episode), other_says: otherSays });
+      }
+    }
+  }
+  return out;
+}
+
+/** the rows a rule would put right by line 22, over every walked series: by series id (code point), then episode, then
+ * chapter, the earlier side first */
+export function neighborsShareWholeOf(indexes: ReadonlyMap<string, Pick<CoverageIndex, 'rows' | 'nextRow'>>, rows: RuleRowsBySeries): NeighborShareWhole[] {
+  const out: NeighborShareWhole[] = [];
+  for (const [sid, index] of indexes) out.push(...neighborsShareWhole(sid, index, rows.get(sid)));
+  return out.sort(neighborShareWholeOrder);
+}
+/** the one order the rows of line 22 are in, in the census and the dry run: series id (code point), episode, chapter,
+ * the earlier side first */
+export const neighborShareWholeOrder = (x: NeighborShareWhole, y: NeighborShareWhole): number =>
+  byCodePoint(x.series_id, y.series_id) || x.episode - y.episode || x.chapter - y.chapter || (x.side === y.side ? 0 : x.side === 'ends_on_it' ? -1 : 1);
+
+const NEIGHBOR_SAYS_WORDS: Record<NeighborSays, string> = { part: 'holds a part of it', whole: 'holds it whole too', 'no row': 'has no row of it' };
+export const neighborShareWholeLine = (f: NeighborShareWhole): string =>
+  `${f.series_id}: ep ${f.episode} ${f.unit} ${f.chapter} stored ${f.extent}, and the episode ${f.side === 'ends_on_it' ? `ends on it; ep ${f.other_episode} starts on it` : `starts on it; ep ${f.other_episode} ends on it`} and ${NEIGHBOR_SAYS_WORDS[f.other_says]} — two neighbors that share a chapter each hold a part of it (RULES.md line 22)`;
+
+/** where a row's chapter stands in its position: its stored START, its END (both, on a one-chapter position), between
+ * them, outside them; or what keeps it from standing anywhere (another work's chapter, no position with an END, a row
+ * that names no unit of the position's) */
+export type RowWhere = 'at START' | 'at END' | 'at START and END' | 'inside' | 'outside' | 'another work' | 'no position' | 'no unit';
+const positionKeyOf = (seriesId: string, episode: number): string => `${seriesId}#${Number(episode)}`;
+const whereOf = (r: RuleRow, p: RulePosition | undefined): RowWhere => {
+  if (r.work != null && String(r.work).trim() !== '') return 'another work';
+  const end = finite(p?.chapter);
+  if (!p || end == null) return 'no position';
+  const u = ruleEdgeRow(r, sentenceInVolumes(p.chapters_adapted)).unit, start = finite(p.start_chapter);
+  if (u == null) return 'no unit';
+  if (u === start && u === end) return 'at START and END';
+  if (u === start) return 'at START';
+  if (u === end) return 'at END';
+  return u < end && (start == null || u > start) ? 'inside' : 'outside';
+};
+const pagesText = (from: number, to: number): string => (from === to ? `p.${from}` : `p.${from}-${to}`);
+const blank = (v: unknown): boolean => v == null || String(v).trim() === '';
+
+/** short_showing_unweighted (RULES.md line 21, ruled 2026-12-20): one row, and which of the two reasons */
+export type ShortShowingUnweighted = {
+  series_id: string; episode: number; chapter: number | null; volume: number | null; work: string | null;
+  extent: string; pages: string | null; story_weight: string | null;
+  /** no_weight: a short first showing with no weight; weight_without_reason: a weight with no reason in words (no note) */
+  reason: 'no_weight' | 'weight_without_reason';
+  where: RowWhere;
+};
+
+/** short_showing_unweighted (RULES.md line 21: "Every short first showing carries its weight (turning point, carries
+ * the story, glimpse) with the reason in words"; a queue, research fills it). Two reasons on one class:
+ * (1) no_weight: a first showing (not re-shown), partially_adapted or moved_scene, whose pages are stored and span one
+ *     or two (pages_to - pages_from + 1 <= 2; a row with pages_from and no pages_to, or with no pages, is not short by
+ *     this test, nor one whose span runs backward), and whose story_weight is empty;
+ * (2) weight_without_reason: any row whose story_weight is set and whose note is empty.
+ * Each with where its chapter stands in its position (`at START`, `at END`, `inside`, and the words for the rest:
+ * RowWhere). By series id (code point), then episode, then the row's list order */
+export function shortShowingsUnweighted(positions: readonly RulePosition[], rows: RuleRowsBySeries): ShortShowingUnweighted[] {
+  const at = new Map(positions.map((p) => [positionKeyOf(p.series_id, p.episode), p]));
+  const out: ShortShowingUnweighted[] = [];
+  for (const sid of [...rows.keys()].sort(byCodePoint)) {
+    const bySeries = rows.get(sid)!;
+    for (const ep of [...bySeries.keys()].sort((x, y) => x - y)) {
+      for (const r of bySeries.get(ep)!) {
+        const from = finite(r.pages_from), to = finite(r.pages_to);
+        const short = !r.reshown && (r.extent === 'partially_adapted' || r.extent === 'moved_scene') && from != null && to != null && to >= from && to - from + 1 <= 2;
+        const reason = short && blank(r.story_weight) ? 'no_weight' : !blank(r.story_weight) && blank(r.note) ? 'weight_without_reason' : null;
+        if (!reason) continue;
+        out.push({
+          series_id: sid, episode: Number(ep), chapter: finite(r.chapter), volume: finite(r.volume), work: blank(r.work) ? null : r.work,
+          extent: r.extent, pages: from != null && to != null && to >= from ? pagesText(from, to) : from != null ? `p.${from}-` : null,
+          story_weight: blank(r.story_weight) ? null : r.story_weight, reason, where: whereOf(r, at.get(positionKeyOf(sid, ep))),
+        });
+      }
+    }
+  }
+  return out;
+}
+
+const rowUnitText = (f: { work: string | null; chapter: number | null; volume: number | null }): string =>
+  `${f.work ? `${f.work} ` : ''}${f.chapter != null ? `ch ${f.chapter}` : f.volume != null ? `vol ${f.volume}` : 'no chapter'}`;
+export const shortShowingUnweightedLine = (f: ShortShowingUnweighted): string =>
+  f.reason === 'no_weight'
+    ? `${f.series_id}: ep ${f.episode} ${rowUnitText(f)} ${f.extent} ${f.pages} (${f.where}): a short first showing with no weight (turning point, carries the story, glimpse) — RULES.md line 21; research fills it`
+    : `${f.series_id}: ep ${f.episode} ${rowUnitText(f)} ${f.extent}${f.pages ? ` ${f.pages}` : ''} (${f.where}): weight ${f.story_weight} and no reason in words (the note is empty) — RULES.md line 21`;
+
+/** row_outside_run_unplaced (RULES.md line 23, ruled 2026-12-20): one row, and how far outside its position it stands */
+export type RowOutsideRun = {
+  series_id: string; episode: number;
+  /** the row's chapter (or volume, T24) */
+  chapter: number; unit: 'ch' | 'vol';
+  extent: 'whole' | 'shortened' | 'partially_adapted';
+  side: 'below START' | 'above END';
+  /** how far outside: START minus the chapter, or the chapter minus END */
+  by: number;
+  start: number | null; end: number;
+};
+
+/** row_outside_run_unplaced (RULES.md line 23: whether a piece is in order or out of place is stored apart from how
+ * much of its chapter it is; a queue). A story row (lib/episode-edges.ts#isStoryRow: not re-shown, not a glimpse) whose
+ * extent is whole, shortened or partially_adapted (a moved scene says its place in its extent), whose chapter lies
+ * below its position's stored START or above its stored END, and whose `placement` is empty: listed with how far
+ * outside it stands. A position with no START is judged by its END alone; one with no END, and one with no rows, lists
+ * nothing; another work's rows name no chapter of the series. Wider than edge_beyond_rows (two or more beyond an edge,
+ * lib/census-checks.ts#edgesOffRows), which stays as it is: a row one chapter outside is listed here. By series id
+ * (code point), then episode, then the row's list order */
+export function rowsOutsideRunUnplaced(positions: readonly RulePosition[], rows: RuleRowsBySeries): RowOutsideRun[] {
+  const out: RowOutsideRun[] = [];
+  const sorted = [...positions].sort((a, b) => byCodePoint(a.series_id, b.series_id) || Number(a.episode) - Number(b.episode));
+  for (const p of sorted) {
+    const end = finite(p.chapter), start = finite(p.start_chapter);
+    const own = rows.get(p.series_id)?.get(Number(p.episode));
+    if (end == null || !own?.length) continue;
+    const inVolumes = sentenceInVolumes(p.chapters_adapted);
+    for (const r of own) {
+      const e = ruleEdgeRow(r, inVolumes);
+      if (!isStoryRow(e) || !blank(r.placement)) continue;
+      if (r.extent !== 'whole' && r.extent !== 'shortened' && r.extent !== 'partially_adapted') continue;
+      const u = e.unit!;
+      const side = start != null && u < start ? 'below START' : u > end ? 'above END' : null;
+      if (!side) continue;
+      out.push({ series_id: p.series_id, episode: Number(p.episode), chapter: u, unit: unitWord(inVolumes), extent: r.extent, side, by: side === 'below START' ? apart(start!, u) : apart(u, end), start, end });
+    }
+  }
+  return out;
+}
+export const rowOutsideRunLine = (f: RowOutsideRun): string =>
+  `${f.series_id}: ep ${f.episode} ${f.unit} ${f.chapter} ${f.extent}, ${f.by} ${f.side} ${f.unit} ${f.side === 'below START' ? f.start : f.end}, and no placement stored — in order or out of place is stored apart from its extent (RULES.md line 23)`;
+
+/** continue_hand_set (RULES.md line 12, ruled 2026-12-20): the count, its buckets, and the lines the census prints */
+export type HandSetCensus = {
+  counts: ReleasePlan['counts'];
+  /** the lines printed above the rows: the count and its breakdown */
+  head: string[];
+  /** one line every hand-set row: the rows not equal first (differs, stands_by_ruling, not_walked, each by position),
+   * then the equal ones, so the class counts every hand-set row and its printed lines name only those not equal */
+  lines: string[];
+  /** how many lines name a row that is not equal: the lines the census prints by default */
+  named: number;
+};
+const handPoint = (r: ReleaseRow): string => (r.stored.continue_chapter == null ? 'no value' : `${r.unit === 'vol' ? 'vol ' : ''}${r.stored.continue_chapter} [${r.stored.continue_kind ?? 'no kind'}]`);
+const handWalk = (r: ReleaseRow): string => `${r.unit === 'vol' ? 'vol ' : ''}${r.walk!.value} [${r.walk!.kind}]${r.walk!.stored ? '' : ' (END + 1, not stored)'}`;
+export const handSetLine = (r: ReleaseRow): string => {
+  const at = `${r.series_id}: ep ${r.episode} hand-set ${handPoint(r)}`;
+  if (r.bucket === 'differs') return `${at} differs: the walk says ${handWalk(r)} — the rows or the rule are put right (RULES.md line 12)`;
+  if (r.bucket === 'stands_by_ruling') return `${at} stands by ${RULING_WORDS[r.ruling!]}: the walk says ${handWalk(r)} — a named question once the equal ones are released (RULES.md line 12)`;
+  if (r.bucket === 'not_walked') return `${at} not walked: ${NOT_WALKED_WORDS[r.why!]} (RULES.md line 12)`;
+  return `${at} equal to the walk: released, the healer owns it (RULES.md line 12)`;
+};
+
+/** continue_hand_set (RULES.md line 12: no continue point is set by hand; a listing while the release has not run).
+ * Every chapter_anchors row whose continue_source is `manual`, sorted by the release plan
+ * (lib/continue-plans.ts#planContinueReleases) into its buckets, equal, differs, stands_by_ruling and not_walked,
+ * over the audit's OWN walk: `audited` is walkFromInput(input, 'audit'), narrowed here to the series the healer walks
+ * (lib/continues.ts#walkedInScope 'healer'), since a series' walk is the same in either scope and the release plan is
+ * the healer's. No second walk, no second derivation: the buckets are the dry run's for the same input */
+export function continueHandSet(
+  input: Pick<WalkInput, 'series' | 'anchors' | 'types'>,
+  audited: { walks: ReadonlyMap<string, WalkResult>; indexes: ReadonlyMap<string, CoverageIndex> },
+  ruled: (seriesId: string, episode: number) => CuratedContinueRuling | undefined = ruledContinue,
+): HandSetCensus {
+  const inScope = new Set(input.series.filter((s) => walkedInScope(s, 'healer')).map((s) => s.id));
+  const walks = new Map<string, WalkResult>();
+  for (const a of input.anchors) {
+    if (!inScope.has(a.series_id)) continue;
+    const w = audited.walks.get(walkKey(a.series_id, a.episode));
+    if (w) walks.set(walkKey(a.series_id, a.episode), w);
+  }
+  const indexes = new Map([...audited.indexes].filter(([sid]) => inScope.has(sid)));
+  const plan = planContinueReleases(input, { walks, indexes }, ruled);
+  const notEqual = (['differs', 'stands_by_ruling', 'not_walked'] as const).flatMap((b) => plan.rows.filter((r) => r.bucket === b));
+  const equal = plan.rows.filter((r) => r.bucket === 'equal');
+  const c = plan.counts;
+  return {
+    counts: c,
+    head: [
+      `hand-set ${c.manual}: equal ${c.equal}, differs ${c.differs}, stands by a ruling ${c.stands_by_ruling}, not walked ${c.not_walked} (the release plan, lib/continue-plans.ts#planContinueReleases)`,
+      `the ${notEqual.length} not equal are named; the ${equal.length} equal follow them (--full=continue_hand_set)`,
+    ],
+    lines: [...notEqual, ...equal].map(handSetLine),
+    named: notEqual.length,
+  };
+}
+
+/** the annotation kinds that say an episode holds a PART of the chapters they name (the walk reads them so,
+ * lib/coverage.ts#buildCoverage), and the one that says it holds them whole, cut (abridged) */
+export const ANNOTATION_SAYS_PART: ReadonlySet<string> = new Set(['partial', 'graft', 'recap']);
+export const ANNOTATION_SAYS_ABRIDGED = 'abridged';
+
+/** annotation_against_row (T28; RM78 step 4 piece 5, 2026-12-20): one chapter an annotation and its row disagree on */
+export type AnnotationAgainstRow = {
+  series_id: string; episode: number; chapter: number; unit: 'ch' | 'vol';
+  /** the annotation's kind: partial, graft or recap (says a part), or abridged (says whole, cut) */
+  annotation: string;
+  /** the row's stored extent, and what it says as the walk reads it (a row inside a volume, T24, is a part of it) */
+  extent: string;
+  says: 'whole' | 'shortened' | 'a part';
+  certainty: string | null;
+  where: RowWhere;
+};
+
+/** annotation_against_row (T28; a queue: research settles each row, the count is the size of that work). For every
+ * episode that has rows and every annotation on it of kind partial, graft or recap: each chapter it names (read by the
+ * walk's own reader, lib/coverage.ts#annotationChapters; each row read by the walk's own, readChapterRows: a fractional
+ * row is its own unit, as the walk reads it, and on a position in volumes a row naming a chapter is a part of its volume)
+ * whose story row in that episode says whole or shortened (`says
+ * partial, row says whole`); and for every abridged annotation, each chapter it names whose story row says
+ * partially_adapted (`says abridged, row says a part`). With the row's certainty and where the chapter stands
+ * (RowWhere: at END, at START, inside, ...). Not listed: a chapter the episode has no row for; a re-shown, glimpse or
+ * moved-scene row (lib/episode-edges.ts#isStoryRow); another work's rows; an annotation of another kind. One entry a
+ * conflict, by series id (code point), episode, chapter, then the annotation's kind */
+export function annotationsAgainstRows(
+  positions: readonly RulePosition[],
+  annotations: readonly (CoverageAnnotation & { series_id: string })[],
+  rows: RuleRowsBySeries,
+): AnnotationAgainstRow[] {
+  const at = new Map(positions.map((p) => [positionKeyOf(p.series_id, p.episode), p]));
+  const seen = new Set<string>();
+  const out: AnnotationAgainstRow[] = [];
+  for (const a of annotations) {
+    const part = ANNOTATION_SAYS_PART.has(a.kind), abridged = a.kind === ANNOTATION_SAYS_ABRIDGED;
+    if (!part && !abridged) continue;
+    const own = rows.get(a.series_id)?.get(Number(a.episode));
+    if (!own?.length) continue;
+    const p = at.get(positionKeyOf(a.series_id, a.episode));
+    const inVolumes = sentenceInVolumes(p?.chapters_adapted);
+    const named = new Set(annotationChapters(a.chapters));
+    own.forEach((r, i) => {
+      // the row as the walk reads it (lib/coverage.ts#readChapterRows): its unit, and whole, shortened or a part
+      const e = readChapterRows([{ ...r, first_episode: r.first_episode ?? null }], inVolumes)[0];
+      if (!e || !named.has(e.unit)) return;
+      const conflict = part ? e.kind === 'whole' || e.kind === 'shortened' : e.kind === 'part';
+      const key = `${a.series_id}#${a.episode}#${i}#${a.kind}`;
+      if (!conflict || seen.has(key)) return;
+      seen.add(key);
+      out.push({ series_id: a.series_id, episode: Number(a.episode), chapter: e.unit, unit: unitWord(inVolumes), annotation: a.kind, extent: r.extent, says: e.kind === 'part' ? 'a part' : e.kind as 'whole' | 'shortened', certainty: r.certainty ?? null, where: whereOf(r, p) });
+    });
+  }
+  return out.sort(annotationAgainstRowOrder);
+}
+export const annotationAgainstRowOrder = (x: AnnotationAgainstRow, y: AnnotationAgainstRow): number =>
+  byCodePoint(x.series_id, y.series_id) || x.episode - y.episode || x.chapter - y.chapter || byCodePoint(x.annotation, y.annotation) || byCodePoint(x.extent, y.extent);
+export const annotationAgainstRowLine = (f: AnnotationAgainstRow): string =>
+  `${f.series_id}: ep ${f.episode} ${f.unit} ${f.chapter} (${f.where}) says ${f.annotation}, row says ${f.says} (${f.extent}, ${f.certainty ?? 'no certainty'}) — research settles the row (T28)`;

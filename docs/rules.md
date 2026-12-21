@@ -16,7 +16,7 @@
 
 ## Family strip — one line per rule
 
-**A — Anchors & position** (46)
+**A — Anchors & position** (47)
 - `A1` Filler / anime-only rows never carry anchors — aka `invariant 6`, `hard invariant 6`, `A1 rule`, `filler rows never carry anchors`
 - `A2` Cameo / sliver borrowings are never anchors — aka `A2/A3`, `cameo rule`, `cameo/sliver borrowings`, `A2/A3 rejected-as-anchors`
 - `A3` Exact per-episode adaptation always becomes an anchor — aka `GTO lesson`, `GTO 20/21 lesson`, `rearranged-zone rule`, `rearranged zones`
@@ -63,8 +63,9 @@
 - `A46` Positions on a parallel series are correspondence — aka `correspondence`, `correspondence not adaptation`, `series_arcs`, `episode_correspondence`, `RULED_ARCS`, `RULED_CORRESPONDENCE`, `arcs partition`, `aligned divergent anime_only manga_only`, `no anchors on a parallel series`, `parallel_has_anchor`, `arcs_not_partition`, `correspondence_incomplete`, `correspondence_invalid`, `the L-P queue`, `two views one table`, `honest dash on a parallel series`
 - `A47` END: where the storyline leaves off, at any size — aka `END-side sliver`, `end sliver`, `owned tail`, `tail sliver`, `the A10 twin`, `sliverEnd`, `end_sliver_mismatch`, `END does not advance on a tail`, `trailing scrap`, `end_off_rows`, `deriveEnd`, `first showing END`, `existence clause`
 - `A48` A re-derive never removes a stored anchor without a flag — aka `no silent anchor removal`, `stop and list`, `held anchors`, `anchors_held`, `anchors_removed`, `RM58 call 5a`, `RM58 call 5b`, `the Shippuden 1-31 loss`, `RM68`
+- `A49` In order or out of order is stored apart from how much — aka `placement`, `in order or out of order`, `in_order`, `out_of_order`, `in order or out of place`, `row_outside_run_unplaced`, `RULES line 23`
 
-**C — Continue-read regimes** (9)
+**C — Continue-read regimes** (13)
 - `C1` C1: a mid-chapter ending continues in the straddled chapter — aka `C1 rule`, `mid-chapter straddle`, `mid-chapter END`, `straddled chapter`
 - `C2` C2: continue-read flows forward (the coverage walk) — aka `C2 rule`, `anime parity`, `parity continue`, `C2 ANIME-PARITY continue rule`, `open the book here`, `the coverage walk`, `coverage walk`, `continue walk`, `walkContinue`, `first unfinished chapter`, `covered means finished`, `the point flows forward`, `forward rule`, `a skip is a fact on the row`, `rowFacts`, `skip outcomes`, `previously adapted`
 - `C3` C3: a continue below covered chapters noted the skip *(superseded)* — aka `C3 rule`, `skip notes`, `skip-on-arrival note`, `C3 skip-note predicate`, `C3 clarification`
@@ -74,8 +75,12 @@
 - `C7` Curated continue metadata survives writers and healers — aka `parity-continue preservation`, `continue fields survive re-derive`, `curated continues`, `CURATED_CONTINUES`, `continue_source`, `continue provenance`, `continue_provenance_missing`, `curated continue overwritten`, `writeCuratedContinue`
 - `C8` AFG continue-from is reading guidance, not the frontier — aka `continue-from is guidance`, `continue-from-is-guidance`, `sanity band`, `40-chapter band`, `three-numbers model`
 - `C9` Default continue = anchor end + 1 (superseded by C2) *(superseded)* — aka `continue-reading points`, `end+1 default`, `default continue = end + 1`, `apply-continue-points`
+- `C10` The chapters list holds every chapter the episode adapts — aka `the chapters list`, `chapters list from the rows`, `a part is in the list`, `a bigger piece from elsewhere is a part`, `RULES line 1`, `RULES line 2`, `RULES line 3`
+- `C11` The rest of a chapter after a glimpse is the whole chapter — aka `the rest after a glimpse`, `rest of a chapter after a glimpse`, `afterGlimpse`, `RULES line 5`
+- `C12` A fact worked out with no page read says so — aka `best estimate`, `(best estimate)`, `a worked-out fact says so`, `RULES line 17`
+- `C13` Two neighbors that share a chapter each hold a part — aka `neighbors share a chapter`, `each neighbor holds a part`, `neighbors_share_whole`, `RULES line 22`, `a row that says whole there is put right`
 
-**T — Typing & taxonomy** (32)
+**T — Typing & taxonomy** (33)
 - `T1` Episode-type vocabulary: four stored tokens — aka `four tokens`, `AFL class map`, `CLASS_TO_TYPE`, `episodes.type vocabulary`, `type_corrections allowed types`
 - `T2` Episode-type semantics (Sean 2026-08-25) — aka `episode-type semantics`, `Sean's vocabulary`, `typing vocabulary`, `filler = zero canon`, `consensus-canon`, `mixed = canon AND non-canon`
 - `T3` Filler = outside both canons (b17 D3 form) *(superseded)* — aka `b17 D3`, `outside both canons`, `b17 D3 form`
@@ -108,6 +113,7 @@
 - `T30` Standing on a parallel series: from the outline or not — aka `parallel standing`, `from the outline or not`, `the timelines model`, `timeline D`, `studio padding`, `the story test`, `load-bearing test`, `B vs D proxy`, `anime-only telling`, `arc_row_conflict`, `DBS standing`
 - `T31` No-instrument shape: originals enter, publish by ruling — aka `no-instrument shape`, `the no-instrument shape`, `the no-instrument family`, `originals`, `no instrument`, `newIp`, `new IP`, `the partition`, `source families`, `OTHER_SOURCES`, `other family`, `airing-other`, `popular-other`, `upcoming-other`, `isNoInstrumentSource`, `seedRelationHold`
 - `T32` Discontinued: a source that stopped without an ending — aka `Discontinued`, `discontinued`, `source status Discontinued`, `stopped without an ending`, `SOURCE_STATUS_OVERRIDES`, `ruled source status`, `mangaStatusFor`, `heal-source-status`, `the ten-year line`
+- `T33` Every short first showing carries its weight and its reason — aka `a short showing carries its weight`, `short_showing_unweighted`, `weight with the reason in words`, `RULES line 21`
 
 **N — Numbering, counts & chapter spaces** (33)
 - `N1` Episode-floor invariant — aka `episode-floor invariant`, `episode floor`, `floor rule`, `EXTRAS_ADOPTED`
@@ -294,7 +300,7 @@
 - `R32` A researched list names what it was read from — aka `a researched list names what it was read from`, `read-from rows`, `researched fact with no source`, `READ_FROM_REQUIRED_FOR_RESEARCH`, `researched_list_without_read_from`, `read_from_outside_register`, `read_from_off_list`, `read_from_word_unused`, `RM96 call 80`
 - `R33` A correction replaces the words evidence invalidates — aka `a correction replaces the words evidence invalidates`, `untrue words replaced in place`, `replacementOf`, `RM81 replace untrue`
 
-**P — Process & pipeline** (38)
+**P — Process & pipeline** (39)
 - `P1` The data cycle, seven steps run in order — aka `the data cycle`, `data cycle`, `the cycle`
 - `P2` Rules live in shared lib code, never inline at a call site — aka `invariant 1`, `hard invariant 1`, `rules live in lib`, `every-writer rule`
 - `P3` Any lib/ change → rebuild and deploy every edge bundle — aka `invariant 2`, `hard invariant 2`, `lib → four edges`, `lib → edges`, `missed edge deploy`, `every bundle`, `lib → five edges`, `all four edges`
@@ -333,6 +339,7 @@
 - `P40` No script deletes a series; a deletion is a ledger entry — aka `no script deletes a series`, `series deletion`, `the tombstone ledger`, `series_ledger`, `series_deleted_unruled`, `RULED_DELETIONS`, `the fixture index is not an authority`, `audit-titles retired`, `assertDispositions`, `the event-script trap`, `read it, dry-run it, or do not run it`, `INCIDENT-2026-09-05`, `the audit-titles incident`, `kit backend B24`
 - `P41` No cron secret, no run: refresh functions fail closed — aka `the cron gate`, `cron secret`, `CRON_SECRET`, `x-cron-secret`, `cronHandler`, `checkCronSecret`, `the edge functions fail closed`, `RM9`
 - `P42` A roster run stops at the first failure — aka `a roster run stops at the first failure`, `first failure stops the run`, `a healer that half-ran`, `kit backend B48`
+- `P43` No hand values: the rule is looked at first — aka `no hand values`, `the work pauses and the rule is looked at first`, `where a hand value seems needed`, `RULES line 24`
 
 ## A — Anchors & position
 
@@ -983,17 +990,31 @@ A re-derive never removes a stored anchor without a flag that names it. syncAnch
 - aliases: no silent anchor removal, stop and list, held anchors, anchors_held, anchors_removed, RM58 call 5a, RM58 call 5b, the Shippuden 1-31 loss, RM68
 - see: A25, A1, A44, G1, G26, P8, P5
 
+### A49 · In order or out of order is stored apart from how much
+
+Whether a piece of a chapter stands in the source's order or out of it is stored on its row apart from how much of the chapter it is: episode_chapters.placement, in_order or out_of_order, empty where nobody has read it yet. A row marked out_of_order is in the chapters list (C10) and never sets START, END or the continue point; a moved scene is out of order by what it is, and the writer refuses one said in order.
+
+*Why:* "Moved scene" was the one out-of-order mark, so a whole chapter adapted out of order could not be said without a hand hold on the edge: 3 edge holds on Dragon Quest: The Adventure of Dai and 88 positions queued (edge_beyond_rows). At the build, 246 story rows stood outside their position's START to END with no placement.
+
+- ruled Sean 2026-12-20 (docs/restructure/2026-12-20-rm78-step4/RULES.md line 23 (my rulings of 2026-12-20, the workshop's rounds: RECORD.md beside it); built 2026-12-20, RM78 step 4; the build's call 12 (the stored words))
+- layer **writer**
+- enforced: [supabase/migrations/20261220200000_episode_chapters_placement.sql](../supabase/migrations/20261220200000_episode_chapters_placement.sql) · [lib/episode-chapters.ts#EPISODE_CHAPTER_PLACEMENTS](../scripts/ingest/lib/episode-chapters.ts) · [lib/episode-chapters-write.ts#moved_scene with placement in_order](../scripts/ingest/lib/episode-chapters-write.ts) · [lib/episode-edges.ts#isEdgeRow](../scripts/ingest/lib/episode-edges.ts) · [lib/census-checks.ts#rowsOutsideRunUnplaced](../scripts/ingest/lib/census-checks.ts) · [audit-ui-truth.ts#row_outside_run_unplaced](../scripts/ingest/audit-ui-truth.ts)
+- audit: `row_outside_run_unplaced`, `edge_beyond_rows`
+- witnesses: dragon-quest-the-adventure-of-dai, oshi-no-ko
+- aliases: placement, in order or out of order, in_order, out_of_order, in order or out of place, row_outside_run_unplaced, RULES line 23
+- see: A10, A47, A41, C10, C2
+
 ## C — Continue-read regimes
 
 ### C1 · C1: a mid-chapter ending continues in the straddled chapter
 
-When an episode ends mid-chapter, continue-read is the straddled chapter itself — the reader re-reads a few pages, which is fine; no page-level precision hunting. A continue point equal to a chapter the episode already adapted is C1 by definition, never a "skip". THE OPEN END (amended 2026-09-07, the coverage walk): the END chapter is OPEN while a later FIRST-TIME remainder is pending — the next canon / mixed row starts on it, or the span marks it page-partial and no row at or before this one closes it (a CLOSING share closes it: rest, remainder, end, tail, a second or back half, closing pages, a page range to the end, an unbounded from, finished from ep N, a lone b — the chapter's remainder is adapted there, so nothing is pending; read 2026-12-16, lib/coverage.ts CLOSING; the next row starting on the END still holds it open); a recap, restaging, graft or flashback of that chapter later never reopens it (lib/coverage.ts#endOpenAt — the walk's first candidate since 2026-12-13, kind open; C2).
+When an episode ends mid-chapter, continue-read is the straddled chapter itself — the reader re-reads a few pages, which is fine; no page-level precision hunting. A continue point equal to a chapter the episode already adapted is C1 by definition, never a "skip". THE OPEN END (amended 2026-09-07, the coverage walk): the END chapter is OPEN while a later FIRST-TIME remainder is pending — the next canon / mixed row starts on it, or the span marks it page-partial and no row at or before this one closes it (a CLOSING share closes it: rest, remainder, end, tail, a second or back half, closing pages, a page range to the end, an unbounded from, finished from ep N, a lone b — the chapter's remainder is adapted there, so nothing is pending; read 2026-12-16, lib/coverage.ts CLOSING; the next row starting on the END still holds it open); a recap, restaging, graft or flashback of that chapter later never reopens it (lib/coverage.ts#endOpenAt — the walk's first candidate since 2026-12-13, kind open; C2). AMENDED 2026-12-20 (Sean, RM78 step 4 — docs/restructure/2026-12-20-rm78-step4/RULES.md lines 7 to 9): where the episode has rows of episode_chapters the open END is read from them: the episode stops partway through its END chapter when its own row holds the chapter as a part that is not the chapter's last part, or when the next episode with a position STARTS on that chapter; the last part of a chapter finishes it, so the point is the next chapter; one part alone, shown in no other episode, never finishes its chapter. An episode with no rows keeps the reading of its sentence.
 
 *Why:* Page-level resume positions cannot be verified from any source; re-reading a few pages is the honest cost.
 
 - ruled Sean 2026-08-24 (batch-15 DECISIONS-FOR-SEAN "C1 mid-chapter END — RATIFIED"; data-pipeline §11 "AS ONE UNIT" item 3)
 - layer **both**
-- enforced: [research/batch17/PROTOCOL.md](../scripts/ingest/research/batch17/PROTOCOL.md) · [lib/coverage.ts#endOpenAt](../scripts/ingest/lib/coverage.ts) · [heal-coverage-continues.ts](../scripts/ingest/heal-coverage-continues.ts)
+- enforced: [research/batch17/PROTOCOL.md](../scripts/ingest/research/batch17/PROTOCOL.md) · [lib/coverage.ts#endOpenAt](../scripts/ingest/lib/coverage.ts) · [heal-coverage-continues.ts](../scripts/ingest/heal-coverage-continues.ts) · [lib/coverage.ts#readChapterRows](../scripts/ingest/lib/coverage.ts) · [lib/coverage-rows.test.ts](../scripts/ingest/lib/coverage-rows.test.ts)
 - audit: `continue_offwalk_healer`, `continue_offwalk_curated`
 - witnesses: record-of-ragnarok, kenichi-the-mightiest-disciple
 - aliases: C1 rule, mid-chapter straddle, mid-chapter END, straddled chapter
@@ -1001,14 +1022,14 @@ When an episode ends mid-chapter, continue-read is the straddled chapter itself 
 
 ### C2 · C2: continue-read flows forward (the coverage walk)
 
-AMENDED 2026-12-13 (Sean, RM58 wave 4b — docs/restructure/2026-12-12-rm58/wave4b.md, notes 9 to 12): the continue is where a reader who stops watching after this episode opens the book, and the point FLOWS FORWARD on every row: the END while the END chapter is still OPEN (C1; Kenichi 51 reads 145), else END + 1 stepping over every chapter finished at or before this episode (eyeshield 54: 110 was ep 52, 111 is unread until ep 57 → 111; Food Wars 18: 40-44 were eps 15-16 → 45). A chapter the episode jumped over NEVER moves the value (Food Wars 15 reads 42, One Piece 425 reads 530). A SKIP IS A FACT ON THE ROW (lib/coverage.ts#rowFacts): every chapter missing between two consecutive chapters of the row's chapters cell (the stored list less its scraps; two chapters more than 100 apart are another numbering, no skip — One Piece 504 holds 1 and 589), and every chapter between the furthest END an earlier row reached and the cell's first (at most 100, on a row that states a START or a list); each is previously adapted (the earlier episodes named), not adapted until a later episode (named), or never adapted. An episode names its own skips every time, also where an earlier one named the chapter; a chapter the row itself shows as a scrap is not a skip; a jump into the row across an episode not mapped (canon or mixed, no anchor, not ruled position-less, no annotation saying what it adapts) is never claimed. The note words these facts (C6). FINISHED = substantively adapted (T28): a position (START / END), a bare listing in chapters_adapted, an abridged annotation; a page-ranged or partial listing touches (AMENDED 2026-12-16, RM89 batch 26: partial is read from the words the reading brief of RM78 step 3 and batch 26's protocol use for a share, on a single chapter entry's own words, in three kinds: OPENING (up to; start, head, begun, beginning, a lone a as the first word) and MIDDLE (a part, partly, pt.N, most, the bulk, cont., a named scene, a from … to share bounded at both ends) touch the chapter; CLOSING (as the first words: rest, remainder, end, tail, second / 2nd / back half, latter part, closing pages or scene, a page range to the end, from unless bounded or naming the start; anywhere: finished from ep N, remaining pages; a lone b) finishes it at that episode (C1). NOT read (RM78 step 4 reads the rows): words after a span, words on a volume entry, a fraction (an amount, not a place), 序盤 / 終盤, (ending), a letter written onto the number (beastars 18 airs 66b and 69b before their first halves); "Part A" / "Part B" names the episode's halves. Before it, ranking-of-kings 2's "13 (part: …)" read whole and its continue moved to 14); sliver / teaser / recap / flashback / graft / restaging / a piece pulled forward never finish; an unanchored row contributes nothing (unknown is never finished, A14). A row that stores its END alone holds from the chapter after the previous mapped canon / mixed row's END, when no episode not mapped sits between and that END is below its own (the display's own derivation: one working for both). A value equal to END + 1 is derived by the display and stored only where the row carries a note. Retired 2026-12-13: the value of 2026-09-07 to 12-13 (the first chapter not finished so far, a chapter this episode jumped over winning) — it sent the reader back for a skip the anime had moved past. The retired rule (2026-08-24 → 09-07): continue_chapter = the next known canon / mixed episode's START (anime parity) with the unread chapters in a note — it printed the anime's next move as the number and hid the unread chapter in the note.
+AMENDED 2026-12-13 (Sean, RM58 wave 4b — docs/restructure/2026-12-12-rm58/wave4b.md, notes 9 to 12): the continue is where a reader who stops watching after this episode opens the book, and the point FLOWS FORWARD on every row: the END while the END chapter is still OPEN (C1; Kenichi 51 reads 145), else END + 1 stepping over every chapter finished at or before this episode (eyeshield 54: 110 was ep 52, 111 is unread until ep 57 → 111; Food Wars 18: 40-44 were eps 15-16 → 45). A chapter the episode jumped over NEVER moves the value (Food Wars 15 reads 42, One Piece 425 reads 530). A SKIP IS A FACT ON THE ROW (lib/coverage.ts#rowFacts): every chapter missing between two consecutive chapters of the row's chapters cell (the stored list less its scraps; two chapters more than 100 apart are another numbering, no skip — One Piece 504 holds 1 and 589), and every chapter between the furthest END an earlier row reached and the cell's first (at most 100, on a row that states a START or a list); each is previously adapted (the earlier episodes named), not adapted until a later episode (named), or never adapted. An episode names its own skips every time, also where an earlier one named the chapter; a chapter the row itself shows as a scrap is not a skip; a jump into the row across an episode not mapped (canon or mixed, no anchor, not ruled position-less, no annotation saying what it adapts) is never claimed. The note words these facts (C6). FINISHED = substantively adapted (T28): a position (START / END), a bare listing in chapters_adapted, an abridged annotation; a page-ranged or partial listing touches (AMENDED 2026-12-16, RM89 batch 26: partial is read from the words the reading brief of RM78 step 3 and batch 26's protocol use for a share, on a single chapter entry's own words, in three kinds: OPENING (up to; start, head, begun, beginning, a lone a as the first word) and MIDDLE (a part, partly, pt.N, most, the bulk, cont., a named scene, a from … to share bounded at both ends) touch the chapter; CLOSING (as the first words: rest, remainder, end, tail, second / 2nd / back half, latter part, closing pages or scene, a page range to the end, from unless bounded or naming the start; anywhere: finished from ep N, remaining pages; a lone b) finishes it at that episode (C1). NOT read (RM78 step 4 reads the rows): words after a span, words on a volume entry, a fraction (an amount, not a place), 序盤 / 終盤, (ending), a letter written onto the number (beastars 18 airs 66b and 69b before their first halves); "Part A" / "Part B" names the episode's halves. Before it, ranking-of-kings 2's "13 (part: …)" read whole and its continue moved to 14); sliver / teaser / recap / flashback / graft / restaging / a piece pulled forward never finish; an unanchored row contributes nothing (unknown is never finished, A14). A row that stores its END alone holds from the chapter after the previous mapped canon / mixed row's END, when no episode not mapped sits between and that END is below its own (the display's own derivation: one working for both). A value equal to END + 1 is derived by the display and stored only where the row carries a note. Retired 2026-12-13: the value of 2026-09-07 to 12-13 (the first chapter not finished so far, a chapter this episode jumped over winning) — it sent the reader back for a skip the anime had moved past. The retired rule (2026-08-24 → 09-07): continue_chapter = the next known canon / mixed episode's START (anime parity) with the unread chapters in a note — it printed the anime's next move as the number and hid the unread chapter in the note. AMENDED 2026-12-20 (Sean, RM78 step 4 — docs/restructure/2026-12-20-rm78-step4/RULES.md lines 10, 11, 19 and 20): THE WALK READS THE ROWS. An episode that has rows of episode_chapters is read from them and one that has none from its sentence, both feeding one index (lib/coverage.ts#readChapterRows; one reader for every place that builds the walk, lib/walk-input.ts#readWalkInput). FINISHED from the rows: a chapter is finished at the first episode that holds it whole or shortened (shortened is the whole chapter told with material cut, and counts as adapted), else at the last episode that holds a part of it when two or more hold parts; a glimpse, a re-shown chapter and a moved scene never finish or open anything. START and END stay the stored ones: the walk moves no edge (A10, A47). A chapter left open earlier in the episode, a scene, a glimpse, a chapter out of order and a skip never move the point. INTERIM (2026-12-20, the dry run's call 2): where an episode's partial or abridged annotation and its row disagree, the annotation keeps over the row the precedence it has over a sentence, until research settles the row (annotation_against_row lists each); graft and recap are left to the rows.
 
 *Why:* End+1 sent readers ahead of or behind the anime whenever an adaptation skipped or reordered; parity (2026-08-24) was the answer for a viewer reading alongside the anime. Batch 23 wave 1 (2026-09-07) showed the inversion for the reader who LEAVES the screen for the page: eyeshield 54 printed 112 (ep 55's START) while ch 111, unread until ep 57, sat in the note; sailor-moon 71 pointed at ep 73's 18 past a never-adapted 17. The parity value is the next row's START and is on screen anyway; the first unread chapter was shown nowhere. Sean's rule (with Cursor): continue means open the book here; the next episode's move is a warning, not the number; covered means finished, not touched. RM58 wave 4b (2026-12-13), Sean: "if the anime series is covering canon and episode arcs that are after the skips and a user wants to continue, the user needs to be able to make that decision" — the point keeps the anime's forward flow, and the note says what each skip became; Food Wars 15 had read 35 for a skip the anime fills two episodes later.
 
 - ruled Sean 2026-08-24 (batch-15 DECISIONS-FOR-SEAN "C2 continue-read = ANIME PARITY"; data-pipeline §12.37; migration 20260825200000)
 - layer **both**
-- enforced: [lib/coverage.ts#walkContinue](../scripts/ingest/lib/coverage.ts) · [lib/coverage.ts#rowFacts](../scripts/ingest/lib/coverage.ts) · [lib/coverage.ts#buildCoverage](../scripts/ingest/lib/coverage.ts) · [heal-coverage-continues.ts](../scripts/ingest/heal-coverage-continues.ts) · [audit-ui-truth.ts#classes.continue_offwalk_healer](../scripts/ingest/audit-ui-truth.ts) · [audit-ui-truth.ts#classes.continue_offwalk_curated](../scripts/ingest/audit-ui-truth.ts) · [lib/rulings/curated-continues.ts#CURATED_CONTINUES](../scripts/ingest/lib/rulings/curated-continues.ts) · [lib/coverage.ts#curatedStandsByRuling](../scripts/ingest/lib/coverage.ts) · [lib/coverage.ts#healerRowSettled](../scripts/ingest/lib/coverage.ts) · [lib/coverage.ts#curatedListedOffWalk](../scripts/ingest/lib/coverage.ts) · [lib/coverage.ts#spanReadings](../scripts/ingest/lib/coverage.ts) · [lib/census-checks.ts#walkTouchOffRows](../scripts/ingest/lib/census-checks.ts) · [audit-ui-truth.ts#classes.walk_touch_offrows](../scripts/ingest/audit-ui-truth.ts)
-- audit: `continue_offwalk_healer`, `continue_offwalk_curated`, `jump_across_unmapped`, `continue_behind_unmapped`, `second_showing_unexplained`, `walk_touch_offrows`
+- enforced: [lib/coverage.ts#walkContinue](../scripts/ingest/lib/coverage.ts) · [lib/coverage.ts#rowFacts](../scripts/ingest/lib/coverage.ts) · [lib/coverage.ts#buildCoverage](../scripts/ingest/lib/coverage.ts) · [heal-coverage-continues.ts](../scripts/ingest/heal-coverage-continues.ts) · [audit-ui-truth.ts#classes.continue_offwalk_healer](../scripts/ingest/audit-ui-truth.ts) · [audit-ui-truth.ts#classes.continue_offwalk_curated](../scripts/ingest/audit-ui-truth.ts) · [lib/rulings/curated-continues.ts#CURATED_CONTINUES](../scripts/ingest/lib/rulings/curated-continues.ts) · [lib/coverage.ts#curatedStandsByRuling](../scripts/ingest/lib/coverage.ts) · [lib/coverage.ts#healerRowSettled](../scripts/ingest/lib/coverage.ts) · [lib/coverage.ts#curatedListedOffWalk](../scripts/ingest/lib/coverage.ts) · [lib/coverage.ts#spanReadings](../scripts/ingest/lib/coverage.ts) · [lib/census-checks.ts#walkTouchOffRows](../scripts/ingest/lib/census-checks.ts) · [audit-ui-truth.ts#classes.walk_touch_offrows](../scripts/ingest/audit-ui-truth.ts) · [lib/coverage.ts#readChapterRows](../scripts/ingest/lib/coverage.ts) · [lib/coverage.ts#reReadByAnnotations](../scripts/ingest/lib/coverage.ts) · [lib/walk-input.ts#readWalkInput](../scripts/ingest/lib/walk-input.ts) · [lib/continues.ts#walkFromInput](../scripts/ingest/lib/continues.ts) · [lib/continue-plans.ts#planHealerContinues](../scripts/ingest/lib/continue-plans.ts) · [lib/census-checks.ts#annotationsAgainstRows](../scripts/ingest/lib/census-checks.ts) · [lib/coverage-rows.test.ts](../scripts/ingest/lib/coverage-rows.test.ts) · [lib/coverage-rows-page.test.ts](../scripts/ingest/lib/coverage-rows-page.test.ts)
+- audit: `continue_offwalk_healer`, `continue_offwalk_curated`, `jump_across_unmapped`, `continue_behind_unmapped`, `second_showing_unexplained`, `walk_touch_offrows`, `annotation_against_row`
 - witnesses: eyeshield-21, sailor-moon, record-of-ragnarok, beelzebub, food-wars, one-piece, kenichi-the-mightiest-disciple, the-100-girlfriends-who-really-really-really-really-really-love-you, ranking-of-kings, golden-kamuy
 - aliases: C2 rule, anime parity, parity continue, C2 ANIME-PARITY continue rule, open the book here, the coverage walk, coverage walk, continue walk, walkContinue, first unfinished chapter, covered means finished, the point flows forward, forward rule, a skip is a fact on the row, rowFacts, skip outcomes, previously adapted
 - retired wording (P38): “continue_chapter = that start” · “continue-read = anime parity” · “stays in step with the anime even across skips” · “Three candidates, the lowest wins” · “a HOLE this episode made (a chapter inside its own span it jumped over”
@@ -1060,13 +1081,13 @@ The continue point is governed by COVERAGE — which chapters the anime has FINI
 
 ### C6 · continue_kind: open \| walk \| post_series; the ruled note
 
-chapter_anchors.continue_kind names the walk's reason (C2, amended 2026-12-13) and a writer stores exactly one of: open (the END chapter is still open — C1), walk (END + 1, stepping over chapters finished earlier where there are any — the labels' "Next chapter"), post_series (the finale: the same walk after the last adaptation). RETIRED 2026-12-13 (Sean, RM58 wave 4b — docs/restructure/2026-12-12-rm58/wave4b.md): hole — a stored hole is read without error (no migration, no constraint), never written (writeCuratedContinue refuses it), and its row is re-derived whole by the coverage healer. The HEALER stores a value equal to END + 1 only where the row carries a note (a skip), kind walk, or at the finale, whose kind is the information; elsewhere the display derives it. A curated one may stand for the facts its note carries, its kind walk. continue_note is the ruled note (lib/coverage.ts#continueNote): only what the row's columns cannot show, its parts ordered by the first chapter each names and joined by " · ": a skip with one outcome ("Skips ch 592, previously adapted in ep 508, 509" / "Skips ch 37, not adapted until ep 24" / "Skips ch 529, not adapted in later ep" / RULED by Sean 2026-12-16 ("I like the partly adapted and how you phrase partially adapted or skips chapters and then partially adapted. Whatever framing you came up with, that is really good … I agree with your wording on the phrase"): "Skips ch 102, 103, partly adapted in ep 27", a chapter other episodes hold only as a part, earlier or later, that none finishes; lib/coverage.ts#PARTLY_ADAPTED); a skip with more than one, in the order previous, later, partly, never ("Skips ch 80-133: 81-83 previously adapted in ep 33, 34; 85 not adapted until ep 36; 80, 84, 86-133 not adapted in later ep"); chapters the point steps over ("Ch 40-44 previously adapted in ep 15, 16", no "Skips"); the END open ("Ch 46 partially adapted"). In a list a pair is written out and a run of three or more takes a hyphen, for chapters and episodes alike. Retired 2026-09-07: parity (the next episode's start as the number) and unseen; the healer restamps a retired kind on a curated row whose value agrees with the walk. The columns exist from migration 20260825200000; a continue point outside the vocabulary is not a regime and is not written.
+chapter_anchors.continue_kind names the walk's reason (C2, amended 2026-12-13) and a writer stores exactly one of: open (the END chapter is still open — C1), walk (END + 1, stepping over chapters finished earlier where there are any — the labels' "Next chapter"), post_series (the finale: the same walk after the last adaptation). RETIRED 2026-12-13 (Sean, RM58 wave 4b — docs/restructure/2026-12-12-rm58/wave4b.md): hole — a stored hole is read without error (no migration, no constraint), never written (writeCuratedContinue refuses it), and its row is re-derived whole by the coverage healer. The HEALER stores a value equal to END + 1 only where the row carries a note (a skip), kind walk, or at the finale, whose kind is the information; elsewhere the display derives it. A curated one may stand for the facts its note carries, its kind walk. continue_note is the ruled note (lib/coverage.ts#continueNote): only what the row's columns cannot show, its parts ordered by the first chapter each names and joined by " · ": a skip with one outcome ("Skips ch 592, previously adapted in ep 508, 509" / "Skips ch 37, not adapted until ep 24" / "Skips ch 529, not adapted in later ep" / RULED by Sean 2026-12-16 ("I like the partly adapted and how you phrase partially adapted or skips chapters and then partially adapted. Whatever framing you came up with, that is really good … I agree with your wording on the phrase"): "Skips ch 102, 103, partly adapted in ep 27", a chapter other episodes hold only as a part, earlier or later, that none finishes; lib/coverage.ts#PARTLY_ADAPTED); a skip with more than one, in the order previous, later, partly, never ("Skips ch 80-133: 81-83 previously adapted in ep 33, 34; 85 not adapted until ep 36; 80, 84, 86-133 not adapted in later ep"); chapters the point steps over ("Ch 40-44 previously adapted in ep 15, 16", no "Skips"); the END open ("Ch 46 partially adapted"). In a list a pair is written out and a run of three or more takes a hyphen, for chapters and episodes alike. Retired 2026-09-07: parity (the next episode's start as the number) and unseen; the healer restamps a retired kind on a curated row whose value agrees with the walk. The columns exist from migration 20260825200000; a continue point outside the vocabulary is not a regime and is not written. AMENDED 2026-12-20 (Sean, RM78 step 4 — docs/restructure/2026-12-20-rm78-step4/RULES.md lines 13 to 18): EVERY NOTE IS WRITTEN BY RULE from a stored fact, one phrase a fact, in chapter order. From an episode's rows: every chapter it holds as a part, whether it leaves it open or finishes it ("Ch 173, 174 partially adapted"); where the part's earlier part stands more than five canon or mixed episodes back, filler not counted, where it began ("Ch 317, 318 partially adapted, begun in ep 56"; lib/coverage.ts#BEGUN_WINDOW); "Scene from ch 184"; "Glimpse of ch 62"; "Ch 276 re-shown from ep 81"; "Ch 172-176 shortened"; a phrase worked out with no page read says so (C12); skips and chapters stepped over as before, the skips counted over the chapters list (C10). The note speaks from the rows: an annotation that re-reads a row's share (C2) names nothing. An episode with no rows keeps the note it had.
 
 *Why:* Without a typed kind the healer could not tell a curated exception from a default and re-stamped both.
 
 - ruled Sean 2026-08-24 (batch-15 DECISIONS-FOR-SEAN C2 (migration 20260825200000); data-pipeline §11 "CONTINUE-READ = ANIME PARITY")
 - layer **writer**
-- enforced: [lib/coverage.ts#STORED_CONTINUE_KINDS](../scripts/ingest/lib/coverage.ts) · [lib/coverage.ts#continueNote](../scripts/ingest/lib/coverage.ts) · [lib/coverage.ts#formatNumbers](../scripts/ingest/lib/coverage.ts) · [lib/continues.ts#UNWRITTEN_CONTINUE_KINDS](../scripts/ingest/lib/continues.ts) · [lib/continues.ts#CuratedContinue](../scripts/ingest/lib/continues.ts) · [heal-coverage-continues.ts](../scripts/ingest/heal-coverage-continues.ts) · [lib/continues.ts#restampedKind](../scripts/ingest/lib/continues.ts) · [heal-retired-continue-kinds.ts](../scripts/ingest/heal-retired-continue-kinds.ts)
+- enforced: [lib/coverage.ts#STORED_CONTINUE_KINDS](../scripts/ingest/lib/coverage.ts) · [lib/coverage.ts#continueNote](../scripts/ingest/lib/coverage.ts) · [lib/coverage.ts#formatNumbers](../scripts/ingest/lib/coverage.ts) · [lib/continues.ts#UNWRITTEN_CONTINUE_KINDS](../scripts/ingest/lib/continues.ts) · [lib/continues.ts#CuratedContinue](../scripts/ingest/lib/continues.ts) · [heal-coverage-continues.ts](../scripts/ingest/heal-coverage-continues.ts) · [lib/continues.ts#restampedKind](../scripts/ingest/lib/continues.ts) · [heal-retired-continue-kinds.ts](../scripts/ingest/heal-retired-continue-kinds.ts) · [lib/coverage.ts#BEGUN_WINDOW](../scripts/ingest/lib/coverage.ts) · [lib/coverage.ts#rowsFacts](../scripts/ingest/lib/coverage.ts) · [lib/coverage-rows.test.ts](../scripts/ingest/lib/coverage-rows.test.ts)
 - audit: `continue_offwalk_healer`
 - witnesses: food-wars, one-piece, kenichi-the-mightiest-disciple, the-100-girlfriends-who-really-really-really-really-really-love-you
 - aliases: continue_kind, continue_kind vocabulary, parity | unseen | post_series, hole | open | walk | post_series, open | walk | post_series, continue_note wording, continueNote, the ruled note
@@ -1075,14 +1096,14 @@ chapter_anchors.continue_kind names the walk's reason (C2, amended 2026-12-13) a
 
 ### C7 · Curated continue metadata survives writers and healers
 
-continue_chapter / continue_kind / continue_note are curated data that may live on derived rows. Every delete+reinsert rebuild of afg or afg-continua anchors carries them over by episode (for continua only when the fresh pin lands on the same episode), so the hourly cron cannot erode the parity conversion one series at a time. The parity healer fills only ABSENT metadata; a curated continue with its kind and note is never overwritten by a healer. THE WALK (amended 2026-09-07, superseding the same day's basis clause): the healer derives every non-curated continue from the coverage index (lib/coverage.ts) on each pass — a healer value stands only where the walk derives it today, so a value whose basis is gone (a START nulled under A14, a neighbour no longer anchored) is re-derived or cleared; nothing derived is ever left to render as a fact. A curated continue (manual / source) is never overwritten; continue_offwalk_curated lists a disagreement for Sean.
+continue_chapter / continue_kind / continue_note are curated data that may live on derived rows. Every delete+reinsert rebuild of afg or afg-continua anchors carries them over by episode (for continua only when the fresh pin lands on the same episode), so the hourly cron cannot erode the parity conversion one series at a time. The parity healer fills only ABSENT metadata; a curated continue with its kind and note is never overwritten by a healer. THE WALK (amended 2026-09-07, superseding the same day's basis clause): the healer derives every non-curated continue from the coverage index (lib/coverage.ts) on each pass — a healer value stands only where the walk derives it today, so a value whose basis is gone (a START nulled under A14, a neighbour no longer anchored) is re-derived or cleared; nothing derived is ever left to render as a fact. A curated continue (manual / source) is never overwritten; continue_offwalk_curated lists a disagreement for Sean. AMENDED 2026-12-20 (Sean, RM78 step 4 — docs/restructure/2026-12-20-rm78-step4/RULES.md line 12; my yes to the dry run's calls 3 and 4): NO CONTINUE POINT IS SET BY HAND. A hand-set point that equals the walk's value is released to the healer by the event that reads every manual row against the walk (lib/continue-release.ts#planHandContinueRelease, release-hand-continues.ts); a ruling's own release through planContinueRulings is the other route, and there is no third. One that differs is never released and never overwritten: the row or the rule is put right (P43), and continue_hand_set lists every manual row left, each a named question.
 
 *Why:* refresh-afg's rebuild dropped continue fields until preservation was added; batch-17 curated continues (trigun) had to survive the C3 pass. GAP CLOSED 2026-08-27 (batch 19 wave 2 close, Cursor's process nit): the parity healer had converted three JUST-APPLIED curated continues (tokyo-mew-mew 28 → 20, eyeshield-21 43 → 101, project-arms 43 → 186) because nothing on the row said curated — only the C1 guard protected a value. `continue_source` (migration 20260827100000: manual | healer | source, backfilled from the writers' own note shapes — 618 manual / 2,492 healer / 1 source) is the marker: the healer skips manual rows (stamping an absent kind only) and marks its own writes healer; writers preserve it through rebuilds; applies write through lib/continues.ts#writeCuratedContinue. The three values stay at C2 (C5: known future coverage → parity), marked healer.
 
 - ruled session 2026-08-24 (data-pipeline §12.38 "CRON REVIEW" (preservation added to syncAnchors + applyContinua); apply-research-batch-17 CURATED_CONTINUES)
 - layer **writer**
-- enforced: [lib/anchors.ts#syncAnchors](../scripts/ingest/lib/anchors.ts) · [lib/anchors.ts#applyContinua](../scripts/ingest/lib/anchors.ts) · [history/apply-research-batch-17.ts#CURATED_CONTINUES](../scripts/ingest/history/apply-research-batch-17.ts) · [heal-coverage-continues.ts](../scripts/ingest/heal-coverage-continues.ts) · [lib/continues.ts#isCuratedContinue](../scripts/ingest/lib/continues.ts) · [lib/continues.ts#writeCuratedContinue](../scripts/ingest/lib/continues.ts) · [lib/continues.ts#planContinueRulings](../scripts/ingest/lib/continues.ts) · [lib/continues.ts#applyContinueRulings](../scripts/ingest/lib/continues.ts) · [audit-ui-truth.ts#classes.continue_provenance_missing](../scripts/ingest/audit-ui-truth.ts) · [audit-ui-truth.ts#classes.continue_offwalk_curated](../scripts/ingest/audit-ui-truth.ts)
-- audit: `ruling_violation`, `continue_provenance_missing`, `continue_offwalk_curated`, `continue_source_without_kind`
+- enforced: [lib/anchors.ts#syncAnchors](../scripts/ingest/lib/anchors.ts) · [lib/anchors.ts#applyContinua](../scripts/ingest/lib/anchors.ts) · [history/apply-research-batch-17.ts#CURATED_CONTINUES](../scripts/ingest/history/apply-research-batch-17.ts) · [heal-coverage-continues.ts](../scripts/ingest/heal-coverage-continues.ts) · [lib/continues.ts#isCuratedContinue](../scripts/ingest/lib/continues.ts) · [lib/continues.ts#writeCuratedContinue](../scripts/ingest/lib/continues.ts) · [lib/continues.ts#planContinueRulings](../scripts/ingest/lib/continues.ts) · [lib/continues.ts#applyContinueRulings](../scripts/ingest/lib/continues.ts) · [audit-ui-truth.ts#classes.continue_provenance_missing](../scripts/ingest/audit-ui-truth.ts) · [audit-ui-truth.ts#classes.continue_offwalk_curated](../scripts/ingest/audit-ui-truth.ts) · [lib/continue-release.ts#planHandContinueRelease](../scripts/ingest/lib/continue-release.ts) · [lib/continue-release.ts#applyHandContinueRelease](../scripts/ingest/lib/continue-release.ts) · [release-hand-continues.ts](../scripts/ingest/release-hand-continues.ts) · [lib/continue-plans.ts#planContinueReleases](../scripts/ingest/lib/continue-plans.ts) · [lib/continues.ts#updateContinue](../scripts/ingest/lib/continues.ts) · [lib/census-checks.ts#continueHandSet](../scripts/ingest/lib/census-checks.ts)
+- audit: `ruling_violation`, `continue_provenance_missing`, `continue_offwalk_curated`, `continue_source_without_kind`, `continue_hand_set`
 - witnesses: trigun, tokyo-mew-mew, eyeshield-21, project-arms, record-of-ragnarok
 - aliases: parity-continue preservation, continue fields survive re-derive, curated continues, CURATED_CONTINUES, continue_source, continue provenance, continue_provenance_missing, curated continue overwritten, writeCuratedContinue
 - retired wording (P38): “the healer CLEARS the continue on its next pass”
@@ -1115,6 +1136,62 @@ Where to resume reading after an episode is first-class data distinct from displ
 - witnesses: jujutsu-kaisen, oshi-no-ko, rent-a-girlfriend, miss-kobayashis-dragon-maid, seraph-of-the-end, blue-exorcist, food-wars, the-case-study-of-vanitas
 - aliases: continue-reading points, end+1 default, default continue = end + 1, apply-continue-points
 - see: C2, C5, A13
+
+### C10 · The chapters list holds every chapter the episode adapts
+
+An episode's chapters list holds every chapter the episode adapts, whole, shortened or in part, in number order, wherever the chapter stands in the source: a bigger piece from elsewhere is a part, and a part is in the list; a whole chapter adapted out of order is in the list. A scene from another chapter, a glimpse and a re-shown chapter stay out of the list, and the note names them (C6). The list is read from the episode's rows of episode_chapters; an episode with no rows keeps the reading of its sentence.
+
+*Why:* The hand-written list was read by its words: on 395 of 8,667 episodes it read other chapters than the rows hold (an empty list where the sentence says minus or flashback pages, a re-shown chapter counted as adapted, a moved scene counted): Saint Seiya 40, Kingdom 82, Beastars 27 and 47, Kimi ni Todoke 39.
+
+- ruled Sean 2026-12-20 (docs/restructure/2026-12-20-rm78-step4/RULES.md lines 1 to 3 (my rulings of 2026-12-20, the workshop's rounds: RECORD.md beside it); built 2026-12-20, RM78 step 4)
+- layer **both**
+- enforced: [lib/coverage.ts#readChapterRows](../scripts/ingest/lib/coverage.ts) · [lib/coverage.ts#rowFacts](../scripts/ingest/lib/coverage.ts) · [lib/coverage-rows.test.ts](../scripts/ingest/lib/coverage-rows.test.ts) · [lib/coverage-rows-page.test.ts](../scripts/ingest/lib/coverage-rows-page.test.ts) · [lib/census-checks.ts#walkTouchOffRows](../scripts/ingest/lib/census-checks.ts)
+- audit: `walk_touch_offrows`
+- witnesses: saint-seiya, kingdom, beastars, kimi-ni-todoke-from-me-to-you, jujutsu-kaisen
+- aliases: the chapters list, chapters list from the rows, a part is in the list, a bigger piece from elsewhere is a part, RULES line 1, RULES line 2, RULES line 3
+- see: C2, C6, A10, A47, A49
+
+### C11 · The rest of a chapter after a glimpse is the whole chapter
+
+A glimpse (a brief first showing that carries no story: T28, A10) never finishes or opens its chapter. The rest of the chapter after it, a part that starts on the page after an earlier episode's glimpse of the same chapter where no earlier episode shows story of it and no later episode holds another first-time part of it, counts as the whole chapter.
+
+*Why:* Demon Slayer 31 closes on two pages of chapter 62 and episode 32 adapts the rest: read as a part, 62 was never finished and the continue point of 32 stayed behind. The blind read of 2026-12-20 added the later-part clause: a middle stretch after a glimpse is not the rest.
+
+- ruled Sean 2026-12-20 (docs/restructure/2026-12-20-rm78-step4/RULES.md lines 4 and 5 (my rulings of 2026-12-20, the workshop's rounds: RECORD.md beside it); built 2026-12-20, RM78 step 4)
+- layer **writer**
+- enforced: [lib/coverage.ts#afterGlimpse](../scripts/ingest/lib/coverage.ts) · [lib/coverage-rows.test.ts](../scripts/ingest/lib/coverage-rows.test.ts) · [lib/coverage-rows-page.test.ts](../scripts/ingest/lib/coverage-rows-page.test.ts)
+- **audit: none — automation backlog**
+- witnesses: demon-slayer-kimetsu-no-yaiba
+- aliases: the rest after a glimpse, rest of a chapter after a glimpse, afterGlimpse, RULES line 5
+- see: T28, A10, C2, C10
+
+### C12 · A fact worked out with no page read says so
+
+A phrase of the note whose every row was worked out with no page read (certainty worked_out) carries "(best estimate)" after its words, so a reader who knows better can tell us. A phrase resting on any row a page was read for carries nothing.
+
+*Why:* Most rows were converted from the stored sentences by script: at the dry run of 2026-12-20, 2,403 of 3,475 notes written would carry the words. Sean ruled it shown in the note (round 6) and stored (the dry run's call 5); how it shows on screen is decided with the screen.
+
+- ruled Sean 2026-12-20 (docs/restructure/2026-12-20-rm78-step4/RULES.md line 17 (my rulings of 2026-12-20, the workshop's rounds: RECORD.md beside it); built 2026-12-20, RM78 step 4)
+- layer **both**
+- enforced: [lib/coverage.ts#rowsFacts](../scripts/ingest/lib/coverage.ts) · [lib/coverage.ts#continueNote](../scripts/ingest/lib/coverage.ts) · [lib/coverage-rows.test.ts](../scripts/ingest/lib/coverage-rows.test.ts)
+- **audit: none — automation backlog**
+- witnesses: naruto-shippuden, cardcaptor-sakura
+- aliases: best estimate, (best estimate), a worked-out fact says so, RULES line 17
+- see: C6, P6
+
+### C13 · Two neighbors that share a chapter each hold a part
+
+Two neighboring episodes that share a chapter (the earlier one's END is the later one's START) each hold a part of it; a row that says whole there is put right. The walk already reads the earlier one's END as open (C1). The repair writes a whole row only where the neighbor's own row holds a part; where both rows say whole, the neighbor has no row, or the row is shortened, the stored edge may be the wrong fact, and the pair goes to research.
+
+*Why:* The converter wrote a bare number as whole: at the dry run of 2026-12-20, 216 rows on 191 positions said whole or shortened on a shared chapter, 128 of them beside a neighbor's part (A Certain Scientific Railgun 61 and 62, chapter 67; Dragon Ball Z 19).
+
+- ruled Sean 2026-12-20 (docs/restructure/2026-12-20-rm78-step4/RULES.md line 22 (my rulings of 2026-12-20, the workshop's rounds: RECORD.md beside it); built 2026-12-20, RM78 step 4; my yes to the dry run's call 6, narrowed by the session to the 128)
+- layer **writer**
+- enforced: [lib/census-checks.ts#neighborsShareWholeOf](../scripts/ingest/lib/census-checks.ts) · [lib/neighbors-share-repair.ts#planNeighborShareRepairs](../scripts/ingest/lib/neighbors-share-repair.ts) · [repair-neighbors-share-whole.ts](../scripts/ingest/repair-neighbors-share-whole.ts) · [audit-ui-truth.ts#neighbors_share_whole](../scripts/ingest/audit-ui-truth.ts)
+- audit: `neighbors_share_whole`
+- witnesses: a-certain-scientific-railgun, dragon-ball-z
+- aliases: neighbors share a chapter, each neighbor holds a part, neighbors_share_whole, RULES line 22, a row that says whole there is put right
+- see: C1, C2, A10, A47, P8
 
 ## T — Typing & taxonomy
 
@@ -1564,6 +1641,20 @@ A source that stopped without an ending is Discontinued (stored 'discontinued'),
 - aliases: Discontinued, discontinued, source status Discontinued, stopped without an ending, SOURCE_STATUS_OVERRIDES, ruled source status, mangaStatusFor, heal-source-status, the ten-year line
 - retired wording (P38): “No AniList status maps to it (T22's MANGA_STATUS_MAP is unchanged), so it is stored only by a ruling”
 - see: T22, T25, G41, P8, P6
+
+### T33 · Every short first showing carries its weight and its reason
+
+Every short first showing, a part or a moved scene of one or two pages, carries its story weight (turning point, carries the story, glimpse) on its row, with the reason in words in the row's note. A weight with no reason, and a short showing with no weight, are listed for research.
+
+*Why:* Whether a piece of one or two pages sets an edge rests on its weight, never on its size (A10, A47, T28 as amended 2026-12-20): Demon Slayer 31, 32 and 45 ended a chapter back on a glimpse. At the build 6 rows held a weight and 258 short showings held none.
+
+- ruled Sean 2026-12-20 (docs/restructure/2026-12-20-rm78-step4/RULES.md line 21 (my rulings of 2026-12-20, the workshop's rounds: RECORD.md beside it); built 2026-12-20, RM78 step 4)
+- layer **writer**
+- enforced: [lib/census-checks.ts#shortShowingsUnweighted](../scripts/ingest/lib/census-checks.ts) · [audit-ui-truth.ts#short_showing_unweighted](../scripts/ingest/audit-ui-truth.ts) · [lib/episode-chapters.ts#EPISODE_CHAPTER_STORY_WEIGHTS](../scripts/ingest/lib/episode-chapters.ts)
+- audit: `short_showing_unweighted`
+- witnesses: demon-slayer-kimetsu-no-yaiba
+- aliases: a short showing carries its weight, short_showing_unweighted, weight with the reason in words, RULES line 21
+- see: T28, A10, A47
 
 ## N — Numbering, counts & chapter spaces
 
@@ -4481,9 +4572,24 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - aliases: a roster run stops at the first failure, first failure stops the run, a healer that half-ran, kit backend B48
 - see: P20, P32, P33, P40
 
+### P43 · No hand values: the rule is looked at first
+
+Where a hand value seems needed, or two rules or two stored facts disagree, the work pauses and the rule is looked at first: a rule that captures the case, an adjustment to a rule, or a named exception that Sean grants. A hand-set value that differs from its rule is never overwritten and never released: the row or the rule is put right.
+
+*Why:* 877 continue points were set by hand; at the dry run of 2026-12-20, 831 equaled the rule and were released, and 29 differed. The same day, an annotation and a row disagreed on 498 chapters and the rows alone moved 78 continue points, 57 past a chapter research had called partly adapted: the rule was looked at before anything was written.
+
+- ruled Sean 2026-12-20 (docs/restructure/2026-12-20-rm78-step4/RULES.md lines 12 and 24 (my rulings of 2026-12-20, the workshop's rounds: RECORD.md beside it); built 2026-12-20, RM78 step 4)
+- layer **process**
+- enforced: [docs/restructure/2026-12-20-rm78-step4/RULES.md](../docs/restructure/2026-12-20-rm78-step4/RULES.md) · [lib/continue-release.ts#planHandContinueRelease](../scripts/ingest/lib/continue-release.ts) · [lib/census-checks.ts#continueHandSet](../scripts/ingest/lib/census-checks.ts) · [lib/census-checks.ts#annotationsAgainstRows](../scripts/ingest/lib/census-checks.ts)
+- audit: `continue_hand_set`, `annotation_against_row`
+- witnesses: fist-of-the-north-star, d-gray-man
+- aliases: no hand values, the work pauses and the rule is looked at first, where a hand value seems needed, RULES line 24
+- see: P9, P10, C7, C2
+
 ## Alias index
 
 - --status-only → `G61`
+- (best estimate) → `C12`
 - * Filler marker → `T16`
 - /add-rule → `P31`
 - /discover → `I42`
@@ -4497,19 +4603,24 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - 365-day rule → `G54`
 - 40-chapter band → `C8`
 - 6–8 wave cap → `P12`
+- a bigger piece from elsewhere is a part → `C10`
 - a correction replaces the words evidence invalidates → `R33`
 - a healer that half-ran → `P42`
 - a licence is not adoption → `T26`
 - a license is not adoption → `T26`
 - a page adopts a series → `I44`
+- a part is in the list → `C10`
 - a researched list names what it was read from → `R32`
 - a roster run stops at the first failure → `P42`
+- a row that says whole there is put right → `C13`
 - a ruling with no row → `P24`
+- a short showing carries its weight → `T33`
 - a shorts spin-off is an extra → `I48`
 - a skip is a fact on the row → `C2`
 - a stamp hides a field it did not write → `G61`
 - a tag routes, research asserts → `I47`
 - a wave is the unit of loss → `P12`
+- a worked-out fact says so → `C12`
 - a writer deletes only rows it minted → `G57`
 - A-11 → `G54`
 - A-4 → `R20`
@@ -4581,6 +4692,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - AFL/AFG advisory → `T4`
 - aflAnimeCanon → `T27`
 - after-story volume → `N36`
+- afterGlimpse → `C11`
 - agent contract → `R8`
 - agent is read-only → `R22`
 - air date override pass → `G53`
@@ -4691,6 +4803,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - batch-19 E4 → `I39`
 - behind is not a basis → `A8`
 - Berserk Memorial class → `I23`
+- best estimate → `C12`
 - best-available latest_known → `N27`
 - bestLatestKnown → `N27`
 - beyond-frontier honesty → `A34`
@@ -4765,6 +4878,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - chapter-space gates (all anchor writers) → `N28`
 - chapter-string coverage end → `N29`
 - chapterInRange → `N29`
+- chapters list from the rows → `C10`
 - chapters_adapted → `A30`
 - chart lane suppression → `G26`
 - check the gates are real → `P30`
@@ -4930,6 +5044,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - E2 → `G55`
 - E3 → `A10`
 - E4 → `I39`
+- each neighbor holds a part → `C13`
 - early D4 signal → `R28`
 - early-stop → `I22`
 - edge hash → `P4`
@@ -5149,6 +5264,9 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - identity registry → `I2`
 - identity-first → `I44`
 - identity-first, flag-first → `I3`
+- in order or out of order → `A49`
+- in order or out of place → `A49`
+- in_order → `A49`
 - in-flow extras stay in → `I19`
 - in-flow movies/OVAs → `I19`
 - INCIDENT-2026-09-05 → `P40`
@@ -5304,6 +5422,8 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - Naruto/DragonBall baseline → `I16`
 - Naruto→Shippuden pattern → `I16`
 - needs_ruling → `I4`
+- neighbors share a chapter → `C13`
+- neighbors_share_whole → `C13`
 - never a title join → `G26`
 - never index-join → `R20`
 - never overload episodes.type → `T23`
@@ -5318,6 +5438,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - no delete-then-insert → `G57`
 - no digit-mashing → `G20`
 - no fourth type → `T26`
+- no hand values → `P43`
 - no instrument → `T31`
 - no one-offs → `P9`
 - no one-offs (sources) → `G50`
@@ -5372,6 +5493,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - OTHER_SOURCES → `T31`
 - our cumulative numbering → `R18`
 - our slug is identity → `I1`
+- out_of_order → `A49`
 - out_of_space → `N28`
 - outcome-check pattern → `P5`
 - outside both canons → `T3`
@@ -5416,6 +5538,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - pin already covered → `G56`
 - pin-episode redundancy → `A26`
 - pinned protocol → `R31`
+- placement → `A49`
 - planComponents → `I39`
 - popular-other → `T31`
 - popularity is a sort key → `G60`
@@ -5507,6 +5630,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - researched_list_without_read_from → `R32`
 - resolve debt → `G58`
 - resolved_hash → `G58`
+- rest of a chapter after a glimpse → `C11`
 - restage from raw → `G28`
 - retconned → `T26`
 - retire an annotation → `A45`
@@ -5528,6 +5652,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - row presence → `A42`
 - row provenance → `G57`
 - row_minted_by_missing → `G57`
+- row_outside_run_unplaced → `A49`
 - row-content transposition → `G53`
 - row-count identity → `R19`
 - row-count identity first → `R19`
@@ -5550,6 +5675,15 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - RULED_STRUCTURE → `I39`
 - ruledChapterSpace → `N35`
 - ruledExtent → `I27`
+- RULES line 1 → `C10`
+- RULES line 17 → `C12`
+- RULES line 2 → `C10`
+- RULES line 21 → `T33`
+- RULES line 22 → `C13`
+- RULES line 23 → `A49`
+- RULES line 24 → `P43`
+- RULES line 3 → `C10`
+- RULES line 5 → `C11`
 - rules live in lib → `P2`
 - rules_applied → `R30`
 - rules_applied[] → `R30`
@@ -5620,6 +5754,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - sharper deep trigger → `P22`
 - shift verification → `N11`
 - SHORT_FORM_MAX_MINUTES → `I48`
+- short_showing_unweighted → `T33`
 - short-form route → `I48`
 - short-form spin-off → `I48`
 - sibling-scope ceiling → `G33`
@@ -5766,6 +5901,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - the capture table → `P29`
 - the catch-up → `G58`
 - the chain → `T26`
+- the chapters list → `C10`
 - the confirm queue → `G1`
 - the coverage walk → `C2`
 - the cron gate → `P41`
@@ -5808,6 +5944,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - the reference point (watch order) → `N32`
 - the refresh-anilist lesson → `G58`
 - the related-works ledger → `I45`
+- the rest after a glimpse → `C11`
 - the ruled note → `C6`
 - the score → `G60`
 - the second root → `I47`
@@ -5830,6 +5967,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - the unverified share → `T28`
 - the verifier → `P19`
 - the volatile path writes the source status → `G61`
+- the work pauses and the rule is looked at first → `P43`
 - three rosters → `P33`
 - three standings → `T27`
 - three-numbers model → `C8`
@@ -5916,11 +6054,13 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - we are the seed → `I42`
 - weekly discovery → `G60`
 - weight not kind → `T26`
+- weight with the reason in words → `T33`
 - weight-bearing tie → `T26`
 - weightless sliver → `T28`
 - what a chapter total counts → `N36`
 - what is this episode's job → `T28`
 - When They Cry case → `G44`
+- where a hand value seems needed → `P43`
 - who mints the grid → `G59`
 - whole-series verifier → `P19`
 - wiki fill gates → `G45`
@@ -5948,6 +6088,6 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 
 ## Scoreboard
 
-- rules: 300 (live 285, planned 7, superseded 8)
-- live data rules with no audit class (the automation backlog): 81
-- by layer: writer 155 · display 23 · both 35 · process 87
+- rules: 307 (live 292, planned 7, superseded 8)
+- live data rules with no audit class (the automation backlog): 83
+- by layer: writer 159 · display 23 · both 37 · process 88

@@ -256,8 +256,9 @@ export type WalkSeriesOptions = {
    * is never read as not mapped. On by default; off only for convert-curated-continues.ts, the EVENT of 2026-09-07,
    * which walked without them and is kept as it ran (a difference listed for RM100 (a), never unified here) */
   suppressA44?: boolean;
-  /** the rows of episode_chapters (lib/walk-input.ts#readWalkInput), carried for RM78 step 4's next piece: the walk does
-   * not read them yet */
+  /** the rows of episode_chapters (lib/walk-input.ts#readWalkInput). RM78 step 4 (2026-12-20): an episode that has rows
+   * is read from them (lib/coverage.ts#buildCoverage), one that has none from its sentence; with none handed, every
+   * episode is read from its sentence */
   chapterRows?: WalkChapterRows;
 };
 /** every anchored canon / mixed row's walk, with each series' index, in `scope` (walkedInScope). A44's suppressed rows
@@ -274,9 +275,9 @@ export function walkSeries(series: readonly RulingSeries[], anchors: readonly (C
     if (!walkedInScope(s, scope)) continue;
     const list = [...(bySeries.get(s.id) ?? [])].sort((a, b) => a.episode - b.episode);
     if (!list.length) continue;
-    const index = buildCoverage(list, annBy.get(s.id) ?? [], (n) => typeOf.get(rkey(s.id, n)), suppressA44 ? { suppressed: ANCHOR_SUPPRESSED[s.id] ?? [] } : {});
-    indexes.set(s.id, index);
     const unit = sourceKindOf(s.source_type)?.unit === 'volume' ? 'vol' : 'ch';
+    const index = buildCoverage(list, annBy.get(s.id) ?? [], (n) => typeOf.get(rkey(s.id, n)), { ...(suppressA44 ? { suppressed: ANCHOR_SUPPRESSED[s.id] ?? [] } : {}), chapterRows: options.chapterRows?.get(s.id), unit });
+    indexes.set(s.id, index);
     const last = index.rows[index.rows.length - 1];
     for (const row of index.rows) walks.set(rkey(s.id, row.episode), walkContinue(row, index, { finale: s.status === 'finished' && row === last, unit }));
   }
@@ -297,6 +298,21 @@ export async function readContinueRulingInput(read: Reader, seriesIds: readonly 
   return { rows: input.anchors, walks, indexes, types: input.types, chapterRows: input.chapterRows, totals: new Map(input.series.map((s) => [s.id, displayTotal(s.total_chapters, s.latest_known_chapters)])) };
 }
 
+/** the four columns of a continue point, as updateContinue reads them back */
+export const CONTINUE_COLUMNS = ['continue_chapter', 'continue_kind', 'continue_note', 'continue_source'] as const;
+/** THE ONE UPDATE OF A STORED CONTINUE POINT (P2; RM78 step 4, 2026-12-20): one UPDATE of chapter_anchors at a position,
+ * held where `expect` is given to every column it names as read (anchor-research-write.ts#casFilters, a NULL by IS), its
+ * four continue columns read back in the same statement. Every continue writer but writeCuratedContinue's lone apply
+ * goes through it: the coverage healer's steps (heal-coverage-continues.ts, no expect: its plan reads and writes in one
+ * pass), the ruling applies (applyContinueRulings) and the release of the hand-set points (lib/continue-release.ts). It
+ * decides nothing: C7 (a curated continue is never overwritten) is held by the plan each caller executes. Throws on a
+ * database error; answers the row as written, or null where no row matched (a row changed since it was read, or gone) */
+export async function updateContinue(client: AnchorWriteClient, at: { series_id: string; episode: number; expect?: Record<string, unknown> }, set: Record<string, unknown>): Promise<Record<string, unknown> | null> {
+  const { data, error } = await casFilters(client.from('chapter_anchors').update(set), { series_id: at.series_id, episode: at.episode, expect: at.expect ?? {} }).select(`series_id, episode, ${CONTINUE_COLUMNS.join(', ')}`);
+  if (error) throw new Error(`${at.series_id} ep ${at.episode}: ${error.message}`);
+  return data && data.length === 1 ? data[0] : null;
+}
+
 /** the apply: held to the dry run's count and hash, then one compare-and-set UPDATE a position, in plan order. Throws
  * before any write on a refusal or a moved plan, and stops at the first row that is not what the plan read. The caller
  * re-reads and re-plans before it (the plan's hash binds the walk each position rests on) */
@@ -306,9 +322,9 @@ export async function applyContinueRulings(o: { client: AnchorWriteClient; plan:
   if (plan.changes !== o.expectChanges || plan.hash !== o.expectPlan) throw new Error(`the plan is ${plan.changes} changes, ${plan.hash}; the run expected ${o.expectChanges}, ${o.expectPlan}. Dry-run again. Nothing written`);
   let done = 0;
   for (const p of plan.positions) {
-    const { data, error } = await casFilters(o.client.from('chapter_anchors').update(p.set), p).select('series_id, episode');
-    if (error) throw new Error(`${p.series_id} ep ${p.episode}: ${error.message}; ${done} written before it`);
-    if (!data || data.length !== 1) throw new Error(`${p.series_id} ep ${p.episode}: the row is not what the plan read (planned against ${JSON.stringify(p.expect)}). Nothing written there; ${done} written before it`);
+    let back: Record<string, unknown> | null;
+    try { back = await updateContinue(o.client, p, p.set); } catch (e) { throw new Error(`${(e as Error).message}; ${done} written before it`, { cause: e }); }
+    if (!back) throw new Error(`${p.series_id} ep ${p.episode}: the row is not what the plan read (planned against ${JSON.stringify(p.expect)}). Nothing written there; ${done} written before it`);
     done++;
     o.log(`  ${p.action === 'release' ? 'released' : 'curated'} ${p.series_id} ep ${p.episode}`);
   }

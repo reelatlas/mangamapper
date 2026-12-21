@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { deriveEnd, deriveStart, edgeKey, edgeRowsOf, isStoryRow, reshownOverAPart, reshownOverAPartLine, type EdgeRow, type EdgeSourceRow } from './episode-edges';
+import { deriveEnd, deriveStart, edgeKey, edgeRowsOf, isEdgeRow, isMainRunRow, isStoryRow, reshownOverAPart, reshownOverAPartLine, type EdgeRow, type EdgeSourceRow } from './episode-edges';
 
 const r = (unit: number, extent: EdgeRow['extent'] = 'whole', more: Partial<EdgeRow> = {}): EdgeRow => ({ unit, extent, reshown: false, ...more });
 
@@ -38,6 +38,37 @@ describe('deriveEnd (A47, ruled again 2026-12-20)', () => {
   });
   it('a story row two chapters or more past END is reported, never moved', () => {
     expect(deriveEnd([r(195), r(199), r(205, 'partially_adapted')], 199)).toMatchObject({ end: 199, reason: 'holds', beyond: 205 });
+  });
+});
+
+// RULES.md line 23 (RM78 step 4; the blind check of 2026-12-20): a row marked out of order is no row an edge rests on.
+describe('placement: a row marked out_of_order never sets START or END, as a moved scene never does', () => {
+  const marked = { placement: 'out_of_order' };
+  it('deriveEnd: a whole chapter told out of order just past END never moves it; in order, or not read yet, it does', () => {
+    expect(deriveEnd([r(50), r(51), r(52, 'whole', marked)], 51)).toMatchObject({ end: 51, reason: 'holds', beyond: null });
+    expect(deriveEnd([r(50), r(51), r(52, 'whole', { placement: 'in_order' })], 51)).toMatchObject({ end: 52, reason: 'first-showing-after' });
+    expect(deriveEnd([r(50), r(51), r(52)], 51)).toMatchObject({ end: 52, reason: 'first-showing-after' });
+  });
+  it('deriveEnd: a stored END whose own row is marked moves back to the story row before it; a marked row far past END is not reported', () => {
+    expect(deriveEnd([r(138), r(139, 'whole', marked)], 139)).toMatchObject({ end: 138, reason: 'end-not-shown' });
+    expect(deriveEnd([r(195), r(199), r(205, 'partially_adapted', marked)], 199)).toMatchObject({ end: 199, reason: 'holds', beyond: null });
+  });
+  it('deriveStart: a marked row before START never moves it nor is reported; a stored START whose own row is marked moves to the next', () => {
+    expect(deriveStart([r(72, 'whole', marked), r(73), r(74)], 73)).toMatchObject({ start: 73, reason: 'holds', beyond: null });
+    expect(deriveStart([r(60, 'whole', marked), r(73), r(74)], 73)).toMatchObject({ start: 73, reason: 'holds', beyond: null });
+    expect(deriveStart([r(258, 'whole', marked), r(259), r(260)], 258)).toMatchObject({ start: 259, reason: 'start-not-shown' });
+  });
+  it('isEdgeRow is isStoryRow less the marked rows; isMainRunRow is an edge row between START and END', () => {
+    expect([isStoryRow(r(5, 'whole', marked)), isEdgeRow(r(5, 'whole', marked)), isEdgeRow(r(5)), isEdgeRow(r(5, 'moved_scene'))]).toEqual([true, false, true, false]);
+    expect([isMainRunRow(r(5), 4, 6), isMainRunRow(r(5, 'whole', marked), 4, 6), isMainRunRow(r(7), 4, 6), isMainRunRow(r(3), 4, 6), isMainRunRow(r(3), null, 6)]).toEqual([true, false, false, false, true]);
+  });
+  it('edgeRowsOf carries a stored mark, and leaves a row nobody has read as it was', () => {
+    const src = (chapter: number, placement?: string | null): EdgeSourceRow => ({ series_id: 's', episode: 1, chapter, volume: null, extent: 'whole', reshown: false, placement });
+    expect(edgeRowsOf([src(5, 'out_of_order'), src(6, null), src(7)], new Map()).get(edgeKey('s', 1))).toEqual([
+      { unit: 5, extent: 'whole', reshown: false, story_weight: null, placement: 'out_of_order' },
+      { unit: 6, extent: 'whole', reshown: false, story_weight: null },
+      { unit: 7, extent: 'whole', reshown: false, story_weight: null },
+    ]);
   });
 });
 
