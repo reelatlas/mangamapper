@@ -17,6 +17,12 @@ import type { CatalogSource, ListOptions } from './source';
 // The app reads ONLY this database; external APIs never appear on a user path.
 
 // PostgREST caps selects at 1000 rows; long runs (One Piece) need paging.
+// RM102 / RM103: a paged read's order is unique for the rows it selects, or a
+// row can land on two pages and another on none at the right total. Each loop
+// here filters to one series, so its order ends on the rest of the table's
+// primary key (the ingest side's map: scripts/ingest/lib/paged-read.ts#TABLE_KEYS,
+// not imported into the browser bundle): episodes (series_id, number),
+// chapter_anchors (series_id, episode), episode_annotations (series_id, episode, kind).
 async function allEpisodes(seriesId: string): Promise<EpisodeRow[]> {
   const out: EpisodeRow[] = [];
   for (let from = 0; ; from += 1000) {
@@ -59,6 +65,7 @@ async function allAnnotations(seriesId: string): Promise<AnnotationRow[]> {
       .select('episode, kind')
       .eq('series_id', seriesId)
       .order('episode')
+      .order('kind') // the key's last column: one episode holds an annotation of each kind (RM103)
       .range(from, from + 999);
     if (error) throw error;
     out.push(...((data ?? []) as AnnotationRow[]));
