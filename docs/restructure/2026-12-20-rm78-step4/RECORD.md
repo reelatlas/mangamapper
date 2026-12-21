@@ -9,7 +9,7 @@ day, and the rule stays as it stands, C1 and C2).
 | step | what | where it stands |
 |---|---|---|
 | 1 | Page 1, what exists: each kind of fact a row holds, its count, one real episode for each | published 2026-12-20; my reaction the same day: good, more context and the recommendation wanted |
-| 2 | The words: one recommended phrase a case, and their order | folded into the same page at round 2, on my word (https://claude.ai/artifact/4RFQMKKLzMtmdszKeuwyTt, source: `page/`); awaiting my calls below |
+| 2 | The words: one recommended phrase a case, and their order | folded into the same page at round 2, on my word (https://claude.ai/artifact/4RFQMKKLzMtmdszKeuwyTt, source: `page/`); ruled through round 6, every call below closed, the rules in `RULES.md` |
 | 3 | The build: the walk and the note read the rows; a dry run of every value that moves, by kind | after the words |
 | 4 | The weights: the edges on a piece of one or two pages, in RM81's waves | with wave 3 |
 
@@ -57,13 +57,13 @@ What the sketch gave at rounds 2 and 3, before round 4 (kept as the record of wh
 
 The recommended phrases, each written by rule from the rows: "Ch 173, 174 partially adapted" (every chapter left open); "Ch 51 begun in ep 25" (a part whose first part is in an earlier episode); "Ch 28 partially adapted, begun in ep 39" (both); "Glimpse of ch 62"; "Ch 276 re-shown from ep 81"; "Scene from ch 184"; "Ch 172-176 shortened"; "(best estimate)" after the words it qualifies; the skip and stepped-over notes as today.
 
-Resume: my calls on the page's recommendations, then the build (step 3) with its dry run of every value that moves.
+Resume: the build (step 3), its plan card first, then its dry run of every value and note that moves. No call is open (my yes of 2026-12-20 to every recommendation of round 6).
 
 | my call | the recommendation first, then the other choice | where it stands |
 |---|---|---|
-| 1. The phrases | As listed above, one a fact, in chapter order, joined by " · ". The other choice: my own words for any of them | read as my yes ("all the recommendations you've made on the page are good", round 4), read back to me |
+| 1. The phrases | As listed above, one a fact, in chapter order, joined by " · ". The other choice: my own words for any of them | my yes ("all the recommendations you've made on the page are good", round 4; confirmed after the read-back, "I agree with all your recommendations") |
 | 2. A moved scene's chapter in the chapters list | In the list, the note saying it is a scene. The other choice: out of the list, named in the note only | RULED 2026-12-20, the other choice: out of the list, named in the note (my answer of 2026-12-16 again; a bigger piece from elsewhere is a part, and a part is in the list) |
-| 3. The rest of a chapter after a glimpse | Counts as the whole chapter (Demon Slayer 32's chapter 62). The other choice: a part, noted | read as my yes (round 4), read back to me |
+| 3. The rest of a chapter after a glimpse | Counts as the whole chapter (Demon Slayer 32's chapter 62). The other choice: a part, noted | my yes (round 4; confirmed after the read-back) |
 | 4. A chapter shown once, as a part, and never again | Stays open: the continue point is that chapter (Jujutsu Kaisen 30 reads 79). The other choice: counted finished where no later episode goes on in it | closed by round 4: the continue point never goes back for a chapter left open, so Jujutsu Kaisen 30 reads 80 as today and the note names 79 |
 | 7. Fist of the North Star 144, which I set by hand at 195 (2026-09-02) | The rule's 196, the note naming 195 and 196 as partially adapted | RULED 2026-12-20: the rule, 196; my hand value retires. It lands with the build, once wave 3 has read the two episodes (released today, the walk would read the list's prose and write 197) |
 | 8. D.Gray-man 98, set by hand at 143 with "partially adapted" | The rule, with no hand value | RULED 2026-12-20: the rule; the glimpse of chapter 144 is named and stays out of the list. Which chapter the rule gives rests on one fact wave 3 reads: chapter 143 whole in episode 98 (the row: 144) or a part (the stored words "shared with ep 99": 143) |
@@ -71,5 +71,5 @@ Resume: my calls on the page's recommendations, then the build (step 3) with its
 | 10. No continue point set by hand (`RULES.md` line 12) | At the build, each of the 877 hand-set points is read against the rule: equal, it is released to the rule; different, the row or the rule is put right, and the list of them comes to me | RULED 2026-12-20: yes. Where a hand value seems needed, the work pauses and a rule is looked for first (`RULES.md` line 24) |
 | 11. In order or out of place, stored apart from how much (`RULES.md` line 20) | A column of its own, so a whole chapter adapted out of order is in the list and never moves START, END or the continue point, with no hand hold. The other choice: as today, "moved scene" the one mark, and such chapters held by hand (5 edge holds, 88 positions queued) | RULED 2026-12-20: yes, the column |
 | 5. "(best estimate)" on screen | Shown in the note, as I answered on 2026-12-16. The other choice: back end only for the first pass | RULED 2026-12-20: shown in the note (my second word of round 6's message, after "not in the note" in its first half): a reader who knows better can tell us |
-| 6. Demon Slayer 32's two pages | Keep them a glimpse. The other choice: a part, END back to 64 | read as my yes (round 4), read back to me |
+| 6. Demon Slayer 32's two pages | Keep them a glimpse. The other choice: a part, END back to 64 | my yes (round 4; confirmed after the read-back) |
 

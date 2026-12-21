@@ -5,7 +5,7 @@ this folder.
 
 Usage:  python3 -I build.py            (from anywhere; add --keep to build from the data.json and counts.json at hand)
 
-Every word comes from spec.json; every number from counts.json. "Today" is the repo's own walk (cases.ts, through
+Every word comes from spec.json and the rules table from ../RULES.md; every number from counts.json. "Today" is the repo's own walk (cases.ts, through
 lib/continues.ts#readContinueRulingInput); "Recommended" is sketch.ts, a sketch of the recommended rules run on the
 stored rows (its header says what it sketches and what it does not). This script works nothing out: it lays the two
 side by side and says where they differ.
