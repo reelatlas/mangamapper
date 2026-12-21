@@ -4,7 +4,7 @@
 // case's own, the clock is never read.
 import { describe, expect, it } from 'vitest';
 import { AUDIT } from './fixtures/audit-source';
-import { walkTouchOffRows, edgesOffRows, type ReadingRow } from './census-checks';
+import { walkTouchOffRows, edgesOffRows, neighborShareWholeLine, neighborsShareWhole, neighborsShareWholeOf, type ReadingRow, type RuleRow, type RulePosition } from './census-checks';
 import { edgeKey, type EdgeRow } from './episode-edges';
 import { anchorNotesRepeated, asteriskPendingTargets, boundariesBeyondTotal, lockSourceBlock, continueBehindUnmapped, jumpsAcrossUnmapped, openFlagGroups, openFlagLine, positionlessUnexplained, secondShowingsUnexplained, tableVolumeMismatch, unmappedStretches, type BoundaryRow, type MangaSeries } from './census-checks';
 import { buildCoverage, rowFacts, type CoverageAnchor } from './coverage';
@@ -369,5 +369,70 @@ describe('edgesOffRows: A10 and A47 on the rows (2026-12-20, RM101)', () => {
     expect(edgesOffRows([an(1, 5, 6), an(2, 8, 9)], at(marked))).toEqual({ start_off_rows: [], end_off_rows: [], edge_beyond_rows: [], edges_without_rows: [] });
     const unread = edgesOffRows([an(1, 5, 6), an(2, 8, 9)], at({}));
     expect([unread.end_off_rows.length, unread.edge_beyond_rows.length]).toEqual([1, 2]);
+  });
+});
+
+// RM78 step 4 piece 5 (RULES.md lines 12, 21, 22 and 23, ruled 2026-12-20): the audits of what already stands
+const rr = (episode: number, chapter: number | null, extent: RuleRow['extent'] = 'whole', more: Partial<RuleRow> = {}): RuleRow =>
+  ({ series_id: 's', episode, work: null, volume: null, chapter, extent, reshown: false, story_weight: null, placement: null, pages_from: null, pages_to: null, note: null, ...more });
+const byEp = (...rows: RuleRow[]): Map<number, RuleRow[]> => {
+  const m = new Map<number, RuleRow[]>();
+  for (const r of rows) m.set(Number(r.episode), [...(m.get(Number(r.episode)) ?? []), r]);
+  return m;
+};
+const pos = (episode: number, start: number | null, chapter: number | null, list: string | null = 'x'): RulePosition => ({ series_id: 's', episode, chapter, start_chapter: start, chapters_adapted: list });
+/** a walk index's two members these classes read: its rows (with an END) and the next of them */
+const idx = (...rows: RulePosition[]) => {
+  const rs = rows.filter((r) => r.chapter != null).sort((a, b) => a.episode - b.episode);
+  return { rows: rs, nextRow: (e: number) => rs.find((r) => r.episode > e) ?? null };
+};
+
+describe('neighbors_share_whole (RULES.md line 22, 2026-12-20): two neighbors that share a chapter each hold a part of it', () => {
+  it('lists a whole or shortened story row on either side of a shared chapter, with what the other side says', () => {
+    const out = neighborsShareWhole('s', idx(pos(1, 1, 3), pos(2, 3, 5), pos(3, 5, 7)), byEp(rr(1, 3, 'whole'), rr(2, 3, 'partially_adapted'), rr(2, 5, 'shortened'), rr(3, 5, 'whole')));
+    expect(out).toEqual([
+      { series_id: 's', episode: 1, chapter: 3, unit: 'ch', extent: 'whole', side: 'ends_on_it', other_episode: 2, other_says: 'part' },
+      { series_id: 's', episode: 2, chapter: 5, unit: 'ch', extent: 'shortened', side: 'ends_on_it', other_episode: 3, other_says: 'whole' },
+      { series_id: 's', episode: 3, chapter: 5, unit: 'ch', extent: 'whole', side: 'starts_on_it', other_episode: 2, other_says: 'whole' },
+    ]);
+    expect(neighborShareWholeLine(out[0])).toBe('s: ep 1 ch 3 stored whole, and the episode ends on it; ep 2 starts on it and holds a part of it — two neighbors that share a chapter each hold a part of it (RULES.md line 22)');
+  });
+  it('two parts are not listed; a pair that shares no chapter is not read; numbers are read as numbers', () => {
+    expect(neighborsShareWhole('s', idx(pos(1, 1, 3), pos(2, 3, 5)), byEp(rr(1, 3, 'partially_adapted'), rr(2, 3, 'partially_adapted')))).toEqual([]);
+    expect(neighborsShareWhole('s', idx(pos(1, 1, 3), pos(2, 4, 5)), byEp(rr(1, 3), rr(2, 4)))).toEqual([]);
+    const asText = { ...pos(2, 3, 5), start_chapter: '3' as unknown as number };
+    expect(neighborsShareWhole('s', idx(pos(1, 1, 3), asText), byEp(rr(1, '3' as unknown as number)))).toHaveLength(1);
+  });
+  it('a re-shown row, a glimpse and a moved scene are no story row: never listed, and on the other side they read no row', () => {
+    const rows = byEp(rr(1, 3, 'whole', { reshown: true }), rr(1, 3, 'whole', { story_weight: 'glimpse' }), rr(1, 3, 'moved_scene'), rr(2, 3, 'whole'));
+    expect(neighborsShareWhole('s', idx(pos(1, 1, 3), pos(2, 3, 5)), rows).map((f) => `${f.episode} ${f.side} ${f.other_says}`)).toEqual(['2 starts_on_it no row']);
+  });
+  it('another work\'s chapter is not the series\' chapter', () => {
+    expect(neighborsShareWhole('s', idx(pos(1, 1, 3), pos(2, 3, 5)), byEp(rr(1, 3, 'whole', { work: 'side-story' }), rr(2, 3, 'whole', { work: 'side-story' })))).toEqual([]);
+  });
+  it('T24: two positions in volumes share a volume; one in volumes beside one in chapters shares nothing', () => {
+    const vol = byEp(rr(1, 30, 'whole', { volume: 3 }), rr(2, 31, 'partially_adapted', { volume: 3 }));
+    expect(neighborsShareWhole('s', idx(pos(1, 1, 3, 'Vol 1-3'), pos(2, 3, 4, 'Vol 3-4')), vol)).toEqual([{ series_id: 's', episode: 1, chapter: 3, unit: 'vol', extent: 'whole', side: 'ends_on_it', other_episode: 2, other_says: 'part' }]);
+    expect(neighborsShareWhole('s', idx(pos(1, 1, 3, 'Vol 1-3'), pos(2, 3, 4, '3-4')), byEp(rr(1, 3, 'whole', { volume: 3 }), rr(2, 3)))).toEqual([]);
+  });
+  it('a fractional chapter: an END of 12.5 and a START of 12.5 share it; 12.5 and 12 do not', () => {
+    expect(neighborsShareWhole('s', idx(pos(1, 10, 12.5), pos(2, 12.5, 14)), byEp(rr(1, 12.5), rr(2, 12.5, 'partially_adapted')))).toHaveLength(1);
+    expect(neighborsShareWhole('s', idx(pos(1, 10, 12.5), pos(2, 12, 14)), byEp(rr(1, 12.5), rr(2, 12)))).toEqual([]);
+  });
+  it('an episode with no rows lists nothing of its own, and reads no row on the other side; a series with one position lists nothing', () => {
+    expect(neighborsShareWhole('s', idx(pos(1, 1, 3), pos(2, 3, 5)), byEp(rr(2, 3)))).toEqual([{ series_id: 's', episode: 2, chapter: 3, unit: 'ch', extent: 'whole', side: 'starts_on_it', other_episode: 1, other_says: 'no row' }]);
+    expect(neighborsShareWhole('s', idx(pos(1, 1, 3), pos(2, 3, 5)), undefined)).toEqual([]);
+    expect(neighborsShareWhole('s', idx(pos(1, 3, 3)), byEp(rr(1, 3)))).toEqual([]);
+  });
+  it('the neighbor is the next position with an END: one with none between them is stepped over', () => {
+    expect(neighborsShareWhole('s', idx(pos(1, 1, 3), pos(2, null, null), pos(3, 3, 5)), byEp(rr(1, 3), rr(3, 3, 'partially_adapted'))).map((f) => f.other_episode)).toEqual([3]);
+  });
+  it('over every series, sorted by series, episode, chapter, the earlier side first; the census prints it as a queue from the walk', () => {
+    const rows = new Map([['b', byEp(rr(1, 3), rr(2, 3))], ['a', byEp(rr(1, 3), rr(2, 3))]]);
+    const out = neighborsShareWholeOf(new Map([['b', idx(pos(1, 1, 3), pos(2, 3, 5))], ['a', idx(pos(1, 1, 3), pos(2, 3, 5))]]), rows);
+    expect(out.map((f) => `${f.series_id} ${f.episode} ${f.side}`)).toEqual(['a 1 ends_on_it', 'a 2 starts_on_it', 'b 1 ends_on_it', 'b 2 starts_on_it']);
+    expect(CENSUS_CLASS_KINDS.neighbors_share_whole).toBe('queue');
+    expect(AUDIT).toMatch(/neighbors_share_whole: \[\]/);
+    expect(AUDIT).toMatch(/classes\.neighbors_share_whole\.push\(\.\.\.neighborsShareWholeOf\(indexes, walkInput\.chapterRows\)/);
   });
 });
