@@ -7,7 +7,7 @@
 
 import { isSourceClosed } from './rulings/source-kinds';
 import { repeatedSegment } from './note-text';
-import { EXTENT_TOUCH, formatNumbers, rowFacts, SAYS_WHAT_IT_ADAPTS, spanReadings, strongestTouch, walkContinue, type CoverageAnchor, type CoverageAnnotation, type CoverageIndex, type Touch, type WalkResult } from './coverage';
+import { annotationChapters, EXTENT_TOUCH, formatNumbers, readChapterRows, rowFacts, SAYS_WHAT_IT_ADAPTS, spanReadings, strongestTouch, walkContinue, type CoverageAnchor, type CoverageAnnotation, type CoverageIndex, type Touch, type WalkResult } from './coverage';
 import { EPISODE_CHAPTER_SOURCE_KINDS, READ_FROM_TELLS, isEpisodeChapterExtent, isResearchWriter, type EpisodeChapterWriter, type StoredEpisodeChapterRow } from './episode-chapters';
 import { positionKey, sourceFaultsAgainstRows } from './episode-chapters-write';
 import { SITES, kindOfLineage, siteOf } from './read-from';
@@ -387,7 +387,7 @@ export function edgesOffRows(
 // one. Numbers are read as numbers, and a value that is no number is no value (P6: never NaN).
 
 /** a stored row of episode_chapters as these classes read it */
-export type RuleRow = Pick<StoredEpisodeChapterRow, 'series_id' | 'episode' | 'work' | 'volume' | 'chapter' | 'extent' | 'reshown' | 'story_weight' | 'placement' | 'pages_from' | 'pages_to' | 'note'>;
+export type RuleRow = Pick<StoredEpisodeChapterRow, 'series_id' | 'episode' | 'work' | 'volume' | 'chapter' | 'extent' | 'reshown' | 'story_weight' | 'placement' | 'pages_from' | 'pages_to' | 'note'> & Partial<Pick<StoredEpisodeChapterRow, 'certainty' | 'first_episode'>>;
 /** the rows by series, then episode, in their list's order (lib/walk-input.ts#WalkChapterRows is one) */
 export type RuleRowsBySeries = ReadonlyMap<string, ReadonlyMap<number, readonly RuleRow[]>>;
 /** a stored position as these classes read it: its END (`chapter`), its START and its sentence */
@@ -631,3 +631,64 @@ export function continueHandSet(
     named: notEqual.length,
   };
 }
+
+/** the annotation kinds that say an episode holds a PART of the chapters they name (the walk reads them so,
+ * lib/coverage.ts#buildCoverage), and the one that says it holds them whole, cut (abridged) */
+export const ANNOTATION_SAYS_PART: ReadonlySet<string> = new Set(['partial', 'graft', 'recap']);
+export const ANNOTATION_SAYS_ABRIDGED = 'abridged';
+
+/** annotation_against_row (T28; RM78 step 4 piece 5, 2026-12-20): one chapter an annotation and its row disagree on */
+export type AnnotationAgainstRow = {
+  series_id: string; episode: number; chapter: number; unit: 'ch' | 'vol';
+  /** the annotation's kind: partial, graft or recap (says a part), or abridged (says whole, cut) */
+  annotation: string;
+  /** the row's stored extent, and what it says as the walk reads it (a row inside a volume, T24, is a part of it) */
+  extent: string;
+  says: 'whole' | 'shortened' | 'a part';
+  certainty: string | null;
+  where: RowWhere;
+};
+
+/** annotation_against_row (T28; a queue: research settles each row, the count is the size of that work). For every
+ * episode that has rows and every annotation on it of kind partial, graft or recap: each chapter it names (read by the
+ * walk's own reader, lib/coverage.ts#annotationChapters; each row read by the walk's own, readChapterRows: a fractional
+ * row is its own unit, as the walk reads it, and on a position in volumes a row naming a chapter is a part of its volume)
+ * whose story row in that episode says whole or shortened (`says
+ * partial, row says whole`); and for every abridged annotation, each chapter it names whose story row says
+ * partially_adapted (`says abridged, row says a part`). With the row's certainty and where the chapter stands
+ * (RowWhere: at END, at START, inside, ...). Not listed: a chapter the episode has no row for; a re-shown, glimpse or
+ * moved-scene row (lib/episode-edges.ts#isStoryRow); another work's rows; an annotation of another kind. One entry a
+ * conflict, by series id (code point), episode, chapter, then the annotation's kind */
+export function annotationsAgainstRows(
+  positions: readonly RulePosition[],
+  annotations: readonly (CoverageAnnotation & { series_id: string })[],
+  rows: RuleRowsBySeries,
+): AnnotationAgainstRow[] {
+  const at = new Map(positions.map((p) => [positionKeyOf(p.series_id, p.episode), p]));
+  const seen = new Set<string>();
+  const out: AnnotationAgainstRow[] = [];
+  for (const a of annotations) {
+    const part = ANNOTATION_SAYS_PART.has(a.kind), abridged = a.kind === ANNOTATION_SAYS_ABRIDGED;
+    if (!part && !abridged) continue;
+    const own = rows.get(a.series_id)?.get(Number(a.episode));
+    if (!own?.length) continue;
+    const p = at.get(positionKeyOf(a.series_id, a.episode));
+    const inVolumes = sentenceInVolumes(p?.chapters_adapted);
+    const named = new Set(annotationChapters(a.chapters));
+    own.forEach((r, i) => {
+      // the row as the walk reads it (lib/coverage.ts#readChapterRows): its unit, and whole, shortened or a part
+      const e = readChapterRows([{ ...r, first_episode: r.first_episode ?? null }], inVolumes)[0];
+      if (!e || !named.has(e.unit)) return;
+      const conflict = part ? e.kind === 'whole' || e.kind === 'shortened' : e.kind === 'part';
+      const key = `${a.series_id}#${a.episode}#${i}#${a.kind}`;
+      if (!conflict || seen.has(key)) return;
+      seen.add(key);
+      out.push({ series_id: a.series_id, episode: Number(a.episode), chapter: e.unit, unit: unitWord(inVolumes), annotation: a.kind, extent: r.extent, says: e.kind === 'part' ? 'a part' : e.kind as 'whole' | 'shortened', certainty: r.certainty ?? null, where: whereOf(r, p) });
+    });
+  }
+  return out.sort(annotationAgainstRowOrder);
+}
+export const annotationAgainstRowOrder = (x: AnnotationAgainstRow, y: AnnotationAgainstRow): number =>
+  byCodePoint(x.series_id, y.series_id) || x.episode - y.episode || x.chapter - y.chapter || byCodePoint(x.annotation, y.annotation) || byCodePoint(x.extent, y.extent);
+export const annotationAgainstRowLine = (f: AnnotationAgainstRow): string =>
+  `${f.series_id}: ep ${f.episode} ${f.unit} ${f.chapter} (${f.where}) says ${f.annotation}, row says ${f.says} (${f.extent}, ${f.certainty ?? 'no certainty'}) — research settles the row (T28)`;

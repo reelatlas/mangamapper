@@ -172,6 +172,10 @@ describe('the rows a rule would put right (RULES.md line 22, 2026-12-20; RM78 st
     const parted = { ...shared, chapterRows: groupChapterRows([...shared.chapterRows.get('d-series')!.values()].flat().map((r) => (r.episode === 2 ? { ...r, extent: 'partially_adapted' as const } : r)).concat([...shared.chapterRows.get('e-series')!.values()].flat())) };
     expect(report(parted).hash).not.toBe(plan.hash);
     expect(report(parted).counts.neighbors_share_whole).toBe(2);
+    const walked = walkFromInput(shared);
+    const without = dryContinuesPlan(planHealerContinues(shared, walked), planContinueReleases(shared, walked), null, plan.neighbors_share_whole.slice(1));
+    expect([without.healer, without.release]).toEqual([plan.healer, plan.release]);
+    expect(without.hash).not.toBe(plan.hash); // the rows of line 22 alone move the hash
   });
   it('past 40 rows: the first 40, and how many more are in the JSON', () => {
     const n = REPORT_ROWS + 3;
