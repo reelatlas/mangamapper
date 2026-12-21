@@ -25,6 +25,7 @@
 //   apply deletes (A1, A6), rows of one research writer only (P8), and the call held to every row and source as read.
 import { createHash } from 'node:crypto';
 import { reshownOverAPart, reshownOverAPartKey, reshownOverAPartLine } from './episode-edges';
+import { tableKey, walkPages } from './paged-read';
 import {
   EPISODE_CHAPTER_CERTAINTIES,
   EPISODE_CHAPTER_COLUMNS,
@@ -500,44 +501,41 @@ export interface PositionClient {
 export type RowsTableClient = Pick<PositionClient, 'from'>;
 
 const SERIES_A_READ = 40, PAGE = 1000;
-/** every stored row of a table for these series (or the whole table), with its id, paged against the server's exact
- * count, refused when it read fewer (P32) */
-async function readPaged<T>(read: (from: number, some: string[] | null) => Answered<T[]>, table: string, seriesIds: readonly string[] | 'all'): Promise<T[]> {
+/** every stored row of a table for these series (or the whole table), with its id, forty series a walk: each walk is
+ * lib/paged-read.ts#walkPages (RM103: one walk), its order closed by the table's key from TABLE_KEYS after the
+ * caller's own (RM102), against the server's exact count, refused when it read another number or got no count (P32),
+ * and refused on a key read twice. A server error keeps its details, hint and code. */
+async function readPaged<T>(table: 'episode_chapters' | typeof READ_FROM_TABLE, query: (some: string[] | null, first: boolean) => StoredQuery<T>, seriesIds: readonly string[] | 'all'): Promise<T[]> {
+  const key = tableKey(table);
   const ids = seriesIds === 'all' ? [] : [...new Set(seriesIds)].sort();
   const groups: (string[] | null)[] = seriesIds === 'all' ? [null] : [];
   for (let i = 0; i < ids.length; i += SERIES_A_READ) groups.push(ids.slice(i, i + SERIES_A_READ));
   const out: T[] = [];
   for (const some of groups) {
-    const got: T[] = [];
-    let expected: number | null = null;
-    for (let from = 0; ; from += PAGE) {
-      const { data, count, error } = await read(from, some);
-      if (error) throw new Error(`${table} read: ${errorWords(error)}`);
-      if (from === 0) expected = typeof count === 'number' ? count : null;
-      got.push(...(data ?? []));
-      if (!data || data.length < PAGE) break;
-    }
-    if (expected === null || got.length !== expected) throw new Error(`${table} read: ${got.length} rows read, the server counted ${expected ?? 'nothing'} (P32): refused`);
-    out.push(...got);
+    out.push(...await walkPages<T>(table, key, (from, to, first) => {
+      let q = query(some, first);
+      for (const c of key) q = q.order(c as 'id'); // both tables' key is ['id'] (TABLE_KEYS)
+      return q.range(from, to).then(({ data, count, error }) => ({ data, count, error: error ? { message: errorWords(error) } : null }));
+    }, PAGE, { countRequired: true }));
   }
   return out;
 }
-/** every stored row of these series (or of the whole table), with its id, paged against the server's exact count,
- * refused when it read fewer (P32) */
+/** every stored row of these series (or of the whole table), with its id, in their order and then the key's (RM103),
+ * paged against the server's exact count, refused when it read another number (P32) */
 export async function readStored(client: RowsTableClient, seriesIds: readonly string[] | 'all'): Promise<HeldRow[]> {
-  return readPaged((from, some) => {
-    let q = client.from('episode_chapters').select(`${EPISODE_CHAPTER_COLUMNS.join(', ')}, id`, from === 0 ? { count: 'exact' } : undefined);
+  return readPaged('episode_chapters', (some, first) => {
+    let q = client.from('episode_chapters').select(`${EPISODE_CHAPTER_COLUMNS.join(', ')}, id`, first ? { count: 'exact' } : undefined);
     if (some) q = q.in('series_id', some);
-    return q.order('series_id').order('episode').order('watch_position').order('seq').range(from, from + PAGE - 1);
-  }, 'episode_chapters', seriesIds);
+    return q.order('series_id').order('episode').order('watch_position').order('seq');
+  }, seriesIds);
 }
 /** every stored source of these series (RM96), with its id, read as readStored reads the rows */
 export async function readStoredReadFrom(client: RowsTableClient, seriesIds: readonly string[]): Promise<HeldReadFrom[]> {
-  return readPaged((from, some) => {
-    let q = client.from(READ_FROM_TABLE).select(`${READ_FROM_COLUMNS.join(', ')}, id`, from === 0 ? { count: 'exact' } : undefined);
+  return readPaged(READ_FROM_TABLE, (some, first) => {
+    let q = client.from(READ_FROM_TABLE).select(`${READ_FROM_COLUMNS.join(', ')}, id`, first ? { count: 'exact' } : undefined);
     if (some) q = q.in('series_id', some);
-    return q.order('series_id').order('episode').order('watch_position').order('id').range(from, from + PAGE - 1);
-  }, READ_FROM_TABLE, seriesIds);
+    return q.order('series_id').order('episode').order('watch_position');
+  }, seriesIds);
 }
 
 const refusedWords = (faults: readonly string[]) => `${faults.slice(0, 20).join('; ')}${faults.length > 20 ? `; … and ${faults.length - 20} more` : ''}`;
