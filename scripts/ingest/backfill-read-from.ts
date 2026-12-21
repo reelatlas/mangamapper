@@ -51,6 +51,7 @@ import { convertSeries, workNotStored, type ConvertPosition } from './lib/episod
 import { applyReadFromPlan, listWords, planReadFromWrite, positionKey, positionText, sameRows, type PositionClient, type ReadFromList } from './lib/episode-chapters-write';
 import { ADDRESS_TELLS, pageTitleOf, readFromOfVerdict, type FromVerdict } from './lib/read-from/from-verdict';
 import { namesOf, seriesOfFile } from './lib/episode-chapter-readings';
+import { readApplyFlags } from './lib/apply-flags';
 
 const NAME = 'backfill-read-from';
 const RESEARCH = 'scripts/ingest/research';
@@ -60,16 +61,15 @@ const EXAMPLES = 20;
 const TOP_SITES = 40;
 
 type Mode = { mode: 'dry' } | { mode: 'apply'; positions: number; rows: number; plan: string } | { refused: string };
-/** --dry-run, or --apply --expect-positions N --expect-rows M --expect-plan H; --replace is never taken */
+/** --dry-run, or --apply --expect-positions N --expect-rows M --expect-plan H; --replace is never taken (the shared
+ * rules: lib/apply-flags.ts) */
 function readFlags(argv: readonly string[]): Mode {
-  const dry = argv.includes('--dry-run'), apply = argv.includes('--apply');
   if (argv.includes('--replace')) return { refused: 'the back-fill never replaces a position\'s sources: --replace is refused' };
-  if (dry === apply) return { refused: 'give --dry-run (writes nothing) or --apply --expect-positions N --expect-rows M --expect-plan H' };
-  if (dry) return { mode: 'dry' };
-  const at = (f: string) => { const i = argv.indexOf(f); return i >= 0 ? argv[i + 1] ?? '' : ''; };
-  const n = at('--expect-positions'), m = at('--expect-rows'), h = at('--expect-plan');
-  if (!/^\d+$/.test(n) || !/^\d+$/.test(m) || !/^[0-9a-f]{12}$/.test(h)) return { refused: '--apply needs --expect-positions N, --expect-rows M and --expect-plan H (twelve hex digits), as the dry run printed them' };
-  return { mode: 'apply', positions: Number(n), rows: Number(m), plan: h };
+  const f = readApplyFlags(argv, { '--expect-positions': 'count', '--expect-rows': 'count', '--expect-plan': 'hash' }, {
+    both: 'give --dry-run (writes nothing) or --apply --expect-positions N --expect-rows M --expect-plan H',
+    missing: '--apply needs --expect-positions N, --expect-rows M and --expect-plan H (twelve hex digits), as the dry run printed them',
+  });
+  return 'expect' in f ? { mode: 'apply', positions: f.expect['--expect-positions'], rows: f.expect['--expect-rows'], plan: f.expect['--expect-plan'] } : f;
 }
 
 const line = (s = '') => console.log(s);

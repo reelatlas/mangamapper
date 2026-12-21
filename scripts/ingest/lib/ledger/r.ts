@@ -644,14 +644,14 @@ export const RULES: Rule[] = [
     origin: 'docs/restructure/2026-12-19-rm81/briefs/builder-replace-untrue.md (RM81 wave 1; my ruling of 2026-12-20)',
     enforcement: [
       { path: 'scripts/ingest/lib/anchor-research-write.ts', symbol: 'replacementOf' },
-      { path: 'scripts/ingest/lib/anchor-research-write.ts', symbol: 'planNoteAppends' },
+      { path: 'scripts/ingest/lib/anchor-research-write.ts', symbol: 'planNoteCorrections' },
       { path: 'scripts/ingest/lib/annotation-research-write.ts', symbol: 'planAnnotationCorrections' },
       { path: '.claude/skills/apply-batch/SKILL.md', symbol: 'A CORRECTION of stored words is never a whole-note write' },
     ],
     layer: 'writer',
     auditClass: [],
     witnesses: [
-      "planNoteAppends › R33: a note of several rulings' clauses keeps every other clause, word for word",
+      "planNoteCorrections › R33: a note of several rulings' clauses keeps every other clause, word for word",
       "planAnnotationCorrections › R33: untrue found twice is refused, naming the count",
     ],
     status: 'live',

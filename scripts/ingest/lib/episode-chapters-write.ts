@@ -24,6 +24,7 @@
 //   lists, which still never empty a position: an episode typed filler, or one whose chapter_anchors position the same
 //   apply deletes (A1, A6), rows of one research writer only (P8), and the call held to every row and source as read.
 import { createHash } from 'node:crypto';
+import { PLAN_HASH, readApplyFlags } from './apply-flags';
 import { reshownOverAPart, reshownOverAPartKey, reshownOverAPartLine } from './episode-edges';
 import { tableKey, walkPages } from './paged-read';
 import {
@@ -62,15 +63,15 @@ export type RunLog = {
 
 export type Mode = { mode: 'dry' } | { mode: 'apply'; expectRows: number } | { refused: string };
 
-/** the flags: --dry-run, or --apply --expect-rows N; both, neither, or --apply without a whole N are refused */
+/** the flags: --dry-run, or --apply --expect-rows N; both, neither, or --apply without a whole N are refused
+ * (lib/apply-flags.ts holds the shared rules) */
 export function readFlags(argv: readonly string[]): Mode {
-  const dry = argv.includes('--dry-run'), apply = argv.includes('--apply');
-  if (dry && apply) return { refused: 'give --dry-run or --apply, never both' };
-  if (!dry && !apply) return { refused: 'give --dry-run (writes nothing) or --apply --expect-rows N (writes the rows)' };
-  if (dry) return { mode: 'dry' };
-  const at = argv.indexOf('--expect-rows');
-  const n = at >= 0 && at + 1 < argv.length && /^\d+$/.test(argv[at + 1]) ? Number(argv[at + 1]) : null;
-  return n === null ? { refused: '--apply needs --expect-rows N, the row count of the dry run that was read' } : { mode: 'apply', expectRows: n };
+  const f = readApplyFlags(argv, { '--expect-rows': 'count' }, {
+    both: 'give --dry-run or --apply, never both',
+    neither: 'give --dry-run (writes nothing) or --apply --expect-rows N (writes the rows)',
+    missing: '--apply needs --expect-rows N, the row count of the dry run that was read',
+  });
+  return 'expect' in f ? { mode: 'apply', expectRows: f.expect['--expect-rows'] } : f;
 }
 
 const CHUNK = 500;
@@ -552,25 +553,19 @@ export async function planWrite(client: PositionClient, lists: readonly Position
 
 export type ListMode = { mode: 'dry' } | { mode: 'apply'; expectRows: number; expectLists: number; expectPlan: string; replace: boolean } | { refused: string };
 
-const whole = (argv: readonly string[], flag: string): number | null => {
-  const at = argv.indexOf(flag);
-  return at >= 0 && at + 1 < argv.length && /^\d+$/.test(argv[at + 1]) ? Number(argv[at + 1]) : null;
-};
-const hashFlag = (argv: readonly string[]): string | null => {
-  const at = argv.indexOf('--expect-plan');
-  return at >= 0 && at + 1 < argv.length && /^[0-9a-f]{12}$/.test(argv[at + 1]) ? argv[at + 1] : null;
-};
 /** the writer's flags: --dry-run, or --apply --expect-rows N --expect-lists M --expect-plan H (the dry run's two counts
  * of what it sends and its plan's hash), with --replace where a replacement is meant; both, neither, or --apply
- * without all three are refused, and so is --replace without --apply */
+ * without all three are refused, and so is --replace without --apply (lib/apply-flags.ts holds the shared rules) */
 export function readListFlags(argv: readonly string[]): ListMode {
-  const dry = argv.includes('--dry-run'), apply = argv.includes('--apply'), replace = argv.includes('--replace');
-  if (dry && apply) return { refused: 'give --dry-run or --apply, never both' };
-  if (!dry && !apply) return { refused: 'give --dry-run (writes nothing) or --apply --expect-rows N --expect-lists M --expect-plan H (writes the lists)' };
-  if (dry) return replace ? { refused: '--replace goes with --apply, never with --dry-run (a dry run lists every replacement)' } : { mode: 'dry' };
-  const expectRows = whole(argv, '--expect-rows'), expectLists = whole(argv, '--expect-lists'), expectPlan = hashFlag(argv);
-  if (expectRows === null || expectLists === null || expectPlan === null) return { refused: '--apply needs --expect-rows N, --expect-lists M and --expect-plan H (twelve hex digits), as the dry run that was read printed them' };
-  return { mode: 'apply', expectRows, expectLists, expectPlan, replace };
+  const replace = argv.includes('--replace');
+  const f = readApplyFlags(argv, { '--expect-rows': 'count', '--expect-lists': 'count', '--expect-plan': 'hash' }, {
+    both: 'give --dry-run or --apply, never both',
+    neither: 'give --dry-run (writes nothing) or --apply --expect-rows N --expect-lists M --expect-plan H (writes the lists)',
+    missing: '--apply needs --expect-rows N, --expect-lists M and --expect-plan H (twelve hex digits), as the dry run that was read printed them',
+  });
+  if ('refused' in f) return f;
+  if (f.mode === 'dry') return replace ? { refused: '--replace goes with --apply, never with --dry-run (a dry run lists every replacement)' } : f;
+  return { mode: 'apply', expectRows: f.expect['--expect-rows'], expectLists: f.expect['--expect-lists'], expectPlan: f.expect['--expect-plan'], replace };
 }
 
 /** convert-episode-chapters.ts --top-up's flags: the writer's, without --replace (the top-up never replaces: a stored
@@ -827,7 +822,7 @@ export async function applyReadFromPlan(o: {
 // function refuses a list with no rows). This is the second, narrow path: a pure plan beside what is stored, a hash, the
 // dry run's count and hash held, one call of empty_episode_chapters (20261219200000), a read-back. The hold: at plan time
 // the episode is typed filler, or the same apply deletes its chapter_anchors position (`deleting`, `series#episode`, as
-// planNoteAppends takes it: A1, A6); its rows are of one writer, never a derivation writer's (P8: afg, afg-continua, mu
+// planNoteCorrections takes it: A1, A6); its rows are of one writer, never a derivation writer's (P8: afg, afg-continua, mu
 // re-derive their own); each emptying carries its `why` and its `ruling` (the file and entry that say so); and the plan
 // holds every row and source it read, by id and every column, so the call removes exactly those or nothing
 
@@ -905,16 +900,16 @@ export const emptyingLine = (p: EmptyingPosition): string =>
 
 export type EmptyingMode = { mode: 'dry' } | { mode: 'apply'; expectRows: number; expectPlan: string } | { refused: string };
 /** the emptying's flags: --dry-run, or --apply --expect-rows N --expect-plan H (the dry run's count of rows and its
- * plan's hash); both, neither, --apply without both, or --replace (an emptying replaces nothing) are refused */
+ * plan's hash); both, neither, --apply without both, or --replace (an emptying replaces nothing) are refused
+ * (lib/apply-flags.ts holds the shared rules) */
 export function readEmptyingFlags(argv: readonly string[]): EmptyingMode {
   if (argv.includes('--replace')) return { refused: 'an emptying replaces nothing: --replace is refused' };
-  const dry = argv.includes('--dry-run'), apply = argv.includes('--apply');
-  if (dry && apply) return { refused: 'give --dry-run or --apply, never both' };
-  if (!dry && !apply) return { refused: 'give --dry-run (writes nothing) or --apply --expect-rows N --expect-plan H (empties the positions)' };
-  if (dry) return { mode: 'dry' };
-  const expectRows = whole(argv, '--expect-rows'), expectPlan = hashFlag(argv);
-  if (expectRows === null || expectPlan === null) return { refused: '--apply needs --expect-rows N and --expect-plan H (twelve hex digits), as the dry run that was read printed them' };
-  return { mode: 'apply', expectRows, expectPlan };
+  const f = readApplyFlags(argv, { '--expect-rows': 'count', '--expect-plan': 'hash' }, {
+    both: 'give --dry-run or --apply, never both',
+    neither: 'give --dry-run (writes nothing) or --apply --expect-rows N --expect-plan H (empties the positions)',
+    missing: '--apply needs --expect-rows N and --expect-plan H (twelve hex digits), as the dry run that was read printed them',
+  });
+  return 'expect' in f ? { mode: 'apply', expectRows: f.expect['--expect-rows'], expectPlan: f.expect['--expect-plan'] } : f;
 }
 /** the exact flags that apply an emptying plan, as a dry run prints them */
 export const emptyingApplyFlags = (plan: EmptyingPlan): string => `--apply --expect-rows ${plan.toEmpty.rows} --expect-plan ${plan.hash}`;
@@ -953,7 +948,7 @@ export async function applyEmptyings(o: {
   fetched: number; run: RunLog; log: (s: string) => void; note: string; name: string;
 }): Promise<{ positions: number; rows: number; sources: number }> {
   const { client, plan } = o;
-  if (!Number.isInteger(o.expectRows) || o.expectRows < 0 || typeof o.expectPlan !== 'string' || !/^[0-9a-f]{12}$/.test(o.expectPlan)) throw new Error('an emptying is applied only with --expect-rows N and --expect-plan H, as the dry run that was read printed them: refused, nothing read or written');
+  if (!Number.isInteger(o.expectRows) || o.expectRows < 0 || typeof o.expectPlan !== 'string' || !PLAN_HASH.test(o.expectPlan)) throw new Error('an emptying is applied only with --expect-rows N and --expect-plan H, as the dry run that was read printed them: refused, nothing read or written');
   if (plan.refused.length) throw new Error(`${plan.refused.length} emptyings are refused, nothing written: ${refusedWords(plan.refused)}`);
   if (plan.toEmpty.rows !== o.expectRows) throw new Error(`computed ${plan.toEmpty.rows} rows to remove, the dry run read said ${o.expectRows}: refused, nothing written (a stored row changed since)`);
   if (plan.hash !== o.expectPlan) throw new Error(`the plan hashes ${plan.hash}, the dry run read said ${o.expectPlan}: refused, nothing written (an emptying or a stored row changed since the dry run)`);

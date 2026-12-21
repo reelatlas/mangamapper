@@ -1,7 +1,7 @@
 // A batch's corrections of stored words, planned and applied as one (batch 26's follow-ups to wave 1, my rulings of
 // 2026-12-16, call 47; P2): the four writers a batch's word corrections go through, with what decides between them kept
 // here, where a test reaches it, and not in the batch's script.
-//   an anchor's note or continue_note   anchor-research-write.ts#planNoteAppends
+//   an anchor's note or continue_note   anchor-research-write.ts#planNoteCorrections
 //   an annotation's chapters and note   annotation-research-write.ts#planAnnotationCorrections
 //   a kind that must not stand          A45: a retirement is planned while its row stands; it is refused where a standing
 //                                       T26 ruling holds the same key (apply-batch's trap: the gate would refuse the
@@ -9,7 +9,7 @@
 //                                       lib/rulings/retired-annotations.ts on my ruling of the dry run, and the heal
 //                                       (assert-overrides) removes the row: the apply refuses while an entry is missing,
 //                                       and deletes nothing itself
-//   an anchor A1 forbids                anchor-research-write.ts#planAnchorDeletions (an append on a row it deletes is
+//   an anchor A1 forbids                anchor-research-write.ts#planAnchorDeletions (a note correction on a row it deletes is
 //                                       refused there)
 // THE PLAN (planCorrections) is pure: every part, what each refuses and finds standing, the count of changes and one hash
 // over every part's hash and each retirement's row as read. THE APPLY (applyCorrections) is held to the dry run's count
@@ -20,7 +20,7 @@
 // the standing T26 map the lib holds (STANDING, unless a test hands another), and applyCorrections asks the lib's own
 // retirement map (isAnnotationRetired) unless a test hands another. A batch script reads, prints and calls these.
 import { createHash } from 'node:crypto';
-import { applyAnchorDeletions, applyNoteAppends, planAnchorDeletions, planNoteAppends, type AnchorDeletion, type AnchorWriteClient, type DeletableAnchor, type DeletionPlan, type NoteAppend, type NoteAppendPlan, type NoteField, type Reader, type RestsOn, type StoredNotes, type ResearchInput } from './anchor-research-write';
+import { applyAnchorDeletions, applyNoteCorrections, planAnchorDeletions, planNoteCorrections, type AnchorDeletion, type AnchorWriteClient, type DeletableAnchor, type DeletionPlan, type NoteCorrection, type NoteCorrectionPlan, type NoteField, type Reader, type RestsOn, type StoredNotes, type ResearchInput } from './anchor-research-write';
 import { applyAnnotationCorrections, planAnnotationCorrections, type AnnotationClient, type AnnotationCorrection, type CorrectionPlan, type StoredAnnotation } from './annotation-research-write';
 import type { AnnotationKind } from './annotations';
 import { isAnnotationRetired } from './rulings/retired-annotations';
@@ -44,9 +44,9 @@ export type MapItem = NoteMapItem | AnnotationMapItem | RetireMapItem | DeleteMa
 
 /** the writers' items from a map (for_sean and flag items are never planned) */
 export function correctionItemsOf(items: readonly MapItem[]): CorrectionItems {
-  const out = { deletions: [] as AnchorDeletion[], appends: [] as NoteAppend[], corrections: [] as AnnotationCorrection[], retirements: [] as Retirement[] };
+  const out = { deletions: [] as AnchorDeletion[], noteCorrections: [] as NoteCorrection[], corrections: [] as AnnotationCorrection[], retirements: [] as Retirement[] };
   for (const i of items) {
-    if (i.kind === 'note') out.appends.push({ series_id: i.series, episode: i.episode, field: i.field, untrue: i.untrue, words: i.words, why: i.why, restsOn: i.restsOn });
+    if (i.kind === 'note') out.noteCorrections.push({ series_id: i.series, episode: i.episode, field: i.field, untrue: i.untrue, words: i.words, why: i.why, restsOn: i.restsOn });
     else if (i.kind === 'annotation') out.corrections.push({ series_id: i.series, episode: i.episode, kind: i.annotation, untrue: i.untrue, chapters: i.chapters, words: i.words, why: i.why, restsOn: i.restsOn });
     else if (i.kind === 'retire') out.retirements.push({ series_id: i.series, episode: i.episode, kind: i.annotation, why: i.why });
     else if (i.kind === 'delete') out.deletions.push({ series_id: i.series, episode: i.episode, rule: i.rule, why: i.why });
@@ -67,10 +67,10 @@ export type Retirement = { series_id: string; episode: number; kind: AnnotationK
 export type RetirementPosition = Retirement & { row: StoredAnnotation };
 /** a standing T26 ruling, as lib/rulings/standing-annotations.ts#ENTRIES holds it */
 export type StandingRuling = { seriesId: string; value: readonly { episodes: readonly number[]; kind: string }[] };
-export type CorrectionItems = { deletions: readonly AnchorDeletion[]; appends: readonly NoteAppend[]; corrections: readonly AnnotationCorrection[]; retirements: readonly Retirement[] };
+export type CorrectionItems = { deletions: readonly AnchorDeletion[]; noteCorrections: readonly NoteCorrection[]; corrections: readonly AnnotationCorrection[]; retirements: readonly Retirement[] };
 export type CorrectionInput = { anchors: readonly (DeletableAnchor & StoredNotes)[]; types: ResearchInput['types']; annotations: readonly StoredAnnotation[]; standing: readonly StandingRuling[]; moving?: ReadonlySet<string> };
 export type CorrectionsPlan = {
-  deletions: DeletionPlan; notes: NoteAppendPlan; annotations: CorrectionPlan; retirements: RetirementPosition[];
+  deletions: DeletionPlan; notes: NoteCorrectionPlan; annotations: CorrectionPlan; retirements: RetirementPosition[];
   standing: string[]; refused: string[]; changes: number; hash: string;
 };
 
@@ -78,7 +78,7 @@ export type CorrectionsPlan = {
 export function planCorrections(input: CorrectionInput, items: CorrectionItems): CorrectionsPlan {
   const deletions = planAnchorDeletions({ anchors: input.anchors, types: input.types }, items.deletions);
   const deleting = new Set(deletions.positions.map((p) => `${p.series_id}#${p.episode}`));
-  const notes = planNoteAppends(input.anchors, items.appends, deleting, input.moving);
+  const notes = planNoteCorrections(input.anchors, items.noteCorrections, deleting, input.moving);
   const annotations = planAnnotationCorrections(input.annotations, items.corrections, input.anchors);
   const retirements: RetirementPosition[] = [], refused: string[] = [], standing: string[] = [];
   const seen = new Set<string>();
@@ -121,7 +121,7 @@ export async function applyCorrections(o: {
   const missing = retirementsMissing(plan, o.isRetired ?? isAnnotationRetired);
   if (missing.length) throw new Error(`${missing.length} A45 entries are not in lib/rulings/retired-annotations.ts (${missing.map((x) => `${x.series_id} ep ${x.episode} ${x.kind}`).join(', ')}): add them first. Nothing written`);
   const annotations = await applyAnnotationCorrections({ client: o.annotationClient, plan: plan.annotations, log: o.log });
-  const notes = await applyNoteAppends({ client: o.anchorClient, plan: plan.notes, log: o.log });
+  const notes = await applyNoteCorrections({ client: o.anchorClient, plan: plan.notes, log: o.log });
   const deletions = await applyAnchorDeletions({ client: o.anchorClient, plan: plan.deletions, log: o.log });
   return { annotations, notes, deletions, retirements: plan.retirements.length };
 }

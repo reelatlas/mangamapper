@@ -12,6 +12,7 @@
 // file they rest on: changesOf's held-file and settled checks do not read it, so the session's read of the dry run,
 // against that source, is that check. The back-jump check is the lib's own (lib/rearrangement.ts).
 import { readFileSync, readdirSync } from 'node:fs';
+import { readApplyFlags } from '../../lib/apply-flags';
 import { annotationLines, applyResearchedPlan, deletionLines, firstPositionLines, isPositionEntry, planResearchedChanges, positionItemsOf, readResearchInput, researchApplyFlags, seasonLines, type AnchorClient, type PositionMapEntry, type ResearchChange, type ResearchPlan } from '../../lib/anchor-research-write';
 import { OUT, type Ruling, type RuledField } from './rulings-w1';
 
@@ -62,15 +63,13 @@ export function planLines(plan: ResearchPlan, only?: (sid: string, ep: number) =
 /** an entry of a batch's map: a ruled change of a stored position, or one of the lib's season shapes */
 export type MapEntry = Ruling | PositionMapEntry;
 
-/** the two modes, as the readings' apply has them */
+/** the two modes, as the readings' apply has them (the shared rules: lib/apply-flags.ts) */
 export function readMode(argv: readonly string[]): { mode: 'dry' } | { mode: 'apply'; expectChanges: number; expectPlan: string } | { refused: string } {
-  const dry = argv.includes('--dry-run'), apply = argv.includes('--apply');
-  if (dry === apply) return { refused: 'give exactly one of --dry-run or --apply --expect-changes N --expect-plan H' };
-  if (dry) return { mode: 'dry' };
-  const at = (n: string) => { const i = argv.indexOf(n); return i < 0 ? '' : (argv[i + 1] ?? ''); };
-  const n = at('--expect-changes'), h = at('--expect-plan');
-  if (!/^\d+$/.test(n) || !/^[0-9a-f]{12}$/.test(h)) return { refused: '--apply needs --expect-changes N and --expect-plan H, the dry run\'s' };
-  return { mode: 'apply', expectChanges: Number(n), expectPlan: h };
+  const f = readApplyFlags(argv, { '--expect-changes': 'count', '--expect-plan': 'hash' }, {
+    both: 'give exactly one of --dry-run or --apply --expect-changes N --expect-plan H',
+    missing: '--apply needs --expect-changes N and --expect-plan H, the dry run\'s',
+  });
+  return 'expect' in f ? { mode: 'apply', expectChanges: f.expect['--expect-changes'], expectPlan: f.expect['--expect-plan'] } : f;
 }
 
 /** a map whose entries a dry run names as ruled there, not in the map being run */

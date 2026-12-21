@@ -20,7 +20,7 @@ const input = (o: Partial<CorrectionInput> = {}): CorrectionInput => ({
 });
 const items = (o: Partial<CorrectionItems> = {}): CorrectionItems => ({
   deletions: [{ series_id: 's', episode: 12, rule: 'A1', why: 'w' }],
-  appends: [{ series_id: 's', episode: 2, field: 'note', untrue: 'ends at ch 4', words: 'batch 26: it ends inside ch 3', why: 'w', restsOn: ['chapter'] }],
+  noteCorrections: [{ series_id: 's', episode: 2, field: 'note', untrue: 'ends at ch 4', words: 'batch 26: it ends inside ch 3', why: 'w', restsOn: ['chapter'] }],
   corrections: [{ series_id: 's', episode: 2, kind: 'rearranged', untrue: '2-4', chapters: '3-4', words: 'batch 26: ch 2 is ep 1\'s', why: 'w', restsOn: [] }],
   retirements: [{ series_id: 's', episode: 2, kind: 'graft', why: 'w' }],
   ...o,
@@ -77,8 +77,8 @@ describe('planCorrections', () => {
     const both = planCorrections(input(), items({ retirements: [{ series_id: 's', episode: 2, kind: 'rearranged', why: 'w' }] }));
     expect(both.refused).toEqual(['s ep 2 rearranged: both corrected and retired; one answer a row']);
   });
-  it('an append on a row the same plan deletes is refused there', () => {
-    const p = planCorrections(input(), items({ appends: [{ ...items().appends[0], episode: 12, untrue: 'ends at ch 4' }] }));
+  it('a note correction on a row the same plan deletes is refused there', () => {
+    const p = planCorrections(input(), items({ noteCorrections: [{ ...items().noteCorrections[0], episode: 12, untrue: 'ends at ch 4' }] }));
     expect(p.refused[0]).toContain('the same apply deletes');
   });
 });

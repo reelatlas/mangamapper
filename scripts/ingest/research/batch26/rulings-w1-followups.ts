@@ -14,7 +14,7 @@
 // Each clause says only what its verdict, its stored sentence or my ruling it names states (an appended clause stays).
 // The curated map (P10), one entry an item, with the words it corrects (`untrue`, held to the stored row) and the words
 // it adds. Every note keeps its words: an anchor's note or continue_note gains a clause after ' | '
-// (lib/anchor-research-write.ts#planNoteAppends); an annotation keeps its kind and note and gains a clause, its chapters
+// (lib/anchor-research-write.ts#planNoteCorrections); an annotation keeps its kind and note and gains a clause, its chapters
 // set to the sentence's (lib/annotation-research-write.ts); a kind that must not stand is A45's retirement, its entry in
 // lib/rulings/retired-annotations.ts (round 3: both entries landed on my answers of 2026-12-16, calls 54 and 55). Every
 // note and annotation item names the position values its words rest on (`restsOn`, [] when none). The item shapes are

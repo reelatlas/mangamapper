@@ -16,9 +16,10 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { db, finishRun, selectAll, startRun } from '../../lib/db';
 import { boundsFor } from '../../lib/anchors';
+import { readApplyFlags } from '../../lib/apply-flags';
 import {
-  annotationLines, applyNoteAppends, applyResearchedPlan, deletionLines, firstPositionLines, movedToManual, noteAppendLines, planNoteAppends, planResearchedChanges, readResearchInput,
-  type AnchorClient, type AnchorDeletion, type AnchorWriteClient, type FirstPosition, type NewAnnotation, type NoteAppend, type ResearchChange, type StoredNotes,
+  annotationLines, applyNoteCorrections, applyResearchedPlan, deletionLines, firstPositionLines, movedToManual, noteCorrectionLines, planNoteCorrections, planResearchedChanges, readResearchInput,
+  type AnchorClient, type AnchorDeletion, type AnchorWriteClient, type FirstPosition, type NewAnnotation, type NoteCorrection, type ResearchChange, type StoredNotes,
 } from '../../lib/anchor-research-write';
 import { applyAnnotationCorrections, planAnnotationCorrections, type AnnotationClient, type AnnotationCorrection, type StoredAnnotation } from '../../lib/annotation-research-write';
 import { applyContinueRulings, planContinueRulings, readContinueRulingInput, type ContinueRuling } from '../../lib/continues';
@@ -94,7 +95,7 @@ export type W2Package = {
   /** appended to the note of every position the plan changes (after ' | ') */
   note?: string;
   changes?: ResearchChange[]; firsts?: FirstPosition[]; annotations?: NewAnnotation[]; deletions?: AnchorDeletion[];
-  corrections?: AnnotationCorrection[]; noteAppends?: NoteAppend[];
+  corrections?: AnnotationCorrection[]; noteCorrections?: NoteCorrection[];
   lists?: W2List[];
   /** released on today's walk, before the positions move */
   continues?: ContinueRuling[];
@@ -117,13 +118,13 @@ export const position = (series: string, episode: number, why: string, f: { star
 const q = (v: unknown) => (v == null ? 'null' : JSON.stringify(String(v)));
 const say = (s = '') => console.log(s);
 type Mode = { mode: 'dry' | 'apply'; after: boolean; expectPlan?: string } | { refused: string };
+/** --dry-run, or --apply --expect-plan H, with --after either way (the shared rules: lib/apply-flags.ts; a plan hash
+ * is twelve hex digits there, where this copy took any word) */
 function readMode(argv: readonly string[]): Mode {
-  const dry = argv.includes('--dry-run'), apply = argv.includes('--apply'), after = argv.includes('--after');
-  if (dry === apply) return { refused: 'exactly one of --dry-run and --apply' };
-  if (dry) return { mode: 'dry', after };
-  const i = argv.indexOf('--expect-plan');
-  const h = i >= 0 ? argv[i + 1] : undefined;
-  return h ? { mode: 'apply', after, expectPlan: h } : { refused: '--apply needs --expect-plan H from the dry run' };
+  const after = argv.includes('--after');
+  const f = readApplyFlags(argv, { '--expect-plan': 'hash' }, { both: 'exactly one of --dry-run and --apply', missing: '--apply needs --expect-plan H from the dry run' });
+  if ('refused' in f) return f;
+  return f.mode === 'dry' ? { mode: 'dry', after } : { mode: 'apply', after, expectPlan: f.expect['--expect-plan'] };
 }
 
 /** the walk's reading of each new sentence against the rows written with it: one line a share, and the faults */
@@ -252,13 +253,13 @@ export async function runPackage(pkg: W2Package): Promise<void> {
     const pick = <K extends keyof StoredNotes>(k: K): StoredNotes[K] => (k in set ? (set[k] as StoredNotes[K]) : r[k]);
     return { ...r, note: pick('note'), source: pick('source'), chapter: Number(pick('chapter')), start_chapter: pick('start_chapter') == null ? null : Number(pick('start_chapter')), chapters_adapted: pick('chapters_adapted') };
   });
-  const nplan = planNoteAppends(notesAsLeft, pkg.noteAppends ?? [], new Set(plan.deletions.map((d) => edgeKey(d.series_id, d.episode))), movedToManual(plan));
-  if (pkg.corrections?.length || pkg.noteAppends?.length) {
-    say('\n4. words corrected (lib/annotation-research-write.ts#planAnnotationCorrections, lib/anchor-research-write.ts#planNoteAppends)');
+  const nplan = planNoteCorrections(notesAsLeft, pkg.noteCorrections ?? [], new Set(plan.deletions.map((d) => edgeKey(d.series_id, d.episode))), movedToManual(plan));
+  if (pkg.corrections?.length || pkg.noteCorrections?.length) {
+    say('\n4. words corrected (lib/annotation-research-write.ts#planAnnotationCorrections, lib/anchor-research-write.ts#planNoteCorrections)');
     for (const p of aplan.positions) say(`  ep ${p.episode} ${p.kind}: chapters ${q(p.expect.chapters)} -> ${q(p.set.chapters)}; note ${q(p.expect.note)} -> ${q(p.set.note)}`);
     for (const s of aplan.standing) say(`  STANDS ${s}`);
     for (const r of aplan.refused) say(`  REFUSED ${r}`);
-    for (const l of noteAppendLines(nplan)) say(l);
+    for (const l of noteCorrectionLines(nplan)) say(l);
     refused += aplan.refused.length + nplan.refused.length;
   }
 
@@ -293,7 +294,7 @@ export async function runPackage(pkg: W2Package): Promise<void> {
   if (cplan.changes) await applyContinueRulings({ client: db as unknown as AnchorWriteClient, plan: cplan, expectChanges: cplan.changes, expectPlan: cplan.hash, log });
   if (plan.changes) await applyResearchedPlan({ client: db as unknown as AnchorClient, plan, expectChanges: plan.changes, expectPlan: plan.hash, log });
   if (aplan.positions.length) await applyAnnotationCorrections({ client: db as unknown as AnnotationClient, plan: aplan, log });
-  if (nplan.positions.length) await applyNoteAppends({ client: db as unknown as AnchorWriteClient, plan: nplan, log });
+  if (nplan.positions.length) await applyNoteCorrections({ client: db as unknown as AnchorWriteClient, plan: nplan, log });
   if (wplan.toWrite.lists) await applyPlan({ client, plan: wplan, expectRows: wplan.toWrite.rows, expectLists: wplan.toWrite.lists, expectPlan: wplan.hash, replace: true, fetched: rowsNow.length, run: { start: () => startRun('resolve'), finish: finishRun }, log, note: `RM81 wave 2: ${S} rows`, name: `rm81 w2 ${pkg.name}` });
   say(`${NAME} written; next: npm run heal, then the census`);
 }

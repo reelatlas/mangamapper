@@ -43,6 +43,7 @@
 //   throws; rows written before it stand, each at its planned value, and a new dry run lists them as standing.
 // After an apply, heal-anchor-volumes.ts derives each position's volume from the table (V11).
 import { createHash } from 'node:crypto';
+import { readApplyFlags } from './apply-flags';
 import { ruledChapterSpace } from './rulings/chapter-spaces';
 import { isSourceClosed } from './rulings/source-kinds';
 import { mangaIdOfKey, type RuledVolume, type VolumeTable } from './rulings/volume-tables';
@@ -200,16 +201,14 @@ export const volumeTableHash = (rows: readonly VolumeRowPlan[]): string =>
 /** the flags a dry run prints for its apply line; null while anything is refused */
 export const volumeTableFlags = (plan: VolumeTablePlan): string | null => (plan.refused.length ? null : `--apply --expect-rows ${plan.changes} --expect-plan ${plan.hash}`);
 
-/** the event script's flags: --dry-run, or --apply --expect-rows N --expect-plan H; anything else refused by name */
+/** the event script's flags: --dry-run, or --apply --expect-rows N --expect-plan H; anything else refused by name
+ * (lib/apply-flags.ts holds the shared rules) */
 export function volumeTableMode(argv: readonly string[]): { mode: 'dry' } | { mode: 'apply'; expectRows: number; expectPlan: string } | { refused: string } {
-  const dry = argv.includes('--dry-run'), apply = argv.includes('--apply');
-  if (dry === apply) return { refused: 'give exactly one of --dry-run (writes nothing) and --apply --expect-rows N --expect-plan H' };
-  if (dry) return { mode: 'dry' };
-  const after = (flag: string) => { const i = argv.indexOf(flag); return i >= 0 ? argv[i + 1] : undefined; };
-  const n = after('--expect-rows'), h = after('--expect-plan');
-  if (!n || !/^(?:0|[1-9]\d*)$/.test(n)) return { refused: '--apply needs --expect-rows N, the dry run\'s row count' };
-  if (!h || !/^[0-9a-f]{12}$/.test(h)) return { refused: '--apply needs --expect-plan H, the dry run\'s hash' };
-  return { mode: 'apply', expectRows: Number(n), expectPlan: h };
+  const f = readApplyFlags(argv, { '--expect-rows': 'count', '--expect-plan': 'hash' }, {
+    both: 'give exactly one of --dry-run (writes nothing) and --apply --expect-rows N --expect-plan H',
+    missing: { '--expect-rows': '--apply needs --expect-rows N, the dry run\'s row count', '--expect-plan': '--apply needs --expect-plan H, the dry run\'s hash' },
+  });
+  return 'expect' in f ? { mode: 'apply', expectRows: f.expect['--expect-rows'], expectPlan: f.expect['--expect-plan'] } : f;
 }
 
 /** the dry run's lines: each manga's stored rows first, then each ruled volume and what the plan does with it */

@@ -2,7 +2,7 @@
 // One entry for each of wave 1's 107 asks: my rulings of the oldest tier read again against today's rules and today's
 // sources (docs/PLAN.md RM81), ruled 2026-12-20 as research/rm81/CURATION.md lands them over the verdicts in
 // research/rm81/out/ and the verifiers' reports in research/rm81/verify/. A keep holds its value with today's reason and
-// sources; a change holds the value as the curation and research/rm81/rulings-<series>.ts landed it; a retire holds
+// sources; a change holds the value as the curation and history/rm81-rulings-<series>.ts landed it; a retire holds
 // { retired: true }, the retired value in its reason. Each entry's `supersedes` names the entry it re-reads (map, rule,
 // day), which is marked in place "OVERTAKEN by RM81 wave 1 (2026-12-20)" in applied/, or, in a live map, re-dated in
 // place. Counts: 68 kept, 28 changed, 11 retired. Generated once at the close; a record, read by
