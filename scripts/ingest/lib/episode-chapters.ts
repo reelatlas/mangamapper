@@ -16,6 +16,15 @@ export type EpisodeChapterExtent = (typeof EPISODE_CHAPTER_EXTENTS)[number];
 export const EPISODE_CHAPTER_STORY_WEIGHTS = ['turning_point', 'main_story', 'side_story', 'glimpse'] as const;
 export type EpisodeChapterStoryWeight = (typeof EPISODE_CHAPTER_STORY_WEIGHTS)[number];
 
+/** whether the piece stands in the source's order or out of it, apart from how much of its chapter it is (my ruling of
+ * 2026-12-20, RM78 step 4, RULES.md line 23: "moved scene" was the one out-of-place mark, so a whole chapter told out of
+ * order could not be said). `out_of_order` is the labels registry's Treated "Out of order" (lib/labels/episode-parts.ts),
+ * `in_order` its "In order". Empty where nobody has read it yet, an honest gap, never a default (P6; 20261220200000).
+ * A moved scene is out of order by what it is, so a row never says `moved_scene` and `in_order` at once
+ * (lib/episode-chapters-write.ts#tableFaults) */
+export const EPISODE_CHAPTER_PLACEMENTS = ['in_order', 'out_of_order'] as const;
+export type EpisodeChapterPlacement = (typeof EPISODE_CHAPTER_PLACEMENTS)[number];
+
 /** who owns the row: the words chapter_anchors.source allows today (chapter_anchors_source_check, 20260825000000).
  * A cron rewrites only the rows it owns (P8) */
 export const EPISODE_CHAPTER_WRITERS = ['afg', 'manual', 'wiki', 'mu', 'afg-continua'] as const;
@@ -51,6 +60,7 @@ export type EpisodeChapterCertainty = (typeof EPISODE_CHAPTER_CERTAINTIES)[numbe
 const has = <T extends string>(list: readonly T[], v: unknown): v is T => typeof v === 'string' && (list as readonly string[]).includes(v);
 export const isEpisodeChapterExtent = (v: unknown): v is EpisodeChapterExtent => has(EPISODE_CHAPTER_EXTENTS, v);
 export const isEpisodeChapterStoryWeight = (v: unknown): v is EpisodeChapterStoryWeight => has(EPISODE_CHAPTER_STORY_WEIGHTS, v);
+export const isEpisodeChapterPlacement = (v: unknown): v is EpisodeChapterPlacement => has(EPISODE_CHAPTER_PLACEMENTS, v);
 export const isEpisodeChapterWriter = (v: unknown): v is EpisodeChapterWriter => has(EPISODE_CHAPTER_WRITERS, v);
 export const isEpisodeChapterSourceKind = (v: unknown): v is EpisodeChapterSourceKind => has(EPISODE_CHAPTER_SOURCE_KINDS, v);
 export const isEpisodeChapterCertainty = (v: unknown): v is EpisodeChapterCertainty => has(EPISODE_CHAPTER_CERTAINTIES, v);
@@ -64,7 +74,7 @@ export const isResearchWriter = (v: unknown): boolean => has(EPISODE_CHAPTER_RES
 
 /** the columns of a stored row, in the migration's order: every column of 20261215100000 but the key (`id`) and the
  * times (`created_at`, `updated_at`), then the columns later migrations add, in their order (`story_weight`,
- * 20261220100000); held to the migrations, name for name, by the test */
+ * 20261220100000; `placement`, 20261220200000); held to the migrations, name for name, by the test */
 export const EPISODE_CHAPTER_COLUMNS = [
   'series_id',
   'episode',
@@ -84,6 +94,7 @@ export const EPISODE_CHAPTER_COLUMNS = [
   'certainty',
   'verdict',
   'story_weight',
+  'placement',
 ] as const;
 export type EpisodeChapterColumn = (typeof EPISODE_CHAPTER_COLUMNS)[number];
 
@@ -100,6 +111,8 @@ export type StoredEpisodeChapterRow = {
   chapter: number | null;
   extent: EpisodeChapterExtent;
   story_weight: EpisodeChapterStoryWeight | null;
+  /** may be left out: left out is not read, written empty (EPISODE_CHAPTER_COLUMNS_LEFT_OUT_EMPTY) */
+  placement?: EpisodeChapterPlacement | null;
   pages_from: number | null;
   pages_to: number | null;
   reshown: boolean;
@@ -124,6 +137,7 @@ export const EPISODE_CHAPTER_COLUMN_KINDS = {
   chapter: { kind: 'numeric', nullable: true },
   extent: { kind: 'text', nullable: false },
   story_weight: { kind: 'text', nullable: true },
+  placement: { kind: 'text', nullable: true },
   pages_from: { kind: 'integer', nullable: true },
   pages_to: { kind: 'integer', nullable: true },
   reshown: { kind: 'boolean', nullable: false },
@@ -135,12 +149,27 @@ export const EPISODE_CHAPTER_COLUMN_KINDS = {
   verdict: { kind: 'text', nullable: true },
 } as const satisfies Record<EpisodeChapterColumn, { kind: 'text' | 'integer' | 'numeric' | 'boolean'; nullable: boolean }>;
 
-/** what is wrong with one value of a row for its column, or null: absent (or undefined), empty where the column is
+/** the columns a row may leave out (RM78 step 4, 2026-12-20): left out is not read, and is written empty, the column's
+ * honest gap (P6). `placement` (20261220200000) is said only by a reader that has read where a piece stands, so a writer
+ * that has not (the converter, a derivation, a reading that does not say it) sends no word of it and the row stays
+ * empty. Every other column is named on every row: one left out is refused (columnFault), never taken as empty */
+export const EPISODE_CHAPTER_COLUMNS_LEFT_OUT_EMPTY = ['placement'] as const satisfies readonly EpisodeChapterColumn[];
+const leftOutEmpty = (column: string): boolean => (EPISODE_CHAPTER_COLUMNS_LEFT_OUT_EMPTY as readonly string[]).includes(column);
+
+/** a row's value for a column as it is written: a column a row may leave out (EPISODE_CHAPTER_COLUMNS_LEFT_OUT_EMPTY)
+ * is null where it is left out; every other column is the row's own value */
+export function cellOf(row: object, column: EpisodeChapterColumn): unknown {
+  const v = (row as Record<string, unknown>)[column];
+  return v === undefined && leftOutEmpty(column) ? null : v;
+}
+
+/** what is wrong with one value of a row for its column, or null: absent (or undefined) where the column may not be
+ * left out (EPISODE_CHAPTER_COLUMNS_LEFT_OUT_EMPTY), empty where the column is
  * not null, or not of the column's kind (text a string, integer a whole number, numeric a finite number, boolean a
  * boolean: the string "10.5" is not a chapter) */
 export function columnFault(row: Record<string, unknown>, column: EpisodeChapterColumn): string | null {
   const { kind, nullable } = EPISODE_CHAPTER_COLUMN_KINDS[column];
-  if (!(column in row) || row[column] === undefined) return 'absent';
+  if (!(column in row) || row[column] === undefined) return leftOutEmpty(column) ? null : 'absent';
   const v = row[column];
   if (v === null) return nullable ? null : 'empty in a column that is not null';
   const ok = kind === 'text' ? typeof v === 'string' : kind === 'integer' ? Number.isInteger(v) : kind === 'numeric' ? typeof v === 'number' && Number.isFinite(v) : typeof v === 'boolean';

@@ -8,7 +8,9 @@ import {
   EPISODE_CHAPTER_COLUMNS,
   EPISODE_CHAPTER_COLUMN_KINDS,
   EPISODE_CHAPTER_DERIVATION_WRITERS,
+  EPISODE_CHAPTER_COLUMNS_LEFT_OUT_EMPTY,
   EPISODE_CHAPTER_EXTENTS,
+  EPISODE_CHAPTER_PLACEMENTS,
   EPISODE_CHAPTER_STORY_WEIGHTS,
   EPISODE_CHAPTER_RESEARCH_WRITERS,
   EPISODE_CHAPTER_SOURCE_KINDS,
@@ -18,9 +20,11 @@ import {
   READ_FROM_ENTRY_KEYS,
   READ_FROM_TELLS,
   WRITER_PROVENANCE,
+  cellOf,
   columnFault,
   isEpisodeChapterCertainty,
   isEpisodeChapterExtent,
+  isEpisodeChapterPlacement,
   isEpisodeChapterSourceKind,
   isEpisodeChapterWriter,
   isReadFromTells,
@@ -63,6 +67,7 @@ describe('RM78: the words of episode_chapters', () => {
   it.each([
     ['episode_chapters_extent_check', 'extent', EPISODE_CHAPTER_EXTENTS],
     ['episode_chapters_story_weight_check', 'story_weight', EPISODE_CHAPTER_STORY_WEIGHTS],
+    ['episode_chapters_placement_check', 'placement', EPISODE_CHAPTER_PLACEMENTS],
     ['episode_chapters_written_by_check', 'written_by', EPISODE_CHAPTER_WRITERS],
     ['episode_chapters_source_kind_check', 'source_kind', EPISODE_CHAPTER_SOURCE_KINDS],
     ['episode_chapters_certainty_check', 'certainty', EPISODE_CHAPTER_CERTAINTIES],
@@ -118,6 +123,21 @@ describe('RM78: the words of episode_chapters', () => {
     expect(isEpisodeChapterWriter('research')).toBe(false);
     expect(isEpisodeChapterCertainty('worked_out')).toBe(true);
     expect(isEpisodeChapterCertainty(null)).toBe(false);
+    // RM78 step 4 (2026-12-20): placement's two words, and no third ("out of place" is the ruling's words, not a word)
+    expect(EPISODE_CHAPTER_PLACEMENTS).toEqual(['in_order', 'out_of_order']);
+    expect(isEpisodeChapterPlacement('out_of_order')).toBe(true);
+    expect(isEpisodeChapterPlacement('out_of_place')).toBe(false);
+    expect(isEpisodeChapterPlacement(null)).toBe(false);
+  });
+
+  it('lets placement alone be left out, read as empty (RM78 step 4: not read is not said)', () => {
+    expect(EPISODE_CHAPTER_COLUMNS_LEFT_OUT_EMPTY).toEqual(['placement']);
+    expect(columnFault({}, 'placement')).toBeNull();
+    expect(columnFault({ placement: undefined }, 'placement')).toBeNull();
+    expect(columnFault({}, 'story_weight')).toBe('absent');
+    expect(cellOf({}, 'placement')).toBeNull();
+    expect(cellOf({ placement: 'in_order' }, 'placement')).toBe('in_order');
+    expect(cellOf({}, 'story_weight')).toBeUndefined();
   });
 
   it('holds the checks the design asks for beside the words', () => {
@@ -204,7 +224,8 @@ describe('RM78: the words of episode_chapters', () => {
       reshown: false, first_episode: null, note: null, written_by: 'afg', source_kind: 'anime_filler_guide', certainty: 'derived', verdict: null,
     };
     const full: StoredEpisodeChapterRow = narrow; // a compile-time check: tsc -b fails the gate if it stops being assignable
-    expect(Object.keys(full).sort()).toEqual([...EPISODE_CHAPTER_COLUMNS].sort());
+    // every column but those a row may leave out (placement, RM78 step 4: the converter has not read it, so says nothing)
+    expect(Object.keys(full).sort()).toEqual(EPISODE_CHAPTER_COLUMNS.filter((c) => !(EPISODE_CHAPTER_COLUMNS_LEFT_OUT_EMPTY as readonly string[]).includes(c)).sort());
   });
 
   it("splits the writers into P8's two tiers, the derivation tier as the ledger record names it", () => {
