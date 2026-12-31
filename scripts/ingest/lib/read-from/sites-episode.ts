@@ -782,7 +782,7 @@ export const EPISODE_SITES: ReadFromSite[] = [
     serves: 'frames of a window the ask names (minutes, not an episode)',
     standing: 'not judged',
     standingReadOn: '2026-12-17',
-    how: "only where a fan site serves the video's address in the clear and its host's robots file allows the path: at most 6 minutes and 60 stills a list, cut at low size, each read and deleted; labeled \"stills: <site>, <minutes>, read <date>\"",
+    how: "only where a fan site serves the video's address in the clear, its host's robots file weighed (kit S73): at most 6 minutes and 60 stills a list, cut at low size, each read and deleted; labeled \"stills: <site>, <minutes>, read <date>\"",
     confidenceCap: 'medium',
     homes: [
       { path: PROTOCOL, mark: '*Stills of a named window are the last rung*' },

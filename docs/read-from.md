@@ -6,7 +6,7 @@
 - records: 280 · kinds: 13 · closed doors: 48 (each looked at again 90 days after its reading unless its record names a day)
 - by standing: read by a plain script 42 · read through the shared tool only 3 · an API or a dump 13 · a chapter listing only 7 · ruled, not yet run 1 · behind a script 3 · hard-subbed or none 1 · barred by its robots file 20 · a challenge 13 · refused 12 · a sign-in 1 · lending only 1 · not carried 3 · could not reach 8 · Sean's, by hand 5 · dropped 1 · not judged 13 · not surveyed 133
 - the shared fetch tool (`scripts/ingest/research/batch26/wcget.py`) reaches only: `animefillerguide.com`, `hot.planeptune.us`, `official.lowee.us`, `s1.bzcdn.net`, `s2.bzcdn.net`, `scans.lastation.us`, `weebcentral.com`, `www.animefillerguide.com`, `www.twbzmg.com`
-- an archive's copy of a page (`web.archive.org/web/<stamp>/<url>`) resolves to the page's own site, labeled archived, one lineage with the live page, and is read only where that site's record and my rulings allow
+- an archive's copy of a page (`web.archive.org/web/<stamp>/<url>`) resolves to the page's own site, labeled archived, one lineage with the live page, and is a source like any other (my ruling of 2026-12-31)
 - each record's homes are the repo files its facts were read from, each with a mark (a run of words found once in the file); the record also holds what this page leaves out: `serves`, `tells`, `notes`, `joinKey`, `pipeline` and the verdicts' citation count
 
 ## Due to look again
@@ -381,7 +381,7 @@ None.
 
 | site | hosts | standing | how it is read | cap | homes |
 |---|---|---|---|---|---|
-| Stills of a named window (the kind) `stills` | a kind, no host | not judged (2026-12-17); ruled: call 71, 2026-12-17 | only where a fan site serves the video's address in the clear and its host's robots file allows the path: at most 6 minutes and 60 stills a list, cut at low size, each read and deleted; labeled "stills: <site>, <minutes>, read <date>" | medium | `PROTOCOL.md`, `FINDINGS.md` |
+| Stills of a named window (the kind) `stills` | a kind, no host | not judged (2026-12-17); ruled: call 71, 2026-12-17 | only where a fan site serves the video's address in the clear, its host's robots file weighed (kit S73): at most 6 minutes and 60 stills a list, cut at low size, each read and deleted; labeled "stills: <site>, <minutes>, read <date>" | medium | `PROTOCOL.md`, `FINDINGS.md` |
 
 ## Closed doors, by the day each is looked at again
 

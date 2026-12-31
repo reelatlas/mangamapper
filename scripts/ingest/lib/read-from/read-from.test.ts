@@ -580,8 +580,8 @@ describe('closed doors, the doc and the shared tool', () => {
     expect(doc.indexOf('## Due to look again')).toBeLessThan(doc.indexOf('| site | hosts |'));
     expect(renderReadFromDoc('2027-03-14')).toContain('| 2027-03-14 | Reddit `reddit`');
   });
-  it("the page says an archive's copy is read only where the site's record and my rulings allow", () => {
-    expect(renderReadFromDoc('2026-12-17')).toContain("resolves to the page's own site, labeled archived, one lineage with the live page, and is read only where that site's record and my rulings allow");
+  it("the page says an archive's copy is a source like any other", () => {
+    expect(renderReadFromDoc('2026-12-17')).toContain("resolves to the page's own site, labeled archived, one lineage with the live page, and is a source like any other (my ruling of 2026-12-31)");
   });
   it('every standing word has its meaning on the page', () => {
     const doc = renderReadFromDoc('2026-12-17');
