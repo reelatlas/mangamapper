@@ -24,7 +24,7 @@ const SectionHeader = ({ icon: Icon, hoverIcon: HoverIcon, label, isOpen }: { ic
 );
 
 // What the catalog reads each fact from, credited by name (G16; RM58 call 9).
-// docs/read-from.md is the whole register; a source the catalog leans on is a line here.
+// Held for RM69: names as of 2026-12-31; docs/restructure/2026-12-31-about-sources/build.mjs reads them afresh.
 const SOURCES: { fact: string; from: { name: string; url: string }[] }[] = [
   { fact: 'titles_covers_status', from: [{ name: 'anilist', url: 'https://anilist.co' }] },
   { fact: 'canon_or_filler', from: [{ name: 'anime filler list', url: 'https://www.animefillerlist.com' }] },
@@ -40,14 +40,14 @@ const SOURCES: { fact: string; from: { name: string; url: string }[] }[] = [
   { fact: 'latest_chapter', from: [{ name: 'mangaupdates', url: 'https://www.mangaupdates.com' }] },
 ];
 
-// A link inside a line of text (DS38): the value's own color, the dashed line at rest.
+// A link inside a line of text (DS38): the value's own color, no underline.
 const SourceLink = ({ href, children }: { href: string; children: string }) => (
   <a
     href={href}
     target="_blank"
     rel="noopener noreferrer"
     onClick={(e) => e.stopPropagation()}
-    className="underline decoration-dashed decoration-1 underline-offset-4 hover:text-foreground hover:decoration-solid transition-colors duration-200"
+    className="hover:text-foreground transition-colors duration-200"
   >
     {children}
   </a>
@@ -250,7 +250,7 @@ const About = () => {
                     </span>
                   </li>
                 ))}
-                <li className="pt-1.5">// other sites back a few series each</li>
+                <li className="pt-1.5">// other sites back most series too</li>
                 <li>
                   // wikipedia text: <SourceLink href="https://creativecommons.org/licenses/by-sa/4.0/">cc by-sa 4.0</SourceLink>
                 </li>
