@@ -1,6 +1,6 @@
 # RM105 survey: how a series' airing status is written, refreshed and read
 
-Read-only, from the working tree at main dfd11750 (2026-12-21). No script run, no database read. The database facts in the brief are taken as given and are not re-checked here. Paths are relative to `/Users/sean/Projects/mangamapper`.
+Read-only, from the working tree at main c26a8b48 (2026-12-21). No script run, no database read. The database facts in the brief are taken as given and are not re-checked here. Paths are relative to `/Users/sean/Projects/mangamapper`.
 
 ## 1. Every code path that writes status, aired_episodes, total_episodes, next_airing_at, start_date, end_date
 

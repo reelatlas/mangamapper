@@ -32,7 +32,7 @@ ruling sorting with none; the counts summing. Break each guarded line in a copy 
 
 **Budget.** 60 tool calls.
 
-**Your worktree.** It begins at the tip of `origin/main` (`e054d1df`, "docs: the kit's worktree lesson merged"); read `git log -1` first and say it. Run `npm ci` first. No `.env.ingest` is present or needed: you never reach the database.
+**Your worktree.** It begins at the tip of `origin/main` (`6916a0dc`, "docs: the kit's worktree lesson merged"); read `git log -1` first and say it. Run `npm ci` first. No `.env.ingest` is present or needed: you never reach the database.
 
 **The gate.** The Profile's `gate:` line in `CLAUDE.md`, through the machine's gate slots, its output in your own file, the commit on its exit status, never behind a `;` or a pipe:
 

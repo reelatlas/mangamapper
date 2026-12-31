@@ -1,6 +1,6 @@
 # RM78 step 4 survey: the walk and the note read the rows (read-only, 2026-12-20)
 
-Repo `/Users/sean/Projects/mangamapper` at `9f14f18f`. Every path is from the repo root. I read files, `grep` and `git log` only. No script was run and no database was read. A count of tests means `grep -cE '^\s*(it|test)(\.each)?\('` on the file. A `.each` call counts as one, so it understates the cases it generates. Raw notes: `step4-survey-rawnotes.md` beside this file.
+Repo `/Users/sean/Projects/mangamapper` at `425f7932`. Every path is from the repo root. I read files, `grep` and `git log` only. No script was run and no database was read. A count of tests means `grep -cE '^\s*(it|test)(\.each)?\('` on the file. A `.each` call counts as one, so it understates the cases it generates. Raw notes: `step4-survey-rawnotes.md` beside this file.
 
 **The answer first.** Today the walk reads only the hand-written sentence (`chapter_anchors.chapters_adapted`), plus the stored START/END and annotations. Nothing in the walk reads `episode_chapters`. Rows are read in three places only, and all three are gates or census checks: START/END checks (`episode-edges.ts`), a census that compares the sentence with the rows (`walkTouchOffRows`), and the re-shown check. Four separate call sites build the walk, each with its own reads. A hand-set point is `chapter_anchors.continue_source = 'manual'`. The browser app shows no per-episode continue point or note at all.
 

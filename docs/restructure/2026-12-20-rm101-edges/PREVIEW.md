@@ -1,6 +1,6 @@
 # RM101's first case: the edges read from the rows, the preview (2026-12-20)
 
-What the repair would write, read through `lib/episode-edges.ts` (the code on main at 2dd5926a) over every researched
+What the repair would write, read through `lib/episode-edges.ts` (the code on main at 8d0c2f12) over every researched
 position (chapter_anchors source `manual`) that has chapter rows, with the holds of `lib/rulings/edge-holds.ts` and the
 two glimpses the migration marks. Nothing here is written yet: the migration 20261220100000 and the repair wait for my
 look. Read 2026-12-20 from the live tables.
