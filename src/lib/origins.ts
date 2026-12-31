@@ -25,8 +25,8 @@ const SOURCE_WORD: Record<string, string> = {
 
 /**
  * The card's origin: the anime's country as its code in lower case ("jp"), and the source's where it differs ("jp ·
- * kr manhwa"); my words of 2026-12-10: "so when they differ its known", then "do the abbreviation ... so jp ... kr ...
- * cn ... us", lower case; null with no country stored (P6).
+ * kr manhwa"); my ruling of 2026-12-10: the country shows so a difference is known, as an abbreviation (jp, kr,
+ * cn, us), lower case; null with no country stored (P6).
  */
 export const originLine = (
   s: Pick<AnimeSeries, 'originCountry' | 'sourceOriginCountry'>,

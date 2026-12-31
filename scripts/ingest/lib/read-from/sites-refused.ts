@@ -10,6 +10,8 @@ import type { ReadFromKind, ReadFromSite, RuledBy, Standing, Tells } from './typ
 
 const VERIFY = (name: string) => `scripts/ingest/research/batch26/verify/${name}.md`;
 const NOT_READ = 'not read, live or archived';
+/** a robots file is weighed, never a stop alone (my ruling of 2026-12-31), so its site is one no agent has read yet */
+const NOT_READ_YET = 'not read yet, live or archived';
 
 type Door = {
   id: string;
@@ -66,7 +68,7 @@ const opened87 = (id: string, host: string, file: string) => {
 /** a door that stays a stop on its reading of 2026-12-17: what kind of stop, in words */
 const stop87 = (id: string, host: string, which: string) => {
   const { call87Homes, ...rest } = read87(id, host);
-  return { ...rest, standing: 'barred by its robots file' as const, how: `${NOT_READ}. Read 2026-12-17: ${host} ${which.replace(/^it /, '')}`, extraHomes: call87Homes };
+  return { ...rest, standing: 'barred by its robots file' as const, how: `${NOT_READ_YET}. Its robots file, read 2026-12-17: ${host} ${which.replace(/^it /, '')}`, extraHomes: call87Homes };
 };
 type Read87 = ReturnType<typeof opened87> | ReturnType<typeof stop87>;
 /** a door with its reading of 2026-12-17 laid over it */

@@ -44,8 +44,8 @@ describe('the filter and the order', () => {
     expect(filterCatalog(CATALOG, '').length).toBe(CATALOG.length);
   });
 
-  // Real titles of the catalog, A to Z as the browser hands them over (RM56: my note, "when i type the letter d a
-  // certain magical index and a certain scientific railgun and a sign of affection are surfaced first")
+  // Real titles of the catalog, A to Z as the browser hands them over (RM56: my note: on typing the letter d,
+  // A Certain Magical Index, A Certain Scientific Railgun and A Sign of Affection came first)
   const REAL = [
     series('index', 'A Certain Magical Index', 'a certain magical index toaru majutsu no index とある魔術の禁書目録', 'とある魔術の禁書目録'),
     series('railgun', 'A Certain Scientific Railgun', 'a certain scientific railgun toaru kagaku no railgun', 'とある科学の超電磁砲'),

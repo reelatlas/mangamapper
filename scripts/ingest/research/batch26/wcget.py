@@ -11,11 +11,11 @@ usage:
 
 What it holds for every caller (PROTOCOL.md, "A fan scan may be a source"):
   - one request at a time across ALL agents, 12 s after the last one to any of these hosts (Weeb Central asks 10 s);
-  - each host's robots file read first and alone (kept 6 h); a host whose file disallows the path for `*` or for
-    `Claude-User`, or does not answer 200 or 404, is refused (exit 3). A file that names only training crawlers
-    (ClaudeBot, anthropic-ai, Claude-Web) closes nothing (my call 87, 2026-12-17; until RM81 wave 1 of 2026-12-19
-    this tool refused on any Anthropic name and stopped animefillerguide.com for the wave). A file that says in its
-    own words, in a comment, that it bars assistants is the agent's to read: the tool reads no comment;
+  - each host's robots file read first and alone (kept 6 h). A file that names `Claude-User`, or that does not answer
+    200 or 404, stops the host (exit 3): it goes to Sean with the other sources to try. A path the file disallows
+    for every agent (`*`) is weighed, not a stop (my ruling of 2026-12-31, kit S73): the page is fetched at this
+    tool's pace and what the file says goes in the log. A file that names only training crawlers (ClaudeBot,
+    anthropic-ai, Claude-Web) is no bar (my call 87, 2026-12-17);
   - a plain client name, no Referer, no cookies, no retry but one after a 429 (60 s later) or a timeout (120 s later);
   - the first refusal of a host stops that host for every caller (exit 3): report it, do not work past it;
   - a 404 is not a refusal: the address does not exist (exit 5), the host stays open; two timeouts in a row are
@@ -59,8 +59,8 @@ def tool_hosts():
 
 HOSTS = tool_hosts()
 IMG = re.compile(r"\.(png|jpe?g|webp)(\?|$)", re.I)
-# the agent this tool fetches for: a group that names it closes the path as `*` does (my call 87); the training
-# crawlers (claudebot, anthropic-ai, claude-web) are not it, and a file that names only them closes nothing
+# the agent this tool fetches for: a group that names it stops the host until Sean has said (kit S73); the training
+# crawlers (claudebot, anthropic-ai, claude-web) are not it, and a file that names only them is no bar (my call 87)
 CLOSES = ("claude-user",)
 
 
@@ -140,6 +140,7 @@ def robots_ok(host, path, listname):
             fresh = False
             if groups:
                 groups[-1][1].append((k, v))
+    said = "robots allows"
     for ags, rules in groups:
         named = [a for a in ags if any(x in a for x in CLOSES)]
         star = "*" in ags
@@ -151,8 +152,8 @@ def robots_ok(host, path, listname):
             if star:
                 pat = re.escape(v).replace(r"\*", ".*").replace(r"\$", "$")
                 if re.match(pat, path):
-                    return False, f"robots disallows {v} for *"
-    return True, "robots allows"
+                    said = f"robots disallows {v} for *: weighed, not a stop"
+    return True, said
 
 
 def get(url, listname, kind):
@@ -170,6 +171,8 @@ def get(url, listname, kind):
         with open(stop, "w") as f:
             f.write(why)
         die(3, f"HOST STOPPED: {host}: {why}. Report it; do not work past it.")
+    if "weighed" in why:
+        log(listname, "robots-weighed", 0, 0, f"{url}  ({why})")
     status, body = raw_get(url)
     if status == 429:
         log(listname, kind, status, 0, url)

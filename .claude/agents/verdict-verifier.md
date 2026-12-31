@@ -16,18 +16,19 @@ default, and a brief may name another when that one is not available). Your repo
 
 ## How a page is fetched
 
-How a page is fetched (kit:R41; added 2026-12-15 after a run sent a
-browser-like user agent on its first fetches and a hook refused it midway):
-every request, from the first, goes out under the fetch tool's own client
-name or a plain descriptive one. Never a browser-like user agent, never a
-header copied from a browser. A page that refuses, shows a CAPTCHA or asks
-for a login is "could not reach", reported with the page you were on just
-before: it is not tried another way (another client name, a mirror, a cached
-copy, a proxy). Two routes are not another way, and the batch's protocol says
-when each is open: the site's own channel for programs (an API, a dump), and
-the Internet Archive's copy of a public page, labeled an archive (my call 40
-and my standing rule S57; a Fandom page by my call 83). A fact that rests
-only on a page you could not read is not a finding.
+How a page is fetched (my ruling of 2026-12-31, kit S73; it replaces the
+wording of 2026-12-15): the most accurate data from any source we can reach.
+A page that refuses, shows a CAPTCHA or asks for a login ends that address,
+not the search: look for the fact in an archive's or another cached or
+mirrored copy, another publisher, an unofficial scan, each labeled as what it
+is, and report the refusal with the page you were on just before, so I can
+open it, clear the CAPTCHA or make the account. What a site states (a robots
+file, a written policy) is weighed and noted, never a stop alone; one that
+names `Claude-User` is reported to me first, with the other sources read
+meanwhile. Every request goes out under the fetch tool's own client name or a
+plain descriptive one, at a considerate pace: never a browser-like user agent,
+a header copied from a browser, a proxy, or a broken technical lock. A fact
+that rests only on a page you could not read is not a finding.
 
 **Whether and how a host is read today is its record in `docs/read-from.md`**
 (generated from `scripts/ingest/lib/read-from/`): its standing, the day it was

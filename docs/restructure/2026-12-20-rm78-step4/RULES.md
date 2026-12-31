@@ -3,7 +3,7 @@
 The home of these rules until the build (step 3) writes each into the ledger with its gate and its audit class
 (`/add-rule`; a ledger record is written last, after its mechanism). The page draws this table
 (`page/build.py` reads it). "Today" says where a rule already stands: a ledger id is a rule with code and an audit
-class; "new" has neither yet. My words behind each: `docs/FINDINGS.md` ▸ Thirteenth pass; the rounds: `RECORD.md`.
+class; "new" has neither yet. My direction behind each: `docs/FINDINGS.md` ▸ Thirteenth pass; the rounds: `RECORD.md`.
 
 | # | About | The rule | Today |
 |---|---|---|---|

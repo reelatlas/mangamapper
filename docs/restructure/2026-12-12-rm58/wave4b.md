@@ -41,18 +41,18 @@ What `ANSWERS12.md` and `ANSWERS.md` left for "wave 4b and 4c" rides in the stag
 answers (source, certainty, confidence, adjusted, look again) in stage 3; the source register, the validator
 and the lock with its monthly look after stage 3, as wave 4c with its own card.
 
-**Carried into stage 3 from my words of 2026-12-13** (on Paranoia Agent: "make sure the data has a note as to why, so if we
-ever want to surface in the UI a reason fans wont get upset and will understand why we did as such"): a ruled value,
-and above all a Type that departs from what the lists say, stores a reason written for a visitor, beside its
-citation. It is a field of the fact's own answers, next to "Differs from its source". The series itself is
-`docs/PLAN.md` RM72; how series like it get in at all is RM73.
+**Carried into stage 3 from my words of 2026-12-13** (on Paranoia Agent: the data holds a note that says
+why, so the screen can one day show fans the reason): a ruled value, and above all a Type that departs from
+what the lists say, stores a reason written for a visitor, beside its citation. It is a field of the fact's
+own answers, next to "Differs from its source". The series itself is `docs/PLAN.md` RM72; how series like it
+get in at all is RM73.
 
 ## Stage 1: one home for the words, and the checks
 
 **Why first.** Every later stage generates from it: the database's allowed words, the app's types, the docs,
-and the check that no stored word is outside its list. It is also my words on the labels: "If we do determine
-that either we don't need a label or we need an extra or we need to reorganize ... we just need to be mindful
-of that." A label is added, renamed or retired in one record, and everything else follows from the record.
+and the check that no stored word is outside its list. It is also my words on the labels: if we find that a
+label is not needed, that one is missing, or that they should be reorganized, we do it, with care. A label
+is added, renamed or retired in one record, and everything else follows from the record.
 
 **The design, the session's (one recommendation, its trade-off):**
 - The words live as typed records in `scripts/ingest/lib/labels/`, one record a question, as the source kinds
@@ -310,86 +310,27 @@ build (`dd7a2a2b`).
 
 ### The continue point, thought through (2026-12-13, a brainstorm: nothing decided)
 
-I took the continue point first, before any other call, and asked for it to be evaluated and brainstormed "before
-we make any decisions right now". My words, whole:
+I took the continue point first, before any other call, and asked for it to be evaluated and brainstormed
+before anything was decided. What I laid out:
 
-> Okay, first let's start with the continue point. I think that logic makes sense still. Let me know if you
-> disagree. But yes, if we're currently watching an episode that shows earlier material that we've already seen in
-> a previous episode, for example, a recap flashback restage scene we should not count as adapting it because it
-> has already been previously adapted.
->
-> So if it's just a logical continuous progression and that happens, then it would not count toward the continue
-> point, and we would just have the continue point be wherever the episode ends. So if an episode ends, at chapter
-> 50, with previously adapted scenes, then the continue point would be 51.
->
-> So now where we have to understand how to apply in cases that aren't as clear. For example, the food wars you
-> listed, so it adapts chapter 34, but also jumps to 40 and 41. So I actually think the logical way we would
-> approach this is if you're the reader, and this is the most recent information you have, the continue point
-> would depend on the makeup of the episode. So if the episode starts with chapter 34 but then ends with 40 and
-> 41, then the continue point would either be 41 if it isn't fully adapted, or if 41 is fully adapted, then it
-> would be 42. We would also include a note that chapters were skipped. So on the UI, if we ever want to add a
-> toggle for notes so people can understand anything they should consider from the continue point, they would be
-> able to see that chapter 34 was adapted, but then it skipped to 40 and 41. And that's why the continue point is
-> either at 41 or 42.
->
-> Now let's say that we started chapter 34 and it shows parts of chapter 40 and 41, but then resumes back to
-> chapter 34 for the remainder of the episode. And finishes adapting it out and does not explore 40 and 41 any
-> further. Then the continue point would be chapter 35, and the note would be included parts from chapter 40 and
-> 41. So in our default layout UI, the user would probably not be exposed to this, but if they toggled on
-> something we add later, they could have context of what exactly is adapted. Or maybe in our default UI, I don't
-> know, we show the chapters that were adapted for the episode. I'm not sure yet. But just in terms of the
-> continue point, like if this was the last episode you saw and you didn't know any future episodes, you know, the
-> continue point then would be 35 in this example.
->
-> So where this might change is when we have more information on how the story progresses. So if we just knew the
-> most recent episode with no information, then we make the decision based on what's given to us in the format.
-> But if we know that the next episode continues back at chapter 35, then it means the continue point in the
-> previous episode, even if it ended on chapter 41 or 40, we know that now 40 and 41 will not be the continuity
-> line for the next episode, so the continue at point would be at chapter 35, and we'd have a note that scene's
-> from 40 and 41 were included. But it resumes at 35 in the next episode.
->
-> And in this example, we know that the next episode actually continues from 42 to 44. So in that case, where we
-> have that information, it means the continue point would be 42 on the previous episode. With the note of the
-> chapter skipped.
->
-> Everything I just typed was the logic I was working through So please evaluate that and see if it makes sense.
-> But as I sit here thinking, I think that it may create confusion and not a consistent system for us. So this is
-> the alternative logic that I'm thinking of, and let me know if this is a better strategy or if you have any
-> suggestions or a better strategy of yourself. Please share that. So I think what might be a more simple strategy
-> is how you've already listed it out for the food war cases. Where if a earlier chapter is adapted and being
-> shown for the first time, and there's a mix of new chapters out of order that are also shown, that the continue
-> at point is wherever the earliest chapter that hasn't been shown yet. So in this example, chapter 34, we would
-> have the continue point at 35, even though we know this episode and the next episode go from 40 to 44. And the
-> reason is, if someone is trying to catch up and they want to read the manga, to be able to get to the scenes of
-> 40 and 41, they need to know that they have to start at 35, and there's a lot of story that is skipped over. So
-> I think it makes sense where the continue point here is at 35, and then we have a note that lets users know
-> chapter 40 and 41 were also adapted in this episode, and yeah, skipped ahead basically. And then you have it
-> right too, where it adapts 42 to 44 in the next episode, so we continue at 45, and then which is the next
-> chapter, and then I'm not sure if it makes sense here to have a note that says which chapters have not been
-> adapted. I think it does not make sense, because users will have that context from the previous note, and we
-> don't want to overwhelm with data. We just want to I think at the data point where the skips happen or the
-> chapters happen, that's where we want to clarify. So if episode 16 only adapts 42 to 44 and there's no reference
-> to other chapters, then we don't need to complicate it. We would just have the continue point be at 45. But I
-> guess this is where it does get a little confusing, because if the continue point's at 45, I actually think we
-> should have a note that what chapters have been skipped. If it was the previous episode. Because now that when
-> we get to episode 18, and we know that we've already adapted previous chapters, I think the continue at chapter
-> 45 is the right logic, and then we have a note explaining that the chapters were adapted in previous episodes.
-> So before getting into any of the other calls or answering questions, can you evaluate this right here? And
-> let's keep brainstorming around this logic so we can get it to be a very sound and consistent way that we can
-> apply to our data shapes. If we need to create more tags or consider multiple tags or labels, whatever we can do
-> to make this process more clear and straightforward. I think there's a couple things we're considering. The data
-> shape and labels needed to be able to categorize all of these ideas correctly. Then in the UI, we'll be able to
-> clearly signal to our users the correct information they need. So if they want to continue reading from where an
-> episode left off, they will understand what has been skipped, what has been adapted, or what will never be
-> adapted. And I think some of that information comes from knowing the episode catalog and what the actual order
-> is. So maybe the operating principle is better to work with that knowledge. And then when we have an incomplete
-> knowledge set, we can default to a more standard best practice knowledge from what we already know. But yeah,
-> help me think through this strategy, and let's keep brainstorming this before we make any decisions right now.
-> And yeah, if you can lay out to me what you think the optimal strategy or strategies are in logic, in just kind
-> of a concise way that we can, make sure we can group and have the right labels for everything. Let's do that,
-> and including examples of an episode, what it does, where we would continue at, what labels we would use, and
-> then any additional notes that we could surface to our users, how we might surface it, what the note might read
-> as.
+- A recap, a flashback or a restaged scene does not count toward the continue point: its chapters were adapted
+  before.
+- On a straight run the point is the chapter after the one the episode ends in: an episode that ends chapter 50
+  continues at 51.
+- When an episode jumps, I first weighed reading the point from the episode's makeup and, once known, from the next
+  episode. Food Wars 15 (chapter 34, then 40 and 41) could then read 35, 41 or 42 depending on what followed. I set
+  that aside as confusing and not consistent.
+- The logic I lean to: the continue point is the earliest chapter not adapted yet. Food Wars 15 continues at 35 even
+  though the anime goes on through 40 to 44, because a reader who wants to reach the scenes of 40 and 41 has to start
+  at 35.
+- The skip is noted where it happens: episode 15 says that chapters 40 and 41 were adapted ahead. Episode 16 (42 to
+  44) continues at 45. I am torn on whether its note repeats the skipped chapters; if it helps the reader, it says
+  they were skipped or adapted in earlier episodes. Do not overwhelm with data.
+- A reader should know what was skipped, what was adapted and what will never be adapted. Where the whole episode
+  catalog is known, work from it; where it is not, fall back on the standard rule.
+- Asked of the session: weigh this, say if there is a better strategy, and lay out the best one briefly, with example
+  episodes, the point each gives, the labels it uses, and the notes a user would read. More labels are fine if they
+  make it clearer. Labels and data shape come first, then how the interface shows them.
 
 **What the session read first.** The stored Food Wars rows, 14 to 20, and the pipeline's own function
 (`scripts/ingest/lib/coverage.ts`, `walkContinue`). What is stored today:
@@ -445,23 +386,22 @@ the other calls wait behind it, as I asked.
 
 ### The continue point, how it reads (2026-12-13, my second note: leanings, no final ruling yet)
 
-My words: "nice proposals. I think it all makes sense." Then, on how a row reads: "very concisely so it's easy
-to scan. We have a column that shows which chapters were adapted, right? So we will already be surfacing that
-information." My draft rows, as I typed them:
+The proposals all make sense. A row reads very concisely, so it is easy to scan; the column already shows
+which chapters were adapted. My draft rows, as I typed them:
 
 - 15: "ch adapted - 34, 40, 41", "continue at 35", notes "Skips ch 35-39, adapted later in ep 17" and "Adapts ch
   40, 41, ep 16 continues at ch 42"
-- 16: "ch adapted 42-44", "continue is at 45", note "Skips ch 35-39, adapted later in ep 17 -- or do we not need
-  this at all because that information is already clarified previously?"
+- 16: "ch adapted 42-44", "continue is at 45", note "Skips ch 35-39, adapted later in ep 17", or no note at
+  all, since the row before already says it
 - 17: "ch adapted is 35-37, continue at is 38", note "ch 40-44 adapted in ep 15, 16"
 - 18: "ch adapted is 35-37, continue at is 45", note "ch 40-44 adapted in ep 15, 16"
 - 19: "ch adapted is 45-46, continue at is 46", note "ch 46 not finished, continues in ep 20"
 
-My leanings, in my words: "for the look again yes that makes sense"; "unread earlier chapters acn show by default
-and we can also make it toggleable"; "for a skip no episode eer fills, i think that makes sense we list once when
-it happens, and have a list for chapters the anime left out"; "if we need any addtional data labels or tags to
-help accomodate thse structures lets consider it". I asked what "the anime's last episode" is, and for the One
-Piece case explained better, "then i can start to make a final ruling".
+My leanings: yes to "look again". Unread earlier chapters show by default, and
+can be made a toggle. A skip no episode ever fills is listed once, where it
+happens, with a list of the chapters the anime left out. Consider any extra
+label or tag these structures need. I asked what "the anime's last episode" is,
+and for the One Piece case explained better, before I make a final ruling.
 
 **What the session read for it.**
 
@@ -494,30 +434,27 @@ note kept as its facts, worded by the screen.
 
 ### The continue point, my rulings so far and what is still open (2026-12-13, my third note)
 
-**Ruled, in my words.**
+**Ruled.**
 
-- "yes to animes last episode, and yes to manga fully adapted, and yes to last episode as we dont know if anime
-  ends here or not": the flag reads "Last episode"; "Manga fully adapted" is a case of its own
-- A skip reads "Skips ch 529, not adapted in later ep", and "the not adapated in later ep flag would change if
-  the data ever changes to support that, if 529 eventually gets adpated in like ep 1800, then the note would
-  change to skips ch 529, not adapted until ep 1800"
+- The last episode, the manga fully adapted, and a last episode where we do not know whether the anime ends:
+  yes to each. The flag reads "Last episode"; "Manga fully adapted" is a case of its own
+- A skip reads "Skips ch 529, not adapted in later ep", and the words follow the data: if 529 is adapted one
+  day in, say, ep 1800, the note becomes "Skips ch 529, not adapted until ep 1800"
 - The episodes between a skip and its fill read "Ch 35-39 not adapted until ep 17-18"
-- "instead of saying ch not finished, we should match our label better like Ch 530 partially adapted, continues
-  in ep 432 or any other suggestion you have"
-- A moved scene goes in the note ("that note will include scene from ch 102"), never in the chapters column
-- "its okay to write what our data supports, if we get feedback or complaints that our data is wrong then we have
-  surface area to investigate on -- but yes the idea is that we will have complete data and systems that help us
-  keep our data up to date automatically so the one piece thing we reflect what we currently know about our data,
-  if our data says its never adapated we can confidently put that, if we get more data to uspport it differently
-  we can change it so developing automated ways taht keep this posible for us is what we are striving for". So
-  the list of chapters an anime has not adapted waits for no check
+- Never "ch not finished": match our label, as in "Ch 530 partially adapted, continues in ep 432", or a better suggestion
+- A moved scene goes in the note ("Scene from ch 102"), never in the chapters column
+- Write what our data supports: if it says a chapter is never adapted, we say so
+  with confidence, and change it when more data says otherwise. A complaint
+  gives us something to investigate. The goal is complete data, and automated
+  ways that keep it up to date. So the list of chapters an anime has not adapted
+  waits for no check
 
-**Asked again, so not ruled.** "for ep 15 continue at 35 or 42?"
+**Asked again, so not ruled.** For episode 15, does it continue at 35 or at 42?
 
-**Asked.** Whether the end of chapter 41 in episode 16 is seen there for the first time ("if its first time then
-ch adpated should be 41-44 right?"); whether the shape is clearer; what other rules and areas need their logic
-defined ("other areas where there are skipped or loosely adapted or chaotic episode orders"); and that the
-shapes stay consistent with the architecture and the naming scheme, "not sure if its for this pass or another".
+**Asked.** Whether the end of chapter 41 in episode 16 is seen there for the first time (then "Ch adapted"
+should be 41-44); whether the shape is clearer; what other rules and areas need their logic defined
+(skipped, loosely adapted or chaotically ordered episodes); and that the shapes stay consistent with the
+architecture and the naming scheme, in this pass or another.
 
 **What the session read for it.**
 
@@ -549,10 +486,9 @@ naming pass as one design note before stage 2, not a pass of its own.
 
 ### The continue point, a note never repeats its row (2026-12-13, my fourth note)
 
-**Ruled, in my words.** "for the one piece note, since the column already specifies that 530 is adapted we
-actually should not include it most likely right? Sae with the food wars ep 15 -- Adapts ch 40-41 we dont need to
-include it -- where we do include it is when its like end of ch 41, end of ch44, scenes from ch 40, 50, scene
-from ch 102, cause that is context not understood by looking at the table before it".
+**Ruled.** A note never repeats what the columns say: One Piece's "Adapts ch 530" and Food Wars 15's "Adapts
+ch 40-41" go. It keeps what the table cannot show, such as "End of ch 41", "End of ch 44", "Scenes from ch 40,
+50" and "Scene from ch 102".
 
 **What it makes.** One test for every line of a note: it says what the row's own columns cannot show, which is
 what other episodes did or a piece of a chapter. So "Adapts ch 40-41" and "Adapts ch 530" go; "Ch 40-44 adapted
@@ -578,16 +514,13 @@ prototype.
 
 ### The continue point, eight of the twelve answered (2026-12-13, my fifth note)
 
-**My answers, in my words.** 1 "agree" (35 on the skipping episode). 2 "yes agree -- and question on formatting
-is it better practice to do 34, 40, 41 and save the hypen for when its more than 1 episode gaps, for example 50,
-80-88, 90, 91, 95-99 or what do you think here?" (the column from the stored list). 3 "yes agree" (a tail stays
-out of the column). 4 "yes show by default we can modify later as we start to see how it looks in the UI if we
-want" (the pieces). 5 "yes agree" ("Partially adapted" as the one word). 6 "yes agree" (the case is not shown on
-a row). 10 "yes agree" ("Chapters not adapted" as the list's heading). 12 "okay if you think this is best for our
-strategy then yes agree" (one design note before stage 2). On my clarification of the fourth note: "when our ch
-adpated column already specifies the ch adapted, we dont need to repeat it in our note unless we are refercining
-something that cannot be undrstood by just looking at the ch column alone". "the food wars flows and looks really
-good".
+**My answers.** 1 yes (35 on the skipping episode). 2 yes (the column from the stored list), with a question:
+is it better to write "34, 40, 41" and keep the hyphen for longer runs, as in "50, 80-88, 90, 91, 95-99"? 3
+yes (a tail stays out of the column). 4 yes, shown by default and changed later once we see it on screen (the
+pieces). 5 yes ("Partially adapted" as the one word). 6 yes (the case is not shown on a row). 10 yes
+("Chapters not adapted" as the list's heading). 12 yes, if it is the best strategy (one design note before
+stage 2). On the fourth note: a note repeats a chapter the "Ch adapted" column lists only for something the
+column alone cannot show. The Food Wars rows flow and look good.
 
 **Asked to be explained with examples, so open:** 7 (an episode with no position), 8 (where the point is not
 known), 9 (the out-of-order flag), 11 (the last episode's line). And how One Piece reads.
@@ -620,22 +553,15 @@ a thirteenth point: an episode that starts past unread chapters skips them, the 
 
 ### The continue point, a filler holds no point, and four still open (2026-12-13, my sixth note)
 
-**My words.** On One Piece: "the notes 'from ep 425' is not exactly clear -- i think when its all filler and no
-canon, we would not have a "Continue at" because the user would just see the previous episode that was canon to
-find where they should continue, i think it gets confusing if we start hving continues from filler episodes
-right?" On the format: "okay yes lets apply that rule then". On 7: "i think its actually better to leave a hyphen
-or emdash or empty state to make it scanabble and easy if we have a word like none then its a bit of extra
-processing to read and not easily scanabble when huge list of filler -- if its a filler episode users ar enot
-trying to see what to read next they will either undestand it does not follow an arc and watch cause its filler,
-or will skip entirely -- if its mixed or has any canon or source then it matters -- so however we can accrurately
-label this in our data shape i think is a good aproach". On 8: "yes that makes sense when we dont know the data
-then cant make a mapping, however in these cases didnt we also think it was a good idea to have it mapped against
-the data we have and that is known? rather than try to account for something else? So if our data does not show
-whether it was adapted or not, then we assume it was not right? also can you edxplain this more clearly im a
-little confused on this and do you have other examples or can make this example more clear? -- and if we need a
-series mapped we should map it and prioritie it right?" On 9: "sorry i need to rethink this one, do you have a
-stragegy here? can you propose some ideas then i will better evalute and share my thoughts". On 11: "11 is good".
-On 13: "can you show me examples of this may be mapped out then i will help give better feedback".
+**My note.** On One Piece: "From ep 425" is not clear. An all-filler episode with no canon has no "Continue
+at", since a user looks at the last canon episode before it, and a point on a filler row only confuses. On the
+format: yes, apply the rule. On 7: a hyphen, an em dash or an empty cell scans more easily than a word like
+"none" in a long run of filler, and a filler's viewer is not looking for what to read next; a mixed row, or
+one with any canon or source in it, does matter, so label it accurately in the data. On 8: with no data there
+is no mapping, but we map by the data we do hold: if it does not show that a chapter was adapted, we take it
+as not adapted. Is that right? Explain it with clearer examples; a series that needs mapping is prioritized.
+On 9: I need to rethink it; propose some ideas and I will react. On 11: yes. On 13: show me examples of how it
+maps out.
 
 **Ruled by this note.**
 
@@ -695,26 +621,18 @@ the pulled rows; the tests for "may hold" and "a jump" are the session's own, so
 
 ### The continue point, said once, and by the data we hold (2026-12-13, my seventh note)
 
-**My words.** On a partial: "if something is partially adapted we dont have to identify where it continues, user
-wiill be able to infer that as they look at episode list right? so i htink if something is partially adapted we
-just indicate that In general, I think that'll be a cleaner approach." On the empty states: "when filler adapts
-nothing, let's don't leave it blank. Let's do an M dash, and same with the continue app. I think that'll be
-better for our null states. And I think it's okay if we also have an M dash for not mapped yet. Like, I don't
-think we need 2 different things. Let's just keep it consistent, and users will be able to infer that if there's
-a dash, it's not mapped yet. Same with the canon or mixed condition, where there's no chapter number, but we have
-a note." On 8: "I think for Kenichi, like, we still go based on what our data has, because as soon as we get the
-data that fills in the episodes 40 to 50 and we can map it, then the value will shift ... I don't want to make
-these one-off rules that are just for very niche one-off circumstances ... We just follow our rules and note how
-we should note it, and then as we get more complete data, you know, our rules will help the shape update, and
-then it'll display what we now know ... we can prioritize getting data for these series so we can more
-effectively, like, close the gaps too, just like we are for Paranoia Agent ... when we have incomplete data that
-we need, you know, we should try to bump it up in the priority if we can". On 13, The 100 Girlfriends: "episode
-19 is right ... for 20 and 21, we don't need to include the note that chapter 37 is not adapted because the
-previous episode already does that ... for episode 22, I think the continue at 44 where we say skip chapter 44
-not adapted in later episode. That's good. And then here we don't need the chapter 37 is not adapted. We don't
-need that note because we already specified it when it happened. So we don't need to keep carrying that
-forward." And asked: whether this challenges the Food Wars rows; whether the logic works on the other series
-(Bleach); an example of the canon row with no chapter number; 9's three ideas as tables; 13 in the table's form.
+**My note.** On a partial: say only that it is partially adapted; where it continues can be read from the
+episode list. On the empty states: an em dash everywhere, never blank and never two different marks: a filler, a
+"Continue at" with nothing to show, an episode not mapped yet, and a canon or mixed episode with no chapter
+number, whose note still speaks. On 8: Kenichi follows what our data holds, and the value moves by itself once
+episodes 40 to 50 are mapped. No one-off rule for a niche case: we follow our rules, note things as the rules
+say, and the display updates as the data gets more complete. Incomplete data that we need moves up in priority,
+as with Paranoia Agent. On 13, The 100 Girlfriends: episode 19 is right. Episodes 20 and 21 do not repeat that
+chapter 37 is not adapted, since the episode before says it. Episode 22 continues at 44 and says chapter 44 is
+skipped and not adapted in a later episode, with nothing about 37: a skip is said once, when it happens, and is
+not carried forward. And asked: whether this challenges the Food Wars rows; whether the logic works on the other
+series (Bleach); an example of the canon row with no chapter number; 9's three ideas as tables; 13 in the
+table's form.
 
 **Ruled by this note.**
 
@@ -768,25 +686,16 @@ the pieces are worded by hand):
 
 ### The continue point, the number flows forward and the note says what was passed (2026-12-13, my eighth note)
 
-**My words.** On One Piece 432: "if the majority of it is adapted in 432, then yeah, we don't need the note." On
-453 to 456: "a side story in mixed is a little bit misleading, because if there's no actual canon, shouldn't it be
-filler? Unless the mixed represents the side story is canon, then, you know, in our notes we need to have
-something that indicates that." On an unmapped canon episode: "if we know it's a canon episode, then that means
-that we need to get data that lets us understand what makes it canon. Then it won't be empty anymore, right? ...
-it shouldn't be a problem if we have a dash, because we know that we just need to do the data and it'll be fine.
-The problem is if we have all the data and then we're still coming up with a dash for the canon episode. We need
-to figure out how to resolve that. And the dash might be okay, but our notes need to indicate why." On Kenichi
-38: "Wouldn't it be the previous episode, like episode 37, where they continue at 100?" On 56: "I'm wondering if
-like the continue point should be 178, and then we let them know that 173, 174 were skipped and not adapted, so
-that they can read that if they want, but like the continue point wouldn't necessarily be 173." On The 100
-Girlfriends: "when we say continue at, it's like if they want to continue on in the story, they wouldn't
-necessarily think to go back to 37. It's just, if they want to catch up on the skipped content, then we need to
-be able to let them know that that's possible. But maybe the continue at is still 40 because that's what
-naturally flows." On Food Wars: "the food wars table is looking good". On Naruto Shippuden: "based on our rules,
-that makes sense ... just to keep our rules consistent". On 9: "I like the recommendation B ... having notes like
-if something's only partially adapted or the last episode, you know, that'll still carry over." On Gintama: "if
-our data set is incomplete ... then if we get more data to fill it in, then we would have to make sure it updates
-to have our rules".
+**My note.** On One Piece 432: no note where most of the chapter is adapted there. On 453 to 456: a side story
+shown as mixed misleads. With no actual canon it is filler, unless the side story is canon, and then the note
+says so. On an unmapped canon episode: a dash is fine while we still need the data that shows what makes it
+canon. If all the data is in and it is still a dash, we work out why, and the note says it. On Kenichi 38: the
+point at 100 belongs to the episode before, 37. On 56: the point is 178, and the note says 173 and 174 were
+skipped and not adapted, for whoever wants to read them. On The 100 Girlfriends: the point carries the story
+on, so it stays 40, and the note tells a user who wants to catch up on what was skipped that they can. The
+Food Wars table looks good. On Naruto Shippuden: right by our rules; keep them consistent. On 9:
+recommendation B, with the notes for a partial and the last episode kept. On Gintama: our data set is
+incomplete, so whatever fills it in follows our rules.
 
 **Ruled by this note.**
 
@@ -843,22 +752,14 @@ census class for a canon or mixed episode ruled position-less with no note that 
 
 ### The continue point, forward everywhere, and the page that draws it (2026-12-13, my ninth note)
 
-**My words.** "I think we do need to also update when a skip happens inside an episode, that in the note we call
-it out, but the continue at is still the forward rule. Because if the anime series is covering canon and episode
-arcs that are after the skips and a user wants to continue, the user needs to be able to make that decision. So
-we can make them aware of the skips, but then they would look at the episode list and decide if it's worth going
-back or not ... I think this just keeps our logic the most consistent and cohesive across all series, because
-we're helping keep the chronological and canonical flow of whatever the anime episode is showing. But then we're
-also giving context to the user of what the episode skipped and whether they will cover it later or not." On the
-side story: "that makes sense. And the user will know that, if they want more info, they'll have to search to
-understand more context." On Gintama: "we can rule however it is now to be the most consistent, but let's also
-add a note in a roadmap that we want to do a full pass on that later ... for now, just do whatever you think is
-best, and then we can flag it as having a review later". On the label on a row: "we don't want to put out of
-order on a row that goes back, because I think it's just kind of extra noise ... if a series is completely out of
-order, having some kind of tag that indicates that rather than putting on every row, I think that will be more
-useful." And, sent while the session worked: "if the last episode covered was like 145 and it was, you know,
-partially adapted and there were some skips ... we don't increase the n+1 count because the most recent is just
-partial, so the continue would be the same 145."
+**My note.** A skip inside an episode is called out in the note, and the continue point still follows the
+forward rule. If the anime goes on past the skips, the user decides whether to go back: we tell them what was
+skipped and whether it is covered later, and the point keeps the canonical flow of what the anime shows. That
+keeps our logic consistent across all series. The side story: agreed; a user who wants more can look it up. On
+Gintama: rule it for now however is most consistent, and put a full review on the roadmap for later. The "Out
+of order" label does not go on a row that goes back, which is only noise; a series that is completely out of
+order carries one tag. And, sent while the session worked: if the last chapter covered is 145 and it is only
+partially adapted, the point stays 145, skips or not.
 
 **Ruled by this note.**
 
@@ -910,23 +811,18 @@ for RM74's first wave.
 
 ### The continue point, how a note is worded and ordered (2026-12-13, my tenth note)
 
-**My words.** "Ch 40-44 adapted in ep 15, 16 would becme Ch 40-44 previously adapted in ep 15, 16 -- i think its a
-clearer signal to our users that if they want to see where those chapters went or are wondering why we are
-recommending a further read ahead that they can understand previously it was adapted". On the order: "should we
-work on the order being Scenes from ch 40, 50 · End of ch 44 · Ch 46 partially adapted -- the reason being is
-that chronologically the flow is cohesive, so basically if something in the note happens first we have the order
-first". On Kenichi 52: "as a user when reading it would be much easier to read it as Skips ch 146-157 · ch 146,
-148-150 not adapted until ep 53 · ch 147, 151-157, not adapted in later ep". On 53: "even if we already specified
-it, when an episode that has a range where that same skip is happening, we should make sure to still call out the
-skip and even if we reeapt it, it will keep the logic cohesive". On a chapter jumped that an earlier episode
-adapted: "one piece ep 510 would have a note that says Ch 592 skipped, previously adapted in ep 508, 509 ... if
-the ch aaptated was 34, 38, 39 then the note would read, Skips ch 35-37, previously adapted in ep 17 · Ch 40-44
-previously adapted in ep 15, 16". On the order of a skip's parts: "the order would be to say the eps skipped
-first so its readable and easy, then to clarify which eps were previously adapted first, any eps that will be
-adapted as second, then last would be any that are not adapted in any ep". On a franchise: "if an episode in
-naruto ship has source from original naruto, we would want to be able to identify and call this out so its clear
-... if this needs to be a later pass thats okay too just want to call it out now". And: "for one piece there are
-some eps like 900 which say canon but no ch and no notes, is that cause our data is incomplete?"
+**My note.** "Ch 40-44 adapted in ep 15, 16" becomes "Ch 40-44 previously adapted in ep 15, 16", which tells a
+user more clearly where those chapters went and why we recommend reading further ahead. The order of a note
+follows the story: "Scenes from ch 40, 50 · End of ch 44 · Ch 46 partially adapted". Kenichi 52 reads more
+easily as "Skips ch 146-157 · ch 146, 148-150 not adapted until ep 53 · ch 147, 151-157, not adapted in later
+ep". On 53: where an episode's own range holds the same skip, call it out again, even if an earlier row said
+it. A chapter jumped that an earlier episode adapted is said too: One Piece 510 reads "Ch 592 skipped,
+previously adapted in ep 508, 509", and a row whose chapters are 34, 38, 39 reads "Skips ch 35-37, previously
+adapted in ep 17 · Ch 40-44 previously adapted in ep 15, 16". A skip's parts, in order: the chapters skipped,
+those previously adapted, those adapted later, those never adapted. On a franchise: an episode of Naruto
+Shippuden whose source is the original Naruto is identified and called out clearly, now or in a later pass.
+And a question: One Piece episodes such as 900 say canon with no chapter and no note; is our data incomplete
+there?
 
 **Ruled by this note.**
 
@@ -980,11 +876,10 @@ from before: my yes to the rule change, a skip across episodes not mapped, the c
 
 ### The continue point, a skip is every gap in the cell (2026-12-13, my eleventh note)
 
-**My words.** "question for the 100 girlfriends 35 -- it looks like our rule didnt trigger correctly, we have ch
-adapted 79, 134, so wuold the skip be 80-133 insstead of 84-133?" On the colon: "yes that binds and makes it much
-more readable so we dont have to repeat ch either, really nice suggestion lets go with it". On the count on the
-last episode's line: "yes worth adding". And: "let me know if all is good and if it is if we should proceed and
-how or any suggesitons or changes or gaps we need to get before moving onto the next".
+**My note.** The 100 Girlfriends 35 adapts 79 and 134: did our rule miss, and is the skip 80-133 rather than
+84-133? The colon: yes, it binds the parts, reads better, and saves repeating "ch". The count on the last
+episode's line: yes, add it. Then: is everything good, how should we proceed, and are there gaps to close or
+changes to make before the next step?
 
 **Ruled by this note.**
 
@@ -1036,19 +931,12 @@ on an episode not mapped was taken as replacing today's estimate and is drawn so
 
 ### The continue point, a flashback in the cell, and a jump across episodes not mapped (2026-12-13, my twelfth note)
 
-**My words.** On the cost of the cell rule: "that is okay and actually logical and makes sense even if it adds some
-more info i think this will be the most consistent logic for our users". On a jump of more than 100 chapters: "a
-jump more than 100 chapters wont be a skip -- we still want to make sure that for Ch adapted we include both --
-but also dont we have rules on flashbacks too, and when to make sure to include? i gues in one piece if it does
-include significant stuff from Ch 1 that is not a flashback and not already covered, we would include it as Ch
-adapated and since its over 100 chapters no skip -- but if Ch1 is purely flashback and already material seen,
-then by our rules does that mean we do not include it as Ch 1 adapted because its a flashback we already saw? if
-its new material we want to make sure its included". On "Manga fully adapted" only where nothing was left out:
-"yes that makes sense to me". On Bleach 32: "in the case where we do not have the data fully mapped, then i guess
-it makes sense to not claim a skip -- but when we have it mapped, if ch 89 was the last canon adapted, then
-whatever is the next canon if there is a skip we'd include it -- but ya when not mapped i think that makes the
-most sense for now, and we'd definitely on the back end want to tag it to make sure we get data mapped for the
-series to rule on it".
+**My note.** The cost of the cell rule is fine: it is the most consistent logic for our users, even where it
+adds some information. A jump of more than 100 chapters is no skip, and both chapters stay in "Ch adapted".
+Our flashback rules decide whether One Piece's chapter 1 is listed there: a flashback of material already seen
+is not, and significant new material is. "Manga fully adapted" only where nothing was left out: yes. On Bleach
+32: while the data is not fully mapped, claim no skip, and tag the series on the back end so it gets mapped.
+Once it is mapped, a skip between chapter 89 and the next canon chapter is shown.
 
 **Ruled by this note.**
 
@@ -1079,16 +967,13 @@ wave. My go on the plan, and on that wave.
 
 ### The continue rules: my go, and what is running (2026-12-13, my thirteenth note)
 
-**My words.** "yes go on the plan great reocmmendations and ready to go! everything we can run in parallel lets
-run and go thanks". "if you can leverage swarms or many agents without complicating taks or processes or errors
-then can go for it, otherwise everything you planned is good and ready to act as you recommend -- as you go
-through and we need to calrify or better strategies are found lets make sure we consider and work through". And,
-for the roadmap: "in terms of all the data we have and different notes and labels, yes we will need to evaluate
-if they are still valid or will benefit from a nother research and validation round -- there are many sites that
-or forums that try to explain proper watch orders, or now with our new rules that we know what we are looking for
-when we research so we may need to restructure quite a bit to make sure out data is the most optimal and best
-architectured and structured that it can be so we can get to an automated system where our rules apply with
-extreme accuracy and precesison as we gather more data" (`docs/PLAN.md` RM77).
+**My go.** Yes to the plan and its recommendations; run everything that can run in parallel. Use a swarm or many
+agents wherever that does not complicate the work or cause errors. Where something needs clarifying, or a better
+strategy turns up, consider it and work it through. And, for the roadmap: evaluate whether all our data, notes
+and labels are still valid or need another round of research and validation. Many sites and forums explain
+proper watch orders, and our new rules tell us what to look for. Restructure as much as it takes to get the best
+data and structure, and an automated system whose rules apply with extreme accuracy as more data comes in
+(`docs/PLAN.md` RM77).
 
 **Running, side by side** (started 2026-12-13, sean-m1):
 
@@ -1162,15 +1047,12 @@ tables.
 
 ### Landed: stage 1 and the continue rules (2026-12-14, on my go)
 
-**My words.** "yes for the dry run to go to land it -- whatever we need to do to get our data in the best shape
-possible". On the 24 rows whose last chapter is a moved scene: "for these series lets make sure to evaluate in a
-later pass, we apply whatever our bset rules are now, then i can evaluate each series at a later pass" (RM75). On
-the scans: "anywhere where our scans could benefit from another label or way to store alues in the backend or
-restructured logics or whateer else we should ocnsider if it can improve" (RM77). On scope: "all data we had
-before we started these passes, need to be reconsidered ... everything im implying is for all data we have and all
-rulings made" (RM77). On sources: "it may be good to do a throughough re evaaluation of our sources" and
-"anythign that refuses or blocks ... you work with me manually to see if there is any way we can get access"
-(RM73).
+**My answers.** Land the dry run, and do whatever gets our data into the best shape. On the 24 rows whose last
+chapter is a moved scene: apply our best rules now, and I evaluate each series in a later pass (RM75). On the
+scans: consider another label, another way to store a value, or a restructured logic wherever that improves
+them (RM77). On scope: all data and every ruling from before these passes is reconsidered (RM77). On sources:
+evaluate our sources thoroughly again, and whenever one refuses or blocks us, work with me by hand to find a
+way to get access (RM73).
 
 **What the merge carried** (read from the comparison with `main`, T87): 36 files; the labels registry (stage 1,
 `scripts/ingest/lib/labels/`, `docs/labels.md`), the continue rules (`lib/coverage.ts`, `continues.ts`,
@@ -1217,19 +1099,15 @@ run, the apply.
 
 ### Batch 25, my rulings on the gaps and the forks (2026-12-14)
 
-**My words.** On gap 1: "if the recommended is to store the episode chapters as rows, and that can really give us a
-powerful data structure, yeah, let's definitely do it. And however we need to improve our data structure, whatever
-we need to modify, rearrange to make sure that we can scale this ... we'll make it the easiest for our agents, for
-our code, for everything to interact and play with each other, and also reference and have a consistent shape."
-On gap 2: "I think that makes sense. Is that the most logical and sound? ... a lot of series, like, you know, they
-will adapt most of the chapter or really key parts of the chapter, but they don't always do all of it. And so,
-you know, sometimes if it still covers all the main points or significance, or, you know, it's never going to be
-referenced again, then, you know, it can be considered like, you know, adapted in a way that still moves the story
-reliably to the source ... whatever you think is the best strategy here so it's consistent". On the forks: "number
-3, yeah, that one's really clear ... Row number 4, yeah, that logic makes really sense ... That would be mixed
-... 5 ... if you think that's the safer, better approach, I agree. And yeah, for everything else, the only thing
-I don't understand is the Kenichi one. What is meant by air dates, calendar dates, and move both? ... Everything
-else I agree with." And asked: whether third-party scan readers could be read safely as a source of manga pages.
+**My answers.** On gap 1: store the episode's chapters as rows, since that gives us a powerful data structure.
+Change or rearrange whatever we need so it scales, has one consistent shape, and is as easy as possible for our
+agents and our code to read, use and reference. On gap 2: it makes sense; is it the most logical and sound? Many
+series adapt most of a chapter, or its key parts, and not all of it. Where the main points are covered and the
+rest is never referenced again, the chapter can count as adapted, since the story moves on reliably to the
+source. Use the best strategy, and keep it consistent. On the forks: 3 and 4 are clear and agreed, and 4 is
+mixed. 5: agreed, if it is the safer and better approach. The one I do not understand is Kenichi's: what are air
+dates and calendar dates, and what does "move both" mean? Yes to everything else. And asked: whether third-party
+scan readers could be read safely as a source of manga pages.
 
 **Ruled.**
 
@@ -1267,22 +1145,18 @@ the same reading: a publisher's reader I sign in to, read beside me through my b
 
 ### Sources: scan readers are in; the finishing rule and Kenichi's dates ruled (2026-12-14)
 
-**My words.** On scan readers: "its okay to cite and source it, its okay if citations eventually disappear, its okay
-if companies know where the cites come from and they can evaluate what that means -- the main purpose of the scan
-readers would be to help shape and stabilize or data especially if there is no other existing way that is humanly
-possible to do so, so much of the data is lost or gate kept or impossible to access, so if a scan site has access
-we should utilize it to the best of our abilities ... sometimes having any data at all is what helps support this
-even if its not from a verified source, we can use our common sense and logic to read the info and help decide
-ourselves how valid something is, so this should definitely not be somethign that is downplayed or overlooked and
-should be considered as potentially optimal in whatever situations it could be optimal ... we have to ignore
-standard conventions that are widespread and known and get tactical and creative in how we source and build our
-data". On publishers: "i have no problem with publisher spends ... often they have very short history of the data
-they store". On gap 2: "yes that makes sense -- we can always cite if a first scene is show at a later epsidoe but
-need to have smart logic that keeps our data good". And asked: "what if something is partially coverd and the rest
-never gets covered, youre saying partially adapted would no longer fit that? do we have another label that does".
-On Kenichi: "okay yes move both one convention". On the rows: "yes whatever it takes that is best practice lets do
-it for sure, if we need to come up with more labels or better ways to categorize our data as we go through it lets
-do that too, if we need to do this for our series or series franchise logic or research or literally anythign".
+**My answers.** On scan readers: use them and cite them. It is fine if a citation disappears one day, and if
+companies can see where our citations come from and decide what that means. Their main purpose is to shape and
+stabilize our data, above all where there is no other humanly possible way, since so much of it is lost, gatekept
+or impossible to access. Where a scan site has access, use it to the best of our abilities. Any data at all helps,
+even from an unverified source: we read it with common sense and logic and decide ourselves how valid it is. This
+is never downplayed or overlooked, and is considered the best option wherever it could be. Set the standard
+conventions aside, and be tactical and creative in how we source and build our data. On publishers: spending on
+them is fine, though they often store only a very short history. On gap 2: yes; a scene first shown in a later
+episode can always be cited, by smart logic that keeps our data good. And a question: does "partially adapted"
+still fit a chapter whose rest is never covered, or is there another label for that? On Kenichi: yes, move both,
+for one convention. On the rows: yes, whatever best practice takes. Add labels or better ways to categorize our
+data as we go, for series, franchises, research or anything else that needs it.
 
 **Ruled.**
 
@@ -1309,23 +1183,18 @@ their cost; the wave cap, 8 to 12.
 
 ### Six answers, and the source dive started (2026-12-14)
 
-**My words.** On the partial's wording: "i think its okay to say partially adapted, the area we need more
-clarificaiton is when there are skips or strong reorders -- but partially adapted i think will give most users
-enough value -- in our backend data we can make sure we know those values if ch n partially adapted, not adapted
-in later ep -- in case we ever want to surface that and btw that is how we would surface it, remove the 'rest' to
-match our other language". On "shortened": "for now just showing partially adapted is sufficent enough, so ont he
-ui it will look the same, but on backend we'll have classificaiton if its vailable ... the items we are looking
-for when trying to evaluate what is shown would be like partial adapted, flashback, one shot/one scene/super
-short, full adapted, and anythign else?" On source kinds: "yes for sure, and we need to make sure that if our
-strategy calls for going beyond our sources and finding stuff outside we can also categorize it -- i think for our
-rsearch pass we should also consider if any forums like MAL or reddit or whatever else could be useful as often
-the most hardcore fans are in the forums and raising issues whenever there are discrepancies". On the readers:
-"can you do a fresh pass on this to see if these are still valid sources ... come to me with something that is
-more current than just emmory ... we do a dive into all potential sources we can utilize". On the cap: "no
-conventional caps unless its the caps we've definied by understanding our technical limits on the m1/ryzen and
-what we're using or the qulaity limits by if we keep having to redo work or get errors ... if we have to retrace
-our steps often it means we need to readjust the formula". On Paranoia Agent's reason: "lets leave it as drafted
-and when we surface in the UI I will decide probably how to shorten it or where we place it".
+**My answers.** On the partial's wording: "partially adapted" gives most users enough; skips and strong reorders
+are what need more clarity. The back end still stores that chapter N is partially adapted and not adapted in a
+later episode, in case we ever show it, and that is the wording for it: drop "rest", to match our other language.
+On "shortened": the screen says only "partially adapted" for now, and the back end keeps the finer kind where it
+is known. What we look for is: partially adapted, a flashback, a single scene or very short piece, fully adapted,
+and is there anything else? On source kinds: yes, and a source found beyond our usual ones can be categorized
+too. Research also considers forums such as MAL and Reddit, where the most dedicated fans raise discrepancies. On
+the readers: do a fresh pass on whether these are still valid sources, from current reading and never from
+memory, and a dive into every source we could use. On the cap: no conventional caps. The limits are the ones we
+measure: what the M1, the Ryzen and our tools can carry, and the point where rework or errors appear. If we often
+retrace our steps, the formula needs adjusting. On Paranoia Agent's reason: leave it as drafted; I decide how to
+shorten or place it when it reaches the screen.
 
 **Ruled.**
 
@@ -1375,12 +1244,11 @@ https://claude.ai/artifact/CAJjUAHK9ARAWJ9dFZfpB2. Stage 2 waits on them.
 
 ### My answers of 2026-12-14, and the 47 converted (the same session)
 
-**My words.** On the 53: "if we have mechanical rules that are better than what is in place just override if it has
-info that we can find useful we can wait to evaluate, but if it needs more research anyway we can also clear them
-and make room for our new rules and labels, so whatever is best here is okay -- and if need to resaerch fine
-whatever is good here". On the label calls: "okay to go with all you recommend as you go through and figure a
-better strategy or need to change lets consider that too". On the tidy, the three worktrees and the kit's ruling:
-"yes lets get all those settled when you think is best time".
+**My answers.** On the 53: a mechanical rule that is better than what is in place overrides it. Where a point
+holds something useful, evaluate it later; where it needs more research anyway, clear it to make room for the new
+rules and labels. Research where it is needed. On the label calls: yes to every recommendation, and consider a
+better strategy or a change as you go. On the tidy, the three worktrees and the kit's ruling: settle them all, at
+the time you think best.
 
 **Ruled.**
 
@@ -1528,10 +1396,9 @@ read again when the twelve sentences are mine. Then the fixes get their own blin
 the gate with the real `.env`, the bundles are rebuilt and read for a change (`P3`: `source-kinds.ts` is in
 four), and the census is read on the live data.
 
-**My answer on the twelve sentences (2026-12-14).** "for stage 2a, what is meant by an arc? like the arc of a
-series? for anime only cant remember if we came up for better label than that or not / otherwise yes to the rest".
-And on Outlaw Star: "yes repair that im not sure what the actual ruling should be or not so prbably needs a recheck
-to make sure its not some remake or new series in the same universe being published or whatever else".
+**My answer on the twelve sentences (2026-12-14).** What is meant by an arc: the arc of a series? For "anime only",
+did we find a better label? Yes to the rest. And on Outlaw Star: yes, repair it, and check again what the right
+ruling is, in case a remake or a new series in the same universe is being published.
 
 - **Ruled: ten of the twelve as drafted** (1 to 4, 6, 7, 9 to 12), sent to the builder for the same branch
 - **Open: 5 and 8,** the two on an arc, until my two questions are answered (the session's reply of the same hour:
@@ -1561,9 +1428,8 @@ for the hiatus (the author's own site and Shueisha's pages were not reached); vo
 **The fixes' own blind read, and the last round (2026-12-14).** A second checker on the session's model read the
 range `347f08f6..dc9f0052` against 28 sentences, with no note of the builder's or of the first checker's (14
 calls, 0.12 million, 5 minutes): 28 hold, 0 wrong. A copy of the script run in its own folder gave both baseline
-files byte for byte; the new test adds every one of the 119 lines up. Then my yes to the two arc sentences ("ok
-yes to both for arc"): `e1d54ac7`, read by the session in the diff. The branch is `rm58-stage2a` on GitHub at
-`e1d54ac7`, 85 edits.
+files byte for byte; the new test adds every one of the 119 lines up. Then my yes to the two arc sentences:
+`e1d54ac7`, read by the session in the diff. The branch is `rm58-stage2a` on GitHub at `e1d54ac7`, 85 edits.
 
 **Four older sentences the checker found reading against the new ones** (none wrong on the letter; mine to word,
 with stage 3): Certainty's note still says "manual splits into Researched and Ruled", true now of the 899
@@ -1597,14 +1463,14 @@ on Outlaw Star: 0.12 million. Estimated 45 minutes and 0.35 million for the buil
 hours with my answers between rounds, and 0.50 million for the build and both reads.
 
 **Next in stage 2:** the continue point's words (W1, W16) read against the build of 2026-12-13; then the renames
-(widen, move, narrow), each dry run put to me. **Its own piece, on my word of 2026-12-14** ("i think discontinued
-works better"): a Source status value "Discontinued: stopped without an ending" (`docs/PLAN.md` RM79).
+(widen, move, narrow), each dry run put to me. **Its own piece, on my word of 2026-12-14** ("discontinued" is
+the better word): a Source status value "Discontinued: stopped without an ending" (`docs/PLAN.md` RM79).
 
 ## Stage 2b and three pieces beside it (designed 2026-12-14, a new session)
 
-**On my word of 2026-12-14** ("ready to continue as you recommend ... for as many tasks as we can run in parallel we
-should so will leave it to you to go to what is next"). Call 14 answered yes and done: the stage 2a builder's
-worktree, its local branch and `rm58-stage2a` on GitHub are removed, every commit of theirs already in `main`.
+**On my word of 2026-12-14** (continue as recommended, with as many tasks in parallel as we can run; what
+comes next is the session's to decide). Call 14 answered yes and done: the stage 2a builder's worktree, its
+local branch and `rm58-stage2a` on GitHub are removed, every commit of theirs already in `main`.
 
 **The pieces.** Four at once: three read and write nothing in the repo, one builds in a worktree. No stored
 value changes in this sitting; each dry run is put to me.
@@ -1715,8 +1581,8 @@ the eleven edits are one move of the labels baseline, put to me first.
 
 | # | the registry today | what the build and my rulings say | the edit | whose |
 |---|---|---|---|---|
-| L1 | `open`: "Mid-chapter" | "one word, 'Partially adapted', for the label, the case and the note" (my yes, point 5) | label → "Partially adapted" | ruled |
-| L2 | `post_series`: "After the finale: The anime is over, and the source goes on from here" | "the flag reads 'Last episode'"; "we dont know if anime ends here" | label → "Last episode"; the line needs words | label ruled; line mine |
+| L1 | `open`: "Mid-chapter" | one name, "Partially adapted", for the label, the case and the note (my yes, point 5) | label → "Partially adapted" | ruled |
+| L2 | `post_series`: "After the finale: The anime is over, and the source goes on from here" | the flag reads "Last episode"; whether the anime ends there is not known | label → "Last episode"; the line needs words | label ruled; line mine |
 | L3 | `hole`: "Skipped chapter", in use | retired in code 2026-12-13; 0 rows | status → retired | ruled |
 | L4 | `manual`: "Hand-set and frozen: no healer may overwrite it. Not counted yet" | counted: 899 | drop "Not counted yet" | a fact |
 | L5 | no record | "'Manga fully adapted' only where no chapter was left out" (not built) | add, status agreed | ruled |

@@ -2,8 +2,8 @@
 
 The history of [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md): how its rules were reached. It stands beside the doc, at the
 repo's root, so the links in its lines still resolve. The doc holds the rules as they
-stand; this file holds the labs, the rejected options, the dated rulings, the phases and the statuses, in my words as
-they were written.
+stand; this file holds the labs, the rejected options, the dated rulings, the phases and the statuses, in the words they
+were written in.
 
 - The first entry is the doc as it stood on 2026-12-08, when it was cut from 56,801 bytes to its number (24,000;
   kit frontend F108): every line of it that is not, word for word, still in the doc is here, in its old order, under

@@ -257,9 +257,9 @@ Gundam UC → other_instrument).
 
 ## 6. THE RULE-LOGIC EVALUATION — DRAFT (Sean's ask 2026-09-05; delivered in chat as ONE table after wave 4 lands, before step 2's mint writer)
 
-Sean: "once we have our waves done and rules in place especially with the seed, one quick evaluation on the
-strategy of the rule logic to make sure we still like how it turned out and how its structured and will be the
-best way for best practice moving forward". Two layers: the GENERATED inventory (`rule-inventory.ts --md`,
+What Sean asked for: once the waves are done and the rules are in place, the seed above all, one quick
+evaluation of the rule logic, to make sure we still like how it turned out and how it is structured, and that
+it is the best practice from here on. Two layers: the GENERATED inventory (`rule-inventory.ts --md`,
 regenerate before use — P5) and the judgment findings below it (E1-E11, each with a proposed change and a
 cost; Sean rules each line). Wave 4's witnesses (a six-OVA bundle, an unnumbered one-shot, two recap-boundary
 specials) refine E2 / E3 / E8 before the table goes to chat.

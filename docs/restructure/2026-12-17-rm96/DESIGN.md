@@ -2,7 +2,7 @@
 
 Status: pieces 1 to 4 live since 2026-12-17; the back-fill applied 2026-12-17, about 23:25 UTC (my yes to call 86; plan `1bc951aba107`, 12,925 sources on 3,753 lists; §12.185); piece 5 (the prose homes point at the register) is the tidy of 2026-12-17. What stood before any of it: `LIST.md` beside this file.
 
-## My calls (2026-12-17; `docs/FINDINGS.md` ▸ Tenth pass, calls 76 to 81; my words: "Yes to all")
+## My calls (2026-12-17; `docs/FINDINGS.md` ▸ Tenth pass, calls 76 to 81; yes to all)
 
 | call | what I ruled |
 |---|---|
@@ -13,7 +13,7 @@ Status: pieces 1 to 4 live since 2026-12-17; the back-fill applied 2026-12-17, a
 | 80 | Checks: a researched fact with no source is listed by the census; a citation of a site with no record is listed |
 | 81 | The words with two meanings (`wiki`, `manual`) are a later pass of their own |
 
-And on how it is run: "as much as we can run in parallel … let's make sure we balance the quality to efficiency ratio … if you come up with good strategies as we're going through and need to pause and retweak stuff, let's always be open to that".
+And on how it is run: as much in parallel as we can, with quality balanced against efficiency. Where a good strategy comes up on the way, stay open to pausing and adjusting.
 
 ## The session's decisions inside those calls, each by a principle, mine to overrule
 

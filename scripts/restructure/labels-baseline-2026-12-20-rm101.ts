@@ -2,7 +2,7 @@
 // call 5 and my yes of the same day, RM101's first case): START and END are decided by story order and a first showing,
 // never by pages, so Treated's "A few pages" (episode_chapters.extent `few_pages`, RM78 call 2) retires, its rows a part
 // at any size; and Story weight gains "Glimpse", a piece that carries no story, stored in the new column
-// episode_chapters.story_weight (20261220100000; my words: "glimpse storing it as data ... let's definitely do that"),
+// episode_chapters.story_weight (20261220100000; my yes to storing a glimpse as data),
 // its empty case left empty. The map's counts are the frozen read the baseline holds (15,263 rows, 2026-12-15): the new
 // column's lines add up to it, Glimpse at 0 there (two rows are marked when the migration runs, read by the census).
 // Reads the frozen baseline 2026-12-17-rm96 and writes 2026-12-20-rm101 by the list of edits below. An edit whose

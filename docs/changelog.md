@@ -1154,6 +1154,10 @@
    19-23 / 39 (chain_source) and 18 / 93-95 (AFL's loose Mixed bucket),
    beelzebub 15 / 26-28 / 51, rurouni TV ep 95 (identity). Batch 22 opens on
    the boruto follow-up (lanes I + C) with the batch-21 tooling copied.
+207. ✅ **One rule on getting data, and my quotes put as clear instructions (2026-12-31; my ruling of that day; kit S72 and S73).**
+    **Getting data.** The most accurate data from any source we can reach. What a site states (a robots file, a written policy) is weighed and never stops the work alone; a site that names our reader (`Claude-User`) or refuses us comes to me with the other sources, which are read meanwhile. An archived, cached or mirrored copy is a source like any other, labeled as what it is. A login I lack, a payment and a CAPTCHA come to me; no agent disguises its client name, uses a proxy or breaks a technical lock. It replaces calls 40, 73, 83 and 87 where they closed a site or a copy on its robots file.
+    **Where it is held.** `scripts/ingest/research/batch26/PROTOCOL.md` ▸ "Where you may read when a page refuses"; both agent definitions; the register (`lib/read-from/`): the 20 records barred by a robots file are closed doors no longer, each saying what its file states and that no agent has read it yet; `wcget.py` weighs a path barred to every agent, logs it, and still stops on `Claude-User` or a refusal; `docs/architecture.md` ▸ Access. The difference row on S57 in `CLAUDE.md` is gone: the kit now says the same.
+    **My words.** Quotes of mine in the docs, the records, the comments and the ledger are reworded as short instructions with the same meaning. Nothing about what was done or why is left out. The one applied migration that quotes me (`20261220100000`) is untouched, since an applied migration is never edited. No stored data, rule or behavior of the site changes with the words.
 206. ✅ **The deep consolidate after RM78 step 4: the read-list clean, two writers put right, one ruling retired, a census kept by class (2026-12-21, about 07:55 to 09:00 UTC; my "ready for the deep consolidate"; G3 amended).**
     **Why deep (`P21`).** Gate code moved since the deep of entry 196 (`389e39f6`): the walk and the note read the rows (`lib/coverage.ts`, `lib/continues.ts`, `lib/walk-input.ts`, `lib/continue-plans.ts`), `C1`, `C2`, `C6`, `C7` amended and `C10` to `C13`, `A49`, `T33`, `P43` new. A rule-change deep: no locked series skipped (`P25`; none is locked).
     **Steps 0 to 3.** The system census green in every line. The new writers of the sitting (the release, line 22's repair, the placement column) write only through the lib. No parser changed. The cron notes side by side: the AniList run's count moves day to day (1, 10, 3) with the same 18 held by rule, the listing `anilist_resolve_held`; AFL and MangaUpdates read "batch of 0" with `afl_page_stale` 0; AFG's continua sweep the same counts, a stable catalog.
@@ -1197,7 +1201,7 @@
     **The mechanism.** `lib/paged-read.ts`: `TABLE_KEYS` holds each public table's primary key (31, read from `pg_index` 2026-12-20; every public table has one, no views); `selectAll` appends the key to the ORDER BY after the caller's own, `walkPages` refuses a key read twice (where the rows carry it) and a total off the count, and a table with no key is refused before its first page. Tests: a repeat at the right total is refused; every table a script, a lib file or an edge source pages by name holds a key.
     **Read back.** The census by class against the one at the edge apply: only `continue_offwalk_curated` 17 → 8 (§12.200) and the crons' own discovery counts moved; 223 verified, 0 failing. A heal wrote 0 continues; the edge writer's dry run plans 0. No earlier read is shown wrong by it: the whole-table reads were stable, now by construction.
 200. ✅ **Nine continue points handed back to the walk after the edges moved; C2 read again against my question, no change (2026-12-20, my go; RM101).**
-    **My question.** Whether the forward rule obliges the continue point to leave the END chapter. It does not: C2 opens "the END while the END chapter is still OPEN" (C1), and "flows forward" only means a chapter the episode jumped over never pulls the point back. My words of the day ("if a chapter is shown at end of ep and next episode starts w that ch the continue point can definitely be the same chapter") are the rule as stored. The re-shown case I described is A10's: a piece shown again is not a story row, so it sets no START and neither opens nor finishes a chapter.
+    **My question.** Whether the forward rule obliges the continue point to leave the END chapter. It does not: C2 opens "the END while the END chapter is still OPEN" (C1), and "flows forward" only means a chapter the episode jumped over never pulls the point back. My ruling of the day (where a chapter is shown at the end of an episode and the next one starts with it, the continue point can be that same chapter) is the rule as stored. The re-shown case I described is A10's: a piece shown again is not a story row, so it sets no START and neither opens nor finishes a chapter.
     **The data.** `research/rm101/rulings-continues.ts`, nine releases through `lib/continues.ts#planContinueRulings`, plan `f6d50f1ed2c6`; the heal wrote the nine: black-butler 57 (85 → 86), bleach 153 (262 → 263), d-gray-man 71 (85 → 86), fist-of-the-north-star 126 (171 → 172), hajime-no-ippo-the-fighting 125 (405 → 406), naruto-shippuden 117 (350 → 351), platinum-end 17 (33 → 34), record-of-ragnarok 14 (24 → 25), yowamushi-pedal 1 (2 → 3), each the END chapter, still open, and the chapter the next episode opens on. `continue_offwalk_curated` 17 → 8. The run: `research/rm101/dry/apply-continues-2026-12-20.txt`.
     **Held for my look.** fist-of-the-north-star 144 stays at 195, my ruling of 2026-09-02: its next episode opens one chapter back (195, then 196), and its rows hold 195 whole at both episodes, which cannot both be true; a wave 3 question.
 199. ✅ **START and END read from the chapter rows, at any size: A10 and A47 ruled again, `few_pages` retired, `glimpse` stored (2026-12-20, my call 5 of RM81 wave 2 and my yes to the preview; RM101's first case).**
@@ -1230,7 +1234,7 @@
     **The heal.** The continues the second reads foresaw: Soul Eater Not 12, 43 to 32 [post_series]; My Dress-Up Darling 13, 48 [walk]; 24, 86 [post_series] "Ch 86 partially adapted"; 23's old 82 [post_series] cleared, no longer the finale; 14's and 15's notes corrected. The MangaUpdates writer's pin for Ouran 26 refused by its new type (`mu_refused_episode_type` 1).
     **The census (`P17`).** 223 series verified, 0 failing; `ruling_violation` 0; `anchor_beyond_display_total` 2 to 0, `anchor_on_noncanon_row` 1 to 0, `continue_source_without_kind` 1 to 0, `anilist_resolve_debt` 0. Moved by these applies: `read_from_outside_register` 0 to 1 (bisquedoll-anime.com, the licensor's episode page, with no record yet: the record is added when the list is seen); `type_default_unclassified` loses Ouran 26 (25 stays owed). Not compared against a census of just before the applies, which was not run: `walk_touch_offrows` 4,614 and `asterisk_unreviewed` 182 name none of the three series.
     **My calls of the same message.** Call 4, the strength order of source kinds the RM81 worklist ranks by, yes as the builder read it. Calls 5 (URLs in the moved apply scripts as a ruling's sources) and 6 (a ruled volume table where Wikipedia lists none) explained in the session's reply, each with its recommendation, waiting on my word.
-193. ✅ **Calls 95 to 97 built to their dry runs, nothing of them applied; the chapter-rows writer learns to empty a position; RM81's first step, every ruling with its day's tier (2026-12-19, the tenth sitting, about 10:25 to 11:30 UTC, on my words "run parallel tasks and do what you can" before I slept; `docs/restructure/2026-12-19-rm99/PLAN.md` ▸ "As it ran").**
+193. ✅ **Calls 95 to 97 built to their dry runs, nothing of them applied; the chapter-rows writer learns to empty a position; RM81's first step, every ruling with its day's tier (2026-12-19, the tenth sitting, about 10:25 to 11:30 UTC, on my go to run tasks in parallel and do what can be done while I slept; `docs/restructure/2026-12-19-rm99/PLAN.md` ▸ "As it ran").**
     **The three packages (`P15`; on the branch `rm99-applies`, `4b53f193`, never on `main` before my ruling, since the map edits land with the applies, T68).** Each is one script under `scripts/ingest/research/rm99/` that plans every writer's part at once and hashes them as one; the dry runs are in `dry/`. Soul Eater Not! (call 96, package `7ce5babcaa02`): `N35` 42 to 31, the fan wiki's numbering kept as a conversion table in the reason; episode 12's START 40 to 29, END 42 to 31, the sentence, the rows 40/41/42 to 29/30/31 with the two publisher sources added, the divergence chapters, and its hand-set 43 released to the walk (the heal derives 32). Its stored volume 5 goes blank: no volume table exists for the manga (Wikipedia has no chapter list), an honest gap. My Dress-Up Darling (call 95, `8ea819b33bd1`): `T6` 13 canon and 24 mixed; 24's first position "82-85, 86 (pp. 1-3, 8)" with 13 rows on 14, 15 and 24 and three annotations. Ouran 26 (call 97, `6034ee0297d4`): `T6` filler, its position deleted (its 37 goes with it), its rows 34-36 emptied, the batch 10 records it overtakes marked in place. Each `--apply` refuses until assert-overrides has put its types on the rows.
     **The writer that empties a position (`A1`, `A6`, `P8`, `R32`).** Built by a builder in a worktree (`planEmptyings`, `applyEmptyings`, the function `empty_episode_chapters`, migration `20261219200000`, not applied); a blind read found it sound with fixes, its guards true but its proof thin (the SQL only matched as text; five TypeScript guards breakable with every case green); one fix round, then 146 SQL cases held on a throwaway local Postgres, 31 of them the new function's, and every new case seen to fail on its break. No second read: no fault in what the path does was found (kit:W3).
     **RM81's first step (`8b1e72d8` on `main`).** `tierOf` gives a ruling its tier from `ruledOn` (revalidate to 2026-11-30, reliable from 2026-12-01, more reliable from 2026-12-19), printed beside each ruling in `docs/rulings.md`; `rulings-worklist.ts` writes `docs/restructure/2026-12-19-rm81/WORKLIST.md`: 2,884 rulings, 2,833 to revalidate, 51 reliable; 1,764 whose cites name no kind of source; a subtitle track in reach for 2,424. Moved cites read by git's rename record (1,409 missing to 7). Bundles rebuilt (the lib hash only) and deployed 11:13 UTC; refresh-mu read back 202, run 4565 `ok` in 34 s.
@@ -1253,7 +1257,7 @@
     **What changed from what I was asked (call 90).** The session had proposed keeping we-never-learn-bokuben's 69 as a hand-set `open` on the row's research of August. My word of 2026-12-19 keeps nothing on research of that age, so it is cleared with the other and comes back only from a current reading. ouran-high-school-host-club 26's hand-set 37 is untouched and is the one row left in the class: it is researched in RM99's wave 1 before it is given a kind or cleared.
     **RM99's run, wave 0** (`docs/restructure/2026-12-19-rm99/`): the plan and its card, a protocol for three narrow research asks, five briefs read by the kit's check with no finding, three contexts made by a read-only script. Wave 1 (three research agents and two builders) waits for my go on the card. RM81 moves up the order, its first step a list made by a script.
     **Deploy (`P3`).** No migration. Every bundle rebuilt (lib hash `ca0fbfe12bcd`, one line a bundle) and all five functions deployed at 08:45 UTC, off the cron minutes, no run in flight; read back by a real call answered 202 and MU run 4556 (08:45:17, ok, a batch of 0: the hourly run of 08:40 had taken the stale rows). The gate: exit 0 at 08:44 UTC, every step, run through the machine's gate slots.
-189. ✅ **A standard consolidate: the heal changes nothing, four must-be-zero classes read to their cause, two healers that undid each other fixed (2026-12-19, 07:20 to about 08:45 UTC; my go, "ready to proceed as you recommend"; `docs/FINDINGS.md` calls 90 to 94).**
+189. ✅ **A standard consolidate: the heal changes nothing, four must-be-zero classes read to their cause, two healers that undid each other fixed (2026-12-19, 07:20 to about 08:45 UTC; my go; `docs/FINDINGS.md` calls 90 to 94).**
     **The pass (`P1` step 6; standard, not deep).** System census green before and after. Since entry 169 the lib's changes are moved code and new writers behind the one writer (the read-from rows, the research corrections, RM95's pin): no parser, no `syncAnchors` and no `MEDIA_FIELDS` change, so no event healer was due. The deep pass stays owed since gate code moved after entry 167 (RM81); it now stands ahead of wave 7 in the order, since a deep that is owed runs before the next wave (the consolidate skill, step 0).
     **Heal and census (`P17`, `P20`).** The heal's dry run planned no write, and the real run (07:36 to 07:43 UTC) wrote one row, below. The census before and after is the same in all 130 classes: 223 series verified, 0 failing, `ruling_violation` 0, `continue_offwalk_healer` 0, `read_from_off_list` 0. Against the last apply (§12.185) one class moved: `read_from_outside_register` 0 to 1, the two silver-spoon rows §12.188 named (call 91).
     **Two healers undid each other on every heal, fixed (`I45`, `P2`).** `sync-related-works` reported 1 updated on each real run since 2026-12-12 and 0 on each dry run. The row is bungo-stray-dogs 24.5 (AniList 21791, "Walking Alone"): `sync-watch-order` rewrote its note from the batch-8 fractional and blanked its chapters, and seconds later `sync-related-works` wrote my ruling of 2026-09-06 back (canon, chapter 40, volume 10). A heal stopped between the two would have left the row wrong. Now one function says what a ruling puts on an adopted row (`lib/related-works.ts#adoptedRulingFacts` and `adoptedRulingPatch`, four cases) and both writers read it. Proven on the live table: the row's hash is the same before, between and after the two writers, the table's 854 rows are unchanged, and the real run reads 0 updated.
@@ -1336,7 +1340,7 @@
 
     **Subtitles, surveyed and calibrated (call 71).** `SUB-SURVEY-1.md`: none of the everythingmoe list's 109 streaming sites gives a track or a video address a plain script may read. `SUB-SURVEY-2.md`: three sources do give timed tracks (subf2m.co; a GitHub mirror of kitsunekko keyed by AniList id; Subtitle Cat), and every line I heard in kingdom 16 and relife 14 is in them 4 to 14 seconds before my times. relife 14's second read (`verify/w6-scan-12.md`) leaves END 128 or 139 to what episode 14's middle and episode 15's opening show; a reader of the English tracks is on it. RM96 (the roadmap) is the structure my word asked for: every researched fact says its kind of source, every source has one record; 12,268 researched rows hold no `source_kind` today.
 
-    **Calls 73 and 74, later the same sitting (my yes: "Yes, I agree with your recommendations").** `apply-w6-continues.ts`, plan `5e4b6fdc6373` again: project-arms 44 and 47 released to the healer (`C5`, `C7`), whose next run wrote 190 [open] and 177 [open]. Census after it: 223 series verified, 0 failing, `ruling_violation` 0, `continue_offwalk_healer` 0, `continue_offwalk_curated` 9 back to 7, `walk_touch_offrows` 4,615 as counted above. A third party's copy of a barred archive is another source (`PROTOCOL.md`), and the first measure it opened is `SUB-SURVEY-3.md`: 330 of our 375 series have a folder in the kitsunekko mirror under the AniList id we store, 235 of them with at least one subtitle file.
+    **Calls 73 and 74, later the same sitting (my yes).** `apply-w6-continues.ts`, plan `5e4b6fdc6373` again: project-arms 44 and 47 released to the healer (`C5`, `C7`), whose next run wrote 190 [open] and 177 [open]. Census after it: 223 series verified, 0 failing, `ruling_violation` 0, `continue_offwalk_healer` 0, `continue_offwalk_curated` 9 back to 7, `walk_touch_offrows` 4,615 as counted above. A third party's copy of a barred archive is another source (`PROTOCOL.md`), and the first measure it opened is `SUB-SURVEY-3.md`: 330 of our 375 series have a folder in the kitsunekko mirror under the AniList id we store, 235 of them with at least one subtitle file.
 
     **A correction, mine.** I told Sean the Microsoft Store listed the finale for sale; it no longer sells TV. And kingdom 16's first list said Sai Taku exits after his line; on the pages he stays in the hall through chapter 99.
 
@@ -1374,7 +1378,7 @@
 173. **WAVE 5'S TEN LISTS APPLIED; A CORRECTION TO §12.171 AND §12.172: NO SCREEN READS A STORED CONTINUE (2026-12-16, 22:58 to 23:11 UTC; my yes of about 22:55, "i agree with all your recommendations")**: `P8`, `P10`, `C2`, RM89.
     **The ten lists (call 51).** `apply-w5.ts`, plan `a1cc0018b463`, 22:58 UTC: 14 changes on 10 positions (a-certain-scientific-railgun 40, beastars 40, fairy-tail 155, gantz 6, hajime-no-ippo-the-fighting 102, kingdom 44, naruto-shippuden 206 and 455, to-love-ru 44, vampire-knight 25; four START repairs; fairy-tail 155 and naruto-shippuden 206 `afg` to manual), read back as standing; then 10 lists and 34 rows through `apply-episode-chapter-readings.ts` (plan `0370dfecd523`). The heal after them wrote five continues on those series (hajime-no-ippo-the-fighting 102, none to 420 open; beastars 40, 150 to 149 open; vampire-knight 25, none to 43 open; gantz 5, 26 to 25 open; gantz 6, none to 26 open) and the roster's fifteen (RM95). Census: 223 series verified, 0 failing, `ruling_violation` 0; `second_showing_unexplained` 41 to 40 (fairy-tail 155 no longer holds chapter 165); `walk_touch_offrows` 4,595 to 4,605 (the new rows' own disagreements); `continue_offwalk_curated` 12 to 13 (hajime-no-ippo-the-fighting 127, curated 558 `post_series`, where the walk now says 417 because episode 102's chapters are page shares: the curated value is the sensible one and stays, on my review list).
     **CORRECTION, mine to know.** §12.171 said ranking-of-kings 2's wrong continue "is live", and the session told me through the day that it was "wrong on the live site" and then "right again on the live site". That was not so. No screen reads a stored continue today: `src/data/catalog/supabaseSource.ts` selects `episode, volume, chapter, start_chapter` from `chapter_anchors`, `src/data/catalog/assemble.ts` derives a series' one continue as its latest known chapter plus one, and `docs/labels.md` says of the continue words "no screen reads them yet". What was wrong, and is now right, is the stored data (and what the census and the next screen read from it); a visitor saw no change at any point. The session had read the value back from the database and never from the page; a blind reader of the continue-rulings branch found it by reading the screen's own query. The three deploys of §12.172 were `P3`'s (the lib hash), and no edge function imports the coverage lib.
-172. ✅ **THE WALK READS EVERY WORDED SHARE; THE FOLLOW-UPS AND FOUR MORE LISTS APPLIED; THE ARCHIVE ROUTE AND A FAN SCAN RULED AS SOURCES (2026-12-16, 16:30 to 18:40 UTC; my words of that evening: "I agree with your wording on the phrase … if you need to merge and rebuild or whatever else … I'm okay to go")**: `C1`, `C2`, `C6`, `A43`, `A45`, `P3`, `P8`, `P10`, RM89; it closes the fault of §12.171. A standard `/consolidate` is owed after it, and the deep one still is (RM81).
+172. ✅ **THE WALK READS EVERY WORDED SHARE; THE FOLLOW-UPS AND FOUR MORE LISTS APPLIED; THE ARCHIVE ROUTE AND A FAN SCAN RULED AS SOURCES (2026-12-16, 16:30 to 18:40 UTC; my yes that evening to the wording and to the merge and rebuild)**: `C1`, `C2`, `C6`, `A43`, `A45`, `P3`, `P8`, `P10`, RM89; it closes the fault of §12.171. A standard `/consolidate` is owed after it, and the deep one still is (RM81).
     **The walk (`7f4135be`).** `lib/coverage.ts` reads a share in three kinds: an opening share and a middle one leave a chapter touched and open; a closing share (rest, tail, end, second half, closing pages, a page range to the end) finishes it; a share bounded at both ends is a middle one; "first-time" and a quoted clause are no share. A chapter other episodes hold only as a part is worded "partly adapted in ep N" in a skip note, my ruling on the words (`C6`). New census listing `walk_touch_offrows`: the walk's reading beside `episode_chapters`' extent, 4,908 before the fix, 4,595 now; what is left is RM78 step 4's size (3,400 and more are bare numbers only a neighbor sizes). Four rounds by a builder, two reads by a checker blind to the author (139 cases of its own, 57 mutations, every dry-run line judged): no value wrong.
     **Its heal (18:10 UTC), every line judged before it ran.** The coverage walk wrote 70 continues and cleared 9: 32 values moved (ranking-of-kings 2, 14 back to 13; twelve rows that had no stored point now hold their open END; beastars 14, 22, 23, 25, 26, 27, 41, 45 one chapter earlier, each on an "(a)" or "(part)" share), 9 stored points cleared where a closing share finishes the chapter (attack-on-titan 87, beastars 42, d-gray-man 115, fairy-tail 256, edens-zero 49, to-love-ru-darkness 14, dragon-ball-z-kai 7, 109, 158), 38 notes reworded, 27 of them with the new phrase. The roster wrote 15 more, the same `post_series` points on `mu` terminal rows as in §12.171: `audit-manga-coverage.ts` re-applies 17 MU frontier pins on every heal and drops their continue, and the walk puts it back (RM95). Census after it: 223 series verified, 0 failing, `ruling_violation` 0; `continue_offwalk_curated` 7 to 12 (golden-kamuy 24 out; hunter-x-hunter 79, dragon-ball-z-kai 118, 119, 136, 156 and naruto-shippuden 154 in: curated values the corrected walk disagrees with, mine to review, never written by the healer).
     **Known and left, each named in the file's header:** a chapter whose parts in two episodes add up to the whole still reads "partly adapted" (hunter-x-hunter 36 and 62, record-of-ragnarok 18, naruto-shippuden 155, oshi-no-ko 14); "half" inside a description reads as a share (naruto-shippuden 326's note on 557); words after a span are not read; a `partial` annotation cancels a closing share (tokyo-mew-mew 7, zatch-bell 117).
@@ -1391,13 +1395,13 @@
     **Still mine.** Call 44's four lists have their map and dry run (`rulings-w2.ts`, `dry/apply-w2-2026-12-16.txt`: 4 changes on 4 positions, plan `08287505dfc1`, world-trigger 73 moving `afg` to manual), held behind the walk's fix. The notes the new sentences leave stale are unchanged (`dry/stale-notes-w1.txt`, 16; `dry/stale-notes-saint-seiya.txt`, 3).
 170. **RM42 — EDGE REFRESHES ANSWER AT ONCE AND SHARE ONE TIME BUDGET; TEST FIXTURES LEAVE THE LIB HASH (2026-12-16; deployed 11:54 UTC, read back by a real AFG run of 200.9 s)**: `G58`, RM42, my call 32. The cause, measured from the function logs of refresh-afg's runs 4150, 4181 and 4239 (12-14 to 12-16): a handler that answered only when its work ended was answered 504 by the gateway at 150 s, and the worker, then seen as idle, was retired early (EarlyDrop) at 200 s, about half the 400 s wall clock, before a run of 21 pages could close its row. No edge run had ever closed past 200 s, so refresh-afl's 230 s budget could never fire and refresh-afg, with none, died whenever its batch passed 20 pages.
     **What changed.** `lib/cron-auth.ts#cronHandler` answers 202 `{ accepted: true }` and hands the work to the platform's background task (`EdgeRuntime.waitUntil`), logs a work that throws or answers `ok: false`, and awaits the work if the hand-over throws; one budget, `lib/edge-budget.ts#EDGE_TIME_BUDGET_MS` (330 s, counted from the worker's boot), is read before every page by refresh-afl, refresh-afg and refresh-mu, and each run's note names the pages deferred and the page errors (a refusal named once, as the refusal); `heal-stuck-runs.ts`'s note no longer names the wall clock; `lib-hash.ts` leaves out `scripts/ingest/lib/fixtures/` (call 32); G58's why, enforcement and witnesses brought level, its statement unchanged; RM92 (a run ended between the staging upsert and `syncAnchors`) and RM93 (what the blind read left) added. Every bundle rebuilt (`P3`), none deployed. The read-back: the next 09:20 UTC AFG run's row closes `ok` with its deferred pages in its note, and `run_stuck` reads 0 once they have cycled. **Deployed and read back, 2026-12-16:** all five functions at 11:54:38 UTC (afl v226, afg v230, anilist v225, mu v232, discovery v65), after two blind reads (45 cases and 29 more) and the system census. `select public.invoke_edge_refresh('refresh-mu')` at 11:54:46: the cron's call answered 202 `{"accepted":true}` at once, run 4244 closed `ok` in 34.0 s, a batch of 20 (19 unchanged, 1 changed). The same for refresh-afg at 11:55:45: answered 202, run 4245 closed `ok` in 200.9 s on a batch of 21 (every page that had waited since 2026-12-14, all unchanged), none deferred. The function's log: booted 11:55:46.301, shut down 11:59:07.374, 201.07 s after boot, reason `EarlyDrop`, 480 ms of CPU; the three dead runs were each dropped at 200.02 to 200.04 s with their row open. So the worker lived past the point where it used to be retired and was dropped only once its work had ended: proven, by about one second. A run well past 200 s (a batch of 22 or more) will make it plainer; none is owed by the queue today.
-169. ✅ **RM82 WAVE 2, RM78 STEP 3'S READINGS, RM80'S WORDS — 35 CHAPTER TOTALS RULED AND HEALED, WHAT A TOTAL COUNTS (N36), 6,720 ROWS READ FROM THE WORDED LISTS (2026-12-16, 04:14 to 05:45 UTC; Sean's go, "I agree with all of your calls and recommendations", and on the rows "I'm kind of leaving it to you to make sure that we have a solid logic in place")**: a standard `/consolidate` closes it, not deep, and a deep is owed: gate code under `scripts/ingest/lib/` has moved since entry 167 (`G61`'s writers, `T32`, the labels registry, the episode-chapter libs), which `P21` answers with a re-read of the rulings those gates sit over; that re-read is RM81 and comes before step 4 reads the new table. Times are UTC. The records: `docs/restructure/2026-12-15-rm82/wave2/BRIEF.md` ▸ "Ruled and healed", `docs/restructure/2026-12-16-rm78-step3/RECORD.md` ▸ "The third sitting", `docs/restructure/2026-12-15-rm80/WORDS.md`.
+169. ✅ **RM82 WAVE 2, RM78 STEP 3'S READINGS, RM80'S WORDS — 35 CHAPTER TOTALS RULED AND HEALED, WHAT A TOTAL COUNTS (N36), 6,720 ROWS READ FROM THE WORDED LISTS (2026-12-16, 04:14 to 05:45 UTC; Sean's go on every call and recommendation, and on the rows the session is left to make sure the logic is solid)**: a standard `/consolidate` closes it, not deep, and a deep is owed: gate code under `scripts/ingest/lib/` has moved since entry 167 (`G61`'s writers, `T32`, the labels registry, the episode-chapter libs), which `P21` answers with a re-read of the rulings those gates sit over; that re-read is RM81 and comes before step 4 reads the new table. Times are UTC. The records: `docs/restructure/2026-12-15-rm82/wave2/BRIEF.md` ▸ "Ruled and healed", `docs/restructure/2026-12-16-rm78-step3/RECORD.md` ▸ "The third sitting", `docs/restructure/2026-12-15-rm80/WORDS.md`.
     **The totals (calls 16 to 19).** 35 entries in `CHAPTER_SPACE_OVERRIDES` (`37e199ca`, `N35`): 30 corrections, four scope rulings (Komi Can't Communicate 537 → 500, Dr. STONE 236 → 232, Beelzebub 252 → 240, Shugo Chara! 55 → 48) and Kamisama Kiss 154 → 149; each value compared by script with the ruling, each reason read blind against its verdict (34 clean, 1 resting on the wave's brief). What a chapter total counts is ledger rule `N36` (`1e67edb7`): the number of the main story's last chapter, a final chapter printed without a number taking the next, a prologue or chapter 0 and volume extras not counted, an after-story the publisher numbers on outside it and named. Merged `bd28bfcf`; bundles `6f2232bf` (lib hash `8ea139673586…`); deployed 04:45:43 to 04:46:01; run 4215 ok; `assert-overrides.ts`, dry run first: "57 ruled, 35 asserted", then 0; with them Hellsing's `latest_known` 95 → 89 by the healer's own rule. No series shares a manga with one of the 35.
     **The readings (RM78 step 3).** The top-up applied on call 20: 85 lists, 195 rows (plan `bb63d1f193d8`). How a stored note folds into rows was decided from the wave's own rows: by its words, never by its kind (`RECORD.md`, decisions 12 to 26). The 2,056 worded lists read a second time by 45 readers under that brief, compared with the first reading (1,827 the same), the 205 that differed settled by eight adjudicators, 64 read a third time with a neighbor's note (12 changed, 2 to research); five blind checkers on 200 lists: 1 row wrong of 634, none on whether the viewer has seen a chapter (the first reading: 3.0%). Builder Z's two fixes to the check (`21b9cb85`, `dec3c587`, merged `17f15953`). Written 05:36 through `apply-episode-chapter-readings.ts` (plan `14a31c349da4`): 2,011 lists, 6,720 rows (whole 3,881, partially adapted 1,978, a few pages 493, moved scene 291, shortened 77), 45 lists sent to research; `episode_chapters` 15,263 → 15,458 → 22,178 rows on 8,228 lists. Nothing reads the table yet. The 603 plain lists were sorted by shape and measured against the researched record of the same episodes (`plain/CALIBRATION.md`: neighbors that share a chapter split it 59% of the time on 168 instances); the converter's second round is built on a branch, not landed.
     **RM80.** The six words agreed (call 21); built: the card's `// nothing_to_map` and `// loosely_mapped`, the labels' question "Read from" (baseline `2026-12-16-read-from`). The Apothecary Diaries' chapters count in the Square Enix manga (researched and verified, high; a ruling for Sean). The shape of "Mapped in" is put to him (`SHAPE.md`).
     **The consolidate.** `npm run heal`, dry run first. CENSUS DELTA, every class that moved: `continue_offwalk_healer` 8 → 0 (Black Clover 172 to 180, continue 313 → 324); `ruling_violation` 1 → 0 (Detective Conan 1223's format `tv`, `T29`); `run_stuck` 2 → 0 (AFG runs 4150 and 4181, `G58`); `frontier_tail_null` 10 → 11 and `permanence_candidate` 52 → 51 (both Dr. STONE: at 232 its last episode gets no estimated tail into the after-story, renders an honest dash, and leaves the lock candidates). Also by the healers: 11 Rosario + Vampire curated continues restamped from the retired kind `parity` to `walk` (`C6`, value and note kept); Detective Conan's film entry re-derived from position 1222.5 to 1225.5. LEFT, explained: `anchor_beyond_display_total` 2 (Soul Eater Not!, Sean's sign-off), `anchor_on_noncanon_row` 2 and `continue_source_without_kind` 4 (standing since stage 1, Sean's four data repairs). No migration.
-    **ADDED 2026-12-16, later (Sean on the nine cases: "yes that works for me", "i think we can write that on them"):** (a) the converter's second round for the plain lists landed (`4dee1f1a`, builder P, three fix rounds, two blind reads; bundles `2c4b8f59`, deployed 06:25:45 to 06:26:01, run 4231 ok): rules 27 to 31 and 33 of `RECORD.md`, measured first against the researched record of the same episodes; written 391 lists, 1,286 rows as best estimates (plan `f6a5090ae57f`), 142 plain lists left for research by reason. (b) Sean's rule, decision 36: size decides wherever a piece comes from; 24 lists replaced through `--replace` (plan `de05937ec92f`), 32 rows from moved scene to partially adapted. (c) The certainty label "Worked out" becomes "Best estimate" (`be719bd2`, baseline `2026-12-16-best-estimate`); the stored word `worked_out` keeps its name. `episode_chapters` reads 23,464 rows on 8,619 lists: whole 17,205, partially adapted 5,352, a few pages 497, moved scene 333, shortened 77. On the roadmap from the sitting: RM86 (one model for an IP), RM87 (every chapter of a source as a row), RM88 (a visitor's report), RM89 (the best estimates looked at again). No audit class reads the table yet; the census of entry 169 stands.
-168. ✅ **RM58 WAVES 4A AND 4B, RM43, RM78 STEPS 1 TO 3'S BUILD — THE WORDS BUILT INTO THE DATA, THE FUNCTIONS DEPLOYED BY OUR OWN COMMAND, THE EPISODES' CHAPTERS AS ROWS (2026-12-13 to 2026-12-16 03:10 UTC; Sean's go, "yes for the dry run to go to land it -- whatever we need to do to get our data in the best shape possible", and "Call 13, yes")**: after entry 167, everything below landed on `main` and in the live database, each deploy off the cron minutes and read back by a real run through `invoke_edge_refresh`. Times are UTC. The records are `docs/restructure/2026-12-12-rm58/wave4.md`, `wave4b.md` and `docs/restructure/2026-12-16-rm78-step3/RECORD.md`.
+    **ADDED 2026-12-16, later (Sean's yes on the nine cases):** (a) the converter's second round for the plain lists landed (`4dee1f1a`, builder P, three fix rounds, two blind reads; bundles `2c4b8f59`, deployed 06:25:45 to 06:26:01, run 4231 ok): rules 27 to 31 and 33 of `RECORD.md`, measured first against the researched record of the same episodes; written 391 lists, 1,286 rows as best estimates (plan `f6a5090ae57f`), 142 plain lists left for research by reason. (b) Sean's rule, decision 36: size decides wherever a piece comes from; 24 lists replaced through `--replace` (plan `de05937ec92f`), 32 rows from moved scene to partially adapted. (c) The certainty label "Worked out" becomes "Best estimate" (`be719bd2`, baseline `2026-12-16-best-estimate`); the stored word `worked_out` keeps its name. `episode_chapters` reads 23,464 rows on 8,619 lists: whole 17,205, partially adapted 5,352, a few pages 497, moved scene 333, shortened 77. On the roadmap from the sitting: RM86 (one model for an IP), RM87 (every chapter of a source as a row), RM88 (a visitor's report), RM89 (the best estimates looked at again). No audit class reads the table yet; the census of entry 169 stands.
+168. ✅ **RM58 WAVES 4A AND 4B, RM43, RM78 STEPS 1 TO 3'S BUILD — THE WORDS BUILT INTO THE DATA, THE FUNCTIONS DEPLOYED BY OUR OWN COMMAND, THE EPISODES' CHAPTERS AS ROWS (2026-12-13 to 2026-12-16 03:10 UTC; Sean's go: land the dry run, and do whatever gets the data in the best shape possible; and yes to call 13)**: after entry 167, everything below landed on `main` and in the live database, each deploy off the cron minutes and read back by a real run through `invoke_edge_refresh`. Times are UTC. The records are `docs/restructure/2026-12-12-rm58/wave4.md`, `wave4b.md` and `docs/restructure/2026-12-16-rm78-step3/RECORD.md`.
     **Wave 4a and RM43 (2026-12-13).** Five lanes from `0e6d5851`: A fetch (`e5196170`, merged `a1372c2e`, `86d5cdb4`: every fetch through one request function with the contact address in `INGEST_CONTACT`; an edge function waits out no refusal, the schedule retries; `refresh-mu` and `refresh-discovery` log under their own names; `refresh-mu` derives `latest_known` in the ruled chapter space), B anchors (`9cc5f026`: a re-derive holds and flags an anchor, never removes it silently; AFG's volume boundary stored as AFG's; three blind-read rounds), C census (`2c4b883f`: the census only reads, reads its kinds map, counts open flags by source and kind; `pending_other` dropped), D roster (`055f37a1`, RM67: a roster's dry run writes nothing, held at the db client; `relations` rewrites in one transaction), E app (`d356c6f6`: V1's build has no sign-in or library, rank counts public series). Deploy by our own command, 07:11 to 07:13: bundles rebuilt (`da93b71e`, restamped `a1185418`), secrets `INGEST_CONTACT` and `CRON_SECRET` read by name, `supabase db push --remote` applied the migrations `20261212100000_ingest_runs_source_names.sql` and `20261212213000_replace_series_relations.sql` (history 63 of 63), all five functions deployed 07:12:14 with nothing pushed, then `invoke_edge_refresh('refresh-mu')`, `ingest_runs` 4116: ok in 33 s, 20 fetched, 0 changed, 0 flagged. `main` pushed 07:13:16; the functions were deployed again at 07:13:41 by Lovable's deployer. Lane B's deploy 07:26:43: migration `20261212120000_flag_status_resolved.sql` applied with `--include-all` (history 64 of 64), bundles `861613e7`, run 4117 (AFG, 17 pages, ok in 2 min 41 s, 1 changed); anchors 9,415 before and after (afg 4,519, manual 4,819, afg-continua 54, mu 18, wiki 5); one new flag, 1164, a continua frontier against a manual anchor on Hell's Paradise ep 25 (94 against 89), the manual kept. `main` pushed 07:29:40 (`73273421`). RM43 closed (`edb7435f`): Lovable disconnected from Supabase and GitHub, revoked on the Supabase organization, its GitHub App uninstalled from every repo; read 21, 31 and 50 s after that push, no second deploy. A bundle change now deploys only by our command.
     **Stage 1 (built 2026-12-13, landed 2026-12-14 08:07 to 08:3x; `8e873258`, `c1b3e9ec`).** The labels registry (`scripts/ingest/lib/labels/`: 29 questions, 117 values, 123 stored words, a frozen baseline and `docs/labels.md`), with four census classes (`885caff6`, `83930a59`, `69e75bf0`, `2c746856`) and `label_outside_list` (`098e8200`); with it the continue point flows forward (`db520ead`, `237a013d`, `7a7c74bd`: a skip is a fact on the row, four new listings). No migration. Full gate exit 0, browser suite 34 passed, 2 skipped; five functions deployed 08:14:03 to 08:14:18; `refresh-mu` 08:14:25 ok, 4 changed; the continue healer for real, 2,985 written, 24 cleared, 0 errors, its dry run after 0 and 0. CENSUS DELTA: `continue_offwalk_healer` 1 → 0 (Spy x Family 50 written); `continue_offwalk_curated` 6 → 53 (hand-set points the forward rule disagrees with, 44 stored `hole`, 11 `parity`; never touched by a healer, C7); `anchor_on_noncanon_row` 1 → 2 (A1 now reads loose series: Blood Blockade Battlefront 12 was there before and is seen now); new: `continue_source_without_kind` 4, `original_with_source_status` 1 (Outlaw Star), `series_without_source_status` 57, `label_outside_list` 0, `continue_behind_unmapped` 37, `jump_across_unmapped` 216, `positionless_unexplained` 9, `second_showing_unexplained` 41; classes 114 before, 122 after. The same day, on Sean's answers, the 47 of the 53 converted to the forward rule (`3c01b51e`, `convert-curated-continues.ts`, 47 converted, 0 errors): `continue_offwalk_curated` 53 → 6 (Naruto Shippuden's six held, RM68); `label_outside_list` 0 → 1, the script's fault, 7 rows stored `default` where the walk stores `walk`, fixed in the script and the 7 repaired, 1 → 0. Batch 25 wave 1's verdicts were landed as data (`e1380d6b`) and its dry run kept, not applied.
     **Stage 2a (2026-12-14 12:1x to 12:23; `817d32a6`, `29e1b3e1`).** The baseline of 2026-12-14 with Sean's fourteen answers. Bundles rebuilt 12:18 (lib hash `5def2fd7…`), deployed 12:20:52 to 12:21:06, run 4155 ok (20 fetched, 3 changed). CENSUS DELTA: `original_with_source_status` 1 → 0 (Outlaw Star's ruling keeps its manga's status); `series_without_source_status` 57 queue → 57 listing ("source status not read yet"). No stored value changed.
@@ -1405,8 +1409,8 @@
     **Stage 2c: source status and totals on every path, `G61`, `N35` (2026-12-15 09:5x to 11:36).** Continue point's words, baseline `2026-12-15-continue` (`f954e71c`, `hole` counted at 0 rows). Blue Box 250 and Project ARMS 242 ruled (`b2389d43`, no stored value changed). The stitched and volatile paths now write the source status and the totals before the resolved stamp (`d426c8af`, `54c3f370`, `166f1640`; three new census classes, `source_status_drift`, `source_status_untold`, `source_totals_drift`); bundles `8e4ca5be`, lib hash `388530f93793…`; deploy 10:42:17; `heal-source-status --status-only` run 4185 (374 derived, 6 changed), the totals run 4186 (9 changed on 5 series), run 4187 ok. CENSUS DELTA: `source_status_drift` 6 → 0, `source_totals_drift` 9 → 0; violations 24 rows → 18; `ok_full` 255 → 256, `ok_no_volume` 10 → 9; one new open `taxonomy_conflict`, flag 1167 (The Summer Hikaru Died: MangaUpdates "9 Volumes (Ongoing)" against our `finished`). Stored values changed on Sean's yes: `manga_status` on six series (High School of the Dead `publishing` → `discontinued`; In the Clear Moonlit Dusk, Sakamoto Days, Seraph of the End, The Summer Hikaru Died, Witch Watch `publishing` → `finished`) and nine empty totals. Then RM78 steps 1 and 2: the table `episode_chapters` and its converter (`c8824b64`; migration `20261215100000_episode_chapters.sql` applied 10:48:52, 0 rows, RLS on, 1 policy, 10 checks, 4 indexes; bundles `e9339a9c`; deploy 10:49:08; run 4188). The converter's last rule, a greedy third reading holding a list as `shared_chapter` (`99a0b433`, `de63927c`; bundles `7ca4a0d8`, deployed 11:13:38, run 4189). Dry run from `main`: 6,132 lists to 15,263 rows, waiting 2,961 and 324 with no sentence, thirteen checks ok. Two totals corrected on Sean's yes at 11:17 (`925aa9c6`: The Summer Hikaru Died 160 → 51, Seraph of the End 163 → 161; deployed 11:17:52, 2 totals changed). Applied 11:36:17 to 11:36:45 (`convert-episode-chapters.ts --apply --expect-rows 15263`, run 4191): 15,263 rows from 6,132 of 9,417 lists, on 181 series, whole 12,565, partially adapted 2,698; afg 9,658, manual 5,605; 3,285 lists wait for step 3. Nothing reads the table yet.
     **Stage 2d (2026-12-15 to 12-16 01:00; `385b731a`, `eca21f15`, `7be1b54f`).** The labels the table's words need, baseline `2026-12-15-rows`, four values (Whole chapter, A few pages, Re-shown, Scan reader), merged `eca21f15` (1,055 tests, browser 34 passed, 2 skipped). RM82 wave 1 (8 verdicts, a second-model verifier): six totals ruled in `CHAPTER_SPACE_OVERRIDES` (`7be1b54f`, lib hash `43474426b07e…`; 111 → 97, 191 → 167, 127 → 123, 54 → 49, 97 → 83, 367 → 346), deployed 01:00:39, healed 01:00:41 (run 4206, 6 changed), run 4207 ok. Ten totals are ruled by `N35` in all since 2026-12-15 (Blue Box, Project ARMS, the two corrections, these six), of which eight changed a stored value; RM82 has 39 left for research (wave 2, researched in this span only, nothing ruled). CENSUS DELTA: `label_outside_list` 0 (now reads the new table's five columns), `source_status_drift`, `source_status_untold`, `source_totals_drift` 0, `ruling_violation` 1 (Detective Conan 1223's format, as before). Two research pieces read, not landed: RM80's words (215 rows) and RM82's sort (98 series: 51 explained, 47 for research).
     **Step 3's build, the second sitting of 2026-12-16 (01:26 to 03:30).** Merged: N, the greedy naming narrowed (`62664a3b`; of 131 held lists 85 clear, 46 stay); W, the packets and the reading's check (`8190fb75`); X, the writer `replace_episode_chapters` and `--top-up` (`cc23fc6f`, 26 of 26 cases on a throwaway Postgres, 6 fail with the guard removed); bundles `2723ae8d` (test files out of the lib hash, lib hash `feaf983e7594…`). Migration `20261216100000_replace_episode_chapters.sql` applied 02:12:40 (security invoker, `search_path=""`, execute for `postgres` and `service_role` only); deploy 02:12:47; run 4209 ok; `main` pushed 02:14; `episode_chapters` still 15,263 rows. Builder Y's fourteen decisions and fix round (`0dc42761` to `98fd501d`, `51359c3d` to `6e803935`, `faa54eef`, merged `b2322411`: the greedy reading gives its places, the check on the converter's places, the readings' apply through the one writer, the writer refuses what the table would, a NUL or lone surrogate in text refused); deployed 03:10:26, run 4211 ok. Read, not applied: the top-up's dry run, 85 lists not held yet, 195 rows, 16 series, plan `bb63d1f193d8`; the trial, 12 series, 278 lists, two models, all 278 pass the check (Sonnet 683 rows, Haiku 581, Sonnet chosen); the wave, 45 readers, 2,056 lists, check 2,056 ok, 0 failed, apply dry run 2,015 lists to 6,785 rows (whole 4,011, partially adapted 1,923, a few pages 510, moved scene 287, shortened 54; manual 6,597, afg 188), a blind sample of 195 lists, 17 of 566 rows wrong, 3.0%, under the stop line, not put to Sean for the apply (one cause: stored notes). No stored value changed in this sitting; `episode_chapters` stays 15,263 rows. LEFT: the 2,015 lists' apply, 603 plain lists with no worded partner, 217 lists on three series not counted in chapters (RM80), `continue_offwalk_curated` 6 (RM65, RM68), flag 1167 and the other 39 totals (RM82). Migrations in this entry: 20261212100000_ingest_runs_source_names, 20261212120000_flag_status_resolved, 20261212213000_replace_series_relations, 20261214120000_manga_status_discontinued, 20261215100000_episode_chapters, 20261216100000_replace_episode_chapters. Lib changed in every stage, so every bundle was rebuilt (P3) and the five functions deployed by our command each time; no deploy by a push.
-167. ✅ **RM63 — THE HEALERS CAUGHT UP WITH THREE MONTHS OF CRONS (2026-12-12; Sean's go, "proceed with tidy and whatever you recommend")**: a standard `/consolidate`, not deep: `scripts/ingest/lib/` gained RM59's and RM60's name fields (`names.ts`, called from `chain.ts` and `resolve.ts`) and doc paths in four ledger records since §12.160, no gate code (P21). System census green (edge lib-hash 8457da57 current, no bundle rebuilt). Dry-runs first where a healer has one (heal-coverage-continues: 224 written, 3 cleared; heal-format: 13; sync-related-works: 13 inserted; heal-structure: 0), then `npm run heal`, the standard roster. CENSUS DELTA, every class that moved: `continue_offwalk_healer` 227 → 0 (220 continues written, 3 cleared by the walk); `ruling_violation` 13 → 0 (heal-format, T29 `tv`); `run_stuck` 25 → 0 (heal-stuck-runs, G58, afg runs of 2026-09-08 to 09-15); `related_work_short_unlisted` 4 → 0 (sync-related-works, I48: Re:Zero Break Time S3 and S4, Tanya 2, Apothecary S3 shorts); `related_work_unruled` 428 → 431 (the new ledger rows, pending a ruling by design); `anchor_beyond_chapter_space` 9 → 0 (Slime's eps 83-91: the coverage audit's `latest_known` rose past ch 142); `frontier_tail_null` 11 → 10 and `anchor_without_row` 13 → 14 (one MU frontier pin: You and I Are Polar Opposites anchored at ep 25, aired, its row not yet in AFL; A42 synthesizes the row); `anchor_on_noncanon_row` 2 → 1 (My Dress-Up Darling ep 24's continua anchor refused by its filler type, `mu_refused_episode_type`; T4's sitting on its two STRONG disagreements stands). LEFT, explained: `continue_offwalk_curated` 8 (Naruto Shippuden ×6, Haikyu ×2: curated continues the walk disagrees with, C7: never touched by a healer; put to Sean as RM65); `anilist_resolve_debt` 306 (staged AniList content of 2026-12-06 to 12-11 not yet resolved: `refresh-anilist.ts`, a PULL event that reads the AniList API, which refused at §12.165; RM19's lane). Found: the coverage healer words its note by the source's kind, so a light novel whose map follows the manga reads "open the book at vol 143" (Slime, Apothecary Diaries; the note only, the app never shows it): RM66. No migration, no lib change, no deploy.
-    **ADDED 2026-12-12, later (Sean: "lets go w your recommended and when trying to hit anilist api let me know if errors"):** (a) RM65: `convert-curated-continues.ts haikyu`, dry run first, converted ep 30 (83 → 82) and ep 56 (175 → 174); `continue_offwalk_curated` 8 → 6. Naruto Shippuden's six are held: the script converts a series whole and would set ep 120 from 282 to 245, and 245 is the walk's answer only because eps 1 to 31 carry no anchors now, where the walk of 2026-09-07 named them (RM68: the lowest anchor is ep 32, the newest written 2026-09-11 09:20 UTC, the AFG refresh's minute; cause likely, not proven). (b) THE ANILIST CATCH-UP RAN: the API answers again (a probe 200 in 0.3 s; 738 media fetched, no refusal). `refresh-anilist.ts`, dry run first, then live: 7 staged changed, 163 of 166 series in debt re-resolved in 373 s, 3 errors, each "missing staging or mapping" (blade-dance-of-the-elementalers, cells-at-work-code-black, ranking-of-kings: an AFL slug the resolver cannot map; listed, not fixed). Then `npm run heal` (the walk wrote 16 more continues from the fresh rows) and the census: `anilist_resolve_debt` 306 → 17 (read at RM19: the three errors and inputs staged during the run), `title_incomplete` 25 → 26 (Detective Conan: one newly aired episode with no row yet, AFL lag), every other class as at the entry above, `ruling_violation` 0, `continue_offwalk_healer` 0. No lib change, no deploy.
+167. ✅ **RM63 — THE HEALERS CAUGHT UP WITH THREE MONTHS OF CRONS (2026-12-12; Sean's go on the tidy and the recommendations)**: a standard `/consolidate`, not deep: `scripts/ingest/lib/` gained RM59's and RM60's name fields (`names.ts`, called from `chain.ts` and `resolve.ts`) and doc paths in four ledger records since §12.160, no gate code (P21). System census green (edge lib-hash 8457da57 current, no bundle rebuilt). Dry-runs first where a healer has one (heal-coverage-continues: 224 written, 3 cleared; heal-format: 13; sync-related-works: 13 inserted; heal-structure: 0), then `npm run heal`, the standard roster. CENSUS DELTA, every class that moved: `continue_offwalk_healer` 227 → 0 (220 continues written, 3 cleared by the walk); `ruling_violation` 13 → 0 (heal-format, T29 `tv`); `run_stuck` 25 → 0 (heal-stuck-runs, G58, afg runs of 2026-09-08 to 09-15); `related_work_short_unlisted` 4 → 0 (sync-related-works, I48: Re:Zero Break Time S3 and S4, Tanya 2, Apothecary S3 shorts); `related_work_unruled` 428 → 431 (the new ledger rows, pending a ruling by design); `anchor_beyond_chapter_space` 9 → 0 (Slime's eps 83-91: the coverage audit's `latest_known` rose past ch 142); `frontier_tail_null` 11 → 10 and `anchor_without_row` 13 → 14 (one MU frontier pin: You and I Are Polar Opposites anchored at ep 25, aired, its row not yet in AFL; A42 synthesizes the row); `anchor_on_noncanon_row` 2 → 1 (My Dress-Up Darling ep 24's continua anchor refused by its filler type, `mu_refused_episode_type`; T4's sitting on its two STRONG disagreements stands). LEFT, explained: `continue_offwalk_curated` 8 (Naruto Shippuden ×6, Haikyu ×2: curated continues the walk disagrees with, C7: never touched by a healer; put to Sean as RM65); `anilist_resolve_debt` 306 (staged AniList content of 2026-12-06 to 12-11 not yet resolved: `refresh-anilist.ts`, a PULL event that reads the AniList API, which refused at §12.165; RM19's lane). Found: the coverage healer words its note by the source's kind, so a light novel whose map follows the manga reads "open the book at vol 143" (Slime, Apothecary Diaries; the note only, the app never shows it): RM66. No migration, no lib change, no deploy.
+    **ADDED 2026-12-12, later (Sean: go as recommended, and say if the AniList API returns errors):** (a) RM65: `convert-curated-continues.ts haikyu`, dry run first, converted ep 30 (83 → 82) and ep 56 (175 → 174); `continue_offwalk_curated` 8 → 6. Naruto Shippuden's six are held: the script converts a series whole and would set ep 120 from 282 to 245, and 245 is the walk's answer only because eps 1 to 31 carry no anchors now, where the walk of 2026-09-07 named them (RM68: the lowest anchor is ep 32, the newest written 2026-09-11 09:20 UTC, the AFG refresh's minute; cause likely, not proven). (b) THE ANILIST CATCH-UP RAN: the API answers again (a probe 200 in 0.3 s; 738 media fetched, no refusal). `refresh-anilist.ts`, dry run first, then live: 7 staged changed, 163 of 166 series in debt re-resolved in 373 s, 3 errors, each "missing staging or mapping" (blade-dance-of-the-elementalers, cells-at-work-code-black, ranking-of-kings: an AFL slug the resolver cannot map; listed, not fixed). Then `npm run heal` (the walk wrote 16 more continues from the fresh rows) and the census: `anilist_resolve_debt` 306 → 17 (read at RM19: the three errors and inputs staged during the run), `title_incomplete` 25 → 26 (Detective Conan: one newly aired episode with no row yet, AFL lag), every other class as at the entry above, `ruling_violation` 0, `continue_offwalk_healer` 0. No lib change, no deploy.
 166. ✅ **RM60 — SHORT NAMES STORED, ABBREVIATIONS SEARCHED (2026-12-10; Sean's yes)**: migration `20261211010000_series_short_names`
     adds `series.short_names text[]`, derived by `lib/names.ts#shortNamesOf` (2 tests) from the row's synonyms (two to six letters or
     digits), written by both resolvers, re-applied by `heal-names-origins.ts` (57 changed, then 0) and held by `names_origins_drift`; the
@@ -1420,630 +1424,696 @@
     changed 0 on a second run; the audit's `names_origins_drift` lists a row that differs (P5). No source was read: the values come from
     the AniList media already staged. Every edge bundle rebuilt (P3), deployed with the push.
 
-164. ✅ **SEAN'S ANSWERS TO THE R30 CALLS, DONE (2026-12-08; "go with the recommendation" on calls 2 to 10 and 12; call 11 open in his
-    words: "i need more help understanding what you mean by thi").** DONE, one commit a call, no pixel moved (each read on the built
-    stylesheet, unit by unit): call 3, 27 unread named values and the two unused band utilities out of src/index.css (bd05f210; 108 → 81
-    named values), then --shadow-2xs / --shadow-xs PUT BACK at none before any push (1c1a23e6; 83): unread is not dead — the design doc's
-    shadow rule rests on them, and their removal is a new call; call 5, TripleArrow's unread `compact` prop and its four attributes
-    (73ca7113); call 6, SearchBar.tsx and the mock catalog source with its two functions (b0018bb1; 91 parts); call 4, toasts pinned to
-    dark and next-themes uninstalled, a (trial) commit of its own (5c7bfb39); call 10, .github/dependabot.yml deleted (01e0cb9c) and the
-    four dependabot branches deleted on GitHub, each one's last commit id written in the record first, read back with ls-remote. WAITING
-    FOR A NAMED PIECE: call 2 (RM12, on RM40), call 8 (the next tidy, on RM41), call 12 (the next consolidate, RM42 new). NOT DONE: calls 7
-    and 9 both end in an edit to CLAUDE.md, and the answer reached this session through the kit's session; a session does not edit
-    CLAUDE.md on another session's relay, so both wait on Sean's yes typed here (the record's call 14 holds the exact text). ONE GATE RUN
-    FAILED AND WAS READ: cron-auth.test.ts timed out at 5 s under a load average of 242 (the R30 sessions gating at once; suite 45 s
-    against 5 s); the next run passed with nothing changed; its fix sits in a file inside the lib hash, so it waits for the next lib
-    change (call 15). No lib file, no bundle, no data touched; system census green. Two lessons logged, `kit: pending`.
-    **ADDED 2026-12-08, later: CALL 11 RULED.** Sean, after the dashboards were read (§12.161's second added line; and his Lovable project
-    lists every push of the day as "Pushed from GitHub", so Lovable receiving each push is seen, the deploy itself still inferred):
-    "Lovable as a deployer, yeah, we'll keep it until we work on it, and then we can address it and make sure we get it mapped to
-    something that we do use. But yeah, until I go back on the project, I think as is fine." Nothing changes now. RM43 new: the deploy
-    moves to a route he uses, a push is proven to deploy by it, and only then Lovable's access is removed (removing it first would stop
-    the deploys). CLAUDE.md's `deploy:` line waits on his word in this repo's session (the record's call 14, now three edits).
-    **ADDED 2026-12-08, later still: CALL 14 ANSWERED IN THIS SESSION, "Yes, all three".** Call 7: CLAUDE.md gains "Where this project
-    differs from the kit", three rows (ebf7ba9e). Call 9: docs/system-evolution.md and docs/restructure-plan.md retired to
-    docs/restructure/ with a head note each, the router row dropped, nine ledger enforcement paths re-pointed, rules.md regenerated
-    (7dbf9f23). The Profile's deploy line says a push deploys the functions, most likely by Lovable, until RM43 (73bac352). No lib file
-    outside the ledger and no bundle changed. Open for Sean from the R30 calls: 13 and 15.
-163. ✅ **FIVE KIT RULES COME HOME: P42 NEW, FOUR RECORDS NOTED (2026-12-08; Sean ruled on the kit's 89 one-project principles that
-    day, "I agree with your recommended": keep 83, move 6 — five of the six are this repo's machinery).** Each was read whole in the kit
-    (`rules.py show`) and set beside the ledger. FOUR WERE ALREADY HERE, and each record now says it stood in the kit until 2026-12-08
-    (its origin, and an alias so the old name resolves): kit:B23 (every script on a roster, standard or event) = P33, with P20,
-    P40's event clause and P42; B24 (no script deletes a canonical identity row) = P40; B25 (a new source enters through one checklist) =
-    G50, the steps in runbook §7; B54 (an approved repair moves to the manual tier) = P8. ONE HAD NO RECORD: B48, a roster run stops at
-    the first failure. run-roster.ts has done it since T2.4 (2026-08-26) and its comment cited P32, whose statement is about a walk
-    proving completeness, not about the runner. NEW RECORD P42 (/add-rule, steps 0, 1, 7: the mechanism existed; no lib gate, no stored
-    outcome, so no audit class and no edge rebuild); the runner's comment and its stop message cite P42; runbook §5 names it. No test
-    runs the runner against a failing step: ledger-check fails if the stopping line leaves the file, and that is all that holds it
-    (said in the record's why). 294 rules; rules.md regenerated; lib-hash unchanged (the ledger is outside it), no bundle rebuilt, so
-    this push carries nothing a function runs. Gates and system census green.
-162. ✅ **THE R30 PASS — THE REPO LEVEL WITH THE KIT, ITS FIRST FULL TIDY (2026-12-08; kit:R30, run while Sean slept; the record:
-    docs/restructure/2026-12-08-r30-level-with-kit.md). NO DATA, NO DEPLOY.** DESIGN: three named text styles as tokens (--tx-label /
-    -value / -title, no part wears one — RM40); docs/DESIGN-INVENTORY.md written from the code by the kit's inventory.py and read by the
-    gate's shape step; DESIGN_SYSTEM.md cut from 56,801 to 23,581 bytes (rules and reasons; values live in src/index.css), every other
-    line moved word for word to DESIGN_LOG.md by script (231 lines, 0 lost — the proof is a script beside the record). TIDY, CODE: 14
-    unused imports / locals, src/lib/urls.ts, the dialog + tooltip primitives, four unused exports, two packages out; noUnusedLocals on
-    for the app; one SiteFooter for three pages. TIDY, DOCS: 19 stale facts corrected (the runbook's broken freshness-map row, the
-    architecture schema's three missing tables, the research-agent's retired continue kinds, the apply-batch skill's retired script name,
-    the consolidate skill's heal order + census list). PROCESS FIXES (the skills are their home): consolidate §2 now carries the edge
-    deploy COMMAND, the read BEFORE a deploy that tightens a requirement (P41) and the read-back after it. STATE's next-action queue and
-    open sidecars moved word for word into PLAN (RM7, RM16; STATE 98% → 48% of its number); RM39 / RM40 / RM41 new. Seven lessons logged,
-    each `kit: pending`. Gates: tsc, lint 456 (0 errors), 378 tests, build, ledger-check, the kit's shape step, system census green.
-    **ADDED 2026-12-08, after 20:40 UTC:** the deploy this entry calls a step by hand had already happened by the push (§12.161's added
-    line). Corrected in the same commit as this line: STATE, PLAN RM9, architecture §5 ("How a bundle reaches production"), runbook §7
-    step 5, the consolidate skill §2 and the add-rule skill §3 (a pushed bundle is treated as deployed; the read happens before the push),
-    the R30 record. An eighth lesson logged, `kit: pending`. CLAUDE.md's Profile line ("edge functions deploy by hand") is left for Sean
-    with its before and after (the record's My calls 11): the cause is not confirmed.
-161. ✅ **P41 — THE CRON GATE: A REFRESH FUNCTION REFUSES EVERY CALL WITHOUT ITS SECRET (2026-12-08; RM9's first half, Sean's call of
-    2026-10-28 from the kit's backend survey, built in kit:R30 while Sean slept). BUILT IN SOURCE, NOT DEPLOYED.** THE HOLE: all five
-    runners carried `if (secret && req.headers.get('x-cron-secret') !== secret) return 401` — open when `CRON_SECRET` is unset: any caller
-    holding the public anon key could run a whole refresh. THE FIX (/add-rule): the decision is one lib function,
-    lib/cron-auth.ts#checkCronSecret (unset / empty / blank secret → 503 for every call, naming the cause; missing or different header → 401;
-    the comparison has no early exit), and every runner under supabase/functions/_src wraps its handler in cronHandler — no runner reads the
-    secret itself (P2). TESTS: lib/cron-auth.test.ts imports each runner for real under a stubbed Deno with its work mocked — 5 cases a
-    runner + a roster case (a new runner with no case fails) + 5 on the pure decision = 31 (378 tests in all). PROVEN ABLE TO FAIL (kit T18):
-    the old check put back in each runner in turn → that runner's three unset / empty cases red, the other 28 green, five times. Ledger
-    record P41 (293 rules); rules.md regenerated; the five bundles rebuilt (lib-hash fa5227d01019…), system census green. **BUILT AND
-    DEPLOYED DIFFER ON PURPOSE**: the bundles in the repo carry the gate, the deployed functions still run the old check until Sean deploys
-    all five (P3) — after reading that `CRON_SECRET` is set on the functions and equals Vault's `edge_cron_secret`, since a deploy without
-    it turns every cron call into a 503 and the refreshes stop without a run row (docs/restructure/2026-12-08-r30-level-with-kit.md ▸ My
-    calls 1). No data written, no endpoint called. RM9's second half (the Lovable-era definer's `search_path`) is untouched.
-    **ADDED 2026-12-08, after 20:40 UTC (the entry above stands as it was written; this line corrects it): "NOT DEPLOYED" WAS WRONG WITHIN
-    THE MINUTE. THE GATE IS LIVE.** The push of 6a1f2742 to main (12:26:41 UTC) deployed it: all five functions show an updated time of
-    12:26:59 UTC; each deployed index.ts, downloaded with `supabase functions download <name> --use-api`, is byte for byte the repo's
-    bundle at HEAD and differs from the bundle at 6a1f2742^; no session ran `functions deploy`. `supabase secrets list` names CRON_SECRET
-    (updated 2026-08-22); Vault holds edge_anon_key, edge_base_url, edge_cron_secret; cron.job has the five jobs, active, at the migrations'
-    schedules; the hourly calls of 15:40 through 20:40 UTC are all 200 in net._http_response, so Vault's secret equals the function's and
-    the gate passes the cron. Those reads are the kit session's (read-only, that evening), not this session's. NOT CONFIRMED: what deploys
-    the functions on a push — most likely Supabase's GitHub integration (the dashboard, Project Settings ▸ Integrations); no workflow in
-    .github/workflows does it. The thirteen later pushes that day changed no bundle and the updated time stayed at 12:26:59. Sean on the
-    deploy that morning: "I'm down to do what you recommended". Nothing is left to deploy; the record's My calls 1 is closed, calls 11
-    (confirm the cause) and 12 (the 24 runs left at `running`, G58's run_stuck) are new. RM9's second half is still open.
-    **ADDED 2026-12-08, about 22:05 UTC (the dashboards read by the kit's session after Sean signed in): IT IS NOT SUPABASE'S GITHUB
-    INTEGRATION** — Project Settings ▸ Integrations shows GitHub not connected. Read: the five functions at 203 to 210 deployments each
-    (refresh-discovery 43); one OAuth app authorized on the Supabase organization, Lovable; lovable.dev among GitHub's installed apps;
-    no hook, webhook, workflow run or deploy command on this machine or the repo. LIKELY, INFERRED AND NOT OBSERVED: Lovable still
-    holds both ends and deploys the functions when main changes (its bot's last commit here is 2026-04-18). Whether it stays the
-    deployer is Sean's call (the record's My calls 11); nothing was revoked or changed.
+164. ✅ **SEAN'S ANSWERS TO THE R30 CALLS, DONE (2026-12-08: the recommendation on calls 2 to 10 and 12; call 11 open,
+    since Sean asked for a clearer explanation).** DONE, one commit a call, no pixel moved (each read on the built
+    stylesheet, unit by unit): call 3, 27 unread named values and the two unused band utilities out of src/index.css
+    (bd05f210; 108 → 81 named values), then --shadow-2xs / --shadow-xs PUT BACK at none before any push (1c1a23e6; 83):
+    unread is not dead — the design doc's shadow rule rests on them, and their removal is a new call; call 5,
+    TripleArrow's unread `compact` prop and its four attributes (73ca7113); call 6, SearchBar.tsx and the mock catalog
+    source with its two functions (b0018bb1; 91 parts); call 4, toasts pinned to dark and next-themes uninstalled, a
+    (trial) commit of its own (5c7bfb39); call 10, .github/dependabot.yml deleted (01e0cb9c) and the four dependabot
+    branches deleted on GitHub, each one's last commit id written in the record first, read back with ls-remote. WAITING
+    FOR A NAMED PIECE: call 2 (RM12, on RM40), call 8 (the next tidy, on RM41), call 12 (the next consolidate, RM42 new).
+    NOT DONE: calls 7 and 9 both end in an edit to CLAUDE.md, and the answer reached this session through the kit's
+    session; a session does not edit CLAUDE.md on another session's relay, so both wait on Sean's yes typed here (the
+    record's call 14 holds the exact text). ONE GATE RUN FAILED AND WAS READ: cron-auth.test.ts timed out at 5 s under a
+    load average of 242 (the R30 sessions gating at once; suite 45 s against 5 s); the next run passed with nothing
+    changed; its fix sits in a file inside the lib hash, so it waits for the next lib change (call 15). No lib file, no
+    bundle, no data touched; system census green. Two lessons logged, `kit: pending`. **ADDED 2026-12-08, later: CALL 11
+    RULED.** Sean, after the dashboards were read (§12.161's second added line; and his Lovable project lists every push
+    of the day as "Pushed from GitHub", so Lovable receiving each push is seen, the deploy itself still inferred):
+    "Lovable as a deployer, yeah, we'll keep it until we work on it, and then we can address it and make sure we get it
+    mapped to something that we do use. But yeah, until I go back on the project, I think as is fine." Nothing changes
+    now. RM43 new: the deploy moves to a route he uses, a push is proven to deploy by it, and only then Lovable's access
+    is removed (removing it first would stop the deploys). CLAUDE.md's `deploy:` line waits on his word in this repo's
+    session (the record's call 14, now three edits). **ADDED 2026-12-08, later still: CALL 14 ANSWERED IN THIS SESSION,
+    "Yes, all three".** Call 7: CLAUDE.md gains "Where this project differs from the kit", three rows (ebf7ba9e). Call 9:
+    docs/system-evolution.md and docs/restructure-plan.md retired to docs/restructure/ with a head note each, the router
+    row dropped, nine ledger enforcement paths re-pointed, rules.md regenerated (7dbf9f23). The Profile's deploy line says
+    a push deploys the functions, most likely by Lovable, until RM43 (73bac352). No lib file outside the ledger and no
+    bundle changed. Open for Sean from the R30 calls: 13 and 15.
+163. ✅ **FIVE KIT RULES COME HOME: P42 NEW, FOUR RECORDS NOTED (2026-12-08; Sean
+    ruled on the kit's 89 one-project principles that day, as recommended: keep 83, move 6 — five of the six are this repo's
+    machinery).** Each was read whole in the kit (`rules.py show`) and set
+    beside the ledger. FOUR WERE ALREADY HERE, and each record now says it stood
+    in the kit until 2026-12-08 (its origin, and an alias so the old name
+    resolves): kit:B23 (every script on a roster, standard or event) = P33, with
+    P20, P40's event clause and P42; B24 (no script deletes a canonical identity
+    row) = P40; B25 (a new source enters through one checklist) = G50, the steps
+    in runbook §7; B54 (an approved repair moves to the manual tier) = P8. ONE
+    HAD NO RECORD: B48, a roster run stops at the first failure. run-roster.ts
+    has done it since T2.4 (2026-08-26) and its comment cited P32, whose
+    statement is about a walk proving completeness, not about the runner. NEW
+    RECORD P42 (/add-rule, steps 0, 1, 7: the mechanism existed; no lib gate, no
+    stored outcome, so no audit class and no edge rebuild); the runner's comment
+    and its stop message cite P42; runbook §5 names it. No test runs the runner
+    against a failing step: ledger-check fails if the stopping line leaves the
+    file, and that is all that holds it (said in the record's why). 294 rules;
+    rules.md regenerated; lib-hash unchanged (the ledger is outside it), no
+    bundle rebuilt, so this push carries nothing a function runs. Gates and
+    system census green.
+162. ✅ **THE R30 PASS — THE REPO LEVEL WITH THE KIT, ITS FIRST FULL TIDY (2026-12-08;
+    kit:R30, run while Sean slept; the record:
+    docs/restructure/2026-12-08-r30-level-with-kit.md). NO DATA, NO DEPLOY.** DESIGN:
+    three named text styles as tokens (--tx-label / -value / -title, no part wears
+    one — RM40); docs/DESIGN-INVENTORY.md written from the code by the kit's
+    inventory.py and read by the gate's shape step; DESIGN_SYSTEM.md cut from 56,801
+    to 23,581 bytes (rules and reasons; values live in src/index.css), every other
+    line moved word for word to DESIGN_LOG.md by script (231 lines, 0 lost — the
+    proof is a script beside the record). TIDY, CODE: 14 unused imports / locals,
+    src/lib/urls.ts, the dialog + tooltip primitives, four unused exports, two
+    packages out; noUnusedLocals on for the app; one SiteFooter for three pages.
+    TIDY, DOCS: 19 stale facts corrected (the runbook's broken freshness-map row, the
+    architecture schema's three missing tables, the research-agent's retired continue
+    kinds, the apply-batch skill's retired script name, the consolidate skill's heal
+    order + census list). PROCESS FIXES (the skills are their home): consolidate §2
+    now carries the edge deploy COMMAND, the read BEFORE a deploy that tightens a
+    requirement (P41) and the read-back after it. STATE's next-action queue and open
+    sidecars moved word for word into PLAN (RM7, RM16; STATE 98% → 48% of its
+    number); RM39 / RM40 / RM41 new. Seven lessons logged, each `kit: pending`.
+    Gates: tsc, lint 456 (0 errors), 378 tests, build, ledger-check, the kit's shape
+    step, system census green. **ADDED 2026-12-08, after 20:40 UTC:** the deploy this
+    entry calls a step by hand had already happened by the push (§12.161's added
+    line). Corrected in the same commit as this line: STATE, PLAN RM9, architecture
+    §5 ("How a bundle reaches production"), runbook §7 step 5, the consolidate skill
+    §2 and the add-rule skill §3 (a pushed bundle is treated as deployed; the read
+    happens before the push), the R30 record. An eighth lesson logged, `kit:
+    pending`. CLAUDE.md's Profile line ("edge functions deploy by hand") is left for
+    Sean with its before and after (the record's My calls 11): the cause is not
+    confirmed.
+161. ✅ **P41 — THE CRON GATE: A REFRESH FUNCTION REFUSES EVERY CALL WITHOUT ITS SECRET (2026-12-08; RM9's first half, Sean's
+    call of 2026-10-28 from the kit's backend survey, built in kit:R30 while Sean slept). BUILT IN SOURCE, NOT DEPLOYED.**
+    THE HOLE: all five runners carried `if (secret && req.headers.get('x-cron-secret') !== secret) return 401` — open when
+    `CRON_SECRET` is unset: any caller holding the public anon key could run a whole refresh. THE FIX (/add-rule): the
+    decision is one lib function, lib/cron-auth.ts#checkCronSecret (unset / empty / blank secret → 503 for every call,
+    naming the cause; missing or different header → 401; the comparison has no early exit), and every runner under
+    supabase/functions/_src wraps its handler in cronHandler — no runner reads the secret itself (P2). TESTS:
+    lib/cron-auth.test.ts imports each runner for real under a stubbed Deno with its work mocked — 5 cases a runner + a
+    roster case (a new runner with no case fails) + 5 on the pure decision = 31 (378 tests in all). PROVEN ABLE TO FAIL (kit
+    T18): the old check put back in each runner in turn → that runner's three unset / empty cases red, the other 28 green,
+    five times. Ledger record P41 (293 rules); rules.md regenerated; the five bundles rebuilt (lib-hash fa5227d01019…),
+    system census green. **BUILT AND DEPLOYED DIFFER ON PURPOSE**: the bundles in the repo carry the gate, the deployed
+    functions still run the old check until Sean deploys all five (P3) — after reading that `CRON_SECRET` is set on the
+    functions and equals Vault's `edge_cron_secret`, since a deploy without it turns every cron call into a 503 and the
+    refreshes stop without a run row (docs/restructure/2026-12-08-r30-level-with-kit.md ▸ My calls 1). No data written, no
+    endpoint called. RM9's second half (the Lovable-era definer's `search_path`) is untouched. **ADDED 2026-12-08, after
+    20:40 UTC (the entry above stands as it was written; this line corrects it): "NOT DEPLOYED" WAS WRONG WITHIN THE MINUTE.
+    THE GATE IS LIVE.** The push of 6a1f2742 to main (12:26:41 UTC) deployed it: all five functions show an updated time of
+    12:26:59 UTC; each deployed index.ts, downloaded with `supabase functions download <name> --use-api`, is byte for byte
+    the repo's bundle at HEAD and differs from the bundle at 6a1f2742^; no session ran `functions deploy`. `supabase secrets
+    list` names CRON_SECRET (updated 2026-08-22); Vault holds edge_anon_key, edge_base_url, edge_cron_secret; cron.job has
+    the five jobs, active, at the migrations' schedules; the hourly calls of 15:40 through 20:40 UTC are all 200 in
+    net._http_response, so Vault's secret equals the function's and the gate passes the cron. Those reads are the kit
+    session's (read-only, that evening), not this session's. NOT CONFIRMED: what deploys the functions on a push — most
+    likely Supabase's GitHub integration (the dashboard, Project Settings ▸ Integrations); no workflow in .github/workflows
+    does it. The thirteen later pushes that day changed no bundle and the updated time stayed at 12:26:59. Sean agreed to
+    the deploy that morning, as recommended. Nothing is left to deploy; the record's My calls 1 is closed, calls 11 (confirm
+    the cause) and 12 (the 24 runs left at `running`, G58's run_stuck) are new. RM9's second half is still open. **ADDED
+    2026-12-08, about 22:05 UTC (the dashboards read by the kit's session after Sean signed in): IT IS NOT SUPABASE'S GITHUB
+    INTEGRATION** — Project Settings ▸ Integrations shows GitHub not connected. Read: the five functions at 203 to 210
+    deployments each (refresh-discovery 43); one OAuth app authorized on the Supabase organization, Lovable; lovable.dev
+    among GitHub's installed apps; no hook, webhook, workflow run or deploy command on this machine or the repo. LIKELY,
+    INFERRED AND NOT OBSERVED: Lovable still holds both ends and deploys the functions when main changes (its bot's last
+    commit here is 2026-04-18). Whether it stays the deployer is Sean's call (the record's My calls 11); nothing was revoked
+    or changed.
 160. ✅ **BATCH 23 WAVE 1 APPLIED + THE CURATED CONTINUE QUEUE CONVERTED UNDER THE WALK (2026-09-08 ~00:30 UTC; Sean ruled
     2026-09-07 with Cursor: 'No to ruling 1 as one yes — split them. Ruling 2 is yes.').** THE APPLY (batch23/apply-w1.ts —
-    file-driven + overlay on the batch-24 pattern, idempotent): 31 anchors, the repairs included — record-of-ragnarok 12 START 1 →
-    19 / span / END 19 → 20, 22 END 42 → 43 [41], 33 END 65 → 66 [64], the four A14 nulls filled (22 = 43 [41], 27 = 54 [52], 33 =
-    66 [64], 38 = 77 [76]), 19's afg START 34 → 32, the nineteen afg rows confirmed at the research tier; eyeshield 54 END 111 →
-    109, 55 START 112 → 113 (A10's letter: five pages is scraps), 56 confirmed, 57's first anchor 112 [111] {111 (pp.6-19), 112
-    (pp.5-19)}; sailor-moon 73 → 18 [18] v5 (option (b) — one principle for 73 / 74: a re-tread never sets a START); beelzebub 59
-    → 121 [119]. 23 annotations with six overlay fixes (RoK 25 / 26's rearranged{49} REJECTED as a gap, 29's recap narrowed to the
-    door / disguise / prophecy beat, 28's recap chapters a list; eyeshield 57 divergence{111} and weight on the partials; sailor-moon
-    73 rearranged{15-17}, 76's fandom filler line); one anchor deleted (sailor-moon 75, A1). THE MAPS: T6 — sailor-moon 75-77 filler,
-    eyeshield 55-56 canon + 57 MIXED (Sean weighed the new-plot closing act), RoK 18-41 canon (24 confirmed defaults pinned); A44
-    sailor-moon [74]; N35 sailor-moon + sailor-moon-crystal 60 acts (assert-overrides: totals 61 → 60 on both, 4 types asserted); the
-    RoK A14 interim RETIRED; applied/batch-23.ts (E58) records the decisions. NO CONTINUE WRITTEN BY THE APPLY — heal-coverage-continues
-    derived them (RoK 11 → 19 open, 18 → 32 hole, 25 → 49 open, 37 → 76 open, 41 → 83 open; eyeshield 54 → 111 walk; sailor-moon 73
-    → 18 open; beelzebub 59 → 122 post_series) — except ONE curated continue, eyeshield 57 → 115 [walk]: with ep 55's START at 113,
-    ch 112 is no longer a position on any row and its two page-ranged listings read as open, while the verifier established it
-    complete by pages — a page-level fact the walk cannot see, recorded in the NEW map lib/rulings/curated-continues.ts (E59) that
-    the audit reads (a ruled disagreement never lists). THE CONVERSION (convert-curated-continues.ts — event, dry-run first, P40):
-    Cursor's split — 43 HOLES converted (gantz 2 kept 10 and hid 5-9), 20 STRADDLE CLAMPS converted (stored = END, no page range,
-    the next row not on it), 116 OTHERS converted (skips whose chapters are unread, back-jumps, END + 1 values the walk holds at or
-    steps past) — 179 in all; KEPT: 16 named C1s (soul-eater 36 the witness; fist-of-the-north-star ×7, one-piece 94, made-in-abyss
-    13, erased 11 …) restamped 'open', and 3 researched finales above a walk that stopped at a unit no anchored row touches
-    (hajime-no-ippo 127 → the walk's 421 sits where rows 103-126 carry no anchors; detective-school-q 43; ayakashi-triangle 12) —
-    the stop is an unknown (A14), the researched value is a fact the walk cannot see. The converted note leads with the conversion
-    tag and keeps the curated note behind it (the first run led with the walk's prefix and read as 179 healer notes on manual rows —
-    ruling_violation — repaired in the same script). ONE predicate for 'a curated continue stands by ruling' (lib/coverage.ts#
-    curatedStandsByRuling: a named C1, a finale above an unknown, or the ruled map) is read by the script and the audit (P2). THE
-    READER FIXES CURSOR'S GLANCE EXPOSED (lib/coverage.ts, 30 tests): a segment naming ANOTHER WORK contributes nothing ('Elma OL ch
-    6' on dragon-maid 25 had manufactured holes from 7 — its finale now walks to 56, where a page-partial ch 56 is the honest stop);
-    a semicolon separates segments (nagatoro 12's '43-46; ch 8 epilogue …' had read as prose); the hole floor is the START or a
-    named unit at most five below it (nagatoro's far-back sliver, A12, had floored the walk at 8; RoK 18's 31 still counts); a
-    fractional END walks to the next integer (ajin 19 → 28, never 28.5); one unit word may precede a number ('Act 18', 'Lesson
-    105'); echo / callback / wrap join the restaging words. CENSUS (vs §12.159, every delta explained — P17): continue_offwalk_curated
-    204 → 0; continue_offwalk_healer 0; ruling_violation 0 (179 during the pass — the note shape — → 0); afl_page_stale 286 → 226
-    (draining); sailor-moon / crystal totals 60; type_default_unclassified 84 unchanged (RoK's rows were never in the class — the
-    pins are the confirmed defaults' record); every other class unchanged; 222 verified, 0 failing; the healer converged (0 writes).
-    Gates: tsc, lint 456 (0 errors), 330 tests, build, ledger-check, one-hop 51 / 51, system census; edges deployed 00:13 and 00:20.
-    QUEUED (named, never silent): RoK ep 42's END 85 + graft{B5, 84-85} (its own ask); eyeshield 58's START and chs 117-118 (a
-    follow-up ask); the P30 gate gap (a START on a ≤ 5-page scrap of the previous chapter is not caught by start_sliver_mismatch);
-    the C7 note-shape trap captured in the apply-batch skill; the AniList catch-up (re-zero's resolve debt). CAPTURED: the ja-WP
-    character-page 通算 trap, Toei's per-episode pages, wikimoon via Wayback (applied/batch-23.ts R3; the research-agent definition
-    carries the instruments).
-159. ✅ **C2 AMENDED — THE CONTINUE IS THE COVERAGE WALK, "OPEN THE BOOK HERE" (2026-09-07 evening; Sean ruled with Cursor after
-    batch 23 wave 1; built through /add-rule and a rule-change deep).** THE RULE: the continue is where a reader who stops watching
-    after this episode opens the book — the first chapter not yet FINISHED by this or any earlier episode in watch order. Three
-    candidates, the lowest wins: (1) a HOLE this episode made (a chapter inside its own span it jumped over — record-of-ragnarok 18
-    plays 31 then 34 → 32); (2) its END while the END chapter is still OPEN (C1: the next canon / mixed row starts on it, or the span
-    marks it page-partial and no row at or before this one closes it — a recap / restaging / flashback later never reopens it);
-    (3) END + 1 stepping over every chapter finished at or before this episode (eyeshield 54: 110 was ep 52, 111 is unread until ep 57
-    → 111, not ep 55's 112). FINISHED = substantively adapted (T28): a position (START / END, A10 / A47), a bare listing in the span,
-    an abridged annotation upgrading what the row lists; a page-ranged or partial listing touches; sliver / teaser / recap / flashback
-    / graft / restaging / echo wording and partial / graft / recap annotations never finish (an explicit partial on the END keeps it
-    open); an unanchored row contributes nothing (A14: unknown is never finished); a chapter listed ABOVE the END is a tail the next
-    row owns (A47). What the NEXT episode does is the generated NOTE — the old parity value survives as "the anime skips ahead: ep 55
-    opens at ch 112" / "jumps back" — never the number: the next row's START is on screen already. A hole an EARLIER episode made
-    never pulls a later row back (its own row said so; the strip carries the series-wide list). The three-part note is GENERATED
-    (what was finished earlier and by which episodes, as ranges; what this episode skipped or left open and who returns for it;
-    where the next episode opens), never hand prose. WHY (Sean): C2 printed the anime's next move as the number and hid the unread
-    chapter in the note; for the reader who leaves the screen for the page the skip is the fact; covered means finished, not
-    touched; abridged counts (else a condensed season sends everyone to chapter 1); filler and position-less rows get no continue.
-    THE BUILD (P31): lib/coverage.ts — spanContributions (whole / part / never per unit, chapter or LN volume under T24),
-    annotationChapters, buildCoverage (the index: finishedAt / endOpenAt / finishedLaterBy / nextRow), walkContinue (value, kind,
-    the note), continueAgrees / continueValueAgrees / kindFor; 23 unit tests on the rows that ruled it (RoK 18 / 22 / 21 / 17, the
-    binge reader, eyeshield 54 / 57 / 56 / 58, sailor-moon 46, kingdom 16 and 44-48, beelzebub 59, ranma 93's unknown rows, the
-    eyeshield block-abridged shape, kinnikuman 33's precedence in both orders, 7DS 76's partial END). heal-coverage-continues.ts
-    (rostered, standard — placed AFTER assert-overrides and the pin healers because the walk reads what they assert: the fixed-point
-    lesson; heal-parity-continues.ts to history) derives every non-curated continue, writes a stored kind (hole / open / walk /
-    post_series), clears a healer value the walk derives as END + 1, restamps a retired kind on an agreeing curated value, and never
-    touches a curated value (C7). Audit classes: continue_offwalk_healer (violation — the healer has not run) and
-    continue_offwalk_curated (queue — a curated continue the walk disagrees with, the proposal printed beside it); retired:
-    backjump_continue_unruled / unnoted, continue_basis_unknown, continue_skip_unnoted (subsumed). Ledger: C2 amended (title, the
-    walk, retiredPhrases for the parity clauses), C5 (coverage governs — the walk is the one derivation; the back-jump exit its
-    ordinary case), C6 (kinds hole | open | walk | post_series; parity / unseen retired, refused by writeCuratedContinue at
-    runtime), C1 (the open END is the walk's second candidate), C3 (the skip line is generated), C7 (the same-day basis clause
-    superseded: a healer value stands only where the walk derives it today), A44 (classes). lib/c3.ts keeps c3Ahead +
-    hasSkipLanguage (the "already seen here" part and the curated-note check); the back-jump helpers and batch22/c5-queue.ts
-    retired. research-agent, apply-batch, consolidate skills and the batch-23 protocol carry the vocabulary ("deliver coverage
-    facts; the healer derives the value; a curated continue is for page-level facts only"); one-hop case 51. Edges deployed ×2 (22:56,
-    23:23). THE TWO DEFECTS THE DRY RUNS CAUGHT: an END the span did not mention was read as page-partial (nearly every row 'open')
-    — a position is finished by itself; and annotation precedence followed the query's row order (kinnikuman 33: abridged{95-120}
-    + partial{98} flip-flopped between heals) — fixed precedence, downgrades win. THE HEAL (catalog-wide, converged — a second pass
-    writes 0): 8,977 rows walked over 314 series; 2,552 written (309 holes, ~1,860 open ENDs in chapter space — afg lists a straddled
-    chapter on both rows, 99 in volume space, 255 walks, 123 + 15 finales), 592 stale parity values cleared (skips the anime never
-    returned for, back-jumps — each now derives END + 1), 633 curated kinds restamped; the roster's second pass wrote 15 finales
-    (audit-manga-coverage had flipped statuses first) and cleared 2 — the ordering fix. SEAN'S QUEUE: 204 curated continues off the
-    walk (batch23/CURATED-CONTINUES-OFF-WALK.md — by shape: 61 straddles the walk cannot see (stored = END, no page range in the
-    span, the next row not on it), 43 skips whose skipped chapters are unread, 24 back-jumps, 16 shorter walks, 13 holes, 45 END + 1
-    values the walk steps past, 1 longer walk, 1 back-jump hole; by series: detective-conan 20, fist-of-the-north-star 16,
-    naruto-shippuden 12, gantz 10, bleach 9 …) — proposed as one ruling: the straddles STAND as curated 'open' (page-level facts),
-    the rest convert to the walk with the curated note kept. BATCH 23 UNDER THE WALK (the preview on the verdict rows): eyeshield 54
-    → 111 (not 112), 57 → 115 (the fork dissolves), 56 → 115 derived with the back-jump note; RoK 18 → 32 [hole], 12 / 22 / 33 / 37 /
-    41 open, the rest END + 1 — every verdict number coincides; sailor-moon 71 → 17 derived, 73 → 18 open; beelzebub 59 → 122
-    post_series. CENSUS (vs §12.158, every delta explained — P17): continue_offwalk_healer NEW 0; continue_offwalk_curated NEW 204;
-    the six old continue classes gone; afl_page_stale 286 → 246 (draining at 20 an hour as predicted); frontier_tail_null 13 → 14
-    and ruling_violation 0 → 2 → 0 — the resumed AFL rotation reached bleach-thousand-year-blood-war's page and minted rows 41-42
-    (format null until heal-format ran in the roster; the tail is a real frontier gap); anilist_resolve_debt 0 → 2 — re-zero's S3 /
-    S4 components (163134 / 189046) were staged 09-06 21:54 by the last AniList fetch before the outage and never resolved; the
-    class lists a debt only past a day, so the window elapsed during this pass (nothing here touched them); the AniList refresh
-    (403 since 09-06) resolves them when it answers (the catch-up); every other class unchanged; 222 verified, 0 failing. Gates: tsc, lint 456
-    (463 before — the old healer left the lint scope), 324 tests (308 + 16), build, ledger-check, system census.
-158. ✅ **THE ROK INTERIM APPLIED, THE CONSOLIDATE DEEP, BATCH 23 WAVE 1 DISPATCHED AND LANDED (2026-09-07; Sean's 'ready to proceed' after the compact).**
-    THE INTERIM (Sean with Cursor, A14 — null = unknown, the display derives): apply-rok-interim.ts nulled the four round-grain
-    STARTs AND spans on record-of-ragnarok 22 / 27 / 33 / 38 (the ENDs 42 / 54 / 65 / 77 stay; 4 rows, a second dry run 0);
-    verify-series-display 222 verified, 0 failing (the census roster runs to the end again); anchor_start_offtrend 4 → 0. BATCH 23
-    WAVE 1 DISPATCHED (the refuted-pin wave, ≈ 2.4M planned): the RoK ask was REFRESHED first — its 2026-09-05 premise 'eps 18-41
-    carry no record' was false (the §12.156 afg sweep had rebuilt a derivation-tier anchor on every row) and the four A14 nulls and
-    the healer's stale continues on 21 / 26 / 32 / 37 were named as what to replace; four research-agents (Opus), contexts regenerated
-    to the session scratchpad. ALL FOUR LANDED (validate 4/4, scan 0, the baseline tables in chat; research 1.31M — RoK 356k,
-    eyeshield 379k, sailor-moon 294k, beelzebub 278k): RoK 25 anchors with the four nulls filled from the pages (22 = 43 [41],
-    27 = 54 [52], 33 = 66 [64], 38 = 77 [76]), five repairs (ep 12's phantom START 1 → 19 + END 19 → 20; ep 22 END 42 → 43; ep 33
-    END 65 → 66), one afg refutation (ep 19 START 34 → 32) and nineteen confirmations, the four healer back-jumps become ordinary
-    parities; eyeshield ep 54 END 111 → 109 with ep 57's first anchor 112 [111] (a back-jump); sailor-moon ep 73 END 17 → 18 (Act
-    18's home on Toei's own page) with 75 / 76 / 77 → filler and 75's anchor deleted; beelzebub 59 END 121 confirmed, START 119.
-    VERIFICATION by the count (R23): RoK (ruled) and sailor-moon (three retypes, an anchor deletion, a repair moving an A41 record)
-    dispatched; eyeshield (a NEW reorder record) queued behind them; beelzebub unverified. STOPPED at step 4 (P13) — the recap for
-    Sean follows the verifier reports (WAVE1-RECOVERY.md holds the landing and the forks).
-    THE CONSOLIDATE DEEP (required, P21 / P22: lib/sliver.ts, lib/wikipedia.ts, lib/related-work-ids.ts, lib/discovery.ts and
-    lib/wiki-identity.ts — enforcement sites of A / T / G / N / V / I records — changed since §12.150; run while the agents worked).
-    (1) C7 × A14 — THE HEALER'S STALE BASIS: the interim's nulls left the parity healer's own continues on RoK 21 / 26 / 32 / 37
-    pointing at the phantom STARTs ('anime jumps back: ep 22 opens at ch 31'), and the healer SKIPPED a row whose next start it
-    could not derive instead of clearing what it had derived from it. Built: lib/continues.ts#parityBasis (the adjacency + known-start
-    test, moved out of the healer so the healer and the audit read ONE function, P2) and #healerContinueBasisGone; the healer CLEARS a
-    healer parity continue whose basis is gone — a back-jump or a skip ahead only; a continue EQUAL to the row's own END is the C1
-    straddle shape and is KEPT (its basis is the row's own tail; 16 such rows stand before finale continua pins) — and the audit lists
-    one standing (continue_basis_unknown, violation; C7 amended, A14 sees it; 3 tests). Catalog-wide dry run 26 → refined 10 →
-    CLEARED 10: RoK's four and six skips across unanchored canon rows written before the adjacency check existed (ranma 93 → 158,
-    beastars 43 → 162, railgun 40 → 43, kenichi 39 → 110, one-piece 452 → 551, gto 21 → 75); each row now derives END + 1. THE
-    DELTA THAT FOLLOWS: backjump_continue_unruled 0 → 3 (gto 21 → 70 behind the frontier 74, ranma 93 → 58 behind 157, beastars
-    43 → 151 behind 158 — the exit of a jumped-back block with no continue): the healer's number had coincided with C5's for gto (75)
-    and ranma (158) and NOT for beastars (162; the frontier says 159) — the three are Sean's C5 curation via writeCuratedContinue,
-    a queue by the class's own text, listed in STATE with the proposed values and the frontier evidence.
-    (2) THE STUCK AFL ROTATION (G9 amended; G47): refresh-afl takes the 20 ACTIVE pages with the oldest fetched_at each hour, and
-    only a 304 (the edge) or a content change (stageAfl's upsert) moved fetched_at — a page answering 200 with the same hash, or
-    held by a flag, kept its timestamp, led the queue again next hour, and the SAME twenty pages were refetched every hour from
-    2026-08-28 while 286 of 303 active pages sat at 2026-08-22. ingest_runs read fetched 20 / unchanged 17 / flagged 3 / changed 0
-    every hour and LOOKED healthy — §12.156's 'AFL hourly healthy' read was wrong; the staging's fetched_at distribution was the
-    tell (constant counters). Fixed in the shared writer (lib/resolve.ts#touchAflFetched: an unchanged or held fetch moves fetched_at,
-    changed_at stays the content clock; proven on naruto — fetched_at 08-22 → 09-07 20:47, changed_at untouched, outcome unchanged);
-    the outcome class afl_page_stale (an active page older than 8 days; violation) reads 286 today and drains at 20 an hour (≈ 15 h).
-    What the stall hid: every I27 / I24 'AFL lists the new season' condition was unevaluable (Ace act II's staged page reads 52 rows,
-    re-zero 50, tanya 12, jojo 190 — all from 08-22) and no AFL typing reached the C1 / C2 rows by AFL. Captured: the consolidate skill
-    (step 3 — a cron with constant counters is a rotation stuck on one batch; read staging's clocks) and the runbook.
-    (3) THE RETIRESWHEN WALK (P24, 80 conditions): four MET and retired in place — batch-7's T24 held (landed §12.155); batch-20's
-    killing-bites G53 held (the pair landed 2026-09-02); batch-20's 'T28 six PARKED' (the sliver clause was ruled at §12.106 and the
-    six carry their rulings today: dbz 43 mixed + partial with a manual anchor, zatch 99 / soul-eater 40 / claymore 26 filler + graft,
-    shugo 127 filler + partial, fma 40 canon); batch-20's gto N35 held → LANDED as the chapter-spaces.ts entry {chapters: 200} (the
-    map the hold waited for exists since batch 20 wave 6; assert-overrides wrote totals 208 → 200 — Sean's 2026-08-27 ruling, the
-    mechanism supplied). Checked and unmet: G37's MU pins (gantz 91 / gto 106 / toriko 263 still overstate the terminals 90 / 105 /
-    254), kingdom 204688 and golden-kamuy 210073 NOT_YET_RELEASED undated, apothecary 200927 month-dated, the no-AFL-page owners,
-    N20's aired clamp (still not in lib — a T2 dedupe item), digimon-beatbreak (phase B). (4) P23 — the maps citing the amended T24 /
-    I46 / G59 re-read against the amended text: consistent (source-kinds, chapter-spaces, minted-grids, wiki-pages, related-works,
-    override-chains). (5) P24 orphan scan over all 2,812 rulings: 0 keyed by a dead series (11 keys are AFL page slugs of excluded /
-    folded pages by design — I11 / I15 / I17; override-chains keys by the AFL slug where a page exists, by the series id where none
-    does). (6) Edges rebuilt and deployed TWICE (20:31 for the rulings maps + C7, 20:48 for the AFL fix — both off the :40 minute);
-    the system census green after the docs regen (rulings.md had been stale since the pre-compact save point).
-    CENSUS (vs §12.157, every delta explained — P17): anchor_start_offtrend 4 → 0 (the interim); backjump_continue_unruled 0 → 3
-    (the six skip clears — above); continue_basis_unknown NEW, 0 after the heal; afl_page_stale NEW, 1 line (286 pages, draining);
-    gto totals 208 → 200 (N35 asserted); heal-parity cleared 10; every other UI-truth class unchanged (the standing sign-off rows
-    tokyo-mew-mew 38 / one-piece 195 in the sliver classes, asterisk_unreviewed 181, type_default_unclassified 84, permanence_candidate
-    53, fractional_unmodeled 5); the discovery census unchanged; 222 verified, 0 failing. Gates: tsc, lint 463 warnings (the baseline, unchanged —
-    the new audit blocks are typed), 308 tests (305 + 3), build, ledger-check, system census. STILL 403 at AniList.
-157. ✅ **BATCH 24 WAVE 2 — THE RE-ZERO GAP BLOCK APPLIED (2026-09-07; Sean ruled with Cursor: 'Yes on the block. Overlay only.').**
-    THE WAVE: two research-agents (Opus) on lane A2 in LN VOLUME space (T24, live since §12.155) — the 50 AFL-typed rows wave 1
-    exposed as never anchored: S1 rows 1-25 = volumes 1 → 9 (Arcs 1-3; two A10 seam rows 19 → 7 [6] and 22 → 8 [7]; v7's Wilhelm
-    chapter un-cross-cut across 20-21), S2 rows 26-50 = 9 → 15 (ep 26 FINISHES v9 — Arc 3's last row; Arc 4 = 27-50; ep 30's relocated
-    scenes; the five-episode cross-cut of v14 ch 2) — both agents verified the arc brackets on ja-WP's 章構成 / 既刊一覧, KADOKAWA's own
-    volume labels and the PRINTED CONTENTS of all fifteen books, and the 25 / 26 seam agrees EXACTLY across the two files (ep 25 stops
-    inside v9 at 第五章's end, ep 26 opens on its 幕間 and finishes it); ep 50 → 15 closes one below the stored ep 51 → 16 fence. One
-    Fable verifier by the COUNT (Sean's lever — the S2 verdict; S1 unverified, no structure surprise): SOUND WITH FIXES — the instrument
-    and both seams sound on the contents scans, the two reorders real, scope clean; FINDING: the S2 verdict's 'four independent
-    lineages' on ep 34 are ONE wiki family (es / zh / ru translate en) — but the v12 share EXISTS on independent lineages (en-WP's ep-34
-    plot; Kadokawa's v12 blurb 「影に呑まれる集落、敵であるはずのガーフィールの助力」), so END 12 [11] medium stands as on ep 77. SEAN'S
-    SEVEN DECISIONS (with Cursor): (1) the 50 anchors; (2) eps 24-25 on v9 although v9 printed four days after the finale — 'T24 is the
-    printed book, not the print date'; (3) ep 34 END 12 [11] — the second lineage is en-WP's plot + Kadokawa's blurb, the fandom's
-    book-side arc page is the same wiki family (R3 is editorship), the web novel's break a cross-check never a position; (4) ep 50's
-    continue → 16 STORED (it differs from END 15) — 'C5 unseen, landed as parity with the 蛇足 named; not C3' (v15's closing
-    蛇足『――再臨』 is never animated through ep 79; the reader reads it before v16); (5) ep 45 side_story (a Melonbooks purchase-bonus
-    story bundled with v14 of the SAME novel — the series' own source), the false 'a side_source would flip this canon row to filler'
-    clause struck; (6) NO T6 pins — AFL already types these rows, the confirmation entries are no-ops; (7) the wording + the capture:
-    translated wikis are one lineage under R3 (research-agent trap), and an ask names the fact WANTED, never one remembered (the
-    'double-length premiere' premise I wrote into the S2 ask was false — syobocal: 30-minute slots; research-batch skill line). THE APPLY
-    (apply-w2.ts, file-driven + overlay, dry-run → apply → dry-run idempotent): 50 anchors (manual; volume = END; A47 / A10 through
-    lib/sliver.ts's vocabulary — nothing moved), 53 annotations, ONE stored continue, 5 overlay entries, the one-lineage correction
-    appended to 32 notes; the heal: parity converted 110 (re-zero's C1 rows and the afg-rebuilt series), c3-skip-notes 4,
-    heal-anchor-volumes 0. CENSUS (vs §12.156, every delta explained — P17): anchor_gap_research 4 → 3 (re-zero gone: 79 of 79 rows
-    anchored); run_stuck 2 → 0 (healed); **verify-series-display 222 verified, 1 FAILING — record-of-ragnarok**: eps 22 / 27 / 33 / 38
-    'start below the previous anchor with no rearranged / graft ruling' — NOT this wave's: the §12.156 afg run rebuilt RoK's afg tier
-    (20 / 21 / 23 / 26 / 32 / 37 created 09:22 UTC) and the batch-12 ROUND-GRAIN manual STARTs (22 [31], 27 [43], 33 [55], 38 [66] —
-    'the round's first chapter', the phantom back-reach batch 22's verifier named and repaired on ep 17) now render as four false
-    back-jumps; the roster stopped at the verifier (P32), so the discovery census was run standalone — UNCHANGED in every class; every
-    violation class 0. THE INTERIM PROPOSED TO SEAN (not applied): null the four round-grain STARTs under A13 (a START that is not the
-    row's first chapter is a breach; the ENDs are the verified round finales and render monotone alone) until batch 23 wave 1's RoK ask
-    refines the map on pages. THE SYOBOI EVALUATION (Sean's question, with Cursor's read — recorded as the process decision): cal.syoboi.jp
-    is the JP TV broadcast record (per-TID airings, channels, slot lengths, rerun flags) and it already works where it matters — a
-    research CITE for first JP air dates, slot lengths and reruns (batch 19 lane B's G53 repairs; this wave's 'double-length' refutation);
-    Wikipedia and AFL write air_date; a second writer would fight the first, so NO syoboi puller. An automatic wiki-vs-syoboi date checker
-    is an engineering sitting, deferred with its trigger (a date census class showing Wikipedia wrong at a rate that matters, or the
-    extras seats needing day-accurate dates), and its two known traps recorded now: the TID ↔ series join belongs on COMPONENTS (one
-    TID per season; series_external_ids holds one id per source), and syoboi's times run past 24:00 on the programming day (25:05 =
-    01:05 next day — the rezero.fandom one-day-early shape), so a naive diff would flag every late-night show. Made explicit today: the
-    research-agent definition names syoboi as the broadcast instrument with the normalization trap. LEDGER / MAPS: lib/rulings/applied/
-    batch-24.ts +7 wave-2 entries; no rule or map moved (the block lands as data under T24 / N35 already live). USAGE: research 382k +
-    372k, the verifier 383k ≈ 1.14M (the 0.95M estimate under-called the verifier's floor again). Edges rebuilt + deployed ×5 (the applied
-    map is lib) — off the cron minute; 305 tests; lint 463; system census green.
-156. ✅ **THE EVENT WIKI RUN AFTER THE TWO-PART-TITLE PARSER FIX + the AniList check (2026-09-07).** THE TRIGGER: §12.155's parser fix
-    (lib/wikipedia.ts#multiPartTitle) made the ~140 empty-title wiki rows the S4 verifier counted fillable; title_incomplete is the event
-    run's trigger. THE DRY RUN FIRST (P40; 33 target series, every lock line read): three series fill — kinnikuman 134 (its 1983 run
-    is two segments per episode), welcome-to-demon-school-iruma-kun 9 (12 title conflicts kept stored — fill-only), cells-at-work 3;
-    the fills PREVIEWED row by row before the live run (number AND date match on every one: 'Messenger From Planet Kinniku / The Man
-    From America' …); nothing created anywhere (re-zero 80-81 and gits ep 10 stay off, as ruled); the companion-table guard refused
-    re-zero's shorts table again; 15 series read 'no page could be offset-locked' (dan-da-dan, wind-breaker, ranma1-2-2024, the
-    beginning-after-the-end, digimon-adventure, one-piece-log … — their empty titles are NOT the two-part shape; a lock question for a
-    later reading); G55 refused one-piece 1 and girls-last-tour 10 namesake rows. THE LIVE RUN on the three: filled 146, created 0. THE
-    ANILIST CHECK (Sean's question): still 403 — the body is BYTE-FOR-BYTE the documented 'API unavailable' example (docs.anilist.co
-    'API Stability': 'The AniList API has been temporarily disabled due to severe stability issues.'), the GLOBAL suspension, not a block
-    of us: a manual IP block carries 'a custom message letting you know that you have been blocked and why'; our client paces at 30
-    req/min against the documented degraded limit (90 normally), one daily cron plus budgeted stagings — far under; the rate-limiting page
-    reads 'We are not currently accepting requests for increased rate limits' — nothing to email now; the ask would be
-    contact@anilist.co ('Rate Limit Raise {app}': username, the limit wanted, a description, links, evidence) only if a restage or a
-    catalog-wide refresh ever needs more than 90/min, which today's cadence does not. CENSUS (UI-truth vs §12.155, every delta explained
-    — P17): title_incomplete 19 → 17 (iruma-kun and cells-at-work complete; kinnikuman keeps 3/137 its page does not carry); run_stuck 0 →
-    2 → 0 — afl #1391 (06:40 UTC) was killed by the §12.155 edge deploy landing in the same minute as the hourly refresh-afl (a TRAP: deploy
-    edges off the cron minutes) and afg #1407 (09:20 UTC) by the edge wall clock mid-rotation (G58); the standard healer heal-stuck-runs
-    marked both; THREE MOVERS THE KILLED AFG RUN LEFT before it died (it had rebuilt the afg tier on ~11 series, 09:20-09:23): (1)
-    anchor_start_offtrend 0 → 4 — record-of-ragnarok's afg anchors at 20 / 21 / 23 / 26 were re-created, so the batch-12 ROUND-GRAIN
-    manual STARTs (22 [31], 27 [43], 33 [55], 38 [66]) now sit below a preceding afg END: the exact rows of batch 23 wave 1's first ask
-    (the round-grain map refined to pages; an OPEN class, queued, not a violation); (2) ok_full 255 → 254 / ok_no_volume 9 → 10 —
-    a-couple-of-cuckoos' 36 afg anchors were rebuilt under V11 (the volume at write from the boundary table; manga 114383 has NO table →
-    null, the legacy volumes gone — honest under P6; the fix is a volume_boundaries ingest for 114383, the V11 event trigger); (3)
-    asterisk_unreviewed 180 → 181 — spy-x-family gained one afg-derived annotation and the census set its review to pending; every
-    violation class 0. NOT a spend: the whole pass is script work.
-155. ✅ **BATCH 24 WAVE 1 — THE TYPING WAVE APPLIED (2026-09-07; Sean ruled with Cursor: all eleven decisions as recommended, the two
-    forks as the verifiers read the rules).** THE WAVE: four research-agents (Opus) on lane T — a wiki-minted default-canon block typed
-    under T25-T28 AND anchored from zero, the instrument stated PER ASK ('one protocol shape will lie') — and four Fable reports (R23 ON:
-    gits-2026 the FULL sweep, the other three SCOPED), every one SOUND WITH FIXES, no END refuted. RE-ZERO 51-79 (S3 = LN Arc 5, volumes
-    16 → 20; S4 = Arc 6, 20 → 24): the catalog's FIRST NOVEL-OWNER ANCHOR SET — T24 LANDED (planned → live): end_chapter / start_chapter /
-    volume carry the LN VOLUME number, chapters_adapted names 'vN ch M', the space is an N35 entry {chapters: 45 volumes}; 29 anchors, all
-    29 confirmed canon (every title is verbatim a printed LN chapter title). GITS-2026 1-9: THE FORK → an ADAPTATION, proven on the
-    licensor's own STORY page (every title is the manga's chapter title in printed order, i/ii/iii the cuts; I40 needs an uncitable
-    outline and the source is the published book; T21 needs no episode ↔ chapter map and the titles are one); 9 anchors in the PRINTED
-    1-12 space (N35: Kodansha's own 目次 numbers 「12　EPILOGUE」 — the stored 11 was AniList's; this series only); ep 8 canon → MIXED (the
-    'INTERMISSION' half is the anime-original Project 2501 prequel, Science SARU's own 「オリジナル要素が含まれた話数」). ACE ACT II 53-65:
-    ch 170-259 in the act II space — the season opens on 189-197 (the Norikane game) and only then returns to 170-187 (Ichidaisan vs
-    Yakushi, the manga's first): an un-cross-cut, `rearranged` on 54-55, two C2 parity continues (53 → 170, 55 → 198); 13 anchors, all 13
-    confirmed canon on the title-chain instrument; ch 188 UNPLACED (flagged, no seat invented); 259 = vol 29 (MU chapter-right,
-    volume-wrong). THE DECISIONS (WAVE1-RECOVERY.md § THE DECISIONS): (1) T24 as delivered, 45 seeded; (2) re-zero ep 54 END 17 held, the
-    two thread labels corrected (the Emilia / Regulus stinger closes v17 and continues in v18's opening; the rooftop / Capella thread is
-    what leaves ch 5 unfinished); (3) ep 77 END 24 [23] — A47's hold needs a ≤ 5-page or teaser-worded scrap and the closing beat is v24
-    ch 1's opening scene on three lineages; (4) a continue equal to the END is DERIVED, never stored (seven skipped: gits's five C1s,
-    re-zero 77 / 79; the parity healer's own C2 conversions — 29 on the three series — are that derived tier, continue_source healer);
-    (5) row 67's title PARSER FIRST: lib/wikipedia.ts#multiPartTitle joins a two-part entry's Title_1..N with ' / ' (NumParts — the row
-    minted title-less because parseEpisodeList read `| Title =` only; ~140 empty-title wiki rows catalog-wide are the shape to re-check),
-    the wiki event run then FILLED the row itself (dry run 'would fill 1, create 0'; live 'filled 1') — no manual repair; (6) the 51
-    confirmed defaults as T6 PINS (a confirmed default is a pin, never a no-op: type_default_unclassified retires only on a pin or an AFL
-    number and deriveVisibility publishes on it — the S3 verifier); (7) gits ep 2 START 3 (A10 inclusive at five pages; 「ラスト5ページ目前後」
-    on the line; the lead rewritten '2 (final 5 pp, pp.45-49 …)' so sliverStart agrees); (8) ep 8 mixed + anchor 10 [9] + unverified{9};
-    (9) space 12; (10) Ace as delivered, flag #927 closed (the ep-52 graft{189} corroborated; MU's S2P1 line now has rows), MU's volume
-    ignored; (11) the captures. THE APPLY (apply-w1.ts, file-driven + overlay, dry-run → apply → dry-run idempotent): 51 anchors (manual;
-    A47 / A10 normalized through lib/sliver.ts which now reads the VOLUME vocabulary — the first dry run refused re-zero 59 because a
-    scrap-worded tail named the END volume while the body carried it, a clause chapter space never needs; fixed + tested), 42
-    annotations, 2 continues stored, 9 overlay entries, 8 anchor notes DEDUPED (the batch-17 append loop — ace 52's REPAIR sentence
-    ×5; hikaru-no-go 75, mashle 23, rosario-vampire 11, bleach 146, x 20, sailor-moon-crystal 39, yowamushi-pedal 38), flag #927 dismissed
-    with its resolution. THE HEAL: assert-overrides — totals gits 11/1 → 12/1 and re-zero null → 45/45 (N35), gits ep 8 canon → mixed (T6),
-    **ghost-in-the-shell-2026 visibility staged → PUBLIC (P39 — the T6 pin publishes a seeded series, by design)**; heal-anchor-volumes 0
-    (no boundary table on any of the three); parity converted 29. CENSUS (vs §12.154, every delta explained — P17): type_default_unclassified
-    87 → 84 (the three series retired — a per-series class); frontier_tail_null 14 → 13 (Ace's tail anchored); pending_airing_no_anchor 4 → 2
-    (re-zero, gits — airing and now anchored); title_incomplete 20 → 19 (row 67); unverified_share 3 → 4 (gits ep 8, the queued share);
-    anchor_gap_research 3 → 4 (re-zero 1-50 — the AFL-typed, never-anchored block the wave exposed: a gap-block ask of its own, off this
-    wave by ruling); asterisk_unreviewed 178 → 180 (the apply's standing asterisk_review = pending on re-zero and gits); series_staged 35 →
-    34 (gits public); ok_full 253 → 255 (Ace and gits complete); anchor_note_repeated (NEW, violation) 0 after the dedupe; start / end
-    sliver mismatch 1 / 1 UNCHANGED — the 29 volume-space rows are silent under the vocabulary and no chapter-space verdict moved (the
-    deep trigger fired on lib/sliver.ts, an A10 / A47 enforcement site: the two sliver classes over every standing anchor ARE the rescan
-    and read the same; 22 unit tests hold); every violation class 0; 222 verified (220 + gits public + re-zero now anchored), 0 failing;
-    discovery classes unchanged. LEDGER: T24 live (enforcement lib/sliver.ts#volumeUnit / sliverStart / sliverEnd + chapter-spaces + the
-    applied map; auditClass start_sliver_mismatch / end_sliver_mismatch; witnesses + re-zero-starting-life-in-another-world); N35 ×2; T6
-    ×3 (51 rows + the retype); lib/rulings/applied/batch-24.ts (13 entries, registered); lib/note-text.ts (repeatedSegment / dedupeSegments)
-    + the census class; the research-batch skill ('an ask names the FACT, never the column' — both re-zero asks named a 原作 column that
-    does not exist) and the apply-batch skill (the T6-pin landing; the derived-continue rule). USAGE: research ≈ 1.44M (≈ 360k per lane-T
-    work), verification ≈ 0.90M (three scoped 203-231k, the full 248k — the scope lever saved almost nothing: a verifier's floor is the
-    instrument pages; the lever is the COUNT of verifiers, recorded in memory), wave ≈ 2.34M. Off this apply by ruling: re-zero 80-81 and
-    gits ep 10 (not rows; the wiki run created 0), slime / tennis / beyblade, Ace 188. Lint 463 (437 + the 26 warnings of batch 24's
-    copied helpers — the same as batch 23's); 305 tests; edges deployed ×5; system census green.
-154. ✅ **THE ANNECY CLAUSE — I46 amended: a shared external id registers to NEITHER (2026-09-07; Sean with Cursor: 'register to
-    neither, never pick a winner, never a row repair').** THE SHAPE (§12.151's census, related_work_identity_conflict 1): AniList gives
-    ONE MAL id (59832) to two distinct one-minute Annecy Festival 60th Anniversary shorts — One Piece 143293 (one-piece @978.5) and
-    Dragon Ball 147996 (dragon-ball-super @131.53) — because MAL lists the pair as one entry: a GRANULARITY difference between sources,
-    not a mix-up in our data; the registry had attached the id to the first work it met and refused the second, the collision it
-    exists to catch. THE CLAUSE: an external id a source assigns to two or more DISTINCT works is not an identity of any of them — it
-    registers to neither; both AniList identities stay; no winner, no row repair. THE GATE (P2, one derivation): lib/related-work-ids.ts#
-    sharedExternalIds / sharedMalIds — a pure read of the staged (anilist, idMal) pairs — read by the writer (sync-related-works: malOf
-    withholds a shared id at every registration; a shared id an earlier run registered is un-registered, printed by id and counted)
-    and by the census (identityProblems takes the shared map: a withheld shared id is never a gap; one the registry holds for anyone
-    is ONE conflict line, by the id, never an orphan). THE RUN: dry run first (P40) — 'un-register mal:59832 (held for work 143293)',
-    3 shared MAL ids withheld, 1 un-registered, nothing else moved; live the same; the second dry run 0 un-registered (idempotent).
-    THE OTHER TWO shared ids are owned COMPONENT pairs — JoJo's Steel Ball Run 1st / 2nd-3rd STAGE (190327 / 210482 on MAL 61469,
-    C2's I24 components) and Knights of the Zodiac parts 1 / 2 (102427 / 114448 on MAL 36040, series-shaped candidates) — where a
-    component's mal_id is an ATTRIBUTE and only a head registers (I44): never in the related-work registry, nothing to un-register;
-    the clause lives where a MAL id is a KEY. NOT widened: the series registry (I44, registerIds) keeps its hard collision error — two
-    of OUR series sharing a MAL id would be a question for Sean, not a granularity fact. CENSUS (vs §12.153, every delta explained —
-    P17): related_work_identity_conflict 1 → 0, the only class this change moves; identity_gap 0, identity_orphan 0; every violation
-    class 0; discovery unchanged (halo_series_unclaimed 94, unruled 428, cluster_disorder 52, short_unlisted 0, new_since_sitting 2);
-    UI-truth identical (title_incomplete 20, airdate_incomplete 21, type_default_unclassified 87, frontier_tail_null 14,
-    fractional_unmodeled 5; 220 verified, 0 failing) — except permanence_candidate 52 → 53, which moved at §12.153 and was not
-    recorded there: revolutionary-girl-utena's two date fills were its last open item, so it joined Sean's signing queue (P25, never
-    signed for him). LEDGER: I46 amended (the shared-id clause in the statement, the fork in the why; amendedOn 2026-09-07; aliases
-    'registers to neither' / 'the Annecy clause' / 'shared MAL id' / 'sharedExternalIds'; enforcement + sharedExternalIds / sharedMalIds;
-    witnesses + one-piece / dragon-ball-super); one-hop case added (50/50); 2 unit tests (301). Edges rebuilt + deployed ×5; lint 437
-    (baseline); system census green.
+    file-driven + overlay on the batch-24 pattern, idempotent): 31 anchors, the repairs included — record-of-ragnarok 12
+    START 1 → 19 / span / END 19 → 20, 22 END 42 → 43 [41], 33 END 65 → 66 [64], the four A14 nulls filled (22 = 43 [41],
+    27 = 54 [52], 33 = 66 [64], 38 = 77 [76]), 19's afg START 34 → 32, the nineteen afg rows confirmed at the research
+    tier; eyeshield 54 END 111 → 109, 55 START 112 → 113 (A10's letter: five pages is scraps), 56 confirmed, 57's first
+    anchor 112 [111] {111 (pp.6-19), 112 (pp.5-19)}; sailor-moon 73 → 18 [18] v5 (option (b) — one principle for 73 / 74: a
+    re-tread never sets a START); beelzebub 59 → 121 [119]. 23 annotations with six overlay fixes (RoK 25 / 26's
+    rearranged{49} REJECTED as a gap, 29's recap narrowed to the door / disguise / prophecy beat, 28's recap chapters a
+    list; eyeshield 57 divergence{111} and weight on the partials; sailor-moon 73 rearranged{15-17}, 76's fandom filler
+    line); one anchor deleted (sailor-moon 75, A1). THE MAPS: T6 — sailor-moon 75-77 filler, eyeshield 55-56 canon + 57
+    MIXED (Sean weighed the new-plot closing act), RoK 18-41 canon (24 confirmed defaults pinned); A44 sailor-moon [74];
+    N35 sailor-moon + sailor-moon-crystal 60 acts (assert-overrides: totals 61 → 60 on both, 4 types asserted); the RoK A14
+    interim RETIRED; applied/batch-23.ts (E58) records the decisions. NO CONTINUE WRITTEN BY THE APPLY —
+    heal-coverage-continues derived them (RoK 11 → 19 open, 18 → 32 hole, 25 → 49 open, 37 → 76 open, 41 → 83 open;
+    eyeshield 54 → 111 walk; sailor-moon 73 → 18 open; beelzebub 59 → 122 post_series) — except ONE curated continue,
+    eyeshield 57 → 115 [walk]: with ep 55's START at 113, ch 112 is no longer a position on any row and its two page-ranged
+    listings read as open, while the verifier established it complete by pages — a page-level fact the walk cannot see,
+    recorded in the NEW map lib/rulings/curated-continues.ts (E59) that the audit reads (a ruled disagreement never lists).
+    THE CONVERSION (convert-curated-continues.ts — event, dry-run first, P40): Cursor's split — 43 HOLES converted (gantz 2
+    kept 10 and hid 5-9), 20 STRADDLE CLAMPS converted (stored = END, no page range, the next row not on it), 116 OTHERS
+    converted (skips whose chapters are unread, back-jumps, END + 1 values the walk holds at or steps past) — 179 in all;
+    KEPT: 16 named C1s (soul-eater 36 the witness; fist-of-the-north-star ×7, one-piece 94, made-in-abyss 13, erased 11 …)
+    restamped 'open', and 3 researched finales above a walk that stopped at a unit no anchored row touches (hajime-no-ippo
+    127 → the walk's 421 sits where rows 103-126 carry no anchors; detective-school-q 43; ayakashi-triangle 12) — the stop
+    is an unknown (A14), the researched value is a fact the walk cannot see. The converted note leads with the conversion
+    tag and keeps the curated note behind it (the first run led with the walk's prefix and read as 179 healer notes on
+    manual rows — ruling_violation — repaired in the same script). ONE predicate for 'a curated continue stands by ruling'
+    (lib/coverage.ts# curatedStandsByRuling: a named C1, a finale above an unknown, or the ruled map) is read by the script
+    and the audit (P2). THE READER FIXES CURSOR'S GLANCE EXPOSED (lib/coverage.ts, 30 tests): a segment naming ANOTHER WORK
+    contributes nothing ('Elma OL ch 6' on dragon-maid 25 had manufactured holes from 7 — its finale now walks to 56, where
+    a page-partial ch 56 is the honest stop); a semicolon separates segments (nagatoro 12's '43-46; ch 8 epilogue …' had
+    read as prose); the hole floor is the START or a named unit at most five below it (nagatoro's far-back sliver, A12, had
+    floored the walk at 8; RoK 18's 31 still counts); a fractional END walks to the next integer (ajin 19 → 28, never
+    28.5); one unit word may precede a number ('Act 18', 'Lesson 105'); echo / callback / wrap join the restaging words.
+    CENSUS (vs §12.159, every delta explained — P17): continue_offwalk_curated 204 → 0; continue_offwalk_healer 0;
+    ruling_violation 0 (179 during the pass — the note shape — → 0); afl_page_stale 286 → 226 (draining); sailor-moon /
+    crystal totals 60; type_default_unclassified 84 unchanged (RoK's rows were never in the class — the pins are the
+    confirmed defaults' record); every other class unchanged; 222 verified, 0 failing; the healer converged (0 writes).
+    Gates: tsc, lint 456 (0 errors), 330 tests, build, ledger-check, one-hop 51 / 51, system census; edges deployed 00:13
+    and 00:20. QUEUED (named, never silent): RoK ep 42's END 85 + graft{B5, 84-85} (its own ask); eyeshield 58's START and
+    chs 117-118 (a follow-up ask); the P30 gate gap (a START on a ≤ 5-page scrap of the previous chapter is not caught by
+    start_sliver_mismatch); the C7 note-shape trap captured in the apply-batch skill; the AniList catch-up (re-zero's
+    resolve debt). CAPTURED: the ja-WP character-page 通算 trap, Toei's per-episode pages, wikimoon via Wayback
+    (applied/batch-23.ts R3; the research-agent definition carries the instruments).
+159. ✅ **C2 AMENDED — THE CONTINUE IS THE COVERAGE WALK, "OPEN THE BOOK HERE" (2026-09-07 evening; Sean ruled with Cursor
+    after batch 23 wave 1; built through /add-rule and a rule-change deep).** THE RULE: the continue is where a reader who
+    stops watching after this episode opens the book — the first chapter not yet FINISHED by this or any earlier episode in
+    watch order. Three candidates, the lowest wins: (1) a HOLE this episode made (a chapter inside its own span it jumped
+    over — record-of-ragnarok 18 plays 31 then 34 → 32); (2) its END while the END chapter is still OPEN (C1: the next canon
+    / mixed row starts on it, or the span marks it page-partial and no row at or before this one closes it — a recap /
+    restaging / flashback later never reopens it); (3) END + 1 stepping over every chapter finished at or before this episode
+    (eyeshield 54: 110 was ep 52, 111 is unread until ep 57 → 111, not ep 55's 112). FINISHED = substantively adapted (T28):
+    a position (START / END, A10 / A47), a bare listing in the span, an abridged annotation upgrading what the row lists; a
+    page-ranged or partial listing touches; sliver / teaser / recap / flashback / graft / restaging / echo wording and
+    partial / graft / recap annotations never finish (an explicit partial on the END keeps it open); an unanchored row
+    contributes nothing (A14: unknown is never finished); a chapter listed ABOVE the END is a tail the next row owns (A47).
+    What the NEXT episode does is the generated NOTE — the old parity value survives as "the anime skips ahead: ep 55 opens
+    at ch 112" / "jumps back" — never the number: the next row's START is on screen already. A hole an EARLIER episode made
+    never pulls a later row back (its own row said so; the strip carries the series-wide list). The three-part note is
+    GENERATED (what was finished earlier and by which episodes, as ranges; what this episode skipped or left open and who
+    returns for it; where the next episode opens), never hand prose. WHY (Sean): C2 printed the anime's next move as the
+    number and hid the unread chapter in the note; for the reader who leaves the screen for the page the skip is the fact;
+    covered means finished, not touched; abridged counts (else a condensed season sends everyone to chapter 1); filler and
+    position-less rows get no continue. THE BUILD (P31): lib/coverage.ts — spanContributions (whole / part / never per unit,
+    chapter or LN volume under T24), annotationChapters, buildCoverage (the index: finishedAt / endOpenAt / finishedLaterBy /
+    nextRow), walkContinue (value, kind, the note), continueAgrees / continueValueAgrees / kindFor; 23 unit tests on the rows
+    that ruled it (RoK 18 / 22 / 21 / 17, the binge reader, eyeshield 54 / 57 / 56 / 58, sailor-moon 46, kingdom 16 and
+    44-48, beelzebub 59, ranma 93's unknown rows, the eyeshield block-abridged shape, kinnikuman 33's precedence in both
+    orders, 7DS 76's partial END). heal-coverage-continues.ts (rostered, standard — placed AFTER assert-overrides and the pin
+    healers because the walk reads what they assert: the fixed-point lesson; heal-parity-continues.ts to history) derives
+    every non-curated continue, writes a stored kind (hole / open / walk / post_series), clears a healer value the walk
+    derives as END + 1, restamps a retired kind on an agreeing curated value, and never touches a curated value (C7). Audit
+    classes: continue_offwalk_healer (violation — the healer has not run) and continue_offwalk_curated (queue — a curated
+    continue the walk disagrees with, the proposal printed beside it); retired: backjump_continue_unruled / unnoted,
+    continue_basis_unknown, continue_skip_unnoted (subsumed). Ledger: C2 amended (title, the walk, retiredPhrases for the
+    parity clauses), C5 (coverage governs — the walk is the one derivation; the back-jump exit its ordinary case), C6 (kinds
+    hole | open | walk | post_series; parity / unseen retired, refused by writeCuratedContinue at runtime), C1 (the open END
+    is the walk's second candidate), C3 (the skip line is generated), C7 (the same-day basis clause superseded: a healer
+    value stands only where the walk derives it today), A44 (classes). lib/c3.ts keeps c3Ahead + hasSkipLanguage (the
+    "already seen here" part and the curated-note check); the back-jump helpers and batch22/c5-queue.ts retired.
+    research-agent, apply-batch, consolidate skills and the batch-23 protocol carry the vocabulary ("deliver coverage facts;
+    the healer derives the value; a curated continue is for page-level facts only"); one-hop case 51. Edges deployed ×2
+    (22:56, 23:23). THE TWO DEFECTS THE DRY RUNS CAUGHT: an END the span did not mention was read as page-partial (nearly
+    every row 'open') — a position is finished by itself; and annotation precedence followed the query's row order
+    (kinnikuman 33: abridged{95-120} + partial{98} flip-flopped between heals) — fixed precedence, downgrades win. THE HEAL
+    (catalog-wide, converged — a second pass writes 0): 8,977 rows walked over 314 series; 2,552 written (309 holes, ~1,860
+    open ENDs in chapter space — afg lists a straddled chapter on both rows, 99 in volume space, 255 walks, 123 + 15
+    finales), 592 stale parity values cleared (skips the anime never returned for, back-jumps — each now derives END + 1),
+    633 curated kinds restamped; the roster's second pass wrote 15 finales (audit-manga-coverage had flipped statuses first)
+    and cleared 2 — the ordering fix. SEAN'S QUEUE: 204 curated continues off the walk (batch23/CURATED-CONTINUES-OFF-WALK.md
+    — by shape: 61 straddles the walk cannot see (stored = END, no page range in the span, the next row not on it), 43 skips
+    whose skipped chapters are unread, 24 back-jumps, 16 shorter walks, 13 holes, 45 END + 1 values the walk steps past, 1
+    longer walk, 1 back-jump hole; by series: detective-conan 20, fist-of-the-north-star 16, naruto-shippuden 12, gantz 10,
+    bleach 9 …) — proposed as one ruling: the straddles STAND as curated 'open' (page-level facts), the rest convert to the
+    walk with the curated note kept. BATCH 23 UNDER THE WALK (the preview on the verdict rows): eyeshield 54 → 111 (not 112),
+    57 → 115 (the fork dissolves), 56 → 115 derived with the back-jump note; RoK 18 → 32 [hole], 12 / 22 / 33 / 37 / 41 open,
+    the rest END + 1 — every verdict number coincides; sailor-moon 71 → 17 derived, 73 → 18 open; beelzebub 59 → 122
+    post_series. CENSUS (vs §12.158, every delta explained — P17): continue_offwalk_healer NEW 0; continue_offwalk_curated
+    NEW 204; the six old continue classes gone; afl_page_stale 286 → 246 (draining at 20 an hour as predicted);
+    frontier_tail_null 13 → 14 and ruling_violation 0 → 2 → 0 — the resumed AFL rotation reached
+    bleach-thousand-year-blood-war's page and minted rows 41-42 (format null until heal-format ran in the roster; the tail is
+    a real frontier gap); anilist_resolve_debt 0 → 2 — re-zero's S3 / S4 components (163134 / 189046) were staged 09-06 21:54
+    by the last AniList fetch before the outage and never resolved; the class lists a debt only past a day, so the window
+    elapsed during this pass (nothing here touched them); the AniList refresh (403 since 09-06) resolves them when it answers
+    (the catch-up); every other class unchanged; 222 verified, 0 failing. Gates: tsc, lint 456 (463 before — the old healer
+    left the lint scope), 324 tests (308 + 16), build, ledger-check, system census.
+158. ✅ **THE ROK INTERIM APPLIED, THE CONSOLIDATE DEEP, BATCH 23 WAVE 1 DISPATCHED AND LANDED (2026-09-07; Sean's 'ready to
+    proceed' after the compact).** THE INTERIM (Sean with Cursor, A14 — null = unknown, the display derives):
+    apply-rok-interim.ts nulled the four round-grain STARTs AND spans on record-of-ragnarok 22 / 27 / 33 / 38 (the ENDs 42 /
+    54 / 65 / 77 stay; 4 rows, a second dry run 0); verify-series-display 222 verified, 0 failing (the census roster runs to
+    the end again); anchor_start_offtrend 4 → 0. BATCH 23 WAVE 1 DISPATCHED (the refuted-pin wave, ≈ 2.4M planned): the RoK
+    ask was REFRESHED first — its 2026-09-05 premise 'eps 18-41 carry no record' was false (the §12.156 afg sweep had rebuilt
+    a derivation-tier anchor on every row) and the four A14 nulls and the healer's stale continues on 21 / 26 / 32 / 37 were
+    named as what to replace; four research-agents (Opus), contexts regenerated to the session scratchpad. ALL FOUR LANDED
+    (validate 4/4, scan 0, the baseline tables in chat; research 1.31M — RoK 356k, eyeshield 379k, sailor-moon 294k,
+    beelzebub 278k): RoK 25 anchors with the four nulls filled from the pages (22 = 43 [41], 27 = 54 [52], 33 = 66 [64], 38 =
+    77 [76]), five repairs (ep 12's phantom START 1 → 19 + END 19 → 20; ep 22 END 42 → 43; ep 33 END 65 → 66), one afg
+    refutation (ep 19 START 34 → 32) and nineteen confirmations, the four healer back-jumps become ordinary parities;
+    eyeshield ep 54 END 111 → 109 with ep 57's first anchor 112 [111] (a back-jump); sailor-moon ep 73 END 17 → 18 (Act 18's
+    home on Toei's own page) with 75 / 76 / 77 → filler and 75's anchor deleted; beelzebub 59 END 121 confirmed, START 119.
+    VERIFICATION by the count (R23): RoK (ruled) and sailor-moon (three retypes, an anchor deletion, a repair moving an A41
+    record) dispatched; eyeshield (a NEW reorder record) queued behind them; beelzebub unverified. STOPPED at step 4 (P13) —
+    the recap for Sean follows the verifier reports (WAVE1-RECOVERY.md holds the landing and the forks). THE CONSOLIDATE DEEP
+    (required, P21 / P22: lib/sliver.ts, lib/wikipedia.ts, lib/related-work-ids.ts, lib/discovery.ts and lib/wiki-identity.ts
+    — enforcement sites of A / T / G / N / V / I records — changed since §12.150; run while the agents worked). (1) C7 × A14
+    — THE HEALER'S STALE BASIS: the interim's nulls left the parity healer's own continues on RoK 21 / 26 / 32 / 37 pointing
+    at the phantom STARTs ('anime jumps back: ep 22 opens at ch 31'), and the healer SKIPPED a row whose next start it could
+    not derive instead of clearing what it had derived from it. Built: lib/continues.ts#parityBasis (the adjacency +
+    known-start test, moved out of the healer so the healer and the audit read ONE function, P2) and
+    #healerContinueBasisGone; the healer CLEARS a healer parity continue whose basis is gone — a back-jump or a skip ahead
+    only; a continue EQUAL to the row's own END is the C1 straddle shape and is KEPT (its basis is the row's own tail; 16
+    such rows stand before finale continua pins) — and the audit lists one standing (continue_basis_unknown, violation; C7
+    amended, A14 sees it; 3 tests). Catalog-wide dry run 26 → refined 10 → CLEARED 10: RoK's four and six skips across
+    unanchored canon rows written before the adjacency check existed (ranma 93 → 158, beastars 43 → 162, railgun 40 → 43,
+    kenichi 39 → 110, one-piece 452 → 551, gto 21 → 75); each row now derives END + 1. THE DELTA THAT FOLLOWS:
+    backjump_continue_unruled 0 → 3 (gto 21 → 70 behind the frontier 74, ranma 93 → 58 behind 157, beastars 43 → 151 behind
+    158 — the exit of a jumped-back block with no continue): the healer's number had coincided with C5's for gto (75) and
+    ranma (158) and NOT for beastars (162; the frontier says 159) — the three are Sean's C5 curation via
+    writeCuratedContinue, a queue by the class's own text, listed in STATE with the proposed values and the frontier
+    evidence. (2) THE STUCK AFL ROTATION (G9 amended; G47): refresh-afl takes the 20 ACTIVE pages with the oldest fetched_at
+    each hour, and only a 304 (the edge) or a content change (stageAfl's upsert) moved fetched_at — a page answering 200 with
+    the same hash, or held by a flag, kept its timestamp, led the queue again next hour, and the SAME twenty pages were
+    refetched every hour from 2026-08-28 while 286 of 303 active pages sat at 2026-08-22. ingest_runs read fetched 20 /
+    unchanged 17 / flagged 3 / changed 0 every hour and LOOKED healthy — §12.156's 'AFL hourly healthy' read was wrong; the
+    staging's fetched_at distribution was the tell (constant counters). Fixed in the shared writer
+    (lib/resolve.ts#touchAflFetched: an unchanged or held fetch moves fetched_at, changed_at stays the content clock; proven
+    on naruto — fetched_at 08-22 → 09-07 20:47, changed_at untouched, outcome unchanged); the outcome class afl_page_stale
+    (an active page older than 8 days; violation) reads 286 today and drains at 20 an hour (≈ 15 h). What the stall hid:
+    every I27 / I24 'AFL lists the new season' condition was unevaluable (Ace act II's staged page reads 52 rows, re-zero 50,
+    tanya 12, jojo 190 — all from 08-22) and no AFL typing reached the C1 / C2 rows by AFL. Captured: the consolidate skill
+    (step 3 — a cron with constant counters is a rotation stuck on one batch; read staging's clocks) and the runbook. (3) THE
+    RETIRESWHEN WALK (P24, 80 conditions): four MET and retired in place — batch-7's T24 held (landed §12.155); batch-20's
+    killing-bites G53 held (the pair landed 2026-09-02); batch-20's 'T28 six PARKED' (the sliver clause was ruled at §12.106
+    and the six carry their rulings today: dbz 43 mixed + partial with a manual anchor, zatch 99 / soul-eater 40 / claymore
+    26 filler + graft, shugo 127 filler + partial, fma 40 canon); batch-20's gto N35 held → LANDED as the chapter-spaces.ts
+    entry {chapters: 200} (the map the hold waited for exists since batch 20 wave 6; assert-overrides wrote totals 208 → 200
+    — Sean's 2026-08-27 ruling, the mechanism supplied). Checked and unmet: G37's MU pins (gantz 91 / gto 106 / toriko 263
+    still overstate the terminals 90 / 105 / 254), kingdom 204688 and golden-kamuy 210073 NOT_YET_RELEASED undated,
+    apothecary 200927 month-dated, the no-AFL-page owners, N20's aired clamp (still not in lib — a T2 dedupe item),
+    digimon-beatbreak (phase B). (4) P23 — the maps citing the amended T24 / I46 / G59 re-read against the amended text:
+    consistent (source-kinds, chapter-spaces, minted-grids, wiki-pages, related-works, override-chains). (5) P24 orphan scan
+    over all 2,812 rulings: 0 keyed by a dead series (11 keys are AFL page slugs of excluded / folded pages by design — I11 /
+    I15 / I17; override-chains keys by the AFL slug where a page exists, by the series id where none does). (6) Edges rebuilt
+    and deployed TWICE (20:31 for the rulings maps + C7, 20:48 for the AFL fix — both off the :40 minute); the system census
+    green after the docs regen (rulings.md had been stale since the pre-compact save point). CENSUS (vs §12.157, every delta
+    explained — P17): anchor_start_offtrend 4 → 0 (the interim); backjump_continue_unruled 0 → 3 (the six skip clears —
+    above); continue_basis_unknown NEW, 0 after the heal; afl_page_stale NEW, 1 line (286 pages, draining); gto totals 208 →
+    200 (N35 asserted); heal-parity cleared 10; every other UI-truth class unchanged (the standing sign-off rows
+    tokyo-mew-mew 38 / one-piece 195 in the sliver classes, asterisk_unreviewed 181, type_default_unclassified 84,
+    permanence_candidate 53, fractional_unmodeled 5); the discovery census unchanged; 222 verified, 0 failing. Gates: tsc,
+    lint 463 warnings (the baseline, unchanged — the new audit blocks are typed), 308 tests (305 + 3), build, ledger-check,
+    system census. STILL 403 at AniList.
+157. ✅ **BATCH 24 WAVE 2 — THE RE-ZERO GAP BLOCK APPLIED (2026-09-07; Sean ruled with Cursor: 'Yes on the block. Overlay
+    only.').** THE WAVE: two research-agents (Opus) on lane A2 in LN VOLUME space (T24, live since §12.155) — the 50
+    AFL-typed rows wave 1 exposed as never anchored: S1 rows 1-25 = volumes 1 → 9 (Arcs 1-3; two A10 seam rows 19 → 7 [6]
+    and 22 → 8 [7]; v7's Wilhelm chapter un-cross-cut across 20-21), S2 rows 26-50 = 9 → 15 (ep 26 FINISHES v9 — Arc 3's
+    last row; Arc 4 = 27-50; ep 30's relocated scenes; the five-episode cross-cut of v14 ch 2) — both agents verified the
+    arc brackets on ja-WP's 章構成 / 既刊一覧, KADOKAWA's own volume labels and the PRINTED CONTENTS of all fifteen books, and
+    the 25 / 26 seam agrees EXACTLY across the two files (ep 25 stops inside v9 at 第五章's end, ep 26 opens on its 幕間 and
+    finishes it); ep 50 → 15 closes one below the stored ep 51 → 16 fence. One Fable verifier by the COUNT (Sean's lever —
+    the S2 verdict; S1 unverified, no structure surprise): SOUND WITH FIXES — the instrument and both seams sound on the
+    contents scans, the two reorders real, scope clean; FINDING: the S2 verdict's 'four independent lineages' on ep 34 are
+    ONE wiki family (es / zh / ru translate en) — but the v12 share EXISTS on independent lineages (en-WP's ep-34 plot;
+    Kadokawa's v12 blurb 「影に呑まれる集落、敵であるはずのガーフィールの助力」), so END 12 [11] medium stands as on ep 77. SEAN'S SEVEN DECISIONS
+    (with Cursor): (1) the 50 anchors; (2) eps 24-25 on v9 although v9 printed four days after the finale — 'T24 is the
+    printed book, not the print date'; (3) ep 34 END 12 [11] — the second lineage is en-WP's plot + Kadokawa's blurb, the
+    fandom's book-side arc page is the same wiki family (R3 is editorship), the web novel's break a cross-check never a
+    position; (4) ep 50's continue → 16 STORED (it differs from END 15) — 'C5 unseen, landed as parity with the 蛇足 named;
+    not C3' (v15's closing 蛇足『――再臨』 is never animated through ep 79; the reader reads it before v16); (5) ep 45 side_story
+    (a Melonbooks purchase-bonus story bundled with v14 of the SAME novel — the series' own source), the false 'a
+    side_source would flip this canon row to filler' clause struck; (6) NO T6 pins — AFL already types these rows, the
+    confirmation entries are no-ops; (7) the wording + the capture: translated wikis are one lineage under R3
+    (research-agent trap), and an ask names the fact WANTED, never one remembered (the 'double-length premiere' premise I
+    wrote into the S2 ask was false — syobocal: 30-minute slots; research-batch skill line). THE APPLY (apply-w2.ts,
+    file-driven + overlay, dry-run → apply → dry-run idempotent): 50 anchors (manual; volume = END; A47 / A10 through
+    lib/sliver.ts's vocabulary — nothing moved), 53 annotations, ONE stored continue, 5 overlay entries, the one-lineage
+    correction appended to 32 notes; the heal: parity converted 110 (re-zero's C1 rows and the afg-rebuilt series),
+    c3-skip-notes 4, heal-anchor-volumes 0. CENSUS (vs §12.156, every delta explained — P17): anchor_gap_research 4 → 3
+    (re-zero gone: 79 of 79 rows anchored); run_stuck 2 → 0 (healed); **verify-series-display 222 verified, 1 FAILING —
+    record-of-ragnarok**: eps 22 / 27 / 33 / 38 'start below the previous anchor with no rearranged / graft ruling' — NOT
+    this wave's: the §12.156 afg run rebuilt RoK's afg tier (20 / 21 / 23 / 26 / 32 / 37 created 09:22 UTC) and the
+    batch-12 ROUND-GRAIN manual STARTs (22 [31], 27 [43], 33 [55], 38 [66] — 'the round's first chapter', the phantom
+    back-reach batch 22's verifier named and repaired on ep 17) now render as four false back-jumps; the roster stopped at
+    the verifier (P32), so the discovery census was run standalone — UNCHANGED in every class; every violation class 0.
+    THE INTERIM PROPOSED TO SEAN (not applied): null the four round-grain STARTs under A13 (a START that is not the row's
+    first chapter is a breach; the ENDs are the verified round finales and render monotone alone) until batch 23 wave 1's
+    RoK ask refines the map on pages. THE SYOBOI EVALUATION (Sean's question, with Cursor's read — recorded as the process
+    decision): cal.syoboi.jp is the JP TV broadcast record (per-TID airings, channels, slot lengths, rerun flags) and it
+    already works where it matters — a research CITE for first JP air dates, slot lengths and reruns (batch 19 lane B's
+    G53 repairs; this wave's 'double-length' refutation); Wikipedia and AFL write air_date; a second writer would fight
+    the first, so NO syoboi puller. An automatic wiki-vs-syoboi date checker is an engineering sitting, deferred with its
+    trigger (a date census class showing Wikipedia wrong at a rate that matters, or the extras seats needing day-accurate
+    dates), and its two known traps recorded now: the TID ↔ series join belongs on COMPONENTS (one TID per season;
+    series_external_ids holds one id per source), and syoboi's times run past 24:00 on the programming day (25:05 = 01:05
+    next day — the rezero.fandom one-day-early shape), so a naive diff would flag every late-night show. Made explicit
+    today: the research-agent definition names syoboi as the broadcast instrument with the normalization trap. LEDGER /
+    MAPS: lib/rulings/applied/ batch-24.ts +7 wave-2 entries; no rule or map moved (the block lands as data under T24 /
+    N35 already live). USAGE: research 382k + 372k, the verifier 383k ≈ 1.14M (the 0.95M estimate under-called the
+    verifier's floor again). Edges rebuilt + deployed ×5 (the applied map is lib) — off the cron minute; 305 tests; lint
+    463; system census green.
+156. ✅ **THE EVENT WIKI RUN AFTER THE TWO-PART-TITLE PARSER FIX + the AniList check (2026-09-07).** THE TRIGGER:
+    §12.155's parser fix (lib/wikipedia.ts#multiPartTitle) made the ~140 empty-title wiki rows the S4 verifier counted
+    fillable; title_incomplete is the event run's trigger. THE DRY RUN FIRST (P40; 33 target series, every lock line
+    read): three series fill — kinnikuman 134 (its 1983 run is two segments per episode),
+    welcome-to-demon-school-iruma-kun 9 (12 title conflicts kept stored — fill-only), cells-at-work 3; the fills
+    PREVIEWED row by row before the live run (number AND date match on every one: 'Messenger From Planet Kinniku / The
+    Man From America' …); nothing created anywhere (re-zero 80-81 and gits ep 10 stay off, as ruled); the
+    companion-table guard refused re-zero's shorts table again; 15 series read 'no page could be offset-locked'
+    (dan-da-dan, wind-breaker, ranma1-2-2024, the beginning-after-the-end, digimon-adventure, one-piece-log … — their
+    empty titles are NOT the two-part shape; a lock question for a later reading); G55 refused one-piece 1 and
+    girls-last-tour 10 namesake rows. THE LIVE RUN on the three: filled 146, created 0. THE ANILIST CHECK (Sean's
+    question): still 403 — the body is BYTE-FOR-BYTE the documented 'API unavailable' example (docs.anilist.co 'API
+    Stability': 'The AniList API has been temporarily disabled due to severe stability issues.'), the GLOBAL
+    suspension, not a block of us: a manual IP block carries 'a custom message letting you know that you have been
+    blocked and why'; our client paces at 30 req/min against the documented degraded limit (90 normally), one daily
+    cron plus budgeted stagings — far under; the rate-limiting page reads 'We are not currently accepting requests for
+    increased rate limits' — nothing to email now; the ask would be contact@anilist.co ('Rate Limit Raise {app}':
+    username, the limit wanted, a description, links, evidence) only if a restage or a catalog-wide refresh ever needs
+    more than 90/min, which today's cadence does not. CENSUS (UI-truth vs §12.155, every delta explained — P17):
+    title_incomplete 19 → 17 (iruma-kun and cells-at-work complete; kinnikuman keeps 3/137 its page does not carry);
+    run_stuck 0 → 2 → 0 — afl #1391 (06:40 UTC) was killed by the §12.155 edge deploy landing in the same minute as
+    the hourly refresh-afl (a TRAP: deploy edges off the cron minutes) and afg #1407 (09:20 UTC) by the edge wall
+    clock mid-rotation (G58); the standard healer heal-stuck-runs marked both; THREE MOVERS THE KILLED AFG RUN LEFT
+    before it died (it had rebuilt the afg tier on ~11 series, 09:20-09:23): (1) anchor_start_offtrend 0 → 4 —
+    record-of-ragnarok's afg anchors at 20 / 21 / 23 / 26 were re-created, so the batch-12 ROUND-GRAIN manual STARTs
+    (22 [31], 27 [43], 33 [55], 38 [66]) now sit below a preceding afg END: the exact rows of batch 23 wave 1's first
+    ask (the round-grain map refined to pages; an OPEN class, queued, not a violation); (2) ok_full 255 → 254 /
+    ok_no_volume 9 → 10 — a-couple-of-cuckoos' 36 afg anchors were rebuilt under V11 (the volume at write from the
+    boundary table; manga 114383 has NO table → null, the legacy volumes gone — honest under P6; the fix is a
+    volume_boundaries ingest for 114383, the V11 event trigger); (3) asterisk_unreviewed 180 → 181 — spy-x-family
+    gained one afg-derived annotation and the census set its review to pending; every violation class 0. NOT a spend:
+    the whole pass is script work.
+155. ✅ **BATCH 24 WAVE 1 — THE TYPING WAVE APPLIED (2026-09-07; Sean ruled with Cursor: all eleven decisions as recommended,
+    the two forks as the verifiers read the rules).** THE WAVE: four research-agents (Opus) on lane T — a wiki-minted
+    default-canon block typed under T25-T28 AND anchored from zero, the instrument stated PER ASK ('one protocol shape will
+    lie') — and four Fable reports (R23 ON: gits-2026 the FULL sweep, the other three SCOPED), every one SOUND WITH FIXES, no
+    END refuted. RE-ZERO 51-79 (S3 = LN Arc 5, volumes 16 → 20; S4 = Arc 6, 20 → 24): the catalog's FIRST NOVEL-OWNER ANCHOR
+    SET — T24 LANDED (planned → live): end_chapter / start_chapter / volume carry the LN VOLUME number, chapters_adapted
+    names 'vN ch M', the space is an N35 entry {chapters: 45 volumes}; 29 anchors, all 29 confirmed canon (every title is
+    verbatim a printed LN chapter title). GITS-2026 1-9: THE FORK → an ADAPTATION, proven on the licensor's own STORY page
+    (every title is the manga's chapter title in printed order, i/ii/iii the cuts; I40 needs an uncitable outline and the
+    source is the published book; T21 needs no episode ↔ chapter map and the titles are one); 9 anchors in the PRINTED 1-12
+    space (N35: Kodansha's own 目次 numbers 「12　EPILOGUE」 — the stored 11 was AniList's; this series only); ep 8 canon → MIXED
+    (the 'INTERMISSION' half is the anime-original Project 2501 prequel, Science SARU's own 「オリジナル要素が含まれた話数」). ACE ACT II
+    53-65: ch 170-259 in the act II space — the season opens on 189-197 (the Norikane game) and only then returns to 170-187
+    (Ichidaisan vs Yakushi, the manga's first): an un-cross-cut, `rearranged` on 54-55, two C2 parity continues (53 → 170, 55
+    → 198); 13 anchors, all 13 confirmed canon on the title-chain instrument; ch 188 UNPLACED (flagged, no seat invented);
+    259 = vol 29 (MU chapter-right, volume-wrong). THE DECISIONS (WAVE1-RECOVERY.md § THE DECISIONS): (1) T24 as delivered,
+    45 seeded; (2) re-zero ep 54 END 17 held, the two thread labels corrected (the Emilia / Regulus stinger closes v17 and
+    continues in v18's opening; the rooftop / Capella thread is what leaves ch 5 unfinished); (3) ep 77 END 24 [23] — A47's
+    hold needs a ≤ 5-page or teaser-worded scrap and the closing beat is v24 ch 1's opening scene on three lineages; (4) a
+    continue equal to the END is DERIVED, never stored (seven skipped: gits's five C1s, re-zero 77 / 79; the parity healer's
+    own C2 conversions — 29 on the three series — are that derived tier, continue_source healer); (5) row 67's title PARSER
+    FIRST: lib/wikipedia.ts#multiPartTitle joins a two-part entry's Title_1..N with ' / ' (NumParts — the row minted
+    title-less because parseEpisodeList read `| Title =` only; ~140 empty-title wiki rows catalog-wide are the shape to
+    re-check), the wiki event run then FILLED the row itself (dry run 'would fill 1, create 0'; live 'filled 1') — no manual
+    repair; (6) the 51 confirmed defaults as T6 PINS (a confirmed default is a pin, never a no-op: type_default_unclassified
+    retires only on a pin or an AFL number and deriveVisibility publishes on it — the S3 verifier); (7) gits ep 2 START 3
+    (A10 inclusive at five pages; 「ラスト5ページ目前後」 on the line; the lead rewritten '2 (final 5 pp, pp.45-49 …)' so sliverStart
+    agrees); (8) ep 8 mixed + anchor 10 [9] + unverified{9}; (9) space 12; (10) Ace as delivered, flag #927 closed (the ep-52
+    graft{189} corroborated; MU's S2P1 line now has rows), MU's volume ignored; (11) the captures. THE APPLY (apply-w1.ts,
+    file-driven + overlay, dry-run → apply → dry-run idempotent): 51 anchors (manual; A47 / A10 normalized through
+    lib/sliver.ts which now reads the VOLUME vocabulary — the first dry run refused re-zero 59 because a scrap-worded tail
+    named the END volume while the body carried it, a clause chapter space never needs; fixed + tested), 42 annotations, 2
+    continues stored, 9 overlay entries, 8 anchor notes DEDUPED (the batch-17 append loop — ace 52's REPAIR sentence ×5;
+    hikaru-no-go 75, mashle 23, rosario-vampire 11, bleach 146, x 20, sailor-moon-crystal 39, yowamushi-pedal 38), flag #927
+    dismissed with its resolution. THE HEAL: assert-overrides — totals gits 11/1 → 12/1 and re-zero null → 45/45 (N35), gits
+    ep 8 canon → mixed (T6), **ghost-in-the-shell-2026 visibility staged → PUBLIC (P39 — the T6 pin publishes a seeded
+    series, by design)**; heal-anchor-volumes 0 (no boundary table on any of the three); parity converted 29. CENSUS (vs
+    §12.154, every delta explained — P17): type_default_unclassified 87 → 84 (the three series retired — a per-series class);
+    frontier_tail_null 14 → 13 (Ace's tail anchored); pending_airing_no_anchor 4 → 2 (re-zero, gits — airing and now
+    anchored); title_incomplete 20 → 19 (row 67); unverified_share 3 → 4 (gits ep 8, the queued share); anchor_gap_research 3
+    → 4 (re-zero 1-50 — the AFL-typed, never-anchored block the wave exposed: a gap-block ask of its own, off this wave by
+    ruling); asterisk_unreviewed 178 → 180 (the apply's standing asterisk_review = pending on re-zero and gits);
+    series_staged 35 → 34 (gits public); ok_full 253 → 255 (Ace and gits complete); anchor_note_repeated (NEW, violation) 0
+    after the dedupe; start / end sliver mismatch 1 / 1 UNCHANGED — the 29 volume-space rows are silent under the vocabulary
+    and no chapter-space verdict moved (the deep trigger fired on lib/sliver.ts, an A10 / A47 enforcement site: the two
+    sliver classes over every standing anchor ARE the rescan and read the same; 22 unit tests hold); every violation class 0;
+    222 verified (220 + gits public + re-zero now anchored), 0 failing; discovery classes unchanged. LEDGER: T24 live
+    (enforcement lib/sliver.ts#volumeUnit / sliverStart / sliverEnd + chapter-spaces + the applied map; auditClass
+    start_sliver_mismatch / end_sliver_mismatch; witnesses + re-zero-starting-life-in-another-world); N35 ×2; T6 ×3 (51 rows
+    + the retype); lib/rulings/applied/batch-24.ts (13 entries, registered); lib/note-text.ts (repeatedSegment /
+    dedupeSegments) + the census class; the research-batch skill ('an ask names the FACT, never the column' — both re-zero
+    asks named a 原作 column that does not exist) and the apply-batch skill (the T6-pin landing; the derived-continue rule).
+    USAGE: research ≈ 1.44M (≈ 360k per lane-T work), verification ≈ 0.90M (three scoped 203-231k, the full 248k — the scope
+    lever saved almost nothing: a verifier's floor is the instrument pages; the lever is the COUNT of verifiers, recorded in
+    memory), wave ≈ 2.34M. Off this apply by ruling: re-zero 80-81 and gits ep 10 (not rows; the wiki run created 0), slime /
+    tennis / beyblade, Ace 188. Lint 463 (437 + the 26 warnings of batch 24's copied helpers — the same as batch 23's); 305
+    tests; edges deployed ×5; system census green.
+154. ✅ **THE ANNECY CLAUSE — I46 amended: a shared external id registers to NEITHER (2026-09-07; Sean with Cursor:
+    'register to neither, never pick a winner, never a row repair').** THE SHAPE (§12.151's census,
+    related_work_identity_conflict 1): AniList gives ONE MAL id (59832) to two distinct one-minute Annecy Festival 60th
+    Anniversary shorts — One Piece 143293 (one-piece @978.5) and Dragon Ball 147996 (dragon-ball-super @131.53) —
+    because MAL lists the pair as one entry: a GRANULARITY difference between sources, not a mix-up in our data; the
+    registry had attached the id to the first work it met and refused the second, the collision it exists to catch. THE
+    CLAUSE: an external id a source assigns to two or more DISTINCT works is not an identity of any of them — it
+    registers to neither; both AniList identities stay; no winner, no row repair. THE GATE (P2, one derivation):
+    lib/related-work-ids.ts# sharedExternalIds / sharedMalIds — a pure read of the staged (anilist, idMal) pairs — read
+    by the writer (sync-related-works: malOf withholds a shared id at every registration; a shared id an earlier run
+    registered is un-registered, printed by id and counted) and by the census (identityProblems takes the shared map: a
+    withheld shared id is never a gap; one the registry holds for anyone is ONE conflict line, by the id, never an
+    orphan). THE RUN: dry run first (P40) — 'un-register mal:59832 (held for work 143293)', 3 shared MAL ids withheld, 1
+    un-registered, nothing else moved; live the same; the second dry run 0 un-registered (idempotent). THE OTHER TWO
+    shared ids are owned COMPONENT pairs — JoJo's Steel Ball Run 1st / 2nd-3rd STAGE (190327 / 210482 on MAL 61469, C2's
+    I24 components) and Knights of the Zodiac parts 1 / 2 (102427 / 114448 on MAL 36040, series-shaped candidates) —
+    where a component's mal_id is an ATTRIBUTE and only a head registers (I44): never in the related-work registry,
+    nothing to un-register; the clause lives where a MAL id is a KEY. NOT widened: the series registry (I44,
+    registerIds) keeps its hard collision error — two of OUR series sharing a MAL id would be a question for Sean, not a
+    granularity fact. CENSUS (vs §12.153, every delta explained — P17): related_work_identity_conflict 1 → 0, the only
+    class this change moves; identity_gap 0, identity_orphan 0; every violation class 0; discovery unchanged
+    (halo_series_unclaimed 94, unruled 428, cluster_disorder 52, short_unlisted 0, new_since_sitting 2); UI-truth
+    identical (title_incomplete 20, airdate_incomplete 21, type_default_unclassified 87, frontier_tail_null 14,
+    fractional_unmodeled 5; 220 verified, 0 failing) — except permanence_candidate 52 → 53, which moved at §12.153 and
+    was not recorded there: revolutionary-girl-utena's two date fills were its last open item, so it joined Sean's
+    signing queue (P25, never signed for him). LEDGER: I46 amended (the shared-id clause in the statement, the fork in
+    the why; amendedOn 2026-09-07; aliases 'registers to neither' / 'the Annecy clause' / 'shared MAL id' /
+    'sharedExternalIds'; enforcement + sharedExternalIds / sharedMalIds; witnesses + one-piece / dragon-ball-super);
+    one-hop case added (50/50); 2 unit tests (301). Edges rebuilt + deployed ×5; lint 437 (baseline); system census
+    green.
 153. ✅ **THE EVENT WIKI RUN — the five catalog readings applied (2026-09-07).** §12.152's catalog-wide dry run named five
-    series; each was dry-run on its own lock lines and read: that-time-i-got-reincarnated-as-a-slime creates 92-93 (the airing
-    S4's newest rows, 2026-08-28 / 09-04; the main list page's own rows REJECTED as a namesake — the season sub-pages locked,
-    five fractional separators aligned); kakegurui fills 24 titles / dates from "Kakegurui (2017 TV series)" (the main-
-    article path); revolutionary-girl-utena fills 2; the-prince-of-tennis creates 105 (2003-10-22, inside the 2001-05 run —
-    the row AFL lagged; the 24 OVA rows dated 2006-09 G55-REFUSED as the namesake pages they are — the National Tournament
-    chain's own series); beyblade-x creates 133 (2026-09-04, the airing tail). Every one a standing lag fill under G55's date
-    gate — the event run's own job (title_incomplete is its trigger), applied: 4 created, 26 filled; heal-format 2. CENSUS
-    (vs §12.152): title_incomplete 23 → 20 (slime's 2, tennis's 1, beyblade-x's 1 rowless eps filled); airdate_incomplete
-    23 → 21 (kakegurui / utena); integrity_total_beyond_eps 10 → 9 (tennis 178 vs rows 177 → 178); frontier_tail_null 13 → 14
-    (slime's 92-93 past anchor 91 — honest, P6); type_default_unclassified 85 → 87 (slime's and tennis's wiki-minted rows;
-    beyblade-x's 92 → 93); format_missing 2 → 3 and episode_without_component 2 → 3 — slime's 92-93 sit past its S4
-    component's span (73-91: the span is AniList's aired count at the last RESOLVE, and AniList has been 403 since 2026-09-06;
-    aired_episodes already reads 93 from the daily refresh) — the catch-up's resolve re-plans the component (planComponents)
-    and both classes return to 2; queued by name, never silent; every violation class 0; 220 verified, 0 failing.
+    series; each was dry-run on its own lock lines and read: that-time-i-got-reincarnated-as-a-slime creates 92-93 (the
+    airing S4's newest rows, 2026-08-28 / 09-04; the main list page's own rows REJECTED as a namesake — the season sub-pages
+    locked, five fractional separators aligned); kakegurui fills 24 titles / dates from "Kakegurui (2017 TV series)" (the
+    main- article path); revolutionary-girl-utena fills 2; the-prince-of-tennis creates 105 (2003-10-22, inside the 2001-05
+    run — the row AFL lagged; the 24 OVA rows dated 2006-09 G55-REFUSED as the namesake pages they are — the National
+    Tournament chain's own series); beyblade-x creates 133 (2026-09-04, the airing tail). Every one a standing lag fill under
+    G55's date gate — the event run's own job (title_incomplete is its trigger), applied: 4 created, 26 filled; heal-format
+    2. CENSUS (vs §12.152): title_incomplete 23 → 20 (slime's 2, tennis's 1, beyblade-x's 1 rowless eps filled);
+    airdate_incomplete 23 → 21 (kakegurui / utena); integrity_total_beyond_eps 10 → 9 (tennis 178 vs rows 177 → 178);
+    frontier_tail_null 13 → 14 (slime's 92-93 past anchor 91 — honest, P6); type_default_unclassified 85 → 87 (slime's and
+    tennis's wiki-minted rows; beyblade-x's 92 → 93); format_missing 2 → 3 and episode_without_component 2 → 3 — slime's
+    92-93 sit past its S4 component's span (73-91: the span is AniList's aired count at the last RESOLVE, and AniList has
+    been 403 since 2026-09-06; aired_episodes already reads 93 from the daily refresh) — the catch-up's resolve re-plans the
+    component (planComponents) and both classes return to 2; queued by name, never silent; every violation class 0; 220
+    verified, 0 failing.
 152. ✅ **THE WIKI WRITER'S LOCKS — G59 amended (2026-09-07; the C1 / C2 owed rows landed: re-zero 51-79, Ace act II 53-65,
-    gits-2026 1-9 = 51 rows).** THE DRY RUN FIRST (P40): wiki-episodes-backfill.ts has `--dry-run` — every lock line and every
-    planned row printed, no insert / update / fractional / flag / run — and it paid for itself on the first witness: re-zero's
-    list page DATE-LOCKED AT +14 with 34 title conflicts, a wrong lock a live run would have written over rows 51-79. Each
-    witness failed for a DIFFERENT reason, found by watching, not inferring: (1) re-zero never reached the lock — the finder's
-    search fallback tried only its first two title variants and the two year-disambiguated forms held both slots while the
-    native title (the one the search resolves) sat fifth → every variant is searched (lib/wikipedia.ts#findEpisodePages);
-    (2) the page it then found, "List of Re:Zero episodes", holds only the OVA / shorts table itself and links its season
-    tables as {{Main|Re:Zero season 3{{!}}…}} sub-articles and {{#Section-h:…}} section transclusions → walked like
-    transclusions (extractMainArticles; 2 unit tests); (3) the shorts table's weekly rows aired the SAME DAYS as season 2 —
-    50 exact date votes for +14 → the COMPANION-TABLE GUARD on the date-vote lock, its measure MEASURED on the catalog dry
-    run, not assumed: a true table under a different titling system still shares a distinctive word on a quarter of its
-    rows (One Piece's AniFiller titles vs Wikipedia's 4Kids titles 3 of 13 / 5 of 19; Cuckoos' translation variants 17 of
-    23), a companion table on almost none (re-zero 1 of 51) — at least ten compared rows and a shared distinctive word on at
-    most one in twenty refuses the page (the first cut, ≥ 0.75 token similarity with disagree > agree, had refused One
-    Piece's true season pages — the catalog dry run caught it); (4) Ace act II's "season 2" sub-page numbers 179-191 in the
-    FRANCHISE space while our act II tops at 52, and "Second Season" is a word ordinal the label parser did not read → the
-    FAMILY-OFFSET CARRY (a skipped page whose numbering continues a locked sibling's, pmin = its top + 1, takes the sibling's
-    PROVEN offset and must still land where our rows end, fit our count and continue the dates; no locked sibling, no carry)
-    + word ordinals in seasonOfLabel; (5) gits-2026's article is "The Ghost in the Shell (2026 TV series)" and MediaWiki titles
-    are case-sensitive past the first letter — an ALL-CAPS AniList title also tries Wikipedia's casing (lib/wiki-identity.ts#
-    titleCased; 2 unit tests). Evidence, never a guess: every lock still runs under G55's date gate; the three earlier
-    lock kinds are unchanged. THE APPLY: the three witnesses only (their trigger is the ruled extensions and the mint; each
-    dry-run clean) — re-zero 29 created (51-79; the S3 / S4 sub-pages component-locked in overall numbering), gits-2026 9
-    (1-9, its own article), ace 13 (53-65, family-offset-locked); heal-format 51. THE CATALOG-WIDE DRY RUN (41 target
-    series, nothing written) is the event run's next reading, NOT applied: kakegurui would fill 24 titles from its 2017
-    article, utena 2, slime create 2, and two creates ride on many conflicts (the-prince-of-tennis 1 with 14 conflicts beside
-    24 G55-refused OVA rows; beyblade-x 1 with 16) — read one by one before any live run. CENSUS (vs §12.151, every delta
-    explained — P17): title_incomplete 25 → 23 (ace's 13 and gits' 9 rowless eps filled; re-zero's "29 aired eps have no
-    rows" became "1/79 rows missing titles" — the S4 page's newest row is title-less); type_default_unclassified 82 → 85
-    (the three series' wiki-minted rows owe their typing: re-zero 29, ace 13, gits 9); frontier_tail_null 12 → 13 (ace: 13
-    canon eps past anchor 52 render null — honest, P6); pending_airing_no_anchor 4 unchanged; every violation class 0;
-    220 verified, 0 failing; discovery unchanged. LEDGER: G59 amended (amendedOn 2026-09-07; witnesses + re-zero / ace /
-    gits-2026; enforcement + findEpisodePages / extractMainArticles / titleCased; aliases); the discover skill's step 5 says
-    dry-run first and its trap line is corrected; the consolidate skill's P40 line notes the writer now has a dry run.
-    Edges rebuilt + deployed ×5 (lib/wikipedia + lib/wiki-identity); 299 tests; lint 437; system census green.
-151. ✅ **I48 — SHORT-FORM SPIN-OFFS ARE RELATED WORKS, NEVER SERIES (the shorts gate; /add-rule, 2026-09-07; Sean with Cursor:
-    'rulings now, gate queued' at C2).** THE PREDICATE: a TV_SHORT or ONA whose STAGED per-episode length is at most five minutes,
-    reached from an owned series by any in-run relation other than SEQUEL, routes to the related-works ledger as an EXTRA of that
-    owner (I45 layer 1); its bucket and standing then derive as for any extra; a SEQUEL keeps its bucket; an unstaged or
-    duration-less ONA keeps the series-shaped route (fail closed); a disposition ruling beats the route. THE BOUND CAME FROM THE
-    CENSUS, not the ruling: Cursor's 'TV_SHORT, or an ONA ≤ 5 min' would have routed Bungo Stray Dogs WAN! (TV_SHORT, 12 minutes,
-    its own manga — a real run) — the format alone is no signal, the length is. THE GATE: lib/discovery.ts#isShortForm +
-    SHORT_FORM_MAX_MINUTES (5, inclusive — Haruhi-chan and Kagaijugyou-hen sit on it) read by bucketOf, which every consumer shares
-    (the recap, the census, the ledger writer — P2); MediaLike / Candidate carry `duration` from staging (relation nodes carry
-    none); 11 unit tests (the witnesses, WAN!, Desert Pasta, the null-duration fail-closed, the SEQUEL carve-out, a 3-min TV
-    entry is not the shape). THE OUTCOME CLASS: related_work_short_unlisted (violation) — a staged short the route sends to the
-    ledger with no row of any origin; its first run read 4, all PV / CM shorts the promo rule never rows (I45) — the class now
-    excludes the promo proposal, 0. THE APPLY: sync-related-works 66 inserted / 0 removed (68 candidates, two carry two owners
-    — Nisekoimonogatari, Puella Magi Sonico Magica), the second dry run 0. MY PREDICTION HAD SAID 11: the census prints at most 60
-    lines per class and the scratch read the printed lines — count from the class header, never the listing (a trap, noted
-    here). CENSUS (vs §12.150, every delta explained — P17): UI-truth IDENTICAL in every class (the new rows take kind 'special'
-    from extraKind; 220 verified, 0 failing); discovery: halo_series_unclaimed 162 → 94 (the 68 routed); ledger rows 736 → 802,
+    gits-2026 1-9 = 51 rows).** THE DRY RUN FIRST (P40): wiki-episodes-backfill.ts has `--dry-run` — every lock line and
+    every planned row printed, no insert / update / fractional / flag / run — and it paid for itself on the first witness:
+    re-zero's list page DATE-LOCKED AT +14 with 34 title conflicts, a wrong lock a live run would have written over rows
+    51-79. Each witness failed for a DIFFERENT reason, found by watching, not inferring: (1) re-zero never reached the lock —
+    the finder's search fallback tried only its first two title variants and the two year-disambiguated forms held both slots
+    while the native title (the one the search resolves) sat fifth → every variant is searched
+    (lib/wikipedia.ts#findEpisodePages); (2) the page it then found, "List of Re:Zero episodes", holds only the OVA / shorts
+    table itself and links its season tables as {{Main|Re:Zero season 3{{!}}…}} sub-articles and {{#Section-h:…}} section
+    transclusions → walked like transclusions (extractMainArticles; 2 unit tests); (3) the shorts table's weekly rows aired
+    the SAME DAYS as season 2 — 50 exact date votes for +14 → the COMPANION-TABLE GUARD on the date-vote lock, its measure
+    MEASURED on the catalog dry run, not assumed: a true table under a different titling system still shares a distinctive
+    word on a quarter of its rows (One Piece's AniFiller titles vs Wikipedia's 4Kids titles 3 of 13 / 5 of 19; Cuckoos'
+    translation variants 17 of 23), a companion table on almost none (re-zero 1 of 51) — at least ten compared rows and a
+    shared distinctive word on at most one in twenty refuses the page (the first cut, ≥ 0.75 token similarity with disagree >
+    agree, had refused One Piece's true season pages — the catalog dry run caught it); (4) Ace act II's "season 2" sub-page
+    numbers 179-191 in the FRANCHISE space while our act II tops at 52, and "Second Season" is a word ordinal the label
+    parser did not read → the FAMILY-OFFSET CARRY (a skipped page whose numbering continues a locked sibling's, pmin = its
+    top + 1, takes the sibling's PROVEN offset and must still land where our rows end, fit our count and continue the dates;
+    no locked sibling, no carry) + word ordinals in seasonOfLabel; (5) gits-2026's article is "The Ghost in the Shell (2026
+    TV series)" and MediaWiki titles are case-sensitive past the first letter — an ALL-CAPS AniList title also tries
+    Wikipedia's casing (lib/wiki-identity.ts# titleCased; 2 unit tests). Evidence, never a guess: every lock still runs under
+    G55's date gate; the three earlier lock kinds are unchanged. THE APPLY: the three witnesses only (their trigger is the
+    ruled extensions and the mint; each dry-run clean) — re-zero 29 created (51-79; the S3 / S4 sub-pages component-locked in
+    overall numbering), gits-2026 9 (1-9, its own article), ace 13 (53-65, family-offset-locked); heal-format 51. THE
+    CATALOG-WIDE DRY RUN (41 target series, nothing written) is the event run's next reading, NOT applied: kakegurui would
+    fill 24 titles from its 2017 article, utena 2, slime create 2, and two creates ride on many conflicts
+    (the-prince-of-tennis 1 with 14 conflicts beside 24 G55-refused OVA rows; beyblade-x 1 with 16) — read one by one before
+    any live run. CENSUS (vs §12.151, every delta explained — P17): title_incomplete 25 → 23 (ace's 13 and gits' 9 rowless
+    eps filled; re-zero's "29 aired eps have no rows" became "1/79 rows missing titles" — the S4 page's newest row is
+    title-less); type_default_unclassified 82 → 85 (the three series' wiki-minted rows owe their typing: re-zero 29, ace 13,
+    gits 9); frontier_tail_null 12 → 13 (ace: 13 canon eps past anchor 52 render null — honest, P6); pending_airing_no_anchor
+    4 unchanged; every violation class 0; 220 verified, 0 failing; discovery unchanged. LEDGER: G59 amended (amendedOn
+    2026-09-07; witnesses + re-zero / ace / gits-2026; enforcement + findEpisodePages / extractMainArticles / titleCased;
+    aliases); the discover skill's step 5 says dry-run first and its trap line is corrected; the consolidate skill's P40 line
+    notes the writer now has a dry run. Edges rebuilt + deployed ×5 (lib/wikipedia + lib/wiki-identity); 299 tests; lint 437;
+    system census green.
+151. ✅ **I48 — SHORT-FORM SPIN-OFFS ARE RELATED WORKS, NEVER SERIES (the shorts gate; /add-rule, 2026-09-07; Sean with
+    Cursor: 'rulings now, gate queued' at C2).** THE PREDICATE: a TV_SHORT or ONA whose STAGED per-episode length is at most
+    five minutes, reached from an owned series by any in-run relation other than SEQUEL, routes to the related-works ledger
+    as an EXTRA of that owner (I45 layer 1); its bucket and standing then derive as for any extra; a SEQUEL keeps its
+    bucket; an unstaged or duration-less ONA keeps the series-shaped route (fail closed); a disposition ruling beats the
+    route. THE BOUND CAME FROM THE CENSUS, not the ruling: Cursor's 'TV_SHORT, or an ONA ≤ 5 min' would have routed Bungo
+    Stray Dogs WAN! (TV_SHORT, 12 minutes, its own manga — a real run) — the format alone is no signal, the length is. THE
+    GATE: lib/discovery.ts#isShortForm + SHORT_FORM_MAX_MINUTES (5, inclusive — Haruhi-chan and Kagaijugyou-hen sit on it)
+    read by bucketOf, which every consumer shares (the recap, the census, the ledger writer — P2); MediaLike / Candidate
+    carry `duration` from staging (relation nodes carry none); 11 unit tests (the witnesses, WAN!, Desert Pasta, the
+    null-duration fail-closed, the SEQUEL carve-out, a 3-min TV entry is not the shape). THE OUTCOME CLASS:
+    related_work_short_unlisted (violation) — a staged short the route sends to the ledger with no row of any origin; its
+    first run read 4, all PV / CM shorts the promo rule never rows (I45) — the class now excludes the promo proposal, 0. THE
+    APPLY: sync-related-works 66 inserted / 0 removed (68 candidates, two carry two owners — Nisekoimonogatari, Puella Magi
+    Sonico Magica), the second dry run 0. MY PREDICTION HAD SAID 11: the census prints at most 60 lines per class and the
+    scratch read the printed lines — count from the class header, never the listing (a trap, noted here). CENSUS (vs
+    §12.150, every delta explained — P17): UI-truth IDENTICAL in every class (the new rows take kind 'special' from
+    extraKind; 220 verified, 0 failing); discovery: halo_series_unclaimed 162 → 94 (the 68 routed); ledger rows 736 → 802,
     listed 816 → 884; extra_same_instrument 127 → 136, other_instrument 33 → 36, unknown 269 → 310, original 156 → 165,
-    alternative 70 → 72 (the routed shorts by derived bucket: most carry no ADAPTATION edge — 'unknown', the sitting's), promo
-    7 → 11 (four PV / CM shorts the route reached and the promo rule refused); related_work_unruled 371 → 428 (the pending
-    ones); related_work_cluster_disorder 44 → 52 (date-order seats behind existing rows — listings); related_work_short_unlisted
-    0; related_work_identity_conflict 0 → 1 — SEAN'S: AniList gives ONE MAL id (59832) to two different one-minute Annecy
-    Festival 60th Anniversary shorts (One Piece 143293 → one-piece @978.5, Dragon Ball 147996 → dragon-ball-super @131.53); the
-    registry holds the MAL id for the first and refused the second (I46: a mix-up is refused, ruled by Sean) — the fork: an I46
-    clause 'a MAL id AniList assigns to two distinct works registers to neither (the anilist id is the identity)' (a gate
-    amendment, the general fix) or a per-row MAL repair; every other violation class 0. THE TEN C1 / C2 SHORTS RULINGS STAY as
-    bucket DECLARATIONS (the shorts carry no ADAPTATION edge — the derivation reads 'unknown'); their retiresWhen now names the
-    real condition (the extras programme researches the short) and credits I48 with the routing. LEDGER: I48 (I family, witnesses
-    frieren / re-zero / tanya / apothecary / bungo-stray-dogs; auditClass related_work_short_unlisted); census-kinds marks the
-    class a violation; one-hop case added; the discover-skill trap now cites I48. Edges rebuilt + deployed ×5; 295 tests; lint
-    437 (baseline); system census green.
-150. ✅ **CONSOLIDATE (standard) after C2 + the Pasta seat (2026-09-07; Sean: 'if a deep makes sense do it first').** STEP 0: the
-    deep trigger FIRED mechanically — all five lib files changed since the pre-C2 save point (4f651fe6) are ruling maps
+    alternative 70 → 72 (the routed shorts by derived bucket: most carry no ADAPTATION edge — 'unknown', the sitting's),
+    promo 7 → 11 (four PV / CM shorts the route reached and the promo rule refused); related_work_unruled 371 → 428 (the
+    pending ones); related_work_cluster_disorder 44 → 52 (date-order seats behind existing rows — listings);
+    related_work_short_unlisted 0; related_work_identity_conflict 0 → 1 — SEAN'S: AniList gives ONE MAL id (59832) to two
+    different one-minute Annecy Festival 60th Anniversary shorts (One Piece 143293 → one-piece @978.5, Dragon Ball 147996 →
+    dragon-ball-super @131.53); the registry holds the MAL id for the first and refused the second (I46: a mix-up is
+    refused, ruled by Sean) — the fork: an I46 clause 'a MAL id AniList assigns to two distinct works registers to neither
+    (the anilist id is the identity)' (a gate amendment, the general fix) or a per-row MAL repair; every other violation
+    class 0. THE TEN C1 / C2 SHORTS RULINGS STAY as bucket DECLARATIONS (the shorts carry no ADAPTATION edge — the
+    derivation reads 'unknown'); their retiresWhen now names the real condition (the extras programme researches the short)
+    and credits I48 with the routing. LEDGER: I48 (I family, witnesses frieren / re-zero / tanya / apothecary /
+    bungo-stray-dogs; auditClass related_work_short_unlisted); census-kinds marks the class a violation; one-hop case added;
+    the discover-skill trap now cites I48. Edges rebuilt + deployed ×5; 295 tests; lint 437 (baseline); system census green.
+150. ✅ **CONSOLIDATE (standard) after C2 + the Pasta seat (2026-09-07; Sean: 'if a deep makes sense do it first').** STEP 0:
+    the deep trigger FIRED mechanically — all five lib files changed since the pre-C2 save point (4f651fe6) are ruling maps
     (discovery / franchises / override-chains / related-works / source-relations) that ledger records name as enforcement
-    sites — and the diffs were READ: 248 lines of ruling ENTRIES, no gate code moved, no prior per-series decision invalidated
-    (P21 is about gate code). Ruled standard, said so; the trigger's blind spot captured in the consolidate skill (read the
-    diff before declaring deep — entries are rulings, not a gate change). System census green at entry. STEP 1: no new writer;
-    the two writers that produced owed work this cycle are limitations, not bypasses — the related-works date seat is a
-    proposal by design (now stated in I45), the wiki lock's franchise-numbering miss is queued engineering (§12.148).
-    STEP 2: edges rebuilt + deployed ×5 (the ledger is lib). STEP 3: no parser change. STEP 4: heal ran to zero — one stuck
-    AFL run (afl#1265, 2026-09-06) marked killed. STEP 5 CENSUS (vs §12.148 / §12.149): EVERY class identical — series_staged
-    35, title_incomplete 25, type_default_unclassified 82, fractional_unmodeled 5, pending_airing_no_anchor 4, frontier_tail_null
-    12, asterisk_unreviewed 178, permanence_candidate 52; discovery halo_airing 44, halo_sequel_unclaimed 93, halo_series_
-    unclaimed 162, discovery_new_since_sitting 2 (the Tennis pair), related_work_cluster_disorder 44; ruling_violation 0,
-    every violation-kind class 0; 220 verified, 0 failing. Every standing non-zero class is one §12.147 / §12.148 named and
-    queued (integrity_total_beyond_eps 10 AFL-lag rows, anchor_without_row 8 + annotation_without_row 3 the Tennis / gits
-    rowless tails, watch_order_kind_missing 3, format_missing 2 / episode_without_component 2 fist-of-the-blue-sky + conan
-    1212, the mu_* listings). STEP 6 LEDGER: I45 AMENDED (2026-09-07, amendedOn stamped) — POSITION IS WATCH ORDER, air_date
-    IS RELEASE, two keys never a third; .5 is the FIRST seat in watch order in a gap then .51 / .52, never the earlier release,
-    never a .49; the writer's air-date seat is a proposal and a sourced watch slot beats it through a position ruling on the
-    pair (planRuledMoves); chronology is information on the row, never a sort (a story_position is the deferred shape); a
-    sitting reads the owner's existing ledger notes before accepting a derived seat — witnesses + aliases added; no clause
-    replaced (retiredPhrases unchanged). docs/rules.md regenerated. STEP 7: tsc / lint 0 errors / 294 tests / build green.
-    CAPTURE HOMES this cycle: I45 (the sentence), the discover skill (six C2 traps + the Pasta correction), the consolidate
-    skill (the deep-trigger note), STATE (the chronology sidecar, the owed list). QUEUED BY NAME, next: the SHORTS GATE as an
-    /add-rule (ten I13 rulings carry its retiresWhen — the first mechanical retirement of a whole cluster); the wiki lock's
-    family-offset carry (Ace act II 53-65, re-zero 51-79, gits-2026); the AniList catch-up + restage when the API answers.
+    sites — and the diffs were READ: 248 lines of ruling ENTRIES, no gate code moved, no prior per-series decision
+    invalidated (P21 is about gate code). Ruled standard, said so; the trigger's blind spot captured in the consolidate skill
+    (read the diff before declaring deep — entries are rulings, not a gate change). System census green at entry. STEP 1: no
+    new writer; the two writers that produced owed work this cycle are limitations, not bypasses — the related-works date
+    seat is a proposal by design (now stated in I45), the wiki lock's franchise-numbering miss is queued engineering
+    (§12.148). STEP 2: edges rebuilt + deployed ×5 (the ledger is lib). STEP 3: no parser change. STEP 4: heal ran to zero —
+    one stuck AFL run (afl#1265, 2026-09-06) marked killed. STEP 5 CENSUS (vs §12.148 / §12.149): EVERY class identical —
+    series_staged 35, title_incomplete 25, type_default_unclassified 82, fractional_unmodeled 5, pending_airing_no_anchor 4,
+    frontier_tail_null 12, asterisk_unreviewed 178, permanence_candidate 52; discovery halo_airing 44, halo_sequel_unclaimed
+    93, halo_series_ unclaimed 162, discovery_new_since_sitting 2 (the Tennis pair), related_work_cluster_disorder 44;
+    ruling_violation 0, every violation-kind class 0; 220 verified, 0 failing. Every standing non-zero class is one §12.147 /
+    §12.148 named and queued (integrity_total_beyond_eps 10 AFL-lag rows, anchor_without_row 8 + annotation_without_row 3 the
+    Tennis / gits rowless tails, watch_order_kind_missing 3, format_missing 2 / episode_without_component 2
+    fist-of-the-blue-sky + conan 1212, the mu_* listings). STEP 6 LEDGER: I45 AMENDED (2026-09-07, amendedOn stamped) —
+    POSITION IS WATCH ORDER, air_date IS RELEASE, two keys never a third; .5 is the FIRST seat in watch order in a gap then
+    .51 / .52, never the earlier release, never a .49; the writer's air-date seat is a proposal and a sourced watch slot
+    beats it through a position ruling on the pair (planRuledMoves); chronology is information on the row, never a sort (a
+    story_position is the deferred shape); a sitting reads the owner's existing ledger notes before accepting a derived seat
+    — witnesses + aliases added; no clause replaced (retiredPhrases unchanged). docs/rules.md regenerated. STEP 7: tsc / lint
+    0 errors / 294 tests / build green. CAPTURE HOMES this cycle: I45 (the sentence), the discover skill (six C2 traps + the
+    Pasta correction), the consolidate skill (the deep-trigger note), STATE (the chronology sidecar, the owed list). QUEUED
+    BY NAME, next: the SHORTS GATE as an /add-rule (ten I13 rulings carry its retiresWhen — the first mechanical retirement
+    of a whole cluster); the wiki lock's family-offset carry (Ace act II 53-65, re-zero 51-79, gits-2026); the AniList
+    catch-up + restage when the API answers.
 149. ✅ **THE PASTA SEAT — position IS watch order (Sean 2026-09-07 with Cursor, the C2 follow-up).** The C2 apply had parked
-    Operation Desert Pasta (135866, a 17-minute original, first shown 2021-06-19) at 12.51 by its release date, AFTER the 2019
-    film at 12.5 — release order on the watch-order key. The sourced order was already on file: the film's own wave-1 note
-    (ruled 2026-09-05) says the short is the film's 前日譚; the verdict cites ja-WP's episode table (閑話 with 劇場版の前日譚
-    between ep 12 and the 第2期 header) and Comic Natalie (「第1期と劇場版をつなぐストーリー」), and the verifier reproduced both,
-    predicted the 12.51 outcome and named the missing mechanism (a ruled position on the pair). RULED: a related-works position
-    ruling — Pasta 12.5 (a new I45 entry, standing filler by rule), the film 12.51 (its existing entry amended — the map refuses
-    a second entry per work) — one apply through planRuledMoves: 2 removed / 2 inserted, identities kept every field, the
+    Operation Desert Pasta (135866, a 17-minute original, first shown 2021-06-19) at 12.51 by its release date, AFTER the
+    2019 film at 12.5 — release order on the watch-order key. The sourced order was already on file: the film's own wave-1
+    note (ruled 2026-09-05) says the short is the film's 前日譚; the verdict cites ja-WP's episode table (閑話 with 劇場版の前日譚
+    between ep 12 and the 第2期 header) and Comic Natalie (「第1期と劇場版をつなぐストーリー」), and the verifier reproduced both, predicted the
+    12.51 outcome and named the missing mechanism (a ruled position on the pair). RULED: a related-works position ruling —
+    Pasta 12.5 (a new I45 entry, standing filler by rule), the film 12.51 (its existing entry amended — the map refuses a
+    second entry per work) — one apply through planRuledMoves: 2 removed / 2 inserted, identities kept every field, the
     second dry run 0; every related_work_* violation 0; cluster_disorder 44 unchanged (a ruled pair is not disorder). THE
     PRINCIPLE, stated for the next consolidate's I45 / N31 sentence: two keys, never three — `air_date` is release (a fact,
     never rewritten), `position` / episode `number` is watch order ('where do I go next'); in a gap `.5` is the FIRST seat in
     watch order, then `.51`, `.52` — never the earlier release; the writer's date-derived seat is a proposal; a sourced watch
     slot beats release (Made in Abyss 13.5 / .51 / .52, Kinnikuman's licensor settings, now Pasta); a `.49` is never written.
     Chronology (the in-story timeline) is INFORMATION ON THE ROW, not a sort: where it splits from watch order it splits one
-    way (a work set earlier, made to be seen later — Kizumonogatari, Fate/Zero, No Regrets) and `position` carries the viewing
-    order; a `story_position` beside `position` is the right SHAPE if a franchise page ever needs a chronological sort and the
-    wrong thing to add now (empty on almost every series, its own sourced rulings for a handful of IPs) — a STATE sidecar for
-    the franchise UI pass. The UI wish it serves: default sort by release, a toggle to watch order, filters on kind (T29) and
-    standing (T27) — two sorts and filters on rows that exist (N31 surfacing parked), no third key, no skippable flag.
-    CAPTURED: the discover-skill trap corrected (read the owner's existing ledger notes before accepting a derived seat; the
-    tool is a related-works position ruling, never N7 — N7 is a source numbering a work INTO the run); §12.148's and STATE's
-    'N7' wording fixed. Edges rebuilt + deployed ×5; 294 tests.
+    way (a work set earlier, made to be seen later — Kizumonogatari, Fate/Zero, No Regrets) and `position` carries the
+    viewing order; a `story_position` beside `position` is the right SHAPE if a franchise page ever needs a chronological
+    sort and the wrong thing to add now (empty on almost every series, its own sourced rulings for a handful of IPs) — a
+    STATE sidecar for the franchise UI pass. The UI wish it serves: default sort by release, a toggle to watch order, filters
+    on kind (T29) and standing (T27) — two sorts and filters on rows that exist (N31 surfacing parked), no third key, no
+    skippable flag. CAPTURED: the discover-skill trap corrected (read the owner's existing ledger notes before accepting a
+    derived seat; the tool is a related-works position ruling, never N7 — N7 is a source numbering a work INTO the run);
+    §12.148's and STATE's 'N7' wording fixed. Edges rebuilt + deployed ×5; 294 tests.
 148. ✅ **C2 — THE SECOND AIRING /discover SITTING (Sean ruled 2026-09-07 with Cursor: 'C2 as proposed, with four flips').**
     The recap (recap.ts --scope sequel,series --airing: 57 candidates over 54 owners) was derived from disk — AniList's API
-    was still 403, so the halo could not be restaged (the last staging: the weekly refresh-discovery of 2026-09-06 10:30 UTC).
-    THE SIZING RULE: only rows dated inside the coming cour join now (the standing practice — an announced season joins when
-    dated / airs, Kingdom S6 Part 2 via retiresWhen); the 2027 and undated rows wait for C3. RULED AND APPLIED — eight I27
-    RULED EXTENSIONS: the-apothecary-diaries S3 (195516, 2026-10-02; S3 Part 2 200927 on retiresWhen — Cursor's flip 1: the
-    precedent is wait, never include-now), blue-box S2 (189123), aoashi S2 (191788, 24 eps), ranma1-2-2024 S3 (209872),
-    black-clover S2 (195604, October), ace-diamond-act-ii — act II Second Season (177634, 13 eps, 2026-04 → 06, an AIRED HOLE the
-    catalog had missed, our 53-65) THEN Second Season Part 2 (213658) in one extension, tougen-anki — Nikko Kegon Falls Arc
-    (204650) as a COMPONENT (Cursor's flip 2: an arc-titled continuation on the same manga with the same staff; the recap had
-    read it ambiguous — the precedent for Golden Kamuy's and Kaiju No. 8's arc-titled final seasons), and JoJo's I24 entry
-    amended — Steel Ball Run 1st STAGE (190327, ONA, 1 ep, aired 2026-03-19, our 191) THEN 2nd - 3rd STAGE (210482, 11 eps
-    from 2026-09-25) as parts 8-9 under the declared open-ended I15, the stray Monogatari sentence removed from its reason.
-    Every extended series flips to 'upcoming' (chain.ts). TWO SERIES minted STAGED (P39): magic-knight-rayearth-2026 (178868,
-    TV, 2026-10-07, E&H production / TMS) — alternative to the 1994 base, a NEW 'magic-knight-rayearth' franchise with the
-    1994 series ruled base; toaru-anbu-no-item (186742, TV, 2026-10-09 JST, J.C.Staff) — spin_off of Index in the Toaru
-    franchise, the novel-owner shape (its LN 159459 is the instrument; a manga 162615 exists, listed ALTERNATIVE), the slug per
-    I1 (Cursor's flip 3: English else romaji, never a synonym). The seed dry run read Rayearth's 'manga none': AniList labels
-    the CLAMP manga (30119) ALTERNATIVE, not ADAPTATION — settled by an I38 `mangaAnilistId` ruling in source-relations.ts
-    (the No Regrets shape; I47: the tag routes, the edge is the fact), the plan then read manga 30119. TEN related_work
-    rulings (bucket original): the nine chibi shorts — Re:Zero Break Time S1-S4 (21780, 120700, 182417, 210687) + Re:PETIT
-    (21891), Youjo Shenki (98186) + Youjo Shenki 2 (213961), Maomao no Hitorigoto S1-S2 (170508, 186148) — proposed `series`
-    only because ONA / TV_SHORT is TV-shaped (the Frieren precedent, four owners now: THE SHORTS GATE is queued as an
-    /add-rule — format TV_SHORT, or an ONA of at most five minutes, on a SPIN_OFF / SIDE_STORY edge → the extras bucket; each
-    ruling's retiresWhen names it); Operation Desert Pasta (135866, ONA, ONE 17-minute original) is NOT that shape (Cursor's
-    flip 4) — its own extra of Tanya, the writer derived @12.51 from its 2021 release (after the film's 12.5 — corrected the same morning by a
-    related-works position ruling, §12.149). Three ruled shorts are unstaged (182417, 210687, 213961) — their rows land when
-    the halo restages. DEFERRED, named: every 2027 / undated row (Dandadan S3, Frieren S3, Delicious in Dungeon S2, Shangri-La
-    S3, Sakamoto Days S2, KonoSuba 4, Shield Hero S5, Oshi no Ko Final, THE ONE PIECE 2027-02 — an alternative like GitS 2026,
-    a C3 series mint when firm — Gundam, Evangelion, NARUTO 2026, the rest); DIGIMON BEATBREAK stays deferred to B; the two
-    New Prince of Tennis works (165810, 123476) to their owner-scoped sitting. THE WRITERS: seed 2 CREATE / 0 HELD; stitch
-    --only per key 8 EXTENDED (Ace 65 eps vs AFL 52; JoJo 191 vs AFL 190; the six unaired seasons add 0 rows); sync-related-
-    works 7 inserted (the heal's second pass then updated 3), 0 removed; the wiki writer (G59 A, no dry run — the C1 precedent)
-    created JoJo's row 191 from the 'Steel Ball Run' page (continuity-locked — the JoJo wiki numbers OVERALL) and created
-    NOTHING for Ace act II: 'Ace of Diamond Act II season 2' numbers 179-191 in the FRANCHISE space while our act II tops at 52,
-    so the continuity lock (pmin === top + 1) fails and the sibling page's proven offset (-126) does not carry across pages —
-    rows 53-65 OWED (the re-zero S3 / S4 class; the general fix is a family-offset carry in the lock, queued as engineering — a
-    ruled page key alone would not lock it). heal: franchise_id asserted on magic-knight-rayearth; relations 182 → 186 (the
-    rayearth alternative pair; ITEM spin_off + parent); heal-format 1 (row 191); afg#1250 marked killed. Edges rebuilt +
-    deployed ×5; 294 tests; system census green (rulings.md regenerated: 2783 rulings, 119 with a retire condition).
-    CENSUS (vs §12.147, every delta explained — P17): series_staged 33 → 35 (the two mints); title_incomplete 24 → 25
-    (ace-of-the-diamond-act-ii: 13 aired eps with no rows — the owed 53-65); type_default_unclassified 81 → 82 (JoJo's wiki-
-    minted 191); fractional_unmodeled 2 → 5 (the JoJo page's 126.5 'The Beginning of Golden Wind', 134.5 'Determination', 141.5
-    'Destiny' — Sean's review class, with Tanya's two); pending_airing_no_anchor 3 → 4 (jojos-bizarre-adventure: an aired tail
-    row with no anchor, now 'upcoming'); pending_no_canon lists the two mints (no rows yet); frontier_tail_null 12, asterisk_
-    unreviewed 178, permanence_candidate 52 unchanged; ruling_violation 0; every violation-kind class 0; 220 series verified,
-    0 failing. DISCOVERY: halo_sequel_unclaimed 103 → 93 (the ten season ids); halo_series_unclaimed 174 → 162 (two series +
-    ten related_work rulings); halo_airing 56 → 44; extra_original 146 → 156 (the ten rulings); extra_unstaged 1 → 2 (the
-    Apothecary film 'Bouhi no Hihou' 200929, an OTHER edge of the newly owned S3 — the apply's own ownership widens the halo,
-    the C1 trap); discovery_new_since_sitting 5 → 2 (the Tennis pair); discovery_ruled_unbuilt 2 → 0; series_relation_missing
-    0; anilist_resolve_debt 0; related works listed 814 → 816 (the mints' own halos). CAPTURED: six traps in the discover
-    skill (the ALTERNATIVE-labelled manga; the franchise-numbered sub-page lock; the wait precedent; the arc-titled
-    continuation; the I1 slug; the shorts gate); the sitting logged in SITTINGS (2026-09-07T01:32:04Z).
+    was still 403, so the halo could not be restaged (the last staging: the weekly refresh-discovery of 2026-09-06 10:30
+    UTC). THE SIZING RULE: only rows dated inside the coming cour join now (the standing practice — an announced season joins
+    when dated / airs, Kingdom S6 Part 2 via retiresWhen); the 2027 and undated rows wait for C3. RULED AND APPLIED — eight
+    I27 RULED EXTENSIONS: the-apothecary-diaries S3 (195516, 2026-10-02; S3 Part 2 200927 on retiresWhen — Cursor's flip 1:
+    the precedent is wait, never include-now), blue-box S2 (189123), aoashi S2 (191788, 24 eps), ranma1-2-2024 S3 (209872),
+    black-clover S2 (195604, October), ace-diamond-act-ii — act II Second Season (177634, 13 eps, 2026-04 → 06, an AIRED HOLE
+    the catalog had missed, our 53-65) THEN Second Season Part 2 (213658) in one extension, tougen-anki — Nikko Kegon Falls
+    Arc (204650) as a COMPONENT (Cursor's flip 2: an arc-titled continuation on the same manga with the same staff; the recap
+    had read it ambiguous — the precedent for Golden Kamuy's and Kaiju No. 8's arc-titled final seasons), and JoJo's I24
+    entry amended — Steel Ball Run 1st STAGE (190327, ONA, 1 ep, aired 2026-03-19, our 191) THEN 2nd - 3rd STAGE (210482, 11
+    eps from 2026-09-25) as parts 8-9 under the declared open-ended I15, the stray Monogatari sentence removed from its
+    reason. Every extended series flips to 'upcoming' (chain.ts). TWO SERIES minted STAGED (P39): magic-knight-rayearth-2026
+    (178868, TV, 2026-10-07, E&H production / TMS) — alternative to the 1994 base, a NEW 'magic-knight-rayearth' franchise
+    with the 1994 series ruled base; toaru-anbu-no-item (186742, TV, 2026-10-09 JST, J.C.Staff) — spin_off of Index in the
+    Toaru franchise, the novel-owner shape (its LN 159459 is the instrument; a manga 162615 exists, listed ALTERNATIVE), the
+    slug per I1 (Cursor's flip 3: English else romaji, never a synonym). The seed dry run read Rayearth's 'manga none':
+    AniList labels the CLAMP manga (30119) ALTERNATIVE, not ADAPTATION — settled by an I38 `mangaAnilistId` ruling in
+    source-relations.ts (the No Regrets shape; I47: the tag routes, the edge is the fact), the plan then read manga 30119.
+    TEN related_work rulings (bucket original): the nine chibi shorts — Re:Zero Break Time S1-S4 (21780, 120700, 182417,
+    210687) + Re:PETIT (21891), Youjo Shenki (98186) + Youjo Shenki 2 (213961), Maomao no Hitorigoto S1-S2 (170508, 186148) —
+    proposed `series` only because ONA / TV_SHORT is TV-shaped (the Frieren precedent, four owners now: THE SHORTS GATE is
+    queued as an /add-rule — format TV_SHORT, or an ONA of at most five minutes, on a SPIN_OFF / SIDE_STORY edge → the extras
+    bucket; each ruling's retiresWhen names it); Operation Desert Pasta (135866, ONA, ONE 17-minute original) is NOT that
+    shape (Cursor's flip 4) — its own extra of Tanya, the writer derived @12.51 from its 2021 release (after the film's 12.5
+    — corrected the same morning by a related-works position ruling, §12.149). Three ruled shorts are unstaged (182417,
+    210687, 213961) — their rows land when the halo restages. DEFERRED, named: every 2027 / undated row (Dandadan S3, Frieren
+    S3, Delicious in Dungeon S2, Shangri-La S3, Sakamoto Days S2, KonoSuba 4, Shield Hero S5, Oshi no Ko Final, THE ONE PIECE
+    2027-02 — an alternative like GitS 2026, a C3 series mint when firm — Gundam, Evangelion, NARUTO 2026, the rest); DIGIMON
+    BEATBREAK stays deferred to B; the two New Prince of Tennis works (165810, 123476) to their owner-scoped sitting. THE
+    WRITERS: seed 2 CREATE / 0 HELD; stitch --only per key 8 EXTENDED (Ace 65 eps vs AFL 52; JoJo 191 vs AFL 190; the six
+    unaired seasons add 0 rows); sync-related- works 7 inserted (the heal's second pass then updated 3), 0 removed; the wiki
+    writer (G59 A, no dry run — the C1 precedent) created JoJo's row 191 from the 'Steel Ball Run' page (continuity-locked —
+    the JoJo wiki numbers OVERALL) and created NOTHING for Ace act II: 'Ace of Diamond Act II season 2' numbers 179-191 in
+    the FRANCHISE space while our act II tops at 52, so the continuity lock (pmin === top + 1) fails and the sibling page's
+    proven offset (-126) does not carry across pages — rows 53-65 OWED (the re-zero S3 / S4 class; the general fix is a
+    family-offset carry in the lock, queued as engineering — a ruled page key alone would not lock it). heal: franchise_id
+    asserted on magic-knight-rayearth; relations 182 → 186 (the rayearth alternative pair; ITEM spin_off + parent);
+    heal-format 1 (row 191); afg#1250 marked killed. Edges rebuilt + deployed ×5; 294 tests; system census green (rulings.md
+    regenerated: 2783 rulings, 119 with a retire condition). CENSUS (vs §12.147, every delta explained — P17): series_staged
+    33 → 35 (the two mints); title_incomplete 24 → 25 (ace-of-the-diamond-act-ii: 13 aired eps with no rows — the owed
+    53-65); type_default_unclassified 81 → 82 (JoJo's wiki- minted 191); fractional_unmodeled 2 → 5 (the JoJo page's 126.5
+    'The Beginning of Golden Wind', 134.5 'Determination', 141.5 'Destiny' — Sean's review class, with Tanya's two);
+    pending_airing_no_anchor 3 → 4 (jojos-bizarre-adventure: an aired tail row with no anchor, now 'upcoming');
+    pending_no_canon lists the two mints (no rows yet); frontier_tail_null 12, asterisk_ unreviewed 178, permanence_candidate
+    52 unchanged; ruling_violation 0; every violation-kind class 0; 220 series verified, 0 failing. DISCOVERY:
+    halo_sequel_unclaimed 103 → 93 (the ten season ids); halo_series_unclaimed 174 → 162 (two series + ten related_work
+    rulings); halo_airing 56 → 44; extra_original 146 → 156 (the ten rulings); extra_unstaged 1 → 2 (the Apothecary film
+    'Bouhi no Hihou' 200929, an OTHER edge of the newly owned S3 — the apply's own ownership widens the halo, the C1 trap);
+    discovery_new_since_sitting 5 → 2 (the Tennis pair); discovery_ruled_unbuilt 2 → 0; series_relation_missing 0;
+    anilist_resolve_debt 0; related works listed 814 → 816 (the mints' own halos). CAPTURED: six traps in the discover skill
+    (the ALTERNATIVE-labelled manga; the franchise-numbered sub-page lock; the wait precedent; the arc-titled continuation;
+    the I1 slug; the shorts gate); the sitting logged in SITTINGS (2026-09-07T01:32:04Z).
 147. ✅ **CONSOLIDATE DEEP after §12.146 (2026-09-06; P21 — enforcement sites changed: G58, G52, G60, I13, I27, I42, I45,
-    T31).** THE WRITER SWEEP found one real churn: the AFG / continua anchor writers left `volume` NULL and heal-anchor-volumes
-    re-filled 1385 rows in a day (one-piece's 1029 alone) after every AFG refresh — every anchor writer now derives the volume
-    at write through the one derivation (lib/anchors.ts#volumeAtWrite → lib/volumes.ts#volumeForChapter; V11 amended); the
-    healer converges. THE HELD HEALERS ran with the roster: heal-anchor-volumes (the one-time 1385) and sync-watch-order (safe
-    — the No Regrets namesake fractional 13.5 'Since That Day', my own pre-fix wiki write, deleted from staging; the finder
-    now refuses namesake pages by air-date votes). STALE CLEANUP (P24): the three PoT chain rulings (995 / 2752 / 4053 under
-    the-prince-of-tennis) pointed at rows the Tennis sitting retired — retired, their facts are that series' 26 anchors from
-    the same verdicts; a census class for the shape, related_work_ruling_orphan (0); the STATE sidecar 'candidate media are
-    never re-fetched' corrected (they are); apply-tennis-anchors.ts moved to history/ (P34). THE retiresWhen WORKLIST walked
-    (23 conditions): none met mechanically except DIGIMON BEATBREAK's ('phase B lands' — it did; re-ruled at B's first
-    sitting); Shield Hero S5 is 2027 undated; Kingdom Zoku-hen and Golden Kamuy's finale undated; re-zero's AFL page still
-    stops at 50; the three no-AFL owners still have no AFL page. THE AMENDED-RULE READ-LIST (P23): the rulings citing G52 /
-    G58 / G60 / I13 / I27 / I42 / I45 / P39 / T26 / T31 re-read — no reason encodes a retired clause (ledger-check green on
-    every retiredPhrase). CAPTURES ROUTED (P29): research-agent traps (an interview's own publish date; the wiki API's 50-item
-    cap; the licensor-quote grep; a comicalization is downstream; a bundle is one row; read the stored row whole);
-    verdict-verifier (the grep test; a ruling must LAND — adopted rows, clusters, in-place edits; the context prints less than
-    the row holds); research-batch (stagger the verifiers, recover from disk, the AniList-outage clause); discover (--only per
-    key, the no-AFL owner keyed by series id, the finder's component lock, the mint's hangers-on, the apply's own staging);
-    apply-batch (adopted rows, one-package clusters, in-place edits, the parallel-owner shape, the recap flag); the validator
-    (a parallel-owner clause warns instead of refusing; null chapter fields proposed; a CLUSTER marker on a conditional
-    seat); I45 amended (rulings apply to adopted rows; the orphan class), I27 amended (the no-AFL owner keyed by series id);
-    architecture.md §4b (the airing lanes and the source partition). NOT DONE HERE, by design: the catalog-wide re-evaluation
-    of old rulings under every live rule (the lock pass, an amendedOn-vs-ruledOn worklist); Sean's queues untouched
-    (permanence_candidate 52, asterisk_unreviewed 178 incl. the Tennis annotation, Tanya's two fractionals, the Berserk
-    count_mismatch flag); the open-flag backlog (count_mismatch 210 · match_ambiguous 90 · parse_integrity 31 ·
-    taxonomy_conflict 26 · large_diff 2, oldest 2026-08-22) is Sean's triage class, listed, not farmed. CENSUS (vs the post-wave-6 capture, every delta explained — P17): fractional_unmodeled 3 → 2 (the No Regrets namesake
-    fractional deleted from staging; Tanya's two remain — Sean's); run_stuck 1 → 0 (heal-stuck-runs marked afg#1227 killed);
-    related_work_ruling_orphan 0 (new); anchor_volume_mismatch 0 and heal-anchor-volumes --dry-run 0 after the roster (1379
-    re-derived once; the writer fix proves itself at the next AFG refresh); ruling_violation 0; every violation-kind class 0;
-    220 series verified, 0 failing; 294 tests. THE ROSTER: heal-source-kinds 0 changed · scopes / continua / coverage as before
-    · heal-boundaries 0 · heal-anchor-volumes 1379 (once) · parity 0 · wiki --ruled 0 targets · mint-grids 0 · assert-overrides
-    0 asserted everywhere (393 standing annotations, 821 T6 rows, 199 dates, 139 memberships — all current) · sync-watch-order
-    39 synced, 0 dropped (the namesake row NOT re-added) · sync-related-works 1 routine update · relations 182 rows (28 ruled
-    pairs) · cleanup-flags 1 duplicate dismissed, 359 open (Sean's triage class: count_mismatch 210 · match_ambiguous 90 ·
-    parse_integrity 31 · taxonomy_conflict 26 · large_diff 2) · heal-structure 0 · heal-format 0 (the 5 null formats are
-    fist-of-the-blue-sky 23-26 and detective-conan 1212 — rows no component covers, N7 kind components owed). THE STANDING
-    NON-ZERO CLASSES, read whole and each queued by name (unchanged this pass): integrity_eps_beyond_total 1
-    (fist-of-the-blue-sky 26 vs 22), integrity_total_beyond_eps 10 (yu-gi-oh-zexal, fish-man island saga, digimon-adventure,
-    the-prince-of-tennis 178 vs 177, cells-at-work, hayate, to-love-ru, durarara, bokuben, arslan — AFL lag / row-less
-    series), anchor_gap_research 3 (ranma 31-87, trigun-stampede 1-18, shy 1-23 — the research work-list),
-    start/end_sliver_mismatch 1/1 (tokyo-mew-mew 38, one-piece 195 — Sean signs), anchor_beyond_display_total 2 (soul-eater-not
-    ep 12 → ch 42 / continue 43 vs the display total 41 — a count-space value, N22 / N23: convert at the next batch, never
-    left silent), mu_pin_unverified 1 (trigun-stampede), anchor_without_row 8 and annotation_without_row 3 (the row-less
-    entries by ruling A42 — fish-man island saga, to-love-ru, bokuben, cells-at-work — plus one-piece's AFG anchor at 1176 past
-    aired 1175), afl_anime_canon_unruled 1 (assassination-classroom), format_missing 2 / episode_without_component 2 (the
-    same five rows), watch_order_kind_missing 3, mixed_fragment_only 3 (naruto ×6 rows, chrono-crusade 21, tokyo-mew-mew 21 —
-    T28 sole-adaptation checks), unverified_share 3 (one-piece 214 / 216 / 319), type_source_disagreement 1 (weak, parked),
+    T31).** THE WRITER SWEEP found one real churn: the AFG / continua anchor writers left `volume` NULL and
+    heal-anchor-volumes re-filled 1385 rows in a day (one-piece's 1029 alone) after every AFG refresh — every anchor writer
+    now derives the volume at write through the one derivation (lib/anchors.ts#volumeAtWrite →
+    lib/volumes.ts#volumeForChapter; V11 amended); the healer converges. THE HELD HEALERS ran with the roster:
+    heal-anchor-volumes (the one-time 1385) and sync-watch-order (safe — the No Regrets namesake fractional 13.5 'Since That
+    Day', my own pre-fix wiki write, deleted from staging; the finder now refuses namesake pages by air-date votes). STALE
+    CLEANUP (P24): the three PoT chain rulings (995 / 2752 / 4053 under the-prince-of-tennis) pointed at rows the Tennis
+    sitting retired — retired, their facts are that series' 26 anchors from the same verdicts; a census class for the shape,
+    related_work_ruling_orphan (0); the STATE sidecar 'candidate media are never re-fetched' corrected (they are);
+    apply-tennis-anchors.ts moved to history/ (P34). THE retiresWhen WORKLIST walked (23 conditions): none met mechanically
+    except DIGIMON BEATBREAK's ('phase B lands' — it did; re-ruled at B's first sitting); Shield Hero S5 is 2027 undated;
+    Kingdom Zoku-hen and Golden Kamuy's finale undated; re-zero's AFL page still stops at 50; the three no-AFL owners still
+    have no AFL page. THE AMENDED-RULE READ-LIST (P23): the rulings citing G52 / G58 / G60 / I13 / I27 / I42 / I45 / P39 /
+    T26 / T31 re-read — no reason encodes a retired clause (ledger-check green on every retiredPhrase). CAPTURES ROUTED
+    (P29): research-agent traps (an interview's own publish date; the wiki API's 50-item cap; the licensor-quote grep; a
+    comicalization is downstream; a bundle is one row; read the stored row whole); verdict-verifier (the grep test; a ruling
+    must LAND — adopted rows, clusters, in-place edits; the context prints less than the row holds); research-batch (stagger
+    the verifiers, recover from disk, the AniList-outage clause); discover (--only per key, the no-AFL owner keyed by series
+    id, the finder's component lock, the mint's hangers-on, the apply's own staging); apply-batch (adopted rows, one-package
+    clusters, in-place edits, the parallel-owner shape, the recap flag); the validator (a parallel-owner clause warns instead
+    of refusing; null chapter fields proposed; a CLUSTER marker on a conditional seat); I45 amended (rulings apply to adopted
+    rows; the orphan class), I27 amended (the no-AFL owner keyed by series id); architecture.md §4b (the airing lanes and the
+    source partition). NOT DONE HERE, by design: the catalog-wide re-evaluation of old rulings under every live rule (the
+    lock pass, an amendedOn-vs-ruledOn worklist); Sean's queues untouched (permanence_candidate 52, asterisk_unreviewed 178
+    incl. the Tennis annotation, Tanya's two fractionals, the Berserk count_mismatch flag); the open-flag backlog
+    (count_mismatch 210 · match_ambiguous 90 · parse_integrity 31 · taxonomy_conflict 26 · large_diff 2, oldest 2026-08-22)
+    is Sean's triage class, listed, not farmed. CENSUS (vs the post-wave-6 capture, every delta explained — P17):
+    fractional_unmodeled 3 → 2 (the No Regrets namesake fractional deleted from staging; Tanya's two remain — Sean's);
+    run_stuck 1 → 0 (heal-stuck-runs marked afg#1227 killed); related_work_ruling_orphan 0 (new); anchor_volume_mismatch 0
+    and heal-anchor-volumes --dry-run 0 after the roster (1379 re-derived once; the writer fix proves itself at the next AFG
+    refresh); ruling_violation 0; every violation-kind class 0; 220 series verified, 0 failing; 294 tests. THE ROSTER:
+    heal-source-kinds 0 changed · scopes / continua / coverage as before · heal-boundaries 0 · heal-anchor-volumes 1379
+    (once) · parity 0 · wiki --ruled 0 targets · mint-grids 0 · assert-overrides 0 asserted everywhere (393 standing
+    annotations, 821 T6 rows, 199 dates, 139 memberships — all current) · sync-watch-order 39 synced, 0 dropped (the namesake
+    row NOT re-added) · sync-related-works 1 routine update · relations 182 rows (28 ruled pairs) · cleanup-flags 1 duplicate
+    dismissed, 359 open (Sean's triage class: count_mismatch 210 · match_ambiguous 90 · parse_integrity 31 ·
+    taxonomy_conflict 26 · large_diff 2) · heal-structure 0 · heal-format 0 (the 5 null formats are fist-of-the-blue-sky
+    23-26 and detective-conan 1212 — rows no component covers, N7 kind components owed). THE STANDING NON-ZERO CLASSES, read
+    whole and each queued by name (unchanged this pass): integrity_eps_beyond_total 1 (fist-of-the-blue-sky 26 vs 22),
+    integrity_total_beyond_eps 10 (yu-gi-oh-zexal, fish-man island saga, digimon-adventure, the-prince-of-tennis 178 vs 177,
+    cells-at-work, hayate, to-love-ru, durarara, bokuben, arslan — AFL lag / row-less series), anchor_gap_research 3 (ranma
+    31-87, trigun-stampede 1-18, shy 1-23 — the research work-list), start/end_sliver_mismatch 1/1 (tokyo-mew-mew 38,
+    one-piece 195 — Sean signs), anchor_beyond_display_total 2 (soul-eater-not ep 12 → ch 42 / continue 43 vs the display
+    total 41 — a count-space value, N22 / N23: convert at the next batch, never left silent), mu_pin_unverified 1
+    (trigun-stampede), anchor_without_row 8 and annotation_without_row 3 (the row-less entries by ruling A42 — fish-man
+    island saga, to-love-ru, bokuben, cells-at-work — plus one-piece's AFG anchor at 1176 past aired 1175),
+    afl_anime_canon_unruled 1 (assassination-classroom), format_missing 2 / episode_without_component 2 (the same five rows),
+    watch_order_kind_missing 3, mixed_fragment_only 3 (naruto ×6 rows, chrono-crusade 21, tokyo-mew-mew 21 — T28
+    sole-adaptation checks), unverified_share 3 (one-piece 214 / 216 / 319), type_source_disagreement 1 (weak, parked),
     correspondence_incomplete 1 (dragon-ball-super's 66 rows — Sean's row-by-row pass), pending_no_canon 2 (excel-saga,
     dragon-ball-gt), pending_airing_no_anchor 3 (the C1 seasons + gits-2026), frontier_tail_null 12, title_incomplete 24,
     airdate_incomplete 23, asterisk_unreviewed 178, permanence_candidate 52, series_staged 33, type_default_unclassified 81,
@@ -3921,7 +3991,7 @@
    — wave 9 awaits Sean's go (the 8 remaining pins + the killing-bites date
    pair; PROTOCOL amendment to cite A47 at dispatch).
 96. ✅ **BATCH 20 WAVE 8 APPLIED + A47 THE END-SIDE SLIVER (2026-09-02;
-   Sean ruled "full set, ready to proceed").** Landed 8/8 (§12.95), verified
+   Sean ruled: the full set, proceed).** Landed 8/8 (§12.95), verified
    4/4 by Fable verifiers over the Opus verdicts (made-in-abyss, orient,
    one-piece-log, ranking-tcoc — all SOUND, no value moves; corrections
    citation-level). RULED: (1) the eight fold as delivered — every anchor at
@@ -4500,30 +4570,31 @@
    44's date, the two watch-order duplicate pairs. NEXT: the formal
    `/consolidate deep` (G56's + the parser + the G53 gate changed).
 73. ✅ **A42 gets its outcome class — `anchor_without_row` /
-   `annotation_without_row` (2026-08-26; the third post-wave-1 /add-rule).**
-   Not a new rule: A42 ("an exact anchor with no episode row synthesizes the
-   row", the cells-at-work 12/13 lesson) was a display-only record with an
-   EMPTY audit-class cell. The consolidate-deep probe found what it was
-   hiding: 21 anchors on 9 series and 20 annotations on 3 series standing on
-   rows the sources never produced — visible only through the aired>rows
-   queue. Built: `lib/row-presence.ts#orphanRecords` (pure, 4 tests; a
-   record past aired_episodes is flagged as a NUMBERING FAULT, since
-   assembly refuses to synthesize it) and two census classes that LIST,
-   never delete (A6): `anchor_without_row` — cells-at-work 12-13 / 20-21
-   (its AFL page staged 0 rows), to-love-ru 39-44 and bokuben 26 (AFL lag,
-   research ahead of rows), shy 24 / orient 24 / cells-at-work-code-black 13
-   / one-piece-log-fish-man-island-saga 21 (row-less series carrying one MU
-   pin each), arslan 33, shounan-junai-gumi 1-5 (a row-less series with
-   research anchors); `annotation_without_row` — to-love-ru, bokuben,
-   shounan-junai-gumi. A42's record gains the lib + census enforcement
-   sites, the aliases and the witnesses; its statement now says annotations
-   ride only once the row exists. No writer changed (research ahead of rows
-   is legitimate; the display synthesizes the row) — so no /consolidate
-   deep for THIS one. Correction for the record: G56 (§12.72) DID change an
-   enforcement site (applyMuFrontier is G36's), so P21 technically fired;
-   the coverage healer's catalog pass (7 skips, 3 refusals, 4 flags closed)
-   was the data pass, and the formal deep is the one after wave 2. Edges rebuilt and deployed (lib-hash). The three post-wave-1
-   /add-rules are done (A45, G56, A42's class); next is Sean's go on wave 2.
+   `annotation_without_row` (2026-08-26; the third post-wave-1 /add-rule).** Not
+   a new rule: A42 ("an exact anchor with no episode row synthesizes the row",
+   the cells-at-work 12/13 lesson) was a display-only record with an EMPTY
+   audit-class cell. The consolidate-deep probe found what it was hiding: 21
+   anchors on 9 series and 20 annotations on 3 series standing on rows the
+   sources never produced — visible only through the aired>rows queue. Built:
+   `lib/row-presence.ts#orphanRecords` (pure, 4 tests; a record past
+   aired_episodes is flagged as a NUMBERING FAULT, since assembly refuses to
+   synthesize it) and two census classes that LIST, never delete (A6):
+   `anchor_without_row` — cells-at-work 12-13 / 20-21 (its AFL page staged 0
+   rows), to-love-ru 39-44 and bokuben 26 (AFL lag, research ahead of rows), shy
+   24 / orient 24 / cells-at-work-code-black 13 /
+   one-piece-log-fish-man-island-saga 21 (row-less series carrying one MU pin
+   each), arslan 33, shounan-junai-gumi 1-5 (a row-less series with research
+   anchors); `annotation_without_row` — to-love-ru, bokuben, shounan-junai-gumi.
+   A42's record gains the lib + census enforcement sites, the aliases and the
+   witnesses; its statement now says annotations ride only once the row exists.
+   No writer changed (research ahead of rows is legitimate; the display
+   synthesizes the row) — so no /consolidate deep for THIS one. Correction for
+   the record: G56 (§12.72) DID change an enforcement site (applyMuFrontier is
+   G36's), so P21 technically fired; the coverage healer's catalog pass (7
+   skips, 3 refusals, 4 flags closed) was the data pass, and the formal deep is
+   the one after wave 2. Edges rebuilt and deployed (lib-hash). The three
+   post-wave-1 /add-rules are done (A45, G56, A42's class); next is Sean's go on
+   wave 2.
 72. ✅ **G56 — HONEST TERMINAL: a covered MU pin is redundant, not a flag
    (2026-08-26; the second post-wave-1 /add-rule).** MU's anime field names
    the LAST EPISODE of a studio ending ("Vol 11, Chap 59 (Original Ending
@@ -5467,73 +5538,67 @@
    fist-of-north-star skeletons) — read it before relaunching, and use a
    smaller concurrent fleet so one limit event can't cost 17 agents.
 43. ✅ **D1 RULED + BUILT: the MU franchise-conflation gates (2026-08-24,
-   post-compact — Sean: "lets follow your recommendation for D1 and build
-   the gate")**. Three writer gates in applyMuFrontier (sibling-scope
-   ceiling as a scope FILTER, scope-consumed refusal, A1 episode-type
-   refusal — full §10 rows), the MU_FRONTIER_SUPPRESSED declarative record
-   (prisma-illya until D2), and the anchor_on_noncanon_row audit class
-   (A1 outcome verification, any source). Catalog healing run: mu pins
-   80→66 — 11 standing A1 violations removed (ajin, beelzebub, claymore,
-   gto, hellsing, kinnikuman, rosario, shugo-chara, slam-dunk, trigun,
-   zatch-bell), dragon-ball ep153 consumed-refused (afg ep148→194 IS the
-   honest terminal), elfen-lied's stale pin dropped by the pre-existing
-   redundancy rule (manual ep13→71 covers it), gantz/toriko/prisma
-   re-poisoning BLOCKED (all three were live risks: MU's text still holds
-   the bad pairs and the cron would have rewritten them). TPN ep23
-   (divergent anime-only ending) + chrono ep24 prevented as bonus catches.
-   INCIDENT fixed en route: batch-17 repairs updated derivation-tier rows
-   in place — hikaru ep75's 166→148 repair was WIPED by the first gated
-   pass (mu rows are delete-and-re-derive by contract); restored at manual
-   ch148/v17, mashle ep24 re-sourced afg-continua→manual, repair pass now
-   flips derivation sources to manual (§10 "repairs live at the manual
-   tier"), the other 14 repair rows verified already-manual. Census after:
-   ruling_violation 0, anchor_beyond_display_total 0, boundaries_degenerate
-   0, mu_pin_unverified 47→44 (3 gap-tier series lost their sole pin —
-   honest pending, all in the batch-17 RESUME list), frontier_tail_null
-   3→4 (claymore eps 21-23 surfaced from behind its removed anime-only
-   pin → research target; prisma's 29-ep tail = the D2 state), ok_full
-   235→234 (claymore), anchor_on_noncanon_row NEW at 49 (the A1 review
-   queue → D4). Parity healer propagated 2 continue kinds to post_series
-   (ajin ep13, gto ep41 — their trailing runs are anime-only). All four
-   edges deployed; tsc + build green. NEW FOR SEAN: **D4** — extend the
-   A1 type gate to the AFG writers? (would delete ~40 chart anchors on
-   filler rows and thin interpolation on one-piece/dbz/ranma until
-   research replaces them; audit class holds the line meanwhile).
-   VERIFY-POOL DELTA 220→217, 0 failing: hellsing, trigun, zatch-bell each
-   held ONLY the refused pin and left the anchor-bearing pool —
-   **hellsing + trigun are NEWLY EXPOSED research targets** (their bad
-   pins had masked them from anchor_gap_research all along; both diverge
-   heavily from their manga, hence the filler-typed run-ends). Add both to
-   the batch-17 second pass alongside the 21-series RESUME list.
-   **A1-TRIAGE LANE (Sean 2026-08-24: the 49 must not wait for luck)** —
-   the anchor_on_noncanon_row hits sit on 15 series, and only
-   fist-of-the-north-star overlaps any existing queue: the gap/tail/mu-pin
-   queues select for MISSING data, so well-anchored series (one-piece 19,
-   dbz 7, ranma 6, black-clover, fairy-tail, inuyasha, hxh-1999, dbz-kai,
-   cardcaptor, slam-dunk, noragami, mashle, railgun, TPN) would never
-   surface. They join the batch-17 second pass as a SEPARATE LIGHTWEIGHT
-   lane — per-EPISODE triage ("is the row really filler, or is the anchor
-   junk?"; filler lists + content sources, 2+ citations), NOT full-series
-   mapping. Outcomes use the existing machinery: retype via
-   EPISODE_TYPE_OVERRIDES or delete via the curated map; TPN ep23's
-   afg-continua row is the known ajin-class continue-value-as-anchor.
-   The census class is the live work-list (re-derives every audit run);
-   its triage verdict distribution DECIDES D4 (afg hits mostly junk →
-   gate the AFG writers; mostly mistyped rows → audit-only stands).
-   **SECOND PASS RUNS AS TWO CHUNKS (Sean 2026-08-24, usage control)** —
-   balanced by research WEIGHT (unanchored-ep load), not series count,
-   because detective-conan alone is ~1/3 of the pass; chunk 1 is the
-   slightly heavier half so its cost upper-bounds chunk 2's. Each chunk
-   ends apply-17 (idempotent) → parity healer → verify → census →
-   committed save point, so the boundary is a safe indefinite stop.
-   CHUNK 1 (~55%): kinnikuman, eyeshield-21, zatch-bell, bobobo,
-   sket-dance, saint-seiya, project-arms, d-gray-man, angel-heart,
-   fist-of-the-north-star, hayate, hellsing, trigun + ALL narrow lanes
-   (A1-triage 49 → decides D4; rurouni 95-98; gintama 111/120/227).
-   CHUNK 2 (~45%): detective-conan (split across ~2 agents by era),
-   detective-school-q, tokyo-mew-mew, space-adventure-cobra,
-   magic-knight-rayearth, fist-of-the-blue-sky, arms-alchemy,
-   blade-of-the-immortal-ona, emma-a-victorian-romance, x + the
+   post-compact — Sean: follow the recommendation for D1 and build the gate)**.
+   Three writer gates in applyMuFrontier (sibling-scope ceiling as a scope
+   FILTER, scope-consumed refusal, A1 episode-type refusal — full §10 rows), the
+   MU_FRONTIER_SUPPRESSED declarative record (prisma-illya until D2), and the
+   anchor_on_noncanon_row audit class (A1 outcome verification, any source).
+   Catalog healing run: mu pins 80→66 — 11 standing A1 violations removed (ajin,
+   beelzebub, claymore, gto, hellsing, kinnikuman, rosario, shugo-chara,
+   slam-dunk, trigun, zatch-bell), dragon-ball ep153 consumed-refused (afg
+   ep148→194 IS the honest terminal), elfen-lied's stale pin dropped by the
+   pre-existing redundancy rule (manual ep13→71 covers it), gantz/toriko/prisma
+   re-poisoning BLOCKED (all three were live risks: MU's text still holds the
+   bad pairs and the cron would have rewritten them). TPN ep23 (divergent
+   anime-only ending) + chrono ep24 prevented as bonus catches. INCIDENT fixed
+   en route: batch-17 repairs updated derivation-tier rows in place — hikaru
+   ep75's 166→148 repair was WIPED by the first gated pass (mu rows are
+   delete-and-re-derive by contract); restored at manual ch148/v17, mashle ep24
+   re-sourced afg-continua→manual, repair pass now flips derivation sources to
+   manual (§10 "repairs live at the manual tier"), the other 14 repair rows
+   verified already-manual. Census after: ruling_violation 0,
+   anchor_beyond_display_total 0, boundaries_degenerate 0, mu_pin_unverified
+   47→44 (3 gap-tier series lost their sole pin — honest pending, all in the
+   batch-17 RESUME list), frontier_tail_null 3→4 (claymore eps 21-23 surfaced
+   from behind its removed anime-only pin → research target; prisma's 29-ep tail
+   = the D2 state), ok_full 235→234 (claymore), anchor_on_noncanon_row NEW at 49
+   (the A1 review queue → D4). Parity healer propagated 2 continue kinds to
+   post_series (ajin ep13, gto ep41 — their trailing runs are anime-only). All
+   four edges deployed; tsc + build green. NEW FOR SEAN: **D4** — extend the A1
+   type gate to the AFG writers? (would delete ~40 chart anchors on filler rows
+   and thin interpolation on one-piece/dbz/ranma until research replaces them;
+   audit class holds the line meanwhile). VERIFY-POOL DELTA 220→217, 0 failing:
+   hellsing, trigun, zatch-bell each held ONLY the refused pin and left the
+   anchor-bearing pool — **hellsing + trigun are NEWLY EXPOSED research
+   targets** (their bad pins had masked them from anchor_gap_research all along;
+   both diverge heavily from their manga, hence the filler-typed run-ends). Add
+   both to the batch-17 second pass alongside the 21-series RESUME list.
+   **A1-TRIAGE LANE (Sean 2026-08-24: the 49 must not wait for luck)** — the
+   anchor_on_noncanon_row hits sit on 15 series, and only fist-of-the-north-star
+   overlaps any existing queue: the gap/tail/mu-pin queues select for MISSING
+   data, so well-anchored series (one-piece 19, dbz 7, ranma 6, black-clover,
+   fairy-tail, inuyasha, hxh-1999, dbz-kai, cardcaptor, slam-dunk, noragami,
+   mashle, railgun, TPN) would never surface. They join the batch-17 second pass
+   as a SEPARATE LIGHTWEIGHT lane — per-EPISODE triage ("is the row really
+   filler, or is the anchor junk?"; filler lists + content sources, 2+
+   citations), NOT full-series mapping. Outcomes use the existing machinery:
+   retype via EPISODE_TYPE_OVERRIDES or delete via the curated map; TPN ep23's
+   afg-continua row is the known ajin-class continue-value-as-anchor. The census
+   class is the live work-list (re-derives every audit run); its triage verdict
+   distribution DECIDES D4 (afg hits mostly junk → gate the AFG writers; mostly
+   mistyped rows → audit-only stands). **SECOND PASS RUNS AS TWO CHUNKS (Sean
+   2026-08-24, usage control)** — balanced by research WEIGHT (unanchored-ep
+   load), not series count, because detective-conan alone is ~1/3 of the pass;
+   chunk 1 is the slightly heavier half so its cost upper-bounds chunk 2's. Each
+   chunk ends apply-17 (idempotent) → parity healer → verify → census →
+   committed save point, so the boundary is a safe indefinite stop. CHUNK 1
+   (~55%): kinnikuman, eyeshield-21, zatch-bell, bobobo, sket-dance,
+   saint-seiya, project-arms, d-gray-man, angel-heart, fist-of-the-north-star,
+   hayate, hellsing, trigun + ALL narrow lanes (A1-triage 49 → decides D4;
+   rurouni 95-98; gintama 111/120/227). CHUNK 2 (~45%): detective-conan (split
+   across ~2 agents by era), detective-school-q, tokyo-mew-mew,
+   space-adventure-cobra, magic-knight-rayearth, fist-of-the-blue-sky,
+   arms-alchemy, blade-of-the-immortal-ona, emma-a-victorian-romance, x + the
    batch-17 completion record.
 42. 📍 **BATCH 17 — GAP TIER, PARTIALLY APPLIED (2026-08-24; RESUME MARKER)**.
    Roadmap item (2). Targets: the anchor_gap_research class (46) + the

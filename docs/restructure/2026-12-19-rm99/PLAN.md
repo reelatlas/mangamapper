@@ -1,14 +1,14 @@
 # RM99: what the consolidate of 2026-12-19 left, as one run (2026-12-19)
 
 Status: WAVE 1 IS OUT since 2026-12-19, about 08:50 UTC, on my go ("Go as carded", by the question dialog): three research agents and two builders, all five at once. A session that picks this up reads the disk before it sends anything again: a verdict that has landed is a file in `verdicts/`; a builder's piece is a branch in a worktree (`git worktree list`, `git branch --list 'worktree-agent-*'`), finished when its tip is a commit after `09134a54`. Only what is missing is sent again, from the same brief. The roadmap item: `docs/PLAN.md` RM99. What found it:
-`docs/changelog.md` §12.189. My calls: `docs/FINDINGS.md` ▸ Tenth pass, calls 90 to 94, and my words of 2026-12-19
+`docs/changelog.md` §12.189. My calls: `docs/FINDINGS.md` ▸ Tenth pass, calls 90 to 94, and my direction of 2026-12-19
 under "Eleventh pass".
 
-## My words that set this run's shape (2026-12-19)
+## What I said that sets this run's shape (2026-12-19)
 
-"Anything I wrote on previously, if we don't have like current research to support it, then yeah, definitely let's not hold to anything, because that's all based in, you know, older logic when we're just signing, and we might have better ways to verify and validate now. So anything that we're uncertain, we probably should make sure we research and make sure it's accurate, because we have a lot better systems in place than when we first put a lot of these concepts together. Yeah, in terms of whatever else you recommend, I mean, I think all of that's good, but just, yeah, keep in mind that, like, if I made a decision or ruling, it was, you know, with incomplete information and much worse research methods in place. So, you know, I think it's probably safer that we, if we're trying to get the best quality, that, you know, we make sure we validate with our stronger methods and more recent methods. And like I said, we might need to go through most series to do that again at some point, but yeah, we're trying to get the best quality at the highest efficiency, so whatever it takes to do that, that's what we should do. And I'm not sure if you tried using multiple bots to like work in parallel, but if we're ever able to do that, you know, we should, because we're still trying to learn lessons that we can share back to the main kit. And yeah, let me know if like there's questions or need clarifications, or if you want to push back or you have better ideas or strategies, because always open to that too."
+Do not hold to anything I ruled earlier that current research does not support. Those rulings came from older logic, incomplete information and much weaker research methods, and we can verify better now. Anything uncertain is researched until it is accurate, with our stronger and more recent methods. We may have to go through most series again at some point. The aim is the best quality at the highest efficiency, so do whatever that takes, and run agents in parallel where we can, since we are still learning lessons to share back to the kit. The other recommendations are good. Ask questions, push back, or bring better ideas or strategies; I am always open to that.
 
-How the session read them, mine to change:
+How the session read this, mine to change:
 
 - A ruling of mine made before the current methods is a claim to check, never a source. Where a new decision would
   lean on one, the fact is researched first. This is what RM81, RM77 (3) and RM97 (e) already say; today's words move
@@ -176,7 +176,7 @@ gate for the rule is built before I answer.
   `orchestrate` skill and found another session committing in the kit's tree six minutes earlier (`18d6182`); it took
   its one-line edit back out and left the tree as that session had it. Its earlier kit commit of the hour (`05f71ad`,
   the depth log's card) was made before that was seen.
-- **The tenth sitting (2026-12-19, about 10:25 to 11:30 UTC; my go "do what you can" while I slept; §12.193).** The three
+- **The tenth sitting (2026-12-19, about 10:25 to 11:30 UTC; my go to do what could be done while I slept; §12.193).** The three
   applies built to one dry run each on the branch `rm99-applies` (`4b53f193`): Soul Eater Not `7ce5babcaa02`, My
   Dress-Up Darling `8ea819b33bd1`, Ouran 26 `6034ee0297d4` (`dry/`). The writer that empties a position: a builder
   (158k tokens, 36 tool calls), a blind read (132k, 30: sound with fixes, the proof thin), one fix round (34k, 14);

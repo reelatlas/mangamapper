@@ -556,8 +556,8 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
   // blind check of 2026-12-20; parts at episodes 1 and 3 and whole at 5 is finished at 5) at the LAST episode that
   // holds a part of it, when an earlier episode showed story of it: another part (two or more episodes hold parts) or a scene moved
   // ahead (demon-slayer 26's 53, after ep 25's p.1-4). A chapter shown once only, as a part, is not finished by that
-  // part (my words of 2026-12-20, round 4: "if the chapter ended on something that was partially adapted, then the
-  // continue point can start from that same chapter"). An episode without rows counts as a showing through its
+  // part (my ruling of 2026-12-20, round 4: where an episode ends on a chapter only partially adapted, the
+  // continue point starts from that same chapter). An episode without rows counts as a showing through its
   // sentence's reading, so a chapter a waiting list names later is never finished by one partial row (step 3's record),
   // and the last part finishes on the rows only: a sentence's part finishes by its own words, as before (START, a
   // closing share, an END no longer open).

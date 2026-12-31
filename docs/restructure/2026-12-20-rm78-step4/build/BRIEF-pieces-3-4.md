@@ -2,7 +2,7 @@ You are a builder in the mangamapper repo (TypeScript; ingest scripts under scri
 
 ## Read first, in this order
 1. `docs/restructure/2026-12-20-rm78-step4/RULES.md`: the 24 rules as Sean ruled them on 2026-12-20. They are the specification.
-2. `docs/restructure/2026-12-20-rm78-step4/RECORD.md`: rounds 4 to 6 and the calls table (how each rule was ruled, in his words), and the section "Step 3, the build".
+2. `docs/restructure/2026-12-20-rm78-step4/RECORD.md`: rounds 4 to 6 and the calls table (how each rule was ruled), and the section "Step 3, the build".
 3. `docs/restructure/2026-12-20-rm78-step4/page/sketch.ts` (152 lines): a sketch of the rules run on stored rows. It is what produced the page Sean ruled on, so where RULES.md's words leave a case open, the sketch's behavior is what he saw. It is NOT lib code (no tests, magic numbers, drops volume rows): a reference, never a thing to copy whole.
 4. `docs/restructure/2026-12-20-rm78-step4/page/data.json`: the page's 41 episodes, each with `walk` (today's reading) and `rec` (the recommended row he ruled on: chapters, continue point, note). These are known answers.
 5. `docs/restructure/2026-12-20-rm78-step4/build/SURVEY.md` sections 1, 2, 3, 6, 10 (the code map with file:line, and what must not break).

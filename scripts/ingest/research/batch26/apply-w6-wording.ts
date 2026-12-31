@@ -25,7 +25,7 @@ export const W6_WORDING_APPLIED: ResearchChange[] = [
     new: "47 (p.31-46: Taira's delusion at the tower, relocated), 48 (from p.21: the lock-on and the Homing BIM attack), 49 (to p.43: Taira's death and Ryota's grief), 50 (complete, to its last page)",
     why: 'the walk reads "not in the episode" as chapter 49 not adapted; the episode adapts it to p.43. What is left out (the closing flashback, p.44-46) stays in the row\'s note',
   },
-  // applied 2026-12-17 (plan 47aafee86512), later the same sitting (my call 64 and my word "do whatever it recommends"): my own viewing of the episode
+  // applied 2026-12-17 (plan 47aafee86512), later the same sitting (my call 64, as recommended): my own viewing of the episode
   // shows chapter 48's approach page (p.20) again before the lock-on, so its share begins at p.20; and "relocated" comes
   // off chapter 47's stretch for the reason "not in" came off 49's: the walk read it as chapter 47 never adapted, where
   // the episode adapts its p.31-46 (the word stays in the row's note)

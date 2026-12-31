@@ -1,4 +1,4 @@
-// RM81 context generator (my go, 2026-12-19: "yes everythign you recommend ready to proceed with the waves"): my
+// RM81 context generator (my go, 2026-12-19): my
 // earlier rulings read again against today's rules and today's sources. A target is a series; its asks are every
 // ruling on it in the oldest tier (`tierOf`: ruled through 2026-11, `revalidate`) that no later ruling has marked
 // overtaken, each printed whole (value, reason, cites, day) with what the worklist read its cites as resting on

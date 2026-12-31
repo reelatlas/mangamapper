@@ -1,5 +1,5 @@
 // labels-baseline-2026-12-16-read-from — the labels registry's baseline moved on my yes of 2026-12-16 to RM80's row 6
-// (docs/restructure/2026-12-15-rm80/WORDS.md, "I agree with all of your calls and recommendations"): "Source" names only
+// (docs/restructure/2026-12-15-rm80/WORDS.md): "Source" names only
 // the work an anime adapts, so the question "Where was it read?" is named "Read from". Its values, their stored words and
 // every count stay; the map's targets that named the question take the new name, and the one how line that said the
 // question's old name says the new one. Who wrote a row ("Written by") and the two columns are stage 2's renames.

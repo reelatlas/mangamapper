@@ -143,7 +143,7 @@ describe('a broken copy of the register fails the check', () => {
 });
 
 describe('no record reads more open than the files', () => {
-  it("a Fandom wiki is read through api.php first, then an archive's copy, labeled, and never its live pages (my call 83)", () => {
+  it("a Fandom wiki is read through api.php first, then an archive's copy, labeled, since its live pages answer a challenge (my call 83)", () => {
     expect(byId('fandom').standing).toBe('an API or a dump');
     expect(byId('fandom').how).toMatch(/^first `<wiki>\.fandom\.com\/api\.php`/);
     expect(byId('kingdom-fandom').standing).toBe('a challenge');
@@ -158,7 +158,7 @@ describe('no record reads more open than the files', () => {
       expect(byId(id).homes.some((h) => h.mark.startsWith('83. **')), id).toBe(true);
     }
     expect(byId('wayback-machine').how).not.toMatch(/until I rule/i);
-    expect(byId('wayback-machine').how).toContain("names a token for a person's own agent");
+    expect(byId('wayback-machine').how).toContain('weighed, never a stop alone (my ruling of 2026-12-31)');
     expect(byId('wayback-machine').homes.some((h) => h.mark.startsWith('83. **'))).toBe(true);
   });
   it("my calls 84 and 87: MAL's API is read by a script of ours, its pages stay closed by its agreement, and the filler guide opens to an agent through the shared tool", () => {
@@ -190,7 +190,7 @@ describe('no record reads more open than the files', () => {
     expect(byId('mangakatana').standing).toBe('a chapter listing only');
     expect(idOf('https://i1.mangakatana.com/token/x/0.jpg')).toBe('mangakatana-images');
   });
-  it('the doors batch 26 met are records, each closed, but for the ones my call 87 opened, which no one has read yet', () => {
+  it('the doors batch 26 met are records, each closed or barred by its robots file, but for the ones my call 87 opened, which no one has read yet', () => {
     // their files name only training crawlers (ROBOTS.md, read 2026-12-17): not judged, never read
     for (const h of ['anime.astronerdboy.com', 'anime.eiga.com', 'comicvine.gamespot.com', 'randomc.net', 'www.kodansha.co.jp', 'www.tvmaze.com']) {
       const s = siteOf(h)?.site;
@@ -200,16 +200,25 @@ describe('no record reads more open than the files', () => {
     for (const h of met) {
       const s = siteOf(h)?.site;
       expect(s, h).toBeTruthy();
-      expect(lookAgainOn(s!), h).not.toBeNull();
+      expect(isClosed(s!.standing) || s!.standing === 'barred by its robots file', h).toBe(true); // a robots file alone closes nothing (2026-12-31)
     }
     expect(idOf('https://www.animenewsnetwork.com/bbs/phpBB2/viewtopic.php?p=5294845')).toBe('anime-news-network-forum');
     expect(idOf('https://www.animenewsnetwork.com/news/2026-07-31/x')).toBe('anime-news-network');
     // their batch-26 entries repeat word for word, so their homes are other marks: records of their own since 2026-12-17
     expect([idOf('subculview.com'), idOf('www.sportskeeda.com'), idOf('sportskeeda.com')]).toEqual(['subculview', 'sportskeeda', 'sportskeeda']);
-    for (const id of ['subculview', 'sportskeeda']) expect(lookAgainOn(byId(id)), id).not.toBeNull();
+    expect(lookAgainOn(byId('subculview'))).not.toBeNull();
+    expect(byId('sportskeeda').standing).toBe('barred by its robots file');
   });
-  it("no record of a site whose robots file names an Anthropic agent says an archive's copy may be read", () => {
-    for (const s of SITES.filter((x) => x.standing === 'barred by its robots file')) expect(s.how, s.id).not.toMatch(/archive's copy (may|is) read/i);
+  it('a robots file alone is no closed door: weighed, with a file that names `Claude-User` put to me first (my ruling of 2026-12-31)', () => {
+    expect(isClosed('barred by its robots file')).toBe(false);
+    expect(STANDING_MEANS['barred by its robots file']).toMatch(/weighed and never a stop alone/);
+    expect(STANDING_MEANS['barred by its robots file']).toMatch(/names `Claude-User` is put to me first/);
+    const barred = SITES.filter((x) => x.standing === 'barred by its robots file');
+    expect(barred).toHaveLength(20);
+    for (const s of barred) {
+      expect(lookAgainOn(s), s.id).toBeNull();
+      expect(s.how, s.id).toMatch(/^not read( live)? yet/);
+    }
   });
   it("MyAnimeList's pages are closed by its agreement and its API is a record of its own; an archived MAL page is the pages' record", () => {
     expect(byId('myanimelist').standing).toBe('an API or a dump');
@@ -217,7 +226,7 @@ describe('no record reads more open than the files', () => {
     const m = siteOf('https://web.archive.org/web/2020/https://myanimelist.net/forum/?topicid=135325');
     expect([m?.site.id, m?.archived]).toEqual(['myanimelist', true]);
   });
-  it("GitHub's pages are a stop; its channels for programs are open", () => {
+  it("GitHub's pages stand as barred; its channels for programs are open", () => {
     expect([byId('github-pages').standing, byId('github-api').standing]).toEqual(['barred by its robots file', 'an API or a dump']);
     expect(byId('github-api').ruledBy).toBe('call 73');
     expect(byId('github-api').notes).not.toMatch(/put to me/i);
@@ -281,10 +290,13 @@ describe("my call 87: each record level with ROBOTS.md's reading of its host's r
       expect(m?.site.id, r.host).toBe(r.record);
     }
   });
-  it('a host whose file is a stop, or that gave no file, sits in a closed record', () => {
+  it('a host whose file is a stop, or that gave no file, sits in a closed record or one that says its robots file bars it', () => {
     const closed = rows.filter((r) => r.says.startsWith('stop') || r.says.startsWith('no file read'));
     expect(closed.length).toBe(27);
-    for (const r of closed) expect(isClosed(siteOf(r.host)!.site.standing), `${r.host}: ${r.says}`).toBe(true);
+    for (const r of closed) {
+      const { standing } = siteOf(r.host)!.site;
+      expect(isClosed(standing) || standing === 'barred by its robots file', `${r.host}: ${r.says}`).toBe(true);
+    }
   });
   // the hosts whose file names no Anthropic agent we use, kept closed because the same file bars every agent from the
   // path that would be read: the claim pinned is the path, word for word as the record's `how` gives it
@@ -344,7 +356,7 @@ describe("my call 87: each record level with ROBOTS.md's reading of its host's r
     const records = new Set(rows.filter((r) => opened(r.says)).map((r) => siteOf(r.host)!.site));
     let visited = 0;
     for (const s of records) {
-      if (['anime-filler-guide', 'myanimelist'].includes(s.id) || isClosed(s.standing)) continue;
+      if (['anime-filler-guide', 'myanimelist'].includes(s.id) || isClosed(s.standing) || s.standing === 'barred by its robots file') continue;
       visited++;
       expect(s.standing, s.id).toBe('not judged');
       expect(s.how, s.id).toContain(READ_SO_FAR[s.id]);
@@ -407,7 +419,7 @@ describe("my call 87: each record level with ROBOTS.md's reading of its host's r
     expect(byId('readers-barred').hosts).toEqual(expect.arrayContaining(['bookwalker.jp', 'global.bookwalker.jp']));
     expect(byId('readers-barred').standing).toBe('barred by its robots file');
   });
-  it("the shared tool's hosts did not move, and the standing's meaning is the three kinds of stop alone", () => {
+  it("the shared tool's hosts did not move, and the standing's meaning is the three kinds of bar alone", () => {
     expect(toolHosts()).toEqual(TOOL_HOSTS);
     expect(STANDING_MEANS['barred by its robots file']).not.toMatch(/brought level|read before that call/);
   });
@@ -568,8 +580,8 @@ describe('closed doors, the doc and the shared tool', () => {
     expect(doc.indexOf('## Due to look again')).toBeLessThan(doc.indexOf('| site | hosts |'));
     expect(renderReadFromDoc('2027-03-14')).toContain('| 2027-03-14 | Reddit `reddit`');
   });
-  it("the page says an archive's copy is read only where the site's record and my rulings allow", () => {
-    expect(renderReadFromDoc('2026-12-17')).toContain("resolves to the page's own site, labeled archived, one lineage with the live page, and is read only where that site's record and my rulings allow");
+  it("the page says an archive's copy is a source like any other", () => {
+    expect(renderReadFromDoc('2026-12-17')).toContain("resolves to the page's own site, labeled archived, one lineage with the live page, and is a source like any other (my ruling of 2026-12-31)");
   });
   it('every standing word has its meaning on the page', () => {
     const doc = renderReadFromDoc('2026-12-17');

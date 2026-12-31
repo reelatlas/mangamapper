@@ -20,18 +20,19 @@ Read both, fully:
 A site's standing (whether you may read it, how, its cap, the day that was read) is one record in
 `docs/read-from.md` (RM96, 2026-12-17): look a host up there before its first page.
 
-How a page is fetched (kit:R41; added 2026-12-15 after a run sent a
-browser-like user agent on its first fetches and a hook refused it midway):
-every request, from the first, goes out under the fetch tool's own client
-name or a plain descriptive one. Never a browser-like user agent, never a
-header copied from a browser. A page that refuses, shows a CAPTCHA or asks
-for a login is "could not reach", reported with the page you were on just
-before: it is not tried another way (another client name, a mirror, a cached
-copy, a proxy). Two routes are not another way, and the batch's protocol says
-when each is open: the site's own channel for programs (an API, a dump), and
-the Internet Archive's copy of a public page, labeled an archive (my call 40
-and my standing rule S57; a Fandom page by my call 83). A fact that rests
-only on a page you could not read is not a finding.
+How a page is fetched (my ruling of 2026-12-31, kit S73; it replaces the
+wording of 2026-12-15): the most accurate data from any source we can reach.
+A page that refuses, shows a CAPTCHA or asks for a login ends that address,
+not the search: look for the fact in an archive's or another cached or
+mirrored copy, another publisher, an unofficial scan, each labeled as what it
+is, and report the refusal with the page you were on just before, so I can
+open it, clear the CAPTCHA or make the account. What a site states (a robots
+file, a written policy) is weighed and noted, never a stop alone; one that
+names `Claude-User` is reported to me first, with the other sources read
+meanwhile. Every request goes out under the fetch tool's own client name or a
+plain descriptive one, at a considerate pace: never a browser-like user agent,
+a header copied from a browser, a proxy, or a broken technical lock. A fact
+that rests only on a page you could not read is not a finding.
 
 **Whether and how a host is read today is its record in `docs/read-from.md`**
 (generated from `scripts/ingest/lib/read-from/`): its standing, the day it was
@@ -266,7 +267,7 @@ file read first and alone, and is written as it is.
 - **International-only episodes have no Japanese air date.** DBZ Kai's eight Final-Chapters rows (101-103, 106, 108, 111, 113, 165) never aired in Japan; AFL prints the Toonami dub date. The honest value is NULL (`G53` carries it), never a G53 "correction" to a foreign date and never an order ack.
 - **Wrong dates that still ASCEND never trip the order gate** (sailor-moon-crystal 10, shugo-chara 26/88, gx 134). On a fixed weekly slot, check the day of week of every stored date, not just the regressions.
 - **Licensor synopses are decisive for multi-block episodes:** Yomiuri TV `ytv.co.jp/conan/archive/kYYYYMMDD.html`, Bandai Channel `b-ch.com/titles/<id>/NNN`, dアニメストア og:description; syobocal (`cal.syoboi.jp`, per-airing XML) is a strong third source for 2002+ air dates and the network that actually carried a row (black-cat 15 = Animax). A fan summary's FORMATION or technique name can conflate two chapters (eyeshield "High Wave" vs the Poseidon Formation = ch 120 vs 124) — trust the official synopsis over the fan name.
-- **Three regular sources (Sean, 2026-12-17, batch 26 call 61: each helped on two or more series; "if we're having trouble in other series, it's good to just keep expanding and seeing what's out there").** Try each early, robots file first and alone; each is ONE lineage, events or a table, never a ruling. (1) **Bandai Channel**, `b-ch.com/titles/<id>/<NNN>`: the licensor's per-episode synopsis, in the served HTML (playback needs a sign-in: that is Sean's). (2) **wrongeverytime.com**: episode reviews that walk an episode scene by scene, good for what an episode shows and in what order. (3) **programming-cafe.com**: a Japanese table of episode to chapter (`…/anicomi-<series>-list/`), a second lineage beside a fan wiki's field. A host that gave a reliable result once may get its record in `scripts/ingest/lib/read-from/` at once and is tried on other lists; at two it is always put to Sean (twice is confirmation, not a wait: his words of 2026-12-17). A wiki that refuses and has a home of its own elsewhere (the community's new host, its robots file read first) is another source, named in a wave's first step (his call 49).
+- **Three regular sources (Sean, 2026-12-17, batch 26 call 61: each helped on two or more series; where a series gives trouble, keep expanding and see what is out there).** Try each early, robots file first and alone; each is ONE lineage, events or a table, never a ruling. (1) **Bandai Channel**, `b-ch.com/titles/<id>/<NNN>`: the licensor's per-episode synopsis, in the served HTML (playback needs a sign-in: that is Sean's). (2) **wrongeverytime.com**: episode reviews that walk an episode scene by scene, good for what an episode shows and in what order. (3) **programming-cafe.com**: a Japanese table of episode to chapter (`…/anicomi-<series>-list/`), a second lineage beside a fan wiki's field. A host that gave a reliable result once may get its record in `scripts/ingest/lib/read-from/` at once and is tried on other lists; at two it is always put to Sean (twice is confirmation, not a wait: his words of 2026-12-17). A wiki that refuses and has a home of its own elsewhere (the community's new host, its robots file read first) is another source, named in a wave's first step (his call 49).
 - **"Pages, not numbers" (Sean's catalog line, 2026-08-27).** New pages of a chapter airing for the first time are a real position even when the chapter's NUMBER was already an END (saint-seiya 29-30 → 24; TMM 27 → 16): deliver the anchor + `rearranged`, not anchor_hostile. Re-shown pages (recap, cold open, flashback, a re-staging of an already-animated scene) are never cited; a first-time SLIVER inside an original plot is `A44` position-less (ranma 130). Do not default the two shapes opposite ways in one bundle. THE CONTINUE ON A BACK-JUMP EXIT (C5): is the stretch between this END and the frontier already covered? yes → continue at the frontier and SAY where it was adapted; no → END + 1 or the next known START, and NAME the never-adapted range (kind unseen); an unfinished END continues in that chapter (C1). Distance from the frontier is NOT a reason to refuse: shippuden 112's Akatsuki half of chs 317-318 anchors at 318 [317] behind ep 90's 343 (Sean 2026-09-03), with continue 343 because 319-343 were already adapted — the wave-2 verdict that hedged it as 'position-less under A44' was reading a retired clause.
 - **Continue vocabulary (RETIRED 2026-09-07 — read `C2`):** parity at the next episode's START was the rule from 2026-08-24 to 09-07 (TMM 28 → 20; eyeshield 43 → 101). It printed the anime's next move as the number and hid the unread chapter in the note (eyeshield 54 → 112 while ch 111 waited for ep 57). The continue is now the coverage walk — the first chapter not yet finished; the healer derives it from the span and the annotations you deliver. Do not deliver parity values.
 - **Detective Conan per-CHAPTER summaries exist — ConanWiki.org (German).** Its `Kapitel_NNN` pages carry a full plot summary per manga file in the same global file space as DCW, which resolves multi-part boundaries DCW and ja-WP only give as case blocks (513 → 629 not 630; 584 START 706). The live site refuses agents (Cloudflare 403): report it as could not reach. Its `Episode_NNN` pages were renumbered to German broadcast numbers in 2025.

@@ -1,6 +1,6 @@
 # Batch 20 — wave 11 recovery (kingdom 104-128 ×4 + bleach 190-202 ×2 + naruto-shippuden 374-392 ×2; dispatched and landed 2026-09-02)
 
-Sean's go after wave 10 closed §12.100 ("ready to proceed to the next step"). Three mid-size gap blocks as eight sub-blocks under the cap; fences 364 → 441 (kingdom), 286 → 315 (bleach), 633 → 661 (shippuden). PROTOCOL amendment 2026-09-02d pinned (A47 + the recap and faithfulness clauses). The landing gates' task picker fixed mid-wave (a fence-row repair outside every sub-block range threw the every-row pick; now the entry covering the MOST touched rows wins).
+Sean's go after wave 10 closed §12.100 . Three mid-size gap blocks as eight sub-blocks under the cap; fences 364 → 441 (kingdom), 286 → 315 (bleach), 633 → 661 (shippuden). PROTOCOL amendment 2026-09-02d pinned (A47 + the recap and faithfulness clauses). The landing gates' task picker fixed mid-wave (a fence-row repair outside every sub-block range threw the every-row pick; now the entry covering the MOST touched rows wins).
 
 ## Landed (8/8; validated, scan per series clean, committed one by one; 78 verdicts 0 failing)
 | file | rows | result |
@@ -119,5 +119,5 @@ Block totals: **53 anchors** (kingdom 25 / 25 → 366-438; bleach 13 / 13 → 28
 5. The ep-167 bleach continue (a fence-row addition — in scope?); the 286 straddle's vocabulary (partial vs rearranged).
 6. Next: four-knights 1-23 (the last mid-size block), then dai 18-99 ×3.
 
-## RULED + APPLIED (§12.101, 2026-09-02 — Sean: "I agree completely with everything you said and recommend")
+## RULED + APPLIED (§12.101, 2026-09-02 — Sean agreed to every recommendation)
 Applied with the verifier corrections: 53 manual anchors, 21 continues, 31 annotations, 4 fence repairs (kingdom 103 → 363 [360]; bleach 203 START 313; bleach 167 enriched + its continue in scope; shippuden 393 → 662 [660]); T6: bleach 190 / 193 → canon, **shippuden 388 → MIXED under the recap boundary** (a newly animated retelling of significant length with scenes the source lacks weighs toward filler; with a canon share → mixed); no G53 (the kingdom dates were a phantom). Census: anchor_gap_research 5 → 2, ruling_violation 0, display 218/0. Next: four-knights 1-23.

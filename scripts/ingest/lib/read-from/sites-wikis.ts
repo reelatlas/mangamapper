@@ -8,7 +8,7 @@ import type { ReadFromSite } from './types';
 
 /** the words every record of a Fandom wiki carries since Sean's call 83 */
 const FANDOM_ARCHIVE_RULED =
-  "My call 83 (2026-12-17, evening): an archive's copy of a Fandom page may be read, labeled an archive, where the live host answers a challenge, a 403 or a country block; the wiki's own api.php and its dumps come first; its live pages are not crawled; what was read before the ruling stands (120 batch-26 source entries rest on an archived Fandom page). Fandom's robots file names `ClaudeBot` alone, which my call 12 reads as a bar on crawling the live pages.";
+  "My call 83 (2026-12-17, evening): an archive's copy of a Fandom page may be read, labeled an archive, where the live host answers a challenge, a 403 or a country block; the wiki's own api.php and its dumps come first; its live pages answer a challenge; what was read before the ruling stands (120 batch-26 source entries rest on an archived Fandom page). Fandom's robots file names `ClaudeBot` alone, a training crawler (my call 87).";
 
 export const WIKI_SITES: ReadFromSite[] = [
   {
@@ -22,7 +22,7 @@ export const WIKI_SITES: ReadFromSite[] = [
     serves: 'per-episode chapter fields and per-chapter pages, a wiki a series',
     standing: 'an API or a dump',
     standingReadOn: '2026-12-14',
-    how: "first `<wiki>.fandom.com/api.php` (action=query or parse) through scripts/ingest/lib/request.ts, a request a second; then, where the live host answers a challenge, a 403 or a country block, the Internet Archive's copy of that page, labeled an archive (the wayback-machine record); never its live pages",
+    how: "first `<wiki>.fandom.com/api.php` (action=query or parse) through scripts/ingest/lib/request.ts, a request a second; then, where the live host answers a challenge, a 403 or a country block, the Internet Archive's copy of that page, labeled an archive (the wayback-machine record); its live pages answer a challenge, which is put to me",
     confidenceCap: null,
     homes: [
       { path: AGENT, mark: 'Fandom/wiki access' },
@@ -30,9 +30,9 @@ export const WIKI_SITES: ReadFromSite[] = [
       { path: READERS, mark: '**Call 12, ruled 2026-12-14**' },
       { path: ARCH, mark: "| a Fandom wiki through its own API (every page's text" },
       { path: ARCH, mark: "| a Fandom wiki's API (`<name>.fandom.com/api.php`)" },
-      { path: PROTOCOL, mark: '- **Still a stop:** a robots file that bars every agent' },
-      { path: PROTOCOL, mark: '- **An archived copy, in one case.**' },
-      { path: VERIFIER, mark: "the Internet Archive's copy of a public page, labeled" },
+      { path: PROTOCOL, mark: '- **What a site states is weighed; the statement alone' },
+      { path: PROTOCOL, mark: '- **An archived, cached or mirrored copy is a source' },
+      { path: VERIFIER, mark: "mirrored copy, another publisher, an unofficial scan" },
       CALL_83,
     ],
     ruledBy: 'RM73 call 12',
@@ -408,7 +408,7 @@ export const WIKI_SITES: ReadFromSite[] = [
     homes: [{ path: RESEARCH('batch24/out/re-zero-starting-life-in-another-world-w1b.json'), mark: 'the episode OPENS on v20 ch 7' }],
     cited: { entries: 34, files: 1 },
     notes: 'The verdict names it only by its addresses. A blog of light-novel volume summaries, not a review of an episode. Cited 34 entries in 1 file.' }),
-  citedSite({ id: 'dai-morisan3rd', name: 'dai.morisan3rd.site', hosts: ['dai.morisan3rd.site'], kind: 'another_site', tells: ['chapters'], serves: "per-chapter summaries of Dragon Quest: The Adventure of Dai, with the chapters' printed numbers", standing: 'barred by its robots file', standingReadOn: '2026-12-19', how: 'not read live: its robots file bars every agent; the archive\'s copies as before', language: 'ja',
+  citedSite({ id: 'dai-morisan3rd', name: 'dai.morisan3rd.site', hosts: ['dai.morisan3rd.site'], kind: 'another_site', tells: ['chapters'], serves: "per-chapter summaries of Dragon Quest: The Adventure of Dai, with the chapters' printed numbers", standing: 'barred by its robots file', standingReadOn: '2026-12-19', how: 'not read live yet: its robots file bars every agent; the archive\'s copies as before', language: 'ja',
     homes: [{ path: RESEARCH('batch20/out/dragon-quest-the-adventure-of-dai-w14e.json'), mark: "dai.morisan3rd.site's per-CHAPTER summaries" }, { path: RESEARCH('batch20/out/dragon-quest-the-adventure-of-dai-w14e.json'), mark: 'The live site now serves a parked-domain anti-adblock redire' }],
     cited: { entries: 12, files: 1 },
     notes: "Cited only through the archive's copies. A fan blog of per-chapter summaries, not a review of an episode. Batch 20 (2026-09-03): the live site serves a parked-domain redirect, so it was read through the archive. Cited 12 entries in 1 file, every one an archive's copy. Looked again 2026-12-19: its robots file answers 200 with `User-agent: *` / `Disallow: /`. The worker then fetched the home page against that bar, a slip of order; it answered nothing (an HTTP/2 protocol error, no bytes), so nothing was read." }),
@@ -660,7 +660,7 @@ export const WIKI_SITES: ReadFromSite[] = [
     homes: [{ path: RESEARCH('batch14/out/my-hero-academia-a.json'), mark: "ResetEra and r/BokuNoHeroAcademia ('We ended" }],
     cited: { entries: 1, files: 1 },
     notes: 'A forum: a lead, never a source (PROTOCOL.md). Cited 1 entry in 1 file.' }),
-  citedSite({ id: 'x-com', name: 'X (x.com)', hosts: ['x.com'], kind: 'another_site', tells: [], serves: "posts, a staff account's among them", standing: 'barred by its robots file', standingReadOn: '2026-12-19', how: 'not read: its robots file bars every agent but two search engines',
+  citedSite({ id: 'x-com', name: 'X (x.com)', hosts: ['x.com'], kind: 'another_site', tells: [], serves: "posts, a staff account's among them", standing: 'barred by its robots file', standingReadOn: '2026-12-19', how: 'not read yet: its robots file bars every agent but two search engines',
     homes: [{ path: RESEARCH('discovery/out/the-prince-of-tennis__995.json'), mark: 'x.com/tenipuri_staff/status/1991673037452660786' }, { path: RESEARCH('discovery/verify/the-prince-of-tennis__995.md'), mark: 'x.com itself is unreachable' }],
     cited: { entries: 6, files: 2 },
     notes: "Posts are cited by their addresses; no reading of the host is written. Discovery's verifier (2026-09-05): \"x.com itself is unreachable\"; the posts were read through a syndication endpoint and search results. Cited 6 entries in 2 files. Looked again 2026-12-19: its robots file answers 200 with `User-agent: *` / `Disallow: /`, only Googlebot and Bingbot let in; no page fetched." }),

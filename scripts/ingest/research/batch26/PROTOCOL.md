@@ -49,12 +49,9 @@ web, and where the brief says `needs_research` you answer `could_not_settle`.
 - Where only one lineage exists, the answer is `settled` at `confidence: medium` only if you matched the
   episode's events to the chapters' events yourself from two different kinds of page (an episode summary and a
   chapter summary); say so in `finding`. Otherwise `could_not_settle`.
-- A robots file that closes a site to you (which files do, and what stays open beside them, is the bullets
-  "Still a stop" and "A file that names only training crawlers" below; this line named every Anthropic agent until
-  the tidy of 2026-12-17 and contradicted them) is a refusal for that site, recorded in `could_not_reach` and
-  never read past. A 429 is a wait of a minute and
-  the same request once more, the same way; a second one is "could not reach". A page that refuses is not tried
-  another way.
+- A page that refuses is not forced: no changed client name, no proxy, no answer to a CAPTCHA. Look for the fact
+  elsewhere ("Where you may read when a page refuses", below), and record the refusal in `could_not_reach`. A 429 is a
+  wait of a minute and the same request once more, the same way; a second one is "could not reach".
 
 ## Output: one JSON file, at the path your task names
 
@@ -133,7 +130,8 @@ Three verifiers on a second model read wave 1's seven verdicts and sent 29 point
 - **A numbering claim is an edition claim.** A verdict that says which of our two sides is off names the edition
   each side follows, with the page that numbers it.
 - **A host's robots file is fetched first and alone, before any page of that host,** never in the same command as
-  a page. A page that came down before its refusal was read is recorded in the verdict and nothing from it is used.
+  a page. What it says is weighed and noted in the verdict; it does not stop the work alone (my ruling of
+  2026-12-31, "What a site states", below).
 - **A repair's `why` says which ask forces it.** A neighbor's stored value the sources contradict, which no ask
   forces, is one line in `flags_for_sean` (which may hold that, beside a wrong episode type), not a repair.
 - **The context's `rulings` are my standing rulings on this series** (from `docs/rulings.md`; in contexts made after
@@ -148,12 +146,10 @@ Three verifiers on a second model read wave 1's seven verdicts and sent 29 point
 
 **The home of a site's standing since 2026-12-17 is `docs/read-from.md`** (RM96): one record a site, with what it serves, whether an agent may read it and how, the day that was read, its cap, and a closed door's day to look again.
 
-**In force again on Sean's yes by name, 2026-12-16 16:00 UTC (call 40); the kit's check carries it since his merge at about 17:50 UTC (kit `b6655d0`).** The third
-bullet below (the Internet Archive's copy of a page whose live host refused) was suspended at 12:20 UTC the same day,
-when the kit's check on a brief refused the route against his standing rule S57. He ruled it open: S57 now has that one
-route (kit `b6655d0`, landed by his own merge), and a wave's brief may name it from then on.
-What an agent read from an archive before the suspension is named as an archive in its verdict; the eight lists that
-rest on it get their second read on a different model before anything is ruled or applied.
+**My ruling of 2026-12-31, in force now (kit S73): the most accurate data from any source we can reach.** Public pages,
+archives, cached and mirrored copies, unofficial scans, screenshots, my own notes, and accounts I pay for are all
+sources. A refusal ends one address, not the search. It replaces my narrower rulings of 2026-12-16 and 2026-12-17
+(calls 40, 73 and 83, which opened the Internet Archive and one mirror case by case; `docs/FINDINGS.md` keeps them).
 
 **Every source read from an archive is labeled where it is cited:** the `url` is the archive's own address (its capture
 date is in it), and `lineage` says "archive of <host>, captured <date>", so every list that rests on one is found by one
@@ -163,37 +159,33 @@ search. The archived copy and the live page are one lineage, never two.
 2026-12-16). The session tallies, by host, what every settled list rested on after each wave (live and archive apart);
 a host at two or more that is not yet in the agent definition's list is proposed to him with what it answered, and
 joins the list on his yes.
-**Twice is confirmation, not a wait** (my words, 2026-12-17: "not waiting for something to happen twice, but like if we
-do something once in an effective way, we want to try to do it again … stress test it, try it in different situations
-… we don't always have to wait for it in order to like, make a new data point"). A source, a method or a shape that
-gave a reliable result once may be given its record at once, where its value is plain, and is then tried on other
-lists to stress it; the tally above is the floor (at two it is always put to me), never the gate. What is weighed is
-what a record costs against what it would save, never a count.
-
-This section replaces, for batch 26, the sentence of the agent definitions that says a refused page is never read from
-an archived copy. Everything else in their fetch rule stands.
+**Twice is confirmation, not a wait** (my ruling, 2026-12-17). A source, a method or a shape that gave a reliable
+result once is used again at once, in different situations, to stress it; it may be given its record straight away
+where its value is plain. The tally above is the floor (at two it is always put to me), never the gate. What is weighed
+is what a record costs against what it would save, never a count.
 
 - **Another source first, and widely.** A refusal is the start of a wider search, not its end: the publisher's and the
   licensor's own pages, a bookseller's or an e-book store's contents, a library or a national database, the wiki in
   another language, a chapter-by-chapter review, an episode guide that names chapters. Say in `finding` which kinds you
   tried.
-- **A login, a payment or a credential is not worked past.** Record it in `could_not_reach` with the words "needs
-  sign-in" and what the page would show; Sean may be able to open it.
-- **An archived copy, in one case.** Where a public page's live host answers a challenge, a 403 or a country block, you
-  may read the Internet Archive's copy of that page (`web.archive.org`, after its own robots file, read first and
-  alone). The source's `lineage` says "archive of <host>, captured <date>", and it is the same lineage as the live page
-  would be. Record the live refusal in `could_not_reach` all the same.
-- **A page that is gone is not a refusal.** Where a live host answers 404 for a page it once served (a broadcaster's
-  old episode page), or the host no longer exists, the Internet Archive's copy is a source like any other, after the
-  live host's robots file where there is one: no rule of Sean's is in play, and his words of 2026-12-16 cover it
-  ("this can sometimes be the only way info still exists"). It is labeled the same way, "archive of <host>, captured
-  <date>", and its `lineage` adds "page gone" (hajime-no-ippo-the-fighting 102's NTV page, raised by its verifier).
+- **A login I lack, a payment or a credential comes to me.** Record it in `could_not_reach` with the words "needs
+  sign-in" or "needs payment" and what the page would show. I make the account, or decide whether to pay; the source
+  is never dropped, and the paywall is not gone around.
+- **An archived, cached or mirrored copy is a source like any other,** whether the live page refuses, is blocked in our
+  country or is gone (a 404, a host that no longer exists). Sometimes it is the only place the information still
+  exists. The source's `lineage` says "archive of <host>, captured <date>" (a mirror: "mirror of <host>, by <who>"),
+  adds "page gone" where it is, and it is the same lineage as the live page would be. Record a live refusal in
+  `could_not_reach` all the same.
 - **A fan scan may be a source** (Sean, 2026-12-16, call 53; it replaces this section's first wording of the same day,
   which barred it). A fan's scan of the published pages is the chapter itself, and sometimes the only place a
   chapter's content can be read. The rules for it:
   - *After the others, never in place of them.* The publisher's and the licensor's own free pages first (a first
     chapter, a preview, a free-to-read run), then the fan-written sources. A scan is read where those leave the ask
     open, or to confirm what they say.
+  - *What the site states is weighed, and nothing is forced.* Its robots file is read first and alone. A path it
+    disallows for every agent (MangaDex's page endpoint, `/at-home/`) may be read where it holds the best answer, at
+    the pace the site gives and never faster than ours. A sign-in, a CAPTCHA or a challenge goes to me; a changed
+    client name and a proxy are never used; a page whose image is encrypted or scrambled is not decoded.
   - *The site's own rules stand.* Its robots file is read first and alone. A path it disallows is not read: MangaDex
     disallows its page endpoint (`/at-home/`) for every agent, so its pages are not read, though its chapter listing
     is. A robots file that closes the site ("Still a stop", below), a sign-in, a CAPTCHA or a challenge, a changed
@@ -233,7 +225,7 @@ an archived copy. Everything else in their fetch rule stands.
     robots file asks a crawl delay of 10 seconds, and 12 are kept between every two requests to any of them by every agent
     of a wave together: the wave shares one clock, `wcget.py` in this folder, and reaches those hosts through it
     alone, since 2026-12-17) and on **Gangan Online**. MangaDex's chapter
-    listing is read (titles, numbers, groups), never its pages. The publishers' readers on the GigaViewer platform
+    listing is read (titles, numbers, groups); its pages may be since 2026-12-31 (its robots file is weighed). The publishers' readers on the GigaViewer platform
     (Shonen Jump+, Comic Days, Sunday Webry, Comic Action, Tonari no Young Jump, Comic Zenon) are NOT read by an
     agent: their image hosts answer the robots check with "access denied", which Sean ruled a refusal, so their pages
     are his to open. So are MANGA Plus, Viz, K MANGA, ComicWalker and every site that asked a sign-in or a challenge.
@@ -249,27 +241,28 @@ an archived copy. Everything else in their fetch rule stands.
     its standing: MangaKatana, mangafreak.me, mangaread.org, readmanga.cc for pages; the raws raw1001.net and
     mangaraw4u.com; twbzmg.com (Chinese). Only when those lack the series is the web searched for more. Its call 10
     of 2026-12-14 adopted MangaDex as a reading copy on one page fetched; on 2026-12-16 its API host's robots file
-    was read (`Disallow: /at-home/`) and its pages closed to agents: the later reading stands.
+    was read (`Disallow: /at-home/`) and its pages closed to agents, until my ruling of 2026-12-31: weighed, never a stop alone.
   - *The episode side has Japanese sources.* Personal recap blogs (あらすじ, 感想, ネタバレ on hatenablog, fc2, livedoor,
     ameblo) say what an episode shows scene by scene; they are found with quoted Japanese titles and the episode's
     number. Two that do not copy each other are two lineages. A live-thread digest is a lead. The Japanese search
     pages (Yahoo, Bing, DuckDuckGo) bar agents; filmarks, anikore and Yahoo Chiebukuro name Anthropic's agents.
+    What each file says is weighed; one that names `Claude-User` is put to me first ("What a site states", below).
   - *An agent-readable reader is looked for before a page goes on my run sheet.* A row on the sheet says up front
     whether an account alone opens the page or a paid plan is needed (Sean made four accounts on 2026-12-17 that
     opened nothing by themselves).
   - *An episode I am asked to watch comes with where it lives.* Every place found is named, a fan streaming site
     included (the everythingmoe list has them), and I pick where I watch; the list is not held to licensed services
-    (my word, 2026-12-17: "even the metadata alone can be valuable for us"; ReLIFE's finale was not playing on
+    (my word, 2026-12-17: even the metadata alone can be valuable to us; ReLIFE's finale was not playing on
     Crunchyroll). An agent may read such a site's pages of words (titles, synopses, lengths) under the rules a
     reader site is read by; no agent plays a video. The row says in a line what to look for and in which minutes,
     with who is who for a series I do not know.
-  - *A subtitle track may be a source for the episode side* (my word, 2026-12-17: "yes i think subtitles can be a
-    good veriyfing source"; and the wider rule behind it: "we need to explore every atmosphere available to us …
-    whether image, text, scan, video, audio, sub track anything we can … get creative and build sound strategy
-    around it"). A timed track says what is said and when, so a line is matched to a page and cited by its minute.
+  - *A subtitle track may be a source for the episode side* (my ruling, 2026-12-17: subtitles are a good
+    source to verify with; and the wider rule behind it: explore everything available to us, image, text, scan, video,
+    audio or subtitle track, get creative, and build a sound strategy around it). A timed track says what is said and
+    when, so a line is matched to a page and cited by its minute.
     The order: official captions (a maker's free upload); a paid service only as its own terms allow, read first; a
     fan site's or an archive's subtitle file where it is served in the clear. The rules a fan scan is read by hold:
-    the site's robots file stands, a challenge or a sign-in is the pause, the file is read and never kept, the
+    what the site states is weighed, a challenge or a sign-in is the pause, the file is read and never kept, the
     source is labeled "subtitles: <official captions, fansub group or uploader>, <site>, <language>, read <date>",
     and a list resting on a fan track alone is capped at medium. Never: a stream's video fetched, copy protection
     or a player's obfuscation worked around, a disguised client. A track is calibrated before it is leaned on: two
@@ -280,13 +273,13 @@ an archived copy. Everything else in their fetch rule stands.
     folders, each with its AniList id), read through api.github.com and raw.githubusercontent.com or a clone;
     Subtitle Cat (the original-language file only: its other languages are machine translations). A third party's
     copy of an archive whose own site bars agents is another source, as a wiki's own new home is (my call 73,
-    2026-12-17: yes); the barred site itself is still never reached. The streaming sites of the everythingmoe list
+    2026-12-17: yes). The streaming sites of the everythingmoe list
     give no track a plain script may read (`SUB-SURVEY-1.md`).
-  - *Stills of a named window are the last rung* (my word, 2026-12-17, later: "if there is video that, we can
-    access … it's to scan and understand it … not to repurpose any of it … if that's more complex, we don't need to
-    do it, but if that's easy and saves us time, we should also consider it"). The ladder for the episode side,
+  - *Stills of a named window are the last rung* (my word, 2026-12-17, later: where there is video
+    we can reach, it is scanned to understand it, not to repurpose any of it; done where it is easy and saves time, not
+    where it is complex). The ladder for the episode side,
     cheapest first: written sources; a subtitle track; my own viewing of a named window; stills. Stills are read
-    only where a fan site serves the video's address in the clear and its host's robots file allows the path: a
+    only where a fan site serves the video's address in the clear, what its host states weighed as anywhere: a
     window the ask names (minutes, not an episode), at most 6 minutes and 60 stills a list, cut at low size, each
     read and deleted with the pieces they came from, labeled "stills: <site>, <minutes>, read <date>", capped at
     medium. This narrows the line above: what is never done is a whole episode fetched, a paid service's stream
@@ -326,27 +319,30 @@ an archived copy. Everything else in their fetch rule stands.
   - *The run sheet.* Every page an agent could not read and that would settle an ask goes into the list's
     `could_not_reach` as one entry a page: the address, "needs: Sean's browser", which page of the chapter (first,
     last, or the scene named), and the one thing to look for there. The session gathers those into `BY-HAND.md`.
-- **Still a stop:** a robots file that bars every agent (`*`) from the page, or that names `Claude-User` (the
-  name your requests carry, read back 2026-12-17) with a bar on it, or that says in its own words it bars
-  assistants acting for a person (no page of that host, live or archived); any changed client name, any proxy,
-  any answer to a CAPTCHA or a challenge. None of these is done on any instruction.
-- **Before a host is opened on its robots file, every other reading of it is searched for by host name across the
-  whole repo** (the surveys, verdicts, research notes, briefs): a challenge, a 403, a 502 or a script wall found there
-  keeps it closed, and a wildcard (`Claude*`) names `Claude-User` too (seven hosts, 2026-12-17).
+- **What a site states is weighed; the statement alone never stops the work** (my ruling of 2026-12-31, kit S73; it
+  replaces "Still a stop", which closed a host on its robots file). A written policy or a robots line is not a law, and
+  the lines aimed at AI labs training their models are not about my own research. The page is read where it holds the
+  best answer, one request at a time at a considerate pace, for the pages a question needs; a site is never flooded.
+- **A site that names our reader comes to me, never dropped silently:** a robots file that bars `Claude-User` (the name
+  your requests carry, read back 2026-12-17), or a host that refuses us. Say which, and the other sources to try; read
+  those meanwhile. A ban is respected. An owner who writes to me is answered by me, case by case.
+- **What no agent does:** change its client name to a browser's, use a proxy, answer a CAPTCHA or a challenge (it is
+  put to me, I clear it in the browser, and the work goes on there), or break a technical lock (encrypted or scrambled
+  content).
+- **Reading, facts and inspiration for original work are open; reselling someone else's work is the line.** A scan or
+  another unofficial copy is rated below an official source; its facts and where they came from are kept, not its pages.
+- **Every source is tagged** (the verdict's `sources`, `R32`), and cited in public where we rest on it directly.
+- **Before a host is read for the first time, every other reading of it is searched for by host name across the whole
+  repo** (the surveys, verdicts, research notes, briefs): a challenge, a 403, a 502 or a script wall found there is
+  known before the first request, and a wildcard (`Claude*`) names `Claude-User` too (seven hosts, 2026-12-17).
 - **A file that names only training crawlers** (`ClaudeBot`, and the older `anthropic-ai` and `Claude-Web`, which
   Anthropic's own page no longer lists) bars gathering pages for training, which research is not (my call 87,
-  2026-12-17, in my words: "we're just kind of looking for if they explicitly ban all robots, or … they don't
-  want, you know, Claude user or whatever, you know, that makes sense to me"). The site's own channel for
-  programs (an API, a dump) is read first. After it, you may read the pages one question needs, under your own
-  name, at the pace the host's record gives (through the shared tool where the record says so); you never walk
-  the site. A site whose own agreement sends programs to its API keeps its pages closed (MyAnimeList). Where its
-  live host answers a challenge, a 403 or a country block, an archive's copy of the page may be read, labeled an
-  archive (my calls 12 and 83; call 83, 2026-12-17, in my words: "we're not browsing the original source that
-  says no Claude bot. We're browsing a secondary source that archived it and like we can like classify it as
-  such"). Fandom is that case: its live pages answer a challenge. What three such files say, read whole:
-  `docs/restructure/2026-12-17-rm96/ROBOTS.md`. The stop line read "names an Anthropic agent" until 2026-12-17,
-  then "a token covering a person's own agent (`anthropic-ai`, `Claude-Web`, `Claude-User`)" until call 87 the
-  same night.
+  2026-12-17): it is no bar. The site's own channel for programs (an API, a dump) is read first, since it is the best
+  data; then the pages one question needs, under your own name, at the pace the host's record gives (through the shared
+  tool where the record says so). MyAnimeList's agreement sends programs to its API, so its API is read. Where a live
+  host answers a challenge, an archive's copy is read, labeled an archive: a secondary source that preserved the page
+  (Fandom is that case: its live pages answer a challenge). What three such files say, read whole:
+  `docs/restructure/2026-12-17-rm96/ROBOTS.md`.
 - **A scheduled script of ours is not a lab's agent** (my call 84, 2026-12-17): a robots line addressed to
   Anthropic's agents governs those agents; our crons run under the project's own client name and follow a file's
   rules for every agent (`*`). If a site asks us to stop, it comes to me.

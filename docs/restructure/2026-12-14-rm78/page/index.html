@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>An episode’s chapters as rows</title>
 <meta name="claude:search" content="A preview of how an anime episode's stored chapter list would become one row a chapter, read by a script from the stored words. Pick a series and an episode, compare today's stored sentence with the proposed rows and the sentence written back from them, and read six open calls on the design. A plain working page, light and dark.">
-<style data-from="page-kit" data-hash="e60c138b344b">
+<style data-from="page-kit" data-hash="ce41538288ea">
 /* from page-kit: put here by claude-kit tooling/page-kit.py, never edited in the page */
 /* The page kit's foundations (claude-kit R29; kit frontend F14, F15, F4, F109): every value a working page
    wears, named by its role in the kit's vocabulary (F119; renamed into it by claude-kit R31). A color is written once, its light value then its dark one. The parts read
@@ -13,7 +13,9 @@
    these names again in a file of its own, put in after this one.
    Two switches set a page's or a section's density and corners (kit frontend F133, F134): `data-density` (compact,
    default, roomy) and `data-shape` (square, soft, default, round, pill), on the root or any element. Each sets a factor;
-   every size is made from the factors in the second block, which is declared on every element that carries a switch. */
+   every size is made from the factors in the second block, which is declared on every element that carries a switch.
+   The base unit is 4 px at every density; density moves each distance's count of units, rounded to a whole count, so
+   every distance stays on the 4 px ladder (claude-kit R42, trial). */
 @import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap");
 
 :root {
@@ -50,13 +52,13 @@
   --shadow-low: 0 1px 2px light-dark(rgb(26 33 43 / 0.05), rgb(0 0 0 / 0.3)), 0 4px 6px -1px light-dark(rgb(26 33 43 / 0.04), rgb(0 0 0 / 0.18));   /* a panel's shadow */
 
   /* Switch: the factors the two switches set, each 1 at the default; a page or a section sets them by its density and shape attributes, never by hand */
-  --spacing-factor: 1;                          /* the base unit's: compact 0.75, roomy 1.25 (F133) */
+  --spacing-factor: 1;                          /* each distance's count of units: compact 0.75, roomy 1.25, rounded to a whole count (F133; R42) */
   --text-factor: 1;                             /* the text steps': compact 0.875, roomy 1.125 (F133) */
   --radius-factor: 1;                           /* every corner role's: square 0, soft 0.5, round and pill 1.5 (F134) */
   --radius-full: 0px;                           /* the least corner a control takes: 999px at pill alone, so a control is round (F134) */
 }
 
-/* The switches: density sets the base unit and the text steps, shape the corners (kit frontend F133, F134) */
+/* The switches: density sets the distances' counts and the text steps, shape the corners (kit frontend F133, F134) */
 [data-density="compact"] { --spacing-factor: 0.75; --text-factor: 0.875; }
 [data-density="default"] { --spacing-factor: 1; --text-factor: 1; }
 [data-density="roomy"] { --spacing-factor: 1.25; --text-factor: 1.125; }
@@ -72,13 +74,15 @@
 :root, [data-density], [data-shape] {
 
   /* Space: one base unit, and each distance named as a number of it */
-  --spacing: round(nearest, calc(4px * var(--spacing-factor)), 1px);   /* the base unit: every distance is a whole number of it */
-  --spacing-pad-page: calc(var(--spacing) * 4); /* the gutter at the page's sides */
-  --spacing-pad-panel: calc(var(--spacing) * 6); /* inside a panel */
-  --spacing-gap-panel: calc(var(--spacing) * 6); /* between panels */
-  --spacing-gap-part: calc(var(--spacing) * 4); /* between a panel's regions */
-  --spacing-gap-row: calc(var(--spacing) * 2);  /* between lines that belong together */
-  --spacing-gap-tight: calc(var(--spacing) * 1); /* between things that read as one */
+  /* a distance is its count of units times the density's factor, rounded to a whole count: `calc(var(--spacing) * round(nearest, N * var(--spacing-factor), 1))` (R42) */
+  /* the base unit is 4 px at every density (R42) */
+  --spacing: 4px;                               /* the base unit: every distance is a whole number of it */
+  --spacing-pad-page: calc(var(--spacing) * round(nearest, 4 * var(--spacing-factor), 1)); /* the gutter at the page's sides */
+  --spacing-pad-panel: calc(var(--spacing) * round(nearest, 6 * var(--spacing-factor), 1)); /* inside a panel */
+  --spacing-gap-panel: calc(var(--spacing) * round(nearest, 6 * var(--spacing-factor), 1)); /* between panels */
+  --spacing-gap-part: calc(var(--spacing) * round(nearest, 4 * var(--spacing-factor), 1)); /* between a panel's regions */
+  --spacing-gap-row: calc(var(--spacing) * round(nearest, 2 * var(--spacing-factor), 1));  /* between lines that belong together */
+  --spacing-gap-tight: calc(var(--spacing) * round(nearest, 1 * var(--spacing-factor), 1)); /* between things that read as one */
 
   /* Type: three faces */
   --font-display: "Bricolage Grotesque", "IBM Plex Sans", system-ui, sans-serif;
@@ -87,21 +91,21 @@
 
   /* Type: the ladder, Tailwind's steps at a 16 px base, each a size and its line, the line a whole number of the base unit */
   --text-xs: round(nearest, calc(12px * var(--text-factor)), 1px);
-  --text-xs--line-height: calc(var(--spacing) * 4);
+  --text-xs--line-height: calc(var(--spacing) * round(nearest, 4 * var(--spacing-factor), 1));
   --text-sm: round(nearest, calc(14px * var(--text-factor)), 1px);
-  --text-sm--line-height: calc(var(--spacing) * 5);
+  --text-sm--line-height: calc(var(--spacing) * round(nearest, 5 * var(--spacing-factor), 1));
   --text-base: round(nearest, calc(16px * var(--text-factor)), 1px);
-  --text-base--line-height: calc(var(--spacing) * 6);
+  --text-base--line-height: calc(var(--spacing) * round(nearest, 6 * var(--spacing-factor), 1));
   --text-lg: round(nearest, calc(18px * var(--text-factor)), 1px);
-  --text-lg--line-height: calc(var(--spacing) * 7);
+  --text-lg--line-height: calc(var(--spacing) * round(nearest, 7 * var(--spacing-factor), 1));
   --text-xl: round(nearest, calc(20px * var(--text-factor)), 1px);
-  --text-xl--line-height: calc(var(--spacing) * 7);
+  --text-xl--line-height: calc(var(--spacing) * round(nearest, 7 * var(--spacing-factor), 1));
   --text-2xl: round(nearest, calc(24px * var(--text-factor)), 1px);
-  --text-2xl--line-height: calc(var(--spacing) * 8);
+  --text-2xl--line-height: calc(var(--spacing) * round(nearest, 8 * var(--spacing-factor), 1));
   --text-3xl: round(nearest, calc(30px * var(--text-factor)), 1px);
-  --text-3xl--line-height: calc(var(--spacing) * 9);
+  --text-3xl--line-height: calc(var(--spacing) * round(nearest, 9 * var(--spacing-factor), 1));
   --text-4xl: round(nearest, calc(36px * var(--text-factor)), 1px);
-  --text-4xl--line-height: calc(var(--spacing) * 10);
+  --text-4xl--line-height: calc(var(--spacing) * round(nearest, 10 * var(--spacing-factor), 1));
 
   /* Type: the weights, by their hundred */
   --font-weight-normal: 400;
@@ -177,11 +181,13 @@
   --border-hairline: 1px;                       /* a border's width */
   --border-ring: var(--border-hairline);        /* the focus line: a control's own stroke, recolored, its width unchanged (Sean, 2026-12-09) */
   --size-line: var(--text-control--line-height);  /* the line of the kit's parts: the sm step's, 20 */
-  --size-line-room: calc(var(--size-line) + var(--spacing));   /* a line that holds a part as tall as itself, a chip: the line and a unit, 24 */
-  --spacing-pad-control: calc(var(--spacing) * 1.5);   /* a control's padding above and below, twice it at its sides: 6 */
-  --spacing-pad-row: calc(var(--spacing) * 2);  /* a row's padding above and below, a row of a list or a table's: 8 */
-  --size-control: calc(var(--size-line) + var(--spacing-pad-control) * 2);   /* a control's height: its line and its padding above and below, 32 */
+  /* the line with room, its rows and a control, at compact, default and roomy (R42): line room 20, 24, 28; a row's padding 8, 8, 12; a control 24, 32, 40, its padding 4, 6, 8 (from its 8 units, not `--size-control`, so a finger's taller control keeps it); a row 36, 40, 52 */
+  --size-line-room: calc(var(--size-line) + var(--spacing) * round(nearest, 1 * var(--spacing-factor), 1));   /* a line that holds a part as tall as itself, a chip: the line and a unit, 24 */
+  --spacing-pad-control: calc((var(--spacing) * round(nearest, 8 * var(--spacing-factor), 1) - var(--size-line)) / 2);   /* a control's padding above and below, twice it at its sides: 6 */
+  --spacing-pad-row: calc(var(--spacing) * round(nearest, 2 * var(--spacing-factor), 1));  /* a row's padding above and below, a row of a list or a table's: 8 */
+  --size-control: calc(var(--spacing) * round(nearest, 8 * var(--spacing-factor), 1));   /* a control's height: its line and its padding above and below, 32 */
   --size-row: calc(var(--size-line-room) + var(--spacing-pad-row) * 2);      /* a row of a list or a table: its line with room and its padding, 40, its rule apart */
+  /* 44 at every density: a finger is no smaller on a compact page (R42) */
   --size-target: calc(var(--spacing) * 11);     /* a count's cell, and the least a finger needs */
   --table-name-width: 160px;                    /* a table's column that names a row */
   --table-num-width: 88px;                      /* a table's column of numbers */
@@ -192,7 +198,7 @@
 
   /* Control: the layer every control reads, its states by the kit's words (F137, F138); a part's own token only where it differs */
   --control-height: var(--size-control);        /* the set's height, and a finger's on a touch screen */
-  --control-padding-inline: calc((var(--size-line) + var(--spacing-pad-control) * 2) * 3 / 8);   /* its sides: the set's height times 3/8, 12 (F135); a finger's taller control keeps them */
+  --control-padding-inline: calc(var(--spacing) * round(nearest, 3 * var(--spacing-factor), 1));   /* its sides: 3 units, 12 (8 compact, 16 roomy; R42); a finger's taller control keeps them */
   --control-background: var(--panel);           /* at rest, where a control has a ground of its own */
   --control-background-hovered: var(--hover);
   --control-background-selected: var(--sheen);  /* the one that is on: pressed, checked, selected */
@@ -212,6 +218,7 @@
   --radius-2xl: 16px;                           /* a step of the ladder */
   --radius-panel: calc(var(--radius-2xl) * var(--radius-factor));   /* a panel, a group of controls */
   --radius-control: max(calc(var(--radius-xl) * var(--radius-factor)), var(--radius-full));   /* a control that stands alone */
+  /* the radius insets are one unit, 4 px at every density (R42): the nested corner's `var(--spacing)`, and the inset's `--spacing-gap-tight`, whose count of 1 rounds to 1 at every density */
   --radius-nested: max(calc(var(--radius-panel) - var(--spacing)), var(--radius-full));   /* a control inside a padded group, one unit in: the group's 16 less that inset of 4 (F64) */
   --radius-inset: max(calc(var(--radius-control) - var(--spacing-gap-tight)), var(--radius-full));   /* a part inside a control, one unit in: a switch's choice, the control's corner less that inset (F64; Sean, 2026-12-10) */
   --radius-pill: calc(999px * var(--radius-factor));   /* a chip */
@@ -238,8 +245,8 @@
     --text-heading-1--line-height: var(--text-3xl--line-height);
     --text-heading-2: var(--text-xl);
     --text-heading-2--line-height: var(--text-xl--line-height);
-    --spacing-pad-panel: calc(var(--spacing) * 4);
-    --spacing-gap-panel: calc(var(--spacing) * 4);
+    --spacing-pad-panel: calc(var(--spacing) * round(nearest, 4 * var(--spacing-factor), 1));
+    --spacing-gap-panel: calc(var(--spacing) * round(nearest, 4 * var(--spacing-factor), 1));
   }
 }
 /* The page kit's parts (claude-kit R29): what a working page is built from. Every rule reads the
@@ -258,7 +265,7 @@ h1 { font: var(--text-heading-1--font); text-wrap: balance; }
 h2 { font: var(--text-heading-2--font); text-wrap: balance; }
 h3 { font: var(--text-heading-3--font); text-wrap: balance; }
 h4 { font: var(--text-heading-4--font); text-wrap: balance; }
-a { color: var(--accent); text-underline-offset: calc(var(--spacing) / 2); }
+a { color: var(--accent); text-underline-offset: calc(var(--spacing) / 2); }   /* a half unit, 2 px at every density: the underline sits by its text, not by the page's room (R42) */
 button { font: inherit; color: inherit; }
 code { font: var(--text-code--font); overflow-wrap: anywhere; }
 /* Focus: the element's own edge in the focus color, at its stroke's width, on its stroke's place: an outline drawn
@@ -276,12 +283,13 @@ code { font: var(--text-code--font); overflow-wrap: anywhere; }
    `[aria-selected="true"]`, `[aria-checked="true"]`, `:checked` (a label, `:has(:checked)`); disabled `:disabled`,
    `[aria-disabled="true"]`; invalid `[aria-invalid="true"]`, `:user-invalid`; open `[aria-expanded="true"]`, `[open]`,
    `:popover-open`. When two meet, hovered gives way to focused, focused to pressed, and disabled cancels them: a hover
-   is written `:hover:where(:enabled)`, which weighs no more than `:hover`, and the states after it. Each state has one
+   is written `:hover:where(:not(:disabled))`, which weighs no more than `:hover` and reaches a link drawn as a control (an `<a>` is never
+   `:enabled`: kit:K181), and the states after it. Each state has one
    look, from the control layer (F137): a control reads `--control-*` for its height, its sides, and its ground, border
    and ink at rest, hovered, selected and disabled, and a part's own value stands only where it differs. */
 
 /* The page: one column, its panels a gap apart */
-.page { display: flex; flex-direction: column; gap: var(--spacing-gap-panel); max-width: var(--page-max-width); margin: 0 auto; padding: calc(var(--spacing) * 10) var(--spacing-pad-page); }
+.page { display: flex; flex-direction: column; gap: var(--spacing-gap-panel); max-width: var(--page-max-width); margin: 0 auto; padding: calc(var(--spacing) * round(nearest, 10 * var(--spacing-factor), 1)) var(--spacing-pad-page); }
 
 /* A heading block: a title, the line under it, and a control at its side where there is one */
 .head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--spacing-gap-row) var(--spacing-gap-part); min-width: 0; }
@@ -302,18 +310,18 @@ code { font: var(--text-code--font); overflow-wrap: anywhere; }
    faces in `.button-swap`, its words and `.button-done` (a check and "Copied"): the page's script sets `data-copied`
    on the button for two seconds, the button keeps its width, and the page's status line says it to a screen reader
    (Sean's pick of four takes, 2026-12-09, claude-kit R36). */
-.button { display: inline-flex; align-items: center; height: var(--control-height); padding: 0 var(--control-padding-inline); border: var(--border-hairline) solid var(--control-border); border-radius: var(--radius-control); background: var(--control-background); color: var(--control-ink); font: var(--text-control--font); white-space: nowrap; cursor: pointer; }
-.button:hover:where(:enabled) { background: var(--control-background-hovered); }
-.button:active:where(:enabled) { background: var(--control-background-pressed); }
+.button { display: inline-flex; align-items: center; height: var(--control-height); padding: 0 var(--control-padding-inline); border: var(--border-hairline) solid var(--control-border); border-radius: var(--radius-control); background: var(--control-background); color: var(--control-ink); font: var(--text-control--font); white-space: nowrap; cursor: pointer; text-decoration: none; }   /* on a link it reads as a button: no underline (Sean, 2026-12-18; kit:K181) */
+.button:hover:where(:not(:disabled)) { background: var(--control-background-hovered); }
+.button:active:where(:not(:disabled)) { background: var(--control-background-pressed); }
 /* A filled button has no border: its fill is its edge, at rest, hovered and pressed (a transparent border let the fill's
    gradient repeat into it, a seam of the gradient's ends at its top and bottom, and kept the hover's veil a pixel short
    of the edge: Sean's look, 2026-12-09). Its sides take the border's width, so it stands the plain button's size. */
 .button.accent { border: 0; padding: 0 calc(var(--control-padding-inline) + var(--border-hairline)); background: var(--control-background-selected); color: var(--control-ink-selected); }
 @media (forced-colors: active) { .button.accent { border: var(--border-hairline) solid; padding: 0 var(--control-padding-inline); } }   /* forced colors draw no fill, so the edge comes back in the system's color (the blind read of 2026-12-09) */
-.button.accent:hover:where(:enabled) { box-shadow: inset 0 0 0 100vmax var(--control-veil-hovered); }
-.button.accent:active:where(:enabled) { box-shadow: inset 0 0 0 100vmax var(--control-veil-pressed); }
+.button.accent:hover:where(:not(:disabled)) { box-shadow: inset 0 0 0 100vmax var(--control-veil-hovered); }
+.button.accent:active:where(:not(:disabled)) { box-shadow: inset 0 0 0 100vmax var(--control-veil-pressed); }
 .button:disabled, .button[aria-disabled="true"] { border-color: transparent; background: transparent; box-shadow: none; color: var(--control-ink-disabled); cursor: default; }
-.button-icon { flex: none; width: calc(var(--spacing) * 4); height: calc(var(--spacing) * 4); margin-right: var(--spacing-gap-row); vertical-align: calc((1cap - var(--spacing) * 4) / 2); fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.button-icon { flex: none; width: calc(var(--spacing) * round(nearest, 4 * var(--spacing-factor), 1)); height: calc(var(--spacing) * round(nearest, 4 * var(--spacing-factor), 1)); margin-right: var(--spacing-gap-row); vertical-align: calc((1cap - var(--spacing) * round(nearest, 4 * var(--spacing-factor), 1)) / 2); fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
 .button-swap { display: inline-grid; }
 .button-swap > * { grid-area: 1 / 1; }
 .button-swap > .button-done, .button[data-copied] .button-swap > :not(.button-done) { visibility: hidden; }
@@ -329,7 +337,7 @@ code { font: var(--text-code--font); overflow-wrap: anywhere; }
    pressed with the pointer the kit's buttons show. */
 .input { box-sizing: border-box; flex: 1 1 auto; width: var(--input-width); min-width: 0; max-width: 100%; height: var(--control-height); margin: 0; padding: 0 var(--control-padding-inline); border: var(--border-hairline) solid var(--control-border); border-radius: var(--radius-control); background: var(--control-background); color: var(--control-ink); font: var(--text-control--font); font-size: var(--input-font-size); }
 .input::placeholder { color: var(--soft); opacity: 1; }
-.input:hover:where(:enabled) { background: var(--control-background-hovered); }   /* a hover has one look, a fill, on every control (Sean, 2026-12-09) */
+.input:hover:where(:not(:disabled)) { background: var(--control-background-hovered); }   /* a hover has one look, a fill, on every control (Sean, 2026-12-09) */
 .input:disabled, .input[aria-disabled="true"] { border-color: transparent; background: transparent; color: var(--control-ink-disabled); }
 .input::-webkit-search-cancel-button { cursor: pointer; }
 
@@ -346,18 +354,18 @@ code { font: var(--text-code--font); overflow-wrap: anywhere; }
    with its control into one box squares the corners it shares (Sean, 2026-12-09). */
 .select { display: inline-grid; align-items: center; flex: none; color: var(--control-ink); }
 .select > * { grid-area: 1 / 1; }
-.select select { box-sizing: border-box; height: var(--control-height); margin: 0; padding: 0 calc(var(--control-padding-inline) + var(--spacing) * 4 + var(--spacing-gap-row)) 0 var(--control-padding-inline); appearance: none; border: var(--border-hairline) solid var(--control-border); border-radius: var(--radius-control); background: var(--control-background); color: inherit; font: var(--text-control--font); font-size: var(--input-font-size); cursor: pointer; }
-.select select:hover:where(:enabled) { background: var(--control-background-hovered); }
+.select select { box-sizing: border-box; height: var(--control-height); margin: 0; padding: 0 calc(var(--control-padding-inline) + var(--spacing) * round(nearest, 4 * var(--spacing-factor), 1) + var(--spacing-gap-row)) 0 var(--control-padding-inline); appearance: none; border: var(--border-hairline) solid var(--control-border); border-radius: var(--radius-control); background: var(--control-background); color: inherit; font: var(--text-control--font); font-size: var(--input-font-size); cursor: pointer; }
+.select select:hover:where(:not(:disabled)) { background: var(--control-background-hovered); }
 .select select:disabled, .select select[aria-disabled="true"] { border-color: transparent; background: transparent; color: var(--control-ink-disabled); cursor: default; }
 .select:has(select:disabled, select[aria-disabled="true"]) { color: var(--control-ink-disabled); }   /* its chevron too; a rule of its own: a browser with no `:has()` drops a whole list that holds it */
-.select-icon { justify-self: end; width: calc(var(--spacing) * 4); height: calc(var(--spacing) * 4); margin-right: var(--control-padding-inline); pointer-events: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.select-icon { justify-self: end; width: calc(var(--spacing) * round(nearest, 4 * var(--spacing-factor), 1)); height: calc(var(--spacing) * round(nearest, 4 * var(--spacing-factor), 1)); margin-right: var(--control-padding-inline); pointer-events: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
 @supports (appearance: base-select) {
   .select select, .select select::picker(select) { appearance: base-select; }
   .select select { display: flex; align-items: center; }
   .select select > button { display: contents; }   /* the page's own button, `<button><selectedcontent></selectedcontent></button>`: the chosen words are the page's, where a check reads them, and its box is the select's */
   @supports (text-box: trim-both cap alphabetic) { .select select { display: block; align-content: center; text-box: trim-both cap alphabetic; } }   /* its chosen words centered on their capitals, F147's recipe: measured 0 to 0.03 px off at every density; the trim alone on the row does nothing (read 2026-12-10) */
   .select select::picker-icon { display: none; }   /* the part's own chevron stands */
-  .select select::picker(select) { box-sizing: border-box; min-width: anchor-size(width); margin: var(--spacing) 0; padding: calc(var(--spacing-gap-tight) - var(--border-hairline)); border: var(--border-hairline) solid var(--line); border-radius: var(--radius-panel); background: var(--panel); box-shadow: var(--shadow-low); color: var(--control-ink); }
+  .select select::picker(select) { box-sizing: border-box; min-width: anchor-size(width); margin: var(--spacing) 0; padding: calc(var(--spacing-gap-tight) - var(--border-hairline)); border: var(--border-hairline) solid var(--line); border-radius: var(--radius-panel); background: var(--panel); box-shadow: var(--shadow-low); color: var(--control-ink); }   /* the menu one unit off its select, 4 at every density (R42) */
   .select option { box-sizing: border-box; display: flex; align-items: center; gap: var(--spacing-gap-row); height: var(--control-height); padding: 0 var(--control-padding-inline); border-radius: var(--radius-nested); font: var(--text-control--font); font-size: var(--input-font-size); white-space: nowrap; cursor: pointer; }
   .select option:hover { background: var(--control-background-hovered); }   /* hovered, a fill; focused by the keyboard, the kit's line alone, one indicator (F65) */
   .select option::checkmark { order: 1; margin-left: auto; }   /* the chosen line's mark at its end, so every choice's words start at one edge */
@@ -371,7 +379,7 @@ code { font: var(--text-code--font); overflow-wrap: anywhere; }
    the real toolbar, 2026-12-10, kit frontend F129; it stood 8 px taller, a frame one unit off 32 px choices). */
 .switch { display: inline-flex; flex-wrap: wrap; box-sizing: border-box; min-height: var(--control-height); align-self: flex-start; gap: var(--spacing-gap-tight); padding: calc(var(--spacing-gap-tight) - var(--border-hairline)); border: var(--border-hairline) solid var(--line); border-radius: var(--radius-control); background: var(--paper); }
 .switch button, .switch label { display: inline-flex; align-items: center; position: relative; height: calc(var(--control-height) - var(--spacing-gap-tight) * 2); padding: 0 var(--control-padding-inline); border: 0; border-radius: var(--radius-inset); background: transparent; font: var(--text-control--font); white-space: nowrap; cursor: pointer; }
-.switch button:hover:where(:enabled) { background: var(--control-background-hovered); }
+.switch button:hover:where(:not(:disabled)) { background: var(--control-background-hovered); }
 .switch label:hover:where(:not(:has(:disabled))) { background: var(--control-background-hovered); }   /* a rule of its own: a browser with no `:has()` drops a whole list that holds it */
 .switch button[aria-pressed="true"] { background: var(--control-background-selected); color: var(--control-ink-selected); }
 .switch label:has(:checked) { background: var(--control-background-selected); color: var(--control-ink-selected); }   /* a rule of its own: a browser with no `:has()` drops a whole list that holds it */
@@ -393,9 +401,9 @@ code { font: var(--text-code--font); overflow-wrap: anywhere; }
    pushes the row. A place that holds chips gives its line that unit of room. As a button it filters, and is a
    control: a control's height and text */
 .chips { display: flex; flex-wrap: wrap; gap: var(--spacing-gap-row); font: var(--text-small--font); line-height: var(--size-line-room); }
-.chip { display: inline-flex; align-items: center; gap: var(--spacing-gap-row); height: calc(1lh + var(--spacing)); padding: 0 calc(var(--spacing) * 2); border: var(--border-hairline) solid var(--tone-wash, var(--line)); border-radius: var(--radius-pill); background: var(--tone-wash, transparent); color: var(--tone, var(--soft)); font-family: var(--font-body); font-size: calc(1em - var(--spacing) / 2); font-weight: var(--font-weight-medium); line-height: calc(1lh - var(--spacing) * 2); white-space: nowrap; }
+.chip { display: inline-flex; align-items: center; gap: var(--spacing-gap-row); height: calc(1lh + var(--spacing)); padding: 0 calc(var(--spacing) * round(nearest, 2 * var(--spacing-factor), 1)); border: var(--border-hairline) solid var(--tone-wash, var(--line)); border-radius: var(--radius-pill); background: var(--tone-wash, transparent); color: var(--tone, var(--soft)); font-family: var(--font-body); font-size: calc(1em - var(--spacing) / 2); font-weight: var(--font-weight-medium); line-height: calc(1lh - var(--spacing) * 2); white-space: nowrap; }   /* the pill a unit shorter than its line, its words a half unit under the line's and its own line two units under the one it sits in: 4, 2 and 8 px at every density, so the chip keeps its place in a line of any density (R42) */
 button.chip { height: var(--control-height); padding: 0 var(--control-padding-inline); background: var(--control-background); color: var(--control-ink); font: var(--text-control--font); cursor: pointer; }
-button.chip:hover:where(:enabled) { background: var(--control-background-hovered); }
+button.chip:hover:where(:not(:disabled)) { background: var(--control-background-hovered); }
 button.chip[aria-pressed="true"] { border-color: var(--control-border-selected); background: var(--control-background-selected); color: var(--control-ink-selected); }   /* pressed has one look: the switch's, the cell's, the chip's */
 .chip-n { color: var(--soft); font-variant-numeric: tabular-nums; }
 button.chip[aria-pressed="true"] .chip-n { color: inherit; }
@@ -410,7 +418,7 @@ button.chip[aria-pressed="true"] .chip-n { color: inherit; }
 .table col.table-name { width: var(--table-name-width); }
 .table col.table-num { width: var(--table-num-width); }
 .table col.table-chip { width: var(--table-chip-width); }
-.table th, .table td { width: var(--table-text-width); padding: var(--spacing-pad-row) calc(var(--spacing) * 3); line-height: var(--size-line-room); border-bottom: var(--border-hairline) solid var(--line); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.table th, .table td { width: var(--table-text-width); padding: var(--spacing-pad-row) calc(var(--spacing) * round(nearest, 3 * var(--spacing-factor), 1)); line-height: var(--size-line-room); border-bottom: var(--border-hairline) solid var(--line); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
 .table thead th { color: var(--soft); font: var(--text-label--font); line-height: var(--size-line-room); vertical-align: bottom; }
 .table tbody th { position: sticky; left: 0; background: var(--panel); font: var(--text-label--font); line-height: var(--size-line-room); }
 .table tr > :first-child { padding-left: 0; }
@@ -420,17 +428,17 @@ button.chip[aria-pressed="true"] .chip-n { color: inherit; }
 
 /* A grid of counts: a row a thing, a column a kind; a cell is pressed to list what it counts. Every column of counts
    is one width, a column of numbers' (kit frontend F118), its title wrapping inside it, so every cell is the same size
-   whatever its title says (Sean, 2026-12-10: "I want same button shape"); the column that names a row is a name's */
+   whatever its title says (Sean, 2026-12-10: every button the same shape); the column that names a row is a name's */
 .counts { border-collapse: separate; border-spacing: var(--spacing-gap-tight); font-variant-numeric: tabular-nums; }
 .counts th, .counts td { width: var(--table-num-width); min-width: var(--table-num-width); max-width: var(--table-num-width); }
 .counts th { padding: 0 var(--spacing-gap-tight) var(--spacing-gap-tight); color: var(--soft); font: var(--text-label--font); text-align: center; overflow-wrap: anywhere; }
 .counts thead th { vertical-align: bottom; }   /* a column's title sits on its cells; a row's name stays centered on its row */
 .counts tbody th, .counts thead th:first-child { width: var(--table-name-width); min-width: var(--table-name-width); max-width: var(--table-name-width); }
-.counts tbody th { position: sticky; left: 0; padding: 0 calc(var(--spacing) * 3) 0 0; background: var(--panel); color: var(--ink); font: var(--text-body--font); text-align: left; overflow-wrap: anywhere; }
+.counts tbody th { position: sticky; left: 0; padding: 0 calc(var(--spacing) * round(nearest, 3 * var(--spacing-factor), 1)) 0 0; background: var(--panel); color: var(--ink); font: var(--text-body--font); text-align: left; overflow-wrap: anywhere; }
 .counts td { padding: 0; }
 .cell { width: 100%; min-width: var(--size-target); height: var(--size-target); border: var(--border-hairline) solid var(--control-border); border-radius: var(--radius-control); background: var(--control-background); font: var(--text-control--font); font-variant-numeric: tabular-nums; cursor: pointer; }
 .cell[data-sum] { background: var(--paper); }
-.cell:hover:where(:enabled) { background: var(--control-background-hovered); }   /* a hover has one look, a fill, on every control (Sean, 2026-12-09) */
+.cell:hover:where(:not(:disabled)) { background: var(--control-background-hovered); }   /* a hover has one look, a fill, on every control (Sean, 2026-12-09) */
 .cell[aria-pressed="true"] { border-color: var(--control-border-selected); background: var(--control-background-selected); color: var(--control-ink-selected); }
 .cell:disabled { border-color: transparent; background: transparent; color: var(--control-ink-disabled); cursor: default; }
 
@@ -438,7 +446,7 @@ button.chip[aria-pressed="true"] .chip-n { color: inherit; }
    the small one (kit frontend F56); its name and its tags stand on a line with a unit of room, for a chip, and what
    is said of it on the step's own line: a row's first line is 24 with a chip or without, the row 40 and its rule */
 .rows { display: flex; flex-direction: column; padding: 0; list-style: none; container-type: inline-size; }
-.row { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 3fr) minmax(0, 8fr); align-items: baseline; gap: var(--spacing-gap-tight) calc(var(--spacing) * 3); padding: var(--spacing-pad-row) 0; border-top: var(--border-hairline) solid var(--line); font: var(--text-small--font); }
+.row { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 3fr) minmax(0, 8fr); align-items: baseline; gap: var(--spacing-gap-tight) calc(var(--spacing) * round(nearest, 3 * var(--spacing-factor), 1)); padding: var(--spacing-pad-row) 0; border-top: var(--border-hairline) solid var(--line); font: var(--text-small--font); }
 .row-name { font: var(--text-name--font); line-height: var(--size-line-room); overflow-wrap: anywhere; }
 .row-tags { display: flex; flex-wrap: wrap; gap: var(--spacing-gap-tight); line-height: var(--size-line-room); }
 .row-detail { display: flex; flex-direction: column; min-width: 0; line-height: var(--size-line); overflow-wrap: anywhere; }   /* the row's text, on its own line */
@@ -450,7 +458,7 @@ button.chip[aria-pressed="true"] .chip-n { color: inherit; }
 
 /* A sample: a text style shown as a line that wears it, its name over it and how it is set under */
 .samples { display: flex; flex-direction: column; padding: 0; list-style: none; }
-.sample { display: flex; flex-direction: column; gap: var(--spacing-gap-tight); min-width: 0; padding: calc(var(--spacing) * 3) 0; border-top: var(--border-hairline) solid var(--line); }
+.sample { display: flex; flex-direction: column; gap: var(--spacing-gap-tight); min-width: 0; padding: calc(var(--spacing) * round(nearest, 3 * var(--spacing-factor), 1)) 0; border-top: var(--border-hairline) solid var(--line); }
 .sample-name { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--spacing-gap-row); }
 .sample-text { max-width: 100%; overflow-wrap: anywhere; }
 

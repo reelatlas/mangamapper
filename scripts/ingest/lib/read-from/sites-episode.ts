@@ -23,7 +23,7 @@ export const EPISODE_SITES: ReadFromSite[] = [
     homes: [
       { path: AGENT, mark: '**Licensor synopses are decisive for multi-block episodes:**' },
       { path: AGENT, mark: '**A licensor host can MOVE**' },
-      { path: PROTOCOL, mark: '**A page that is gone is not a refusal.**' },
+      { path: PROTOCOL, mark: '(a 404, a host that no longer exists)' },
     ],
     notes: "Decisive for multi-block episodes. Two licensors that print the same text are one source. Each host is its own record where one is written; the kind's standing is the protocol's.",
   },
@@ -338,7 +338,7 @@ export const EPISODE_SITES: ReadFromSite[] = [
     serves: 'search results; per-episode reviews',
     standing: 'barred by its robots file',
     standingReadOn: '2026-12-17',
-    how: "not read, live or archived. Read 2026-12-17: search.yahoo.co.jp names `Claude-User` in a group that bars `/search?`, its search path, and its group for every agent bars the same; www.bing.com bars every agent from `/search`, and duckduckgo.com from `/html` and `/lite`, the pages a plain client reads results on (neither names an Anthropic agent); www.anikore.jp names `Claude-User` with `Disallow: /`, the whole site; sakuhindb.com bars every agent from the whole site",
+    how: "not read yet, live or archived. Read 2026-12-17: search.yahoo.co.jp names `Claude-User` in a group that bars `/search?`, its search path, and its group for every agent bars the same; www.bing.com bars every agent from `/search`, and duckduckgo.com from `/html` and `/lite`, the pages a plain client reads results on (neither names an Anthropic agent); www.anikore.jp names `Claude-User` with `Disallow: /`, the whole site; sakuhindb.com bars every agent from the whole site",
     confidenceCap: null,
     language: 'ja',
     homes: [
@@ -402,7 +402,7 @@ export const EPISODE_SITES: ReadFromSite[] = [
     serves: 'the episode itself, watched by me in a window the ask names',
     standing: "Sean's, by hand",
     standingReadOn: '2026-12-17',
-    how: 'a row on the run sheet says what to look for and in which minutes, with every place the episode lives (fan sites included); my words are quoted whole in the verdict',
+    how: 'a row on the run sheet says what to look for and in which minutes, with every place the episode lives (fan sites included); what I saw is recorded in the verdict',
     confidenceCap: null,
     homes: [
       { path: PROTOCOL, mark: '*An episode I am asked to watch comes with where it lives.*' },
@@ -450,7 +450,7 @@ export const EPISODE_SITES: ReadFromSite[] = [
       { path: SUB2, mark: '**Row 1, kitsunekko mirror (Japanese, some bilingual)**' },
       { path: SUB3, mark: '# Subtitle survey 3: how much of our catalog' },
       { path: PROTOCOL, mark: 'copy of an archive whose own site bars agents is another' },
-      { path: FINDINGS, mark: "73. **Ruled yes 2026-12-17 (my words" },
+      { path: FINDINGS, mark: "73. **Ruled yes 2026-12-17, as recommended: a third" },
     ],
     ruledBy: 'call 73',
     ruledOn: '2026-12-17',
@@ -519,7 +519,7 @@ export const EPISODE_SITES: ReadFromSite[] = [
     serves: 'general subtitle databases',
     standing: 'barred by its robots file',
     standingReadOn: '2026-12-17',
-    how: "not read, live or archived. Read 2026-12-17: www.opensubtitles.org names only training crawlers, but bars every agent from `/*/download/`, where its tracks are served; subdl.com names no Anthropic agent, but bars every agent from its files' paths (`/*.zip$`, `/*.rar$`, any address with a query), and dl.subdl.com and api.subdl.com bar every agent from the whole site; api.opensubtitles.com gave no file (403), so it stays as it stood",
+    how: "not read yet, live or archived. Read 2026-12-17: www.opensubtitles.org names only training crawlers, but bars every agent from `/*/download/`, where its tracks are served; subdl.com names no Anthropic agent, but bars every agent from its files' paths (`/*.zip$`, `/*.rar$`, any address with a query), and dl.subdl.com and api.subdl.com bar every agent from the whole site; api.opensubtitles.com gave no file (403), so it stays as it stood",
     confidenceCap: null,
     homes: [
       { path: SUB2, mark: '| 11 | opensubtitles.org | general db' },
@@ -579,7 +579,7 @@ export const EPISODE_SITES: ReadFromSite[] = [
     serves: 'Japanese tracks',
     standing: 'barred by its robots file',
     standingReadOn: '2026-12-17',
-    how: 'never reached, live or archived; both bar every agent from the whole site, read again 2026-12-17; their mirrors by another publisher are another source (call 73)',
+    how: 'not read yet, live or archived; both bar every agent from the whole site, read again 2026-12-17; their mirrors by another publisher are another source (call 73)',
     confidenceCap: null,
     language: 'ja',
     homes: [
@@ -601,7 +601,7 @@ export const EPISODE_SITES: ReadFromSite[] = [
     serves: 'release files and their tracks',
     standing: 'barred by its robots file',
     standingReadOn: '2026-12-17',
-    how: 'not read, live or archived. Read 2026-12-17: animetosho.org names no Anthropic agent, but bars every agent from `/storage`, where its extracted subtitle tracks are served, and from `/search`',
+    how: 'not read yet, live or archived. Read 2026-12-17: animetosho.org names no Anthropic agent, but bars every agent from `/storage`, where its extracted subtitle tracks are served, and from `/search`',
     confidenceCap: null,
     homes: [
       { path: B26('relife'), mark: 'the file disallows /storage (where its extracted subtitle' },
@@ -666,7 +666,7 @@ export const EPISODE_SITES: ReadFromSite[] = [
     serves: 'video and tracks',
     standing: 'barred by its robots file',
     standingReadOn: '2026-12-17',
-    how: `not read, live or archived. ${STREAMING_HOW}`,
+    how: `not read yet, live or archived. ${STREAMING_HOW}`,
     confidenceCap: null,
     homes: [
       { path: SUB1, mark: '| barred (robots), whole site | 51' },
@@ -782,7 +782,7 @@ export const EPISODE_SITES: ReadFromSite[] = [
     serves: 'frames of a window the ask names (minutes, not an episode)',
     standing: 'not judged',
     standingReadOn: '2026-12-17',
-    how: "only where a fan site serves the video's address in the clear and its host's robots file allows the path: at most 6 minutes and 60 stills a list, cut at low size, each read and deleted; labeled \"stills: <site>, <minutes>, read <date>\"",
+    how: "only where a fan site serves the video's address in the clear, its host's robots file weighed (kit S73): at most 6 minutes and 60 stills a list, cut at low size, each read and deleted; labeled \"stills: <site>, <minutes>, read <date>\"",
     confidenceCap: 'medium',
     homes: [
       { path: PROTOCOL, mark: '*Stills of a named window are the last rung*' },
@@ -999,7 +999,7 @@ export const EPISODE_SITES: ReadFromSite[] = [
     homes: [{ path: RESEARCH('batch14/out/black-butler.json'), mark: 'under-taker.com cites vol14 ch67' }],
     cited: { entries: 23, files: 1 },
     notes: 'Cited 23 entries in 1 file.' }),
-  citedSite({ id: 'sportskeeda', name: 'Sportskeeda', hosts: ['www.sportskeeda.com', 'sportskeeda.com'], kind: 'episode_writeup', tells: ['mapping', 'episode'], serves: 'per-episode recaps and anime-against-manga articles', standing: 'barred by its robots file', standingReadOn: '2026-12-17', how: 'not read, live or archived. Read 2026-12-17: www.sportskeeda.com names `Claude-User` with `Disallow: /`, the whole site; sportskeeda.com gave no file (301 to a page), so it stays as it stood', language: 'en',
+  citedSite({ id: 'sportskeeda', name: 'Sportskeeda', hosts: ['www.sportskeeda.com', 'sportskeeda.com'], kind: 'episode_writeup', tells: ['mapping', 'episode'], serves: 'per-episode recaps and anime-against-manga articles', standing: 'barred by its robots file', standingReadOn: '2026-12-17', how: 'not read yet, live or archived. Read 2026-12-17: www.sportskeeda.com names `Claude-User` with `Disallow: /`, the whole site; sportskeeda.com gave no file (301 to a page), so it stays as it stood', language: 'en',
     homes: [{ path: RESEARCH('batch14/out/black-butler.json'), mark: 'sportskeeda.com/anime/black-butler-season-4-episode-1-phanto' }, { path: RESEARCH('batch26/out/ranking-of-kings.json'), mark: "Sportskeeda's recaps came up in search and stay unread" }, CALL_87, { path: ROBOTS, mark: '| sportskeeda | www.sportskeeda.com |' }],
     ruledBy: 'call 87', ruledOn: '2026-12-17',
     cited: { entries: 65, files: 9 },

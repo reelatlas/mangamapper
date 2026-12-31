@@ -1,7 +1,7 @@
 // RM58 wave 4b stage 1 (the seam between the registry and the census): the stored words of a column that no label
 // record names. Pure (P2): the census reads the rows and prints; this decides. A word the registry does not have is
-// never guessed onto a label: it is listed, and a ruling adds its record or the rows are repaired (my words,
-// 2026-12-13: "so that like our database can flag it").
+// never guessed onto a label: it is listed, and a ruling adds its record or the rows are repaired (my ruling,
+// 2026-12-13: the database flags it).
 import { resolveStored, type StoredValue } from './index';
 
 export type OutsideWord = { value: string | boolean | null; rows: number };

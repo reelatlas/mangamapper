@@ -1,5 +1,5 @@
 // Batch 20 wave 8 — the curated apply (P10). Sean ruled 2026-09-02
-// (WAVE8-RECOVERY §THE DECISIONS, "full set, ready to proceed"): the eight
+// (WAVE8-RECOVERY §THE DECISIONS, the full set): the eight
 // L-D / A1 verdicts fold as delivered — every anchor re-lands at the MANUAL
 // tier (P8: the mu pins they replace would re-derive), the repairs ride the
 // anchor write (made-in-abyss 25 → 26, orient 113 → 115, handa-kun vol 7 → 6,

@@ -1,6 +1,6 @@
 # RM81 wave 1: recovery record
 
-Sent 2026-12-19 about 22:50 UTC on my go ("yes everythign you recommend ready to proceed with the waves"). Eight
+Sent 2026-12-19 about 22:50 UTC on my go. Eight
 research agents (Opus) under `PROTOCOL.md`; contexts from `context.ts`, made again by it after a cut-off (they hold
 the day's stored state and live in the session's scratch folder). The work-list is `ls out/` against the protocol's
 wave line; only a missing file is sent again.

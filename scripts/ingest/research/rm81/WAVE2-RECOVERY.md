@@ -1,9 +1,9 @@
 # RM81 wave 2: recovery record
 
-Wave 2 of my earlier rulings read again (`PROTOCOL.md` ▸ Waves, ▸ Held positions), sent 2026-12-20 on my go ("Yep,
-proceed as you recommend"). Eight research agents (Opus, `research-agent`), each checked by `verdict-verifier` on
-another model (Fable), in halves as the verdicts landed. Contexts: `context.ts <dir> 2` (the three series and the held
-files) and `context.ts <dir> 1` (the held series' whole state). Nothing is written to the data before my rulings.
+Wave 2 of my earlier rulings read again (`PROTOCOL.md` ▸ Waves, ▸ Held positions), sent 2026-12-20 on my go. Eight
+research agents (Opus, `research-agent`), each checked by `verdict-verifier` on another model (Fable), in halves as
+the verdicts landed. Contexts: `context.ts <dir> 2` (the three series and the held files) and `context.ts <dir> 1`
+(the held series' whole state). Nothing is written to the data before my rulings.
 
 ## Landed
 

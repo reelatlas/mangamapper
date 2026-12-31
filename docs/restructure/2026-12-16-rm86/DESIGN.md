@@ -6,9 +6,9 @@ this file (635 rows, read blind; my yes to its names, 2026-12-16).
 
 ## What I asked for
 
-My words (2026-12-16, `docs/PLAN.md` RM86): anything related to an IP "needs to have some type of data logic so it
-doesnt live like 1 off notes that are hard to source ... tie data to an overarching IP, then within that IP understand
-what is part of canonical series and what is considered one offs or fillers and what is considered like cohesive arcs".
+(2026-12-16, `docs/PLAN.md` RM86) Anything related to an IP needs data logic of its own, so it does not live
+as one-off notes that are hard to source. Tie the data to an overarching IP; within it, know what is part of
+the canonical series, what is a one-off or filler, and what is a cohesive arc.
 
 ## The model, in five words
 
@@ -129,7 +129,7 @@ second map of relations that disagrees with the first). The other six are small 
 ## My calls
 
 1. **The five words**: universe, work, unit, link, arc. Or others I would rather read on the screen and in the docs.
-2. **The top word: "universe".** RULED 2026-12-16, my words: "i actually love universe -- and it lends itself to words like alternate universe ... can we actualyl go with universe instead of franchise? that feels fun and cool". The note's first draft said "IP" and the session recommended "franchise"; the code says `franchise` today (the table, its 54 rows, the census class `series_without_franchise`), and takes the screen's word when step 3 is built, the stored key migrated (S29). Open beside it, mine: whether a work's standing "another telling" reads "alternate universe" where a retelling leaves the story (Road to Ninja), and stays "another telling" for a remake of the same story.
+2. **The top word: "universe".** RULED 2026-12-16: I love "universe", and it lends itself to words like "alternate universe". Use it instead of "franchise"; it feels fun and cool. The note's first draft said "IP" and the session recommended "franchise"; the code says `franchise` today (the table, its 54 rows, the census class `series_without_franchise`), and takes the screen's word when step 3 is built, the stored key migrated (S29). Open beside it, mine: whether a work's standing "another telling" reads "alternate universe" where a retelling leaves the story (Road to Ninja), and stays "another telling" for a remake of the same story.
 3. **A work's kinds**: the list above.
 4. **Links between works**: the seven words, and the one direction.
 5. **A work's standing**: the four words. This is the list a visitor would see most.

@@ -10,23 +10,24 @@ my rulings; each series then goes as one package (kit B63: one script, one hash,
 
 All five ruled 2026-12-20; call 5 opened RM101 (the rules of August read again).
 
-1. **FMA:B ep 1 stays filler, its note giving the author's check** (ruled). My words: "technically filler ... because
-   it's not directly from source, it's called filler, but then we can give some context to ... where the oversight
-   was." The divergence note names the check of the first episodes' scripts and storyboards (Irie, ANN 2017-11-30)
+1. **FMA:B ep 1 stays filler, its note giving the author's check** (ruled). It
+   is filler because it is not directly from the source, and the note gives the
+   context of where the author's oversight was. The divergence note names the
+   check of the first episodes' scripts and storyboards (Irie, ANN 2017-11-30)
    as a check of the series' opening, canon episodes included.
 2. **A special's label is its makers' number, else its kind** (ruled 2026-12-20). "No. 170+1: More" is the makers'
    own title (animeanime.jp 2026-05-02, Dengeki Online 2026-04), so it shows `170+1`; the Eri special has no number
    from its makers and shows "Special"; `170+1.5` (ours, 2026-08-24) retires, and its record loses "ch 431.5" and
    volume 42 by N35 (the one-shot is named). 171.5 stays its sort position, never shown. The same logic covers every
-   OVA and film when surfacing is built (RM86). My words: "let's get the data set mapped out really accurately, how
-   people expect it and how our logic fits, and then ... at a later time figure out if ... we want to change it."
-   Queued for wave 3: whether the manga numbers "More" (drawn new for volume 42) as chapter 431.
-3. **An END is where the episode's storyline leaves off (A8), not the highest chapter touched** (ruled). My words:
-   "if it takes chapters from ... further down the road and just has some scenes here and there ... but the main
-   story continuity ... goes back to a previous chapter, and that's ... where the episode leaves off ... that's ...
-   where the end would be." Jujutsu Kaisen ep 32 END 88 → 87; My Hero Academia ep 35 stays 64; Demon Slayer ep 25
-   END 53 → 51 with graft {53 (p.1-4)}. The pulled-forward scenes are named on the row (graft or partial). Made
-   mechanical in the `/add-rule` piece below, so a list's order never decides an END.
+   OVA and film when surfacing is built (RM86). First map the data set really accurately, how people expect it and
+   how our logic fits; whether to change it is decided later. Queued for wave 3: whether the manga numbers "More"
+   (drawn new for volume 42) as chapter 431.
+3. **An END is where the episode's storyline leaves off (A8), not the highest chapter touched** (ruled). When
+   an episode takes a few scenes from chapters further on, but the main story goes back to an earlier chapter
+   and leaves off there, that chapter is the END. Jujutsu Kaisen ep 32 END 88 → 87; My Hero Academia ep 35
+   stays 64; Demon Slayer ep 25 END 53 → 51 with graft {53 (p.1-4)}. The pulled-forward scenes are named on the
+   row (graft or partial). Made mechanical in the `/add-rule` piece below, so a list's order never decides an
+   END.
 4. **A `graft` with no chapters on a wholly original episode** (ruled, my recommendation taken). A note stays only
    where it says what "filler" cannot: My Hero Academia ep 58's graft becomes `divergence` {"a tie-in for the film
    Two Heroes; adapts nothing"}, as ep 104 holds ("movie prologue"); eps 32 (MHA) and 97 (Naruto) have the graft
@@ -39,10 +40,10 @@ All five ruled 2026-12-20; call 5 opened RM101 (the rules of August read again).
    episodes sits in both, its page in the list and the continue point. Measured 2026-12-20: A10 holds 282 STARTs in
    50 series one chapter late (168 of them on a piece of no stated size), A47 two ENDs; 512 list rows in 79 series
    carry the part kind `few_pages`. In this wave: My Hero Academia ep 61 START 118 → 117; Naruto eps 94 and 114
-   unchanged. Built as one `/add-rule` piece before the wave's packages, the words for it put to me first (S70).
-   My words: "That's how we should judge the start and end logic ... rethink if scrap is the most appropriate word,
-   and if we need it at all, or if we need to restructure." APPLIED catalog-wide 2026-12-20 (changelog §12.199): the
-   packages of this wave are built on the edges as they now stand, every `old` read after that repair.
+   unchanged. Built as one `/add-rule` piece before the wave's packages, the words for it put to me first (S70). The
+   start and end logic is judged this way. Rethink whether "scrap" is the right word, whether we need it at all, or
+   whether to restructure. APPLIED catalog-wide 2026-12-20 (changelog §12.199): the packages of this wave are built
+   on the edges as they now stand, every `old` read after that repair.
 
 ## Read again under RM101 (2026-12-20, after the edges were applied catalog-wide)
 

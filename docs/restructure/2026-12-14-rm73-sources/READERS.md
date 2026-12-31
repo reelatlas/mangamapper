@@ -4,12 +4,11 @@ Status: gathered and checked 2026-12-14. Nothing is adopted or dropped yet: my c
 
 ## Why
 
-My words, 2026-12-14: "found a database index that categorizes anime/manga by type: https://everythingmoe.com/ so
-here we can likely find a bunch of manga readers we can go through ... quite a few of the readers have all sorts of
-series so please go through quite a few and see what you can find out". Also: "saw
-https://tachimanga.app/help/guides/extensions_guide.html someone mentioning for ways to scrape with scripts
-possibly", and of MangaFire, "seems to have a huge catalog". On paying: "i want to avoid paying for now". On my
-browser: "if you need to borrow my browser so you can canvas and get a sense im actually okay with that".
+What I asked for, 2026-12-14: https://everythingmoe.com/ is an index that sorts anime and manga sites by
+type, so it likely leads to many manga readers. Go through quite a few, since they hold all sorts of
+series, and see what is there. Also look at https://tachimanga.app/help/guides/extensions_guide.html,
+which someone names as a way to scrape with scripts, and at MangaFire, which seems to have a huge
+catalog. On paying: not for now. On my browser: borrow it if that helps to look around and get a sense; I am okay with that.
 
 The first pass (`SOURCES.md`, report 04) found one reader that answers a script with whole runs (MangaKatana) and
 tried twenty sites. The index lists 92.
@@ -279,9 +278,8 @@ correction in the checker's saved pages.
 
 Numbered on from the five put to me the same day (`../2026-12-12-rm58/wave4b.md`, and `SOURCES.md`).
 
-**My words.** "6 can we try to see if we can scan anything even though it says off or did we already try? / 7 yes /
-8yes / 9 yes / 10 yes / 11 whatever is the bet optimal practice here for how we get data i wil ldefer to your
-reocmmend ye".
+**What I said.** 6: try to see whether we can scan anything even though the file says no, or was that already
+tried? 7 to 10: yes. 11: whatever is the best practice for how we get data; I defer to the recommendation.
 
 6. **The 21 sites that name Anthropic's agents.** My question was whether we could still scan them. The answer:
    they were already read, before the robots lines were seen, and what each holds is in `readers/readers.json` and
@@ -306,11 +304,10 @@ reocmmend ye".
 
 ## After my answers: the sites kept for my own hand, and what Fandom's robots file says (2026-12-14, later)
 
-**My words.** "ok sounds good w 6 if we need help verifying data and none of the others work keep those in mind so i
-can go through and check them manual and let you know what i find but ya wont scrape them sounds good". On Kenichi's
-wiki: "no sending notes to admins will take too much time and not be sustainable however if we cannot validate in
-any other way that is something we can suggest when the time comes ... yes try to throug hte wiki or just browser
-or you can take control of my browser too to see what is viable". On call 11: "sounds good".
+**What I said.** Yes on call 6: where data needs checking and nothing else works, keep those sites in mind, so I
+can go through them by hand and say what I find; we will not scrape them. On Kenichi's wiki: no notes to admins
+for now, since that takes too much time and does not last; it can be suggested later if nothing else validates
+the data. Try the wiki, or a browser, mine included, to see what is viable. On call 11: yes.
 
 **Ruled.**
 

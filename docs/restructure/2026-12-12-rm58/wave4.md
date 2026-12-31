@@ -1,9 +1,9 @@
 # RM58 wave 4a: the builds that need no look of mine
 
-Written 2026-12-12 on sean-m1 by the session (Fable 5.2), before any builder runs. My go, the same day: "yes
-all your reocmmends and strategies are okay with me". What is built here: the ten fixes of `ANSWERS.md` ▸ "What the
-session fixes in wave 4 without a ruling each" and my rulings on calls 2, 3, 5, 8, 9, 10, 12 and 15. What waits
-for my look at the page (`README.md` ▸ "The page for my eye"): calls 4, 6 and 14.
+Written 2026-12-12 on sean-m1 by the session (Fable 5.2), before any builder runs. My go, the same day: yes to
+every recommendation and strategy. What is built here: the ten fixes of `ANSWERS.md` ▸ "What the session fixes
+in wave 4 without a ruling each" and my rulings on calls 2, 3, 5, 8, 9, 10, 12 and 15. What waits for my look
+at the page (`README.md` ▸ "The page for my eye"): calls 4, 6 and 14.
 
 ## How this wave is run, and why
 

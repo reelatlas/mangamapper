@@ -3,27 +3,20 @@
 Written 2026-12-13 on sean-m1 by the session (Fable 5.2), before any worker runs. Nothing has run: this is the
 plan, and it waits for my go on the card.
 
-My words, 2026-12-13, on the note the last session left about why a tag is earned: "i was just kind of
-speaking i want to make sure we evaluate all these rules like this of what classifies canon vs mixed vs filler
-and how it incorporates source or types or whatever other data that is relevant, and just having autoamted
-rules in plae that when we encounter an area where we're not sure how to define an episode that we decide if we
-need to add more data types to help with classifiaitons or improve the rules or evaluate what rules are in
-place, so yes i want to do a pass where we can try to make sure we have sound logic in our classifications and
-if that requires like a lofi artifact research pass and whatever else we do to get the most optimized and sound
-structure in how we map our data".
+What I asked for, 2026-12-13, on the note the last session left about why a tag is earned: evaluate every rule
+of what makes an episode canon, mixed or filler, and how the source, the types and any other relevant data
+come into it. Have automatic rules in place, so that when an episode cannot be classed we decide whether to
+add a data type, improve a rule or reread the rules we have. Do whatever that takes, a lo-fi page and a
+research pass included, to reach the soundest structure for how the data is mapped.
 
 So the next page is not a show of the structure in `model.md`. It is the answer to one question, on real
 episodes: **given what an episode is made of, what is its type, why, and what happens when we cannot say.**
 
-My go, the same day, with what to keep in mind: "Ready to proceed with your plan, and just keep in mind as
-you're evaluating, like, part of what we identify is if, like our labels substantial, sliver, load bearing,
-like those are probably not the best labels we need to use. So as we scan the data, pull it in, like also come
-up with strategies on what are appropriate labels and classifications, and how we actually build the data
-structure and hierarchy, if we need to add more change labels or remove or combine or whatever else. Just be
-flexible to whatever the data says. We can build an optimal shape around it, and also allow for room for
-potential shapes that we haven't identified. And so when we do come across other things that we need to
-classify as shapes, we have a way to recognize that and make sure that we can incorporate it into our system
-too."
+My go, the same day, with what to keep in mind: labels such as substantial, sliver and load-bearing are
+probably not the best ones. While the data is scanned, also propose the right labels, classes, data structure
+and hierarchy: change, add, remove or combine labels as needed. Follow what the data says, build the best
+shape around it, and leave room for shapes not identified yet, with a way to recognize a new one and bring it
+into the system.
 
 What that changes in the plan: the workers' lists of words are for sorting only. Each records the measure
 words my rulings and the field actually use, beside the nearest provisional word, and lists every shape the
@@ -183,11 +176,11 @@ Found on the way, each read at its source by the session:
   the canon pages of Narutopedia and the Fairy Tail Wiki (no page at "Filler" or "Canon"). Each is settled by
   my naming a title to try.
 
-My words while it ran, 2026-12-13: "yes and all previous rulings i made may need to be re-examined or
-reconsidered which i think as we define the rules helps make it so the data can surface that, but ya as we
-define more we'll need to make sure what we already ruled on respects the new logic and rules and whatever
-else we put in placce". What it adds: the list of rulings the table does not reproduce is kept as a standing
-count, run again whenever a rule changes; each one is put to me before it changes.
+My direction while it ran, 2026-12-13: every earlier ruling of mine may need to be
+reread. As the rules are defined the data should surface which ones, and what I
+already ruled on has to respect the new logic and rules. What it adds: the list of
+rulings the table does not reproduce is kept as a standing count, run again
+whenever a rule changes; each one is put to me before it changes.
 
 ## The table, first proof (the session, 01:05 to 01:25 PST)
 
@@ -278,7 +271,7 @@ https://claude.ai/artifact/RrW5sPto4suQ2xorSWEaTo, built by `page2/build.py` on 
   (`scripts/shots.mjs`).
 - Not read back: the published copy in a browser. Not judged by anyone: every word of the proposal. Mine.
 
-| round | what changed | my words |
+| round | what changed | what I asked for |
 |---|---|---|
 | 1 | first publish | |
 
@@ -337,20 +330,14 @@ Numbered so I can answer by number. Each is on the page.
 
 ## The labels page (2026-12-13, after my look at the first page)
 
-My words on the first page: "On the artifact, this is too hard for me to understand. I think where we need to
-start is to list out every single label and identifier we use to classify our data and give just a very concise
-description of what it classifies if the labels or identifiers are similar categories or groups, make sure to
-have them groups. But I just want a single page focused on that ... any potential suggestions you have in terms
-of maybe what isn't currently a label, but we need to add ... alternative names to existing labels ... if
-there's anything you think we should remove as a kind or data type, like that is also its own section like
-within the group." My example: "We should probably have a kind that is recap, just like we have one for movies.
-And then within recap, it can have different classifications. It could be filler, it could be canon, or it
-could just be recap with nothing else, and then or mixed ... a toggle ... If a recap does include any canon
-material, then if they wanted to toggle it off, then they wouldn't be able to because there's canon. So we
-display it as like canon/recap." On levels: "like level 1 labels, and then, you know, like level 2 labels,
-level 3 labels, if that's even necessary". On a word: "we have this word like an original episode. I mean,
-that's confusing. Is original to what the studio created, so it's filler, or is it original to the canon?"
-And on the ten calls: "I don't know if there's, any calls that we can necessarily address just yet."
+My notes on the first page: it is too hard to understand. Start with a single page that lists every label and
+identifier we use to classify data, similar ones grouped, each with a very short description of what it
+classifies. Within each group, also show what is missing and should be added, other names for the labels we
+have, and what could be removed. My example: recap should be a kind of its own, as it is for movies, and
+within it an episode can be filler, canon, mixed, or a recap with nothing else. A viewer could toggle recaps
+off, but not one that holds canon material, which would show as canon and recap. Levels of labels (1, 2, 3)
+are fine if they are needed. The word "original" is confusing: it could mean what the studio created, which is
+filler, or original to the canon. The ten calls cannot be answered yet.
 
 So the ten calls above wait. The labels come first.
 
@@ -374,18 +361,18 @@ columns `page3/scripts/pull.sh` reads (read-only), the session alone, no agents.
   kind on 72); the same four kind words are stored as three lists; `anime_only` on a parallel telling is a
   third sense of anime-only.
 
-| round | what changed | my words |
+| round | what changed | what I asked for |
 |---|---|---|
 | 1 | first publish | |
-| 2 | each list is a table with my recommendation in its last column: keep, rename, split, replace or retire for a label (82, 27, 4, 4, 2 of 119); add or later for a thing missing (16, 3); do it for a thing to remove or merge (17). A switch shows only what would change. The tables fit their panel at 1280 px (measured: 0 of 48 wider than their box) and scroll sideways at 390 px | "can you also include youre recommendations to any of the proposed names, missing, or remove/merge/ or adds? maybe like a far right oclumn or whatever you decide" |
-| 3 | the last card is the whole recommended structure: 23 questions in 6 blocks where there are 29 lists today, each with its values and the stored words that land in it; the build stops on a stored label with no place in it. Then what goes away, and six examples read together | "like the bottom section if yo uhave just a complete recommendation for how our structure should be completely re-ordered and remapped in an optimal way can you show what that is, like as it's own card iguess"; "or is that what the bottom is?" |
-| 4 | my two renames: Kind is Format again (so `tv` stays), Place is Order with Watch order and Story order, and Counted and Listed stand as their own answers. Every value on the structure card now says what it means. Added from what AniList gives for the 1,724 works we hold (read 2026-12-13): the formats ONA (153 works) and TV short (14), which we have no word for, and the statuses Hiatus and Cancelled. "Research" is no longer a source on the card; a value corrected against its source gets its own mark | "okay i like your proposal ... for kind lets change it to format ... lets change palce to order and for the values watch order, story order"; then a question on each block (what each From, Treated and Story weight value is; what "counts" means when the type is filler; whether Standing should be Ruling; whether Fandom, Reddit or a forum is a source and how a source we corrected is marked; what the continue words add to the chapter number; what None means for a source; whether hiatus is a status; whether a locked value and a locked series differ; what Parent means; what a parallel telling is), "is there potential misses we still have", and a pasted list from another tool of formats and related works to weigh |
-| 5 | every one-line description is asked as a question, on the 26 questions of the structure card and on the 29 lists above it ("Where was it read?", "Where does an episode's story come from?"); the build stops on one that is a statement | "for the framin of the values, can you frame them as a question instad of a statement ... instead of where it was read, it'd be Where was it read?" |
-| 6 | "Listed" is "In the episode list", a yes or no, and Counted is a yes or no too. A work that is not in the list by default keeps its watch order, so a view by watch order can still slot it between episodes | "so im having trouble of difference between in the list vs beside the list?"; "yes change it i believe and what if its not in the episode list, but is part of the watch order, then we can have a way to toggle or trigger that in the UI if we wish? and even if its not in the episode list, we can still put it between episodes if the right toggle is on or users are trying to view by watch order" |
-| 7 | Counted and In the episode list become one answer, "Place in the series", with three values: Numbered episode, Between episodes (in the list, with a number such as 12.5 or none, outside the total), Related work. The two yes-or-no answers allowed a fourth state that cannot be: a numbered episode that is not in the list | "so what is the difference between counted and in the episode list then?"; "yes that makes more sense -- and for the in the list, unnumbered (or do we have a better name cause sometimes its like decimal point or .5 or liek a fraction or something else) but yes this is good lets change it" |
-| 8 | on my "otherwise i think the other options are good" (read as yes to the open points but the name of Series to series): the two Standings are "Canon status" and "Certainty"; "Counts" is "Affects the type", worked out and not stored; a lock is on the series only, so Certainty has three values; "Confidence" and a "Re-edit" relation are added. On my own words: "Main story" for "Part of the story", and "Series relation" for "Series to series" | "for story weight maybe use Main story instead of Part of the story ..."; "for series to series not exactly clear, should we name it series relation, series continuity, any suggestions here? otherwise i think the other options are good" |
-| 9 | published for my look, and committed only with round 10, on my word: yes to six of the seven points below (anime-first as a relation with Anime as the source type; "Added by the studio" and "Not animated yet"; Another work with its name and medium; "Recap of earlier episodes"; "Minor changes" and "Different events"; Story weight at three values) and "None" kept for the source status. The two blocks I found unclear are rewritten: "Material that is not in the source" (Accepted as canon by the author, the studio or the fans; Credited, not canon; No longer canon), each with a stored example read 2026-12-13 (black-clover 130 to 157, beastars 44, boruto 221 to 281, black-butler 37, world-trigger 49 to 63), and a parallel telling as two questions, an arc's and an episode's | "can you help me understand these better the naming and values make it a little unclear for me"; "so yes to all 7 except for source status just keep it as none"; "also dont need to merge and publish just yet just update the artifact lpeae so i can quickly look at it then i will confirm when agree and we can update and push/commit/merge then" |
-| 10 | "No longer canon" is "Rejected later"; rounds 9 and 10 committed and pushed on my confirm | "for the no longer canon, i think its more accurate to say rejected as canon, or something liek that or any other suggestions, otherwise i think this is in a great shapre now ... if all is good then lets confirm the commit push" |
+| 2 | each list is a table with my recommendation in its last column: keep, rename, split, replace or retire for a label (82, 27, 4, 4, 2 of 119); add or later for a thing missing (16, 3); do it for a thing to remove or merge (17). A switch shows only what would change. The tables fit their panel at 1280 px (measured: 0 of 48 wider than their box) and scroll sideways at 390 px | show the recommendation beside every proposed name, addition, removal and merge, in a far-right column |
+| 3 | the last card is the whole recommended structure: 23 questions in 6 blocks where there are 29 lists today, each with its values and the stored words that land in it; the build stops on a stored label with no place in it. Then what goes away, and six examples read together | one card at the bottom with the complete recommendation: how the whole structure should be reordered and remapped |
+| 4 | my two renames: Kind is Format again (so `tv` stays), Place is Order with Watch order and Story order, and Counted and Listed stand as their own answers. Every value on the structure card now says what it means. Added from what AniList gives for the 1,724 works we hold (read 2026-12-13): the formats ONA (153 works) and TV short (14), which we have no word for, and the statuses Hiatus and Cancelled. "Research" is no longer a source on the card; a value corrected against its source gets its own mark | Kind becomes Format; Place becomes Order, with the values Watch order and Story order. Then a question on each block (what each From, Treated and Story weight value is; what "counts" means when the type is filler; whether Standing should be Ruling; whether Fandom, Reddit or a forum is a source and how a source we corrected is marked; what the continue words add to the chapter number; what None means for a source; whether hiatus is a status; whether a locked value and a locked series differ; what Parent means; what a parallel telling is), whether anything is still missing, and a pasted list from another tool of formats and related works to weigh |
+| 5 | every one-line description is asked as a question, on the 26 questions of the structure card and on the 29 lists above it ("Where was it read?", "Where does an episode's story come from?"); the build stops on one that is a statement | frame each description as a question, not a statement |
+| 6 | "Listed" is "In the episode list", a yes or no, and Counted is a yes or no too. A work that is not in the list by default keeps its watch order, so a view by watch order can still slot it between episodes | the difference between in the list and beside the list was not clear; change it, and let a work that is not in the episode list still show between episodes when a toggle is on or the view is by watch order |
+| 7 | Counted and In the episode list become one answer, "Place in the series", with three values: Numbered episode, Between episodes (in the list, with a number such as 12.5 or none, outside the total), Related work. The two yes-or-no answers allowed a fourth state that cannot be: a numbered episode that is not in the list | the difference between counted and in the episode list was still not clear; yes to one answer, with a better name than "unnumbered", since some carry a decimal such as .5 |
+| 8 | on my yes to the other options (read as yes to the open points but the name of Series to series): the two Standings are "Canon status" and "Certainty"; "Counts" is "Affects the type", worked out and not stored; a lock is on the series only, so Certainty has three values; "Confidence" and a "Re-edit" relation are added. From my notes: "Main story" for "Part of the story", and "Series relation" for "Series to series" | "Main story" in place of "Part of the story"; "Series to series" is not clear: Series relation, Series continuity or a better name; the other options are good |
+| 9 | published for my look, and committed only with round 10, on my word: yes to six of the seven points below (anime-first as a relation with Anime as the source type; "Added by the studio" and "Not animated yet"; Another work with its name and medium; "Recap of earlier episodes"; "Minor changes" and "Different events"; Story weight at three values) and "None" kept for the source status. The two blocks I found unclear are rewritten: "Material that is not in the source" (Accepted as canon by the author, the studio or the fans; Credited, not canon; No longer canon), each with a stored example read 2026-12-13 (black-clover 130 to 157, beastars 44, boruto 221 to 281, black-butler 37, world-trigger 49 to 63), and a parallel telling as two questions, an arc's and an episode's | the naming and values of two blocks are unclear, explain them; yes to all seven, but the source status keeps "None"; update the page only, and commit, push and merge once I confirm |
+| 10 | "No longer canon" is "Rejected later"; rounds 9 and 10 committed and pushed on my confirm | "rejected as canon" or similar is more accurate than "No longer canon"; the rest is in great shape; commit and push |
 
 Put to me in the reply of 2026-12-13 after round 8, each with the session's recommendation (answered in round 9: yes to all but the last, where "None" stays):
 - **Anime-first moves to "Relation to its source"**, as its third value beside Adaptation and Parallel telling (the 39 series with no relation today are the 39 stored `original`), and "Source type" says Anime for them. A manga made after the anime adapts the anime and is not its source.
@@ -409,10 +396,10 @@ The earlier open points, as they stood before round 8 (kept for the record):
 
 ## The evaluation in the settled words (2026-12-13, a new session)
 
-My words closing the labels page: "do our eval with all the settled words and make sure we map all the data properly
-removed old logics and words etc". My go on the plan card: "yes proceed as reocmmended". Parts (a) and (b) ran;
-part (c), the builds, is wave 4b and gets its own card after my answers. Nothing in the data, the rules or the code
-has changed.
+My direction closing the labels page: run the evaluation in the settled words, map all the data properly, and
+remove the old logic and words. I said go on the plan card. Parts (a) and (b) ran; part
+(c), the builds, is wave 4b and gets its own card after my answers. Nothing in the data, the rules or the code has
+changed.
 
 **Plan card, as shown**
 - Depth: standard, read-only, one page for my eye
@@ -497,47 +484,39 @@ rows and the record, 18 calls)
   overflow of the page at 390)
 - Not read back: the published copy in a browser. Not judged by anyone: the recommendation on each call. Mine
 
-| round | what changed | my words |
+| round | what changed | what I asked for |
 |---|---|---|
 | 1 | first publish | |
-| 2 | the calls redrawn as cards: my words, the situation in plain lines, each option as a rule with example episodes and the labels they would carry, why the pick, what changes; a switch for open calls or every call; a link from the top to the calls. Seven calls marked answered with my words, call 8 reopened by my note, call 15 new (a recap with nothing new), the 17 ruled groups of call 9 listed from `classify/proof2.jsonl`. The build checks every label a call names against the structure | "your language is confusing, do we have statuses \"adapted only here\"? -- and what is meant by the other way and what it changes, i need much more clearer explanations of what youre saying and in your recommendations how it will fit to our label or category or whatever else please be more clear" |
-| 3 | the research on Paranoia Agent under call 8, with its sources as links: episodes 8, 9 and 10; Satoshi Kon's own line on KON'S TONE, 「8、9、10話とちょっと番外編的な話数が続いて11話からはいわば「妄想代理人」の本筋に戻ってくる」 (side-story-like, then back to the main line at 11); episode 9 a stopgap; no word for filler; no page on either filler list. One research agent on Opus 5.5 (26 calls, 0.10 million), the sentence read back on Kon's page by a second fetch. The verdict file: `page4/research/paranoia-agent-verdict.json`. Asked with the call: whether "side-story-like" in the creator's words is enough for Filler, or makes them Canon with Story weight: Side story | "if paranoia agent is not in database its cause it probably doesnt technically classify according to anime filler list and other guidelines btu please search it and see if you can find validating data to my claims" |
-| 4 | every call answered: each card keeps its options with my pick marked, my answer in my words and what is settled; the research note's question marked ruled | my second message, whole below |
+| 2 | the calls redrawn as cards: my answer, the situation in plain lines, each option as a rule with example episodes and the labels they would carry, why the pick, what changes; a switch for open calls or every call; a link from the top to the calls. Seven calls marked answered with my words, call 8 reopened by my note, call 15 new (a recap with nothing new), the 17 ruled groups of call 9 listed from `classify/proof2.jsonl`. The build checks every label a call names against the structure | the language is confusing: whether "adapted only here" is a status we have, what "the other way" means and what it changes. Explain each recommendation much more clearly, and say how it fits our labels and categories |
+| 3 | the research on Paranoia Agent under call 8, with its sources as links: episodes 8, 9 and 10; Satoshi Kon's own line on KON'S TONE, 「8、9、10話とちょっと番外編的な話数が続いて11話からはいわば「妄想代理人」の本筋に戻ってくる」 (side-story-like, then back to the main line at 11); episode 9 a stopgap; no word for filler; no page on either filler list. One research agent on Opus 5.5 (26 calls, 0.10 million), the sentence read back on Kon's page by a second fetch. The verdict file: `page4/research/paranoia-agent-verdict.json`. Asked with the call: whether "side-story-like" in the creator's words is enough for Filler, or makes them Canon with Story weight: Side story | search for Paranoia Agent and find data that checks what I said about it; it may be missing because the filler lists do not class it |
+| 4 | every call answered: each card keeps its options with my pick marked, my answer and what is settled; the research note's question marked ruled | my answers on rounds 2 and 3, below |
 | 5 | two rows of "Found while mapping" corrected after wave 4b's stage 1: a note or a chapter position on an episode with no row is a state the census already lists (`annotation_without_row`, `anchor_without_row`, `A42`), not a new fault; and of the two positions on a filler episode the census had listed one and missed the other | none: the session's correction of its own page |
 
-**My answers on round 1** (2026-12-13; my message whole, as I typed it)
+**My answers on round 1** (2026-12-13)
 
-> 1 and 10 need more clarification on what is meant
->
-> okay for number 2 i think i udnerstand but will ask to be more clear -- like a source scene inside an episode the studio added so youre saying other than the source scene its all filler right? and asking when is it ocnsidered strong enough for mixed?
->
-> and your language is confusing, do we have statuses "adapted only here"? -- and what is meant by the other way and what it changes, i need much more clearer explanations of what youre saying and in your recommendations how it will fit to our label or category or whatever else please be more clear
->
-> 3 yes your recommend
->
-> 4 i think i agree w recommend but help me understand -- so if its a recap with nothing new (meaning no filler no mixed no canon) then it stays as type recap? if it has canon is it canon+recap ? or is it mixed? I think mixed does not work cause we use that for filler can canon, it'd be mixed if it had both filelr and canon and if it was a recap with only additional filler, is that recap+filler? like we have two labels? or what is best strategy here?
->
-> 5 can you better break down what is meant here and help me work through how we decide the logic of this
->
-> 6. by bridges the main story, does that mean it incorporates some canon elements? or if its all filler but starts to bridge the main story wihtout canon we still classify it as filler but also have a main story weight? i think that makes sense to me
->
-> 7 okay so youre saying if there is a stored type we keep it with the label it has then on the backend the look again tag means we will investigate it at some point? i think that works
->
-> 8 i think there is a consideration where it can be mixed -- satoshi kon's shonen bat (cant remember jp name) was all anime series anime first/only but i cant remember which episodes exactly maybe its 7 8 9 or 8 9 10 but 3 episodes before the last few episodes are most definitely filler -- and although it may not be officially confirmed i remember reading that satoshi kon said in an interview or an article or soewhere that those episodes were part of non-essential storyline so in essence yes they were filler, so in that case i think they would be filler and not mixed or canon, and maybe filler with a note that its not confirmed or i cant remember if we have. label to help distinguish that -- like filler author decided or something -- so just to say an anime first series can potentially be mixed or filler although its likely rare and uncommon but ya can research the series to get a better sense of what i'm talking about even though many official sources dont even document as such i know for sure that there are 3 filler episodes in the series
->
-> 9 can you better explain this one i think i agree but want to understand better
->
-> 11 yes agree w recommended
->
-> 12 yes we need to update all these or whatever you recommend
->
-> 13 yes your recommended is good and in general yes as we apply all our new labels and ids to all our data for our shapes we will have to evaluate any rulings as they were all made with a more immature logic and when i was not able to be as consistent so if we have the data and notes that can still be useful, but need to make sure the rulings match up with our new logics and shape for the data
->
-> 14 yes i think initially i was trying to avoid complicating the data shape but its cause i didnt have a good straegy for labeling so i think now its okay to include the source types we have and make sure theyre respresented if we have the data and figure out best strategy here
->
-> so there are some answers and some i need help calrifying then i can respond w the rest
+- **1, 10:** say more clearly what is meant.
+- **2:** I think I follow: the studio added the episode and one scene is from the source, so the rest is filler. When
+  is that scene strong enough for Mixed? Explain the options in plainer words and how each fits our labels.
+- **3:** yes.
+- **4:** I lean yes, but explain. A recap with nothing new stays a recap. With canon in it, is it canon and recap? Mixed
+  means filler and canon together, so it does not fit a recap that holds only one of them. Would an episode carry two
+  labels? Say what the best strategy is.
+- **5:** break it down and work through the logic with me.
+- **6:** yes: all filler that starts to bridge the main story, with no canon in it, is still Filler, with a main-story
+  weight.
+- **7:** yes: a stored type keeps its label, and the look-again tag marks it to be investigated later.
+- **8:** reconsider: an anime-first series can hold filler or mixed episodes, though rarely. Satoshi Kon's Paranoia
+  Agent has three episodes shortly before the end that are filler. I remember the creator placing them outside the
+  essential story, which official sources may not say. Research it. A label or a note may be needed for who decided it,
+  or that it is not confirmed.
+- **9:** I think I agree; explain it better first.
+- **11:** yes. **12:** yes, update them all.
+- **13:** yes. As the new labels are applied, every earlier ruling is reread, since the older ones came from less mature
+  logic. Their data and notes stay useful, but the rulings have to match the new shape.
+- **14:** yes. Source types were left out to keep the shape simple while there was no good strategy for labels; now
+  include every one we have data for.
 
-And while the round was built: "if paranoia agent is not in database its cause it probably doesnt technically classify according to anime filler list and other guidelines btu please search it and see if you can find validating data to my claims".
+And while the round was built: search for Paranoia Agent and find data that checks what I said, since it may be missing from the catalog because the filler lists do not class it.
 
 | call | where it stands | what is settled, or what is asked now |
 |---|---|---|
@@ -549,7 +528,7 @@ And while the round was built: "if paranoia agent is not in database its cause i
 | 6 | answered yes | Filler with Story weight: Main story; chrono-crusade 5, 7, 11, 12 from Mixed to Filler, shown to me first |
 | 7 | answered yes | the stored Type stays; Look again is a queue of ours; the 1,904 at the default are a dry run of their own |
 | 8 | reopened by my note | my ruling in direction: an anime-first series can hold Filler and, rarely, Mixed. Asked now: whether a Filler there says who placed it outside the story (the creator, the studio, the fans), as "Accepted as canon" does, or the cited source and Confidence carry it. Paranoia Agent is not in the catalog; researched as the test case (round 3): my memory holds on the episodes (8, 9, 10) and on Kon placing them outside the main line; his word is side-story-like, not filler |
-| 9 | open, explained | the 24 episodes in 17 groups listed; my words on call 13 read as yes to one sitting, and wider: every ruling read against the new logic; mine to confirm |
+| 9 | open, explained | the 24 episodes in 17 groups listed; my answer on call 13 reads as yes to one sitting, and wider: every ruling read against the new logic; mine to confirm |
 | 10 | open, explained | "a frame" is the one word left; recommended none of its own |
 | 11 | answered yes | "Between episodes" |
 | 12 | answered yes | the six join their lists with the builds |
@@ -562,11 +541,30 @@ the-promised-neverland 23 is ruled mixed where the table gives canon (its change
 and soul-eater 36 is ruled canon where the table gives mixed for another reason (an original plot also carries it). Both are
 in call 9's list.
 
-**My answers on rounds 2 and 3** (2026-12-13; spoken, whole, as it reached the session)
+**My answers on rounds 2 and 3** (2026-12-13)
 
-> Yeah, so for now we retire other, right? And we just need to make sure that we have logic that, like, if we start identifying another type of source, that we know that we need to create a new kind of data type, so that like our database can flag it. You know, for any of these is like, you know, we keep doing research or adding more data or making changes. If we do determine that either we don't need a label or we need an extra or we need to reorganize, like, you know, we just need to be mindful of that. For number one, yeah, that makes sense. So I guess, okay, yeah, we're gonna have to reassess all our data based on that, and I think those labels are the ones that will help. Yeah, so that makes sense to me. For number two, you're recommended makes sense. And if there is a gag or cameo scene or like one brief canon thing that doesn't move the story at all, even if we label it as filler, we still have a way to note that includes gag or includes page or do we have a way to make sure that we know that when we're flagging a filler that has one scene basically, or to have notes, or do we need an additional label? It's mainly because it'd be cool to give users the ability in the UI to only show filler, but then within that they can maybe toggle on notes or see any extra info, and then they could see filler episodes which have a single scene or a gag, and I think for power users, that won't be a feature we ship with initially, but for power users that might be a nice to have, and just people really trying to understand kind of like an Easter egg, but yeah, I guess, as we kind of get our data shape we will be having some notes and stuff. So yeah, I guess I just I'm saying yeah, that would be an instance where we might want to consider that. So let me know what you think there, if that makes sense or not, and yeah, and then if we have to do more research or anything to help validate which ones will now fit in this role, let's definitely do that. But yeah, otherwise okay to go with your recommendation. For number 4. Yeah, I agree with your recommended that when there's nothing new, we keep the type as a recap, and we can show it, and that way the UI user can decide if they want to toggle on recaps or toggle them off, and it'll be a really clean way to do it. So yeah, do not classify that as a filler unless it actually has filler in it. And yeah, for your note where there's canon with recap in it, the recap would be the noted part. That way it's oh, it's canon and it has some recap in it, or we'll figure out how we're going to display in the UI. But yeah, that makes sense to me. For number 5, I agree with your recommended. For number 8, for number 8, the recommended, I think that's right. And Satoshi Kon might not have been the one who made the statement, and I'm not sure if there was ever an official announcement, but it has long been decided, like watching the series, that episodes 8, 9, and 10 very clearly are not part of the main storyline, and even though they were, done as part of the same universe and technically canon, because they diverge so much from the story and are so clearly like one-offs, not part of the main story at all, it's just easier in the watch order to classify it as filler, and it's kind of like a community decided thing. Or there could have been someone in the studio who also confirmed it, because I'm not sure. There might be some info out there, and there are some other episodes within it, like episode 5, that some people that some people may flag as filler, but I think that is not as important, because I think there's also mixed main storyline stuff within that. So I think it's widely accepted that just 8, 9, and 10 fall in this kind of like filler distinction, even though there's nothing like technically or officially that declared it that. It's just kind of what's been understood, and I can't remember if it's someone from the studio or it's a community that have like understood that, but yeah, that would be an example where an anime first can have filler or mixed, or not just be pure canon. And for number 9, you're recommended, like all the rulings that I made, I think I mentioned this before, will need to be evaluated just because they are made with much more inferior logic and data shape. So we'll need to evaluate if, under the new shape and the new labeling, if the rule even makes sense. And if we can't determine that, with some of the logics we've defined, then let's make sure that we kind of rule on them and try to work through them. So that fits with A. For number 10, is it helpful to have a classification that's like a frame or like a scene or just a one-off where, it's added? Or actually, you know what, your recommend might be good. I guess I'm not sure. If we need a new label to help classify it, we can consider it. At the very least, like, I don't know if we should note it. If it's something that shows up a lot, then, it might be something worth considering. I don't know if frame is the best name or what, but maybe if you think your recommendation is best, I'm okay with whatever you decide is the best strategy here. Oh, and I'm just reading your Satoshi Kon results. Yeah, okay. He writes that there's somewhat side story, and that they return, but so we can make sure that we clarify that, but definitely in our classification, like, that is something I would 100% we would rule as filler, just because I've watched the series and you can tell it does not fit at all. It is definitely filler, and that's kind of like what I was saying, is kind of the community consensus that even though it wasn't directly verified, is definitely, like, the classification of filler is I think what is the clearest and makes the most sense. So this is an example where sometimes there's some information that may challenge what, like, the technicality of it is, and so further research and trying to assess and then making a ruling on this is like how we'd want to handle it. So, and like Anime Filler Guide and Anime Filler List, they don't classify it like this, and because it wasn't like official, and if you didn't read Satoshi Kon's line and you didn't kind of understand the community consensus, like, there's no way that most databases will be able to classify like that. And that's why we have an edge here, because we go the extra mile to really verify the accuracy of info and give users a more clear interpretation of what they're actually experiencing. So this is definitely a case where 8, 9, and 10 would be filler. And sometimes maybe like there'd be a similar situation, maybe it wouldn't fall into filler, but this is definitely a situation like where we can kind of confirm it together, and I can let you know like what the ruling is, and like this is definitely one where it is filler for sure. All right, so with all that, let me know if there's any other things I need to answer, or we have what we need, and if everything is good, feel free to proceed as you recommend, how many of our agents you need to use, and bust out, without creating errors, like, whatever we need to do to be efficient and get these done. And then, if we get hung up or there's questions needed, we can pause and try to evaluate. If you come up with better strategies or ideas as we're working through, let's consider those too.
+- **Other** is retired. When a new kind of source is met, the database flags it so a new type can be made. If more
+  research shows that a label is not needed, is missing or should be reorganized, change it.
+- **1:** yes. All the data is read again on these labels.
+- **2:** as recommended. When a filler episode holds one source scene, a gag or a cameo, keep a way to record that, as a
+  note or a label. Later, power users could show only filler and see which episodes hold a canon scene; it does not ship
+  first.
+- **4:** as recommended. A recap with nothing new keeps the type Recap, so a user can toggle recaps on or off. It is
+  filler only if it has filler in it. Canon with some recap in it is canon, with the recap noted.
+- **5:** as recommended.
+- **8:** as recommended. Paranoia Agent 8, 9 and 10 are filler. I have watched the series, and they stand apart from the
+  main story, though they share its universe. The community reads them so, even with no official statement; episode 5 is
+  debated and is not one of them. The filler lists do not class them this way. Going the extra mile to check, and then
+  giving users the clearer reading, is our edge. Where the sources and a technicality disagree, research further, weigh
+  it, and bring it to me to rule.
+- **9:** A. Every ruling I made is evaluated under the new shape and labels, since the older ones came from weaker logic.
+  Where the new logic cannot decide one, we rule on it together.
+- **10:** whatever the session judges best. If a frame or a one-off scene shows up a lot, a label for it may be worth
+  adding.
+- **The work:** go as recommended if nothing else is open, with as many agents as it needs to be efficient without
+  errors. Pause where a question comes up. Consider better strategies as they appear.
 
-**Every call, as settled 2026-12-13** (each with my words on its card on the page)
+**Every call, as settled 2026-12-13** (each with my answer on its card on the page)
 
 | call | settled |
 |---|---|
@@ -587,9 +585,9 @@ in call 9's list.
 | 15 | A: a recap with nothing new has no Type and shows as "Recap"; Type may be empty only when the Format is Recap |
 
 Three things in that message that are wider than a call:
-- The labels are not frozen: "If we do determine that either we don't need a label or we need an extra or we need to reorganize ... we just need to be mindful of that". The lists are built as records a script reads, so a label is added, renamed or retired in one place, and a stored value no record names is flagged
-- A case where the sources and the technicality disagree is researched, then ruled by me: "further research and trying to assess and then making a ruling on this is like how we'd want to handle it"
-- My go for the builds: "if everything is good, feel free to proceed as you recommend, how many of our agents you need to use ... if we get hung up or there's questions needed, we can pause"
+- The labels are not frozen: when research shows that a label is not needed, is missing or should be reorganized, it is changed. The lists are built as records a script reads, so a label is added, renamed or retired in one place, and a stored value no record names is flagged
+- A case where the sources and the technicality disagree is researched further, weighed, then ruled by me
+- My go for the builds: go as recommended with as many agents as the work needs; pause where it gets hung up or a question comes up
 
 **Cost**
 - Agents: 2 workers on Sonnet 5.5, 0.16 and 0.21 million; 1 checker on Opus 5.5, 0.11 million: 0.48 million where

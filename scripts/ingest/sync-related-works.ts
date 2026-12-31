@@ -1,6 +1,6 @@
 // sync-related-works — THE RELATED-WORKS LEDGER writer (I45; HEAL roster,
-// standard; Sean 2026-09-05: "make sure we have recaps, specials, films and
-// everything, then decide whether to surface"). Every staged related work of
+// standard; Sean 2026-09-05: hold recaps, specials, films and everything else, then decide whether to surface
+// them). Every staged related work of
 // an owned series (the halo's extra / recap / crossover buckets, lib/discovery)
 // becomes a watch_order_entries row with origin 'halo': identity, relation,
 // kind (T29), standing — a RULING (lib/rulings/related-works.ts, researched)

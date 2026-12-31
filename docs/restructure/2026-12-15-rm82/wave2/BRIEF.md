@@ -1,7 +1,7 @@
 # RM82 wave 2: the 39 chapter totals left for research (2026-12-16)
 
-My go: call 13 of 2026-12-16 ("Call 13, yes"), which folded the remaining totals into step 3's plan, and my words
-the same day: "if we can run lots of parallel tasks, let's really push the limits". The run's record is this file.
+My go: call 13 of 2026-12-16, which folded the remaining totals into step 3's plan; and the same day: where
+many tasks can run in parallel, really push the limits. The run's record is this file.
 
 ## The card
 
@@ -197,7 +197,7 @@ your tool-call count and the file paths. American spelling.
 
 ## Ruled and healed (2026-12-16, the third sitting)
 
-My words: "I agree with all of your calls and recommendations", read back to me as calls 16 to 19 of the eighth
+My answer: yes to every call and recommendation, read back to me as calls 16 to 19 of the eighth
 pass, each as recommended: 30 corrections, the reading behind every total (call 17), four scope rulings (Komi 500,
 Dr. STONE 232, Beelzebub 240, Shugo Chara! 48) and Kamisama Kiss 149.
 

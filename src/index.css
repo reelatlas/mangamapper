@@ -232,7 +232,7 @@ layer(base);
 }
 
 /* a status that is news (airing, upcoming, hiatus) glows in its own color in the list, so it is spotted while scrolling
-   (RM56, my note of 2026-12-10: "maybe adding a slight glow or luminescence ... to give a little more pop"; S68) */
+   (RM56, my note of 2026-12-10: a slight glow or luminescence, to give a little more pop; S68) */
 @utility status-glow {
   text-shadow:
     0 0 3px color-mix(in srgb, currentColor 60%, transparent),
@@ -408,8 +408,9 @@ layer(base);
     /* Syntax highlighting colors */
     --syntax-keyword: 270 70% 70%;
 
-    /* A series' status as news (RM56, my notes of 2026-12-10: "turn up the brightness now for upcoming and airing ...
-       upcoming can we make it a yellow"): airing a brighter green than --accent, upcoming a yellow of its own, hiatus
+    /* A series' status as news (RM56, my notes of 2026-12-10: turn up the brightness of upcoming and airing,
+       and make upcoming a yellow): airing a brighter green than --accent, upcoming a yellow of its own,
+       hiatus
        violet (the hue of --syntax-keyword), so running, coming and paused are three hues apart, where amber sat beside
        the yellow (my yes to the session's pick, the same night); finished stays --muted-foreground. Each glows in the
        list (status-glow). */

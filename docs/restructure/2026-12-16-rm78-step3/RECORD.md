@@ -1,9 +1,10 @@
 # RM78 step 3: the waiting lists read into rows (from 2026-12-16)
 
-My go: call 13 of 2026-12-16 ("Call 13, yes"), on the card drafted in
-`docs/restructure/2026-12-12-rm58/wave4b.md` ▸ "Stage 2d". My words at the start of this sitting: "ready to proceed
-as you recommend ... if we can run lots of parallel tasks, let's really push the limits". This file is the step's
-record: the card, the shape a reading comes back in, every brief, then what ran.
+My go: call 13 of 2026-12-16 on the card drafted in
+`docs/restructure/2026-12-12-rm58/wave4b.md` ▸ "Stage 2d". My direction at the
+start of this sitting: proceed as recommended, and where many tasks can run in
+parallel, really push the limits. This file is the step's record: the card, the
+shape a reading comes back in, every brief, then what ran.
 
 ## The card
 
@@ -510,9 +511,9 @@ reads 0.9 M, the trial 1.45 M, the wave 2.8 M, the checkers 0.37 M.
 
 ## The third sitting (2026-12-16, from 04:1x UTC)
 
-My words at its start: "I agree with all of your calls and recommendations ... If there's a potential conflict, let's
-try to evaluate and see if there's a better way to approach it. Otherwise, just keep going forward and trying to
-create this consistent shape." Read back to me as a yes to calls 16 to 23 of the eighth pass, each as recommended.
+My direction at its start: yes to every call and recommendation. Where there is a potential conflict, evaluate
+whether there is a better way to approach it; otherwise keep going toward this one consistent shape. Read back
+to me as a yes to calls 16 to 23 of the eighth pass, each as recommended.
 
 ### The top-up, applied (call 20)
 
@@ -655,10 +656,10 @@ apply's.
 
 ### Written, on my word (2026-12-16, 05:36 UTC)
 
-My words on the page: "there's no way I'm going to be able to figure out if all these rows are good or not, so I guess
-I'm kind of leaving it to you to make sure that we have a solid logic in place ... keep all these results, but maybe
-surface like 5 to 10 examples if it can help us inform our results better." Taken as: the judgment of the rows is the
-session's, by the rule and the checks; what comes to me is the handful of patterns where the rule itself is a choice.
+My direction on the page: I cannot tell row by row whether all of these are good, so I leave that to the session,
+which has to make sure the logic behind them is solid. Keep all the results, and surface 5 to 10 examples where that
+helps improve them. Taken as: the judgment of the rows is the session's, by the rule and the checks; what comes to me
+is the handful of patterns where the rule itself is a choice.
 
 | Step | Read back |
 |---|---|
@@ -696,19 +697,18 @@ packets carry it as `partner_notes`.
 
 ### My answers on the nine cases, and what they wrote (2026-12-16, 06:30 to 06:50 UTC)
 
-Cases 1 to 9 stand as recommended (`docs/FINDINGS.md` ▸ Ninth pass has my words). Two things came of them:
+Cases 1 to 9 stand as recommended (`docs/FINDINGS.md` ▸ Ninth pass has my answers). Two things came of them:
 
-36. **Size decides, wherever the piece comes from** (my rule: "a large piece from elsewhere -- it'd be classified as
-    partially adapted or whole depending on how much is adapted basically, and because we just show the ch number a
-    user can infer from context that something is out of place or moved"; the session had said a large piece from
-    elsewhere stays a moved scene, and mine replaces it). A piece from elsewhere that is more than a scene (over five
-    pages on that chapter in the list, or the words say a half, most, the bulk, the remainder) is `partially_adapted`
-    and counts; a scene-sized piece, or one whose size nothing tells, stays a `moved_scene`; the whole chapter is
-    `whole`. The next brief's rule 3 says so.
+36. **Size decides, wherever the piece comes from** (my rule: a large piece from elsewhere is partially adapted or
+    whole by how much of it is adapted; the chapter number shown already lets a reader infer that something is out of
+    place or moved; the session had said a large piece from elsewhere stays a moved scene, and mine replaces it). A
+    piece from elsewhere that is more than a scene (over five pages on that chapter in the list, or the words say a
+    half, most, the bulk, the remainder) is `partially_adapted` and counts; a scene-sized piece, or one whose size
+    nothing tells, stays a `moved_scene`; the whole chapter is `whole`. The next brief's rule 3 says so.
 
 | Step | Read back |
 |---|---|
-| Call 26, my yes ("i think we can write that on them"): the second round's dry run made again, the same 391 lists, 1,286 rows, plan `f6a5090ae57f`; then `--top-up --apply --expect-rows 1286 --expect-lists 391 --expect-plan f6a5090ae57f` | "wrote 391 lists, 1286 rows, read back"; a dry run after: 6,608 held the same, 0 not held yet, 0 held otherwise |
+| Call 26, my yes: the second round's dry run made again, the same 391 lists, 1,286 rows, plan `f6a5090ae57f`; then `--top-up --apply --expect-rows 1286 --expect-lists 391 --expect-plan f6a5090ae57f` | "wrote 391 lists, 1286 rows, read back"; a dry run after: 6,608 held the same, 0 not held yet, 0 held otherwise |
 | Decision 36 on the rows as written: 26 lists held a moved scene bigger than a scene (17 chapters by pages, about 10 by words: `checks/fourth-size.json`). An adjudicator (Opus, 10 calls, 0.11 M) read them under the rule | 24 lists changed, 32 rows from moved scene to partially adapted (Record of Ragnarok 13's chapter 24, pp.1-26, split with episode 14 by its note; Attack on Titan 87's "first half" of 123; Rave Master 4's "bulk of ch 1"); none became whole; 2 left as they were (Naruto Shippuden 127 and 128: "flashback panels"); `26 lists: 26 ok, 0 failed` |
 | The check over all the readings; the apply's dry run; `--apply --replace --expect-rows 117 --expect-lists 24 --expect-plan de05937ec92f` | `2056 ok, 0 failed`; 24 positions replaced, 117 rows for 117; a dry run after: 0 to write |
 | The table, read by query | 23,464 rows on 8,619 lists: whole 17,205, partially adapted 5,352, a few pages 497, moved scene 333, shortened 77; 3,420 rows a best estimate |

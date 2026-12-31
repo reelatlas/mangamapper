@@ -10,9 +10,9 @@ wanted, each with an id.
 
 Our stored values, our notes and my rulings are OUR words. Most were written between August and early December, with
 weaker sources and methods than we have now. Any of them may be the error, and a ruling of mine is a claim to check,
-never a source (my word, 2026-12-19: "if I made a decision or ruling, it was with incomplete information and much
-worse research methods in place … we make sure we validate with our stronger methods"). So a fact one of my rulings
-states is answered from the sources, and the verdict says whether the ruling holds.
+never a source (my ruling, 2026-12-19: my earlier decisions were made with incomplete information and much worse
+research methods, so they are validated with our stronger ones). So a fact one of my rulings states is answered from
+the sources, and the verdict says whether the ruling holds.
 
 A census line in a brief reports OUR label (a stored type, a stored total). It names the fork a check saw; it is not
 a premise. A third answer the pages prove is the answer.
