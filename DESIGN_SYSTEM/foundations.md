@@ -41,7 +41,7 @@ The five-color "syntax highlighting" scale is what makes the app feel like code.
 
 #### The status colors (RM56, 2026-12-10)
 
-`--status-airing` (a brighter green than `--accent`), `--status-upcoming` (a yellow of its own), `--status-hiatus` (violet, the hue of `--syntax-keyword`, three hues apart from the green and the yellow); finished is `--muted-foreground`. `StatusChip` reads them everywhere; in the field's list a status that is news glows (`status-glow`) and stands at full opacity, finished at half. Each is a contrast pair on the background and the card (`palettes.test.ts`). My words: "turn up the brightness now for upcoming and airing ... upcoming can we make it a yellow".
+`--status-airing` (a brighter green than `--accent`), `--status-upcoming` (a yellow of its own), `--status-hiatus` (violet, the hue of `--syntax-keyword`, three hues apart from the green and the yellow); finished is `--muted-foreground`. `StatusChip` reads them everywhere; in the field's list a status that is news glows (`status-glow`) and stands at full opacity, finished at half. Each is a contrast pair on the background and the card (`palettes.test.ts`). My direction: turn up the brightness of upcoming and airing, and make upcoming a yellow.
 
 #### The call status (RM57, 2026-12-12)
 
@@ -68,7 +68,7 @@ Dedicated `--type-*` tokens; `manga_only` keeps its OWN (`--type-manga`: hatch, 
 ### 1.3 Radius & elevation
 
 - `--radius` — near-sharp corners everywhere. This is a signature choice; do not round further.
-- **DS5. A shadow is used where it serves the design, and the field's look is flat.** The card was ruled flat in the Card Skin Lab (2026-08-20: separation by surface, border and the dimmed field), so today depth comes from surface lightness steps (bg → card → popover) and borders; `2xs`/`xs` are `none` so a shadcn part that arrives wearing one draws flat, and floating Radix content keeps its own. An interface or palette that wants shadows names them as its own tokens in the palette work (RM49, RM51). Was "Shadows are nearly banned" until my ruling of 2026-12-10: "shadows are banned seems like too extreme of a posture rather than we use shadows when it will best serve the design".
+- **DS5. A shadow is used where it serves the design, and the field's look is flat.** The card was ruled flat in the Card Skin Lab (2026-08-20: separation by surface, border and the dimmed field), so today depth comes from surface lightness steps (bg → card → popover) and borders; `2xs`/`xs` are `none` so a shadcn part that arrives wearing one draws flat, and floating Radix content keeps its own. An interface or palette that wants shadows names them as its own tokens in the palette work (RM49, RM51). Was "Shadows are nearly banned" until my ruling of 2026-12-10: banning shadows is too extreme; a shadow is used when it best serves the design.
 
 ### 1.4 Borders — the strongest motif
 

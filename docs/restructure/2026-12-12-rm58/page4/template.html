@@ -213,8 +213,8 @@ function call(c) {
   const note = DATA.research.filter((r) => r.call === c.n).map((r) => line(esc(r.title), chip('Researched', 'info'), lines(r.lines)
     + '<span class="bar">' + r.sources.map((s) => '<a href="' + esc(s[1]) + '">' + esc(s[0]) + '</a>').join('') + '</span>')).join('');
   return '<div class="list" id="call-' + c.n + '"><div class="bar"><h3>' + c.n + '. ' + esc(c.ask) + '</h3>' + chip(STATE[c.state][0], STATE[c.state][1]) + '</div><ul class="rows">'
-    + (c.said && !c.answer ? line('My words', '', '<span>"' + esc(c.said) + '"</span>') : '')
-    + (c.answer ? line('My answer', '', '<span>"' + esc(c.answer) + '"</span>') : '')
+    + (c.said && !c.answer ? line('What I said', '', '<span>' + esc(c.said) + '</span>') : '')
+    + (c.answer ? line('My answer', '', '<span>' + esc(c.answer) + '</span>') : '')
     + (c.settled ? line('Settled', '', lines(c.settled) + (c.labels.length ? '<span class="bar">' + c.labels.map(label).join('') + '</span>' : '')) : '')
     + (c.situation ? line('The situation', '', lines(c.situation)) : '')
     + (c.terms ? line('The words used', '', c.terms.map((t) => '<span><strong>' + esc(t[0]) + '</strong>: ' + esc(t[1]) + '</span>').join('')) : '')

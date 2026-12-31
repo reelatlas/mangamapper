@@ -1,10 +1,9 @@
 # RM58: one classification structure, designed before it is built
 
-Written 2026-12-12 on sean-m1 by the session (Fable 5.2). My words on question 12's call 1: "I think that's a
-good shape, and if you can think of any others that we want to include ... so we give us the most flexibility
-in terms of how we classify episodes and sources and rules ... let's make it like, you know, kind of foolproof
-if we can, and ... if we also identify ways to improve it in the future, we want to make sure we can incorporate
-that in an automated way." And on how: "talk with your agent team to figure things out".
+Written 2026-12-12 on sean-m1 by the session (Fable 5.2). What I asked for on question 12's call 1: a good
+shape; add any others that give the most flexibility in how episodes, sources and rules are classed. Make it
+as foolproof as we can, and let later improvements come in by an automated way. And on how: talk with the
+agents to figure things out.
 
 Nothing is built here. The outcome is a page for my eye: the structure on real episodes and works, beside what
 is stored today, with calls 3, 4, 5, 7 and 12 of `ANSWERS12.md` shown on their own stored examples.

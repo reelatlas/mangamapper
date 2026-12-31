@@ -100,7 +100,7 @@ export const OPEN_ENDED_ENTRIES: RulingEntry<OpenEnded>[] = [
   },
 ];
 
-const GO = 'scripts/ingest/research/discovery/PROPOSAL.md §9 row 4 (the three witness promotions; Sean: "ok yes lets proceed", 2026-09-05)';
+const GO = 'scripts/ingest/research/discovery/PROPOSAL.md §9 row 4 (the three witness promotions; the yes of 2026-09-05)';
 
 export const CANDIDATE_ENTRIES: RulingEntry<DiscoveryRuling>[] = [
   {
@@ -444,7 +444,7 @@ export const CANDIDATE_ENTRIES: RulingEntry<DiscoveryRuling>[] = [
     ruledOn: '2026-09-05',
     cite: ['scripts/ingest/research/discovery/EXTRAS-SITTING.md §0 (d)'],
   },
-  // ---- related-work attributions (Sean 2026-09-05, via Cursor: "Heaven's Feel → Fate before any research"): AniList reaches the Fate/stay night film
+  // ---- related-work attributions (Sean 2026-09-05, via Cursor: Heaven's Feel goes to Fate before any research): AniList reaches the Fate/stay night film
   // adaptations from Fate/Zero by SEQUEL (three rival tellings cannot all be a prequel's run) and from Prisma Illya by PARENT (a spin-off's ancestor);
   // the base, Fate/stay night, says ALTERNATIVE — the true claim. One row each, under the base, an alternative adaptation (VN-sourced: held, never a mint)
   {

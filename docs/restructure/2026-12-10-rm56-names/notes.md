@@ -1,6 +1,6 @@
 # RM56: names in every language
 
-The sandbox batch behind RM56's "Names in every language" (`docs/PLAN.md` RM56; my words there). Lo-fi, on the real
+The sandbox batch behind RM56's "Names in every language" (`docs/PLAN.md` RM56; what I asked for there). Lo-fi, on the real
 catalog: one interactive page, two switches, the search ranked as I ruled in every take.
 
 - **Page:** https://claude.ai/artifact/1jZUfbSVKg8dVzQbiSwRUP (`index.html`, built by `build.py` from `template.html`,
@@ -43,4 +43,4 @@ catalog: one interactive page, two switches, the search ranked as I ruled in eve
 
 | version | date | what changed | my words | ruled out | shot | open |
 |---|---|---|---|---|---|---|
-| v1 | 2026-12-10 | nine takes, row A/B/C by lead 1/2/3, on the real catalog | "we stick with 1 english only and any subtitles that also match we surface"; B, "a more subtle subtext line under the title"; the native title in its own script, then the romaji | leads 2 and 3 (a lead that swaps order), rows A and C | none kept | the published page |
+| v1 | 2026-12-10 | nine takes, row A/B/C by lead 1/2/3, on the real catalog | one English title only, and any subtitles that match are surfaced; B, a more subtle subtext line under the title; the native title in its own script, then the romaji | leads 2 and 3 (a lead that swaps order), rows A and C | none kept | the published page |

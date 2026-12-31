@@ -1,4 +1,4 @@
-// RM99, call 97 (Sean, 2026-12-19, "for 3 sure your recommendation is good"; docs/FINDINGS.md ▸ Eleventh pass): Ouran
+// RM99, call 97 (Sean, 2026-12-19, as recommended; docs/FINDINGS.md ▸ Eleventh pass): Ouran
 // High School Host Club episode 26 FILLER, with no position and no chapter rows. The research:
 // docs/restructure/2026-12-19-rm99/verdicts/ouran-high-school-host-club.json (F1: the episode adapts no chapter; its plot
 // is the anime-only Éclair engagement, the airport chase, Kyoya's takeover and the closing ball; the stored 34-36 are

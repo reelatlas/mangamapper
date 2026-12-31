@@ -1,5 +1,6 @@
-// labels-baseline-2026-12-14-rm79 — the labels registry's baseline moved on my word of 2026-12-14 (RM79, "i think
-// discontinued works better"; docs/PLAN.md RM79, docs/restructure/2026-12-12-rm58/wave4b.md "Stage 2b", piece C).
+// labels-baseline-2026-12-14-rm79 — the labels registry's baseline moved on my word of 2026-12-14 (RM79,
+// "Discontinued" works better; docs/PLAN.md RM79, docs/restructure/2026-12-12-rm58/wave4b.md "Stage 2b", piece
+// C).
 // Reads the frozen baseline of 2026-12-14 and writes 2026-12-14-rm79 by the list of edits below, one entry an edit,
 // each naming its call. An edit whose "before" is not what the old baseline holds stops the run, and nothing is
 // written. The 2026-12-14 folder is only read. The folder's name is a path, never read as a date

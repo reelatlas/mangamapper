@@ -90,7 +90,7 @@ of it from production itself. The one line that is this session's own is marked.
 1. **Deploy the cron gate to the five edge functions.** **CLOSED 2026-12-08: deployed by the push of `6a1f2742`
    (all five functions updated at 12:26:59 UTC), read back by the hourly cron calls of 15:40 through 20:40 UTC,
    all 200.** `CRON_SECRET` is set on the functions and equals Vault's `edge_cron_secret` (a 200 proves both).
-   My words on it that morning: "I'm down to do what you recommended". Nothing is left to deploy. RM9's second
+   I agreed to it that morning, as recommended. Nothing is left to deploy. RM9's second
    half, the definer's `search_path`, stays open. The rest of this call is as it was written before the deploy
    was found, kept as the record of what the session believed: none of it is to do.
    - *As written:* Until I do, the deployed functions run the old check, and the hole (any caller with the public

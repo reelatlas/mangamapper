@@ -1,6 +1,6 @@
 // The asterisk sign-off queue (A43, Sean 2026-08-23): every series with an episode annotation and no review state is
 // marked series.asterisk_review = 'pending', Sean's sign-off queue for the asterisk UI pass. This write lived in the
-// census (audit-ui-truth.ts) until RM58 (call 12, 2026-12-12: "yes sounds good"); it is a healer of its own so the
+// census (audit-ui-truth.ts) until RM58 (call 12, my yes of 2026-12-12); it is a healer of its own so the
 // census only reads. The census's asterisk_unreviewed class counts an unmarked annotated series as unreviewed all the
 // same, so the order of this healer and the census never moves a count. Idempotent; never clears or downgrades a value.
 //   npx tsx --env-file=.env.ingest scripts/ingest/heal-asterisk-review.ts [--dry-run]

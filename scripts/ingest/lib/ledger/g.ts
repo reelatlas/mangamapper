@@ -929,7 +929,7 @@ export const RULES: Rule[] = [
     why: 'AFL inherits date typos a year or more out: gto ep 31 wore 2014-02-07 between two May-2000 rows, black-butler ep 31 a 2017 date in a 2010 run, fruits-basket ep 8 a 2017 date in the 2001 series; 92 regressions across 50 series when A-11 was searched. An honest gap beats a wrong date (P6), but haruhi\'s 2006 broadcast and Cowboy Bebop\'s TX-first-run sessions regress for real — the ruled map keeps those out of the gate. Second /add-rule exercise (2026-08-26): 10 standing dates withheld at heal. Threshold CONFIRMED at 365 by Sean the same day (Cursor concurring): the six rows regressing 351-359 d are a G53 queue, not a reason to retune the gate; the withheld ten get cited dates via G53, never a second mechanism.',
     ruledBy: 'Sean',
     ruledOn: '2026-08-26',
-    origin: 'docs/restructure/DRIFT-LIST.md A-11 (Sean: "I think I agree the a-11 proposal is good"); T4-GLOSSARY.md §6 step 1',
+    origin: 'docs/restructure/DRIFT-LIST.md A-11 (Sean agreed to the A-11 proposal); T4-GLOSSARY.md §6 step 1',
     enforcement: [
       { path: 'scripts/ingest/lib/airdate-order.ts', symbol: 'airdateOrderWalk' },
       { path: 'scripts/ingest/lib/rulings/air-date-order.ts', symbol: 'AIRDATE_ORDER_ACK' },

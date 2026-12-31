@@ -1,5 +1,5 @@
 // Every text field is 16px or more on a touch screen, so iOS Safari never zooms into it (kit pitfalls K100; Sean,
-// 2026-12-10: "the Zoom interaction, let's just not have it for now on the iPhone"). Reads a built dist/ in WebKit as an
+// 2026-12-10: no zoom interaction on the iPhone for now). Reads a built dist/ in WebKit as an
 // iPhone (390 px) and an iPad (820 px), and in Chromium at 1280 px for the record. The home page only: V1 has no sign-in
 // or library pages (RM58 call 2), and their fields share the same Input component.   node scripts/design/touch-fields.mjs [dist folder]
 import { webkit, chromium } from '@playwright/test';

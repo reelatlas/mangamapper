@@ -1,4 +1,4 @@
-// Batch 26 wave 1 (RM89's first pass): my rulings of 2026-12-16 on the wave's table ("yes to all your recommended").
+// Batch 26 wave 1 (RM89's first pass): my rulings of 2026-12-16 on the wave's table (yes to every recommendation).
 // The curated map (P10): every ruled change is one entry, with the verdict file it comes from and its reason. The values
 // are never typed here: apply-w1.ts reads `old` from the database and `new` from the verdict (a list's sentence_after, or
 // the repair's new), and readings-w1.ts reads the ten lists' readings from the same files. Anything a verdict proposes that

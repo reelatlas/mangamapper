@@ -1,5 +1,5 @@
 // Batch 26 wave 1 (RM89's first pass), APPLY of the sentences and the repairs: my rulings of 2026-12-16 on the wave's
-// table ("yes to all your recommended"), the entries in rulings-w1.ts (P10). File-driven: `new` is read from the
+// table (yes to every recommendation), the entries in rulings-w1.ts (P10). File-driven: `new` is read from the
 // verdict file (the list's sentence_after, or the repair's new) and `old` is the value the verdict read; the one writer
 // (lib/anchor-research-write.ts) refuses an entry whose stored value is not that `old`, answers every position by the
 // gates (A44, A1, A10, A47, the volume at write, P8's move to manual) and writes by compare-and-set. Saint Seiya is

@@ -1,10 +1,10 @@
 // labels-baseline-2026-12-20-glimpse — the labels registry's baseline moved on my yes of 2026-12-20 (the twelfth
 // sitting; docs/FINDINGS.md ▸ Thirteenth pass, call 1): what a glimpse is. Story weight's "Glimpse" said "a piece that
 // carries no story (a panel, a reaction shot)", and the night's apply left the question unasked of every short first
-// showing. My words: a piece not seen before that is "just like, you know, 5 seconds, 1 page, 1 thing of dialogue ...
-// would be a glimpse, and a glimpse in that case would likely not be considered like adapted, but we would have it in
-// the note"; and a piece that carries the story, "even if it's only like, you know, a page or two", is partially
-// adapted. So a glimpse is brief AND carries no story; a replay by the next episode does not make one (that is the
+// showing. My ruling: a piece not seen before that is about five seconds, one page or one line of dialogue is a
+// glimpse, which is not counted as adapted but is in the note; a piece that carries the story, even if it is
+// only a page or two, is partially adapted. So a glimpse is brief AND carries no story; a replay by the next
+// episode does not make one (that is the
 // next row's "re-shown"). The meaning's words alone change: no value is added, no stored word moves, the map is copied.
 // Reads the frozen baseline 2026-12-20-rm101 and writes 2026-12-20-glimpse. An edit whose "before" is not what the old
 // baseline holds stops the run, and nothing is written. The 2026-12-20-rm101 folder is only read. The folder's name is

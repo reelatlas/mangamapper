@@ -1,6 +1,6 @@
 # RM80: one word an idea (the short table, 2026-12-16)
 
-Status: agreed by me 2026-12-16, each as recommended ("I agree with all of your calls and recommendations"). Built
+Status: agreed by me 2026-12-16, each as recommended. Built
 that day: row 4 ("feat: the card says // nothing_to_map where it said // no_manga"), row 5 ("feat: the card says
 // loosely_mapped where it said // loose_adaptation") and the label of row 6 ("feat: the labels' question Source
 becomes Read from"). Rows 1 to 3 wait for the shape (RM80 step 2); rows 7 to 12 land at the time each names.

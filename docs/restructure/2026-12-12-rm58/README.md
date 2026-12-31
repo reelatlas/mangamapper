@@ -29,14 +29,14 @@ and stays blind to its own answers until the workers report.
 Estimate for waves 1 to 3: about 2 hours, 1.2 to 1.6 million tokens across agents. A wave that would pass its
 estimate by half stops and reports.
 
-My go, 2026-12-12: "yes ... like your plan so lets keep proceeding as recommended". It starts after the kit's R44 first stage (my question the same day: whether the orchestration work should come first "in case it can improve how we do any of our research rounds"): the limits measured and our own runs read, about an hour, so this run is staffed by what that finds.
+My go, 2026-12-12: proceed as recommended. It starts after the kit's R44 first stage (my question the same day: whether the orchestration work should come first, in case it improves how we run any of our research rounds): the limits measured and our own runs read, about an hour, so this run is staffed by what that finds.
 
-How the waves are run is the kit's `orchestrate` skill as it stands (six to eight agents a wave, checkers apart from gatherers, files as handoffs). Whether a larger or better form of orchestration would serve (my words: "if we need to create a swarm an even more efficient orchestration ... make sure not to overextend and create mismatches we want to maintain integrity and quality") is the kit's question, claude-kit R44, researched on its own; this run's cost and misses are its first evidence (`docs/runs/depth-log.md` in the kit).
+How the waves are run is the kit's `orchestrate` skill as it stands (six to eight agents a wave, checkers apart from gatherers, files as handoffs). Whether a larger or better form of orchestration would serve (what I asked for: a swarm or an even more efficient orchestration if it is needed, without overextending or creating mismatches, so integrity and quality hold) is the kit's question, claude-kit R44, researched on its own; this run's cost and misses are its first evidence (`docs/runs/depth-log.md` in the kit).
 
 ## Wave 0, as it runs (2026-12-12, the second session, on Fable 5.2)
 
 The kit's R44 first stage ran the same day (`claude-kit/docs/runs/2026-12-12-r44-stage1.md` ▸ "What RM58's waves
-change, now"), and my go for this run followed it ("yes we can start and build as you recommend"). What it
+change, now"), and my go for this run followed it. What it
 changes in the table above:
 
 - **Wave 1 is fourteen workers at once**, not six, then one, then two: a read-only wave starts at 12 to 16
@@ -191,7 +191,7 @@ https://claude.ai/artifact/VJZ4ZrgoSknKK953BKrY58, built by `page/build.py` from
   Guide restates the Fandom wiki. One link in a stored note is cut short (`naruto.fand`)
 - Not judged by anyone yet: the four standings' names, `our reading` as a source, what a lock does. Mine
 
-| round | what changed | my words |
+| round | what changed | what I asked for |
 |---|---|---|
 | 1 | first publish | |
 

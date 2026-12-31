@@ -17,8 +17,8 @@ import { langOf } from '@/lib/origins';
 // name: two lines; English only: one line, the row as ruled 2026-08-19.
 const TITLE_LINE = 24;
 const LABEL_LINE = 16; // --text-label's line height (text-xs): the room a row opens for its native title
-// one line a row in both settings (my note, 2026-12-10: "can we actually match the spacing we have in english, except
-// for the selected titles"): the focused row opens a second line as the focus reaches it, and a row whose native title
+// one line a row in both settings (my note, 2026-12-10: match the spacing of the English titles, except for the
+// selected ones): the focused row opens a second line as the focus reaches it, and a row whose native title
 // matched the search keeps it open; geometry stays index math on ROW_H, the opening is drawn as a shift (styleRows)
 const ROW_H = 36; // the row as ruled 2026-08-19: TITLE_LINE + 12
 const FADE_PCT = 24;
@@ -37,8 +37,8 @@ const TRACK_MAX = 2;
 // (airing, upcoming, hiatus) brighter, "so it stands out a little more when scrolling" (my note, the same night)
 const STATUS_ALPHA = 0.5;
 const STATUS_ALPHA_NEWS = 1;
-// how faint the news goes far from the focus: findable, never jarring (my note, 2026-12-10: "as it gets out of focus
-// the brightness kind of fades down, its okay if still can kind of see it")
+// how faint the news goes far from the focus: findable, never jarring (my note, 2026-12-10: the brightness fades
+// as a title leaves the focus, and it is okay if it can still be seen a little)
 const STATUS_NEWS_FLOOR = 0.25;
 const LAG = 0.4;
 const LABEL_PX = 12; // --text-label's size (text-xs): the status and the subtext
@@ -106,8 +106,8 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
   );
 
   // the rail's marks: one a run of rows that share a first letter, in the list's order (RM56, my note of 2026-12-10: a
-  // ranked search lists C, D, C, D, and the rail should too, "so when i scroll through the list it has the right
-  // anchor points"); A to Z with nothing typed, one run a letter. Each mark jumps to its run's first row, and the
+  // ranked search lists C, D, C, D, and the rail should too, so it has the right anchor points while scrolling
+  // the list); A to Z with nothing typed, one run a letter. Each mark jumps to its run's first row, and the
   // focus lights the run it stands in.
   const runs = useMemo(() => {
     const out: { label: string; start: number; key: string; again: boolean }[] = [];
@@ -257,8 +257,8 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
       const centered = Math.abs(d) < 0.5 && !openRef.current;
       el.style.color = centered ? 'hsl(var(--primary))' : '';
       (el.children[0] as HTMLElement).style.opacity = centered ? '1' : '0';
-      // the status: every row's, quieter than the title (RM56, my note of 2026-12-10: "a little more faded/transparent
-      // so they really dont stick out as much"), revealed toward the center as before
+      // the status: every row's, quieter than the title (RM56, my note of 2026-12-10: a little more faded
+      // or transparent, so it does not stick out as much), revealed toward the center as before
       const status = el.children[2] as HTMLElement;
       // the news at the focused title's brightness as it nears the focus, fading toward STATUS_NEWS_FLOOR as it leaves
       // (my notes, 2026-12-10: "the same brightness that comes through as the highlighted title", then "more faint

@@ -4,7 +4,7 @@ I checked all 68 groups against my rulings' reasons and the stored notes. The cl
 
 **Worst first**
 - **Marked elsewhere, but adapted here** (the chapter is split, and this episode has its own part): g83 (chs 109-110), g84 (ch 173 opening, "first-time partial adaptation"), g85 (ch 183 closing scene), g137 (ch 794's first half).
-- **Role inverted:** g69 calls the source a moment, but the note says "the episode's spine and its centrepiece". g189, g279, g283 and g285 have a sliver or framing scene carrying the episode. In g223 the padding carries, though my words were "very insignificant".
+- **Role inverted:** g69 calls the source a moment, but the note says "the episode's spine and its centrepiece". g189, g279, g283 and g285 have a sliver or framing scene carrying the episode. In g223 the padding carries, though I had called it very insignificant.
 - **Parts that are not in the episode:** g30's "source's slot" ("the tie is shape-only") and g199's "ch 27's body, cut". Both removed.
 - **Adopted wrong:** g112 and g114 go from none to refused ("Toriyama's outline ... → no author adoption"). g273 goes from refused to unknown: the author's hand is named, but nothing is ruled.
 

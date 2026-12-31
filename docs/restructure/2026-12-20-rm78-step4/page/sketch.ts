@@ -1,6 +1,6 @@
 // RM78 step 4, the workshop's page (2026-12-20; its rounds: ../RECORD.md): a SKETCH of the recommended rules, run on the stored rows so
 // the page's examples are real. It is not the repo's walk and nothing reads it but this page: the build (step 3) writes
-// the rules into lib/ with their cases. What it sketches, each my words of 2026-12-20 or the recommendation put to me:
+// the rules into lib/ with their cases. What it sketches, each my ruling of 2026-12-20 or the recommendation put to me:
 //  - the chapters list: every chapter the episode adapts, whole, shortened or in part; a scene from another chapter, a
 //    glimpse and a re-shown chapter are not in it and are named in the note (my ruling of 2026-12-20, round 5, which is
 //    my answer of 2026-12-16 again: a bigger piece from elsewhere is a part, and a part is in the list);
@@ -96,7 +96,7 @@ export function sketchSeries(rows: SRow[], ends: Map<number, number>, starts: Ma
     const glimpses = uniq(rs.filter((r) => r.weight === 'glimpse' && !r.reshown).map((r) => r.chapter));
     if (glimpses.length) parts.push([glimpses[0], `Glimpse of ch ${formatNumbers(glimpses)}`]);
     // every chapter held as a part is named so, whether the episode leaves it open or finishes it (my ruling of
-    // 2026-12-20, round 5: "just let me know what was partially adapted"). Where its earlier part stands further back
+    // 2026-12-20, round 5: say only what was partially adapted). Where its earlier part stands further back
     // than the last five canon or mixed episodes (filler is not counted: round 6), the note also says where it began,
     // since the rows just above it do not show it
     const recent = new Set(story_episodes.filter((e) => e < ep).sort((x, y) => y - x).slice(0, BEGUN_WINDOW));

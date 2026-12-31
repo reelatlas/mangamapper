@@ -888,7 +888,7 @@ export const RULES: Rule[] = [
     amendedOn: ['2026-09-06', '2026-09-05'],
     ruledBy: 'Sean',
     ruledOn: '2026-09-05',
-    origin: "scripts/ingest/research/discovery/PROPOSAL.md v2.2 (§0 measured state, §1.5 the precedence, §4 promotion, §6 build order step 1, §9 process integration); Sean's go 2026-09-05 ('ok yes lets proceed'); commit 73cb597 (the sitting's opening save point)",
+    origin: "scripts/ingest/research/discovery/PROPOSAL.md v2.2 (§0 measured state, §1.5 the precedence, §4 promotion, §6 build order step 1, §9 process integration); Sean's go 2026-09-05; commit 73cb597 (the sitting's opening save point)",
     enforcement: [
       { path: 'scripts/ingest/lib/discovery.ts', symbol: 'haloCandidates' },
       { path: 'scripts/ingest/lib/discovery.ts', symbol: 'titleContinuity' },

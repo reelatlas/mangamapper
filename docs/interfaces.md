@@ -5,10 +5,11 @@ with the field as its first interface and the suite of §6); RM49, the other int
 prototype: https://claude.ai/artifact/DjvsHBnS1KaikDvSBZHJwc (`docs/interfaces-prototype/`, its check `check.mjs`). This file is the contract every interface is built to; a rule here that a test
 can hold is held by one (`P5`).
 
-My words, 2026-12-10: "all the code and data is the same, just how we present it may vary by theme", and "the main
-page has good logic around the keyboard functionality ... so that is a core part of the page, just the search and
-keyboard logic". The look, motion and atmosphere of each interface are explored much later (RM51); this file maps the
-logic so that work stays cohesive.
+What I asked for, 2026-12-10: all the code and data is the same, and only how it
+is presented varies by theme; and the search and keyboard logic of the main page
+is good, so it is a core part of the page. The look, motion and atmosphere of
+each interface are explored much later (RM51); this file maps the logic so that
+work stays cohesive.
 
 ## 1. Three settings, one registry
 
@@ -54,18 +55,18 @@ What a person picks as a "theme" is one entry of the registry: an interface and 
 
 - **The data**: `src/data/catalog` (the source and its assembly), `src/hooks/useCatalog.ts`, `usePositionLookup`,
   `src/lib/mapping.ts`. An interface never fetches and never computes a position.
-- **The catalog browser**, one hook (`useCatalogBrowser`, `src/hooks/useCatalogBrowser.ts`; built at RM47, 2026-12-10), lifted out of `Index.tsx` and `CatalogField.tsx`.
-  Its state: the query, whether search is active, the names setting (`english` or `all names`, kept in the browser;
-  RM56), the focused series and the open series, each **by series id,
-  never by index**, so a switch of interface keeps your place, and a change of the list (a filter landing) keeps an
-  open series the new list still holds (RM57 call 8). Its derived list: the catalog filtered by the query
-  (the English, romanized and native titles, ranked: the title starting with the query, an article skipped, then an
-  abbreviation (a short form, then the initials of consecutive words; RM60), then a word of it, then anywhere in it,
-  then the other names; RM56, RM59), each title's matched ranges, the sort the interface asks for.
-  Its commands: set the query, activate and leave search, move the focus by n, focus a series, open, close, and
+- **The catalog browser**, one hook (`useCatalogBrowser`, `src/hooks/useCatalogBrowser.ts`; built at RM47,
+  2026-12-10), lifted out of `Index.tsx` and `CatalogField.tsx`. Its state: the query, whether search is active, the
+  names setting (`english` or `all names`, kept in the browser; RM56), the focused series and the open series, each
+  **by series id, never by index**, so a switch of interface keeps your place, and a change of the list (a filter
+  landing) keeps an open series the new list still holds (RM57 call 8). Its derived list: the catalog filtered by
+  the query (the English, romanized and native titles, ranked: the title starting with the query, an article
+  skipped, then an abbreviation (a short form, then the initials of consecutive words; RM60), then a word of it,
+  then anywhere in it, then the other names; RM56, RM59), each title's matched ranges, the sort the interface asks
+  for. Its commands: set the query, activate and leave search, move the focus by n, focus a series, open, close, and
   the Esc ladder (below). An interface hands the browser its moves (`CatalogView`: move the focus one series, open
-  the focused one, close) and the browser runs the keys; built at RM47, all but focusing a series by id, which
-  comes with the first interface that needs it (RM49).
+  the focused one, close) and the browser runs the keys; built at RM47, all but focusing a series by id, which comes
+  with the first interface that needs it (RM49).
 - **The honest answer** (`P6`): a series shows one of three states, a chapter to read from, fully adapted, or no
   manga source; never a number made up to fill a cell.
 - **The strip**: hue is the episode type, texture and position are the zone (`run`, `hatch`, `out`); each segment
@@ -84,12 +85,12 @@ What a person picks as a "theme" is one entry of the registry: an interface and 
 - **Your place is kept.** An open, a fold, a sort, a filter or a switch of interface never moves what the person is
   looking at, unless moving them is the point: a typed search is (it moves the focus to its first match), and a
   cleared search keeps the series that was found in focus, the whole list back around it (RM56, my rulings of
-  2026-12-10); the hook keeps the focused series' distance from the top of its
-  scroller across every change, and each interface restores it after it draws. A row that opens or folds is
-  changed in place, never by redrawing the list (kit F79); focus moves with `preventScroll` (F89); a fold's
-  target place is worked out before it shuts (K14); a table's columns are as wide as their kind, so a sort or a
-  filter moves no column (F118). A key that moves the focus scrolls only enough to keep it in view. My note of
-  2026-12-10: "we don't want the user to lose their position unless, you know, that's like the intention".
+  2026-12-10); the hook keeps the focused series' distance from the top of its scroller across every change, and
+  each interface restores it after it draws. A row that opens or folds is changed in place, never by redrawing the
+  list (kit F79); focus moves with `preventScroll` (F89); a fold's target place is worked out before it shuts
+  (K14); a table's columns are as wide as their kind, so a sort or a filter moves no column (F118). A key that
+  moves the focus scrolls only enough to keep it in view. My rule of 2026-12-10: a user does not lose their
+  position unless that is the intention.
 - **The series summary** every collapsed row can show without opening it: the honest answer and the strip in
   little (the lab's plain and terminal both draw it). Today the list carries neither (§8, RM52).
 

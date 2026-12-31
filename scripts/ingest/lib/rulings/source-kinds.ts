@@ -265,7 +265,7 @@ export const SOURCE_STATUS_ENTRIES: RulingEntry<MangaStatusValue>[] = [
     ruleId: 'T32',
     value: 'discontinued',
     reason:
-      "The manga ran in Ultra Jump from 1996-09 to 1999-05, 21 chapters, three volumes (the last 1999-02), chapters 18 to 21 never collected and the planned ending never drawn; the Japanese sources call the stop 休載 (hiatus), never 完結 (concluded), and nothing has come out in 27 years. AniList 37438's RELEASING is an unfilled record (no end date, no chapter or volume count), which the refresh would write back. Sean 2026-12-14: 'i think discontinued works better'.",
+      "The manga ran in Ultra Jump from 1996-09 to 1999-05, 21 chapters, three volumes (the last 1999-02), chapters 18 to 21 never collected and the planned ending never drawn; the Japanese sources call the stop 休載 (hiatus), never 完結 (concluded), and nothing has come out in 27 years. AniList 37438's RELEASING is an unfilled record (no end date, no chapter or volume count), which the refresh would write back. Sean 2026-12-14: \"Discontinued\" is the better word.",
     ruledBy: 'Sean',
     ruledOn: '2026-12-14',
     cite: ['docs/restructure/2026-12-12-rm58/outlaw-star-status-2026-12-14.json', 'docs/PLAN.md (RM79)'],

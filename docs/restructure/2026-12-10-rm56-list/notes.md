@@ -1,9 +1,9 @@
 # RM56 round 2: the list, readable
 
-My note on the live build (2026-12-10, late): "something is not quite working here its kind of hard to read", and
-"i want it to look really cool but also scroll really nicely, maybe there is another way we surface the native titles
-or is subtext the best", with ideas of my own: the mark on the right of the title pointing left, or a symbol that
-"tails into the head of the title from the status", and a line under the search with the count.
+My note on the live build (2026-12-10, late): something is not working, and the list is hard to read. It
+should look really cool and also scroll really nicely. Is there another way to surface the native titles, or
+is subtext the best? Ideas of my own: the mark on the right of the title pointing left, or a symbol that tails
+from the status into the head of the title, and a line under the search with the count.
 
 - **Page:** https://claude.ai/artifact/9oFNdBsraNtuv6n1RTjcLy (`index.html`, built by `build.py` from `template.html`,
   the names batch's `catalog.json`, this folder's `status.json` and the product's syntax palette). A take links by
@@ -29,4 +29,4 @@ or is subtext the best", with ideas of my own: the mark on the right of the titl
 
 | version | date | what changed | my words | ruled out | shot | open |
 |---|---|---|---|---|---|---|
-| v1 | 2026-12-10 | four switches, two dials, five takes on the real catalog | "color alone, native / romaji under the focused title only, lets show all statuses but ... a little more faded/transparent ... I like the count below the search" | the marks (`<`, the tail, inverse, the cursor), the news-only and dot statuses, the status bar | none kept | the published page |
+| v1 | 2026-12-10 | four switches, two dials, five takes on the real catalog | color alone; native and romaji under the focused title only; show all statuses, but a little more faded or transparent; the count below the search is good | the marks (`<`, the tail, inverse, the cursor), the news-only and dot statuses, the status bar | none kept | the published page |

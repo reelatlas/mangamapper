@@ -460,11 +460,11 @@ worker's report, its other files or its scripts.
 
 # RM58, a fifteenth worker, added in wave 2 on my ask: O, Fandom as a named source (question 2)
 
-My words, 2026-12-12: "fandom pages in general for like movies and shows and series can have really good info
-... maybe we need to evaluate if it is a good source and how we can use it and give it its place". Sent with the
-wave 1 shared blocks, whole. The ways in, proven the same hour: a Fandom wiki's `api.php` answers a plain
-program (200, JSON, `community.fandom.com`); a Fandom wiki's web page answers a script with a browser check
-(403, `anidb.fandom.com`) and opens in my Chrome.
+What I asked for, 2026-12-12: Fandom pages can have really good information on movies, shows and series.
+Evaluate whether it is a good source, how we can use it, and what its place is. Sent with the wave 1 shared
+blocks, whole. The ways in, proven the same hour: a Fandom wiki's `api.php` answers a plain program (200,
+JSON, `community.fandom.com`); a Fandom wiki's web page answers a script with a browser check (403,
+`anidb.fandom.com`) and opens in my Chrome.
 
 1. **Goal.** Set down what is needed to give Fandom's wikis their place as a source here: what Fandom's terms
    and license ask of a program that reads its wikis and of a site that uses what it read; how its API may be

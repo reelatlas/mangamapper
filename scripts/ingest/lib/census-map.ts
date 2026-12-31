@@ -40,7 +40,7 @@ export type StatusSeries = { id: string; source_type: string | null; manga_statu
  * T22 / T25: an anime-first series (a registered source kind with no source: `original`, read from the registry, never a
  * literal) carries a source status. The settled words of 2026-12-13 (RM58 page 4, "Source status"): None on an
  * anime-first series, since it has no separate source. A series whose ruling keeps a sibling manga's status is not
- * listed (RM58 call W7, Sean 2026-12-14: "Outlaw Star keeps its status, as I ruled"), read from the typed ruling
+ * listed (RM58 call W7, Sean 2026-12-14: Outlaw Star keeps the status I ruled), read from the typed ruling
  * SIBLING_STATUS in rulings/source-kinds.ts, never from an id here. A null status is not a status (P6).
  */
 export const originalWithSourceStatus = (s: StatusSeries): boolean =>

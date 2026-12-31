@@ -135,7 +135,7 @@ add("g223","corrected",[
  P("ch 292 p.9-19 and ch 293, a faithful adaptation","source","here","carries","unknown","as_written","a faithful adaptation of 292-293"),
  P("padding: extended banter and drawn-out exchanges","anime","here","moment","unknown","unknown","the padding is extended banter and drawn-out exchanges around a faithful adaptation of 292-293 (Sean: 'the filler parts are very insignificant and the main brunt is canon')"),
  P("the ~1-minute 'Arrancar Encyclopedia' gag corner","anime","here","scene","beside","unknown","every row in the block closes with a ~1-minute anime-original gag corner")],
- "none",None,["The padding does not carry: my words were 'very insignificant'; moment.","Added the ~1-minute anime-original gag corner, 'not a story-carrying share'."],
+ "none",None,["The padding does not carry: I had called it very insignificant; moment.","Added the ~1-minute anime-original gag corner, 'not a story-carrying share'."],
  "moment for padding: banter spread through the episode is neither a scene nor a stretch; moment is the nearest word.")
 
 add("g229","corrected",[

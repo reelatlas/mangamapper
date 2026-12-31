@@ -3,16 +3,15 @@
 2026-12-10 · sean-m1. Started in the session that ran R31 here (`2026-12-10-r31-level-with-kit.md`), on my questions
 about the theme labs of 2026-09-02 (`theming` branch, never merged).
 
-## What I asked, in my words
+## What I asked for
 
-- "all the code and data is the same, just how we present it may vary by theme"; "for theme i want plain, terminal,
-  abyss, tankobon, and then also the default page we have now"
-- "the main page has good logic around the keyboard funcitonality/interactions/etc so that is a core part of the
-  page just the search and keyboard logic"
-- "part of the theme was to give flexibility in how we handled different animations/motions/really aestehtic ideas
-  ... a much later roadmap item"
-- My go: "yes okay to proceed with recommended". On Playwright: "Yes, install it". On the five color names: "yea
-  names look good".
+- All the code and data is the same; only how it is presented varies by theme. The themes I want: plain,
+  terminal, abyss, tankobon, and the default page we have now
+- The main page has good logic for the keyboard and its interactions, so the search and keyboard logic is a
+  core part of the page
+- Part of the point of a theme was flexibility in animations, motion and strong aesthetic ideas; that is a
+  much later roadmap item
+- My go: proceed as recommended. Playwright: yes, install it. The five color names: they look good.
 
 ## What was decided, and where it stands
 

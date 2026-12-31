@@ -1,7 +1,7 @@
 # Batch 25 — wave 1 recovery (RM74's first mapping wave, 2026-12-13)
 
-Seven research-agents (Opus), dispatched 2026-12-13 on Sean's go ("yes go on the plan ... everything we can run in
-parallel lets run and go"). NOTHING APPLIED. Recovery is FROM DISK: `out/` holds the verdicts, `verify/` the reports;
+Seven research-agents (Opus), dispatched 2026-12-13 on Sean's go (everything that can run in parallel,
+runs). NOTHING APPLIED. Recovery is FROM DISK: `out/` holds the verdicts, `verify/` the reports;
 re-dispatch only what is missing, pointing a rerun at its predecessor's scratch dir. The protocol is pinned
 (`PROTOCOL.md`): no continue points asked; a chapter a row only touches carries a qualifier.
 

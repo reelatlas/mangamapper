@@ -27,16 +27,16 @@ published files' SHA-256 matched the files here.
 
 Resume: my calls by number, then one commit per fix, each with a browser test.
 
-**Round 2, every error and empty state in one language** (2026-12-11, the page). My words: "yes to all but for all
-potential error states can i see a mock up of each to better rule on the way its presented and make sure we have a
-consistent language and feel". The mocks are the app itself: the proposed part (`ErrorState`, `ErrorPage`,
-`EmptyState`) built on the side branch `try-error-states`, every state forced on its build and shot by
-`scripts/design/error-states.spec.ts` there, in two frames picked by `?take=` (the terminal card, the dashed block),
-twelve states × two widths × two frames in `shots-r2/`. One language: a failure is `error: <word>`, one line on what to
-try, the actions `retry` and `return_home`; nothing to show is `// <word>` and one quiet line. Four words change
-(`route_not_found` → `page_not_found`, `fetch_failed` → `series_unavailable`, `anime_not_found` → `series_not_found`,
-`back_to_home` → `return_home`); the series page's three states are shown, parked as RM55 but taking the same part.
-With one retry layer the catalog error shows after 7.5 s (measured on each failing state), down from 35.2 s.
+**Round 2, every error and empty state in one language** (2026-12-11, the page). My answer: yes to all, but show a mock
+of every potential error state first, so I can rule on how each is presented and the language and feel stay consistent.
+The mocks are the app itself: the proposed part (`ErrorState`, `ErrorPage`, `EmptyState`) built on the side branch
+`try-error-states`, every state forced on its build and shot by `scripts/design/error-states.spec.ts` there, in two
+frames picked by `?take=` (the terminal card, the dashed block), twelve states × two widths × two frames in
+`shots-r2/`. One language: a failure is `error: <word>`, one line on what to try, the actions `retry` and
+`return_home`; nothing to show is `// <word>` and one quiet line. Four words change (`route_not_found` →
+`page_not_found`, `fetch_failed` → `series_unavailable`, `anime_not_found` → `series_not_found`, `back_to_home` →
+`return_home`); the series page's three states are shown, parked as RM55 but taking the same part. With one retry layer
+the catalog error shows after 7.5 s (measured on each failing state), down from 35.2 s.
 
 Five calls put to me: the frame (terminal card recommended), the words, the lines, the empties' second line, and the
 header's guard (nothing to judge; the one case where the header goes).
@@ -68,7 +68,7 @@ Resume: my calls by number; then the branch becomes the fixes, one commit each w
 `?force=` taken out.
 
 **Round 4, the wording lo-fi** (2026-12-11, a page of its own: https://claude.ai/artifact/12t59QjyHxAcFmWhqpBSzT,
-`lofi/`). My notes on round 3: too verbose; "fetch series offline or fetch series unavailable", not
+`lofi/`). My notes on round 3: too verbose; "fetch series offline" or "fetch series unavailable", not
 catalog_unavailable; "draw list failed", not render_failed; mapping said twice; not a fan of the parentheses; the green
 beside the blue is confusing; the line a phrase with no period, none on the 404; the caret before retry in doubt. Asked
 for examples to choose from, not a redraw. The page draws the nine errors' cards alone, on the app's ground in its own
@@ -110,12 +110,11 @@ in both schemes (0 errors), the publish read back by sha256 (index.html 58b85d89
 Resume: my look on the twelve and the token; then the fixes from the branch, one commit each with a browser test,
 `?force=` taken out.
 
-**Round 7, the fixes** (2026-12-12, main). My words on round 6: the 404's line is whatever wrong address was typed
-("it will just match whatever the wrong url is then say does not exist", yes); no_matches reads `no results for "zzz"`;
-"everything else looks good and ready to go"; "yes give the status its own color and everything else as you
-recommend". Landed on main from `try-error-states`, the `?force=` and `?syntax=` switches left out, one commit each with
-its browser test in `e2e/states.spec.ts` (and the last in `e2e/interfaces.spec.ts`): one retry layer (3bea4705); one
-error card with `--call-status`, FetchError removed (c8cf1056); offline and its own retry (f686dbcc); `// no_series` and
-`// no_matches` (96b5b05c); `// no_manga` (d0346bee); the card kept open through the search's late filter (c7cc8ace;
-its test failed before the fix). RM57 Done; RM64 takes the sign-in and library toasts. The branch `try-error-states`
-is the record of the rounds and is not merged.
+**Round 7, the fixes** (2026-12-12, main). My notes on round 6: the 404's line repeats whatever wrong address was typed
+and says it does not exist; no_matches reads `no results for "zzz"`; the status gets its own color; everything else is
+good and ready to go, as recommended. Landed on main from `try-error-states`, the `?force=` and `?syntax=` switches
+left out, one commit each with its browser test in `e2e/states.spec.ts` (and the last in `e2e/interfaces.spec.ts`): one
+retry layer (3bea4705); one error card with `--call-status`, FetchError removed (c8cf1056); offline and its own retry
+(f686dbcc); `// no_series` and `// no_matches` (96b5b05c); `// no_manga` (d0346bee); the card kept open through the
+search's late filter (c7cc8ace; its test failed before the fix). RM57 Done; RM64 takes the sign-in and library toasts.
+The branch `try-error-states` is the record of the rounds and is not merged.

@@ -27,7 +27,7 @@ describe('tierOf (RM81)', () => {
   it('every ruling in the maps has a day the tier reads', () => {
     for (const r of ALL_RULINGS) expect(TIER_NAMES).toContain(tierOf(r.ruledOn));
   });
-  it('no ruling falls between the line drawn (2026-12-01) and the day my words name (2026-12-12)', () => {
+  it('no ruling falls between the line drawn (2026-12-01) and the day my ruling names (2026-12-12)', () => {
     expect(ALL_RULINGS.filter((r) => r.ruledOn >= GAP.from && r.ruledOn <= GAP.through).map((r) => `${r.seriesId} ${r.ruledOn}`)).toEqual([]);
   });
 });

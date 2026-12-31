@@ -92,12 +92,13 @@ under a running wave is how drift re-enters.
    learned this wave.
 5. **Update `docs/STATE.md`, report usage, STOP for a decision.** Never roll
    into the next wave automatically. **The stop-for-Sean recap — the chat
-   message itself, not the recovery file — carries the recap baseline table
-   (`ep | stored | → proposed`, the series as the table's title; a `series` column only when a table mixes series) for every row whose type or annotation
+   message itself, not the recovery file — carries the recap baseline table (`ep
+   | stored | → proposed`, the series as the table's title; a `series` column
+   only when a table mixes series) for every row whose type or annotation
    changes or that he is asked to rule on; unchanged rows in the ask are one
-   summary line after the table** (Sean 2026-08-28: "don't tell me to open
-   the recovery file for the baseline — put it in the message"; a sentence
-   like "53, 105, 113, 120 → filler" is not a substitute).
+   summary line after the table** (Sean 2026-08-28: the baseline goes in the
+   message, never a pointer to the recovery file; a sentence like "53, 105, 113,
+   120 → filler" is not a substitute).
 
 ## 5. Verification tier (`R23`/`R24`)
 

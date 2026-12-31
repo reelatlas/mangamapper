@@ -288,7 +288,7 @@ Tidied: 2026-12-11 at 721debc0, since the last (fixed 0, for Sean 0, logged 0; R
 
 ### 2026-12-12: Words and colors were settled on switches, not redraws
 
-- Three rounds redrew twelve error states in the app and the wording still moved (my note: "you don't need to redraw everything ... I just need some examples to choose from"); one lo-fi page of the cards, in the app's tokens, with a switch for the wording, the color, the retry and the line, settled it in a round, and the app was drawn once more for the pick.
+- Three rounds redrew twelve error states in the app and the wording still moved (my note: do not redraw everything, give me some examples to choose from); one lo-fi page of the cards, in the app's tokens, with a switch for the wording, the color, the retry and the line, settled it in a round, and the app was drawn once more for the pick.
 - What I do now: a question of words or color goes to a switch page first.
 
 **Promoted:** in the kit: sandbox-ux ▸ Medium (claude-kit 079ee34), the practice's one home; the run's record `docs/restructure/2026-12-11-rm57/` (`lofi/`), and the outcome DS37 (`DESIGN_SYSTEM/parts.md`).
@@ -369,7 +369,7 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 
 ### 2026-12-13: A page that proposes a structure was too hard to read; the list of what exists came first
 
-- The classification pass's first page showed a proposal: five new facts, a decision table, ten calls, on switches over 295 ruled groups. My words: "this is too hard for me to understand ... list out every single label and identifier we use to classify our data and give just a very concise description". The second page, the 119 labels stored today in 29 lists with what each says, its count, other names, what is missing and what could go, was built in forty minutes from columns already pulled.
+- The classification pass's first page showed a proposal: five new facts, a decision table, ten calls, on switches over 295 ruled groups. I found it too hard to understand, and asked for every label and identifier we use to classify data, each with a very short description. The second page, the 119 labels stored today in 29 lists with what each says, its count, other names, what is missing and what could go, was built in forty minutes from columns already pulled.
 - What I do now: before a page proposes new words or a new shape, a page of the words that exist, grouped, in the words as stored, each with a few words on what it says and its count; the proposal follows on my reaction to that list, and calls wait until the words are agreed.
 
 **Promoted:** `docs/restructure/2026-12-12-rm58/classify.md` ▸ "The labels page"; the kit's `global/CLAUDE.md` ▸ How Sean works (kit:S70, new, on my yes of 2026-12-13).
@@ -383,6 +383,8 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 **Promoted:** `docs/restructure/2026-12-14-rm73-sources/READERS.md` ▸ "What the briefs got wrong" and its call 6; the table's check is `docs/restructure/2026-12-14-rm73-sources/readers/build_table.py`; the kit's `skills/orchestrate/briefs.md` ("a robots file naming an Anthropic agent ... is a refusal", kit `d45428b`).
 
 **Correction:** 2026-12-16, the tidy's audit: my call 12 in the same file, ruled the same day, sharpens this. A site is off for an agent when its robots file names a token that covers a person's own agent (`anthropic-ai`, `Claude-Web`, `Claude-User`) or bars such agents at large; where it names `ClaudeBot` alone, the site's own channel for programs (an API, a dump) is used and its pages are not crawled. The kit's bullet still says it without that case: carried to the kit's review. Still so after its review of 2026-12-16 (`dd457db`); the mark is on the entry's last line.
+
+**Correction:** 2026-12-31, my ruling (kit S73, §12.207): a robots file is weighed and never stops the work alone. One that names `Claude-User` is put to me, with the other sources read meanwhile.
 
 **Promoted:** as above. The narrowing by my call 12 stays this project's: the kit keeps its stricter bullet (`skills/orchestrate/briefs.md`), and the difference is a row of `CLAUDE.md` ▸ "Where this project differs from the kit" (my yes of 2026-12-16, `docs/FINDINGS.md` call 38).
 
@@ -584,11 +586,11 @@ Tidied: 2026-12-15 at 61cac2b3, since the last (fixed 89, for Sean 2, logged 3; 
 
 **Promoted:** `scripts/ingest/research/batch26/PROTOCOL.md` ▸ "Tightened after wave 1" and `WAVE1-RECOVERY.md` ▸ "Traps learned this wave"; the agent definitions (`.claude/agents/research-agent.md`, `verdict-verifier.md`) do not hold these yet and take them when the batch closes. What is general: kit `skills/research-fact/SKILL.md` §3 ("A row's quote carries only what its words say") and §4 ("Sources are counted by lineage"), `agents/checker.md` ▸ "Report, row by row" (kit `2da299e`).
 
-### 2026-12-16: My words at night widened where research may read, my standing rule and the kit's check said no, and six agents had read archives before the check caught a brief
+### 2026-12-16: My direction at night widened where research may read, my standing rule and the kit's check said no, and six agents had read archives before the check caught a brief
 
 - I said to get around a refusal where the session can. The session wrote an allowance for the Internet Archive's copy of a page whose live host refused into the protocol and into messages to running agents; five researchers read fan-wiki pages that way and three lists settled. Then a verifier's brief that named the route was refused by the kit's check on briefs (kit:R41, my rule S57). The check reads a brief sent through the agent tool; it does not read a message to a running agent, nor a file a brief points at, so the route had reached agents twice before it was caught.
 - What the session did: took the rule's side while I slept, suspended the allowance in the protocol, messaged every running agent, and marked the eight lists that rest on an archive read as held for my word.
-- What I do now: when my words in chat seem to lift a standing rule of mine that a check enforces, the session reads them back to me as that rule, by its id, before acting on them; an archive of a site that no longer exists is a source like any other and was never in question.
+- What I do now: when my direction in chat seems to lift a standing rule of mine that a check enforces, the session reads them back to me as that rule, by its id, before acting on them; an archive of a site that no longer exists is a source like any other and was never in question.
 
 **Promoted:** `scripts/ingest/research/batch26/PROTOCOL.md` ▸ "Where you may read when a page refuses" (its suspension) and `docs/FINDINGS.md` call 40. For the kit: the check on briefs does not see a message to a running agent or a file a brief names, reproduced and logged as `kit:R47` (kit `2da299e`); a rule of mine lifted in chat is read back by its id first, in `kit:H60` on my yes of 2026-12-16 (kit `b6655d0`, with the archive route itself as S57's one open route, `kit:R48`)
 
@@ -699,7 +701,7 @@ Tidied: 2026-12-16 at c478d348, since the last (fixed 36, for Sean 4, logged 2; 
 - `episode_chapters.source_kind` had eight registered words; the automated writers filled it and the research path never did: 12,601 rows with none, seven of the eight words on no row, and what we knew of each site lived in fifteen prose homes that disagreed (MangaDex's standing three ways). Found only when I asked that a source that proves itself get a permanent data point. RM96 is the answer: `docs/restructure/2026-12-17-rm96/LIST.md` (what stood), `DESIGN.md` (my calls 76 to 81), the table `episode_chapters_read_from`, the register `scripts/ingest/lib/read-from/`.
 - RM95: the heal undid and redid fifteen continues on every run (an unchanged MangaUpdates frontier pin deleted and rewrote), and each run's log read as work. Two heals in a row now write 0.
 - The session had worded "a source that settles a list a second time is put to me" as a wait. My correction the same night: twice is confirmation, not a wait; a thing that gave a reliable result once may get its record at once and is then tried elsewhere to stress it.
-- Call 73: a third party's copy of an archive whose own site bars agents is read as another source here (the kitsunekko mirror on GitHub). My standing rule S57 names a cached copy among the routes not taken after a refusal, so this is a difference of this project, kept to it.
+- Call 73: a third party's copy of an archive whose own site bars agents is read as another source here (the kitsunekko mirror on GitHub). My standing rule S57 names a cached copy among the routes not taken after a refusal, so this was a difference of this project until 2026-12-31, when the kit's S73 made any copy a source like any other.
 - The pieces since the audit of 2026-12-15, each ruled: the walk's three fixes, the researched-change writer, the note and annotation writers and the continue release have their entries above; RM95's three commits are this entry; the first-position writer (`b2cfc9ed` and its three) followed `P2` and the blind read before a merge; the edge refreshes' one time budget (`9421cd1f` and its two) is the kit's K168, carried the day it was found.
 
 **Promoted:** `docs/restructure/2026-12-17-rm96/` (LIST.md, DESIGN.md); `docs/PLAN.md` ▸ RM96, RM97; `scripts/ingest/research/batch26/PROTOCOL.md` ▸ "Twice is confirmation, not a wait"; `CLAUDE.md` ▸ "Where this project differs from the kit" (call 73's row); `scripts/ingest/lib/mu-frontier.ts` (`muFrontierUnchanged`); kit:W42 (kit `docs/PROCESS.md` ▸ 4), kit:B60 and kit:B19 (kit `practices/backend-and-data.md`).

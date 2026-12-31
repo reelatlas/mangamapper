@@ -486,7 +486,7 @@ const W7_HOLDS: RulingEntry<Hold>[] = [
 
 // ===========================================================================
 // WAVE 8 (2026-09-02, §12.96) — L-D / A1 ×8 + A47 the END-side sliver. Sean
-// ruled (WAVE8-RECOVERY §THE DECISIONS, "full set, ready to proceed"): the
+// ruled (WAVE8-RECOVERY §THE DECISIONS, the full set): the
 // eight verdicts fold as delivered — every anchor re-lands at the MANUAL tier
 // (P8), the repairs ride the anchor write (made-in-abyss 25 → 26, orient 113
 // → 115, handa-kun vol 7 → 6, ranking-tcoc 155 v12 → 161 v13). ENDs are

@@ -46,7 +46,7 @@ export const STANDING_MEANS = {
   'ruled, not yet run': 'ruled usable, and a step of mine comes before the first request',
   'behind a script': "what would be read (pages, a track) is built by the site's own script; no address a plain client may read",
   'hard-subbed or none': 'the video carries its words burned in, or no track at all: nothing to read as text',
-  'barred by its robots file': "its robots file bars every agent from the path that would be read, or names `Claude-User`, or says in its own words that it bars assistants (my call 87: a file that names only training crawlers closes nothing)",
+  'barred by its robots file': "its robots file bars every agent from the path that would be read, or names `Claude-User`, or says in its own words that it bars assistants. That is weighed and never a stop alone (my ruling of 2026-12-31, kit S73): the page may be read where it holds the best answer, at a considerate pace; a file that names `Claude-User` is put to me first, with the other sources, which are read meanwhile (a file that names only training crawlers is no bar at all: my call 87)",
   'a challenge': 'a challenge page answered ("Just a moment...", "Attention Required!", a Turnstile, a captcha, a proof-of-work page)',
   refused: 'a 403 or a 429 answered with no challenge page',
   'a sign-in': 'an account or a key is needed, and none is made',
@@ -61,12 +61,12 @@ export const STANDING_MEANS = {
 export type Standing = keyof typeof STANDING_MEANS;
 export const STANDINGS = Object.keys(STANDING_MEANS) as Standing[];
 
-/** a closed door: no agent reads the site's pages today. Each carries a day to look again (lookAgainOn) */
+/** a closed door: no agent can read the site's pages today. Each carries a day to look again (lookAgainOn). A robots
+ * file alone is none since my ruling of 2026-12-31 (kit S73): what a site states is weighed, never a stop by itself */
 export const CLOSED_STANDINGS: readonly Standing[] = [
   'ruled, not yet run',
   'behind a script',
   'hard-subbed or none',
-  'barred by its robots file',
   'a challenge',
   'refused',
   'a sign-in',

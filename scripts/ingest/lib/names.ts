@@ -1,6 +1,6 @@
 // RM59 (my yes, 2026-12-10): a series' romanized title and both its origins, under source-neutral names (RM58, my
-// note the same day: "a similar shape or function that allows us to pull it into our UI in a very consistent way
-// where it kind of normalizes all the data we have"). One derivation, used by every writer of a series row
+// note the same day: one similar shape or function that normalizes all the data we have, so it is pulled into
+// the interface in a very consistent way). One derivation, used by every writer of a series row
 // (resolve.ts, chain.ts) and re-applied from staging by heal-names-origins.ts (P2); the audit's names_origins_drift
 // compares a stored row with it (P5).
 import type { AniListMedia } from './anilist';

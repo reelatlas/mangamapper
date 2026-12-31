@@ -65,10 +65,9 @@ Mine to judge by eye, as the builder listed them:
 
 ## My answer on the page and the shape (2026-12-16, evening)
 
-My words: "The Naruto shape you shared looks really good. And in general, I think that's like a good framework for how
-we kind of want to group series. And as we get more data and start doing this more, if we think of better strategies
-or see ways we can improve it, or if we need to add tags or make changes, let's always be open to that. But for now,
-it is a good start or good job."
+What I said: the Naruto shape looks really good, and it is a good framework for how series are grouped. As
+more data comes in, stay open to better strategies, improvements, new tags and other changes. For now it is a
+good start.
 
 - The shape stands as the framework for how series are grouped; it changes as the data teaches
 - The top word is "universe" (my ruling the same day)

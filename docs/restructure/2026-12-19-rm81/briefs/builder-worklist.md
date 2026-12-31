@@ -5,14 +5,14 @@ generated rulings doc, and a read-only script that writes the worklist RM81 work
 its day and tier, what it cites, the kinds of source those citations are, and whether a stronger kind of source is now
 in reach.
 
-**Why.** My words of 2026-12-19 (`docs/PLAN.md` ▸ RM81, whole in `docs/FINDINGS.md` ▸ Eleventh pass): "anything
-ruled before 11/2026 or before should not be a hard ruling and definitely needs to be reconsiderd and reevaluated cause
-that was old logics, from 12/12/2026 and onward more reliable and then from today even more reliable". RM81 says: "The
-tier is worked out from `ruledOn`, never typed by hand; the rulings doc and every research context print it beside the
-ruling; and a new tier is added by a dated line here when the methods move again. Its first step is a list made by a
-script, no agent: every ruling in the maps with its day, the files it cites, the kinds of source those rest on (the
-Read-from register), and whether a stronger kind is now in reach (a subtitle track, a publisher's page, a reader);
-research then works that list in order, the weakest-sourced and most-read first."
+**Why.** My ruling of 2026-12-19 (`docs/PLAN.md` ▸ RM81, more in `docs/FINDINGS.md` ▸ Eleventh pass): anything ruled
+before 2026-12 is not a hard ruling and has to be reconsidered and evaluated again, since it came from old logic.
+Rulings from 2026-12-12 on are more reliable, and from 2026-12-19 on more reliable still. RM81 says: "The tier is
+worked out from `ruledOn`, never typed by hand; the rulings doc and every research context print it beside the ruling;
+and a new tier is added by a dated line here when the methods move again. Its first step is a list made by a script,
+no agent: every ruling in the maps with its day, the files it cites, the kinds of source those rest on (the Read-from
+register), and whether a stronger kind is now in reach (a subtitle track, a publisher's page, a reader); research then
+works that list in order, the weakest-sourced and most-read first."
 
 **Ruled out.** No database read and no write anywhere but the files below. No change to any ruling, its reason or its
 day. No new field typed on a ruling entry: the tier is computed. No research, no fetch of any URL (were one ever fetched, a page that refuses is reported as refused, the page before it and the one that refused, and never tried another way): a citation's kind is
@@ -21,9 +21,9 @@ repo, never from the web. "Most-read" needs the database and is left out: the li
 weakest kind cited; say so in the list's header.
 
 **The tiers, as ruled.** `revalidate`: ruled on or before 2026-11-30 (a claim to revalidate). `reliable`: 2026-12-01 to
-2026-12-18 (my words name 2026-12-12; nothing was ruled between 12-01 and 12-11 that I know of: count the entries in that
+2026-12-18 (my ruling names 2026-12-12; nothing was ruled between 12-01 and 12-11 that I know of: count the entries in that
 gap and say the count in your reply, and use 2026-12-12 as the boundary if the gap holds any). `more_reliable`: from
-2026-12-19. The tiers are a dated list in one place in code, each line with the day and my words' source, so a new tier
+2026-12-19. The tiers are a dated list in one place in code, each line with the day and my ruling's source, so a new tier
 is one line.
 
 **Read first.** `CLAUDE.md` (the router, the invariants, the Profile). `docs/rules.md` ▸ `R1`, `R3`, `P10`, `P29`.
