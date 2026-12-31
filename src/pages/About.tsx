@@ -1,12 +1,12 @@
 // part: new — page, composed of Header, Collapsible and SiteFooter
-import { useState } from 'react';
+import { Fragment, useState } from 'react';
 import { Header } from '@/components/Header';
 import { SiteFooter } from '@/components/SiteFooter';
-import { Fingerprint, Shell, Snail, Cloud, Zap, Target, Goal, Sprout, TreePine, Bot, Rocket, Heart, Bird, SunDim, Rainbow, Copy, Check, LucideIcon } from 'lucide-react';
+import { Fingerprint, Shell, Snail, Cloud, Zap, Target, Goal, Sprout, TreePine, Bot, Rocket, Heart, Bird, SunDim, Rainbow, Library, BookMarked, Copy, Check, LucideIcon } from 'lucide-react';
 import { Collapsible, CollapsibleTrigger, CollapsibleContent } from '@/components/ui/collapsible';
 import { TripleArrow } from '@/components/TripleArrow';
 
-type SectionKey = 'welcome' | 'features' | 'pain' | 'why' | 'built' | 'feedback' | 'support';
+type SectionKey = 'welcome' | 'features' | 'pain' | 'why' | 'built' | 'sources' | 'feedback' | 'support';
 
 const SectionHeader = ({ icon: Icon, hoverIcon: HoverIcon, label, isOpen }: { icon: LucideIcon; hoverIcon: LucideIcon; label: string; isOpen: boolean }) => (
   <div className="group/header flex items-center gap-2 text-xs text-muted-foreground group-hover/card:text-foreground transition-colors duration-300 select-none">
@@ -21,6 +21,36 @@ const SectionHeader = ({ icon: Icon, hoverIcon: HoverIcon, label, isOpen }: { ic
     </div>
     <TripleArrow collapsed={!isOpen} className="ml-auto" />
   </div>
+);
+
+// What the catalog reads each fact from, credited by name (G16; RM58 call 9).
+// docs/read-from.md is the whole register; a source the catalog leans on is a line here.
+const SOURCES: { fact: string; from: { name: string; url: string }[] }[] = [
+  { fact: 'titles_covers_status', from: [{ name: 'anilist', url: 'https://anilist.co' }] },
+  { fact: 'canon_or_filler', from: [{ name: 'anime filler list', url: 'https://www.animefillerlist.com' }] },
+  {
+    fact: 'chapters',
+    from: [
+      { name: 'fandom wikis', url: 'https://www.fandom.com' },
+      { name: 'wikipedia', url: 'https://www.wikipedia.org' },
+      { name: 'anime filler guide', url: 'https://www.animefillerguide.com' },
+    ],
+  },
+  { fact: 'volumes', from: [{ name: 'wikipedia', url: 'https://www.wikipedia.org' }] },
+  { fact: 'latest_chapter', from: [{ name: 'mangaupdates', url: 'https://www.mangaupdates.com' }] },
+];
+
+// A link inside a line of text (DS38): the value's own color, the dashed line at rest.
+const SourceLink = ({ href, children }: { href: string; children: string }) => (
+  <a
+    href={href}
+    target="_blank"
+    rel="noopener noreferrer"
+    onClick={(e) => e.stopPropagation()}
+    className="underline decoration-dashed decoration-1 underline-offset-4 hover:text-foreground hover:decoration-solid transition-colors duration-200"
+  >
+    {children}
+  </a>
 );
 
 const CRYPTO_WALLETS = [
@@ -184,7 +214,7 @@ const About = () => {
                 </li>
                 <li className="flex gap-2">
                   <span className="text-muted-foreground">→</span>
-                  <span><span className="text-syntax-keyword">backend</span>: <span className="text-syntax-string">"supabase, aniDB api"</span></span>
+                  <span><span className="text-syntax-keyword">backend</span>: <span className="text-syntax-string">"supabase"</span></span>
                 </li>
                 <li className="flex gap-2">
                   <span className="text-muted-foreground">→</span>
@@ -196,7 +226,33 @@ const About = () => {
                 </li>
                 <li className="flex gap-2">
                   <span className="text-muted-foreground">→</span>
-                  <span><span className="text-syntax-keyword">ai_flow</span>: <span className="text-syntax-string">"lovable, claude"</span></span>
+                  <span><span className="text-syntax-keyword">ai_flow</span>: <span className="text-syntax-string">"claude"</span></span>
+                </li>
+              </ul>
+            )}
+          </section>
+
+          {/* // sources */}
+          <section onClick={() => toggleSection('sources')} className="group/card cursor-pointer border border-transparent border-dashed hover:border-border p-5 transition-colors duration-300">
+            <SectionHeader icon={Library} hoverIcon={BookMarked} label="sources" isOpen={openSection === 'sources'} />
+            {openSection === 'sources' && (
+              <ul className="mt-3 space-y-1.5 text-xs leading-relaxed text-muted-foreground">
+                {SOURCES.map(({ fact, from }) => (
+                  <li key={fact} className="flex gap-2">
+                    <span className="text-muted-foreground">→</span>
+                    <span>
+                      <span className="text-syntax-keyword">{fact}</span>:{' '}
+                      <span className="text-syntax-string">
+                        "{from.map(({ name, url }, i) => (
+                          <Fragment key={name}>{i > 0 && ', '}<SourceLink href={url}>{name}</SourceLink></Fragment>
+                        ))}"
+                      </span>
+                    </span>
+                  </li>
+                ))}
+                <li className="pt-1.5">// other sites back a few series each</li>
+                <li>
+                  // wikipedia text: <SourceLink href="https://creativecommons.org/licenses/by-sa/4.0/">cc by-sa 4.0</SourceLink>
                 </li>
               </ul>
             )}
