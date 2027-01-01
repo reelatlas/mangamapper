@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sources section, a proposal for About</title>
+<style>{{css}}</style>
+<style>
+  .page { max-width: 42rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+  .page h2 { margin: 2.5rem 0 0.75rem; }
+  .full[hidden] { display: none; }
+  .full a, .short a { overflow-wrap: anywhere; }
+</style>
+</head>
+<body class="bg-background text-foreground font-mono">
+<div class="page">
+  <h1 class="text-lg font-semibold">Sources section, a proposal for About</h1>
+  <p class="text-sm text-muted-foreground mb-8">Not live. It waits for the About redesign, once I call the MVP ready.</p>
+
+  <section class="border border-dashed p-5">
+    <div class="text-xs text-foreground">// sources</div>
+    <ul class="short mt-3 space-y-1.5 text-xs leading-relaxed text-muted-foreground">
+{{short}}
+    </ul>
+    <button type="button" id="more" aria-expanded="false" aria-controls="full" class="h-11 text-xs text-primary hover:text-accent transition-colors cursor-pointer">&gt; all_sources({{sites}})</button>
+    <ul id="full" class="full space-y-1.5 text-xs leading-relaxed text-muted-foreground" hidden>
+{{all}}
+      <li>// a number is how many series a site backs, where it is more than one</li>
+    </ul>
+    <p class="text-xs text-muted-foreground">// wikipedia text: <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer" class="hover:text-foreground transition-colors duration-200">cc by-sa 4.0</a></p>
+  </section>
+
+  <h2 class="text-sm font-semibold">How it stays right</h2>
+  <ul class="space-y-1.5 text-sm text-foreground/80">
+    <li>The names and numbers come from the catalog's own source records, read {{day}}: {{rows}} records over {{researched}} researched series.</li>
+    <li>A site that backs {{named}} or more series is named in the short list. Every site with an address on record is in the full one.</li>
+    <li>Built again before release, both lists show what the research uses by then.</li>
+  </ul>
+
+  <h2 class="text-sm font-semibold">To settle at the redesign</h2>
+  <ul class="space-y-1.5 text-sm text-foreground/80">
+    <li>Whether the live page names the scan readers and subtitle sites too. The public repo already does.</li>
+    <li>The older research with no source stored: 504 chapter lists on 2026-12-21. What they were read from is missing here.</li>
+    <li>In built_with: AniDB comes off, since no record or script reads it, and so does Lovable.</li>
+  </ul>
+</div>
+<script>
+  const more = document.getElementById('more'), full = document.getElementById('full');
+  more.addEventListener('click', () => { full.hidden = !full.hidden; more.setAttribute('aria-expanded', String(!full.hidden)); });
+</script>
+</body>
+</html>

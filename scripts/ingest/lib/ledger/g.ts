@@ -292,11 +292,11 @@ export const RULES: Rule[] = [
     family: 'G',
     title: 'Etiquette is non-negotiable: delay, UA, credit',
     statement:
-      'AFL\'s robots.txt Crawl-delay: 10 is honored exactly as a 10 s per-host floor, and AFG gets the same courtesy; every request, from a script or an edge function, goes through the one request function (lib/request.ts), which carries the identifying User-Agent `mangaMapper/<version> (ingest; contact: <INGEST_CONTACT>)` with the contact read from the env name INGEST_CONTACT and typed in no file, and sends nothing when it is unset ("INGEST_CONTACT is not set"); every request has a timeout, and a 429 or a 503 waits Retry-After (60 s when absent) and retries a capped number of times, then reaches the caller as a refusal, never as "no data" (a batch stops there, the rest leading the next run); every Wikipedia API request sends maxlag=5 and waits out a maxlag error the same way; AniList is paced at 2200 ms under its degraded 30/min limit; MangaUpdates is paced ~1.5 s and cached per its AUP with credit in the footer; AFL and AFG get a credits line. Scraping happens only in ingestion, never on a user path. Intervals are FIXED and open — randomizing to obscure footprint is deliberately not done.',
+      'AFL\'s robots.txt Crawl-delay: 10 is honored exactly as a 10 s per-host floor, and AFG gets the same courtesy; every request, from a script or an edge function, goes through the one request function (lib/request.ts), which carries the identifying User-Agent `mangaMapper/<version> (ingest; contact: <INGEST_CONTACT>)` with the contact read from the env name INGEST_CONTACT and typed in no file, and sends nothing when it is unset ("INGEST_CONTACT is not set"); every request has a timeout, and a 429 or a 503 waits Retry-After (60 s when absent) and retries a capped number of times, then reaches the caller as a refusal, never as "no data" (a batch stops there, the rest leading the next run); every Wikipedia API request sends maxlag=5 and waits out a maxlag error the same way; AniList is paced at 2200 ms under its degraded 30/min limit; MangaUpdates is paced ~1.5 s and cached per its AUP; the site credits every source the catalog leans on by name, each a link, in the About page\'s `sources` section (src/pages/About.tsx, SOURCES). Scraping happens only in ingestion, never on a user path. Intervals are FIXED and open — randomizing to obscure footprint is deliberately not done.',
     why: 'Openly polite is what keeps scrapers welcome; a server log identifies us on every request anyway, so stealth would hide nothing and cost goodwill.',
     ruledBy: 'Sean',
     ruledOn: '2026-08-22',
-    origin: 'data-pipeline §4 "Etiquette (non-negotiable)"; §11 "On randomized intervals"; the one request function, the contact from the env, timeouts and refusals: RM58 call 10 and fix 3 (my go, 2026-12-12)',
+    origin: 'data-pipeline §4 "Etiquette (non-negotiable)"; §11 "On randomized intervals"; the one request function, the contact from the env, timeouts and refusals: RM58 call 10 and fix 3 (my go, 2026-12-12); the credits and their place: RM58 call 9, built 2026-12-31',
     enforcement: [
       { path: 'scripts/ingest/lib/request.ts', symbol: 'request' },
       { path: 'scripts/ingest/lib/http.ts', symbol: 'politeFetch' },
@@ -304,6 +304,7 @@ export const RULES: Rule[] = [
       { path: 'scripts/ingest/lib/mangaupdates.ts' },
       { path: 'scripts/ingest/lib/wikipedia.ts', symbol: 'wikiGet' },
       { path: 'scripts/ingest/lib/match.ts' },
+      { path: 'src/pages/About.tsx', symbol: 'SOURCES' },
     ],
     layer: 'writer',
     auditClass: [],
